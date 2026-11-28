@@ -1,0 +1,60 @@
+{
+ "id": "2026-11-28-1511-1",
+ "batch": "2026-11-28-1511",
+ "n": 1,
+ "created": "2026-11-28T15:11:34+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Nigeria's central bank plans repo market launch in 2027\n\nThe bank targets the first quarter of 2027 for the repo and an overnight index swap market. Nigeria's central bank seeks to strengthen liquidity management with the new markets. The bank wants better transmission of policy decisions.\n\nReported by Bloomberg.\n\nSend this to a colleague who tracks the economy.\n\n#economy #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets"
+ ],
+ "headlines": [
+  "Nigeria's central bank plans repo market launch in 2027"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Caja registradora - Cash Register (17012506459).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The keys of a shop cash register",
+ "score": 8.215,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Central Bank of Nigeria",
+ "orgs": [],
+ "venue": "Central Bank of Nigeria",
+ "logo_names": [],
+ "dek": "The bank targets the first quarter of 2027 for the repo and an overnight index swap market.",
+ "body": "Nigeria's central bank seeks to strengthen liquidity management with the new markets. The bank wants better transmission of policy decisions.",
+ "supported": "ea0efb92a61d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets"
+ ],
+ "credit": "Photo: Microsiervos, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Caja registradora - Cash Register (17012506459).jpg",
+ "status": "queued",
+ "publish_after": "2026-11-28T16:32:35+00:00",
+ "story": ""
+}
