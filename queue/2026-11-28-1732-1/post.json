@@ -1,0 +1,67 @@
+{
+ "id": "2026-11-28-1732-1",
+ "batch": "2026-11-28-1732",
+ "n": 1,
+ "created": "2026-11-28T17:32:09+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spain beats Britain 2-0 in Davis Cup semifinal\n\nSpain plays Italy for the title after Carlos Alcaraz clinches the tie. Rafael Jodar beat Cameron Norrie in straight sets for Spain. Alcaraz beat Britain's Arthur Fery in straight sets. Leon Smith leaves the Great Britain captaincy after nearly 17 years.\n\nReported by ESPN; Sky Sports; BBC Sport.\n\nSend this to a colleague who covers Davis Cup.\n\n#daviscup\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy",
+  "https://www.skysports.com/tennis/news/12040/13617448/davis-cup-tennis-great-britain-knocked-out-in-semi-finals-as-carlos-alcaraz-thrashes-arthur-fery-to-set-up-spain-italy-final"
+ ],
+ "headlines": [
+  "Spain beats Britain 2-0 in Davis Cup semifinal"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Tennis line markings (Unsplash).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Line markings on a clay tennis court",
+ "score": 8.941,
+ "figure": "2-0",
+ "company": "Davis Cup",
+ "ticker": null,
+ "person": "Carlos Alcaraz",
+ "person_role": "Spanish tennis player, world number one",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Spain plays Italy for the title after Carlos Alcaraz clinches the tie.",
+ "body": "Rafael Jodar beat Cameron Norrie in straight sets for Spain. Alcaraz beat Britain's Arthur Fery in straight sets. Leon Smith leaves the Great Britain captaincy after nearly 17 years.",
+ "supported": "bbb02b002ded",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy",
+  "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/tennis/news/12040/13617448/davis-cup-tennis-great-britain-knocked-out-in-semi-finals-as-carlos-alcaraz-thrashes-arthur-fery-to-set-up-spain-italy-final"
+ ],
+ "credit": "Photo: Erwan Hesry erwanhesry, CC0, via Wikimedia Commons",
+ "credit_file": "Tennis line markings (Unsplash).jpg",
+ "status": "web",
+ "published": "2026-11-28T17:32:09+00:00",
+ "story": ""
+}
