@@ -90,5 +90,24 @@
  "attempted": "2026-11-28T14:10:16+00:00",
  "published": "2026-11-28T14:11:01+00:00",
  "media_id": "17893493970468656",
- "permalink": "https://www.instagram.com/reel/DgScAj_J-1g/"
+ "permalink": "https://www.instagram.com/reel/DgScAj_J-1g/",
+ "platforms": {
+  "threads": {
+   "id": "18119630902823789",
+   "url": "https://www.threads.com/@boardread/post/DgSdJNuzzeJ",
+   "at": "2026-11-28T14:21:28+00:00",
+   "reply": {
+    "id": "18100826792119140"
+   },
+   "video": true,
+   "format": "video"
+  },
+  "telegram": {
+   "id": "44",
+   "url": "https://t.me/boardread/44",
+   "at": "2026-11-28T14:21:32+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }

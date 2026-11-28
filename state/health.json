@@ -1,24 +1,18 @@
 {
  "since": {
-  "silent-threads": "2026-11-28T12:00:26+00:00",
   "silent-bluesky": "2026-11-28T12:00:26+00:00",
-  "silent-telegram": "2026-11-28T11:30:18+00:00",
   "silent-stories": "2026-11-28T09:40:18+00:00",
   "silent-shorts": "2026-11-28T14:11:11+00:00"
  },
  "issue": 20,
  "reported": [
   "silent-bluesky",
-  "silent-stories",
-  "silent-telegram",
-  "silent-threads"
+  "silent-stories"
  ],
  "clear_since": null,
  "active": {
-  "silent-threads": "Threads has sent nothing for 5 hours (last at 28 Nov 08:51 UTC).",
-  "silent-bluesky": "Bluesky has sent nothing for 5 hours (last at 28 Nov 08:51 UTC).",
-  "silent-telegram": "Telegram has sent nothing for 6 hours (last at 28 Nov 07:50 UTC).",
+  "silent-bluesky": "Bluesky has sent nothing for 6 hours (last at 28 Nov 08:51 UTC).",
   "silent-stories": "No story went out for 8 hours (last 28 Nov 06:30 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:11 UTC); last build error: brief-2026-11-28: empty band 20% of the frame deep."
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:21 UTC); last build error: brief-2026-11-28: empty band 20% of the frame deep."
  }
 }
