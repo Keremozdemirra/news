@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-28-2331-1",
+ "batch": "2026-11-28-2331",
+ "n": 1,
+ "created": "2026-11-28T23:31:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Floods kill at least 34 people in Ecuador since August\n\nHeavy rain tied to a strong El Nino flooded several cities in Peru and Ecuador on Friday, and forecasters say it will continue. In Piura, in northern Peru, waist-high water filled streets after 12 hours of heavy rain that began Thursday. The floods have forced rescues and evacuations.\n\nReported by Al Jazeera; South China Morning Post.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+  "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods"
+ ],
+ "headlines": [
+  "Floods kill at least 34 people in Ecuador since August"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Palais des Nations unies, à Genève.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "score": 8.069,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "flooded street",
+ "orgs": [
+  "National Institute of Civil Defence"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Heavy rain tied to a strong El Nino flooded several cities in Peru and Ecuador on Friday, and forecasters say it will continue.",
+ "body": "In Piura, in northern Peru, waist-high water filled streets after 12 hours of heavy rain that began Thursday. The floods have forced rescues and evacuations.",
+ "supported": "16c44341c135",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "South China Morning Post"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+  "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods"
+ ],
+ "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
+ "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "status": "queued",
+ "publish_after": "2026-11-28T23:31:11+00:00",
+ "story": ""
+}
