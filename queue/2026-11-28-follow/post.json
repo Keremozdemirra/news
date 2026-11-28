@@ -1,0 +1,19 @@
+{
+ "id": "2026-11-28-follow",
+ "kind": "story",
+ "created": "2026-11-28T18:01:23+00:00",
+ "publish_after": "2026-11-28T18:01:23+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "urls": [],
+ "headlines": [
+  "Follow"
+ ],
+ "user_tags": [
+  {
+   "username": "boardread",
+   "x": 0.5,
+   "y": 0.5
+  }
+ ]
+}

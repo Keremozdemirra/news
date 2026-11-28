@@ -1,0 +1,87 @@
+{
+ "id": "2026-11-28-1801-1",
+ "batch": "2026-11-28-1801",
+ "n": 1,
+ "created": "2026-11-28T18:02:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Federal Deposit Insurance Corporation Headquarters (53844538271).jpg",
+   "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "US regulators seize United Fidelity Bank in largest failure in two years\n\nFirst Citizens Bank takes over all deposits and assets of the Evansville, Indiana, lender, the FDIC says. Federal regulators closed the bank on Friday after finding it likely unable to pay its obligations. United Fidelity has 22 branches in Indiana, Illinois, Florida and Colorado, plus the US Virgin Islands.\n\nReported by South China Morning Post; Bloomberg.\n\nSend this to a colleague who covers United Fidelity Bank.\n\n#business #unitedfidelitybank #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years",
+  "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024"
+ ],
+ "headlines": [
+  "US regulators seize United Fidelity Bank in largest failure in two years"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Federal Deposit Insurance Corporation Headquarters (53844538271).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 8.63,
+ "figure": "",
+ "company": "United Fidelity Bank",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "bank branch",
+ "orgs": [
+  "United Fidelity Bank",
+  "First Citizens Bank",
+  "Federal Deposit Insurance Corp"
+ ],
+ "venue": "Federal Deposit Insurance Corporation",
+ "logo_names": [],
+ "dek": "First Citizens Bank takes over all deposits and assets of the Evansville, Indiana, lender, the FDIC says.",
+ "body": "Federal regulators closed the bank on Friday after finding it likely unable to pay its obligations. United Fidelity has 22 branches in Indiana, Illinois, Florida and Colorado, plus the US Virgin Islands.",
+ "supported": "9aee805fb7bd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024",
+  "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Federal Deposit Insurance Corporation Headquarters (53844538271).jpg",
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "US regulators seize United Fidelity Bank in largest failure in two years",
+  "photo_file": "Federal Deposit Insurance Corporation Headquarters (53844538271).jpg",
+  "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-11-28T18:08:43+00:00",
+ "story": ""
+}
