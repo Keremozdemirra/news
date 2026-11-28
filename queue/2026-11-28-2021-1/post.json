@@ -97,6 +97,21 @@
    "at": "2026-11-28T21:20:21+00:00",
    "video": true,
    "format": "video"
+  },
+  "threads": {
+   "id": "18090740366328114",
+   "url": "https://www.threads.com/@boardread/post/DgTPjFuFPEL",
+   "at": "2026-11-28T21:41:52+00:00",
+   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AZ8hmZCfI",
+   "format": "text",
+   "video_error": "threads video: threads container 18132878941699877: ERROR UNKNOWN"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3fo7ucl7x25",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3fo7ucl7x25",
+   "at": "2026-11-28T21:41:55+00:00",
+   "format": "link",
+   "video_error": "bluesky video: fetch image: HTTP 403: Package size exceeded the configured limit of 50 MB. Try https://github.com/Keremozdemirra/news/tree/21b1597dd6888b1a4e3e6da79ca7c23d2e28a879/2026-11-28-2021-1/video.mp4 instead."
   }
  }
 }
