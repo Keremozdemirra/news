@@ -1,0 +1,86 @@
+{
+ "id": "2026-11-28-2207-1",
+ "batch": "2026-11-28-2207",
+ "n": 1,
+ "created": "2026-11-28T22:07:48+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+   "credit": "Photo: National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum), CC BY 3.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Taiwan's ruling DPP concedes Taipei mayor race to KMT's Chiang Wan-an\n\nThe opposition Kuomintang appears on course to keep neighboring New Taipei City. The Democratic Progressive Party made significant gains elsewhere on the island. The local elections were tightly fought.\n\nReported by Bloomberg; The Straits Times.\n\nSend this to a colleague who follows policy.\n\n#politics #chiangwanan\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video",
+  "https://www.straitstimes.com/asia/east-asia/taiwans-ruling-dpp-concedes-taipei-race-gains-key-cities"
+ ],
+ "headlines": [
+  "Taiwan's ruling DPP concedes Taipei mayor race to KMT's Chiang Wan-an"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.272,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Chiang Wan-an",
+ "person_role": "Taiwanese politician, Kuomintang mayor of Taipei",
+ "image_query": "Taipei City Hall",
+ "orgs": [
+  "Democratic Progressive Party",
+  "Kuomintang"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The opposition Kuomintang appears on course to keep neighboring New Taipei City.",
+ "body": "The Democratic Progressive Party made significant gains elsewhere on the island. The local elections were tightly fought.",
+ "supported": "7b10f7ba0ad3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video",
+  "https://www.straitstimes.com/asia/east-asia/taiwans-ruling-dpp-concedes-taipei-race-gains-key-cities"
+ ],
+ "credit": "Photo: National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum), CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Taiwan's ruling DPP concedes Taipei mayor race to KMT's Chiang Wan-an",
+  "photo_file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+  "credit": "Photo: National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum), CC BY 3.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-11-28T22:21:54+00:00",
+ "story": ""
+}
