@@ -66,5 +66,28 @@
  "video_shape_tried": "card",
  "published": "2026-11-28T15:01:43+00:00",
  "media_id": "18134350783694002",
- "permalink": "https://www.instagram.com/p/DgShz17Go7Z/"
+ "permalink": "https://www.instagram.com/p/DgShz17Go7Z/",
+ "platforms": {
+  "threads": {
+   "id": "18101521328104846",
+   "url": "https://www.threads.com/@boardread/post/DgSkAsHm9f4",
+   "at": "2026-11-28T15:21:31+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18133575469843999"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3eyxp2mvt2c",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3eyxp2mvt2c",
+   "at": "2026-11-28T15:21:33+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "45",
+   "url": "https://t.me/boardread/45",
+   "at": "2026-11-28T15:21:35+00:00",
+   "format": "photo"
+  }
+ }
 }
