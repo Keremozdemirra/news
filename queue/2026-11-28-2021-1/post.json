@@ -89,5 +89,14 @@
  "attempted": "2026-11-28T21:10:17+00:00",
  "published": "2026-11-28T21:11:29+00:00",
  "media_id": "18173969743482729",
- "permalink": "https://www.instagram.com/reel/DgTMIiDgRQh/"
+ "permalink": "https://www.instagram.com/reel/DgTMIiDgRQh/",
+ "platforms": {
+  "telegram": {
+   "id": "51",
+   "url": "https://t.me/boardread/51",
+   "at": "2026-11-28T21:20:21+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
