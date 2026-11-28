@@ -3,10 +3,18 @@
  "kind": "story",
  "created": "2026-11-28T16:20:54+00:00",
  "publish_after": "2026-11-28T16:20:54+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
   "Today on Boardread: Law of the sea tribunal rejects Argentina's bid to halt Falklands oil project; Thailand to ban exports of chemicals used in Myanmar rare earth mining; India finds second unsafe Bisleri water sample, this time with bacteria; Sarawak's GPS wins a record 29 state seats unopposed on nomination day"
- ]
+ ],
+ "attempted": "2026-11-28T16:40:13+00:00",
+ "published": "2026-11-28T16:40:13+00:00",
+ "media_id": "17909101017600240",
+ "fb_story": {
+  "id": "2047589942573809",
+  "url": "https://www.facebook.com/2047589942573809",
+  "at": "2026-11-28T16:41:45+00:00"
+ }
 }

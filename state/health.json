@@ -1,15 +1,13 @@
 {
  "since": {
-  "silent-facebook": "2026-11-28T16:02:52+00:00",
-  "silent-stories": "2026-11-28T09:40:18+00:00"
+  "silent-facebook": "2026-11-28T16:02:52+00:00"
  },
  "issue": 20,
  "reported": [
-  "silent-stories"
+  "silent-facebook"
  ],
  "clear_since": null,
  "active": {
-  "silent-facebook": "Facebook has sent nothing for 8 hours (last at 27 Nov 22:32 UTC).",
-  "silent-stories": "No story went out for 10 hours (last 28 Nov 06:30 UTC)."
+  "silent-facebook": "Facebook has sent nothing for 9 hours (last at 27 Nov 22:32 UTC)."
  }
 }
