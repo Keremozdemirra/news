@@ -70,5 +70,22 @@
  "attempted": "2026-11-28T22:10:18+00:00",
  "published": "2026-11-28T22:10:43+00:00",
  "media_id": "17969962407239648",
- "permalink": "https://www.instagram.com/p/DgTS9rxEsk5/"
+ "permalink": "https://www.instagram.com/p/DgTS9rxEsk5/",
+ "platforms": {
+  "threads": {
+   "id": "18026829470948069",
+   "url": "https://www.threads.com/@boardread/post/DgTVN3jCezs",
+   "at": "2026-11-28T22:30:59+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17966281248252771"
+   }
+  },
+  "telegram": {
+   "id": "52",
+   "url": "https://t.me/boardread/52",
+   "at": "2026-11-28T22:31:01+00:00",
+   "format": "photo"
+  }
+ }
 }
