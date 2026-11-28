@@ -1,0 +1,74 @@
+{
+ "id": "2026-11-28-1621-1",
+ "batch": "2026-11-28-1621",
+ "n": 1,
+ "created": "2026-11-28T16:21:39+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Twickenham Stadium 2010.jpg",
+   "credit": "Photo: Ed Watts, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Wales beat Japan 40-10 at Twickenham to close Nations Championship\n\nWales finish their year with another victory over Japan. Japan hold most of the ball early on and make little of it against a composed Wales defense in damp conditions.\n\nReported by BBC Sport; Sky Sports; The Guardian.\n\nSend this to a colleague who covers Wales.\n\n#wales\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/rugby-union/wales-vs-japan/report/111702",
+  "https://www.theguardian.com/sport/live/2026/nov/28/wales-v-japan-nations-championship-rugby-union-live"
+ ],
+ "headlines": [
+  "Wales beat Japan 40-10 at Twickenham to close Nations Championship"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Twickenham Stadium 2010.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.852,
+ "figure": "40-10",
+ "company": "Wales",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Twickenham Stadium",
+ "orgs": [],
+ "venue": "Twickenham Stadium",
+ "logo_names": [],
+ "dek": "Wales finish their year with another victory over Japan.",
+ "body": "Japan hold most of the ball early on and make little of it against a composed Wales defense in damp conditions.",
+ "supported": "60373799b8a8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/rugby-union/wales-vs-japan/report/111702",
+  "https://www.theguardian.com/sport/live/2026/nov/28/wales-v-japan-nations-championship-rugby-union-live"
+ ],
+ "credit": "Photo: Ed Watts, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Twickenham Stadium 2010.jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Twickenham Stadium 2010.jpg' does not name the company the story is about"
+ ]
+}
