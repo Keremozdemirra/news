@@ -82,8 +82,12 @@
   "layout": "plain",
   "hook_cover": "type"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-11-28T20:38:54+00:00",
  "story": "",
- "issue": 25
+ "issue": 25,
+ "attempted": "2026-11-28T21:10:17+00:00",
+ "published": "2026-11-28T21:11:29+00:00",
+ "media_id": "18173969743482729",
+ "permalink": "https://www.instagram.com/reel/DgTMIiDgRQh/"
 }
