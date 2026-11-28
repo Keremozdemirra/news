@@ -3,11 +3,12 @@
  "kind": "story",
  "created": "2026-11-28T09:51:41+00:00",
  "publish_after": "2026-11-28T09:51:41+00:00",
- "status": "queued",
+ "status": "expired",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
   "Today's games"
  ],
- "only": "facebook"
+ "only": "facebook",
+ "error": "too old to go out"
 }

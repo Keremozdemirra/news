@@ -1,6 +1,5 @@
 {
  "since": {
-  "stuck": "2026-11-28T12:00:26+00:00",
   "silent-instagram": "2026-11-28T11:00:22+00:00",
   "silent-threads": "2026-11-28T12:00:26+00:00",
   "silent-bluesky": "2026-11-28T12:00:26+00:00",
@@ -13,12 +12,10 @@
   "silent-instagram",
   "silent-stories",
   "silent-telegram",
-  "silent-threads",
-  "stuck"
+  "silent-threads"
  ],
  "clear_since": null,
  "active": {
-  "stuck": "1 post(s) due for 2h but not published, and Instagram is not cooling down.",
   "silent-instagram": "Instagram has sent nothing for 5 hours (last at 28 Nov 07:41 UTC).",
   "silent-threads": "Threads has sent nothing for 4 hours (last at 28 Nov 08:51 UTC).",
   "silent-bluesky": "Bluesky has sent nothing for 4 hours (last at 28 Nov 08:51 UTC).",
