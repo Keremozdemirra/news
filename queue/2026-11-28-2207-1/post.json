@@ -80,8 +80,12 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-11-28T22:21:54+00:00",
  "story": "",
- "issue": 27
+ "issue": 27,
+ "attempted": "2026-11-28T23:10:16+00:00",
+ "published": "2026-11-28T23:12:06+00:00",
+ "media_id": "18118040771159272",
+ "permalink": "https://www.instagram.com/p/DgTZ9EfiDLE/"
 }
