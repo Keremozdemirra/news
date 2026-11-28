@@ -59,6 +59,74 @@
      "first": "facebook: HTTP 400"
     }
    }
+  },
+  "2026-11-28": {
+   "at": "2026-11-28T23:02:05+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 9,
+     "followers": 17,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 11,
+     "followers": 2,
+     "views": 16,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": 0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "bluesky": {
+     "posts": 10,
+     "followers": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "telegram": {
+     "posts": 9,
+     "followers": 3,
+     "views": 9,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 2,
+     "narrated": 1,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "errors": {
+    "instagram": {
+     "count": 18,
+     "first": "instagram insights refused: GET 18035094911683088/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fb"
+    },
+    "facebook": {
+     "count": 4,
+     "first": "facebook: HTTP 400"
+    },
+    "bluesky": {
+     "count": 2,
+     "first": "The read operation timed out"
+    }
+   }
   }
  }
 }

@@ -72,13 +72,13 @@
  },
  "metrics": {
   "threads": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "at": "2026-11-27T23:01:14+00:00"
+   "at": "2026-11-28T23:00:53+00:00"
   },
   "bluesky": {
    "likes": 0,

@@ -96,5 +96,20 @@
    "at": "2026-11-28T20:31:32+00:00",
    "format": "photo"
   }
+ },
+ "metrics": {
+  "threads": {
+   "views": 2,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "at": "2026-11-28T23:01:01+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-11-28T23:01:34+00:00"
+  }
  }
 }
