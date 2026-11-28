@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-28-1252-2",
+ "batch": "2026-11-28-1252",
+ "n": 2,
+ "created": "2026-11-28T12:52:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US forces repel six drones at RAF Lakenheath in Suffolk\n\nThe US air force confirmed a Charlie alert, the second-highest threat level, at the time. The US air force released few details. Sirens could be heard at the base. Iran is suspected of being involved.\n\nReported by The Guardian; Financial Times.\n\nSend this to a colleague who covers RAF Lakenheath.\n\n#worldnews #raflakenheath\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
+ ],
+ "links": [
+  "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+  "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november"
+ ],
+ "headlines": [
+  "US forces repel six drones at RAF Lakenheath in Suffolk"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Palais des Nations unies, à Genève.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "score": 8.016,
+ "figure": "",
+ "company": "RAF Lakenheath",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "RAF Lakenheath",
+ "orgs": [
+  "US air force",
+  "RAF Lakenheath"
+ ],
+ "venue": "RAF Lakenheath",
+ "logo_names": [],
+ "dek": "The US air force confirmed a Charlie alert, the second-highest threat level, at the time.",
+ "body": "The US air force released few details. Sirens could be heard at the base. Iran is suspected of being involved.",
+ "supported": "5e00af9d7a9d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
+  "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
+ "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "status": "web",
+ "published": "2026-11-28T12:52:30+00:00",
+ "story": ""
+}

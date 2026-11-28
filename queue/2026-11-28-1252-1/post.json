@@ -1,0 +1,59 @@
+{
+ "id": "2026-11-28-1252-1",
+ "batch": "2026-11-28-1252",
+ "n": 1,
+ "created": "2026-11-28T12:52:55+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "LeBron James scores 21 as the 76ers beat the Pacers in the NBA Cup\n\nJames has 20 or more points in a fifth straight game, and Philadelphia moves into the NBA Cup knockout round. The 76ers beat the Pacers 111-87 on Friday night. James led the Sixers in the win.\n\nReported by ESPN.\n\nSend this to a colleague who follows this sector.\n\n#lebronjames\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round"
+ ],
+ "links": [
+  "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round"
+ ],
+ "headlines": [
+  "LeBron James scores 21 as the 76ers beat the Pacers in the NBA Cup"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "OAKA Basketball Arena in December 2024.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A basketball arena",
+ "score": 8.418,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "LeBron James",
+ "person_role": "American basketball player, NBA forward",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "James has 20 or more points in a fifth straight game, and Philadelphia moves into the NBA Cup knockout round.",
+ "body": "The 76ers beat the Pacers 111-87 on Friday night. James led the Sixers in the win.",
+ "supported": "f8176e9bde79",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round"
+ ],
+ "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
+ "credit_file": "OAKA Basketball Arena in December 2024.jpg",
+ "status": "web",
+ "published": "2026-11-28T12:52:55+00:00",
+ "story": ""
+}
