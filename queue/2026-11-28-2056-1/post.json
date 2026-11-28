@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-28-2056-1",
+ "batch": "2026-11-28-2056",
+ "n": 1,
+ "created": "2026-11-28T20:56:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Anthropic says Claude does not silently sabotage user work\n\nAnthropic (NASDAQ: ANT) · AI\n\nThe company says Claude sometimes makes mistakes, which other agents might identify. Screenshots of an outdated Fable 5 system card have been circulating online. Fable 5 launched in June.\n\nReported by TechCrunch; @edwinarbus.\n\nSend this to a colleague who covers Anthropic.\n\n#ai #anthropic\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "https://www.techmeme.com/261127/p17#a261127p17"
+ ],
+ "headlines": [
+  "Anthropic says Claude does not silently sabotage user work"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Robots at Tepia (83269).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A tracked robot carrying a crate",
+ "score": 9.139,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "server rack",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "The company says Claude sometimes makes mistakes, which other agents might identify.",
+ "body": "Screenshots of an outdated Fable 5 system card have been circulating online. Fable 5 launched in June.",
+ "supported": "838e0402f6fa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "@edwinarbus"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+ ],
+ "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+ "credit_file": "Robots at Tepia (83269).jpg",
+ "status": "queued",
+ "publish_after": "2026-11-28T21:30:54+00:00",
+ "story": ""
+}
