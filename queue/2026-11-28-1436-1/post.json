@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-28-1436-1",
+ "batch": "2026-11-28-1436",
+ "n": 1,
+ "created": "2026-11-28T14:36:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Francesca Albanese.jpg",
+   "credit": "Photo: Fotografía oficial de la Presidencia de Colombia - Andrea Puentes, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Costa Rica bars UN rapporteur Francesca Albanese from entering the country\n\nUN human rights chief Volker Turk says he is concerned by the decision and urges Costa Rica to reconsider. Officials stopped her at the airport in San José and moved her to a hotel. She traveled on to Mexico on Saturday. Costa Rica cited national security grounds for the decision.\n\nReported by The Guardian; South China Morning Post.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #francescaalbanese\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
+ ],
+ "links": [
+  "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories",
+  "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
+ ],
+ "headlines": [
+  "Costa Rica bars UN rapporteur Francesca Albanese from entering the country"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Francesca Albanese.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.104,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Francesca Albanese",
+ "person_role": "Italian lawyer, UN special rapporteur on Palestinian territories",
+ "image_query": "airport terminal",
+ "orgs": [
+  "United Nations",
+  "University of Costa Rica"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "UN human rights chief Volker Turk says he is concerned by the decision and urges Costa Rica to reconsider.",
+ "body": "Officials stopped her at the airport in San José and moved her to a hotel. She traveled on to Mexico on Saturday. Costa Rica cited national security grounds for the decision.",
+ "supported": "f09b699b8439",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "South China Morning Post"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+  "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories"
+ ],
+ "credit": "Photo: Fotografía oficial de la Presidencia de Colombia - Andrea Puentes, Public domain, via Wikimedia Commons",
+ "credit_file": "Francesca Albanese.jpg",
+ "status": "web",
+ "published": "2026-11-28T14:36:59+00:00",
+ "story": ""
+}

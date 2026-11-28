@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-28-1437-1",
+ "batch": "2026-11-28-1437",
+ "n": 1,
+ "created": "2026-11-28T14:37:27+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+   "credit": "Photo: Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spurs beat Lakers 99-96 to reach NBA Cup quarter-finals\n\nSan Antonio Spurs, Victor Wembanyama · Sport\n\nSan Antonio erased a 20-point deficit on Friday, the final night of group play. Wembanyama added two assists, four steals and two blocks. The game matched the top two teams in the Western Conference. A courtside fan was ejected after shoving Luka Dončić.\n\nReported by The Guardian.\n\nSend this to a colleague who tracks the economy.\n\n#sanantoniospurs\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/nov/28/spurs-lakers-nba-cup-luka-doncic-fan-shove"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/nov/28/spurs-lakers-nba-cup-luka-doncic-fan-shove"
+ ],
+ "headlines": [
+  "Spurs beat Lakers 99-96 to reach NBA Cup quarter-finals"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.442,
+ "figure": "99-96",
+ "company": "San Antonio Spurs",
+ "ticker": null,
+ "person": "Victor Wembanyama",
+ "person_role": "French basketball player, San Antonio Spurs center",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "San Antonio erased a 20-point deficit on Friday, the final night of group play.",
+ "body": "Wembanyama added two assists, four steals and two blocks. The game matched the top two teams in the Western Conference. A courtside fan was ejected after shoving Luka Dončić.",
+ "supported": "1f818628aa09",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/nov/28/spurs-lakers-nba-cup-luka-doncic-fan-shove"
+ ],
+ "credit": "Photo: Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+ "status": "web",
+ "published": "2026-11-28T14:37:27+00:00",
+ "story": ""
+}
