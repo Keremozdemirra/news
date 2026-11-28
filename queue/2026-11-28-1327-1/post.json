@@ -1,0 +1,68 @@
+{
+ "id": "2026-11-28-1327-1",
+ "batch": "2026-11-28-1327",
+ "n": 1,
+ "created": "2026-11-28T13:27:05+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Police in Haryana disperse Congress protest outside Meta office\n\nCongress's youth wing says police hit activists with water cannon in Gurugram and drenched them with \"filthy\" water. Congress is the main opposition party in India, and Haryana is a state in the north.\n\nReported by CNA; The Straits Times.\n\nSend this to a colleague who covers Meta.\n\n#politics #meta\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
+  "https://www.straitstimes.com/asia/indian-police-disperse-protest-outside-meta-offices-with-water-cannon"
+ ],
+ "headlines": [
+  "Police in Haryana disperse Congress protest outside Meta office"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Glass office tower seen from below, São Paulo.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A glass office tower seen from below",
+ "score": 8.485,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "water cannon",
+ "orgs": [
+  "Meta",
+  "Congress"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "Congress's youth wing says police hit activists with water cannon in Gurugram and drenched them with \"filthy\" water.",
+ "body": "Congress is the main opposition party in India, and Haryana is a state in the north.",
+ "supported": "968b5ceee373",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
+  "https://www.straitstimes.com/asia/indian-police-disperse-protest-outside-meta-offices-with-water-cannon"
+ ],
+ "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
+ "credit_file": "Glass office tower seen from below, São Paulo.jpg",
+ "status": "web",
+ "published": "2026-11-28T13:27:05+00:00",
+ "story": ""
+}
