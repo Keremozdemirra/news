@@ -21,11 +21,20 @@
    "layout": "plain",
    "video_id": "Y8adD79YDAs",
    "url": "https://youtube.com/shorts/Y8adD79YDAs"
+  },
+  "brief-2026-11-28": {
+   "at": "2026-11-28T22:01:38+00:00",
+   "headline": "3 stories to know today: Law of the sea tribunal rejects Argentina's bid to halt Falklands oil proje",
+   "structure": "brief",
+   "layout": "plain",
+   "video_id": "2nr6QVuiF60",
+   "url": "https://youtube.com/shorts/2nr6QVuiF60"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
  "build_error": "brief-2026-11-28: empty band 20% of the frame deep",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
- "last_structure": "story"
+ "last_structure": "brief",
+ "brief_day": "2026-11-28"
 }
