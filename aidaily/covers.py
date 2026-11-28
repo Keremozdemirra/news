@@ -130,10 +130,15 @@ def today_card(items, day_label, fmt="feed"):
     """The day's four stories as one numbered card: feed 1080x1350 (72 px margins, clear of the slide counter in the
     top right) or story 1080x1920 (250 px top and bottom)."""
     h, pad_y, pad_x = (1350, 72, 72) if fmt == "feed" else (1920, 250, 120)
+    # whole headlines, never cut mid-phrase ("Thailand to ban exports of chemicals used", 2026-11-28): the type steps
+    # down with the longest line so all four fit
+    longest = max((len(t) for t in items[:4]), default=0)
+    big = 64 if fmt != "feed" else 54
+    size = big if longest <= 60 else big - 10 if longest <= 85 else big - 16
     rows = "".join(
         f'<div style="display:flex;gap:34px;align-items:flex-start;padding:26px 0;border-top:2px solid #2c2c2c">'
         f'<div style="font-size:{100 if fmt == "feed" else 120}px;font-weight:800;line-height:0.9;min-width:80px">{i}</div>'
-        f'<div style="font-size:{54 if fmt == "feed" else 64}px;font-weight:700;line-height:1.12;letter-spacing:-0.01em">{T.t(t)}</div></div>'
+        f'<div style="font-size:{size}px;font-weight:700;line-height:1.12;letter-spacing:-0.01em">{T.t(t)}</div></div>'
         for i, t in enumerate(items[:4], start=1))
     return _head() + (
         f'<div style="position:relative;width:1080px;height:{h}px;overflow:hidden;color:{PAPER};padding:{pad_y}px {pad_x}px;'

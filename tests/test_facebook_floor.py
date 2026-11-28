@@ -15,7 +15,7 @@ class FacebookFloor(unittest.TestCase):
 
     def at(self, hour, sent):
         return (mock.patch.object(desk, "now", return_value=datetime(2026, 11, 27, hour, tzinfo=timezone.utc)),
-                mock.patch.object(desk, "platform_sent_last_24h", return_value=sent))
+                mock.patch.object(desk, "platform_sent_last_24h", side_effect=lambda name, since=None: sent))
 
     def test_quiet_page_takes_social_grade_posts_after_floor_hour(self):
         a, b = self.at(11, 0)
@@ -34,6 +34,16 @@ class FacebookFloor(unittest.TestCase):
         a, b = self.at(15, 0)
         with a, b:
             self.assertEqual(platforms.facebook_skip({"score": 7}), "below facebook_min_score")
+
+
+    def test_posts_sent_late_yesterday_do_not_keep_the_bar_up_today(self):
+        late = datetime(2026, 11, 27, 22, 32, tzinfo=timezone.utc)
+        rows = [({"platforms": {"facebook": {"id": "1", "at": late.isoformat()}}}, None),
+                ({"platforms": {"facebook": {"id": "2", "at": late.isoformat()}}}, None)]
+        with mock.patch.object(desk, "now", return_value=datetime(2026, 11, 28, 16, 0, tzinfo=timezone.utc)), \
+                mock.patch.object(desk, "posts", return_value=rows):
+            self.assertEqual(desk.platform_sent_last_24h("facebook"), 2)  # the daily cap still counts them
+            self.assertEqual(desk.facebook_min_score_now(), 8.8)
 
 
 if __name__ == "__main__":

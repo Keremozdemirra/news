@@ -1472,9 +1472,9 @@ def _s_today(day, label):
     top = [p for p in sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p))
            if social_allowed(p)][:4]
     if len(top) == 4 and growth("today_card"):
-        from . import covers, shorts
+        from . import covers
         when = datetime.fromisoformat(f"{day}T12:00:00+00:00").strftime("%A %-d %B")
-        return [_queue_story(f"{day}-today", covers.today_card([shorts.title(p) for p in top], when, "story"),
+        return [_queue_story(f"{day}-today", covers.today_card([p["headlines"][0] for p in top], when, "story"),
                              "Today on Boardread: " + "; ".join(p["headlines"][0] for p in top))]
     seen, tiles = set(), []
     for p in sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):
@@ -2319,10 +2319,12 @@ def platform_pause(name, error, auth=False):
 
 def facebook_min_score_now():
     """The score a post needs for the Facebook Page now. Normally only the day's biggest news goes there; a Page that
-    has had fewer than facebook_daily_min posts in 24 hours takes any social-grade post from facebook_floor_hour UTC,
-    so it never sits empty on a quiet day."""
+    has had fewer than facebook_daily_min posts today (UTC) takes any social-grade post from facebook_floor_hour UTC,
+    so it never sits empty on a quiet day. Today, not the last 24 hours: two posts sent late on 27 Nov kept the bar
+    at 12 all of 28 Nov, and the Page sent nothing until evening."""
     if (now().hour >= CONFIG.get("facebook_floor_hour", 10)
-            and platform_sent_last_24h("facebook") < CONFIG.get("facebook_daily_min", 0)):
+            and platform_sent_last_24h("facebook", since=now().replace(hour=0, minute=0, second=0, microsecond=0))
+            < CONFIG.get("facebook_daily_min", 0)):
         return min(CONFIG["facebook_min_score"], CONFIG["social_min_score"])
     return CONFIG["facebook_min_score"]
 
@@ -2349,9 +2351,10 @@ def platform_wants_video(name):
     return sum(f == "video" for f in fmts) / len(fmts) < MIX_TARGET["video"]
 
 
-def platform_sent_last_24h(name):
-    """Posts a platform took (or may have taken: a marker without a result counts) in the last 24 hours."""
-    cut = now() - timedelta(hours=24)
+def platform_sent_last_24h(name, since=None):
+    """Posts a platform took (or may have taken: a marker without a result counts) in the last 24 hours, or since
+    `since`."""
+    cut = since or now() - timedelta(hours=24)
     n = 0
     for p, _ in posts():
         slot = (p.get("platforms") or {}).get(name) or {}
