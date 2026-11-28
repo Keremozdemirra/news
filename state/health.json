@@ -1,16 +1,15 @@
 {
  "since": {
-  "silent-stories": "2026-11-28T09:40:18+00:00",
-  "silent-shorts": "2026-11-28T14:11:11+00:00"
+  "silent-facebook": "2026-11-28T16:02:52+00:00",
+  "silent-stories": "2026-11-28T09:40:18+00:00"
  },
  "issue": 20,
  "reported": [
-  "silent-shorts",
   "silent-stories"
  ],
  "clear_since": null,
  "active": {
-  "silent-stories": "No story went out for 9 hours (last 28 Nov 06:30 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:51 UTC); last build error: brief-2026-11-28: empty band 20% of the frame deep."
+  "silent-facebook": "Facebook has sent nothing for 8 hours (last at 27 Nov 22:32 UTC).",
+  "silent-stories": "No story went out for 10 hours (last 28 Nov 06:30 UTC)."
  }
 }

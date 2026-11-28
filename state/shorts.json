@@ -11,10 +11,21 @@
    "headline": "Hackers breach US Air Force's Cloud One cloud computing platform",
    "video_id": "LzqiZZIdflI",
    "url": "https://youtube.com/shorts/LzqiZZIdflI"
+  },
+  "2026-11-28-1402-1": {
+   "at": "2026-11-28T16:02:42+00:00",
+   "headline": "Law of the sea tribunal rejects Argentina's bid to halt Falklands oil project",
+   "structure": "story",
+   "narrated": true,
+   "voice": "river",
+   "layout": "plain",
+   "video_id": "Y8adD79YDAs",
+   "url": "https://youtube.com/shorts/Y8adD79YDAs"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
  "build_error": "brief-2026-11-28: empty band 20% of the frame deep",
- "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures"
+ "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
+ "last_structure": "story"
 }

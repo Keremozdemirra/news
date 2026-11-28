@@ -101,5 +101,14 @@
  "attempted": "2026-11-28T15:50:12+00:00",
  "published": "2026-11-28T15:50:56+00:00",
  "media_id": "18352180819264066",
- "permalink": "https://www.instagram.com/reel/DgSnciVBSw7/"
+ "permalink": "https://www.instagram.com/reel/DgSnciVBSw7/",
+ "platforms": {
+  "telegram": {
+   "id": "46",
+   "url": "https://t.me/boardread/46",
+   "at": "2026-11-28T16:00:28+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
