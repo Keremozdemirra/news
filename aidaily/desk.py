@@ -1505,6 +1505,20 @@ def _s_ranked(day, slot, label):
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
 
 
+def _s_sofar(day, slot, label):
+    """So far today: up to five of today's posts that no story showed today, best first, in the slot that built
+    nothing. Needs three; otherwise the slot stays empty."""
+    shown = {r for q, _ in posts() if q.get("kind") == "story" and q.get("created", "")[:10] == day for r in q.get("refs", [])}
+    pool = [p for p in _published(24) if p.get("published", "")[:10] == day and p["id"] not in shown]
+    top = _mixed(sorted(pool, key=lambda p: -_score(p)), 5)
+    if len(top) < 3:
+        return []
+    lead = _lead(top)
+    return [_queue_story(f"{day}-{slot}-sofar", R.T.story_list("So far<br>today.", [_head(p) for p in top], label,
+                                                              kicker="So far today", **lead), "So far today",
+                         refs=[p["id"] for p in top], **_photo_of(top, lead))]
+
+
 def _s_week(day, label):
     """Top of the week: the week's five highest-scored posts, on a Sunday when neither "Most shared" nor "Most saved"
     could be built (Instagram's own counts are the better signal; this is the fallback when there are none)."""
@@ -1819,6 +1833,11 @@ def scheduled_stories():
         start += timedelta(minutes=jitter(f"{day}-{slot}", CONFIG.get("story_jitter_minutes", 0)))
         if start <= t < start + timedelta(hours=CONFIG.get("story_grace_hours", 3)):
             got = build(day, slot, _story_label(slot, t))
+            # a slot that built nothing Instagram can show (too little data, or its frame held by the gate) still
+            # carries a story: what is new today. Saturday 2026-11-28 went ten hours without one.
+            if CONFIG.get("story_fallback") and slot not in FB_ONLY_SLOTS \
+                    and not any(_load(Path(g), {}).get("status") == "queued" for g in got):
+                got += _s_sofar(day, slot, _story_label(slot, t))
             # said in the run log: a slot that builds nothing used to leave no trace, and a day without stories
             # could only be explained by re-running the scheduler by hand
             print(f"story {slot}: queued {len(got)}" if got else f"story {slot}: nothing built (too little data)")

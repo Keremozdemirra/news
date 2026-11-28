@@ -730,7 +730,10 @@ def story_number(figure, headline, label, unit="", qualifier="", photo="", credi
     # without a photo the frame is all type: the figure and the headline grow into the space the photo held
     head = _scale(headline, ((50, 64), (75, 58), (999, 52))) if photo else _scale(headline, ((50, 112), (75, 100), (999, 88)))
     if not photo:
-        size = min(int(size * 1.3), int(936 / (0.62 * max(len(figure), 1))))
+        # Franklin 800 figures run near 0.75 em: at 0.62 "$300M" ran off the frame and the gate held it (2026-11-28)
+        size = min(int(size * 1.3), int(936 / (0.75 * max(len(figure), 1))))
+        if size < 300:  # a long figure set smaller leaves room: the headline takes it
+            head = _scale(headline, ((50, 132), (75, 118), (999, 104)))
     body = (pre + _h(e(figure), size, top=8 if qualifier else 0, lh=0.84, track=-0.055) + unit_html
             + _h(e(headline), head, top=56 if photo else 72, lh=1.06) + _credit(credit))
     return _frame(body if photo else f'<div style="flex:1"></div>{body}', "The number", label, CTA_ARTICLE, photo, depth=900,

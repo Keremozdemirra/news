@@ -131,7 +131,8 @@
     "top5": "19:30"
   },
   "facebook_stories": true,
-  "facebook_story_daily_max": 6,
+  "story_fallback": true,
+  "facebook_story_daily_max": 12,
   "story_grace_hours": 3,
   "story_max_age_hours": 3,
   "breaking_score": 14,

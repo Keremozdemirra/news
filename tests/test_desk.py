@@ -14,7 +14,7 @@ _growth = mock.patch.dict(desk.CONFIG["growth"], {k: False for k in desk.CONFIG[
 
 
 # Facebook Page stories have their own tests (test_fbstories.py): here the story scheduler is Instagram's alone
-_fb = mock.patch.dict(desk.CONFIG, {"facebook_stories": False})
+_fb = mock.patch.dict(desk.CONFIG, {"facebook_stories": False, "story_fallback": False})  # each format alone
 
 
 _exact = mock.patch.object(copy, "HEADLINE_EXACT", False)  # see test_copy for the exact-copy rule
@@ -1617,6 +1617,21 @@ class Formats(Tmp):
         self.assertIn("The week<br>in numbers.", out["numbers"])
         self.assertIn("Week 48", out["numbers"])
         self.assertEqual(self.run_at(_at(6, 16), "numbers"), {})
+
+    def test_a_slot_that_builds_nothing_or_is_held_carries_so_far_today(self):
+        """Saturday 2026-11-28: the quiz and the feature found too little data, the number frame was held, and Instagram
+        had no story for ten hours."""
+        w = _at(5, 11, 20)  # Saturday, the quiz hour
+        for i in range(4):
+            self.pub(f"s{i}", f"Saturday story {i}", w, 1 + i, score=12 - i)
+        with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
+            out = self.run_at(w, "bigger")  # no two companies to compare
+            self.assertEqual(list(out), ["bigger-sofar"])
+            self.assertIn("So far<br>today.", out["bigger-sofar"])
+            with mock.patch.object(desk, "_gate", return_value=["empty band 18% of the canvas deep"]):
+                held = self.run_at(_at(5, 13, 40), "person")  # the frame and its fallback both fail: nothing queued
+            self.assertNotIn("person", [k for k, v in held.items()])
+        self.assertEqual(self.run_at(_at(5, 13, 50), "board"), {})  # switched off: the format alone
 
     def test_top_of_the_week_only_when_instagram_gave_no_counts(self):
         w = _at(6, 15, 50)  # Sunday, after Most saved's hour
