@@ -57,28 +57,14 @@
  ],
  "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Cash register (3537693467).jpg",
- "video": {
-  "shape": "card",
-  "file": "video.mp4",
-  "cover": "cover.jpg",
-  "spec": [],
-  "headline": "Thailand to ban exports of chemicals used in Myanmar rare earth mining",
-  "photo_file": "Cash register (3537693467).jpg",
-  "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
-  "focus": [
-   0.5,
-   0.5
-  ],
-  "seconds": 8.0,
-  "footage": {
-   "id": "container-ship-at-sea",
-   "credit": "Archive footage, not from this event. Video: Estormiz, CC0, via Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Angela_Oulu_20210724.webm",
-   "licence": "CC0"
-  }
- },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-11-28T14:53:35+00:00",
  "story": "",
- "issue": 21
+ "issue": 21,
+ "attempted": "2026-11-28T15:00:16+00:00",
+ "video_error": "container 17874103038692173: ERROR",
+ "video_shape_tried": "card",
+ "published": "2026-11-28T15:01:43+00:00",
+ "media_id": "18134350783694002",
+ "permalink": "https://www.instagram.com/p/DgShz17Go7Z/"
 }
