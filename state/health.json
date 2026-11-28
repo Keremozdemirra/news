@@ -1,7 +1,11 @@
 {
- "since": {},
+ "since": {
+  "silent-stories": "2026-11-28T22:50:25+00:00"
+ },
  "issue": null,
  "reported": [],
  "clear_since": null,
- "active": {}
+ "active": {
+  "silent-stories": "No story went out for 3 hours (last 28 Nov 19:50 UTC)."
+ }
 }
