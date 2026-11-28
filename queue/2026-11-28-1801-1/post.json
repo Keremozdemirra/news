@@ -95,6 +95,16 @@
    "url": "https://t.me/boardread/48",
    "at": "2026-11-28T18:40:29+00:00",
    "video_error": "telegram sendVideo: HTTP 400: {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
+  },
+  "threads": {
+   "id": "17988959723904308",
+   "url": "https://www.threads.com/@boardread/post/DgS8ChytD0x",
+   "at": "2026-11-28T18:51:33+00:00",
+   "reply": {
+    "id": "18118934744172297"
+   },
+   "video": true,
+   "format": "video"
   }
  }
 }
