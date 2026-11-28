@@ -1,0 +1,64 @@
+{
+ "id": "2026-11-28-1404-1",
+ "batch": "2026-11-28-1404",
+ "n": 1,
+ "created": "2026-11-28T14:04:56+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Columbus Crew beat Inter Miami 1-0 to end Messi's MLS playoff run\n\nLionel Messi · Sport\n\nSantiago Rodríguez scores in stoppage time as the 2025 champions lose Game 2 of the first-round series. The best-of-three first-round series reached its second game on Friday night. Inter Miami missed two clear chances to take the lead, along with several others. Lionel Messi retired from international football earlier this year.\n\nReported by ESPN; The Guardian.\n\nSend this to a colleague who covers Inter Miami.\n\n#intermiami\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs",
+  "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi"
+ ],
+ "headlines": [
+  "Columbus Crew beat Inter Miami 1-0 to end Messi's MLS playoff run"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.157,
+ "figure": "",
+ "company": "Inter Miami",
+ "ticker": null,
+ "person": "Lionel Messi",
+ "person_role": "Argentine footballer, Inter Miami forward",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Santiago Rodríguez scores in stoppage time as the 2025 champions lose Game 2 of the first-round series.",
+ "body": "The best-of-three first-round series reached its second game on Friday night. Inter Miami missed two clear chances to take the lead, along with several others. Lionel Messi retired from international football earlier this year.",
+ "supported": "4006736bbb96",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs",
+  "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

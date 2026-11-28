@@ -1,0 +1,100 @@
+{
+ "id": "2026-11-28-1402-3",
+ "batch": "2026-11-28-1402",
+ "n": 3,
+ "created": "2026-11-28T14:04:27+00:00",
+ "layout": "split",
+ "photos": [
+  {
+   "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "Google"
+  },
+  {
+   "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+   "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+   "name": "SpaceX"
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Elon Musk says Google wants to rent more computing capacity from SpaceX\n\nMusk posted on social media early Saturday without elaborating. Google is a unit of Alphabet. Technology companies have invested heavily in data centers.\n\nReported by Bloomberg; CNA; CNBC.\n\nSend this to a colleague who covers SpaceX.\n\n#ai #spacex #housing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+  "https://www.channelnewsasia.com/business/musk-says-google-interested-in-renting-more-computing-capacity-spacex-6589306",
+  "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+ ],
+ "headlines": [
+  "Elon Musk says Google wants to rent more computing capacity from SpaceX"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.787,
+ "figure": "",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "Elon Musk",
+ "person_role": "American businessman, SpaceX chief executive",
+ "image_query": "data center",
+ "orgs": [
+  "SpaceX",
+  "Google",
+  "Alphabet"
+ ],
+ "venue": "",
+ "logo_names": [
+  "SpaceX",
+  "Google"
+ ],
+ "dek": "Musk posted on social media early Saturday without elaborating.",
+ "body": "Google is a unit of Alphabet. Technology companies have invested heavily in data centers.",
+ "supported": "c0d8c20c91cc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA",
+  "CNBC"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+  "https://www.channelnewsasia.com/business/musk-says-google-interested-in-renting-more-computing-capacity-spacex-6589306",
+  "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+ ],
+ "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+ "credit_file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Elon Musk says Google wants to rent more computing capacity from SpaceX",
+  "photo_file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+  "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 11.6,
+  "layout": "photo-top"
+ },
+ "status": "queued",
+ "publish_after": "2026-11-28T15:47:35+00:00",
+ "story": ""
+}

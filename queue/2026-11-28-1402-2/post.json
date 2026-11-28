@@ -1,0 +1,83 @@
+{
+ "id": "2026-11-28-1402-2",
+ "batch": "2026-11-28-1402",
+ "n": 2,
+ "created": "2026-11-28T14:03:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Thailand to ban exports of chemicals used in Myanmar rare earth mining\n\nElevated arsenic levels in rivers in northern Thailand raised a public health alarm. Thailand is set to issue the ban on Monday. Residents in northern Thailand have growing concerns about river contamination.\n\nReported by CNA; Bloomberg.\n\nSend this to a colleague who tracks the economy.\n\n#economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
+  "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501"
+ ],
+ "headlines": [
+  "Thailand to ban exports of chemicals used in Myanmar rare earth mining"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Economy",
+ "photo_file": "Cash register (3537693467).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Number keys of an old cash register",
+ "score": 9.566,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "rare earth mine",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Elevated arsenic levels in rivers in northern Thailand raised a public health alarm.",
+ "body": "Thailand is set to issue the ban on Monday. Residents in northern Thailand have growing concerns about river contamination.",
+ "supported": "2ce53d19a96c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
+  "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines"
+ ],
+ "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Cash register (3537693467).jpg",
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Thailand to ban exports of chemicals used in Myanmar rare earth mining",
+  "photo_file": "Cash register (3537693467).jpg",
+  "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0,
+  "footage": {
+   "id": "container-ship-at-sea",
+   "credit": "Archive footage, not from this event. Video: Estormiz, CC0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Angela_Oulu_20210724.webm",
+   "licence": "CC0"
+  }
+ },
+ "status": "queued",
+ "publish_after": "2026-11-28T14:53:35+00:00",
+ "story": ""
+}

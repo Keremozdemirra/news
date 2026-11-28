@@ -1,0 +1,89 @@
+{
+ "id": "2026-11-28-1402-1",
+ "batch": "2026-11-28-1402",
+ "n": 1,
+ "created": "2026-11-28T14:03:09+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Law of the sea tribunal rejects Argentina's bid to halt Falklands oil project\n\nThe tribunal says the issue lies outside its jurisdiction and the Sea Lion project can go ahead. Argentina sought to block the venture as part of its sovereignty claim. Argentina launched an arbitration process against London over the project in September. The tribunal rejected the application on Saturday.\n\nReported by BBC; Bloomberg; The Guardian; Al Jazeera and 1 more.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #oil\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands",
+  "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
+  "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+ ],
+ "headlines": [
+  "Law of the sea tribunal rejects Argentina's bid to halt Falklands oil project"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Caspian Sea nefteplatforma.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Offshore oil platforms seen from the air",
+ "score": 11.102,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil drilling rig",
+ "orgs": [
+  "International Tribunal for the Law of the Sea"
+ ],
+ "venue": "International Tribunal for the Law of the Sea",
+ "logo_names": [],
+ "dek": "The tribunal says the issue lies outside its jurisdiction and the Sea Lion project can go ahead.",
+ "body": "Argentina sought to block the venture as part of its sovereignty claim. Argentina launched an arbitration process against London over the project in September. The tribunal rejected the application on Saturday.",
+ "supported": "a51c5e4f1c9a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg",
+  "The Guardian",
+  "Al Jazeera",
+  "Le Monde in English"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands",
+  "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html",
+  "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+ ],
+ "credit": "Photo: Dogad75, CC0, via Wikimedia Commons",
+ "credit_file": "Caspian Sea nefteplatforma.jpg",
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Law of the sea tribunal rejects Argentina's bid to halt Falklands oil project",
+  "photo_file": "Caspian Sea nefteplatforma.jpg",
+  "credit": "Photo: Dogad75, CC0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 12.4,
+  "layout": "plain"
+ },
+ "status": "queued",
+ "publish_after": "2026-11-28T14:08:35+00:00",
+ "story": ""
+}
