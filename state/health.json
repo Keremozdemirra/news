@@ -1,9 +1,7 @@
 {
  "since": {},
- "issue": 20,
- "reported": [
-  "silent-facebook"
- ],
- "clear_since": "2026-11-28T17:01:07+00:00",
+ "issue": null,
+ "reported": [],
+ "clear_since": null,
  "active": {}
 }
