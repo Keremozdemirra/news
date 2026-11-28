@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-11-28T18:01:23+00:00",
  "publish_after": "2026-11-28T18:01:23+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
@@ -15,5 +15,8 @@
    "x": 0.5,
    "y": 0.5
   }
- ]
+ ],
+ "attempted": "2026-11-28T18:10:11+00:00",
+ "published": "2026-11-28T18:10:11+00:00",
+ "media_id": "18211070227374737"
 }
