@@ -83,8 +83,12 @@
   "seconds": 12.4,
   "layout": "plain"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-11-28T14:08:35+00:00",
  "story": "",
- "issue": 21
+ "issue": 21,
+ "attempted": "2026-11-28T14:10:16+00:00",
+ "published": "2026-11-28T14:11:01+00:00",
+ "media_id": "17893493970468656",
+ "permalink": "https://www.instagram.com/reel/DgScAj_J-1g/"
 }
