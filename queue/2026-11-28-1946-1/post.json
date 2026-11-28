@@ -1,0 +1,72 @@
+{
+ "id": "2026-11-28-1946-1",
+ "batch": "2026-11-28-1946",
+ "n": 1,
+ "created": "2026-11-28T19:46:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Netanyahu offers Eisenkot the first turn in a rotating Israeli premiership\n\nBenjamin Netanyahu · Politics\n\nIsrael's caretaker prime minister made the offer in a social media post on Saturday, after the Yashar party leader accused Likud of stalling coalition talks. Netanyahu said threats to Israel's existence justified dropping the custom that the largest party leads the government. Under the plan, Netanyahu would serve as alternate prime minister.\n\nReported by The Guardian; France 24; South China Morning Post; Al Jazeera.\n\nSend this to a colleague who follows policy.\n\n#politics #benjaminnetanyahu\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+  "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+  "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
+  "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+ ],
+ "headlines": [
+  "Netanyahu offers Eisenkot the first turn in a rotating Israeli premiership"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Industrial production line operating in a large modern factory.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A production line in a factory hall",
+ "score": 9.563,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Benjamin Netanyahu",
+ "person_role": "Israeli politician, caretaker prime minister, Likud leader",
+ "image_query": "",
+ "orgs": [
+  "Likud",
+  "Yashar"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Israel's caretaker prime minister made the offer in a social media post on Saturday, after the Yashar party leader accused Likud of stalling coalition talks.",
+ "body": "Netanyahu said threats to Israel's existence justified dropping the custom that the largest party leads the government. Under the plan, Netanyahu would serve as alternate prime minister.",
+ "supported": "b0f62833b885",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "France 24",
+  "South China Morning Post",
+  "Al Jazeera"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+  "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+  "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+  "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first"
+ ],
+ "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "status": "queued",
+ "publish_after": "2026-11-28T19:53:54+00:00",
+ "story": ""
+}
