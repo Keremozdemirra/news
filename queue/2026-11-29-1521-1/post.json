@@ -61,5 +61,13 @@
  "credit_file": "Burnaby Refinery.jpg",
  "status": "web",
  "published": "2026-11-29T15:21:52+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3hkzuyk2y25",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3hkzuyk2y25",
+   "at": "2026-11-29T15:50:13+00:00",
+   "format": "link"
+  }
+ }
 }
