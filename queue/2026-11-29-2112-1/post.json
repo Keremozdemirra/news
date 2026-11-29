@@ -62,5 +62,13 @@
  "credit_file": "Glass office tower seen from below, São Paulo.jpg",
  "status": "web",
  "published": "2026-11-29T21:12:46+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3i6lpkfh62x",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3i6lpkfh62x",
+   "at": "2026-11-29T21:40:12+00:00",
+   "format": "link"
+  }
+ }
 }
