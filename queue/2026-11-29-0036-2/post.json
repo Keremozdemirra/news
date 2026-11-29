@@ -1,0 +1,63 @@
+{
+ "id": "2026-11-29-0036-2",
+ "batch": "2026-11-29-0036",
+ "n": 2,
+ "created": "2026-11-29T00:36:57+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ahmed al-Ahmed receives Australia's Cross of Valour for Bondi attack\n\nAhmed al Ahmed · World\n\nHe is the sixth recipient of the country's highest civilian bravery honor, awarded by Governor General Sam Mostyn. Boris Gurman, Sofia Gurman and Reuven Morrison received posthumous awards after dying while intervening in the attack.\n\nReported by The Straits Times; The Guardian.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #ahmedalahmed\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/bondi-beach-attack-hero-receives-australias-highest-bravery-award"
+ ],
+ "links": [
+  "https://www.straitstimes.com/asia/australianz/bondi-beach-attack-hero-receives-australias-highest-bravery-award",
+  "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
+ ],
+ "headlines": [
+  "Ahmed al-Ahmed receives Australia's Cross of Valour for Bondi attack"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Alley of flags UNO Geneva.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "National flags along the approach to the UN in Geneva",
+ "score": 8.012,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Ahmed al Ahmed",
+ "person_role": "Australian civilian who disarmed Bondi gunman",
+ "image_query": "Bondi Beach",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "He is the sixth recipient of the country's highest civilian bravery honor, awarded by Governor General Sam Mostyn.",
+ "body": "Boris Gurman, Sofia Gurman and Reuven Morrison received posthumous awards after dying while intervening in the attack.",
+ "supported": "865b8b9328bb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The Guardian"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/bondi-beach-attack-hero-receives-australias-highest-bravery-award",
+  "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
+ ],
+ "credit": "Photo: Tinux, CC0, via Wikimedia Commons",
+ "credit_file": "Alley of flags UNO Geneva.jpg",
+ "status": "web",
+ "published": "2026-11-29T00:36:57+00:00",
+ "story": ""
+}

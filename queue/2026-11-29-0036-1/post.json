@@ -1,0 +1,73 @@
+{
+ "id": "2026-11-29-0036-1",
+ "batch": "2026-11-29-0036",
+ "n": 1,
+ "created": "2026-11-29T00:36:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Washington Post says Iran used SpaceX's Starlink against US forces\n\nThe Washington Post published the report on Saturday, citing sources. The reported use followed strikes the United States and Israel launched against Iran. SpaceX's team linked both uses to Iranian efforts against US forces, according to two people familiar with discussions inside the company.\n\nReported by South China Morning Post; TechCrunch; The Japan Times; CNBC.\n\nSend this to a colleague who covers SpaceX.\n\n#tech #spacex\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+  "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+  "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+  "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+ ],
+ "headlines": [
+  "Washington Post says Iran used SpaceX's Starlink against US forces"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "Falcon 9 B1046 and two unidentified boosters in the SpaceX Rocket Assembly Building at Kennedy Space Center LC-39A, October 2019.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 9.532,
+ "figure": "",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "American businessman, SpaceX CEO",
+ "image_query": "Starlink satellite",
+ "orgs": [
+  "SpaceX",
+  "The Washington Post"
+ ],
+ "venue": "",
+ "logo_names": [
+  "SpaceX"
+ ],
+ "dek": "The Washington Post published the report on Saturday, citing sources.",
+ "body": "The reported use followed strikes the United States and Israel launched against Iran. SpaceX's team linked both uses to Iranian efforts against US forces, according to two people familiar with discussions inside the company.",
+ "supported": "7d71da418b1b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "TechCrunch",
+  "The Japan Times",
+  "CNBC"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+  "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+  "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+  "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/"
+ ],
+ "credit": "Photo: Austin LoweryNASA/SpaceX, CC0, via Wikimedia Commons",
+ "credit_file": "Falcon 9 B1046 and two unidentified boosters in the SpaceX Rocket Assembly Building at Kennedy Space Center LC-39A, October 2019.jpg",
+ "status": "web",
+ "published": "2026-11-29T00:36:53+00:00",
+ "story": ""
+}
