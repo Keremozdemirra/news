@@ -7,12 +7,13 @@
  "issue": 31,
  "reported": [
   "silent-instagram",
+  "silent-shorts",
   "silent-telegram"
  ],
  "clear_since": null,
  "active": {
   "silent-instagram": "Instagram has sent nothing for 5 hours (last at 29 Nov 09:10 UTC).",
   "silent-telegram": "Telegram has sent nothing for 5 hours (last at 29 Nov 09:20 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:00 UTC)."
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:21 UTC)."
  }
 }

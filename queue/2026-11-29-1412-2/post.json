@@ -70,5 +70,22 @@
  "credit_file": "Vice President Sara Duterte (cropped).jpg",
  "status": "web",
  "published": "2026-11-29T14:12:30+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18025555586938195",
+   "url": "https://www.threads.com/@boardread/post/DgVB7wYEUIi",
+   "at": "2026-11-29T14:21:33+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18076359839761825"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3hg3fkfpr25",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3hg3fkfpr25",
+   "at": "2026-11-29T14:21:35+00:00",
+   "format": "link"
+  }
+ }
 }
