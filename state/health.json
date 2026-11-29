@@ -1,6 +1,5 @@
 {
  "since": {
-  "stuck": "2026-11-29T18:40:20+00:00",
   "silent-facebook": "2026-11-29T18:00:27+00:00"
  },
  "issue": 31,
@@ -9,7 +8,6 @@
  ],
  "clear_since": null,
  "active": {
-  "stuck": "1 post(s) due for 2h but not published, and Instagram is not cooling down.",
   "silent-facebook": "Facebook has sent nothing for 9 hours (last at 29 Nov 10:00 UTC)."
  }
 }
