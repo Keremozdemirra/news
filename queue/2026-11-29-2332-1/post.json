@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-29-2332-1",
+ "batch": "2026-11-29-2332",
+ "n": 1,
+ "created": "2026-11-29T23:32:10+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel's cabinet approves pilot deployment of Gaza stabilization force\n\nIsrael's caretaker government announced the approval on Sunday. The Israeli government says the pilot has one mission, disarming Hamas. The force's goals include facilitating aid, training police and demilitarizing the territory.\n\nReported by CNBC; France 24; Le Monde in English.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+  "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+  "https://www.lemonde.fr/en/international/article/2026/11/29/israel-approves-initial-pilot-deployment-of-gaza-stabilization-force_6791545_4.html"
+ ],
+ "headlines": [
+  "Israel's cabinet approves pilot deployment of Gaza stabilization force"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "PROANTAR - Missão Programa Antártico XXXVII à estação Antartica Comandante Ferraz 11 03 2019 (46645107704).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "An airport apron and control tower on a clear day",
+ "score": 9.962,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Gaza Strip",
+ "orgs": [
+  "International Stabilization Force",
+  "Hamas"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Israel's caretaker government announced the approval on Sunday.",
+ "body": "The Israeli government says the pilot has one mission, disarming Hamas. The force's goals include facilitating aid, training police and demilitarizing the territory.",
+ "supported": "711fafe68f5a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "France 24",
+  "Le Monde in English"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+  "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+  "https://www.lemonde.fr/en/international/article/2026/11/29/israel-approves-initial-pilot-deployment-of-gaza-stabilization-force_6791545_4.html"
+ ],
+ "credit": "Photo: Ministério da Ciência, Tecnologia, Inovações e Comunicações, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "PROANTAR - Missão Programa Antártico XXXVII à estação Antartica Comandante Ferraz 11 03 2019 (46645107704).jpg",
+ "status": "web",
+ "published": "2026-11-29T23:32:10+00:00",
+ "story": ""
+}
