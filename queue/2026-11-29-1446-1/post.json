@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-29-1446-1",
+ "batch": "2026-11-29-1446",
+ "n": 1,
+ "created": "2026-11-29T14:47:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Saudi-led coalition strikes Houthi sites in Yemen\n\nThe Iran-backed Houthis say they will hit key ports. The coalition released video of strikes on vital resources used for Houthi missile production. The war the U.S. and Israel began in February continues across the Middle East.\n\nReported by CNBC; Al Jazeera.\n\nSend this to a colleague who covers Saudi-led coalition.\n\n#worldnews #saudiledcoalition\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+  "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+ ],
+ "headlines": [
+  "Saudi-led coalition strikes Houthi sites in Yemen"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Palais des Nations unies, à Genève.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "score": 9.123,
+ "figure": "",
+ "company": "Saudi-led coalition",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Saudi-led coalition"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Iran-backed Houthis say they will hit key ports.",
+ "body": "The coalition released video of strikes on vital resources used for Houthi missile production. The war the U.S. and Israel began in February continues across the Middle East.",
+ "supported": "f48314354832",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Al Jazeera"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+  "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+ ],
+ "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
+ "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "status": "web",
+ "published": "2026-11-29T14:47:01+00:00",
+ "story": ""
+}

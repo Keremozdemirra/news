@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-29-1447-1",
+ "batch": "2026-11-29-1447",
+ "n": 1,
+ "created": "2026-11-29T14:47:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Swansea beat Cardiff 3-0 in the south Wales derby\n\nJoseph Opoku, Cardiff-born captain Ben Cabango and Zan Vipotnik score as Swansea move up to seventh in the Championship. Swansea are five points off the top of the Championship and back in the playoff places. Cardiff sit four points above the relegation zone. Cardiff have not yet won an away game this season.\n\nReported by The Guardian; Sky Sports.\n\nSend this to a colleague who follows tech.\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report"
+ ],
+ "links": [
+  "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710",
+  "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report"
+ ],
+ "headlines": [
+  "Swansea beat Cardiff 3-0 in the south Wales derby"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Liberty Stadium interior - 3.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.06,
+ "figure": "3-0",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Liberty Stadium",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Joseph Opoku, Cardiff-born captain Ben Cabango and Zan Vipotnik score as Swansea move up to seventh in the Championship.",
+ "body": "Swansea are five points off the top of the Championship and back in the playoff places. Cardiff sit four points above the relegation zone. Cardiff have not yet won an away game this season.",
+ "supported": "de4e60bd289a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
+  "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710"
+ ],
+ "credit": "Photo: Christopher Elkins from Bristol, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Liberty Stadium interior - 3.jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Liberty Stadium interior - 3.jpg' does not name the company the story is about"
+ ]
+}

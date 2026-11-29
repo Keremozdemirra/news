@@ -1,0 +1,73 @@
+{
+ "id": "2026-11-29-1446-2",
+ "batch": "2026-11-29-1446",
+ "n": 2,
+ "created": "2026-11-29T14:47:04+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CNBC Pro screener flags CRH, BlackRock and RTX for possible December gains\n\nCRH (NYSE: CRH) · Markets\n\nThe picks rest on each stock's historical price action in December. Stocks have struggled in November. The screener names other stocks as well.\n\nReported by CNBC; CNBC Investing.\n\nSend this to a colleague who covers CRH.\n\n#markets #crh\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html"
+ ],
+ "headlines": [
+  "CNBC Pro screener flags CRH, BlackRock and RTX for possible December gains"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Stockmarket.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A wall of stock prices in green and red",
+ "score": 8.112,
+ "figure": "",
+ "company": "CRH",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "CRH"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "CRH",
+  "BlackRock",
+  "RTX"
+ ],
+ "venue": "",
+ "logo_names": [
+  "CRH",
+  "BlackRock",
+  "RTX"
+ ],
+ "dek": "The picks rest on each stock's historical price action in December.",
+ "body": "Stocks have struggled in November. The screener names other stocks as well.",
+ "supported": "4122ab18a4fc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "CNBC Investing"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html"
+ ],
+ "credit": "Photo: AhmadArdity, CC0, via Wikimedia Commons",
+ "credit_file": "Stockmarket.jpg",
+ "status": "web",
+ "published": "2026-11-29T14:47:04+00:00",
+ "story": ""
+}
