@@ -182,6 +182,15 @@
     "footage": true,
     "platforms": {"threads": true, "bluesky": true, "telegram": true, "facebook": true}
   },
+  "threads_questions": {
+    "Markets": "Does this change how you read the market this week?",
+    "Economy": "Are you seeing this in your own numbers?",
+    "Business": "Does your own company see the same thing?",
+    "Politics": "What should the next report on this answer?",
+    "World": "What should the next report on this answer?",
+    "AI": "Does this change what you build or buy?",
+    "Tech": "Does this change what you build or buy?"
+  },
   "growth": {
     "games_post": true,
     "so_what": false,
@@ -210,7 +219,8 @@
     "shorts_voice": false,
     "shorts_voice_id": "",
     "shorts_voice_per_day": 2,
-    "shorts_voice_model": "eleven_v4"
+    "shorts_voice_model": "eleven_v4",
+    "threads_question": true
   },
   "send_prompts": [
     {

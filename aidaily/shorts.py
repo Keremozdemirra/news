@@ -273,7 +273,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html), plan[1], RC.GEO[layout]["band"], photo=photo,
                               focus_xy=(fx, fy), footage=footage, voice=voice_cues)
         except CV.GateFail as e:
-            if layout == "plain":
+            if layout == "plain" or not plain_ok(post):
                 raise
             # the visual gate refused a frame: the same Short set on black, its timing kept for the voice
             print(f"shorts: gate failed in {layout} ({str(e)[:160]}); set on black instead")
@@ -442,11 +442,22 @@ def _norm(headline):
     return re.sub(r"[^a-z0-9]+", " ", headline.casefold()).strip()
 
 
+def used_stories(st):
+    """Post ids and normalised headlines already told in any Short, single or inside a brief: a story is never in two
+    Shorts (the Falklands tribunal went out as a single and again as 1 of 3 in the brief, 2026-11-28)."""
+    ids, heads = set(), set()
+    for k, v in (st.get("attempted") or {}).items():
+        ids.add(k)
+        ids.update(v.get("stories") or [])
+        heads.add(_norm(v.get("headline", "")))
+        heads.update(_norm(h) for h in v.get("story_headlines") or [])
+    return ids, heads
+
+
 def candidates():
     """Posts that may become a Short now, best first."""
     st = _state()
-    tried = set(st.get("attempted", {}))
-    seen = {_norm(v.get("headline", "")) for v in st.get("attempted", {}).values()}
+    tried, seen = used_stories(st)
     since = desk.now() - timedelta(hours=float(cfg("shorts_max_age_hours", 12)))
     floor = float(desk.CONFIG.get("social_min_score", 0) or 0)
     rows = []
@@ -473,9 +484,10 @@ def brief_pool():
     three, else the top three of any topic."""
     since = desk.now() - timedelta(hours=12)
     floor = float(desk.CONFIG.get("social_min_score", 0) or 0)
-    rows, seen = [], set()
+    told_ids, told = used_stories(_state())
+    rows, seen = [], set(told)
     for p, _ in desk.posts():
-        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p):
+        if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or p["id"] in told_ids:
             continue
         when = _dt(p["published"]) if p.get("published") else None
         if not when or when < since or (p.get("score") or 0) < floor or _norm(p["headlines"][0]) in seen:
@@ -517,10 +529,16 @@ def plan_jobs(st=None):
         if len(posts) == 3:
             avail["brief"] = {"structure": "brief", "key": f"brief-{day}", "posts": posts, "markets": markets}
     jobs = [avail[n] for n in SF.ranked(avail, st.get("last_structure")) if not structure_blocked(st, n)]
-    if cands and not any(j.get("post") for j in jobs) and not structure_blocked(st, "story"):
+    if cands and not any(j.get("post") for j in jobs) and not structure_blocked(st, "story") and plain_ok(cands[0]):
         # the last resort: the plain single-story Short of the top candidate, which the gate then sets on black
         jobs.append({"structure": "story", "key": cands[0]["id"], "post": cands[0]})
     return jobs
+
+
+def plain_ok(post):
+    """A Short set on black (no photo shows) only for a breaking story: photo covers got 2 to 20 times the views of
+    type-only ones (Kerem's phone, 2026-11-29: 131 and 85 against 7 and 49 on Reels, 1.2k and 167 against 37 on Shorts)."""
+    return (post.get("score") or 0) >= desk.CONFIG.get("breaking_score", 14)
 
 
 def structure_blocked(st, name, limit=3):
@@ -724,6 +742,9 @@ def run(http=_http, render=build):
                **({"narrated": True, "voice": info.get("voice", "")} if info.get("narrated") else {}),
                **({"hook_cover": info["hook_cover"]} if info.get("hook_cover") else {}),
                **({"layout": info["layout"]} if info.get("layout") else {}), **({"footage": clip["id"]} if clip else {})}
+        if job["structure"] == "brief":
+            rec["stories"] = [p["id"] for p in job["posts"]]
+            rec["story_headlines"] = [p["headlines"][0] for p in job["posts"]]
         st.setdefault("attempted", {})[job["key"]] = rec
         st["last_structure"] = info["structure"]
         if job["structure"] == "data":

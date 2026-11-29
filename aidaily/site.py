@@ -609,6 +609,20 @@ def follow_block():
             f'<p>The same stories on the channels you already use.</p><ul>{links}</ul>{letter}</section>')
 
 
+def join_prompt():
+    """One plain invitation under an article and at the end of the front page: Telegram first (a join is one tap and
+    Telegram delivers every post to its members), then the other channels as small links. Empty without a Telegram
+    address in desk.json accounts. A visible button where there was only a footer list (2026-11-29)."""
+    accts = {a["name"]: a["url"] for a in accounts()}
+    tg = accts.get("Telegram")
+    if not tg:
+        return ""
+    others = "".join(f'<a href="{E(accts[n])}" rel="me noopener">{E(n)}</a>' for n in ("YouTube", "Bluesky", "Instagram", "Threads") if n in accts)
+    also = '<p class="also">Also on ' + others + "</p>" if others else ""
+    return ('<aside class="join" aria-label="Follow Boardread"><p><b>Get the news as it lands.</b> The day\'s top reports go to our Telegram channel.</p>'
+            f'<a class="joinbtn" href="{E(tg)}" rel="me noopener">Join on Telegram</a>{also}</aside>')
+
+
 def row_time(p):
     """The time in a list row: "3 h ago" (the script works it out) for the last 24 hours, else the clock time, because the day heading above says the day."""
     if desk.now() - dt(p["published"]) < timedelta(hours=24):
@@ -1046,6 +1060,7 @@ def story(p, rows, cos=None, counts=None):
 <div class="reportedby">{insta}</div>
 {ctx}{number_box(p)}
 {share_links(p)}
+{join_prompt()}
 {how_made(p, counts)}</div>
 {more}{prevnext}</article>"""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

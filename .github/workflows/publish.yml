@@ -24,6 +24,7 @@ jobs:
           ref: main
       - name: Publish
         env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}  # public view counts only; empty = YouTube numbers skipped
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}

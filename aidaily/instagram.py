@@ -265,6 +265,11 @@ class Client:
         at = lambda k: datetime.fromtimestamp(got[k], timezone.utc) if got.get(k) else None  # noqa: E731
         return {"expires": at("expires_at"), "data_access": at("data_access_expires_at")}
 
+    def token_scopes(self):
+        """The permissions the token holds, from debug_token (a token may inspect itself); None when Meta reports none."""
+        got = self.call("GET", "debug_token", {"input_token": self.token}).get("data", {})
+        return got.get("scopes")
+
     def refresh(self):
         """Extends a long-lived token by 60 days. Returns seconds until expiry; the token itself is not returned.
         A system-user token never expires, so there is nothing to refresh."""

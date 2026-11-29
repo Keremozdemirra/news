@@ -102,6 +102,16 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
 .follow .nl{display:inline-block;margin-top:16px;padding:12px 18px;background:var(--ink);color:var(--paper);font:600 14px var(--f)}
 .follow .nl:hover{opacity:.82}
 
+/* join prompt: the Telegram button under an article and at the end of the front page */
+.join{margin:28px 0;padding:18px 22px;background:var(--wash);display:grid;gap:10px;justify-items:start}
+.join p{font:400 15.5px/1.45 var(--f);color:var(--soft)}
+.join b{color:var(--ink);font-weight:700}
+.joinbtn{display:inline-block;padding:12px 18px;background:var(--ink);color:var(--paper);font:600 14px var(--f)}
+.joinbtn:hover{opacity:.82}
+.join .also{font-size:13.5px}
+.join .also a{margin-left:10px;text-decoration:underline;text-underline-offset:3px}
+@media print{.join{display:none}}
+
 /* page heads, listings */
 .pagehead{padding:34px 0 10px}
 .pagehead h1{font:800 clamp(42px,6vw,72px)/1 var(--f);letter-spacing:-.05em;margin-bottom:12px}

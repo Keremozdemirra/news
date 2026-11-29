@@ -37,9 +37,23 @@ def _stem(w):
     return re.sub(r"(ing|ed|es|s)$", "", w.lower())
 
 
-def gate(hook, line, published):
+def names_only(hook, headline):
+    """True for a hook that is only a name ("PALESTINIAN AUTHORITY"): no digit, and every word is capitalised
+    somewhere in the headline past its first word, so the hook says who and not what happened. Kerem's phone
+    numbers of 2026-11-29: that cover got 84 Reel views, the photo covers with an event got up to 131."""
+    if re.search(r"\d", hook):
+        return False
+    tokens = re.findall(r"[A-Za-z0-9'$%.-]+", headline)[1:]
+    proper = {t.strip(".,").lower() for t in tokens if t[:1].isupper()}
+    words = [w.strip(".,").lower() for w in hook.split()]
+    return bool(words) and all(w in proper for w in words)
+
+
+def gate(hook, line, published, headline=""):
     problems = []
     words = hook.split()
+    if headline and names_only(hook, headline):
+        problems.append("the hook is only a name: say what happened (a verb, a number, or the thing that happened)")
     if not 2 <= len(words) <= 4:
         problems.append(f"hook has {len(words)} words, not 2-4")
     if re.search(r"[^A-Za-z0-9' %.,$€£-]", hook) or re.search(r"[!?]", hook + line):
@@ -93,7 +107,7 @@ def write(post, ask, tries=3):
         except ValueError:
             got = {}
         hook, line = (got.get("hook") or "").strip().upper(), (got.get("line") or "").strip()
-        problems = gate(hook, line, published)
+        problems = gate(hook, line, published, post['headlines'][0])
         if not problems and not faithful(hook, post["headlines"][0], ask):
             problems = ["the hook, read alone, suggests something the headline does not say: take another angle, "
                         "the full act in two to four words (who did what), or the event itself, never a verb cut from its "
@@ -105,5 +119,5 @@ def write(post, ask, tries=3):
             # every cover of 2026-11-28 failed the faithfulness read three times; a label of the subject makes no
             # claim of its own, and the line under it carries the news
             prompt += ("If no two-to-four-word act is faithful, give the subject of the story instead: a noun phrase "
-                       "taken word for word from the headline, with no verb (\"FALKLANDS OIL PROJECT\", \"BISLERI WATER\").\n")
+                       "taken word for word from the headline, with no verb (\"FALKLANDS OIL PROJECT\", \"BISLERI WATER\"); it must hold at least one common noun for the event or thing, never names alone.\n")
     return hook, line, [f"{problems[0]} (last hook {hook!r})"] if problems else problems

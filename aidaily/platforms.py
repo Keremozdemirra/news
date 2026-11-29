@@ -12,6 +12,7 @@ page on the site and the existing card/detail JPEGs. The SOURCE-comment line is 
 import json
 import os
 import re
+import zlib
 import time
 import urllib.error
 import urllib.parse
@@ -181,14 +182,23 @@ def why_it_matters(post, count=3):
     return picked
 
 
+def threads_question(post):
+    """One plain question that invites a reply, on every second Threads post (hash of the id, so a rerun repeats
+    itself): Meta says replies are almost half of Threads views. One approved line per topic in desk.json
+    threads_questions, never a call to like, share or tag, never on a topic without one. Off with growth.threads_question."""
+    if not desk.growth("threads_question") or zlib.crc32(post["id"].encode()) % 2:
+        return ""
+    return (desk.CONFIG.get("threads_questions") or {}).get(post.get("topic") or "", "")
+
+
 def threads_text(post):
     """Headline, a short why-it-matters, then the AI line when it is on. No link: Threads shows links poorly in the main post,
     so the story page goes in a reply. 500 characters, emoji counted by UTF-8 bytes; the topic goes in
     topic_tag, not as a hashtag in the text."""
-    head, tail = _head(post), desk.ai_line()
+    head, tail, ask = _head(post), desk.ai_line(), threads_question(post)
     sentences = why_it_matters(post) or [x for x in _sentences(post.get("dek"))[:1] if _standalone(x)]
     while sentences:  # whole sentences give way before any word is cut
-        text = "\n\n".join(x for x in (head, " ".join(sentences), tail) if x)
+        text = "\n\n".join(x for x in (head, " ".join(sentences), ask, tail) if x)
         if _utf8(text) <= 500:
             return _with_ticker(post, text, 500, _utf8)
         sentences = sentences[:-1]

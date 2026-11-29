@@ -290,6 +290,40 @@ class Telegram(Source):
         return self.subscribers
 
 
+class YouTubeStats(Source):
+    """Public view, like and comment counts of the channel's Shorts, and the subscriber count, from the YouTube Data
+    API with a plain API key (YT_API_KEY): videos.list and channels.list read public statistics and need no OAuth, so the
+    upload-only token stays upload-only and nothing here can write to the channel. A key without quota or without the
+    API enabled fails with HTTP 403, which the report shows. Not in SOURCES: it reads state/shorts.json, not post.json."""
+    name = "youtube"
+    HOST = "https://www.googleapis.com/youtube/v3"
+
+    def __init__(self, opener=urllib.request.urlopen):
+        super().__init__(opener)
+        self.key = os.environ.get("YT_API_KEY", "")
+        if not self.key:
+            raise LookupError("YT_API_KEY")
+        link = next((a["url"] for a in desk.CONFIG.get("accounts", []) if a["name"] == "YouTube" and a.get("url")), "")
+        self.handle = link.rstrip("/").rsplit("/", 1)[-1].lstrip("@")
+
+    def videos(self, ids):
+        """{video id: {views, likes, comments}} for up to 50 ids a call."""
+        out = {}
+        ids = list(dict.fromkeys(i for i in ids if i))
+        for i in range(0, len(ids), 50):
+            got = self.get_json(f"{self.HOST}/videos", {"part": "statistics", "id": ",".join(ids[i:i + 50]), "key": self.key}, "youtube videos")
+            for v in got.get("items", []):
+                st = v.get("statistics") or {}
+                out[v["id"]] = {k: int(st[src]) for k, src in (("views", "viewCount"), ("likes", "likeCount"), ("comments", "commentCount")) if src in st}
+        return out
+
+    def followers(self):
+        """subscriberCount, or None when the channel hides it."""
+        got = self.get_json(f"{self.HOST}/channels", {"part": "statistics", "forHandle": self.handle, "key": self.key}, "youtube channel")
+        st = ((got.get("items") or [{}])[0]).get("statistics") or {}
+        return None if st.get("hiddenSubscriberCount") or "subscriberCount" not in st else int(st["subscriberCount"])
+
+
 SOURCES = {"instagram": Instagram, "threads": Threads, "facebook": Facebook, "bluesky": Bluesky, "telegram": Telegram}
 LABELS = {"instagram": "Instagram", "threads": "Threads", "facebook": "Facebook", "bluesky": "Bluesky", "telegram": "Telegram"}
 
@@ -652,7 +686,7 @@ def _first(m, keys):
     return next((m[k] for k in keys if isinstance(m.get(k), (int, float))), None)
 
 
-def day_table(rows, followers, day, shorts_state=None):
+def day_table(rows, followers, day, shorts_state=None, youtube=None):
     """{platform: {posts, views, likes, comments, shares, followers}} for the posts published on `day` (UTC date)."""
     out = {}
     for name in SOURCES:
@@ -679,8 +713,48 @@ def day_table(rows, followers, day, shorts_state=None):
     made = [v for v in (st.get("attempted") or {}).values() if (v.get("at") or "").startswith(day) and v.get("video_id")]
     # the YouTube token is upload-only by design: no views or followers until a read scope is granted
     out["youtube"] = {"posts": len(made), "narrated": sum(1 for v in made if v.get("narrated")), "views": None,
-                      "likes": None, "comments": None, "shares": None, "followers": None}
+                      "likes": None, "comments": None, "shares": None, "followers": followers.get("youtube")}
+    stats = [youtube[v["video_id"]] for v in made if youtube and v["video_id"] in youtube]
+    for label in ("views", "likes", "comments"):  # the day's Shorts as they stand now, not what they got that day
+        vals = [s_[label] for s_ in stats if label in s_]
+        out["youtube"][label] = sum(vals) if vals else None
     return out
+
+
+PERMISSION = re.compile(r"\(#10\)|\(#200\)|does not have permission|permission", re.I)
+INSIGHT_SCOPES = ("instagram_manage_insights", "instagram_business_manage_insights")
+
+
+def scope_note(src):
+    """Why Instagram insights are empty, in words Kerem can act on. The token reads its own scopes from debug_token;
+    when that call fails too, the note still names the scope to add."""
+    need = "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+    try:
+        scopes = src.client.token_scopes() if src is not None else None
+    except Exception:  # noqa: BLE001
+        scopes = None
+    if scopes is None:
+        return need
+    if any(x in scopes for x in INSIGHT_SCOPES):
+        return "the token carries an insights scope but Instagram still refuses: check the system user's access to the Instagram account"
+    return f"{need}; scopes on the token now: {', '.join(sorted(scopes)) or 'none listed'}"
+
+
+def youtube_stats(factories=None):
+    """({video id: stats}, extra): the Shorts in state/shorts.json read through YouTubeStats. extra holds the subscriber
+    count under "followers" or the failure under "youtube". Nothing is read without YT_API_KEY."""
+    try:
+        src = (factories or {}).get("youtube", YouTubeStats)()
+    except LookupError:
+        return {}, {}
+    ids = [v.get("video_id") for v in (desk._load(desk.STATE / "shorts.json", {}).get("attempted") or {}).values()]
+    out, extra = {}, {}
+    try:
+        out = src.videos(ids)
+        extra["followers"] = src.followers()
+    except Exception as e:  # noqa: BLE001
+        extra["youtube"] = {"count": 1, "first": str(e)[:200]}
+    return out, extra
 
 
 def daily(factories=None, day=None):
@@ -696,11 +770,20 @@ def daily(factories=None, day=None):
             followers[name] = src.followers()
         except Exception as e:  # noqa: BLE001
             errors.setdefault(name, {"count": 0, "first": str(e)[:200]})["count"] += 1
-    table = day_table([p for p, _ in rows], followers, day)
+    youtube, yt_err = youtube_stats()
+    if "youtube" in yt_err:
+        errors["youtube"] = yt_err["youtube"]
+    elif yt_err.get("followers") is not None or youtube:
+        followers["youtube"] = yt_err.get("followers")
+    table = day_table([p for p, _ in rows], followers, day, youtube=youtube)
+    notes = {}
+    if "instagram" in errors and PERMISSION.search(errors["instagram"]["first"]):
+        notes["instagram"] = scope_note(sources.get("instagram"))
     path = desk.STATE / "metrics.json"
     data = desk._load(path, {"days": {}})
     data["days"][day] = {"at": desk.now().isoformat(timespec="seconds"), "platforms": table,
-                         **({"missing": missing} if missing else {}), **({"errors": errors} if errors else {})}
+                         **({"missing": missing} if missing else {}), **({"errors": errors} if errors else {}),
+                         **({"notes": notes} if notes else {})}
     data["days"] = dict(sorted(data["days"].items())[-90:])
     desk._save(path, data)
     return table
