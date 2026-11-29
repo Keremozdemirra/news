@@ -1,0 +1,87 @@
+{
+ "id": "2026-11-29-0906-1",
+ "batch": "2026-11-29-0906",
+ "n": 1,
+ "created": "2026-11-29T09:07:54+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Louisiana port authority resumes $400 million financing for Hyundai-Posco mill\n\nThe $5.8 billion electric arc furnace project is meant to start commercial operations by 2029. Environmental litigation had halted the financing program before the port authority restarted it.\n\nReported by The Korea Herald.\n\nSend this to a colleague who covers Hyundai.\n\n#business #hyundai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10952994"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10952994"
+ ],
+ "headlines": [
+  "Louisiana port authority resumes $400 million financing for Hyundai-Posco mill"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Industrial production line operating in a large modern factory.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A production line in a factory hall",
+ "score": 8.5,
+ "figure": "$400M",
+ "company": "Hyundai",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electric arc furnace",
+ "orgs": [
+  "Hyundai",
+  "Hyundai Steel",
+  "Posco"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The $5.8 billion electric arc furnace project is meant to start commercial operations by 2029.",
+ "body": "Environmental litigation had halted the financing program before the port authority restarted it.",
+ "supported": "f8be40ab98fd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10952994"
+ ],
+ "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Louisiana port authority resumes $400 million financing for Hyundai-Posco mill",
+  "photo_file": "Industrial production line operating in a large modern factory.jpg",
+  "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 10.4,
+  "footage": {
+   "id": "container-ship-at-sea",
+   "credit": "Archive footage, not from this event. Video: Estormiz, CC0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Angela_Oulu_20210724.webm",
+   "licence": "CC0"
+  },
+  "layout": "middle",
+  "hook_cover": "number"
+ },
+ "status": "queued",
+ "publish_after": "2026-11-29T09:00:58+00:00",
+ "story": ""
+}
