@@ -1,0 +1,74 @@
+{
+ "id": "2026-11-29-1412-2",
+ "batch": "2026-11-29-1412",
+ "n": 2,
+ "created": "2026-11-29T14:12:30+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Vice President Sara Duterte (cropped).jpg",
+   "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sara Duterte to testify in her own impeachment trial this week\n\nHer lawyers opened the defense earlier this month against allegations that she amassed unexplained wealth. Duterte's lawyers told the Senate body trying the case that she will take the stand later this week. Duterte told reporters last week that she will not resign.\n\nReported by CNA; Bloomberg; The Straits Times.\n\nSend this to a colleague who follows policy.\n\n#politics #saraduterte\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/philippines-vp-duterte-impeachment-testify-6590636"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-29/philippine-vice-president-duterte-to-testify-in-her-impeachment-trial",
+  "https://www.channelnewsasia.com/asia/philippines-vp-duterte-impeachment-testify-6590636",
+  "https://www.straitstimes.com/asia/se-asia/philippines-vp-duterte-to-testify-in-her-impeachment-trial-lawyer-says"
+ ],
+ "headlines": [
+  "Sara Duterte to testify in her own impeachment trial this week"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Vice President Sara Duterte (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.941,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sara Duterte",
+ "person_role": "Philippine Vice President facing impeachment trial",
+ "image_query": "",
+ "orgs": [
+  "Senate"
+ ],
+ "venue": "Senate of the Philippines",
+ "logo_names": [],
+ "dek": "Her lawyers opened the defense earlier this month against allegations that she amassed unexplained wealth.",
+ "body": "Duterte's lawyers told the Senate body trying the case that she will take the stand later this week. Duterte told reporters last week that she will not resign.",
+ "supported": "4d437e011d0e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/philippines-vp-duterte-impeachment-testify-6590636",
+  "https://www.bloomberg.com/news/articles/2026-11-29/philippine-vice-president-duterte-to-testify-in-her-impeachment-trial",
+  "https://www.straitstimes.com/asia/se-asia/philippines-vp-duterte-to-testify-in-her-impeachment-trial-lawyer-says"
+ ],
+ "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
+ "credit_file": "Vice President Sara Duterte (cropped).jpg",
+ "status": "web",
+ "published": "2026-11-29T14:12:30+00:00",
+ "story": ""
+}

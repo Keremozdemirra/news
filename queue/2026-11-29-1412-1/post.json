@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-29-1412-1",
+ "batch": "2026-11-29-1412",
+ "n": 1,
+ "created": "2026-11-29T14:12:56+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
+   "credit": "Photo: Pamsimhaho, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England beat Australia by seven runs to win T20 series\n\nMitch Marsh · Sport\n\nEngland clinched the series in the fourth T20I in Sydney. Crocombe bowled the final over. England recovered after a poor start with the bat. Marsh got little support from his teammates.\n\nReported by ESPNcricinfo; Sky Sports.\n\nSend this to a colleague who covers England.\n\n#england\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS"
+ ],
+ "links": [
+  "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
+  "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow"
+ ],
+ "headlines": [
+  "England beat Australia by seven runs to win T20 series"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.089,
+ "figure": "",
+ "company": "England",
+ "ticker": null,
+ "person": "Mitch Marsh",
+ "person_role": "Australian cricketer, Australia T20I captain",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "England clinched the series in the fourth T20I in Sydney.",
+ "body": "Crocombe bowled the final over. England recovered after a poor start with the bat. Marsh got little support from his teammates.",
+ "supported": "10bb65715e44",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPNcricinfo",
+  "Sky Sports"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
+  "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow"
+ ],
+ "credit": "Photo: Pamsimhaho, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
+ "status": "web",
+ "published": "2026-11-29T14:12:56+00:00",
+ "story": ""
+}

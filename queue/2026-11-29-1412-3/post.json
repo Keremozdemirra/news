@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-29-1412-3",
+ "batch": "2026-11-29-1412",
+ "n": 3,
+ "created": "2026-11-29T14:12:32+00:00",
+ "layout": "number",
+ "photos": [
+  {
+   "file": "LOOM office seating.jpg",
+   "credit": "Photo: Loominade, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Compass survey finds 22% of Tory voters would back Labour to block Reform\n\nThe leftwing group's study tests a two-way marginal seat contest against Nigel Farage's party. The group says such tactical votes could give the present government a decisive advantage at the next election.\n\nReported by The Guardian.\n\nSend this to a colleague who covers Compass.\n\n#politics #compass #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds"
+ ],
+ "links": [
+  "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds"
+ ],
+ "headlines": [
+  "Compass survey finds 22% of Tory voters would back Labour to block Reform"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Politics",
+ "photo_file": "LOOM office seating.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "An open office floor with a lounge area",
+ "score": 8.279,
+ "figure": "22%",
+ "company": "Compass",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Compass",
+  "Labour",
+  "Reform UK"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The leftwing group's study tests a two-way marginal seat contest against Nigel Farage's party.",
+ "body": "The group says such tactical votes could give the present government a decisive advantage at the next election.",
+ "supported": "8de494da5edd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds"
+ ],
+ "credit": "Photo: Loominade, CC0, via Wikimedia Commons",
+ "credit_file": "LOOM office seating.jpg",
+ "status": "web",
+ "published": "2026-11-29T14:12:32+00:00",
+ "story": ""
+}
