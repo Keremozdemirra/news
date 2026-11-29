@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-29-0251-1",
+ "batch": "2026-11-29-0251",
+ "n": 1,
+ "created": "2026-11-29T02:51:57+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Estadio Santiago Bernabéu 09.jpg",
+   "credit": "Photo: Reservas de Coches, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Alavés beat Real Madrid 2-1 after Bellingham is sent off for diving\n\nJude Bellingham · Sport\n\nReal Madrid's 10-game winning run in all competitions ends with their first home defeat this season. Toni Martínez scored for Alavés in the first half of the LaLiga match on Saturday. Ángel Pérez struck in the second half. Kylian Mbappé then scored for José Mourinho's side.\n\nReported by ESPN; Sky Sports; The Guardian.\n\nSend this to a colleague who covers Real Madrid.\n\n#realmadrid\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat",
+  "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+  "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga"
+ ],
+ "headlines": [
+  "Alavés beat Real Madrid 2-1 after Bellingham is sent off for diving"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Estadio Santiago Bernabéu 09.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.868,
+ "figure": "2-1",
+ "company": "Real Madrid",
+ "ticker": null,
+ "person": "Jude Bellingham",
+ "person_role": "English footballer, Real Madrid midfielder",
+ "image_query": "Estadio Santiago Bernabéu",
+ "orgs": [],
+ "venue": "Santiago Bernabéu Stadium",
+ "logo_names": [],
+ "dek": "Real Madrid's 10-game winning run in all competitions ends with their first home defeat this season.",
+ "body": "Toni Martínez scored for Alavés in the first half of the LaLiga match on Saturday. Ángel Pérez struck in the second half. Kylian Mbappé then scored for José Mourinho's side.",
+ "supported": "75812850cabf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat",
+  "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+  "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga"
+ ],
+ "credit": "Photo: Reservas de Coches, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Estadio Santiago Bernabéu 09.jpg",
+ "status": "web",
+ "published": "2026-11-29T02:51:57+00:00",
+ "story": ""
+}
