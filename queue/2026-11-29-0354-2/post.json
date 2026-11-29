@@ -1,0 +1,74 @@
+{
+ "id": "2026-11-29-0354-2",
+ "batch": "2026-11-29-0354",
+ "n": 2,
+ "created": "2026-11-29T03:55:03+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "UK Polling Booth 2011.JPG",
+   "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Beijing says Taiwan's local elections will not change cross-strait course\n\nBeijing said shifts in Taiwan's political landscape will not stop the trend toward reunification. Taiwan media reported on Saturday that Taipei Mayor Chiang Wan-an led Puma Shen in the vote count. The Kuomintang is mainland-friendly, while the Democratic Progressive Party leans toward independence.\n\nReported by South China Morning Post; France 24.\n\nSend this to a colleague who follows policy.\n\n#politics #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
+ ],
+ "links": [
+  "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches",
+  "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
+ ],
+ "headlines": [
+  "Beijing says Taiwan's local elections will not change cross-strait course"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "UK Polling Booth 2011.JPG",
+ "photo_kind": "scene",
+ "photo_alt": "Empty wooden voting booths at a polling station",
+ "score": 8.993,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Taipei 101",
+ "orgs": [
+  "Kuomintang",
+  "Democratic Progressive Party"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Beijing said shifts in Taiwan's political landscape will not stop the trend toward reunification.",
+ "body": "Taiwan media reported on Saturday that Taipei Mayor Chiang Wan-an led Puma Shen in the vote count. The Kuomintang is mainland-friendly, while the Democratic Progressive Party leans toward independence.",
+ "supported": "0893ba9bc530",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "France 24"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
+  "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches"
+ ],
+ "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+ "credit_file": "UK Polling Booth 2011.JPG",
+ "status": "held",
+ "story": "",
+ "held": [
+  "stock phrase 'landscape'",
+  "stock phrase 'landscape'"
+ ]
+}
