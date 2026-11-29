@@ -63,5 +63,22 @@
  "credit_file": "Office Building Off Old Street (215200145).jpeg",
  "status": "web",
  "published": "2026-11-29T06:46:47+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "17902012830654958",
+   "url": "https://www.threads.com/@boardread/post/DgUOcIeGy4p",
+   "at": "2026-11-29T06:51:27+00:00",
+   "format": "text",
+   "reply": {
+    "id": "18116767487138399"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3gmwkopb52q",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3gmwkopb52q",
+   "at": "2026-11-29T06:51:29+00:00",
+   "format": "link"
+  }
+ }
 }
