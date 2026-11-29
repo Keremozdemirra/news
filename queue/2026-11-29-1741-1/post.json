@@ -1,0 +1,66 @@
+{
+ "id": "2026-11-29-1741-1",
+ "batch": "2026-11-29-1741",
+ "n": 1,
+ "created": "2026-11-29T17:41:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Spain's election turnout reaches a record 67.7% at 6 p.m. local time\n\nPedro Sánchez · Politics\n\nPolls close two hours later in a vote that could produce Spain's first right and far-right government since Franco's dictatorship. Spanish voters are giving their verdict on Prime Minister Pedro Sánchez in a general election on Sunday. The vote could topple Sánchez, one of Europe's last left-wing leaders.\n\nReported by France 24; Politico Europe.\n\nSend this to a colleague who follows policy.\n\n#politics #pedrosnchez #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+ ],
+ "links": [
+  "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+  "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Spain's election turnout reaches a record 67.7% at 6 p.m. local time"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "Empty wooden voting booths at a polling station",
+ "score": 9.008,
+ "figure": "67.7%",
+ "company": "",
+ "ticker": null,
+ "person": "Pedro Sánchez",
+ "person_role": "Spanish politician, Socialist Prime Minister of Spain",
+ "image_query": "polling station Spain",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Polls close two hours later in a vote that could produce Spain's first right and far-right government since Franco's dictatorship.",
+ "body": "Spanish voters are giving their verdict on Prime Minister Pedro Sánchez in a general election on Sunday. The vote could topple Sánchez, one of Europe's last left-wing leaders.",
+ "supported": "71a48bd7140a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "France 24",
+  "Politico Europe"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+  "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Nebojša Tejić/STA, Public domain, via Wikimedia Commons",
+ "credit_file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
+ "status": "queued",
+ "publish_after": "2026-11-29T17:31:25+00:00",
+ "story": ""
+}

@@ -1,0 +1,63 @@
+{
+ "id": "2026-11-29-1741-2",
+ "batch": "2026-11-29-1741",
+ "n": 2,
+ "created": "2026-11-29T17:41:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Greece rescues about 1,000 migrants off Crete as two die in shipwreck\n\nAround 700 more people reached the island on their own, and hundreds are sheltering outdoors. The coast guard picked up people from boats at sea over the weekend. Greece's migration minister called it the \"most difficult\" migrant arrival of the year. The large number of people has overwhelmed local reception facilities. Heavy rain and gale-force winds are coming.\n\nReported by Al Jazeera; France 24.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+  "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island"
+ ],
+ "headlines": [
+  "Greece rescues about 1,000 migrants off Crete as two die in shipwreck"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Alley of flags UNO Geneva.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "National flags along the approach to the UN in Geneva",
+ "score": 8.154,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Greek coast guard vessel",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Around 700 more people reached the island on their own, and hundreds are sheltering outdoors.",
+ "body": "The coast guard picked up people from boats at sea over the weekend. Greece's migration minister called it the \"most difficult\" migrant arrival of the year. The large number of people has overwhelmed local reception facilities. Heavy rain and gale-force winds are coming.",
+ "supported": "4718cf04ff6b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "France 24"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+  "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island"
+ ],
+ "credit": "Photo: Tinux, CC0, via Wikimedia Commons",
+ "credit_file": "Alley of flags UNO Geneva.jpg",
+ "status": "web",
+ "published": "2026-11-29T17:41:36+00:00",
+ "story": ""
+}
