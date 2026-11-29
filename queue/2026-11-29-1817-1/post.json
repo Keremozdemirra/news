@@ -1,0 +1,72 @@
+{
+ "id": "2026-11-29-1817-1",
+ "batch": "2026-11-29-1817",
+ "n": 1,
+ "created": "2026-11-29T18:17:05+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Samsung plans to show its first humanoid robot at CES in January\n\nSamsung created a robotics division recently. The South Korean company plans to show the robot at the Consumer Electronics Show in Las Vegas.\n\nReported by Engadget; The Japan Times; Reuters.\n\nSend this to a colleague who covers Samsung.\n\n#tech #samsung\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+ ],
+ "links": [
+  "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+  "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
+  "https://www.techmeme.com/261129/p1#a261129p1"
+ ],
+ "headlines": [
+  "Samsung plans to show its first humanoid robot at CES in January"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Tech",
+ "photo_file": "20250702 Pico del Inglés.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A cell tower rising out of fog",
+ "score": 9.21,
+ "figure": "",
+ "company": "Samsung",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "humanoid robot",
+ "orgs": [
+  "Samsung",
+  "Samsung Electronics"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Samsung",
+  "Samsung Electronics"
+ ],
+ "dek": "Samsung created a robotics division recently.",
+ "body": "The South Korean company plans to show the robot at the Consumer Electronics Show in Las Vegas.",
+ "supported": "5d024fbc2f38",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "The Japan Times",
+  "Reuters"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+  "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/"
+ ],
+ "credit": "Photo: Flocci Nivis, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "20250702 Pico del Inglés.jpg",
+ "status": "web",
+ "published": "2026-11-29T18:17:05+00:00",
+ "story": ""
+}

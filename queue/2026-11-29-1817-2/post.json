@@ -1,0 +1,70 @@
+{
+ "id": "2026-11-29-1817-2",
+ "batch": "2026-11-29-1817",
+ "n": 2,
+ "created": "2026-11-29T18:17:09+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sunrise on the Reaping takes $83.6 million at the Thanksgiving box office\n\nLionsgate · Culture\n\nFocker In-Law opens to $40 million and Disney's Hexed to $32 million over the holiday. Disney's animated movie Hexed finished behind both The Hunger Games and Focker In-Law.\n\nReported by Bloomberg; Variety; Polygon.\n\nSend this to a colleague who follows this sector.\n\n#entertainment #lionsgate\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video"
+ ],
+ "links": [
+  "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/",
+  "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
+  "https://www.polygon.com/hexed-opening-weekend-box-office/"
+ ],
+ "headlines": [
+  "Sunrise on the Reaping takes $83.6 million at the Thanksgiving box office"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "Theatre Royal Auditorium, Portsmouth.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A theatre auditorium with a balcony and empty seats",
+ "score": 8.893,
+ "figure": "$83.6M",
+ "company": "Lionsgate",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "movie theater",
+ "orgs": [
+  "Lionsgate",
+  "Disney"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Focker In-Law opens to $40 million and Disney's Hexed to $32 million over the holiday.",
+ "body": "Disney's animated movie Hexed finished behind both The Hunger Games and Focker In-Law.",
+ "supported": "cbe11c8daf10",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Variety",
+  "Polygon"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
+  "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/",
+  "https://www.polygon.com/hexed-opening-weekend-box-office/"
+ ],
+ "credit": "Photo: Tim Sheerman-Chase, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Theatre Royal Auditorium, Portsmouth.jpg",
+ "status": "web",
+ "published": "2026-11-29T18:17:09+00:00",
+ "story": ""
+}
