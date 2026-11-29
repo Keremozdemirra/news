@@ -1,0 +1,72 @@
+{
+ "id": "2026-11-29-1052-1",
+ "batch": "2026-11-29-1052",
+ "n": 1,
+ "created": "2026-11-29T10:52:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pakistan's army sends troops to Saudi Arabia to bolster its defenses\n\nThe troops left Saturday, a day after a Mecca Alliance for Defence meeting in Islamabad. Pakistan's defense minister and Saudi Arabia's ambassador attended a send-off ceremony for the departing troops. The troops will carry out their duties inside Saudi territory under existing defense cooperation arrangements. Pakistan's army did not give the number of soldiers, their assignments, the length of the deployment or their arrival date. Yemen's Iran-backed Houthis threatened to strike Red Sea ports after what they said was a Saudi attack on a port they hold.\n\nReported by France 24; South China Morning Post; The Straits Times; Al Jazeera.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+  "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+  "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+  "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says"
+ ],
+ "headlines": [
+  "Pakistan's army sends troops to Saudi Arabia to bolster its defenses"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Palais des Nations unies, à Genève.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "score": 9.579,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Red Sea port",
+ "orgs": [
+  "Mecca Alliance for Defence",
+  "Houthis"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The troops left Saturday, a day after a Mecca Alliance for Defence meeting in Islamabad.",
+ "body": "Pakistan's defense minister and Saudi Arabia's ambassador attended a send-off ceremony for the departing troops. The troops will carry out their duties inside Saudi territory under existing defense cooperation arrangements. Pakistan's army did not give the number of soldiers, their assignments, the length of the deployment or their arrival date. Yemen's Iran-backed Houthis threatened to strike Red Sea ports after what they said was a Saudi attack on a port they hold.",
+ "supported": "ad7a907f55ef",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "France 24",
+  "South China Morning Post",
+  "The Straits Times",
+  "Al Jazeera"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+  "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+  "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+  "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says"
+ ],
+ "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
+ "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "status": "web",
+ "published": "2026-11-29T10:52:04+00:00",
+ "story": ""
+}
