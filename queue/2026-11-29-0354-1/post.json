@@ -67,5 +67,13 @@
  "credit_file": "Al Shabani at the acquisition of Dangote Cement by ICD in 2014 (cropped).jpg",
  "status": "web",
  "published": "2026-11-29T03:55:00+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3gdecvyhn22",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3gdecvyhn22",
+   "at": "2026-11-29T04:00:14+00:00",
+   "format": "link"
+  }
+ }
 }
