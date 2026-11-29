@@ -517,6 +517,7 @@ class Threads(Client):
         # photos are real. After a photo post comes a text-only one, Threads' native format, so the profile is not
         # a wall of identical cards.
         text_only = (desk.platform_formats("threads") or ["text"])[-1] == "photo"
+        text_only = text_only or desk.photo_less_text(post)  # no type-only card images (Kerem, 2026-11-29)
         params = ({"media_type": "TEXT", "text": threads_text(post)} if text_only else
                   {"media_type": "IMAGE", "image_url": _images(post)[0], "text": threads_text(post)})
         if threads_tag(post):
@@ -838,12 +839,15 @@ class Bluesky(Client):
         # Bluesky crops a link-card thumb to about 1.91:1, which cut the 4:5 card through its headline. The article's
         # own 1200x630 share image (the og:image every other link preview shows) fits; until the site has built it,
         # the card is the fallback.
-        try:
-            data = self.fetch(f"{desk.CONFIG['site_url']}/og/{post['id']}.jpg")
-        except PlatformError:
-            data = self.fetch(_images(post)[0])
+        # a card with no photo goes as a link card without a thumbnail: no type-only image (Kerem, 2026-11-29)
+        data = b""
+        if not desk.photo_less_text(post):
+            try:
+                data = self.fetch(f"{desk.CONFIG['site_url']}/og/{post['id']}.jpg")
+            except PlatformError:
+                data = self.fetch(_images(post)[0])
         # a link card without a thumbnail still works, so an oversize card is skipped rather than failing the post
-        if len(data) <= self.MAX_BYTES:
+        if data and len(data) <= self.MAX_BYTES:
             card["thumb"] = self.xrpc("com.atproto.repo.uploadBlob", None, jwt, raw=data, mime="image/jpeg")["blob"]
         text, facets = bluesky_text(post)
         record = {"$type": "app.bsky.feed.post", "text": text, "langs": ["en"],
@@ -960,7 +964,11 @@ class Telegram(Client):
         chat, caption = self.env["TG_CHANNEL"], telegram_caption(post)
         # routine posts are silent; only a breaking story (score at the desk's breaking bar) notifies subscribers
         silent = {"disable_notification": not is_breaking(post)}
-        if len(urls) == 1:
+        if desk.photo_less_text(post):
+            # a card with no photo goes as text with its link, no preview image (Kerem, 2026-11-29)
+            first = self.call("sendMessage", {"chat_id": chat, "text": caption, "parse_mode": "HTML", **silent,
+                                              "link_preview_options": {"is_disabled": True}, "disable_web_page_preview": True})
+        elif len(urls) == 1:
             first = self.call("sendPhoto", {"chat_id": chat, "photo": urls[0], "caption": caption, "parse_mode": "HTML", **silent})
         else:
             media = [{"type": "photo", "media": u} for u in urls]

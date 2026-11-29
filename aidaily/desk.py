@@ -2043,6 +2043,20 @@ def _row_score(row):
     return m.get("score", s.get("score", 0)) or 0
 
 
+PHOTOLESS_LAYOUTS = ("type", "brief", "number")
+
+
+def card_photo_less(post):
+    """True when the post's card shows no photo (its layout is type, brief or number)."""
+    return post.get("layout") in PHOTOLESS_LAYOUTS
+
+
+def photo_less_text(post):
+    """True when a text platform sends the post as text with its link, not as a card image: a card with no photo,
+    unless it is the day's one exempt top story (Kerem, 2026-11-29: "posts without a visual as few as possible")."""
+    return card_photo_less(post) and post.get("visual") != "exempt"
+
+
 VISUAL_KINDS = ("person", "company", "place", "venue", "name")
 
 
@@ -2097,10 +2111,19 @@ def ensure_visual(m, s, fetch=True):
             a = s.setdefault("_assets", {})
             a.update(photo=m["photo"], file=file_, credit=credit, kind=kind)
             return "photo+"
+    # last before type alone: a vetted scene the article's own subject or place matched (feedlayouts.photo_fit
+    # "high"), which the card shows; a scene picked only by topic is not shown and does not count
+    try:
+        from . import feedlayouts as FL
+        if look["photo_file"] and FL.photo_fit(dict(s, headline=look["headlines"][0], photo_file=look["photo_file"],
+                                                     photo_kind=look["photo_kind"])) == "high":
+            return "scene"
+    except Exception:  # noqa: BLE001
+        pass
     # Kerem, 2026-11-29: "if the news is very important it can occasionally go without a visual": a story at the
     # top of the scale, and at most visual_exempt_daily of them a day (Facebook and the Shorts take only what
     # Instagram published, so the one cap holds for all three)
-    if _row_score((m, s)) >= CONFIG.get("visual_exempt_score", 12) and _exempt_last_24h() < CONFIG.get("visual_exempt_daily", 2):
+    if _row_score((m, s)) >= CONFIG.get("visual_exempt_score", 12) and _exempt_last_24h() < CONFIG.get("visual_exempt_daily", 1):
         _EXEMPT_BATCH.append(m.get("url"))
         return "exempt"
     return "none"

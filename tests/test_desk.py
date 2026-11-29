@@ -736,13 +736,13 @@ class VisualRule(unittest.TestCase):
         with mock.patch.object(desk, "video_cfg", return_value=False), \
                 mock.patch("aidaily.covers.cover_photo", return_value=(Path("/tmp/b.jpg"), "Photo: x, CC BY 4.0", "Bisleri plant.jpg", "company")):
             self.assertEqual(desk.ensure_visual(dict(m), dict(s)), "photo+")
-        with mock.patch.object(desk, "video_cfg", return_value=False), mock.patch("aidaily.covers.cover_photo", return_value=None):
+        with mock.patch.object(desk, "video_cfg", return_value=False), mock.patch("aidaily.covers.cover_photo", return_value=None), \
+                mock.patch("aidaily.feedlayouts.photo_fit", return_value="low"):
             self.assertEqual(desk.ensure_visual(dict(m), dict(s)), "none")
             with mock.patch.object(desk, "posts", return_value=[]):
                 desk._EXEMPT_BATCH.clear()
                 self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
-                self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
-                # very important, but only one or two a day go out without a picture
+                # very important, but only one a day goes out without a picture (Kerem, 2026-11-29)
                 self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "none")
             desk._EXEMPT_BATCH.clear()
 

@@ -690,7 +690,7 @@ def day_table(rows, followers, day, shorts_state=None, youtube=None):
     """{platform: {posts, views, likes, comments, shares, followers}} for the posts published on `day` (UTC date)."""
     out = {}
     for name in SOURCES:
-        sent = []
+        sent, bare = [], 0
         for p in rows:
             if name == "instagram":
                 ok = p.get("media_id") and (p.get("published") or "").startswith(day)
@@ -699,7 +699,12 @@ def day_table(rows, followers, day, shorts_state=None, youtube=None):
                 ok = slot.get("id") and not slot.get("removed") and (slot.get("at") or "").startswith(day)
             if ok:
                 sent.append((p.get("metrics") or {}).get(name) or {})
-        row = {"posts": len(sent), "followers": followers.get(name)}
+                # an image post whose card shows no photo: Instagram sends the card as it is; the text platforms send
+                # it as text unless it was the day's exempt top story (desk.photo_less_text)
+                if desk.card_photo_less(p) and (name == "instagram" or not desk.photo_less_text(p)):
+                    bare += 1
+        row = {"posts": len(sent), "followers": followers.get(name), "photo_less": bare,
+               "photo_less_share": round(bare / len(sent), 2) if sent else None}
         for label, keys in (("views", VIEW_KEYS), ("likes", LIKE_KEYS), ("comments", COMMENT_KEYS), ("shares", SHARE_KEYS)):
             vals = [v for v in (_first(m, keys) for m in sent) if v is not None]
             row[label] = sum(vals) if vals else None
