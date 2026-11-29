@@ -1,16 +1,13 @@
 {
  "since": {
-  "stuck": "2026-11-29T11:50:18+00:00",
   "silent-instagram": "2026-11-29T12:20:21+00:00"
  },
  "issue": 31,
  "reported": [
-  "silent-instagram",
-  "stuck"
+  "silent-instagram"
  ],
  "clear_since": null,
  "active": {
-  "stuck": "1 post(s) due for 2h but not published, and Instagram is not cooling down.",
-  "silent-instagram": "Instagram has sent nothing for 3 hours (last at 29 Nov 09:10 UTC)."
+  "silent-instagram": "Instagram has sent nothing for 4 hours (last at 29 Nov 09:10 UTC)."
  }
 }
