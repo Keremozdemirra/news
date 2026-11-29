@@ -61,5 +61,22 @@
  "credit_file": "Palais des Nations unies, à Genève.jpg",
  "status": "web",
  "published": "2026-11-29T14:47:01+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18144167548623746",
+   "url": "https://www.threads.com/@boardread/post/DgVHqY8Ea4U",
+   "at": "2026-11-29T15:11:01+00:00",
+   "format": "text",
+   "reply": {
+    "id": "18124000892469716"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3hittcns42c",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3hittcns42c",
+   "at": "2026-11-29T15:11:02+00:00",
+   "format": "link"
+  }
+ }
 }
