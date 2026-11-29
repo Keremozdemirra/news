@@ -1,0 +1,80 @@
+{
+ "id": "2026-11-29-0427-1",
+ "batch": "2026-11-29-0427",
+ "n": 1,
+ "created": "2026-11-29T04:27:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Den Haag Peace Palace (1).jpg",
+   "credit": "Photo: dierk schaefer, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Myanmar airstrikes on wedding venue and market kill at least 30, witnesses say\n\nWitness video, which AFP could not verify independently, shows bloodied victims being taken away for treatment. Air strikes have killed dozens of civilians across the country in recent days.\n\nReported by The Guardian; The Straits Times; BBC.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
+  "https://www.straitstimes.com/asia/se-asia/air-strike-on-myanmar-wedding-venue-kills-several-witness-images",
+  "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+ ],
+ "headlines": [
+  "Myanmar airstrikes on wedding venue and market kill at least 30, witnesses say"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Den Haag Peace Palace (1).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The Peace Palace in The Hague, seat of the world court",
+ "score": 9.06,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Mrauk U",
+ "orgs": [
+  "National Unity Government",
+  "AFP"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Witness video, which AFP could not verify independently, shows bloodied victims being taken away for treatment.",
+ "body": "Air strikes have killed dozens of civilians across the country in recent days.",
+ "supported": "3238dfcd238d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The Straits Times",
+  "BBC"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+  "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
+  "https://www.straitstimes.com/asia/se-asia/air-strike-on-myanmar-wedding-venue-kills-several-witness-images"
+ ],
+ "credit": "Photo: dierk schaefer, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Den Haag Peace Palace (1).jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "scene 'Den Haag Peace Palace (1).jpg' does not fit the article (place or subject)",
+  "skipped topic 'killed'"
+ ]
+}
