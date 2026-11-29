@@ -1,0 +1,67 @@
+{
+ "id": "2026-11-29-0646-1",
+ "batch": "2026-11-29-0646",
+ "n": 1,
+ "created": "2026-11-29T06:46:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sources say Russian VC Bezrodnykh holds multibillion-dollar Tether stake\n\nVitaly Bezrodnykh · Business\n\nForbes valued Tether at about $200 billion earlier this year. Bezrodnykh, 56, founded Fulgur Ventures. Sources told a media outlet he invested in Tether around 2017.\n\nReported by Financial Times; Mint.\n\nSend this to a colleague who covers Tether.\n\n#business #tether\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261129/p4#a261129p4"
+ ],
+ "links": [
+  "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+  "https://www.livemint.com/companies/people/who-is-vitaly-bezrodnykh-russian-billionaire-with-secret-multibillion-dollar-stake-in-tether-report-11795925884343.html",
+  "https://www.techmeme.com/261129/p4#a261129p4"
+ ],
+ "headlines": [
+  "Sources say Russian VC Bezrodnykh holds multibillion-dollar Tether stake"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Office Building Off Old Street (215200145).jpeg",
+ "photo_kind": "scene",
+ "photo_alt": "An office block lit at dusk",
+ "score": 8.943,
+ "figure": "",
+ "company": "Tether",
+ "ticker": null,
+ "person": "Vitaly Bezrodnykh",
+ "person_role": "Russian venture capitalist, Fulgur Ventures founder",
+ "image_query": "",
+ "orgs": [
+  "Tether",
+  "Fulgur Ventures",
+  "Forbes"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Forbes valued Tether at about $200 billion earlier this year.",
+ "body": "Bezrodnykh, 56, founded Fulgur Ventures. Sources told a media outlet he invested in Tether around 2017.",
+ "supported": "d7fd71441b91",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Mint"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+  "https://www.livemint.com/companies/people/who-is-vitaly-bezrodnykh-russian-billionaire-with-secret-multibillion-dollar-stake-in-tether-report-11795925884343.html"
+ ],
+ "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "status": "web",
+ "published": "2026-11-29T06:46:47+00:00",
+ "story": ""
+}
