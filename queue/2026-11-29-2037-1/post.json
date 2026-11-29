@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-29-2037-1",
+ "batch": "2026-11-29-2037",
+ "n": 1,
+ "created": "2026-11-29T20:37:18+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
+   "credit": "Photo: Didier Descouens, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Raphinha scores three as Barcelona beat Deportivo 5-1\n\nBarcelona lead La Liga by five points after Real Madrid lose to Alaves. Raphinha scored his goals in the second half at Riazor on Sunday. Lamine Yamal and Dani Olmo scored the other Barcelona goals for Hansi Flick's side. Barcelona have 39 points, and Diego Simeone's Atlético Madrid have 34.\n\nReported by BBC Sport; The Guardian.\n\nSend this to a colleague who covers Barcelona.\n\n#barcelona\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+ ],
+ "headlines": [
+  "Raphinha scores three as Barcelona beat Deportivo 5-1"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
+ "photo_kind": "company",
+ "photo_alt": "Football goals on a grass field",
+ "score": 8.105,
+ "figure": "5-1",
+ "company": "Barcelona",
+ "ticker": null,
+ "person": "Raphinha",
+ "person_role": "Brazilian footballer, Barcelona forward",
+ "image_query": "Estadio Riazor",
+ "orgs": [],
+ "venue": "Estadio Riazor",
+ "logo_names": [],
+ "dek": "Barcelona lead La Liga by five points after Real Madrid lose to Alaves.",
+ "body": "Raphinha scored his goals in the second half at Riazor on Sunday. Lamine Yamal and Dani Olmo scored the other Barcelona goals for Hansi Flick's side. Barcelona have 39 points, and Diego Simeone's Atlético Madrid have 34.",
+ "supported": "eed28afdccad",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+ ],
+ "credit": "Photo: Didier Descouens, Public domain, via Wikimedia Commons",
+ "credit_file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
+ "status": "web",
+ "published": "2026-11-29T20:37:18+00:00",
+ "story": ""
+}

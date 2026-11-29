@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-29-2036-1",
+ "batch": "2026-11-29-2036",
+ "n": 1,
+ "created": "2026-11-29T20:36:52+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
+   "credit": "Photo: Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Spain election survey shows PP and Vox likely to win a majority\n\nThe voter survey was released after polling stations on the Spanish mainland closed at 8 p.m. The People's Party is Spain's conservative opposition, and Vox is a far-right party. Spain held a snap election on Sunday.\n\nReported by France 24.\n\nSend this to a colleague who covers Vox.\n\n#politics #vox #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era"
+ ],
+ "links": [
+  "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era"
+ ],
+ "headlines": [
+  "Spain election survey shows PP and Vox likely to win a majority"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The Victoria Tower of the Palace of Westminster",
+ "score": 8.205,
+ "figure": "",
+ "company": "Vox",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ballot box",
+ "orgs": [
+  "Vox"
+ ],
+ "venue": "Cortes Generales",
+ "logo_names": [],
+ "dek": "The voter survey was released after polling stations on the Spanish mainland closed at 8 p.m.",
+ "body": "The People's Party is Spain's conservative opposition, and Vox is a far-right party. Spain held a snap election on Sunday.",
+ "supported": "ea8532f62565",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "France 24"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era"
+ ],
+ "credit": "Photo: Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Palace of Westminster Victoria Tower Gardens South 2020.jpg",
+ "status": "queued",
+ "publish_after": "2026-11-29T20:33:47+00:00",
+ "story": ""
+}
