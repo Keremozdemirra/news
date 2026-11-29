@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-11-29T09:41:14+00:00",
  "publish_after": "2026-11-29T09:41:14+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
@@ -11,5 +11,13 @@
  ],
  "refs": [
   "2026-11-29-0906-1"
- ]
+ ],
+ "attempted": "2026-11-29T09:50:15+00:00",
+ "published": "2026-11-29T09:50:15+00:00",
+ "media_id": "18021608351993306",
+ "fb_story": {
+  "id": "1626428342032065",
+  "url": "https://www.facebook.com/1626428342032065",
+  "at": "2026-11-29T09:51:10+00:00"
+ }
 }
