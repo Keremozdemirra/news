@@ -1,0 +1,72 @@
+{
+ "id": "2026-11-29-1707-1",
+ "batch": "2026-11-29-1707",
+ "n": 1,
+ "created": "2026-11-29T17:07:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Soccer goal low angle.jpg",
+   "credit": "Photo: Jrcla2, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Maddison scores twice as Tottenham beat 10-man Sunderland 2-0\n\nJames Maddison · Sport\n\nSunderland are in the relegation zone after the loss, and one of James Maddison's goals came directly from a corner. Roberto De Zerbi's first game in charge of Tottenham came almost eight months ago. Tottenham were close to relegation then and lost 1-0 in the same fixture.\n\nReported by The Telegraph; Sky Sports; The Guardian.\n\nSend this to a colleague who tracks global risk.\n\n#jamesmaddison\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.telegraph.co.uk/football/2026/11/29/premier-league-live-score-latest-sunderland-spurs-newcastle/"
+ ],
+ "links": [
+  "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+  "https://www.telegraph.co.uk/football/2026/11/29/premier-league-live-score-latest-sunderland-spurs-newcastle/",
+  "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report"
+ ],
+ "headlines": [
+  "Maddison scores twice as Tottenham beat 10-man Sunderland 2-0"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Soccer goal low angle.jpg",
+ "photo_kind": "place",
+ "photo_alt": "A basketball arena",
+ "score": 8.933,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "James Maddison",
+ "person_role": "English footballer, Tottenham Hotspur midfielder",
+ "image_query": "Stadium of Light",
+ "orgs": [],
+ "venue": "Stadium of Light",
+ "logo_names": [],
+ "dek": "Sunderland are in the relegation zone after the loss, and one of James Maddison's goals came directly from a corner.",
+ "body": "Roberto De Zerbi's first game in charge of Tottenham came almost eight months ago. Tottenham were close to relegation then and lost 1-0 in the same fixture.",
+ "supported": "0780a131fe52",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Telegraph",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.telegraph.co.uk/football/2026/11/29/premier-league-live-score-latest-sunderland-spurs-newcastle/",
+  "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+  "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report"
+ ],
+ "credit": "Photo: Jrcla2, Public domain, via Wikimedia Commons",
+ "credit_file": "Soccer goal low angle.jpg",
+ "status": "web",
+ "published": "2026-11-29T17:07:50+00:00",
+ "story": ""
+}

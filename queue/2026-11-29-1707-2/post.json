@@ -1,0 +1,72 @@
+{
+ "id": "2026-11-29-1707-2",
+ "batch": "2026-11-29-1707",
+ "n": 2,
+ "created": "2026-11-29T17:07:53+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Stade Jean Bouin Angers 2.JPG",
+   "credit": "Photo: M. Mouchoir, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lens striker Abdallah Sima scores five goals in win at Angers\n\nSima scored all five in 38 minutes as Lens beat Angers in Ligue 1. No player in those leagues had scored five in any game since 2018.\n\nReported by ESPN; BBC Sport.\n\nSend this to a colleague who covers Lens.\n\n#lens\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five"
+ ],
+ "headlines": [
+  "Lens striker Abdallah Sima scores five goals in win at Angers"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Stade Jean Bouin Angers 2.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 8.063,
+ "figure": "",
+ "company": "Lens",
+ "ticker": null,
+ "person": "Abdallah Sima",
+ "person_role": "Senegalese footballer, Lens striker",
+ "image_query": "Stade Raymond Kopa",
+ "orgs": [],
+ "venue": "Stade Raymond Kopa",
+ "logo_names": [],
+ "dek": "Sima scored all five in 38 minutes as Lens beat Angers in Ligue 1.",
+ "body": "No player in those leagues had scored five in any game since 2018.",
+ "supported": "d239dd3d54a1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five",
+  "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: M. Mouchoir, Public domain, via Wikimedia Commons",
+ "credit_file": "Stade Jean Bouin Angers 2.JPG",
+ "status": "held",
+ "story": "",
+ "held": [
+  "report opens leaning on a sentence that is not there: 'No player in those leagues had scored five in any game since 2018.'"
+ ]
+}
