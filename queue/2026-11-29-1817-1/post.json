@@ -68,5 +68,22 @@
  "credit_file": "20250702 Pico del Inglés.jpg",
  "status": "web",
  "published": "2026-11-29T18:17:05+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "17956403469342006",
+   "url": "https://www.threads.com/@boardread/post/DgVdc6inX70",
+   "at": "2026-11-29T18:21:26+00:00",
+   "format": "text",
+   "reply": {
+    "id": "17991541365086418"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3hticlfws2y",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3hticlfws2y",
+   "at": "2026-11-29T18:21:27+00:00",
+   "format": "link"
+  }
+ }
 }
