@@ -62,6 +62,8 @@ class Tmp(unittest.TestCase):
                         # no test ever reaches ElevenLabs: the local keychain may hold the real key
                         mock.patch("aidaily.voice.api_key", return_value=""),
                         mock.patch("aidaily.covers.make_cover", return_value=None),  # a cover needs the model: never in tests
+                        # every fixture counts as pictured; the visual rule has its own tests (VisualRule)
+                        mock.patch("aidaily.desk.visual_of", return_value="photo"),
                         mock.patch.dict(desk.CONFIG, {"story_concepts": True, "ig_gap_minutes": 0, "slot_jitter_minutes": 0,
                                                         "story_jitter_minutes": 0, "story_spacing_minutes": 0,
                                                         "mirror_delay_minutes": {}})]  # InstagramGap and test_ig_mix test these
@@ -706,6 +708,27 @@ class Select(Tmp):
         desk._note_thin([("Acme cuts jobs at plant", 1)])
         self.assertEqual(desk.select([self.st2("Acme cuts jobs at plant", 9.0)]), [])
         self.assertEqual(len(desk.select([self.st2("Acme cuts jobs at plant", 9.0, outlets=("TechCrunch", "BBC"))])), 1)
+
+
+class VisualRule(unittest.TestCase):
+    """Kerem, 2026-11-29: no post without a picture or a video on the visual platforms."""
+
+    def test_what_counts_as_a_picture_of_the_story(self):
+        with mock.patch.object(desk, "video_cfg", return_value=False):
+            self.assertEqual(desk.visual_of({"photo_kind": "company", "photo_file": "HQ.jpg", "headlines": ["Acme cuts jobs"]}), "photo")
+            self.assertEqual(desk.visual_of({"photo_kind": "scene", "photo_file": "Factory floor.jpg", "headlines": ["Acme cuts jobs"]}), "")
+            self.assertEqual(desk.visual_of({"photo_kind": "", "photo_file": "", "headlines": ["Acme cuts jobs"],
+                                             "video": {"footage": {"id": "x"}}}), "footage")
+
+    def test_a_stand_in_gets_a_second_search_then_web_unless_clearly_important(self):
+        m = {"headline": "India finds unsafe Bisleri sample", "photo_kind": "scene", "photo_file": "Office.jpg", "score": 9.4}
+        s = {"dek": "A sample had bacteria.", "company": "Bisleri"}
+        with mock.patch.object(desk, "video_cfg", return_value=False), \
+                mock.patch("aidaily.covers.cover_photo", return_value=(Path("/tmp/b.jpg"), "Photo: x, CC BY 4.0", "Bisleri plant.jpg", "company")):
+            self.assertEqual(desk.ensure_visual(dict(m), dict(s)), "photo+")
+        with mock.patch.object(desk, "video_cfg", return_value=False), mock.patch("aidaily.covers.cover_photo", return_value=None):
+            self.assertEqual(desk.ensure_visual(dict(m), dict(s)), "none")
+            self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
 
 
 class SourceDM(Tmp):

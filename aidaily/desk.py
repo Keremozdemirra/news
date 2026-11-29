@@ -2012,6 +2012,76 @@ def _row_score(row):
     return m.get("score", s.get("score", 0)) or 0
 
 
+VISUAL_KINDS = ("person", "company", "place", "venue", "name")
+
+
+def visual_of(post):
+    """How a post shows its story: "photo" (the subject, its company, its venue, or a vetted view of a place it names),
+    "footage" (a vetted archive clip that fits), or "" (a stand-in scene or nothing)."""
+    kind, pf = post.get("photo_kind") or "", post.get("photo_file") or ""
+    head_ = (post.get("headlines") or [post.get("headline", "")])[0]
+    if pf and kind in VISUAL_KINDS:
+        return "photo"
+    text = " ".join([head_, post.get("dek", ""), post.get("body", "")])
+    if pf and kind == "scene":
+        try:
+            from . import feedlayouts as FL
+            if FL._place_scene(pf, text):
+                return "photo"
+        except Exception:  # noqa: BLE001
+            pass
+    if (post.get("video") or {}).get("footage"):
+        return "footage"
+    if video_cfg("footage"):
+        try:
+            from . import broll
+            if broll.pick(head_):
+                return "footage"
+        except Exception:  # noqa: BLE001
+            pass
+    return ""
+
+
+def ensure_visual(m, s, fetch=True):
+    """The story's visual for the tiers: photo, photo+ (found by a second search and put on the card), footage,
+    exempt (no visual, but at or above visual_exempt_score: its number or type card goes out), or none."""
+    look = {"photo_kind": m.get("photo_kind") or (s.get("_assets") or {}).get("kind", ""),
+            "photo_file": m.get("photo_file") or (s.get("_assets") or {}).get("file", ""),
+            "headlines": [m.get("headline") or s.get("headline", "")], "dek": s.get("dek", ""), "body": s.get("linkedin_post", "")}
+    got = visual_of(look)
+    if got:
+        return got
+    if fetch:
+        try:
+            from . import covers
+            found = covers.cover_photo({"headlines": look["headlines"], "dek": look["dek"], "company": s.get("company", ""),
+                                        "person": s.get("person", ""), "person_role": s.get("person_role", ""),
+                                        "venue": s.get("venue", ""), "topic": s.get("topic", "")})
+        except Exception as e:  # noqa: BLE001
+            print(f"visual search failed: {str(e)[:120]}")
+            found = None
+        if found:
+            path, credit, file_, kind = found
+            m.update(photo=Path(path).resolve().as_uri(), photo_file=file_, credit=credit, photo_kind=kind)
+            a = s.setdefault("_assets", {})
+            a.update(photo=m["photo"], file=file_, credit=credit, kind=kind)
+            return "photo+"
+    return "exempt" if _row_score((m, s)) >= CONFIG.get("visual_exempt_score", 12) else "none"
+
+
+def _note_visual(kinds):
+    """Counts per day of each visual outcome (state/visual.json), for the report Kerem asked for."""
+    if not kinds:
+        return
+    day = f"{now():%Y-%m-%d}"
+    got = _load(STATE / "visual.json", {})
+    row = got.setdefault(day, {})
+    for k in kinds:
+        row[k] = row.get(k, 0) + 1
+    _save(STATE / "visual.json", {d: v for d, v in got.items() if d >= f"{now() - timedelta(days=14):%Y-%m-%d}"})
+    print("visual: " + ", ".join(f"{v} {k}" for k, v in sorted(row.items())) + " today")
+
+
 def queue(day_dir, batch=None, render=True):
     """One post per story: the story's card, then a detail slide. There is no daily quota: every story
     that clears the website bar is queued, in two tiers. The most important stories take Instagram's
@@ -2034,7 +2104,14 @@ def queue(day_dir, batch=None, render=True):
     picked = pick(manifest, stories, _load(STATE / "weights.json", {}))[:CONFIG["max_per_run"]]
     # importance decides who gets Instagram's room, not the order the cards were rendered in
     ranked = sorted(picked, key=lambda r: -_row_score(r))
-    room_urls = {m["url"] for m, s in [r for r in ranked if _row_score(r) >= CONFIG["min_score"]][:ig_room]}
+    # Kerem, 2026-11-29: no post without a picture or a video on the visual platforms. A story whose photo is a
+    # stand-in gets one more licensed search for its subject; with no photo or footage it goes to the web tier
+    # (site, Threads, Bluesky) unless it is clearly important (visual_exempt_score), which keeps its type card
+    for m, s in ranked:
+        m["_visual"] = ensure_visual(m, s, fetch=render)
+    room_urls = {m["url"] for m, s in [r for r in ranked if _row_score(r) >= CONFIG["min_score"]
+                                       and r[0]["_visual"] != "none"][:ig_room]}
+    _note_visual([m["_visual"] for m, _ in ranked])
     batch = batch or now().strftime("%Y-%m-%d-%H%M")
     earliest = now() + timedelta(hours=CONFIG["veto_hours"])
     horizon = earliest + timedelta(hours=CONFIG["max_hours_ahead"])
@@ -2111,6 +2188,7 @@ def queue(day_dir, batch=None, render=True):
         post = {"id": out.name, "batch": batch, "n": n, "created": now().isoformat(timespec="seconds"),
                 "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [],
                 "tier": "web" if web else "instagram",
+                **({"visual": m["_visual"]} if m.get("_visual") else {}),
                 "cards": ["card.jpg", "detail.jpg"] + [f"{n}.jpg" for n, _ in extra_slides(m, s, web, ctas)],
                 "caption": caption(m, s, cta=(cta := wants_source_cta(m, web, ctas))),
                 "source_cta": cta,

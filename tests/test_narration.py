@@ -23,12 +23,13 @@ def tone(path, seconds):
 
 
 class Switch(unittest.TestCase):
-    def test_the_switch_decides_and_ships_on(self):
+    def test_the_switch_decides_and_ships_off(self):
         with mock.patch.dict(desk.CONFIG, {"growth": {}}):
             self.assertFalse(VO.on())
         with mock.patch.dict(desk.CONFIG, {"growth": {"shorts_voice": True}}):
             self.assertTrue(VO.on())
-        self.assertTrue(json.load(open(Path(desk.__file__).resolve().parent.parent / "desk.json"))["growth"].get("shorts_voice"))  # on, Kerem 2026-11-27
+        # off again, Kerem 2026-11-29: "it sounds very AI"; the Shorts are silent with the clip's own sound
+        self.assertFalse(json.load(open(Path(desk.__file__).resolve().parent.parent / "desk.json"))["growth"].get("shorts_voice"))
 
     def test_key_from_the_environment_only_in_ci(self):
         self.assertEqual(VO.api_key({"ELEVENLABS_API_KEY": SECRET}, keychain=False), SECRET)

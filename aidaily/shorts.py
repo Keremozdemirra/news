@@ -460,6 +460,9 @@ def candidates():
             continue
         if not p.get("photo_file") or not V.photo_ok({"credit": p.get("credit", "")}) or not facts(p):
             continue
+        # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
+        if not desk.visual_of(p) and p.get("visual") != "exempt" and (p.get("score") or 0) < desk.CONFIG.get("visual_exempt_score", 12):
+            continue
         rows.append(p)
     rows.sort(key=lambda p: (p.get("score") or 0, p.get("published", "")), reverse=True)
     return rows

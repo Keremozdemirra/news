@@ -173,8 +173,8 @@ def cover_photo(post, story, fetch=True):
     subjects = [(post.get("person", ""), True, post.get("person_role") or None),
                 (co if co and T.in_headline(co, head_.lower()) else "", False),
                 (post.get("venue", ""), False, None, "venue")]
-    found = (None, "", "")
-    for subject in subjects:
+    found, kind = (None, "", ""), ""
+    for subject, tag in zip(subjects, ("person", "company", "place")):
         if not subject[0]:
             continue
         try:
@@ -182,18 +182,19 @@ def cover_photo(post, story, fetch=True):
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             found = (None, "", "")
         if found[2]:
+            kind = tag
             break
     if not found[2]:
         try:
             ph, credit, file_, _ = scenes.photo(head_ + " " + post.get("dek", ""), post.get("topic", ""), set(), fetch=True,
                                                 data=FL._places_only(head_), sport=sport, title=head_)
-            found = (ph, credit, file_)
+            found, kind = (ph, credit, file_), "place"
         except Exception:  # noqa: BLE001
             found = (None, "", "")
     ph, credit, file_ = found
     if not file_ or not ph or not credit or "BY-SA" in credit or E.AI_MADE.search(file_):
         return None
-    return Path(ph), E.clean_credit(credit)
+    return Path(ph), E.clean_credit(credit), file_, kind
 
 
 def make_cover(post, story, photo_path=None, ask=None, fetch=True):

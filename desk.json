@@ -207,7 +207,7 @@
     "caption_ai_line": true,
     "hook_covers": true,
     "today_card": true,
-    "shorts_voice": true,
+    "shorts_voice": false,
     "shorts_voice_id": "",
     "shorts_voice_per_day": 2,
     "shorts_voice_model": "eleven_v4"
