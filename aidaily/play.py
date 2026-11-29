@@ -5,6 +5,8 @@ below (set live=True once games/<slug>/ is on main); a line with live=False show
 A game with a build_data.py gets its puzzle from that script at site build: it writes assets/data/today.json into the
 built copy, and when it fails (no network, upstream down) the committed copy of the last puzzle is served instead.
 The first puzzle published for a UTC day is kept by every later build of that day (same_day_same_puzzle).
+What each day dealt is kept in /play/history.json, read back from the live site by the next build, so a word, a pair
+or a category does not come back inside its window (WINDOW).
 """
 import datetime as dt
 import json
@@ -59,9 +61,62 @@ def published_today(slug, fresh_path):
         return None
 
 
+# days before a puzzle may come back: a Topfloor category, a Tickerflip word, a Face the Figure pair
+WINDOW = {"topfloor": 30, "tickerflip": 90, "face-the-figure": 60}
+KEEP_DAYS = 120
+
+
+def read_history():
+    """{slug: {day: [keys]}} as the live site has it; the committed games/history.json when the site cannot be read."""
+    if os.environ.get("DESK_SITE_OFFLINE") != "1":
+        import urllib.request
+        why = "not a dictionary"
+        for _ in range(3):
+            try:
+                req = urllib.request.Request(f"{S.SITE}/play/history.json", headers={"User-Agent": "BoardreadSiteBuild/1", "Cache-Control": "no-cache"})
+                with urllib.request.urlopen(req, timeout=20) as f:
+                    h = json.loads(f.read().decode("utf-8"))
+                if isinstance(h, dict):
+                    return {k: v for k, v in h.items() if isinstance(v, dict)}
+            except Exception as e:      # noqa: BLE001
+                why = type(e).__name__
+        print(f"play: live history not read ({why}), starting from the committed one")
+    try:
+        return json.loads((GAMES_DIR / "history.json").read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def avoid_of(history, slug, today):
+    """{key: the last day it was dealt} for the days inside the game's window, today left out."""
+    first = (dt.date.fromisoformat(today) - dt.timedelta(days=WINDOW.get(slug, 30))).isoformat()
+    out = {}
+    for day, keys in sorted(history.get(slug, {}).items()):
+        if first <= day < today:
+            out.update({k: day for k in keys})
+    return out
+
+
+def record(history, slug, puzzle_path):
+    """Write the keys of the puzzle just published into the history, under the puzzle's own date."""
+    try:
+        day = json.loads(Path(puzzle_path).read_text())["date"]
+        r = subprocess.run([sys.executable, str(GAMES_DIR / slug / "build_data.py"), "--keys", str(puzzle_path)], capture_output=True, text=True, timeout=60)
+        keys = json.loads(r.stdout)
+    except Exception as e:      # noqa: BLE001  a day missing from the history costs one possible repeat, not the build
+        print(f"play: {slug} not written to the history ({type(e).__name__})")
+        return
+    days = history.setdefault(slug, {})
+    days[day] = keys
+    for old in sorted(days)[:-KEEP_DAYS]:
+        del days[old]
+
+
 def copy_games(out):
     """Copy every live game to /play/<slug>/ and refresh its daily puzzle; returns the slugs copied."""
     done = []
+    history = read_history()
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     for slug, _, _, _ in live():
         dest = out / "play" / slug
         shutil.copytree(GAMES_DIR / slug, dest, ignore=SKIP)
@@ -72,9 +127,10 @@ def copy_games(out):
             if kept is not None:
                 today_json.write_text(kept)                 # today's puzzle is already out: no new deal, no upstream calls
             else:
-                tmp = dest / "assets" / "data" / "today.new.json"
+                tmp, avoid = dest / "assets" / "data" / "today.new.json", dest / "assets" / "data" / "avoid.json"
+                avoid.write_text(json.dumps(avoid_of(history, slug, today)))
                 try:
-                    r = subprocess.run([sys.executable, str(script), "--out", str(tmp)], capture_output=True, text=True, timeout=240)
+                    r = subprocess.run([sys.executable, str(script), "--out", str(tmp), "--avoid", str(avoid)], capture_output=True, text=True, timeout=240)
                     ok, why = r.returncode == 0 and tmp.exists(), (r.stderr or r.stdout).strip()[-200:]
                 except subprocess.TimeoutExpired:           # a slow upstream must not take the whole site build down
                     ok, why = False, "the puzzle script ran over 240 s"
@@ -83,8 +139,11 @@ def copy_games(out):
                 else:
                     tmp.unlink(missing_ok=True)
                     print(f"play: {slug} puzzle not refreshed, serving the committed one: {why}")
+                avoid.unlink(missing_ok=True)
+            record(history, slug, today_json)
         dated_share(slug, dest)
         done.append(slug)
+    (out / "play" / "history.json").write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
     return done
 
 

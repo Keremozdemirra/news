@@ -477,7 +477,24 @@ def chain(figs, pairs, rng, tries=6000, max_ratio=MAX_RATIO):
     return [(fig[(a, k)], fig[(b, k)], link) for a, b, k, d, ans, link in best]
 
 
-def build(date, queue):
+def load_avoid(path):
+    """{key: the last day it was used} from the site's history, inside this game's window. No file, nothing to avoid."""
+    try:
+        return dict(json.loads(Path(path).read_text())) if path else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def pair_key(a, b, kind):
+    return "|".join(sorted((norm(a["subject"]), norm(b["subject"]))) + [kind])
+
+
+def keys_of(data):
+    return [pair_key(r["a"], r["b"], r["kind"]) for r in data["rounds"]]
+
+
+def build(date, queue, avoid=None):
+    avoid = avoid or {}
     report = []
     posts = read_queue(queue)
     report.append(f"posts read {len(posts)}")
@@ -490,13 +507,21 @@ def build(date, queue):
     for f in wd:
         kinds[f["kind"]] = kinds.get(f["kind"], 0) + 1
     report.append(f"figures from Wikidata {len(wd)}: " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
-    pairs = build_pairs(news + wd)
-    report.append(f"valid pairs {len(pairs)} (news in {sum(1 for p in pairs if p['news'])})")
+    every = build_pairs(news + wd)
+    # a pair weighed in the last 60 days is not weighed again; a pool too thin for that deals from all of it
+    pairs = [p for p in every if pair_key(p["a"], p["b"], p["kind"]) not in avoid]
+    report.append(f"valid pairs {len(every)} (news in {sum(1 for p in every if p['news'])}), {len(every) - len(pairs)} used in the window")
     rng = random.Random(int(hashlib.sha256(f"face-the-figure|{date.isoformat()}".encode()).hexdigest(), 16))
     rounds, cap = [], MAX_RATIO
     links = chain(news + wd, pairs, rng)
     if not links:      # a thin day: one wider deal before the chain is given up
         cap, links = RELAXED_RATIO, chain(news + wd, pairs, rng, max_ratio=RELAXED_RATIO)
+    if not links and len(pairs) < len(every):
+        report.append("no chain without a used pair: dealing from every pair")
+        pairs, cap = every, MAX_RATIO
+        links = chain(news + wd, pairs, rng)
+        if not links:
+            cap, links = RELAXED_RATIO, chain(news + wd, pairs, rng, max_ratio=RELAXED_RATIO)
     report.append(f"figures at most {cap}x apart")
     if links:
         report.append(f"chain of {len(links)} links, {sum(1 for l in links if l[2] == 'turn')} column changes")
@@ -537,8 +562,13 @@ def main():
     ap.add_argument("--date", default=dt.datetime.now(dt.timezone.utc).date().isoformat())
     ap.add_argument("--queue", default=str(HERE.parent.parent / "queue"))
     ap.add_argument("--out", default=str(HERE / "assets/data/today.json"))
+    ap.add_argument("--avoid", help="JSON {key: last day used}: pairs not to deal again")
+    ap.add_argument("--keys", help="print the history keys of this puzzle file and stop")
     a = ap.parse_args()
-    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue))
+    if a.keys:
+        print(json.dumps(keys_of(json.loads(Path(a.keys).read_text()))))
+        return
+    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid))
     print("\n".join(report))
     if not data:
         sys.exit("could not build a chain or ten pairs from this pool")

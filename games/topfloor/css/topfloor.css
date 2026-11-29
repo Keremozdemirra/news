@@ -16,7 +16,10 @@
   --sab: env(safe-area-inset-bottom, 0px);
   color-scheme: light dark;
 }
-@media (prefers-color-scheme: dark) { :root { --paper: #121212; --ink: #ededed; --soft: #a0a0a0; --faint: #6b6b6b; --rule: #2b2b2b; --wash: #1e1e1e; } }
+/* the site's theme.js sets data-theme from br:theme before first paint; the device decides only when no script ran */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; --paper: #121212; --ink: #ededed; --soft: #a0a0a0; --faint: #6b6b6b; --rule: #2b2b2b; --wash: #1e1e1e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) { color-scheme: dark; --paper: #121212; --ink: #ededed; --soft: #a0a0a0; --faint: #6b6b6b; --rule: #2b2b2b; --wash: #1e1e1e; } }
 
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; }
@@ -44,9 +47,11 @@ a { color: inherit; }
    shows a miss in ink, for eyes that confuse red and green. */
 :root { --ok: #2f7d4c; --near: #9a6700; --out: #6b7075; --bad: #b3372c; --top: #1f5fa8; --on-bad: #fff;
   --ok-fg: var(--ok); --near-fg: var(--near); --out-fg: var(--out); --bad-fg: var(--bad); --top-fg: var(--top); }
-@media (prefers-color-scheme: dark) { :root { --out: #4a4e52; --ok-fg: #6cc592; --near-fg: #d9a441; --out-fg: #a0a0a0; --bad-fg: #f0857a; --top-fg: #7fb2ea; } }
+:root[data-theme="dark"] { --out: #4a4e52; --ok-fg: #6cc592; --near-fg: #d9a441; --out-fg: #a0a0a0; --bad-fg: #f0857a; --top-fg: #7fb2ea; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) { --out: #4a4e52; --ok-fg: #6cc592; --near-fg: #d9a441; --out-fg: #a0a0a0; --bad-fg: #f0857a; --top-fg: #7fb2ea; } }
 .app[data-hc="1"] { --ok: #b84e08; --near: #1f6fb5; --top: #6b3fa0; --bad: var(--ink); --on-bad: var(--paper); --ok-fg: #b84e08; --near-fg: #1f6fb5; --top-fg: #6b3fa0; --bad-fg: var(--ink); }
-@media (prefers-color-scheme: dark) { .app[data-hc="1"] { --ok-fg: #f08a4b; --near-fg: #6fb1ee; --top-fg: #b99ae6; } }
+:root[data-theme="dark"] .app[data-hc="1"] { --ok-fg: #f08a4b; --near-fg: #6fb1ee; --top-fg: #b99ae6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .app[data-hc="1"] { --ok-fg: #f08a4b; --near-fg: #6fb1ee; --top-fg: #b99ae6; } }
 .hc { justify-self: start; padding: 4px 0; }
 /* an answer's colour is its tier's: common grey, the middle floors amber, a rare one green, the rarest blue */
 .t0 { --tc: var(--out); --tc-fg: var(--out-fg); } .t1, .t2 { --tc: var(--near); --tc-fg: var(--near-fg); } .t3 { --tc: var(--ok); --tc-fg: var(--ok-fg); } .t4 { --tc: var(--top); --tc-fg: var(--top-fg); } .tx { --tc: var(--bad); --tc-fg: var(--bad-fg); }

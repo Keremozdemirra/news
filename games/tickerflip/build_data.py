@@ -129,7 +129,25 @@ def candidates(posts, dic: set):
     return c
 
 
-def build(date: dt.date, queue: Path, words: Path):
+def load_avoid(path):
+    """{key: the last day it was used} from the site's history, inside this game's window. No file, nothing to avoid."""
+    try:
+        return dict(json.loads(Path(path).read_text())) if path else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def word_key(w):
+    """The history holds a word's fingerprint, not the word: the file is public and today's answer is in it."""
+    return hashlib.sha256(f"tickerflip|{w.lower()}".encode()).hexdigest()[:12]
+
+
+def keys_of(data):
+    return [word_key(base64.b64decode(data["a"]).decode()[::-1])]
+
+
+def build(date: dt.date, queue: Path, words: Path, avoid=None):
+    avoid = avoid or {}
     dic = load_words(words)
     posts = load_posts(queue)
     pool, span = {}, 0
@@ -138,11 +156,13 @@ def build(date: dt.date, queue: Path, words: Path):
         win = [p for p in posts if p["day"] in days]
         pool = candidates(win, dic)
         span += 1
-        if len(pool) >= MIN_CANDIDATES:
+        if sum(word_key(w) not in avoid for w in pool) >= MIN_CANDIDATES:
             break
     if not pool:
         sys.exit(f"no candidates for {date}: no published or web articles in the window")
-    names = sorted(pool)
+    # a word of the last 90 days is not the day's word again; only when every candidate was one does the oldest come back
+    fresh = sorted(w for w in pool if word_key(w) not in avoid)
+    names = fresh or sorted(pool, key=lambda w: (avoid.get(word_key(w), ""), w))[:1]
     i = int(hashlib.sha256(f"tickerflip|{date.isoformat()}".encode()).hexdigest(), 16) % len(names)
     answer = names[i]
     by_id = {p["id"]: p for p in posts}
@@ -151,9 +171,10 @@ def build(date: dt.date, queue: Path, words: Path):
     # extra boards for the same day: the next words round the list, a different length or story where there is one
     stop_hint = {"company": "a company in the news", "ticker": "a stock ticker", "headline": "a word from a headline"}
     more, used_ids = [], set(pool[answer]["ids"])
-    for k in range(1, len(names)):
-        w = names[(i + k * 7) % len(names)]
-        if w == answer or any(m["w"] == w for m in more) or (set(pool[w]["ids"]) <= used_ids and len(names) > 12):
+    every = sorted(pool)
+    for k in range(1, len(every)):
+        w = every[(every.index(answer) + k * 7) % len(every)]
+        if w == answer or any(m["w"] == w for m in more) or (set(pool[w]["ids"]) <= used_ids and len(every) > 12):
             continue
         used_ids |= set(pool[w]["ids"])
         more.append({"w": w, "a": base64.b64encode(w[::-1].encode()).decode(), "len": len(w), "kind": pool[w]["kind"], "clue": stop_hint[pool[w]["kind"]],
@@ -186,7 +207,7 @@ def build(date: dt.date, queue: Path, words: Path):
         "credit": "Word list: SCOWL via Hunspell en_US (see words-NOTICE.txt), plus every word in Boardread's articles.",
     }
     report = [f"window {span} d, {len(pool)} candidates from {sum(1 for p in posts if p['day'] in days)} articles",
-              f"answer index {i} of {len(names)}", f"kind {data['kind']}, {len(arts)} article(s)",
+              f"answer index {i} of {len(names)} unused ({len(pool) - len(fresh)} used in the window)", f"kind {data['kind']}, {len(arts)} article(s)",
               f"extras {len(extra)} words beyond the bundled list"]
     return data, answer, report
 
@@ -198,8 +219,13 @@ def main():
     ap.add_argument("--words", default=str(HERE / "assets/data/words.txt"))
     ap.add_argument("--out", default=str(HERE / "assets/data/today.json"))
     ap.add_argument("--show-answer", action="store_true", help="print the answer (for testing only)")
+    ap.add_argument("--avoid", help="JSON {key: last day used}: words not to deal again")
+    ap.add_argument("--keys", help="print the history keys of this puzzle file and stop")
     a = ap.parse_args()
-    data, answer, report = build(dt.date.fromisoformat(a.date), Path(a.queue), Path(a.words))
+    if a.keys:
+        print(json.dumps(keys_of(json.loads(Path(a.keys).read_text()))))
+        return
+    data, answer, report = build(dt.date.fromisoformat(a.date), Path(a.queue), Path(a.words), load_avoid(a.avoid))
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))

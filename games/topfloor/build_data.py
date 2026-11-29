@@ -151,10 +151,26 @@ def wd_lookup(names):
     return out
 
 
-def build(date: dt.date, queue: Path):
+def load_avoid(path):
+    """{key: the last day it was used} from the site's history, inside this game's window. No file, nothing to avoid."""
+    try:
+        return dict(json.loads(Path(path).read_text())) if path else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def keys_of(data):
+    return [p["id"] for p in data["prompts"] if p["id"] != "boardread"]
+
+
+def build(date: dt.date, queue: Path, avoid=None):
+    avoid = avoid or {}
     rng = random.Random(int(hashlib.sha256(f"topfloor|{date.isoformat()}".encode()).hexdigest(), 16))
     order = POOL[:]
     rng.shuffle(order)
+    # the categories longest unseen come first, so one returns only after every other has had its day: with P of them
+    # and six a day, never sooner than P // 6 days
+    order.sort(key=lambda p: avoid.get(p[0], ""))
     prompts, report = [], []
     def from_list(pid):
         d = load_list(pid)
@@ -217,8 +233,13 @@ def main():
     ap.add_argument("--date", default=dt.datetime.now(dt.timezone.utc).date().isoformat())
     ap.add_argument("--queue", default=str(HERE.parent.parent / "queue"))
     ap.add_argument("--out", default=str(HERE / "assets/data/today.json"))
+    ap.add_argument("--avoid", help="JSON {category: last day used}")
+    ap.add_argument("--keys", help="print the history keys of this puzzle file and stop")
     a = ap.parse_args()
-    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue))
+    if a.keys:
+        print(json.dumps(keys_of(json.loads(Path(a.keys).read_text()))))
+        return
+    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid))
     if len(data["prompts"]) < 7:
         print("\n".join(report), file=sys.stderr)
         sys.exit(f"only {len(data['prompts'])} prompts built, need 7")

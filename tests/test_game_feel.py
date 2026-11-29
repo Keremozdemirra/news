@@ -211,3 +211,25 @@ class Palette(unittest.TestCase):
             self.assertIn(cls, top)
         for slug in SLUGS:
             self.assertIn('id="hc"', (GAMES / slug / "index.html").read_text(), slug)
+
+
+class Theme(unittest.TestCase):
+    """Kerem, 29 Nov: the site was light and Topfloor opened dark. A game takes the reader's stored theme (br:theme) from
+    the site's own theme.js, in the head and not deferred, so it is set before the first paint; the device decides only
+    when no script ran."""
+    def test_every_game_loads_the_site_theme_script_before_its_stylesheet(self):
+        for slug in SLUGS:
+            page = (GAMES / slug / "index.html").read_text()
+            tag = '<script src="/assets/theme.js"></script>'
+            self.assertIn(tag, page, slug)
+            self.assertLess(page.index(tag), page.index('rel="stylesheet"'), slug)
+            self.assertLess(page.index(tag), page.index("</head>"), slug)
+
+    def test_dark_colours_follow_data_theme_and_the_device_only_without_it(self):
+        for slug in SLUGS:
+            css = next((GAMES / slug / "css").glob("*.css")).read_text()
+            self.assertIn(':root[data-theme="dark"] { color-scheme: dark; --paper:', css, slug)
+            self.assertIn(':root[data-theme="light"] { color-scheme: light; }', css, slug)
+            for line in css.splitlines():
+                if "prefers-color-scheme" in line:
+                    self.assertIn(":root:not([data-theme])", line, f"{slug}: {line[:80]}")
