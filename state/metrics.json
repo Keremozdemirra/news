@@ -127,6 +127,83 @@
      "first": "The read operation timed out"
     }
    }
+  },
+  "2026-11-29": {
+   "at": "2026-11-29T23:01:19+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 6,
+     "followers": 17,
+     "photo_less": 5,
+     "photo_less_share": 0.83,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 18,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 37,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": 0,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "bluesky": {
+     "posts": 18,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 4,
+     "comments": 1,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 6,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 6,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 1,
+     "narrated": 0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "errors": {
+    "instagram": {
+     "count": 16,
+     "first": "instagram insights refused: GET 18119720219093485/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fb"
+    },
+    "facebook": {
+     "count": 4,
+     "first": "facebook: HTTP 400"
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  }
 }
