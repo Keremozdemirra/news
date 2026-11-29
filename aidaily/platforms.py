@@ -978,6 +978,19 @@ class Telegram(Client):
         self.call("pinChatMessage", {"chat_id": chat, "message_id": got["message_id"], "disable_notification": True})
         return {"id": str(got["message_id"])}
 
+    def quiz(self, question, options, answer, explanation=""):
+        """A native quiz poll (docs read 2026-11-29: core.telegram.org/bots/api#sendpoll, Bot API 10.5: type "quiz",
+        question 1-300 characters, 1-12 options, explanation 0-200 characters shown after a wrong answer; channel polls
+        are anonymous). 10.5 lists correct_option_ids (a list); the older correct_option_id is sent too, since an
+        unknown field is ignored. A silent send: a quiz is never breaking news. Returns {"id", "url"}."""
+        chat = self.env["TG_CHANNEL"]
+        got = self.call("sendPoll", {"chat_id": chat, "question": question[:300], "type": "quiz", "is_anonymous": True,
+                                     "options": [{"text": o[:100]} for o in options], "correct_option_ids": [answer],
+                                     "correct_option_id": answer, "explanation": explanation[:200],
+                                     "disable_notification": True})
+        username = (got.get("chat") or {}).get("username") or (chat.lstrip("@") if chat.startswith("@") else "")
+        return {"id": str(got["message_id"]), "url": f"https://t.me/{username}/{got['message_id']}" if username else ""}
+
     def digest(self, posts):
         """The evening digest: one silent text message, links not expanded."""
         got = self.call("sendMessage", {"chat_id": self.env["TG_CHANNEL"], "text": digest_text(posts), "parse_mode": "HTML",

@@ -511,6 +511,24 @@ def video_cfg(name, default=None):
     return (CONFIG.get("video") or {}).get(name, default)
 
 
+def reel_trial(layout):
+    """graduation_strategy for a Reel in this layout, or "". Trial Reels (shown to non-followers first) go to the layouts
+    named in video.trial_layouts and to any layout with fewer than video.trial_new_layout_runs published Reels (default 0,
+    off): a new template variant is tried on strangers before followers see it, which is where its first numbers come
+    from. Meta: trial_params.graduation_strategy MANUAL or SS_PERFORMANCE; graduation itself is in the app or automatic,
+    not an API call (developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/content-publishing)."""
+    strategy = video_cfg("trial", "")
+    if not strategy or not layout:
+        return ""
+    if layout in (video_cfg("trial_layouts") or []):
+        return strategy
+    runs = int(video_cfg("trial_new_layout_runs", 0) or 0)
+    if runs and sum(1 for p, _ in posts() if p.get("status") == "published" and (p.get("video") or {}).get("shape") == "reel"
+                    and (p.get("video") or {}).get("layout") == layout) < runs:
+        return strategy
+    return ""
+
+
 def video_elsewhere():
     """A video card would reach a platform other than Instagram: the lead path is on and a platform takes video."""
     return lead_active() and any((video_cfg("platforms") or {}).get(n) and CONFIG.get("platforms", {}).get(n)
@@ -2512,6 +2530,63 @@ def evening_digest(factories=None):
     _save(STATE / "digest.json", state)
 
 
+def telegram_quiz_text(q):
+    """(question, options, answer index, explanation) for a Telegram quiz poll from a pick_bigger question. The
+    options name the two companies and the kind of figure, never the figures; the explanation gives both, so a
+    wrong answer teaches something (Telegram allows 200 characters)."""
+    (first, mf), (second, ms) = q["first"], q["second"]
+    figs = f"{mf[0]}: {first['figure'].strip()}. {ms[0]}: {second['figure'].strip()}."
+    return "Which is bigger?", list(q["options"]), q["answer"], f"{figs} From stories on {SITE_DOMAIN()}."[:200]
+
+
+def SITE_DOMAIN():
+    return re.sub(r"^https?://", "", CONFIG.get("site_url", "")).rstrip("/")
+
+
+TG_QUIZ_HOUR = 13
+TG_QUIZ_MEMORY_DAYS = 14
+
+
+def telegram_quiz(factories=None):
+    """Once a day, at or after growth.telegram_quiz_hour (UTC): the "Which is bigger?" pair as a native Telegram quiz
+    poll. A poll is a format the channel's other posts are not, and votes show who is reading. Switched by
+    growth.telegram_quiz. The day is marked before the send (a failure or a killed run never posts a second poll), a pair
+    asked in the last 14 days is not asked again, and with no honest pair nothing is marked."""
+    from . import platforms
+    if not growth("telegram_quiz") or not CONFIG.get("platforms", {}).get("telegram") or paused():
+        return
+    today = f"{now():%Y-%m-%d}"
+    state = _load(STATE / "tgquiz.json", {})
+    if now().hour < int(CONFIG["growth"].get("telegram_quiz_hour", TG_QUIZ_HOUR)) or state.get("date") == today or platform_cooldown("telegram"):
+        return
+    q = pick_bigger(today, _published(24 * 7))
+    if not q:
+        return
+    pair = sorted(p["id"] for p in q["posts"])
+    cut = (now() - timedelta(days=TG_QUIZ_MEMORY_DAYS)).strftime("%Y-%m-%d")
+    if any(h.get("pair") == pair and h.get("date", "") >= cut for h in state.get("history", [])):
+        return
+    try:
+        client = (factories or platforms.CLIENTS)["telegram"]()
+    except platforms.Missing:
+        return
+    history = [h for h in state.get("history", []) if h.get("date", "") >= cut]
+    state = {"date": today, "attempted": now().isoformat(timespec="seconds"), "pair": pair, "history": history}
+    _save(STATE / "tgquiz.json", state)
+    try:
+        got = client.quiz(*telegram_quiz_text(q))
+        state.update(id=got.get("id"), url=got.get("url"), at=now().isoformat(timespec="seconds"))
+        state["history"] = history + [{"date": today, "pair": pair}]
+        print(f"telegram quiz sent: {got.get('url') or got.get('id')}")
+    except Exception as e:  # noqa: BLE001
+        state["error"] = str(e)[:300]
+        if platforms.BLOCKED.search(str(e)):
+            _save(STATE / "cooldown-telegram.json", {"until": (now() + timedelta(hours=COOLDOWN_HOURS)).isoformat(timespec="seconds"),
+                                                     "error": str(e)[:300]})
+        print(f"telegram quiz failed, not retried: {str(e)[:200]}")
+    _save(STATE / "tgquiz.json", state)
+
+
 def cross_post(post, path, factories=None, names=None):
     """Send a published feed post to the other platforms that are switched on in desk.json and have their secrets
     (`names` narrows them: a web-tier post only goes to WEB_PLATFORMS).
@@ -3067,6 +3142,10 @@ def publish(client=None, dry=False):
             evening_digest()
         except Exception as e:  # noqa: BLE001
             print(f"evening digest crashed: {str(e)[:200]}")
+        try:
+            telegram_quiz()
+        except Exception as e:  # noqa: BLE001
+            print(f"telegram quiz crashed: {str(e)[:200]}")
     return sent
 
 
@@ -3322,7 +3401,7 @@ def _publish(client, dry):
                 try:
                     if v["shape"] == "reel":
                         # Trial Reels (shown to non-followers first) only for a layout under test, never every Reel
-                        trial = video_cfg("trial", "") if v.get("layout") in (video_cfg("trial_layouts") or []) else ""
+                        trial = reel_trial(v.get("layout"))
                         media, link = client.reel(video_url(post["id"], v["file"]), post["caption"], share_to_feed=True,
                                                   trial=trial, cover_url=media_url(post["id"], v["cover"]))
                     else:
