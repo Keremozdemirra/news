@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-29-0106-1",
+ "batch": "2026-11-29-0106",
+ "n": 1,
+ "created": "2026-11-29T01:07:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "S-Oil to raise petrochemicals to a quarter of its total output\n\nS-Oil (KRX: 010950) · Business\n\nThe South Korean refiner, founded in 1976, is marking its 50th year. S-Oil has spent much of its history investing in turning crude oil into higher-value products.\n\nReported by The Korea Herald.\n\nSend this to a colleague who covers S-Oil.\n\n#business #soil #oil\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10951658"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10951658"
+ ],
+ "headlines": [
+  "S-Oil to raise petrochemicals to a quarter of its total output"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Oil pumpjack in the Permian Basin.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "An oil pumpjack in a dry desert landscape",
+ "score": 8.0,
+ "figure": "",
+ "company": "S-Oil",
+ "ticker": {
+  "exchange": "KRX",
+  "symbol": "010950"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "S-Oil"
+ ],
+ "venue": "",
+ "logo_names": [
+  "S-Oil"
+ ],
+ "dek": "The South Korean refiner, founded in 1976, is marking its 50th year.",
+ "body": "S-Oil has spent much of its history investing in turning crude oil into higher-value products.",
+ "supported": "9d94789c550d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10951658"
+ ],
+ "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Oil pumpjack in the Permian Basin.jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 16% of the canvas deep"
+ ]
+}
