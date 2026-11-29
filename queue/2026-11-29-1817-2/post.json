@@ -66,5 +66,13 @@
  "credit_file": "Theatre Royal Auditorium, Portsmouth.jpg",
  "status": "web",
  "published": "2026-11-29T18:17:09+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3hxvcyhko2m",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3hxvcyhko2m",
+   "at": "2026-11-29T19:40:18+00:00",
+   "format": "link"
+  }
+ }
 }
