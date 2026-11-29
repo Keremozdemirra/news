@@ -68,5 +68,16 @@
  "credit_file": "Stockmarket.jpg",
  "status": "web",
  "published": "2026-11-29T01:41:38+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "17935162836164873",
+   "url": "https://www.threads.com/@boardread/post/DgTvifakUFx",
+   "at": "2026-11-29T02:21:30+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17955828327299945"
+   }
+  }
+ }
 }
