@@ -73,6 +73,21 @@
    "url": "https://t.me/boardread/54",
    "at": "2026-11-29T00:20:14+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "17921192517535836",
+   "url": "https://www.threads.com/@boardread/post/DgTkGAoDeGC",
+   "at": "2026-11-29T00:41:30+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18027577937712212"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3fyazepxb25",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3fyazepxb25",
+   "at": "2026-11-29T00:41:32+00:00",
+   "format": "link"
   }
  }
 }
