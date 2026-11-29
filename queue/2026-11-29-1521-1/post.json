@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-29-1521-1",
+ "batch": "2026-11-29-1521",
+ "n": 1,
+ "created": "2026-11-29T15:21:52+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OPEC+ plans to hold oil output targets for early 2027\n\nMembers argue over how much they can produce while the Iran war disrupts Gulf exports, people with knowledge of the discussion say. The targets would stay unchanged for the first three months of 2027. The U.S., a rival producer, continues to gain market share, CNBC reported.\n\nReported by The Straits Times; CNBC.\n\nSend this to a colleague who covers OPEC+.\n\n#economy #opec #oil\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+  "https://www.straitstimes.com/asia/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+ ],
+ "headlines": [
+  "OPEC+ plans to hold oil output targets for early 2027"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "Burnaby Refinery.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "An oil refinery at dusk by the water",
+ "score": 9.119,
+ "figure": "",
+ "company": "OPEC+",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "OPEC+"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Members argue over how much they can produce while the Iran war disrupts Gulf exports, people with knowledge of the discussion say.",
+ "body": "The targets would stay unchanged for the first three months of 2027. The U.S., a rival producer, continues to gain market share, CNBC reported.",
+ "supported": "e6fb58349fcb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNBC"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.straitstimes.com/asia/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+  "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+ ],
+ "credit": "Photo: Robert Stupka, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Burnaby Refinery.jpg",
+ "status": "web",
+ "published": "2026-11-29T15:21:52+00:00",
+ "story": ""
+}

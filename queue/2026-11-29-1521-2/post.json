@@ -1,0 +1,63 @@
+{
+ "id": "2026-11-29-1521-2",
+ "batch": "2026-11-29-1521",
+ "n": 2,
+ "created": "2026-11-29T15:21:56+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Netanyahu and Eisenkot reach no agreement on a unity government\n\nBenjamin Netanyahu · Politics\n\nIsrael's president tasked Eisenkot with forming a government three weeks ago after inconclusive national elections. Netanyahu, the prime minister, and Eisenkot, the opposition leader, met on Sunday morning. Rival parties are working to assemble a parliamentary majority.\n\nReported by Financial Times; France 24.\n\nSend this to a colleague who follows policy.\n\n#politics #benjaminnetanyahu\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+  "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Netanyahu and Eisenkot reach no agreement on a unity government"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Office Building Off Old Street (215200145).jpeg",
+ "photo_kind": "scene",
+ "photo_alt": "An office block lit at dusk",
+ "score": 8.097,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Benjamin Netanyahu",
+ "person_role": "Israeli politician, Prime Minister of Israel",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Israel's president tasked Eisenkot with forming a government three weeks ago after inconclusive national elections.",
+ "body": "Netanyahu, the prime minister, and Eisenkot, the opposition leader, met on Sunday morning. Rival parties are working to assemble a parliamentary majority.",
+ "supported": "ce6cf8ca6cf4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "France 24"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+  "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+ ],
+ "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "status": "web",
+ "published": "2026-11-29T15:21:56+00:00",
+ "story": ""
+}
