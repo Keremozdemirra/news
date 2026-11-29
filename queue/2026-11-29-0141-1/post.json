@@ -1,0 +1,72 @@
+{
+ "id": "2026-11-29-0141-1",
+ "batch": "2026-11-29-0141",
+ "n": 1,
+ "created": "2026-11-29T01:41:38+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "World Liberty's WLFI token falls about 50% overnight\n\nWorld Liberty Financial · Markets\n\nThe token has lost more than 90 percent of its value since trading began in September 2025. The selloff ran into early Nov. 28. World Liberty Financial is backed by the Trump family.\n\nReported by Mint; The Straits Times; Reuters; CNBC.\n\nSend this to a colleague who covers World Liberty Financial.\n\n#markets #worldlibertyfinancial\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+  "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html",
+  "https://www.straitstimes.com/business/trump-backed-world-liberty-crypto-token-falls-around-50-overnight",
+  "https://www.techmeme.com/261128/p8#a261128p8"
+ ],
+ "headlines": [
+  "World Liberty's WLFI token falls about 50% overnight"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Markets",
+ "photo_file": "Stockmarket.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A wall of stock prices in green and red",
+ "score": 10.069,
+ "figure": "",
+ "company": "World Liberty Financial",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "cryptocurrency coins",
+ "orgs": [
+  "World Liberty Financial",
+  "Binance"
+ ],
+ "venue": "",
+ "logo_names": [
+  "World Liberty Financial"
+ ],
+ "dek": "The token has lost more than 90 percent of its value since trading began in September 2025.",
+ "body": "The selloff ran into early Nov. 28. World Liberty Financial is backed by the Trump family.",
+ "supported": "0e69a708b6f0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "The Straits Times",
+  "Reuters",
+  "CNBC"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html",
+  "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+  "https://www.straitstimes.com/business/trump-backed-world-liberty-crypto-token-falls-around-50-overnight"
+ ],
+ "credit": "Photo: AhmadArdity, CC0, via Wikimedia Commons",
+ "credit_file": "Stockmarket.jpg",
+ "status": "web",
+ "published": "2026-11-29T01:41:38+00:00",
+ "story": ""
+}
