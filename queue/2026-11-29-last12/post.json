@@ -1,0 +1,21 @@
+{
+ "id": "2026-11-29-last12",
+ "kind": "story",
+ "created": "2026-11-29T06:11:08+00:00",
+ "publish_after": "2026-11-29T06:11:08+00:00",
+ "status": "held",
+ "story": "story.jpg",
+ "urls": [],
+ "headlines": [
+  "Last 12 hours"
+ ],
+ "refs": [
+  "2026-11-29-0141-1",
+  "2026-11-28-1946-1",
+  "2026-11-29-0036-1"
+ ],
+ "held": [
+  "visual gate: text in the app's zone (0, 0, 1080, 249): 'Last 12hours.'",
+  "visual gate: text overlaps: 'Last 12 hours' and 'Last 12hours.'"
+ ]
+}

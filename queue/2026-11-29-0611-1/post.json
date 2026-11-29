@@ -1,0 +1,67 @@
+{
+ "id": "2026-11-29-0611-1",
+ "batch": "2026-11-29-0611",
+ "n": 1,
+ "created": "2026-11-29T06:11:52+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google DeepMind's Kavukcuoglu credits self-improvement for AI capability leap\n\nKoray Kavukcuoglu\n\nGoogle DeepMind released four Gemini models in recent months. Senior vice president Koray Kavukcuoglu says the success of the latest models has restored the group's standing as a frontier AI leader. He made the comments to the Financial Times.\n\nReported by Financial Times.\n\nSend this to a colleague who covers Google DeepMind.\n\n#ai #googledeepmind\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261129/p2#a261129p2"
+ ],
+ "links": [
+  "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261129/p2#a261129p2"
+ ],
+ "headlines": [
+  "Google DeepMind's Kavukcuoglu credits self-improvement for AI capability leap"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "Data center roof.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A data centre roof seen from above",
+ "score": 8.427,
+ "figure": "",
+ "company": "Google DeepMind",
+ "ticker": null,
+ "person": "Koray Kavukcuoglu",
+ "person_role": "Turkish-born computer scientist, Google DeepMind senior vice president",
+ "image_query": "",
+ "orgs": [
+  "Google",
+  "Google DeepMind",
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Google DeepMind",
+  "Google"
+ ],
+ "dek": "Google DeepMind released four Gemini models in recent months.",
+ "body": "Senior vice president Koray Kavukcuoglu says the success of the latest models has restored the group's standing as a frontier AI leader. He made the comments to the Financial Times.",
+ "supported": "1340a40bdaa0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Rsparks3, CC0, via Wikimedia Commons",
+ "credit_file": "Data center roof.jpg",
+ "status": "web",
+ "published": "2026-11-29T06:11:52+00:00",
+ "story": ""
+}
