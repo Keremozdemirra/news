@@ -51,8 +51,13 @@
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
- "build_error": "brief-2026-11-28: empty band 20% of the frame deep",
+ "build_error": "story: no photo or footage of the story: no Short",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "brief",
- "brief_day": "2026-11-29"
+ "brief_day": "2026-11-29",
+ "failures": {
+  "2026-11-29": {
+   "story": 1
+  }
+ }
 }
