@@ -1,0 +1,68 @@
+{
+ "id": "2026-11-29-0502-1",
+ "batch": "2026-11-29-0502",
+ "n": 1,
+ "created": "2026-11-29T05:02:29+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capital One Arena - Washington, D.C.jpg",
+   "credit": "Photo: APK, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Wizards fire coach Brian Keefe after loss to the Magic\n\nWashington Wizards · Sport\n\nKeefe leaves Washington with a 50-173 record across four seasons as head coach. The Wizards hoped to be competitive after adding Trae Young and Anthony Davis. Washington drafted AJ Dybantsa with the No. 1 pick.\n\nReported by ESPN; CBS Sports.\n\nSend this to a colleague who tracks the economy.\n\n#washingtonwizards\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/",
+  "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
+ ],
+ "headlines": [
+  "Wizards fire coach Brian Keefe after loss to the Magic"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Capital One Arena - Washington, D.C.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.155,
+ "figure": "",
+ "company": "Washington Wizards",
+ "ticker": null,
+ "person": "Brian Keefe",
+ "person_role": "American basketball coach, Washington Wizards head coach",
+ "image_query": "Capital One Arena",
+ "orgs": [],
+ "venue": "Capital One Arena",
+ "logo_names": [],
+ "dek": "Keefe leaves Washington with a 50-173 record across four seasons as head coach.",
+ "body": "The Wizards hoped to be competitive after adding Trae Young and Anthony Davis. Washington drafted AJ Dybantsa with the No. 1 pick.",
+ "supported": "700e5fff0ebf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
+  "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/"
+ ],
+ "credit": "Photo: APK, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Capital One Arena - Washington, D.C.jpg",
+ "status": "web",
+ "published": "2026-11-29T05:02:29+00:00",
+ "story": ""
+}
