@@ -728,7 +728,13 @@ class VisualRule(unittest.TestCase):
             self.assertEqual(desk.ensure_visual(dict(m), dict(s)), "photo+")
         with mock.patch.object(desk, "video_cfg", return_value=False), mock.patch("aidaily.covers.cover_photo", return_value=None):
             self.assertEqual(desk.ensure_visual(dict(m), dict(s)), "none")
-            self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
+            with mock.patch.object(desk, "posts", return_value=[]):
+                desk._EXEMPT_BATCH.clear()
+                self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
+                self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
+                # very important, but only one or two a day go out without a picture
+                self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "none")
+            desk._EXEMPT_BATCH.clear()
 
 
 class SourceDM(Tmp):

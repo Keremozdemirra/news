@@ -2066,7 +2066,22 @@ def ensure_visual(m, s, fetch=True):
             a = s.setdefault("_assets", {})
             a.update(photo=m["photo"], file=file_, credit=credit, kind=kind)
             return "photo+"
-    return "exempt" if _row_score((m, s)) >= CONFIG.get("visual_exempt_score", 12) else "none"
+    # Kerem, 2026-11-29: "if the news is very important it can occasionally go without a visual": a story at the
+    # top of the scale, and at most visual_exempt_daily of them a day (Facebook and the Shorts take only what
+    # Instagram published, so the one cap holds for all three)
+    if _row_score((m, s)) >= CONFIG.get("visual_exempt_score", 12) and _exempt_last_24h() < CONFIG.get("visual_exempt_daily", 2):
+        _EXEMPT_BATCH.append(m.get("url"))
+        return "exempt"
+    return "none"
+
+
+_EXEMPT_BATCH = []  # exemptions granted in this run, before their posts are written
+
+
+def _exempt_last_24h():
+    cut = (now() - timedelta(hours=24)).isoformat()
+    return len(_EXEMPT_BATCH) + sum(1 for p, _ in posts() if p.get("visual") == "exempt" and p.get("tier") == "instagram"
+                                    and p.get("created", "") > cut)
 
 
 def _note_visual(kinds):
@@ -2107,6 +2122,7 @@ def queue(day_dir, batch=None, render=True):
     # Kerem, 2026-11-29: no post without a picture or a video on the visual platforms. A story whose photo is a
     # stand-in gets one more licensed search for its subject; with no photo or footage it goes to the web tier
     # (site, Threads, Bluesky) unless it is clearly important (visual_exempt_score), which keeps its type card
+    _EXEMPT_BATCH.clear()
     for m, s in ranked:
         m["_visual"] = ensure_visual(m, s, fetch=render)
     room_urls = {m["url"] for m, s in [r for r in ranked if _row_score(r) >= CONFIG["min_score"]
