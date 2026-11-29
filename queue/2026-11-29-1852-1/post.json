@@ -1,0 +1,84 @@
+{
+ "id": "2026-11-29-1852-1",
+ "batch": "2026-11-29-1852",
+ "n": 1,
+ "created": "2026-11-29T18:53:00+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Chris Van Hollen official portrait 115th Congress.jpg",
+   "credit": "Photo: U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Van Hollen says he has more than 15 votes against Schumer\n\nChris Van Hollen · Politics\n\nHe needs 28 supporters to defeat Chuck Schumer in Tuesday's vote for Senate majority leader. Seven senators have publicly declared for Van Hollen, a Maryland Democrat seen as the more progressive candidate. He told CBS's Face the Nation on Sunday that the result will be known Tuesday and unity must follow.\n\nReported by The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics #chrisvanhollen #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+ ],
+ "headlines": [
+  "Van Hollen says he has more than 15 votes against Schumer"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Chris Van Hollen official portrait 115th Congress.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.45,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Chris Van Hollen",
+ "person_role": "American senator from Maryland, Democrat",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Senate",
+  "CBS"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "He needs 28 supporters to defeat Chuck Schumer in Tuesday's vote for Senate majority leader.",
+ "body": "Seven senators have publicly declared for Van Hollen, a Maryland Democrat seen as the more progressive candidate. He told CBS's Face the Nation on Sunday that the result will be known Tuesday and unity must follow.",
+ "supported": "2e9df6dba7be",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+ ],
+ "credit": "Photo: U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons",
+ "credit_file": "Chris Van Hollen official portrait 115th Congress.jpg",
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Van Hollen says he has more than 15 votes against Schumer",
+  "photo_file": "Chris Van Hollen official portrait 115th Congress.jpg",
+  "credit": "Photo: U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-11-29T18:53:16+00:00",
+ "story": ""
+}
