@@ -133,6 +133,36 @@ class SafeArea(unittest.TestCase):
 
 
 class Desk(Tmp):
+    def test_instagram_no_reel_without_a_photo_or_footage(self):
+        # Kerem, 2026-11-29: every post in video form carries video or a photo, on every platform
+        from aidaily import desk
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(CV, "eligible", return_value=""), \
+                mock.patch.object(CV, "photo_fits", return_value=False), mock.patch.object(CV, "build") as build:
+            self.assertIsNone(desk.make_video(dict(STORY, _assets={}), Path(tmp), "new", shape="reel"))
+        build.assert_not_called()
+
+    def test_instagram_a_reel_the_gate_set_on_black_is_dropped(self):
+        from aidaily import desk
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(CV, "eligible", return_value=""), \
+                mock.patch.object(CV, "photo_fits", return_value=True), mock.patch.object(CV, "reel_layout", return_value="top"), \
+                mock.patch.object(CV, "build_gated", side_effect=lambda s, out, *a, **k: (Path(out).write_bytes(b"x") and Path(out), "plain")):
+            self.assertIsNone(desk.make_video(dict(STORY, _assets={}), Path(tmp), "new", shape="reel"))
+            self.assertFalse((Path(tmp) / "video.mp4").exists())
+
+    def test_every_platform_refuses_a_video_with_no_picture(self):
+        from aidaily import desk, platforms
+        post = {"id": "p", "headlines": ["H"], "credit": "Photo: x, CC BY 4.0", "photo_file": "f.jpg",
+                "video": {"shape": "reel", "file": "video.mp4", "cover": "cover.jpg", "spec": [], "headline": "H",
+                          "photo_file": "f.jpg", "credit": "Photo: x, CC BY 4.0", "layout": "plain"}}
+        self.assertIn("video shows no photo or footage", desk.video_problems(post))
+        cfg = dict(desk.CONFIG.get("video") or {}, on=True, platforms={n: True for n in ("facebook", "bluesky", "threads", "telegram")})
+        with mock.patch.dict(desk.CONFIG, {"video": cfg}):
+            for name in ("facebook", "bluesky", "threads", "telegram"):
+                self.assertIsNone(platforms.video_for(post, name), name)
+            ok = dict(post, video=dict(post["video"], layout="top"))
+            self.assertNotIn("video shows no photo or footage", desk.video_problems(ok))
+        self.assertTrue(desk.check_video(dict(post)))  # Instagram: the stills go instead
+
     def test_a_reel_records_its_layout_and_the_next_avoids_it(self):
         from aidaily import desk
         self.write_post("old", video={"shape": "reel", "file": "video.mp4", "layout": "photo-top"})
@@ -143,7 +173,7 @@ class Desk(Tmp):
             Path(out).write_bytes(b"x")
             return Path(out)
         with tempfile.TemporaryDirectory() as tmp, \
-                mock.patch.object(CV, "eligible", return_value=""), mock.patch.object(CV, "build", side_effect=fake_build), \
+                mock.patch.object(CV, "eligible", return_value=""), mock.patch.object(CV, "photo_fits", return_value=True), mock.patch.object(CV, "build", side_effect=fake_build), \
                 mock.patch.object(CV, "cover"), mock.patch.object(CV, "audit_file", return_value=[]), \
                 mock.patch.object(CV, "focus", return_value=(0.5, 0.5)), \
                 mock.patch.object(CV, "reel_layout", side_effect=lambda s, seed, footage=False, avoid=None: (seen.update(avoid=avoid), "top")[1]):

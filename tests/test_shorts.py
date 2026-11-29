@@ -225,6 +225,16 @@ HAVE_TOOLS = shutil.which("ffmpeg") and (Path(render.CHROME).exists() if render.
 
 
 class Render(Tmp):
+    def test_youtube_no_short_without_a_photo_or_footage(self):
+        d = desk.MEDIA / "a"
+        d.mkdir(parents=True)
+        (d / "photo.jpg").write_bytes(b"x")
+        with mock.patch.object(CV, "photo_fits", return_value=False), mock.patch.object(CV, "build_sequence") as bs:
+            with self.assertRaisesRegex(ValueError, "no photo or footage"):
+                SH.build(post(), Path(self.tmp.name) / "s.mp4", fetch=False, narrate=False)
+        bs.assert_not_called()
+
+
     @unittest.skipUnless(HAVE_TOOLS, "needs ffmpeg and Chrome")
     def test_render_passes_the_vertical_spec(self):
         d = desk.MEDIA / "a"
@@ -232,7 +242,8 @@ class Render(Tmp):
         render.subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=s=1600x1200",
                                "-frames:v", "1", str(d / "photo.jpg")], check=True)
         info = {}
-        out, credit = SH.build(post(), Path(self.tmp.name) / "s.mp4", fetch=False, info=info, narrate=False)
+        with mock.patch.object(CV, "photo_fits", return_value=True):
+            out, credit = SH.build(post(), Path(self.tmp.name) / "s.mp4", fetch=False, info=info, narrate=False)
         from aidaily import shortforms as SF
         self.assertGreaterEqual(info["seconds"], SF.MIN_SECONDS)
         self.assertEqual(credit, CREDIT)

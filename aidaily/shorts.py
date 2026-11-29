@@ -261,6 +261,9 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             except Exception as e:  # noqa: BLE001
                 print(f"shorts: narration skipped, silent Short: {str(e)[:200]}")
                 nar = None
+        if layout == "plain":
+            # every video carries a photo or footage (Kerem, 2026-11-29): no Short of type on black
+            raise ValueError("no photo or footage of the story: no Short")
         fx, fy = CV.reel_focus(story)[:2] if not footage else (0.5, 0.5)
         cover_html = None
         if desk.growth("hook_covers") and narrate is not False:
@@ -269,22 +272,10 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                 cover_html = covers.make_cover(post, story, photo)
             except Exception as e:  # noqa: BLE001  a cover failure costs the cover, never the Short
                 print(f"shorts: no cover: {str(e)[:160]}")
-        try:
-            CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html), plan[1], RC.GEO[layout]["band"], photo=photo,
-                              focus_xy=(fx, fy), footage=footage, voice=voice_cues)
-        except CV.GateFail as e:
-            if layout == "plain" or not plain_ok(post):
-                raise
-            # the visual gate refused a frame: the same Short set on black, its timing kept for the voice
-            print(f"shorts: gate failed in {layout} ({str(e)[:160]}); set on black instead")
-            layout = "plain"
-            if voice_cues:
-                plan = SF.narrated_timeline(story, layout, timed, secs + 0.15)
-            else:
-                again = SF.post_timeline(structure, post, story, layout, facts(post, 3), outlets_line(post))
-                plan = SF.stretch(again, plan[1]) if again else plan
-            CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html), plan[1], RC.GEO[layout]["band"], photo=photo,
-                              focus_xy=(fx, fy), footage=footage, voice=voice_cues)
+        # a frame that fails the visual gate costs the Short: set on black it would show no picture (the plain band is
+        # empty), and every video carries a photo or footage (Kerem, 2026-11-29)
+        CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html), plan[1], RC.GEO[layout]["band"], photo=photo,
+                          focus_xy=(fx, fy), footage=footage, voice=voice_cues)
         total = plan[1]
     if info is not None:
         info.update(structure=structure, layout=layout, seconds=total, narrated=bool(nar), hook_cover=(covers.LAST_KIND[0] or True) if cover_html else False,
@@ -516,7 +507,9 @@ def plan_jobs(st=None):
         p = cands[0]
         for name in SF.post_structures(p, _light_story(p), facts(p, 3)):
             avail[name] = {"structure": name, "key": p["id"], "post": p}
-    if st.get("data_day") != day:
+    # the number of the day and the brief are type and charts with no photo: off since 2026-11-29 ("every post in
+    # video form carries video or a photo"); shorts_photo_less brings them back only if Kerem allows it
+    if st.get("data_day") != day and cfg("shorts_photo_less", False):
         from . import markets as M
         m = M.load(live=False)
         pick = SF.data_pick(m, used=set(st.get("data_used", [])), today=desk.now().date()) if m else None
@@ -524,7 +517,7 @@ def plan_jobs(st=None):
             key, why = pick
             d = m["series"][key][-1][0]
             avail["data"] = {"structure": "data", "key": f"data-{key}-{d}", "m": m, "series": key, "why": why}
-    if st.get("brief_day") != day:
+    if st.get("brief_day") != day and cfg("shorts_photo_less", False):
         posts, markets = brief_pool()
         if len(posts) == 3:
             avail["brief"] = {"structure": "brief", "key": f"brief-{day}", "posts": posts, "markets": markets}

@@ -84,8 +84,16 @@ class Data(unittest.TestCase):
 
 
 class Plan(Tmp):
-    def test_the_brief_runs_once_a_day_and_is_recorded(self):
+    def test_youtube_no_photo_less_brief_or_number_short_by_default(self):
         with mock.patch.dict(desk.CONFIG, {"growth": dict(GROWTH_ON)}):
+            now = desk.now().isoformat()
+            for i, topic in enumerate(("Markets", "Economy", "Business")):
+                self.write_post(f"p{i}", status="published", published=now, topic=topic, score=10,
+                                headlines=[f"Story number {i} about rates and prices"], photo_file="", credit="")
+            self.assertFalse([j for j in SH.plan_jobs({"last_structure": "story"}) if j["structure"] in ("brief", "data")])
+
+    def test_the_brief_runs_once_a_day_and_is_recorded(self):
+        with mock.patch.dict(desk.CONFIG, {"growth": dict(GROWTH_ON, shorts_photo_less=True)}):
             now = desk.now().isoformat()
             for i, topic in enumerate(("Markets", "Economy", "Business")):
                 self.write_post(f"p{i}", status="published", published=now, topic=topic, score=10,

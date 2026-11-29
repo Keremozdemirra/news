@@ -644,6 +644,10 @@ def video_problems(post):
         out.append("video record incomplete")
     if not post.get("credit") or not V.photo_ok(post):
         out.append("photo licence does not allow an edited video")
+    # Kerem, 2026-11-29: "every post sent in video form must contain video or a photo, on every platform". A Reel
+    # set on black ("plain") shows neither; every platform's video passes through here (platforms.video_for)
+    if v.get("layout") == "plain":  # its picture band is empty: no photo and no clip shows (reelcard.GEO)
+        out.append("video shows no photo or footage")
     if v.get("spec") != []:
         out.append(f"video failed the spec check: {'; '.join(v.get('spec') or ['not checked'])}")
     if v.get("headline") != post["headlines"][0] or v.get("photo_file") != post.get("photo_file") or v.get("credit") != post.get("credit"):
@@ -682,6 +686,10 @@ def make_video(s, img, post_id, clip=None, shape=None):
         # so the post goes as its stills; a Reel sets the story on black instead (reelcard "plain")
         print(f"{post_id}: no card video: the photo does not show the story")
         return None
+    if shape == "reel" and not clip and not CV.photo_fits(s):
+        # no photo of the story and no clip: no video at all, never a Reel of type on black (Kerem, 2026-11-29)
+        print(f"{post_id}: no Reel: no photo or footage of the story")
+        return None
     seconds = float(video_cfg("seconds", CV.SECONDS))
     footage = layout = None
     reels = shape == "reel" and video_cfg("reel_layouts", True)
@@ -715,6 +723,11 @@ def make_video(s, img, post_id, clip=None, shape=None):
         else:
             layout = CV.reel_layout(s, post_id, avoid=last_reel_layout()) if reels else None
             mp4, layout = CV.build_gated(s, img / "video.mp4", shape, seconds=seconds, layout=layout, cover_html=cover_html)
+        if layout == "plain":
+            # the gate set it on black: a video with no picture in it does not go out
+            Path(mp4).unlink(missing_ok=True)
+            print(f"{post_id}: Reel dropped: the gate left it with no photo or footage")
+            return None
         # the Reel's cover image is the hook cover when there is one, else a frame once the headline has settled
         CV.cover(mp4, img / "cover.jpg", at=0.4 if cover_html else 1.6)
     except Exception as e:  # noqa: BLE001  a render failure costs the video, never the post
