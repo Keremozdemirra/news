@@ -1,0 +1,89 @@
+{
+ "id": "2026-11-29-1304-1",
+ "batch": "2026-11-29-1304",
+ "n": 1,
+ "created": "2026-11-29T13:04:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "UK Polling Booth 2011.JPG",
+   "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Swiss exit poll suggests voters approved looser arms export rules\n\nSwitzerland's government argued Russia's 2022 invasion of Ukraine changed Europe's security calculations. Swiss voters cast ballots on Sunday in a referendum on the amendment. The exit poll came out shortly after voting finished.\n\nReported by The Japan Times; France 24.\n\nSend this to a colleague who follows policy.\n\n#politics #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/"
+ ],
+ "links": [
+  "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
+  "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/"
+ ],
+ "headlines": [
+  "Swiss exit poll suggests voters approved looser arms export rules"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "UK Polling Booth 2011.JPG",
+ "photo_kind": "scene",
+ "photo_alt": "Empty wooden voting booths at a polling station",
+ "score": 9.018,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Federal Palace Switzerland",
+ "orgs": [],
+ "venue": "Federal Palace of Switzerland",
+ "logo_names": [],
+ "dek": "Switzerland's government argued Russia's 2022 invasion of Ukraine changed Europe's security calculations.",
+ "body": "Swiss voters cast ballots on Sunday in a referendum on the amendment. The exit poll came out shortly after voting finished.",
+ "supported": "c8b8b3912551",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "France 24"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
+  "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
+ ],
+ "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+ "credit_file": "UK Polling Booth 2011.JPG",
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Swiss exit poll suggests voters approved looser arms export rules",
+  "photo_file": "UK Polling Booth 2011.JPG",
+  "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0,
+  "footage": {
+   "id": "container-ship-at-sea",
+   "credit": "Archive footage, not from this event. Video: Estormiz, CC0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Angela_Oulu_20210724.webm",
+   "licence": "CC0"
+  }
+ },
+ "status": "web",
+ "published": "2026-11-29T13:04:23+00:00",
+ "story": ""
+}
