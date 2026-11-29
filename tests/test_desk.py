@@ -720,6 +720,16 @@ class VisualRule(unittest.TestCase):
             self.assertEqual(desk.visual_of({"photo_kind": "", "photo_file": "", "headlines": ["Acme cuts jobs"],
                                              "video": {"footage": {"id": "x"}}}), "footage")
 
+    def test_the_second_search_is_called_with_the_arguments_it_takes(self):
+        # 29 Nov: the search was called without its story argument and failed on every story for two hours
+        from aidaily import covers
+        with mock.patch.object(desk, "video_cfg", return_value=False), \
+                mock.patch("aidaily.entities.fresh_photo", return_value=(Path("/tmp/b.jpg"), "Photo: x, CC BY 4.0", "Bisleri plant.jpg")), \
+                mock.patch("aidaily.templates.in_headline", return_value=True):
+            got = desk.ensure_visual({"headline": "India finds unsafe Bisleri sample", "photo_kind": "scene", "photo_file": "O.jpg",
+                                      "score": 9}, {"dek": "A sample had bacteria.", "company": "Bisleri"})
+        self.assertEqual(got, "photo+")
+
     def test_a_stand_in_gets_a_second_search_then_web_unless_clearly_important(self):
         m = {"headline": "India finds unsafe Bisleri sample", "photo_kind": "scene", "photo_file": "Office.jpg", "score": 9.4}
         s = {"dek": "A sample had bacteria.", "company": "Bisleri"}

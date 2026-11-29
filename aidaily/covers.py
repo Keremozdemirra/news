@@ -156,7 +156,7 @@ LAST_KIND = [""]  # the kind of the last cover made (photo, number, type), recor
 COVER_SECONDS = 1.3  # the cover holds the first 1.3 s, opaque over the running video, then fades to it
 
 
-def cover_photo(post, story, fetch=True):
+def cover_photo(post, story=None, fetch=True):
     """(path, credit) of a licensed photo of the story's own subject for a cover whose card photo is a stand-in, or
     None. Kerem, 2026-11-28: "with images as much as possible". Tried in order: the named person, the company the
     headline names, the named institution or ground (the same lookups as the card, but a photo used on a recent post
