@@ -1,0 +1,70 @@
+{
+ "id": "2026-11-29-1127-1",
+ "batch": "2026-11-29-1127",
+ "n": 1,
+ "created": "2026-11-29T11:27:07+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "UK Polling Booth 2011.JPG",
+   "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spanish voters head to the polls to renew both chambers of Parliament\n\nThe campaign was tense, and the vote feels like a referendum on Prime Minister Pedro Sánchez. A far-right party could enter government as a result of the vote.\n\nReported by France 24; Le Monde in English.\n\nSend this to a colleague who follows policy.\n\n#politics #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"
+ ],
+ "links": [
+  "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+  "https://www.lemonde.fr/en/international/article/2026/11/29/spain-s-parliamentary-elections-carry-risk-of-far-right-entering-government_6791017_4.html"
+ ],
+ "headlines": [
+  "Spanish voters head to the polls to renew both chambers of Parliament"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "UK Polling Booth 2011.JPG",
+ "photo_kind": "scene",
+ "photo_alt": "Empty wooden voting booths at a polling station",
+ "score": 8.686,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Spanish Socialist prime minister",
+ "image_query": "ballot box",
+ "orgs": [],
+ "venue": "Congress of Deputies",
+ "logo_names": [],
+ "dek": "The campaign was tense, and the vote feels like a referendum on Prime Minister Pedro Sánchez.",
+ "body": "A far-right party could enter government as a result of the vote.",
+ "supported": "cc1a89b1feb8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "France 24",
+  "Le Monde in English"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+  "https://www.lemonde.fr/en/international/article/2026/11/29/spain-s-parliamentary-elections-carry-risk-of-far-right-entering-government_6791017_4.html"
+ ],
+ "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+ "credit_file": "UK Polling Booth 2011.JPG",
+ "status": "web",
+ "published": "2026-11-29T11:27:07+00:00",
+ "story": ""
+}

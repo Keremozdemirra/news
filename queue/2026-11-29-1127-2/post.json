@@ -1,0 +1,64 @@
+{
+ "id": "2026-11-29-1127-2",
+ "batch": "2026-11-29-1127",
+ "n": 2,
+ "created": "2026-11-29T11:27:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's Lee says a Kim visit to China is not confirmed\n\nPresident Lee Jae Myung says Seoul has intelligence suggesting North Korean leader Kim Jong Un could travel to China. Lee called a summit between North Korea and China desirable but hard to predict.\n\nReported by CNA; The Straits Times.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable"
+ ],
+ "headlines": [
+  "South Korea's Lee says a Kim visit to China is not confirmed"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Alley of flags UNO Geneva.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "National flags along the approach to the UN in Geneva",
+ "score": 8.106,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "South Korean president",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "President Lee Jae Myung says Seoul has intelligence suggesting North Korean leader Kim Jong Un could travel to China.",
+ "body": "Lee called a summit between North Korea and China desirable but hard to predict.",
+ "supported": "e172a1158c22",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable"
+ ],
+ "credit": "Photo: Tinux, CC0, via Wikimedia Commons",
+ "credit_file": "Alley of flags UNO Geneva.jpg",
+ "status": "web",
+ "published": "2026-11-29T11:27:09+00:00",
+ "story": ""
+}
