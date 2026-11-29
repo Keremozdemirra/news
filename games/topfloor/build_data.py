@@ -34,6 +34,11 @@ from build_lists import POOL
 MIN_WIKI = 40       # drop a pool prompt thinner than this
 MIN_BOARDREAD = 6   # drop the Boardread prompt thinner than this
 TIER_CUTS = [0.10, 0.30, 0.60, 0.85]  # share of entries more familiar than this one, per tier edge
+KNOWN = 3           # sitelinks from which an entry is ranked, as in build_lists.py
+BROAD_MIN = 4       # of the six list prompts a day, at least this many are whole categories; the rest name a country
+COUNTRY_KNOWN = 12  # a country prompt needs this many answers ten Wikipedias write about, or nobody can start
+PLACE = {"US": "the United States", "GB": "the United Kingdom", "NL": "the Netherlands", "PH": "the Philippines", "AE": "the United Arab Emirates",
+         "CZ": "the Czech Republic", "CN": "China", "KR": "South Korea", "RU": "Russia", "TR": "Turkey", "DO": "the Dominican Republic"}
 TIERS = [
     {"id": "lobby", "name": "Lobby", "pts": 10},
     {"id": "mezzanine", "name": "Mezzanine", "pts": 30},
@@ -67,6 +72,16 @@ def sparql(query, cache_key):
 def load_list(pid):
     f = HERE / "assets" / "data" / "lists" / f"{pid}.json"
     return json.loads(f.read_text()) if f.exists() else None
+
+
+def cut(d, cc):
+    """One country's answers out of a list, ranked among themselves: the best known bank of Turkey is a Lobby answer
+    there, whatever it is on the world's list. js/lists.worker.js does the same on the player's device."""
+    rows = [list(d["entries"][i]) for i in d.get("cc", {}).get(cc, [])]
+    known = sum(r[1] >= KNOWN for r in rows) or 1
+    for i, r in enumerate(rows):
+        r[2] = sum(i / known >= c for c in TIER_CUTS) if r[1] >= KNOWN else 4
+    return rows
 
 
 def pack(rows, extra=None):
@@ -171,9 +186,9 @@ def build(date: dt.date, queue: Path, avoid=None):
     # the categories longest unseen come first, so one returns only after every other has had its day: with P of them
     # and six a day, never sooner than P // 6 days
     order.sort(key=lambda p: avoid.get(p[0], ""))
-    prompts, report = [], []
+    prompts, report, lists = [], [], {}
     def from_list(pid):
-        d = load_list(pid)
+        d = lists[pid] = lists.get(pid) or load_list(pid)
         if not d or d["n"] < MIN_WIKI:
             report.append(f"dropped {pid}: no list or too thin")
             return None
@@ -181,12 +196,44 @@ def build(date: dt.date, queue: Path, avoid=None):
         report.append(f"kept {pid}: {d['n']} answers")
         return {"id": pid, "text": d["text"], "src": d["src"], "n": d["n"], "rare": pick_rare(e, f"{date}|{pid}"), "easy": pick_easy(e, pid),
                 "list": f"assets/data/lists/{pid}.json", "generic": GENERIC.get(pid, "").split()}
+    def from_country(pid, cc):
+        d = lists[pid] = lists.get(pid) or load_list(pid)
+        rows = cut(d, cc) if d else []
+        if len(rows) < MIN_WIKI or sum(r[1] >= 10 for r in rows) < COUNTRY_KNOWN:
+            return None
+        where = PLACE.get(cc) or d.get("cn", {}).get(cc, cc)
+        return {"id": f"{pid}:{cc}", "text": f"{d['text']} {'in' if pid == 'airport' else 'from'} {where}", "src": d["src"], "n": len(rows),
+                "rare": pick_rare(rows, f"{date}|{pid}|{cc}"), "easy": pick_easy(rows, pid), "list": f"assets/data/lists/{pid}.json", "cc": cc,
+                "generic": GENERIC.get(pid, "").split()}
+    # one or two of the six name a country; the others are whole categories, so the day stays answerable
+    broad = 6 - rng.choice([1, 2])
     for pid, text, qid in order:
-        if len(prompts) == 6:
+        if len(prompts) == broad:
             break
         p = from_list(pid)
         if p:
             prompts.append(p)
+    taken = {p["id"] for p in prompts}
+    places = [(pid, cc) for pid, _, _ in POOL if pid not in taken
+              for cc in sorted(((lists.get(pid) or lists.setdefault(pid, load_list(pid))) or {}).get("cc", {})) if f"{pid}:{cc}" not in avoid]
+    rng.shuffle(places)
+    for pid, cc in places:
+        if len(prompts) == 6:
+            break
+        if pid in taken:
+            continue        # one prompt per category a day
+        p = from_country(pid, cc)
+        if p:
+            prompts.append(p); taken.add(pid)
+            report.append(f"kept {p['id']}: {p['n']} answers")
+    for pid, text, qid in order:        # no country left unused in the window: whole categories fill the day
+        if len(prompts) == 6:
+            break
+        if pid not in taken:
+            p = from_list(pid)
+            if p:
+                prompts.append(p); taken.add(pid)
+    rng.shuffle(prompts)
 
     # today's Boardread: widen the window one day at a time until there are enough companies
     names, span = {}, 0
@@ -210,7 +257,7 @@ def build(date: dt.date, queue: Path, avoid=None):
         report.append(f"kept boardread: {len(entries)} companies (window {span} d)")
     else:
         report.append(f"dropped boardread: {len(rows)} companies")
-        for pid, text, qid in [p for p in order if p[0] not in {x['id'] for x in prompts}]:
+        for pid, text, qid in [p for p in order if p[0] not in taken]:
             p = from_list(pid)
             if p:
                 prompts.append(p)
@@ -222,7 +269,7 @@ def build(date: dt.date, queue: Path, avoid=None):
     have = {p["id"]: p for p in prompts}
     pool = [x for x in (have.get(pid) or from_list(pid) for pid, _, _ in POOL) if x]
     return {"v": 2, "date": date.isoformat(), "no": (date - LAUNCH).days + 1,
-            "match": {"legal": LEGAL, "stop": sorted(STOP), "fuzz": FUZZ_MIN},
+            "match": {"legal": LEGAL, "stop": sorted(STOP), "fuzz": FUZZ_MIN, "cuts": TIER_CUTS, "known": KNOWN},
             "built": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "seconds": 25, "tiers": TIERS, "prompts": prompts, "pool": pool,
             "credit": "Answer lists: Wikidata (CC0), the class, its subclasses and its industry, plus chains added by hand. Rarity: Wikipedia sitelink percentile per prompt."}, report

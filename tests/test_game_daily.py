@@ -84,19 +84,45 @@ class Daily(unittest.TestCase):
         self.assertFalse([x for x in reports if "every pair" in x], "the pool was wide enough: no day may fall back")
         self.assertTrue(all(len(v) >= ftf.CHAIN_MIN for v in days.values()))
 
-    def test_topfloor_categories_come_back_as_late_as_the_pool_allows(self):
+    def test_topfloor_rotates_its_categories_and_names_a_country_once_or_twice_a_day(self):
         top = load("topfloor")
-        top.wd_lookup = lambda names: {}            # no network: the Boardread prompt gives way to a seventh list
+        top.wd_lookup = lambda names: {}            # no network: the Boardread prompt gives way to one more list
         days = run("topfloor", lambda day, avoid: top.build(day, ROOT / "queue", avoid)[0], top.keys_of)
-        pool = len(top.POOL)
-        want = min(play.WINDOW["topfloor"], pool // 7)       # P categories, seven a day at most: none sooner than P // 7 days
-        gap, key = gaps(days)
-        self.assertGreaterEqual(want, 1)
-        if gap is not None:
-            self.assertGreaterEqual(gap, want, f"{key} came back after {gap} days; a pool of {pool} allows {want}")
-        order = sorted(days)
-        for a, b in zip(order, order[1:]):
-            self.assertNotEqual(days[a], days[b], "two days in a row with the same categories in the same order")
+        self.assertGreaterEqual(len(top.POOL), 24, "the pool of whole categories")
+        for day, keys in days.items():
+            broad, place = [k for k in keys if ":" not in k], [k for k in keys if ":" in k]
+            self.assertEqual(len(keys), 7, day)
+            self.assertGreaterEqual(len(broad), top.BROAD_MIN, f"{day}: {keys}")
+            self.assertIn(len(place), (1, 2), f"{day}: {keys}")
+            self.assertEqual(len({k.split(":")[0] for k in keys}), 7, f"{day}: one prompt per category a day, {keys}")
+        gap, key = gaps({d: [k for k in v if ":" not in k] for d, v in days.items()})
+        self.assertIsNotNone(gap)
+        self.assertGreaterEqual(gap, 4, f"{key} came back after {gap} days")
+        self.assertEqual(gaps({d: [k for k in v if ":" in k] for d, v in days.items()}), (None, None), "a country prompt came back inside 30 days")
+
+    def test_a_country_prompt_has_thirty_answers_and_ranks_them_among_themselves(self):
+        top = load("topfloor")
+        seen = 0
+        for pid, _, _ in top.POOL:
+            d = top.load_list(pid)
+            for cc, idx in d.get("cc", {}).items():
+                self.assertGreaterEqual(len(idx), 30, f"{pid}:{cc}")
+                self.assertIn(cc, d["cn"], f"{pid}:{cc}")
+                rows = top.cut(d, cc)
+                self.assertEqual([r[0] for r in rows], [d["entries"][i][0] for i in idx])
+                if sum(r[1] >= 10 for r in rows) >= top.COUNTRY_KNOWN:
+                    seen += 1
+                    self.assertEqual(rows[0][2], 0, f"{pid}:{cc}: the best known answer of a country is a Lobby answer there")
+        self.assertGreaterEqual(seen, 60, "country prompts on offer: one or two a day for 30 days")
+
+
+class CountryOnThePage(unittest.TestCase):
+    def test_the_page_hands_the_country_to_the_worker_and_the_worker_cuts_the_list(self):
+        js = ROOT / "games" / "topfloor" / "js"
+        self.assertIn("cc: p.cc", (js / "topfloor.js").read_text(), "without it a country prompt answers to the whole list")
+        worker = (js / "lists.worker.js").read_text()
+        self.assertIn("p.cc ? cut(d, p.cc, rules) : d.entries", worker)
+        self.assertIn("r[2] = r[1] >= known ? cuts.filter((c) => i / n >= c).length : 4", worker, "the same ranking as build_data.py cut()")
 
 
 class History(unittest.TestCase):

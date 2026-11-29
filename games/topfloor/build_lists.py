@@ -36,6 +36,25 @@ POOL = [
     ("fast-food", "Name a fast food chain", "Q18509232"),
     ("publisher", "Name a video game publisher", "Q1137109"),
     ("brewery", "Name a brewery", "Q131734"),
+    ("insurer", "Name an insurance company", "Q2143354"),
+    ("airport", "Name an airport", "Q1248784"),
+    ("newspaper", "Name a newspaper", "Q11032"),
+    ("telecom", "Name a telecom company", "Q2401749"),
+    ("hotel", "Name a hotel chain", "Q1631129"),
+    ("railway", "Name a railway company", "Q249556"),
+    ("retailer", "Name a retail chain", "Q507619"),
+    ("fashion", "Name a fashion brand", "Q1941779"),
+    ("pharma", "Name a pharmaceutical company", "Q19644607"),
+    ("oil", "Name an oil company", "Q14941854"),
+    ("shipping", "Name a shipping line", "Q1807108"),
+    ("motorcycle", "Name a motorcycle maker", "Q15081030"),
+    ("record-label", "Name a record label", "Q18127"),
+    ("film-studio", "Name a film studio", "Q375336"),
+    ("tv-network", "Name a TV network", "Q1254874"),
+    ("book-publisher", "Name a book publisher", "Q1320047"),
+    ("energy", "Name an energy company", "Q1341478"),
+    ("news-agency", "Name a news agency", "Q192283"),
+    ("software", "Name a software company", "Q1058914"),
 ]
 # Wikidata files many companies under "business" and says what they are with industry (P452) or product (P1056)
 # instead: Tesla is no "automobile manufacturer" there, Kaufland no "supermarket chain". These routes fetch them.
@@ -48,7 +67,29 @@ ROUTES = {
     "publisher": {"P31": ["Q210167"], "P452": ["Q941594", "Q112165928"]},
     "fast-food": {"P31": ["Q18534542", "Q18654742", "Q63869263", "Q76212517"], "P452": ["Q81799", "Q57497035", "Q1442415", "Q1751445"], "P1056": ["Q6663", "Q81799"], "floor": 0},   # restaurant, pizzeria, bakery and café chains: regional chains sit there
     "airline": {"P452": ["Q2055808", "Q46970"]},
+    # the long lists keep what several Wikipedias write about: 24,000 airfields and 29,000 papers are no list for a phone
+    "airport": {"floor": 15},
+    "record-label": {"floor": 2},
+    # the big names are filed as "business" with an industry: Generali, Chanel, Maersk, Oracle, Vattenfall
+    "insurer": {"P452": ["Q2518196", "Q476118"]},
+    "telecom": {"P31": ["Q1941618", "Q1266169"], "P452": ["Q2401742"]},          # mobile network operator, telephone company
+    "hotel": {"P31": ["Q3117865"], "P452": ["Q1285245"]},                    # hotel group
+    # department store and drugstore chains come in; restaurant chains and oil companies (filed as retail for their forecourts) stay out
+    "retailer": {"P31": ["Q2549179", "Q90298865"], "P452": ["Q126793", "Q1260046"], "minus": ["P31:Q18534542", "P31:Q18509232", "P31:Q14941854"]},
+    "book-publisher": {"minus": ["P31:Q3918"]},                                          # a university with a press is not the press
+    "newspaper": {"floor": 3, "minus": ["P31:Q15265344"]},                               # broadcasters
+    "fashion": {"P31": ["Q1618899"], "P452": ["Q11828862", "Q12684"]},                   # fashion label
+    "pharma": {"P452": ["Q507443"]},
+    "oil": {"P452": ["Q862571"]},
+    "shipping": {"P31": ["Q946499"], "P452": ["Q155930", "Q29584313", "Q57499112"]},     # cruise line; water transport
+    "film-studio": {"P31": ["Q1762059"], "P452": ["Q932586"]},               # film production company
+    "tv-network": {"P31": ["Q2001305", "Q15265344"], "floor": 3},                        # television channels and broadcasters
+    "energy": {"P31": ["Q1326624"], "P452": ["Q2151621", "Q1341477", "Q2316331", "Q107594896"]},
+    "software": {"P452": ["Q880371", "Q638608"]},
 }
+# no list of a daily game on a news site answers to an adult site, whatever class Wikidata files it under
+ADULT = ["P31:Q30941437", "P31:Q11074464", "P31:Q20739125", "P452:Q4373046"]
+MIN_COUNTRY = 30    # a country gets its own prompt from a list ("Name a bank from Turkey") with at least this many answers
 # "floor": 0 keeps a category's items that no Wikipedia writes about: a regional brewery or grocer is filed on Wikidata long
 # before anyone writes its article, and a player in its town names it first. "words": a firm filed only as "enterprise" is
 # found by the category word in its label (Karmeliten-Brauerei Straubing).
@@ -105,7 +146,7 @@ def members(pid, qid):
     for n, part in enumerate(parts, 1):                 # one question per route: a union of them times out
         # a class route keeps only items some Wikipedia writes about, unless the category says otherwise; a hand-picked item is wanted as it is
         picked = n == hand
-        floor = "" if part.startswith("{ VALUES") or r.get("floor") == 0 else "FILTER(?s >= 1)"
+        floor = "" if part.startswith("{ VALUES") or r.get("floor") == 0 else f"FILTER(?s >= {r.get('floor', 1)})"
         rows = sparql(f"""SELECT ?x (MAX(?s) AS ?sl) (MAX(?st) AS ?stn) WHERE {{ {part}
           ?x wikibase:sitelinks ?s. ?x wikibase:statements ?st. {floor}
           FILTER NOT EXISTS {{ ?x wdt:P31 wd:Q5 }} }} GROUP BY ?x""")
@@ -113,7 +154,48 @@ def members(pid, qid):
             out[b["x"]["value"].rsplit("/", 1)[1]] = (max(int(b["sl"]["value"]), KNOWN if picked else 0), int(b["stn"]["value"]))
         print(f"  route {part[:44]} ... {len(rows)}", flush=True)
         time.sleep(0.5)
+    for spec in [*ADULT, *r.get("minus", [])]:
+        prop, cls = spec.split(":")
+        path = f"wdt:{prop}/wdt:P279*" if prop == "P31" else f"wdt:{prop}"
+        gone = {b["x"]["value"].rsplit("/", 1)[1] for b in sparql(f"SELECT DISTINCT ?x WHERE {{ ?x {path} wd:{cls}. ?x wikibase:sitelinks ?s. FILTER(?s >= 1) }}")}
+        gone = (gone & set(out)) - set(add)
+        for q in gone:
+            del out[q]
+        print(f"  minus {spec} ... {len(gone)}", flush=True)
+        time.sleep(0.5)
     return out
+
+
+def countries_of(ids):
+    """id -> (ISO code, English name) of the country it is in, comes from, or has its head office in."""
+    lands = {b["c"]["value"].rsplit("/", 1)[1]: (b["cc"]["value"], b["n"]["value"]) for b in sparql(
+        'SELECT ?c ?cc ?n WHERE { ?c wdt:P297 ?cc. ?c rdfs:label ?n FILTER(lang(?n) = "en") }')}
+    out = {}
+    for i in range(0, len(ids), 300):
+        vals = " ".join("wd:" + q for q in ids[i:i + 300])
+        best = {}
+        # one question per property, own country first: the three in one union time out
+        for k, path in enumerate(("wdt:P17", "wdt:P495", "wdt:P159/wdt:P17")):
+            for b in sparql(f"SELECT ?x ?c WHERE {{ VALUES ?x {{ {vals} }} ?x {path} ?c }}"):
+                c = b["c"]["value"].rsplit("/", 1)[1]
+                if c in lands:
+                    q = b["x"]["value"].rsplit("/", 1)[1]
+                    best[q] = min(best.get(q, (9, "")), (k, c))
+        out.update({q: lands[c] for q, (_, c) in best.items()})
+        print(f"  countries {min(i + 300, len(ids))}/{len(ids)}", flush=True)
+        time.sleep(0.3)
+    return out
+
+
+def by_country(entries, where):
+    """Strip the country each entry carries while it is built and return {code: [index, ...]} for the countries with a
+    prompt's worth of answers. The page and build_data.py cut a country's list out of the whole one by these."""
+    idx = {}
+    for i, e in enumerate(entries):
+        cc = e.pop() if len(e) > 5 else ""
+        if cc:
+            idx.setdefault(cc, []).append(i)
+    return {cc: v for cc, v in sorted(idx.items()) if len(v) >= MIN_COUNTRY and cc in where}
 
 
 def names_of(ids):
@@ -155,6 +237,7 @@ def head(key, pid):
 def build(pid, text, qid):
     mem = members(pid, qid)
     nm = names_of(sorted(mem))
+    land = countries_of(sorted(mem))
     for q, al in EXTRAS.get(pid, {}).get("alias", {}).items():
         if q in nm:
             nm[q][1].extend(a for a in al if a not in nm[q][1])
@@ -171,7 +254,7 @@ def build(pid, text, qid):
             continue            # "Brauerei", "The Store": a little-known item whose whole name is the category
         if sl == 0 and (re.search(r"[(),]| - | in \S", label) or len(label.split()) > 6):
             continue            # no Wikipedia anywhere and a name like an address: a building or one branch, not a firm
-        rows.append({"id": q, "label": label, "sl": sl, "st": st, "names": names})
+        rows.append({"id": q, "label": label, "sl": sl, "st": st, "names": names, "cc": land.get(q, ("", ""))[0]})
     for row in EXTRAS.get(pid, {}).get("names", []):       # real answers Wikidata has no item for: label, then other spellings
         rows.append({"id": "", "label": row[0], "sl": KNOWN, "st": 0, "names": list(row)})
     rows.sort(key=lambda r: (-r["sl"], -r["st"], r["label"]))
@@ -205,10 +288,14 @@ def build(pid, text, qid):
                     seen_core[h] = len(entries); cores.append(h)
         if not keys:
             continue            # every spelling of it already belongs to a better known entry
-        entries.append([r["label"], r["sl"], tier, keys, cores])
+        entries.append([r["label"], r["sl"], tier, keys, cores, r.get("cc", "")])
     for e in entries:           # a core that is also somebody's full key never steals it
         e[4] = [c for c in e[4] if c not in seen]
-    return {"v": 2, "id": pid, "text": text, "src": f"wikidata:{qid}", "built": time.strftime("%Y-%m-%d"), **unkind(pid, entries)}
+    d = {"v": 2, "id": pid, "text": text, "src": f"wikidata:{qid}", "built": time.strftime("%Y-%m-%d"), **unkind(pid, entries)}
+    where = dict(land.values())
+    d["cc"] = by_country(d["entries"], where)
+    d["cn"] = {cc: where[cc] for cc in d["cc"]}
+    return d
 
 
 def unkind(pid, entries):
@@ -221,9 +308,11 @@ def unkind(pid, entries):
     drop = set(EXTRAS.get(pid, {}).get("drop", []))
     kept = {k for row in EXTRAS.get(pid, {}).get("names", []) for n in row for k in variants(n)}
     kept |= {k for al in EXTRAS.get(pid, {}).get("alias", {}).values() for n in al for k in variants(n)}
+    # an industry or product route also returns the industry itself: "insurance", "fashion", "bar". A firm's name has a capital.
+    routed = any(k in ROUTES.get(pid, {}) for k in ("P452", "P1056"))
     out = []
     for e in entries:
-        if e[0] in drop:
+        if e[0] in drop or (routed and e[0].islower() and all(w in WORDS for w in e[0].split())):
             continue
         gone = banned | (set(stray(e, pid, WORDS)) - kept)
         e[3] = [k for k in e[3] if k not in gone]
@@ -238,7 +327,13 @@ def scrub(pid):
     f = OUT / f"{pid}.json"
     d = json.loads(f.read_text())
     before = sum(len(e[3]) + len(e[4]) for e in d["entries"])
+    for cc, idx in d.get("cc", {}).items():        # an entry dropped below moves every index after it
+        for i in idx:
+            d["entries"][i] = [*d["entries"][i][:5], cc]
     d.update(unkind(pid, d["entries"]))
+    if "cc" in d:
+        d["cc"] = by_country(d["entries"], d.get("cn", {}))
+        d["cn"] = {cc: d["cn"][cc] for cc in d["cc"]}
     f.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
     print(f"{pid}: {before - sum(len(e[3]) + len(e[4]) for e in d['entries'])} stray keys out, {d['n']} answers", flush=True)
 

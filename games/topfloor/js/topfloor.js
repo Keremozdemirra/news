@@ -40,7 +40,7 @@ function loadLists(prompts) {
     lists.onmessage = ({ data: m }) => { const w = waiting.get(m.id); if (!w) return; waiting.delete(m.id); m.error ? w[1](new Error(m.error)) : w[0](m); };
     lists.onerror = () => { for (const [, rej] of waiting.values()) rej(new Error("lists worker")); waiting.clear(); };
   }
-  const slim = prompts.map((p) => ({ list: p.list, entries: p.entries, generic: p.generic, rare: p.rare }));
+  const slim = prompts.map((p) => ({ list: p.list, cc: p.cc, entries: p.entries, generic: p.generic, rare: p.rare }));
   ready = ask({ t: "load", prompts: slim, rules: data.match, base: location.href }).then((m) => { info = m.info; });
   return ready;
 }

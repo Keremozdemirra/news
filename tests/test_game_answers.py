@@ -39,6 +39,26 @@ KNOWN = {
                   "SEGA": "Sega", "Bandai Namco": "Bandai Namco", "Nintendo": "Nintendo", "Ubisoft": "Ubisoft"},
     "brewery": {"Efes": "Efes", "Anadolu Efes": "Efes", "Tuborg": "Tuborg", "Hofbräu München": "Hofbräuhaus", "Hofbrau": "Hofbräuhaus", "Becks": "Beck's",
                 "Augustiner-Bräu": "Augustiner", "Heineken": "Heineken", "Pilsner Urquell": "Pils", "Guinness": "Guinness"},
+    # the categories added on 29 Nov: big names Wikidata files under an industry, and regional ones
+    "insurer": {"Allianz": "Allianz", "AXA": "AXA", "Zurich": "Zurich", "Munich Re": "Munich", "Generali": "Generali", "Lloyd's": "Lloyd", "Ergo": "ERGO", "HUK-Coburg": "HUK", "Aviva": "Aviva", "Mapfre": "MAPFRE", "Anadolu Sigorta": "Anadolu"},
+    "airport": {"Heathrow": "Heathrow", "JFK": "Kennedy", "Schiphol": "Schiphol", "Frankfurt Airport": "Frankfurt", "Istanbul Airport": "Istanbul", "Changi": "Changi", "CDG": "Charles de Gaulle", "Sabiha Gökçen": "Sabiha", "Munich Airport": "Munich", "LAX": "Los Angeles", "Tegel": "Tegel"},
+    "newspaper": {"New York Times": "New York Times", "The Guardian": "Guardian", "Le Monde": "Monde", "FAZ": "Frankfurter Allgemeine", "Hürriyet": "Hürriyet", "El País": "País", "Financial Times": "Financial Times", "Süddeutsche Zeitung": "ddeutsche", "Bild": "Bild", "Handelsblatt": "Handelsblatt", "Corriere della Sera": "Corriere", "Sabah": "Sabah"},
+    "telecom": {"Vodafone": "Vodafone", "Deutsche Telekom": "Telekom", "Turkcell": "Turkcell", "Orange": "Orange", "AT&T": "AT&T", "Telefónica": "Telef", "Türk Telekom": "Telekom", "Swisscom": "Swisscom", "O2": "O2", "T-Mobile": "T-Mobile", "KPN": "KPN"},
+    "hotel": {"Hilton": "Hilton", "Marriott": "Marriott", "Ibis": "ibis", "Holiday Inn": "Holiday Inn", "Accor": "Accor", "Motel One": "Motel One", "Hyatt": "Hyatt", "Novotel": "Novotel", "Radisson": "Radisson", "NH Hotels": "NH"},
+    "railway": {"Deutsche Bahn": "Deutsche Bahn", "DB": "Deutsche Bahn", "SNCF": "chemins de fer", "Amtrak": "Amtrak", "TCDD": "T", "Renfe": "Renfe", "ÖBB": "Austrian", "SBB": "Swiss", "Trenitalia": "Trenitalia", "Eurostar": "Eurostar", "Flixtrain": "Flix"},
+    "retailer": {"IKEA": "IKEA", "Walmart": "Walmart", "MediaMarkt": "Media", "Zara": "Zara", "H&M": "H&M", "Decathlon": "Decathlon", "dm": "dm", "Rossmann": "Rossmann", "Saturn": "Saturn", "Galeria Kaufhof": "Kaufhof", "El Corte Inglés": "Corte", "Boots": "Boots"},
+    "fashion": {"Gucci": "Gucci", "Chanel": "Chanel", "Prada": "Prada", "Louis Vuitton": "Vuitton", "Hugo Boss": "Boss", "Dior": "Dior", "Armani": "Armani", "Balenciaga": "Balenciaga", "Jil Sander": "Jil Sander", "Escada": "Escada", "Mavi": "Mavi"},
+    "pharma": {"Pfizer": "Pfizer", "Bayer": "Bayer", "Novartis": "Novartis", "Roche": "Roche", "Sanofi": "Sanofi", "AstraZeneca": "AstraZeneca", "Boehringer": "Boehringer", "Merck": "Merck", "Novo Nordisk": "Novo", "Stada": "STADA", "Abdi İbrahim": "Abdi"},
+    "oil": {"Shell": "Shell", "BP": "BP", "Exxon": "Exxon", "Aramco": "Aramco", "TotalEnergies": "Total", "Chevron": "Chevron", "OMV": "OMV", "Repsol": "Repsol", "Equinor": "Equinor", "Eni": "Eni", "Tüpraş": "pra", "Petrobras": "Petrobras"},
+    "shipping": {"Maersk": "Maersk", "MSC": "Mediterranean", "Hapag-Lloyd": "Hapag", "Cunard": "Cunard", "COSCO": "COSCO", "CMA CGM": "CMA", "Hurtigruten": "Hurtigruten", "AIDA": "AIDA", "TUI Cruises": "TUI", "Stena Line": "Stena"},
+    "motorcycle": {"Harley-Davidson": "Harley", "Harley": "Harley", "Ducati": "Ducati", "Yamaha": "Yamaha", "KTM": "KTM", "Triumph": "Triumph", "Kawasaki": "Kawasaki", "Aprilia": "Aprilia", "Moto Guzzi": "Guzzi", "Royal Enfield": "Enfield", "Husqvarna": "Husqvarna"},
+    "record-label": {"Motown": "Motown", "Sony Music": "Sony", "Universal Music": "Universal", "Def Jam": "Def Jam", "EMI": "EMI", "Sub Pop": "Sub Pop", "Deutsche Grammophon": "Grammophon", "Warner Music": "Warner", "Atlantic": "Atlantic", "Blue Note": "Blue Note", "Ninja Tune": "Ninja"},
+    "film-studio": {"Warner Bros": "Warner", "Paramount": "Paramount", "Pixar": "Pixar", "Universal Pictures": "Universal", "MGM": "Metro", "Disney": "Disney", "Studio Ghibli": "Ghibli", "Babelsberg": "Babelsberg", "A24": "A24", "Gaumont": "Gaumont", "Lionsgate": "Lions"},
+    "tv-network": {"BBC": "BBC", "HBO": "HBO", "CNN": "CNN", "ZDF": "ZDF", "TRT": "Turkish Radio", "NBC": "NBC", "ARD": "ARD", "RTL": "RTL", "Arte": "Arte", "ProSieben": "ProSieben", "Al Jazeera": "Jazeera"},
+    "book-publisher": {"Penguin": "Penguin", "HarperCollins": "HarperCollins", "Suhrkamp": "Suhrkamp", "Gallimard": "Gallimard", "Springer": "Springer", "Oxford University Press": "Oxford", "Rowohlt": "Rowohlt", "Hachette": "Hachette", "Random House": "Random House", "Reclam": "Reclam", "Can Yayınları": "Can"},
+    "energy": {"E.ON": "E.ON", "RWE": "RWE", "EDF": "lectricit", "Enel": "Enel", "Iberdrola": "Iberdrola", "Vattenfall": "Vattenfall", "EnBW": "EnBW", "Engie": "Engie", "Ørsted": "rsted", "Uniper": "Uniper", "Fortum": "Fortum"},
+    "news-agency": {"Reuters": "Reuters", "AP": "Associated Press", "AFP": "France-Presse", "dpa": "Press", "Anadolu Ajansı": "Anadolu", "Bloomberg": "Bloomberg", "TASS": "TASS", "Xinhua": "Xinhua", "EFE": "EFE", "ANSA": "Stampa", "Kyodo": "Kyodo"},
+    "software": {"Microsoft": "Microsoft", "SAP": "SAP", "Oracle": "Oracle", "Adobe": "Adobe", "Atlassian": "Atlassian", "Salesforce": "Salesforce", "TeamViewer": "TeamViewer", "Autodesk": "Autodesk", "JetBrains": "JetBrains", "Spotify": "Spotify", "Logo Yazılım": "Logo"},
 }
 UNKNOWN = {"bank": ["xyzzy bank", "pizza", "qq"], "carmaker": ["spoon motors"], "airline": ["banana air"], "supermarket": ["banana mart"],
            "currency": ["flurbo"], "brewery": ["zzyzx brewing"], "exchange": ["narnia stock exchange"], "central-bank": ["Bank of Narnia"]}
@@ -53,7 +73,10 @@ for _pid, _c in KINDS.items():
 
 # Reported 27 Nov: these one-word guesses were each read as some obscure entry and paid the top tier. A category noun,
 # a little word, a legal form or an everyday word names nothing.
-FILLER = {"carmaker": ["car", "cars", "motor", "the", "new", "first", "national", "top", "best"], "airline": ["airline", "airlines", "air", "the", "inc", "one", "sky"],
+FILLER = {"insurer": ["insurance", "insurer", "the"], "fashion": ["fashion"], "hotel": ["bar", "hotel", "hotels"], "airport": ["airport", "international"],
+          "newspaper": ["newspaper", "news"], "oil": ["oil", "petroleum", "gas"], "energy": ["energy", "power"], "software": ["software"],
+          "telecom": ["telecom", "mobile"], "retailer": ["store", "shop", "retail"], "film-studio": ["studio", "film"], "tv-network": ["television", "tv", "sky"],
+          "carmaker": ["car", "cars", "motor", "the", "new", "first", "national", "top", "best"], "airline": ["airline", "airlines", "air", "the", "inc", "one", "sky"],
           "publisher": ["new", "banana", "game", "games", "great"], "supermarket": ["group", "market", "store", "food", "the market"],
           "fast-food": ["pizza", "burger", "chicken"], "crypto": ["coin", "token"], "bank": ["bank", "the bank", "first", "city"],
           "brewery": ["beer", "king"], "exchange": ["stock exchange", "exchange", "national"], "currency": ["gold", "top", "coin"]}

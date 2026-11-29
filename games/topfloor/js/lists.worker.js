@@ -4,9 +4,22 @@ import { matcher } from "./match.js";
 
 let sets = [];      // per prompt: { entries, find }
 
+// One country's answers out of a list, ranked among themselves (build_data.py cut() does the same for the examples).
+function cut(d, cc, rules) {
+  const cuts = rules.cuts || [0.1, 0.3, 0.6, 0.85], known = rules.known || 3;
+  const rows = ((d.cc || {})[cc] || []).map((i) => d.entries[i].slice());
+  const n = rows.filter((r) => r[1] >= known).length || 1;
+  rows.forEach((r, i) => { r[2] = r[1] >= known ? cuts.filter((c) => i / n >= c).length : 4; });
+  return rows;
+}
+
 async function load(prompts, rules, base) {
   sets = await Promise.all(prompts.map(async (p) => {
-    const entries = p.entries || (await (await fetch(new URL(p.list, base))).json()).entries;
+    let entries = p.entries;
+    if (!entries) {
+      const d = await (await fetch(new URL(p.list, base))).json();
+      entries = p.cc ? cut(d, p.cc, rules) : d.entries;
+    }
     return { entries, find: matcher(entries, p.generic || [], rules) };
   }));
   return sets.map((s, i) => { const r = s.entries.find((x) => x[0] === prompts[i].rare?.[0]); return { n: s.entries.length, rareTier: r ? r[2] : null }; });

@@ -28,6 +28,25 @@ GENERIC = {
     "fast-food": "restaurant restaurants restaurante foods food",
     "publisher": "games game entertainment interactive studios studio software digital publishing",
     "brewery": "brewery breweries brewing brewers brewer brauerei brasserie cerveceria cervejaria birra birrificio bryggeri beer bier",
+    "insurer": "insurance insurer insurers assurance assurances versicherung versicherungen seguros assicurazioni sigorta mutual",
+    "airport": "airport airports international aeropuerto aeroporto aeroport flughafen havalimani airfield regional municipal",
+    "newspaper": "newspaper newspapers daily zeitung gazette gazeta",
+    "telecom": "telecom telecommunications telecommunication telekom telecomunicaciones communications mobile wireless telephone",
+    "hotel": "hotel hotels resorts resort inns inn hospitality suites",
+    "railway": "railway railways railroad railroads rail bahn eisenbahn ferrocarril ferrocarriles ferrovie",
+    "retailer": "stores store retail retailer shops shop department",
+    "fashion": "fashion couture maison clothing apparel",
+    "pharma": "pharma pharmaceutical pharmaceuticals pharmaceutica laboratories laboratoires labs therapeutics",
+    "oil": "oil petroleum petroleos petrol gas refining",
+    "shipping": "shipping line lines cruises cruise navigation steamship ferries",
+    "motorcycle": "motorcycle motorcycles motor motors moto",
+    "record-label": "records recordings record music label",
+    "film-studio": "pictures films film studios studio productions entertainment",
+    "tv-network": "television tv network channel broadcasting",
+    "book-publisher": "publishing publishers publisher books press verlag editions editorial",
+    "energy": "energy energie energia power electric electricity utilities",
+    "news-agency": "news agency agence",
+    "software": "software systems technologies technology solutions",
     "boardread": "",
 }
 
@@ -41,7 +60,8 @@ KIND = set("""pizza pizzeria burger burgers hamburger hamburgers chicken coffee 
     air airline airlines airways aviation flight flights fly plane planes brewery breweries brewing brewer brewers restaurant
     restaurants fast automobile automobiles automotive vehicle vehicles works manufacturing manufacturer lines savings trust financial
     finance commercial reserve monetary authority federal securities composite entertainment interactive software publishing network
-    protocol cryptocurrency supermarkets hypermarket""".split())
+    protocol cryptocurrency supermarkets hypermarket
+    airport airports newspaper newspapers insurance insurer telecom telecommunications hotel hotels railway railways railroad fashion pharma pharmaceutical pharmaceuticals oil petroleum shipping motorcycle motorcycles records television publishers retail retailer energy news agency label""".split())
 COMMON = set("""new old big small little great grand best good better super top max mini maxi mega plus pro one two three four five six seven
     eight nine ten first second third last next all any every some more most much many only own same other another this that these those
     it its are was be to on at by with from up out off over under no not yes we us our you your my me he she they them
