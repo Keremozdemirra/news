@@ -1,0 +1,73 @@
+{
+ "id": "2026-11-29-0941-2",
+ "batch": "2026-11-29-0941",
+ "n": 2,
+ "created": "2026-11-29T09:42:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Palace of Westminster London 2023 01.jpg",
+   "credit": "Photo: Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK plans to charge streaming viewers the BBC license fee, Times says\n\nThe UK Culture Secretary plans to announce it before Christmas, according to sources. The plans would change how the BBC is funded. Subscribers to services including Netflix and Amazon Prime Video would pay the fee on top of their subscriptions. Netflix viewers would pay even if they do not watch BBC programs, the Sunday Times reported.\n\nReported by Bloomberg; The Times.\n\nSend this to a colleague who covers BBC.\n\n#politics #bbc\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says",
+  "https://www.techmeme.com/261129/p3#a261129p3"
+ ],
+ "headlines": [
+  "UK plans to charge streaming viewers the BBC license fee, Times says"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Palace of Westminster London 2023 01.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The Palace of Westminster from across the Thames",
+ "score": 8.077,
+ "figure": "",
+ "company": "BBC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Broadcasting House",
+ "orgs": [
+  "BBC",
+  "Netflix",
+  "Amazon Prime Video"
+ ],
+ "venue": "",
+ "logo_names": [
+  "BBC"
+ ],
+ "dek": "The UK Culture Secretary plans to announce it before Christmas, according to sources.",
+ "body": "The plans would change how the BBC is funded. Subscribers to services including Netflix and Amazon Prime Video would pay the fee on top of their subscriptions. Netflix viewers would pay even if they do not watch BBC programs, the Sunday Times reported.",
+ "supported": "a9722d5dda28",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Times"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says"
+ ],
+ "credit": "Photo: Julian Herzog (Website), CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Palace of Westminster London 2023 01.jpg",
+ "status": "web",
+ "published": "2026-11-29T09:42:06+00:00",
+ "story": ""
+}

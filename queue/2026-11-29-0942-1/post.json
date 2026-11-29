@@ -1,0 +1,62 @@
+{
+ "id": "2026-11-29-0942-1",
+ "batch": "2026-11-29-0942",
+ "n": 1,
+ "created": "2026-11-29T09:42:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Von Dellingshausen takes Australian PGA Championship by two strokes\n\nNicolai von Dellingshausen · Sport\n\nThe 33-year-old German earns his second DP World Tour victory, finishing the event in Sydney ahead of Nicolai Hojgaard. Nicolai Hojgaard rallied in the final round but could not catch von Dellingshausen. The tournament is the DP World Tour opener.\n\nReported by BBC Sport; Sky Sports.\n\nSend this to a colleague who covers Australian PGA Championship.\n\n#nicolaivondellingshausen\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/golf/news/12040/13617877/nicolai-von-dellingshausen-wins-australian-pga-championship-after-coming-through-tense-finish-in-sydney"
+ ],
+ "headlines": [
+  "Von Dellingshausen takes Australian PGA Championship by two strokes"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Putting green at the Royal Canberra Golf Club 4.JPG",
+ "photo_kind": "scene",
+ "photo_alt": "A putting green and bunker seen from above",
+ "score": 8.03,
+ "figure": "",
+ "company": "Australian PGA Championship",
+ "ticker": null,
+ "person": "Nicolai von Dellingshausen",
+ "person_role": "German professional golfer, DP World Tour player",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The 33-year-old German earns his second DP World Tour victory, finishing the event in Sydney ahead of Nicolai Hojgaard.",
+ "body": "Nicolai Hojgaard rallied in the final round but could not catch von Dellingshausen. The tournament is the DP World Tour opener.",
+ "supported": "cdebdb050417",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/golf/news/12040/13617877/nicolai-von-dellingshausen-wins-australian-pga-championship-after-coming-through-tense-finish-in-sydney"
+ ],
+ "credit": "Photo: Neuroxic, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Putting green at the Royal Canberra Golf Club 4.JPG",
+ "status": "web",
+ "published": "2026-11-29T09:42:23+00:00",
+ "story": ""
+}

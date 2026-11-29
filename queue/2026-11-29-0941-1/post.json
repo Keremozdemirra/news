@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-29-0941-1",
+ "batch": "2026-11-29-0941",
+ "n": 1,
+ "created": "2026-11-29T09:42:02+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Black Friday sales rise 5.8% this year, with gains online and in stores\n\nMastercard's chief economist says consumers are out shopping, and tech is a big spending category. Inflation has shoppers hunting for value. Retailers expect strong holiday spending through Black Friday and beyond, even with macroeconomic headwinds facing consumers.\n\nReported by The New York Times; CNBC.\n\nSend this to a colleague who follows this sector.\n\n#business #mastercard\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSF9xTlpsVEZOZTRjbFRIblZDcS00WFloaENybG1kT3FsRkNSY3FlczM3aTRMTnB0T2NtX0cxZWlwU2tub3ZyYmNSOFFiODZZZ0FmSzZtWmt3RnNRSGlGcGViWmlSb0dPUkI5VEFkaDc2N1l2eGFmWmdYS0drUGg0dUZqcmszQ2NoamhpaDhDUkN6RFRrWXM1U2dDWV8xYkF0eV9reTBFUklTUG5ScFJaMERCajZzYVpSTlpXS29B?oc=5",
+  "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+  "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
+ ],
+ "headlines": [
+  "Black Friday sales rise 5.8% this year, with gains online and in stores"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Mercado Artesanal en São Paulo 2.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Market stalls on a city street",
+ "score": 8.633,
+ "figure": "5.8%",
+ "company": "Mastercard",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "shopping mall",
+ "orgs": [
+  "Mastercard"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mastercard's chief economist says consumers are out shopping, and tech is a big spending category.",
+ "body": "Inflation has shoppers hunting for value. Retailers expect strong holiday spending through Black Friday and beyond, even with macroeconomic headwinds facing consumers.",
+ "supported": "c899468b2ebe",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNBC"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+  "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html"
+ ],
+ "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
+ "credit_file": "Mercado Artesanal en São Paulo 2.jpg",
+ "status": "web",
+ "published": "2026-11-29T09:42:02+00:00",
+ "story": ""
+}
