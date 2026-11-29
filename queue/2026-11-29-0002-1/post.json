@@ -1,0 +1,67 @@
+{
+ "id": "2026-11-29-0002-1",
+ "batch": "2026-11-29-0002",
+ "n": 1,
+ "created": "2026-11-29T00:02:46+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "instagram",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Magnitude 5.0 earthquake off Manhattan Beach shakes Los Angeles\n\nThe quake set off car alarms and shattered windows at the airport. The Los Angeles Fire Department said it was on an earthquake response footing, with crews from over 100 stations checking key infrastructure by land, air and sea.\n\nReported by The Japan Times; Le Monde in English.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
+  "https://www.lemonde.fr/en/environment/article/2026/11/28/earthquake-multiple-aftershocks-rattle-los-angeles_6790852_114.html"
+ ],
+ "headlines": [
+  "Magnitude 5.0 earthquake off Manhattan Beach shakes Los Angeles"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Office Building Off Old Street (215200145).jpeg",
+ "photo_kind": "scene",
+ "photo_alt": "An office block lit at dusk",
+ "score": 8.052,
+ "figure": "5.0",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Manhattan Beach Pier",
+ "orgs": [
+  "Los Angeles Fire Department",
+  "US Geological Survey"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The quake set off car alarms and shattered windows at the airport.",
+ "body": "The Los Angeles Fire Department said it was on an earthquake response footing, with crews from over 100 stations checking key infrastructure by land, air and sea.",
+ "supported": "f9c74c58e2f4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Le Monde in English"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
+  "https://www.lemonde.fr/en/environment/article/2026/11/28/earthquake-multiple-aftershocks-rattle-los-angeles_6790852_114.html"
+ ],
+ "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "status": "queued",
+ "publish_after": "2026-11-29T00:16:11+00:00",
+ "story": ""
+}
