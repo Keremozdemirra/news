@@ -1,13 +1,9 @@
 {
- "since": {
-  "silent-facebook": "2026-11-29T18:00:27+00:00"
- },
+ "since": {},
  "issue": 31,
  "reported": [
   "silent-facebook"
  ],
- "clear_since": null,
- "active": {
-  "silent-facebook": "Facebook has sent nothing for 9 hours (last at 29 Nov 10:00 UTC)."
- }
+ "clear_since": "2026-11-29T19:22:21+00:00",
+ "active": {}
 }
