@@ -1,0 +1,68 @@
+{
+ "id": "2026-11-29-1017-1",
+ "batch": "2026-11-29-1017",
+ "n": 1,
+ "created": "2026-11-29T10:17:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kristen Michal in 2024 (cropped).jpg",
+   "credit": "Photo: FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Estonia's Kristen Michal urges EU to ban Russian athletes from sports events\n\nEstonia's prime minister says he is optimistic the EU will bar Russians from competing under their national flag and symbols. Michal says the Kremlin uses sports events to legitimise its aggression. Russia has gradually returned to international sport while it keeps bombarding Ukraine. Russia has launched hybrid attacks across Europe in the same period.\n\nReported by The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics #kristenmichal\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
+ ],
+ "links": [
+  "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
+ ],
+ "headlines": [
+  "Estonia's Kristen Michal urges EU to ban Russian athletes from sports events"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Kristen Michal in 2024 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.455,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kristen Michal",
+ "person_role": "Estonian politician, prime minister of Estonia",
+ "image_query": "Olympic rings",
+ "orgs": [
+  "European Union"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Estonia's prime minister says he is optimistic the EU will bar Russians from competing under their national flag and symbols.",
+ "body": "Michal says the Kremlin uses sports events to legitimise its aggression. Russia has gradually returned to international sport while it keeps bombarding Ukraine. Russia has launched hybrid attacks across Europe in the same period.",
+ "supported": "88944750830e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
+ ],
+ "credit": "Photo: FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Kristen Michal in 2024 (cropped).jpg",
+ "status": "web",
+ "published": "2026-11-29T10:17:34+00:00",
+ "story": ""
+}
