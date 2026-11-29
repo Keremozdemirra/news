@@ -1,0 +1,66 @@
+{
+ "id": "2026-11-29-2112-1",
+ "batch": "2026-11-29-2112",
+ "n": 1,
+ "created": "2026-11-29T21:12:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Early Spain results put People's Party and Vox on track for coalition\n\nPrime Minister Pedro Sanchez called the snap general election, in which millions of people cast ballots. The People's Party is center-right, and Vox is far-right. The early count indicates a tight race.\n\nReported by Politico Europe; Al Jazeera.\n\nSend this to a colleague who covers People's Party.\n\n#politics #peoplesparty\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+  "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Early Spain results put People's Party and Vox on track for coalition"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Glass office tower seen from below, São Paulo.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A glass office tower seen from below",
+ "score": 9.037,
+ "figure": "",
+ "company": "People's Party",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ballot box",
+ "orgs": [
+  "People's Party",
+  "Vox"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Pedro Sanchez called the snap general election, in which millions of people cast ballots.",
+ "body": "The People's Party is center-right, and Vox is far-right. The early count indicates a tight race.",
+ "supported": "1dbb63ca2469",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "Al Jazeera"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss"
+ ],
+ "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
+ "credit_file": "Glass office tower seen from below, São Paulo.jpg",
+ "status": "web",
+ "published": "2026-11-29T21:12:46+00:00",
+ "story": ""
+}
