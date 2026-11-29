@@ -1,19 +1,16 @@
 {
  "since": {
   "silent-instagram": "2026-11-29T12:20:21+00:00",
-  "silent-telegram": "2026-11-29T13:00:25+00:00",
-  "silent-shorts": "2026-11-29T14:00:23+00:00"
+  "silent-telegram": "2026-11-29T13:00:25+00:00"
  },
  "issue": 31,
  "reported": [
   "silent-instagram",
-  "silent-shorts",
   "silent-telegram"
  ],
  "clear_since": null,
  "active": {
   "silent-instagram": "Instagram has sent nothing for 7 hours (last at 29 Nov 09:10 UTC).",
-  "silent-telegram": "Telegram has sent nothing for 6 hours (last at 29 Nov 09:20 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:50 UTC)."
+  "silent-telegram": "Telegram has sent nothing for 7 hours (last at 29 Nov 09:20 UTC)."
  }
 }

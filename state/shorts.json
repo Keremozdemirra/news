@@ -29,6 +29,24 @@
    "layout": "plain",
    "video_id": "2nr6QVuiF60",
    "url": "https://youtube.com/shorts/2nr6QVuiF60"
+  },
+  "brief-2026-11-29": {
+   "at": "2026-11-29T16:01:37+00:00",
+   "headline": "3 stories to know today: Sara Duterte to testify in her own impeachment trial this week",
+   "structure": "brief",
+   "layout": "plain",
+   "stories": [
+    "2026-11-29-1412-2",
+    "2026-11-29-1052-1",
+    "2026-11-29-1446-1"
+   ],
+   "story_headlines": [
+    "Sara Duterte to testify in her own impeachment trial this week",
+    "Pakistan's army sends troops to Saudi Arabia to bolster its defenses",
+    "Saudi-led coalition strikes Houthi sites in Yemen"
+   ],
+   "video_id": "XAj4QC6jmkc",
+   "url": "https://youtube.com/shorts/XAj4QC6jmkc"
   }
  },
  "build_date": "2026-11-28",
@@ -36,5 +54,5 @@
  "build_error": "brief-2026-11-28: empty band 20% of the frame deep",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
  "last_structure": "brief",
- "brief_day": "2026-11-28"
+ "brief_day": "2026-11-29"
 }
