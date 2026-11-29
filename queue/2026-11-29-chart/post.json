@@ -3,11 +3,19 @@
  "kind": "story",
  "created": "2026-11-29T15:20:54+00:00",
  "publish_after": "2026-11-29T15:20:54+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
   "Chart: Natural gas"
  ],
- "series": "henryhub"
+ "series": "henryhub",
+ "attempted": "2026-11-29T15:30:15+00:00",
+ "published": "2026-11-29T15:30:15+00:00",
+ "media_id": "18122303231056691",
+ "fb_story": {
+  "id": "1124759797221061",
+  "url": "https://www.facebook.com/1124759797221061",
+  "at": "2026-11-29T15:30:47+00:00"
+ }
 }
