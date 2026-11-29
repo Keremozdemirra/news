@@ -69,5 +69,13 @@
  "credit_file": "Falcon 9 B1046 and two unidentified boosters in the SpaceX Rocket Assembly Building at Kennedy Space Center LC-39A, October 2019.jpg",
  "status": "web",
  "published": "2026-11-29T00:36:53+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3g2g7bnc52w",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3g2g7bnc52w",
+   "at": "2026-11-29T01:20:13+00:00",
+   "format": "link"
+  }
+ }
 }
