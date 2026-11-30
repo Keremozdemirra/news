@@ -220,6 +220,11 @@ class Pages(unittest.TestCase):
         self.assertEqual(diff.page_text("<html><body><p>Subscribe to read this story in full today.</p></body></html>"), "")
 
     def test_gather_takes_one_page_per_outlet_and_skips_aggregators_and_closed_pages(self):
+        # outlets keeps its domain map for the process; one built by an earlier test inside a temporary desk has no
+        # ESPN, and the feed key then read "espn.com" (failed in the full run only, 2026-11-30)
+        from unittest import mock
+        from aidaily import outlets
+        self.enterContext(mock.patch.object(outlets, "_MAP", None))
         pages = {"https://www.cbssports.com/a": self.PAGE, "https://www.espn.com/b": None,
                  "https://news.google.com/x": self.PAGE, "https://www.cbssports.com/c": self.PAGE}
 

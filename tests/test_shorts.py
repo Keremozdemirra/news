@@ -345,3 +345,13 @@ class Windows(unittest.TestCase):
                          "India finds second unsafe Bisleri water sample")
         self.assertEqual(SH.title(post(headlines=["Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli strike"])),
                          "Hamas says Izzeldeen al-Hayya survived")  # 50 characters since E126; no dangling "Israeli"
+
+
+class OutletsLine(unittest.TestCase):
+    def test_more_than_four_names_say_how_many_more(self):
+        # ZbncuosURdw (2026-11-30): the meta line said 6 newsrooms, the source card and description named 4
+        six = {"sources": ["Al Jazeera", "The Verge", "CNBC", "Bloomberg", "Reuters", "WSJ"]}
+        self.assertEqual(SH.outlets_line(six), "Al Jazeera, The Verge, CNBC, Bloomberg and 2 more")
+        self.assertEqual(SH.outlets_line({"sources": ["A", "B", "C", "D"]}), "A, B, C and D")
+        self.assertEqual(SH.outlets_line({"sources": ["A"]}), "A")
+        self.assertEqual(SH.outlets_line({}), "")

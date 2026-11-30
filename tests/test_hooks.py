@@ -47,6 +47,30 @@ class Covers(unittest.TestCase):
         self.assertEqual(CO.chips({"headline": "Hackers breach Air Force cloud", "company": "Air Force", "topic": "Tech"}),
                          ["Air Force", "Tech", "Cybersecurity"])
 
+    def test_cover_credit_reads_as_on_every_other_frame(self):
+        # ZbncuosURdw (2026-11-30): frame 0 had the bare credit, every card after it the archive label and "Edited"
+        self.assertEqual(CO.credit_line("Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons"),
+                         "Archive photo, not from this event. Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited")
+        self.assertEqual(CO.credit_line("Photo: X, CC BY 4.0, via Wikimedia Commons. Edited"),
+                         "Archive photo, not from this event. Photo: X, CC BY 4.0, via Wikimedia Commons. Edited")
+        self.assertEqual(CO.credit_line("Photo: NASA, public domain"), "Archive photo, not from this event. Photo: NASA, public domain")
+        self.assertEqual(CO.credit_line(""), "")
+
+    def test_a_long_credit_cover_passes_the_gate(self):
+        if not HAVE:
+            self.skipTest("needs ffmpeg and Chrome")
+        import tempfile
+        from aidaily import gate as G
+        s = {"headline": "Nvidia creates three compliance roles ahead of Huang's congressional hearings", "topic": "Business",
+             "company": "Nvidia"}
+        html = CO.cover(s, "Banned countries face tighter Nvidia checks on its most advanced AI chips", "", kind="reel",
+                        credit=CO.credit_line("Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons"), key="Nvidia",
+                        series="The story")
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "c.png"
+            render.shoot(html, png, 1080, 1920)
+            self.assertEqual(G.check(html, "reel", png=png), [])
+
     @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
     def test_type_cover_and_today_card_pass_the_gate(self):
         # a typical hook and line; a very short line leaves an empty band and the gate refuses that cover (the Reel then
@@ -96,9 +120,9 @@ class CoverOrder(unittest.TestCase):
 
     def test_another_photo_of_the_subject_when_the_card_photo_is_a_stand_in(self):
         from pathlib import Path
-        html, kind = self.make(found=(Path("/tmp/b.jpg"), "Photo: someone, CC BY 4.0"))
+        html, kind = self.make(found=(Path("/tmp/b.jpg"), "Photo: someone, CC BY 4.0", "Someone.jpg", "person"))
         self.assertEqual(kind, "photo-claim")
-        self.assertIn("CC BY 4.0", html)
+        self.assertIn("Archive photo, not from this event. Photo: someone, CC BY 4.0. Edited", html)
 
     def test_frame_0_is_never_a_number_or_type_card(self):
         # 2026-11-30: every video's first frame is a licensed photo; with none there is no cover

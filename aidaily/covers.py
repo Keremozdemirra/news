@@ -186,6 +186,18 @@ LAST_KIND = [""]  # the kind of the last cover made (photo, number, type), recor
 COVER_SECONDS = 1.3  # the cover holds the first 1.3 s, opaque over the running video, then fades to it
 
 
+def credit_line(credit, kind="", topic=""):
+    """The credit as every other frame of the video sets it: the archive label first (Commons holds no picture of
+    today's event) and "Edited" after a CC BY licence, since the cover crops the photo. The first Short with a claim
+    cover (ZbncuosURdw, 2026-11-30) carried the bare credit on frame 0 and the full one on every card after it."""
+    from . import entities as E
+    if not credit:
+        return ""
+    if re.search(r"\bCC BY\b", credit) and not credit.rstrip(".").endswith("Edited"):
+        credit = credit.rstrip(".") + ". Edited"
+    return f"{E.archive_label(kind, topic)} {credit}"
+
+
 def cover_photo(post, story=None, fetch=True):
     """(path, credit) of a licensed photo of the story's own subject for a cover whose card photo is a stand-in, or
     None. Kerem, 2026-11-28: "with images as much as possible". Tried in order: the named person, the company the
@@ -266,14 +278,17 @@ def make_cover(post, story, photo_path=None, ask=None, fetch=True, variant="A", 
     if photo_path and CV.photo_fits(story):
         fx, fy, _, _ = CV.reel_focus(story)
         photo, credit, focus = Path(photo_path).resolve().as_uri(), E.clean_credit((story.get("_assets") or {}).get("credit", "")), (fx, fy)
+        photo_kind = (story.get("_assets") or {}).get("kind", "")
     else:
         got = cover_photo(post, story, fetch=fetch)
         if not got:
             print("cover: no licensed photo for frame 0; no cover")
             return None
         photo, credit = got[0].resolve().as_uri(), got[1]
+        photo_kind = got[3]
     kind = f"photo-{template}"
-    html = cover(story, hook, line, photo, credit, "reel", focus, when=when, key=key, series=series)
+    html = cover(story, hook, line, photo, credit_line(credit, photo_kind, story.get("topic", "")), "reel", focus,
+                 when=when, key=key, series=series)
     with tempfile.TemporaryDirectory() as tmp:
         png = Path(tmp) / "cover.png"
         R.shoot(html, png, W, H)

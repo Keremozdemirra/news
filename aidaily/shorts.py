@@ -75,9 +75,14 @@ def facts(post, count=2):
 
 
 def outlets_line(post):
-    names = [n for n in (post.get("sources") or []) if n][:4]
+    """Four names at most, and how many more: the card's meta line counts every newsroom ("Reported by 6 newsrooms"),
+    so a bare list of four read as a different count (ZbncuosURdw, 2026-11-30)."""
+    every = [n for n in (post.get("sources") or []) if n]
+    names, rest = every[:4], len(every) - 4
     if not names:
         return ""
+    if rest > 0:
+        return ", ".join(names) + f" and {rest} more"
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 
 
