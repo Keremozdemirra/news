@@ -21,6 +21,7 @@
     "Techmeme"
   ],
   "max_per_run": 20,
+  "europe_hour": 14,
   "spacing_minutes": 45,
   "ig_gap_minutes": 20,
   "slot_jitter_minutes": 10,
@@ -218,6 +219,7 @@
   "growth": {
     "games_post": true,
     "release_cards": true,
+    "europe_lane": false,
     "telegram_quiz": true,
     "telegram_quiz_hour": 13,
     "telegram_quiz_reveal_hour": 19,

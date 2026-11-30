@@ -414,6 +414,7 @@ DIMENSIONS = {
     "category": lambda p: (p.get("categories") or ["unknown"])[0],
     "format": fmt,
     "visual": visual,
+    "series": lambda p: "europe" if p.get("region") == "europe" else "other",  # E098: the Europe lane against the rest
     "tier": lambda p: "instagram" if p.get("status") == "published" else "web",
     "hour_utc": lambda p: f"{hour(p) // 3 * 3:02d}-{hour(p) // 3 * 3 + 3:02d}",
 }

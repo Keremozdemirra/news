@@ -63,6 +63,8 @@ TOPICS = {
     "Sport": "Football, Formula 1, the NBA and NFL, tennis, golf, cricket, boxing and the Olympics.",
 }
 SPORT = "Sport"
+EUROPE_PATH = "/europe/"
+EUROPE_DESC = "One European company or institution a day: the ECB, the Commission, German and European business."
 TOPIC_ORDER = list(TOPICS)  # the section bar and the footer
 NEWS_ORDER = [t for t in TOPIC_ORDER if t != SPORT]  # the business sections: the front page blocks come from these, Sport follows them
 
@@ -499,6 +501,8 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
             else f'<a class="word" href="{BASE}/" aria-label="boardread. front page">boardread.</a>')
     nl = desk.CONFIG.get("newsletter_url")
     foot_sections = "".join(f'<li><a href="{BASE}{topic_path(t)}">{t}</a></li>' for t in TOPIC_ORDER)
+    if desk.growth("europe_lane"):
+        foot_sections += f'<li><a href="{BASE}{EUROPE_PATH}">Europe</a></li>'
     follow_links = "".join(f'<li>{chan(a["name"], a["url"])}</li>' for a in accounts()) + f'<li><a class="chan" href="{BASE}/feed.xml" aria-label="RSS">{mark("rss")}<span class="t">RSS</span></a></li>'
     reader = reader or front  # a page that lists stories opens them in the reader layer
     if reader:
@@ -1638,6 +1642,11 @@ def build(out=desk.HERE / "_site"):
         rows = [p for p in shown if topic(p) == t]
         paged(out, topic_path(t), rows, t, TOPICS[t], pagehead(t, TOPICS[t]), t.lower(), aside(rows), sm,
               feed=(f"boardread. {t}", f"{topic_path(t)}feed.xml"), own=t)
+    from . import europe
+    eu = europe.rows(shown) if europe.enabled() else []
+    if europe.enabled():  # E098: the Europe lane's own page and feed, listed even when still short (a short list is noindex)
+        paged(out, EUROPE_PATH, eu, "Europe", EUROPE_DESC, pagehead("Europe", EUROPE_DESC), "europe", aside(eu), sm,
+              feed=("boardread. Europe", f"{EUROPE_PATH}feed.xml"))
     cos, counts = companies(news), desk_counts(shown)
     ppl = people(news, exclude=cos)
     for p in shown:
@@ -1719,6 +1728,8 @@ def build(out=desk.HERE / "_site"):
     from . import sitepages  # imports this module, so only once it is loaded
     sitepages.build(out, news, sm, cos, everything=shown, ppl=ppl)
     sitepages.feed_for(out, sport, "/sport/", "boardread. Sport", f"{SITE}/sport/")
+    if europe.enabled():
+        sitepages.feed_for(out, eu, EUROPE_PATH, "boardread. Europe", f"{SITE}{EUROPE_PATH}")
     (out / "sitemap.xml").write_text(urlset([(u, m) for u, m in sm if m is not None and worth_listing(out, u)]))
     (out / "news-sitemap.xml").write_text(news_sitemap(shown, datetime.now(timezone.utc)))
     from . import offline  # E052: an installable app with an offline front page

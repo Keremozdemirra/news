@@ -2879,6 +2879,8 @@ def topic_allowed(post, name):
     """Whether the post's topic is in the platform's lane (desk.json platform_topics; E082 Bluesky and E091 Telegram:
     business, economy and markets only, world and politics stay on the site). No list means every topic."""
     lane = (CONFIG.get("platform_topics") or {}).get(name)
+    if name == "telegram" and post.get("region") == "europe":  # E098: the Europe pick is carried whatever its section
+        return True
     return not lane or (post.get("topic") or "") in lane
 
 
@@ -2901,6 +2903,10 @@ def platform_skip(post, name):
     from . import platforms
     if not topic_allowed(post, name):
         return f"{post.get('topic') or 'no topic'} is outside {name}'s lane"
+    from . import europe
+    held = europe.hold(post, name)
+    if held:
+        return held
     if platform_room(name) == 0:
         return f"{name} is between its slots" if not slot_open(name) else f"{name} has had its {CONFIG['platform_daily_max'][name]} posts in the last 24 hours"
     other = story_sent_to(post, name)
@@ -3700,6 +3706,11 @@ def publish(client=None, dry=False):
     if dry and not paused():
         lead_report()
     if not dry and not paused():
+        try:
+            from . import europe
+            europe.decide()
+        except Exception as e:  # noqa: BLE001  the Europe pick never reaches publishing
+            print(f"europe pick crashed: {str(e)[:200]}")
         if lead_active(client):
             try:
                 lead_social()

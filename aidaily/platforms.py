@@ -318,7 +318,10 @@ def cross_links(here):
 
 
 def telegram_tag(post):
-    """The topic as one hashtag: Telegram's post search finds channel posts by hashtag."""
+    """The topic as one hashtag: Telegram's post search finds channel posts by hashtag. The Europe lane's pick (E098)
+    carries #europe in its place, so its reach is read apart from the section's."""
+    if post.get("region") == "europe":
+        return "#europe"
     return desk.CONFIG["topic_tags"].get(post.get("topic") or "", "")
 
 
