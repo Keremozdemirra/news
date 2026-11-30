@@ -1,0 +1,104 @@
+{
+ "id": "2026-11-30-2129-1",
+ "batch": "2026-11-30-2129",
+ "n": 1,
+ "created": "2026-11-30T21:29:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "LVMH names deputy Damien Bertrand CEO of Louis Vuitton\n\nBertrand was a deputy before the appointment. LVMH is reorganizing its biggest label more widely. Louis Vuitton has seen weaker demand from Chinese customers.\n\nReported by The Straits Times; Bloomberg.\n\nSend this to a colleague who covers LVMH.\n\n#business #lvmh\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/companies-markets/lvmh-replaces-ceo-at-its-biggest-brand-louis-vuitton"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo",
+  "https://www.straitstimes.com/business/companies-markets/lvmh-replaces-ceo-at-its-biggest-brand-louis-vuitton"
+ ],
+ "headlines": [
+  "LVMH names deputy Damien Bertrand CEO of Louis Vuitton"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.06,
+ "figure": "",
+ "company": "LVMH",
+ "ticker": null,
+ "person": "Damien Bertrand",
+ "person_role": "French executive, LVMH deputy, new Louis Vuitton CEO",
+ "image_query": "Louis Vuitton store",
+ "orgs": [
+  "LVMH",
+  "Louis Vuitton"
+ ],
+ "venue": "",
+ "logo_names": [
+  "LVMH",
+  "Louis Vuitton"
+ ],
+ "dek": "Bertrand was a deputy before the appointment.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "LVMH is reorganizing its biggest label more widely. Louis Vuitton has seen weaker demand from Chinese customers.",
+ "supported": "643bb4338c62",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-11-30T17:56:04+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-11-30T20:45:40+00:00"
+  ]
+ ],
+ "consequence": "Louis Vuitton's staff report to a new chief executive during a wider reorganization of the brand.",
+ "context": [],
+ "source_urls": [
+  "https://www.straitstimes.com/business/companies-markets/lvmh-replaces-ceo-at-its-biggest-brand-louis-vuitton",
+  "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "LVMH",
+   "file": "LVMH wordmark.svg",
+   "licence": "Public domain",
+   "creator": "LVMH",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LVMH_wordmark.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "Louis Vuitton",
+   "file": "Louis Vuitton logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

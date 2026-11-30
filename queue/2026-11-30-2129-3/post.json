@@ -1,0 +1,85 @@
+{
+ "id": "2026-11-30-2129-3",
+ "batch": "2026-11-30-2129",
+ "n": 3,
+ "created": "2026-11-30T21:29:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lebanon arrests ex-Syrian general al-Hassan, wanted over chemical attacks\n\nBassam al-Hassan · World\n\nLebanon says it acted on a French judicial request over the 2013 Ghouta chemical attacks. Al-Hassan fled Syria after the government of Bashar al-Assad collapsed. The BBC reported that he was a senior adviser to Assad and oversaw Syria's chemical weapons program.\n\nReported by The New York Times; Al Jazeera; BBC.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #bassamalhassan\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+ ],
+ "headlines": [
+  "Lebanon arrests ex-Syrian general al-Hassan, wanted over chemical attacks"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.931,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Bassam al-Hassan",
+ "person_role": "Syrian former general, adviser to Bashar al-Assad",
+ "image_query": "Beirut skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Lebanon says it acted on a French judicial request over the 2013 Ghouta chemical attacks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Al-Hassan fled Syria after the government of Bashar al-Assad collapsed. The BBC reported that he was a senior adviser to Assad and oversaw Syria's chemical weapons program.",
+ "supported": "6cf6de10c2bf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Al Jazeera",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-11-30T16:49:35+00:00"
+  ],
+  [
+   "BBC",
+   "2026-11-30T19:37:09+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-11-30T21:00:58+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+  "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

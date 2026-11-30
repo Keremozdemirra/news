@@ -1,0 +1,110 @@
+{
+ "id": "2026-11-30-2129-2",
+ "batch": "2026-11-30-2129",
+ "n": 2,
+ "created": "2026-11-30T21:29:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
+   "credit": "Photo: Annidafattiya, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Annidafattiya",
+    "licence": "CC BY 4.0",
+    "file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pertamina_Patra_Niaga_Refinery_Unit_Balikpapan_-_1.jpg",
+    "title": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iraq denies it is considering suspending its OPEC membership\n\nReuters reported, citing sources, that Iraq was weighing a suspension or exit after a clash with Saudi Arabia. Saudi Arabia is the bloc's de facto leader. Sources say the dispute concerns a review of capacity.\n\nReported by The National; CNBC; The Globe and Mail.\n\nSend this to a colleague who covers OPEC.\n\n#economy #opec\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.thenationalnews.com/business/energy/2026/11/30/iraq-considers-suspending-opec-membership/"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html",
+  "https://www.theglobeandmail.com/business/article-iraq-weighs-suspending-opec-membership-over-capacity-clash/",
+  "https://www.thenationalnews.com/business/energy/2026/11/30/iraq-considers-suspending-opec-membership/"
+ ],
+ "headlines": [
+  "Iraq denies it is considering suspending its OPEC membership"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
+ "photo_kind": "place",
+ "photo_alt": "An oil refinery with smoking stacks",
+ "score": 9.049,
+ "figure": "",
+ "company": "OPEC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "OPEC",
+  "OPEC+"
+ ],
+ "venue": "OPEC",
+ "logo_names": [],
+ "dek": "Reuters reported, citing sources, that Iraq was weighing a suspension or exit after a clash with Saudi Arabia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Saudi Arabia is the bloc's de facto leader. Sources say the dispute concerns a review of capacity.",
+ "supported": "b392840d0eaa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The National",
+  "CNBC",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-11-30T12:17:42+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-11-30T12:19:13+00:00"
+  ],
+  [
+   "The National",
+   "2026-11-30T14:34:22+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.thenationalnews.com/business/energy/2026/11/30/iraq-considers-suspending-opec-membership/",
+  "https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html",
+  "https://www.theglobeandmail.com/business/article-iraq-weighs-suspending-opec-membership-over-capacity-clash/"
+ ],
+ "credit": "Photo: Annidafattiya, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Annidafattiya",
+  "licence": "CC BY 4.0",
+  "file": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Pertamina_Patra_Niaga_Refinery_Unit_Balikpapan_-_1.jpg",
+  "title": "Pertamina Patra Niaga Refinery Unit Balikpapan - 1",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a rejection the dek and report do not state"
+ ]
+}
