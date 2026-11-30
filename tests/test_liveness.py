@@ -286,6 +286,12 @@ class InHealth(Base):
             got = status.problems(self.snap(ci={**red, "last_status": "in_progress"}, tick=self.wf(0)))
             self.assertEqual([k for k, _ in got], ["wf-ci"])
 
+    def test_a_red_dependency_audit_is_a_finding_until_a_green_one(self):
+        with mock.patch.object(status, "now", lambda: T):
+            red = self.wf(1, last_status="failure", last_run=ago(hours=100))
+            self.assertEqual([k for k, _ in status.problems(self.snap(audit=red, tick=self.wf(0)))], ["wf-audit"])
+            self.assertEqual(status.problems(self.snap(audit={**red, "failure_streak": 0}, tick=self.wf(0))), [])
+
     def test_only_mains_ci_runs_are_read(self):
         seen = []
         def call(method, path, *a, **k):

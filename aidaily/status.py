@@ -24,7 +24,7 @@ from pathlib import Path
 
 from . import desk, drift, github, liveness
 
-WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "ci", "webcheck")
+WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "ci", "webcheck", "audit")
 DESK_WORKFLOWS = ("daily", "publish", "engage", "weekly", "site", "crosspost")
 TRUNK_ONLY = ("ci",)
 HOLD_MINUTES = 20
@@ -268,6 +268,11 @@ def problems(snap, live_site=None):
     ci = snap["workflows"].get("ci")
     if ci and ci["failure_streak"] >= 1:  # the last completed run: a push being tested does not hide a red one
         out.append(("wf-ci", f"The tests fail on main ([latest run]({ci['last_url']})). The desk keeps running that code."))
+    # a pinned dependency with a published advisory: stays until an audit run is green (a new pin, or the advisory withdrawn)
+    au = snap["workflows"].get("audit")
+    if au and au["failure_streak"] >= 1:
+        out.append(("wf-audit", f"A pinned dependency has a known vulnerability ([audit run]({au['last_url']})): "
+                    "move the pin in requirements-*.txt or the workflow's npm line to a fixed version."))
     tick = snap["workflows"].get("tick")
     if tick is not None and not tick["active"]:
         out.append(("clock", "No tick run is queued or running, so nothing is scheduled. Start one: "

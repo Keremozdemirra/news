@@ -120,7 +120,8 @@ class Touch(unittest.TestCase):
 class ShareDate(unittest.TestCase):
     """The link preview carries the puzzle's number and date. Pillow draws it at build time and only there."""
     def test_pillow_is_pinned_for_the_build_and_imported_nowhere_else(self):
-        req = [l.strip() for l in (ROOT / "requirements-build.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
+        req = [l.strip().rstrip("\\").strip() for l in (ROOT / "requirements-build.txt").read_text().splitlines()
+               if l.strip() and not l.startswith("#") and not l.strip().startswith("--hash=")]
         self.assertEqual(len(req), 1)
         self.assertRegex(req[0], r"^Pillow==\d+\.\d+\.\d+$")
         self.assertIn("pip install --quiet -r requirements-build.txt", (ROOT / ".github" / "workflows" / "site.yml").read_text())

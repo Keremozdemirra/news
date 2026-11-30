@@ -25,7 +25,7 @@ jobs:
       - name: Tools the tests need
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
-          python3 -m pip install -q --user --break-system-packages -r requirements-build.txt playwright==1.65.2
+          python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
           google-chrome --version && node --version && ffmpeg -version | head -1
       - name: Tests
         run: python3 scripts/coverage.py run ${{ matrix.shard }} 3 coverage-${{ matrix.shard }}.json

@@ -73,6 +73,14 @@ jobs:
                 gh workflow run quality-eval.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) quality-eval.yml not started"
               fi
             fi
+            # once a week, Monday after 07:00 UTC: the dependency audit (audit.yml, one OSV query, no secrets)
+            if [ "$(date -u +%u)" = 1 ] && [ "$((10#$(date -u +%H)))" -ge 7 ] && [ $(( $(date +%s) / 300 % 12 )) = 1 ]; then
+              seen=$(gh run list --workflow audit.yml --limit 5 --json createdAt \
+                       --jq "[.[] | select(.createdAt >= \"$(date -u +%FT00:00:00Z)\")] | length" 2>/dev/null || echo 1)
+              if [ "$seen" = 0 ]; then
+                gh workflow run audit.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) audit.yml not started"
+              fi
+            fi
             # A GitHub outage fails every dispatch; quitting early only turned each outage into a red run (an e-mail)
             # every 100 minutes. The loop rides it out, and the run turns red once, at the end, if it never recovered.
             [ "$fails" -gt "$worst" ] && worst=$fails

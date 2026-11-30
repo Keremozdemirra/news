@@ -1,0 +1,22 @@
+name: audit
+# Weekly, started by the tick on Monday, and by hand: every pinned dependency (requirements-*.txt, the npm pins in the
+# workflows) against the OSV advisory database. Red when a pinned version is affected; the Desk health issue then names
+# it (status.py, wf-audit) until a later run is green. No secret, no write permission, nothing installed.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["requirements*.txt", ".github/workflows/*.yml", "scripts/audit.py"]
+permissions: {}  # none by default; each job states what it needs
+jobs:
+  osv:
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Known advisories
+        run: python3 scripts/audit.py
