@@ -102,8 +102,12 @@
   "lane": "Markets"
  },
  "lane": "Markets",
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-11-30T10:23:29+00:00",
  "story": "",
- "issue": 43
+ "issue": 43,
+ "attempted": "2026-11-30T10:30:52+00:00",
+ "published": "2026-11-30T10:32:10+00:00",
+ "media_id": "18112212179278406",
+ "permalink": "https://www.instagram.com/reel/DgXMj1phrbS/"
 }
