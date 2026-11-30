@@ -182,6 +182,17 @@ class SitePages(SiteMeta):
         self.assertNotIn("<script>", h)
 
 
+def build_fixture_into(dest):
+    """SiteMeta's two-article site, built with its patches into `dest` (for a subprocess with its own DESK_SITE_URL)."""
+    import shutil
+    t = SiteMeta("test_every_page_carries_preview_tags")
+    t.setUp()
+    try:
+        shutil.copytree(t.build(), dest, dirs_exist_ok=True)
+    finally:
+        t.doCleanups()
+
+
 class SiteAddress(unittest.TestCase):
     def test_site_url_alone_moves_the_whole_site_to_the_domain_root(self):
         import os
@@ -190,9 +201,13 @@ class SiteAddress(unittest.TestCase):
         import tempfile
         from pathlib import Path
         with tempfile.TemporaryDirectory() as d:
-            env = dict(os.environ, DESK_SITE_URL="https://boardread.news")
-            code = "from aidaily import site; print(repr(site.BASE), site.SITE); site.build(%r)" % d
-            r = subprocess.run([sys.executable, "-c", code], cwd=Path(__file__).resolve().parent.parent, env=env, capture_output=True, text=True)
+            # a fresh process, so the address is read from the environment at import as in production; it builds the
+            # same two-article fixture as SiteMeta (the real queue took 100 s and fetched the games' upstreams)
+            here = Path(__file__).resolve().parent
+            env = dict(os.environ, DESK_SITE_URL="https://boardread.news",
+                       PYTHONPATH=os.pathsep.join(filter(None, [str(here), os.environ.get("PYTHONPATH")])))
+            code = "from aidaily import site; print(repr(site.BASE), site.SITE); import test_site; test_site.build_fixture_into(%r)" % d
+            r = subprocess.run([sys.executable, "-c", code], cwd=here.parent, env=env, capture_output=True, text=True)
             self.assertEqual(r.returncode, 0, r.stderr)
             self.assertIn("'' https://boardread.news", r.stdout)
             h = (Path(d) / "index.html").read_text()

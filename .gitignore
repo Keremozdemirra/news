@@ -18,3 +18,4 @@ _site/
 tests/fixtures/full/
 *.full.json
 state/quality-eval-full.json
+tests/.durations.json

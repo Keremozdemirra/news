@@ -372,7 +372,7 @@ class Glossary(unittest.TestCase):
         self.assertIn("Legislative Yuan", text)
 
 
-class CompanyTag(unittest.TestCase):
+class CompanyTagInApply(unittest.TestCase):
     def tagged(self, title, headline, summary="", company="", orgs=()):
         s = story(title, summary or title)
         rows = [row(headline=headline, dek="", x_post="x", linkedin_post="", company=company, orgs=list(orgs))]

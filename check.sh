@@ -11,8 +11,9 @@ step() { printf '\n\033[1m== %s\033[0m\n' "$1"; }
 bad() { printf '  FAIL: %s\n' "$1"; fails=$((fails + 1)); }
 
 step "tests"
-if out=$(python3 -m unittest discover -s tests 2>&1); then
-  printf '  %s\n' "$(printf '%s' "$out" | tail -3 | head -1)"
+# every test module in parallel processes, the same tests discovery finds (scripts/run_tests.py)
+if out=$(python3 scripts/run_tests.py 2>&1); then
+  printf '  %s\n' "$(printf '%s' "$out" | tail -2 | tr '\n' ' ')"
 else
   printf '%s\n' "$out" | tail -30
   bad "suite red"

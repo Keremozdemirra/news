@@ -8,8 +8,14 @@ from pathlib import Path
 SCRIPT = Path(__file__).resolve().parent.parent / "scripts" / "commit.sh"
 
 
+# hermetic, as run_script() is: the developer's global git config (its hooks run a secret scan on every push) has no
+# place in pushes between temporary repositories, and made this module take minutes
+HERMETIC = {"GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"}
+
+
 def git(cwd, *args):
-    return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+    return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True,
+                          env={**os.environ, **HERMETIC}).stdout.strip()
 
 
 class CommitScript(unittest.TestCase):
@@ -19,7 +25,7 @@ class CommitScript(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
         self.remote = root / "remote.git"
-        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(self.remote)], check=True)
+        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(self.remote)], check=True, env={**os.environ, **HERMETIC})
         self.a, self.b = root / "a", root / "b"
         git(root, "clone", "-q", str(self.remote), str(self.a))
         git(self.a, "config", "user.name", "t")
@@ -40,7 +46,7 @@ class CommitScript(unittest.TestCase):
         self.tmp.cleanup()
 
     def run_script(self):
-        env = dict(os.environ, GIT_CONFIG_GLOBAL="/dev/null", GIT_CONFIG_SYSTEM="/dev/null", COMMIT_RETRY_PAUSE="0")
+        env = dict(os.environ, **HERMETIC, COMMIT_RETRY_PAUSE="0")
         return subprocess.run(["bash", str(SCRIPT), "desk: publish test"], cwd=self.a, env=env,
                               capture_output=True, text=True)
 
@@ -52,7 +58,7 @@ class CommitScript(unittest.TestCase):
 
     def remote_file(self, path):
         return subprocess.run(["git", "--git-dir", str(self.remote), "show", f"main:{path}"],
-                              capture_output=True, text=True).stdout
+                              capture_output=True, text=True, env={**os.environ, **HERMETIC}).stdout
 
     def test_conflict_in_queue_keeps_this_runs_version(self):
         self.other_pushes("queue/p1/post.json", '{"status": "failed", "n": 1}\n')

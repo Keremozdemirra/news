@@ -596,7 +596,7 @@ def _boxes(html, js):
     return json.loads(H.unescape(re.search(r"data-b=\"([^\"]*)\"", out).group(1)))
 
 
-class Formats(Tmp):
+class Listicles(Tmp):
     def test_listicles_are_dropped_and_boards_are_not_sources(self):
         rows = [story(1), story(2, headline="Read the pitch decks of 23 startups"), story(3)]
         rows[2][1]["outlets"] = ["HN Front Page", "Outlet 3"]
@@ -970,9 +970,12 @@ class Formats(Tmp):
         """Runs the scheduler at `when` for the named slots (all when none); returns {story id: html} of what it queued."""
         seen = {}
         slots = {k: v for k, v in desk.STORY_SLOTS.items() if not only or k in only}
+        # the visual gate renders each card in Chrome; its rules have their own tests (test_gate), and here the cards
+        # are never shot, so it passes unless a test patched it to say otherwise
+        gate = desk._gate if isinstance(desk._gate, mock.Mock) else mock.Mock(return_value=[])
         with mock.patch.object(desk, "now", return_value=when), mock.patch.object(desk, "STORY_SLOTS", slots), \
              mock.patch.object(desk.R, "shoot", side_effect=lambda html, png, w, h: seen.setdefault(Path(png).parent.name, html)), \
-             mock.patch.object(desk.R, "jpeg"), mock.patch.object(Path, "unlink"):
+             mock.patch.object(desk.R, "jpeg"), mock.patch.object(Path, "unlink"), mock.patch.object(desk, "_gate", gate):
             made = desk.scheduled_stories()
             again = desk.scheduled_stories()
         self.assertEqual(again, [], "a slot must run once")
