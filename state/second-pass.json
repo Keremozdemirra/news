@@ -23,6 +23,18 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T16:42:41+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T16:43:13+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -41,6 +53,30 @@
    "text": "Hassan Al Thawadi says Qatar is confident about its Olympic bid",
    "why": "Neither dek nor report states Qatar's confidence about the bid",
    "at": "2026-11-30T16:10:19+00:00"
+  },
+  {
+   "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
+   "headline": "Oil futures rise after OPEC+ delays 2027 output decisions",
+   "claim": "H",
+   "text": "Oil futures rise after OPEC+ delays 2027 output decisions",
+   "why": "Dek and report are empty; neither states the main claim.",
+   "at": "2026-11-30T16:42:41+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
+   "headline": "Britain's Burnham calls for global action on self-improving AI",
+   "claim": "H",
+   "text": "Britain's Burnham calls for global action on self-improving AI",
+   "why": "Neither dek nor report states Burnham calls for global action.",
+   "at": "2026-11-30T16:42:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/nov/30/frosinone-massimiliano-alvini-serie-a",
+   "headline": "Former shoe salesman Massimiliano Alvini coaches free-scoring Frosinone",
+   "claim": "H",
+   "text": "Former shoe salesman Massimiliano Alvini coaches free-scoring Frosinone",
+   "why": "Dek and report never mention Alvini or coaching Frosinone",
+   "at": "2026-11-30T16:43:13+00:00"
   }
  ]
 }
