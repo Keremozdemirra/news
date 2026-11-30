@@ -8,7 +8,15 @@
   {
    "file": "Official Portrait of Ursula von der Leyen.jpg",
    "credit": "Photo: Etienne Ansotte, © European Union, 2021, CC BY 4.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Etienne Ansotte, © European Union, 2021",
+    "licence": "CC BY 4.0",
+    "file": "Official Portrait of Ursula von der Leyen.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Ursula_von_der_Leyen.jpg",
+    "title": "Official Portrait of Ursula von der Leyen",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -68,5 +76,13 @@
  "credit_file": "Official Portrait of Ursula von der Leyen.jpg",
  "status": "web",
  "published": "2026-11-30T13:11:50+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Etienne Ansotte, © European Union, 2021",
+  "licence": "CC BY 4.0",
+  "file": "Official Portrait of Ursula von der Leyen.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Ursula_von_der_Leyen.jpg",
+  "title": "Official Portrait of Ursula von der Leyen",
+  "source": "wikimedia-commons"
+ }
 }

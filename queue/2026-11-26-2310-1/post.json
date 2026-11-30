@@ -44,5 +44,13 @@
  "published": "2026-11-26T23:10:11+00:00",
  "story": "",
  "photo_kind": "name",
- "photo_alt": ""
+ "photo_alt": "",
+ "photo_meta": {
+  "creator": "Jakub Hałun",
+  "licence": "CC BY 4.0",
+  "file": "Wall Street, Manhattan, New York City, 20231002 172333.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street%2C_Manhattan%2C_New_York_City%2C_20231002_172333.jpg",
+  "title": "Wall Street, Manhattan, New York City, 20231002 172333",
+  "source": "wikimedia-commons"
+ }
 }

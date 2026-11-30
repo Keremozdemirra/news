@@ -50,5 +50,13 @@
  "photo_kind": "scene",
  "photo_alt": "Lines of code on a computer monitor",
  "credit_file": "Code on computer monitor (Unsplash).jpg",
- "score_before": 8.413
+ "score_before": 8.413,
+ "photo_meta": {
+  "creator": "Markus Spiske markusspiske",
+  "licence": "CC0",
+  "file": "Code on computer monitor (Unsplash).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_%28Unsplash%29.jpg",
+  "title": "Code on computer monitor (Unsplash)",
+  "source": "wikimedia-commons"
+ }
 }

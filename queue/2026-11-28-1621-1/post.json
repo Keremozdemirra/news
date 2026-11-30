@@ -8,7 +8,15 @@
   {
    "file": "Twickenham Stadium 2010.jpg",
    "credit": "Photo: Ed Watts, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Ed Watts",
+    "licence": "CC BY 2.0",
+    "file": "Twickenham Stadium 2010.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Twickenham_Stadium_2010.jpg",
+    "title": "Twickenham Stadium 2010",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -70,5 +78,13 @@
  "story": "",
  "held": [
   "photo 'Twickenham Stadium 2010.jpg' does not name the company the story is about"
- ]
+ ],
+ "photo_meta": {
+  "creator": "Ed Watts",
+  "licence": "CC BY 2.0",
+  "file": "Twickenham Stadium 2010.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Twickenham_Stadium_2010.jpg",
+  "title": "Twickenham Stadium 2010",
+  "source": "wikimedia-commons"
+ }
 }

@@ -8,7 +8,15 @@
   {
    "file": "Allstate Insurance Building, Vero Beach (3142344359).jpg",
    "credit": "Photo: sylvar, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "sylvar",
+    "licence": "CC BY 2.0",
+    "file": "Allstate Insurance Building, Vero Beach (3142344359).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Allstate_Insurance_Building%2C_Vero_Beach_%283142344359%29.jpg",
+    "title": "Allstate Insurance Building, Vero Beach (3142344359)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [
@@ -80,5 +88,13 @@
  "held": [
   "visual gate: detail slide: text off the canvas: 'Follow @boardread'",
   "visual gate: detail slide: text off the canvas: 'boardread.news'"
- ]
+ ],
+ "photo_meta": {
+  "creator": "sylvar",
+  "licence": "CC BY 2.0",
+  "file": "Allstate Insurance Building, Vero Beach (3142344359).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Allstate_Insurance_Building%2C_Vero_Beach_%283142344359%29.jpg",
+  "title": "Allstate Insurance Building, Vero Beach (3142344359)",
+  "source": "wikimedia-commons"
+ }
 }

@@ -47,5 +47,13 @@
  "story": "",
  "held": [
   "the source line ran into the report"
- ]
+ ],
+ "photo_meta": {
+  "creator": "NOIRLab/NSF/AURA/T. Slovinský",
+  "licence": "CC BY 4.0",
+  "file": "NOIRLab HQ Conference Room (6V6A0258-CC).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Conference_Room_%286V6A0258-CC%29.jpg",
+  "title": "NOIRLab HQ Conference Room (6V6A0258-CC)",
+  "source": "wikimedia-commons"
+ }
 }

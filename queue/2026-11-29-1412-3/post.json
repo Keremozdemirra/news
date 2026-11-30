@@ -8,7 +8,15 @@
   {
    "file": "LOOM office seating.jpg",
    "credit": "Photo: Loominade, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Loominade",
+    "licence": "CC0",
+    "file": "LOOM office seating.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:LOOM_office_seating.jpg",
+    "title": "LOOM office seating",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -67,5 +75,13 @@
  "credit_file": "LOOM office seating.jpg",
  "status": "web",
  "published": "2026-11-29T14:12:32+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Loominade",
+  "licence": "CC0",
+  "file": "LOOM office seating.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:LOOM_office_seating.jpg",
+  "title": "LOOM office seating",
+  "source": "wikimedia-commons"
+ }
 }

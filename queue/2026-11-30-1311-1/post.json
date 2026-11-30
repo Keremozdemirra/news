@@ -8,7 +8,15 @@
   {
    "file": "Berlaymont building in Brussels.jpg",
    "credit": "Photo: almathias, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "almathias",
+    "licence": "CC0",
+    "file": "Berlaymont building in Brussels.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_Brussels.jpg",
+    "title": "Berlaymont building in Brussels",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -80,5 +88,13 @@
  "story": "",
  "held": [
   "headline claims a deal the dek and report do not state"
- ]
+ ],
+ "photo_meta": {
+  "creator": "almathias",
+  "licence": "CC0",
+  "file": "Berlaymont building in Brussels.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_Brussels.jpg",
+  "title": "Berlaymont building in Brussels",
+  "source": "wikimedia-commons"
+ }
 }

@@ -8,7 +8,15 @@
   {
    "file": "President Rodrigo Duterte portrait.jpg",
    "credit": "Photo: Government of the Philippines, Public domain, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Government of the Philippines",
+    "licence": "Public domain",
+    "file": "President Rodrigo Duterte portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait.jpg",
+    "title": "President Rodrigo Duterte portrait",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -91,5 +99,13 @@
  "story": "",
  "issue": 37,
  "published": "2026-11-30T02:28:07+00:00",
- "web_at": "2026-11-30T14:30:14+00:00"
+ "web_at": "2026-11-30T14:30:14+00:00",
+ "photo_meta": {
+  "creator": "Government of the Philippines",
+  "licence": "Public domain",
+  "file": "President Rodrigo Duterte portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait.jpg",
+  "title": "President Rodrigo Duterte portrait",
+  "source": "wikimedia-commons"
+ }
 }

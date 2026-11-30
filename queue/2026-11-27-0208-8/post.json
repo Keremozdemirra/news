@@ -51,5 +51,13 @@
  "held": [
   "report too thin (1 sentences, 6 words beyond the dek); rewritten, still report too thin (0 sentences, 0 words beyond the dek)"
  ],
- "held_from": "web"
+ "held_from": "web",
+ "photo_meta": {
+  "creator": "Dogad75",
+  "licence": "CC0",
+  "file": "Caspian Sea nefteplatforma.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_nefteplatforma.jpg",
+  "title": "Caspian Sea nefteplatforma",
+  "source": "wikimedia-commons"
+ }
 }

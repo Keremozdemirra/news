@@ -58,5 +58,13 @@
  "credit_file": "Putting green at the Royal Canberra Golf Club 4.JPG",
  "status": "web",
  "published": "2026-11-29T09:42:23+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Neuroxic",
+  "licence": "CC BY 4.0",
+  "file": "Putting green at the Royal Canberra Golf Club 4.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Putting_green_at_the_Royal_Canberra_Golf_Club_4.JPG",
+  "title": "Putting green at the Royal Canberra Golf Club 4",
+  "source": "wikimedia-commons"
+ }
 }

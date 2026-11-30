@@ -53,5 +53,13 @@
  "credit": "Photo: Official GDC, CC BY 2.0, via Wikimedia Commons",
  "status": "held",
  "story": "",
- "note": "wrong photo (fan / unrelated wall / museum textile); held by hand 2026-11-26"
+ "note": "wrong photo (fan / unrelated wall / museum textile); held by hand 2026-11-26",
+ "photo_meta": {
+  "creator": "Official GDC",
+  "licence": "CC BY 2.0",
+  "file": "Biggest Rockstar Games fan ever - Flickr - Sergey Galyonkin.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
+  "title": "Biggest Rockstar Games fan ever - Flickr - Sergey Galyonkin",
+  "source": "wikimedia-commons"
+ }
 }

@@ -8,7 +8,15 @@
   {
    "file": "Soccer goal low angle.jpg",
    "credit": "Photo: Jrcla2, Public domain, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Jrcla2",
+    "licence": "Public domain",
+    "file": "Soccer goal low angle.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goal_low_angle.jpg",
+    "title": "Soccer goal low angle",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -62,5 +70,13 @@
  "credit_file": "Soccer goal low angle.jpg",
  "status": "web",
  "published": "2026-11-30T02:28:27+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Jrcla2",
+  "licence": "Public domain",
+  "file": "Soccer goal low angle.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goal_low_angle.jpg",
+  "title": "Soccer goal low angle",
+  "source": "wikimedia-commons"
+ }
 }

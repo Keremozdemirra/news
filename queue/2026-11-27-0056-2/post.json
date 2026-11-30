@@ -50,5 +50,13 @@
  "credit": "Photo: Jen Ross, CC BY 2.0, via Wikimedia Commons",
  "status": "web",
  "published": "2026-11-27T00:56:59+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Jen Ross",
+  "licence": "CC BY 2.0",
+  "file": "George Russell, Silverstone 2021 (51349521638) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:George_Russell%2C_Silverstone_2021_%2851349521638%29_%28cropped%29.jpg",
+  "title": "George Russell, Silverstone 2021 (51349521638) (cropped)",
+  "source": "wikimedia-commons"
+ }
 }

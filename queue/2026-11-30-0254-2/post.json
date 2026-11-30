@@ -8,7 +8,15 @@
   {
    "file": "AUS Melbourne, Central Business District, Skyline 001.jpg",
    "credit": "Photo: -wuppertaler, CC BY 4.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "-wuppertaler",
+    "licence": "CC BY 4.0",
+    "file": "AUS Melbourne, Central Business District, Skyline 001.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AUS_Melbourne%2C_Central_Business_District%2C_Skyline_001.jpg",
+    "title": "AUS Melbourne, Central Business District, Skyline 001",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -119,5 +127,13 @@
    "views": 1,
    "at": "2026-11-30T12:38:17+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "-wuppertaler",
+  "licence": "CC BY 4.0",
+  "file": "AUS Melbourne, Central Business District, Skyline 001.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:AUS_Melbourne%2C_Central_Business_District%2C_Skyline_001.jpg",
+  "title": "AUS Melbourne, Central Business District, Skyline 001",
+  "source": "wikimedia-commons"
  }
 }

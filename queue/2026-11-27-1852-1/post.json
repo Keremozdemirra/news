@@ -8,7 +8,15 @@
   {
    "file": "Katrin Radio Tower.jpg",
    "credit": "Photo: AVDLCZ, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "AVDLCZ",
+    "licence": "CC0",
+    "file": "Katrin Radio Tower.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
+    "title": "Katrin Radio Tower",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "tier": "instagram",
@@ -140,5 +148,13 @@
    "views": 2,
    "at": "2026-11-30T12:38:17+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "AVDLCZ",
+  "licence": "CC0",
+  "file": "Katrin Radio Tower.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
+  "title": "Katrin Radio Tower",
+  "source": "wikimedia-commons"
  }
 }

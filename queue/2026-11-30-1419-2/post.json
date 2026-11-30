@@ -8,7 +8,15 @@
   {
    "file": "Cash register (3537693467).jpg",
    "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Håkan Dahlström from Malmö, Sweden",
+    "licence": "CC BY 2.0",
+    "file": "Cash register (3537693467).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cash_register_%283537693467%29.jpg",
+    "title": "Cash register (3537693467)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -66,5 +74,13 @@
  "credit_file": "Cash register (3537693467).jpg",
  "status": "web",
  "published": "2026-11-30T14:19:52+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Håkan Dahlström from Malmö, Sweden",
+  "licence": "CC BY 2.0",
+  "file": "Cash register (3537693467).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cash_register_%283537693467%29.jpg",
+  "title": "Cash register (3537693467)",
+  "source": "wikimedia-commons"
+ }
 }

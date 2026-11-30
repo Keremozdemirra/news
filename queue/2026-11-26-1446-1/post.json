@@ -55,5 +55,13 @@
  "media_id": "18031505621872113",
  "permalink": "https://www.instagram.com/p/DgNW0t8ja1G/",
  "deleted": "2026-11-26T15:06:27+00:00",
- "note": "deleted by hand on Instagram (Meta API cannot delete); mislabelled Culture"
+ "note": "deleted by hand on Instagram (Meta API cannot delete); mislabelled Culture",
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen Huang Stanford 2026-04-30 010 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg",
+  "title": "Jensen Huang Stanford 2026-04-30 010 (cropped)",
+  "source": "wikimedia-commons"
+ }
 }

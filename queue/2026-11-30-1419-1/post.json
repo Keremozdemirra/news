@@ -8,7 +8,15 @@
   {
    "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
    "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad_Telangana.jpg",
+    "title": "Google Head Office Kondapur Hyderabad Telangana",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -71,5 +79,13 @@
  "credit_file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
  "status": "web",
  "published": "2026-11-30T14:19:48+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad_Telangana.jpg",
+  "title": "Google Head Office Kondapur Hyderabad Telangana",
+  "source": "wikimedia-commons"
+ }
 }

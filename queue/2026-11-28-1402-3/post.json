@@ -8,12 +8,28 @@
   {
    "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
    "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
-   "name": "Google"
+   "name": "Google",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad_Telangana.jpg",
+    "title": "Google Head Office Kondapur Hyderabad Telangana",
+    "source": "wikimedia-commons"
+   }
   },
   {
    "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
    "credit": "Photo: SpaceX, CC0, via Wikimedia Commons",
-   "name": "SpaceX"
+   "name": "SpaceX",
+   "meta": {
+    "creator": "SpaceX",
+    "licence": "CC0",
+    "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg",
+    "title": "SpaceX Headquarters, Hawthorne, CA",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -149,5 +165,13 @@
    "replies": 0,
    "at": "2026-11-30T12:38:15+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "SpaceX",
+  "licence": "CC0",
+  "file": "SpaceX Headquarters, Hawthorne, CA.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg",
+  "title": "SpaceX Headquarters, Hawthorne, CA",
+  "source": "wikimedia-commons"
  }
 }

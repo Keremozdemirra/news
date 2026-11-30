@@ -51,5 +51,13 @@
  "tier": "web",
  "published": "2026-11-26T15:42:11+00:00",
  "score_before": 8.816,
- "web_at": "2026-11-27T03:50:09+00:00"
+ "web_at": "2026-11-27T03:50:09+00:00",
+ "photo_meta": {
+  "creator": "Packer1028",
+  "licence": "CC0",
+  "file": "Altria Building (8156028882).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Altria_Building_%288156028882%29.jpg",
+  "title": "Altria Building (8156028882)",
+  "source": "wikimedia-commons"
+ }
 }

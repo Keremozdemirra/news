@@ -90,5 +90,13 @@
    "shares": 0,
    "at": "2026-11-30T12:38:07+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
+  "licence": "Public domain",
+  "file": "North America from low orbiting satellite Suomi NPP.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
+  "title": "North America from low orbiting satellite Suomi NPP",
+  "source": "wikimedia-commons"
  }
 }

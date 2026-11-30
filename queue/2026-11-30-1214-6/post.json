@@ -8,7 +8,15 @@
   {
    "file": "Code on computer monitor (Unsplash).jpg",
    "credit": "Photo: Markus Spiske markusspiske, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Markus Spiske markusspiske",
+    "licence": "CC0",
+    "file": "Code on computer monitor (Unsplash).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_%28Unsplash%29.jpg",
+    "title": "Code on computer monitor (Unsplash)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -67,5 +75,13 @@
  "story": "",
  "held": [
   "headline number 138 is not in the dek or report"
- ]
+ ],
+ "photo_meta": {
+  "creator": "Markus Spiske markusspiske",
+  "licence": "CC0",
+  "file": "Code on computer monitor (Unsplash).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_%28Unsplash%29.jpg",
+  "title": "Code on computer monitor (Unsplash)",
+  "source": "wikimedia-commons"
+ }
 }

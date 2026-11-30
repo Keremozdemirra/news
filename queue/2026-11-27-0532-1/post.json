@@ -48,5 +48,13 @@
  "credit_file": "Official portrait of Yoshihiro Seki 2026.jpg",
  "status": "web",
  "published": "2026-11-27T05:32:24+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "文部科学省",
+  "licence": "CC BY 4.0",
+  "file": "Official portrait of Yoshihiro Seki 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Yoshihiro_Seki_2026.jpg",
+  "title": "Official portrait of Yoshihiro Seki 2026",
+  "source": "wikimedia-commons"
+ }
 }

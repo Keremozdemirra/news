@@ -8,7 +8,15 @@
   {
    "file": "UK Polling Booth 2011.JPG",
    "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Microchip08",
+    "licence": "CC0",
+    "file": "UK Polling Booth 2011.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
+    "title": "UK Polling Booth 2011",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -66,5 +74,13 @@
  "credit_file": "UK Polling Booth 2011.JPG",
  "status": "web",
  "published": "2026-11-29T11:27:07+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Microchip08",
+  "licence": "CC0",
+  "file": "UK Polling Booth 2011.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
+  "title": "UK Polling Booth 2011",
+  "source": "wikimedia-commons"
+ }
 }

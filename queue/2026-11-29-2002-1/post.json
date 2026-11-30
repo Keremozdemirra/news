@@ -67,5 +67,13 @@
  "held": [
   "photo file names Emirates, which the story does not name",
   "photo 'Emirates Stadium 3.jpg' does not name the company the story is about"
- ]
+ ],
+ "photo_meta": {
+  "creator": "Photo2023",
+  "licence": "CC0",
+  "file": "Emirates Stadium 3.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_3.jpg",
+  "title": "Emirates Stadium 3",
+  "source": "wikimedia-commons"
+ }
 }

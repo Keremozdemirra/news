@@ -47,5 +47,13 @@
  "story": "",
  "held": [
   "the source line ran into the report"
- ]
+ ],
+ "photo_meta": {
+  "creator": "AhmadArdity",
+  "licence": "CC0",
+  "file": "Stockmarket.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Stockmarket.jpg",
+  "title": "Stockmarket",
+  "source": "wikimedia-commons"
+ }
 }

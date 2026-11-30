@@ -48,5 +48,13 @@
  "credit_file": "Micro-chips wafer.jpg",
  "status": "web",
  "published": "2026-11-27T03:17:18+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Syced",
+  "licence": "CC0",
+  "file": "Micro-chips wafer.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Micro-chips_wafer.jpg",
+  "title": "Micro-chips wafer",
+  "source": "wikimedia-commons"
+ }
 }

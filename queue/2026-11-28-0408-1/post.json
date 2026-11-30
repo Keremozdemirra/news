@@ -8,7 +8,15 @@
   {
    "file": "SoFi Stadium.jpg",
    "credit": "Photo: Thank You (21 Millions+) views, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Thank You (21 Millions+) views",
+    "licence": "CC BY 2.0",
+    "file": "SoFi Stadium.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium.jpg",
+    "title": "SoFi Stadium",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -64,5 +72,13 @@
  "credit_file": "SoFi Stadium.jpg",
  "status": "web",
  "published": "2026-11-28T04:08:09+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Thank You (21 Millions+) views",
+  "licence": "CC BY 2.0",
+  "file": "SoFi Stadium.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium.jpg",
+  "title": "SoFi Stadium",
+  "source": "wikimedia-commons"
+ }
 }

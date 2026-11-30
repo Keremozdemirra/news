@@ -60,5 +60,13 @@
  "story": "",
  "held": [
   "photo file names Emirates, which the story does not name"
- ]
+ ],
+ "photo_meta": {
+  "creator": "Photo2023",
+  "licence": "CC0",
+  "file": "Emirates Stadium 2016 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016_2.jpg",
+  "title": "Emirates Stadium 2016 2",
+  "source": "wikimedia-commons"
+ }
 }

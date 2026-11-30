@@ -8,7 +8,15 @@
   {
    "file": "US Dollar banknotes I.jpg",
    "credit": "Photo: Milad Mosapoor, Public domain, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Milad Mosapoor",
+    "licence": "Public domain",
+    "file": "US Dollar banknotes I.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg",
+    "title": "US Dollar banknotes I",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -71,5 +79,13 @@
  "credit_file": "US Dollar banknotes I.jpg",
  "status": "web",
  "published": "2026-11-30T12:44:45+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Milad Mosapoor",
+  "licence": "Public domain",
+  "file": "US Dollar banknotes I.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg",
+  "title": "US Dollar banknotes I",
+  "source": "wikimedia-commons"
+ }
 }

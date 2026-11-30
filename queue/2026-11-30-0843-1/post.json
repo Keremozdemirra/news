@@ -67,5 +67,13 @@
  "credit_file": "Alley of flags UNO Geneva.jpg",
  "status": "web",
  "published": "2026-11-30T08:43:35+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Tinux",
+  "licence": "CC0",
+  "file": "Alley of flags UNO Geneva.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Alley_of_flags_UNO_Geneva.jpg",
+  "title": "Alley of flags UNO Geneva",
+  "source": "wikimedia-commons"
+ }
 }

@@ -47,5 +47,13 @@
  "tier": "web",
  "published": "2026-11-26T15:42:15+00:00",
  "score_before": 8.658,
- "web_at": "2026-11-27T03:50:10+00:00"
+ "web_at": "2026-11-27T03:50:10+00:00",
+ "photo_meta": {
+  "creator": "US Congress (Official Photo)",
+  "licence": "Public domain",
+  "file": "Kathy Hochul, November 2017.jpeg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul%2C_November_2017.jpeg",
+  "title": "Kathy Hochul, November 2017",
+  "source": "wikimedia-commons"
+ }
 }

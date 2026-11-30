@@ -63,5 +63,13 @@
  "credit_file": "The Olympic Rings in Tokyo 04.jpg",
  "status": "web",
  "published": "2026-11-28T05:17:09+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "RuinDig/Yuki Uchida",
+  "licence": "CC BY 4.0",
+  "file": "The Olympic Rings in Tokyo 04.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_Olympic_Rings_in_Tokyo_04.jpg",
+  "title": "The Olympic Rings in Tokyo 04",
+  "source": "wikimedia-commons"
+ }
 }

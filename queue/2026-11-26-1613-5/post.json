@@ -46,5 +46,13 @@
  "tier": "web",
  "published": "2026-11-26T16:13:49+00:00",
  "score_before": 8.773,
- "web_at": "2026-11-27T04:30:14+00:00"
+ "web_at": "2026-11-27T04:30:14+00:00",
+ "photo_meta": {
+  "creator": "Milad Mosapoor",
+  "licence": "Public domain",
+  "file": "US Dollar banknotes I.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg",
+  "title": "US Dollar banknotes I",
+  "source": "wikimedia-commons"
+ }
 }

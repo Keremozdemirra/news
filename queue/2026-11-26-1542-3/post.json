@@ -45,5 +45,13 @@
  "credit_file": "Burnaby Refinery.jpg",
  "tier": "web",
  "published": "2026-11-26T15:42:09+00:00",
- "web_at": "2026-11-27T03:50:09+00:00"
+ "web_at": "2026-11-27T03:50:09+00:00",
+ "photo_meta": {
+  "creator": "Robert Stupka",
+  "licence": "CC BY 2.0",
+  "file": "Burnaby Refinery.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Burnaby_Refinery.jpg",
+  "title": "Burnaby Refinery",
+  "source": "wikimedia-commons"
+ }
 }

@@ -44,5 +44,13 @@
  "credit": "Photo: Rajiv Bhuttan, CC BY 2.0, via Wikimedia Commons",
  "status": "web",
  "published": "2026-11-27T00:56:57+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Rajiv Bhuttan",
+  "licence": "CC BY 2.0",
+  "file": "Adelaide Oval (23183793744).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Adelaide_Oval_%2823183793744%29.jpg",
+  "title": "Adelaide Oval (23183793744)",
+  "source": "wikimedia-commons"
+ }
 }

@@ -67,5 +67,13 @@
  "held": [
   "report opens leaning on a sentence that is not there; rewritten, still report too thin (0 sentences, 0 words beyond the dek)"
  ],
- "held_from": "web"
+ "held_from": "web",
+ "photo_meta": {
+  "creator": "Quintin Soloviev",
+  "licence": "CC BY 4.0",
+  "file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg",
+  "title": "Cranes at the Port of Halifax (Nova Scotia)",
+  "source": "wikimedia-commons"
+ }
 }

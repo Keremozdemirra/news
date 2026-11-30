@@ -8,7 +8,15 @@
   {
    "file": "Chris Van Hollen official portrait 115th Congress.jpg",
    "credit": "Photo: U.S. Senate Photographic Studio, Public domain, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "U.S. Senate Photographic Studio",
+    "licence": "Public domain",
+    "file": "Chris Van Hollen official portrait 115th Congress.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chris_Van_Hollen_official_portrait_115th_Congress.jpg",
+    "title": "Chris Van Hollen official portrait 115th Congress",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -133,5 +141,13 @@
    "views": 1,
    "at": "2026-11-30T12:38:17+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "U.S. Senate Photographic Studio",
+  "licence": "Public domain",
+  "file": "Chris Van Hollen official portrait 115th Congress.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Chris_Van_Hollen_official_portrait_115th_Congress.jpg",
+  "title": "Chris Van Hollen official portrait 115th Congress",
+  "source": "wikimedia-commons"
  }
 }

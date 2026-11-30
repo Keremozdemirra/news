@@ -58,5 +58,13 @@
  "credit_file": "Football (6869489634).jpg",
  "status": "web",
  "published": "2026-11-28T03:32:48+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "James Boyes from UK",
+  "licence": "CC BY 2.0",
+  "file": "Football (6869489634).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Football_%286869489634%29.jpg",
+  "title": "Football (6869489634)",
+  "source": "wikimedia-commons"
+ }
 }

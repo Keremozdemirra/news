@@ -8,7 +8,15 @@
   {
    "file": "Portman Road aerial.jpg",
    "credit": "Photo: John Fielding from Norwich, UK, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "John Fielding from Norwich, UK",
+    "licence": "CC BY 2.0",
+    "file": "Portman Road aerial.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Portman_Road_aerial.jpg",
+    "title": "Portman Road aerial",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -67,5 +75,13 @@
  "story": "",
  "held": [
   "photo 'Portman Road aerial.jpg' does not name the company the story is about"
- ]
+ ],
+ "photo_meta": {
+  "creator": "John Fielding from Norwich, UK",
+  "licence": "CC BY 2.0",
+  "file": "Portman Road aerial.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Portman_Road_aerial.jpg",
+  "title": "Portman Road aerial",
+  "source": "wikimedia-commons"
+ }
 }

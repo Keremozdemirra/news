@@ -54,5 +54,13 @@
  "held": [
   "report too thin (1 sentences, 9 words beyond the dek); rewritten, still report too thin (0 sentences, 0 words beyond the dek)"
  ],
- "held_from": "web"
+ "held_from": "web",
+ "photo_meta": {
+  "creator": "Wilfredor",
+  "licence": "CC0",
+  "file": "Glass office tower seen from below, São Paulo.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
+  "title": "Glass office tower seen from below, São Paulo",
+  "source": "wikimedia-commons"
+ }
 }

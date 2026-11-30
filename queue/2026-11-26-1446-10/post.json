@@ -42,5 +42,13 @@
  "credit": "Photo: Leonhard Lenz, CC0, via Wikimedia Commons",
  "issue": 2,
  "story": "story.jpg",
- "error": "POST 17841480765165673/media_publish: HTTP 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think that we've made a mistake.\",\"error_user_title\":\"Action is blocked\",\"fbtrace_id\":\"AFzLhugA_ox2QTxuLgqGzrK\"}}"
+ "error": "POST 17841480765165673/media_publish: HTTP 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think that we've made a mistake.\",\"error_user_title\":\"Action is blocked\",\"fbtrace_id\":\"AFzLhugA_ox2QTxuLgqGzrK\"}}",
+ "photo_meta": {
+  "creator": "Leonhard Lenz",
+  "licence": "CC0",
+  "file": "Zurich International Airport e-Passport control gates.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Zurich_International_Airport_e-Passport_control_gates.jpg",
+  "title": "Zurich International Airport e-Passport control gates",
+  "source": "wikimedia-commons"
+ }
 }

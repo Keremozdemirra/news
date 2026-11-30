@@ -8,7 +8,15 @@
   {
    "file": "Two iPhones (1091302).jpg",
    "credit": "Photo: Dariusz Sankowski, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Dariusz Sankowski",
+    "licence": "CC0",
+    "file": "Two iPhones (1091302).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Two_iPhones_%281091302%29.jpg",
+    "title": "Two iPhones (1091302)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -74,5 +82,13 @@
  "credit_file": "Two iPhones (1091302).jpg",
  "status": "web",
  "published": "2026-11-30T14:19:57+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Dariusz Sankowski",
+  "licence": "CC0",
+  "file": "Two iPhones (1091302).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Two_iPhones_%281091302%29.jpg",
+  "title": "Two iPhones (1091302)",
+  "source": "wikimedia-commons"
+ }
 }

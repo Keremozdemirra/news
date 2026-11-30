@@ -63,5 +63,13 @@
  "credit_file": "Data center roof.jpg",
  "status": "web",
  "published": "2026-11-29T06:11:52+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Rsparks3",
+  "licence": "CC0",
+  "file": "Data center roof.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
+  "title": "Data center roof",
+  "source": "wikimedia-commons"
+ }
 }

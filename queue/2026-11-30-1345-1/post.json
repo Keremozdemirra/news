@@ -8,7 +8,15 @@
   {
    "file": "Alberto Núñez Feijóo 2025a (cropped).jpg",
    "credit": "Photo: Partido Popular PP, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Partido Popular PP",
+    "licence": "CC0",
+    "file": "Alberto Núñez Feijóo 2025a (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025a_%28cropped%29.jpg",
+    "title": "Alberto Núñez Feijóo 2025a (cropped)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -66,5 +74,13 @@
  "event_capped": true,
  "status": "web",
  "published": "2026-11-30T13:45:08+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Partido Popular PP",
+  "licence": "CC0",
+  "file": "Alberto Núñez Feijóo 2025a (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025a_%28cropped%29.jpg",
+  "title": "Alberto Núñez Feijóo 2025a (cropped)",
+  "source": "wikimedia-commons"
+ }
 }

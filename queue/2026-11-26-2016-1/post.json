@@ -49,5 +49,13 @@
  "story": "",
  "photo_kind": "scene",
  "photo_alt": "A server room with empty racks",
- "score_before": 8.425
+ "score_before": 8.425,
+ "photo_meta": {
+  "creator": "Carl Lender from Sunrise, USA",
+  "licence": "CC BY 2.0",
+  "file": "Datacenter Server Racks (22370909788).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_%2822370909788%29.jpg",
+  "title": "Datacenter Server Racks (22370909788)",
+  "source": "wikimedia-commons"
+ }
 }

@@ -8,7 +8,15 @@
   {
    "file": "Estadio Santiago Bernabéu 09.jpg",
    "credit": "Photo: Reservas de Coches, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Reservas de Coches",
+    "licence": "CC BY 2.0",
+    "file": "Estadio Santiago Bernabéu 09.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_09.jpg",
+    "title": "Estadio Santiago Bernabéu 09",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -67,5 +75,13 @@
  "credit_file": "Estadio Santiago Bernabéu 09.jpg",
  "status": "web",
  "published": "2026-11-29T02:51:57+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Reservas de Coches",
+  "licence": "CC BY 2.0",
+  "file": "Estadio Santiago Bernabéu 09.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_09.jpg",
+  "title": "Estadio Santiago Bernabéu 09",
+  "source": "wikimedia-commons"
+ }
 }

@@ -44,5 +44,13 @@
  "photo_alt": "Office towers in a financial district",
  "tier": "web",
  "published": "2026-11-26T15:42:13+00:00",
- "web_at": "2026-11-27T03:50:09+00:00"
+ "web_at": "2026-11-27T03:50:09+00:00",
+ "photo_meta": {
+  "creator": "Julian Lupyan",
+  "licence": "CC0",
+  "file": "Buildings in Financial District, Manhattan.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Buildings_in_Financial_District%2C_Manhattan.jpg",
+  "title": "Buildings in Financial District, Manhattan",
+  "source": "wikimedia-commons"
+ }
 }

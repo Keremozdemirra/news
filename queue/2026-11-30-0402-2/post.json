@@ -64,5 +64,13 @@
  "credit_file": "Bank of Japan Kobe Branch.jpg",
  "status": "web",
  "published": "2026-11-30T04:02:50+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Suikotei",
+  "licence": "CC BY 4.0",
+  "file": "Bank of Japan Kobe Branch.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kobe_Branch.jpg",
+  "title": "Bank of Japan Kobe Branch",
+  "source": "wikimedia-commons"
+ }
 }

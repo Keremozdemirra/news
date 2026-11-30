@@ -8,7 +8,15 @@
   {
    "file": "Kristen Michal in 2024 (cropped).jpg",
    "credit": "Photo: FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "FinnishGovernment",
+    "licence": "CC BY 2.0",
+    "file": "Kristen Michal in 2024 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kristen_Michal_in_2024_%28cropped%29.jpg",
+    "title": "Kristen Michal in 2024 (cropped)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -64,5 +72,13 @@
  "credit_file": "Kristen Michal in 2024 (cropped).jpg",
  "status": "web",
  "published": "2026-11-29T10:17:34+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "FinnishGovernment",
+  "licence": "CC BY 2.0",
+  "file": "Kristen Michal in 2024 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kristen_Michal_in_2024_%28cropped%29.jpg",
+  "title": "Kristen Michal in 2024 (cropped)",
+  "source": "wikimedia-commons"
+ }
 }

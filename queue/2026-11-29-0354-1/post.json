@@ -8,7 +8,15 @@
   {
    "file": "Al Shabani at the acquisition of Dangote Cement by ICD in 2014 (cropped).jpg",
    "credit": "Photo: Saba Dubai, CC BY 3.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Saba Dubai",
+    "licence": "CC BY 3.0",
+    "file": "Al Shabani at the acquisition of Dangote Cement by ICD in 2014 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Al_Shabani_at_the_acquisition_of_Dangote_Cement_by_ICD_in_2014_%28cropped%29.jpg",
+    "title": "Al Shabani at the acquisition of Dangote Cement by ICD in 2014 (cropped)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -102,5 +110,13 @@
    "replies": 0,
    "at": "2026-11-30T12:38:15+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "Saba Dubai",
+  "licence": "CC BY 3.0",
+  "file": "Al Shabani at the acquisition of Dangote Cement by ICD in 2014 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Al_Shabani_at_the_acquisition_of_Dangote_Cement_by_ICD_in_2014_%28cropped%29.jpg",
+  "title": "Al Shabani at the acquisition of Dangote Cement by ICD in 2014 (cropped)",
+  "source": "wikimedia-commons"
  }
 }

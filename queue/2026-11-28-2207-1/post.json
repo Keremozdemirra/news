@@ -8,7 +8,15 @@
   {
    "file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
    "credit": "Photo: National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum), CC BY 3.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum)",
+    "licence": "CC BY 3.0",
+    "file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Wan-an_Mayoral_Election_Advert_Flyer_%28cropped%29.jpg",
+    "title": "Chiang Wan-an Mayoral Election Advert Flyer (cropped)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -135,5 +143,13 @@
    "views": 1,
    "at": "2026-11-30T12:38:17+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "National Cultural Memory Bank 2.0 Online Curatorial Platform (National Taiwan History Museum)",
+  "licence": "CC BY 3.0",
+  "file": "Chiang Wan-an Mayoral Election Advert Flyer (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Wan-an_Mayoral_Election_Advert_Flyer_%28cropped%29.jpg",
+  "title": "Chiang Wan-an Mayoral Election Advert Flyer (cropped)",
+  "source": "wikimedia-commons"
  }
 }

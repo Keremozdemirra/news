@@ -8,7 +8,15 @@
   {
    "file": "Capital One Arena - Washington, D.C.jpg",
    "credit": "Photo: APK, CC BY 4.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "APK",
+    "licence": "CC BY 4.0",
+    "file": "Capital One Arena - Washington, D.C.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capital_One_Arena_-_Washington%2C_D.C.jpg",
+    "title": "Capital One Arena - Washington, D.C",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -64,5 +72,13 @@
  "credit_file": "Capital One Arena - Washington, D.C.jpg",
  "status": "web",
  "published": "2026-11-29T05:02:29+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "APK",
+  "licence": "CC BY 4.0",
+  "file": "Capital One Arena - Washington, D.C.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capital_One_Arena_-_Washington%2C_D.C.jpg",
+  "title": "Capital One Arena - Washington, D.C",
+  "source": "wikimedia-commons"
+ }
 }

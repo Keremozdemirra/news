@@ -49,5 +49,13 @@
  "tier": "web",
  "published": "2026-11-26T15:42:07+00:00",
  "score_before": 8.991,
- "web_at": "2026-11-27T03:50:09+00:00"
+ "web_at": "2026-11-27T03:50:09+00:00",
+ "photo_meta": {
+  "creator": "ringo134",
+  "licence": "CC BY 2.0",
+  "file": "El aeropuerto, a primera hora de la mañana del fin de semana, estaba abarrotado de gente que se apresuraba a llegar a sus destinos. El sol de invierno brillaba cálidamente sobre sus cabezas. ¿Adónde voy hoy - Flickr - ringo134.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:El_aeropuerto%2C_a_primera_hora_de_la_ma%C3%B1ana_del_fin_de_semana%2C_estaba_abarrotado_de_gente_que_se_apresuraba_a_llegar_a_sus_destinos._El_sol_de_invierno_brillaba_c%C3%A1lidamente_sobre_sus_cabezas._%C2%BFAd%C3%B3nde_voy_hoy_-_Flickr_-_ringo134.jpg",
+  "title": "El aeropuerto, a primera hora de la mañana del fin de semana, estaba abarrotado de gente que se apresuraba a llegar a sus destinos. El sol de invierno brillaba cálidamente sobre sus cabezas. ¿Adónde voy hoy - Flickr - ringo134",
+  "source": "wikimedia-commons"
+ }
 }

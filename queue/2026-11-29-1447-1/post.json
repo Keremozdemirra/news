@@ -61,5 +61,13 @@
  "story": "",
  "held": [
   "photo 'Liberty Stadium interior - 3.jpg' does not name the company the story is about"
- ]
+ ],
+ "photo_meta": {
+  "creator": "Christopher Elkins from Bristol, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Liberty Stadium interior - 3.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Liberty_Stadium_interior_-_3.jpg",
+  "title": "Liberty Stadium interior - 3",
+  "source": "wikimedia-commons"
+ }
 }

@@ -8,7 +8,15 @@
   {
    "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
    "credit": "Photo: Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Daiei Onoguchi",
+    "licence": "CC BY 4.0",
+    "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg",
+    "title": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -61,5 +69,13 @@
  "credit_file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
  "status": "web",
  "published": "2026-11-28T14:37:27+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Daiei Onoguchi",
+  "licence": "CC BY 4.0",
+  "file": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg",
+  "title": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped)",
+  "source": "wikimedia-commons"
+ }
 }

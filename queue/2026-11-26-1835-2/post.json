@@ -45,5 +45,13 @@
  "story": "",
  "photo_kind": "name",
  "photo_alt": "",
- "score_before": 8.038
+ "score_before": 8.038,
+ "photo_meta": {
+  "creator": "Fritzchens Fritz",
+  "licence": "CC0",
+  "file": "AMD Ryzen 5 2600 (39851733273).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_2600_%2839851733273%29.jpg",
+  "title": "AMD Ryzen 5 2600 (39851733273)",
+  "source": "wikimedia-commons"
+ }
 }

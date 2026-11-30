@@ -50,5 +50,13 @@
  "published": "2026-11-26T23:12:52+00:00",
  "story": "",
  "photo_kind": "person",
- "photo_alt": ""
+ "photo_alt": "",
+ "photo_meta": {
+  "creator": "The White House\n\nderivative work: Kacir",
+  "licence": "Public domain",
+  "file": "Jannik Sinner US Open 2025 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_US_Open_2025_%28cropped%29.jpg",
+  "title": "Jannik Sinner US Open 2025 (cropped)",
+  "source": "wikimedia-commons"
+ }
 }

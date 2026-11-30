@@ -8,7 +8,15 @@
   {
    "file": "Stade Jean Bouin Angers 2.JPG",
    "credit": "Photo: M. Mouchoir, Public domain, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "M. Mouchoir",
+    "licence": "Public domain",
+    "file": "Stade Jean Bouin Angers 2.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stade_Jean_Bouin_Angers_2.JPG",
+    "title": "Stade Jean Bouin Angers 2",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -68,5 +76,13 @@
  "story": "",
  "held": [
   "report opens leaning on a sentence that is not there: 'No player in those leagues had scored five in any game since 2018.'"
- ]
+ ],
+ "photo_meta": {
+  "creator": "M. Mouchoir",
+  "licence": "Public domain",
+  "file": "Stade Jean Bouin Angers 2.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Stade_Jean_Bouin_Angers_2.JPG",
+  "title": "Stade Jean Bouin Angers 2",
+  "source": "wikimedia-commons"
+ }
 }

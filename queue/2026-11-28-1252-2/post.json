@@ -61,5 +61,13 @@
  "credit_file": "Palais des Nations unies, à Genève.jpg",
  "status": "web",
  "published": "2026-11-28T12:52:30+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Groov3",
+  "licence": "CC0",
+  "file": "Palais des Nations unies, à Genève.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg",
+  "title": "Palais des Nations unies, à Genève",
+  "source": "wikimedia-commons"
+ }
 }

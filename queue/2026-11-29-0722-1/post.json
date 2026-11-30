@@ -58,5 +58,13 @@
  "credit_file": "Boxing ring, MGM Grand.jpg",
  "status": "web",
  "published": "2026-11-29T07:22:27+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Alan Kotok",
+  "licence": "CC BY 2.0",
+  "file": "Boxing ring, MGM Grand.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Boxing_ring%2C_MGM_Grand.jpg",
+  "title": "Boxing ring, MGM Grand",
+  "source": "wikimedia-commons"
+ }
 }

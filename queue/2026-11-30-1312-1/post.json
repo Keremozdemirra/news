@@ -65,5 +65,13 @@
  "story": "",
  "held": [
   "photo 'Old Trafford stadium - panoramio.jpg' does not name the company the story is about"
- ]
+ ],
+ "photo_meta": {
+  "creator": "Alexander Kachkaev",
+  "licence": "CC BY 3.0",
+  "file": "Old Trafford stadium - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Old_Trafford_stadium_-_panoramio.jpg",
+  "title": "Old Trafford stadium - panoramio",
+  "source": "wikimedia-commons"
+ }
 }

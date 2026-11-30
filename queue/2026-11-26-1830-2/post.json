@@ -43,5 +43,13 @@
  "credit": "Photo: Ana Las Heras, CC BY-SA 4.0, via Wikimedia Commons",
  "status": "held",
  "story": "",
- "note": "wrong photo (fan / unrelated wall / museum textile); held by hand 2026-11-26"
+ "note": "wrong photo (fan / unrelated wall / museum textile); held by hand 2026-11-26",
+ "photo_meta": {
+  "creator": "Ana Las Heras",
+  "licence": "CC BY-SA 4.0",
+  "file": "Data Center 3 (UNC).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Data_Center_3_%28UNC%29.jpg",
+  "title": "Data Center 3 (UNC)",
+  "source": "wikimedia-commons"
+ }
 }

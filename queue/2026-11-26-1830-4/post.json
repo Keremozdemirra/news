@@ -44,5 +44,13 @@
  "status": "web",
  "published": "2026-11-26T18:30:56+00:00",
  "story": "",
- "score_before": 8.081
+ "score_before": 8.081,
+ "photo_meta": {
+  "creator": "Shealeah Craighead",
+  "licence": "Public domain",
+  "file": "January 2025 Official Presidential Portrait of Donald J. Trump.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Presidential_Portrait_of_Donald_J._Trump.jpg",
+  "title": "January 2025 Official Presidential Portrait of Donald J. Trump",
+  "source": "wikimedia-commons"
+ }
 }

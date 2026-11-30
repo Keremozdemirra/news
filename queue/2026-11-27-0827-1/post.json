@@ -50,5 +50,13 @@
  "held": [
   "report too thin (0 sentences, 0 words beyond the dek); rewritten, still report too thin (0 sentences, 0 words beyond the dek)"
  ],
- "held_from": "web"
+ "held_from": "web",
+ "photo_meta": {
+  "creator": "Steve Jurvetson",
+  "licence": "CC BY 4.0",
+  "file": "GPU blade with glycol cooling (54685994424).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:GPU_blade_with_glycol_cooling_%2854685994424%29.jpg",
+  "title": "GPU blade with glycol cooling (54685994424)",
+  "source": "wikimedia-commons"
+ }
 }

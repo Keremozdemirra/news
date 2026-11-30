@@ -63,5 +63,13 @@
  "credit_file": "Tennis line markings (Unsplash).jpg",
  "status": "web",
  "published": "2026-11-28T17:32:09+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Erwan Hesry erwanhesry",
+  "licence": "CC0",
+  "file": "Tennis line markings (Unsplash).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tennis_line_markings_%28Unsplash%29.jpg",
+  "title": "Tennis line markings (Unsplash)",
+  "source": "wikimedia-commons"
+ }
 }

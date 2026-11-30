@@ -49,5 +49,13 @@
  "credit_file": "Bemmel-Centrum - view on the shopping street of the town.jpg",
  "status": "web",
  "published": "2026-11-27T10:42:06+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Industrees",
+  "licence": "CC0",
+  "file": "Bemmel-Centrum - view on the shopping street of the town.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bemmel-Centrum_-_view_on_the_shopping_street_of_the_town.jpg",
+  "title": "Bemmel-Centrum - view on the shopping street of the town",
+  "source": "wikimedia-commons"
+ }
 }

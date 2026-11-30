@@ -45,5 +45,13 @@
  "credit_file": "Container ship in Koper 2013.jpg",
  "status": "web",
  "published": "2026-11-27T05:32:24+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Martin Dörsch",
+  "licence": "CC0",
+  "file": "Container ship in Koper 2013.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Container_ship_in_Koper_2013.jpg",
+  "title": "Container ship in Koper 2013",
+  "source": "wikimedia-commons"
+ }
 }

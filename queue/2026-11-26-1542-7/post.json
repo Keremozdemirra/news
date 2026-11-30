@@ -49,5 +49,13 @@
  "tier": "web",
  "published": "2026-11-26T15:42:17+00:00",
  "score_before": 8.655,
- "web_at": "2026-11-27T03:50:10+00:00"
+ "web_at": "2026-11-27T03:50:10+00:00",
+ "photo_meta": {
+  "creator": "Quintin Soloviev",
+  "licence": "CC BY 4.0",
+  "file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg",
+  "title": "Cranes at the Port of Halifax (Nova Scotia)",
+  "source": "wikimedia-commons"
+ }
 }

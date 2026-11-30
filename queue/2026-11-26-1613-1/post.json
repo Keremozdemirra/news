@@ -72,5 +72,13 @@
  "held": [
   "dek is about another company (Anthropic); the report restates the headline"
  ],
- "held_from": "web"
+ "held_from": "web",
+ "photo_meta": {
+  "creator": "Shixart1985",
+  "licence": "CC BY 2.0",
+  "file": "Video game collection (7951179954).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Video_game_collection_%287951179954%29.jpg",
+  "title": "Video game collection (7951179954)",
+  "source": "wikimedia-commons"
+ }
 }

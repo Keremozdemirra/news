@@ -8,7 +8,15 @@
   {
    "file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
    "credit": "Photo: Pamsimhaho, CC BY 4.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Pamsimhaho",
+    "licence": "CC BY 4.0",
+    "file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Public_Right_of_Way_Sign%2C_West_Berksire%2C_England%2C_United_Kingdom.jpg",
+    "title": "Public Right of Way Sign, West Berksire, England, United Kingdom",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -65,5 +73,13 @@
  "credit_file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
  "status": "web",
  "published": "2026-11-29T14:12:56+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Pamsimhaho",
+  "licence": "CC BY 4.0",
+  "file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Public_Right_of_Way_Sign%2C_West_Berksire%2C_England%2C_United_Kingdom.jpg",
+  "title": "Public Right of Way Sign, West Berksire, England, United Kingdom",
+  "source": "wikimedia-commons"
+ }
 }

@@ -50,5 +50,13 @@
  "credit_file": "Palace of Westminster London 2023 01.jpg",
  "status": "web",
  "published": "2026-11-27T10:42:08+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Julian Herzog (Website)",
+  "licence": "CC BY 4.0",
+  "file": "Palace of Westminster London 2023 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg",
+  "title": "Palace of Westminster London 2023 01",
+  "source": "wikimedia-commons"
+ }
 }

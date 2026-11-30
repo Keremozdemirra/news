@@ -8,7 +8,15 @@
   {
    "file": "Inter&Co Stadium gridiron football configuration.jpg",
    "credit": "Photo: Keiteay, CC BY 4.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Keiteay",
+    "licence": "CC BY 4.0",
+    "file": "Inter&Co Stadium gridiron football configuration.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Inter%26Co_Stadium_gridiron_football_configuration.jpg",
+    "title": "Inter&Co Stadium gridiron football configuration",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -65,5 +73,13 @@
  "credit_file": "Inter&Co Stadium gridiron football configuration.jpg",
  "status": "web",
  "published": "2026-11-30T05:47:57+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Keiteay",
+  "licence": "CC BY 4.0",
+  "file": "Inter&Co Stadium gridiron football configuration.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Inter%26Co_Stadium_gridiron_football_configuration.jpg",
+  "title": "Inter&Co Stadium gridiron football configuration",
+  "source": "wikimedia-commons"
+ }
 }

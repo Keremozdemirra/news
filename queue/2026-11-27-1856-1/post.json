@@ -8,7 +8,15 @@
   {
    "file": "A modern Verizon retail store in Burlington, Vermont.jpg",
    "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Harrison Keely",
+    "licence": "CC BY 4.0",
+    "file": "A modern Verizon retail store in Burlington, Vermont.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:A_modern_Verizon_retail_store_in_Burlington%2C_Vermont.jpg",
+    "title": "A modern Verizon retail store in Burlington, Vermont",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "tier": "instagram",
@@ -123,5 +131,13 @@
    "views": 2,
    "at": "2026-11-30T12:38:17+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "Harrison Keely",
+  "licence": "CC BY 4.0",
+  "file": "A modern Verizon retail store in Burlington, Vermont.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:A_modern_Verizon_retail_store_in_Burlington%2C_Vermont.jpg",
+  "title": "A modern Verizon retail store in Burlington, Vermont",
+  "source": "wikimedia-commons"
  }
 }

@@ -8,7 +8,15 @@
   {
    "file": "Federal Deposit Insurance Corporation Headquarters (53844538271).jpg",
    "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "ajay_suresh",
+    "licence": "CC BY 2.0",
+    "file": "Federal Deposit Insurance Corporation Headquarters (53844538271).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Federal_Deposit_Insurance_Corporation_Headquarters_%2853844538271%29.jpg",
+    "title": "Federal Deposit Insurance Corporation Headquarters (53844538271)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -135,5 +143,13 @@
    "replies": 0,
    "at": "2026-11-30T12:38:15+00:00"
   }
+ },
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 2.0",
+  "file": "Federal Deposit Insurance Corporation Headquarters (53844538271).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Federal_Deposit_Insurance_Corporation_Headquarters_%2853844538271%29.jpg",
+  "title": "Federal Deposit Insurance Corporation Headquarters (53844538271)",
+  "source": "wikimedia-commons"
  }
 }

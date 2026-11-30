@@ -48,5 +48,13 @@
  "credit_file": "Stockmarket.jpg",
  "status": "web",
  "published": "2026-11-27T11:17:25+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "AhmadArdity",
+  "licence": "CC0",
+  "file": "Stockmarket.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Stockmarket.jpg",
+  "title": "Stockmarket",
+  "source": "wikimedia-commons"
+ }
 }

@@ -8,7 +8,15 @@
   {
    "file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
    "credit": "Photo: Didier Descouens, Public domain, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Didier Descouens",
+    "licence": "Public domain",
+    "file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Interior_-_Severus_of_Barcelona_by_Bartolom%C3%A9_Ord%C3%B3%C3%B1ez_1519.jpg",
+    "title": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "gate": [],
@@ -65,5 +73,13 @@
  "credit_file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
  "status": "web",
  "published": "2026-11-29T20:37:18+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Didier Descouens",
+  "licence": "Public domain",
+  "file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Interior_-_Severus_of_Barcelona_by_Bartolom%C3%A9_Ord%C3%B3%C3%B1ez_1519.jpg",
+  "title": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519",
+  "source": "wikimedia-commons"
+ }
 }

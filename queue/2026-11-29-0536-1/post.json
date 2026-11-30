@@ -60,5 +60,13 @@
  "credit_file": "Glass office tower seen from below, São Paulo.jpg",
  "status": "web",
  "published": "2026-11-29T05:36:37+00:00",
- "story": ""
+ "story": "",
+ "photo_meta": {
+  "creator": "Wilfredor",
+  "licence": "CC0",
+  "file": "Glass office tower seen from below, São Paulo.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
+  "title": "Glass office tower seen from below, São Paulo",
+  "source": "wikimedia-commons"
+ }
 }

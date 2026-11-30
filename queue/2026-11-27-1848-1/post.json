@@ -8,7 +8,15 @@
   {
    "file": "Two iPhones (1091302).jpg",
    "credit": "Photo: Dariusz Sankowski, CC0, via Wikimedia Commons",
-   "name": ""
+   "name": "",
+   "meta": {
+    "creator": "Dariusz Sankowski",
+    "licence": "CC0",
+    "file": "Two iPhones (1091302).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Two_iPhones_%281091302%29.jpg",
+    "title": "Two iPhones (1091302)",
+    "source": "wikimedia-commons"
+   }
   }
  ],
  "tier": "instagram",
@@ -101,5 +109,13 @@
  "withdrawn": {
   "at": "2026-11-27T20:20:00+00:00",
   "why": "wrong logo on the cards (OpenAIRE); Kerem archived it on Instagram and asked for it to come down everywhere"
+ },
+ "photo_meta": {
+  "creator": "Dariusz Sankowski",
+  "licence": "CC0",
+  "file": "Two iPhones (1091302).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Two_iPhones_%281091302%29.jpg",
+  "title": "Two iPhones (1091302)",
+  "source": "wikimedia-commons"
  }
 }

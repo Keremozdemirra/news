@@ -54,5 +54,13 @@
  },
  "credit_file": "ESP32 SH1106 Power-Meter 01.jpg",
  "photo_kind": "scene",
- "photo_alt": "A microcontroller board on a breadboard"
+ "photo_alt": "A microcontroller board on a breadboard",
+ "photo_meta": {
+  "creator": "King of Pwnt",
+  "licence": "CC0",
+  "file": "ESP32 SH1106 Power-Meter 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:ESP32_SH1106_Power-Meter_01.jpg",
+  "title": "ESP32 SH1106 Power-Meter 01",
+  "source": "wikimedia-commons"
+ }
 }

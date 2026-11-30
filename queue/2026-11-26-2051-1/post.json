@@ -54,5 +54,13 @@
  "held": [
   "centred on deaths or violence ('killing a')"
  ],
- "held_from": "web"
+ "held_from": "web",
+ "photo_meta": {
+  "creator": "Expedition 35 crew",
+  "licence": "Public domain",
+  "file": "Ibiza ISS035-E-007431.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ibiza_ISS035-E-007431.jpg",
+  "title": "Ibiza ISS035-E-007431",
+  "source": "wikimedia-commons"
+ }
 }
