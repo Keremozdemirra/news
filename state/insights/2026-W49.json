@@ -1,8 +1,8 @@
 {
  "week": "2026-W49",
  "window_days": 30,
- "posts": 173,
- "measured": 18,
+ "posts": 174,
+ "measured": 19,
  "account": {
   "followers_count": 17
  },
@@ -39,8 +39,8 @@
     "lift": 1.0
    },
    "Economy": {
-    "n": 2,
-    "lift": 1.0
+    "n": 3,
+    "lift": 0.962
    },
    "Markets": {
     "n": 1,
@@ -81,8 +81,8 @@
     "lift": 1.0
    },
    "policy": {
-    "n": 2,
-    "lift": 1.0
+    "n": 3,
+    "lift": 0.962
    },
    "statement": {
     "n": 5,
@@ -91,8 +91,8 @@
   },
   "format": {
    "carousel": {
-    "n": 13,
-    "lift": 1.0
+    "n": 14,
+    "lift": 0.979
    },
    "video carousel": {
     "n": 2,
@@ -109,14 +109,20 @@
   },
   "visual": {
    "photo": {
-    "n": 18,
-    "lift": 0.982
+    "n": 19,
+    "lift": 0.966
+   }
+  },
+  "series": {
+   "other": {
+    "n": 19,
+    "lift": 0.966
    }
   },
   "tier": {
    "instagram": {
-    "n": 17,
-    "lift": 0.981
+    "n": 18,
+    "lift": 0.964
    },
    "web": {
     "n": 1,
@@ -133,8 +139,8 @@
     "lift": 0.958
    },
    "15-18": {
-    "n": 11,
-    "lift": 1.0
+    "n": 12,
+    "lift": 0.977
    },
    "18-21": {
     "n": 2,
@@ -158,8 +164,8 @@
      "lift": 1.0
     },
     "Economy": {
-     "n": 2,
-     "lift": 1.0
+     "n": 3,
+     "lift": 0.962
     },
     "Markets": {
      "n": 1,
@@ -200,8 +206,8 @@
      "lift": 1.0
     },
     "policy": {
-     "n": 2,
-     "lift": 1.0
+     "n": 3,
+     "lift": 0.962
     },
     "statement": {
      "n": 5,
@@ -210,8 +216,8 @@
    },
    "format": {
     "carousel": {
-     "n": 13,
-     "lift": 1.0
+     "n": 14,
+     "lift": 0.979
     },
     "video carousel": {
      "n": 2,
@@ -228,14 +234,20 @@
    },
    "visual": {
     "photo": {
-     "n": 18,
-     "lift": 0.982
+     "n": 19,
+     "lift": 0.966
+    }
+   },
+   "series": {
+    "other": {
+     "n": 19,
+     "lift": 0.966
     }
    },
    "tier": {
     "instagram": {
-     "n": 17,
-     "lift": 0.981
+     "n": 18,
+     "lift": 0.964
     },
     "web": {
      "n": 1,
@@ -252,8 +264,8 @@
      "lift": 0.958
     },
     "15-18": {
-     "n": 11,
-     "lift": 1.0
+     "n": 12,
+     "lift": 0.977
     },
     "18-21": {
      "n": 2,
@@ -267,7 +279,9 @@
   }
  },
  "weights": {
-  "before": {},
+  "before": {
+   "statement": 0.967
+  },
   "after": {
    "statement": 0.967
   }
@@ -282,7 +296,7 @@
    "digest_hour": 19,
    "quiet_hours": {},
    "ramp_hold": false,
-   "updated": "2026-11-30T14:52:04+00:00"
+   "updated": "2026-11-30T15:43:08+00:00"
   }
  },
  "guard_rails": {
