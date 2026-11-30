@@ -2,7 +2,7 @@
  "week": "2026-W49",
  "window_days": 30,
  "posts": 174,
- "measured": 19,
+ "measured": 20,
  "account": {
   "followers_count": 17
  },
@@ -31,8 +31,8 @@
  "all": {
   "topic": {
    "AI": {
-    "n": 1,
-    "lift": 1.0
+    "n": 2,
+    "lift": 0.958
    },
    "Business": {
     "n": 6,
@@ -85,8 +85,8 @@
     "lift": 0.962
    },
    "statement": {
-    "n": 5,
-    "lift": 0.967
+    "n": 6,
+    "lift": 0.938
    }
   },
   "format": {
@@ -99,8 +99,8 @@
     "lift": 1.0
    },
    "video reel": {
-    "n": 2,
-    "lift": 0.958
+    "n": 3,
+    "lift": 0.923
    },
    "web only": {
     "n": 1,
@@ -109,20 +109,20 @@
   },
   "visual": {
    "photo": {
-    "n": 19,
-    "lift": 0.966
+    "n": 20,
+    "lift": 0.95
    }
   },
   "series": {
    "other": {
-    "n": 19,
-    "lift": 0.966
+    "n": 20,
+    "lift": 0.95
    }
   },
   "tier": {
    "instagram": {
-    "n": 18,
-    "lift": 0.964
+    "n": 19,
+    "lift": 0.948
    },
    "web": {
     "n": 1,
@@ -139,8 +139,8 @@
     "lift": 0.958
    },
    "15-18": {
-    "n": 12,
-    "lift": 0.977
+    "n": 13,
+    "lift": 0.957
    },
    "18-21": {
     "n": 2,
@@ -156,8 +156,8 @@
   "telegram": {
    "topic": {
     "AI": {
-     "n": 1,
-     "lift": 1.0
+     "n": 2,
+     "lift": 0.958
     },
     "Business": {
      "n": 6,
@@ -210,8 +210,8 @@
      "lift": 0.962
     },
     "statement": {
-     "n": 5,
-     "lift": 0.967
+     "n": 6,
+     "lift": 0.938
     }
    },
    "format": {
@@ -224,8 +224,8 @@
      "lift": 1.0
     },
     "video reel": {
-     "n": 2,
-     "lift": 0.958
+     "n": 3,
+     "lift": 0.923
     },
     "web only": {
      "n": 1,
@@ -234,20 +234,20 @@
    },
    "visual": {
     "photo": {
-     "n": 19,
-     "lift": 0.966
+     "n": 20,
+     "lift": 0.95
     }
    },
    "series": {
     "other": {
-     "n": 19,
-     "lift": 0.966
+     "n": 20,
+     "lift": 0.95
     }
    },
    "tier": {
     "instagram": {
-     "n": 18,
-     "lift": 0.964
+     "n": 19,
+     "lift": 0.948
     },
     "web": {
      "n": 1,
@@ -264,8 +264,8 @@
      "lift": 0.958
     },
     "15-18": {
-     "n": 12,
-     "lift": 0.977
+     "n": 13,
+     "lift": 0.957
     },
     "18-21": {
      "n": 2,
@@ -283,7 +283,7 @@
    "statement": 0.967
   },
   "after": {
-   "statement": 0.967
+   "statement": 0.938
   }
  },
  "learned": {
@@ -296,7 +296,7 @@
    "digest_hour": 19,
    "quiet_hours": {},
    "ramp_hold": false,
-   "updated": "2026-11-30T15:43:08+00:00"
+   "updated": "2026-11-30T16:47:20+00:00"
   }
  },
  "guard_rails": {
@@ -333,7 +333,7 @@
      "median": 2.0
     },
     "after": {
-     "n": 6,
+     "n": 7,
      "median": 1.0
     }
    },
@@ -343,7 +343,7 @@
      "median": 0.0
     },
     "after": {
-     "n": 6,
+     "n": 7,
      "median": 0.0
     }
    }
