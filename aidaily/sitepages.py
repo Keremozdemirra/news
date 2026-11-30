@@ -9,7 +9,7 @@ import shutil
 from datetime import datetime, time, timedelta, timezone
 from email.utils import format_datetime
 
-from . import desk, entities, markets, outlets, photometa, play
+from . import desk, entities, markets, outlets, photometa, play, redline
 from . import site as S
 from . import views as V
 
@@ -383,6 +383,8 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
             revisions.build(out, sm)
         except Exception as e:  # noqa: BLE001
             print(f"revisions pages failed: {e}")
+    if desk.growth("redline"):  # Filing Redline pages from state/redline/*.json; off until switched on in desk.json
+        redline.build_site(out, sm)
     # the questions of the day keep their address beside the games, so no old link breaks
     S.put(out, "/quiz/", S.page("Today's quiz · boardread.", quiz_page(shown), "Questions built from today's articles, each answer linked to its sources.", "/quiz/", active="quiz"))
     sm.append((S.SITE + "/quiz/", latest))
