@@ -54,7 +54,8 @@ class Choice(unittest.TestCase):
         generic = story("Fed holds rates", "file:///x.jpg", "scene")
         generic["_assets"]["file"] = FACTORY
         self.assertEqual(FL.fits(generic, fetch=False), ["type", "brief"])
-        self.assertEqual(FL.fits(story("Nvidia opens a plant", "file:///x.jpg", "company"), fetch=False), ["photo", "type"])
+        # a story with its own photo always shows it (Kerem, 2026-11-30: no social post without a visual)
+        self.assertEqual(FL.fits(story("Nvidia opens a plant", "file:///x.jpg", "company"), fetch=False), ["photo"])
         pair = [("Donald Trump", shot("file:///a.jpg", "A.jpg")), ("Vladimir Putin", shot("file:///b.jpg", "B.jpg"))]
         s = story("Trump says he asked Putin to pull back", "file:///x.jpg", extras={"portrait": None, "scene": None, "pair": pair})
         self.assertEqual(FL.fits(s, fetch=False)[0], "split")
@@ -93,22 +94,23 @@ class Choice(unittest.TestCase):
         self.assertGreaterEqual(FL.fill_size(long, 936, 700), 90)
 
     def test_number_only_with_a_checkable_money_or_share_figure(self):
-        s = story("France enters recession after GDP falls 0.2% in third quarter", "file:///x.jpg", figure="0.2%")
+        # the number card is for a story without a photo of its own (it stays on the site)
+        s = story("France enters recession after GDP falls 0.2% in third quarter", figure="0.2%")
         self.assertIn("number", FL.fits(s, fetch=False))
-        s = story("Calvert-Lewin signs new Leeds contract until 2029", "file:///x.jpg", figure="2029")
+        self.assertNotIn("number", FL.fits(story("France enters recession after GDP falls 0.2%", "file:///x.jpg", figure="0.2%"), fetch=False))
+        s = story("Calvert-Lewin signs new Leeds contract until 2029", figure="2029")
         self.assertNotIn("number", FL.fits(s, fetch=False))  # a year at 300 px says nothing
 
-    def test_never_the_same_layout_twice_in_a_row(self):
-        stories = [story("Fed holds rates", "file:///x.jpg", "scene"),
-                   story("Nvidia opens a plant", "file:///x.jpg", "company"),
-                   story("France enters recession after GDP falls 0.2%", "file:///x.jpg", figure="0.2%"),
-                   story("Nvidia opens a second plant", "file:///x.jpg", "company")] * 3
+    def test_a_pictured_story_keeps_its_photo_even_after_a_photo_card(self):
+        # 2026-11-30: rotating away from "photo" put type cards on stories that had their photo; now the photo stays
+        # and the type cards rotate among the photo-less (site-only) stories
+        self.assertEqual(FL.choose(story("Nvidia opens a plant", "file:///x.jpg", "company"), "photo", fetch=False), "photo")
+        bare = [story("Fed holds rates"), story("France enters recession after GDP falls 0.2%", figure="0.2%")] * 3
         prev, seen = "", []
-        for s in stories:
+        for s in bare:
             prev = FL.choose(s, prev, fetch=False)
             seen.append(prev)
         self.assertTrue(all(a != b for a, b in zip(seen, seen[1:])), seen)
-        self.assertGreaterEqual(len(set(seen)), 3)
 
     def test_the_queue_carries_the_last_layout_forward_per_tier(self):
         rows = [({"tier": "instagram", "status": "published", "layout": "split", "publish_after": "2026-11-27T10:00:00+00:00"}, None),

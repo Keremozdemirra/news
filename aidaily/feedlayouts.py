@@ -285,7 +285,9 @@ def fits(story, fetch=True):
     if x["portrait"] and x["scene"] and x["portrait"]["file"] != x["scene"]["file"]:
         out.append("place")
     if photo_fit(story) == "high":
-        out += (["number"] if _figure(story) else []) + ["photo", "type"]
+        # a story with its photo always shows it: the type and number cards are for stories without one, which
+        # stay on the site (Kerem, 2026-11-30: no social post without a visual)
+        out += ["photo"]
     else:
         out += (["number"] if _figure(story) else []) + ["type", "brief"]
     return out

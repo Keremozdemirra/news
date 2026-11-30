@@ -741,9 +741,11 @@ class VisualRule(unittest.TestCase):
             self.assertEqual(desk.ensure_visual(dict(m), dict(s)), "none")
             with mock.patch.object(desk, "posts", return_value=[]):
                 desk._EXEMPT_BATCH.clear()
-                self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
-                # very important, but only one a day goes out without a picture (Kerem, 2026-11-29)
+                # no post without a visual, anywhere (Kerem, 2026-11-30): even a top story stays on the site
                 self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "none")
+                with mock.patch.dict(desk.CONFIG, {"visual_exempt_daily": 1}):  # the switch, if it ever comes back
+                    self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "exempt")
+                    self.assertEqual(desk.ensure_visual(dict(m, score=13), dict(s)), "none")
             desk._EXEMPT_BATCH.clear()
 
 

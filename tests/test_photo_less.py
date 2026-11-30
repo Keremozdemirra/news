@@ -52,13 +52,12 @@ class TextPlatforms(Env):
 
 
 class Cap(Env):
-    def test_one_photo_less_top_story_a_day(self):
+    def test_no_photo_less_story_even_at_the_top(self):
         m = {"headline": "Acme cuts jobs", "photo_kind": "", "photo_file": "", "score": 13, "url": "u"}
         with mock.patch.object(desk, "video_cfg", return_value=False), mock.patch("aidaily.covers.cover_photo", return_value=None), \
                 mock.patch.object(desk, "posts", return_value=[]):
             desk._EXEMPT_BATCH.clear()
-            self.assertEqual(desk.ensure_visual(dict(m), {"dek": "D."}), "exempt")
-            self.assertEqual(desk.ensure_visual(dict(m), {"dek": "D."}), "none")
+            self.assertEqual(desk.ensure_visual(dict(m), {"dek": "D."}), "none")  # cap 0 since 2026-11-30
         desk._EXEMPT_BATCH.clear()
 
     def test_a_relevant_vetted_scene_comes_before_type(self):
@@ -80,3 +79,38 @@ class Metrics(Env):
         t = insights.day_table(rows, {}, day, shorts_state={})
         self.assertEqual((t["instagram"]["photo_less"], t["instagram"]["photo_less_share"]), (1, 0.5))
         self.assertEqual(t["telegram"]["photo_less"], 0)  # sent as text
+
+
+class Anywhere(Env):
+    """Kerem, 2026-11-30: no social post without a visual on any platform; such a story stays on the site."""
+
+    def test_a_photo_less_card_is_off_every_social_path(self):
+        self.assertFalse(desk.social_allowed(post(layout="type")))
+        self.assertFalse(desk.social_allowed(post(layout="number")))
+        self.assertTrue(desk.social_allowed(post(layout="photo")))
+        self.assertTrue(desk.social_allowed({"topic": "Business"}))  # a story before its card is drawn
+
+    def test_web_social_and_mirrors_skip_it(self):
+        at = desk.now().isoformat()
+        self.stored(post(id="w1", status="web", tier="web", layout="type", score=12, published=at, created=at))
+        sent = []
+        with mock.patch.object(desk, "cross_post", side_effect=lambda p, path, f=None, names=None: sent.append(p["id"])):
+            desk.web_social()
+            desk.mirror_social()
+        self.assertEqual(sent, [])
+
+
+class ShortsCadence(Env):
+    """Kerem, 2026-11-30: four Shorts a day, about three hours apart across the EU and US windows."""
+
+    def test_four_a_day_in_four_windows_three_hours_apart(self):
+        from aidaily import shorts as SH
+        g = json.loads((Path(desk.__file__).resolve().parent.parent / "desk.json").read_text())["growth"]
+        self.assertEqual(g["shorts_per_day"], 4)
+        self.assertGreaterEqual(g["shorts_spacing_minutes"], 180)
+        wins = g["shorts_windows"]
+        self.assertEqual(len(wins), 4)
+        starts = [a for a, _ in wins]
+        self.assertTrue(all(b - a >= 3 for a, b in zip(starts, starts[1:])))
+        with mock.patch.dict(desk.CONFIG, {"growth": g}):
+            self.assertEqual(SH.per_day(), 4)

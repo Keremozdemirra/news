@@ -33,21 +33,8 @@ class Gate(unittest.TestCase):
                                       "dek": "GPS needs 13 of the 53 remaining seats."}, ask)
         self.assertTrue(probs)  # refused after three tries: no hook cover is made
         self.assertIn("read alone", probs[0])
-        writes = [c for c in calls if not c.startswith("A news cover")]
-        self.assertNotIn("noun phrase", writes[1])
-        self.assertIn("noun phrase", writes[2])  # the last try may name the subject instead of an act
         self.assertIn("29 SEATS UNOPPOSED", probs[0])
-
-    def test_the_subject_as_a_label_passes_on_the_last_try(self):
-        def ask(prompt):
-            if prompt.startswith("A news cover"):
-                return "FAITHFUL" if "HOOK: FALKLANDS OIL PROJECT" in prompt else "MISLEADING"
-            if "noun phrase" in prompt:
-                return '{"hook": "FALKLANDS OIL PROJECT", "line": "The tribunal says the project can go ahead."}'
-            return '{"hook": "TRIBUNAL REJECTS ARGENTINA", "line": "The tribunal says the project can go ahead."}'
-        hook, _, probs = HK.write({"headlines": ["Law of the sea tribunal rejects Argentina's bid to halt Falklands oil project"],
-                                   "dek": "The tribunal says the project can go ahead."}, ask)
-        self.assertEqual((hook, probs), ("FALKLANDS OIL PROJECT", []))
+        self.assertFalse([c for c in calls if "noun phrase" in c])  # a hook states what happened, never a label (2026-11-30)
 
 
 class Covers(unittest.TestCase):

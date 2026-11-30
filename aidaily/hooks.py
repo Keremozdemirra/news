@@ -115,9 +115,4 @@ def write(post, ask, tries=3):
         if not problems:
             return hook, line, []
         prompt += f"\nYour last answer ({hook!r}) failed these checks; write it again:\n- " + "\n- ".join(problems) + "\n"
-        if _ == tries - 2:
-            # every cover of 2026-11-28 failed the faithfulness read three times; a label of the subject makes no
-            # claim of its own, and the line under it carries the news
-            prompt += ("If no two-to-four-word act is faithful, give the subject of the story instead: a noun phrase "
-                       "taken word for word from the headline, with no verb (\"FALKLANDS OIL PROJECT\", \"BISLERI WATER\"); it must hold at least one common noun for the event or thing, never names alone.\n")
     return hook, line, [f"{problems[0]} (last hook {hook!r})"] if problems else problems

@@ -131,10 +131,13 @@ NO_SOCIAL_TOPICS = frozenset({"Sport"})
 
 
 def social_allowed(item):
-    """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, and for a
-    post the owner withdrew."""
+    """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, for a
+    post the owner withdrew, and for a post whose card shows no photo (Kerem, 2026-11-30: "no posts without visuals,
+    anywhere": such a story stays on the site)."""
     item = item or {}
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
+        return False
+    if item.get("layout") in PHOTOLESS_LAYOUTS:
         return False
     if item.get("topic") not in NO_SOCIAL_TOPICS:
         return True
@@ -2123,7 +2126,7 @@ def ensure_visual(m, s, fetch=True):
     # Kerem, 2026-11-29: "if the news is very important it can occasionally go without a visual": a story at the
     # top of the scale, and at most visual_exempt_daily of them a day (Facebook and the Shorts take only what
     # Instagram published, so the one cap holds for all three)
-    if _row_score((m, s)) >= CONFIG.get("visual_exempt_score", 12) and _exempt_last_24h() < CONFIG.get("visual_exempt_daily", 1):
+    if _row_score((m, s)) >= CONFIG.get("visual_exempt_score", 12) and _exempt_last_24h() < CONFIG.get("visual_exempt_daily", 0):
         _EXEMPT_BATCH.append(m.get("url"))
         return "exempt"
     return "none"
@@ -2211,6 +2214,10 @@ def queue(day_dir, batch=None, render=True):
             R.jpeg(day_dir / "pack" / m["file"]).replace(img / "card.jpg")
             tier = "web" if web else "instagram"
             layout, photos = _card(img, m, s, prev[tier])
+            if layout in PHOTOLESS_LAYOUTS and not web:
+                # the card ended up without its photo (the visual gate's type fallback): no social post without one
+                print(f"{out.name}: card has no photo; site only")
+                web, tier = True, "web"
             prev[tier] = layout
             png = img / "detail.png"
             detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=so_what(s), label=CONFIG.get('so_what_label', 'What it means'),
