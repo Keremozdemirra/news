@@ -145,6 +145,7 @@ class Pacing(Tmp):
         ids = {p["id"] for p in client.digest.call_args[0][0]}
         self.assertEqual(ids, {"d0", "d1", "d2", "d3"})
 
+    @mock.patch.dict(desk.CONFIG, {"platform_slots_utc": {}})  # the subject and floor rules, whatever the hour
     def test_bluesky_floor_and_one_post_per_subject_in_six_hours(self):
         """E055: Bluesky took two angles on one event within the hour; a low-score story fills a slot a better one wanted."""
         first, path = self.p("n1", "Nvidia beats revenue forecasts", topic="Markets", company="Nvidia", score=12)
