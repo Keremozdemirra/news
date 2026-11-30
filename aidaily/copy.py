@@ -440,32 +440,77 @@ def _numbers(text):
     return {n.replace(",", "") for n in NUM.findall(text or "")}
 
 
-# "$40m" against a source's "$40bn" has the same digits: the scale word after a number is part of the claim
-SCALED = re.compile(r"(\d+(?:[.,]\d+)?)\s?(%|per ?cent\b|bn\b|billion\b|b\b|mn\b|million\b|m\b|tn\b|trillion\b|k\b|thousand\b)?",
-                    re.I)
-SCALE = {"%": "%", "percent": "%", "per cent": "%", "bn": "bn", "billion": "bn", "b": "bn", "mn": "m", "million": "m",
-         "m": "m", "tn": "tn", "trillion": "tn", "k": "k", "thousand": "k"}
+# "$40m" against a source's "$40bn" has the same digits: the scale word after a number is part of the claim, and so are the
+# unit ("percentage points" is not "%", "bp" is neither) and the currency in front of it ("$5bn" is not "€5bn").
+CURRENCY = r"(?:(?<![A-Za-z])((?:US|C|A|NZ|HK|S)?\$|[€£¥]|USD|EUR|GBP|CHF|JPY|CAD|AUD))?"
+SCALED = re.compile(CURRENCY + r"\s?(\d+(?:[.,]\d+)?)\s?(%|per ?cent\b|percentage[- ]points?\b|pp\b|basis[- ]points?\b|bps?\b|bn\b|billion\b|b\b|"
+                    r"mn\b|million\b|m\b|tn\b|trillion\b|k\b|thousand\b)?", re.I)
+SCALE = {"%": "%", "percent": "%", "per cent": "%", "percentage point": "pp", "percentage points": "pp", "pp": "pp",
+         "basis point": "bp", "basis points": "bp", "bp": "bp", "bps": "bp", "bn": "bn", "billion": "bn", "b": "bn",
+         "mn": "m", "million": "m", "m": "m", "tn": "tn", "trillion": "tn", "k": "k", "thousand": "k"}
+CUR = {"$": "usd", "us$": "usd", "usd": "usd", "€": "eur", "eur": "eur", "£": "gbp", "gbp": "gbp", "¥": "jpy", "jpy": "jpy",
+       "chf": "chf", "c$": "cad", "cad": "cad", "a$": "aud", "aud": "aud", "nz$": "nzd", "hk$": "hkd", "s$": "sgd"}
 
 
 def _scaled(text):
     """{number: {scale or None}} for every number in the text."""
     out = {}
-    for n, unit in SCALED.findall(text or ""):
-        out.setdefault(n.replace(",", ""), set()).add(SCALE.get(unit.lower()) if unit else None)
+    for _, n, unit in SCALED.findall(text or ""):
+        out.setdefault(n.replace(",", ""), set()).add(SCALE.get(re.sub(r"-", " ", unit.lower())) if unit else None)
+    return out
+
+
+def _currencies(text):
+    """{number: {currency or None}} for every number in the text."""
+    out = {}
+    for cur, n, _ in SCALED.findall(text or ""):
+        out.setdefault(n.replace(",", ""), set()).add(CUR.get(cur.lower()) if cur else None)
     return out
 
 
 def scale_gaps(text, source):
-    """Numbers the source states only with another scale: the copy's "$40m" where the source says "$40bn". A number
-    the source also gives bare, or that the copy gives bare, is not judged: there is nothing to contradict."""
-    src, out = _scaled(source), set()
-    for n, scales in _scaled(text).items():
-        have = src.get(n)
-        if not have or None in have:
-            continue
-        if any(sc and sc not in have for sc in scales):
-            out.add(n)
+    """Numbers the source states only with another scale, unit or currency: the copy's "$40m" where the source says
+    "$40bn", "0.3 percentage points" where it says "0.3%", "25 bp" where it says "25%", "EUR 5bn" where it says "$5bn".
+    A number the source also gives bare, or that the copy gives bare, is not judged: there is nothing to contradict."""
+    out = set()
+    for have_of, mine_of in ((_scaled(source), _scaled(text)), (_currencies(source), _currencies(text))):
+        for n, mine in mine_of.items():
+            have = have_of.get(n)
+            if have and None not in have and any(x and x not in have for x in mine):
+                out.add(n)
     return out
+
+
+YEAR = re.compile(r"\b(?:FY\s?)?(20\d\d)\b")
+QUARTER = re.compile(r"\bQ([1-4])\b|\b(first|second|third|fourth)[- ]quarter\b", re.I)
+_ORD = {"first": "1", "second": "2", "third": "3", "fourth": "4"}
+
+
+def _period_labels(sentence, figure):
+    """({quarters}, {years}) a sentence names; the figure itself is never read as a year."""
+    rest = re.sub(rf"(?<![\d.]){re.escape(figure)}(?![\d.])", " ", sentence)
+    return ({m.group(1) or _ORD[m.group(2).lower()] for m in QUARTER.finditer(rest)}, set(YEAR.findall(rest)))
+
+
+def label_gaps(story, c):
+    """{figure: why} for a figure the copy ties to a quarter or year other than the one the source ties it to: "$4.2 billion
+    in the third quarter of 2025" where the source says 2026. Judged only when both sentences name a quarter (or a year)
+    and the two sets share nothing; a sentence that names none is not judged."""
+    src = [s for t, sm in [(story.get("title", ""), story.get("summary", ""))]
+           + [(r.get("title", ""), r.get("summary", "")) for r in story.get("reports") or []] for s in [t] + sentences(sm)]
+    gaps = {}
+    for field in ("headline", "dek", "linkedin_post"):
+        text = "\n".join(l for l in str(c.get(field) or "").splitlines() if not l.startswith("Source:"))
+        for sent in ([text] if field == "headline" else sentences(" ".join(text.split("\n")))):
+            for n in {x.replace(",", "") for x in NUM.findall(sent)} - {y for y in YEAR.findall(sent)}:
+                theirs = [_period_labels(s, n) for s in src if re.search(rf"(?<![\d.]){re.escape(n)}(?![\d.])", s)]
+                if not theirs:
+                    continue
+                mine = _period_labels(sent, n)
+                for i, kind in enumerate(("quarter", "year")):
+                    if mine[i] and all(t[i] for t in theirs) and not any(mine[i] & t[i] for t in theirs):
+                        gaps[n] = f"{n} is tied to {kind} {sorted(mine[i])} in the copy, {sorted(set().union(*[t[i] for t in theirs]))} in the source"
+    return gaps
 
 
 _NOT_CLAIMS = re.compile(r"\([A-Z]{2,6}:\s?\w+\)|#\w+|@\w+|https?://\S+")
@@ -646,8 +691,9 @@ def verify(story, copy):
             problems.append(f"{field}: numbers not in source {sorted(extra)}")
         wrong = scale_gaps(text, source_text(story)) - extra
         if wrong:
-            problems.append(f"{field}: numbers with another scale in the source {sorted(wrong)}")
+            problems.append(f"{field}: numbers with another scale, unit or currency in the source {sorted(wrong)}")
     problems += [f"period: {why}" for why in period_gaps(story, copy).values()]
+    problems += [f"period: {why}" for why in label_gaps(story, copy).values()]
     for field in ("headline", "dek", "x_post", "linkedin_post"):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
     if GAP.search(copy.get("headline", "")):

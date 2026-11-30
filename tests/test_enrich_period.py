@@ -69,6 +69,22 @@ class SecPeriod(NoNetwork):
         _, last, _ = enrich.sec_concept(concept_ctx({"T": [first, restated, future]}), CIK, ("T",), "ua", datetime(2026, 11, 26, tzinfo=timezone.utc))
         self.assertEqual((last["val"], last["accn"]), (110, "a-2"))
 
+    def test_ashland_fiscal_2019_in_a_2026_story_yields_no_fact(self):
+        # Ashland's net income for fiscal 2019 (year ended Sep 30, 2019) ran in a 2026 story: an annual row obeys the same window
+        fy19 = row("2018-10-01", "2019-09-30", 296000000, "2019-11-20", "10-K")
+        s = story("Acme Robotics beats estimates", published="2026-11-26T09:00:00+00:00")
+        self.assertEqual(enrich.sec_company(s, concept_ctx({"NetIncomeLoss": [fy19]})), [])
+
+    def test_the_window_stays_inside_eighteen_months(self):
+        self.assertLessEqual(enrich.FRESH_DAYS["sec"], 548)
+        self.assertTrue(enrich.stale_period("sec", "2025-03-31", NOW))
+        self.assertFalse(enrich.stale_period("sec", "2025-09-30", NOW))
+
+    def test_only_the_latest_period_is_the_figure_and_the_older_one_is_the_year_earlier_comparison(self):
+        older = row("2026-04-01", "2026-06-30", 1, "2026-07-30")
+        _, last, prior = enrich.sec_concept(concept_ctx({"T": [NEW_PRIOR, older, NEW_Q]}), CIK, ("T",), "ua")
+        self.assertEqual((last["end"], prior["end"]), ("2026-09-30", "2025-09-30"))
+
     def test_the_period_is_in_the_copy_and_the_fact(self):
         s = story("Acme Robotics beats estimates", published="2026-11-26T09:00:00+00:00")
         c = concept_ctx({"Revenues": [OLD_Q, NEW_Q], "NetIncomeLoss": [NEW_Q]})
