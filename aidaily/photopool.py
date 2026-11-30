@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from . import scenes
+from . import relevance, scenes
 
 HERE = Path(__file__).resolve().parent
 DIR = HERE / "photopool"
@@ -71,7 +71,9 @@ def pick(headline, topic, used, last=None, batch=(), title=None, data=None):
         return none
     data = data or load()
     title = headline if title is None else title
-    items = [i for i in data["photos"] if (DIR / i["path"]).exists() and fits(i, title, headline, data)]
+    items = [i for i in data["photos"] if (DIR / i["path"]).exists() and fits(i, title, headline, data)
+             and not (relevance.enabled() and relevance.problem(i["file"], headline, "scene", topic, alt=i.get("alt", ""),
+                                                                headline=title))]
     # the company's own premises before a beat's general view
     for group in ([i for i in items if i.get("kind") == "hq"], [i for i in items if i.get("kind") != "hq"]):
         for item in scenes.order(group, used, last, seed=headline):

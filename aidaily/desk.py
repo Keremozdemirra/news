@@ -1097,6 +1097,13 @@ def audit(post):
         problems.append(f"photo file names {E.foreign_team(pf, head_ + ' ' + post.get('body', ''))}, a team the article does not name")
     if post.get("photo_file") and not post.get("credit"):
         problems.append("photo without a credit line")
+    # a photo must be of the story's country, sport and subject (relevance.py; QA 2026-11-30)
+    if pf and post.get("photo_kind") != "person" and growth("photo_relevance"):
+        from . import relevance
+        why = relevance.problem(pf, " ".join([head_, post.get("dek", ""), post.get("body", "")]), post.get("photo_kind", ""),
+                                post.get("topic", ""), alt=post.get("photo_alt", ""), headline=head_)
+        if why:
+            problems.append(why)
     # E027/E028: where each picture came from is stored with the post and must be the credit that is drawn
     if growth("photo_meta"):
         problems += photometa.check_post(post)

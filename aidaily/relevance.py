@@ -1,0 +1,166 @@
+"""A photo must be of the story's own country, sport and subject (E045 follow-up, QA 2026-11-30).
+
+Live posts carried Westminster and a UK polling booth on a Spanish election, a shot putter on a marathon story, a
+soccer goal on a ski race, a footpath sign on a cricket result and a cathedral statue on a football match. The
+lookups that find a photo (a name search, a venue, a scene list) each have their own checks; this is the one gate
+after them, read from the Commons file title, its description (alt) and its categories, and from the story's text.
+
+A country the photo's title names that the story never mentions is always a reject. For sport, a photo of another
+sport is a reject, and a photo of a company, place or venue must itself name the story's sport. When nothing
+passes, the caller goes on to the next list, then the beat pool, then no photo: never a wrong one.
+Read only while desk.json growth.photo_relevance is true."""
+import json
+import re
+from pathlib import Path
+
+from . import entities
+
+HERE = Path(__file__).resolve().parent
+
+# group -> names (a place that says the country: a capital, a landmark, a demonym). Short capitalised forms (UK, US)
+# are matched case-sensitively. A story about the United Kingdom counts as one about England, Scotland and Wales.
+COUNTRIES = {
+    "uk": r"UK|United Kingdom|Britain|British|England|English|Scotland|Scottish|Wales|Welsh|Northern Ireland|London|Westminster|"
+          r"Whitehall|Downing Street|Manchester|Liverpool|Birmingham|Edinburgh|Glasgow|Cardiff|Berkshire|Thames",
+    "us": r"US|USA|United States|America|American|Washington|New York|Manhattan|California|Texas|Florida|Chicago|Boston|"
+          r"Seattle|Los Angeles|San Francisco|Capitol Hill|Wall Street|Connecticut|Vermont|Colorado|Pennsylvania",
+    "spain": r"Spain|Spanish|Madrid|Barcelona|Catalonia|Catalan|Seville|Valencia|Bilbao|Andalusia|Canary Islands|Tenerife",
+    "france": r"France|French|Paris|Marseille|Lyon|Toulouse|Strasbourg",
+    "germany": r"Germany|German|Berlin|Munich|Hamburg|Frankfurt|Bundestag|Bavaria|Cologne",
+    "italy": r"Italy|Italian|Rome|Milan|Naples|Venice|Turin|Florence",
+    "portugal": r"Portugal|Portuguese|Lisbon|Porto",
+    "netherlands": r"Netherlands|Dutch|Amsterdam|Rotterdam|The Hague|Holland",
+    "belgium": r"Belgium|Belgian|Brussels|Antwerp",
+    "switzerland": r"Switzerland|Swiss|Geneva|Zurich|Bern",
+    "austria": r"Austria|Austrian|Vienna",
+    "poland": r"Poland|Polish|Warsaw|Krakow",
+    "greece": r"Greece|Greek|Athens",
+    "turkey": r"Turkey|Turkish|Istanbul|Ankara",
+    "russia": r"Russia|Russian|Moscow|Kremlin|Siberia",
+    "ukraine": r"Ukraine|Ukrainian|Kyiv|Kiev",
+    "china": r"China|Chinese|Beijing|Shanghai|Shenzhen|Hong Kong",
+    "japan": r"Japan|Japanese|Tokyo|Osaka|Okinawa",
+    "korea": r"Korea|Korean|Seoul",
+    "india": r"India|Indian|Delhi|Mumbai|Bangalore|Kolkata",
+    "pakistan": r"Pakistan|Pakistani|Islamabad|Karachi",
+    "israel": r"Israel|Israeli|Jerusalem|Tel Aviv",
+    "iran": r"Iran|Iranian|Tehran",
+    "saudi": r"Saudi|Riyadh",
+    "uae": r"UAE|Emirates|Dubai|Abu Dhabi",
+    "egypt": r"Egypt|Egyptian|Cairo",
+    "nigeria": r"Nigeria|Nigerian|Lagos",
+    "kenya": r"Kenya|Kenyan|Nairobi",
+    "south_africa": r"South Africa|South African|Johannesburg|Cape Town",
+    "brazil": r"Brazil|Brazilian|Sao Paulo|São Paulo|Rio de Janeiro",
+    "argentina": r"Argentina|Argentine|Buenos Aires",
+    "mexico": r"Mexico|Mexican",
+    "canada": r"Canada|Canadian|Toronto|Ottawa|Vancouver|Montreal|Alberta|Ontario|Quebec",
+    "australia": r"Australia|Australian|Sydney|Melbourne|Brisbane|Perth|Adelaide",
+    "new_zealand": r"New Zealand|Auckland|Wellington",
+    "ireland": r"Ireland|Irish|Dublin",
+    "sweden": r"Sweden|Swedish|Stockholm",
+    "norway": r"Norway|Norwegian|Oslo",
+    "denmark": r"Denmark|Danish|Copenhagen",
+    "finland": r"Finland|Finnish|Helsinki",
+    "indonesia": r"Indonesia|Indonesian|Jakarta",
+    "singapore": r"Singapore",
+    "thailand": r"Thailand|Thai|Bangkok",
+    "vietnam": r"Vietnam|Vietnamese|Hanoi",
+    "philippines": r"Philippines|Filipino|Manila",
+    "malaysia": r"Malaysia|Malaysian|Kuala Lumpur",
+    "taiwan": r"Taiwan|Taiwanese|Taipei",
+}
+SHORT = re.compile(r"^[A-Z]{2,3}$")
+_RX = {}
+for _g, _names in COUNTRIES.items():
+    _caps = [n for n in _names.split("|") if SHORT.match(n)]
+    _rest = [n for n in _names.split("|") if not SHORT.match(n)]
+    _RX[_g] = (re.compile(r"(?<![A-Za-z])(?:" + "|".join(_caps) + r")(?![A-Za-z])") if _caps else None,
+               re.compile(r"(?<![A-Za-z])(?:" + "|".join(_rest) + r")(?![A-Za-z])", re.I))
+
+# sport -> words that say it, in a story or on a photo's title and categories
+SPORTS = {
+    "football": r"football|soccer|premier league|la liga|bundesliga|serie a|champions league|stadium|goal ?post|striker|midfielder|"
+                r"fifa|uefa|fc\b|derby|goalkeeper|penalty kick",
+    "cricket": r"cricket|wicket|t20|test match|ashes|innings|batsman|bowler|\bodi\b",
+    "skiing": r"\bski\b|skiing|slalom|downhill|giant slalom|alpine skiing|snowboard|biathlon|world cup .{0,20}(slalom|ski)|piste",
+    "athletics": r"athletics|marathon|sprint|shot put|javelin|long jump|high jump|hurdles|track and field|world athletics|"
+                 r"decathlon|half marathon|running",
+    "tennis": r"tennis|wimbledon|grand slam|\batp\b|\bwta\b|davis cup",
+    "golf": r"\bgolf|pga|ryder cup|masters tournament",
+    "basketball": r"basketball|\bnba\b",
+    "nfl": r"\bnfl\b|american football|quarterback|super bowl|touchdown|gridiron",
+    "baseball": r"baseball|\bmlb\b|home run",
+    "hockey": r"ice hockey|\bnhl\b|puck",
+    "rugby": r"rugby|six nations|\ball blacks\b",
+    "f1": r"formula (?:1|one)|\bf1\b|grand prix|motorsport|racing circuit",
+    "cycling": r"cycling|tour de france|peloton",
+    "swimming": r"swimming|swimmer|diving pool",
+    "boxing": r"\bboxing|boxer|heavyweight title",
+}
+_SP = {k: re.compile(r"(?<![A-Za-z])(?:" + v + r")(?![A-Za-z])", re.I) for k, v in SPORTS.items()}
+# a Commons file named after a person doing something: "Yemisi Ogunleye in 2024 World Athletics ..."
+PERSON_TITLE = re.compile(r"^[A-Z][\w'’.-]+(?: [A-Z][\w'’.-]+){1,3} (?:in|at|during|competing|competes|playing|with|and)\b")
+LANDSCAPE = re.compile(r"\b(pico|mount(?:ain)?|peak|volcano|lake|beach|valley|national park|waterfall|glacier|forest|cliff|"
+                       r"footpath|public right of way|signpost|cathedral|church|chapel|statue|monastery)\b", re.I)
+
+
+def enabled():
+    """desk.json growth.photo_relevance; read on each call so a test or a config edit takes effect at once."""
+    try:
+        return bool(json.loads((HERE.parent / "desk.json").read_text()).get("growth", {}).get("photo_relevance"))
+    except (OSError, ValueError):
+        return False
+
+
+def countries(text):
+    out = {g for g, (caps, rest) in _RX.items() if (caps and caps.search(text or "")) or rest.search(text or "")}
+    return out
+
+
+def sports(text):
+    return {k for k, rx in _SP.items() if rx.search(text or "")}
+
+
+def story_sport(text):
+    """The one sport a story is about (most distinct hits), or ''."""
+    hits = sorted(((len(_SP[k].findall(text or "")), k) for k in SPORTS), reverse=True)
+    return hits[0][1] if hits and hits[0][0] and (len(hits) < 2 or hits[0][0] > hits[1][0]) else ""
+
+
+def categories(file_):
+    """The Commons categories of a file, '' when they cannot be read (offline)."""
+    try:
+        info = entities._commons_info(file_)
+        return (info.get("extmetadata", {}).get("Categories") or {}).get("value", "").replace("|", " ")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def cats_of(info):
+    return ((info.get("extmetadata", {}) or {}).get("Categories") or {}).get("value", "").replace("|", " ")
+
+
+def problem(file_, story_text, kind="", topic="", alt="", cats="", headline=""):
+    """Why this photo does not suit the story, or '' when it does. `kind` is person, company, place or scene."""
+    title = re.sub(r"\.\w+$", "", file_ or "")
+    shown = f"{title} {alt}"
+    want, have = countries(story_text), countries(shown)
+    # one UK story names England, Scotland or Wales; "UK" on a file also fits a story about a UK nation's town
+    # a person's photo may be from a visit abroad; every other photo must be of the story's own country
+    # a story that names no country (a minister, a council) cannot be contradicted by one
+    if kind != "person" and have and want and not (have & want):
+        return f"photo {file_!r} names {sorted(have)}, which the story does not"
+    s_sport = story_sport(headline or story_text) or story_sport(story_text)
+    p_sport = sports(f"{shown} {cats}")
+    if (topic == "Sport" or s_sport) and p_sport and s_sport and s_sport not in p_sport:
+        return f"photo {file_!r} shows {sorted(p_sport)}, not {s_sport}"
+    # a company or club name found by search must itself show the sport; a venue is resolved by its Wikidata class and
+    # only has to be no other sport's ground
+    if kind == "company" and s_sport and s_sport not in p_sport:
+        return f"photo {file_!r} does not show {s_sport}"
+    if kind in ("company", "place") and PERSON_TITLE.match(title):
+        return f"photo {file_!r} is of a person the story does not name"
+    if kind in ("company", "place") and LANDSCAPE.search(shown) and not LANDSCAPE.search(story_text or ""):
+        return f"photo {file_!r} is a landscape, sign or monument, not the subject"
+    return ""

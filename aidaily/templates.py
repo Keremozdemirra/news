@@ -13,7 +13,7 @@ import html
 import re
 from datetime import datetime, timezone
 
-from . import entities, photometa, scenes
+from . import entities, photometa, relevance, scenes
 
 FONTS = "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800&display=swap"
 BRAND = {"name": "boardread.", "handle": "@boardread"}
@@ -110,7 +110,19 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     for tag, subject in [("person", (story.get("person", ""), True, role)),
                          ("company", (story.get("image_query", "") if sport else own_co, False)),
                          ("place", (venue, False, None, "venue"))]:
-        ph, credit, file_ = entities.fresh_photo([subject], USED, fetch=fetch, allow=allow, teams=sport)
+        rejected = set()
+        for _ in range(4):
+            ph, credit, file_ = entities.fresh_photo([subject], USED | rejected, fetch=fetch, allow=allow, teams=sport)
+            if not file_ or not relevance.enabled():
+                break
+            # the photo must be of the story's country, sport and subject (relevance.py); else the next one, then the
+            # next list, then the pool, then none
+            why = relevance.problem(file_, title + " " + story.get("summary", ""), tag, story.get("topic", ""),
+                                    cats=relevance.categories(file_), headline=title)
+            if not why:
+                break
+            rejected.add(file_)
+            ph, credit, file_ = None, "", ""
         if file_:
             kind = tag
             break

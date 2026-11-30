@@ -10,7 +10,7 @@ import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import entities
+from . import entities, relevance
 
 DATA = Path(__file__).with_name("scenes.json")
 MIN_WIDTH = 1400  # a card is 1080 wide
@@ -178,6 +178,10 @@ def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, 
                 info = entities._commons_info(f, width=MIN_WIDTH)
                 ok, credit = entities.photo_ok(info)
                 if not ok or (info.get("width") or 0) < MIN_WIDTH:
+                    continue
+                # a scene of another country or sport is no scene for this story (relevance.py)
+                if relevance.enabled() and relevance.problem(f, headline, "scene", topic, alt=item.get("alt", ""),
+                                                             cats=relevance.cats_of(info), headline=title or headline):
                     continue
                 p = entities.CACHE / f"img-{entities._slug(f)[:80]}.jpg"
                 if not p.exists():
