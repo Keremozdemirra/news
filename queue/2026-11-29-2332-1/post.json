@@ -72,6 +72,15 @@
    "url": "https://bsky.app/profile/boardread.news/post/3n3ifcg4p7r26",
    "at": "2026-11-29T23:40:16+00:00",
    "format": "link"
+  },
+  "threads": {
+   "id": "18119099114010272",
+   "url": "https://www.threads.com/@boardread/post/DgWFcxrlhUo",
+   "at": "2026-11-30T00:11:24+00:00",
+   "format": "text",
+   "reply": {
+    "id": "17906338137608061"
+   }
   }
  }
 }
