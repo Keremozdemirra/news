@@ -1,0 +1,38 @@
+/* /trust/ and /s/<id>/history/ (F5, F3). Diff marks never rely on colour: a strike or underline, plus {- -} and {+ +} brackets. */
+.chg{margin:var(--s2) 0 var(--s2);font:500 15px/1.5 var(--f);color:var(--soft)}
+.chg a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.hist .dlist{margin-top:var(--s3)}
+.dver{padding:var(--s3) 0;border-top:1px solid var(--rule)}
+.dver h2{font:800 20px/1.3 var(--f);letter-spacing:-.02em;margin:0 0 6px}
+.dkind{font:700 12px/1 var(--f);text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--ink);padding:3px 6px;margin-left:6px;white-space:nowrap}
+.dwhy{font-size:16px;color:var(--soft)}
+.dsrc{display:block;font-size:14px}
+.dfield h3{font:700 13px/1.3 var(--f);text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin:var(--s2) 0 4px}
+.dtext{font:400 17px/1.7 var(--serif);overflow-wrap:anywhere;margin:0}
+.hist del,.hist ins{text-decoration-thickness:2px;text-underline-offset:3px;overflow-wrap:anywhere}
+.hist del{text-decoration-line:line-through;background:color-mix(in srgb,var(--down) 14%,transparent)}
+.hist ins{text-decoration-line:underline;background:color-mix(in srgb,var(--up) 14%,transparent)}
+.dmk{font:700 .8em var(--f);color:var(--soft);padding:0 2px}
+.dlegend{font-size:15px;color:var(--soft)}
+.trust{max-width:56rem}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);margin:var(--s3) 0}
+.tcard{border:1px solid var(--rule);padding:var(--s2) var(--s3)}
+.tcard h2{font:800 17px/1.3 var(--f);letter-spacing:-.01em;margin:0 0 var(--s1)}
+.tcard dl{margin:0;display:grid;gap:8px}
+.tcard dl div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.tcard dt{font:600 14px/1.4 var(--f);color:var(--soft)}
+.tcard dd{margin:0;font:800 22px/1.2 var(--f);text-align:right}
+.tn{font:500 13px/1.4 var(--f);color:var(--soft)}
+.tdef{font:400 14.5px/1.5 var(--f);color:var(--soft);margin:var(--s1) 0 0}
+.ttable{width:100%;border-collapse:collapse;font:400 15.5px/1.45 var(--f)}
+.ttable th,.ttable td{text-align:left;padding:10px 12px 10px 0;border-top:1px solid var(--rule);vertical-align:top}
+.ttable thead th{font:700 13px/1.3 var(--f);text-transform:uppercase;letter-spacing:.05em;color:var(--soft);border-top:0}
+.ttable tbody th{font-weight:800;white-space:nowrap}
+.timeline.tlast>li{display:block;padding:14px 0}.tlast time{display:block;padding:0 0 2px}.tlast span{display:block;color:var(--soft);font-size:16px}
+@media (max-width:720px){
+  .tgrid{grid-template-columns:minmax(0,1fr)}
+  .ttable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .ttable,.ttable tbody,.ttable tr,.ttable th,.ttable td{display:block}
+  .ttable tr{border-top:1px solid var(--rule);padding:10px 0}
+  .ttable th,.ttable td{border-top:0;padding:0 0 4px}
+}

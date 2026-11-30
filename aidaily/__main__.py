@@ -230,6 +230,7 @@ def main(argv=None):
     st.add_argument("dir")
     sw = sub.add_parser("sourcewatch", help="nightly: re-fetch the pages of the last 72 h of articles and flag a changed source")
     sw.add_argument("--ack", metavar="POST_ID", help="the change was harmless: clear its flag")
+    sub.add_parser("history", help="recompute state/history.json (every article's dated versions) from the full git history")
     sub.add_parser("corrections-push", help="carry new corrections to Bluesky, Threads, Telegram and Instagram (desk.json propagate_corrections)")
     he = sub.add_parser("health", help="check what needs the owner; open, update or close the one health issue")
     he.add_argument("--weekly", action="store_true", help="the Monday report issue instead")
@@ -428,6 +429,15 @@ def main(argv=None):
         day = drift.judged_day(rows, desk.now())
         today, base, msgs = drift.evaluate(rows, day)
         print(json.dumps({"day": day, "today": today, "baseline": base, "alarms": msgs}, indent=1))
+        return 0
+    if args.cmd == "history":
+        from . import history
+        try:
+            ledger = history.refresh()
+        except (RuntimeError, OSError) as e:
+            print(f"history: {e}")
+            return 1
+        print(f"history: {len(ledger)} changed article(s), {sum(len(v) - 1 for v in ledger.values())} change(s) in state/history.json")
         return 0
     if args.cmd == "sourcewatch":
         from . import sourcewatch

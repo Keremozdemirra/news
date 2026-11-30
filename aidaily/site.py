@@ -32,7 +32,7 @@ from email.utils import format_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import desk, explainers, focus, markets, outlets, provenance, seo
+from . import desk, explainers, focus, history, markets, outlets, provenance, seo, trust
 
 E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 # DESK_SITE_URL builds the same pages for another address (a local preview, a staging host) without touching desk.json
@@ -150,7 +150,7 @@ def corrections_page(rows, titles=None):
     items = "".join(f'<li><time datetime="{iso(c["time"])}">{when(c["time"])}</time> <a href="{BASE}/s/{E(c["id"])}/">{E(titles.get(c["id"]) or c["id"])}</a> '
                     f'<span>{E(correction_text(c))}</span></li>' for c in flat)
     return pagehead("Corrections", "Every fix and withdrawal, newest first.") + (
-        f'<div class="prose"><p>{count_line(rows)}</p><ol class="timeline">{items}</ol></div>' if items
+        f'<div class="prose"><p>{count_line(rows)}</p>{trust.corrections_note(BASE)}<ol class="timeline">{items}</ol></div>' if items
         else '<div class="prose"><p>No corrections yet.</p></div>')
 
 
@@ -355,7 +355,7 @@ def stats():
     return followers
 
 
-ASSET_FILES = ("theme.js", "site.css", "views.css", "paper.css", "play.css", "reader.css", "site.js", "paper.js", "play.js", "reader.js", *provenance.ASSETS)
+ASSET_FILES = ("theme.js", "site.css", "views.css", "paper.css", "play.css", "reader.css", "trust.css", "site.js", "paper.js", "play.js", "reader.js", *provenance.ASSETS)
 ASSET_V = hashlib.sha1(b"".join((ASSETS / f).read_bytes() for f in ASSET_FILES if (ASSETS / f).exists())).hexdigest()[:8]
 # the serif file is cached for a long time: its URL changes with its bytes
 FONT_V = hashlib.sha1((ASSETS / "fonts" / "Newsreader-var.woff2").read_bytes()).hexdigest()[:8]
@@ -546,7 +546,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><h2>Sections</h2><ul>{foot_sections}</ul></div>
-<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow Boardread</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li><li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}</ul></div>
+<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow Boardread</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li>{trust.footer_link(BASE)}<li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}</ul></div>
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
 <div><h2><a href="{BASE}/follow/">Follow</a></h2><ul>{follow_links}</ul></div>
 </div>
@@ -1295,7 +1295,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
-<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">Boardread</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}</header>
+<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">Boardread</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}{history.badge(p, BASE)}</header>
 {fig}
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}
 {how_made(p, counts)}
@@ -1797,6 +1797,14 @@ def build(out=desk.HERE / "_site"):
         sm.append((f"{SITE}/explain/{slug}/", ""))
     put(out, "/corrections/", page("Corrections · boardread.", corrections_page(CORRECTIONS, {q["id"]: (q.get("headlines") or [""])[0] for q in news}), "Errors fixed and articles withdrawn.", "/corrections/"))
     sm.append((SITE + "/corrections/", iso(max((c["time"] for v in CORRECTIONS.values() for c in v), key=dt)) if CORRECTIONS else (iso(shown[0]["published"]) if shown else None)))
+    # F3 edit history and F5 trust record (aidaily/history.py, aidaily/trust.py): static pages, each behind its own growth switch
+    for path, title, body_, desc, index, lastmod in history.pages(shown, BASE) + trust.pages(shown, BASE, indexable):
+        if title is None:  # a data file, not a page
+            (out / path.strip("/")).write_text(body_)
+            continue
+        put(out, path, page(title, body_, desc, path, styles=("views", "trust"), noindex=not index))
+        if index:
+            sm.append((f"{SITE}{path}", iso(lastmod)))
     for i, c in withdrawn.items():  # the address stays: a tombstone, out of the index and out of every list
         put(out, f"/s/{i}/", page("Withdrawn · boardread.", tombstone(c), "This article was withdrawn.", f"/s/{i}/", noindex=True))
     (out / "404.html").write_text(page("Page not found · boardread.", not_found(shown), "That page is not here. Try the front page or search.", "/404.html", noindex=True))

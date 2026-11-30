@@ -241,6 +241,8 @@
     "by_source": false,
     "enrich": true,
     "provenance": false,
+    "edit_history": true,
+    "trust_page": false,
     "carousel_extended": true,
     "send_prompt": true,
     "alt_text": true,

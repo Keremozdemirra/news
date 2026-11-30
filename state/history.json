@@ -1,0 +1,650 @@
+{
+ "2026-11-26-1446-2": [
+  {
+   "at": "2026-11-26T15:02:21+00:00",
+   "sha": "52501f1381966bf86ef89682c43eb1ea03b1fa77",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "OpenAI corrects GPT-6.2 billing mistake; Astra limits hit 40% faster",
+   "dek": "The error had incorrectly discounted usage at the launch of the GPT-6.2 Astra and Sol models.",
+   "body": "OpenAI says it corrected a billing mistake from the launch of its GPT-6.2 Astra and Sol models. The error had incorrectly discounted usage. Astra users will now hit their usage limits up to 40% faster.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "OpenAI corrects GPT-6.2 billing mistake; Astra limits hit 40% faster",
+   "dek": "The error had incorrectly discounted usage at the launch of the GPT-6.2 Astra and Sol models.",
+   "body": "OpenAI says it corrected a billing mistake from the launch of its GPT-6.2 Astra and Sol models. Astra users will now hit their usage limits up to 40% faster.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1446-4": [
+  {
+   "at": "2026-11-26T15:16:27+00:00",
+   "sha": "911284ed7a7eecda696debcaec2ab962960bd796",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Trump signals he is ready to escalate tariffs on Asian trading partners",
+   "dek": "Many of the Asian partners depend on trade and investment from both the United States and China.",
+   "body": "President Trump sent a message to trading partners across Asia that he is ready to escalate tariffs. Many of those partners depend on trade and investment from both the United States and China. The latest tariffs revive the focus on pressuring China.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Trump signals he is ready to escalate tariffs on Asian trading partners",
+   "dek": "Many of the Asian partners depend on trade and investment from both the United States and China.",
+   "body": "President Trump sent a message to trading partners across Asia that he is ready to escalate tariffs. The latest tariffs revive the focus on pressuring China.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1446-5": [
+  {
+   "at": "2026-11-26T15:27:30+00:00",
+   "sha": "d4bbd7dc86df748ba4a971f9a2b5ecfb3e74f3b3",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "SpaceX to give one share of its stock to every active Trump Account",
+   "dek": "Elon Musk says he will personally match the shares donated, and SpaceX's COO separately pledged more than 2 million shares.",
+   "body": "SpaceX said Wednesday that it will give one share of its stock to every active Trump Account. CEO Elon Musk will personally match the number of shares donated as part of a broader commitment. SpaceX's COO has separately pledged more than 2 million of the rocket maker's shares.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "SpaceX to give one share of its stock to every active Trump Account",
+   "dek": "Elon Musk says he will personally match the shares donated, and SpaceX's COO separately pledged more than 2 million shares.",
+   "body": "SpaceX said Wednesday that it will give one share of its stock to every active Trump Account. CEO Elon Musk will personally match the number of shares donated as part of a broader commitment.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1446-7": [
+  {
+   "at": "2026-11-26T15:32:59+00:00",
+   "sha": "7b493bbf660aec3b42a3714221f24999715d1901",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Nvidia halts chip shipments to four Southeast Asian countries",
+   "dek": "The halt follows a new U.S. rule requiring licenses for companies in those countries to buy advanced A.I. chips.",
+   "body": "Nvidia has halted sales to Southeast Asia as the U.S. tightens China restrictions. The shipping halt hit four countries. It follows a new U.S. rule that would require licenses for companies in those countries to buy advanced A.I. chips.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Nvidia halts chip shipments to four Southeast Asian countries",
+   "dek": "The halt follows a new U.S. rule requiring licenses for companies in those countries to buy advanced A.I. chips.",
+   "body": "Nvidia has halted sales to Southeast Asia as the U.S. tightens China restrictions. The shipping halt hit four countries.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1446-8": [
+  {
+   "at": "2026-11-26T15:34:11+00:00",
+   "sha": "c28ec9d5a084178112d9323c8a2063d90d840cd2",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Investors sell stakes in 2021-era VC funds at steep discounts for AI funds",
+   "dek": "Pension funds and endowments are dropping legacy stakes at knockdown prices to free up cash for next-generation tech start-ups.",
+   "body": "Institutional investors are selling stakes in older VC funds from the 2021 investment boom peak at steep discounts. They are rushing to back new AI funds. Pension funds and endowments are dropping legacy stakes at knockdown prices to free up cash for next-generation tech start-ups.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Investors sell stakes in 2021-era VC funds at steep discounts for AI funds",
+   "dek": "Pension funds and endowments are dropping legacy stakes at knockdown prices to free up cash for next-generation tech start-ups.",
+   "body": "Institutional investors are selling stakes in older VC funds from the 2021 investment boom peak at steep discounts. They are rushing to back new AI funds.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1520-1": [
+  {
+   "at": "2026-11-26T15:12:15+00:00",
+   "sha": "bc899dd3e7321c174257e1f47f505a73da61bdc2",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Denny's reshares Nvidia origin story after Jensen Huang's return",
+   "dek": "The chain says it reinstalled a plaque at the booth where Nvidia's three founders first met.",
+   "body": "Denny's used Jensen Huang's return to Nvidia to reshare its role in the company's origin story. The chain said it reinstalled a plaque at the booth where Nvidia's three founders first met. Huang, a former Denny's dishwasher, has repeatedly called the diner brand his \"alma mater.\"",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Denny's reshares Nvidia origin story after Jensen Huang's return",
+   "dek": "The chain says it reinstalled a plaque at the booth where Nvidia's three founders first met.",
+   "body": "Denny's used Jensen Huang's return to Nvidia to reshare its role in the company's origin story. Huang, a former Denny's dishwasher, has repeatedly called the diner brand his \"alma mater.\"",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1530-1": [
+  {
+   "at": "2026-11-26T15:24:49+00:00",
+   "sha": "8ca73efb31d873c924b89314815a3a62b1c4f712",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "FCC clears SpaceX to deploy up to 1 million Starmind satellites",
+   "dek": "SpaceX targets first launches in 2027 and full operation by 2040, while BCG estimates costs stay well above ground-based centers.",
+   "body": "The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites to process AI data as orbital data centers. SpaceX is targeting its first launches in 2027, with the full constellation operating by 2040. Google and Blue Origin are also working on AI infrastructure in space, and Boston Consulting Group estimates costs will stay well above ground-based data centers for now.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "FCC clears SpaceX to deploy up to 1 million Starmind satellites",
+   "dek": "SpaceX targets first launches in 2027 and full operation by 2040, while BCG estimates costs stay well above ground-based centers.",
+   "body": "The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites to process AI data as orbital data centers. Google and Blue Origin are also working on AI infrastructure in space, and Boston Consulting Group estimates costs will stay well above ground-based data centers for now.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1613-1": [
+  {
+   "at": "2026-11-26T23:51:22+00:00",
+   "sha": "0f5426e2bfd882ebb569bb65524b434561f69603",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Grand Theft Auto VI becomes one of the biggest entertainment launches ever",
+   "dek": "The launch came on the same day Anthropic entered the public market.",
+   "body": "Grand Theft Auto VI became one of the most successful entertainment launches of all time. The video game was described as painstakingly human. Its launch came on the same day Anthropic entered the public market.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Grand Theft Auto VI becomes one of the biggest entertainment launches ever",
+   "dek": "The launch came on the same day Anthropic entered the public market.",
+   "body": "Grand Theft Auto VI became one of the most successful entertainment launches of all time. The video game was described as painstakingly human.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1613-7": [
+  {
+   "at": "2026-11-27T04:30:14+00:00",
+   "sha": "a54e7e0413f2488f6dada9f0bbfa3bb85a533648",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Amazon and Meta talk about lifting the block on Meta's Muse shopping agent",
+   "dek": "The sides are stuck on ad revenue and control of search results; Amazon's ad business generates $68.6 billion a year.",
+   "body": "Amazon and Meta are in talks to bring back Muse, Meta's AI shopping agent that Amazon kicked off its platform in September. The two sides are stuck on ad revenue and who controls search results. Amazon's ad business generates $68.6 billion a year, and Muse commands 51 percent of all agentic shopping orders.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Amazon and Meta talk about lifting the block on Meta's Muse shopping agent",
+   "dek": "The sides are stuck on ad revenue and control of search results; Amazon's ad business generates $68.6 billion a year.",
+   "body": "Amazon and Meta are in talks to bring back Muse, Meta's AI shopping agent that Amazon kicked off its platform in September. Amazon's ad business generates $68.6 billion a year, and Muse commands 51 percent of all agentic shopping orders.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1613-8": [
+  {
+   "at": "2026-11-27T04:30:14+00:00",
+   "sha": "a54e7e0413f2488f6dada9f0bbfa3bb85a533648",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Thariq Shihipar joins OpenAI after leaving Anthropic in October",
+   "dek": "He says he felt he could 'personally contribute the most' to bringing AI to the world at OpenAI.",
+   "body": "Thariq Shihipar has joined OpenAI after leaving Anthropic in October. He says he felt he could 'personally contribute the most' to bringing AI to the world at OpenAI. He added that he is proud of his time at Anthropic and will keep rooting for his former colleagues.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Thariq Shihipar joins OpenAI after leaving Anthropic in October",
+   "dek": "He says he felt he could 'personally contribute the most' to bringing AI to the world at OpenAI.",
+   "body": "Thariq Shihipar has joined OpenAI after leaving Anthropic in October. He added that he is proud of his time at Anthropic and will keep rooting for his former colleagues.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1830-4": [
+  {
+   "at": "2026-11-26T18:30:56+00:00",
+   "sha": "6f41e1824b88727fa59a5e7ffa9d5cfc3fdc400e",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Trump demands probe of third-quarter GDP revision",
+   "dek": "He called the revision a historic mistake and said it should be \"immediately investigated.\"",
+   "body": "President Donald Trump on Thursday deemed the latest gross domestic product revision a historic mistake. He claimed it should be \"immediately investigated.\" The third-quarter GDP data received a massive revision higher.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Trump demands probe of third-quarter GDP revision",
+   "dek": "He called the revision a historic mistake and said it should be \"immediately investigated.\"",
+   "body": "President Donald Trump on Thursday deemed the latest gross domestic product revision a historic mistake. He claimed it should be \"immediately investigated.\" The third-quarter GDP data received a revision higher.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-1907-6": [
+  {
+   "at": "2026-11-26T19:07:39+00:00",
+   "sha": "5275e15d2fc705b1fcea8c00e487348169ba1758",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "UK Neet number falls below a million, still near its highest in a decade",
+   "dek": "Ministers prepare sweeping changes in response to Alan Milburn's report as Andy Burnham's government targets youth jobs.",
+   "body": "The number of young people across the UK not in education, employment or training (Neet) has decreased to below a million. The latest figure remains close to its highest level in a decade. Andy Burnham's government is pushing to tackle the youth jobs crisis, and ministers are preparing sweeping changes in response to Alan Milburn's report.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "UK Neet number falls below a million, still near its highest in a decade",
+   "dek": "Ministers prepare sweeping changes in response to Alan Milburn's report as Andy Burnham's government targets youth jobs.",
+   "body": "The number of young people across the UK not in education, employment or training (Neet) has decreased to below a million. The latest figure remains close to its highest level in a decade.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-2341-1": [
+  {
+   "at": "2026-11-26T23:41:56+00:00",
+   "sha": "1c570dc0514db83fd4629911a8f527ff9bc53a46",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Bournemouth beat Celta Vigo 2-1 with 10 men for a 10th straight win",
+   "dek": "Marco Rose's side came back from a goal and a man down at half-time and move closer to automatic Europa League last 16 qualification.",
+   "body": "Bournemouth won 2-1 at Celta Vigo in the Europa League after coming from behind with 10 men. It was their 10th victory in a row in all competitions under Marco Rose, and it moves them a step closer to automatic qualification for the last 16. They were a goal and a man down at half-time.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Bournemouth beat Celta Vigo 2-1 with 10 men for a 10th straight win",
+   "dek": "Marco Rose's side came back from a goal and a man down at half-time and move closer to automatic Europa League last 16 qualification.",
+   "body": "Bournemouth won 2-1 at Celta Vigo in the Europa League after coming from behind with 10 men. It was their 10th victory in a row in all competitions under Marco Rose, and it moves them a step closer to automatic qualification for the last 16.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-26-2341-3": [
+  {
+   "at": "2026-11-26T23:42:01+00:00",
+   "sha": "1c570dc0514db83fd4629911a8f527ff9bc53a46",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Jagiellonia draw at Sunderland in the Europa League after Reinildo error",
+   "dek": "Jagiellonia equalized almost immediately after falling behind, and defended well against a Sunderland side short of goals.",
+   "body": "Jagiellonia Bialystok drew at Sunderland in the Europa League after an error by Reinildo. They responded to falling behind with an almost immediate equalizer and defended well against Sunderland's struggles in front of goal. Head coach Adrian Siemieniec called the trip one of the biggest highlights of his career.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Jagiellonia draw at Sunderland in the Europa League after Reinildo error",
+   "dek": "Jagiellonia equalized almost immediately after falling behind, and defended well against a Sunderland side short of goals.",
+   "body": "Jagiellonia Bialystok drew at Sunderland in the Europa League after an error by Reinildo. Head coach Adrian Siemieniec called the trip one of the biggest highlights of his career.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0016-1": [
+  {
+   "at": "2026-11-27T00:17:06+00:00",
+   "sha": "adfac6cd432b2de3f874dd8447244ab067a3398c",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Thomas Frank earns first Crystal Palace win over Real Sociedad",
+   "dek": "Real Sociedad led through Mamadou Sarr until Jon Martín was sent off and Jean-Philippe Mateta scored a penalty.",
+   "body": "Thomas Frank has his first Crystal Palace win, over Real Sociedad, with Dwight McNeil named in the report's headline. Palace trailed to a Mamadou Sarr goal until Jon Martín was sent off 17 minutes from full time for denying Jean-Philippe Mateta an equaliser. Mateta scored the penalty.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Thomas Frank earns first Crystal Palace win over Real Sociedad",
+   "dek": "Real Sociedad led through Mamadou Sarr until Jon Martín was sent off and Jean-Philippe Mateta scored a penalty.",
+   "body": "Thomas Frank has his first Crystal Palace win, over Real Sociedad, with Dwight McNeil named in the report's headline. Palace trailed to a Mamadou Sarr goal until Jon Martín was sent off 17 minutes from full time for denying Jean-Philippe Mateta an equaliser.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0208-3": [
+  {
+   "at": "2026-11-27T02:08:07+00:00",
+   "sha": "cbbe1e65a493e202ed7a67ee2c471691b538634e",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "New Zealand's ruling coalition falls just short of majority in final count",
+   "dek": "Prime Minister Christopher Luxon needs the support of the centrist Opportunity Party to remain in power.",
+   "body": "Final election results showed on Friday that New Zealand's center-right coalition narrowly missed a parliamentary majority.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "New Zealand's ruling coalition falls just short of majority in final count",
+   "dek": "Prime Minister Christopher Luxon needs the centrist Opportunity Party's support to remain in power.",
+   "body": "Official results were published on Friday for this month's election. The right-leaning ruling bloc is led by the National Party.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0208-6": [
+  {
+   "at": "2026-11-27T02:08:10+00:00",
+   "sha": "cbbe1e65a493e202ed7a67ee2c471691b538634e",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Tokyo core inflation hits 16-month high",
+   "dek": "",
+   "body": "",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Tokyo core inflation hits 16-month high",
+   "dek": "The reading backs the case for a Bank of Japan rate increase in December, with the target at 2%.",
+   "body": "The consumer price index excluding fresh food was 2.9% higher than a year earlier. Governor Kazuo Ueda will give a speech on Nov 30, ahead of the Dec 18 BOJ decision.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T12:24:31+00:00",
+   "sha": "9c39d4e1617c18bb00f9afa8fadd019c72fe1867",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: writer: every report sentence is about the headline's story; a chamber goes by its own name",
+   "headline": "Tokyo core inflation hits 16-month high",
+   "dek": "The reading backs the case for a Bank of Japan rate increase in December.",
+   "body": "The consumer price index excluding fresh food was 2.9% higher than a year earlier. Governor Kazuo Ueda will give a speech on Nov 30, ahead of the Dec 18 BOJ decision.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0317-2": [
+  {
+   "at": "2026-11-27T03:17:15+00:00",
+   "sha": "f9158f3714c07bdb5686c7b925676b03e7f1d1df",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Taiwan votes Saturday in local elections as officials warn of China interference",
+   "dek": "Voters will choose mayors, council members and other local leaders across 22 districts.",
+   "body": "The results will shape the fortunes of the ruling Democratic Progressive party.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Taiwan votes Saturday in local elections as officials warn of China interference",
+   "dek": "More than 11,000 officials are on the ballot in a vote seen as a midterm test of President Lai Ching-te's support.",
+   "body": "Taiwanese voters go to the polls on Saturday, Nov 28. Taiwanese officials have raised alarm over Chinese interference in the elections. The vote may shape early moves for the 2028 presidential race.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0317-4": [
+  {
+   "at": "2026-11-27T03:17:17+00:00",
+   "sha": "f9158f3714c07bdb5686c7b925676b03e7f1d1df",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Trump says he asked Putin to pull back all military aggression against Europe",
+   "dek": "He said he made the request when they met in China last week and thinks it would help lead to a deal on Ukraine.",
+   "body": "His comments came a day after he hosted Nato chief Mark Rutte in Florida.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Trump says he asked Putin to pull back all military aggression against Europe",
+   "dek": "He made the request when he met Putin in China last week, after calling the Russian leader his friend.",
+   "body": "Trump spoke a day after hosting Nato chief Mark Rutte in Florida. He said he made the request in the hopes that a deal can be made between Russia and Ukraine, and made quickly, and that he believes this is a strong possibility.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0347-1": [
+  {
+   "at": "2026-11-27T03:47:44+00:00",
+   "sha": "d3f56d3bb37b62eeb1d66e582d196bd8c5d86a1f",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Hong Kong home rents hit new highs as competing offers push prices up",
+   "dek": "Habitat Property's Victoria Allan cites returning expatriates, increased bank hiring and more arrivals from mainland China.",
+   "body": "Together these factors are tightening housing supply.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Hong Kong home rents hit new highs as competing offers push prices up",
+   "dek": "The private home price index dipped, ending two straight months of gains, while rents rose to a record for a 12th straight month.",
+   "body": "Renewed market volatility and competition from primary home sales weighed on sentiment. The Rating and Valuation Department released the data on Thursday. Prices have risen about 6.5 per cent so far this year.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0347-4": [
+  {
+   "at": "2026-11-27T03:47:46+00:00",
+   "sha": "d3f56d3bb37b62eeb1d66e582d196bd8c5d86a1f",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Macy's postpones Thanksgiving Day Parade for first time in its history",
+   "dek": "The retailer confirmed Wednesday that an impending nor'easter will keep the giant balloons grounded.",
+   "body": "The parade was expected to celebrate its 100th year with a record 100 inflatables.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Macy's postpones Thanksgiving Day Parade for first time in its history",
+   "dek": "An impending nor'easter will keep the giant balloons from flying; the 100th parade was to feature a record 100 inflatables.",
+   "body": "The retailer confirmed the postponement on Wednesday. Macy's said the safety of participants and spectators is its top priority.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0532-1": [
+  {
+   "at": "2026-11-27T05:32:24+00:00",
+   "sha": "d3e902914c4493e0c841eeb446dec91b6d1a197a",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Japan's Senate narrowly rejects censure motion against Education Minister Seki",
+   "dek": "Key opposition parties say they will keep pursuing accountability despite the setback.",
+   "body": "The censure motion targeted Education Minister Yoshihiro Seki, who is caught in a scandal. The vote was narrow.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T12:24:31+00:00",
+   "sha": "9c39d4e1617c18bb00f9afa8fadd019c72fe1867",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: writer: every report sentence is about the headline's story; a chamber goes by its own name",
+   "headline": "Japan's upper house narrowly rejects censure motion against Education Minister Seki",
+   "dek": "Key opposition parties say they will keep pursuing accountability despite the setback.",
+   "body": "The censure motion targeted Education Minister Yoshihiro Seki, who is caught in a scandal. The vote was narrow.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0752-4": [
+  {
+   "at": "2026-11-27T07:52:05+00:00",
+   "sha": "5ecee37c1091fc5904336eeeadfedccf51eb56bf",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Chinese shares rise as Beijing signals more support for markets",
+   "dek": "Authorities vowed stabilization policies amid increased volatility in global markets.",
+   "body": "",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Chinese shares rise as Beijing signals more support for markets",
+   "dek": "The CSI 300 index posted its biggest one-day rise in two years after months of weakness.",
+   "body": "State media ran a rare intraday readout in which top policymakers pledged market liquidity support. Authorities reiterated support for capital markets and vowed stabilization policies. The moves came amid increased volatility in global markets.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0752-5": [
+  {
+   "at": "2026-11-27T07:52:06+00:00",
+   "sha": "5ecee37c1091fc5904336eeeadfedccf51eb56bf",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Italy says it was not told of Ukraine's drone strike on Russian ships in Libya",
+   "dek": "Italy's foreign minister warned parliament that further military action could jeopardize efforts to reunify Libya.",
+   "body": "Italy has joined the voices expressing concern about Ukraine's attack on Russian ships in Libyan waters.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "Italy says it was not told of Ukraine's drone strike on Russian ships in Libya",
+   "dek": "The foreign minister warns that further military action could jeopardize efforts to reunify Libya.",
+   "body": "Italy's foreign minister told parliament on Thursday that Rome was not informed of Sunday's strike. Italy has joined others in expressing concern about the attack in Libyan waters.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-0932-1": [
+  {
+   "at": "2026-11-27T09:32:35+00:00",
+   "sha": "5f8498ea8b4a7f5b93b387aebd8cb6c97b5ea65e",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "UK Department for Work and Pensions takes services offline after cyber incident",
+   "dek": "The department says benefit and pension payments will be paid as normal while it works with cyber security experts.",
+   "body": "There is little information on which services are affected or how long the disruption will last.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:34:06+00:00",
+   "sha": "551350744983f94bbffd8d96ff096f1c488afd14",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: live articles repaired against the 2026-11-27 site audit (scripts/repair_reports.py)",
+   "headline": "UK Department for Work and Pensions takes services offline after cyber incident",
+   "dek": "Officials say pension and benefit payments will continue to be made.",
+   "body": "Almost all pensions and benefits systems went offline on Friday morning. People could not check a state pension, apply for disability benefits or claim universal credit. The department is working with cyber security experts and Britain's cyber security authorities to investigate and restore services.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-27-1006-1": [
+  {
+   "at": "2026-11-27T10:06:52+00:00",
+   "sha": "d1a86a4cd9318d40047acfd33fa4090e1924f303",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Guinea-Bissau's military rulers delay elections by two years to 2028",
+   "dek": "Both presidential and parliamentary votes are pushed back, delaying the promised return to civilian rule.",
+   "body": "The new date for the votes is 2028.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-27T10:52:14+00:00",
+   "sha": "6e46f50fe21c9d763580acfb009fa59b02862072",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: queue: the 10:06 batch, queued before the report rule landed, repaired (scripts/repair_reports.py)",
+   "headline": "Guinea-Bissau's military rulers delay elections by two years to 2028",
+   "dek": "The postponement delays the country's promised return to civilian rule, a year after the military coup.",
+   "body": "Guinea-Bissau's military leaders had promised a return to civilian rule within 12 months of the coup. The delay covers both presidential and parliamentary elections.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-28-0736-1": [
+  {
+   "at": "2026-11-28T07:41:11+00:00",
+   "sha": "93540837132e52f25548ea47d971510c895b076d",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Sarawak's GPS wins a record 29 state seats unopposed on nomination day",
+   "dek": "Gabungan Parti Sarawak needs 13 of the 53 remaining contested seats to secure a majority in the state election.",
+   "body": "Major parties from Peninsular Malaysia are sitting out the Sarawak polls. Analysts describe the scale of the walkovers as . A simple majority to form the state government takes 42 seats.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-11-28T07:55:31+00:00",
+   "sha": "1b00087e237aaddd348e74e927fc09b927d1f645",
+   "kind": "correction",
+   "reason": "Correction: The sentence is removed. Nothing else in the article changes.",
+   "headline": "Sarawak's GPS wins a record 29 state seats unopposed on nomination day",
+   "dek": "Gabungan Parti Sarawak needs 13 of the 53 remaining contested seats to secure a majority in the state election.",
+   "body": "Major parties from Peninsular Malaysia are sitting out the Sarawak polls. A simple majority to form the state government takes 42 seats.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-30-0657-1": [
+  {
+   "at": "2026-11-30T06:57:51+00:00",
+   "sha": "8deebed878506a0190f9519f0c3671cc2d0447e6",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Clariant agrees to buy Ashland for $4.7 billion",
+   "dek": "Ashland is listed in New York.",
+   "body": "Minerals Technologies is the buyer of the adsorbents business.",
+   "numbers": "Ashland reported revenue of $1.86 billion for the year ended Sep 30, 2026, in its 10-K filed Nov 20, 2026, against $1.82 billion a year earlier.\nAshland reported net income of $505.0 million for the year ended Sep 30, 2019, in its 10-K filed Nov 25, 2019, against $114.0 million a year earlier."
+  },
+  {
+   "at": "2026-11-30T10:46:37+00:00",
+   "sha": "856eab5e116b0647cc982f6aa64af4b084e8d08a",
+   "kind": "correction",
+   "reason": "Correction: The \"By the numbers\" section is removed. Nothing else in the article changes.",
+   "headline": "Clariant agrees to buy Ashland for $4.7 billion",
+   "dek": "Ashland is listed in New York.",
+   "body": "Minerals Technologies is the buyer of the adsorbents business.",
+   "numbers": ""
+  }
+ ],
+ "2026-11-30-0843-2": [
+  {
+   "at": "2026-11-30T08:50:42+00:00",
+   "sha": "1b537c700a3ca8652a2543a02dcb2081bc0d831b",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Amazon announces AI word processor and spreadsheet apps to rival Microsoft",
+   "dek": "The apps are alternatives to Microsoft's Word, Excel and PowerPoint.",
+   "body": "Amazon is making another attempt at workplace applications. Microsoft's Azure has gained ground on Amazon Web Services.",
+   "numbers": "Microsoft reported revenue of $19.95 billion for the quarter ended Dec 31, 2010, in its 10-Q filed Jan 27, 2011, against $19.02 billion a year earlier.\nMicrosoft reported net income of $36.63 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $27.75 billion a year earlier."
+  },
+  {
+   "at": "2026-11-30T10:46:37+00:00",
+   "sha": "856eab5e116b0647cc982f6aa64af4b084e8d08a",
+   "kind": "correction",
+   "reason": "Correction: The section is removed. Nothing else in the article changes.",
+   "headline": "Amazon announces AI word processor and spreadsheet apps to rival Microsoft",
+   "dek": "The apps are alternatives to Microsoft's Word, Excel and PowerPoint.",
+   "body": "Amazon is making another attempt at workplace applications. Microsoft's Azure has gained ground on Amazon Web Services.",
+   "numbers": ""
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 name: corrections
 # Carries a new corrections.json entry to the social posts of the article: a reply on Bluesky and Threads, an edit of the
-# Telegram message, a comment on the Instagram post (the API cannot edit a caption). Starts when corrections.json changes
+# Telegram message, a comment on the Instagram post (the API cannot edit a caption). It also refreshes state/history.json, the
+# ledger behind the public edit history. Starts when corrections.json changes
 # on main, and every hour to retry a channel that refused; with nothing pending it changes nothing. Off with
 # desk.json propagate_corrections=false.
 on:
@@ -26,6 +27,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+          fetch-depth: 0  # the edit history is derived from the whole git history (23 MB on 2026-11-30)
       - name: Push the corrections
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
@@ -37,6 +39,10 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python3 -m aidaily corrections-push
+      # F3: state/history.json is a cache of git (every article's dated versions); desk.json growth.edit_history decides whether the site shows it
+      - name: Refresh the edit history
+        continue-on-error: true
+        run: python3 -m aidaily history
       - name: Commit
         if: always()
         run: |
