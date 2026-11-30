@@ -471,13 +471,53 @@ def hub_body():
             + f'<script defer src="{S.BASE}/assets/play.js?v={S.ASSET_V}"></script>')
 
 
+def hub_card_html(day, nos):
+    """The /play/ link preview (E113): the three games with today's puzzle numbers, never a word, figure or answer."""
+    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{S.ASSETS / 'fonts' / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    rows = "".join(f'<div class="g"><span class="n">{S.E(t)}</span><span class="no">No. {nos[slug]}</span></div>'
+                   for slug, t, _, _ in GAMES if slug in nos)
+    return f"""<!doctype html><meta charset="utf-8"><style>{face}
+*{{box-sizing:border-box;margin:0}}body{{width:{S.OG_W}px;height:{S.OG_H}px;background:#fff;color:#111;font-family:'Libre Franklin',Arial,sans-serif;padding:52px 64px 48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
+.w{{font-weight:800;font-size:38px;letter-spacing:-.055em}}h1{{font-weight:800;font-size:72px;letter-spacing:-.035em;margin-top:18px}}.d{{font-weight:600;font-size:26px;color:#4d4d50;margin-top:6px}}
+.g{{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #0a0a0a;padding:16px 0 4px;font-size:40px;font-weight:800;letter-spacing:-.02em}}.no{{font-size:28px;font-weight:600;color:#5c5c5c}}
+.u{{font-size:26px;font-weight:800;text-align:right}}</style>
+<body><div><div class="w">boardread.</div><h1>Today's games</h1><div class="d">{day:%A} {day.day} {day:%B %Y}</div></div><div>{rows}</div><div class="u">boardread.news/play</div></body>"""
+
+
+def hub_card(out):
+    """og/play-<date>.jpg from the puzzles this build serves; its site path, or None (no puzzles, no Chrome)."""
+    nos, day = {}, None
+    for slug, _, _, _ in live():
+        try:
+            p = json.loads((out / "play" / slug / "assets" / "data" / "today.json").read_text())
+            nos[slug], day = int(p["no"]), max(day or dt.date.min, dt.date.fromisoformat(p["date"]))
+        except (OSError, ValueError, KeyError):
+            continue
+    if not nos:
+        return None
+    from . import render
+    dest = out / "og" / f"play-{day}.jpg"
+    dest.parent.mkdir(exist_ok=True)
+    png = dest.with_suffix(".png")
+    try:
+        render.shoot(hub_card_html(day, nos), png, S.OG_W, S.OG_H)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(png), "-q:v", "3", str(dest)], check=True, capture_output=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    finally:
+        png.unlink(missing_ok=True)
+    return f"{S.BASE}/og/play-{day}.jpg" if dest.exists() else None
+
+
 def build(out, shown, sm):
     """Called by sitepages.build once 'play' is in SHIPPED."""
     latest = S.iso(shown[0]["published"]) if shown else None
-    S.put(out, "/play/", S.page("Play · boardread.", hub_body(), "Daily puzzles from Boardread.", "/play/",
+    games = copy_games(out)
+    card = hub_card(out)  # dated, so a share preview fetches the new day's card
+    S.put(out, "/play/", S.page("Play · boardread.", hub_body(), "Daily puzzles from Boardread.", "/play/", image=card,
                                 active="play", styles=("views", "play")))
     sm.append((S.SITE + "/play/", latest))
-    for slug in copy_games(out):
+    for slug in games:
         sm.append((f"{S.SITE}/play/{slug}/", latest))
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     build_archive(out, sm, today)

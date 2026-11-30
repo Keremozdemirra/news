@@ -51,3 +51,13 @@ class Built(Features):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PlayCard(unittest.TestCase):
+    def test_play_hub_has_a_dated_card_with_numbers_only(self):
+        from aidaily import play
+        import datetime as dt
+        h = play.hub_card_html(dt.date(2026, 11, 30), {"topfloor": 3, "tickerflip": 2})
+        self.assertIn("No. 3", h)
+        self.assertIn("Monday 30 November 2026", h)
+        self.assertNotIn("Face the Figure", h)  # a game without a puzzle today is left off

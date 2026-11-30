@@ -7,6 +7,15 @@ from aidaily import desk, games_post
 
 ROOT = Path(__file__).resolve().parent.parent
 DAY = dt.date(2026, 11, 28)
+_HUB = mock.patch.object(games_post, "hub_card", return_value=None)  # no network in the suite: no hub card unless a test says so
+
+
+def setUpModule():
+    _HUB.start()
+
+
+def tearDownModule():
+    _HUB.stop()
 SLUGS = ("topfloor", "tickerflip", "face-the-figure")
 
 
@@ -473,6 +482,38 @@ class TeaserPicture(unittest.TestCase):
         src = inspect.getsource(play.teaser)
         for field in ('puzzle["a"]', '"answer"', '"rare"', '"easy"', '"articles"', 'b["value"]', "figure_text(b"):
             self.assertNotIn(field, src, "the teaser must not read a field that holds an answer")
+class HubCard(unittest.TestCase):
+    """E113: the day's /play/ card is the post's image once the site serves it."""
+
+    def test_the_hub_card_wins_when_served(self):
+        with mock.patch.object(games_post, "hub_card", return_value="https://boardread.news/og/play-2026-11-28.jpg"):
+            self.assertEqual(games_post.image({"topfloor": 2}, DAY), "https://boardread.news/og/play-2026-11-28.jpg")
+
+    def test_hub_card_heads_the_dated_url_and_says_none_on_error(self):
+        _HUB.stop()
+        try:
+            seen = []
+
+            class R:
+                status = 200
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *a):
+                    return False
+
+            def ok(req, timeout=None, context=None):
+                seen.append((req.get_method(), req.full_url))
+                return R()
+
+            def down(req, timeout=None, context=None):
+                raise OSError("404")
+            self.assertTrue(games_post.hub_card(DAY, opener=ok).endswith("/og/play-2026-11-28.jpg"))
+            self.assertEqual(seen[0][0], "HEAD")
+            self.assertIsNone(games_post.hub_card(DAY, opener=down))
+        finally:
+            _HUB.start()
 
 
 if __name__ == "__main__":

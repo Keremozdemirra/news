@@ -79,8 +79,22 @@ def telegram_html(nos, day):
                      + ["", f'<a href="{html.escape(url)}">{html.escape(site().split("://")[-1] + "/play/")}</a>'])
 
 
+def hub_card(day, opener=urllib.request.urlopen):
+    """The dated /play/ card the site build draws (E113), when the live site serves it; else None."""
+    url = f"{site()}/og/play-{day.isoformat()}.jpg"
+    try:
+        with opener(urllib.request.Request(url, method="HEAD", headers={"User-Agent": "BoardreadGamesPost/1"}), timeout=15, context=CTX) as f:
+            return url if getattr(f, "status", 200) == 200 else None
+    except Exception:  # noqa: BLE001  no card yet: the game's own image
+        return None
+
+
 def image(nos, day):
-    """One game's share image, another game each day; None when the game ships none."""
+    """The day's hub card when the site has drawn it (E113); before that one game's share image, another game each day;
+    None when the game ships none."""
+    card = hub_card(day)
+    if card:
+        return card
     slugs = [s for s in LINES if s in nos]
     slug = slugs[day.toordinal() % len(slugs)]
     return f"{site()}/play/{slug}/assets/share.jpg" if (play.GAMES_DIR / slug / "assets" / "share.jpg").exists() else None
