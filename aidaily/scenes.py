@@ -185,8 +185,6 @@ def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, 
             except Exception:  # noqa: BLE001  a file that will not load moves on to the next
                 continue
             return p, credit, f, item.get("alt", "")
-    # every post carries a picture (Kerem): when this batch has used every fitting file, the least recently used one
-    # runs again rather than none
-    if batch and not _again:
-        return photo(headline, topic, used, last, fetch, data, sport, title, (), _again=True)
+    # a batch that has used every fitting file leaves the story without a scene: it goes to the site as a type card
+    # rather than repeat a picture inside the run (craft review 2026-11-30, with scenes._recent)
     return None, "", "", ""

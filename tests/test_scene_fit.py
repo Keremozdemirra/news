@@ -168,7 +168,7 @@ class SceneTags(unittest.TestCase):
 
 
 class LastRung(unittest.TestCase):
-    def test_a_used_up_batch_still_gives_a_picture(self):
+    def test_a_used_up_batch_gives_no_picture_rather_than_a_repeat(self):
         info = {"width": 2000, "height": 1400, "url": "u", "extmetadata": {}}
         every = {i["file"] for items in scenes.entries("Taiwan votes Saturday", "Politics", DATA) for i in items}
         with mock.patch.object(entities, "_commons_info", return_value=info), \
@@ -176,4 +176,4 @@ class LastRung(unittest.TestCase):
              mock.patch.object(entities, "_get", return_value=b"jpeg"), \
              mock.patch.object(entities, "CACHE", Path(tempfile.mkdtemp())):
             _, _, f, _ = scenes.photo("Taiwan votes Saturday", "Politics", set(), batch=set(every))
-        self.assertIn(f, every)
+        self.assertEqual(f, "")  # the story goes to the site as a type card (craft review 2026-11-30)
