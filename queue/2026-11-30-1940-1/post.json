@@ -1,0 +1,121 @@
+{
+ "id": "2026-11-30-1940-1",
+ "batch": "2026-11-30-1940",
+ "n": 1,
+ "created": "2026-11-30T19:40:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Soccer goals in the south field in Brastad 3.jpg",
+   "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "W.carter",
+    "licence": "CC0",
+    "file": "Soccer goals in the south field in Brastad 3.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goals_in_the_south_field_in_Brastad_3.jpg",
+    "title": "Soccer goals in the south field in Brastad 3",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Racing Santander add 21-year-old striker Yassir Zabiri on loan\n\nZabiri had not scored at his last club and spoke no Spanish when Racing Santander presented him in the summer. Racing Santander had been out of the first division for 14 years when it presented Zabiri.\n\nReported by The Guardian.\n\nSend this to a colleague who follows sport.\n\n#sport #racingsantander\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker"
+ ],
+ "headlines": [
+  "Racing Santander add 21-year-old striker Yassir Zabiri on loan"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Soccer goals in the south field in Brastad 3.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Football goals on a grass field",
+ "score": 8.323,
+ "figure": "",
+ "company": "Racing Santander",
+ "ticker": null,
+ "person": "Yassir Zabiri",
+ "person_role": "Striker on loan at Racing Santander",
+ "image_query": "Campos de Sport de El Sardinero",
+ "orgs": [],
+ "venue": "Campos de Sport de El Sardinero",
+ "logo_names": [],
+ "dek": "Zabiri had not scored at his last club and spoke no Spanish when Racing Santander presented him in the summer.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Racing Santander had been out of the first division for 14 years when it presented Zabiri.",
+ "supported": "2bb215836605",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T18:31:18+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "21",
+    "quote": "… Santander and he was an unknown 21-year-old loanee who had not scored …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 56,
+    "s": "14",
+    "quote": "… hadn’t been in the first division for 14 years and few expect",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker"
+ ],
+ "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
+ "credit_file": "Soccer goals in the south field in Brastad 3.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "W.carter",
+  "licence": "CC0",
+  "file": "Soccer goals in the south field in Brastad 3.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goals_in_the_south_field_in_Brastad_3.jpg",
+  "title": "Soccer goals in the south field in Brastad 3",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 21 is not in the dek or report"
+ ]
+}

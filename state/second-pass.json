@@ -83,6 +83,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T19:39:12+00:00",
+   "checked": 9,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T19:40:02+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -205,6 +217,14 @@
    "text": "Bolivia deploys army as transport unions start strike over diesel prices",
    "why": "Dek covers the strike, not the army deployment; report empty",
    "at": "2026-11-30T19:06:17+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+   "headline": "Two congressional Democrats plan bill to ban US leaders from prediction markets",
+   "claim": "S1",
+   "text": "Multiple political candidates and federal staffers have placed bets on platforms such as Kalshi and Polymarket.",
+   "why": "source says 'candidates or staffers', copy says 'and'",
+   "at": "2026-11-30T19:39:12+00:00"
   }
  ]
 }
