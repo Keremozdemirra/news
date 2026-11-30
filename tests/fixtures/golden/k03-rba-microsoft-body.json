@@ -1,0 +1,26 @@
+{
+ "id": "k03",
+ "topic": "Economy",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30-0254-2, published with a report that was only the source's background line on a Microsoft outage. The feed text was not stored: the input is written from the post's facts.",
+ "story": {
+  "title": "Reserve Bank of Australia official says operational risks are rising as AI spreads",
+  "url": "https://example.com/k03",
+  "summary": "A senior Reserve Bank of Australia official said operational risk in the financial system is rising, pointing to artificial intelligence and cyber threats as sources. Microsoft Corp. had a software outage that disrupted firms across the world just weeks earlier.",
+  "source": "Bloomberg",
+  "category": "economy"
+ },
+ "expect": {
+  "absent": {
+   "body": [
+    "^\\W*Microsoft"
+   ]
+  }
+ },
+ "bad_row": {
+  "topic": "Economy",
+  "headline": "Reserve Bank of Australia official says operational risk is rising",
+  "dek": "The senior central bank official points to AI as a source of rising risk to Australia's financial system.",
+  "linkedin_post": "Microsoft Corp. had a software outage that disrupted firms across the world just weeks earlier.\n\nSource: Bloomberg"
+ }
+}

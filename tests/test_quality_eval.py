@@ -75,7 +75,7 @@ class Pin(unittest.TestCase):
 
 class Golden(unittest.TestCase):
     def test_twelve_real_inputs_of_mixed_topics_and_no_full_articles(self):
-        rows = quality.load_golden()
+        rows = [r for r in quality.load_golden() if r[0].startswith("g")]  # k*.json are the known failures (test_regression_set)
         self.assertEqual(len(rows), 12)
         self.assertEqual(len({gid for gid, _, _ in rows}), 12)
         self.assertGreaterEqual(len({topic for _, topic, _ in rows}), 6)
@@ -109,7 +109,7 @@ class Tmp(unittest.TestCase):
             for s in stories:
                 seen.append(s["title"])
                 if len(seen) <= passing:
-                    s.update(copy_status="ok", headline=s["title"], dek="A dek.", linkedin_post=report + "\n\nSource: Outlet", copy_model="m")
+                    s.update(copy_status="ok", headline="The group raises its outlook", dek="A dek.", linkedin_post=report + "\n\nSource: Outlet", copy_model="m")
                 else:
                     s.update(copy_status="fallback", copy_model="m")
                     out.append((s["title"], ["dek: numbers not in source ['9']"]))

@@ -6,6 +6,11 @@ name: quality-eval
 # with set_baseline=yes. It has its own concurrency group: a desk run waiting its turn must never be replaced by it.
 # Nothing here can post: no platform secret is in this job. Cost: three small calls.
 on:
+  # E022: a push to main that touches the writer runs the set when the prompt or model hash changed (--if-changed exits
+  # at once otherwise), so every prompt or model change is measured and a known failure that comes back is named
+  push:
+    branches: [main]
+    paths: ["aidaily/copy.py"]
   workflow_dispatch:
     inputs:
       model:
@@ -43,8 +48,9 @@ jobs:
           args=(--out quality-eval-report.json)
           [ -n "$MODEL" ] && args+=(--model "$MODEL")
           [ "$SET_BASELINE" = yes ] && args+=(--set-baseline)
+          [ "${{ github.event_name }}" = push ] && args+=(--if-changed)
           python3 -m aidaily quality-eval "${args[@]}"
-          { echo '```json'; cat quality-eval-report.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          [ -f quality-eval-report.json ] && { echo '```json'; cat quality-eval-report.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY" || true
       - name: Commit
         if: always()
         run: |

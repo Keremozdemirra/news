@@ -1,0 +1,26 @@
+{
+ "id": "k02",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-27-0532-1, published as \"Japan's Senate ...\". The feed text was not stored: the input is written from the post's facts.",
+ "story": {
+  "title": "Japan's upper house rejects censure motion against education minister",
+  "url": "https://example.com/k02",
+  "summary": "Japan's House of Councillors narrowly voted down an opposition censure motion against Education Minister Yoshihiro Seki, who is caught in a funding scandal. Key opposition parties said they would keep pursuing accountability.",
+  "source": "The Straits Times",
+  "category": "politics"
+ },
+ "expect": {
+  "absent": {
+   "any": [
+    "\\bSenate\\b"
+   ]
+  }
+ },
+ "bad_row": {
+  "topic": "Politics",
+  "headline": "Japan's Senate narrowly rejects censure motion against Education Minister Seki",
+  "dek": "Key opposition parties say they will keep pursuing accountability despite the setback.",
+  "linkedin_post": "Japan's Senate voted on the censure motion against Education Minister Yoshihiro Seki, who is caught in a funding scandal. The vote was narrow.\n\nSource: The Straits Times"
+ }
+}

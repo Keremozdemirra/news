@@ -14,7 +14,9 @@ Changing the pinned model: run it for the new ID, read the two reports side by s
 with --set-baseline. A pass rate below the baseline for the pinned model is a `quality-drift` problem (problems()).
 """
 import copy as _copy
+import hashlib
 import json
+import re
 import statistics
 from datetime import timedelta
 from pathlib import Path
@@ -29,20 +31,64 @@ STALE_DAYS = 10    # the weekly run is overdue after this many days
 
 
 def load_golden(folder=None):
-    """[(id, topic, story)] from the frozen files, in id order."""
+    """[(id, topic, story)] from the frozen files, in id order: g*.json are inputs as the feeds gave them, k*.json the
+    known failures (E022), each with an "expect" the story carries as "_expect" (the writer never sees it)."""
     rows = []
-    for f in sorted(Path(folder or GOLDEN).glob("g*.json")):
+    folder = Path(folder or GOLDEN)
+    for f in sorted(folder.glob("g*.json")) + sorted(folder.glob("k*.json")):
         d = json.loads(f.read_text())
-        rows.append((d["id"], d.get("topic", ""), d["story"]))
+        story = dict(d["story"], _expect=d["expect"]) if d.get("expect") else d["story"]
+        rows.append((d["id"], d.get("topic", ""), story))
     return rows
 
 
+FIELDS = {"headline": lambda s: s.get("headline") or "", "dek": lambda s: s.get("dek") or "",
+          "body": lambda s: copy.body_of(s.get("linkedin_post") or ""), "context": lambda s: " ".join(s.get("context") or [])}
+
+
+def known_problems(story, expect):
+    """What a known failure's expectation finds in the writer's copy: a pattern that must not come back, in the field
+    where it once appeared ("Japan's Senate" in a headline, the Latvia drone in a Zelenskyy report)."""
+    out = []
+    for field, pats in (expect.get("absent") or {}).items():
+        fields = FIELDS if field == "any" else {field: FIELDS[field]}
+        for name, get in fields.items():
+            for pat in pats:
+                if re.search(pat, get(story), re.I):
+                    out.append(f"known failure back: {name} matches {pat!r}")
+    return out
+
+
 def judge(story):
-    """(passed, reasons) for one story after copy.apply: the checks it needs to be posted, as the desk makes them."""
-    if story.get("copy_status") != "ok":
-        return False, [f"copy {story.get('copy_status') or 'missing'}"]
-    why = copy.thin(story)
-    return (not why), ([why] if why else [])
+    """(passed, reasons) for one story after copy.apply: the checks it needs to be posted, as the desk makes them
+    (copy.thin, then desk.headline_claims, which the audit holds a new post on). A known failure passes when the copy
+    is held, or posted without the pattern that once went out."""
+    expect = story.get("_expect") or {}
+    status = str(story.get("copy_status") or "missing")
+    if status != "ok":
+        # a call that failed says nothing about the writer: never a pass, not even for a known failure
+        return (True, []) if expect and not status.startswith("call failed") else (False, [f"copy {status}"])
+    why = [w for w in [copy.thin(story)] if w] + desk.headline_claims(story.get("headline") or "", story.get("dek"),
+                                                                       FIELDS["body"](story))
+    if expect:
+        back = known_problems(story, expect)
+        return (not back), back
+    return (not why), why
+
+
+def prompt_hash(model=None):
+    """What the golden set measures, as one short hash: the writer's prompt for both lanes, as the switches set it, and
+    the model. A change to either is a change the set must be run for (E022)."""
+    text = "\n".join([copy.prompt("{stories}"), copy.prompt("{stories}", lane="sport"), copy.CONTEXT_FIELD,
+                      model or copy.MODEL])
+    return hashlib.sha256(text.encode()).hexdigest()[:12]
+
+
+def measured(path=None):
+    """True when the pinned model's latest good run was made with the prompt and model in the code now."""
+    store = desk._load(Path(path or desk.STATE / "quality-eval.json"), {})
+    latest = next((r for r in reversed(store.get("runs") or []) if not r.get("comparison") and not r.get("errored")), None)
+    return bool(latest) and latest.get("prompt_hash") == prompt_hash()
 
 
 def evaluate(golden, model=None, ask=copy.ask_claude, batch=BATCH):
@@ -76,7 +122,9 @@ def evaluate(golden, model=None, ask=copy.ask_claude, batch=BATCH):
     holds = {c: sum(1 for r in results if c in r["reasons"]) for c in CATEGORIES}
     # a failure no category names (the relevance check, a call that failed) still shows
     holds["other"] = sum(1 for r in results if not r["passed"] and not r["reasons"])
+    known = [r for r in results if r["id"].startswith("k")]
     return {"at": desk.now().isoformat(timespec="seconds"), "model": model, "served": sorted(served), "cli": copy.CLI_VERSION,
+            "prompt_hash": prompt_hash(model), "known_failures_back": [r["id"] for r in known if not r["passed"]],
             "total": len(results), "passed": len(passed), "call_errors": errors,
             "pass_rate": round(len(passed) / len(results), 4) if results else None,
             "holds": holds, "median_report_words": statistics.median(lengths) if lengths else None,
@@ -122,4 +170,8 @@ def problems(t=None, path=None):
                        f"set {base['at'][:10]}); one run can be noise, run quality-eval again to confirm")
         if t - desk._stamp(latest["at"]) > timedelta(days=STALE_DAYS):
             out.append(f"the golden-set eval has not run since {latest['at'][:10]}")
+        if latest.get("known_failures_back"):
+            out.append(f"known failures came back in the golden set on {latest['at'][:10]}: {', '.join(latest['known_failures_back'])}")
+        if latest.get("prompt_hash") and latest["prompt_hash"] != prompt_hash():
+            out.append("the writer prompt or model changed since the last golden-set run: run quality-eval")
     return out

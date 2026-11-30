@@ -208,10 +208,11 @@ def main(argv=None):
     st.add_argument("dir")
     he = sub.add_parser("health", help="check what needs the owner; open, update or close the one health issue")
     he.add_argument("--weekly", action="store_true", help="the Monday report issue instead")
-    qe = sub.add_parser("quality-eval", help="the real writer on the 12 golden stories; pass rate, holds and lengths to state/quality-eval.json")
+    qe = sub.add_parser("quality-eval", help="the real writer on the golden stories and the known failures; pass rate, holds and lengths to state/quality-eval.json")
     qe.add_argument("--model", help="a model ID to compare (default: the pinned one); recorded, never the baseline")
     qe.add_argument("--set-baseline", action="store_true", help="this run of the pinned model becomes the baseline")
     qe.add_argument("--out", help="also write the report here")
+    qe.add_argument("--if-changed", action="store_true", help="only when the prompt or model differs from the last pinned run (E022)")
     sub.add_parser("drift", help="print the writer-quality numbers for the latest day against the 7 days before it")
     rd = sub.add_parser("redirects", help="write meta-refresh stubs for the old address (keremozdemir.de/news/...) into DIR")
     rd.add_argument("dir")
@@ -361,6 +362,9 @@ def main(argv=None):
         return 0
     if args.cmd == "quality-eval":
         from . import quality
+        if args.if_changed and not args.model and quality.measured():
+            print(f"quality-eval: prompt and model unchanged since the last run ({quality.prompt_hash()}), nothing to do")
+            return 0
         report = quality.run(args.model, args.set_baseline)
         text = json.dumps(report, indent=1, ensure_ascii=False)
         if args.out:
