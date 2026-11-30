@@ -30,8 +30,14 @@ Expected value: a durable discovery surface and a reason for other pack makers t
 - **Pinned post.** `python3 -m aidaily telegram-pin` prints it; `--send` posts it silently and pins it (channels never notify on a pin). The bot needs the "Pin messages" right in the channel's admin settings first. Text: what Boardread is, that routine posts are silent and breaking ones notify, the AI disclosure with the source-check rule, the corrections page, the other channels, and the topic hashtags.
 - **Hashtags.** Every channel post now ends with its topic hashtag (`#markets`, `#economy`, ...), so Telegram's post search and in-channel tag taps find it. One tag only: more turns a news post into a tag list.
 - **Digest cross-links.** The evening digest now closes with the site link and the other channels.
+- **Share link.** Every article's share row has a Telegram link (`t.me/share/url?url=…&text=…`, format from core.telegram.org/widgets/share, read 2026-11-30). A plain link: it loads nothing until clicked.
+- **Where joins come from.** The publish run makes one named invite link per place on the site (`site-article`, `site-front`, `site-about`) with `createChatInviteLink`, once, and keeps them in `state/telegram-invites.json`. The site uses them for its "Join on Telegram" links and falls back to `t.me/boardread` until they exist. The Bot API returns no join count; read it in Telegram: channel → Manage → Invite Links, where each link shows how many joined. Needs the bot's "Invite users via link" admin right; without it the run logs the refusal and tries again the next day.
 - **Catalogs (owner, free).** TGStat has an "Add a channel" page (tgstat.com, Catalog menu) [S]. telega.io lists criteria including 1,000 subscribers and no political material, so it does not fit yet [S]. tgdr.io (Telegram Directory) takes open submissions [S]. Effect on subscribers: no data found [U]. Do TGStat once, revisit telega.io at 1,000 subscribers.
 - **Ruled out:** posting the channel link into other people's groups (spam reports), bought subscribers (ToS, and it poisons "similar channels").
+
+## Google preferred sources
+
+Articles end with a plain link "Add Boardread as a preferred source on Google", and the About page has one sentence with the same link: `https://www.google.com/preferences/source?q=boardread.news` (the "Deeplink implementation" on developers.google.com/search/docs/appearance/preferred-sources, read 2026-11-30). Google's JavaScript button is not used: it loads a script from news.google.com, which the CSP blocks and the privacy page rules out. Only a domain or subdomain is eligible, so a site served from a path shows no link. Check that boardread.news appears when searched in the source preferences tool; until it does, the link opens a tool that cannot find it.
 
 ## Threads
 

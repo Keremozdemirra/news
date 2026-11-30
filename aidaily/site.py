@@ -609,12 +609,21 @@ def follow_block():
             f'<p>The same stories on the channels you already use.</p><ul>{links}</ul>{letter}</section>')
 
 
-def join_prompt():
+def tg_invite(place):
+    """The Telegram address for one place on the site: its named invite link (desk.telegram_invites, state/telegram-invites.json),
+    so the channel's Invite Links screen shows which place a join came from; the plain channel address until that link exists.
+    A tag in the address would not do: Telegram reads no query string on a channel link and counts nothing by it."""
+    tg = next((a["url"] for a in accounts() if a["name"] == "Telegram"), "")
+    made = (desk._load(desk.STATE / "telegram-invites.json", {}).get("links") or {}).get(place, "")
+    return made if tg and made.startswith("https://t.me/+") else tg
+
+
+def join_prompt(place="site-article"):
     """One plain invitation under an article and at the end of the front page: Telegram first (a join is one tap and
     Telegram delivers every post to its members), then the other channels as small links. Empty without a Telegram
     address in desk.json accounts. A visible button where there was only a footer list (2026-11-29)."""
     accts = {a["name"]: a["url"] for a in accounts()}
-    tg = accts.get("Telegram")
+    tg = tg_invite(place)
     if not tg:
         return ""
     others = "".join(f'<a href="{E(accts[n])}" rel="me noopener">{E(n)}</a>' for n in ("YouTube", "Bluesky", "Instagram", "Threads") if n in accts)
@@ -698,7 +707,9 @@ def share_links(p):
     items = (("X", f"https://x.com/intent/post?text={q(h)}&url={q(u)}"),
              ("Bluesky", f"https://bsky.app/intent/compose?text={q(h + ' ' + u)}"),
              ("LinkedIn", f"https://www.linkedin.com/sharing/share-offsite/?url={q(u)}"),
-             ("WhatsApp", f"https://wa.me/?text={q(h + ' ' + u)}"))
+             ("WhatsApp", f"https://wa.me/?text={q(h + ' ' + u)}"),
+             # core.telegram.org/widgets/share, read 2026-11-30: a plain link, url and text URL-encoded
+             ("Telegram", f"https://t.me/share/url?url={q(u)}&text={q(h)}"))
     web = "".join(f'<a class="web" href="{E(h2)}" target="_blank" rel="noopener noreferrer" aria-label="Share on {n}">{n}</a>' for n, h2 in items)
     # the script shows "Copy link", or on a phone with a share sheet the one "Share" button in place of the four links
     return ('<div class="share" role="group" aria-label="Share this article">'
@@ -1060,7 +1071,7 @@ def story(p, rows, cos=None, counts=None):
 <div class="reportedby">{insta}</div>
 {ctx}{number_box(p)}
 {share_links(p)}
-{join_prompt()}
+{join_prompt()}{preferred_line()}
 {how_made(p, counts)}</div>
 {more}{prevnext}</article>"""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -1132,12 +1143,22 @@ def contact_lines():
 
 # Google's "Preferred sources" (developers.google.com/search/docs/appearance/preferred-sources): a plain link to Google's own page, so
 # the site loads nothing from Google. Only a domain-level site is eligible, so a site served from a path gets no link.
+# The deeplink format re-read 2026-11-30 at that page ("Deeplink implementation"); its JavaScript button would need Google's
+# script, which the CSP and the privacy page rule out.
 PREFERRED_URL = f"https://www.google.com/preferences/source?q={urllib.parse.urlsplit(SITE).netloc}"
+
+
+def preferred_line():
+    """The article footer's one line pointing at Google's preferred-source page; nothing on a path-served site."""
+    return (f'<p class="pref"><a href="{E(PREFERRED_URL)}" rel="noopener" target="_blank">Add Boardread as a preferred source on Google</a></p>'
+            if not BASE else "")
 
 
 def about_page():
     PREFERRED = (f'<p>On Google, you can <a href="{E(PREFERRED_URL)}" rel="noopener">add Boardread as a preferred source</a> '
                  f'to see its stories more often in Top Stories.</p>\n' if not BASE else "")
+    follow = "".join(f', <a href="{E(tg_invite("site-about") if a["name"] == "Telegram" else a["url"])}" rel="me noopener">{E(a["name"])}</a>'
+                     for a in accounts())
     return pagehead("About Boardread", "Business news written by AI, with every source linked.") + f"""<div class="prose">
 <p>Boardread covers markets, the economy, politics, world affairs, technology and AI. Every story links to the original reporting.</p>
 <h2>How it works</h2>
@@ -1151,7 +1172,7 @@ def about_page():
 <h2>Limits</h2>
 <p>Boardread does no original reporting. It summarises named newsrooms and says which. Opinion and speculation are not published.</p>
 <h2>Follow</h2>
-<p>Boardread is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){"".join(f', <a href="{E(a["url"])}" rel="me noopener">{E(a["name"])}</a>' for a in accounts())}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company.</p>
+<p>Boardread is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company.</p>
 {PREFERRED}<p>Boardread is run by {OPERATOR["name"]}.</p>
 <p>See the <a href="{BASE}/standards/">editorial standards and corrections policy</a>, the <a href="{BASE}/contact/">contact page</a> and the <a href="{BASE}{LEGAL['impressum']}">Impressum</a>.</p>
 </div>"""
@@ -1199,7 +1220,7 @@ def privacy_page():
     o = OPERATOR
     imp = f'<a href="{BASE}{LEGAL["impressum"]}">Impressum</a>'
     return pagehead("Privacy", "What this site does with your data. Short version: almost nothing.") + f"""<div class="prose">
-<p>Last updated 27 November 2026.</p>
+<p>Last updated 30 November 2026.</p>
 <h2>Who is responsible</h2>
 <p>{E(o["name"])}, {E(o["street"])}, {E(o["city"])}, {E(o["country"])}. Email: <a href="mailto:{E(o["email"])}">{E(o["email"])}</a>. Write to that address about anything on this page. There is no data protection officer; a site of this size does not need one. (Art. 4 No. 7 and Art. 13 (1)(a) GDPR.) The full details are in the {imp}.</p>
 <h2>What this site does not do</h2>
@@ -1216,6 +1237,7 @@ def privacy_page():
 <li><b>tickerflip:sound, topfloor:sound, ftf:sound, tickerflip:hc</b>: sound on or off, and high-contrast colours in Tickerflip, after you set them.</li>
 </ul>
 <p>Sharing a game result copies text with your score and a link ending <b>?utm_source=share</b> to your clipboard. Links Boardread posts on social media can end in <b>utm_source=&lt;platform&gt;</b>. Nothing on this site reads those labels.</p>
+<p>The Telegram links on articles, the front page and the About page are separate Telegram invite links, one per place. Inside Telegram, the channel's admins can see how many people joined through each link and which accounts they were, as Telegram shows for any channel. The site and the program that runs it read and store none of this.</p>
 <h2>Contact</h2>
 <p>If you email me, I get your email address and what you write. It stays in my mailbox while the conversation lasts and as long afterwards as the law requires (Art. 6 (1)(b) and (f) GDPR). If you open an issue on the project's GitHub page, your GitHub name and text are public on GitHub, which handles them under its own privacy statement.</p>
 <h2>Social accounts and the SOURCE message</h2>

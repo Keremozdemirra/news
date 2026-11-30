@@ -3325,6 +3325,45 @@ def bluesky_bot_label(factories=None):
     return st.get("done")
 
 
+# Where a Telegram join on the site came from: one named invite link per place, made once (telegram_invites).
+INVITE_PLACES = ("site-article", "site-front", "site-about")
+
+
+def telegram_invites(factories=None):
+    """Once: a named Telegram invite link for each place on the site that asks readers to join, kept in
+    state/telegram-invites.json for the site build. A link already made is never made again; a failure (the bot lacks
+    the invite right) is tried once a day and the site keeps the plain channel address meanwhile."""
+    from . import platforms
+    if os.environ.get("DESK_PUBLISH") != "1":  # the unit suite runs publish() too and must never reach Telegram
+        return None
+    if not CONFIG.get("platforms", {}).get("telegram"):
+        return None
+    path = STATE / "telegram-invites.json"
+    st = _load(path, {})
+    links = st.setdefault("links", {})
+    day = f"{now():%Y-%m-%d}"
+    todo = [n for n in INVITE_PLACES if n not in links]
+    if not todo or st.get("tried") == day:
+        return None
+    try:
+        client = (factories or platforms.CLIENTS)["telegram"]()
+    except platforms.Missing:
+        return None
+    st["tried"] = day
+    st.pop("error", None)
+    for name in todo:
+        try:
+            links[name] = client.invite_link(name)
+            print(f"telegram: invite link {name} made")
+        except Exception as e:  # noqa: BLE001
+            st["error"] = str(e)[:200]
+            print(f"telegram: invite link {name} not made: {st['error']}")
+            break
+        finally:
+            _save(path, st)  # after each link: a crash later never makes the same link twice
+    return links
+
+
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
     Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down."""
@@ -3345,6 +3384,10 @@ def publish(client=None, dry=False):
             bluesky_bot_label()
         except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
             print(f"bluesky label crashed: {str(e)[:200]}")
+        try:
+            telegram_invites()
+        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
+            print(f"telegram invites crashed: {str(e)[:200]}")
         try:
             daily_metrics()
         except Exception as e:  # noqa: BLE001  a counting failure never touches publishing

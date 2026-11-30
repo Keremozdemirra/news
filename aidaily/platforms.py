@@ -986,6 +986,13 @@ class Telegram(Client):
         self.call("pinChatMessage", {"chat_id": chat, "message_id": got["message_id"], "disable_notification": True})
         return {"id": str(got["message_id"])}
 
+    def invite_link(self, name):
+        """One named invite link to the channel, so the app's Invite Links screen counts the joins that came through it
+        (docs read 2026-11-30: core.telegram.org/bots/api#createchatinvitelink, name 0-32 characters; the bot must be an
+        admin with the right to invite users). The Bot API returns no join count; the owner reads it in the app."""
+        got = self.call("createChatInviteLink", {"chat_id": self.env["TG_CHANNEL"], "name": name[:32]})
+        return got["invite_link"]
+
     def quiz(self, question, options, answer, explanation=""):
         """A native quiz poll (docs read 2026-11-29: core.telegram.org/bots/api#sendpoll, Bot API 10.5: type "quiz",
         question 1-300 characters, 1-12 options, explanation 0-200 characters shown after a wrong answer; channel polls

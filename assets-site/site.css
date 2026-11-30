@@ -248,7 +248,7 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
   .sbox input{font-size:18px}
 }
 /* no hover zoom on photos: a tap leaves :hover on, so the picture grew under the finger as the page opened */
-@media print{.mh,.rail,.foot,.related,.prevnext,.share{display:none}.art{display:block}}
+@media print{.mh,.rail,.foot,.related,.prevnext,.share,.pref{display:none}.art{display:block}}
 .prevnext.one{grid-template-columns:minmax(0,1fr)}
 .h-s,.h-m{display:block}
 .list>li:first-child .item{padding-top:0}

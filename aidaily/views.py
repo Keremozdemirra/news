@@ -147,7 +147,7 @@ def front(shown, cos, m, sport=()):
     rows = f'<ol>{"".join(S.listing_row(p) for p in top[1:])}</ol>' if top[1:] else ""
     inner = (S.updated_line() + f'<div class="topstories">{lead_html}{rows}'
              f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></div>')
-    return f'<div class="frontgrid">{panel(inner)}{rail(shown)}</div>' + puzzles_block("inrow") + S.join_prompt()
+    return f'<div class="frontgrid">{panel(inner)}{rail(shown)}</div>' + puzzles_block("inrow") + S.join_prompt("site-front")
 
 
 def rail(shown):

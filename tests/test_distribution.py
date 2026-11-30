@@ -1,11 +1,13 @@
-"""The Telegram pinned post and the Bluesky custom feed (skeleton file and generator record)."""
+"""The Telegram pinned post, invite links and share link, Google's preferred-source link, and the Bluesky custom feed."""
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
-from aidaily import desk, distribution, platforms
+from aidaily import desk, distribution, platforms, site, views
+from test_desk import Tmp
 
 
 def bs(uri, at):
@@ -88,6 +90,100 @@ class Pin(unittest.TestCase):
         self.assertEqual([m for m, _ in calls], ["sendMessage", "pinChatMessage"])
         self.assertTrue(calls[0][1]["disable_notification"])
         self.assertEqual(calls[1][1], {"chat_id": "@boardread", "message_id": 42, "disable_notification": True})
+
+
+
+class Invites(Tmp):
+    """One named Telegram invite link per place on the site, made once, so the app counts where joins came from."""
+
+    def setUp(self):
+        super().setUp()
+        self.made = []
+        test = self
+
+        class FakeTG:
+            def invite_link(self, name):
+                test.made.append(name)
+                if name == test.fail_on:
+                    raise platforms.PlatformError("telegram createChatInviteLink: not enough rights")
+                return f"https://t.me/+{name}"
+        self.fake = {"telegram": FakeTG}
+        self.fail_on = None
+        p = mock.patch.dict(desk.CONFIG, {"platforms": {"telegram": True}})
+        p.start()
+        self.addCleanup(p.stop)
+
+    def run_(self):
+        with mock.patch.dict(os.environ, {"DESK_PUBLISH": "1"}):
+            return desk.telegram_invites(self.fake)
+
+    def test_never_outside_the_publish_workflow(self):
+        self.assertIsNone(desk.telegram_invites(self.fake))
+        self.assertEqual(self.made, [])
+
+    def test_each_link_is_made_once_and_kept(self):
+        got = self.run_()
+        self.assertEqual(sorted(got), sorted(desk.INVITE_PLACES))
+        self.made.clear()
+        self.assertIsNone(self.run_())
+        self.assertEqual(self.made, [])
+
+    def test_a_refusal_keeps_what_was_made_and_waits_a_day(self):
+        self.fail_on = "site-front"
+        self.run_()
+        st = json.loads((desk.STATE / "telegram-invites.json").read_text())
+        self.assertEqual(list(st["links"]), ["site-article"])
+        self.assertIn("not enough rights", st["error"])
+        self.made.clear()
+        self.assertIsNone(self.run_())  # tried today already
+        self.assertEqual(self.made, [])
+        st["tried"] = "2000-01-01"
+        (desk.STATE / "telegram-invites.json").write_text(json.dumps(st))
+        self.fail_on = None
+        self.run_()
+        self.assertEqual(self.made, ["site-front", "site-about"])  # the article link is never made twice
+
+    def test_client_calls_create_chat_invite_link_with_a_name(self):
+        with mock.patch.dict("os.environ", {"TG_BOT_TOKEN": "t", "TG_CHANNEL": "@boardread"}):
+            tg = platforms.Telegram()
+        calls = []
+        tg.call = lambda m, p: calls.append((m, p)) or {"invite_link": "https://t.me/+abc"}
+        self.assertEqual(tg.invite_link("site-article"), "https://t.me/+abc")
+        self.assertEqual(calls, [("createChatInviteLink", {"chat_id": "@boardread", "name": "site-article"})])
+
+    def test_site_uses_the_place_link_and_falls_back_to_the_channel(self):
+        acct = [{"name": "Telegram", "url": "https://t.me/boardread"}]
+        with mock.patch.object(site, "accounts", return_value=acct):
+            self.assertEqual(site.tg_invite("site-front"), "https://t.me/boardread")
+            self.assertIn('href="https://t.me/boardread"', site.join_prompt("site-front"))
+            desk._save(desk.STATE / "telegram-invites.json", {"links": {"site-front": "https://t.me/+F", "site-about": "https://t.me/+A",
+                                                                       "site-article": "javascript:x"}})
+            self.assertIn('href="https://t.me/+F"', site.join_prompt("site-front"))
+            self.assertEqual(site.tg_invite("site-article"), "https://t.me/boardread")  # only a real invite link is used
+            self.assertIn('href="https://t.me/+A"', site.about_page())
+        with mock.patch.object(site, "accounts", return_value=[]):
+            self.assertEqual(site.join_prompt("site-front"), "")  # no channel, no prompt, whatever the state holds
+
+    def test_front_page_asks_with_its_own_link(self):
+        import inspect
+        self.assertIn('join_prompt("site-front")', inspect.getsource(views))
+
+
+class ShareAndPreferred(unittest.TestCase):
+    P = {"id": "a", "headlines": ["Fed holds rates & more"]}
+
+    def test_telegram_share_link_is_plain_and_encoded(self):
+        h = site.share_links(self.P)
+        self.assertIn('href="https://t.me/share/url?url=https%3A%2F%2F', h)
+        self.assertIn("&amp;text=Fed%20holds%20rates%20%26%20more", h)
+        self.assertIn('aria-label="Share on Telegram"', h)
+
+    def test_preferred_source_link_names_the_domain(self):
+        with mock.patch.object(site, "BASE", ""):
+            self.assertIn(f'href="https://www.google.com/preferences/source?q={site.urllib.parse.urlsplit(site.SITE).netloc}"',
+                          site.preferred_line())
+        with mock.patch.object(site, "BASE", "/news"):
+            self.assertEqual(site.preferred_line(), "")  # a path-served site is not eligible
 
 
 if __name__ == "__main__":
