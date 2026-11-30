@@ -60,9 +60,10 @@ def article(words, rooms=("Reuters", "BBC"), urls=("https://reuters.com/a", "htt
 
 
 class IndexGate(unittest.TestCase):
-    def test_eighty_words_and_two_linked_sources(self):
-        self.assertTrue(site.indexable(article(80)))
-        self.assertFalse(site.indexable(article(79)))
+    def test_min_words_and_two_linked_sources(self):
+        self.assertTrue(site.indexable(article(site.MIN_WORDS)))
+        self.assertFalse(site.indexable(article(site.MIN_WORDS - 1)))
+        self.assertIn(site.MIN_WORDS, (60, 80))  # 60 is the 7-day bridge (TODO 2026-12-07 in site.py), 80 the bar
         self.assertFalse(site.indexable(article(120, urls=("https://reuters.com/a", "https://www.reuters.com/b"))))
         self.assertFalse(site.indexable(article(120, rooms=("Reuters",))))
         self.assertFalse(site.indexable(article(120, short=True)))

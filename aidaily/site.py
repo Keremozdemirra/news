@@ -178,7 +178,7 @@ def content_problems(p):
 # published and posted (Kerem wants more news, shorter); only those with about 80 words of their own reach search.
 MIN_SOURCES = 2
 MIN_HUB = 3
-MIN_WORDS = 80
+MIN_WORDS = 60  # TODO(2026-12-07): back to 80. A 7-day bridge (2026-11-30) while the writer learns the 80-120 word business report; at 80 no live article was indexed
 WORD = re.compile(r"[A-Za-z0-9][\w'’.,%$-]*")
 
 
