@@ -59,11 +59,13 @@ class Pacing(Tmp):
         path.write_text(json.dumps(sent(old, "threads", hours_ago=30)))
         self.assertEqual(desk.story_sent_to(second, "threads"), "")
 
-    def test_instagram_takes_one_feed_post_a_day(self):
-        self.assertEqual(desk.CONFIG["instagram_feed_daily_max"], 1)
+    def test_instagram_takes_two_feed_posts_a_day(self):
+        self.assertEqual(desk.CONFIG["instagram_feed_daily_max"], 2)
         self.write_post("st", kind="story", status="published", published=desk.now().isoformat())
-        self.assertEqual(desk.feed_room(), 1)  # stories do not count
-        self.write_post("f0", status="published", published=(desk.now() - timedelta(hours=2)).isoformat(), tier="instagram")
+        self.assertEqual(desk.feed_room(), 2)  # stories do not count
+        for i in range(2):
+            self.write_post(f"f{i}", status="published", published=(desk.now() - timedelta(hours=2 + i)).isoformat(),
+                            tier="instagram")
         self.assertEqual(desk.feed_room(), 0)
 
     def test_telegram_posts_once_per_fixed_slot(self):
