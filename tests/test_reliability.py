@@ -96,6 +96,14 @@ class Find:
 
 
 class CrossPostGuards(Tmp):
+    def setUp(self):
+        super().setUp()
+        # the lanes and daily caps that decide which platform takes a story have their own tests (test_channel_mix,
+        # test_lead); here every platform takes it, so only the duplicate check decides
+        p = mock.patch.object(desk, "platform_skip", return_value="")
+        p.start()
+        self.addCleanup(p.stop)
+
     def run_one(self, name, client):
         p, path = self.post()
         with mock.patch.dict(desk.CONFIG, {"platforms": {name: True}}):
