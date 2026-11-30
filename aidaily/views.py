@@ -384,7 +384,13 @@ def numbers_page(shown, m):
                        f'<p class="what">Yields on US government debt from one month to thirty years; a curve that slopes down can signal expected rate cuts or a slowdown.</p>'
                        f'<p class="attr">Solid: {markets.dmy(m["curve"][-1]["date"])}' + (f', dashed: {markets.dmy(m["curve"][-2]["date"])}' if len(m["curve"]) > 1 else "") + f'. Per cent. {markets.SRC_UST}</p></section>' if m.get("curve") else ""))
     sub = "Figures from the news, then the official rate series." if grid else "The official rate series."
-    return head(S.day_label(S.day_of(shown[0]["published"])), "The numbers", sub) + grid + official
+    from . import explainers  # E040: what each series is, one page each
+    held = explainers.with_data(m)  # next to the figures, only the series this build has figures for
+    explain = ('<section class="msec"><h2 class="sh">Explainers</h2>'
+               + ('<ul class="explain-list">' + "".join(f'<li><a href="{S.BASE}/explain/{s}/">{E(explainers.EXPLAINERS[s][0])}</a></li>'
+                                                       for s in held) + "</ul>" if held else "")
+               + f'<p class="what"><a href="{S.BASE}/explain/">All explainers: what each official number is</a></p></section>')
+    return head(S.day_label(S.day_of(shown[0]["published"])), "The numbers", sub) + grid + official + explain
 
 
 # ---------------------------------------------------------------- yesterday's paper

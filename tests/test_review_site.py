@@ -455,6 +455,15 @@ class Built(Features):
         art = next(p for p in (self.out / "s").iterdir() if (p / "index.html").exists())
         self.assertIn('<a href="/follow/">All channels</a>', (art / "index.html").read_text())
 
+    def test_explainers_are_built_listed_and_linked_from_numbers(self):
+        from aidaily import explainers
+        for slug in explainers.EXPLAINERS:
+            self.assertIn(f"/explain/{slug}/</loc>", self.read("sitemap.xml"))
+        for slug in explainers.with_data(site.MARKETS):
+            self.assertIn(f'href="/explain/{slug}/"', self.read("numbers/index.html"))
+        self.assertIn('href="/explain/"', self.read("numbers/index.html"))
+        self.assertIn("Explainers", self.read("explain/index.html"))
+
     def test_search_results_are_not_indexed(self):
         self.assertIn('content="noindex"', self.read("search/index.html"))
 

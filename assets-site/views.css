@@ -433,3 +433,11 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .share a,.share button{min-width:44px}
 .foot h2 a,.related h2 a{display:inline-flex;align-items:center;min-height:44px}
 .body a.ent{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+/* E040 explainers */
+.explain-list{list-style:none;margin:0;padding:0;max-width:46rem}
+.explain-list li a{display:flex;align-items:center;min-height:44px;border-top:1px solid var(--rule);font:600 16px/1.35 var(--f);color:var(--ink)}
+.explain-list li a:hover{text-decoration:underline;text-underline-offset:3px}
+.explains{font:500 14.5px/1.4 var(--f);margin:var(--s2) 0}
+.explains a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.explain .mv{font:800 34px/1.1 var(--f);margin:var(--s1) 0}.explain .mv small{font-size:15px;font-weight:500;margin-left:6px}
+.explain .chart{width:100%;height:auto;max-width:640px}

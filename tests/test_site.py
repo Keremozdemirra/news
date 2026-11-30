@@ -7,7 +7,7 @@ from datetime import timedelta
 from unittest import mock
 
 os.environ.setdefault("DESK_SITE_OFFLINE", "1")  # building a site in a test never fetches market data or rewrites state/markets.json
-from aidaily import desk, site
+from aidaily import explainers, desk, site
 from test_desk import Tmp
 
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
@@ -72,7 +72,7 @@ class SiteMeta(Tmp):
         self.assertIn('content="noindex"', (out / "t" / "tech" / "index.html").read_text())
         # a page with no honest date (the prose pages) carries no lastmod; every other page carries one
         undated = {u.find("s:loc", NS).text.rsplit("/", 2)[-2] for u in ET.parse(out / "sitemap.xml").getroot() if u.find("s:lastmod", NS) is None}
-        self.assertEqual(undated, {"about", "standards", "contact", "follow", "impressum", "privacy"})
+        self.assertEqual(undated, {"about", "standards", "contact", "follow", "impressum", "privacy", "explain"} | set(explainers.EXPLAINERS))
         news = ET.parse(out / "news-sitemap.xml").getroot()
         self.assertEqual(len(news), 1)
         self.assertEqual(news.find(".//n:name", NS).text, "Boardread")

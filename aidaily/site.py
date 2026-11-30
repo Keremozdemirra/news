@@ -32,7 +32,7 @@ from email.utils import format_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import desk, focus, markets, outlets, seo
+from . import desk, explainers, focus, markets, outlets, seo
 
 E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 # DESK_SITE_URL builds the same pages for another address (a local preview, a staging host) without touching desk.json
@@ -1216,7 +1216,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}
 {how_made(p, counts)}
 <div class="reportedby">{insta}</div>
-{ctx}{number_box(p)}
+{ctx}{number_box(p)}{explainers.links_html(explainers.for_story(p), BASE)}
 {share_links(p)}
 {join_prompt()}{preferred_line()}</div>
 {more}{prevnext}</article>"""
@@ -1681,6 +1681,12 @@ def build(out=desk.HERE / "_site"):
                     "about": seo.organization(SITE, NAME, accounts())} if key == "about" else None
         put(out, f"/{key}/", page(f"{title} · boardread.", fn(), d, f"/{key}/", ld=about_ld))
         sm.append((f"{SITE}/{key}/", ""))  # prose that changes when the desk's rules do, not when an article lands
+    # E040: the explainers, from the series the build already holds; evergreen, so the sitemap gives them no date
+    put(out, "/explain/", page("Explainers · boardread.", explainers.index(BASE), "The official numbers behind the news: what each one is and who publishes it.", "/explain/"))
+    sm.append((SITE + "/explain/", ""))
+    for slug, (q, *_rest) in explainers.EXPLAINERS.items():
+        put(out, f"/explain/{slug}/", page(f"{q} · boardread.", explainers.page(slug, MARKETS, news, BASE), q, f"/explain/{slug}/"))
+        sm.append((f"{SITE}/explain/{slug}/", ""))
     put(out, "/corrections/", page("Corrections · boardread.", corrections_page(CORRECTIONS), "Errors fixed and articles withdrawn.", "/corrections/"))
     sm.append((SITE + "/corrections/", iso(max((c["time"] for v in CORRECTIONS.values() for c in v), key=dt)) if CORRECTIONS else (iso(shown[0]["published"]) if shown else None)))
     for i, c in withdrawn.items():  # the address stays: a tombstone, out of the index and out of every list
