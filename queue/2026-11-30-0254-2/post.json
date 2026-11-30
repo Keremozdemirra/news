@@ -1,0 +1,73 @@
+{
+ "id": "2026-11-30-0254-2",
+ "batch": "2026-11-30-0254",
+ "n": 2,
+ "created": "2026-11-30T02:54:17+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "AUS Melbourne, Central Business District, Skyline 001.jpg",
+   "credit": "Photo: -wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Reserve Bank of Australia official says operational risk is rising\n\nThe senior central bank official points to AI as a source of rising risk to Australia's financial system. Microsoft Corp. had a software outage that disrupted firms across the world just weeks earlier.\n\nReported by CNA; Bloomberg.\n\nSend this to a colleague who tracks the economy.\n\n#economy #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/australias-financial-system-faces-rising-risks-ai-central-banker-says-6591786"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/operational-risk-to-australian-financial-system-rising-rba-says",
+  "https://www.channelnewsasia.com/business/australias-financial-system-faces-rising-risks-ai-central-banker-says-6591786"
+ ],
+ "headlines": [
+  "Reserve Bank of Australia official says operational risk is rising"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "AUS Melbourne, Central Business District, Skyline 001.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Number keys of an old cash register",
+ "score": 8.086,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Microsoft"
+ ],
+ "venue": "Reserve Bank of Australia",
+ "logo_names": [],
+ "dek": "The senior central bank official points to AI as a source of rising risk to Australia's financial system.",
+ "body": "Microsoft Corp. had a software outage that disrupted firms across the world just weeks earlier.",
+ "supported": "87e7db667197",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/australias-financial-system-faces-rising-risks-ai-central-banker-says-6591786",
+  "https://www.bloomberg.com/news/articles/2026-11-30/operational-risk-to-australian-financial-system-rising-rba-says"
+ ],
+ "credit": "Photo: -wuppertaler, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "AUS Melbourne, Central Business District, Skyline 001.jpg",
+ "status": "queued",
+ "publish_after": "2026-11-30T04:07:00+00:00",
+ "story": ""
+}

@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-30-0254-1",
+ "batch": "2026-11-30-0254",
+ "n": 1,
+ "created": "2026-11-30T02:54:12+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "BlackRock Japan expects higher JGB yields to draw more global investors\n\nBlackRock (NYSE: BLK) · Markets\n\nBlackRock Inc.'s Japan team gave the view on Japanese government bonds. The bonds make up one of the world's largest sovereign debt markets.\n\nReported by The Japan Times; Bloomberg.\n\nSend this to a colleague who covers BlackRock.\n\n#markets #blackrock\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/11/30/economy/blackrock-japan-upbeat-jgbs/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
+  "https://www.japantimes.co.jp/business/2026/11/30/economy/blackrock-japan-upbeat-jgbs/"
+ ],
+ "headlines": [
+  "BlackRock Japan expects higher JGB yields to draw more global investors"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "Stockmarket.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A wall of stock prices in green and red",
+ "score": 9.098,
+ "figure": "",
+ "company": "BlackRock",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "BLK"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "BlackRock"
+ ],
+ "venue": "",
+ "logo_names": [
+  "BlackRock"
+ ],
+ "dek": "BlackRock Inc.'s Japan team gave the view on Japanese government bonds.",
+ "body": "The bonds make up one of the world's largest sovereign debt markets.",
+ "supported": "5ba8c1b38fc6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/11/30/economy/blackrock-japan-upbeat-jgbs/",
+  "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields"
+ ],
+ "credit": "Photo: AhmadArdity, CC0, via Wikimedia Commons",
+ "credit_file": "Stockmarket.jpg",
+ "status": "web",
+ "published": "2026-11-30T02:54:12+00:00",
+ "story": ""
+}
