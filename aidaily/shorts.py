@@ -530,14 +530,14 @@ def candidates():
         if cfg("shorts_original_gate", False) and not original(p):
             continue
         # (a preference since 2026-11-30, not a filter: see the reordering below)
-        # E063, 2026-11-30: a Short says what the story means for someone (the checked so_what line); none, no Short
-        if not has_consequence(p):
-            continue
+        # E063: a Short should say what the story means for someone (the checked so_what line). It ranks first below;
+        # without one a story can still be the Short, since YouTube's cadence comes first (2026-11-30)
         rows.append(p)
     # E128: strategy, governance and personnel news stays out of the Short slot unless a household name leads it
     rows = [p for p in rows if not (PERSONNEL.search(p["headlines"][0]) and recognised(p) < 2)]
     rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0) + RECOGNISED_BONUS * recognised(p)
-                             + (EFFECT_BONUS if EFFECT.search(consequence(p)) else 0), p.get("published", "")), reverse=True)
+                             + (EFFECT_BONUS if EFFECT.search(consequence(p)) else 0)
+                             + (CONSEQUENCE_BONUS if has_consequence(p) and consequence(p) else 0), p.get("published", "")), reverse=True)
     # the element we made (ownshort, E042) decides among the top three, never whether there is a Short: only about 40%
     # of stories have one, and YouTube's cadence comes first (2026-11-30)
     if cfg("shorts_own_element", True):
@@ -558,6 +558,7 @@ CONSEQUENCE = re.compile(r"\b(?:prices?|costs?|jobs?|layoffs?|shares?|stocks?|re
                          r"investors?|customers?|users?|market|billion|million|deal|ban)\b", re.I)
 
 
+CONSEQUENCE_BONUS = 2.0  # E063 as a strong preference: a story with its what-it-means line comes first
 RECOGNISED_BONUS, EFFECT_BONUS = 1.0, 1.0  # E122, E128 (yt-shorts-teardown-2026-11-30.md rules 1 and 7)
 EFFECT = re.compile(r"\b(?:prices?|pay|paid|costs?|cheaper|dearer|fees?|bills?|jobs?|layoffs?|wages?|salar(?:y|ies)|"
                     r"products?|phones?|cars?|flights?|fares?|rents?|mortgages?|savings)\b", re.I)
