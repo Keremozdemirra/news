@@ -29,7 +29,7 @@ GAMES = [
     ("face-the-figure", "Face the Figure", "Higher or lower? Each figure meets the next.", True),
 ]
 # "frames" and "png" are the lossless renders and older frame sets under a game's art/: sources, never served
-SKIP = shutil.ignore_patterns(".cache", "__pycache__", "*.py", "DESIGN.md", "lockup.html", "extras.json", ".DS_Store", "frames", "png")
+SKIP = shutil.ignore_patterns(".cache", "__pycache__", "*.py", "DESIGN.md", "lockup.html", "extras.json", "examples.json", ".DS_Store", "frames", "png")
 
 
 def live():
@@ -369,6 +369,14 @@ def teaser(slug, dest):
             caps(f"Question 1 of {len(puzzle['prompts'])}", M, top)
             y = para(puzzle["prompts"][0]["text"], top + 52, 84) + 60
             d.rectangle([M, y, W - M, y + 120], outline=INK, width=4)
+            # the five floors an answer can reach, the rarest on top, as the game names them
+            tiers = [t["name"] for t in puzzle.get("tiers", [])][::-1]
+            y += 176
+            for k, name in enumerate(tiers[:5]):
+                wide = (W - 2 * M) * (len(tiers) - k) // len(tiers)
+                d.line([(M, y + 34), (M + wide, y + 34)], fill=RULE if k else INK, width=3)
+                caps(name, M, y, size=22, fill=SOFT if k else INK)
+                y += 58
         else:
             return False
         d.line([(M, W - 190), (W - M, W - 190)], fill=RULE, width=2)

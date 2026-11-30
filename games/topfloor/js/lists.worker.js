@@ -15,12 +15,13 @@ function cut(d, cc, rules) {
 
 async function load(prompts, rules, base) {
   sets = await Promise.all(prompts.map(async (p) => {
-    let entries = p.entries;
+    let entries = p.entries, whole = null;
     if (!entries) {
       const d = await (await fetch(new URL(p.list, base))).json();
       entries = p.cc ? cut(d, p.cc, rules) : d.entries;
+      if (p.cc) whole = matcher(d.entries, p.generic || [], rules);      // to tell "not from there" from "not a name we know"
     }
-    return { entries, find: matcher(entries, p.generic || [], rules) };
+    return { entries, find: matcher(entries, p.generic || [], rules), whole };
   }));
   return sets.map((s, i) => { const r = s.entries.find((x) => x[0] === prompts[i].rare?.[0]); return { n: s.entries.length, rareTier: r ? r[2] : null }; });
 }
@@ -30,7 +31,8 @@ self.onmessage = async ({ data: m }) => {
     if (m.t === "load") self.postMessage({ id: m.id, info: await load(m.prompts, m.rules, m.base) });
     else if (m.t === "find") {
       const s = sets[m.i], hit = m.raw.trim() ? s.find(m.raw) : null, e = hit === null ? null : s.entries[hit];
-      self.postMessage({ id: m.id, hit: e && { rank: hit, label: e[0], tier: e[2], extra: e[5] || "" } });
+      const away = hit === null && s.whole && m.raw.trim() && s.whole(m.raw) !== null;
+      self.postMessage({ id: m.id, hit: e && { rank: hit, label: e[0], tier: e[2], extra: e[5] || "" }, away });
     }
   } catch (err) { self.postMessage({ id: m.id, error: String(err) }); }
 };

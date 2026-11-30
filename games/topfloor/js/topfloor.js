@@ -171,8 +171,12 @@ function startPrompt(i) {
   $("ans").focus({ preventScroll: true });
 }
 // the entry a typed answer means ({ rank, label, tier, extra }) or null; answered by the worker
+let away = false;      // the last answer is a real one, only not from the country the question names
 async function find(i, raw) {
-  return raw.trim() ? (await ask({ t: "find", i, raw })).hit : null;
+  if (!raw.trim()) return null;
+  const m = await ask({ t: "find", i, raw });
+  away = !!m.away;
+  return m.hit;
 }
 let asking = false;
 async function submit() {
@@ -183,6 +187,7 @@ async function submit() {
   let hit = null;
   try { hit = await find(at, raw); } catch { /* the worker died: the answer is treated as unknown */ } finally { asking = false; }
   if (phase !== "prompt" || idx !== at) return;                 // the clock ran out while the list was being read
+  if (!hit && away) { const p = data.prompts[at]; nope(p.where ? `A real one, but not from ${p.where}. Try another.` : "A real one, but not from that country. Try another."); return; }
   if (!hit) { missed(raw); nope("Not on file. Try another."); return; }
   success(hit);
 }
@@ -414,7 +419,12 @@ async function boot() {
     if (phase !== "intro") return;
     if (localStorage.getItem("topfloor:sound") === "1" && !snd.isOn()) setSound(true);
     phase = "opening";                      // the lists are usually in long before the first tap; if not, the tap waits for them
-    try { await ready; } catch { phase = "intro"; toast("Today’s answer lists did not load. Reload to try again."); return; }
+    // on a slow connection that wait can be seconds: the button says so, or it looks as if the tap did nothing
+    const btn = $("start"), was = btn.textContent;
+    const slow = setTimeout(() => { btn.textContent = "Loading the answer lists…"; btn.setAttribute("aria-busy", "true"); }, 250);
+    const back = () => { clearTimeout(slow); btn.textContent = was; btn.removeAttribute("aria-busy"); };
+    try { await ready; } catch { back(); phase = "intro"; toast("Today’s answer lists did not load. Reload to try again."); return; }
+    back();
     startPrompt(0);
   });
   $("form").addEventListener("submit", (e) => { e.preventDefault(); submit(); });

@@ -339,10 +339,51 @@ def scrub(pid):
 
 
 
+def examples():
+    """The "familiar answers" a result card shows: the best known members of the category's own class, per list and per
+    country. An industry route also brings in firms known for something else (Motorola under telecom, Leica under
+    software); they are answers, but not the examples a player should see first. Written to examples.json."""
+    from names import lookup
+    out = {}
+    for pid, _, qid in POOL:
+        f = OUT / f"{pid}.json"
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text())
+        hide, like = set(EXTRAS.get(pid, {}).get("noexample", [])), EXTRAS.get(pid, {}).get("noexample_like")
+        routed = any(k in ROUTES.get(pid, {}) for k in ("P452", "P1056"))      # only an industry route returns the industry itself, in lower case
+        try:
+            rows = sparql(f"""SELECT ?l ?s ?cc WHERE {{ ?x wdt:P31/wdt:P279* wd:{qid}. ?x wikibase:sitelinks ?s. FILTER(?s >= 10)
+              ?x rdfs:label ?l FILTER(lang(?l) = "en") OPTIONAL {{ ?x wdt:P17 ?c. ?c wdt:P297 ?cc }} }} ORDER BY DESC(?s) LIMIT 3000""")
+        except Exception as e:      # noqa: BLE001  no examples for this list: build_data.py falls back to its own pick
+            print(f"{pid}: examples not read ({type(e).__name__})", flush=True)
+            continue
+        where = {i: cc for cc, idx in d.get("cc", {}).items() for i in idx}
+        got = {"": []}
+        for b in rows:
+            i = lookup(d["entries"], pid, b["l"]["value"])
+            if i is None:
+                continue
+            label, cc = d["entries"][i][0], where.get(i)
+            if label in hide or (like and re.search(like, label, re.I)) or (routed and label.islower()):
+                continue
+            if label not in got[""] and len(got[""]) < 8:
+                got[""].append(label)
+            if cc and b.get("cc", {}).get("value") == cc and label not in got.setdefault(cc, []) and len(got[cc]) < 6:
+                got[cc].append(label)
+        out[pid] = got
+        print(f"{pid}: {got[''][:4]} and {len(got) - 1} countries", flush=True)
+        time.sleep(0.5)
+    (HERE / "examples.json").write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True))
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     if not WORDS:
         print("no /usr/share/dict/words: stray dictionary-word keys are left in", flush=True)
+    if sys.argv[1:2] == ["--examples"]:    # python3 build_lists.py --examples: the familiar answers, from the class routes
+        examples()
+        sys.exit(0)
     if sys.argv[1:2] == ["--scrub"]:       # python3 build_lists.py --scrub: re-filter the lists on disk
         for pid, _, _ in POOL:
             scrub(pid)

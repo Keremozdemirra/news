@@ -54,7 +54,7 @@ KNOWN = {
     "motorcycle": {"Harley-Davidson": "Harley", "Harley": "Harley", "Ducati": "Ducati", "Yamaha": "Yamaha", "KTM": "KTM", "Triumph": "Triumph", "Kawasaki": "Kawasaki", "Aprilia": "Aprilia", "Moto Guzzi": "Guzzi", "Royal Enfield": "Enfield", "Husqvarna": "Husqvarna"},
     "record-label": {"Motown": "Motown", "Sony Music": "Sony", "Universal Music": "Universal", "Def Jam": "Def Jam", "EMI": "EMI", "Sub Pop": "Sub Pop", "Deutsche Grammophon": "Grammophon", "Warner Music": "Warner", "Atlantic": "Atlantic", "Blue Note": "Blue Note", "Ninja Tune": "Ninja"},
     "film-studio": {"Warner Bros": "Warner", "Paramount": "Paramount", "Pixar": "Pixar", "Universal Pictures": "Universal", "MGM": "Metro", "Disney": "Disney", "Studio Ghibli": "Ghibli", "Babelsberg": "Babelsberg", "A24": "A24", "Gaumont": "Gaumont", "Lionsgate": "Lions"},
-    "tv-network": {"BBC": "BBC", "HBO": "HBO", "CNN": "CNN", "ZDF": "ZDF", "TRT": "Turkish Radio", "NBC": "NBC", "ARD": "ARD", "RTL": "RTL", "Arte": "Arte", "ProSieben": "ProSieben", "Al Jazeera": "Jazeera"},
+    "tv-network": {"BBC": "BBC", "HBO": "HBO", "CNN": "CNN", "ZDF": "ZDF", "TRT": "Turkish Radio", "NBC": "NBC", "ARD": "ARD", "RTL": "RTL", "Arte": "Arte", "ProSieben": "ProSieben", "Al Jazeera": "Jazeera", "Sky": "Sky Group"},
     "book-publisher": {"Penguin": "Penguin", "HarperCollins": "HarperCollins", "Suhrkamp": "Suhrkamp", "Gallimard": "Gallimard", "Springer": "Springer", "Oxford University Press": "Oxford", "Rowohlt": "Rowohlt", "Hachette": "Hachette", "Random House": "Random House", "Reclam": "Reclam", "Can Yayınları": "Can"},
     "energy": {"E.ON": "E.ON", "RWE": "RWE", "EDF": "lectricit", "Enel": "Enel", "Iberdrola": "Iberdrola", "Vattenfall": "Vattenfall", "EnBW": "EnBW", "Engie": "Engie", "Ørsted": "rsted", "Uniper": "Uniper", "Fortum": "Fortum"},
     "news-agency": {"Reuters": "Reuters", "AP": "Associated Press", "AFP": "France-Presse", "dpa": "Press", "Anadolu Ajansı": "Anadolu", "Bloomberg": "Bloomberg", "TASS": "TASS", "Xinhua": "Xinhua", "EFE": "EFE", "ANSA": "Stampa", "Kyodo": "Kyodo"},
@@ -75,7 +75,7 @@ for _pid, _c in KINDS.items():
 # a little word, a legal form or an everyday word names nothing.
 FILLER = {"insurer": ["insurance", "insurer", "the"], "fashion": ["fashion"], "hotel": ["bar", "hotel", "hotels"], "airport": ["airport", "international"],
           "newspaper": ["newspaper", "news"], "oil": ["oil", "petroleum", "gas"], "energy": ["energy", "power"], "software": ["software"],
-          "telecom": ["telecom", "mobile"], "retailer": ["store", "shop", "retail"], "film-studio": ["studio", "film"], "tv-network": ["television", "tv", "sky"],
+          "telecom": ["telecom", "mobile"], "retailer": ["store", "shop", "retail"], "film-studio": ["studio", "film"], "tv-network": ["television", "tv"],
           "carmaker": ["car", "cars", "motor", "the", "new", "first", "national", "top", "best"], "airline": ["airline", "airlines", "air", "the", "inc", "one", "sky"],
           "publisher": ["new", "banana", "game", "games", "great"], "supermarket": ["group", "market", "store", "food", "the market"],
           "fast-food": ["pizza", "burger", "chicken"], "crypto": ["coin", "token"], "bank": ["bank", "the bank", "first", "city"],

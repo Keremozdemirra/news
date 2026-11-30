@@ -1,0 +1,2892 @@
+{
+"airline": {
+"": [
+"Lufthansa",
+"Turkish Airlines",
+"Air France",
+"VietJet Air",
+"British Airways",
+"United Airlines",
+"KLM",
+"Ryanair"
+],
+"AE": [
+"Emirates",
+"Etihad Airways",
+"Air Arabia",
+"Emirates SkyCargo",
+"Rotana Jet",
+"Wizz Air Abu Dhabi"
+],
+"AR": [
+"Aerolíneas Argentinas",
+"Líneas Aéreas del Estado (LADE)"
+],
+"AT": [
+"Austrian Airlines",
+"Niki",
+"Lauda Air",
+"Tyrolean Airways",
+"Welcome Air",
+"Laudamotion"
+],
+"AU": [
+"Qantas Airways",
+"Virgin Australia",
+"Jetstar Airways",
+"Ansett Australia",
+"Rex Airlines",
+"Tiger Airways Australia"
+],
+"BE": [
+"Brussels Airlines",
+"Sabena",
+"TUI fly Belgium",
+"Air Belgium (2016-2025)",
+"Virgin Express",
+"Abelag Aviation"
+],
+"BR": [
+"LATAM Brasil",
+"Varig",
+"Gol Transportes Aéreos",
+"Voepass Linhas Aéreas",
+"Abaeté Linhas Aéreas",
+"WebJet Linhas Aéreas"
+],
+"CA": [
+"Air Canada",
+"Air Transat",
+"WestJet",
+"Canadian Airlines International",
+"Jazz Aviation",
+"Sunwing Airlines"
+],
+"CD": [
+"Air Kasaï",
+"Air Congo"
+],
+"CH": [
+"Swiss International Air Lines",
+"Edelweiss Air",
+"Helvetic Airways",
+"Darwin Airline",
+"PrivatAir",
+"Swiss Global Air Lines"
+],
+"CL": [
+"LATAM Airlines",
+"Sky Airline",
+"LATAM Cargo Chile",
+"JetSmart"
+],
+"CN": [
+"Air China",
+"Cathay Pacific",
+"China Eastern Airlines",
+"China Southern Airlines",
+"Shanghai Airlines",
+"Hainan Airlines"
+],
+"CO": [
+"Avianca",
+"LATAM Airlines Colombia",
+"West Caribbean Airways",
+"Viva Air Colombia",
+"Copa Airlines Colombia",
+"Avianca Cargo"
+],
+"DE": [
+"Lufthansa",
+"Germanwings",
+"Air Berlin",
+"Eurowings",
+"Condor Flugdienst",
+"Germania"
+],
+"EG": [
+"EgyptAir",
+"Air Cairo",
+"EgyptAir Express",
+"Air Sinai",
+"Palestinian Airlines",
+"AMC Airlines"
+],
+"ES": [
+"Iberia",
+"Vueling",
+"Air Europa",
+"Spanair",
+"Air Nostrum",
+"Volotea"
+],
+"FI": [
+"Finnair",
+"Blue1",
+"Nordic Regional Airlines",
+"Air Åland",
+"Air Finland"
+],
+"FR": [
+"Air France",
+"Air Austral",
+"Air Tahiti Nui",
+"Air France Hop",
+"Air Tahiti",
+"Aigle Azur (1970)"
+],
+"GB": [
+"British Airways",
+"easyJet",
+"Virgin Atlantic",
+"British Midland Airways Limited",
+"Flybe",
+"Jet2.com"
+],
+"GR": [
+"Aegean Airlines",
+"Olympic Airlines",
+"Ellinair",
+"Astra Airlines",
+"Bluebird Airways",
+"Athens Airways"
+],
+"ID": [
+"Garuda Indonesia",
+"Lion Air",
+"Indonesia AirAsia",
+"Batik Air",
+"Sriwijaya Air",
+"Citilink"
+],
+"IN": [
+"Air India",
+"Jet Airways",
+"IndiGo",
+"Go First",
+"Kingfisher Airlines",
+"SpiceJet"
+],
+"IR": [
+"Mahan Air",
+"Kish Air",
+"Aria Air"
+],
+"IT": [
+"Alitalia",
+"ITA Airways",
+"Air Dolomiti",
+"Air One",
+"Blue Panorama Airlines S.p.A.",
+"Air Italy"
+],
+"JP": [
+"Japan Airlines",
+"All Nippon Airways",
+"Air Do",
+"Skymark Airlines",
+"Peach",
+"Japan Transocean Air"
+],
+"KE": [
+"Kenya Airways",
+"Airkenya Express",
+"African Express Airways",
+"Fly540",
+"Jambojet",
+"748 Air Services"
+],
+"KZ": [
+"Air Astana",
+"SCAT Airlines",
+"Air Kazakhstan",
+"Bek Air",
+"FlyArystan",
+"Kazakhstan Airlines"
+],
+"MT": [
+"Air Malta",
+"KM Malta Airlines",
+"Eurowings Europe",
+"Hi Fly Malta",
+"Lauda Europe Ltd",
+"Corendon Airlines Europe"
+],
+"MX": [
+"Aeroméxico",
+"Mexicana de Aviación",
+"Volaris",
+"Viva",
+"Interjet",
+"MasAir Cargo Mexico"
+],
+"MY": [
+"Malaysia Airlines",
+"AirAsia",
+"AirAsia X",
+"Batik Air Malaysia",
+"Firefly",
+"MASwings"
+],
+"NG": [
+"Arik Air",
+"Dana Air",
+"Air Nigeria",
+"Nigeria Airways",
+"Air Peace",
+"Aero Contractors"
+],
+"NO": [
+"Norwegian Air Shuttle",
+"Scandinavian Airlines",
+"Norwegian Long Haul",
+"Widerøe",
+"Norwegian Air Norway",
+"Norse Atlantic Airways"
+],
+"NP": [
+"Nepal Airlines",
+"Yeti Airlines",
+"Buddha Air",
+"Agni Air",
+"Tara Air",
+"Sita Air"
+],
+"NZ": [
+"Air New Zealand",
+"Air Chathams",
+"Pacific Blue Airlines",
+"Jetconnect",
+"Freedom Air"
+],
+"PE": [
+"LATAM Airlines Peru",
+"Avianca Peru",
+"Star Perú",
+"Aeroperu",
+"TANS Peru"
+],
+"PH": [
+"Philippine Airlines",
+"Cebu Pacific",
+"Philippines AirAsia",
+"Zest Airways",
+"Cebgo",
+"Airphil Express"
+],
+"RO": [
+"TAROM",
+"Blue Air",
+"Carpatair",
+"Air Bucharest",
+"Animawings"
+],
+"RU": [
+"Aeroflot",
+"Rossiya",
+"Transaero Airlines",
+"Ural Airlines",
+"UTair Aviation",
+"Yakutia Airlines"
+],
+"SE": [
+"TUIfly Nordic",
+"Norwegian Air Sweden",
+"West Atlantic Sweden",
+"Nextjet",
+"Amapola Flyg",
+"Novair"
+],
+"TH": [
+"Thai Airways",
+"Bangkok Airways",
+"Nok Air",
+"Orient Thai Airlines",
+"Thai Smile",
+"PBair"
+],
+"TR": [
+"Turkish Airlines",
+"Pegasus Airlines",
+"SunExpress",
+"Atlasglobal",
+"AJet",
+"Corendon Airlines"
+],
+"UA": [
+"Ukraine International Airlines",
+"Aerosvit Airlines",
+"Antonov Airlines",
+"Windrose Airlines",
+"Donbassaero",
+"Dniproavia"
+],
+"US": [
+"United Airlines",
+"Delta Air Lines",
+"American Airlines",
+"Pan Am",
+"Southwest Airlines",
+"Alaska Airlines"
+],
+"VE": [
+"Conviasa",
+"Avior Airlines",
+"Aserca Airlines",
+"SBA Airlines",
+"LASER Airlines",
+"Aeropostal Alas de Venezuela"
+],
+"ZA": [
+"South African Airways",
+"Mango",
+"Airlink",
+"Comair",
+"South African Express",
+"1time Airline"
+]
+},
+"airport": {
+"": [
+"London Heathrow Airport",
+"Amsterdam Schiphol Airport",
+"Paris-Charles de Gaulle Airport",
+"Frankfurt Airport",
+"Ben Gurion Airport",
+"Domodedovo International Airport",
+"John F. Kennedy International Airport",
+"Sheremetyevo International Airport"
+],
+"BR": [
+"São Paulo-Guarulhos International Airport",
+"Rio de Janeiro/Galeão – Antonio Carlos Jobim International Airport",
+"Congonhas-São Paulo Airport",
+"Brasilia President Juscelino Kubitschek International Airport",
+"Manaus International Airport",
+"Santos Dumont Airport"
+],
+"CA": [
+"Toronto Pearson International Airport",
+"Vancouver International Airport",
+"Montréal–Trudeau International Airport",
+"Calgary International Airport",
+"Montréal–Mirabel International Airport",
+"Edmonton International Airport"
+],
+"CN": [
+"Beijing Capital International Airport",
+"Hong Kong International Airport",
+"Shanghai Pudong International Airport",
+"Guangzhou Baiyun International Airport",
+"Beijing Daxing International Airport",
+"Shanghai Hongqiao International Airport"
+],
+"DE": [
+"Frankfurt Airport",
+"Munich Airport",
+"Berlin Brandenburg Airport",
+"Hamburg Airport",
+"Düsseldorf Airport",
+"Stuttgart Airport"
+],
+"ES": [
+"Madrid-Barajas Airport",
+"Melilla Airport",
+"Josep Tarradellas Airport Barcelona-El Prat",
+"Palma de Mallorca Airport",
+"Alicante Airport",
+"Málaga-Costa del Sol"
+],
+"FR": [
+"Paris-Charles de Gaulle Airport",
+"Orly Airport",
+"EuroAirport Basel-Mulhouse-Freiburg",
+"Nice Côte d'Azur Airport",
+"Lyon–Saint-Exupéry Airport",
+"Marseille Provence Airport"
+],
+"GB": [
+"London Heathrow Airport",
+"London Gatwick Airport",
+"London Stansted Airport",
+"London Luton Airport",
+"Manchester Airport",
+"London City Airport"
+],
+"GR": [
+"Athens International Airport \"Eleftherios Venizelos\"",
+"Thessaloniki Airport \"Makedonia\"",
+"Rhodes International Airport \"Diagoras\"",
+"Heraklion International Airport \"Nikos Kazantzakis\"",
+"Chania International Airport",
+"Corfu International Airport"
+],
+"ID": [
+"Soekarno Hatta International Airport",
+"I Gusti Ngurah Rai International Airport",
+"Kualanamu International Airport",
+"Juanda International Airport",
+"Halim Perdanakusuma International Airport",
+"Minangkabau International Airport"
+],
+"IN": [
+"Indira Gandhi International Airport",
+"Chhatrapati Shivaji Maharaj International Airport",
+"Kempegowda International Airport",
+"Sardar Vallabhbhai Patel International Airport",
+"Chennai International Airport",
+"Netaji Subhas Chandra Bose International Airport"
+],
+"IT": [
+"Roma Fiumicino Airport",
+"Milan–Malpensa \"Silvio Berlusconi\" Airport",
+"Bergamo-Il Caravaggio",
+"Venice Marco Polo Airport",
+"Linate Airport",
+"Bologna Guglielmo Marconi Airport"
+],
+"JP": [
+"Tokyo International Airport",
+"Kansai International Airport",
+"Narita International Airport",
+"Chubu Centrair International Airport",
+"Osaka International Airport",
+"Fukuoka Airport"
+],
+"MX": [
+"Aeropuerto Internacional Benito Juárez",
+"Cancún International Airport",
+"Guadalajara-M. Hidalgo y Costilla",
+"Hermanos Serdán International Airport",
+"Monterrey-Gen. Mariano Escobedo",
+"Tijuana International Airport"
+],
+"NO": [
+"Oslo Airport",
+"Svalbard Airport",
+"Bergen Airport",
+"Tromsø Airport",
+"Stavanger Airport",
+"Sandefjord Airport"
+],
+"RU": [
+"Domodedovo International Airport",
+"Sheremetyevo International Airport",
+"Vnukovo International Airport",
+"Pulkovo Airport",
+"Ufa International Airport",
+"Kazan International Airport"
+],
+"SE": [
+"Stockholm Arlanda Airport",
+"Gothenburg-Landvetter Airport",
+"Stockholm Skavsta Airport",
+"Stockholm Bromma Airport",
+"Malmö Airport",
+"Luleå/Kallax Airport"
+],
+"TR": [
+"Istanbul Airport",
+"Istanbul Sabiha Gökçen International Airport",
+"Antalya Airport",
+"Ankara Esenboğa Airport",
+"İzmir Adnan Menderes Airport",
+"Dalaman Airport"
+],
+"US": [
+"John F. Kennedy International Airport",
+"Hartsfield–Jackson Atlanta International Airport",
+"Los Angeles International Airport",
+"O'Hare International Airport",
+"San Francisco International Airport",
+"LaGuardia Airport"
+]
+},
+"bank": {
+"": [
+"Deutsche Bank",
+"HSBC",
+"Bank of America",
+"Goldman Sachs",
+"JPMorgan Chase",
+"Grameen Bank",
+"UBS",
+"Barclays"
+],
+"AR": [
+"Macro Bank",
+"Bank of the Argentine Nation"
+],
+"AT": [
+"Austrian National Bank",
+"Erste Group",
+"Creditanstalt",
+"Bank Austria",
+"Erste Bank"
+],
+"AU": [
+"Commonwealth Bank",
+"Australia and New Zealand Banking Group",
+"Westpac",
+"Macquarie Group",
+"National Australia Bank",
+"AMP Limited"
+],
+"BD": [
+"Grameen Bank",
+"Bangladesh Bank"
+],
+"BE": [
+"National Bank of Belgium",
+"Fortis"
+],
+"BR": [
+"Itaú Unibanco",
+"Bradesco",
+"Caixa",
+"Nubank",
+"Banco Safra",
+"Banco Santander (Brasil)"
+],
+"CA": [
+"Bank of Canada",
+"Bank of Montreal",
+"Royal Bank of Canada",
+"Toronto-Dominion Bank",
+"Scotiabank",
+"Canadian Imperial Bank of Commerce"
+],
+"CH": [
+"UBS",
+"Credit Suisse",
+"Swiss National Bank",
+"Zurich Cantonal Bank",
+"The Pictet Group",
+"Lombard Odier & Cie"
+],
+"CL": [
+"Banco de Chile",
+"Banco Santander-Chile"
+],
+"CN": [
+"Industrial and Commercial Bank of China",
+"People's Bank of China",
+"China Construction Bank",
+"Agricultural Bank of China",
+"Bank of Communications",
+"Hang Seng Bank"
+],
+"CZ": [
+"Czech National Bank",
+"Československá obchodní banka",
+"Komerční banka"
+],
+"DE": [
+"Deutsche Bank",
+"Commerzbank AG",
+"Reichsbank",
+"KfW",
+"DZ Bank",
+"N26"
+],
+"DK": [
+"Danmarks Nationalbank",
+"Danske Bank",
+"Saxo Bank A/S",
+"Jyske Bank",
+"Nykredit"
+],
+"ES": [
+"Banco Bilbao Vizcaya Argentaria",
+"Bank of Spain",
+"Banco Santander",
+"CaixaBank",
+"Bankia",
+"Sabadell Bank"
+],
+"FI": [
+"Nordea",
+"Bank of Finland",
+"OP Pohjola"
+],
+"FR": [
+"BNP Paribas",
+"Credit Agricole Group",
+"Bank of France",
+"Dexia",
+"Rothschild & Co",
+"Allianz Trade"
+],
+"GB": [
+"HSBC",
+"Barclays",
+"Morgan Stanley",
+"Standard Chartered",
+"The Royal Bank of Scotland",
+"Barings Bank"
+],
+"ID": [
+"Bank Indonesia",
+"Bank Mandiri",
+"Bank Negara Indonesia"
+],
+"IN": [
+"State Bank of India",
+"ICICI Bank",
+"HDFC Bank",
+"Paytm",
+"Bank of Baroda",
+"Punjab National Bank"
+],
+"IR": [
+"Bank Melli Iran"
+],
+"IT": [
+"UniCredit",
+"Banca Monte dei Paschi di Siena",
+"Bank of Italy",
+"Banco Ambrosiano",
+"Mediobanca",
+"Nexi"
+],
+"JP": [
+"Bank of Japan",
+"Mizuho Financial Group",
+"Mitsubishi UFJ Financial Group",
+"Nomura Holdings",
+"Sumitomo Mitsui Financial Group",
+"MUFG Bank"
+],
+"NO": [
+"Norges Bank",
+"Bank Norwegian"
+],
+"PH": [
+"Bangko Sentral ng Pilipinas",
+"Metropolitan Bank and Trust Company",
+"BDO",
+"Bank of the Philippine Islands",
+"Philippine National Bank"
+],
+"PL": [
+"Narodowy Bank Polski",
+"Powszechna Kasa Oszczędności Bank Polski",
+"Bank Polska Kasa Opieki",
+"Erste Bank Polska",
+"Alior Bank",
+"mBank"
+],
+"RO": [
+"National Bank of Romania",
+"Banca Transilvania",
+"BRD - Société Générale",
+"CEC Bank",
+"Banca Comercială Română"
+],
+"RU": [
+"Sberbank",
+"Alfa-Bank",
+"T-Bank",
+"Vnesheconombank",
+"Russian Agricultural Bank",
+"Credit Bank of Moscow"
+],
+"SE": [
+"Sveriges Riksbank",
+"Skandinaviska Enskilda Banken",
+"Swedbank",
+"Handelsbanken",
+"Stockholms Banco"
+],
+"TR": [
+"Ziraat Bank",
+"İşbank",
+"Halkbank",
+"VakıfBank",
+"Garanti BBVA",
+"Akbank"
+],
+"TW": [
+"Bank of Taiwan",
+"Taiwan Cooperative Bank"
+],
+"UA": [
+"National Bank of Ukraine",
+"PrivatBank",
+"Oschadbank"
+],
+"US": [
+"Bank of America",
+"Goldman Sachs",
+"JPMorgan Chase",
+"Lehman Brothers",
+"Wells Fargo",
+"Citigroup"
+]
+},
+"book-publisher": {
+"": [
+"Oxford University Press",
+"Cambridge University Press",
+"Elsevier",
+"Shueisha",
+"Routledge",
+"Bloomsbury Publishing",
+"HarperCollins",
+"Kodansha"
+],
+"AT": [
+"Universal Edition",
+"Scripture Union"
+],
+"DE": [
+"Bertelsmann",
+"Springer Science+Business Media",
+"Bavarian Academy of Sciences and Humanities",
+"Taschen",
+"De Gruyter",
+"Tokyopop, Inc."
+],
+"FI": [
+"Finnish Literature Society"
+],
+"FR": [
+"Éditions Gallimard",
+"Éditions Larousse",
+"Lagardère Group",
+"Les Éditions de Minuit",
+"Éditions Grasset",
+"Presses universitaires de France"
+],
+"GB": [
+"Oxford University Press",
+"Cambridge University Press",
+"Elsevier",
+"Routledge",
+"Bloomsbury Publishing",
+"Penguin Books"
+],
+"HU": [
+"Akadémiai Kiadó"
+],
+"IN": [
+"Dravida Munnetra Kazhagam",
+"Amar Chitra Katha",
+"Voice of India",
+"National Book Trust, India",
+"Chandamama",
+"Motilal Banarsidass"
+],
+"IT": [
+"Panini Group",
+"Gruppo Mondadori",
+"Sellerio Editore",
+"Fratelli Alinari",
+"Feltrinelli"
+],
+"SE": [
+"Nationalmuseum",
+"Swedish Armed Forces",
+"Swedish Museum of Natural History",
+"Moderna Museet",
+"Statistics Sweden",
+"Swedish Security Service"
+],
+"US": [
+"HarperCollins",
+"Lonely Planet",
+"Simon & Schuster",
+"Harvard University Press",
+"Dark Horse Comics, LLC",
+"Princeton University Press"
+]
+},
+"brewery": {
+"": [
+"Carlsberg Group",
+"Heineken International",
+"Anheuser-Busch InBev",
+"Asahi Breweries",
+"Tsingtao Brewery",
+"Suntory",
+"Hoegaarden Brewery",
+"Paulaner Brewery"
+],
+"AT": [
+"Gösser"
+],
+"AU": [
+"Foster's Group Limited"
+],
+"BE": [
+"Anheuser-Busch InBev",
+"Hoegaarden Brewery",
+"Westmalle Brewery",
+"Rochefort",
+"Westvleteren Brewery",
+"Achel Brewery"
+],
+"CA": [
+"Carling",
+"Molson",
+"Alexander Keith's Brewery"
+],
+"CH": [
+"Feldschlösschen"
+],
+"CZ": [
+"Budweiser Budvar",
+"U Fleků",
+"Pilsner Urquell",
+"Royal Brewery of Krušovice",
+"Starobrno Brewery"
+],
+"DE": [
+"Paulaner Brewery",
+"Beck's",
+"Erdinger",
+"Löwenbräu Brewery",
+"Krombacher Brauerei",
+"Bitburger brewery"
+],
+"DK": [
+"Carlsberg Group",
+"Mikkeller",
+"Faxe Brewery"
+],
+"ES": [
+"Group Mahou San Miguel",
+"Hijos de Rivera"
+],
+"FI": [
+"Hartwall",
+"Olvi"
+],
+"GB": [
+"BrewDog",
+"Fuller's Brewery"
+],
+"IT": [
+"Peroni Brewery",
+"Birra Moretti",
+"Birra Ichnusa"
+],
+"JP": [
+"Asahi Breweries",
+"Suntory",
+"Sapporo Breweries"
+],
+"LT": [
+"Gubernija"
+],
+"NO": [
+"Ringnes",
+"Nøgne Ø"
+],
+"PL": [
+"Żywiec Brewery"
+],
+"SE": [
+"Kopparbergs Brewery",
+"Pripps"
+],
+"US": [
+"Miller Brewing Company",
+"Coors Brewing Company",
+"Yuengling",
+"Anchor Brewing Company",
+"Sierra Nevada Brewing Company"
+]
+},
+"carmaker": {
+"": [
+"Toyota",
+"Volkswagen",
+"BMW",
+"Ford Motor Company",
+"Audi AG",
+"Renault",
+"Honda",
+"Donkervoort"
+],
+"AR": [
+"Industrias Kaiser Argentina"
+],
+"AT": [
+"KTM",
+"Steyr-Daimler-Puch",
+"Maḥmīyat Umm al-Rayḥān",
+"Austro-Daimler",
+"ÖAF"
+],
+"AU": [
+"Holden",
+"Elfin Sports Cars"
+],
+"BE": [
+"FN Herstal",
+"Van Hool",
+"Minerva",
+"Imperia",
+"Gillet",
+"Jonckheere"
+],
+"BR": [
+"Marcopolo",
+"Agrale",
+"Volkswagen do Brasil",
+"Fábrica Nacional de Motores",
+"Troller Veículos Especiais",
+"Volkswagen Trucks and Buses"
+],
+"CA": [
+"Ram Trucks",
+"International",
+"Bombardier Recreational Products"
+],
+"CH": [
+"Monteverdi",
+"Saurer",
+"Piëch Automotive",
+"Rinspeed",
+"Mowag",
+"Egg"
+],
+"CN": [
+"Geely",
+"BYD Auto",
+"Dongfeng Motor Corporation",
+"Chery",
+"Great Wall Motor",
+"XPeng"
+],
+"CZ": [
+"Škoda Auto",
+"Jawa",
+"Avia",
+"Česká zbrojovka Strakonice",
+"Kaipan"
+],
+"DE": [
+"Volkswagen",
+"BMW",
+"Audi AG",
+"Porsche",
+"Opel",
+"Hyundai Motor Company"
+],
+"ES": [
+"SEAT",
+"Derbi",
+"Pegaso",
+"Cupra",
+"Bultaco",
+"Gas Gas"
+],
+"FR": [
+"Renault",
+"Citroën",
+"Groupe PSA",
+"Alpine",
+"Simca",
+"Matra"
+],
+"GB": [
+"Jaguar Cars",
+"Aston Martin Lagonda",
+"Land Rover",
+"Rolls-Royce Motor Cars",
+"Bentley",
+"Williams Racing"
+],
+"IN": [
+"Tata Motors Limited",
+"Mahindra & Mahindra",
+"Maruti Suzuki",
+"Hero MotoCorp",
+"Hindustan Motors",
+"Eicher Motors"
+],
+"IT": [
+"Ferrari",
+"Fiat",
+"Lamborghini",
+"Alfa Romeo",
+"Maserati",
+"Lancia"
+],
+"JP": [
+"Toyota",
+"Honda",
+"Yamaha Motor Company",
+"Nissan",
+"Suzuki Motor Corporation",
+"Mazda"
+],
+"KR": [
+"Kia",
+"KG Mobility",
+"Hyundai Motor Group",
+"Renault Korea Motors",
+"GM Korea",
+"Tata Daewoo"
+],
+"PL": [
+"Fabryka Samochodów Osobowych",
+"Autosan",
+"Polski FIAT",
+"Fabryka Samochodów Małolitrażowych",
+"FSC Star",
+"Fabryka Samochodów Ciężarowych"
+],
+"RU": [
+"AvtoVAZ",
+"Kamaz",
+"ZiL",
+"Moskvitch",
+"UAZ",
+"Marussia Motors"
+],
+"SE": [
+"AB Volvo",
+"Scania",
+"Volvo Cars",
+"Koenigsegg",
+"Saab Automobile",
+"Polestar"
+],
+"US": [
+"Ford Motor Company",
+"General Motors",
+"Chevrolet",
+"Cadillac",
+"Jeep",
+"Stellantis North America"
+]
+},
+"central-bank": {
+"": [
+"European Central Bank",
+"Federal Reserve System",
+"Bank of England",
+"German Federal Bank",
+"People's Bank of China",
+"Central Bank of Russia",
+"Reserve Bank of India",
+"Bank of Japan"
+]
+},
+"crypto": {
+"": [
+"Bitcoin",
+"Monero",
+"Ethereum",
+"Litecoin",
+"Dogecoin",
+"Binance",
+"Bitcoin Cash",
+"Cardano"
+]
+},
+"currency": {
+"": [
+"euro",
+"United States dollar",
+"yen",
+"pound sterling",
+"renminbi",
+"Russian ruble",
+"Chilean peso",
+"Swiss franc"
+]
+},
+"energy": {
+"": [
+"Engie",
+"Eni",
+"Tokyo Electric Power Company Holdings",
+"Enel",
+"E.ON",
+"State Grid Corporation of China",
+"RWE",
+"Iberdrola"
+],
+"CH": [
+"Weatherford International"
+],
+"DE": [
+"E.ON",
+"RWE"
+],
+"FI": [
+"Fortum",
+"Fingrid"
+],
+"GB": [
+"National Grid plc",
+"British Gas",
+"Petrofac"
+],
+"IT": [
+"Eni",
+"Enel",
+"Saipem",
+"Snam",
+"Terna S.p.A.",
+"Erg"
+],
+"JP": [
+"Tokyo Electric Power Company Holdings",
+"Kansai Electric Power Company",
+"Chubu Electric Power",
+"Tohoku Electric Power",
+"Kyushu Electric Power",
+"Hokkaido Electric Power Company"
+],
+"NO": [
+"Aker Solutions",
+"Statnett"
+],
+"US": [
+"National Oilwell Varco",
+"Williams Companies",
+"Southern Company"
+]
+},
+"exchange": {
+"": [
+"Nasdaq",
+"New York Stock Exchange",
+"London Stock Exchange",
+"Frankfurt Stock Exchange",
+"Tokyo Stock Exchange",
+"Shanghai Stock Exchange",
+"Bombay Stock Exchange",
+"Hong Kong Stock Exchange"
+],
+"GB": [
+"London Stock Exchange",
+"NYSE Euronext Liffe",
+"CME Group",
+"Bermuda Stock Exchange Ltd",
+"London Stock Exchange - AIM MTF"
+],
+"US": [
+"Nasdaq",
+"New York Stock Exchange",
+"NYSE American",
+"New York Mercantile Exchange",
+"NYSE Chicago, Inc.",
+"NASDAQ OMX BX"
+]
+},
+"fashion": {
+"": [
+"Gucci",
+"Louis Vuitton",
+"Prada",
+"Versace",
+"Hermès",
+"Dolce & Gabbana",
+"Burberry",
+"Giorgio Armani"
+],
+"DE": [
+"Hugo Boss",
+"Escada SE"
+],
+"FR": [
+"Louis Vuitton",
+"Hermès",
+"Givenchy",
+"Celine",
+"Valentino",
+"Chloé"
+],
+"GB": [
+"Burberry",
+"Alexander McQueen"
+],
+"IT": [
+"Gucci",
+"Prada",
+"Versace",
+"Dolce & Gabbana",
+"Giorgio Armani",
+"Bulgari"
+],
+"US": [
+"DKNY"
+]
+},
+"fast-food": {
+"": [
+"McDonald's",
+"Baskin-Robbins",
+"Burger King",
+"KFC",
+"Pizza Hut",
+"Jack in the Box",
+"Carl's Jr.",
+"Subway"
+],
+"CN": [
+"Mixue Ice Cream & Tea"
+],
+"DE": [
+"Nordsee"
+],
+"FI": [
+"Hesburger"
+],
+"GB": [
+"Wimpy"
+],
+"IL": [
+"Burgeranch"
+],
+"JP": [
+"Yoshinoya",
+"MOS Burger",
+"Lotteria",
+"Sukiya",
+"Mister Donut"
+],
+"KR": [
+"Paris Croissant"
+],
+"PH": [
+"Jollibee"
+],
+"RU": [
+"Vkusno i Tochka",
+"Dodo Pizza"
+],
+"TW": [
+"Gong Cha"
+],
+"US": [
+"McDonald's",
+"Baskin-Robbins",
+"Burger King",
+"KFC",
+"Jack in the Box",
+"Carl's Jr."
+]
+},
+"film-studio": {
+"": [
+"Pixar",
+"Universal Pictures",
+"Paramount Pictures",
+"20th Century Studios",
+"Studio Ghibli",
+"DreamWorks",
+"Walt Disney Animation Studios",
+"New Line Cinema"
+],
+"AU": [
+"Glitch Productions",
+"Disney Studios Australia"
+],
+"CA": [
+"National Film Board of Canada",
+"The Bridge Studios",
+"A.k.a. Cartoon"
+],
+"CN": [
+"Hengdian World Studios",
+"Huayi Brothers"
+],
+"DE": [
+"Babelsberg Studio",
+"Constantin Entertainment",
+"Bavaria Film"
+],
+"EE": [
+"Tallinnfilm"
+],
+"FR": [
+"Pathé"
+],
+"GB": [
+"Aardman Animations",
+"Pinewood Studios",
+"Warner Bros. Studios, Leavesden",
+"Shepperton Studios",
+"Ealing Studios",
+"Framestore"
+],
+"IN": [
+"Ramoji Film City",
+"Star Studio18",
+"Film City",
+"AVM Productions"
+],
+"IT": [
+"Cinecittà",
+"Istituto Luce"
+],
+"JP": [
+"Studio Ghibli",
+"Toei Animation",
+"Gainax",
+"Kyoto Animation",
+"Madhouse",
+"Production I.G"
+],
+"KR": [
+"Yongin Daejanggeum Park",
+"Studio Mir"
+],
+"PL": [
+"Se-ma-for",
+"Studio Filmowe Kadr"
+],
+"RU": [
+"Mosfilm",
+"Soyuzmultfilm",
+"NTV",
+"Lenfilm",
+"STS",
+"Gorky Film Studio"
+],
+"US": [
+"Pixar",
+"Universal Pictures",
+"Paramount Pictures",
+"20th Century Studios",
+"DreamWorks",
+"Walt Disney Animation Studios"
+]
+},
+"hotel": {
+"": [
+"Marriott International",
+"Hilton Hotels & Resorts",
+"Sheraton Hotels and Resorts",
+"Holiday Inn",
+"Best Western",
+"Hilton Worldwide",
+"Four Seasons Hotels and Resorts",
+"IHG Hotels & Resorts"
+],
+"GB": [
+"IHG Hotels & Resorts",
+"Crowne Plaza"
+],
+"JP": [
+"Toyoko Inn"
+],
+"US": [
+"Marriott International",
+"Hilton Hotels & Resorts",
+"Sheraton Hotels and Resorts",
+"Holiday Inn",
+"Hilton Worldwide",
+"Hyatt Hotels Corporation"
+]
+},
+"index": {
+"": [
+"Dow Jones Industrial Average",
+"S&P 500",
+"FTSE 100 Index",
+"DAX",
+"CAC 40",
+"Nasdaq-100",
+"Nikkei 225",
+"Hang Seng Index"
+],
+"DE": [
+"DAX",
+"EURO STOXX 50",
+"MDAX",
+"TecDAX"
+],
+"US": [
+"Dow Jones Industrial Average",
+"S&P 500",
+"Nasdaq-100",
+"Nasdaq Composite",
+"S&P 100",
+"MSCI World"
+]
+},
+"insurer": {
+"": [
+"Allianz SE",
+"AXA",
+"Zurich Insurance Group",
+"Samsung Life Insurance",
+"State Farm Insurance",
+"Life Insurance Corporation of India",
+"Powszechny Zakład Ubezpieczeń",
+"Prudential Financial"
+],
+"DE": [
+"Allianz SE",
+"Hannover Rück SE"
+],
+"FI": [
+"OP Pohjola"
+],
+"GB": [
+"RSA Insurance Group",
+"Bupa"
+],
+"US": [
+"State Farm Insurance",
+"Prudential Financial",
+"Aetna",
+"New York Life Insurance Company",
+"Progressive Corporation",
+"USAA"
+]
+},
+"motorcycle": {
+"": [
+"BMW",
+"Honda",
+"Yamaha Motor Company",
+"Suzuki Motor Corporation",
+"Harley-Davidson",
+"Geely",
+"KTM",
+"Ducati"
+],
+"AT": [
+"KTM"
+],
+"BE": [
+"FN Herstal",
+"Minerva",
+"Saroléa"
+],
+"DE": [
+"BMW",
+"NSU Motorenwerke",
+"Heinkel",
+"DKW",
+"Miele",
+"Zündapp"
+],
+"ES": [
+"Derbi",
+"Bultaco",
+"Gas Gas",
+"Rieju",
+"Ossa",
+"Montesa"
+],
+"FR": [
+"Automobiles L. Rosengart",
+"VéloSoleX",
+"Ateliers de Construction Mecanique l'Aster"
+],
+"GB": [
+"Vauxhall",
+"Triumph",
+"Triumph Motorcycles Ltd",
+"Norton Motorcycle Company",
+"Alta Car and Engineering Company",
+"Humber Limited"
+],
+"IT": [
+"Ducati",
+"Piaggio",
+"Aprilia",
+"Moto Guzzi",
+"MV Agusta",
+"Gilera"
+],
+"JP": [
+"Honda",
+"Yamaha Motor Company",
+"Suzuki Motor Corporation",
+"Kawasaki Motors"
+],
+"US": [
+"Harley-Davidson",
+"Polaris",
+"Indian Motorcycle",
+"Buell Motorcycle Company",
+"Scarab",
+"Zero Motorcycles"
+]
+},
+"news-agency": {
+"": [
+"Reuters",
+"Associated Press",
+"Agence France-Presse",
+"Xinhua News Agency",
+"TASS",
+"RIA Novosti",
+"Sputnik",
+"United Press International"
+],
+"RU": [
+"TASS",
+"RIA Novosti",
+"Sputnik",
+"Interfax",
+"Rossiya Segodnya",
+"REGNUM News Agency"
+],
+"US": [
+"Associated Press",
+"Radio Free Asia",
+"Bloomberg News",
+"Jewish Telegraphic Agency",
+"King Features Syndicate",
+"EWTN News"
+]
+},
+"newspaper": {
+"": [
+"The New York Times",
+"The Guardian",
+"The Washington Post",
+"The Wall Street Journal",
+"Le Monde",
+"Pravda",
+"Los Angeles Times",
+"Financial Times"
+],
+"AR": [
+"Clarín",
+"La Nación",
+"La Prensa",
+"Página/12",
+"Buenos Aires Herald",
+"infobae"
+],
+"AU": [
+"The Sydney Morning Herald",
+"The Australian",
+"The Age",
+"Herald Sun",
+"The West Australian",
+"The Courier-Mail"
+],
+"BE": [
+"Le Soir",
+"De Standaard",
+"Le Petit Vingtième",
+"De Morgen",
+"Le Vingtième Siècle",
+"La Libre Belgique"
+],
+"BR": [
+"Folha de S. Paulo",
+"O Globo",
+"O Estado de S. Paulo",
+"Terra",
+"Billboard Brasil",
+"G1"
+],
+"BY": [
+"Nexta",
+"Nasha Niva",
+"Zvyazda",
+"Vecherniy Brest"
+],
+"CA": [
+"Toronto Star",
+"The Globe and Mail",
+"National Post",
+"Toronto Sun",
+"Vancouver Sun",
+"Winnipeg Free Press"
+],
+"CH": [
+"Neue Zürcher Zeitung",
+"Tribune de Genève",
+"Die Weltwoche",
+"Journal de Genève",
+"Tages-Anzeiger"
+],
+"CN": [
+"People's Daily",
+"South China Morning Post",
+"Global Times",
+"Apple Daily",
+"Guangming Daily",
+"Caixin Media"
+],
+"DE": [
+"Süddeutsche Zeitung",
+"Frankfurter Allgemeine Zeitung",
+"Die Welt",
+"Bild",
+"Völkischer Beobachter",
+"Die Zeit"
+],
+"DK": [
+"Politiken",
+"Berlingske",
+"Ekstra Bladet",
+"Dagbladet Information"
+],
+"EE": [
+"Eesti Ekspress",
+"Äripäev"
+],
+"ES": [
+"El País",
+"Marca",
+"El Mundo",
+"ABC",
+"Mundo Deportivo",
+"La Vanguardia"
+],
+"FI": [
+"Ilta-Sanomat",
+"Hufvudstadsbladet"
+],
+"FR": [
+"Le Monde",
+"Le Figaro",
+"Libération",
+"L'Équipe",
+"L'Humanité",
+"Le Parisien"
+],
+"GB": [
+"The Guardian",
+"Financial Times",
+"The Daily Telegraph",
+"The Independent",
+"Daily Mail",
+"BBC News"
+],
+"HU": [
+"Népszabadság",
+"Magyar Nemzet",
+"Népszava"
+],
+"ID": [
+"The Jakarta Post",
+"Kompas",
+"detik.com"
+],
+"IL": [
+"Haaretz",
+"The Jerusalem Post",
+"Yedioth Ahronoth",
+"The Times of Israel",
+"Maariv",
+"Israel Hayom"
+],
+"IN": [
+"The Times of India",
+"The Hindu",
+"Hindustan Times",
+"The Indian Express",
+"The Economic Times",
+"Dainik Bhaskar"
+],
+"IR": [
+"Ettela'at",
+"Tehran Times",
+"Hamshahri",
+"Kayhan"
+],
+"IT": [
+"La Repubblica",
+"Corriere della Sera",
+"La Gazzetta dello Sport",
+"La Stampa",
+"L'Unità",
+"Il Messaggero"
+],
+"JP": [
+"Asahi Shimbun",
+"Yomiuri Shimbun",
+"Mainichi Shimbun",
+"Nihon Keizai Shimbun",
+"The Japan Times",
+"Sankei Shimbun"
+],
+"KR": [
+"The Chosun Ilbo",
+"The Korea Times",
+"The Korea Herald",
+"The Joong-ang Ilbo",
+"The Dong-a Ilbo",
+"Daily NK"
+],
+"LV": [
+"Diena",
+"The Baltic Times",
+"Dienas Lapa"
+],
+"NG": [
+"Vanguard (Nigeria)"
+],
+"NO": [
+"VG",
+"Aftenposten",
+"Dagbladet",
+"Morgenbladet",
+"Ávvir",
+"Dagsavisen"
+],
+"NZ": [
+"The New Zealand Herald",
+"The Press"
+],
+"PL": [
+"Gazeta Wyborcza",
+"Rzeczpospolita",
+"Polityka",
+"Trybuna Ludu",
+"Wprost",
+"Tygodnik Powszechny"
+],
+"RO": [
+"Adevărul"
+],
+"RU": [
+"RIA Novosti",
+"Novaya Gazeta",
+"Komsomolskaya Pravda",
+"Kommersant",
+"The Moscow Times",
+"Krasnaya Zvezda"
+],
+"SE": [
+"Aftonbladet",
+"Dagens Nyheter",
+"Svenska Dagbladet",
+"Västerbottens Folkblad",
+"Expressen",
+"Västerbottens-Kuriren"
+],
+"SU": [
+"Pravda",
+"Izvestia",
+"Azat Artsakh",
+"Bakinski Rabochi"
+],
+"TR": [
+"Zaman",
+"Milliyet",
+"Sabah",
+"Yeni Şafak",
+"Sözcü",
+"Posta"
+],
+"UA": [
+"Ukrainska Pravda",
+"Ukrinform",
+"Kyiv Post",
+"The Kyiv Independent"
+],
+"US": [
+"The New York Times",
+"The Washington Post",
+"Los Angeles Times",
+"USA Today",
+"Chicago Tribune",
+"Variety"
+]
+},
+"oil": {
+"": [
+"Shell",
+"ExxonMobil",
+"TotalEnergies",
+"Saudi Aramco",
+"BP",
+"Chevron Corporation",
+"Equinor ASA",
+"China National Petroleum Corporation"
+],
+"GB": [
+"Shell",
+"BP"
+],
+"IN": [
+"Gulf Oil"
+],
+"IT": [
+"Agip"
+],
+"NO": [
+"Equinor ASA"
+],
+"US": [
+"ExxonMobil",
+"Chevron Corporation",
+"Amoco",
+"Sunoco",
+"ConocoPhillips",
+"Exxon"
+]
+},
+"pharma": {
+"": [
+"Pfizer",
+"Bayer",
+"GSK",
+"AstraZeneca",
+"Johnson & Johnson",
+"Sanofi",
+"Novartis",
+"Moderna"
+],
+"DE": [
+"Bayer",
+"BioNTech",
+"Merck KGaA",
+"Schering AG",
+"STADA Arzneimittel"
+],
+"GB": [
+"GSK",
+"AstraZeneca",
+"Johnson & Johnson",
+"Hikma Pharmaceuticals"
+],
+"JP": [
+"Takeda Pharmaceutical Company",
+"Astellas Pharma",
+"Daiichi Sankyo",
+"Eisai",
+"Sumitomo Pharma",
+"Otsuka Pharmaceutical"
+],
+"US": [
+"Pfizer",
+"Moderna",
+"Merck & Co.",
+"Eli Lilly and Company",
+"Gilead Sciences",
+"Bristol-Myers Squibb"
+]
+},
+"publisher": {
+"": [
+"Nintendo",
+"Valve Corporation",
+"Electronic Arts",
+"Blizzard Entertainment",
+"Konami",
+"Capcom",
+"Supercell",
+"Sony Interactive Entertainment"
+],
+"CA": [
+"Zellers"
+],
+"CN": [
+"Bilibili",
+"Cognosphere",
+"Kuro Games"
+],
+"DE": [
+"Bigpoint GmbH",
+"Kalypso Media",
+"Rainbow Arts"
+],
+"FI": [
+"Supercell",
+"Sulake Corporation"
+],
+"FR": [
+"Focus Entertainment",
+"Titus Interactive",
+"Ketchapp"
+],
+"GB": [
+"Codemasters",
+"Games Workshop",
+"Virgin Interactive",
+"Jagex",
+"Deep Silver",
+"Team17"
+],
+"JP": [
+"Nintendo",
+"Konami",
+"Capcom",
+"Sony Interactive Entertainment",
+"Square Enix",
+"Namco"
+],
+"KR": [
+"NC"
+],
+"PL": [
+"11 Bit Studios",
+"CI Games S.A."
+],
+"RU": [
+"Akella"
+],
+"SE": [
+"Paradox Interactive",
+"Embracer Group",
+"Coffee Stain Studios",
+"Raw Fury"
+],
+"US": [
+"Valve Corporation",
+"Electronic Arts",
+"Blizzard Entertainment",
+"Atari",
+"Commodore International",
+"Bethesda Softworks"
+]
+},
+"railway": {
+"": [
+"Deutsche Bahn",
+"Société nationale des chemins de fer français",
+"Indian Railways",
+"Hankyu Corporation",
+"Russian Railways",
+"Kintetsu Railway Co., Ltd.",
+"Swiss Federal Railways",
+"Austrian Federal Railways"
+],
+"AU": [
+"Journey Beyond",
+"Queensland Rail"
+],
+"BE": [
+"SNCB/NMBS",
+"Infrabel"
+],
+"BR": [
+"Porto Alegre Metro",
+"Companhia Paulista de Trens Metropolitanos"
+],
+"CA": [
+"Canadian Pacific Railway",
+"Via Rail",
+"Canadian National Railway",
+"White Pass and Yukon Route"
+],
+"CH": [
+"Swiss Federal Railways",
+"Rhaetian Railway",
+"BLS AG",
+"Cisalpino",
+"Appenzeller Bahnen",
+"Brig–Zermatt railway line"
+],
+"CZ": [
+"České dráhy",
+"Leo Express",
+"ČD Cargo"
+],
+"DE": [
+"Deutsche Bahn",
+"K+S",
+"DB Regio",
+"DB Cargo",
+"DB Netz",
+"DB Fernverkehr"
+],
+"DK": [
+"DSB"
+],
+"ES": [
+"Renfe Operadora",
+"Ferrocarrils de la Generalitat de Catalunya",
+"Administrador de Infraestructuras Ferroviarias",
+"Ferrocarril de Sóller",
+"Red Nacional de los Ferrocarriles Españoles",
+"Ferrocarriles de Vía Estrecha"
+],
+"FR": [
+"Société nationale des chemins de fer français",
+"Getlink",
+"Compagnie Internationale des Wagons-Lits",
+"Lyria",
+"Réseau Ferré de France",
+"Compagnie des chemins de fer de Paris à Lyon et à la Méditerranée"
+],
+"GB": [
+"British Rail",
+"Arriva",
+"Network Rail",
+"Great Western Railway",
+"Liverpool and Manchester Railway",
+"Stockton and Darlington Railway"
+],
+"IT": [
+"Trenitalia",
+"Ferrovie dello Stato Italiane",
+"Bernina railway line",
+"Rete Ferroviaria Italiana",
+"Trenord",
+"Italo - Nuovo Trasporto Viaggiatori"
+],
+"JP": [
+"Hankyu Corporation",
+"Kintetsu Railway Co., Ltd.",
+"East Japan Railway Company",
+"Tokyo Metro",
+"West Japan Railway Company",
+"Central Japan Railway Company"
+],
+"PL": [
+"Polish State Railways",
+"PKP Intercity",
+"Polregio",
+"PKP Polskie Linie Kolejowe"
+],
+"RU": [
+"Russian Railways",
+"Northern Railway",
+"Sakhalin Railway",
+"Aeroexpress",
+"Gorky Railway",
+"Kuybyshev Railway"
+],
+"SE": [
+"SJ AB",
+"Storstockholms Lokaltrafik",
+"Green Cargo",
+"LKAB Malmtrafik",
+"Vy Tåg"
+],
+"US": [
+"Union Pacific Railroad",
+"BNSF Railway",
+"Alaska Railroad Corporation",
+"Staten Island Railway",
+"CSX Transportation",
+"Northern Pacific Railway"
+]
+},
+"record-label": {
+"": [
+"Universal Music Group",
+"Sony Music",
+"EMI",
+"Columbia Records",
+"Atlantic Records",
+"Interscope Records",
+"Motown",
+"Island Records"
+],
+"AU": [
+"Mushroom Records"
+],
+"BE": [
+"Studio 100",
+"R&S Records"
+],
+"CA": [
+"Monstercat",
+"XO",
+"OVO Sound",
+"Constellation"
+],
+"DE": [
+"Deutsche Grammophon",
+"Nuclear Blast",
+"Century Media Records",
+"Bertelsmann Music Group",
+"ECM Records",
+"AFM Records"
+],
+"ES": [
+"Fundació Joan Miró"
+],
+"FI": [
+"Spinefarm Records"
+],
+"FR": [
+"Season of Mist",
+"Lofi Girl",
+"Harmonia Mundi",
+"Osmose Productions",
+"Barclay",
+"Ed Banger Records"
+],
+"GB": [
+"EMI",
+"Virgin Records",
+"Parlophone",
+"Polydor Records",
+"Apple Records",
+"Decca"
+],
+"IT": [
+"Frontiers Records",
+"Scarlet Records",
+"Avantgarde Music"
+],
+"JP": [
+"Pony Canyon",
+"Aniplex",
+"Smile-Up",
+"Sony Music Entertainment Japan",
+"Avex Group",
+"Tokuma Shoten"
+],
+"KR": [
+"YG Entertainment",
+"SM Entertainment",
+"JYP Entertainment",
+"Big Hit Music",
+"Hybe",
+"SK Telecom"
+],
+"NO": [
+"Deathlike Silence Productions",
+"Moonfog Productions"
+],
+"PL": [
+"Fryderyk Chopin Institute",
+"Metal Mind Productions"
+],
+"RU": [
+"Melodiya",
+"Black Star"
+],
+"SE": [
+"BIS Records",
+"Black Mark Productions",
+"Burning Heart Records",
+"Regain Records"
+],
+"US": [
+"Universal Music Group",
+"Sony Music",
+"Columbia Records",
+"Atlantic Records",
+"Interscope Records",
+"Motown"
+]
+},
+"retailer": {
+"": [
+"IKEA",
+"H&M",
+"Uniqlo",
+"Zara",
+"Lacoste",
+"Lidl",
+"Aldi",
+"Tesco"
+],
+"AT": [
+"OMV",
+"XXXLutz"
+],
+"AU": [
+"Repco",
+"Coles Supermarkets",
+"Woolworths Supermarkets",
+"Myer"
+],
+"BE": [
+"Jumbo",
+"Kinepolis",
+"Leonidas",
+"Cora",
+"Petrofina"
+],
+"BR": [
+"Petrobras"
+],
+"CA": [
+"Four Seasons Hotels and Resorts",
+"Best Western",
+"Forever 21",
+"Dollar Tree",
+"Canadian Tire",
+"Lululemon Athletica"
+],
+"CH": [
+"Intersport",
+"Coop Cooperative",
+"Triumph International",
+"On AG",
+"Swissôtel"
+],
+"CN": [
+"PetroChina Company Limited",
+"Sinopec",
+"Orange Sky Golden Harvest",
+"Miniso",
+"Luckin Coffee"
+],
+"DE": [
+"Lidl",
+"Aldi",
+"Spar",
+"Edeka",
+"MediaMarkt",
+"Tchibo"
+],
+"DK": [
+"Jysk",
+"Jack & Jones",
+"Søstrene Grene",
+"Normal",
+"Bilka"
+],
+"ES": [
+"Zara",
+"Inditex",
+"Bershka",
+"Massimo Dutti",
+"Mango",
+"Pull&Bear"
+],
+"FI": [
+"Neste",
+"Prisma",
+"R-kioski"
+],
+"FR": [
+"Lacoste",
+"Carrefour",
+"Cartier",
+"Gap Inc.",
+"Pathé",
+"Auchan"
+],
+"GB": [
+"Tesco",
+"Marks & Spencer",
+"Sainsbury's",
+"The Body Shop",
+"Costa Coffee",
+"Asda"
+],
+"ID": [
+"Indomaret",
+"Alfamart"
+],
+"IE": [
+"Primark"
+],
+"IL": [
+"Delek Group Ltd.",
+"Paz Retail And Energy",
+"Gottex"
+],
+"IN": [
+"Indian Oil Corporation",
+"Bharat Petroleum",
+"Hindustan Petroleum"
+],
+"IT": [
+"Eni",
+"Benetton Group",
+"Max Mara",
+"Geox",
+"Intimissimi",
+"Conad"
+],
+"JP": [
+"Uniqlo",
+"7-Eleven",
+"Lawson",
+"ENEOS",
+"Toyoko Inn",
+"Takashimaya"
+],
+"KR": [
+"S-Oil",
+"Lotte Department Store",
+"CJ CGV",
+"Lotte Mart"
+],
+"MX": [
+"Pemex",
+"OXXO",
+"Sanborns",
+"Cinépolis"
+],
+"NO": [
+"Coop Norge SA"
+],
+"PL": [
+"Orlen",
+"Biedronka",
+"Pepco",
+"Lotos Group",
+"Żabka",
+"Dino Polska"
+],
+"RO": [
+"OMV Petrom"
+],
+"RU": [
+"Lukoil",
+"Magnit",
+"Mere",
+"Dixy",
+"Lenta",
+"Beryozka"
+],
+"SE": [
+"H&M",
+"ICA AB",
+"SF Studios",
+"Preem",
+"Åhléns",
+"Apoteket"
+],
+"TR": [
+"Petrol Ofisi",
+"Migros Ticaret",
+"BIM"
+],
+"TW": [
+"CPC Corporation, Taiwan"
+],
+"UA": [
+"ATB-Market",
+"Ukrnafta"
+],
+"US": [
+"Levi Strauss & Co.",
+"Tiffany & Co.",
+"Costco",
+"Apple Store",
+"Target Corporation",
+"Marriott International"
+],
+"ZA": [
+"Sasol"
+]
+},
+"shipping": {
+"": [
+"Cunard Line",
+"Royal Caribbean International",
+"Mediterranean Shipping Company",
+"Carnival Cruise Line",
+"CMA CGM",
+"Costa Cruises",
+"Evergreen Marine",
+"Carnival Corporation"
+],
+"DE": [
+"AIDA Cruises",
+"Norddeutscher Lloyd",
+"Hamburg-Amerikanische-Packetfahrt-Actien-Gesellschaft",
+"Hamburg Süd",
+"TT-Line"
+],
+"FR": [
+"CMA CGM"
+],
+"GB": [
+"Cunard Line",
+"Carnival Corporation",
+"P&O Cruises",
+"Red Star Line",
+"Caledonian MacBrayne"
+],
+"JP": [
+"Nippon Yusen",
+"Ocean Network Express",
+"Mitsui O.S.K. Lines"
+],
+"NO": [
+"Fjord Line",
+"Wallenius Wilhelmsen"
+],
+"US": [
+"Royal Caribbean International",
+"Carnival Cruise Line",
+"Norwegian Cruise Line",
+"Celebrity Cruises",
+"Holland America Line",
+"Disney Cruise Line"
+]
+},
+"software": {
+"": [
+"Microsoft",
+"IBM",
+"Adobe",
+"Electronic Arts",
+"SAP",
+"Blizzard Entertainment",
+"Konami",
+"Capcom"
+],
+"AU": [
+"Atlassian",
+"Halfbrick Studios",
+"Team Bondi"
+],
+"CA": [
+"BlackBerry",
+"Bioware",
+"EA Vancouver",
+"Rockstar Toronto",
+"Rockstar Vancouver",
+"Eidos Montreal"
+],
+"CN": [
+"ByteDance",
+"Bilibili",
+"Cognosphere",
+"iQue",
+"Game Science",
+"Ubisoft Shanghai"
+],
+"CZ": [
+"JetBrains",
+"SCS Software",
+"Bohemia Interactive",
+"AVG Technologies",
+"Warhorse Studios",
+"Amanita Design"
+],
+"DE": [
+"SAP",
+"Avira",
+"Ubisoft Blue Byte",
+"InnoGames",
+"Gameforge",
+"Piranha Bytes"
+],
+"DK": [
+"Playdead",
+"Kiloo"
+],
+"ES": [
+"Pyro Studios",
+"Freepik"
+],
+"FI": [
+"Supercell",
+"Sulake Corporation",
+"Frozenbyte",
+"RedLynx"
+],
+"FR": [
+"Gameloft",
+"Dassault Systèmes",
+"Mistral AI",
+"Quantic Dream",
+"Arkane Studios",
+"Amadeus IT Group"
+],
+"GB": [
+"Kaspersky Lab",
+"Rare Ltd.",
+"Codemasters",
+"Games Workshop",
+"Eidos Interactive",
+"Criterion Games"
+],
+"IL": [
+"Mirabilis"
+],
+"JP": [
+"Konami",
+"Capcom",
+"Sony Interactive Entertainment",
+"NEC",
+"Square Enix",
+"Namco"
+],
+"KR": [
+"NC",
+"Krafton",
+"Netmarble",
+"Gravity Corporation",
+"Kakao Games"
+],
+"PL": [
+"11 Bit Studios",
+"People Can Fly",
+"CI Games S.A.",
+"CD Projekt RED",
+"Flying Wild Hog",
+"Bloober Team"
+],
+"RU": [
+"1C Company",
+"Sonic Team",
+"Akella",
+"Nival",
+"Humongous Entertainment",
+"Alawar Entertainment"
+],
+"SE": [
+"Mojang Studios",
+"Paradox Interactive",
+"DICE",
+"EA Gothenburg",
+"MySQL AB",
+"Development Studio"
+],
+"TW": [
+"Openmoko",
+"CyberLink"
+],
+"US": [
+"Microsoft",
+"IBM",
+"Adobe",
+"Electronic Arts",
+"Blizzard Entertainment",
+"Atari"
+]
+},
+"supermarket": {
+"": [
+"Lidl",
+"Aldi",
+"Tesco",
+"Carrefour",
+"Target Corporation",
+"Marks & Spencer",
+"Spar",
+"Auchan"
+],
+"CA": [
+"Loblaw Companies"
+],
+"DE": [
+"Lidl",
+"Aldi",
+"Spar",
+"Edeka",
+"Penny",
+"REWE Group"
+],
+"DK": [
+"Bilka"
+],
+"ES": [
+"Mercadona",
+"Dia",
+"Froiz"
+],
+"FR": [
+"Carrefour",
+"Auchan",
+"E.Leclerc",
+"Intermarché",
+"Champion"
+],
+"GB": [
+"Tesco",
+"Marks & Spencer",
+"Sainsbury's",
+"Asda",
+"Morrisons",
+"Iceland"
+],
+"IT": [
+"Conad"
+],
+"JP": [
+"Seiyu Group"
+],
+"US": [
+"Target Corporation",
+"Kroger",
+"Whole Foods Market",
+"Safeway",
+"Publix",
+"Trader Joe's"
+]
+},
+"telecom": {
+"": [
+"AT&T",
+"Vodafone",
+"Deutsche Telekom",
+"Verizon",
+"Orange",
+"China Mobile",
+"Swisscom",
+"Iridium Communications"
+],
+"CA": [
+"Bell Canada",
+"Telus Communications",
+"Rogers Communications",
+"Shaw Communications"
+],
+"CN": [
+"China Mobile",
+"China Unicom",
+"China Telecommunications Corporation"
+],
+"DE": [
+"Deutsche Telekom",
+"E-Plus",
+"Ionos"
+],
+"ES": [
+"Tuenti"
+],
+"FI": [
+"Elisa"
+],
+"FR": [
+"Orange",
+"Iliad",
+"Sigfox"
+],
+"GB": [
+"Vodafone",
+"BT Group",
+"Sky UK",
+"O2",
+"Lebara Group",
+"Lyca Mobile"
+],
+"IN": [
+"Jio",
+"Idea Cellular",
+"Vodafone Idea",
+"Vodafone India",
+"Dialog"
+],
+"IT": [
+"TIM Group",
+"Wind Telecomunicazioni",
+"Tessellis",
+"Vodafone Italy",
+"Iliad Italia",
+"Infostrada"
+],
+"RU": [
+"Mobile TeleSystems",
+"Yota"
+],
+"US": [
+"AT&T",
+"Verizon",
+"Iridium Communications",
+"Sprint Corporation",
+"Globalstar",
+"T-Mobile US"
+]
+},
+"tv-network": {
+"": [
+"CNN",
+"American Broadcasting Company",
+"CBS",
+"Cartoon Network",
+"MTV",
+"NBC",
+"TV Globo",
+"Nickelodeon"
+],
+"AR": [
+"Telefe"
+],
+"AU": [
+"Australian Broadcasting Corporation",
+"Special Broadcasting Service",
+"Network 10",
+"Nine Network",
+"Seven Network"
+],
+"BA": [
+"Al Jazeera Balkans"
+],
+"BR": [
+"TV Globo",
+"Sistema Brasileiro de Televisão",
+"Record",
+"Band",
+"RedeTV!"
+],
+"CA": [
+"CTV Television Network",
+"Global Television Network",
+"YTV",
+"Treehouse TV",
+"Canadian Broadcasting Corporation",
+"The Sports Network"
+],
+"CH": [
+"Télévision Suisse Romande",
+"SRF Info"
+],
+"CL": [
+"Televisión Nacional de Chile",
+"CNN Chile"
+],
+"CN": [
+"CCTV-2 Finance",
+"China Global Television Network",
+"CCTV-5 Sports",
+"CCTV-9 Documentary",
+"CCTV-10 Science and Education",
+"CCTV-13 News"
+],
+"CZ": [
+"ČT24",
+"ČT Sport"
+],
+"DE": [
+"ZDF",
+"Welt",
+"DW-TV",
+"KidsCo",
+"ESPN America",
+"tagesschau24"
+],
+"DK": [
+"DR Update"
+],
+"DZ": [
+"Algerian Television"
+],
+"EG": [
+"Arab Radio and Television Network"
+],
+"ES": [
+"Canal 24 Horas",
+"Clan"
+],
+"FR": [
+"Euronews",
+"France 24",
+"Arte",
+"TV5 Monde",
+"Eurosport 1",
+"Mezzo TV"
+],
+"GB": [
+"ITV",
+"BBC News",
+"Sky News",
+"CBeebies",
+"CBBC",
+"Sky Sports"
+],
+"GR": [
+"ERT1"
+],
+"HU": [
+"M1",
+"Hír TV"
+],
+"ID": [
+"RCTI",
+"Indosiar",
+"antv",
+"MetroTV",
+"Trans TV",
+"MNCTV"
+],
+"IN": [
+"Zee News",
+"Star Sports",
+"Hungama TV"
+],
+"IQ": [
+"Ishtar TV"
+],
+"IR": [
+"Press TV",
+"HispanTV",
+"Al-Alam News Network"
+],
+"IT": [
+"Rai News 24",
+"Rai Sport",
+"Milan TV",
+"Rai Italia",
+"Juventus TV"
+],
+"JP": [
+"Japan News Network",
+"Kids Station",
+"TX Network",
+"All-Nippon News Network"
+],
+"KR": [
+"Seoul Broadcasting System",
+"JTBC",
+"Mnet",
+"Maeil Broadcasting Network",
+"TV CHOSUN",
+"Channel A"
+],
+"MX": [
+"Las Estrellas",
+"Azteca Uno",
+"Channel 5 (Mexico)",
+"Azteca 7",
+"Imagen Televisión"
+],
+"NO": [
+"NRK Super"
+],
+"PH": [
+"TV5",
+"People's Television Network",
+"GMA Network",
+"Radio Philippines Network",
+"Intercontinental Broadcasting Corporation",
+"Myx"
+],
+"PK": [
+"ARY Digital"
+],
+"PL": [
+"TVP Info",
+"TVP Sport",
+"Extreme Sports Channel",
+"Polsat News",
+"TVN24"
+],
+"PT": [
+"Sport TV"
+],
+"RO": [
+"Televiziunea Română",
+"Antena 3 CNN"
+],
+"RS": [
+"Happy TV"
+],
+"RU": [
+"RT",
+"Channel One Russia",
+"Russia-24",
+"RBK TV"
+],
+"SA": [
+"Al Arabiya"
+],
+"SE": [
+"SVT Barn",
+"SVT24"
+],
+"SG": [
+"CNA"
+],
+"SK": [
+"TA3"
+],
+"TR": [
+"TRT Haber"
+],
+"US": [
+"CNN",
+"American Broadcasting Company",
+"CBS",
+"Cartoon Network",
+"MTV",
+"NBC"
+]
+}
+}

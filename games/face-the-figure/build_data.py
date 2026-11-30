@@ -173,6 +173,10 @@ def article_figures(d):
     subject = d.get("company") or (d.get("logo_names") or [None])[0]
     if not subject:
         return []
+    # "Black Friday sales rise 5.8%" under Mastercard, whose data it is, would read as Mastercard's own sales
+    first = norm(subject).split()[0]
+    who = [norm(subject)] + ([first] if len(first) >= 4 else [])       # "Palantir Technologies" is "Palantir" in a headline
+    named = lambda sent: any(re.search(rf"\b{re.escape(w)}\b", norm(sent) + " " + norm(head)) for w in who)
     created = str(d.get("created", ""))[:4] or "2026"
     base = {"subject": subject, "headline": head, "year": int(created), "src": {"name": "Boardread", "url": url, "label": "Boardread story"}}
     out, seen = [], set()
@@ -181,13 +185,13 @@ def article_figures(d):
         k = SYM[m.group(1)]
         claim = sentence(text, m.start())
         noun, label = nearest(MONEY_NOUNS, claim, claim.find(m.group(0).strip()))
-        if v >= 1e6 and noun and (k, v) not in seen:
+        if v >= 1e6 and noun and named(claim) and (k, v) not in seen:
             seen.add((k, v)); out.append({**base, "kind": k, "value": v, "what": label, "noun": noun, "claim": claim, "show": m.group(0).strip()})
     for m in PCT.finditer(text):
         v = float(m.group(1))
         claim = sentence(text, m.start())
         noun, label = noun_of(PCT_NOUNS, claim)
-        if noun and ("pct", v) not in seen:
+        if noun and named(claim) and ("pct", v) not in seen:
             seen.add(("pct", v)); out.append({**base, "kind": "pct", "value": v, "what": label, "noun": noun, "claim": claim, "show": m.group(0)})
     for m in COUNT.finditer(text):
         raw, mult, noun = m.group(1), (m.group(2) or "").lower(), m.group(3).strip()
@@ -197,7 +201,7 @@ def article_figures(d):
         # only counts that are people can meet a Wikidata headcount; other units have no partner
         claim = sentence(text, m.start())
         job, label = noun_of(JOB_NOUNS, claim)
-        if PEOPLE.match(noun) and job:
+        if PEOPLE.match(noun) and job and named(claim):
             seen.add(("count", v))
             out.append({**base, "kind": "people", "value": v, "what": label, "noun": job, "claim": claim,
                         "show": f"{raw} {mult} {PEOPLE.match(noun).group(1)}".replace("  ", " ").strip()})

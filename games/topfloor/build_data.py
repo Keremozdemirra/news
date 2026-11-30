@@ -116,9 +116,18 @@ def pick_rare(entries, seed="", k=2):
     return [e[0] for e in best[:k]]
 
 
-def pick_easy(entries, pid, k=2):
-    hide = set(EXTRAS.get(pid, {}).get("noexample", []))
-    return [e[0] for e in entries if e[0] not in hide][:k]
+try:        # the best known members of each category's own class, written by build_lists.py --examples
+    EXAMPLES = json.loads((HERE / "examples.json").read_text())
+except (OSError, ValueError):
+    EXAMPLES = {}
+
+
+def pick_easy(entries, pid, k=2, cc=""):
+    hide, like = set(EXTRAS.get(pid, {}).get("noexample", [])), EXTRAS.get(pid, {}).get("noexample_like")
+    ok = lambda x: x not in hide and not (like and re.search(like, x, re.I))
+    have = {e[0] for e in entries}
+    own = [x for x in EXAMPLES.get(pid, {}).get(cc, []) if x in have and ok(x)]
+    return (own + [e[0] for e in entries if ok(e[0]) and e[0] not in own])[:k]
 
 
 def boardread_names(queue: Path, date: dt.date):
@@ -203,7 +212,7 @@ def build(date: dt.date, queue: Path, avoid=None):
             return None
         where = PLACE.get(cc) or d.get("cn", {}).get(cc, cc)
         return {"id": f"{pid}:{cc}", "text": f"{d['text']} {'in' if pid == 'airport' else 'from'} {where}", "src": d["src"], "n": len(rows),
-                "rare": pick_rare(rows, f"{date}|{pid}|{cc}"), "easy": pick_easy(rows, pid), "list": f"assets/data/lists/{pid}.json", "cc": cc,
+                "rare": pick_rare(rows, f"{date}|{pid}|{cc}"), "easy": pick_easy(rows, pid, cc=cc), "list": f"assets/data/lists/{pid}.json", "cc": cc, "where": where,
                 "generic": GENERIC.get(pid, "").split()}
     # one or two of the six name a country; the others are whole categories, so the day stays answerable
     broad = 6 - rng.choice([1, 2])

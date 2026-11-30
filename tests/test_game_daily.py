@@ -2,6 +2,7 @@
 history of the days before it, as aidaily/play.py does at site build, and nothing may come back inside its window."""
 import datetime as dt, importlib.util, json, random, sys, tempfile, unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -134,7 +135,9 @@ class StoryFigures(unittest.TestCase):
         self.ftf = load("face-the-figure")
 
     def figures(self, head, dek=""):
-        return self.ftf.article_figures({"id": "2026-11-30-0001", "headlines": [head], "dek": dek, "company": "Acme", "created": "2026-11-30T08:00:00Z", "status": "published",
+        # the company is one the headline names, as a published article's is: its first capitalised word of four letters or more
+        company = next(w for w in head.replace("’", "'").replace("'s", "").split() if w[:1].isupper() and len(w) >= 4 or w == "SAP")
+        return self.ftf.article_figures({"id": "2026-11-30-0001", "headlines": [head], "dek": dek, "company": company, "created": "2026-11-30T08:00:00Z", "status": "published",
                                          "permalink": "https://boardread.news/s/2026-11-30-0001/"})
 
     def test_a_number_is_read_with_the_words_of_its_own_sentence(self):
@@ -349,6 +352,44 @@ class CatchUp(unittest.TestCase):
             play.LIVE.clear(); play.LIVE.update(live)
             os.environ.pop("DESK_SITE_OFFLINE") if was is None else os.environ.__setitem__("DESK_SITE_OFFLINE", was)
         self.assertIn("/play/catch-up/", play.hub_body())
+
+
+class Polish(unittest.TestCase):
+    """Defects closed on 30 Nov after the two-phone pass."""
+    def test_play_says_it_is_loading_while_the_answer_lists_are_on_their_way(self):
+        js = (ROOT / "games" / "topfloor" / "js" / "topfloor.js").read_text()
+        self.assertIn('btn.textContent = "Loading the answer lists…"', js)
+        self.assertIn('btn.setAttribute("aria-busy", "true")', js)
+        self.assertEqual(js.count("back();"), 2, "the button is put back on success and on failure")
+
+    def test_a_real_answer_from_another_country_is_told_apart_from_an_unknown_one(self):
+        js = ROOT / "games" / "topfloor" / "js"
+        self.assertIn("s.whole(m.raw) !== null", (js / "lists.worker.js").read_text())
+        page = (js / "topfloor.js").read_text()
+        self.assertIn("`A real one, but not from ${p.where}. Try another.`", page)
+        self.assertLess(page.index("if (!hit && away)"), page.index("missed(raw); nope("), "such an answer is not logged as missing from the lists")
+        top = load("topfloor")
+        top.wd_lookup = lambda names: {}
+        places = [p for n in range(6) for p in top.build(START + dt.timedelta(days=n), ROOT / "queue", {})[0]["prompts"] if p.get("cc")]
+        self.assertTrue(places)
+        for p in places:
+            self.assertTrue(p["where"] and p["text"].endswith(p["where"]), p["text"])
+
+    def test_the_familiar_answers_come_from_the_categorys_own_class_when_they_are_on_file(self):
+        top = load("topfloor")
+        rows = [["Leica Camera", 60, 0, ["leicacamera"], []], ["SAP", 50, 0, ["sap"], []], ["Software AG", 30, 0, ["softwareag"], []], ["Hidden", 20, 0, ["hidden"], []]]
+        with mock.patch.dict(top.EXAMPLES, {"software": {"DE": ["SAP", "Software AG", "Not On The List"], "": ["SAP"]}}, clear=True), \
+                mock.patch.dict(top.EXTRAS, {"software": {"noexample": ["Hidden"]}}):
+            self.assertEqual(top.pick_easy(rows, "software", cc="DE"), ["SAP", "Software AG"])
+            self.assertEqual(top.pick_easy(rows, "software"), ["SAP", "Leica Camera"], "one on file, the list's own best known fills the rest")
+            self.assertEqual(top.pick_easy(rows, "software", cc="FR"), ["Leica Camera", "SAP"], "no examples for that country: the list's order")
+
+    def test_a_story_figure_belongs_to_the_company_its_headline_names(self):
+        ftf = load("face-the-figure")
+        base = {"id": "x", "created": "2026-11-30T08:00:00Z", "permalink": "https://boardread.news/s/x/"}
+        self.assertEqual(ftf.article_figures({**base, "headlines": ["Black Friday sales rise 5.8% this year, with gains online and in stores"], "company": "Mastercard"}), [])
+        got = ftf.article_figures({**base, "headlines": ["Poland signs $300 million Palantir deal to use AI in defense"], "company": "Palantir Technologies"})
+        self.assertEqual([(f["noun"], f["show"]) for f in got], [("deal", "$300 million")])
 
 
 class Archive(unittest.TestCase):
