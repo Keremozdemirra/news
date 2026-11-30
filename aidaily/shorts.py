@@ -682,6 +682,29 @@ def _reason(raw):
 
 # the run
 
+FRAME_AT = (0.1, 0.5, 0.97)  # the first frame, the middle and the end, as shares of the length
+
+
+def keep_copy(mp4, key):
+    """A copy of the published Short in the media folder for the post review (craft review 2026-11-30: the brief of
+    29 Nov could not be checked): the mp4, kept media_keep_days, and three key frames, kept with the thumbnails.
+    Returns the folder name, or "" when it could not be written; a failure never touches the upload."""
+    name = f"{desk.now():%Y-%m-%d-%H%M}-short-" + re.sub(r"[^a-z0-9-]+", "-", key.lower())[:60]
+    try:
+        d = desk.MEDIA / name
+        d.mkdir(parents=True, exist_ok=True)
+        shutil.copy(mp4, d / "short.mp4")
+        secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                     str(mp4)], capture_output=True, text=True).stdout or 0)
+        for i, share in enumerate(FRAME_AT, start=1):
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(secs * share, 0.05):.2f}", "-i", str(mp4),
+                            "-frames:v", "1", "-vf", "scale=540:-2", str(d / f"frame{i}.jpg")], check=True, timeout=60)
+        return name
+    except Exception as e:  # noqa: BLE001
+        print(f"shorts: no copy kept: {str(e)[:160]}")
+        return ""
+
+
 def run(http=_http, render=build):
     """Make and upload one Short when due. Returns the video id or None. Never raises: a failed Short is logged and
     counted, never fatal to the publish run."""
@@ -754,6 +777,7 @@ def run(http=_http, render=build):
         _save(st)  # on disk before the upload: never twice
         try:
             vid = upload(mp4, metadata_job(job, credit), token, http)
+            rec["media"] = keep_copy(mp4, job["key"])
         except Exception as e:  # noqa: BLE001
             rec["error"] = str(e)[:300]
             _save(st)

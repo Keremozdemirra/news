@@ -178,3 +178,28 @@ class ShortsViews(Env):
                         "Acme said on Monday it will cut 500 jobs.", ["Reuters"])
         for part in ("Acme cuts 500 jobs", "Reported by Reuters", T.BRAND["name"]):
             self.assertIn(part, html)
+
+
+class ShortCopy(Env):
+    """Craft review 2026-11-30: every published Short is kept where the post review can see it."""
+
+    def test_the_mp4_and_three_key_frames_go_to_the_media_folder(self):
+        import shutil
+        import subprocess
+        import tempfile
+        if not shutil.which("ffmpeg"):
+            self.skipTest("needs ffmpeg")
+        from aidaily import shorts as SH
+        with tempfile.TemporaryDirectory() as tmp:
+            mp4 = Path(tmp) / "s.mp4"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=s=1080x1920:d=3",
+                            "-pix_fmt", "yuv420p", str(mp4)], check=True)
+            with mock.patch.object(desk, "MEDIA", Path(tmp) / "media"):
+                name = SH.keep_copy(mp4, "brief-2026-11-29")
+                d = desk.MEDIA / name
+                self.assertTrue(name.endswith("-short-brief-2026-11-29"))
+                self.assertEqual(sorted(p.name for p in d.iterdir()), ["frame1.jpg", "frame2.jpg", "frame3.jpg", "short.mp4"])
+
+    def test_a_copy_that_fails_returns_nothing(self):
+        from aidaily import shorts as SH
+        self.assertEqual(SH.keep_copy(Path("/nonexistent.mp4"), "x"), "")

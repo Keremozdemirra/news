@@ -295,8 +295,9 @@ def layer(story, name, part):
         inner = f'<div style="{box}">' + _fit(source_line(story), 110 if name == "plain" else 84, 48, 5, room, 1.1, weight=700,
                                               track="-0.015em", wrap="pretty") + "</div>"
     elif part == "end":
+        # centred on the frame (craft review 2026-11-30: it sat high); the block still ends far above the app's bottom bar
         inner = (f'<div style="position:absolute;inset:0;background:{T.STORY_BG};display:flex;flex-direction:column;'
-                 f'justify-content:center;padding:0 {W - RIGHT}px 180px {LEFT}px">'
+                 f'justify-content:center;padding:0 {W - RIGHT}px 0 {LEFT}px">'
                  f'<div style="font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1">{T.e(T.BRAND["name"])}</div>'
                  f'<div style="margin-top:56px;font-size:60px;font-weight:700;letter-spacing:-1.5px;line-height:1.15">'
                  f'<span style="color:#9aa0a8;font-weight:500">{T.e(story.get("end_line", "Full story:"))}</span><br>'

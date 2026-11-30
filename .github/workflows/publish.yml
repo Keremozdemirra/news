@@ -79,6 +79,8 @@ jobs:
             command -v claude || npm install -g --silent @anthropic-ai/claude-code@2.1.319
             [ -d media ] || scripts/media.sh pull
             python3 -m aidaily shorts run
+            # the published Short and its key frames go to the media branch for the post review
+            if ls -d media/*-short-* >/dev/null 2>&1; then scripts/media.sh push || echo "media push failed; the Short is up"; fi
           fi
       # Off unless desk.json growth.games_post is true. One post a day per platform with the three puzzle numbers, sent
       # once the day's puzzles are on the site; each platform's feed is checked first, so a second run sends nothing.

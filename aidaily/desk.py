@@ -4017,5 +4017,5 @@ def prune_media():
                 f.unlink()
             d.rmdir()
         elif age > CONFIG["media_keep_days"]:
-            for name in ("card.jpg", "detail.jpg", "reel.mp4"):
+            for name in ("card.jpg", "detail.jpg", "reel.mp4", "short.mp4"):
                 (d / name).unlink(missing_ok=True)
