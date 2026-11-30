@@ -29,9 +29,7 @@
  "figure": "",
  "company": "Fifa",
  "person": "",
- "logo_names": [
-  "Fifa"
- ],
+ "logo_names": [],
  "dek": "Fifa says it condemns the unlawful acquisition and publication of information, particularly personal data.",
  "body": "Fifa confirmed that hackers gained access to a 'limited set of personal and business information' in a cyber-attack. The governing body said it condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data.",
  "so_what": "",
@@ -58,5 +56,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_%28Unsplash%29.jpg",
   "title": "Code on computer monitor (Unsplash)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

@@ -33,9 +33,7 @@
  "company": "",
  "ticker": null,
  "person": "",
- "logo_names": [
-  "Department for Work and Pensions"
- ],
+ "logo_names": [],
  "dek": "Officials say pension and benefit payments will continue to be made.",
  "body": "Almost all pensions and benefits systems went offline on Friday morning. People could not check a state pension, apply for disability benefits or claim universal credit. The department is working with cyber security experts and Britain's cyber security authorities to investigate and restore services.",
  "so_what": "",
@@ -102,5 +100,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_%28Unsplash%29.jpg",
   "title": "Code on computer monitor (Unsplash)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

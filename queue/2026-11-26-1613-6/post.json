@@ -29,9 +29,7 @@
  "figure": "one notch",
  "company": "Nvidia",
  "person": "",
- "logo_names": [
-  "Nvidia"
- ],
+ "logo_names": [],
  "dek": "S&P Global Ratings flagged 'rising' management and governance risk at the chipmaker.",
  "body": "S&P Global Ratings warned that Nvidia's credit rating could be cut by one notch. It flagged 'rising' management and governance risk at the chipmaker.",
  "sources": [
@@ -52,5 +50,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_SLI_GTX280.jpg",
   "title": "Nvidia SLI GTX280",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

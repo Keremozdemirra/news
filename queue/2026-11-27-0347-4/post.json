@@ -64,5 +64,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Macy%27s_at_Northfield%2C_355%2C_Northern_Facade_-_01.09.2025.jpg",
   "title": "Macy's at Northfield, 355, Northern Facade - 01.09.2025",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Macy's",
+   "file": "Macy's logo.svg",
+   "licence": "Public domain",
+   "creator": "Macy's",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Macy%27s_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

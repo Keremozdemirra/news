@@ -71,5 +71,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
   "title": "Industrial production line operating in a large modern factory",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Louis Vuitton",
+   "file": "Louis Vuitton logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

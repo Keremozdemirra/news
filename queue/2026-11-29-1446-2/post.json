@@ -77,5 +77,34 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Stockmarket.jpg",
   "title": "Stockmarket",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "CRH",
+   "file": "CRH Logo.svg",
+   "licence": "Public domain",
+   "creator": "CRH plc",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CRH_Logo.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "BlackRock",
+   "file": "BlackRock wordmark.svg",
+   "licence": "Public domain",
+   "creator": "BlackRock",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BlackRock_wordmark.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "RTX",
+   "file": "RTX Raytheon Technologies logo.svg",
+   "licence": "Public domain",
+   "creator": "RTX Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:RTX_Raytheon_Technologies_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

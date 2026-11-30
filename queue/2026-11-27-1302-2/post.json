@@ -32,9 +32,7 @@
  "company": "Dangote Refinery",
  "ticker": null,
  "person": "",
- "logo_names": [
-  "Dangote Refinery"
- ],
+ "logo_names": [],
  "dek": "The exchange's chief calls a secondary listing the ideal next step after the refinery's landmark Nigerian IPO.",
  "body": "The Johannesburg Stock Exchange is working with Dangote Group and the Nigerian Exchange on the plan. The JSE is Africa's biggest stock exchange.",
  "so_what": "",
@@ -58,5 +56,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Anacortes_Refinery_31911.JPG",
   "title": "Anacortes Refinery 31911",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

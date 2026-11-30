@@ -72,5 +72,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Kobe_Branch.jpg",
   "title": "Bank of Japan Kobe Branch",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Bank of Japan",
+   "file": "日本銀行ロゴ.svg",
+   "licence": "Public domain",
+   "creator": "日本銀行",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%E3%83%AD%E3%82%B4.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

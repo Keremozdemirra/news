@@ -173,5 +173,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Tower_St_Petersburg_Florida_2025.jpg",
   "title": "Morgan Stanley Tower St Petersburg Florida 2025",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Morgan Stanley",
+   "file": "Morgan Stanley Logo 2024.png",
+   "licence": "Public domain",
+   "creator": "Morgan Stanley",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Logo_2024.png",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

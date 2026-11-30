@@ -33,8 +33,7 @@
  "ticker": null,
  "person": "",
  "logo_names": [
-  "MiniMax",
-  "Apple"
+  "MiniMax"
  ],
  "dek": "The removal follows a media report alleging the app used sexualized content to hook young users.",
  "body": "Talkie is a popular AI companion service developed by Chinese AI company MiniMax. The service allows users to talk or text with AI characters.",
@@ -57,5 +56,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Bemmel-Centrum_-_view_on_the_shopping_street_of_the_town.jpg",
   "title": "Bemmel-Centrum - view on the shopping street of the town",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "MiniMax",
+   "file": "Minimax Logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Minimax_Logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

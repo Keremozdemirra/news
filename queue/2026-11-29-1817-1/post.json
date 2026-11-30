@@ -111,5 +111,25 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:20250702_Pico_del_Ingl%C3%A9s.jpg",
   "title": "20250702 Pico del Inglés",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Samsung",
+   "file": "Samsung wordmark.svg",
+   "licence": "Public domain",
+   "creator": "Samsung",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "Samsung Electronics",
+   "file": "Samsung wordmark.svg",
+   "licence": "Public domain",
+   "creator": "Samsung",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

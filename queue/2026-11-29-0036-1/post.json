@@ -112,5 +112,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Falcon_9_B1046_and_two_unidentified_boosters_in_the_SpaceX_Rocket_Assembly_Building_at_Kennedy_Space_Center_LC-39A%2C_October_2019.jpg",
   "title": "Falcon 9 B1046 and two unidentified boosters in the SpaceX Rocket Assembly Building at Kennedy Space Center LC-39A, October 2019",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

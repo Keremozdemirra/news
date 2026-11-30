@@ -71,5 +71,25 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
   "title": "Data center roof",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Google DeepMind",
+   "file": "DeepMind new logo.svg",
+   "licence": "Public domain",
+   "creator": "Google DeepMind",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DeepMind_new_logo.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "Google",
+   "file": "Google 2026 logo.svg",
+   "licence": "Public domain",
+   "creator": "Google LLC",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

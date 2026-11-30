@@ -173,5 +173,25 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:SpaceX_Headquarters%2C_Hawthorne%2C_CA.jpg",
   "title": "SpaceX Headquarters, Hawthorne, CA",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "Google",
+   "file": "Google 2026 logo.svg",
+   "licence": "Public domain",
+   "creator": "Google LLC",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

@@ -60,9 +60,7 @@
   "Product(RED)"
  ],
  "venue": "",
- "logo_names": [
-  "Apple"
- ],
+ "logo_names": [],
  "dek": "The lineup covers the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2.",
  "copy_model": "claude-sonnet-5-5",
  "body": "The Product(RED) partnership raises money to fight AIDS. The HomePod mini 2 has red mesh and a matching power cable. The AirPods Max 2 come in silver with red accents. The Apple Watch Series 12 has a titanium case and a custom red band.",
@@ -90,5 +88,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Two_iPhones_%281091302%29.jpg",
   "title": "Two iPhones (1091302)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

@@ -29,9 +29,7 @@
  "figure": "",
  "company": "Nvidia",
  "person": "",
- "logo_names": [
-  "Nvidia"
- ],
+ "logo_names": [],
  "dek": "U.S. Trade Representative Jamieson Greer says the new BIS rule was intended to close 'loopholes.'",
  "body": "Buyers of Nvidia chips have been told to rule out Chinese renters in order to buy GPUs, according to sources. U.S. Trade Representative Jamieson Greer told CNBC's Squawk Box on Wednesday that the new BIS rule was intended to close 'loopholes.'",
  "sources": [
@@ -95,5 +93,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
   "title": "NVIDIA Headquarters",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

@@ -111,5 +111,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Stockmarket.jpg",
   "title": "Stockmarket",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "World Liberty Financial",
+   "file": "World Liberty logo (2025).svg",
+   "licence": "Public domain",
+   "creator": "World Liberty Financial",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:World_Liberty_logo_%282025%29.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

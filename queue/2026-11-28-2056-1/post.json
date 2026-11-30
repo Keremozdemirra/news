@@ -133,5 +133,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Robots_at_Tepia_%2883269%29.jpg",
   "title": "Robots at Tepia (83269)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

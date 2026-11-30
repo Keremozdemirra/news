@@ -32,9 +32,7 @@
  "company": "",
  "ticker": null,
  "person": "",
- "logo_names": [
-  "Labour"
- ],
+ "logo_names": [],
  "dek": "Their letter to the prime minister says approving the project would 'permanently damage our climate credentials'.",
  "body": "The Guardian reports that a handful of frontbenchers joined scores of party colleagues in signing the letter. The signatories urge Burnham not to let ministers approve the project. The Guardian describes the letter as exposing a split in Labour over the giant oilfield.",
  "so_what": "",
@@ -58,5 +56,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg",
   "title": "Palace of Westminster London 2023 01",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

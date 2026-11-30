@@ -140,5 +140,25 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus_Telangana.jpg",
   "title": "Amazon Hyderabad Campus Telangana",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "Microsoft",
+   "file": "Microsoft logo (2012).svg",
+   "licence": "Public domain",
+   "creator": "Microsoft Corporation — Jason Wells",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_%282012%29.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

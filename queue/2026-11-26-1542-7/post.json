@@ -30,9 +30,7 @@
  "figure": "",
  "company": "",
  "person": "",
- "logo_names": [
-  "Indonesia"
- ],
+ "logo_names": [],
  "dek": "Questions remain over whether Indonesia can turn Europe's interest in its markets and critical minerals into gains at home.",
  "body": "The EU-Indonesia trade agreement offers new export and investment opportunities for Jakarta and Brussels. Challenges remain over whether Indonesia can turn Europe's growing interest in its markets and critical minerals into sustainable gains at home.",
  "sources": [
@@ -57,5 +55,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg",
   "title": "Cranes at the Port of Halifax (Nova Scotia)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

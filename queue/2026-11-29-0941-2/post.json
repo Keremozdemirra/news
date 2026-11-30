@@ -85,5 +85,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg",
   "title": "Palace of Westminster London 2023 01",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "BBC",
+   "file": "BBC Logo 2021.svg",
+   "licence": "Public domain",
+   "creator": "British Broadcasting Corporation (BBC)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BBC_Logo_2021.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

@@ -32,9 +32,7 @@
  "company": "",
  "ticker": null,
  "person": "Narendra Modi",
- "logo_names": [
-  "Parliament"
- ],
+ "logo_names": [],
  "dek": "Parliament will hold a special session from Nov 30 to vote on a constitutional amendment adding about 50% more Lower House lawmakers.",
  "body": "An earlier attempt to expand the size of India's Parliament was defeated when opposition parties joined forces against it. Bloomberg reported the revival, citing people familiar with the matter.",
  "so_what": "",
@@ -91,5 +89,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
   "title": "Office Building Off Old Street (215200145)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

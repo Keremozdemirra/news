@@ -110,5 +110,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
   "title": "Office Building Off Old Street (215200145)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Bisleri",
+   "file": "Bisleri logo.svg",
+   "licence": "Public domain",
+   "creator": "Bisleri",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bisleri_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

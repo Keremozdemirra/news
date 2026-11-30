@@ -68,5 +68,16 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus.jpg",
   "title": "Amazon Hyderabad Campus",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-11-30"
+  }
+ ]
 }

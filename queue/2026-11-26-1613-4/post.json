@@ -31,9 +31,7 @@
  "figure": "",
  "company": "Disney",
  "person": "",
- "logo_names": [
-  "Disney"
- ],
+ "logo_names": [],
  "dek": "The judge said the FCC chair has taken President Donald Trump's rhetoric as his 'marching orders.'",
  "body": "A US judge blocked an attempt by the FCC to target Disney's ABC stations. The judge said the FCC chair has taken US President Donald Trump's rhetoric as his 'marching orders.'",
  "sources": [
@@ -94,5 +92,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Disney_Store_Times_Square_NYC.jpg",
   "title": "Disney Store Times Square NYC",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }
