@@ -217,6 +217,14 @@ def _figure(story):
     return fig if ok and len(fig) <= 9 else ""
 
 
+def _aspect_of(uri):
+    """Width over height of a local JPEG photo, or 1.0."""
+    from urllib.parse import unquote, urlparse
+    path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
+    size = focus.jpeg_size(path) if path else None
+    return size[0] / size[1] if size and size[1] else 1.0
+
+
 def _face(uri):
     """A portrait-like face: a large head (a third of the width or more) in the upper half. The skin-tone finder
     also fires on warm facades and on shoppers far off (Google's Hyderabad office, a Target store), which sit lower
@@ -277,7 +285,10 @@ def fits(story, fetch=True):
     if photo_fit(story) == "high":
         # a story with its photo always shows it: the type and number cards are for stories without one, which
         # stay on the site (Kerem, 2026-11-30: no social post without a visual)
-        out += ["photo"]
+        # a wide photo of the company's premises loses its sides on a 4:5 cover, and its sign with them ("rizon" for
+        # Verizon, 2026-11-30): the type card shows it full width in its photo band, still a visual, so it goes first
+        wide = a.get("kind") == "company" and _aspect_of(a.get("photo", "")) > 1.25
+        out += ["type", "photo"] if wide else ["photo"]
     else:
         out += (["number"] if _figure(story) else []) + ["type", "brief"]
     return out

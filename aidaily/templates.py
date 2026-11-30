@@ -373,7 +373,11 @@ def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
     kind = layout(story)
     if kind == "photo":
         # the photo fills the card; logos of every organisation in the story sit on white chips over it
-        chips = "".join(logo_chip(u) for u in a.get("logos", []))
+        # a company photo that shows the company's own sign ("A modern Verizon retail store") carries the brand
+        # already: a chip of the same logo over it says it twice (Verizon, 2026-11-30)
+        shown = a.get("file", "") if a.get("kind") == "company" else ""
+        chips = "".join(logo_chip(u) for u, n in zip(a.get("logos", []), a.get("logo_names", []) or [""] * len(a.get("logos", [])))
+                        if not (shown and n and entities.phrase_in(n, shown)))
         tall = height > 1350
         # tall: clear of the bands Instagram Reels and YouTube Shorts draw over (no official numbers for organic
         # posts; third-party estimates put the right-hand action column at 96-192 px and the caption bar at 300+ px)
@@ -519,8 +523,10 @@ def _detail_logo(story):
     uri = _own_logo(story)[0]
     if not uri:
         return ""
-    # no border: a white chip on white paper is the logo alone, at the meta line's scale (Kerem, 2026-11-30)
-    return logo_chip(uri, 52)
+    # no border: a white chip on white paper is the logo alone (Kerem, 2026-11-30). At 52 px a wordmark was a speck;
+    # at 68 it stands about twice the meta line's x-height, readable on a phone
+    # the chip's own padding would indent the logo from the margin the text starts at: it is pulled back by it
+    return logo_chip(uri, 68).replace("<div data-chip style=\"", f"<div data-chip style=\"margin-left:-{round(68 * CHIP_PAD)}px;", 1)
 
 
 def _slide(story, kicker, inner, brand=BRAND, end=False):

@@ -88,6 +88,14 @@ class Choice(unittest.TestCase):
             s["person"] = "Jo Man-ho"
             self.assertEqual(FL.photo_fit(s), "high")
 
+    def test_a_wide_company_photo_leads_with_the_type_band(self):
+        """A 4:5 cover cut the Verizon store's sign to "rizon" (2026-11-30); the type card shows the photo full width."""
+        s = story("Verizon is in talks to buy Fidium", "file:///x.jpg", "company")
+        with mock.patch.object(FL, "_aspect_of", return_value=1.6):
+            self.assertEqual(FL.fits(s, fetch=False)[:2], ["type", "photo"])
+        with mock.patch.object(FL, "_aspect_of", return_value=0.8):
+            self.assertEqual(FL.fits(s, fetch=False)[0], "photo")
+
     def test_type_fills_the_card(self):
         short, long = "Fed holds rates", "Canada's Supreme Court largely upholds Quebec's religious symbols ban after a long fight"
         self.assertGreater(FL.fill_size(short, 936, 700), FL.fill_size(long, 936, 700))
