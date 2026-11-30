@@ -1,0 +1,25 @@
+{
+ "id": "g06",
+ "topic": "Economy",
+ "frozen": "2026-11-30",
+ "from": "out/2026-11-26/digest.json (RSS title and summary as fetched; nothing else of the article)",
+ "story": {
+  "title": "Net migration to UK falls to lowest level since 1997 excluding pandemic",
+  "url": "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic",
+  "summary": "Latest figures show difference between number of people arriving and leaving UK was ⁠77,000 in ​year ‌to ‌June UK politics live – latest updates Net migration across the UK has fallen to its lowest level since 1997 with the exclusion of the years of the Covid pandemic. Figures released by the Office for National Statistics and the Home Office show that the difference between people arriving and leaving the UK was ⁠77,000 in ⁠the ​year ‌to ‌June ‌2026. Continue reading...",
+  "source": "The Guardian World",
+  "published": "2026-11-26T13:05:01+00:00",
+  "category": "news",
+  "outlets": [
+   "FT World",
+   "The Guardian Politics",
+   "The Guardian World",
+   "The New York Times World"
+  ],
+  "links": [
+   "https://www.ft.com/content/3f5ea9f4-064c-4547-9cf2-1140516c8002?syn-25a6b1a6=1",
+   "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
+   "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic"
+  ]
+ }
+}

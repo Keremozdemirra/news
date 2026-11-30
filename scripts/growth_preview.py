@@ -59,7 +59,7 @@ def ask():
     out = {}
     for pid, st, row in zip(IDS, stories, rows):
         out[pid] = {"title": st["title"], "summary": st["summary"], "so_what": row.get("so_what") or "",
-                    "row": {k: row.get(k, "") for k in ("headline", "dek", "linkedin_post")}, "origin": "claude CLI (sonnet), unedited"}
+                    "row": {k: row.get(k, "") for k in ("headline", "dek", "linkedin_post")}, "origin": f"claude CLI ({copy.MODEL}), unedited"}
     SAMPLES_FILE.write_text(json.dumps(out, indent=1))
 
 

@@ -10,6 +10,7 @@ An Instagram account for the business, markets, politics, tech and AI news a con
 | every 5 min | `publish` | post the oldest due post, one per run, unless vetoed |
 | every 5 min | `engage` | DM the sources to anyone who comments SOURCE; answer other new comments, at most 20 a day |
 | Monday 06:00 | `weekly` | pull every platform's numbers; set category weights and learned timing; extend the token |
+| Monday, by the tick | `quality-eval` | the real writer on the 12 stories in `tests/fixtures/golden`; pass rate, holds and lengths to `state/quality-eval.json` (also manual) |
 | after each run | `site` | rebuild the news site from the published posts |
 
 GitHub may start a scheduled run up to half an hour late.
@@ -34,6 +35,12 @@ GitHub may start a scheduled run up to half an hour late.
 - The only secret that can post is `IG_TOKEN`, and it can post to one Instagram account. It travels in a request header and is scrubbed from every error message.
 - No daily quota. Every story at or above `site_min_score` (8.0), under 24 hours old and carried by a newsroom or lab, is queued in one of two tiers. The most important take Instagram's remaining room for the day (the cap in `state/pace.json`, at most as many as fit the schedule, 45 minutes apart, none more than 2 hours ahead). Every other story is published to the website at once (status `web`). A web story at or above `social_min_score` (8.8) also goes to Bluesky and Threads, one per `publish` run and at least `social_spacing_minutes` (20) apart. Facebook and Telegram only get what Instagram published. An Instagram post that waits longer than 12 hours, for instance through a block, becomes a web story and never goes to Instagram. A story is not posted again within 3 days, even when a later run clusters it under a different link. 20 replies a day.
 - It never follows, likes, comments elsewhere or sends DMs: Instagram's terms forbid automated interaction.
+
+## The writer's model
+
+- The model is an explicit ID (`MODEL` in `aidaily/copy.py`), never an alias like `sonnet`, and the CLI stays at the version the workflows install (`CLI_VERSION`; a test compares the two). Every call prints `writer call: model=... served=... cli=...` to the run log, and each post's `post.json` carries `copy_model`.
+- Drift: each day `aidaily/drift.py` counts the story posts, the share held for each reason (thin report, no dek, voice tells, gaps, fact mismatch, copied run, headline copy), the median report length and the writer's own rejection rate (`state/metrics.json`, key `writer`). The latest day with 8 or more posts is compared with the 7 days before it. Thin up 1.5x (and 5 points), any other reason or the rejection rate doubling (1.5x for the rejection rate), median report down 30%: a `quality-drift` problem in `state/health.json` and, once it lasts 20 minutes, the Desk health issue. `python3 -m aidaily drift` prints the numbers.
+- Changing the model: run `quality-eval` (Actions, manual) with `model` set to the candidate. It is recorded as a comparison and never alarms. Read it against the pinned model's run, change `MODEL`, then run it again with `set_baseline` = yes. A pass rate below the baseline is a `quality-drift` problem.
 
 ## Growth switches
 
@@ -79,6 +86,7 @@ Instagram fetches each JPEG from its raw URL on the `media` branch, which is why
 | `aidaily/instagram.py` | the Instagram API calls (graph.facebook.com with a unified-login system-user token, v27.0) |
 | `aidaily/github.py` | the veto issues |
 | `aidaily/status.py` | the status page, `status.json`, the health and weekly issues |
+| `aidaily/drift.py`, `quality.py` | the writer-quality drift check and the golden-set eval |
 | `aidaily/redact.py` | removes secrets from every saved file and every printed line |
 | `desk.json` | caps, window, hashtags, skipped topics |
 | `aidaily/site.py`, `assets-site/` | the news site (front page, stories, topics, week, archive, search, static pages, RSS, sitemaps); one address setting, `site_url` |

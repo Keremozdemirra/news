@@ -2452,7 +2452,7 @@ def queue(day_dir, batch=None, render=True):
                 "person": s.get("person", ""),
                 # what the photo was picked from, so a later repick asks the same questions (plan item 8)
                 "person_role": s.get("person_role", ""), "image_query": s.get("image_query", ""),
-                "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s),
+                "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s),
                 "context": (s.get("context") or []) if growth("enrich") else [],
                 **({"short": True} if copy.short({"linkedin_post": s.get("linkedin_post"), "context": (s.get("context") or []) if growth("enrich") else []}) else {}),
                 # aggregators and discussion boards point at reporting; the page links the reporting itself

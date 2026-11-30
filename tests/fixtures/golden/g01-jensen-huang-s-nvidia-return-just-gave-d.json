@@ -1,0 +1,41 @@
+{
+ "id": "g01",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "out/2026-11-26/digest.json (RSS title and summary as fetched; nothing else of the article)",
+ "story": {
+  "title": "Jensen Huang's Nvidia return just gave Denny's a viral marketing moment",
+  "url": "https://www.businessinsider.com/dennys-jensen-huang-nvidia-plaque-return-marketing-move-2026-11",
+  "summary": "Jensen Huang donned a Denny's apron at Nvidia GTC in 2025. Emma Cosgrove/Business Insider Denny's used Jensen Huang's return to Nvidia to reshare its role in the company's origin story. The chain said it reinstalled a plaque at the booth where Nvidia's three founders first met. Huang, a former dishwasher at Denny's, has repeatedly called the diner brand his \"alma mater.\" Denny's turned Jensen Huang 's return into a very public serving of nostalgia. In social media posts on Wednesday, the diner chain used the Nvidia CEO's comeback to remind the internet that Huang once washed dishes, bussed tab",
+  "source": "Business Insider",
+  "published": "2026-11-26T12:08:54+00:00",
+  "category": "statement",
+  "outlets": [
+   "Business Insider Tech",
+   "CNBC Technology",
+   "CNBC Top News",
+   "CNBC World",
+   "FT Companies",
+   "Fortune",
+   "MarketWatch Top Stories",
+   "NPR Business",
+   "TechCrunch AI",
+   "TechCrunch Main",
+   "The Wall Street Journal Business",
+   "The Wall Street Journal Markets"
+  ],
+  "links": [
+   "https://fortune.com/2026/11/26/dennys-jensen-huang-nvidia-plaque-booth-waiting/",
+   "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+   "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
+   "https://www.businessinsider.com/dennys-jensen-huang-nvidia-plaque-return-marketing-move-2026-11",
+   "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html",
+   "https://www.ft.com/content/b68742ac-f7b9-4aca-b4d9-48245e749b60?syn-25a6b1a6=1",
+   "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+   "https://www.npr.org/2026/11/25/nx-s1-6053915/how-jensen-huangs-return-as-nvidias-ceo-is-going-over-in-china",
+   "https://www.wsj.com/finance/stocks/jensen-huang-trump-and-the-11-days-that-rocked-nvidia-604fff0b?mod=pls_whats_news_us_business_f",
+   "https://www.wsj.com/finance/stocks/jensen-huang-trump-and-the-11-days-that-rocked-nvidia-604fff0b?mod=rss_markets_main",
+   "https://www.wsj.com/tech/ai/jensen-huangs-vision-for-the-new-nvidia-is-a-lot-like-the-old-one-d0d4abc3?mod=pls_whats_news_us_business_f"
+  ]
+ }
+}

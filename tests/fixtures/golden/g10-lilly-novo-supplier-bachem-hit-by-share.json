@@ -1,0 +1,22 @@
+{
+ "id": "g10",
+ "topic": "Markets",
+ "frozen": "2026-11-30",
+ "from": "out/2026-11-26/digest.json (RSS title and summary as fetched; nothing else of the article)",
+ "story": {
+  "title": "Lilly, Novo Supplier Bachem Hit by Share Drop After Growth Plans Disappoint",
+  "url": "https://www.wsj.com/business/earnings/lilly-novo-supplier-bachem-hit-by-share-drop-after-growth-plans-disappoint-d3bcf6fa?mod=rss_markets_main",
+  "summary": "Bachem Holding shares fell after the Swiss peptide maker, a supplier to both Novo Nordisk and Eli Lilly, outlined plans to boost spending and issued new targets that analysts saw as weaker than anticipated.",
+  "source": "The Wall Street Journal Markets",
+  "published": "2026-11-26T10:55:00+00:00",
+  "category": "business",
+  "outlets": [
+   "The Wall Street Journal Business",
+   "The Wall Street Journal Markets"
+  ],
+  "links": [
+   "https://www.wsj.com/business/earnings/lilly-novo-supplier-bachem-hit-by-share-drop-after-growth-plans-disappoint-d3bcf6fa?mod=pls_whats_news_us_business_f",
+   "https://www.wsj.com/business/earnings/lilly-novo-supplier-bachem-hit-by-share-drop-after-growth-plans-disappoint-d3bcf6fa?mod=rss_markets_main"
+  ]
+ }
+}

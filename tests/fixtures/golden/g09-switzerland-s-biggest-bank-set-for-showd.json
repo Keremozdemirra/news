@@ -1,0 +1,21 @@
+{
+ "id": "g09",
+ "topic": "Markets",
+ "frozen": "2026-11-30",
+ "from": "out/2026-11-26/digest.json (RSS title and summary as fetched; nothing else of the article)",
+ "story": {
+  "title": "Switzerland’s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
+  "url": "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html",
+  "summary": "Swiss regulator FINMA said UBS can execute its preferred crisis-resolution strategy, even as the bank faces a separate parliamentary fight over tougher capital requirements.",
+  "source": "CNBC Top News",
+  "published": "2026-11-26T11:17:39+00:00",
+  "category": "policy",
+  "outlets": [
+   "CNBC Top News",
+   "CNBC World"
+  ],
+  "links": [
+   "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html"
+  ]
+ }
+}

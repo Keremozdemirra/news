@@ -130,6 +130,15 @@ def finish(args):
     # resolved them again, the card's photo was already "used", and the detail slide and credit line got
     # another photo or none (two posts held on 2026-11-26 for "photo without a credit line").
     digest["final"], digest["copy_note"], digest["copy_rejected"] = slots, note, rejected
+    # which model wrote what, and how often the writer's own checks rejected it: state/metrics.json (drift.py)
+    if reply.exists():
+        from . import drift
+        models = sorted({s.get("copy_model") or "unrecorded" for s in chosen})
+        print(f"copy models: {', '.join(models)}")
+        try:
+            drift.record_writer(chosen, rejected)
+        except Exception as e:  # noqa: BLE001  the monitor never costs the run its posts
+            print(f"drift: writer counters not recorded: {str(e)[:160]}")
     (out / "digest.json").write_text(json.dumps(digest, indent=1))
     page = review.write(out, slots, files, note)
     print(note)
@@ -199,6 +208,11 @@ def main(argv=None):
     st.add_argument("dir")
     he = sub.add_parser("health", help="check what needs the owner; open, update or close the one health issue")
     he.add_argument("--weekly", action="store_true", help="the Monday report issue instead")
+    qe = sub.add_parser("quality-eval", help="the real writer on the 12 golden stories; pass rate, holds and lengths to state/quality-eval.json")
+    qe.add_argument("--model", help="a model ID to compare (default: the pinned one); recorded, never the baseline")
+    qe.add_argument("--set-baseline", action="store_true", help="this run of the pinned model becomes the baseline")
+    qe.add_argument("--out", help="also write the report here")
+    sub.add_parser("drift", help="print the writer-quality numbers for the latest day against the 7 days before it")
     rd = sub.add_parser("redirects", help="write meta-refresh stubs for the old address (keremozdemir.de/news/...) into DIR")
     rd.add_argument("dir")
     sub.add_parser("ping", help="check the Instagram token: account name and publishing quota")
@@ -334,6 +348,26 @@ def main(argv=None):
         from . import status
         status.write(args.dir)
         return 0
+    if args.cmd == "quality-eval":
+        from . import quality
+        report = quality.run(args.model, args.set_baseline)
+        text = json.dumps(report, indent=1, ensure_ascii=False)
+        if args.out:
+            Path(args.out).write_text(text + "\n")
+        print(f"quality-eval: model {report['model']} (served {', '.join(report['served']) or 'unknown'}, cli {report['cli']}): "
+              f"{report['passed']}/{report['total']} pass, median report {report['median_report_words']} words, "
+              f"holds {({k: v for k, v in report['holds'].items() if v})}")
+        for r in report["stories"]:
+            if not r["passed"]:
+                print(f"  {r['id']} held: {'; '.join(r['problems'])[:200] or r['status']}")
+        return 1 if report["errored"] else 0
+    if args.cmd == "drift":
+        from . import desk, drift
+        rows = [p for p, _ in desk.posts()]
+        day = drift.judged_day(rows, desk.now())
+        today, base, msgs = drift.evaluate(rows, day)
+        print(json.dumps({"day": day, "today": today, "baseline": base, "alarms": msgs}, indent=1))
+        return 0
     if args.cmd == "health":
         from . import status
         # health never fails its run: a red run is an e-mail, and the issue is the one channel for problems
@@ -348,6 +382,11 @@ def main(argv=None):
                         print(f"{name} token date unavailable: {str(e)[:160]}")
                 status.weekly(meta_expiry=dates)
             else:
+                try:
+                    from . import drift
+                    drift.record()
+                except Exception as e:  # noqa: BLE001  the day's numbers are an extra; the alarm below does not need them
+                    print(f"drift: day not recorded: {str(e)[:160]}")
                 status.health(live_site=status.live_status())
         except Exception as e:  # noqa: BLE001
             print(f"health check crashed: {str(e)[:200]}")

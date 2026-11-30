@@ -1,0 +1,51 @@
+name: quality-eval
+# Manual, and weekly through the tick (Monday): the real writer on the 12 frozen stories in tests/fixtures/golden, to
+# state/quality-eval.json. The pass rate of the pinned model is compared with the stored baseline; below it is a
+# `quality-drift` problem in the Desk health check. To compare models before switching, run it with `model` set to the
+# candidate ID (recorded as a comparison, never the baseline), change copy.MODEL if it is better, then run once more
+# with set_baseline=yes. It has its own concurrency group: a desk run waiting its turn must never be replaced by it.
+# Nothing here can post: no platform secret is in this job. Cost: three small calls.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Model ID to compare (empty: the pinned model in aidaily/copy.py)"
+        required: false
+        default: ""
+      set_baseline:
+        description: "Make this run of the pinned model the baseline"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
+permissions:
+  contents: write
+concurrency:
+  group: quality-eval
+  cancel-in-progress: false
+jobs:
+  eval:
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Tools
+        run: npm install -g --silent @anthropic-ai/claude-code@2.1.319
+      - name: Run the golden set
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          MODEL: ${{ inputs.model }}
+          SET_BASELINE: ${{ inputs.set_baseline }}
+        run: |
+          args=(--out quality-eval-report.json)
+          [ -n "$MODEL" ] && args+=(--model "$MODEL")
+          [ "$SET_BASELINE" = yes ] && args+=(--set-baseline)
+          python3 -m aidaily quality-eval "${args[@]}"
+          { echo '```json'; cat quality-eval-report.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        if: always()
+        run: |
+          scripts/commit.sh "desk: quality eval $(date -u +%F-%H%M)"

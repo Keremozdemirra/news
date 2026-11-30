@@ -1,0 +1,26 @@
+{
+ "id": "g05",
+ "topic": "AI",
+ "frozen": "2026-11-30",
+ "from": "out/2026-11-26/digest.json (RSS title and summary as fetched; nothing else of the article)",
+ "story": {
+  "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+  "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+  "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
+  "source": "The Verge",
+  "published": "2026-11-26T09:54:40+00:00",
+  "category": "policy",
+  "outlets": [
+   "Engadget AI",
+   "TechCrunch AI",
+   "TechCrunch Main",
+   "The Verge",
+   "The Verge AI"
+  ],
+  "links": [
+   "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
+   "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+  ]
+ }
+}

@@ -13,7 +13,14 @@ import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
-MODEL = "sonnet"
+# An explicit model ID, never an alias: "sonnet" moves to whatever Anthropic ships next, and the writer's voice, its
+# hold rate and its report length can change on a day nobody chose. A change of model is a commit, checked first with
+# the golden set (quality-eval.yml, `python3 -m aidaily quality-eval --model NEW`). The CLI accepts this ID in 2.1.319
+# (checked 2026-11-30: the reply's modelUsage names it); an unknown ID is refused with "unrecognized_model".
+MODEL = "claude-sonnet-5-5"
+# The CLI the workflows install (npm install -g @anthropic-ai/claude-code@...). The two pins are one decision: a test
+# compares this with every workflow, and each writer call logs it beside the model.
+CLI_VERSION = "2.1.319"
 MAX_HEADLINE = 80
 DASHES = str.maketrans({"—": ",", "–": "-"})
 
@@ -680,22 +687,39 @@ def cli_env(environ=None):
     return env
 
 
-def ask_text(prompt, runner=subprocess.run):
+def call(prompt, runner=subprocess.run, model=None):
+    """(reply text, {"model", "served", "cli"}). `model` is what was asked for; `served` is what the CLI reports it
+    ran (modelUsage in its JSON), so a silent substitution shows in the log and in the post's record."""
+    model = model or MODEL
     # no tools, no MCP, no user settings or hooks: the model reads untrusted text and may only answer
-    r = runner(["claude", "-p", "--model", MODEL, "--tools", "", "--restricted", "--strict-mcp-config",
+    r = runner(["claude", "-p", "--model", model, "--tools", "", "--restricted", "--strict-mcp-config",
                 "--no-session-persistence", "--output-format", "json"],
                input=prompt, capture_output=True, text=True, timeout=600, env=cli_env())
     if r.returncode != 0:
         raise RuntimeError(f"claude exited {r.returncode}: {r.stderr[-400:]}")
-    return json.loads(r.stdout)["result"]
+    data = json.loads(r.stdout)
+    served = ",".join(sorted(data.get("modelUsage") or {})) or model
+    meta = {"model": model, "served": served, "cli": CLI_VERSION}
+    # the run log: one line per call, so "which model wrote this day's posts" is answered from the Actions log
+    print(f"writer call: model={model} served={served} cli={CLI_VERSION}" + ("" if model in served.split(",") else "  MISMATCH"))
+    return data["result"], meta
 
 
-def ask_claude(prompt, runner=subprocess.run):
-    text = ask_text(prompt, runner)
+def ask_text(prompt, runner=subprocess.run, model=None):
+    return call(prompt, runner, model)[0]
+
+
+def ask_claude(prompt, runner=subprocess.run, model=None):
+    """The reply's JSON rows. Each row carries "_model", the model that wrote it; apply() moves it to the story."""
+    text, meta = call(prompt, runner, model)
     m = re.search(r"\[.*\]", text, re.S)
     if not m:
         raise RuntimeError("no JSON array in reply")
-    return json.loads(m.group(0))
+    rows = json.loads(m.group(0))
+    for row in rows:
+        if isinstance(row, dict):
+            row["_model"] = meta["served"]
+    return rows
 
 
 def prompt(block, lane="news", recent=()):
@@ -1383,6 +1407,8 @@ def apply(stories, reply_rows):
     rejected = []
     for i, s in enumerate(stories):
         c = {k: (v.translate(DASHES) if isinstance(v, str) else v) for k, v in rows.get(i, {}).items()}
+        # which model wrote this story: kept on the story and copied to the post's record (desk.queue)
+        s["copy_model"] = c.pop("_model", "") or ""
         # the same event reported twice in one run, or again with nothing new after a post: one post only, and
         # the earlier story inherits the other newsrooms so its count stays true
         same = str(c.get("same_event") or "").strip()
@@ -1401,7 +1427,7 @@ def apply(stories, reply_rows):
             strip_attributions(s, c)
             fix_conversions(c)
             strip_ungrounded(s, c)
-            strip_copied(s, c)
+            s["copied_cut"] = len(strip_copied(s, c))  # a rising count is the writer copying its sources more
             trim_periods(s, c)
             # hype the source used ("massive revision") is still hype in our voice: the intensifier goes, the fact stays
             for f in ("headline", "dek", "x_post", "linkedin_post"):

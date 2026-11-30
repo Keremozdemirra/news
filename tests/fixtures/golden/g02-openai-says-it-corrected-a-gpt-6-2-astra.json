@@ -1,0 +1,22 @@
+{
+ "id": "g02",
+ "topic": "AI",
+ "frozen": "2026-11-30",
+ "from": "out/2026-11-26/digest.json (RSS title and summary as fetched; nothing else of the article)",
+ "story": {
+  "title": "OpenAI says it corrected a GPT-6.2 Astra and Sol launch billing mistake that had incorrectly discounted usage; Astra users will now hit their limits 40% faster (Graham Barlow/TechRadar)",
+  "url": "https://www.techmeme.com/261126/p16#a261126p16",
+  "summary": "Graham Barlow / TechRadar : OpenAI says it corrected a GPT-6.2 Astra and Sol launch billing mistake that had incorrectly discounted usage; Astra users will now hit their limits 40% faster — Too little, too late? … - OpenAI has admitted to a billing mistake with its new GPT-6.2 models — You'll now hit your usage limits up to 40% faster",
+  "source": "TechRadar",
+  "published": "2026-11-26T13:01:08+00:00",
+  "category": "launch",
+  "outlets": [
+   "HN Front Page",
+   "Techmeme"
+  ],
+  "links": [
+   "https://twitter.com/thsottiaux/status/2125784147889393806",
+   "https://www.techmeme.com/261126/p16#a261126p16"
+  ]
+ }
+}

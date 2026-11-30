@@ -561,10 +561,13 @@ class FinishKeepsAssets(unittest.TestCase):
 
             class A:
                 out, date = d, "2026-11-26"
-            with mock.patch.object(render, "pack", side_effect=pack), mock.patch("aidaily.review.write", return_value="r"):
+            # finish also adds the writer's counters to state/metrics.json (drift.py): into the temp dir, not the repo's
+            with mock.patch.object(render, "pack", side_effect=pack), mock.patch("aidaily.review.write", return_value="r"), \
+                    mock.patch.object(desk, "STATE", Path(d) / "state"):
                 M.finish(A())
             final = json.loads((day / "digest.json").read_text())["final"]["top"][0]
             self.assertEqual(final["_assets"]["file"], "Meloni.jpg")
+            self.assertEqual(json.loads((Path(d) / "state" / "metrics.json").read_text())["writer"][f"{desk.now():%Y-%m-%d}"]["attempted"], 1)
 
 
 if __name__ == "__main__":
