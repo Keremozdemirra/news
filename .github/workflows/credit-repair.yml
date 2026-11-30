@@ -27,7 +27,7 @@ jobs:
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python3 scripts/credit_repair.py
+        run: python3 scripts/credit_repair.py && python3 scripts/credit_repair.py verify
       - name: Commit
         if: always()
         run: |

@@ -107,5 +107,18 @@ def main():
     return 1 if failed else 0
 
 
+def verify():
+    """Read back what was sent on Instagram and Threads, whose pages need a login: text and the post it hangs under."""
+    from aidaily import instagram
+    ig, th = instagram.Client(), P.CLIENTS["threads"]()
+    state = desk._load(STATE, {})
+    for it in ITEMS:
+        done = state.get(it["id"], {})
+        got = ig.call("GET", done["instagram"]["id"], {"fields": "text,media,hidden"})
+        print(f"verify: {it['id']} instagram {json.dumps(got)}")
+        got = th.call("GET", done["threads"]["id"], {"fields": "text,permalink,is_reply,replied_to,root_post"})
+        print(f"verify: {it['id']} threads {json.dumps(got)}")
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(verify() if sys.argv[1:] == ["verify"] else main())
