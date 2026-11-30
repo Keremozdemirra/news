@@ -204,6 +204,80 @@
    "notes": {
     "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
    }
+  },
+  "2026-11-30": {
+   "at": "2026-11-30T23:01:23+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 6,
+     "followers": 17,
+     "photo_less": 1,
+     "photo_less_share": 0.17,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 10,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 2,
+     "likes": 0,
+     "comments": 2,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": 0,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 8,
+     "followers": 6,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 4,
+     "comments": 2,
+     "shares": 1
+    },
+    "telegram": {
+     "posts": 7,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 9,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 1,
+     "narrated": 0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "photo_repeat_share": 0.1,
+   "errors": {
+    "instagram": {
+     "count": 13,
+     "first": "instagram insights refused: GET 18118040771159272/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fb"
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {
@@ -258,5 +332,6 @@
     "claude-sonnet-5-5": 276
    }
   }
- }
+ },
+ "shorts": {}
 }
