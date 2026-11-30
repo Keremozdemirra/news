@@ -1,5 +1,6 @@
-"""Pacing from 2026-11-30: Bluesky 8 and Threads 10 a day by score, one post per story per platform a day, Instagram
-at most 4 feed posts a day inside its cap, and reach per post compared two weeks either side of the change."""
+"""Pacing from 2026-11-30 (competitor scan: 5+ cards a day earn 0-8 likes, the leaders post 0.5-3): Bluesky 5 and
+Threads 5 a day by score, Telegram 6 at fixed UTC slots, one post per story per platform a day, one Instagram feed
+post a day inside its cap, finance lanes on Bluesky and Telegram, and reach per post compared either side."""
 import json
 from datetime import timedelta
 from pathlib import Path
@@ -20,13 +21,13 @@ class Pacing(Tmp):
         return json.loads(path.read_text()), path
 
     def test_bluesky_and_threads_caps_hold_and_free_up_after_a_day(self):
-        self.assertEqual(desk.CONFIG["platform_daily_max"], {"bluesky": 8, "threads": 10})
-        for i in range(8):
+        self.assertEqual(desk.CONFIG["platform_daily_max"], {"bluesky": 5, "threads": 5, "telegram": 6})
+        for i in range(5):
             post, path = self.p(f"b{i}", f"Distinct headline number {i} about topic {i}")
             path.write_text(json.dumps(sent(post, "bluesky")))
         self.assertEqual(desk.platform_room("bluesky"), 0)
-        self.assertEqual(desk.platform_room("threads"), 10)
-        self.assertIsNone(desk.platform_room("telegram"))  # unchanged: no cap here
+        self.assertEqual(desk.platform_room("threads"), 5)
+        self.assertIsNone(desk.platform_room("facebook"))  # facebook_daily_max holds there
         old = json.loads((desk.QUEUE / "b0" / "post.json").read_text())
         (desk.QUEUE / "b0" / "post.json").write_text(json.dumps(sent(old, "bluesky", hours_ago=25)))
         self.assertEqual(desk.platform_room("bluesky"), 1)
@@ -43,13 +44,48 @@ class Pacing(Tmp):
         path.write_text(json.dumps(sent(old, "threads", hours_ago=30)))
         self.assertEqual(desk.story_sent_to(second, "threads"), "")
 
-    def test_instagram_takes_at_most_four_feed_posts_a_day(self):
-        self.assertEqual(desk.CONFIG["instagram_feed_daily_max"], 4)
-        for i in range(3):
-            self.write_post(f"f{i}", status="published", published=(desk.now() - timedelta(hours=2)).isoformat(), tier="instagram")
+    def test_instagram_takes_one_feed_post_a_day(self):
+        self.assertEqual(desk.CONFIG["instagram_feed_daily_max"], 1)
         self.write_post("st", kind="story", status="published", published=desk.now().isoformat())
-        self.write_post("q1", status="queued", tier="instagram")
-        self.assertEqual(desk.feed_room(), 0)  # three published and one queued: stories do not count
+        self.assertEqual(desk.feed_room(), 1)  # stories do not count
+        self.write_post("f0", status="published", published=(desk.now() - timedelta(hours=2)).isoformat(), tier="instagram")
+        self.assertEqual(desk.feed_room(), 0)
+
+    def test_telegram_posts_once_per_fixed_slot(self):
+        base = desk.now().replace(hour=10, minute=5, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base.replace(hour=5)):
+            self.assertFalse(desk.slot_open("telegram"))  # before the 06:00 slot
+        with mock.patch.object(desk, "now", return_value=base):
+            self.assertTrue(desk.slot_open("telegram"))
+            post, path = self.p("t1", "Fed holds rates at 4%", topic="Markets")
+            path.write_text(json.dumps(sent(post, "telegram", at=base.replace(hour=9, minute=40))))
+            self.assertFalse(desk.slot_open("telegram"))  # the 09:00 slot is used
+            self.assertEqual(desk.platform_room("telegram"), 0)
+        with mock.patch.object(desk, "now", return_value=base.replace(hour=11, minute=2)):
+            self.assertTrue(desk.slot_open("telegram"))
+        self.assertTrue(desk.slot_open("threads"))
+
+    def test_bluesky_and_telegram_keep_to_business_economy_and_markets(self):
+        world, _ = self.p("w1", "Election called in Ruritania", topic="Politics")
+        biz, _ = self.p("m1", "Morgan Stanley profit rises 20%", topic="Business")
+        self.assertIn("lane", desk.platform_skip(world, "bluesky"))
+        self.assertIn("lane", desk.platform_skip(world, "telegram"))
+        self.assertNotIn("lane", desk.platform_skip(world, "threads"))
+        self.assertFalse(desk.topic_allowed(world, "bluesky"))
+        self.assertTrue(desk.topic_allowed(biz, "telegram"))
+
+    def test_bluesky_takes_two_link_cards_a_day_then_images(self):
+        for i in range(2):
+            post, path = self.p(f"l{i}", f"Link card story {i} about markets {i}", topic="Markets")
+            post = sent(post, "bluesky")
+            post["platforms"]["bluesky"]["format"] = "link"
+            path.write_text(json.dumps(post))
+        self.assertTrue(desk.bluesky_link_cards_full())
+        bare, _ = self.p("b9", "Copper hits a record", topic="Markets")
+        with mock.patch.object(desk, "photo_less_text", return_value=True):
+            self.assertIn("link cards", desk.platform_skip(bare, "bluesky"))
+        with mock.patch.object(desk, "photo_less_text", return_value=False):
+            self.assertNotIn("link cards", desk.platform_skip(bare, "bluesky"))
 
     def test_reach_before_and_after_the_change(self):
         start = "2026-11-30"
@@ -61,3 +97,20 @@ class Pacing(Tmp):
         self.assertEqual(got["instagram"]["after"], {"n": 1, "median": 900})
         self.assertEqual(got["bluesky"]["after"]["median"], 4)
         self.assertEqual(json.loads(Path("state/pace.json").read_text())["pacing_start"], start)
+
+    def test_the_digest_skips_off_lane_stories_and_ones_telegram_carried_today(self):
+        """E086: a roundup is a post, so a story Telegram already carried today does not come back in the digest."""
+        at = desk.now().replace(hour=19, minute=30)
+        pub = (at - timedelta(hours=2)).isoformat(timespec="seconds")
+        for i in range(4):
+            self.write_post(f"d{i}", status="published", score=9, topic="Markets", published=pub,
+                            headlines=[f"Distinct market story {i} on topic {i}"], urls=[f"https://x/d{i}"])
+        self.write_post("pol", status="published", score=20, topic="Politics", published=pub, headlines=["Vote called"], urls=["https://x/p"])
+        carried, path = self.p("d9", "Copper hits a record high", topic="Markets", status="published", score=15, published=pub)
+        path.write_text(json.dumps(sent(carried, "telegram", at=at - timedelta(hours=3))))
+        client = mock.Mock()
+        client.digest.return_value = {"id": "1"}
+        with mock.patch.object(desk, "now", return_value=at), mock.patch.dict(desk.CONFIG, {"platforms": {"telegram": True}}):
+            desk.evening_digest({"telegram": mock.Mock(return_value=client)})
+        ids = {p["id"] for p in client.digest.call_args[0][0]}
+        self.assertEqual(ids, {"d0", "d1", "d2", "d3"})

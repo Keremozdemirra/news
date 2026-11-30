@@ -60,14 +60,9 @@
     "Sport": "#sport"
   },
   "bluesky_topic_tags": {
-    "AI": "AI",
-    "Tech": "Tech",
-    "Business": "Business",
+    "Business": "Investing",
     "Markets": "Markets",
-    "Economy": "Economy",
-    "Politics": "Politics",
-    "World": "WorldNews",
-    "Culture": "Entertainment"
+    "Economy": "Markets"
   },
   "accounts": [
     {
@@ -140,10 +135,20 @@
   "facebook_min_score": 12,
   "facebook_daily_max": 4,
   "platform_daily_max": {
-    "bluesky": 8,
-    "threads": 10
+    "bluesky": 5,
+    "threads": 5,
+    "telegram": 6
   },
-  "instagram_feed_daily_max": 4,
+  "instagram_feed_daily_max": 1,
+  "platform_slots_utc": {
+    "telegram": [6, 9, 11, 13, 15, 17]
+  },
+  "platform_topics": {
+    "bluesky": ["Business", "Markets", "Economy"],
+    "telegram": ["Business", "Markets", "Economy"]
+  },
+  "bluesky_link_cards_daily_max": 2,
+  "telegram_sign_off": "t.me/boardread",
   "story_repeat_hours": 24,
   "facebook_daily_min": 2,
   "facebook_floor_hour": 10,

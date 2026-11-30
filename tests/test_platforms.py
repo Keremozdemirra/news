@@ -206,11 +206,24 @@ class Text(Env):
         self.assertNotIn("Denny's reshares Nvidia origin story", t)  # the card's title says it
         self.assertNotIn("reinstalled a plaque", t)  # the card's description already says it
         self.assertTrue(extra.startswith("Denny's used Jensen Huang's return"))
-        self.assertEqual(tag, "#Business")
+        self.assertEqual(tag, "#Investing")  # a finance feed's tag, never the bare topic (E082)
         self.assertEqual(len(facets), 1)
         idx = facets[0]["index"]
-        self.assertEqual(t.encode()[idx["byteStart"]:idx["byteEnd"]].decode(), "#Business")
-        self.assertEqual(facets[0]["features"][0], {"$type": "app.bsky.richtext.facet#tag", "tag": "Business"})
+        self.assertEqual(t.encode()[idx["byteStart"]:idx["byteEnd"]].decode(), "#Investing")
+        self.assertEqual(facets[0]["features"][0], {"$type": "app.bsky.richtext.facet#tag", "tag": "Investing"})
+        self.assertEqual(platforms.bluesky_tag(post(topic="Politics")), "")
+        self.assertEqual(platforms.bluesky_tag(post(topic="World")), "")
+
+    def test_bluesky_cashtag_facet_replaces_the_exchange_text(self):
+        """E083, 2026-11-30: "(NYSE: MS)" as plain text; Bluesky stores a cashtag as a tag facet with its $."""
+        p = post(topic="Markets", ticker={"exchange": "NYSE", "symbol": "MS"}, company="Denny's")
+        for t, facets in (platforms.bluesky_text(p), platforms.bluesky_video_text(p)):
+            self.assertNotIn("NYSE:", t)
+            self.assertTrue(t.endswith("$MS #Markets"))
+            tags = {f["features"][0]["tag"]: t.encode()[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode()
+                    for f in facets if f["features"][0]["$type"].endswith("#tag")}
+            self.assertEqual(tags, {"$MS": "$MS", "Markets": "#Markets"})
+        self.assertEqual(platforms.cashtag(post(ticker={"exchange": "NYSE", "symbol": "BRK.B"})), "")
 
     def test_bluesky_text_falls_back_to_the_headline(self):
         t, _ = platforms.bluesky_text(post(dek="", body=""))
@@ -220,10 +233,12 @@ class Text(Env):
         c = platforms.telegram_caption(post())
         head, _, foot = c.split("\n\n")
         self.assertEqual(head, "<b>Denny&#x27;s reshares Nvidia origin story after Jensen Huang&#x27;s return</b>")
-        self.assertEqual(foot, '<a href="https://boardread.news/s/2026-11-26-1446-1/">Sources</a> · #business')
+        self.assertEqual(foot, '<a href="https://boardread.news/s/2026-11-26-1446-1/">Sources</a> · #business\nt.me/boardread')
         long = platforms.telegram_caption(post(body="A fact. " * 300, dek="Another " * 200 + "."))
         self.assertLessEqual(platforms._visible(long), 1024)
-        self.assertTrue(long.endswith("#business"))
+        self.assertTrue(long.endswith("#business\nt.me/boardread"))
+        named = platforms.telegram_caption(post(sources=["Reuters", "FT"]))
+        self.assertIn("Per Reuters, FT · <a href=", named)  # E094: the outlets named inline
 
     def test_digest_text_lists_headlines_with_story_links(self):
         t = platforms.digest_text([post(), post(id="b", headlines=["Second"])])
@@ -324,8 +339,8 @@ class Clients(Env):
         self.assertEqual(sent["access_token"], ["page-tok"])
         self.assertEqual(sent["link"], ["https://boardread.news/s/2026-11-26-1446-1/"])
         msg = sent["message"][0]
-        self.assertTrue(msg.startswith("Denny's used Jensen Huang's return"))  # the preview carries the headline
-        self.assertNotIn("Denny's reshares Nvidia origin story", msg)
+        # E101, 2026-11-30: sentence one is the full lede, then one fact
+        self.assertTrue(msg.startswith("Denny's reshares Nvidia origin story after Jensen Huang's return.\n\nDenny's used"))
         self.assertNotIn("#", msg)
         self.assertNotIn("reinstalled a plaque", msg)  # the dek is the preview's, not said twice
         self.assertTrue(msg.endswith("\n\nSources: https://boardread.news/s/2026-11-26-1446-1/"))

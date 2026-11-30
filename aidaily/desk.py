@@ -1925,7 +1925,7 @@ def data_carousel():
     if not start <= t < start + timedelta(hours=CONFIG.get("story_grace_hours", 3)):
         return []
     pending = sum(1 for p, _ in posts() if p.get("status") == "queued" and p.get("kind") != "story")
-    if daily_cap() - published_last_24h() - pending < 2 or feed_room() < 2:
+    if daily_cap() - published_last_24h() - pending < 2 or feed_room() < 1:  # it is the day's one feed post (E068)
         return []  # the carousel is one of the day's feed posts and never takes the last one from the news
     m = markets.load(live=False)
     today = t.date()
@@ -2832,10 +2832,65 @@ def platform_wants_video(name):
 
 
 def platform_room(name):
-    """Sends a platform may still take in the rolling 24 hours (desk.json platform_daily_max), or None when it has no
-    cap here (Facebook keeps facebook_daily_max, Telegram none). Pacing 2026-11-30: Bluesky had 78 posts in 5 days."""
+    """Sends a platform may still take now: its cap in the rolling 24 hours (desk.json platform_daily_max) less what
+    it took, 0 between its fixed slots (slot_open), or None when it has no cap here (Facebook keeps
+    facebook_daily_max). Pacing 2026-11-30: Bluesky had 78 posts in 5 days; accounts posting 5 or more cards a day
+    got a median of 0-8 likes while the leaders post 0.5-3 (competitor scan of the same day)."""
+    if not slot_open(name):
+        return 0
     cap = (CONFIG.get("platform_daily_max") or {}).get(name)
     return None if cap is None else max(0, cap - platform_sent_last_24h(name))
+
+
+def slot_open(name):
+    """A platform with fixed UTC hours (desk.json platform_slots_utc; Telegram, E091) posts once per slot: from the
+    slot's hour until the next one, and only if nothing went out since that hour. Before the day's first slot
+    nothing goes. A platform without slots is always open."""
+    hours = sorted((CONFIG.get("platform_slots_utc") or {}).get(name) or [])
+    if not hours:
+        return True
+    t = now()
+    began = [h for h in hours if h <= t.hour]
+    if not began:
+        return False
+    start = t.replace(hour=began[-1], minute=0, second=0, microsecond=0)
+    return platform_sent_last_24h(name, since=start) == 0
+
+
+def topic_allowed(post, name):
+    """Whether the post's topic is in the platform's lane (desk.json platform_topics; E082 Bluesky and E091 Telegram:
+    business, economy and markets only, world and politics stay on the site). No list means every topic."""
+    lane = (CONFIG.get("platform_topics") or {}).get(name)
+    return not lane or (post.get("topic") or "") in lane
+
+
+def bluesky_link_cards_full():
+    """Bluesky took its link-card posts for the rolling 24 hours (desk.json bluesky_link_cards_daily_max, E085):
+    the next post goes as an image with the address in its text."""
+    cap = CONFIG.get("bluesky_link_cards_daily_max")
+    if cap is None:
+        return False
+    cut = now() - timedelta(hours=24)
+    n = sum(1 for p, _ in posts()
+            if ((p.get("platforms") or {}).get("bluesky") or {}).get("format") == "link"
+            and (_stamp(p["platforms"]["bluesky"].get("at") or "") or cut) > cut)
+    return n >= cap
+
+
+def platform_skip(post, name):
+    """Why this post stays off this platform for now, or "": its lane, its cap or slot, the same story within a day,
+    and on Bluesky a post that could only go as a link card once the link cards are used up."""
+    from . import platforms
+    if not topic_allowed(post, name):
+        return f"{post.get('topic') or 'no topic'} is outside {name}'s lane"
+    if platform_room(name) == 0:
+        return f"{name} is between its slots" if not slot_open(name) else f"{name} has had its {CONFIG['platform_daily_max'][name]} posts in the last 24 hours"
+    other = story_sent_to(post, name)
+    if other:
+        return f"{name} carried this story in the last {CONFIG.get('story_repeat_hours', 24)} hours ({other})"
+    if name == "bluesky" and bluesky_link_cards_full() and photo_less_text(post) and not platforms.video_for(post, name):
+        return "bluesky has had its link cards and this post has no image"
+    return ""
 
 
 def story_sent_to(post, name):
@@ -2893,7 +2948,9 @@ def evening_digest(factories=None):
         return
     cut = now() - timedelta(hours=24)
     top = sorted((p for p, _ in posts() if p.get("status") == "published" and p.get("kind") not in ("story", "data") and social_allowed(p)
-                  and p.get("headlines") and (_stamp(p.get("published", "")) or cut) > cut),
+                  and p.get("headlines") and (_stamp(p.get("published", "")) or cut) > cut
+                  # E086: a roundup is a post too, so the channel's lane holds and a story it carried today stays out
+                  and topic_allowed(p, "telegram") and not _slot_done(p, "telegram") and not story_sent_to(p, "telegram")),
                  key=lambda p: p.get("score") or 0, reverse=True)[:DIGEST_SIZE]
     if len(top) < DIGEST_MIN:
         return
@@ -3004,10 +3061,7 @@ def cross_post(post, path, factories=None, names=None):
             print(f"{post['id']}: {name}: a send was attempted {slot['attempted']} and its result is unknown; check the account")
             continue
         reason = platforms.facebook_skip(post) if name == "facebook" else ""
-        if not reason and platform_room(name) == 0:
-            reason = f"{name} has had its {CONFIG['platform_daily_max'][name]} posts in the last 24 hours"
-        if not reason and story_sent_to(post, name):
-            reason = f"{name} carried this story in the last {CONFIG.get('story_repeat_hours', 24)} hours ({story_sent_to(post, name)})"
+        reason = reason or platform_skip(post, name)
         if reason:
             # not recorded: the bar and the cap change with the clock, so the next run looks again
             print(f"{post['id']}: {name} not now: {reason}")
@@ -3141,7 +3195,7 @@ def web_social(factories=None):
     cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
     ready = [(p, path) for p, path in web
              if (p.get("score") or 0) >= CONFIG["social_min_score"] and (_stamp(p.get("published", "")) or cut) > cut
-             and any(not _slot_done(p, n) and not platform_cooldown(n) for n in names)]
+             and any(not _slot_done(p, n) and not platform_cooldown(n) and not platform_skip(p, n) for n in names)]
     # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
     # except a breaking story
     from . import insights
@@ -3215,7 +3269,7 @@ def mirror_social(factories=None):
         # a capped platform takes the best story first, so its few slots carry the day's strongest posts
         order = sorted(rows, key=lambda r: -(r[0].get("score") or 0)) if platform_room(name) is not None else rows
         for post, path in order:
-            if story_sent_to(post, name):
+            if platform_skip(post, name):
                 continue
             if _slot_done(post, name) or (post.get("platforms") or {}).get(name, {}).get("check_error"):
                 continue  # retry_unchecked owns a post whose check failed
@@ -3252,7 +3306,7 @@ def _lead_eligible(post, name):
     from . import insights
     if not CONFIG.get("platforms", {}).get(name) or _slot_done(post, name) or platform_cooldown(name):
         return False
-    if platform_room(name) == 0 or story_sent_to(post, name):
+    if platform_skip(post, name):
         return False
     if name == "facebook" and (post.get("score") or 0) < facebook_min_score_now():
         return False

@@ -349,11 +349,11 @@ class DeskUsesLearned(Tmp):
     def test_web_social_waits_in_quiet_hours_except_breaking(self):
         self.learned(quiet_hours={str(desk.now().hour): desk.now().date().isoformat()})
         with mock.patch.dict(desk.CONFIG, {"platforms": {"bluesky": True}}):
-            self.write_post("w1", status="web", score=desk.CONFIG["social_min_score"], published=desk.now().isoformat(timespec="seconds"))
+            self.write_post("w1", status="web", topic="Markets", score=desk.CONFIG["social_min_score"], published=desk.now().isoformat(timespec="seconds"))
             with mock.patch.object(desk, "cross_post") as cp:
                 self.assertEqual(desk.web_social(), 0)
                 cp.assert_not_called()
-            self.write_post("w2", status="web", score=desk.CONFIG["breaking_score"], published=desk.now().isoformat(timespec="seconds"))
+            self.write_post("w2", status="web", topic="Markets", headlines=["Copper hits a record"], score=desk.CONFIG["breaking_score"], published=desk.now().isoformat(timespec="seconds"))
             with mock.patch.object(desk, "cross_post") as cp:
                 self.assertEqual(desk.web_social(), 1)
                 self.assertEqual(cp.call_args[0][0]["id"], "w2")
@@ -361,7 +361,8 @@ class DeskUsesLearned(Tmp):
     def test_digest_follows_the_learned_hour(self):
         at = desk.now().replace(hour=21, minute=5)
         for i in range(3):
-            self.write_post(f"d{i}", status="published", score=9, published=(at - timedelta(hours=1)).isoformat(timespec="seconds"))
+            self.write_post(f"d{i}", status="published", score=9, topic="Markets", headlines=[f"Market story {i} about rates {i}"],
+                            published=(at - timedelta(hours=1)).isoformat(timespec="seconds"))
         client = mock.Mock()
         client.digest.return_value = {"id": "1"}
         factories = {"telegram": mock.Mock(return_value=client)}

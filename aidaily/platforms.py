@@ -218,9 +218,17 @@ def threads_tag(post):
 
 
 def bluesky_tag(post):
-    """One tag, CamelCase so screen readers say it as words (desk.json bluesky_topic_tags), else the topic itself."""
-    topic = post.get("topic") or ""
-    return re.sub(r"[^A-Za-z0-9_]", "", (desk.CONFIG.get("bluesky_topic_tags") or {}).get(topic) or topic)
+    """At most one tag, and only one a finance feed follows (desk.json bluesky_topic_tags: #Markets, #Investing; E082,
+    2026-11-30): a topic without one gets no tag, never #Politics or #WorldNews."""
+    return re.sub(r"[^A-Za-z0-9_]", "", (desk.CONFIG.get("bluesky_topic_tags") or {}).get(post.get("topic") or "") or "")
+
+
+def cashtag(post):
+    """"$NVDA" for a stock story, or "". Bluesky's own composer makes a tag facet of $ and 1-5 letters or digits,
+    the first a letter, and stores the tag with its $ (atproto packages/api/src/rich-text/detection.ts, read
+    2026-11-30); a symbol outside that, such as "BRK.B", gets none."""
+    sym = ((post.get("ticker") or {}).get("symbol") or "").upper()
+    return f"${sym}" if re.fullmatch(r"[A-Z][A-Z0-9]{0,4}", sym) else ""
 
 
 def _tag_facet(text, tag):
@@ -230,12 +238,19 @@ def _tag_facet(text, tag):
             "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": tag}]}
 
 
-def _plus_tag(text, tag, limit=300):
-    """text with one closing "#tag" line when it fits, and its facet list."""
-    if tag and len(f"{text}\n\n#{tag}") <= limit:
-        text = f"{text}\n\n#{tag}"
-        return text, [_tag_facet(text, tag)]
-    return text, []
+def _plus_tag(text, tag, limit=300, cash=""):
+    """text with one closing line of "$CASH #tag" (either may be absent) when it fits, and its facet list."""
+    words = [w for w in (cash, f"#{tag}" if tag else "") if w]
+    if not words or len(f"{text}\n\n{' '.join(words)}") > limit:
+        return text, []
+    text = f"{text}\n\n{' '.join(words)}"
+    facets, at = [], len(text.encode("utf-8")) - len(" ".join(words).encode("utf-8"))
+    for w in words:
+        n = len(w.encode("utf-8"))
+        facets.append({"index": {"byteStart": at, "byteEnd": at + n},
+                       "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": w.lstrip("#")}]})
+        at += n + 1
+    return text, facets
 
 
 def bluesky_text(post):
@@ -247,7 +262,7 @@ def bluesky_text(post):
     dek = post.get("dek") or ""
     extra = [x for x in why_it_matters(post) if not _same_line(x, dek) and not _same_line(x, _head(post))][:1]
     text = extra[0] if extra and len(extra[0]) <= 280 else _head(post)[:300]
-    return _plus_tag(_with_ticker(post, text, 290), bluesky_tag(post))
+    return _plus_tag(text, bluesky_tag(post), cash=cashtag(post))
 
 
 def bluesky_video_text(post):
@@ -261,11 +276,10 @@ def bluesky_video_text(post):
     text = _fit(_head(post), " ".join(extra), tail, 300)
     if not text.endswith(tail):
         text = _fit(_head(post), "", tail, 300)
-    text = _with_ticker(post, text, 300)  # no card here, so the headline leads; the facet is placed after it
     start = len(text.encode("utf-8")) - len(url.encode("utf-8"))
     facets = [{"index": {"byteStart": start, "byteEnd": start + len(url.encode("utf-8"))},
                "features": [{"$type": "app.bsky.richtext.facet#link", "uri": url}]}] if text.endswith(url) else []
-    text, tag = _plus_tag(text, bluesky_tag(post))
+    text, tag = _plus_tag(text, bluesky_tag(post), cash=cashtag(post))
     return text, facets + tag
 
 
@@ -327,10 +341,14 @@ def telegram_caption(post):
     """A channel post in the house style of news channels (parse_mode HTML): the headline in bold, two sentences
     at most, then one quiet line with the sources link and the topic hashtag (Telegram's post search
     finds channel posts by hashtag). 1024 characters as Telegram counts them, after the markup."""
+    names = [n for n in (post.get("sources") or []) if n][:3]
+    per = f"Per {', '.join(_h(n) for n in names)}" if names else ""
     link = f'<a href="{_h(story_page(post, "telegram"))}">Sources</a>'
     tag = telegram_tag(post)
-    foot = " · ".join(x for x in (link, tag) if x)
-    if desk.ai_line():
+    foot = " · ".join(x for x in (per, link, tag) if x)
+    if desk.CONFIG.get("telegram_sign_off"):  # E094, 2026-11-30: every post ends with the channel's address
+        foot += f"\n{_h(desk.CONFIG['telegram_sign_off'])}"
+    if desk.ai_line():  # the AI line stays the quiet last line
         foot += f"\n{_h(desk.ai_line())}"
     head = _with_ticker(post, _head(post), 300)
     sentences = why_it_matters(post, 2) or [x for x in _sentences(post.get("dek"))[:1] if _standalone(x)]
@@ -351,16 +369,27 @@ def facebook_text(post):
     page's Open Graph tags, so the text does not repeat the dek the preview shows."""
     dek = post.get("dek") or ""
     extra = [x for x in why_it_matters(post, 2) if not _same_line(x, dek)] or [x for x in _sentences(dek)[:1] if _standalone(x)]
-    return _with_ticker(post, _fit(_head(post), " ".join(extra), _tail(post, story_page(post, "facebook")), 700), 700)
+    return _with_ticker(post, _fit(facebook_lede(post), " ".join(extra), _tail(post, story_page(post, "facebook")), 700), 700)
 
 
 def facebook_link_text(post):
-    """The message above a link preview: the preview shows the headline, so the text gives one or two facts the dek
-    does not, then the address (find() looks for it). The headline only when there is nothing else to say."""
+    """The message above a link preview: the lede (facebook_lede), one fact the dek does not give, then the address
+    (find() looks for it). E101 puts the lede first although the preview repeats the headline."""
     dek = post.get("dek") or ""
-    extra = [x for x in why_it_matters(post, 2) if not _same_line(x, dek)]
-    body = " ".join(extra) if extra else _head(post)
-    return _with_ticker(post, _fit(body, "", _tail(post, story_page(post, "facebook")), 700), 700)
+    extra = [x for x in why_it_matters(post, 2) if not _same_line(x, dek) and not _same_line(x, _head(post))][:1]
+    return _with_ticker(post, _fit(facebook_lede(post), " ".join(extra), _tail(post, story_page(post, "facebook")), 700), 700)
+
+
+def facebook_lede(post):
+    """Sentence one of every Facebook caption (E101, 2026-11-30): the headline as a sentence, which names the subject
+    and carries the number, under FACEBOOK_LEDE characters; a longer one is cut at a word."""
+    head = _head(post).rstrip()
+    if len(head) > FACEBOOK_LEDE:
+        head = head[:FACEBOOK_LEDE - 1].rsplit(" ", 1)[0].rstrip(",;:")
+    return head if head[-1:] in ".!?" else f"{head}."
+
+
+FACEBOOK_LEDE = 120
 
 
 def _images(post):
@@ -835,6 +864,8 @@ class Bluesky(Client):
         sess = self.xrpc("com.atproto.server.createSession",
                          {"identifier": self.env["BSKY_HANDLE"], "password": self.env["BSKY_APP_PASSWORD"]})
         jwt, did = sess["accessJwt"], sess["did"]
+        if desk.bluesky_link_cards_full():
+            return self.post_image(post, jwt, did)
         card = {"uri": story_page(post, "bluesky"), "title": _head(post), "description": bluesky_description(post)}
         # Bluesky crops a link-card thumb to about 1.91:1, which cut the 4:5 card through its headline. The article's
         # own 1200x630 share image (the og:image every other link preview shows) fits; until the site has built it,
@@ -860,6 +891,27 @@ class Bluesky(Client):
         # the web URL of an at:// URI is bsky.app/profile/<handle>/post/<rkey>
         rkey = got["uri"].rsplit("/", 1)[-1]
         return {"id": got["uri"], "url": f"https://bsky.app/profile/{self.env['BSKY_HANDLE']}/post/{rkey}", "format": "link"}
+
+    def post_image(self, post, jwt, did):
+        """The image as the post, the story address as a link facet in the text (E085, 2026-11-30: at most
+        bluesky_link_cards_daily_max link cards a day). The article's 1200x630 share image, else the first card;
+        alt text is the photo's own. desk keeps a post with no photo off Bluesky once the link cards are used up."""
+        try:
+            data, ratio = self.fetch(f"{desk.CONFIG['site_url']}/og/{post['id']}.jpg"), {"width": 1200, "height": 630}
+        except PlatformError:
+            data, ratio = self.fetch(_images(post)[0]), {"width": 1080, "height": 1350}
+        if len(data) > self.MAX_BYTES:
+            raise PlatformError("bluesky image over the blob limit")
+        blob = self.xrpc("com.atproto.repo.uploadBlob", None, jwt, raw=data, mime="image/jpeg")["blob"]
+        text, facets = bluesky_video_text(post)
+        record = {"$type": "app.bsky.feed.post", "text": text, "facets": facets, "langs": ["en"],
+                  "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
+                  "embed": {"$type": "app.bsky.embed.images", "images": [
+                      {"image": blob, "alt": post.get("photo_alt") or _head(post), "aspectRatio": ratio}]}}
+        got = self.xrpc("com.atproto.repo.createRecord",
+                        {"repo": did, "collection": "app.bsky.feed.post", "record": record}, jwt)
+        rkey = got["uri"].rsplit("/", 1)[-1]
+        return {"id": got["uri"], "url": f"https://bsky.app/profile/{self.env['BSKY_HANDLE']}/post/{rkey}", "format": "image"}
 
 
 # Telegram channel
