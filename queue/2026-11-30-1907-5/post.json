@@ -1,0 +1,82 @@
+{
+ "id": "2026-11-30-1907-5",
+ "batch": "2026-11-30-1907",
+ "n": 5,
+ "created": "2026-11-30T19:07:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House Republicans drop the Intelligence Committee from Jensen Huang briefing\n\nNvidia · Politics\n\nHuang will appear Tuesday before only the Foreign Affairs and China Select committees in a closed-door session. Multiple lawmakers familiar with the matter told Axios that House Republicans made the change. House Intelligence wanted to take part, sources said, and Democrats are bitterly contesting the exclusion. Greg Meeks, the top Democrat on House Foreign Affairs, said Jim Himes, the top Democrat on Intelligence, wants to attend.\n\nReported by Axios; Business Insider.\n\nSend this to a colleague who follows policy.\n\n#politics #nvidia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
+ ],
+ "links": [
+  "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+  "https://www.businessinsider.com/house-intel-committee-dropped-from-jensen-huang-hearing-2026-11"
+ ],
+ "headlines": [
+  "House Republicans drop the Intelligence Committee from Jensen Huang briefing"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.152,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "House Foreign Affairs Committee",
+  "House Intelligence Committee"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "Huang will appear Tuesday before only the Foreign Affairs and China Select committees in a closed-door session.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Multiple lawmakers familiar with the matter told Axios that House Republicans made the change. House Intelligence wanted to take part, sources said, and Democrats are bitterly contesting the exclusion. Greg Meeks, the top Democrat on House Foreign Affairs, said Jim Himes, the top Democrat on Intelligence, wants to attend.",
+ "supported": "11078a445d66",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-11-30T17:47:39+00:00"
+  ],
+  [
+   "Axios",
+   "2026-11-30T18:55:21+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+  "https://www.businessinsider.com/house-intel-committee-dropped-from-jensen-huang-hearing-2026-11"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

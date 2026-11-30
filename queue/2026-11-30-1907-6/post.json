@@ -1,0 +1,83 @@
+{
+ "id": "2026-11-30-1907-6",
+ "batch": "2026-11-30-1907",
+ "n": 6,
+ "created": "2026-11-30T19:07:21+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Prosecutors ask a French court for 17 years for Emilie König\n\nKönig, 41, is accused of promoting Islamic State propaganda and recruiting women for Syria, and a verdict is expected Monday evening. She traveled to Syria in 2013, stayed nearly a decade and returned to France in 2022 after repatriation.\n\nReported by France 24; South China Morning Post.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #emiliekonig\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig"
+ ],
+ "links": [
+  "https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig",
+  "https://www.scmp.com/news/world/europe/article/3376343/france-prosecutors-seek-17-years-prison-islamic-state-propagandist"
+ ],
+ "headlines": [
+  "Prosecutors ask a French court for 17 years for Emilie König"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.062,
+ "figure": "17 years",
+ "company": "",
+ "ticker": null,
+ "person": "Emilie König",
+ "person_role": "French woman accused of Islamic State propaganda",
+ "image_query": "",
+ "orgs": [
+  "Islamic State"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "König, 41, is accused of promoting Islamic State propaganda and recruiting women for Syria, and a verdict is expected Monday evening.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "She traveled to Syria in 2013, stayed nearly a decade and returned to France in 2022 after repatriation.",
+ "supported": "dbbd3cdc5a53",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "France 24",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-11-30T16:57:13+00:00"
+  ],
+  [
+   "France 24",
+   "2026-11-30T18:22:19+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig",
+  "https://www.scmp.com/news/world/europe/article/3376343/france-prosecutors-seek-17-years-prison-islamic-state-propagandist"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 17 is not in the dek or report",
+  "no photo",
+  "report opens leaning on a sentence that is not there: 'She traveled to Syria in 2013, stayed nearly a decade and returned to France in 2022 after repatriation.'"
+ ]
+}

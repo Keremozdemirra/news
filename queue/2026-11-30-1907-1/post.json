@@ -1,0 +1,111 @@
+{
+ "id": "2026-11-30-1907-1",
+ "batch": "2026-11-30-1907",
+ "n": 1,
+ "created": "2026-11-30T19:07:07+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
+   "credit": "Photo: Nebojša Tejić/STA, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nebojša Tejić/STA",
+    "licence": "Public domain",
+    "file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_%2853658605930%29_%28cropped%29.jpg",
+    "title": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pedro Sánchez steps down as Socialist Party leader and lawmaker\n\nSpain's caretaker prime minister quit Monday, a day after he lost parliamentary elections. Sánchez left his posts as secretary-general of the Socialist Party and as a lawmaker, he said in a televised address. He called it a first step toward a new start for a party that has outlasted dictatorships, exile and harsher defeats. Alberto Núñez Feijóo's People's Party can reach a majority by working with the anti-immigration Vox.\n\nReported by BBC; Bloomberg; France 24.\n\nSend this to a colleague who follows policy.\n\n#politics #socialistparty\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-11-30/sanchez-resigns-as-socialist-leader-after-spanish-election-loss",
+  "https://www.bloomberg.com/news/videos/2026-11-30/spain-s-sanchez-resigns-as-socialist-party-leader-video",
+  "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss"
+ ],
+ "headlines": [
+  "Pedro Sánchez steps down as Socialist Party leader and lawmaker"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.504,
+ "figure": "",
+ "company": "Socialist Party",
+ "ticker": null,
+ "person": "Pedro Sánchez",
+ "person_role": "Spanish prime minister, Socialist Party leader",
+ "image_query": "",
+ "orgs": [
+  "Socialist Party",
+  "People's Party",
+  "Vox"
+ ],
+ "venue": "Congress of Deputies",
+ "logo_names": [],
+ "dek": "Spain's caretaker prime minister quit Monday, a day after he lost parliamentary elections.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sánchez left his posts as secretary-general of the Socialist Party and as a lawmaker, he said in a televised address. He called it a first step toward a new start for a party that has outlasted dictatorships, exile and harsher defeats. Alberto Núñez Feijóo's People's Party can reach a majority by working with the anti-immigration Vox.",
+ "supported": "998d129b27b0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg",
+  "France 24"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-11-30T10:57:38+00:00"
+  ],
+  [
+   "France 24",
+   "2026-11-30T14:53:54+00:00"
+  ],
+  [
+   "BBC",
+   "2026-11-30T15:46:43+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-11-30/sanchez-resigns-as-socialist-leader-after-spanish-election-loss",
+  "https://www.bloomberg.com/news/videos/2026-11-30/spain-s-sanchez-resigns-as-socialist-party-leader-video",
+  "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss"
+ ],
+ "credit": "Photo: Nebojša Tejić/STA, Public domain, via Wikimedia Commons",
+ "credit_file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nebojša Tejić/STA",
+  "licence": "Public domain",
+  "file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_%2853658605930%29_%28cropped%29.jpg",
+  "title": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T19:07:07+00:00",
+ "story": ""
+}

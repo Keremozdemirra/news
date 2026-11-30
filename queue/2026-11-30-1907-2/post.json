@@ -1,0 +1,89 @@
+{
+ "id": "2026-11-30-1907-2",
+ "batch": "2026-11-30-1907",
+ "n": 2,
+ "created": "2026-11-30T19:07:09+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "California investigates whether private equity raised youth sports costs\n\nThe state's new consumer agency opened the inquiry into a $40 billion US market for youth sports. The state says the agency is examining whether private equity money gouges families and pushes out poorer kids. Investors from KKR, Blackstone Group and others have put money into youth sports. Multiple studies show youth sports moved in less than a generation from low-cost local leagues to an industry that favors wealthy kids.\n\nReported by Bloomberg; The Wall Street Journal; The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar",
+  "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+  "https://www.wsj.com/pro/private-equity/california-probes-private-equitys-role-in-rising-cost-of-youth-sports-b0aede4e?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "California investigates whether private equity raised youth sports costs"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.393,
+ "figure": "$40bn",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "youth soccer field",
+ "orgs": [
+  "KKR",
+  "Blackstone Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The state's new consumer agency opened the inquiry into a $40 billion US market for youth sports.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The state says the agency is examining whether private equity money gouges families and pushes out poorer kids. Investors from KKR, Blackstone Group and others have put money into youth sports. Multiple studies show youth sports moved in less than a generation from low-cost local leagues to an industry that favors wealthy kids.",
+ "supported": "15c69a358410",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Wall Street Journal",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-11-30T16:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-11-30T16:00:01+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-11-30T18:22:36+00:00"
+  ]
+ ],
+ "consequence": "Families and youth sports providers can give the state input on how buyout-owned companies affect participation prices.",
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar",
+  "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+  "https://www.wsj.com/pro/private-equity/california-probes-private-equitys-role-in-rising-cost-of-youth-sports-b0aede4e?mod=rss_markets_main"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

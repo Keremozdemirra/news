@@ -1,0 +1,106 @@
+{
+ "id": "2026-11-30-1907-4",
+ "batch": "2026-11-30-1907",
+ "n": 4,
+ "created": "2026-11-30T19:07:15+00:00",
+ "layout": "place",
+ "photos": [
+  {
+   "file": "Google-headquarters.jpg",
+   "credit": "Photo: Steven Arnold, CC BY 3.0, via Wikimedia Commons",
+   "name": "Place",
+   "meta": {
+    "creator": "Steven Arnold",
+    "licence": "CC BY 3.0",
+    "file": "Google-headquarters.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
+    "title": "Google-headquarters",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "Sundar Pichai - 2023 (cropped).jpg",
+   "credit": "Photo: Photographer: Lukasz Kobus (European Commission), CC BY 4.0, via Wikimedia Commons",
+   "name": "Sundar Pichai",
+   "meta": {
+    "creator": "Photographer: Lukasz Kobus (European Commission)",
+    "licence": "CC BY 4.0",
+    "file": "Sundar Pichai - 2023 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_-_2023_%28cropped%29.jpg",
+    "title": "Sundar Pichai - 2023 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sundar Pichai says Google will fix account bans that should not happen\n\nThe CEO replied to a viral post from a user locked out of their Google account by an automated ban. Pichai has promised to stop suspensions that happen when they should not. A suspended Google account can lock users out of their email, digital wallet and stored documents.\n\nReported by Business Insider.\n\nSend this to a colleague who covers Google.\n\n#tech #google\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11"
+ ],
+ "links": [
+  "https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11"
+ ],
+ "headlines": [
+  "Sundar Pichai says Google will fix account bans that should not happen"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Tech",
+ "photo_file": "Sundar Pichai - 2023 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.385,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "Sundar Pichai",
+ "person_role": "Indian-American CEO of Google and Alphabet",
+ "image_query": "Googleplex",
+ "orgs": [
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The CEO replied to a viral post from a user locked out of their Google account by an automated ban.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pichai has promised to stop suspensions that happen when they should not. A suspended Google account can lock users out of their email, digital wallet and stored documents.",
+ "supported": "36212db803fc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-11-30T18:19:46+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11"
+ ],
+ "credit": "Photo: Photographer: Lukasz Kobus (European Commission), CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Sundar Pichai - 2023 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Photographer: Lukasz Kobus (European Commission)",
+  "licence": "CC BY 4.0",
+  "file": "Sundar Pichai - 2023 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_-_2023_%28cropped%29.jpg",
+  "title": "Sundar Pichai - 2023 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T19:07:15+00:00",
+ "story": ""
+}
