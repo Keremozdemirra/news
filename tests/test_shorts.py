@@ -229,7 +229,9 @@ class Render(Tmp):
         d = desk.MEDIA / "a"
         d.mkdir(parents=True)
         (d / "photo.jpg").write_bytes(b"x")
-        with mock.patch.object(CV, "photo_fits", return_value=False), mock.patch.object(CV, "build_sequence") as bs:
+        # The photo guard is under test, not ffmpeg: CI runners have no ffmpeg, so pretend it is there.
+        with mock.patch.object(CV, "photo_fits", return_value=False), mock.patch.object(CV, "build_sequence") as bs, \
+                mock.patch.object(SH.shutil, "which", return_value="/usr/bin/ffmpeg"):
             with self.assertRaisesRegex(ValueError, "no photo or footage"):
                 SH.build(post(), Path(self.tmp.name) / "s.mp4", fetch=False, narrate=False)
         bs.assert_not_called()
