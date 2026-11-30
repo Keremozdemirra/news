@@ -298,6 +298,17 @@ def main(argv=None):
                     print(f"{name} token: {_dates(client.token_expiry())}")
                 except Exception as e:  # noqa: BLE001
                     print(f"{name} token: expiry unknown ({str(e)[:160]})")
+        # the weekly insights read of the newest Facebook post, so a failing field or permission shows without a
+        # weekly run (reads only)
+        from . import desk, insights
+        fb = next((p for p, _ in sorted(desk.posts(), key=lambda x: ((x[0].get("platforms") or {}).get("facebook") or {}).get("at", ""),
+                                         reverse=True) if ((p.get("platforms") or {}).get("facebook") or {}).get("id")), None)
+        if fb and os.environ.get("FB_PAGE_TOKEN"):
+            try:
+                fbi = insights.Facebook()
+                print(f"facebook insights ({fb['id']}): {fbi.fetch(fb)}" + "".join(f"; {n}" for n in fbi.notes))
+            except Exception as e:  # noqa: BLE001
+                print(f"facebook insights ({fb['id']}): FAILED {str(e)[:240]}")
         return 0
     if args.cmd == "reel":
         from . import reel

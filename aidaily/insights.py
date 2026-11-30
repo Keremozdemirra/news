@@ -63,12 +63,26 @@ class Source:
             with self.opener(req, timeout=30, context=CTX) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            raise RuntimeError(f"{label or self.name}: HTTP {e.code}") from None
+            raise RuntimeError(f"{label or self.name}: HTTP {e.code}{_meta_error(e)}") from None
         except urllib.error.URLError as e:
             raise RuntimeError(f"{label or self.name}: {e.reason}") from None
 
     def get_json(self, url, params=None, label=""):
         return json.loads(self.get(url, params, label))
+
+
+def _meta_error(e):
+    """" · code 100 · <Meta's message>" from a Graph error body, so a 400 says which field or permission it was;
+    scrubbed of secrets like every printed line. Empty when the body is not Meta's error shape."""
+    try:
+        err = json.loads(e.read() or b"{}").get("error") or {}
+    except (ValueError, OSError, AttributeError):
+        return ""
+    if not isinstance(err, dict) or not err:
+        return ""
+    from . import redact
+    code = f" · code {err.get('code')}" + (f"/{err['error_subcode']}" if err.get("error_subcode") else "")
+    return redact.scrub(f"{code} · {str(err.get('message', ''))[:160]}")
 
 
 def _metric_rows(rows):
@@ -143,6 +157,11 @@ class Threads(Source):
         return _metric_rows(got.get("data")).get("followers_count")
 
 
+# post_impressions_unique is gone ("must be a valid insights metric", v27.0, 2026-11-30); Meta's views metric took
+# its place. Without read_insights on the token Meta answers it with an empty list, not an error.
+REACH_METRICS = "post_total_media_view_unique"
+
+
 class Facebook(Source):
     name = "facebook"
 
@@ -153,6 +172,11 @@ class Facebook(Source):
             raise LookupError("FB_PAGE_TOKEN, FB_PAGE_ID")
         self.base = f"{os.environ.get('FB_API_HOST', 'https://graph.facebook.com')}/{os.environ.get('FB_API_VERSION', 'v27.0')}"
         self._resolved = False
+        self.notes = []  # why a number is missing, once per kind: printed with the weekly table
+
+    def _note(self, text):
+        if text not in self.notes:
+            self.notes.append(text)
 
     def _resolve(self):
         """The Page id and Page token as the publishing client reads them from the stored token: FB_PAGE_ID may be a
@@ -169,18 +193,32 @@ class Facebook(Source):
         slot = (post.get("platforms") or {}).get("facebook") or {}
         if not slot.get("id"):
             return None
-        got = self.get_json(f"{self.base}/{slot['id']}", {"fields": "shares,comments.limit(0).summary(true),reactions.limit(0).summary(true)",
-                                                          "access_token": self.token})
-        out = {"shares": (got.get("shares") or {}).get("count", 0),
-               "comments": ((got.get("comments") or {}).get("summary") or {}).get("total_count", 0),
-               "reactions": ((got.get("reactions") or {}).get("summary") or {}).get("total_count", 0)}
-        try:  # Meta has been retiring Page post metrics; impressions are a bonus, never a requirement
-            rows = self.get_json(f"{self.base}/{slot['id']}/insights", {"metric": "post_impressions_unique", "access_token": self.token})
-            reach = _metric_rows(rows.get("data")).get("post_impressions_unique")
+        # each read alone: comment and reaction counts need pages_read_user_content, which the Page token does not
+        # hold (HTTP 400, code 10, 2026-11-30), and that one refusal used to lose the shares and the reach with it
+        out = {}
+        try:
+            out["shares"] = (self.get_json(f"{self.base}/{slot['id']}", {"fields": "shares", "access_token": self.token})
+                             .get("shares") or {}).get("count", 0)
+        except RuntimeError as e:
+            self._note(str(e))
+        for edge in ("comments", "reactions"):
+            try:
+                got = self.get_json(f"{self.base}/{slot['id']}/{edge}", {"summary": "total_count", "limit": 0, "access_token": self.token})
+                out[edge] = (got.get("summary") or {}).get("total_count", 0)
+            except RuntimeError as e:
+                self._note(f"{edge}: " + ("needs pages_read_user_content on the token" if "code 10 " in str(e) else str(e)))
+        try:
+            rows = self.get_json(f"{self.base}/{slot['id']}/insights", {"metric": REACH_METRICS, "access_token": self.token})
+            reach = _metric_rows(rows.get("data")).get(REACH_METRICS)
             if reach is not None:
                 out["reach"] = reach
-        except RuntimeError:
-            pass
+            elif not rows.get("data"):
+                self._note("reach: Meta returned no insights (the token needs read_insights)")
+        except RuntimeError as e:
+            if "nonexisting field (insights)" not in str(e):  # a video node has no insights edge
+                self._note(f"reach: {e}")
+        if not out:
+            raise RuntimeError(self.notes[0] if self.notes else "facebook: nothing readable")
         return out
 
     def followers(self):
@@ -642,7 +680,8 @@ def run(factories=None):
               "account": {"followers_count": followers.get("Instagram")} if followers.get("Instagram") else {},
               "followers": followers, "missing": missing, "errors": errors,
               "notes": (["telegram: views cover a shorter window than 30 days (page cap reached)"]
-                        if getattr(sources.get("telegram"), "short", False) else []),
+                        if getattr(sources.get("telegram"), "short", False) else [])
+                       + [f"{name}: {n}" for name, src in sources.items() for n in getattr(src, "notes", [])],
               "signals": signals(table), "all": table, "by_platform": {k: v for k, v in per_platform.items() if v},
               "weights": {"before": old_weights, "after": weights},
               "learned": {"before": {k: old.get(k) for k in ("digest_hour", "quiet_hours", "ramp_hold")}, "after": new},
@@ -654,6 +693,8 @@ def run(factories=None):
         print("  " + line)
     for k, v in errors.items():
         print(f"  {k}: {v['count']} error(s), first: {v['first']}")
+    for n in report["notes"]:
+        print(f"  note: {n}")
     return report
 
 

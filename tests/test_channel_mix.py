@@ -237,3 +237,33 @@ class FacebookMetricsId(unittest.TestCase):
         with mock.patch.dict(os.environ, {"FB_PAGE_TOKEN": "x", "FB_PAGE_ID": "BURAYA_ID"}):
             self.assertEqual(insights.Facebook(opener=fake).followers(), 42)
         self.assertFalse([r for r in fake.seen if "BURAYA_ID" in r.full_url])
+
+
+class FacebookPostMetrics(unittest.TestCase):
+    """The answers Meta gave on 2026-11-30 to a Page token without pages_read_user_content or read_insights."""
+    def fb(self, routes):
+        from aidaily import insights
+        from test_platforms import Fake
+        fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "Boardread", "access_token": "pt"}]}, **routes})
+        with mock.patch.dict(os.environ, {"FB_PAGE_TOKEN": "x", "FB_PAGE_ID": "777"}):
+            src = insights.Facebook(opener=fake)
+            return src, src.fetch({"platforms": {"facebook": {"id": "777_1"}}})
+
+    def test_a_refused_comment_count_keeps_the_shares_and_the_reach(self):
+        from test_platforms import http_error
+        import json as _json
+
+        def refused(req):
+            raise http_error(400, _json.dumps({"error": {"code": 10, "message": "(#10) This endpoint requires the 'pages_read_user_content' permission"}}))
+        src, got = self.fb({"777_1/comments": refused, "777_1/reactions": refused,
+                            "777_1/insights": {"data": [{"name": "post_total_media_view_unique", "values": [{"value": 57}]}]},
+                            "/777_1?": {"shares": {"count": 3}}})
+        self.assertEqual(got, {"shares": 3, "reach": 57})
+        self.assertEqual(src.notes, ["comments: needs pages_read_user_content on the token",
+                                     "reactions: needs pages_read_user_content on the token"])
+
+    def test_empty_insights_say_which_permission_is_missing(self):
+        src, got = self.fb({"777_1/comments": {"summary": {"total_count": 2}}, "777_1/reactions": {"summary": {"total_count": 5}},
+                            "777_1/insights": {"data": []}, "/777_1?": {}})
+        self.assertEqual(got, {"shares": 0, "comments": 2, "reactions": 5})
+        self.assertIn("reach: Meta returned no insights (the token needs read_insights)", src.notes)
