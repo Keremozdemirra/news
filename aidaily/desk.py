@@ -1923,7 +1923,10 @@ def scheduled_stories():
             got = build(day, slot, _story_label(slot, t))
             # a slot that built nothing Instagram can show (too little data, or its frame held by the gate) still
             # carries a story: what is new today. Saturday 2026-11-28 went ten hours without one.
-            if CONFIG.get("story_fallback") and slot not in FB_ONLY_SLOTS \
+            # Most shared and Most saved have Top of the week as their own fallback, and two lists of "so far today" are
+            # enough in one day: Sunday 2026-11-29 carried three look-alike lists
+            if CONFIG.get("story_fallback") and slot not in FB_ONLY_SLOTS + ("shared", "saved") \
+                    and sum(1 for q in QUEUE.glob(f"{day}-*-sofar")) < 2 \
                     and not any(_load(Path(g), {}).get("status") == "queued" for g in got):
                 got += _s_sofar(day, slot, _story_label(slot, t))
             # said in the run log: a slot that builds nothing used to leave no trace, and a day without stories

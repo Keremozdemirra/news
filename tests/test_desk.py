@@ -1673,6 +1673,11 @@ class Formats(Tmp):
                 held = self.run_at(_at(5, 13, 40), "person")  # the frame and its fallback both fail: nothing queued
             self.assertNotIn("person", [k for k, v in held.items()])
         self.assertEqual(self.run_at(_at(5, 13, 50), "board"), {})  # switched off: the format alone
+        with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
+            for i in range(6):
+                self.pub(f"x{i}", f"More Saturday news {i}", w, 1, score=9)
+            self.write_post("2026-11-28-whois-sofar", kind="story", status="published", story="story.jpg", urls=[])
+            self.assertEqual(self.run_at(_at(5, 11, 30), "bigger"), {})  # two So far today already: no third
 
     def test_top_of_the_week_only_when_instagram_gave_no_counts(self):
         w = _at(6, 15, 50)  # Sunday, after Most saved's hour

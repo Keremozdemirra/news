@@ -134,11 +134,43 @@ class DetailFits(unittest.TestCase):
                     self.assertEqual("Follow @boardread" in html, end)
 
 
+@unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
+class ListStory(unittest.TestCase):
+    def test_short_and_long_headlines_both_fill_the_frame_inside_its_bands(self):
+        """2026-11-29: three long headlines pushed "Last 12 hours" into Instagram's top band and the gate held it; short
+        ones left a third of the frame empty. The rows now grow or shrink in the browser to fill the frame."""
+        cases = {"short": ["Fed holds rates", "ECB picks president", "Nvidia halts chips"],
+                 "long": ["World Liberty's WLFI token falls about 50% overnight",
+                          "Netanyahu offers Eisenkot the first turn in a rotating Israeli premiership",
+                          "Washington Post says Iran used SpaceX's Starlink against US forces"]}
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, heads in cases.items():
+                for k in (3, 5):
+                    html = T.story_list("Last 12<br>hours.", (heads * 2)[:k], "29 Nov", kicker="Last 12 hours")
+                    png = Path(tmp) / f"{name}{k}.png"
+                    render.shoot(html, png, 1080, 1920)
+                    with self.subTest(case=name, rows=k):
+                        self.assertEqual(gate.check(html, "story", png), [])
+
+
 class Queue(unittest.TestCase):
     def test_a_failed_gate_holds_the_post(self):
         from aidaily import desk
         post = {"id": "a", "headlines": ["Lab ships a model"], "topic": "Tech", "gate": ["text off the canvas: 'x'"]}
         self.assertIn("visual gate: text off the canvas: 'x'", desk.audit(post))
+
+    def test_a_split_cover_needs_a_real_photo_on_each_side(self):
+        """2026-11-30: Amazon's campus photo beside Microsoft's logo on a panel of white; Kerem: "logolar neden böyle"."""
+        from aidaily import feedlayouts as FL
+        photo = {"uri": "file:///a.jpg", "credit": "Photo: A, CC0", "file": "A.jpg"}
+        story = {"headline": "Amazon and Microsoft talk", "_assets": {"photo": "", "logo_names": [], "kind": ""},
+                 "_extras": {"portrait": None, "scene": None, "pair": [("Amazon", photo), ("Microsoft", {"logo": "file:///m.svg"})]}}
+        self.assertNotIn("split", FL.fits(story, fetch=False))
+        with mock.patch.object(gate, "measure", return_value={"text": [], "chips": [], "credits": [], "clipped": []}):
+            self.assertIn("split cover without a real photo on each side", gate.check("<p/>", "feed", None, story, "split", ""))
+            story["_extras"]["pair"][1] = ("Microsoft", dict(photo, file="M.jpg"))
+            self.assertNotIn("split cover without a real photo on each side", gate.check("<p/>", "feed", None, story, "split", ""))
+            self.assertIn("split", FL.fits(story, fetch=False))
 
     def test_a_sentence_with_a_missing_word_holds_the_post(self):
         """Live on 2026-11-28 (2026-11-27-0736-1): "Analysts describe the scale of the walkovers as ." on a detail slide."""

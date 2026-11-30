@@ -191,6 +191,9 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None)
         a = story.get("_assets") or {}
         if a.get("photo") and layout in ("photo", "split", "place") and FL.photo_fit(story) != "high":
             problems.append("photo shown that is not of the story")
+        pair = (story.get("_extras") or {}).get("pair") or []
+        if layout == "split" and (len(pair) != 2 or any(s.get("logo") or not s.get("file") for _, s in pair)):
+            problems.append("split cover without a real photo on each side")
         head_ = (story.get("headline") or story.get("title") or "").lower()
         for n in a.get("logo_names") or []:
             if not T.in_headline(n, head_):

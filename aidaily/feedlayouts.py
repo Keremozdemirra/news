@@ -169,11 +169,8 @@ def extras(story, fetch=True):
         if len(names) == 2 and len(who) < 2 and not re.search(r",[^,]+\band\b", head_):
             names.sort(key=lambda n: _fold(head_).find(_fold(n).split()[0]))  # left to right as the headline reads
             pair = []
-            logos = dict(zip(a.get("logo_names") or [], a.get("logos") or []))
             for n in names[:2]:
                 shot = own if a.get("kind") == "company" and n == story.get("company") else _shot((n, False), story, fetch)
-                # few companies have a licensed photo of their premises: the logo the card already carries stands in
-                shot = shot or ({"logo": logos[n]} if logos.get(n) else None)
                 if shot:
                     pair.append((n, shot))
             out["pair"] = pair if len(pair) == 2 else []
@@ -218,15 +215,6 @@ def _figure(story):
     # a money amount or a share; a bare count or a year ("2029", "92") says nothing at 300 px
     ok = copy.figure_ok(fig, text) and re.search(r"[$€£%]|bn\b|[BMK]$|trillion|billion|million", fig)
     return fig if ok and len(fig) <= 9 else ""
-
-
-DEAL = re.compile(r"\b(takeover|merger|merge|acqui\w+|buy\w*|bid|deal|joins?|leav\w+|sues?|pulls?|partner\w*|"
-                  r"talks|rival\w*|vs\.?|versus)\b", re.I)
-
-
-def is_deal(story):
-    """Two logos alone carry a card only when the headline sets the two companies against or beside each other."""
-    return DEAL.search(story.get("headline") or story.get("title") or "") is not None
 
 
 def _face(uri):
@@ -280,7 +268,9 @@ def fits(story, fetch=True):
     a = T.assets(story, fetch=fetch)
     x = extras(story, fetch)
     out = []
-    if x["pair"] and any(not s.get("logo") for _, s in x["pair"]) or len(x["pair"]) == 2 and is_deal(story):
+    # two real photos, one for each side: a logo is no photo, and a logo set panel-sized left half the cover empty
+    # white (Amazon and Microsoft, 2026-11-30; Kerem: "logolar neden böyle")
+    if len(x["pair"]) == 2 and all(s.get("file") and not s.get("logo") for _, s in x["pair"]):
         out.append("split")
     if x["portrait"] and x["scene"] and x["portrait"]["file"] != x["scene"]["file"]:
         out.append("place")
@@ -382,7 +372,7 @@ def _img(uri, w, h, about=None, extra=""):
 FIT = """<script>document.fonts.ready.then(()=>{document.querySelectorAll('[data-fill]').forEach(h=>{
 const col=h.closest('[data-col]');if(!col)return;const most=+(h.dataset.lines||99);
 const lines=()=>Math.round(h.getBoundingClientRect().height/parseFloat(getComputedStyle(h).lineHeight));
-const fits=()=>col.scrollHeight<=col.clientHeight+1&&h.scrollWidth<=h.clientWidth+1&&lines()<=most;
+const fits=()=>col.scrollHeight<=col.clientHeight+1&&h.scrollWidth<=h.clientWidth+1&&(!h.dataset.lines||lines()<=most);
 let lo=40,hi=+h.dataset.max;while(hi-lo>1){const m=(lo+hi)>>1;h.style.fontSize=m+'px';fits()?lo=m:hi=m}
 h.style.fontSize=Math.floor(lo*0.985)+'px'});document.body.setAttribute('data-fitted','1')})</script>"""
 
@@ -420,22 +410,16 @@ def split_card(story, brand=T.BRAND):
 
     def half(name, shot, left):
         about = None if is_person else {"person": ""}
-        art = (f'<div style="width:537px;height:{ph}px;background:{T.WHITE};display:flex;align-items:center;justify-content:center">'
-               f'<img src="{shot["logo"]}" style="max-width:340px;max-height:200px;object-fit:contain"></div>'
-               if shot.get("logo") else _img(shot["uri"], 537, ph, about))
+        art = _img(shot["uri"], 537, ph, about)
         return (f'<div style="position:absolute;left:{left}px;top:0;width:537px;height:{ph}px;overflow:hidden">'
                 f'{art}'
                 f'<div data-text style="position:absolute;left:{FEED_SAFE if left == 0 else 30}px;bottom:28px;padding:10px 18px 9px;'
                 f'background:{T.BLACK};color:{T.WHITE};font-size:26px;font-weight:700">{T.e(name)}</div></div>')
     body = (half(n1, s1, 0) + half(n2, s2, 543)
             + f'<div style="position:absolute;left:537px;top:0;width:6px;height:{ph}px;background:{T.WHITE}"></div>'
-            # a logo panel is white on white paper: a hairline marks where the panels end
-            + (f'<div style="position:absolute;left:0;top:{ph}px;width:{W}px;height:1px;background:{T.LINE}"></div>'
-               f'<div style="position:absolute;left:540px;top:0;width:1px;height:{ph}px;background:{T.LINE}"></div>'
-               if s1.get("logo") or s2.get("logo") else "")
             + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{ph + 44}px;bottom:{FEED_SAFE}px;'
             f'display:flex;flex-direction:column">{_meta(story, False)}<div style="height:26px"></div>'
-            f'{_headline_fill(title, H - ph - 44 - 30 - 26 - FEED_SAFE - 130, T.BLACK, top=104)}<div style="flex:1;min-height:40px"></div>{_foot(brand, False, [(n, x) for n, x in ((n1, s1), (n2, s2)) if not x.get("logo")])}</div>')
+            f'{_headline_fill(title, H - ph - 44 - 30 - 26 - FEED_SAFE - 130, T.BLACK, top=104)}<div style="flex:1;min-height:40px"></div>{_foot(brand, False, [(n1, s1), (n2, s2)])}</div>')
     return _page(body, T.WHITE, T.BLACK)
 
 
@@ -569,7 +553,7 @@ def credits(story, name):
     a = T.assets(story)
     x = story.get("_extras") or {}
     if name == "split":
-        return [{"file": s["file"], "credit": s["credit"], "name": n} for n, s in x["pair"] if not s.get("logo")]
+        return [{"file": s["file"], "credit": s["credit"], "name": n} for n, s in x["pair"]]
     if name == "place":
         return [{"file": x["scene"]["file"], "credit": x["scene"]["credit"], "name": "Place"},
                 {"file": x["portrait"]["file"], "credit": x["portrait"]["credit"], "name": people_named(story)[0][0]}]

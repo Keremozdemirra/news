@@ -514,12 +514,13 @@ IG_COUNTER = 120
 
 
 def _detail_logo(story):
-    """The story's own logo on the detail slide: the shared chip, on the left before the section line, with a hairline
-    so a white chip shows on white paper. Nothing when the logo is not certainly the company's."""
+    """The story's own logo on the detail slide: the shared chip, on the left before the section line, sized so the
+    logo stands about as tall as the meta line's capitals. Nothing when the logo is not certainly the company's."""
     uri = _own_logo(story)[0]
     if not uri:
         return ""
-    return logo_chip(uri, 68).replace("background:#fff;", f"background:#fff;outline:1px solid {LINE};", 1)
+    # no border: a white chip on white paper is the logo alone, at the meta line's scale (Kerem, 2026-11-30)
+    return logo_chip(uri, 52)
 
 
 def _slide(story, kicker, inner, brand=BRAND, end=False):
@@ -646,7 +647,7 @@ def _foot_row(cta):
             f'<span style="font-size:34px;font-weight:700;color:{DIM}">{e(cta)}</span></div>')
 
 
-def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align="flex-end"):
+def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align="flex-end", fit=False):
     """The 9:16 canvas. A photo runs edge to edge from the top of the frame, `depth` px deep, and fades into the ink
     ground, so the type below never sits on a face; it is cropped on its focal point. body is the bottom-anchored
     column; it grows upward from the foot row."""
@@ -659,8 +660,13 @@ def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align
     return head() + f"""
 <div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:'Libre Franklin',sans-serif;overflow:hidden">
 {bg}{_kicker(kicker, label, bool(photo))}
-<div style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP + 90}px;bottom:{SAFE_BOTTOM}px;display:flex;flex-direction:column;justify-content:{align}">
-{body}{"<div style='flex:1'></div>" if align == "center" else ""}{_foot_row(cta)}</div></div></body></html>"""
+<div {"data-col " if fit else ""}style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP + 90}px;bottom:{SAFE_BOTTOM}px;display:flex;flex-direction:column;justify-content:{"flex-start" if fit else align}">
+{body}{"<div style='flex:1'></div>" if align == "center" else ""}{_foot_row(cta)}</div></div>{_fit_script() if fit else ""}</body></html>"""
+
+
+def _fit_script():
+    from . import feedlayouts as FL
+    return FL.FIT
 
 
 def _h(text_html, size, color=INK, top=0, weight=800, lh=0.98, track=-0.035):
@@ -698,9 +704,18 @@ def story_frame(card_uri, kicker="New post"):
     return _frame(body, kicker, "", "Comment SOURCE for the links")
 
 
-def _rows(items, size, gap, num_size=None):
-    """Numbered rows: big numeral, headline beside it. No rules: the numerals and the space carry the rhythm."""
+def _rows(items, size, gap, num_size=None, fit=False):
+    """Numbered rows: big numeral, headline beside it. No rules: the numerals and the space carry the rhythm.
+    fit: sized in em inside one block the browser grows until the frame is full (feedlayouts.FIT), so a list of
+    short headlines and a list of long ones both fill the frame without running into Instagram's top band."""
     num_size = num_size or size
+    if fit:
+        k = lambda px: f"{px / size:.3f}em"  # noqa: E731
+        rows = "".join(f'<div style="display:grid;grid-template-columns:{k(int(num_size * 1.25))} 1fr;gap:{k(12)};margin-top:{k(gap) if i > 1 else 0};align-items:baseline">'
+                       f'<span style="font-size:{k(num_size)};font-weight:800;color:{MUTE};letter-spacing:-0.03em">{i}</span>'
+                       f'<span style="font-size:1em;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{e(h)}</span></div>'
+                       for i, h in items)
+        return f'<div data-fill data-max="{int(size * 1.6)}" style="font-size:{size}px">{rows}</div>'
     return "".join(f'<div style="display:grid;grid-template-columns:{int(num_size * 1.25)}px 1fr;gap:12px;margin-top:{gap if i > 1 else 0}px;align-items:baseline">'
                    f'<span style="font-size:{num_size}px;font-weight:800;color:{MUTE};letter-spacing:-0.03em">{i}</span>'
                    f'<span style="font-size:{size}px;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{e(h)}</span></div>'
@@ -724,8 +739,8 @@ def story_list(title, headlines, label, foot=CTA_ARTICLES, lead_photo="", lead_c
         return _frame(body, kicker, label, foot, lead_photo, depth=900)
     size, gap = ((70, 56) if n <= 3 else (58, 44) if n == 4 else (48, 34))
     body = (f'{_story_head(title, 150 if n <= 3 else 130 if n == 4 else 112)}'
-            f'<div style="flex:1;min-height:60px"></div>{_rows(list(enumerate(headlines, 1)), size, gap, 72)}')
-    return _frame(body, kicker, label, foot)
+            f'<div style="flex:1;min-height:60px"></div>{_rows(list(enumerate(headlines, 1)), size, gap, 72, fit=True)}')
+    return _frame(body, kicker, label, foot, fit=True)
 
 
 def story_number(figure, headline, label, unit="", qualifier="", photo="", credit=""):
