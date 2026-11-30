@@ -409,7 +409,7 @@ class Hooks(unittest.TestCase):
         self.assertTrue(res["status"]["containsSyntheticMedia"])
 
     def test_the_context_slide_of_a_card_with_no_chips_shows_the_two_readings(self):
-        card = dict(self.CARD, adj="SA", missing=[], direction="high", fetched="2026-11-30", updated="2026-11-06", publisher="A Bureau", name="Unemployment")
+        card = dict(self.CARD, adj="SA", missing=[], direction="high", fetched="2026-11-30", updated="2026-11-06", publisher="A Bureau", name="Unemployment", value_text="4.5%", source="fred", note="")
         html_ = L.slide_context(card)
         self.assertIn("The two readings", html_)
         self.assertIn("March 2008", html_)
