@@ -342,7 +342,7 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
 .timeline time{font:600 14px/1.5 var(--f);color:var(--soft);padding-top:3px}
 .timeline .dek{display:block;font-size:16.5px;margin:4px 0}
 .timeline .meta{display:block}
-@media (min-width:721px){.timeline>li>span{grid-column:2}}
+@media (min-width:721px){.timeline>li{row-gap:6px}.timeline>li>span{grid-column:2}}
 .timeline a:hover .h-m{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:720px){.timeline>li{grid-template-columns:minmax(0,1fr);gap:4px}.past{columns:1}}
 
