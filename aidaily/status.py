@@ -402,6 +402,11 @@ def weekly(gh=github, runs=None, meta_expiry=None):
         lines += ["", "Token dates: " + ", ".join(f"{k} {v}" for k, v in tokens.items()) + "."]
     lines += ["", f"Status page: {desk.CONFIG['site_url'].rstrip('/')}/status/"]
     body = week_file(t, cut, per, ig, web, found, meta_expiry, gh) + "\n\n## Details\n\n" + "\n".join(lines)
+    try:
+        from . import benchmark  # E120, E084: the peer and feed sections the benchmark jobs recorded
+        body += ("\n\n" + benchmark.report_sections()).rstrip()
+    except Exception as e:  # noqa: BLE001  the Monday file is useful without them
+        print(f"weekly: benchmark sections skipped ({e!r})")
     path = desk.HERE / "reports" / f"week-{t:%Y-%m-%d}.md"  # read at call time: the tests move desk.HERE
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(body + "\n")

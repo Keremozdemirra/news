@@ -1,0 +1,282 @@
+{
+ "latest": {
+  "date": "2026-11-30",
+  "bluesky": [
+   {
+    "handle": "boardread.news",
+    "followers": 2,
+    "total_posts": 79,
+    "posts": 79,
+    "per_day": 21.01,
+    "median_likes": 0,
+    "median_reposts": 0,
+    "median_replies": 0
+   },
+   {
+    "handle": "carlquintanilla.bsky.social",
+    "followers": 291260,
+    "total_posts": 23383,
+    "posts": 100,
+    "per_day": 18.22,
+    "median_likes": 414.0,
+    "median_reposts": 113.0,
+    "median_replies": 24.5
+   },
+   {
+    "handle": "josephpolitano.bsky.social",
+    "followers": 121275,
+    "total_posts": 10714,
+    "posts": 100,
+    "per_day": 1.22,
+    "median_likes": 271.0,
+    "median_reposts": 29.0,
+    "median_replies": 8.0
+   },
+   {
+    "handle": "roryjohnston.bsky.social",
+    "followers": 43215,
+    "total_posts": 2874,
+    "posts": 100,
+    "per_day": 1.05,
+    "median_likes": 51.0,
+    "median_reposts": 9.0,
+    "median_replies": 2.0
+   },
+   {
+    "handle": "decisiondeskhq.bsky.social",
+    "followers": 22715,
+    "total_posts": 3527,
+    "posts": 100,
+    "per_day": 4.56,
+    "median_likes": 105.0,
+    "median_reposts": 18.0,
+    "median_replies": 4.0
+   },
+   {
+    "handle": "tker.co",
+    "followers": 56836,
+    "total_posts": 1454,
+    "posts": 100,
+    "per_day": 0.93,
+    "median_likes": 7.0,
+    "median_reposts": 4.0,
+    "median_replies": 0.0
+   },
+   {
+    "handle": "calculatedrisk.bsky.social",
+    "followers": 62266,
+    "total_posts": 3360,
+    "posts": 100,
+    "per_day": 2.67,
+    "median_likes": 11.0,
+    "median_reposts": 1.0,
+    "median_replies": 1.0
+   },
+   {
+    "handle": "mikezaccardi.bsky.social",
+    "followers": 40903,
+    "total_posts": 21844,
+    "posts": 100,
+    "per_day": 35.41,
+    "median_likes": 7.0,
+    "median_reposts": 0.0,
+    "median_replies": 1.0
+   },
+   {
+    "handle": "yardeniresearch.bsky.social",
+    "followers": 48229,
+    "total_posts": 651,
+    "posts": 100,
+    "per_day": 1.45,
+    "median_likes": 3.0,
+    "median_reposts": 0.0,
+    "median_replies": 0.0
+   },
+   {
+    "handle": "reuters.com",
+    "followers": 358863,
+    "total_posts": 115411,
+    "posts": 100,
+    "per_day": 257.18,
+    "median_likes": 6.0,
+    "median_reposts": 2.0,
+    "median_replies": 0.0
+   },
+   {
+    "handle": "platypuseconomics.bsky.social",
+    "followers": 860,
+    "total_posts": 326,
+    "posts": 100,
+    "per_day": 1.06,
+    "median_likes": 5.0,
+    "median_reposts": 1.0,
+    "median_replies": 0.0
+   }
+  ],
+  "threads": {
+   "boardread": 2,
+   "reuters": 2200000,
+   "financialtimes": 1000000,
+   "wsj": 1400000,
+   "bloombergbusiness": 1300000,
+   "cnbc": 767600,
+   "yahoofinance": 420200,
+   "axios": 271900,
+   "semafor": 26300,
+   "theinformation": 32400,
+   "morningbrew": 440000,
+   "thedailyupside": 9100,
+   "benzinga": 58000
+  },
+  "telegram": {
+   "boardread": 3,
+   "OnlyFinance_Pro": 86681,
+   "finance1": 111040,
+   "business1": 25738,
+   "Fin_Watch": 31012,
+   "thefinancejournal": 4832,
+   "growwdigest": 48922
+  }
+ },
+ "snapshots": [
+  {
+   "date": "2026-11-30",
+   "bluesky": [
+    {
+     "handle": "boardread.news",
+     "followers": 2,
+     "total_posts": 79,
+     "posts": 79,
+     "per_day": 21.01,
+     "median_likes": 0,
+     "median_reposts": 0,
+     "median_replies": 0
+    },
+    {
+     "handle": "carlquintanilla.bsky.social",
+     "followers": 291260,
+     "total_posts": 23383,
+     "posts": 100,
+     "per_day": 18.22,
+     "median_likes": 414.0,
+     "median_reposts": 113.0,
+     "median_replies": 24.5
+    },
+    {
+     "handle": "josephpolitano.bsky.social",
+     "followers": 121275,
+     "total_posts": 10714,
+     "posts": 100,
+     "per_day": 1.22,
+     "median_likes": 271.0,
+     "median_reposts": 29.0,
+     "median_replies": 8.0
+    },
+    {
+     "handle": "roryjohnston.bsky.social",
+     "followers": 43215,
+     "total_posts": 2874,
+     "posts": 100,
+     "per_day": 1.05,
+     "median_likes": 51.0,
+     "median_reposts": 9.0,
+     "median_replies": 2.0
+    },
+    {
+     "handle": "decisiondeskhq.bsky.social",
+     "followers": 22715,
+     "total_posts": 3527,
+     "posts": 100,
+     "per_day": 4.56,
+     "median_likes": 105.0,
+     "median_reposts": 18.0,
+     "median_replies": 4.0
+    },
+    {
+     "handle": "tker.co",
+     "followers": 56836,
+     "total_posts": 1454,
+     "posts": 100,
+     "per_day": 0.93,
+     "median_likes": 7.0,
+     "median_reposts": 4.0,
+     "median_replies": 0.0
+    },
+    {
+     "handle": "calculatedrisk.bsky.social",
+     "followers": 62266,
+     "total_posts": 3360,
+     "posts": 100,
+     "per_day": 2.67,
+     "median_likes": 11.0,
+     "median_reposts": 1.0,
+     "median_replies": 1.0
+    },
+    {
+     "handle": "mikezaccardi.bsky.social",
+     "followers": 40903,
+     "total_posts": 21844,
+     "posts": 100,
+     "per_day": 35.41,
+     "median_likes": 7.0,
+     "median_reposts": 0.0,
+     "median_replies": 1.0
+    },
+    {
+     "handle": "yardeniresearch.bsky.social",
+     "followers": 48229,
+     "total_posts": 651,
+     "posts": 100,
+     "per_day": 1.45,
+     "median_likes": 3.0,
+     "median_reposts": 0.0,
+     "median_replies": 0.0
+    },
+    {
+     "handle": "reuters.com",
+     "followers": 358863,
+     "total_posts": 115411,
+     "posts": 100,
+     "per_day": 257.18,
+     "median_likes": 6.0,
+     "median_reposts": 2.0,
+     "median_replies": 0.0
+    },
+    {
+     "handle": "platypuseconomics.bsky.social",
+     "followers": 860,
+     "total_posts": 326,
+     "posts": 100,
+     "per_day": 1.06,
+     "median_likes": 5.0,
+     "median_reposts": 1.0,
+     "median_replies": 0.0
+    }
+   ],
+   "threads": {
+    "boardread": 2,
+    "reuters": 2200000,
+    "financialtimes": 1000000,
+    "wsj": 1400000,
+    "bloombergbusiness": 1300000,
+    "cnbc": 767600,
+    "yahoofinance": 420200,
+    "axios": 271900,
+    "semafor": 26300,
+    "theinformation": 32400,
+    "morningbrew": 440000,
+    "thedailyupside": 9100,
+    "benzinga": 58000
+   },
+   "telegram": {
+    "boardread": 3,
+    "OnlyFinance_Pro": 86681,
+    "finance1": 111040,
+    "business1": 25738,
+    "Fin_Watch": 31012,
+    "thefinancejournal": 4832,
+    "growwdigest": 48922
+   }
+  }
+ ]
+}

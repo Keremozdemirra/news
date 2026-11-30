@@ -1,0 +1,26 @@
+name: benchmark
+# Monday after the weekly file: peer follower counts and Bluesky post medians from public pages, into state/benchmark.json and the Monday file. Read-only, no secrets.
+on:
+  schedule:
+    - cron: "30 7 * * 1"
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: desk
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    permissions:
+      contents: write
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Benchmark
+        run: python3 -m aidaily benchmark
+      - name: Commit
+        if: always()
+        run: scripts/commit.sh "desk: benchmark $(date -u +%G-W%V)"

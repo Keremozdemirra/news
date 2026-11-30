@@ -1,0 +1,26 @@
+name: feeds
+# Daily, read-only: does a Boardread post appear in about 10 Bluesky business feeds (E084). One line a day in state/feeds.json; no secrets.
+on:
+  schedule:
+    - cron: "40 8 * * *"
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: desk
+  cancel-in-progress: false
+jobs:
+  feeds:
+    permissions:
+      contents: write
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Feeds
+        run: python3 -m aidaily feeds
+      - name: Commit
+        if: always()
+        run: scripts/commit.sh "desk: feeds $(date -u +%F)"

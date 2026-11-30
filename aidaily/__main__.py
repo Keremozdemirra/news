@@ -201,6 +201,8 @@ def main(argv=None):
     bg = sub.add_parser("bsky-feed-record", help="print, or with --send write, the Bluesky feed generator record")
     bg.add_argument("host", help="the Worker's hostname, e.g. feed.boardread.news")
     bg.add_argument("--send", action="store_true")
+    sub.add_parser("benchmark", help="weekly peer numbers from public pages into state/benchmark.json and the Monday file (E120)")
+    sub.add_parser("feeds", help="daily read of about 10 Bluesky business feeds: does a Boardread post appear (E084)")
     sub.add_parser("token", help="extend the Instagram token, warn before it expires")
     sub.add_parser("markets", help="refresh state/markets.json from the official sources (never fails)")
     sub.add_parser("site", help="build the news pages into _site/, the status page included")
@@ -348,6 +350,14 @@ def main(argv=None):
             print(out)
             return 0
         shorts.run()
+        return 0
+    if args.cmd in ("benchmark", "feeds"):
+        from . import benchmark, desk
+        try:
+            (benchmark.run_benchmark if args.cmd == "benchmark" else benchmark.check_feeds)()
+            benchmark.refresh_report(desk.HERE / "reports" / f"week-{desk.now():%Y-%m-%d}.md")
+        except Exception as e:  # noqa: BLE001  a public page that changed must not fail the desk's workflows
+            print(f"{args.cmd}: not recorded ({e!r})")
         return 0
     if args.cmd == "markets":
         from . import markets
