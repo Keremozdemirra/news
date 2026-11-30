@@ -133,15 +133,18 @@
     {
      "file": "A view of the server room at The National Archives.jpg",
      "alt": "A server room corridor with glowing racks",
-     "generic": true
+     "generic": true,
+     "needs": "\\b(data ?cent(?:er|re)s?|server farms?|hyperscale\\w*|cloud (?:computing|platform|provider|outage)s?)\\b"
     },
     {
      "file": "Data center roof.jpg",
-     "alt": "A data centre roof seen from above"
+     "alt": "A data centre roof seen from above",
+     "needs": "\\b(data ?cent(?:er|re)s?|server farms?|hyperscale\\w*|cloud (?:computing|platform|provider|outage)s?)\\b"
     },
     {
      "file": "Datacenter Server Racks (22370909788).jpg",
-     "alt": "A server room with empty racks"
+     "alt": "A server room with empty racks",
+     "needs": "\\b(data ?cent(?:er|re)s?|server farms?|hyperscale\\w*|cloud (?:computing|platform|provider|outage)s?)\\b"
     },
     {
      "file": "Code on computer monitor (Unsplash).jpg",
@@ -525,10 +528,6 @@
     {
      "file": "Coworking space 2026-09-27.jpg",
      "alt": "Quiet work booths in a coworking space"
-    },
-    {
-     "file": "Industrial production line operating in a large modern factory.jpg",
-     "alt": "A production line in a factory hall"
     }
    ],
    "skip": "\\b(garment\\w*|factor(?:y|ies)|plants?|mines?|miners?|strikes?|striking|clash\\w*|protest\\w*|unions?|farm\\w*)\\b"
@@ -634,7 +633,8 @@
    },
    {
     "file": "Stockmarket.jpg",
-    "alt": "A wall of stock prices in green and red"
+    "alt": "A wall of stock prices in green and red",
+    "needs": "\\b(stocks?|stock market|shares|equit(?:y|ies)|indices|index|S&P|Dow|Nasdaq|FTSE|DAX|Nikkei|sell-?off|rall(?:y|ies))\\b"
    }
   ],
   "Economy": [
@@ -683,7 +683,18 @@
     "file": "UK Polling Booth 2011.JPG",
     "alt": "Empty wooden voting booths at a polling station",
     "needs": "\\b(elections?|electoral|votes?|voting|voters?|ballots?|polls?|polling|referendum|by-election|primar(?:y|ies))\\b",
-    "generic": true
+    "generic": true,
+    "place": [
+     "UK",
+     "Britain",
+     "British",
+     "England",
+     "English",
+     "Scotland",
+     "Scottish",
+     "Wales",
+     "Welsh"
+    ]
    },
    {
     "file": "Säynätsalo Town Hall council chamber ballot box.jpg",
@@ -791,7 +802,7 @@
    {
     "file": "Datacenter Server Racks (22370909788).jpg",
     "alt": "A server room with empty racks",
-    "needs": "\\b(data ?cent(?:er|re)s?|cloud|servers?|chips?|semiconductors?|GPUs?|hosting)\\b"
+    "needs": "\\b(data ?cent(?:er|re)s?|server farms?|hyperscale\\w*|cloud (?:computing|platform|provider|outage)s?)\\b"
    },
    {
     "file": "A hand rests on a laptop keyboard, pressing a key.jpg",
@@ -825,15 +836,11 @@
    },
    {
     "file": "Data center roof.jpg",
-    "alt": "A data centre roof seen from above"
+    "alt": "A data centre roof seen from above",
+    "needs": "\\b(data ?cent(?:er|re)s?|server farms?|hyperscale\\w*|cloud (?:computing|platform|provider|outage)s?)\\b"
    }
   ],
   "Business": [
-   {
-    "file": "Glass office tower seen from below, São Paulo.jpg",
-    "alt": "A glass office tower seen from below",
-    "generic": true
-   },
    {
     "file": "AUS Melbourne, Central Business District, Skyline 001.jpg",
     "alt": "A business district skyline under clouds",
@@ -848,15 +855,6 @@
     ]
    },
    {
-    "file": "Office Building Off Old Street (215200145).jpeg",
-    "alt": "An office block lit at dusk"
-   },
-   {
-    "file": "Industrial production line operating in a large modern factory.jpg",
-    "alt": "A production line in a factory hall",
-    "needs": "\\b(factory|factories|manufactur\\w+|plants?|production|industrial|output|steel|mills?|assembly)\\b"
-   },
-   {
     "file": "Two iPhones (1091302).jpg",
     "alt": "Two smartphones on a dark surface",
     "needs": "\\b(apple|iphones?|app store|ios)\\b"
@@ -867,7 +865,7 @@
     "file": "Alley of flags UNO Geneva.jpg",
     "alt": "National flags along the approach to the UN in Geneva",
     "generic": true,
-    "needs": "\\b(UN|U\\.N\\.|United Nations|Security Council|General Assembly|UNESCO|UNICEF|WHO|World Health Organization|diplomat\\w*|ambassadors?|envoys?|treat(?:y|ies)|peace talks|ceasefire)\\b"
+    "needs": "\\b(UN|U\\.N\\.|United Nations|Security Council|General Assembly|UNESCO|UNICEF|WHO|World Health Organization|Geneva|human rights council)\\b"
    },
    {
     "file": "Palais des Nations unies, à Genève.jpg",
@@ -983,16 +981,19 @@
   "Colorful Old Oil Barrels.jpg",
   "Cranes in the Port of Algeciras and Gibraltar.jpg",
   "Example voting booth.jpg",
+  "Glass office tower seen from below, São Paulo.jpg",
   "Globe with yellow background 1.jpg",
   "Grape tomatoes on the vine at Ljubljana Central Market.JPG",
   "Hinchliffe Stadium (Paterson, NJ).jpg",
   "Holstein at Dusk.jpg",
+  "Industrial production line operating in a large modern factory.jpg",
   "João Silas 2015 (Unsplash).jpg",
   "Lone office worker (Unsplash).jpg",
   "Market stalls at Ljubljana Central Market.jpg",
   "NOIRLab HQ Conference Room ( V8A4834-CC).jpg",
   "NOIRLab HQ Conference Room (6V6A0258-CC).jpg",
   "Neglected office plants (Unsplash).jpg",
+  "Office Building Off Old Street (215200145).jpeg",
   "Old Chinese Lock (B&W) 2.jpg",
   "Old port cranes at Port of Antwerp, pic-054.JPG"
  ]

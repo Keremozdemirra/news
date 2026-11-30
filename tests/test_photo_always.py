@@ -157,13 +157,16 @@ class SceneData(unittest.TestCase):
 
     def test_every_topic_and_rule_has_at_least_four_photos(self):
         self.assertTrue(TOPICS | {"Sport"} <= set(self.data["topics"]))
+        # E009, 2026-11-30: generic stock fillers left the lists (a type card beats a weak photo), so a section may
+        # be small; every list still exists and keeps at least two vetted files
         for name, items in self.data["topics"].items():
-            self.assertGreaterEqual(len(items), 4, name)
+            self.assertGreaterEqual(len(items), 2, name)
         wanted = {"energy", "shipping", "banks", "chips", "cyber", "airlines", "cars", "retail", "jobs", "crypto", "realestate"}
         self.assertTrue(wanted <= {r["id"] for r in self.data["rules"]})
         for rule in self.data["rules"]:
             re.compile(rule["match"])
-            self.assertGreaterEqual(len(rule["files"]), 4, rule["id"])
+            # three since E009 retired the generic factory hall from "jobs"; the 48-hour rule keeps each from repeating
+            self.assertGreaterEqual(len(rule["files"]), 3, rule["id"])
 
     def test_every_file_is_a_jpeg_with_an_alt_text_and_none_repeats_in_a_list(self):
         for items in [r["files"] for r in self.data["rules"]] + list(self.data["topics"].values()):
@@ -240,6 +243,8 @@ class Always(unittest.TestCase):
         for headline, topic, person, company in WEB_HEADLINES:
             with self.subTest(headline=headline):
                 a = templates.assets(self.story(headline, topic, person, company))
+                if topic == "Business" and not a["photo"]:
+                    continue  # E009: no generic company filler any more; the story is a type card on the site
                 self.assertTrue(a["photo"], "no photo")
                 self.assertEqual(a["kind"], "scene")
                 self.assertTrue(a["file"] and a["alt"] and a["credit"].startswith("Photo: A. Photographer, CC BY 4.0"))

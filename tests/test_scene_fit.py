@@ -119,11 +119,11 @@ class Retired(unittest.TestCase):
         from aidaily import entities
         self.assertIn("Hinchliffe Stadium (Paterson, NJ).jpg", entities.never_use())
 
-    def test_the_fallback_topics_always_have_a_picture(self):
-        # Business keeps files any company story may carry; World's generic flags now need a United Nations story, and
-        # Politics, Culture and Sport borrow nothing (craft review 2026-11-30)
-        for t in ("Business",):
-            self.assertGreaterEqual(len([i for i in DATA["topics"][t] if not i.get("place") and not i.get("needs")]), 2, t)
+    def test_no_section_keeps_an_unconditioned_filler(self):
+        # E009, 2026-11-30: the generic office blocks and factory hall that any company story could carry are gone;
+        # every file left in a section needs a place or a subject the article names
+        for t in ("Business", "World", "Politics"):
+            self.assertEqual([i["file"] for i in DATA["topics"][t] if not i.get("place") and not i.get("needs")], [], t)
 
 
 # names of places that appear in Commons titles of scene files; a file whose title or alt names one must say where it

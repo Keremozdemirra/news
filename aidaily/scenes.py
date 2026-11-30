@@ -14,7 +14,7 @@ from . import entities
 
 DATA = Path(__file__).with_name("scenes.json")
 MIN_WIDTH = 1400  # a card is 1080 wide
-RECENT = timedelta(hours=8)  # a scene is not shown twice inside this: one ballot box ran on three posts in a day
+RECENT = timedelta(hours=48)  # no photo twice inside this (E009, 2026-11-30): one ballot box ran on three posts in a day
 FALLBACK_TOPICS = ("Business", "World")
 # only these sections may borrow another section's scenes: a Politics story fell to a glass office tower (Prabowo) and
 # an office block (Netanyahu) in the craft review of 2026-11-30

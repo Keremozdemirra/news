@@ -787,6 +787,7 @@ def daily(factories=None, day=None):
     path = desk.STATE / "metrics.json"
     data = desk._load(path, {"days": {}})
     data["days"][day] = {"at": desk.now().isoformat(timespec="seconds"), "platforms": table,
+                         "photo_repeat_share": desk.photo_repeat_share(day),
                          **({"missing": missing} if missing else {}), **({"errors": errors} if errors else {}),
                          **({"notes": notes} if notes else {})}
     data["days"] = dict(sorted(data["days"].items())[-90:])

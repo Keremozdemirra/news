@@ -129,7 +129,8 @@ class SceneReuse(unittest.TestCase):
     def test_a_scene_used_a_few_hours_ago_is_not_used_again(self):
         now = datetime.now(timezone.utc)
         self.assertTrue(scenes._recent({"a.jpg": (now - timedelta(hours=2)).isoformat()}, "a.jpg"))
-        self.assertFalse(scenes._recent({"a.jpg": (now - timedelta(hours=20)).isoformat()}, "a.jpg"))
+        self.assertTrue(scenes._recent({"a.jpg": (now - timedelta(hours=20)).isoformat()}, "a.jpg"))  # 48 h since E009
+        self.assertFalse(scenes._recent({"a.jpg": (now - timedelta(hours=50)).isoformat()}, "a.jpg"))
         self.assertFalse(scenes._recent({}, "a.jpg"))
         self.assertFalse(scenes._recent({"a.jpg": "garbled"}, "a.jpg"))
 
@@ -233,10 +234,12 @@ class VettedScenes(unittest.TestCase):
         self.assertEqual(self.fits("Indonesia's Prabowo accuses ex-police chief of plot to kill him", "Politics"), [])
         self.assertEqual(self.fits("Netanyahu and Eisenkot reach no agreement on a unity government", "Politics"), [])
 
-    def test_an_office_tower_only_in_the_business_section(self):
+    def test_the_generic_office_tower_is_on_no_story(self):
+        # E009, 2026-11-30: a generic stock building fits nothing; the story gets the type card on the site instead
         tower = "Glass office tower seen from below, São Paulo.jpg"
         self.assertNotIn(tower, self.fits("Hong Kong tourism chief says arts funding should yield returns", "Politics"))
-        self.assertIn(tower, self.fits("Hanwha Life's overseas units supply about 17% of net profit", "Business"))
+        self.assertNotIn(tower, self.fits("Hanwha Life's overseas units supply about 17% of net profit", "Business"))
+        self.assertIn(tower, entities.never_use())
 
     def test_every_generic_scene_carries_a_condition(self):
         for topic, items in scenes.load()["topics"].items():

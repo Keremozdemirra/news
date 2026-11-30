@@ -203,3 +203,41 @@ class ShortCopy(Env):
     def test_a_copy_that_fails_returns_nothing(self):
         from aidaily import shorts as SH
         self.assertEqual(SH.keep_copy(Path("/nonexistent.mp4"), "x"), "")
+
+
+class PhotoRepeat(Env):
+    """E009, 2026-11-30: no photo twice inside 48 hours; the metric is the share of cards that repeat one."""
+
+    def rows(self):
+        from datetime import timedelta
+        t0 = desk.now() - timedelta(hours=30)
+        t1 = desk.now() - timedelta(hours=2)
+        return [(post(id="a", photo_file="Tower.jpg", layout="photo", created=t0.isoformat()), None),
+                (post(id="b", photo_file="Tower.jpg", layout="photo", created=t1.isoformat()), None),
+                (post(id="c", photo_file="Other.jpg", layout="photo", created=t1.isoformat()), None),
+                (post(id="d", photo_file="Tower.jpg", layout="type", created=t1.isoformat()), None)]
+
+    def test_repeat_found_and_measured(self):
+        with mock.patch.object(desk, "posts", return_value=self.rows()):
+            self.assertEqual(desk.repeated_on(dict(self.rows()[1][0])), "a")
+            self.assertEqual(desk.repeated_on(dict(self.rows()[2][0])), "")
+            self.assertEqual(desk.repeated_on(dict(self.rows()[3][0])), "")  # a type card shows no photo
+            day = self.rows()[1][0]["created"][:10]
+            share = desk.photo_repeat_share(day)
+            self.assertIsNotNone(share)
+            self.assertGreater(share, 0)
+
+    def test_a_repeated_photo_is_not_a_visual_and_leaves_the_card(self):
+        m = {"headline": "Acme cuts jobs", "photo_kind": "company", "photo_file": "Tower.jpg", "score": 9, "url": "u"}
+        s = {"dek": "D."}
+        with mock.patch.object(desk, "recent_photos", return_value={"Tower.jpg": "a"}), \
+                mock.patch.object(desk, "video_cfg", return_value=False), mock.patch("aidaily.covers.cover_photo", return_value=None):
+            self.assertEqual(desk.ensure_visual(m, s), "none")
+        self.assertTrue(s.get("_no_photo"))
+        from aidaily import feedlayouts as FL
+        self.assertEqual(FL.photo_fit(dict(s, _assets={"photo": "file:///x.jpg", "file": "Tower.jpg", "kind": "company"})), "low")
+
+    def test_the_audit_fails_a_social_post_that_repeats_a_photo(self):
+        with mock.patch.object(desk, "posts", return_value=self.rows()):
+            probs = desk.audit(dict(self.rows()[1][0], tier="instagram", status="queued"))
+        self.assertTrue(any("already ran on a" in p for p in probs), probs)

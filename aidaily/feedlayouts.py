@@ -245,7 +245,7 @@ def photo_fit(story):
     file_ = a.get("file") or story.get("photo_file") or ""
     if not (a.get("photo") or file_):
         return "none"
-    if story.get("_safe"):  # the visual gate's fallback: the card goes without its photo
+    if story.get("_safe") or story.get("_no_photo"):  # the gate's fallback, or a photo that ran in the last 48 h
         return "low"
     kind = a.get("kind") or story.get("photo_kind") or ""
     if kind == "company" and not story.get("person") and _face(a.get("photo", "")):

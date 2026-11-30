@@ -64,6 +64,7 @@ class Tmp(unittest.TestCase):
                         mock.patch("aidaily.covers.make_cover", return_value=None),  # a cover needs the model: never in tests
                         # every fixture counts as pictured; the visual rule has its own tests (VisualRule)
                         mock.patch("aidaily.desk.visual_of", return_value="photo"),
+                        mock.patch("aidaily.desk.recent_photos", return_value={}),  # E009 repeat check: its own tests
                         mock.patch.dict(desk.CONFIG, {"story_concepts": True, "ig_gap_minutes": 0, "slot_jitter_minutes": 0,
                                                         "story_jitter_minutes": 0, "story_spacing_minutes": 0,
                                                         "mirror_delay_minutes": {}})]  # InstagramGap and test_ig_mix test these

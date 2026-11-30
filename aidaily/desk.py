@@ -947,6 +947,9 @@ def audit(post):
     if tk and not (post.get("company") and R.T.in_headline(post["company"], head_.lower())):
         problems.append(f"ticker {tk.get('symbol')} for {post.get('company')!r}, which the headline does not name")
     E, pf = R.T.entities, post.get("photo_file", "")
+    # E009: no photo twice inside 48 hours on a social post (the gate fails above 0); the queue drops a repeat first
+    if social_allowed(post) and post.get("tier") == "instagram" and repeated_on(post):
+        problems.append(f"photo already ran on {repeated_on(post)} inside {REPEAT_HOURS} hours")
     # a ground names itself ("Acrisure Stadium" on a Steelers story); sport has the team check instead
     if pf and post.get("photo_kind") != "scene" and not post.get("person") and post.get("topic") != "Sport":
         other = E.foreign_names(pf, head_ + " " + (post.get("company") or ""))
@@ -2263,13 +2266,59 @@ def visual_of(post):
     return ""
 
 
+REPEAT_HOURS = 48  # E009, 2026-11-30: no photo runs twice inside this; the gate fails above 0
+
+
+def recent_photos(hours=REPEAT_HOURS, skip=""):
+    """{Commons file: post id} of photos shown on cards created in the last `hours` (a card that drew no photo does not
+    count)."""
+    cut = (now() - timedelta(hours=hours)).isoformat()
+    out = {}
+    for p, _ in posts():
+        if p.get("id") != skip and p.get("photo_file") and not p.get("kind") and p.get("created", "") > cut \
+                and not card_photo_less(p):
+            out.setdefault(p["photo_file"], p["id"])
+    return out
+
+
+def photo_repeat_share(day):
+    """Share of the day's cards whose photo already ran on another card in the 48 hours before it (E009 metric)."""
+    rows = [p for p, _ in posts() if p.get("created", "").startswith(day) and p.get("photo_file") and not p.get("kind")
+            and not card_photo_less(p)]
+    if not rows:
+        return None
+    seen = [(p["created"], p["photo_file"], p["id"]) for p, _ in posts() if p.get("photo_file") and not p.get("kind")
+            and not card_photo_less(p)]
+
+    return round(sum(1 for p in rows if repeated_on(p, seen)) / len(rows), 3)
+
+
+def repeated_on(post, seen=None):
+    """The id of another card that showed this post's photo in the 48 hours before it, or ""."""
+    if not post.get("photo_file") or card_photo_less(post) or not post.get("created"):
+        return ""
+    if seen is None:
+        seen = [(p["created"], p["photo_file"], p["id"]) for p, _ in posts() if p.get("photo_file") and not p.get("kind")
+                and not card_photo_less(p) and p.get("created")]
+    start = (datetime.fromisoformat(post["created"]) - timedelta(hours=REPEAT_HOURS)).isoformat()
+    return next((i for c, f, i in seen if f == post["photo_file"] and i != post.get("id") and start <= c < post["created"]), "")
+
+
 def ensure_visual(m, s, fetch=True):
     """The story's visual for the tiers: photo, photo+ (found by a second search and put on the card), footage,
     exempt (no visual, but at or above visual_exempt_score: its number or type card goes out), or none."""
     look = {"photo_kind": m.get("photo_kind") or (s.get("_assets") or {}).get("kind", ""),
             "photo_file": m.get("photo_file") or (s.get("_assets") or {}).get("file", ""),
             "headlines": [m.get("headline") or s.get("headline", "")], "dek": s.get("dek", ""), "body": s.get("linkedin_post", "")}
-    got = visual_of(look)
+    recent = recent_photos()
+    if look["photo_file"] in recent:
+        # the same photo inside 48 hours reads as the desk running out of pictures: it does not count as a visual,
+        # and the card drops it (feedlayouts.photo_fit) unless the search below finds another
+        print(f"visual: {look['photo_file'][:60]} ran on {recent[look['photo_file']]} inside {REPEAT_HOURS} h")
+        s["_no_photo"] = True
+        got = ""
+    else:
+        got = visual_of(look)
     if got:
         return got
     if fetch:
@@ -2281,7 +2330,10 @@ def ensure_visual(m, s, fetch=True):
         except Exception as e:  # noqa: BLE001
             print(f"visual search failed: {str(e)[:120]}")
             found = None
+        if found and found[2] in recent:
+            found = None
         if found:
+            s.pop("_no_photo", None)
             path, credit, file_, kind = found
             m.update(photo=Path(path).resolve().as_uri(), photo_file=file_, credit=credit, photo_kind=kind)
             a = s.setdefault("_assets", {})
