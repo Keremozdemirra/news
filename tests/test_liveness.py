@@ -99,9 +99,22 @@ class Stories(Base):
         self.story(published=ago(hours=4))
         self.assertEqual(self.keys(liveness.silent_stories, T), ["silent-stories"])
 
-    def test_a_story_inside_three_hours_is_fine(self):
-        self.story(published=ago(hours=2))
+    def test_a_story_after_the_latest_planned_slot_is_fine(self):
+        self.story(published=ago(minutes=20))
         self.assertEqual(self.keys(liveness.silent_stories, T), [])
+
+    def test_a_planned_long_gap_is_not_an_alarm(self):
+        # Monday: no follow slot, so 16:00 (today) to 19:30 (top5) is a planned gap of 3.5 h or more
+        monday = datetime(2026, 11, 30, 19, 35, tzinfo=timezone.utc)
+        self.story(published=monday.replace(hour=16, minute=11).isoformat())
+        self.assertEqual(self.keys(liveness.silent_stories, monday), [])
+
+    def test_a_missed_slot_is_named_after_its_grace(self):
+        monday = datetime(2026, 11, 30, 20, 45, tzinfo=timezone.utc)  # top5 19:30 +-15, grace 45 min: due by 20:30
+        self.story(published=monday.replace(hour=16, minute=11).isoformat())
+        self.assertEqual(self.keys(liveness.silent_stories, monday), ["silent-stories"])
+        self.story(published=monday.replace(hour=20, minute=10).isoformat())
+        self.assertEqual(self.keys(liveness.silent_stories, monday), [])
 
     def test_a_facebook_story_alone_keeps_the_stories_alive(self):
         self.story(published=ago(hours=9), fb_story={"id": "f", "at": ago(hours=1)})

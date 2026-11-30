@@ -14,7 +14,7 @@ from . import desk
 
 DAY = (8, 22)               # hours of the UTC day when every feed platform is expected to send
 STORY_FROM = 9              # stories are expected from this hour (the first slot is 06:15, then 08:30, 09:30)
-STORY_GAP_HOURS = 3         # the widest planned gap between story slots is 2.5 h
+STORY_GRACE_MINUTES = 45    # a planned story slot is missed when this long past its time (with its jitter) and nothing went out
 SHORT_BY_HOUR = 14          # a Short is due by now when growth.shorts is on
 # longest quiet stretch inside the day window before an alarm; measured on 2026-11-26/27: Instagram's and Threads'
 # widest gap was 1.5 h, Telegram's 3 h, Bluesky's 2.2 h; Facebook sends two to four a day from 10:00
@@ -92,17 +92,36 @@ def silent_platforms(rows, t):
     return out
 
 
+def _planned_slots(t):
+    """Today's planned story times (UTC, with the day's jitter), the way desk.scheduled_stories computes them. Slots
+    that share a group build one story a day (a quiz, a feature), so a group counts once, at its latest time."""
+    day, out, groups = f"{t:%Y-%m-%d}", [], {}
+    for slot, (weekdays, _) in desk.STORY_SLOTS.items():
+        at = desk.CONFIG["story_hours"].get(slot)
+        if not at or t.weekday() not in weekdays or slot in desk.FB_ONLY_SLOTS:
+            continue
+        start = t.replace(hour=int(at[:2]), minute=int(at[3:]), second=0, microsecond=0)
+        start += timedelta(minutes=desk.jitter(f"{day}-{slot}", desk.CONFIG.get("story_jitter_minutes", 0)))
+        group = desk.QUIZ_SLOTS if slot in desk.QUIZ_SLOTS else desk.FEATURE_SLOTS if slot in desk.FEATURE_SLOTS else None
+        if group:
+            groups[group] = max(start, groups.get(group, start))
+        else:
+            out.append(start)
+    return out + list(groups.values())
+
+
 def silent_stories(rows, t):
+    """A planned story slot is past its time plus a grace period and no story has gone out since it. The timetable
+    differs by weekday (the follow story is Saturday only), so a fixed gap cannot tell a planned 4 h pause from a loss."""
     if not STORY_FROM <= t.hour < DAY[1] + 1:
         return []
     last = last_sends(rows).get("stories")
     if last is None or t - last > timedelta(days=7):
         return []  # a desk that never made a story, or stopped on purpose a week ago, has not just lost one
-    start = t.replace(hour=STORY_FROM - 3, minute=0, second=0, microsecond=0)  # the 06:15 slot counts
-    since = max(last or start, start)
-    gap = t - since
-    if gap <= timedelta(hours=_cfg().get("story_gap_hours", STORY_GAP_HOURS)):
+    grace = timedelta(minutes=_cfg().get("story_grace_minutes", STORY_GRACE_MINUTES))
+    if not any(last < start and start + grace <= t for start in _planned_slots(t)):
         return []
+    gap = t - last
     cooling = desk.cooldown_until()
     fb_only = " Instagram is cooling down." if cooling else ""
     return [("silent-stories", f"No story went out for {gap.total_seconds() / 3600:.0f} hours (last "
