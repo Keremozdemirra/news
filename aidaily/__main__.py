@@ -206,6 +206,8 @@ def main(argv=None):
     sub.add_parser("site", help="build the news pages into _site/, the status page included")
     st = sub.add_parser("status", help="write status.json and the status page into DIR")
     st.add_argument("dir")
+    sw = sub.add_parser("sourcewatch", help="nightly: re-fetch the pages of the last 72 h of articles and flag a changed source")
+    sw.add_argument("--ack", metavar="POST_ID", help="the change was harmless: clear its flag")
     he = sub.add_parser("health", help="check what needs the owner; open, update or close the one health issue")
     he.add_argument("--weekly", action="store_true", help="the Monday report issue instead")
     qe = sub.add_parser("quality-eval", help="the real writer on the golden stories and the known failures; pass rate, holds and lengths to state/quality-eval.json")
@@ -392,6 +394,16 @@ def main(argv=None):
         day = drift.judged_day(rows, desk.now())
         today, base, msgs = drift.evaluate(rows, day)
         print(json.dumps({"day": day, "today": today, "baseline": base, "alarms": msgs}, indent=1))
+        return 0
+    if args.cmd == "sourcewatch":
+        from . import sourcewatch
+        if args.ack:
+            sourcewatch.ack(args.ack)
+            return 0
+        flags = sourcewatch.run()
+        for f in flags:
+            print(f"sourcewatch: {f['post']} {f['kind']} at {f['url']}: {f['detail']}")
+        print(f"sourcewatch: {len(flags)} new flag(s), {len(sourcewatch.open_flags())} open")
         return 0
     if args.cmd == "health":
         from . import status

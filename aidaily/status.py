@@ -22,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape as E
 from pathlib import Path
 
-from . import desk, drift, github, liveness
+from . import desk, drift, github, liveness, sourcewatch
 
 WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "ci", "webcheck", "audit")
 DESK_WORKFLOWS = ("daily", "publish", "engage", "weekly", "site", "crosspost")
@@ -286,6 +286,8 @@ def problems(snap, live_site=None):
     out += liveness.problems(t)
     # the writer's output moved, or the golden set fell below its baseline (drift.py, quality.py)
     out += drift.problems(t)
+    # a source page we wrote an article from changed after we published (sourcewatch.py, nightly)
+    out += sourcewatch.problems(t)
     return out
 
 
