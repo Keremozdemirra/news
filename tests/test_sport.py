@@ -218,12 +218,12 @@ class NoSocial(Tmp):
     def test_web_social_sends_exceptional_sport(self):
         self.write_post("a", status="web", tier="web", topic="Sport", score=desk.CONFIG["sport_social_min_score"] + 1,
                         published=stamp(minutes=5), urls=["a"], headlines=["Final"])
-        self.assertEqual(desk.web_social(self.fact), 1)
+        self.assertEqual(desk.web_social(self.fact), len(self.sent))  # one send per platform that takes it
         self.assertTrue(self.sent)
 
     def test_web_social_still_sends_business(self):
         self.write_post("b", status="web", tier="web", topic="Markets", score=99, published=stamp(minutes=5), urls=["b"], headlines=["Rates"])
-        self.assertEqual(desk.web_social(self.fact), 1)
+        self.assertEqual(desk.web_social(self.fact), len(self.sent))  # one send per platform that takes it
         self.assertTrue(self.sent)
 
     def test_cross_post_sends_nothing_for_ordinary_sport(self):

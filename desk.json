@@ -166,7 +166,6 @@
     "threads": 8.0,
     "telegram": 8.0
   },
-  "social_visual_layouts": ["number"],
   "subject_repeat_hours": {
     "bluesky": 6
   },

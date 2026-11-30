@@ -148,7 +148,7 @@ def social_allowed(item):
         return False
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
         return False
-    if item.get("layout") in PHOTOLESS_LAYOUTS and not social_visual(item):
+    if item.get("layout") in PHOTOLESS_LAYOUTS:
         return False
     if item.get("topic") not in NO_SOCIAL_TOPICS:
         return True
@@ -2342,17 +2342,10 @@ def card_photo_less(post):
     return post.get("layout") in PHOTOLESS_LAYOUTS
 
 
-def social_visual(post):
-    """A card layout with no photo that still counts as a visual on social (desk.json social_visual_layouts: the
-    number card, its figure set large; 2026-11-30, the coordinating session: number cards and charts are visuals,
-    type-only cards are not). Such a card goes as the image; it is no photo for the photo rules."""
-    return post.get("layout") in (CONFIG.get("social_visual_layouts") or [])
-
-
 def photo_less_text(post):
     """True when a text platform sends the post as text with its link, not as a card image: a card with no photo,
     unless it is the day's one exempt top story (Kerem, 2026-11-29: "posts without a visual as few as possible")."""
-    return card_photo_less(post) and post.get("visual") != "exempt" and not social_visual(post)
+    return card_photo_less(post) and post.get("visual") != "exempt"
 
 
 VISUAL_KINDS = ("person", "company", "place", "venue", "name")

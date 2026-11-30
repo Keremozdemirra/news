@@ -196,13 +196,11 @@ class Social(Tmp):
             self.assertEqual(self.run_social(), 3)
         self.assertEqual(sorted(self.sent), [("bluesky", "biz"), ("telegram", "biz"), ("threads", "tech")])
 
-    def test_a_number_card_is_a_visual_and_a_type_card_is_not(self):
+    def test_no_photoless_card_reaches_social(self):
+        """Kerem, 2026-11-30: "no posts without visuals, anywhere"; a number card is photoless too."""
         self.web("num", 12, layout="number", figure="$4.7 billion")
         self.web("typ", 13, layout="type")
-        self.run_social()
-        self.assertEqual({i for _, i in self.sent}, {"num"})
-        with mock.patch.dict(desk.CONFIG, {"social_visual_layouts": []}):
-            self.assertFalse(desk.social_allowed({"layout": "number", "topic": "Business"}))
+        self.assertEqual(self.run_social(), 0)
 
     def test_below_social_min_score_stays_on_the_site_only(self):
         p = self.web("a", desk.CONFIG["social_min_score"] - 0.1)
