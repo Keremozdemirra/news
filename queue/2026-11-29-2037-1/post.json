@@ -42,9 +42,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
- "photo_kind": "company",
- "photo_alt": "Football goals on a grass field",
+ "photo_file": "Fence and soccer goal in the north field in Brastad 2.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A football goal behind a wooden rail",
  "score": 8.105,
  "figure": "5-1",
  "company": "Barcelona",
@@ -69,17 +69,18 @@
   "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
   "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
  ],
- "credit": "Photo: Didier Descouens, Public domain, via Wikimedia Commons",
- "credit_file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
+ "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
+ "credit_file": "Fence and soccer goal in the north field in Brastad 2.jpg",
  "status": "web",
  "published": "2026-11-29T20:37:18+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Didier Descouens",
-  "licence": "Public domain",
-  "file": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Interior_-_Severus_of_Barcelona_by_Bartolom%C3%A9_Ord%C3%B3%C3%B1ez_1519.jpg",
-  "title": "Barcelona Cathedral Interior - Severus of Barcelona by Bartolomé Ordóñez 1519",
+  "creator": "W.carter",
+  "licence": "CC0",
+  "file": "Fence and soccer goal in the north field in Brastad 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Fence_and_soccer_goal_in_the_north_field_in_Brastad_2.jpg",
+  "title": "Fence and soccer goal in the north field in Brastad 2",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

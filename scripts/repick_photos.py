@@ -66,23 +66,31 @@ def repick(pid, dry=False, keep=False, logos_only=False):
     else:
         ph, credit, file_, kind, alt = T.pick_photo(story, head_.lower(), story["company"], fetch=True, sport=sport)
     if not file_:
-        print(f"{pid}: no photo passes; left as it is")
-        return False
+        # a photo the relevance gate (aidaily/relevance.py) now rejects is dropped rather than kept: the card goes out
+        # as a type card, never with a wrong picture. Any other post is left as it is.
+        wrong = [x for x in desk.audit(post) if x.startswith("photo ") and ("names [" in x or "shows [" in x or "does not show" in x
+                                                                          or "is of a person" in x or "landscape" in x)]
+        if not (wrong and post.get("photo_file")):
+            print(f"{pid}: no photo passes; left as it is")
+            return False
+        print(f"{pid}: {post.get('photo_file')!r} is wrong for the story ({wrong[0]}); card redrawn without a photo")
+        ph, credit, file_, kind, alt = None, "", "", "", ""
     # a logo without a stored source is dropped, and so is every logo on a lawsuit, death, fraud or layoffs story (E028)
     crit = bool(photometa.critical(" ".join(post.get("headlines") or []))) and photometa.on("logo_gate")
     names = [] if crit else [n for n in post.get("logo_names") or [] if E.logo(n) and E.logo_meta(n)]
     logos = [E.logo(n) for n in names]
     story["_assets"] = {"logo": logos[0].as_uri() if logos else "", "backer": "", "ticker": post.get("ticker"),
                         "logos": [x.as_uri() for x in logos], "logo_names": names, "logo_meta": [E.logo_meta(n) for n in names],
-                        "photo": ph.as_uri(), "credit": credit, "file": file_, "kind": kind, "alt": alt}
+                        "photo": ph.as_uri() if ph else "", "credit": credit, "file": file_, "kind": kind, "alt": alt}
     if logos_only:
         new = dict(post, logo_names=names, logo_meta=story["_assets"]["logo_meta"])
         problems = photometa.logo_problems(new)
     else:
         new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "",
-                   photo_meta=photometa.build(file_, credit), logo_names=names, logo_meta=story["_assets"]["logo_meta"])  # the old photo's alt never describes the new one
+                   photo_meta=photometa.build(file_, credit) if file_ else {}, logo_names=names, logo_meta=story["_assets"]["logo_meta"])  # the old photo's alt never describes the new one
         # only what the photo decides: an old post's other notes (a caption from before the SOURCE flag) are not this fix's
-        problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit"))]
+        # "no photo" is the point of dropping a wrong one
+        problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit")) and not (not file_ and x == "no photo")]
     print(f"{pid}: {post.get('photo_file')!r} -> {file_!r} ({kind}), logos {post.get('logo_names') or []} -> {names}"
           f"{' HELD: ' + '; '.join(problems) if problems else ''}")
     if dry or problems:
@@ -99,7 +107,10 @@ def repick(pid, dry=False, keep=False, logos_only=False):
         png.unlink()
     R.thumb(img / "card.jpg", img / "thumb.jpg", 540)
     if not logos_only:
-        R.thumb(Path(urllib.parse.unquote(urllib.parse.urlparse(ph.as_uri()).path)), img / "photo.jpg", 1400)
+        if ph:
+            R.thumb(Path(urllib.parse.unquote(urllib.parse.urlparse(ph.as_uri()).path)), img / "photo.jpg", 1400)
+        else:
+            (img / "photo.jpg").unlink(missing_ok=True)
     desk._save(path, new)
     return True
 

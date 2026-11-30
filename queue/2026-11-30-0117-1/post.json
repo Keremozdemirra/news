@@ -43,9 +43,9 @@
   "news"
  ],
  "topic": "Politics",
- "photo_file": "UK Polling Booth 2011.JPG",
- "photo_kind": "scene",
- "photo_alt": "Empty wooden voting booths at a polling station",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
  "score": 8.08,
  "figure": "",
  "company": "Vox",
@@ -74,8 +74,8 @@
   "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml",
   "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox"
  ],
- "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
- "credit_file": "UK Polling Booth 2011.JPG",
+ "credit": "",
+ "credit_file": "",
  "status": "published",
  "publish_after": "2026-11-30T01:14:25+00:00",
  "story": "",
@@ -129,12 +129,6 @@
    "at": "2026-11-30T14:52:03+00:00"
   }
  },
- "photo_meta": {
-  "creator": "Microchip08",
-  "licence": "CC0",
-  "file": "UK Polling Booth 2011.JPG",
-  "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
-  "title": "UK Polling Booth 2011",
-  "source": "wikimedia-commons"
- }
+ "photo_meta": {},
+ "logo_meta": []
 }

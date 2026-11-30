@@ -42,9 +42,9 @@
   "sport"
  ],
  "topic": "Sport",
- "photo_file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
- "photo_kind": "company",
- "photo_alt": "",
+ "photo_file": "Adelaide Oval (23183793744).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A cricket oval",
  "score": 8.089,
  "figure": "",
  "company": "England",
@@ -69,17 +69,18 @@
   "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
   "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow"
  ],
- "credit": "Photo: Pamsimhaho, CC BY 4.0, via Wikimedia Commons",
- "credit_file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
+ "credit": "Photo: Rajiv Bhuttan, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Adelaide Oval (23183793744).jpg",
  "status": "web",
  "published": "2026-11-29T14:12:56+00:00",
  "story": "",
  "photo_meta": {
-  "creator": "Pamsimhaho",
-  "licence": "CC BY 4.0",
-  "file": "Public Right of Way Sign, West Berksire, England, United Kingdom.jpg",
-  "file_page": "https://commons.wikimedia.org/wiki/File:Public_Right_of_Way_Sign%2C_West_Berksire%2C_England%2C_United_Kingdom.jpg",
-  "title": "Public Right of Way Sign, West Berksire, England, United Kingdom",
+  "creator": "Rajiv Bhuttan",
+  "licence": "CC BY 2.0",
+  "file": "Adelaide Oval (23183793744).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Adelaide_Oval_%2823183793744%29.jpg",
+  "title": "Adelaide Oval (23183793744)",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }
