@@ -48,8 +48,9 @@ def puzzle_module(today=None):
     href = f"{S.BASE}/play/{slug}/"
     return (f'<aside class="bpuzzle" aria-label="Today\'s puzzle"><div><div class="cap dm">Today\'s puzzle</div>'
             f'<h2><a class="hl" href="{href}">{E(title)}</a></h2><p>{E(line)}</p><a class="more" href="{href}">Play it</a></div>'
-            f'<a class="tz" href="{href}" tabindex="-1" aria-hidden="true"><img src="{S.BASE}/play/{slug}/assets/teaser.jpg?d={today.isoformat()}" '
-            f'alt="" width="1200" height="1200" loading="lazy" decoding="async"></a></aside>')
+            + (f'<a class="tz" href="{href}" tabindex="-1" aria-hidden="true"><img src="{S.BASE}/play/{slug}/assets/teaser.jpg?d={today.isoformat()}" '
+               f'alt="" width="1200" height="1200" loading="lazy" decoding="async"></a>' if play.can_draw() else "")
+            + '</aside>')
 
 
 def brief_page(shown, day, m=None, puzzle=False):

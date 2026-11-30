@@ -288,6 +288,13 @@ LINE = {"topfloor": "Seven questions. The rarer your answer, the higher the lift
 FTF_KIND = {"usd": "Annual revenue · USD", "eur": "Annual revenue · EUR", "gbp": "Annual revenue · GBP", "people": "People", "founded": "Year founded"}
 
 
+def can_draw():
+    """Pillow and the share font are both here, so this build draws the teasers and dates the share images. The brief
+    asks before it shows a teaser, since it is built without knowing whether the games' copy has drawn one yet."""
+    import importlib.util
+    return importlib.util.find_spec("PIL") is not None and SHARE_FONT.exists()
+
+
 def teaser(slug, dest):
     """Draw the day's teaser for the games post: what the game's first screen shows anyone who opens it, and nothing
     else. Tickerflip: the empty board, as many letters wide as the word. Face the Figure: the first pair, the first

@@ -328,7 +328,7 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .bpuzzle{display:grid;grid-template-columns:1fr 132px;gap:var(--s3);align-items:start;margin-top:var(--s4);padding:var(--s3) 0 0;border-top:2px solid var(--ink)}
 .bpuzzle h2{font:600 26px/1.15 var(--serif);margin:6px 0}.bpuzzle p{color:var(--soft);font:400 16px/1.45 var(--serif)}
 .bpuzzle .more{display:inline-block;margin-top:4px;padding:12px 0;font:600 14px/1.45 var(--f);color:var(--ink);text-underline-offset:3px}
-.bpuzzle .tz{display:block;border:1px solid var(--rule)}.bpuzzle img{display:block;width:100%;height:auto}
+.bpuzzle:not(:has(.tz)){grid-template-columns:1fr}.bpuzzle .tz{display:block;border:1px solid var(--rule)}.bpuzzle img{display:block;width:100%;height:auto}
 .bn>b{font:600 32px/1 var(--serif);color:var(--soft)}
 .bn h2{font:600 var(--t-second)/1.2 var(--serif);margin:0}.bn h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .bn p{font:400 var(--t-dek)/1.45 var(--serif);color:var(--soft);margin:var(--s1) 0}.bn .mt{margin-top:var(--s1)}
