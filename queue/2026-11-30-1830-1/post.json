@@ -145,6 +145,16 @@
    "reply": {
     "id": "18148650880510400"
    }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3kmt6qick2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3kmt6qick2i",
+   "at": "2026-11-30T21:00:16+00:00",
+   "format": "image"
+  },
+  "telegram": {
+   "attempted": "2026-11-30T21:00:17+00:00",
+   "error": "telegram sendPhoto: HTTP 400: {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}"
   }
  },
  "metrics": {
