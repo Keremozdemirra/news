@@ -1,0 +1,96 @@
+{
+ "id": "2026-11-30-1609-1",
+ "batch": "2026-11-30-1609",
+ "n": 1,
+ "created": "2026-11-30T16:09:58+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Šefčovič EC Portrait 2024 (cropped).jpg",
+   "credit": "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "European Commission Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "file": "Šefčovič EC Portrait 2024 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%C5%A0ef%C4%8Dovi%C4%8D_EC_Portrait_2024_%28cropped%29.jpg",
+    "title": "Šefčovič EC Portrait 2024 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Šefčovič says EU trade ministers had a packed agenda on Nov. 30\n\nMaroš Šefčovič · Economy\n\nThe European Commission's Šefčovič spoke at the press conference after the Foreign Affairs Council (Trade) in Brussels. Šefčovič began with EU-U.S. trade relations, where the EU works to restore stability.\n\nReported by European Commission.\n\nSend this to a colleague who tracks the economy.\n\n#economy #marossefcovic #trade\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+ ],
+ "headlines": [
+  "Šefčovič says EU trade ministers had a packed agenda on Nov. 30"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Šefčovič EC Portrait 2024 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.903,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Maroš Šefčovič",
+ "person_role": "Slovak politician, European Commissioner for Trade",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission",
+  "Foreign Affairs Council"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission's Šefčovič spoke at the press conference after the Foreign Affairs Council (Trade) in Brussels.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Šefčovič began with EU-U.S. trade relations, where the EU works to restore stability.",
+ "supported": "542a651fc5a3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-11-30T15:30:30+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+ ],
+ "credit": "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Šefčovič EC Portrait 2024 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "European Commission Audiovisual Service",
+  "licence": "CC BY 4.0",
+  "file": "Šefčovič EC Portrait 2024 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:%C5%A0ef%C4%8Dovi%C4%8D_EC_Portrait_2024_%28cropped%29.jpg",
+  "title": "Šefčovič EC Portrait 2024 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 30 is not in the dek or report"
+ ]
+}

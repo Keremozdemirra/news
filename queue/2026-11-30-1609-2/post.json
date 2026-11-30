@@ -1,0 +1,82 @@
+{
+ "id": "2026-11-30-1609-2",
+ "batch": "2026-11-30-1609",
+ "n": 2,
+ "created": "2026-11-30T16:10:02+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Daiichi Life raises Challenger bid to A$12.40 per share\n\nDaiichi Life offers to buy the 79.5% of Challenger it does not already own. The offer is valued at $5.5 billion by The Japan Times and $4.7 billion by The Straits Times.\n\nReported by The Japan Times; The Straits Times.\n\nSend this to a colleague who covers Challenger.\n\n#business #challenger\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/11/30/companies/daiichi-life-challenger-bid-raise/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/business/2026/11/30/companies/daiichi-life-challenger-bid-raise/",
+  "https://www.straitstimes.com/business/japans-daiichi-life-raises-bid-to-value-australias-challenger-at-s4-7-billion"
+ ],
+ "headlines": [
+  "Daiichi Life raises Challenger bid to A$12.40 per share"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.13,
+ "figure": "A$12.40",
+ "company": "Challenger",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Sydney skyline",
+ "orgs": [
+  "Daiichi Life",
+  "Challenger"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Daiichi Life offers to buy the 79.5% of Challenger it does not already own.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "The offer is valued at $5.5 billion by The Japan Times and $4.7 billion by The Straits Times.",
+ "supported": "9856c621ecca",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-11-30T00:13:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-11-30T03:08:00+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/11/30/companies/daiichi-life-challenger-bid-raise/",
+  "https://www.straitstimes.com/business/japans-daiichi-life-raises-bid-to-value-australias-challenger-at-s4-7-billion"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 12.4 is not in the dek or report",
+  "no photo"
+ ]
+}
