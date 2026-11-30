@@ -497,11 +497,11 @@ def candidates():
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
         if not desk.visual_of(p) and p.get("visual") != "exempt":
             continue
-        # something of our own on every Short (2026-11-30, YouTube's originality rule): a figure against its baseline, two
-        # figures side by side, or primary-source facts the desk added; a story with none is not made a Short
-        if cfg("shorts_original_gate", True) and not original(p):
+        # something of our own on every Short (YouTube's originality rule): a chart, a timeline or the newsrooms' own facts,
+        # drawn by ownshort.py (E042). The earlier figure-and-baseline gate (original()) stacked on top of it and left
+        # no candidate at all on 2026-11-30, so it is off by default (growth.shorts_original_gate)
+        if cfg("shorts_original_gate", False) and not original(p):
             continue
-        # and the Short carries it: a chart, a timeline or the newsrooms' own facts, drawn by ownshort.py (E042)
         if cfg("shorts_own_element", True) and not ownshort.element(p):
             continue
         # E063, 2026-11-30: a Short says what the story means for someone (the checked so_what line); none, no Short
