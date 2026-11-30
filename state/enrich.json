@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T01:49:37+00:00",
-   "url": "https://www.japantimes.co.jp/business/2026/11/28/tech/openai-apple-pressured-suppliers/",
-   "facts": 0
-  },
-  {
    "at": "2026-11-28T09:16:24+00:00",
    "url": "https://www.livemint.com/companies/news/banned-nvidia-chips-surface-in-china-despite-trump-s-2-3-year-wait-remark-here-s-how-its-linked-to-alice-huang-11795852454950.html",
    "facts": 2
@@ -142,6 +137,16 @@
   },
   {
    "at": "2026-11-30T01:16:17+00:00",
+   "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
+   "facts": 2
+  },
+  {
+   "at": "2026-11-30T01:51:31+00:00",
+   "url": "https://www.straitstimes.com/business/asia-shares-extend-rally-nvidia-remains-a-risk",
+   "facts": 2
+  },
+  {
+   "at": "2026-11-30T01:51:31+00:00",
    "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
    "facts": 2
   }
