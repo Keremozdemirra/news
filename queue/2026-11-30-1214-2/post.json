@@ -1,0 +1,70 @@
+{
+ "id": "2026-11-30-1214-2",
+ "batch": "2026-11-30-1214",
+ "n": 2,
+ "created": "2026-11-30T12:14:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Congress returns for a week of Nvidia hearings and a Senate leader vote\n\nJensen Huang · Politics\n\nLawmakers plan to ask Huang about his ties to a woman suspected of being a Chinese intelligence asset. Huang will likely face questions about the Trump administration's efforts to reinstall him atop Nvidia.\n\nReported by The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics #nvidia #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+ ],
+ "headlines": [
+  "Congress returns for a week of Nvidia hearings and a Senate leader vote"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.474,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "American businessman, Nvidia chief executive",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "United States Congress",
+ "logo_names": [],
+ "dek": "Lawmakers plan to ask Huang about his ties to a woman suspected of being a Chinese intelligence asset.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Huang will likely face questions about the Trump administration's efforts to reinstall him atop Nvidia.",
+ "supported": "f6b24954ac74",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+ "status": "web",
+ "published": "2026-11-30T12:14:15+00:00",
+ "story": ""
+}

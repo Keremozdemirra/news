@@ -1,0 +1,74 @@
+{
+ "id": "2026-11-30-1214-5",
+ "batch": "2026-11-30-1214",
+ "n": 5,
+ "created": "2026-11-30T12:14:29+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UBS upgrades Affirm to buy with a $90 price target\n\nAffirm (NASDAQ: AFRM) · Markets\n\nUBS raised its rating from neutral, citing early BNPL penetration and growth opportunities. UBS sees a stronger risk-reward in Affirm after the pullback in the stock. UBS describes Affirm as a payment stock with strong fundamentals.\n\nReported by CNBC.\n\nSend this to a colleague who covers Affirm.\n\n#markets #affirm\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html"
+ ],
+ "headlines": [
+  "UBS upgrades Affirm to buy with a $90 price target"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.383,
+ "figure": "$90",
+ "company": "Affirm",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AFRM"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "payment terminal",
+ "orgs": [
+  "Affirm",
+  "UBS"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Affirm",
+  "UBS"
+ ],
+ "dek": "UBS raised its rating from neutral, citing early BNPL penetration and growth opportunities.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "UBS sees a stronger risk-reward in Affirm after the pullback in the stock. UBS describes Affirm as a payment stock with strong fundamentals.",
+ "supported": "3e433d28620a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 90 is not in the dek or report",
+  "headline claims a deal the dek and report do not state",
+  "no photo"
+ ]
+}

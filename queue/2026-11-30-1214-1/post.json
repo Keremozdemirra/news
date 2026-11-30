@@ -1,0 +1,70 @@
+{
+ "id": "2026-11-30-1214-1",
+ "batch": "2026-11-30-1214",
+ "n": 1,
+ "created": "2026-11-30T12:14:11+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senegal's Faye says Assembly's budget rejection has no legal weight\n\nBassirou Diomaye Faye · Politics\n\nThe proposed $2.2bn IMF loan for Senegal remains pending, with budget and debt plans in dispute. Faye is threatening to dissolve parliament. The National Assembly rejected his Supplementary Finance Act.\n\nReported by BBC; Africanews.\n\nSend this to a colleague who follows policy.\n\n#politics #bassiroudiomayefaye\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/11/30/senegals-president-faye-says-parliamentary-rejection-of-budget-bill-carries-no-legal-weigh/",
+  "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Senegal's Faye says Assembly's budget rejection has no legal weight"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.074,
+ "figure": "$2.2bn",
+ "company": "",
+ "ticker": null,
+ "person": "Bassirou Diomaye Faye",
+ "person_role": "Senegalese politician, President of Senegal",
+ "image_query": "Dakar Senegal",
+ "orgs": [
+  "National Assembly",
+  "IMF"
+ ],
+ "venue": "National Assembly of Senegal",
+ "logo_names": [],
+ "dek": "The proposed $2.2bn IMF loan for Senegal remains pending, with budget and debt plans in dispute.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Faye is threatening to dissolve parliament. The National Assembly rejected his Supplementary Finance Act.",
+ "supported": "b13db5d213ad",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Africanews"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+  "http://www.africanews.com/2026/11/30/senegals-president-faye-says-parliamentary-rejection-of-budget-bill-carries-no-legal-weigh/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

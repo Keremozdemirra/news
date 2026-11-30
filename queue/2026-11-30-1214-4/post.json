@@ -1,0 +1,68 @@
+{
+ "id": "2026-11-30-1214-4",
+ "batch": "2026-11-30-1214",
+ "n": 4,
+ "created": "2026-11-30T12:14:25+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ujala Cygnus buys majority stake in Deep Hospital\n\nGeneral Atlantic backs Ujala Cygnus, and the two hospital companies describe the stake as a partnership. Deep Hospital brings a clinical legacy and an understanding of the region's healthcare needs. Ujala Cygnus brings experience in building and running hospitals.\n\nReported by Mint.\n\nSend this to a colleague who covers Ujala Cygnus.\n\n#business #ujalacygnus\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/general-atlantic-backed-ujala-cygnus-acquires-majority-stake-in-deep-hospital-11796031316009.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/general-atlantic-backed-ujala-cygnus-acquires-majority-stake-in-deep-hospital-11796031316009.html"
+ ],
+ "headlines": [
+  "Ujala Cygnus buys majority stake in Deep Hospital"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.407,
+ "figure": "",
+ "company": "Ujala Cygnus",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "hospital building",
+ "orgs": [
+  "Ujala Cygnus",
+  "Deep Hospital",
+  "General Atlantic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "General Atlantic backs Ujala Cygnus, and the two hospital companies describe the stake as a partnership.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Deep Hospital brings a clinical legacy and an understanding of the region's healthcare needs. Ujala Cygnus brings experience in building and running hospitals.",
+ "supported": "7fe45c1aee03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.livemint.com/companies/general-atlantic-backed-ujala-cygnus-acquires-majority-stake-in-deep-hospital-11796031316009.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a deal the dek and report do not state",
+  "no photo"
+ ]
+}

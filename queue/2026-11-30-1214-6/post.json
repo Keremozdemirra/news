@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-30-1214-6",
+ "batch": "2026-11-30-1214",
+ "n": 6,
+ "created": "2026-11-30T12:14:33+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Code on computer monitor (Unsplash).jpg",
+   "credit": "Photo: Markus Spiske markusspiske, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Korea Exchange says hackers exposed data of 138 people\n\nHackers planted malicious code in the exchange's listing disclosure system. Korea Exchange discovered the breach Friday and disclosed it Monday. The exposed information included names among data it had registered and stored.\n\nReported by The Korea Herald.\n\nSend this to a colleague who covers Korea Exchange.\n\n#tech #koreaexchange #cybersecurity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10954028"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10954028"
+ ],
+ "headlines": [
+  "Korea Exchange says hackers exposed data of 138 people"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Tech",
+ "photo_file": "Code on computer monitor (Unsplash).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Lines of code on a computer monitor",
+ "score": 8.0,
+ "figure": "138",
+ "company": "Korea Exchange",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Korea Exchange building",
+ "orgs": [
+  "Korea Exchange"
+ ],
+ "venue": "Korea Exchange",
+ "logo_names": [],
+ "dek": "Hackers planted malicious code in the exchange's listing disclosure system.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Korea Exchange discovered the breach Friday and disclosed it Monday. The exposed information included names among data it had registered and stored.",
+ "supported": "167d0897f3d7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.koreaherald.com/article/10954028"
+ ],
+ "credit": "Photo: Markus Spiske markusspiske, CC0, via Wikimedia Commons",
+ "credit_file": "Code on computer monitor (Unsplash).jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 138 is not in the dek or report"
+ ]
+}
