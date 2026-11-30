@@ -233,6 +233,7 @@
     "games_post": true,
     "release_cards": true,
     "europe_lane": false,
+    "revisions": true,
     "telegram_quiz": true,
     "telegram_quiz_hour": 13,
     "telegram_quiz_reveal_hour": 19,

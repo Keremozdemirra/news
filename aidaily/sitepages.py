@@ -377,6 +377,12 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     build_views(out, shown, sm, m, days)
     if "play" in S.SHIPPED:
         play.build(out, shown, sm)
+    if desk.growth("revisions"):  # /revisions/ and one page per series (aidaily/revisions.py); the page is an extra, never a failed build
+        try:
+            from . import revisions
+            revisions.build(out, sm)
+        except Exception as e:  # noqa: BLE001
+            print(f"revisions pages failed: {e}")
     # the questions of the day keep their address beside the games, so no old link breaks
     S.put(out, "/quiz/", S.page("Today's quiz · boardread.", quiz_page(shown), "Questions built from today's articles, each answer linked to its sources.", "/quiz/", active="quiz"))
     sm.append((S.SITE + "/quiz/", latest))

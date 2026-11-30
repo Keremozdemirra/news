@@ -645,6 +645,15 @@ def business_lane(args, out, digest, picked):
             print(f"releases: {len(made)} new comparison card(s){': ' + ', '.join(c['key'] for c in made) if made else ''}")
         except Exception as e:  # noqa: BLE001
             print(f"releases step failed: {e}")
+    # revision receipts: the first print and later vintages of US payrolls, CPI, GDP and retail sales from ALFRED (state/revisions.json,
+    # aidaily/revisions.py); a failure changes nothing
+    if desk.growth("revisions"):
+        try:
+            from . import revisions
+            made = revisions.run()
+            print(f"revisions: {len(made)} new receipt(s){': ' + ', '.join(c['key'] for c in made) if made else ''}")
+        except Exception as e:  # noqa: BLE001
+            print(f"revisions step failed: {e}")
     (out / "copy-request.md").write_text(copy.request(picked, desk.recent_headlines()))
     (out / "chosen.json").write_text(json.dumps(picked, indent=1))
     try:
