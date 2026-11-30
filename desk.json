@@ -139,6 +139,12 @@
   "breaking_score": 14,
   "facebook_min_score": 12,
   "facebook_daily_max": 4,
+  "platform_daily_max": {
+    "bluesky": 8,
+    "threads": 10
+  },
+  "instagram_feed_daily_max": 4,
+  "story_repeat_hours": 24,
   "facebook_daily_min": 2,
   "facebook_floor_hour": 10,
   "lead_when_ig_blocked": true,

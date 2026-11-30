@@ -689,6 +689,9 @@ def run(factories=None):
               "learned": {"before": {k: old.get(k) for k in ("digest_hour", "quiet_hours", "ramp_hold")}, "after": new},
               "guard_rails": {"min_n": MIN_N, "shrink": SHRINK, "weight_range": WEIGHT_RANGE, "weight_step": WEIGHT_STEP,
                               "digest_window": DIGEST_WINDOW, "max_quiet": MAX_QUIET, "hold_ratio": HOLD_RATIO}}
+    start = desk._load(desk.STATE / "pace.json", {}).get("pacing_start")
+    if start:  # reach per post before and after the pacing change (2026-11-30), two weeks either side
+        report["pace"] = {"start": start, "by_platform": pace_compare(posts_, start)}
     desk._save(desk.STATE / "insights" / f"{week}.json", report)
     print(f"insights {week}: {len(posts_)} posts, {report['measured']} measured on {', '.join(sources) or 'no platform'}")
     for line in report["signals"]:
@@ -698,6 +701,45 @@ def run(factories=None):
     for n in report["notes"]:
         print(f"  note: {n}")
     return report
+
+
+# what each platform counts as reach on a post: Instagram's reach, Threads' views, Facebook's reach (impressions where
+# Meta no longer serves reach), Telegram's views. Bluesky gives no reach: its likes, reposts, quotes and replies stand in.
+REACH = {"instagram": ("reach",), "threads": ("views",), "facebook": ("reach", "impressions"), "telegram": ("views",)}
+
+
+def reach_of(platform, m):
+    if not m:
+        return None
+    if platform == "bluesky":
+        n = sum(m.get(k) or 0 for k in ("likes", "reposts", "quotes", "replies"))
+        return float(n)
+    for k in REACH.get(platform, ()):
+        if m.get(k):
+            return float(m[k])
+    return None
+
+
+def pace_compare(posts_, start, days=14):
+    """Median reach per post and platform over the `days` before the pacing change and the `days` from it, with the
+    post counts: {platform: {"before": {"n", "median"}, "after": {...}}}. state/pace.json "pacing_start" is the day."""
+    s = datetime.fromisoformat(start + "T00:00:00+00:00") if len(start) == 10 else datetime.fromisoformat(start)
+    out = {}
+    for name in ("instagram", "threads", "facebook", "telegram", "bluesky"):
+        sides = {"before": [], "after": []}
+        for p in posts_:
+            when = desk._stamp(((p.get("platforms") or {}).get(name) or {}).get("at") or "") if name != "instagram" \
+                else desk._stamp(p.get("published", ""))
+            r = reach_of(name, (p.get("metrics") or {}).get(name))
+            if not when or r is None:
+                continue
+            if s - timedelta(days=days) <= when < s:
+                sides["before"].append(r)
+            elif s <= when < s + timedelta(days=days):
+                sides["after"].append(r)
+        if sides["before"] or sides["after"]:
+            out[name] = {k: {"n": len(v), "median": statistics.median(v) if v else None} for k, v in sides.items()}
+    return out
 
 
 def summary_md(report):
@@ -711,6 +753,12 @@ def summary_md(report):
     changed = {k: (w["before"].get(k, 1.0), v) for k, v in w["after"].items() if w["before"].get(k, 1.0) != v}
     lines += ["**Weight changes**", ""] + ([f"- {k}: {a} -> {b}" for k, (a, b) in sorted(changed.items())] or ["- none"]) + [""]
     lines += [f"Learned: {json.dumps(report['learned']['after'])}"] + [f"Note: {n}" for n in report.get("notes", [])]
+    if report.get("pace"):
+        lines += ["", f"**Reach per post, two weeks before and after the pacing change of {report['pace']['start']}**", "",
+                  "| Platform | Before (n, median) | After (n, median) |", "|---|---|---|"]
+        for name, v in report["pace"]["by_platform"].items():
+            cell = lambda x: f"{x['n']}, {x['median']:.0f}" if x["median"] is not None else f"{x['n']}, -"  # noqa: E731
+            lines.append(f"| {name}{' (engagement)' if name == 'bluesky' else ''} | {cell(v['before'])} | {cell(v['after'])} |")
     if report["missing"]:
         lines += ["", "Not connected: " + ", ".join(sorted(report["missing"]))]
     return "\n".join(lines) + "\n"

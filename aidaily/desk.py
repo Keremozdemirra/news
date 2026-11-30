@@ -1925,8 +1925,8 @@ def data_carousel():
     if not start <= t < start + timedelta(hours=CONFIG.get("story_grace_hours", 3)):
         return []
     pending = sum(1 for p, _ in posts() if p.get("status") == "queued" and p.get("kind") != "story")
-    if daily_cap() - published_last_24h() - pending < 2:
-        return []
+    if daily_cap() - published_last_24h() - pending < 2 or feed_room() < 2:
+        return []  # the carousel is one of the day's feed posts and never takes the last one from the news
     m = markets.load(live=False)
     today = t.date()
     fix = markets.stat(m, "eurusd")
@@ -2463,6 +2463,8 @@ def queue(day_dir, batch=None, render=True):
         return []
     pending = sum(1 for p, _ in posts() if p.get("status") == "queued")
     ig_room = max(0, daily_cap() - published_last_24h() - pending)
+    # at most instagram_feed_daily_max feed and carousel posts a day; Reels and stories fill the rest of the cap
+    ig_room = min(ig_room, feed_room())
     if ig_room == 0:
         print(f"Instagram's 24-hour publishing limit is in reach ({pending} queued); new stories go to the web tier")
     day_dir = Path(day_dir)
@@ -2662,6 +2664,16 @@ def published_last_24h():
                and datetime.fromisoformat(p["published"]) > cut)
 
 
+def feed_room():
+    """Feed and carousel posts Instagram may still take: instagram_feed_daily_max less those published in the last 24
+    hours and those queued for it (data carousels count; Reels and stories do not)."""
+    cut = now() - timedelta(hours=24)
+    feed = [p for p, _ in posts() if p.get("kind") in (None, "", "data") and p.get("tier", "instagram") == "instagram"]
+    used = sum(1 for p in feed if p.get("status") == "published" and (_stamp(p.get("published", "")) or cut) > cut)
+    used += sum(1 for p in feed if p.get("status") == "queued")
+    return max(0, CONFIG.get("instagram_feed_daily_max", 99) - used)
+
+
 def stories_last_24h():
     """Stories sent in the last day: a feed post that carries its story_id, or a story-kind post."""
     cut = (now() - timedelta(hours=24)).isoformat()
@@ -2819,6 +2831,35 @@ def platform_wants_video(name):
     return sum(f == "video" for f in fmts) / len(fmts) < MIX_TARGET["video"]
 
 
+def platform_room(name):
+    """Sends a platform may still take in the rolling 24 hours (desk.json platform_daily_max), or None when it has no
+    cap here (Facebook keeps facebook_daily_max, Telegram none). Pacing 2026-11-30: Bluesky had 78 posts in 5 days."""
+    cap = (CONFIG.get("platform_daily_max") or {}).get(name)
+    return None if cap is None else max(0, cap - platform_sent_last_24h(name))
+
+
+def story_sent_to(post, name):
+    """The id of another post about the same story this platform took in the last story_repeat_hours, or "". One
+    story is one post per platform a day: a second angle on it, or its video under another id, waits."""
+    cut = now() - timedelta(hours=CONFIG.get("story_repeat_hours", 24))
+    def key(p):
+        links = [u for u in (p.get("source_urls") or p.get("urls") or []) if u]
+        # no link: the post's own id stands in, so two link-less posts never match on an empty url
+        return {"url": links[0] if links else f"id:{p.get('id')}", "links": links or [f"id:{p.get('id')}"],
+                "headline": (p.get("headlines") or [""])[0], "created": p.get("created")}
+    me = key(post)
+    for q, _ in posts():
+        if q.get("id") == post.get("id"):
+            continue
+        slot = (q.get("platforms") or {}).get(name) or {}
+        stamp = _stamp(slot.get("at") or slot.get("attempted") or "")
+        if not stamp or stamp <= cut or not (slot.get("id") or slot.get("attempted")):
+            continue
+        if same_story(me, key(q)):
+            return q["id"]
+    return ""
+
+
 def platform_sent_last_24h(name, since=None):
     """Posts a platform took (or may have taken: a marker without a result counts) in the last 24 hours, or since
     `since`."""
@@ -2963,6 +3004,10 @@ def cross_post(post, path, factories=None, names=None):
             print(f"{post['id']}: {name}: a send was attempted {slot['attempted']} and its result is unknown; check the account")
             continue
         reason = platforms.facebook_skip(post) if name == "facebook" else ""
+        if not reason and platform_room(name) == 0:
+            reason = f"{name} has had its {CONFIG['platform_daily_max'][name]} posts in the last 24 hours"
+        if not reason and story_sent_to(post, name):
+            reason = f"{name} carried this story in the last {CONFIG.get('story_repeat_hours', 24)} hours ({story_sent_to(post, name)})"
         if reason:
             # not recorded: the bar and the cap change with the clock, so the next run looks again
             print(f"{post['id']}: {name} not now: {reason}")
@@ -3083,7 +3128,7 @@ def web_social(factories=None):
     out twice. Returns 1 when a post was offered to the platforms, else 0."""
     names = [n for n in WEB_PLATFORMS if CONFIG.get("platforms", {}).get(n)]
     # a platform that just took a post (lead, mirror or web) waits out its own spacing
-    names = [n for n in names if _lead_slot(n) <= now()]
+    names = [n for n in names if _lead_slot(n) <= now() and platform_room(n) != 0]
     if not names:
         return 0
     web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and social_allowed(p)]
@@ -3165,7 +3210,13 @@ def mirror_social(factories=None):
     for name in platforms.NAMES:
         if not CONFIG.get("platforms", {}).get(name) or platform_cooldown(name) or _lead_slot(name) > now():
             continue
-        for post, path in rows:
+        if platform_room(name) == 0:
+            continue
+        # a capped platform takes the best story first, so its few slots carry the day's strongest posts
+        order = sorted(rows, key=lambda r: -(r[0].get("score") or 0)) if platform_room(name) is not None else rows
+        for post, path in order:
+            if story_sent_to(post, name):
+                continue
             if _slot_done(post, name) or (post.get("platforms") or {}).get(name, {}).get("check_error"):
                 continue  # retry_unchecked owns a post whose check failed
             if _stamp(post["published"]) + timedelta(minutes=mirror_delay(name, post)) > now():
@@ -3200,6 +3251,8 @@ def _lead_candidates():
 def _lead_eligible(post, name):
     from . import insights
     if not CONFIG.get("platforms", {}).get(name) or _slot_done(post, name) or platform_cooldown(name):
+        return False
+    if platform_room(name) == 0 or story_sent_to(post, name):
         return False
     if name == "facebook" and (post.get("score") or 0) < facebook_min_score_now():
         return False

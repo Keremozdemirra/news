@@ -603,10 +603,11 @@ class FacebookGate(CrossPost):
 
     def test_daily_max_holds_until_yesterdays_age_out(self):
         with mock.patch.dict(desk.CONFIG, {"facebook_daily_max": 2}):
+            heads = ["Nvidia opens a plant in Texas", "ECB holds rates at 2%", "Airbus lifts delivery goal"]
             for i in range(2):
-                got = self.run_cross(post(id=f"p{i}"))
+                got = self.run_cross(post(id=f"p{i}", headlines=[heads[i]]))
                 self.assertIn("id", got["platforms"]["facebook"])
-            third = self.run_cross(post(id="p2"))
+            third = self.run_cross(post(id="p2", headlines=[heads[2]]))
             self.assertNotIn("facebook", third["platforms"])
             self.assertEqual(desk.platform_sent_last_24h("facebook"), 2)
             old = json.loads((desk.QUEUE / "p0" / "post.json").read_text())
@@ -633,7 +634,7 @@ class ThreadsResult(CrossPost):
                 return {**super().post(p), "reply_error": "HTTP 400: nope"}
         ok = self.run_cross(post(), threads=lambda: WithReply("threads"))
         self.assertEqual(ok["platforms"]["threads"]["reply"], {"id": "r1"})
-        bad = self.run_cross(post(id="two"), threads=lambda: ReplyFailed("threads"))
+        bad = self.run_cross(post(id="two", headlines=["ECB holds rates at 2%"]), threads=lambda: ReplyFailed("threads"))
         self.assertEqual(bad["platforms"]["threads"]["id"], "threads1")
         self.assertEqual(bad["platforms"]["threads"]["reply_error"], "HTTP 400: nope")
 
