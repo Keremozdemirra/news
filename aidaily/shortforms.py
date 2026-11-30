@@ -104,18 +104,22 @@ def post_structures(post, story, facts):
     return out
 
 
-def ranked(available, last):
-    """Every available structure in ORDER, the last Short's moved to the end: the order a run tries them in."""
-    return [n for n in ORDER if n in available and n != last] + [n for n in ORDER if n in available and n == last]
+# E123 (yt-shorts-teardown-2026-11-30.md rule 2): two named series chosen by story type, not a rotation that makes
+# every Short look different. A story that states a key figure is The number; any other is The story. Quote and
+# know remain only for a story that has the material for neither; data and brief are off (photo-less).
+SERIES = {"figure": "The number", "story": "The story"}
+SERIES_ORDER = ("figure", "story", "quote", "know", "data", "brief")
 
 
-def choose(available, last):
-    """The first structure in ORDER that is available and differs from the last Short's; the last one only when
-    nothing else is."""
-    for name in ORDER:
-        if name in available and name != last:
-            return name
-    return next((n for n in ORDER if n in available), None)
+def ranked(available, last=None):
+    """The structures a run tries, in series order: the story's type decides, never the last Short's structure."""
+    return [n for n in SERIES_ORDER if n in available]
+
+
+def choose(available, last=None):
+    """The series the story's type calls for (ranked), whatever the last Short was."""
+    got = ranked(available, last)
+    return got[0] if got else None
 
 
 # timelines: [(html, t_in, t_out, kind)], total

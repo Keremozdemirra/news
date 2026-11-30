@@ -15,19 +15,17 @@ def series(vals, start=date(2026, 8, 1)):
     return [[(start + timedelta(days=i)).isoformat(), v] for i, v in enumerate(vals)]
 
 
-class Rotation(unittest.TestCase):
-    def test_no_two_shorts_in_a_row_share_a_structure(self):
-        avail = {"story", "figure", "brief"}
-        last, seen = None, []
-        for _ in range(6):
-            name = SF.choose(avail, last)
-            self.assertNotEqual(name, last)
-            seen.append(name)
-            last = name
-        self.assertGreater(len(set(seen)), 1)
+class Series(unittest.TestCase):
+    """E123: two named series chosen by the story's type; no rotation away from the last Short's structure."""
 
-    def test_the_same_structure_only_when_nothing_else_has_the_material(self):
-        self.assertEqual(SF.choose({"story"}, "story"), "story")
+    def test_a_figure_story_is_the_number_whatever_came_before(self):
+        for last in (None, "figure", "story"):
+            self.assertEqual(SF.choose({"story", "figure", "quote"}, last), "figure")
+        self.assertEqual(SF.choose({"story", "quote"}, "story"), "story")
+        self.assertEqual(SF.SERIES, {"figure": "The number", "story": "The story"})
+
+    def test_quote_and_know_only_without_either_series(self):
+        self.assertEqual(SF.choose({"quote", "know"}, None), "quote")
         self.assertIsNone(SF.choose(set(), "story"))
 
 

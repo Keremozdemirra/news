@@ -69,7 +69,8 @@ def key_number(hook, story):
     return T._headline_figure(story) if story.get("headline") else ""
 
 
-def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0.35), cutout_uri="", when="", key=""):
+def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0.35), cutout_uri="", when="", key="",
+          series=""):
     """A 1080x1920 cover that fills the frame:
       - with a photo of the story's subject (cardvideo.photo_fits): the text in the upper half, the photo cropped
         on its focal point filling the lower half, its credit on the frame;
@@ -79,7 +80,7 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
     The series mark sits on top of every cover. cutout_uri: the subject cut out instead of the crop (off until a
     Linux tool is approved; Apple's Vision runs only on a Mac)."""
     mark = (f'<div style="position:absolute;left:{LEFT}px;top:250px;font-size:28px;font-weight:700;letter-spacing:6px;'
-            f'color:{GREY}">A BOARDREAD STORY</div>')
+            f'color:{GREY}">{T.e((series or "A Boardread story").upper())}</div>')  # the series mark (E123)
     row = "".join(_chip(c) for c in chips(story))
     pic_mode = bool(photo_uri or cutout_uri)
     if pic_mode and "\n" in hook:
@@ -226,7 +227,7 @@ def cover_photo(post, story=None, fetch=True):
     return Path(ph), E.clean_credit(credit), file_, kind
 
 
-def make_cover(post, story, photo_path=None, ask=None, fetch=True, variant="A"):
+def make_cover(post, story, photo_path=None, ask=None, fetch=True, variant="A", series=""):
     """The first frame of a Reel or Short, or None: a licensed photo of the story's subject (the card's when it fits,
     else cover_photo) under a claim of eight words or fewer: the hook (hooks.gate and the faithfulness read), or the
     headline itself when the hook is refused and the headline is short enough. The rendered frame passes the visual
@@ -272,7 +273,7 @@ def make_cover(post, story, photo_path=None, ask=None, fetch=True, variant="A"):
             return None
         photo, credit = got[0].resolve().as_uri(), got[1]
     kind = f"photo-{template}"
-    html = cover(story, hook, line, photo, credit, "reel", focus, when=when, key=key)
+    html = cover(story, hook, line, photo, credit, "reel", focus, when=when, key=key, series=series)
     with tempfile.TemporaryDirectory() as tmp:
         png = Path(tmp) / "cover.png"
         R.shoot(html, png, W, H)

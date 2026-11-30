@@ -283,7 +283,8 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             try:
                 # E124: Shorts alternate frame-0 variants A (the full claim) and B (key word + short claim)
                 n = sum(1 for v in _state().get("attempted", {}).values() if v.get("hook_cover"))
-                cover_html = covers.make_cover(post, story, photo, variant="B" if n % 2 else "A")
+                cover_html = covers.make_cover(post, story, photo, variant="B" if n % 2 else "A",
+                                               series=SF.SERIES.get(structure, ""))
             except Exception as e:  # noqa: BLE001  a cover failure costs the cover, never the Short
                 print(f"shorts: no cover: {str(e)[:160]}")
         # a frame that fails the visual gate costs the Short: set on black it would show no picture (the plain band is
@@ -442,7 +443,7 @@ def metadata(post, credit, claim=""):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
-    tags = [x for x in (desk.lane(post), post.get("topic"), "business news", "news") if x]
+    tags = [x for x in (desk.lane(post), post.get("series", ""), post.get("topic"), "business news", "news") if x]
     return {"snippet": {"title": short_title(post, claim) or title(post), "description": description(post, credit), "categoryId": NEWS_CATEGORY,
                         "tags": tags, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
@@ -886,6 +887,8 @@ def run(http=_http, render=build):
                 if post:
                     from . import covers as CO
                     job["claim"] = CO.CLAIM[0] if info.get("hook_cover") else ""
+                    from . import shortforms as SF2
+                    post["series"] = SF2.SERIES.get(info.get("structure", ""), "")  # tagged on YouTube (E123)
                     if not short_title(post, job["claim"]):
                         raise ValueError("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
                 break
