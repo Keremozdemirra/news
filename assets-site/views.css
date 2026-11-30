@@ -425,3 +425,10 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 @media(min-width:1001px){.newspanel .topstories>.earlier{display:none}}
 /* the panel's rules live on this box; the gap inside keeps scrolled stories off the lines */
 .panelbox{margin-top:var(--s2);padding:var(--s2) 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+/* E058: every link row a 44 px target on a phone (links inside running text are exempt, as WCAG 2.5.8 allows) */
+.skip{display:inline-flex;align-items:center;min-height:44px}
+.mh .sections a{min-width:44px;justify-content:center}
+.earlier a,.join .also a,.made-body p:last-child a{display:inline-flex;align-items:center;min-height:44px}
+.joinbtn{display:inline-flex;align-items:center;min-height:44px}
+.share a,.share button{min-width:44px}
+.foot h2 a,.related h2 a{display:inline-flex;align-items:center;min-height:44px}

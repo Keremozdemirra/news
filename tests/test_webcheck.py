@@ -16,7 +16,7 @@ def load(name):
     return mod
 
 
-LC, WC = load("linkcheck"), load("webcheck")
+LC, WC, LH = load("linkcheck"), load("webcheck"), load("lighthouse_budget")
 
 
 def write(root, files):
@@ -32,6 +32,33 @@ class Pages(unittest.TestCase):
             write(d, {"index.html": "x", "latest/index.html": "x", "play/index.html": "x",
                       "s/2026-11-26-1/index.html": "x", "s/2026-11-27-2/index.html": "x"})
             self.assertEqual(WC.pick_pages(d), ["/", "/latest/", "/play/", "/s/2026-11-27-2/"])
+
+    def test_one_page_of_every_type_the_build_made(self):
+        with tempfile.TemporaryDirectory() as d:
+            write(d, {"index.html": "x", "follow/index.html": "x", "corrections/index.html": "x", "404.html": "x",
+                      "s/a/index.html": "x", "t/markets/index.html": "x", "t/ai/index.html": "x", "c/sap/index.html": "x",
+                      "archive/index.html": "x", "archive/2026-11-29/index.html": "x", "archive/2026-11-30/index.html": "x",
+                      "week/index.html": "x", "week/2026-W48/index.html": "x"})
+            self.assertEqual(WC.pick_pages(d), ["/", "/follow/", "/corrections/", "/week/", "/archive/", "/s/a/", "/t/markets/",
+                                                "/c/sap/", "/archive/2026-11-30/", "/week/2026-W48/", "/404.html"])
+
+    def test_lighthouse_budget_reads_scores_and_metrics(self):
+        ok = {"categories": {c: {"score": 1} for c in LH.SCORES},
+              "audits": {"largest-contentful-paint": {"numericValue": 1500}, "cumulative-layout-shift": {"numericValue": 0.001},
+                         "total-blocking-time": {"numericValue": 0}, "total-byte-weight": {"numericValue": 270000}}}
+        self.assertEqual(LH.verdict("/", ok), [])
+        bad = json.loads(json.dumps(ok))
+        bad["categories"]["accessibility"]["score"] = 0.9
+        bad["audits"]["total-byte-weight"]["numericValue"] = 900000
+        del bad["audits"]["cumulative-layout-shift"]
+        got = " | ".join(LH.verdict("/", bad))
+        for want in ("accessibility 0.9 under 0.95", "total-byte-weight 900000 over 600000 bytes", "cumulative-layout-shift None"):
+            self.assertIn(want, got)
+
+    def test_lighthouse_skips_noindex_articles(self):
+        with tempfile.TemporaryDirectory() as d:
+            write(d, {"s/2026-11-30-2/index.html": '<meta name="robots" content="noindex">', "s/2026-11-30-1/index.html": "ok"})
+            self.assertEqual(LH.indexable_article(d), "/s/2026-11-30-1/")
 
     def test_noise_is_ignorable_findings_are_not(self):
         self.assertTrue(WC.ignorable("GET /favicon.ico"))

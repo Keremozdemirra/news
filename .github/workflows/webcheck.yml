@@ -15,6 +15,7 @@ on:
       - "assets-site/**"
       - "games/**"
       - "scripts/webcheck.py"
+      - "scripts/lighthouse_budget.py"
       - "scripts/linkcheck.py"
       - ".github/workflows/webcheck.yml"
   workflow_dispatch:
@@ -48,6 +49,8 @@ jobs:
         run: python3 scripts/linkcheck.py _site
       - name: Key pages, both sizes, both themes
         run: /tmp/venv/bin/python scripts/webcheck.py site _site --shots /tmp/shots --motion
+      - name: Lighthouse budget (front page and the newest indexable article)
+        run: CHROME_PATH="$(command -v google-chrome)" python3 scripts/lighthouse_budget.py _site
       - name: One round of each game
         run: /tmp/venv/bin/python scripts/webcheck.py games _site ${{ inputs.full != 'yes' && '--fast' || '' }}
       - name: Live site, main URLs

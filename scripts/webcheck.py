@@ -7,7 +7,8 @@
 Exit 1 with one line per finding. `site` fails on: a horizontal scroll, a console or page error, a same-origin request that
 failed or answered 4xx/5xx, a stylesheet that did not load, a page where the light and dark themes look the same, a theme
 toggle that does not switch (or does not remember), a front page whose panel and rail do not start on one line, a
-broken image. `games` fails on a console error, a game that never reaches its end screen, and a 4xx on its files.
+broken image; on a phone, a link row or button under 44 px on the front page or an article (links inside running text
+are exempt, as WCAG 2.5.8 allows), and a header that does not stay at the top while the page scrolls. `games` fails on a console error, a game that never reaches its end screen, and a 4xx on its files.
 
 DIR is the output of `python3 -m aidaily site` (default _site). Needs: pip install playwright (no browser download: it
 drives the installed Google Chrome, channel "chrome"). The pure parts (page choice, finding text) are unit-tested in
@@ -27,14 +28,51 @@ SCHEMES = ("light", "dark")
 NEVER_MIND = ("favicon", "google8ab", "/_vercel", "net::ERR_BLOCKED_BY_CLIENT")
 
 
+def newest(site, folder):
+    """The last page under one folder of the site, by folder name (dates and ids sort in time order), or None."""
+    d = Path(site) / folder
+    names = sorted(p.parent.name for p in d.glob("*/index.html")) if d.is_dir() else []
+    return f"/{folder}/{names[-1]}/" if names else None
+
+
 def pick_pages(site):
-    """Paths worth a look: the front page, latest, the games hub, about, and the newest article (by its folder name)."""
+    """One page of every type (E058): the front page, the lists, the games hub, the newest article, section, company,
+    day and week, the fixed pages and the 404. A type the build did not make is left out."""
     site = Path(site)
-    pages = ["/", "/latest/", "/play/", "/about/"]
-    arts = sorted(p.parent.name for p in (site / "s").glob("*/index.html")) if (site / "s").is_dir() else []
-    if arts:
-        pages.append(f"/s/{arts[-1]}/")
-    return [p for p in pages if p == "/" or (site / p.strip("/") / "index.html").exists()]
+    pages = ["/", "/latest/", "/play/", "/about/", "/follow/", "/standards/", "/corrections/", "/search/", "/numbers/",
+             "/week/", "/archive/", newest(site, "s"), newest(site, "t"), newest(site, "c"), newest(site, "archive"),
+             newest(site, "week")]
+    out = [p for p in dict.fromkeys(pages) if p and (p == "/" or (site / p.strip("/") / "index.html").exists())]
+    return out + (["/404.html"] if (site / "404.html").exists() else [])
+
+
+TARGETS = """() => { const out = [];
+  for (const e of document.querySelectorAll('a[href], button, summary, input, select, [role=button]')) {
+    const r = e.getBoundingClientRect(), cs = getComputedStyle(e);
+    if (!r.width || !r.height || cs.visibility === 'hidden' || e.closest('[hidden], .reader')) continue;
+    if (e.closest('.prose, .body p, .srcs, .disclose, .dek, figcaption, .foot-base span, .reported')) continue;  // in a sentence
+    if (r.height < 43.5 || r.width < 43.5)
+      out.push(e.tagName.toLowerCase() + (e.className ? '.' + String(e.className).split(' ')[0] : '') + ' "' +
+               (e.textContent || e.getAttribute('aria-label') || '').trim().slice(0, 30) + '" ' + Math.round(r.width) + 'x' + Math.round(r.height));
+  } return out; }"""
+
+
+def check_targets(p, where):
+    return [f"{where}: tap target under 44 px: {t}" for t in p.page.evaluate(TARGETS)]
+
+
+def check_sticky(p, where):
+    """The phone header stays at the top: after a scroll its bar still starts at 0."""
+    pg = p.page
+    if pg.evaluate("document.documentElement.scrollHeight") < 1600:
+        return []
+    pg.evaluate("window.scrollTo(0, 1200)")
+    pg.wait_for_timeout(100)
+    top = pg.evaluate("(() => { const b = document.querySelector('.mh .bar'); return b ? b.getBoundingClientRect().top : null; })()")
+    pg.evaluate("window.scrollTo(0, 0)")
+    if top is None:
+        return [f"{where}: no header bar"]
+    return [] if abs(top) <= 1 else [f"{where}: the header scrolled away (its top at {top:.0f} px)"]
 
 
 def ignorable(text):
@@ -180,6 +218,10 @@ def run_site(site, shots=None):
                     where = f"{path} {viewport} {scheme}"
                     p = Page(browser, base, viewport, scheme).go(path)
                     out += p.findings(where) + check_layout(p, where, viewport)
+                    if viewport == "phone" and scheme == "light":
+                        if path == "/" or path.startswith("/s/"):
+                            out += check_targets(p, where)
+                        out += check_sticky(p, where)
                     if shots:
                         Path(shots).mkdir(parents=True, exist_ok=True)
                         name = re.sub(r"[^a-z0-9]+", "-", f"{path}-{viewport}-{scheme}".lower()).strip("-")
