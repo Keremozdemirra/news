@@ -84,7 +84,7 @@ SERIES = (
       "U.S. Bureau of Economic Analysis", units="Billions of Chained 2017 Dollars",
       note="Billions of chained 2017 dollars at a seasonally adjusted annual rate; revised often."),
     S("mspus", "fred", "MSPUS", "Median home sale price", "U.S. median house sale price", "$", 0, "quarterly", "NSA",
-      "U.S. Census Bureau and U.S. Department of Housing and Urban Development", units="Dollars"),
+      "U.S. Census Bureau and HUD", units="Dollars"),
     S("psavert", "fred", "PSAVERT", "Personal saving rate", "The U.S. personal saving rate", "%", 1, "monthly", "SAAR",
       "U.S. Bureau of Economic Analysis", units="Percent"),
     S("civpart", "fred", "CIVPART", "Labor force participation", "The U.S. labor force participation rate", "%", 1, "monthly", "SA",
