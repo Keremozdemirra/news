@@ -434,6 +434,7 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .mh .sections a{min-width:44px;justify-content:center}
 .earlier a,.join .also a,.made-body p:last-child a{display:inline-flex;align-items:center;min-height:44px}
 .joinbtn{display:inline-flex;align-items:center;min-height:44px}
+.share{margin-left:-6px;margin-right:-6px}
 .share a,.share button{min-width:44px;justify-content:center;padding-left:6px;padding-right:6px}
 .foot h2 a,.related h2 a{display:inline-flex;align-items:center;min-height:44px}
 .body a.ent{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
