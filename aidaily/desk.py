@@ -1965,8 +1965,8 @@ def data_carousel():
     if not start <= t < start + timedelta(hours=CONFIG.get("story_grace_hours", 3)):
         return []
     pending = sum(1 for p, _ in posts() if p.get("status") == "queued" and p.get("kind") != "story")
-    if daily_cap() - published_last_24h() - pending < 2 or feed_room() < 1:  # it is the day's one feed post (E068)
-        return []  # the carousel is one of the day's feed posts and never takes the last one from the news
+    if daily_cap() - published_last_24h() - pending < 2 or feed_room() < 1:  # it takes a feed slot (E068)
+        return []  # the carousel is one of the day's feed posts and never takes the last cap place from the news
     m = markets.load(live=False)
     today = t.date()
     fix = markets.stat(m, "eurusd")
@@ -2503,8 +2503,8 @@ def queue(day_dir, batch=None, render=True):
         return []
     pending = sum(1 for p, _ in posts() if p.get("status") == "queued")
     ig_room = max(0, daily_cap() - published_last_24h() - pending)
-    # at most instagram_feed_daily_max feed and carousel posts a day; Reels and stories fill the rest of the cap
-    ig_room = min(ig_room, feed_room())
+    # one feed or carousel post per Instagram slot (feed_room); Reels and stories fill the rest of the cap
+    ig_room = min(ig_room, feed_room(news=True))
     if ig_room == 0:
         print(f"Instagram's 24-hour publishing limit is in reach ({pending} queued); new stories go to the web tier")
     day_dir = Path(day_dir)
@@ -2734,14 +2734,46 @@ def published_last_24h():
                and datetime.fromisoformat(p["published"]) > cut)
 
 
-def feed_room():
-    """Feed and carousel posts Instagram may still take: instagram_feed_daily_max less those published in the last 24
-    hours and those queued for it (data carousels count; Reels and stories do not)."""
+def _feed_posts():
+    return [p for p, _ in posts() if p.get("kind") in (None, "", "data") and p.get("tier", "instagram") == "instagram"]
+
+
+def _carousel_slot_held(hours, t):
+    """The data carousel's feed slot: the first one at or after data_carousel_at, held on weekdays until the carousel is
+    queued or for its first half hour, so a news post cannot take it first; an unbuilt carousel (no ECB fix) then
+    costs the news half an hour of that slot, not the slot."""
+    at = CONFIG.get("data_carousel_at")
+    if not at or t.weekday() > 4 or (QUEUE / f"{t:%Y-%m-%d}-data" / "post.json").exists():
+        return None
+    start = t.replace(hour=int(at[:2]), minute=int(at[3:]), second=0, microsecond=0)
+    later = [h for h in hours if h * 60 >= int(at[:2]) * 60 + int(at[3:])]
+    if not later or t >= start.replace(hour=min(later), minute=0) + timedelta(minutes=30):
+        return None
+    return min(later)
+
+
+def feed_room(news=False):
+    """Feed and carousel posts Instagram may still take now (Reels and stories do not count). With fixed UTC hours
+    (desk.json platform_slots_utc "instagram", 30 Nov) it is 1 when the current slot has taken nothing and 0 otherwise:
+    one feed post per slot, so six a day cannot go out in a morning burst. Queued feed posts hold the slot until they are
+    published. `news` leaves out the slot held for the data carousel. Without slots, instagram_feed_daily_max less
+    those published in the last 24 hours and those queued; with them it is also the ceiling for the rolling 24 hours."""
     cut = now() - timedelta(hours=24)
-    feed = [p for p, _ in posts() if p.get("kind") in (None, "", "data") and p.get("tier", "instagram") == "instagram"]
-    used = sum(1 for p in feed if p.get("status") == "published" and (_stamp(p.get("published", "")) or cut) > cut)
-    used += sum(1 for p in feed if p.get("status") == "queued")
-    return max(0, CONFIG.get("instagram_feed_daily_max", 99) - used)
+    feed = _feed_posts()
+    rolling = sum(1 for p in feed if p.get("status") == "published" and (_stamp(p.get("published", "")) or cut) > cut)
+    rolling += sum(1 for p in feed if p.get("status") == "queued")
+    left = max(0, CONFIG.get("instagram_feed_daily_max", 99) - rolling)
+    hours = sorted((CONFIG.get("platform_slots_utc") or {}).get("instagram") or [])
+    if not hours:
+        return left
+    t = now()
+    began = [h for h in hours if h <= t.hour]
+    if not began or (news and _carousel_slot_held(hours, t) == began[-1]):
+        return 0
+    start = t.replace(hour=began[-1], minute=0, second=0, microsecond=0)
+    taken = any(p.get("status") == "queued" or (p.get("status") == "published"
+                and (_stamp(p.get("published", "")) or cut) >= start) for p in feed)
+    return 0 if taken else min(1, left)
 
 
 def stories_last_24h():
@@ -3353,8 +3385,8 @@ def _slot_done(post, name):
 
 def facebook_needs_web():
     """The Page is under its daily minimum (facebook_daily_min, counted from facebook_floor_hour UTC), so it may take a
-    web-tier story too. Its only other source is a post Instagram carries, and since instagram_feed_daily_max went to 1
-    (30 Nov 13:14 UTC) that is one post a day: the minimum could not be reached and the Page sent nothing after 10:00.
+    web-tier story too. Its only other source is a post Instagram carries, and when instagram_feed_daily_max was 1
+    (30 Nov 13:14 UTC) that was one post a day: the minimum could not be reached and the Page sent nothing after 10:00.
     The same bar applies (platforms.facebook_skip: facebook_min_score_now, facebook_daily_max), and social_allowed
     still keeps photoless cards off. Once the minimum is met the Page is back to the day's biggest news only."""
     return (now().hour >= CONFIG.get("facebook_floor_hour", 10)

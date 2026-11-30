@@ -59,14 +59,50 @@ class Pacing(Tmp):
         path.write_text(json.dumps(sent(old, "threads", hours_ago=30)))
         self.assertEqual(desk.story_sent_to(second, "threads"), "")
 
-    def test_instagram_takes_two_feed_posts_a_day(self):
-        self.assertEqual(desk.CONFIG["instagram_feed_daily_max"], 2)
-        self.write_post("st", kind="story", status="published", published=desk.now().isoformat())
-        self.assertEqual(desk.feed_room(), 2)  # stories do not count
-        for i in range(2):
-            self.write_post(f"f{i}", status="published", published=(desk.now() - timedelta(hours=2 + i)).isoformat(),
-                            tier="instagram")
-        self.assertEqual(desk.feed_room(), 0)
+    def test_instagram_takes_six_feed_posts_a_day_one_per_slot(self):
+        self.assertEqual(desk.CONFIG["instagram_feed_daily_max"], 6)
+        self.assertEqual(desk.CONFIG["platform_slots_utc"]["instagram"], [7, 10, 12, 14, 17, 20])
+        base = desk.now().replace(hour=10, minute=30, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base):
+            self.write_post("st", kind="story", status="published", published=base.isoformat())
+            self.assertEqual(desk.feed_room(), 1)  # stories do not count
+            self.write_post("f0", status="published", published=base.replace(minute=5).isoformat(), tier="instagram")
+            self.assertEqual(desk.feed_room(), 0)  # the 10:00 slot has its post
+        with mock.patch.object(desk, "now", return_value=base.replace(hour=12, minute=1)):
+            self.assertEqual(desk.feed_room(), 1)  # the 12:00 slot is open
+        with mock.patch.object(desk, "now", return_value=base.replace(hour=5)):
+            self.assertEqual(desk.feed_room(), 0)  # before the day's first slot
+
+    def test_no_burst_of_feed_posts(self):
+        # a queue run every few minutes through the day: only one post per slot, six in all, however many stories wait
+        day = desk.now().replace(hour=0, minute=0, second=0, microsecond=0)
+        while day.weekday() != 5:  # a Saturday: no carousel holds a slot
+            day += timedelta(days=1)
+        sent = []
+        for n, minute in enumerate(range(0, 24 * 60, 5)):
+            t = day + timedelta(minutes=minute)
+            with mock.patch.object(desk, "now", return_value=t):
+                if desk.feed_room(news=True):
+                    sent.append(t)
+                    self.write_post(f"b{n}", status="published", published=t.isoformat(), tier="instagram")
+        self.assertEqual([t.hour for t in sent], [7, 10, 12, 14, 17, 20])
+        with mock.patch.object(desk, "now", return_value=day.replace(hour=20, minute=30)):
+            self.assertEqual(desk.feed_room(), 0)
+        # a queued post holds its slot until it is published
+        with mock.patch.object(desk, "now", return_value=day + timedelta(days=1, hours=7, minutes=1)):
+            self.assertEqual(desk.feed_room(), 1)
+            self.write_post("q", status="queued", tier="instagram")
+            self.assertEqual(desk.feed_room(), 0)
+
+    def test_data_carousel_keeps_its_slot_from_the_news(self):
+        base = desk.now().replace(hour=17, minute=5, second=0, microsecond=0)
+        while base.weekday() > 4:
+            base -= timedelta(days=1)
+        with mock.patch.object(desk, "now", return_value=base):
+            self.assertEqual(desk.feed_room(news=True), 0)  # the 17:00 slot waits for the 16:30 carousel
+            self.assertEqual(desk.feed_room(), 1)  # the carousel itself takes it
+        with mock.patch.object(desk, "now", return_value=base.replace(minute=40)):
+            self.assertEqual(desk.feed_room(news=True), 1)  # no carousel after half an hour: the news has the slot
 
     def test_telegram_posts_once_per_fixed_slot(self):
         self.assertEqual(desk.CONFIG["platform_slots_utc"]["telegram"], [7, 10, 13, 15, 17, 21])
