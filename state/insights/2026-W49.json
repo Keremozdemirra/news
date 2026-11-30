@@ -1,0 +1,283 @@
+{
+ "week": "2026-W49",
+ "window_days": 30,
+ "posts": 156,
+ "measured": 16,
+ "account": {
+  "followers_count": 17
+ },
+ "followers": {
+  "Instagram": 17,
+  "Threads": 2,
+  "Facebook": 0,
+  "Bluesky": 2,
+  "Telegram": 3
+ },
+ "missing": {},
+ "errors": {
+  "instagram": {
+   "count": 38,
+   "first": "instagram insights refused: GET 18044469863684176/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fb"
+  },
+  "facebook": {
+   "count": 14,
+   "first": "facebook: HTTP 400"
+  }
+ },
+ "notes": [],
+ "signals": [],
+ "all": {
+  "topic": {
+   "AI": {
+    "n": 1,
+    "lift": 1.0
+   },
+   "Business": {
+    "n": 6,
+    "lift": 1.0
+   },
+   "Economy": {
+    "n": 2,
+    "lift": 1.0
+   },
+   "Markets": {
+    "n": 1,
+    "lift": 1.0
+   },
+   "Politics": {
+    "n": 3,
+    "lift": 1.0
+   },
+   "Tech": {
+    "n": 3,
+    "lift": 1.0
+   }
+  },
+  "category": {
+   "business": {
+    "n": 1,
+    "lift": 1.0
+   },
+   "funding": {
+    "n": 3,
+    "lift": 1.0
+   },
+   "launch": {
+    "n": 2,
+    "lift": 1.0
+   },
+   "markets": {
+    "n": 1,
+    "lift": 1.0
+   },
+   "news": {
+    "n": 3,
+    "lift": 1.0
+   },
+   "policy": {
+    "n": 2,
+    "lift": 1.0
+   },
+   "statement": {
+    "n": 4,
+    "lift": 1.0
+   }
+  },
+  "format": {
+   "carousel": {
+    "n": 12,
+    "lift": 1.0
+   },
+   "video carousel": {
+    "n": 2,
+    "lift": 1.0
+   },
+   "video reel": {
+    "n": 1,
+    "lift": 1.0
+   },
+   "web only": {
+    "n": 1,
+    "lift": 1.0
+   }
+  },
+  "visual": {
+   "photo": {
+    "n": 16,
+    "lift": 1.0
+   }
+  },
+  "tier": {
+   "instagram": {
+    "n": 15,
+    "lift": 1.0
+   },
+   "web": {
+    "n": 1,
+    "lift": 1.0
+   }
+  },
+  "hour_utc": {
+   "12-15": {
+    "n": 1,
+    "lift": 1.0
+   },
+   "15-18": {
+    "n": 11,
+    "lift": 1.0
+   },
+   "18-21": {
+    "n": 2,
+    "lift": 1.0
+   },
+   "21-24": {
+    "n": 2,
+    "lift": 1.0
+   }
+  }
+ },
+ "by_platform": {
+  "telegram": {
+   "topic": {
+    "AI": {
+     "n": 1,
+     "lift": 1.0
+    },
+    "Business": {
+     "n": 6,
+     "lift": 1.0
+    },
+    "Economy": {
+     "n": 2,
+     "lift": 1.0
+    },
+    "Markets": {
+     "n": 1,
+     "lift": 1.0
+    },
+    "Politics": {
+     "n": 3,
+     "lift": 1.0
+    },
+    "Tech": {
+     "n": 3,
+     "lift": 1.0
+    }
+   },
+   "category": {
+    "business": {
+     "n": 1,
+     "lift": 1.0
+    },
+    "funding": {
+     "n": 3,
+     "lift": 1.0
+    },
+    "launch": {
+     "n": 2,
+     "lift": 1.0
+    },
+    "markets": {
+     "n": 1,
+     "lift": 1.0
+    },
+    "news": {
+     "n": 3,
+     "lift": 1.0
+    },
+    "policy": {
+     "n": 2,
+     "lift": 1.0
+    },
+    "statement": {
+     "n": 4,
+     "lift": 1.0
+    }
+   },
+   "format": {
+    "carousel": {
+     "n": 12,
+     "lift": 1.0
+    },
+    "video carousel": {
+     "n": 2,
+     "lift": 1.0
+    },
+    "video reel": {
+     "n": 1,
+     "lift": 1.0
+    },
+    "web only": {
+     "n": 1,
+     "lift": 1.0
+    }
+   },
+   "visual": {
+    "photo": {
+     "n": 16,
+     "lift": 1.0
+    }
+   },
+   "tier": {
+    "instagram": {
+     "n": 15,
+     "lift": 1.0
+    },
+    "web": {
+     "n": 1,
+     "lift": 1.0
+    }
+   },
+   "hour_utc": {
+    "12-15": {
+     "n": 1,
+     "lift": 1.0
+    },
+    "15-18": {
+     "n": 11,
+     "lift": 1.0
+    },
+    "18-21": {
+     "n": 2,
+     "lift": 1.0
+    },
+    "21-24": {
+     "n": 2,
+     "lift": 1.0
+    }
+   }
+  }
+ },
+ "weights": {
+  "before": {},
+  "after": {}
+ },
+ "learned": {
+  "before": {
+   "digest_hour": null,
+   "quiet_hours": null,
+   "ramp_hold": null
+  },
+  "after": {
+   "digest_hour": 19,
+   "quiet_hours": {},
+   "ramp_hold": false,
+   "updated": "2026-11-30T06:02:22+00:00"
+  }
+ },
+ "guard_rails": {
+  "min_n": 5,
+  "shrink": 10,
+  "weight_range": [
+   0.8,
+   1.25
+  ],
+  "weight_step": 0.1,
+  "digest_window": [
+   17,
+   21
+  ],
+  "max_quiet": 6,
+  "hold_ratio": 0.8
+ }
+}
