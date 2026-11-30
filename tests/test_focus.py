@@ -153,7 +153,7 @@ class Rendered(Tmp):
         at = site.PHOTOS[pid]["focus"]
         self.assertTrue(site.PHOTOS[pid]["face"])
         art = (out / "s" / pid / "index.html").read_text()
-        fig = re.search(r'<figure><span class="pic" style="aspect-ratio:([^"]+)"><img[^>]*object-position:([^"]+)"', art)
+        fig = re.search(r'<figure><span class="pic" style="aspect-ratio:([^"]+)">(?:<picture><source[^>]*>)?<img[^>]*object-position:([^"]+)"', art)
         self.assertEqual(fig.group(1), "4/3")  # the article asks for 16:9; a face portrait is not cut into that strip
         self.assertEqual(fig.group(2), focus.object_position(at, (300, 400), 4 / 3))
 

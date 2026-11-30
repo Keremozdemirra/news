@@ -126,9 +126,10 @@ class ShareDate(unittest.TestCase):
         self.assertRegex(req[0], r"^Pillow==\d+\.\d+\.\d+$")
         self.assertIn("pip install --quiet -r requirements-build.txt", (ROOT / ".github" / "workflows" / "site.yml").read_text())
         users = [p.name for p in (ROOT / "aidaily").glob("*.py") if re.search(r"^\s*(from PIL|import PIL)", p.read_text(), re.M)]
-        self.assertEqual(users, ["play.py"])
-        src = (ROOT / "aidaily" / "play.py").read_text()
-        self.assertNotRegex(src, r"(?m)^(from PIL|import PIL)")          # inside the function: a machine without it still builds
+        self.assertEqual(sorted(users), ["play.py", "site.py"])  # the second: the photos' WebP copies (webp_set)
+        for name in users:
+            src = (ROOT / "aidaily" / name).read_text()
+            self.assertNotRegex(src, r"(?m)^(from PIL|import PIL)")      # inside a function: a machine without it still builds
 
     def test_the_card_is_dated_and_the_preview_url_changes_with_the_day(self):
         try:

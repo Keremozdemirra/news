@@ -436,11 +436,12 @@ def edition_pages(rows, m, day):
     chunks = [rest[i:i + 4] for i in range(0, len(rest), 4)]
 
     def a(p, cls="", photo=False, dek=True, ratio="3/2"):
-        im = S.photo_img(p, True, ratio) if photo and p.get("_thumb") else ""
+        paper = "(max-width: 700px) 50vw, 560px"  # the paper shows a photo up to 545 px wide
+        im = S.photo_img(p, True, ratio, sizes=paper) if photo and p.get("_thumb") else ""
         side = ""
         if im and cls == "x" and S.fit(p, True, ratio)[2] != ratio:
             # a face does not fit a wide strip, and the page has no room for a tall one under the headline: the portrait stands beside it
-            im, side = S.photo_img(p, True, "3/4", fixed=True), " side"
+            im, side = S.photo_img(p, True, "3/4", fixed=True, sizes=paper), " side"
         return (f'<div class="a{side}"><div class="m">{E(S.topic(p))} &middot; {S.hhmm(p["published"])}</div>{im}<h3 class="{cls}"><a href="{S.href(p)}">{E(p["headlines"][0])}</a></h3>'
                 + (f'<p>{E(p.get("dek", ""))}</p>' if dek else "") + "</div>")
 

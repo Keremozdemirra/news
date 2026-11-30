@@ -508,13 +508,17 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
     reader = reader or front  # a page that lists stories opens them in the reader layer
     if reader:
         styles, scripts = (*styles, "reader"), (*scripts, "reader")
-    css = "".join(f'<link rel="stylesheet" href="{BASE}/assets/{n}.css?v={ASSET_V}">' for n in styles)
+    css = f'<link rel="stylesheet" href="{BASE}/assets/{css_bundle(("site", *styles))}?v={ASSET_V}">'
     js = "".join(f'<script src="{BASE}/assets/{n}.js?v={ASSET_V}" defer></script>' for n in scripts)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {SECURITY_META}
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+{lcp_preload(body)}<link rel="preload" href="{BASE}/fonts/LibreFranklin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{BASE}/fonts/LibreFranklin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{BASE}/fonts/Newsreader-var.woff2?v={FONT_V}" as="font" type="font/woff2" crossorigin>
+<style>{FACES}</style>{css}
 <script src="{BASE}/assets/theme.js?v={ASSET_V}"></script>
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 {'<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="max-image-preview:large">'}
@@ -522,9 +526,6 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <link rel="icon" href="{BASE}/icon.svg" type="image/svg+xml"><link rel="icon" href="{BASE}/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png"><link rel="manifest" href="{BASE}/manifest.webmanifest">
 {own_feed}<link rel="alternate" type="application/rss+xml" title="boardread." href="{BASE}/feed.xml">
 <link rel="sitemap" type="application/xml" href="{BASE}/sitemap.xml">
-<link rel="preload" href="{BASE}/fonts/LibreFranklin-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{BASE}/fonts/LibreFranklin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{BASE}/fonts/Newsreader-var.woff2?v={FONT_V}" as="font" type="font/woff2" crossorigin>
 <meta property="og:site_name" content="{NAME}"><meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{E(og_title or title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{E(url)}"><meta property="og:image" content="{E(img)}">
@@ -532,7 +533,6 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(og_title or title)}">
 <meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{E(img)}">
 {"".join(ld_json(x) for x in (ld if isinstance(ld, list) else [ld])) if ld else ""}
-<style>{FACES}</style><link rel="stylesheet" href="{BASE}/assets/site.css?v={ASSET_V}">{css}
 <script src="{BASE}/assets/site.js?v={ASSET_V}" defer></script>{js}</head>
 <body class="{'front-page' if front else 'compact'} {body_class}">
 <a class="skip" href="#main">Skip to the news</a>
@@ -581,12 +581,48 @@ def fit(p, thumb, ratio, fixed=False):
     return src, size, ratio, focus.object_position(m.get("focus") or focus.PRIOR_SCENE, size, focus.ratio_value(ratio))
 
 
-def photo_img(p, thumb=True, ratio="3/2", alt="", load="lazy", box=True, fixed=False):
-    """The <img> of p. `box`: the tag carries its own aspect-ratio (when no wrapper does), so nothing moves while it loads."""
+# how wide a photo is shown, measured at 390 and 1280 px on 2026-11-30: a list thumbnail 104 / 148 px, a lead or article
+# photo the column (318-350 / 816-853 px); the paper passes its own
+OUT = None  # the site folder a build is writing; set by build()
+
+
+def css_bundle(names):
+    """One stylesheet per page type: site.css and the page's own sheets joined in order (site-views-reader.css), so a page
+    blocks on one request instead of three (Lighthouse, 2026-11-30: about 300 ms per extra round trip on a phone).
+    Written into the build folder the first time a page asks for it; the separate files stay for anything else."""
+    name = "-".join(dict.fromkeys(names)) + ".css"
+    if OUT is not None and not (OUT / "assets" / name).exists():
+        (OUT / "assets").mkdir(parents=True, exist_ok=True)
+        (OUT / "assets" / name).write_text("\n".join((ASSETS / f"{n}.css").read_text() for n in dict.fromkeys(names)
+                                                     if (ASSETS / f"{n}.css").exists()))
+    return name
+
+
+SIZES_THUMB = "(max-width: 700px) 30vw, 160px"
+SIZES_BIG = "(max-width: 700px) calc(100vw - 40px), 860px"  # the column has 20 px each side on a phone
+
+
+def lcp_preload(body):
+    """A preload for the page's first-priority photo (the lead), placed before the fonts so the photo that is the
+    largest paint starts with the stylesheets; '' when the page has none."""
+    m = re.search(r'<source type="image/webp" srcset="([^"]+)" sizes="([^"]+)"><img [^>]*fetchpriority="high"', body)
+    return (f'<link rel="preload" as="image" type="image/webp" imagesrcset="{m.group(1)}" imagesizes="{m.group(2)}" fetchpriority="high">\n'
+            if m else "")
+
+
+def photo_img(p, thumb=True, ratio="3/2", alt="", load="lazy", box=True, fixed=False, sizes=None):
+    """The <img> of p. `box`: the tag carries its own aspect-ratio (when no wrapper does), so nothing moves while it loads.
+    With WebP copies (webp_set) the tag sits in a <picture> whose srcset lets the browser fetch the width it shows."""
     src, (w, h), ratio, pos = fit(p, thumb, ratio, fixed)
     lazy = 'fetchpriority="high"' if load == "eager" else 'loading="lazy" decoding="async"'
     style = f"aspect-ratio:{ratio};" if box else ""
-    return f'<img src="{src}" width="{w}" height="{h}" alt="{E(alt)}" {lazy} style="{style}object-position:{pos}">'
+    img = f'<img src="{src}" width="{w}" height="{h}" alt="{E(alt)}" {lazy} style="{style}object-position:{pos}">'
+    widths = PHOTOS.get(p["id"], {}).get("webp")
+    if not widths:
+        return img
+    srcset = ", ".join(f"{BASE}/img/{p['id']}-{x}.webp {x}w" for x in widths)
+    return (f'<picture><source type="image/webp" srcset="{srcset}" sizes="{sizes or (SIZES_THUMB if thumb else SIZES_BIG)}">'
+            f'{img}</picture>')
 
 
 def generic_photo(p):
@@ -927,6 +963,29 @@ def credit_html(p):
     if m and entities.licence_url(m.group(1)):
         out = out.replace(E(m.group(1)), f'<a href="{E(entities.licence_url(m.group(1)))}" rel="license noopener">{E(m.group(1))}</a>', 1)
     return out.replace("Wikimedia Commons", f'<a href="{E(entities.file_page(p["photo_file"]))}" rel="noopener">Wikimedia Commons</a>', 1)
+
+
+WEBP_WIDTHS = (240, 480, 720, 960)
+
+
+def webp_set(photo, folder, pid, quality=70):
+    """img/<id>-<w>.webp at each WEBP_WIDTHS width up to the photo's own (never enlarged); the widths written. Pillow is
+    the build's one image library (requirements-build.txt); without it, or on any failure, the page keeps its JPEG alone."""
+    try:
+        from PIL import Image
+        with Image.open(photo) as im:
+            im = im.convert("RGB")
+            done = []
+            for w in WEBP_WIDTHS:
+                x = min(w, im.width)  # the first width past the photo's own holds the photo at full size, then stop
+                small = im.resize((x, round(im.height * x / im.width)), Image.LANCZOS) if x < im.width else im
+                small.save(folder / f"{pid}-{w}.webp", "WEBP", quality=quality, method=4)
+                done.append(w)
+                if w >= im.width:
+                    break
+            return done
+    except Exception:  # noqa: BLE001  no Pillow, no WebP: the JPEG still serves every browser
+        return []
 
 
 def resized(photo, dest, width):
@@ -1570,6 +1629,8 @@ def build(out=desk.HERE / "_site"):
     for f in ASSET_FILES:
         if (ASSETS / f).exists():
             shutil.copy(ASSETS / f, out / "assets" / f)
+    global OUT
+    OUT = out  # css_bundle writes each page's stylesheet bundle here as pages ask for it
     shutil.copy(ASSETS / "words.txt", out / "assets" / "words.txt")  # the guess list of the word game
     shutil.copy(ASSETS / "words-NOTICE.txt", out / "assets" / "words-NOTICE.txt")
     for f in ("og-default.png", "logo.png", "icon.svg", "favicon.ico", "apple-touch-icon.png", "icon-192.png", "icon-512.png"):  # the preview image of every non-story page, the publisher logo, the favicon
@@ -1601,6 +1662,12 @@ def build(out=desk.HERE / "_site"):
         # no photo: the story is a text row. media/<id>/thumb.jpg is a crop of the Instagram card with the headline
         # set into it, so it is never used as a picture on the site (it showed "Global stocks" in a tile)
         shown.append(p)  # an article without any picture still has a page: text is the story
+    # the photos again as WebP at four widths, so a phone fetches what it shows (the front page was 836 KB, 2026-11-30)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for p, widths in zip(shown, pool.map(lambda p: webp_set(desk.MEDIA / p["id"] / "photo.jpg", out / "img", p["id"])
+                                              if p.get("_hires") else [], shown)):
+            if widths:
+                PHOTOS[p["id"]]["webp"] = widths
     # every story gets a card: the photo-less ones carry the same headline and meter, so a shared link is never the generic image
     def card(p):
         photo = out / "img" / f"{p['id']}.jpg"  # the photo as the site shows it, so a shared card looks like the site

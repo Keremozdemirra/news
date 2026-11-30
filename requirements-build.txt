@@ -1,4 +1,5 @@
-# Build-time only: the site build draws the date on the games' share images (aidaily/play.py). Nothing at run time imports it.
+# Build-time only: the site build draws the date on the games' share images (aidaily/play.py) and writes the photos'
+# WebP copies (webp_set in the site module). Nothing at run time imports it; without it the build ships JPEG only.
 # Every file PyPI serves for this version, by hash, so pip refuses anything else.
 Pillow==13.0.0 \
     --hash=sha256:02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27 \

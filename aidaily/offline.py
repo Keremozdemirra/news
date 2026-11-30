@@ -23,7 +23,7 @@ def manifest(base, tagline):
 def shell(base, asset_v, font_v, fonts):
     """The files an installed Boardread needs to draw any page it has: styles, scripts, fonts and icons, at the
     addresses the pages ask for (with their version query)."""
-    assets = [f"{base}/assets/{n}?v={asset_v}" for n in ("site.css", "views.css", "reader.css", "theme.js", "site.js", "reader.js")]
+    assets = [f"{base}/assets/{n}?v={asset_v}" for n in ("site-views.css", "site-views-reader.css", "theme.js", "site.js", "reader.js")]  # the bundles pages link (site.css_bundle)
     # the fonts at the address the page's @font-face asks for: the variable serif carries its version, the others none
     return assets + [f"{base}/fonts/{f}" + (f"?v={font_v}" if f.startswith("Newsreader") else "") for f in fonts] + [
         f"{base}/icon-192.png", f"{base}/manifest.webmanifest"]

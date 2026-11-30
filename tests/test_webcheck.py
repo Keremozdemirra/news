@@ -55,10 +55,28 @@ class Pages(unittest.TestCase):
         for want in ("accessibility 0.9 under 0.95", "total-byte-weight 900000 over 600000 bytes", "cumulative-layout-shift None"):
             self.assertIn(want, got)
 
+    def test_lighthouse_server_gzips_text_like_pages(self):
+        import gzip
+        import urllib.request
+        with tempfile.TemporaryDirectory() as d:
+            write(d, {"index.html": "<p>" + "x" * 5000, "a.woff2": "font"})
+            srv, base = LH.serve_like_pages(d)
+            try:
+                with urllib.request.urlopen(urllib.request.Request(base + "/", headers={"Accept-Encoding": "gzip"})) as r:
+                    self.assertEqual(r.headers["Content-Encoding"], "gzip")
+                    self.assertTrue(gzip.decompress(r.read()).startswith(b"<p>xxx"))
+                with urllib.request.urlopen(urllib.request.Request(base + "/a.woff2", headers={"Accept-Encoding": "gzip"})) as r:
+                    self.assertIsNone(r.headers["Content-Encoding"])
+            finally:
+                srv.shutdown()
+
     def test_lighthouse_skips_noindex_articles(self):
         with tempfile.TemporaryDirectory() as d:
             write(d, {"s/2026-11-30-2/index.html": '<meta name="robots" content="noindex">', "s/2026-11-30-1/index.html": "ok"})
             self.assertEqual(LH.indexable_article(d), "/s/2026-11-30-1/")
+            self.assertEqual(LH.newest_article(d), "/s/2026-11-30-2/")
+        bad = {"categories": {c: {"score": 0.5 if c == "seo" else 1} for c in LH.SCORES}, "audits": {}}
+        self.assertFalse(any("seo" in x for x in LH.verdict("/s/a/", bad, skip=("seo",))))
 
     def test_noise_is_ignorable_findings_are_not(self):
         self.assertTrue(WC.ignorable("GET /favicon.ico"))

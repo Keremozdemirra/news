@@ -23,7 +23,7 @@ class Manifest(unittest.TestCase):
     def test_worker_caches_the_shell_and_only_the_front_page(self):
         js = offline.worker("", "abc12345", "f00", ["LibreFranklin-400.woff2", "Newsreader-var.woff2"])
         shell = json.loads(re.search(r"const SHELL = (\[.*?\]);", js).group(1))
-        self.assertIn("/assets/site.css?v=abc12345", shell)
+        self.assertIn("/assets/site-views-reader.css?v=abc12345", shell)
         self.assertIn("/fonts/Newsreader-var.woff2?v=f00", shell)
         self.assertIn("/fonts/LibreFranklin-400.woff2", shell)
         self.assertIn('const FRONT = "/"', js)
