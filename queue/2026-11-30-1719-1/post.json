@@ -1,0 +1,100 @@
+{
+ "id": "2026-11-30-1719-1",
+ "batch": "2026-11-30-1719",
+ "n": 1,
+ "created": "2026-11-30T17:20:00+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Petco Park Stadium.jpg",
+   "credit": "Photo: [2], CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "[2]",
+    "licence": "CC BY 2.0",
+    "file": "Petco Park Stadium.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Petco_Park_Stadium.jpg",
+    "title": "Petco Park Stadium",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Padres add five free agents including Suzuki and Bieber, sources say\n\nSources say the Padres signed Seiya Suzuki, Michael King, Shane Bieber, Ty France and Bryan Abreu on Sunday night. Suzuki is an outfielder, King and Bieber are starting pitchers, France is a first baseman and Abreu is a setup man. The group includes several of the top remaining free agents, CBS Sports reported.\n\nReported by ESPN; CBS Sports.\n\nSend this to a colleague who follows sport.\n\n#sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry"
+ ],
+ "links": [
+  "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
+  "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry"
+ ],
+ "headlines": [
+  "Padres add five free agents including Suzuki and Bieber, sources say"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Petco Park Stadium.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.137,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Petco Park",
+ "orgs": [],
+ "venue": "Petco Park",
+ "logo_names": [],
+ "dek": "Sources say the Padres signed Seiya Suzuki, Michael King, Shane Bieber, Ty France and Bryan Abreu on Sunday night.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Suzuki is an outfielder, King and Bieber are starting pitchers, France is a first baseman and Abreu is a setup man. The group includes several of the top remaining free agents, CBS Sports reported.",
+ "supported": "84c92f7498cc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-11-30T13:12:33+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-11-30T17:05:18+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry",
+  "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/"
+ ],
+ "credit": "Photo: [2], CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Petco Park Stadium.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "[2]",
+  "licence": "CC BY 2.0",
+  "file": "Petco Park Stadium.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Petco_Park_Stadium.jpg",
+  "title": "Petco Park Stadium",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Petco Park Stadium.jpg' does not name the company the story is about"
+ ]
+}

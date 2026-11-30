@@ -1,0 +1,88 @@
+{
+ "id": "2026-11-30-1718-1",
+ "batch": "2026-11-30-1718",
+ "n": 1,
+ "created": "2026-11-30T17:19:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK's Burnham says AI may advance faster than humans can control it\n\nAndy Burnham\n\nCiting a letter from Britain's AI Security Institute, Burnham said AI companies use the technology to build their next models. Burnham said on Monday that AI systems improving themselves without human involvement has come closer in recent months. He called for global action on the technology.\n\nReported by South China Morning Post; CNA; Financial Times; Politico Europe.\n\nSend this to a colleague who builds with AI.\n\n#ai #andyburnham\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/burnham-ai-control-slowdown-uk-g20-6592641",
+  "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
+  "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261130/p27#a261130p27",
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUDZIR3QwZHk3VkdaSWxBeFhXdWZ0OWNiUllTeE8xR2JyZ0NiZ2NOWlR1Z1FidjhUTnhKTTVqb2k0TVBmTHJqV1JxM0tsQ2VzekFUNi14V0dadDZUcVlmOXFlNDhQeHVyOGhhMHlpWGtCZV9rRmtDR2FfLW0yaVc5Zm9rbnZMb2hwV0lfT3J3bzlncG5xYlgzSUp2YThTMzRtcURpNEJxcDI1ZzBacHVkZk9IS1BwTTNVcG1fVzd3THdxR3NkQzJaYzFxWTFYX1k2LUtMdDFKVk9pTlVrRFdzZVZ3?oc=5",
+  "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "UK's Burnham says AI may advance faster than humans can control it"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.051,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British Prime Minister, Labour politician",
+ "image_query": "",
+ "orgs": [
+  "AI Security Institute"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Citing a letter from Britain's AI Security Institute, Burnham said AI companies use the technology to build their next models.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Burnham said on Monday that AI systems improving themselves without human involvement has come closer in recent months. He called for global action on the technology.",
+ "supported": "08638aab1209",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA",
+  "Financial Times",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-11-30T15:11:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-11-30T16:32:47+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
+  "https://www.channelnewsasia.com/business/burnham-ai-control-slowdown-uk-g20-6592641",
+  "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+  "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
