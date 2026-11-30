@@ -506,3 +506,5 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .foot li .kbd-hint[hidden]{display:none}
 .join .also{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}.join .also a{margin-left:0}
 @media(max-width:700px),(pointer:coarse){.foot li .kbd-hint{display:none}}  /* shortcuts need a keyboard */
+/* the share row closes the article body: Related follows one step below it, not three (a 90 px empty band on phones) */
+.art .share{margin-bottom:0}.art-body+.related{margin-top:var(--s3)}
