@@ -1006,6 +1006,9 @@ def audit(post):
         problems += craft_problems(post, head_)
     if (post.get("created") or "") >= HEAD_FROM:
         problems += headline_claims(head_, post.get("dek"), post.get("body"))
+    two = copy.two_stories(head_)
+    if two:
+        problems.append(f"headline: two stories in one ({two})")
     # a newsroom or this site never "announces" what an institution did: we report its statement (2026-11-30)
     for field, text in (("headline", head_), ("dek", post.get("dek")), ("body", post.get("body"))):
         said = copy.newsroom_announces(text, post.get("sources"))

@@ -72,7 +72,7 @@
  "credit": "Photo: Partido Popular PP, CC0, via Wikimedia Commons",
  "credit_file": "Alberto Núñez Feijóo 2025a (cropped).jpg",
  "event_capped": true,
- "status": "web",
+ "status": "held",
  "published": "2026-11-30T13:45:08+00:00",
  "story": "",
  "photo_meta": {
@@ -82,5 +82,9 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025a_%28cropped%29.jpg",
   "title": "Alberto Núñez Feijóo 2025a (cropped)",
   "source": "wikimedia-commons"
- }
+ },
+ "held_from": "web",
+ "held": [
+  "two stories in one headline (Sánchez concedes; US Congress shutdown): copy.two_stories"
+ ]
 }

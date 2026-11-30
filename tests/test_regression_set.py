@@ -34,7 +34,8 @@ class KnownFailures(unittest.TestCase):
     def test_the_named_failures_are_in_the_set(self):
         got = {k["id"]: k for k in known()}
         # Zelenskyy, Japan Senate, RBA report, a newsroom "announcing" a central bank's statement; Microsoft 2010 is below
-        self.assertEqual(sorted(got)[:5], ["k01", "k02", "k03", "k04", "k05"])  # k05: a hole a cut left ("as .")
+        # k05: a hole a cut left ("as ."); k06: two stories in one headline
+        self.assertEqual(sorted(got)[:6], ["k01", "k02", "k03", "k04", "k05", "k06"])
         for k in got.values():
             self.assertTrue(k["expect"]["absent"] and k["bad_row"]["headline"] and k["from"], k["id"])
             self.assertTrue(k["story"]["url"].startswith("https://example.com/"), k["id"])  # written for the set, no feed text

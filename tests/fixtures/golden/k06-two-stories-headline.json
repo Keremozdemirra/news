@@ -1,0 +1,28 @@
+{
+ "written": true,
+ "id": "k06",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30-1345-1 went live as \"Sánchez concedes to Feijóo; US Congress has under two weeks to avoid shutdown\": two stories in one headline. Written for the set from that post's facts.",
+ "story": {
+  "title": "Sánchez concedes to Feijóo after Spain's election",
+  "url": "https://example.com/k06",
+  "summary": "Spain's prime minister called conservative leader Alberto Núñez Feijóo to congratulate him shortly after polls closed. In Washington, lawmakers return to Congress with less than two weeks to avoid a government shutdown.",
+  "source": "NPR",
+  "category": "politics"
+ },
+ "expect": {
+  "absent": {
+   "headline": [
+    ";",
+    " and (?:US|U\\.S\\.) Congress"
+   ]
+  }
+ },
+ "bad_row": {
+  "topic": "Politics",
+  "headline": "Sánchez concedes to Feijóo; US Congress has under two weeks to avoid shutdown",
+  "dek": "Spain's prime minister called conservative leader Alberto Núñez Feijóo to congratulate him shortly after polls closed.",
+  "linkedin_post": "US lawmakers return to Congress with less than two weeks left to avoid a government shutdown. Spain's conservative party won the election.\n\nSource: NPR"
+ }
+}

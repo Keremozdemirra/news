@@ -658,3 +658,25 @@ class LastLook(unittest.TestCase):
         rejected = copy.apply([s], [r])
         self.assertEqual(s["copy_status"], "fallback")
         self.assertTrue(any("hole" in p or "headline" in p for p in rejected[0][1]), rejected)
+
+
+class OneStory(unittest.TestCase):
+    def test_two_stories_in_one_headline_are_caught(self):
+        for h in ("Sánchez concedes to Feijóo; US Congress has under two weeks to avoid shutdown",
+                  "Sánchez concedes defeat and US Congress passes a stopgap budget",
+                  "Apple cuts prices and Samsung raises its outlook"):
+            self.assertTrue(copy.two_stories(h), h)
+
+    def test_one_story_with_two_actors_or_two_objects_is_not(self):
+        # every live headline of 2026-11-26 to 30 that uses "and" passes, among them
+        for h in ("PP and Vox beat Sánchez's Socialists in election", "Spain beats Britain and reaches the final",
+                  "Nvidia and AMD shares fall as chip stocks slide", "Global stocks rally as investors shrug off new U.S. tariffs and AI jitters",
+                  "Japan's JERA enters talks with Anthropic and Meta on data centers, Nikkei says",
+                  "CNBC Pro screener flags CRH, BlackRock and RTX for possible December gains",
+                  "Spain election survey shows PP and Vox likely to win a majority"):
+            self.assertEqual(copy.two_stories(h), "", h)
+
+    def test_the_writer_and_the_audit_both_hold_it(self):
+        self.assertIn("never a semicolon", copy.PROMPT)
+        problems = copy.verify({"title": "t", "summary": "s"}, {"headline": "Sánchez concedes to Feijóo; US Congress has two weeks"})
+        self.assertIn("headline: two stories in one (semicolon)", problems)

@@ -91,7 +91,8 @@ Fields:
   the same announcement or another angle (the fans, the reaction, a profile) is the same event; only a later
   decision, result or official step is new
 - topic: {topic_rule}
-- headline: max 80 characters, present tense, names the actor and the action, the key figure if any. Plain
+- headline: one story: never a semicolon, never two actors' separate actions joined by "and". Max 80 characters,
+  present tense, names the actor and the action, the key figure if any. Plain
   words: "more than £400m", never "£400m+"; no question; no quote marks around a single word. Name the
   country when a senate, parliament, court, central bank or election is not American ("Argentina's Senate"), and
   call a chamber by its own name: Japan's Diet (House of Representatives, House of Councillors, never
@@ -240,6 +241,24 @@ SWAPS = ((re.compile(r"\bin order to\b", re.I), "to"), (re.compile(r"\bdue to th
 # a hole where a word or quote was taken out: a stop after a space or another stop, an empty bracket, or a stop right after a
 # word that cannot end a sentence ("describe the scale of the walkovers as ."). The audit (desk.audit) holds a post with one.
 GAP = re.compile(r"\w\s+[.,;:!?](?=\s|$)|[,;:]\s*\.|\(\s*\)|\b(?:as|of|the|a|an|to|by|with|for|and|or|than)\s*\.(?=\s|$)")
+
+
+# one story per headline (design audit 2026-11-30: "Sánchez concedes to Feijóo; US Congress has under two weeks to
+# avoid shutdown" went live): a semicolon, or " and " between two actors that each do something
+_LEFT_VERB = re.compile(r"\b(?:is|are|was|were|has|have|had|says?|said|[a-z]{3,}(?:s|ed))\b")
+_RIGHT_CLAUSE = re.compile(r"(?:[A-Z][\w'’.-]*\s){1,4}(?:is|are|was|were|has|have|had|will|says?|said|[a-z]{2,}(?:s|ed))\s+\w")
+
+
+def two_stories(headline):
+    """Why a headline carries two stories, or "": a semicolon, or "<actor> <does> ... and <Actor> <does> ...". An
+    attribution tail (", Nikkei says") is set aside first; "PP and Vox beat ..." (two actors, one action) is one story."""
+    h = re.sub(r",\s+[^,]+\s+(?:says?|reports?|said)$", "", headline or "")
+    if ";" in h:
+        return "semicolon"
+    for m in re.finditer(r",? and (?=[A-Z])", h):
+        if _LEFT_VERB.search(h[:m.start()]) and _RIGHT_CLAUSE.match(h[m.end():]):
+            return f"two actions joined by \"and\": {h[m.end():][:40]!r}"
+    return ""
 
 
 def holed(text):
@@ -701,6 +720,9 @@ def verify(story, copy):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
     if GAP.search(copy.get("headline", "")):
         problems.append("headline: a word is missing")
+    two = two_stories(copy.get("headline", ""))
+    if two:
+        problems.append(f"headline: two stories in one ({two})")
     run = headline_copied(story, copy.get("headline", ""))
     if run:
         problems.append(f"headline: copies a source headline ({run!r})")
