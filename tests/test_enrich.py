@@ -18,7 +18,7 @@ from test_desk import Tmp
 from test_site_features import post
 
 FX = Path(__file__).parent / "fixtures" / "enrich"
-ROUTES = (("MRR_FR", "ecb_mrr.json"), ("KR.DFR", "ecb_dfr.json"), ("prc_hicp_manr", "eurostat_hicp_fr.json"), ("CUUR0000SA0", "bls_cpi.json"),
+ROUTES = (("MRR_FR", "ecb_mrr.json"), ("KR.DFR", "ecb_dfr.json"), ("prc_hicp_minr", "eurostat_hicp_fr.json"), ("CUUR0000SA0", "bls_cpi.json"),
           ("DFEDTARU", "fred_dfedtaru.csv"), ("DFEDTARL", "fred_dfedtarl.csv"), ("id=FEDFUNDS", "fred_fedfunds.csv"), ("d7g7", "ons_cpi.json"),
           ("company_tickers", "sec_tickers.json"), ("CIK0001999001/us-gaap/Revenues", "sec_concept_revenues.json"),
           ("CIK0001999001/us-gaap/NetIncomeLoss", "sec_concept_netincome.json"), ("submissions/CIK0001999001", "sec_submissions.json"),
@@ -75,19 +75,30 @@ class NumberGate(NoNetwork):
 
 class MacroSources(NoNetwork):
     def test_eurostat_inflation_for_a_country_story(self):
-        s = story("France's inflation slows to 2.9% in November as energy prices fall", published="2026-01-20T08:00:00+00:00")
-        facts = enrich.macro(s, ctx(now=datetime(2026, 1, 20, tzinfo=timezone.utc)))
-        self.assertEqual(len(facts), 1)
+        s = story("France's inflation rises to 3.7% in October as energy prices climb", published="2026-11-28T08:00:00+00:00")
+        facts = enrich.macro(s, ctx(now=NOW))
+        self.assertEqual(len(facts), 1)  # an empty HICP result fails here: the series it reads must still be updated
         f = facts[0]
         self.assertEqual((f["label"], f["kind"]), ("Eurostat", "stat"))
-        self.assertIn("France at 0.7% for December 2025, against 0.8% in November 2025", f["text"])
+        self.assertIn("France at 3.7% for October 2026, against 3.4% in September 2026", f["text"])
         self.assertTrue(f["data_url"].startswith("https://ec.europa.eu/eurostat/api/") and "geo=FR" in f["data_url"])
+        # prc_hicp_manr stopped at December 2025 (last update 2026-02-06); prc_hicp_minr is the series Eurostat updates,
+        # with its own dimension name, checked on the live API 2026-11-30
+        self.assertIn("prc_hicp_minr", f["data_url"])
+        self.assertIn("coicop18=TOTAL", f["data_url"])
         self.assertEqual(enrich.fact_problems(s, f), [])
 
     def test_a_stale_print_is_not_called_latest(self):
-        c = ctx(now=NOW)  # the fixture's newest month is December 2025
-        self.assertEqual(enrich.macro(story("France's inflation slows in November"), c), [])
+        c = ctx(now=datetime(2027, 4, 1, tzinfo=timezone.utc))  # the fixture's newest month is October 2026
+        self.assertEqual(enrich.macro(story("France's inflation slows in March"), c), [])
         self.assertTrue(any("no fresh print" in n for n in c.notes))
+
+    def test_the_frozen_series_is_what_left_every_hicp_fact_empty(self):
+        # what prc_hicp_manr answers today: December 2025 as its newest month, so nothing fresh is ever found
+        frozen = json.loads((FX / "eurostat_hicp_fr_manr_frozen.json").read_text())
+        self.assertEqual(max(frozen["dimension"]["time"]["category"]["index"]), "2025-12")
+        c = enrich.Ctx(get=lambda url, ua="": (FX / "eurostat_hicp_fr_manr_frozen.json").read_bytes(), ask=lambda p: "[]", now=NOW, contact="")
+        self.assertEqual(enrich.eurostat(c, "prc_hicp_manr", "geo=FR&coicop=CP00&unit=RCH_A", "FR", "France", "annual HICP inflation", "%"), [])
 
     def test_ecb_key_rates(self):
         s = story("Spain's Pablo Hernandez de Cos set to lead European Central Bank")
@@ -261,7 +272,7 @@ class NoCopying(NoNetwork):
 
     def test_no_fact_built_from_a_fixture_shares_a_six_word_run_with_its_story(self):
         stories = [(story("France's inflation slows to 2.9% in November", "France's annual inflation rate slowed to 2.9% in November from 3.1% in October, as energy prices fell."),
-                    datetime(2026, 1, 20, tzinfo=timezone.utc)),
+                    NOW),
                    (story("Fed holds rates as officials weigh inflation", "Policymakers left borrowing costs unchanged on Wednesday."), NOW), (story("UK inflation rises to 3.6%", "UK consumer price inflation rose to 3.6% in October from 3.5% in September."), NOW)]
         n = 0
         for s, now in stories:

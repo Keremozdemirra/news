@@ -28,3 +28,9 @@ for s in stories[:400]:
     if hits >= 4:
         break
 print("\nnotes:", ctx.notes)
+
+# HICP on the live API (prc_hicp_manr froze at December 2025 and every inflation fact came back empty): fail loudly
+hicp = enrich.eurostat(ctx, "prc_hicp_minr", "geo=EA&coicop18=TOTAL&unit=RCH_A", "EA", "the euro area", "annual HICP inflation", "%")
+print("\nHICP euro area:", hicp[0]["text"] if hicp else "EMPTY")
+if not hicp:
+    sys.exit(1)

@@ -443,7 +443,7 @@ def macro_plan(story):
     plans = {}
     if re.search(r"\binflation\b|consumer prices|\bCPI\b", t, re.I):
         if geo:
-            plans["hicp"] = lambda c, g=geo: eurostat(c, "prc_hicp_manr", f"geo={g[0]}&coicop=CP00&unit=RCH_A", g[0], g[1], "annual HICP inflation", "%")
+            plans["hicp"] = lambda c, g=geo: eurostat(c, "prc_hicp_minr", f"geo={g[0]}&coicop18=TOTAL&unit=RCH_A", g[0], g[1], "annual HICP inflation", "%")
         elif uk:
             plans["ons"] = ons_cpi
         elif us:

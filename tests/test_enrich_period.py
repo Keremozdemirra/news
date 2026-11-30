@@ -136,10 +136,10 @@ class EverySourceHasAWindow(NoNetwork):
         self.assertIn("older than", dropped[0]["why"][0])
 
     def test_a_stale_adapter_print_is_dropped_in_each_macro_fixture(self):
-        # the adapters read the same table: the 2025-12 Eurostat fixture is no fresh print in November 2026
+        # the adapters read the same table: the October 2026 Eurostat fixture is no fresh print in April 2027
         from test_enrich import ctx
-        c = ctx(now=NOW)
-        self.assertEqual(enrich.macro(story("France's inflation slows in November"), c), [])
+        c = ctx(now=datetime(2027, 4, 1, tzinfo=timezone.utc))
+        self.assertEqual(enrich.macro(story("France's inflation slows in March"), c), [])
 
 
 class UnitCheck(NoNetwork):
