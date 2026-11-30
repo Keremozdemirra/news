@@ -1,0 +1,85 @@
+{
+ "id": "2026-11-30-2054-1",
+ "batch": "2026-11-30-2054",
+ "n": 1,
+ "created": "2026-11-30T20:54:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Treasury yields end November mixed, flattening the curve\n\nInvestors returned from Friday's holiday-shortened session. Markets are bracing for a slew of labor data before the Fed meeting.\n\nReported by The Wall Street Journal; CNBC.\n\nSend this to a colleague who follows markets.\n\n#markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+  "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "Treasury yields end November mixed, flattening the curve"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The Lower Manhattan skyline seen from the water",
+ "score": 9.161,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "United States Treasury Building",
+ "orgs": [],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "Investors returned from Friday's holiday-shortened session.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Markets are bracing for a slew of labor data before the Fed meeting.",
+ "supported": "e3e7c905f0c5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-11-30T19:21:11+00:00"
+  ],
+  [
+   "The Wall Street Journal",
+   "2026-11-30T20:48:00+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
+  "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+ ],
+ "credit": "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jakub Hałun",
+  "licence": "CC BY 4.0",
+  "file": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Manhattan_skyline_from_Upper_New_York_Bay%2C_20231001_1041_0889.jpg",
+  "title": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T20:54:42+00:00",
+ "story": ""
+}
