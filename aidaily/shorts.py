@@ -902,7 +902,11 @@ def run(http=_http, render=build):
                **({"narrated": True, "voice": info.get("voice", "")} if info.get("narrated") else {}),
                **({"hook_cover": info["hook_cover"]} if info.get("hook_cover") else {}),
                **({"layout": info["layout"]} if info.get("layout") else {}), **({"footage": clip["id"]} if clip else {}),
-               **({"lane": desk.lane(post)} if post and desk.lane(post) else {})}
+               **({"lane": desk.lane(post)} if post and desk.lane(post) else {}),
+               # E131: what the teardown's rules are re-tested on after 40 Shorts
+               **({"claim": job.get("claim", ""), "claim_words": len((job.get("claim") or "").split()),
+                   "title": metadata_job(job, credit)["snippet"]["title"], "recognised": recognised(post),
+                   "consequence": bool(consequence(post))} if post else {})}
         if job["structure"] == "brief":
             rec["stories"] = [p["id"] for p in job["posts"]]
             rec["story_headlines"] = [p["headlines"][0] for p in job["posts"]]

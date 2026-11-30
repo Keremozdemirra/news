@@ -896,13 +896,24 @@ def shorts_views(log, youtube, st=None):
     out under, so the average per Short at 2 a day and at 4 a day can be compared (Kerem asked for 4 on 2026-11-30;
     the research said 1). Swipe-away needs the YouTube Analytics scope and is not read."""
     st = st if st is not None else desk._load(desk.STATE / "shorts.json", {})
-    cut = desk.now() - timedelta(hours=SHORT_AGE_HOURS)
     for v in (st.get("attempted") or {}).values():
         vid, at = v.get("video_id"), v.get("at", "")
-        if not vid or vid in log or not at or datetime.fromisoformat(at) > cut or vid not in (youtube or {}):
+        if not vid or not at or vid not in (youtube or {}) or "views" not in youtube[vid]:
             continue
-        if "views" in youtube[vid]:
-            log[vid] = {"at": at, "views_48h": youtube[vid]["views"], "per_day": 4 if at >= "2026-11-30" else 2}
+        age = desk.now() - datetime.fromisoformat(at)
+        row = log.setdefault(vid, {"at": at, "per_day": 4 if at >= "2026-11-30" else 2})
+        # E131: the Short's own traits next to its views, so the teardown's rules can be re-tested on our data
+        for k in ("structure", "lane", "recognised", "claim_words", "consequence", "hook_cover"):
+            if k in v:
+                row[k] = v[k]
+        if v.get("title"):
+            row["title_chars"] = len(v["title"])
+        if age >= timedelta(hours=SHORT_AGE_HOURS) and "views_48h" not in row:
+            row["views_48h"] = youtube[vid]["views"]
+        if age >= timedelta(days=7) and "views_7d" not in row:
+            row["views_7d"] = youtube[vid]["views"]
+        if not any(k in row for k in ("views_48h", "views_7d")):
+            log.pop(vid)
     return log
 
 
@@ -910,6 +921,8 @@ def shorts_average(log):
     """{per_day: (count, average views at 48 h)}."""
     out = {}
     for r in log.values():
+        if "views_48h" not in r:
+            continue
         n, total = out.get(r["per_day"], (0, 0))
         out[r["per_day"]] = (n + 1, total + r["views_48h"])
     return {k: (n, round(t / n)) for k, (n, t) in out.items()}
