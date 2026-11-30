@@ -8,6 +8,7 @@ whose metadata names a photo agency is skipped even when Commons lists it as
 free: on 2026-09-28 every TechCrunch photo of Dario Amodei on Commons said
 CC BY 2.0 while its EXIF said "2023 Getty Images".
 """
+import html
 import json
 import unicodedata
 import re
@@ -53,7 +54,7 @@ def file_page(filename):
 
 def creator(artist):
     """The creator as given, never a raw address: "http://www.president.gov.ua/," is president.gov.ua."""
-    a = strip_label(artist).strip().rstrip(",;")
+    a = html.unescape(strip_label(artist)).strip().rstrip(",;")  # "Darwis Triadi &amp; Ministry" was printed as is
     m = re.match(r"^https?://(?:www\.)?([^/\s,]+)", a)
     return m.group(1) if m else a
 
@@ -240,7 +241,7 @@ def strip_label(author):
 def clean_credit(credit):
     """A stored credit line with the label once: "Photo: Foto: X, CC0" becomes "Photo: X, CC0"; an address as the
     author becomes its site ("Photo: http://www.president.gov.ua/, CC BY 4.0" is "Photo: president.gov.ua, CC BY 4.0")."""
-    m = re.match(r"^(Photo|Video|Footage):\s*(.*)$", credit or "", re.S)
+    m = re.match(r"^(Photo|Video|Footage):\s*(.*)$", html.unescape(credit or ""), re.S)
     if not m:
         return credit or ""
     rest = strip_label(m.group(2))
@@ -940,6 +941,16 @@ STRICT_NOT = re.compile(r"\b(walking|walks?|talk|talking|giving|speaking|speech|
 
 # a map, chart or logo is filed under a category that says so even when the file name does not ("2026 FIFA World cup.jpg")
 GRAPHIC = re.compile(r"\b(maps?|diagrams?|infographics?|charts?|graphs?|logos?|icons?|flags?|svg|illustrations?)\b", re.I)
+# a category that says what the file IS ("Flags of Indonesia", "Maps of Europe", "SVG logos"), not what is in the
+# background: "People standing in front of national flag of Indonesia" threw away every official portrait of
+# Prabowo Subianto (2026-11-30)
+GRAPHIC_CAT = re.compile(r"^(?:(?:svg|png|animated|coloured|colored|historical|old|national|blank|vector)\s+)*"
+                         r"(maps?|diagrams?|infographics?|charts?|graphs?|logos?|icons?|flags?|svg|illustrations?)\b", re.I)
+
+
+def graphic(raw_cats):
+    """True when one of the file's Commons categories says it is a map, flag, logo, chart or drawing."""
+    return any(GRAPHIC_CAT.search(c.strip()) for c in re.split(r"[|\n]", raw_cats or "") if c.strip())
 
 
 # A company's photo that is really a photo of a person: "Stella di Musinsa Beauty Festa Pop-Up Store 2025" is a K-pop
@@ -1056,7 +1067,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             raw_cats = (info.get("extmetadata", {}).get("Categories") or {}).get("value", "")
             cats = raw_cats.replace("|", " ")
-            if GRAPHIC.search(cats):
+            if graphic(raw_cats):
                 continue
             # a concert, rally or ceremony at the place is not the place: the title alone let "One Direction - Lincoln
             # Financial Field" through; the categories and description say what the picture shows

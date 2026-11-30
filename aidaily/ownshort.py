@@ -212,12 +212,15 @@ def bars_svg(rows, w=688, h=290):
 
 
 def _clock(first, when):
+    """The first newsroom's date and clock time; the others as the wait after it, with their date when it is a later
+    day ("+12 h 14 min" alone read as the same day, 2026-11-30)."""
     mins = round((when - first).total_seconds() / 60)
     if when == first:
-        return f"{when:%H:%M} UTC"
+        return f"{when:%-d %b, %H:%M} UTC"
     if mins <= 0:
         return "same minute"
-    return f"+{mins} min" if mins < 60 else f"+{mins // 60} h {mins % 60:02d} min" if mins % 60 else f"+{mins // 60} h"
+    wait = f"+{mins} min" if mins < 60 else f"+{mins // 60} h {mins % 60:02d} min" if mins % 60 else f"+{mins // 60} h"
+    return wait if when.date() == first.date() else f"{wait}, {when:%-d %b}"
 
 
 def timeline_rows(rows):
@@ -233,15 +236,16 @@ def timeline_rows(rows):
 
 def timeline_html(rows):
     shown = timeline_rows(rows)
-    h = 66
+    # the time sits under the name, so a long newsroom name never runs into it (craft check 2026-11-30)
+    h = 100
     items = []
     for i, (name, when) in enumerate(shown):
         y = i * h
         dot = INK if i == 0 else "#5b6470"
         items.append(f'<div style="position:absolute;left:0;top:{y + 8}px;width:26px;height:26px;border-radius:13px;background:{dot}"></div>'
-                     f'<div style="position:absolute;left:50px;top:{y}px;font-size:40px;font-weight:700;line-height:44px;'
-                     f'white-space:nowrap">{T.e(name)}</div>'
-                     f'<div style="position:absolute;right:0;top:{y + 4}px;font-size:34px;font-weight:600;line-height:40px;'
+                     f'<div style="position:absolute;left:50px;right:0;top:{y}px;font-size:40px;font-weight:700;line-height:44px;'
+                     f'white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{T.e(name)}</div>'
+                     f'<div style="position:absolute;left:50px;top:{y + 46}px;font-size:32px;font-weight:600;line-height:38px;'
                      f'color:{INK if i == 0 else MUTED}">{T.e(when)}</div>')
     rail = f'<div style="position:absolute;left:12px;top:20px;width:2px;height:{(len(shown) - 1) * h}px;background:#3a3a3a"></div>'
     body = f'<div style="position:relative;height:{len(shown) * h}px">{rail}{"".join(items)}</div>'

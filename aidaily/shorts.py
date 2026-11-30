@@ -236,6 +236,14 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                 story, credit = CV.with_footage(story, clip), broll.credit(clip)
             except Exception as e:  # noqa: BLE001  no footage this time: the photo moves instead
                 print(f"shorts: footage {clip['id']} not fetched, photo instead: {str(e)[:160]}")
+        if not footage and not CV.photo_fits(story) and fetch:
+            # the card's photo is a stand-in: the same licensed subject search the covers use (person, company, venue,
+            # a vetted place view) before the Short is given up as photo-less (Prabowo, Kim, Pakistan, 2026-11-30)
+            from . import covers
+            got = covers.cover_photo(post, story, fetch=fetch)
+            if got:
+                photo, credit, file_, kind = got[0], got[1], got[2], got[3]
+                story = story_from(dict(post, photo_file=file_, photo_kind=kind), photo, credit)
         layout = CV.reel_layout(story, post["id"], footage=bool(footage), avoid=avoid)
         plan = None
         for name in dict.fromkeys([structure, "story"]):
@@ -495,21 +503,30 @@ def candidates():
         if not p.get("photo_file") or not V.photo_ok({"credit": p.get("credit", "")}) or not facts(p):
             continue
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
-        if not desk.visual_of(p) and p.get("visual") != "exempt":
+        # (or a named person or company: build() then looks for their own licensed photo, and makes no Short without one)
+        if not desk.visual_of(p) and p.get("visual") != "exempt" and not (p.get("person") or p.get("company")):
             continue
         # something of our own on every Short (YouTube's originality rule): a chart, a timeline or the newsrooms' own facts,
         # drawn by ownshort.py (E042). The earlier figure-and-baseline gate (original()) stacked on top of it and left
         # no candidate at all on 2026-11-30, so it is off by default (growth.shorts_original_gate)
         if cfg("shorts_original_gate", False) and not original(p):
             continue
-        if cfg("shorts_own_element", True) and not ownshort.element(p):
-            continue
+        # (a preference since 2026-11-30, not a filter: see the reordering below)
         # E063, 2026-11-30: a Short says what the story means for someone (the checked so_what line); none, no Short
         if not has_consequence(p):
             continue
         rows.append(p)
     rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0), p.get("published", "")), reverse=True)
+    # the element we made (ownshort, E042) decides among the top three, never whether there is a Short: only about 40%
+    # of stories have one, and YouTube's cadence comes first (2026-11-30)
+    if cfg("shorts_own_element", True):
+        top = rows[:OWN_POOL]
+        with_el = [p for p in top if ownshort.element(p)]
+        rows = with_el + [p for p in top if p not in with_el] + rows[OWN_POOL:]
     return rows
+
+
+OWN_POOL = 3  # the element breaks ties among this many best candidates
 
 
 LANE_BONUS = 1.0  # a weighting, not a filter: tech, AI and policy stories with a business consequence go first

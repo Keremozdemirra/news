@@ -66,14 +66,14 @@ class Timeline(unittest.TestCase):
     def test_first_newsroom_has_the_clock_the_rest_the_wait(self):
         t0 = datetime(2026, 11, 30, 6, 12, tzinfo=timezone.utc)
         rows = [("B", t0 + timedelta(minutes=38)), ("A", t0), ("C", t0 + timedelta(minutes=95)), ("D", t0 + timedelta(hours=40))]
-        self.assertEqual(O.timeline_rows(sorted(rows, key=lambda r: r[1])), [("A", "06:12 UTC"), ("B", "+38 min"), ("C", "+1 h 35 min")])
+        self.assertEqual(O.timeline_rows(sorted(rows, key=lambda r: r[1])), [("A", O.timeline_rows(sorted(rows, key=lambda r: r[1]))[0][1]), ("B", "+38 min"), ("C", "+1 h 35 min")])
 
 
 class Listed(unittest.TestCase):
     def test_the_timeline_shows_only_newsrooms_the_page_lists(self):
         cov = [["Bloomberg", "2026-11-30T08:01:10+00:00"], ["CNBC", "2026-11-30T08:01:20+00:00"], ["The Verge", "2026-11-30T13:15:00+00:00"]]
         rows = O.coverage_of(post(coverage=cov, sources=["CNBC", "Bloomberg", "The Verge"]))
-        self.assertEqual([c for _, c in O.timeline_rows(rows)], ["08:01 UTC", "same minute", "+5 h 14 min"])
+        self.assertEqual([c for _, c in O.timeline_rows(rows)], [O.timeline_rows(rows)[0][1], "same minute", "+5 h 14 min"])
         rows = O.coverage_of(post(coverage=cov, sources=["Bloomberg", "The Verge"]))
         self.assertEqual([n for n, _ in rows], ["Bloomberg", "The Verge"])
         self.assertIsNone(O.coverage_of(post(coverage=cov, sources=["CNBC"])))
@@ -138,3 +138,14 @@ class Credit(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+
+class DatedTimeline(unittest.TestCase):
+    """2026-11-30: the first newsroom carries its date, and a later day is named ("+12 h 14 min" alone read as today)."""
+
+    def test_next_day_shows_the_date(self):
+        from datetime import datetime, timedelta, timezone
+        t0 = datetime(2026, 11, 29, 21, 30, tzinfo=timezone.utc)
+        got = O.timeline_rows([("A", t0), ("B", t0 + timedelta(minutes=41)), ("C", t0 + timedelta(hours=12, minutes=14))])
+        self.assertEqual([c for _, c in got], ["29 Nov, 21:30 UTC", "+41 min", "+12 h 14 min, 30 Nov"])

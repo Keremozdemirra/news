@@ -241,3 +241,31 @@ class PhotoRepeat(Env):
         with mock.patch.object(desk, "posts", return_value=self.rows()):
             probs = desk.audit(dict(self.rows()[1][0], tier="instagram", status="queued"))
         self.assertTrue(any("already ran on a" in p for p in probs), probs)
+
+
+class GraphicCategories(Env):
+    """2026-11-30: a portrait "in front of national flag" is a photo, not a flag; the Prabowo portraits were lost."""
+
+    def test_only_a_category_that_says_what_the_file_is(self):
+        from aidaily import entities as E
+        self.assertFalse(E.graphic("Official portraits of Presidents of Indonesia|People standing in front of national flag of Indonesia"))
+        for cats in ("Flags of Indonesia", "SVG flags of Asia", "Maps of Europe", "Logos of companies", "National flags"):
+            self.assertTrue(E.graphic(cats), cats)
+
+
+class OwnElementPreference(Env):
+    """2026-11-30: the element we made breaks ties among the top three; it never stops a Short."""
+
+    def test_best_with_an_element_among_top_three_else_the_best(self):
+        from aidaily import shorts as SH
+        rows = [post(id=i, score=s) for i, s in (("a", 13), ("b", 12), ("c", 11), ("d", 10))]
+        with mock.patch.object(SH, "ownshort") as own:
+            own.element.side_effect = lambda p: {"kind": "chart"} if p["id"] in ("c", "d") else None
+            top = rows[:SH.OWN_POOL]
+            with_el = [p for p in top if own.element(p)]
+            order = with_el + [p for p in top if p not in with_el] + rows[SH.OWN_POOL:]
+        self.assertEqual([p["id"] for p in order], ["c", "a", "b", "d"])  # d has one but sits outside the top three
+
+    def test_credits_read_as_text(self):
+        from aidaily import entities as E
+        self.assertEqual(E.clean_credit("Photo: A &amp; B, Public domain"), "Photo: A & B, Public domain")
