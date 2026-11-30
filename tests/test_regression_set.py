@@ -36,7 +36,8 @@ class KnownFailures(unittest.TestCase):
         # Zelenskyy, Japan Senate, RBA report, a newsroom "announcing" a central bank's statement; Microsoft 2010 is below
         # k05: a hole a cut left ("as ."); k06: two stories in one headline; k07: a report that opens with the dek;
         # k08: a turnout reading taken while polls were open, written as the result; k09: two newsrooms' figures, one picked
-        self.assertEqual(sorted(got)[:9], ["k01", "k02", "k03", "k04", "k05", "k06", "k07", "k08", "k09"])
+        # k10: an acquisition from one newsroom (E023)
+        self.assertEqual(sorted(got)[:10], ["k01", "k02", "k03", "k04", "k05", "k06", "k07", "k08", "k09", "k10"])
         for k in got.values():
             self.assertTrue(k["expect"]["absent"] and k["bad_row"]["headline"] and k["from"], k["id"])
             self.assertTrue(k["story"]["url"].startswith("https://example.com/"), k["id"])  # written for the set, no feed text

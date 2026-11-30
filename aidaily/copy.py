@@ -1038,6 +1038,39 @@ def second_pass(stories, ask=None, model=None):
     return rejected, log
 
 
+# E023: the stories where an error does the most harm. One needs two newsrooms (an institution's own statement counts as
+# one) and a "yes" from the second pass (E021) before it goes anywhere; otherwise it is held.
+RISK_CLASSES = (
+    ("death", r"\b(?:dies|died|dead|death toll|killed|kills?|fatal(?:ly)?)\b"),
+    ("election result", r"\b(?:wins? (?:the )?(?:election|vote|seats?|majority|presidency|runoff)|won (?:the )?(?:election|vote|seats?|"
+                        r"majority)|(?:is |was )?elected\b|concedes?\b|election results?|landslide)"),
+    ("merger or acquisition", r"\b(?:acquires?|acquisition of|to buy|buys|bought|merger|takeover|bid for|agrees? to (?:buy|acquire|sell|merge))\b"),
+    ("central-bank decision", r"\b(?:rate (?:cut|hike|rise|decision)|(?:cuts|raises|lifts|lowers|holds|keeps|leaves) (?:its |the )?"
+                              r"(?:key |benchmark |policy |interest )?rates?\b)"),
+    ("legal case", r"\b(?:sues?|sued|lawsuit|charged|indicted|convicted|sentenced|verdict|guilty|acquitted|"
+                   r"(?:court|judge|jury) (?:rules?|ruled|upholds?|upheld|refuses?|refused|blocks?|blocked|orders?|ordered|dismisses?|clears?))\b"),
+    ("named allegation", r"\b(?:accuses?|accused|alleg\w*)\b"),
+)
+
+
+def risk_class(headline, dek=""):
+    """The first risk class the headline or dek falls in, or ""."""
+    text = f"{headline or ''} {dek or ''}"
+    return next((name for name, rx in RISK_CLASSES if re.search(rx, text, re.I)), "")
+
+
+def risk_hold(headline, dek, newsrooms, primary, second_pass):
+    """Why a risk-class story may not go out, or "": fewer than two newsrooms (the institution's own statement counting
+    as one), or no "yes" from the second pass."""
+    kind = risk_class(headline, dek)
+    if not kind:
+        return ""
+    # the institution's own feed is in the newsroom list too: it counts once, so the ECB alone is one, not two
+    rooms = len(set(newsrooms or []) - {primary}) + (1 if primary else 0)
+    missing = [w for w, ok in (("two newsrooms", rooms >= 2), ("a second-pass yes", second_pass == "yes")) if not ok]
+    return f"risk class {kind} needs {' and '.join(missing)}" if missing else ""
+
+
 def write(stories, runner=subprocess.run):
     """Adds headline, dek, company, figure, x_post, linkedin_post to each story in place.
 

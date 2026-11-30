@@ -80,6 +80,9 @@ def judge(story):
     why = [w for w in [copy.thin(story)] if w] + desk.headline_claims(story.get("headline") or "", story.get("dek"),
                                                                        FIELDS["body"](story))
     outlets = [story.get("source")] + [r.get("outlet") for r in story.get("reports") or []]
+    risk = copy.risk_hold(story.get("headline"), story.get("dek"), outlets, story.get("primary", ""),
+                          story.get("second_pass") if copy.switch("second_pass") else "yes")
+    why += [risk] if risk else []
     why += [f"{f} has a newsroom announce the news: {said!r}" for f, get in FIELDS.items()
             if (said := copy.newsroom_announces(get(story), outlets))]
     if expect:

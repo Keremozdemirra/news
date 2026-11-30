@@ -72,6 +72,8 @@ class Tmp(unittest.TestCase):
                         mock.patch("aidaily.site.MIN_WORDS", 0), mock.patch("aidaily.site.MIN_PAGE_WORDS", 0),
                         mock.patch("aidaily.site.linked_sources", lambda p: 2),
                         mock.patch("aidaily.site.business_angle", lambda p: True),
+                        # fixture stories come from one "Outlet i" with no second pass: E023 has its own tests (test_risk_class)
+                        mock.patch("aidaily.desk.risk_hold_of", lambda headline, s: ""), mock.patch("aidaily.desk.E023_FROM", "9999"),
                         mock.patch.dict(desk.CONFIG, {"story_concepts": True, "ig_gap_minutes": 0, "slot_jitter_minutes": 0,
                                                         "story_jitter_minutes": 0, "story_spacing_minutes": 0,
                                                         "mirror_delay_minutes": {}}),  # InstagramGap and test_ig_mix test these

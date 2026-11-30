@@ -224,7 +224,8 @@ def pick(manifest, stories, weights):
         # that, the story is not posted: a page of headline and dek only was a quarter of the site on 2026-11-27
         why = (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else copy.thin(s)
                or ("skip topic" if SKIP.search(text) else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
-               or ("repeat" if any(same_story(mine, r) for r in recent + taken) else ""))
+               or ("repeat" if any(same_story(mine, r) for r in recent + taken) else "")
+               or risk_hold_of(m["headline"], s))
         if why:
             dropped.append((why, m["headline"]))
             if why == "no dek" or why.startswith("report too thin"):
@@ -983,6 +984,15 @@ def headline_claims(head_, dek, body):
     return out
 
 
+E023_FROM = "2026-11-30T18:00:00"
+
+
+def risk_hold_of(headline, s):
+    """copy.risk_hold for a story in the queue step. With the second pass switched off only the two newsrooms count."""
+    return copy.risk_hold(headline, s.get("dek", ""), _newsrooms(s), s.get("primary") if s.get("primary_urls") else "",
+                          s.get("second_pass") if copy.switch("second_pass") else "yes")
+
+
 def audit(post):
     """Fixed checks a post must pass before it is queued and again before it is published. Any problem holds it."""
     if post.get("kind") == "data":
@@ -1006,6 +1016,12 @@ def audit(post):
         problems += craft_problems(post, head_)
     if (post.get("created") or "") >= HEAD_FROM:
         problems += headline_claims(head_, post.get("dek"), post.get("body"))
+    # E023: a risk-class post needs two newsrooms and the second pass's yes (posts written from E023_FROM carry it)
+    if (post.get("created") or "") >= E023_FROM:
+        why = copy.risk_hold(head_, post.get("dek"), post.get("sources"), post.get("primary"),
+                             post.get("second_pass") if copy.switch("second_pass") else "yes")
+        if why:
+            problems.append(why)
     two = copy.two_stories(head_)
     if two:
         problems.append(f"headline: two stories in one ({two})")
@@ -2607,7 +2623,7 @@ def queue(day_dir, batch=None, render=True):
                 "person": s.get("person", ""),
                 # what the photo was picked from, so a later repick asks the same questions (plan item 8)
                 "person_role": s.get("person_role", ""), "image_query": s.get("image_query", ""),
-                "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s), "coverage": s.get("timeline") or [],
+                "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "second_pass": s.get("second_pass", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s), "coverage": s.get("timeline") or [],
                 **({"consequence": s["so_what"]} if s.get("so_what") else {}),
                 "context": (s.get("context") or []) if growth("enrich") else [],
                 **({"provenance": pv} if (pv := provenance.for_story(s, m["headline"], s.get("dek", ""), body(s))) else {}),

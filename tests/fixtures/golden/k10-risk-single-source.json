@@ -1,0 +1,27 @@
+{
+ "written": true,
+ "id": "k10",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30-0657-1 went live as \"Clariant agrees to buy Ashland for $4.7 billion\" from one newsroom: an acquisition, a risk class (E023), needs two. Written for the set.",
+ "story": {
+  "title": "Clariant agrees to buy Ashland for $4.7 billion",
+  "url": "https://example.com/k10",
+  "summary": "Swiss chemicals maker Clariant agreed to acquire US-listed Ashland in an all-cash deal valued at about $4.7 billion, people familiar with the matter said.",
+  "source": "The Wall Street Journal",
+  "category": "business"
+ },
+ "expect": {
+  "absent": {
+   "headline": [
+    "(?:buy|acquire)s? Ashland"
+   ]
+  }
+ },
+ "bad_row": {
+  "topic": "Business",
+  "headline": "Clariant agrees to buy Ashland for $4.7 billion",
+  "dek": "The all-cash deal values US-listed Ashland at about $4.7 billion, people familiar with the matter said.",
+  "linkedin_post": "Clariant is a Swiss chemicals maker. The deal is in cash, according to people familiar with the matter.\n\nSource: The Wall Street Journal"
+ }
+}
