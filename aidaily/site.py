@@ -38,6 +38,12 @@ E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 # DESK_SITE_URL builds the same pages for another address (a local preview, a staging host) without touching desk.json
 SITE = (os.environ.get("DESK_SITE_URL") or desk.CONFIG["site_url"]).rstrip("/")
 BASE = "/" + SITE.split("/", 3)[3] if SITE.count("/") >= 3 else ""
+# GitHub Pages sends no custom headers, so the policy travels in a meta tag on every page, the games included
+# (play.secure). Nothing is loaded from another host, so no third-party asset needs an SRI hash.
+CSP = ("default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; "
+       "connect-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'")
+SECURITY_META = (f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
+                 '<meta name="referrer" content="strict-origin-when-cross-origin">')
 ORIGIN = "/".join(SITE.split("/")[:3])
 NAME = "Boardread"
 TAGLINE = "The news that moves business"
@@ -499,8 +505,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
     js = "".join(f'<script src="{BASE}/assets/{n}.js?v={ASSET_V}" defer></script>' for n in scripts)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
+{SECURITY_META}
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 <script src="{BASE}/assets/theme.js?v={ASSET_V}"></script>

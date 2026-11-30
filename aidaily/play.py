@@ -262,9 +262,17 @@ def copy_games(out):
                 avoid.unlink(missing_ok=True)
             record(history, slug, today_json)
         dated_share(slug, dest)
+        secure(dest / "index.html")
         done.append(slug)
     (out / "play" / "history.json").write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
     return done
+
+
+def secure(page):
+    """The site's Content-Security-Policy and referrer policy in a game page's head, as on every other page."""
+    html = page.read_text()
+    if "Content-Security-Policy" not in html:
+        page.write_text(html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + S.SECURITY_META, 1))
 
 
 SHARE_FONT = GAMES_DIR / "_fonts" / "LibreFranklin-600.ttf"
