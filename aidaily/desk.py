@@ -2046,6 +2046,29 @@ def _row_score(row):
     return m.get("score", s.get("score", 0)) or 0
 
 
+# Three fixed topic lanes, kept for four weeks from 2026-11-30 so the platforms learn what the account is about
+# (algorithms-2026-11-30.md action 4). Every Short and Reel carries its lane; a story outside them has none.
+LANES = {"Tech & security": ("AI", "Tech"), "Markets": ("Markets", "Economy"), "Big companies": ("Business",)}
+SECURITY = re.compile(r"\b(hack\w*|breach\w*|cyber\w*|ransomware|malware|outage|data leak|spyware|phishing)\b", re.I)
+
+
+def lane(post):
+    """The story's lane name, or "": a security story goes to Tech & security whatever its section."""
+    head_ = (post.get("headlines") or [post.get("headline") or post.get("title") or ""])[0]
+    if SECURITY.search(head_):
+        return "Tech & security"
+    return next((name for name, topics in LANES.items() if post.get("topic") in topics), "")
+
+
+def with_lane(caption_text, name):
+    """The caption with the lane's segment line just above the hashtags (or at the end)."""
+    if not name or f"Boardread · {name}" in caption_text:
+        return caption_text
+    line = f"Boardread · {name}"
+    at = caption_text.rfind("\n\n#")
+    return caption_text[:at] + f"\n\n{line}" + caption_text[at:] if at >= 0 else caption_text + f"\n\n{line}"
+
+
 PHOTOLESS_LAYOUTS = ("type", "brief", "number")
 
 
@@ -2289,6 +2312,9 @@ def queue(day_dir, batch=None, render=True):
         ctas += bool(cta)
         if video:
             post["video"] = video
+            if video.get("shape") == "reel" and lane(post):
+                post["lane"] = video["lane"] = lane(post)
+                post["caption"] = with_lane(post["caption"], post["lane"])
             if ig_stills:
                 post["ig_stills"] = True
             check_video(post)

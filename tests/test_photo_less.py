@@ -131,3 +131,26 @@ class LoopAndLength(Env):
     def test_the_planner_caps_shorts_at_45_seconds(self):
         from aidaily import shortforms as SF
         self.assertLessEqual(SF.MAX_SECONDS, 45.0)
+
+
+class Lanes(Env):
+    """algorithms-2026-11-30.md action 4: three fixed lanes, every Short and Reel tagged with its lane."""
+
+    def test_lane_by_section_and_security_first(self):
+        self.assertEqual(desk.lane({"topic": "Markets", "headlines": ["Oil falls"]}), "Markets")
+        self.assertEqual(desk.lane({"topic": "Economy", "headlines": ["Jobs rise"]}), "Markets")
+        self.assertEqual(desk.lane({"topic": "Business", "headlines": ["Acme buys Beta"]}), "Big companies")
+        self.assertEqual(desk.lane({"topic": "AI", "headlines": ["OpenAI ships a model"]}), "Tech & security")
+        self.assertEqual(desk.lane({"topic": "World", "headlines": ["Hackers breach US Air Force cloud"]}), "Tech & security")
+        self.assertEqual(desk.lane({"topic": "Politics", "headlines": ["Spain votes"]}), "")
+
+    def test_the_lane_line_sits_above_the_hashtags(self):
+        got = desk.with_lane("Head\n\nReport.\n\n#markets #oil\n\nWritten by AI.", "Markets")
+        self.assertIn("Report.\n\nBoardread · Markets\n\n#markets", got)
+        self.assertEqual(desk.with_lane(got, "Markets"), got)
+
+    def test_the_short_carries_its_lane_in_description_and_tags(self):
+        from aidaily import shorts as SH
+        p = post(topic="Markets", headlines=["Oil falls as OPEC meets"], dek="Brent fell 2%.")
+        self.assertIn("Boardread · Markets", SH.description(p, ""))
+        self.assertEqual(SH.metadata(p, "")["snippet"]["tags"][0], "Markets")

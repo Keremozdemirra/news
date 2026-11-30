@@ -364,6 +364,8 @@ def description(post, credit):
         credit = entities.clean_credit(credit)
         edited = re.search(r"\bCC BY\b", credit) and not credit.endswith("Edited")
         lines += ["", _clean(credit) + (". Edited" if edited else "")]
+    if desk.lane(post):  # the series name, fixed for four weeks (algorithms-2026-11-30.md action 4)
+        lines += ["", f"Boardread · {desk.lane(post)}"]
     lines += ["", hashtags(post)]
     return _fit_description("\n".join(lines).strip())
 
@@ -384,7 +386,7 @@ def metadata(post, credit):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
-    tags = [x for x in (post.get("topic"), "business news", "news") if x]
+    tags = [x for x in (desk.lane(post), post.get("topic"), "business news", "news") if x]
     return {"snippet": {"title": title(post), "description": description(post, credit), "categoryId": NEWS_CATEGORY,
                         "tags": tags, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
@@ -736,7 +738,8 @@ def run(http=_http, render=build):
         rec = {"at": desk.now().isoformat(timespec="seconds"), "headline": headline, "structure": info["structure"],
                **({"narrated": True, "voice": info.get("voice", "")} if info.get("narrated") else {}),
                **({"hook_cover": info["hook_cover"]} if info.get("hook_cover") else {}),
-               **({"layout": info["layout"]} if info.get("layout") else {}), **({"footage": clip["id"]} if clip else {})}
+               **({"layout": info["layout"]} if info.get("layout") else {}), **({"footage": clip["id"]} if clip else {}),
+               **({"lane": desk.lane(post)} if post and desk.lane(post) else {})}
         if job["structure"] == "brief":
             rec["stories"] = [p["id"] for p in job["posts"]]
             rec["story_headlines"] = [p["headlines"][0] for p in job["posts"]]
