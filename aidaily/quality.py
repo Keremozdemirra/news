@@ -50,6 +50,11 @@ def known_problems(story, expect):
     """What a known failure's expectation finds in the writer's copy: a pattern that must not come back, in the field
     where it once appeared ("Japan's Senate" in a headline, the Latvia drone in a Zelenskyy report)."""
     out = []
+    # "when": the failure was a mismatch (a Zelenskyy headline over a Latvia report), so the pattern counts only while
+    # the headline is still the one it once sat under; a coherent article about the other event is not the failure
+    for field, pat in (expect.get("when") or {}).items():
+        if not re.search(pat, FIELDS[field](story), re.I):
+            return out
     for field, pats in (expect.get("absent") or {}).items():
         fields = FIELDS if field == "any" else {field: FIELDS[field]}
         for name, get in fields.items():
@@ -111,7 +116,9 @@ def evaluate(golden, model=None, ask=copy.ask_claude, batch=BATCH):
             report = copy.body_of(s.get("linkedin_post") or "") if s.get("copy_status") == "ok" else ""
             if s.get("copy_model"):
                 served.add(s["copy_model"])
-            results.append({"id": gid, "topic": topic, "passed": ok, "status": s.get("copy_status"),
+            # a known failure's copy is kept whole, so a verdict on it can be read and checked
+            seen = {k: get(s) for k, get in FIELDS.items()} if gid.startswith("k") and s.get("copy_status") == "ok" else None
+            results.append({"id": gid, "topic": topic, "passed": ok, "status": s.get("copy_status"), **({"copy": seen} if seen else {}),
                             "reasons": sorted(set().union(*(classes(x) for x in problems))) if not ok else [],
                             "problems": [str(x)[:140] for x in problems][:3] if not ok else [],
                             "report_words": len(report.split()), "dek_words": len((s.get("dek") or "").split()),

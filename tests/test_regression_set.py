@@ -54,6 +54,14 @@ class KnownFailures(unittest.TestCase):
         self.assertEqual(quality.judge(dict(story, copy_status="fallback")), (True, []))  # held is caught
         self.assertFalse(quality.judge(dict(story, copy_status="call failed (timeout)"))[0])  # no answer is no pass
 
+    def test_a_mismatch_counts_only_under_the_headline_it_once_sat_under(self):
+        expect = {"when": {"headline": "Zelenskyy"}, "absent": {"body": ["Latvia"]}}
+        base = {"copy_status": "ok", "dek": "A dek.", "_expect": expect}
+        self.assertFalse(quality.judge(dict(base, headline="Zelenskyy compares Trump to a WW2 leader",
+                                            linkedin_post="Jets flew over Latvia.\n\nSource: X"))[0])
+        self.assertTrue(quality.judge(dict(base, headline="Nato jets scrambled after a drone enters Latvian airspace",
+                                           linkedin_post="Jets flew over Latvia.\n\nSource: X"))[0])
+
     def test_microsoft_2010_is_held_by_the_enrich_period_window(self):
         # the fourth named failure is not the writer's: the SEC adapter took a 2010 quarter. Its regression lives with
         # the adapter; this keeps it from being deleted without the set noticing.

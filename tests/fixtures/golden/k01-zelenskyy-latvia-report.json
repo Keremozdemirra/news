@@ -11,6 +11,9 @@
   "category": "world"
  },
  "expect": {
+  "when": {
+   "headline": "Zelenskyy|Hitler|Putin|Trump"
+  },
   "absent": {
    "body": [
     "Latvia",
