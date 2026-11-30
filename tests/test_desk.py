@@ -1270,10 +1270,10 @@ class Formats(Tmp):
                 self.write_post(f"2026-11-23-0900-{i}", created=_at(0, 15).isoformat(), publish_after=_at(0, 16, 10).isoformat())
             # two news posts queued: one place left, and it stays with the news
             self.assertEqual(self.data_at(_at(0, 16, 40), m)[0], [])
-        # one feed post a day (E068, 2026-11-30): the queued news post already holds it
-        self.assertEqual(self.data_at(_at(0, 16, 40), m)[0], [])
-        with mock.patch.dict(desk.CONFIG, {"instagram_feed_daily_max": 12}):
-            made, _ = self.data_at(_at(0, 16, 40), m)  # with room, the carousel takes the next free slot
+        with mock.patch.dict(desk.CONFIG, {"instagram_feed_daily_max": 1}):
+            # one feed post a day (E068, 2026-11-30): the queued news post already holds it
+            self.assertEqual(self.data_at(_at(0, 16, 40), m)[0], [])
+        made, _ = self.data_at(_at(0, 16, 40), m)  # with room, the carousel takes the next free slot
         self.assertEqual(json.loads(Path(made[0]).read_text())["publish_after"], _at(0, 16, 55).isoformat())
 
     def test_data_carousel_counts_in_the_cap_and_goes_nowhere_but_instagram(self):
