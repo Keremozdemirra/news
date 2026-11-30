@@ -49,6 +49,8 @@ GEO = {
     "photo-top": {"band": (0, 760), "box": (880, 1390, "start"), "foot": ("bottom", SAFE_BOTTOM), "credit": 776},
     "photo-bottom": {"band": (990, 1610), "box": (320, 890, "start"), "foot": ("top", SAFE_TOP), "credit": 904},
     # no picture: type on black (the Short's data and brief structures); never picked for a photo
+    # the cross-check replay (replay.py): a thin photo band, the checklist and the source card under it
+    "check": {"band": (0, 560), "box": (640, 1400, "start"), "foot": ("bottom", SAFE_BOTTOM), "credit": 572},
     "plain": {"band": (0, 0), "box": (330, 1400, "center"), "foot": ("top", SAFE_TOP), "credit": None},
 }
 SCRIM = {  # the card's own gradient (templates.card, tall), the same turned over, and the same as a band

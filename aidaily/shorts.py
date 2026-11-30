@@ -481,6 +481,9 @@ def metadata_job(job, credit=""):
         url = desk.CONFIG["site_url"] + "/numbers/" + ("?utm_source=youtube&utm_medium=social" if desk.growth("utm") else "")
         return _resource(title_, [f"More numbers: {url}", "", caption, f"{src}. Chart drawn by Boardread from the published series.",
                                   "", "#Shorts #Markets #Economy"])
+    if job["structure"] == "replay":
+        from . import replay
+        return replay.metadata(job, credit)
     return metadata(job["post"], credit, job.get("claim", ""))
 
 
@@ -664,6 +667,11 @@ def plan_jobs(st=None):
         if len(posts) == 3:
             avail["brief"] = {"structure": "brief", "key": f"brief-{day}", "posts": posts, "markets": markets}
     jobs = [avail[n] for n in SF.ranked(avail, st.get("last_structure")) if not structure_blocked(st, n)]
+    if not structure_blocked(st, "replay"):  # the day's Checked Short (replay.py), tried first when the switch is on
+        from . import replay
+        job = replay.plan(st)
+        if job:
+            jobs.insert(0, job)
     if cands and not any(j.get("post") for j in jobs) and not structure_blocked(st, "story") and plain_ok(cands[0]):
         # the last resort: the plain single-story Short of the top candidate, which the gate then sets on black
         jobs.append({"structure": "story", "key": cands[0]["id"], "post": cands[0]})
@@ -875,6 +883,9 @@ def run(http=_http, render=build):
                 if not post:
                     mp4, credit = build_plain(job, out, info=info)
                     info["layout"] = "plain"
+                elif job["structure"] == "replay":
+                    from . import replay
+                    mp4, credit = replay.build(job, out, info=info)
                 elif render is build:
                     from . import shortforms as SF
                     clip = choose_footage(post, SF.MAX_SECONDS)
@@ -886,7 +897,7 @@ def run(http=_http, render=build):
                     raise ValueError("; ".join(spec))
                 if post:
                     from . import covers as CO
-                    job["claim"] = CO.CLAIM[0] if info.get("hook_cover") else ""
+                    job["claim"] = info.get("claim") or (CO.CLAIM[0] if info.get("hook_cover") else "")
                     from . import shortforms as SF2
                     post["series"] = SF2.SERIES.get(info.get("structure", ""), "")  # tagged on YouTube (E123)
                     if not short_title(post, job["claim"]):
@@ -923,6 +934,8 @@ def run(http=_http, render=build):
             st["data_used"] = st["data_used"][-60:]
         if job["structure"] == "brief":
             st["brief_day"] = day
+        if job["structure"] == "replay":
+            st["replay_day"] = day
         _save(st)  # on disk before the upload: never twice
         try:
             vid = upload(mp4, metadata_job(job, credit), token, http)

@@ -2612,6 +2612,15 @@ def queue(day_dir, batch=None, render=True):
                         ig_stills = bool(video) and fmt == "photo"
         if not render:
             layout, photos = "", []
+        # the cross-check log (crosscheck.py): what each newsroom's own text says about the headline's figure; stored, shown
+        # nowhere, read by the verification Short (replay.py)
+        check = {}
+        if growth("crosscheck_log"):
+            from . import crosscheck
+            try:
+                check = crosscheck.build(s, m["headline"], [u for u in [m["url"]] + list(s.get("links", []))], s.get("context"))
+            except Exception as e:  # noqa: BLE001  a log failure never costs the post
+                print(f"crosscheck: skipped: {str(e)[:160]}")
         post = {"id": out.name, "batch": batch, "n": n, "created": now().isoformat(timespec="seconds"),
                 "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [],
                 "tier": "web" if web else "instagram",
@@ -2631,6 +2640,7 @@ def queue(day_dir, batch=None, render=True):
                 **({"consequence": s["so_what"]} if s.get("so_what") else {}),
                 "context": (s.get("context") or []) if growth("enrich") else [],
                 **({"provenance": pv} if (pv := provenance.for_story(s, m["headline"], s.get("dek", ""), body(s))) else {}),
+                **({"crosscheck": check} if check else {}),
                 **({"short": True} if copy.short({"linkedin_post": s.get("linkedin_post"), "context": (s.get("context") or []) if growth("enrich") else []}) else {}),
                 # aggregators and discussion boards point at reporting; the page links the reporting itself
                 "source_urls": [u for u in [m["url"]] + [x for x in s.get("links", []) if x != m["url"]]

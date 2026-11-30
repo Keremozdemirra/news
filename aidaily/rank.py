@@ -251,7 +251,7 @@ def reports(items, lead, sources, cap=4):
                 or not (i.get("summary") or "").strip()):
             continue
         seen.add(p)
-        out.append({"outlet": p, "title": i["title"], "summary": i["summary"][:600]})
+        out.append({"outlet": p, "title": i["title"], "summary": i["summary"][:600], "url": i.get("url", "")})
     return out[:cap]
 
 
