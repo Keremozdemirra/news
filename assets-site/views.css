@@ -457,3 +457,5 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 /* E110 the number of the day */
 .datacard .mv .chg{font:700 18px/1.3 var(--f);margin-left:10px}
 .datacard .prevnext a,.datacard p a{display:inline-flex;align-items:center;min-height:44px}
+/* a phone reads the front page as one page: no scroll box inside it (QA 2026-11-30) */
+@media(max-width:1000px){.newspanel{height:auto;overflow:visible}}

@@ -1111,18 +1111,27 @@ def infer_companies(rows):
 
 
 def co_slug(name):
+    """The address part for a name, letters transliterated first: "Pedro Sánchez" is pedro-sanchez, not pedro-s-nchez."""
+    import unicodedata
+    plain = unicodedata.normalize("NFKD", name.replace("ß", "ss").replace("ø", "o").replace("æ", "ae").replace("đ", "d").replace("ł", "l"))
+    return re.sub(r"[^a-z0-9]+", "-", plain.encode("ascii", "ignore").decode().lower()).strip("-")
+
+
+def old_slug(name):
+    """The address a name had before transliteration (accented letters dropped), so the old page can point to the new."""
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
 def mentions(name, p):
-    """True when the headline, summary or report names `name` as a whole word, in its own capitals."""
-    text = " ".join([p["headlines"][0], p.get("dek") or "", p.get("body") or ""])
+    """True when the headline or summary names `name` as a whole word, in its own capitals: the article is about it. A name
+    in the report only is a passing mention (QA 2026-11-30: a Kim Jong Un story on /p/donald-trump/), and gets no listing."""
+    text = " ".join([p["headlines"][0], p.get("dek") or ""])
     return bool(re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text))
 
 
 def companies(rows, minimum=2):
     """{slug: (name, [stories newest first])} for companies with at least `minimum` articles: the articles tagged with the
-    company, and (E039) the ones that name it in their text. rows is newest first."""
+    company, and (E039) the ones whose headline or summary names it. rows is newest first."""
     by_slug, names = {}, {}
     for p in rows:
         n = co_of(p)
@@ -1138,7 +1147,7 @@ def companies(rows, minimum=2):
 
 def people(rows, minimum=2, exclude=()):
     """{slug: (name, [stories newest first])} for the people the desk tagged (post "person") who appear in at least
-    `minimum` articles, tagged or named in the text (E039). `exclude`: slugs already taken by a company."""
+    `minimum` articles, tagged or named in the headline or summary (E039). `exclude`: slugs already taken by a company."""
     names = {}
     for p in rows:
         n = (p.get("person") or "").strip()

@@ -55,6 +55,7 @@ class Ranking(unittest.TestCase):
         self.assertIn(".frail{height:0;min-height:100%;overflow:hidden;", css)  # its box is the panel's row and no more
         self.assertIn(".newspanel{height:var(--ph)}", css)
         self.assertIn("@media(max-width:1000px){.frontgrid{display:block}.frail{display:none}}", css)  # a phone has the panel only
+        self.assertIn("@media(max-width:1000px){.newspanel{height:auto;overflow:visible}}", css)  # and reads it as the page, no box
         self.assertIn(".leadrow .story-link:hover,", css)  # hovering a lead underlines its headline, not the dek and the age
 
     def test_a_row_carries_its_photo_on_the_right_with_the_caption_and_a_row_without_one_is_text(self):
@@ -159,12 +160,12 @@ class Companies(unittest.TestCase):
         self.assertEqual(len(site.companies([*tagged, loose])["nvidia"][1]), 3)
 
     def test_an_article_that_names_a_company_in_its_text_joins_its_page(self):
-        rows = [fake("a", "Nvidia lifts its forecast", company="Nvidia"), fake("b", "Chip stocks rise", body="Nvidia led the gains."),
-                fake("c", "Shares rise", body="NvidiaX is another firm.")]
+        rows = [fake("a", "Nvidia lifts its forecast", company="Nvidia"), fake("b", "Chip stocks rise", dek="Nvidia led the gains."),
+                fake("c", "Shares rise", dek="NvidiaX is another firm.")]
         self.assertEqual([p["id"] for p in site.companies(rows)["nvidia"][1]], ["a", "b"])
 
     def test_people_in_two_articles_get_a_page_and_one_word_names_do_not(self):
-        rows = [fake("a", "Jensen Huang speaks", person="Jensen Huang"), fake("b", "Chips", body="Jensen Huang said demand holds."),
+        rows = [fake("a", "Jensen Huang speaks", person="Jensen Huang"), fake("b", "Chips", dek="Jensen Huang said demand holds."),
                 fake("c", "Madonna tours", person="Madonna"), fake("d", "Madonna again", person="Madonna")]
         got = site.people(rows)
         self.assertEqual(list(got), ["jensen-huang"])
@@ -410,7 +411,7 @@ class Entities(Features):
         import shutil
         post(self, "2026-11-26-1000-1", 0.5, headlines=["Jensen Huang sees demand"], person="Jensen Huang", topic="Tech",
              body="Jensen Huang said demand holds.\nSAP was not mentioned by him.")
-        post(self, "2026-11-26-1000-2", 0.6, headlines=["Chips rally"], topic="Markets", body="Shares rose after Jensen Huang spoke.")
+        post(self, "2026-11-26-1000-2", 0.6, headlines=["Chips rally"], topic="Markets", dek="Jensen Huang spoke.", body="Shares rose after Jensen Huang spoke.")
         shutil.rmtree(self.out)
         stub = lambda *a: a[-1].write_bytes(b"jpg") or True  # noqa: E731
         with mock.patch.object(site, "og_image", side_effect=stub), mock.patch.object(site, "share_card", side_effect=stub):
@@ -562,3 +563,27 @@ class Built(Features):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EntityQA(unittest.TestCase):
+    """QA 2026-11-30: an entity page lists only stories about the entity; accented names get a readable slug and the old one moves."""
+
+    def test_a_passing_mention_in_the_report_is_not_a_listing(self):
+        rows = [fake("a", "Trump signs the bill", person="Donald Trump"), fake("b", "Kim fires missiles", body="Donald Trump said little."),
+                fake("c", "Markets wait", dek="Donald Trump speaks today.")]
+        got = site.people(rows)
+        self.assertEqual([p["id"] for p in got["donald-trump"][1]], ["a", "c"])
+
+    def test_accents_are_transliterated_and_the_old_address_points_on(self):
+        self.assertEqual(site.co_slug("Pedro Sánchez"), "pedro-sanchez")
+        self.assertEqual(site.co_slug("Nestlé"), "nestle")
+        self.assertEqual(site.old_slug("Pedro Sánchez"), "pedro-s-nchez")
+        import tempfile
+        from pathlib import Path
+        from aidaily import sitepages
+        with tempfile.TemporaryDirectory() as d:
+            sitepages.moved(Path(d), "/p/pedro-s-nchez/", "/p/pedro-sanchez/")
+            h = (Path(d) / "p" / "pedro-s-nchez" / "index.html").read_text()
+        self.assertIn('content="noindex"', h)
+        self.assertIn('url=/p/pedro-sanchez/"', h)
+        self.assertIn('rel="canonical" href="https://boardread.news/p/pedro-sanchez/"', h)

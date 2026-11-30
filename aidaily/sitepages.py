@@ -339,6 +339,18 @@ def build_views(out, shown, sm, m, days):
             sm.append((S.SITE + path, latest))
 
 
+def moved(out, old, new):
+    """A page at an old address that sends the reader on: a refresh, a canonical link and a link, out of the index. GitHub
+    Pages cannot answer with a 301, so this is the redirect it can serve."""
+    url = S.SITE + new
+    d = out / old.strip("/")
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(
+        f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex">'
+        f'<link rel="canonical" href="{E(url)}"><meta http-equiv="refresh" content="0; url={E(S.BASE + new)}"></head>'
+        f'<body><p>This page moved to <a href="{E(S.BASE + new)}">{E(url)}</a>.</p></body></html>')
+
+
 def build(out, shown, sm, cos, everything=None, ppl=None):
     """Pages: /brief/ and its dated archive, /quiz/, /how-it-works/, /c/<slug>/ and the per-topic and per-company feeds."""
     latest = S.iso(shown[0]["published"]) if shown else None
@@ -375,6 +387,12 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     for path in ("/brief/", "/how-it-works/"):
         sm.append((S.SITE + path, latest))
     (out / "img").mkdir(exist_ok=True)
+    # an address made before names were transliterated (/p/pedro-s-nchez/) points to the new one, for links already out
+    for base, group in (("c", cos), ("p", ppl or {})):
+        for slug, (name, _) in group.items():
+            old = S.old_slug(name)
+            if old and old != slug:
+                moved(out, f"/{base}/{old}/", f"/{base}/{slug}/")
     for slug, (name, rows) in cos.items():
         S.put(out, f"/c/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, company_logo(out, slug, rows, name)),
                                          f"Every Boardread article about {name}, newest first.", f"/c/{slug}/",
