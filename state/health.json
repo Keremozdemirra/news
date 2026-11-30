@@ -5,7 +5,9 @@
   "silent-threads": "2026-11-30T14:00:23+00:00",
   "silent-bluesky": "2026-11-30T14:21:20+00:00",
   "silent-telegram": "2026-11-30T14:30:24+00:00",
-  "silent-shorts": "2026-11-30T14:00:23+00:00"
+  "silent-stories": "2026-11-30T15:20:20+00:00",
+  "silent-shorts": "2026-11-30T14:00:23+00:00",
+  "quality-drift": "2026-11-30T15:20:20+00:00"
  },
  "issue": 39,
  "reported": [
@@ -18,11 +20,13 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46443872655)).",
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46448182850)).",
   "silent-instagram": "Instagram has sent nothing for 5 hours (last at 30 Nov 10:32 UTC).",
   "silent-threads": "Threads has sent nothing for 4 hours (last at 30 Nov 10:51 UTC).",
   "silent-bluesky": "Bluesky has sent nothing for 4 hours (last at 30 Nov 11:10 UTC).",
   "silent-telegram": "Telegram has sent nothing for 4 hours (last at 30 Nov 10:51 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:10 UTC)."
+  "silent-stories": "No story went out for 3 hours (last 30 Nov 12:20 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:20 UTC).",
+  "quality-drift": "Writer quality drift the writer prompt or model changed since the last golden-set run: run quality-eval"
  }
 }
