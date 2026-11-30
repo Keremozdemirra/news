@@ -231,7 +231,7 @@ def _fit(text, max_px, min_px, lines, room, lh, weight=800, track=T.TRACK, extra
 
 def _credit_text(story):
     """The photo or footage credit line exactly as the card's foot sets it (archive label, "Edited" for CC BY)."""
-    m = re.search(r'<div style="margin-top:10px;font-size:\d+px;color:[^"]+">(.*?)</div>', T._foot(story, T.BRAND, dark=True, edited=True))
+    m = re.search(r'<div (?:data-credit )?style="margin-top:10px;font-size:\d+px;(?:line-height:[\d.]+;)?color:[^"]+">(.*?)</div>', T._foot(story, T.BRAND, dark=True, edited=True))
     return m.group(1) if m else ""
 
 
