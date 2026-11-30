@@ -16,5 +16,11 @@
   "time": "2026-11-30T10:46:37+00:00",
   "wrong": "The article said: \"Ashland reported net income of $505.0 million for the year ended Sep 30, 2019, in its 10-K filed Nov 25, 2019, against $114.0 million a year earlier.\" That figure is from fiscal 2019, not a recent period, and does not belong in this story.",
   "right": "The \"By the numbers\" section is removed. Nothing else in the article changes."
+ },
+ {
+  "id": "2026-11-29-1741-1",
+  "time": "2026-11-30T16:00:00+00:00",
+  "wrong": "The headline said turnout \"reaches a record 67.7% at 6 p.m. local time\" without saying that this was a reading taken while polls were still open.",
+  "right": "67.7% was the share of voters who had voted by 6 p.m. local time, two hours before polls closed; it is not the final turnout. Nothing else in the article changes."
  }
 ]

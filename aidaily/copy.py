@@ -77,6 +77,8 @@ way: not every one with "The company".
 A story with a "primary source" line is that institution's own statement: its facts are the institution's ("the ECB
 said", "the Bank of Japan's statement"), the institution is named before any newsroom, and no sentence says a newsroom
 or this site announced, released or published what the institution did.
+A figure the source gives as it stood at a moment (turnout by 6 p.m., early results, 40% of votes counted, an exit
+poll) says so in the same sentence: "so far", "by 6 p.m.", "with 40% counted", "provisional". Never as a final result.
 A currency conversion the source gives goes in parentheses right after the figure it converts, once, on its first
 mention: "405.8 billion won ($303 million)". Never a sentence of its own, never one you work out yourself.
 A percentage names its period as the source states it ("year on year", "on the month", "quarter on quarter",
@@ -701,6 +703,39 @@ def fix_conversions(c):
     return cut
 
 
+# a figure the source gives as it stood at a moment (turnout at 6 p.m., early results, 40% counted) is not the result:
+# Spain's 67.7% turnout "at 6 p.m." went out as a record and was 68.15% within the hour (2026-11-29). The copy keeps
+# the label in the sentence that carries the figure.
+PROVISIONAL_SRC = re.compile(r"\b(?:at|by|as of|until)\s+\d{1,2}(?:[:.]\d\d)?\s?(?:a\.?m\.?|p\.?m\.?|h\b|GMT|UTC|CET|local time)"
+                             r"|\bso far\b(?! (?:this|in|in the|during)\b)|\bprovisional\b|\bpreliminary\b|\bpartial (?:results|count|returns)\b"
+                             r"|\bearly (?:results|returns|count)\b"
+                             r"|\bwith \d+(?:\.\d+)?% (?:of [a-z ]+ )?(?:counted|reporting)\b|\bexit polls?\b", re.I)
+PROVISIONAL_COPY = re.compile(r"\bso far\b|\bprovisional\b|\bpreliminary\b|\bpartial\b|\bearly (?:results|returns|count|figures)\b"
+                              r"|\b(?:by|as of|until)\s+\d{1,2}(?:[:.]\d\d)?\s?(?:a\.?m\.?|p\.?m\.?|h\b|GMT|UTC|CET|local time)"
+                              r"|\bcounted\b|\breporting\b|\bexit polls?\b|\bnot (?:yet )?final\b", re.I)
+COUNTED = re.compile(r"\bturnout\b|\bparticipation\b|\bvotes?\b|\bballots?\b|\bcounted\b|%|\bper ?cent\b", re.I)
+_TIME = re.compile(r"\b\d{1,2}(?:[:.]\d\d)?\s?(?:a\.?m\.?|p\.?m\.?|h\b)", re.I)
+
+
+def provisional_gaps(story, copy):
+    """A figure the sources give as provisional (as of a time, so far, early or partial results, a share counted) that a
+    sentence of the copy states without saying so."""
+    marked = set()
+    for sent in sentences(source_text(story)):
+        m = PROVISIONAL_SRC.search(sent)
+        # a clock time marks a running count, not an event ("touched down at 5.22am"): only beside a count or a share
+        if m and (not _TIME.search(m.group(0)) or COUNTED.search(sent)):
+            marked |= _numbers(_TIME.sub(" ", sent))
+    marked = {n for n in marked if not re.fullmatch(r"(?:19|20)\d\d", n)}  # a year is no running count
+    out = []
+    for field in ("headline", "dek", "x_post", "linkedin_post"):
+        for sent in sentences(body_of(copy.get(field)) if field == "linkedin_post" else copy.get(field) or ""):
+            bare = _numbers(_TIME.sub(" ", sent)) & marked
+            if bare and not PROVISIONAL_COPY.search(sent):
+                out.append(f"{field}: {', '.join(sorted(bare))} is provisional in the source and the copy does not say so")
+    return out
+
+
 def verify(story, copy):
     """Numbers in the copy must exist in the source text. Returns a list of problems."""
     src = _numbers(source_text(story))
@@ -716,6 +751,7 @@ def verify(story, copy):
             problems.append(f"{field}: numbers with another scale, unit or currency in the source {sorted(wrong)}")
     problems += [f"period: {why}" for why in period_gaps(story, copy).values()]
     problems += [f"period: {why}" for why in label_gaps(story, copy).values()]
+    problems += provisional_gaps(story, copy)
     for field in ("headline", "dek", "x_post", "linkedin_post"):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
     if GAP.search(copy.get("headline", "")):

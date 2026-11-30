@@ -680,3 +680,33 @@ class OneStory(unittest.TestCase):
         self.assertIn("never a semicolon", copy.PROMPT)
         problems = copy.verify({"title": "t", "summary": "s"}, {"headline": "Sánchez concedes to Feijóo; US Congress has two weeks"})
         self.assertIn("headline: two stories in one (semicolon)", problems)
+
+
+class Provisional(unittest.TestCase):
+    """A figure the source gives as it stood at a moment keeps its label (Spain's turnout, 2026-11-29: 67.7% "at 6 p.m."
+    went out as a record and was 68.15% within the hour)."""
+    SPAIN = {"title": "Spain turnout climbs", "summary": "Turnout in Spain's election stood at 67.7% at 6 p.m. local time, "
+             "the interior ministry said. Polls close at 8 p.m."}
+
+    def test_the_figure_without_its_label_is_rejected(self):
+        self.assertEqual(copy.provisional_gaps(self.SPAIN, {"headline": "Spain's election turnout reaches a record 67.7% at 6 p.m. local time"}),
+                         ["headline: 67.7 is provisional in the source and the copy does not say so"])
+        self.assertIn("headline: 67.7 is provisional in the source and the copy does not say so",
+                      copy.verify(self.SPAIN, {"headline": "Spain's election turnout reaches a record 67.7%"}))
+
+    def test_so_far_by_a_time_or_counted_keeps_it(self):
+        for h in ("Spain's turnout reaches 67.7% by 6 p.m., before polls close", "Spain's turnout so far is 67.7%",
+                  "Spain's provisional turnout is 67.7%"):
+            self.assertEqual(copy.provisional_gaps(self.SPAIN, {"headline": h}), [], h)
+        counted = {"title": "PP leads", "summary": "With 90% of votes counted, the People's Party had 137 seats."}
+        self.assertTrue(copy.provisional_gaps(counted, {"headline": "People's Party wins 137 seats"}))
+        self.assertEqual(copy.provisional_gaps(counted, {"headline": "People's Party has 137 seats with 90% of votes counted"}), [])
+
+    def test_an_event_time_or_a_year_to_date_figure_is_not_provisional(self):
+        landing = {"title": "Crew lands", "summary": "The capsule touched down at 5.22am with 3 astronauts after six months in orbit."}
+        self.assertEqual(copy.provisional_gaps(landing, {"headline": "Capsule lands with 3 astronauts"}), [])
+        ytd = {"title": "Shares", "summary": "The shares have risen 40% so far this year."}
+        self.assertEqual(copy.provisional_gaps(ytd, {"headline": "Shares have risen 40% this year"}), [])
+
+    def test_the_prompt_says_so(self):
+        self.assertIn('says so in the same sentence: "so far", "by 6 p.m."', copy.PROMPT)
