@@ -225,6 +225,9 @@ def main(argv=None):
     sub.add_parser("ping", help="check the Instagram token: account name and publishing quota")
     cp = sub.add_parser("crosspost", help="send posts already live on Instagram to the switched-on platforms")
     cp.add_argument("ids", nargs="+", help="post ids, e.g. 2026-11-26-1446-2")
+    pb2 = sub.add_parser("provenance-backfill", help="trace the figures of the last DAYS days of articles (switch growth.provenance)")
+    pb2.add_argument("--days", type=int, default=7)
+    pb2.add_argument("--dry", action="store_true", help="count only, write nothing")
     dl = sub.add_parser("delete", help="delete posts or stories by queue id, and mark them deleted")
     dl.add_argument("ids", nargs="+")
     args = p.parse_args(argv)
@@ -443,6 +446,10 @@ def main(argv=None):
     if args.cmd == "telegram-pin":
         from . import distribution
         distribution.pin(send=args.send)
+        return 0
+    if args.cmd == "provenance-backfill":
+        from . import provenance
+        print(json.dumps(provenance.backfill(args.days, write=not args.dry)))
         return 0
     if args.cmd == "indexnow":
         from . import indexnow, site
