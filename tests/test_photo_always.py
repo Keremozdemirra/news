@@ -249,7 +249,8 @@ class Always(unittest.TestCase):
                     continue  # E009: no generic company filler any more; the story is a type card on the site
                 self.assertTrue(a["photo"], "no photo")
                 self.assertEqual(a["kind"], "scene")
-                self.assertTrue(a["file"] and a["alt"] and a["credit"].startswith("Photo: A. Photographer, CC BY 4.0"))
+                self.assertTrue(a["file"] and a["alt"] and a["credit"].startswith("Photo: "))  # a matched scene, or the reviewed pool (E045)
+                self.assertRegex(a["credit"], r"CC BY|CC0|[Pp]ublic domain")
                 self.assertEqual(templates.layout(self.story(headline, topic, person, company) | {"_assets": a}), "photo")
 
     def test_a_scene_is_not_repeated_until_its_list_is_used_up(self):

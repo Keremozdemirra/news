@@ -243,7 +243,7 @@
     "logo_gate": true,
     "keyword_caption": true,
     "daily_reel": false,
-    "photo_pool": false,
+    "photo_pool": true,
     "photo_relevance": true,
     "reel_hour": 18,
     "reel_size": 5,
