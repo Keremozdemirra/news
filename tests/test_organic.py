@@ -99,6 +99,11 @@ class Surfaces(unittest.TestCase):
         self.assertIn("Join on Telegram", h)
         self.assertIn("t.me/boardread", h)
 
+    def test_threads_question_is_retired(self):
+        """E076, 2026-11-30: the generic question closer is off."""
+        self.assertEqual([p for p in ({"id": f"q{i}", "topic": "Markets"} for i in range(20)) if platforms.threads_question(p)], [])
+
+    @mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "threads_question": True}})
     def test_threads_question_is_plain_and_every_second_post(self):
         posts = [{"id": f"2026-11-29-{i}", "topic": "Markets"} for i in range(20)]
         asked = [p for p in posts if platforms.threads_question(p)]

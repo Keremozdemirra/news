@@ -326,13 +326,18 @@ def _h(text):
     return html.escape(text or "", quote=True)
 
 
-def digest_text(posts):
-    """The evening digest for Telegram (parse_mode HTML): a bold title, then one numbered line per article with the
-    headline as the link, so a list of ten reads as ten lines, not twenty."""
-    lines = ["<b>Today on Boardread</b>", ""]
-    for i, p in enumerate(posts, 1):
-        lines.append(f'{i}. <a href="{_h(story_page(p, "telegram"))}">{_h(_head(p))}</a>')
-    return "\n".join(lines + [""] + [_h(x) for x in cross_links("telegram")]).rstrip()
+DIVIDER = "———"
+
+
+def digest_text(posts, day=None):
+    """The evening digest for Telegram (parse_mode HTML), the same shape every evening (E099, 2026-11-30, after the
+    Groww Digest): the bold title (find_digest matches it, so it stays), the date, a divider, one arrow line per
+    article with the headline as the link, a divider, then the channel's address and the brand's other places."""
+    when = day or desk.now()
+    lines = ["<b>Today on Boardread</b>", f"{when:%A} {when.day} {when:%B %Y}", DIVIDER]
+    lines += [f'→ <a href="{_h(story_page(p, "telegram"))}">{_h(_head(p))}</a>' for p in posts]
+    foot = [_h(desk.CONFIG["telegram_sign_off"])] if desk.CONFIG.get("telegram_sign_off") else []
+    return "\n".join(lines + [DIVIDER] + foot + [_h(x) for x in cross_links("telegram")]).rstrip()
 
 
 def cross_links(here):

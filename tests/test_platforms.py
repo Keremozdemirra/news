@@ -254,9 +254,13 @@ class Text(Env):
         self.assertIn("Per Reuters, FT · <a href=", named)  # E094: the outlets named inline
 
     def test_digest_text_lists_headlines_with_story_links(self):
-        t = platforms.digest_text([post(), post(id="b", headlines=["Second"])])
-        self.assertTrue(t.startswith("<b>Today on Boardread</b>\n\n1. <a href=\"https://boardread.news/s/2026-11-26-1446-1/\">Denny&#x27;s"))
-        self.assertIn('\n2. <a href="https://boardread.news/s/b/">Second</a>\n', t)
+        day = desk.datetime(2026, 11, 30, 19, 0, tzinfo=desk.timezone.utc)
+        t = platforms.digest_text([post(), post(id="b", headlines=["Second"])], day)
+        # E099: the same dated shape every evening
+        self.assertTrue(t.startswith("<b>Today on Boardread</b>\nMonday 30 November 2026\n———\n→ <a href=\"https://boardread.news/s/2026-11-26-1446-1/\">Denny&#x27;s"))
+        self.assertIn("\n→ <a", t.split("———")[1])
+        self.assertIn("———\nt.me/boardread", t)
+        self.assertIn('\n→ <a href="https://boardread.news/s/b/">Second</a>\n', t)
 
     def test_telegram_caption_1024(self):
         self.assertLessEqual(platforms._visible(platforms.telegram_caption(post(body="word " * 500))), 1024)
