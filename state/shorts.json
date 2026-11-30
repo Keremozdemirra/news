@@ -56,8 +56,6 @@
  "last_structure": "brief",
  "brief_day": "2026-11-29",
  "failures": {
-  "2026-11-30": {
-   "story": 3
-  }
+  "2026-11-30": {}
  }
 }
