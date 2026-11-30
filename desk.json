@@ -167,6 +167,7 @@
     ]
   },
   "story_concepts": true,
+  "propagate_corrections": true,
   "platforms": {
     "threads": true,
     "facebook": true,

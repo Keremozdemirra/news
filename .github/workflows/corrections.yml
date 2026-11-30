@@ -1,0 +1,43 @@
+name: corrections
+# Carries a new corrections.json entry to the social posts of the article: a reply on Bluesky and Threads, an edit of the
+# Telegram message, a comment on the Instagram post (the API cannot edit a caption). Starts when corrections.json changes
+# on main, and every hour to retry a channel that refused; with nothing pending it changes nothing. Off with
+# desk.json propagate_corrections=false.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "corrections.json"
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: desk
+  cancel-in-progress: false
+jobs:
+  corrections:
+    permissions:
+      contents: write
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Push the corrections
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 -m aidaily corrections-push
+      - name: Commit
+        if: always()
+        run: |
+          scripts/commit.sh "desk: corrections pushed $(date -u +%F-%H%M)"

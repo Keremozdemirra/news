@@ -208,6 +208,7 @@ def main(argv=None):
     st.add_argument("dir")
     sw = sub.add_parser("sourcewatch", help="nightly: re-fetch the pages of the last 72 h of articles and flag a changed source")
     sw.add_argument("--ack", metavar="POST_ID", help="the change was harmless: clear its flag")
+    sub.add_parser("corrections-push", help="carry new corrections to Bluesky, Threads, Telegram and Instagram (desk.json propagate_corrections)")
     he = sub.add_parser("health", help="check what needs the owner; open, update or close the one health issue")
     he.add_argument("--weekly", action="store_true", help="the Monday report issue instead")
     qe = sub.add_parser("quality-eval", help="the real writer on the golden stories and the known failures; pass rate, holds and lengths to state/quality-eval.json")
@@ -404,6 +405,10 @@ def main(argv=None):
         for f in flags:
             print(f"sourcewatch: {f['post']} {f['kind']} at {f['url']}: {f['detail']}")
         print(f"sourcewatch: {len(flags)} new flag(s), {len(sourcewatch.open_flags())} open")
+        return 0
+    if args.cmd == "corrections-push":
+        from . import corrections_push
+        corrections_push.run()  # a refusal is stored on the post and retried by the next run; it never turns the run red
         return 0
     if args.cmd == "health":
         from . import status
