@@ -416,6 +416,14 @@ class Site(Tmp):
             self.assertNotIn(gone, h)
 
 
+    def test_the_source_link_under_a_figure_is_a_phone_tap_target(self):
+        # the link trails a sentence but is not inside running text, so webcheck counts it: 345x18 px failed run 46491294783
+        css = (site.ASSETS / "views.css").read_text()
+        rule = next(l for l in css.splitlines() if ".bynum li a{" in l)
+        self.assertIn("min-height:44px", rule)
+        self.assertNotIn("nowrap", rule)  # a long agency name must wrap, not run past the screen
+
+
 class Shipping(unittest.TestCase):
     def test_the_switch_ships_off_or_on_by_the_rollout_decision(self):
         cfg = json.loads((desk.HERE / "desk.json").read_text())["growth"]
