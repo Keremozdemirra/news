@@ -489,7 +489,8 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
     styles and scripts name extra files of assets/ (views, paper, play / paper, play) loaded only by the pages that use them."""
     url = SITE + (canonical or path)  # canonical: a page that repeats another one (/paper/) points at the original
     img = ORIGIN + (image or DEFAULT_OG)
-    og_dims = f'<meta property="og:image:width" content="{OG_W}"><meta property="og:image:height" content="{OG_H}">\n' \
+    tall = 675 if (image or "").startswith(f"{BASE}/og/card-") else OG_H  # the number of the day is 16:9 (datacard.H)
+    og_dims = f'<meta property="og:image:width" content="{OG_W}"><meta property="og:image:height" content="{tall}">\n' \
         if image in (None, DEFAULT_OG) or image.startswith(f"{BASE}/og/") else ""
     links = "".join(f'<link rel="{k}" href="{E(SITE + v)}">' for k, v in (rel or {}).items())
     # a topic or company page offers its own feed beside the site-wide one: feed = (title, path)
@@ -1633,10 +1634,13 @@ def build(out=desk.HERE / "_site"):
     news = [p for p in shown if not is_sport(p)]
     sport = [p for p in shown if is_sport(p)]
     desc = "Markets, economy, politics, world, tech and AI: every article with its sources."
+    from . import datacard  # E110: the number of the day, also the front page's link preview
+    card_img = datacard.build(out, sm, MARKETS)
     if news:
         site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "inLanguage": "en",
                    "publisher": seo.organization(SITE, NAME, accounts())}
-        put(out, "/", page(f"boardread. · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True))
+        put(out, "/", page(f"boardread. · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
+                           image=card_img))
     else:
         put(out, "/", page(f"boardread. · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True))
     sm.append((SITE + "/", iso(shown[0]["published"]) if shown else None))
