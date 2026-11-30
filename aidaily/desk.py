@@ -42,6 +42,15 @@ def now():
     return datetime.now(timezone.utc)
 
 
+def _post_day(post):
+    """The day a post's figures must be recent against: its creation time, else now."""
+    try:
+        d = datetime.fromisoformat(post["created"])
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except (KeyError, TypeError, ValueError):
+        return now()
+
+
 def paused():
     return PAUSED.exists() or os.environ.get("DESK_PAUSED") == "1"
 
@@ -975,7 +984,7 @@ def audit(post):
     # the "By the numbers" section states only what its primary source holds, and names and links that source
     if growth("enrich"):
         from . import enrich
-        problems += [f"context: {x}" for x in enrich.audit(post.get("context"))]
+        problems += [f"context: {x}" for x in enrich.audit(post.get("context"), _post_day(post))]
     # the caption, the figure card and the so-what line are written after the copy was verified: a number that the
     # article does not state must not reach a reader through them
     for field, nums in copy.surface_gap(post).items():

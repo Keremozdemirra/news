@@ -75,7 +75,7 @@ class NumberGate(NoNetwork):
 
 class MacroSources(NoNetwork):
     def test_eurostat_inflation_for_a_country_story(self):
-        s = story("France's inflation slows to 2.9% in November as energy prices fall")
+        s = story("France's inflation slows to 2.9% in November as energy prices fall", published="2026-01-20T08:00:00+00:00")
         facts = enrich.macro(s, ctx(now=datetime(2026, 1, 20, tzinfo=timezone.utc)))
         self.assertEqual(len(facts), 1)
         f = facts[0]

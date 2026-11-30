@@ -38,7 +38,7 @@ GitHub may start a scheduled run up to half an hour late.
 
 ## The writer's model
 
-- The model is an explicit ID (`MODEL` in `aidaily/copy.py`), never an alias like `sonnet`, and the CLI stays at the version the workflows install (`CLI_VERSION`; a test compares the two). Every call prints `writer call: model=... served=... cli=...` to the run log, and each post's `post.json` carries `copy_model`.
+- The model is an explicit ID (`MODEL` in `aidaily/copy.py`); an alias like `sonnet` is not used, and the CLI stays at the version the workflows install (`CLI_VERSION`; a test compares the two). Every call prints `writer call: model=... served=... cli=...` to the run log, and each post's `post.json` carries `copy_model`.
 - Drift: each day `aidaily/drift.py` counts the story posts, the share held for each reason (thin report, no dek, voice tells, gaps, fact mismatch, copied run, headline copy), the median report length and the writer's own rejection rate (`state/metrics.json`, key `writer`). The latest day with 8 or more posts is compared with the 7 days before it. Thin up 1.5x (and 5 points), any other reason or the rejection rate doubling (1.5x for the rejection rate), median report down 30%: a `quality-drift` problem in `state/health.json` and, once it lasts 20 minutes, the Desk health issue. `python3 -m aidaily drift` prints the numbers.
 - Changing the model: run `quality-eval` (Actions, manual) with `model` set to the candidate. It is recorded as a comparison and never alarms. Read it against the pinned model's run, change `MODEL`, then run it again with `set_baseline` = yes. A pass rate below the baseline is a `quality-drift` problem.
 

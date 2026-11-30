@@ -4,5 +4,17 @@
   "time": "2026-11-28T07:48:39+00:00",
   "wrong": "The article said: \"Analysts describe the scale of the walkovers as .\" A word was cut out of that sentence by an automated edit.",
   "right": "The sentence is removed. Nothing else in the article changes."
+ },
+ {
+  "id": "2026-11-30-0843-2",
+  "time": "2026-11-30T12:00:00+00:00",
+  "wrong": "The \"By the numbers\" section said: \"Microsoft reported revenue of $19.95 billion for the quarter ended Dec 31, 2010, in its 10-Q filed Jan 27, 2011, against $19.02 billion a year earlier.\" That figure is from 2010, not a recent period, and does not belong in this story.",
+  "right": "The section is removed. Nothing else in the article changes."
+ },
+ {
+  "id": "2026-11-30-0657-1",
+  "time": "2026-11-30T12:00:00+00:00",
+  "wrong": "The article said: \"Ashland reported net income of $505.0 million for the year ended Sep 30, 2019, in its 10-K filed Nov 25, 2019, against $114.0 million a year earlier.\" That figure is from fiscal 2019, not a recent period, and does not belong in this story.",
+  "right": "The \"By the numbers\" section is removed. Nothing else in the article changes."
  }
 ]

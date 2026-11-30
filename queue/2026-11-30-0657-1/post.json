@@ -55,22 +55,7 @@
  "sources": [
   "The Wall Street Journal"
  ],
- "context": [
-  {
-   "text": "Ashland reported revenue of $1.86 billion for the year ended Sep 30, 2026, in its 10-K filed Nov 20, 2026, against $1.82 billion a year earlier.",
-   "label": "U.S. Securities and Exchange Commission (EDGAR)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1674862/000119312526469716/0001193125-26-469716-index.htm",
-   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001674862 10-K filed 2026-11-20: 2025-10-01 to 2026-09-30 val 1863000000; year earlier 2024-10-01 to 2025-09-30 val 1824000000",
-   "kind": "filing"
-  },
-  {
-   "text": "Ashland reported net income of $505.0 million for the year ended Sep 30, 2019, in its 10-K filed Nov 25, 2019, against $114.0 million a year earlier.",
-   "label": "U.S. Securities and Exchange Commission (EDGAR)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1674862/000156459019044315/0001564590-19-044315-index.htm",
-   "evidence": "SEC EDGAR NetIncomeLoss CIK0001674862 10-K filed 2019-11-25: 2018-10-01 to 2019-09-30 val 505000000; year earlier 2017-10-01 to 2018-09-30 val 114000000",
-   "kind": "filing"
-  }
- ],
+ "context": [],
  "source_urls": [
   "https://www.wsj.com/business/deals/clariant-agrees-to-4-7-billion-acquisition-of-new-york-listed-ashland-b0897809?mod=rss_markets_main",
   "https://www.wsj.com/business/deals/clariant-agrees-to-4-7-billion-acquisition-of-new-york-listed-ashland-b0897809?mod=pls_whats_news_us_business_f"

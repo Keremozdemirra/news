@@ -109,6 +109,40 @@ def number_problems(text, evidence):
     return bad
 
 
+UNITTOK = re.compile(r"(?<![\w.])(\d[\d,]*(?:\.\d+)?)\s*(thousand|million|billion|trillion|percentage points?|pp\b|%)", re.I)
+
+
+def unit_problems(text, evidence):
+    """Unit and scale: a number must carry the unit the source gave it. number_problems accepts a literal that stands in the
+    evidence, which lets "$94.93 million" through when the evidence holds 94930000000 (a billion) or a plain 94.93. So:
+    a scale word needs a value of that scale in the evidence (as written beside the same word, or as the full figure);
+    "%" needs a value that is not a money amount (a figure of a million or more is never a rate); "percentage points" needs
+    a stated "pp" or a gap between two rates in the evidence, never a relative "change = N%" line."""
+    vals, have, out = _values(evidence), copy._numbers(evidence), []
+    for m in UNITTOK.finditer(text or ""):
+        lit, unit = m.group(1).replace(",", ""), m.group(2).lower()
+        num = float(lit)
+        dec = len(lit.split(".")[1]) if "." in lit else 0
+        tol = 0.5 * 10 ** -dec
+        if lit not in have and unit == "%":
+            continue  # a number the evidence does not hold at all is number_problems' to report
+        if unit in SCALES:
+            if re.search(rf"(?<![\w.]){re.escape(lit)}\s*{unit}\b", evidence or "", re.I):
+                continue
+            if not any(abs(v - num * SCALES[unit]) <= tol * SCALES[unit] for v in vals):
+                out.append(f"{m.group(1)} {unit}: no value of that scale in the evidence")
+        elif unit == "%":
+            if any(abs(v - num) <= tol and v < 1e6 for v in vals):
+                continue
+            out.append(f"{m.group(1)}%: not a rate in the evidence")
+        elif not re.search(rf"(?<![\w.]){re.escape(lit)}\s*(?:pp\b|percentage points?)", evidence or "", re.I):
+            # a gap between two rates is points; a "change ... = N%" line is a relative change and is never points
+            gap = any(abs(abs(a - b) - num) <= tol + 1e-9 for a in vals for b in vals if a < 1000 and b < 1000)
+            if not gap or re.search(rf"=\s*{re.escape(lit)}\s*%", evidence or ""):
+                out.append(f"{m.group(1)} {unit}: not a gap between two rates in the evidence")
+    return out
+
+
 def shared_run(a, b, n=RUN_WORDS):
     """The first run of n words that `a` takes word for word from `b`, or "" (the n-gram overlap check)."""
     return copy.copied_run(a, b, n)
@@ -125,7 +159,7 @@ def relevant(story, text):
     return bool(mine & copy._stems(story.get("title", ""), short=True)) or len(mine & copy._stems(copy.source_text(story), short=True)) >= 2
 
 
-def fact_problems(story, fact):
+def fact_problems(story, fact, now=None):
     """Why a fact may not be shown, or []. Every fact must be a sentence of our own: numbers from its evidence,
     no habit of machine copy, no run of the newsroom's words, and something the newsroom text did not say."""
     from . import desk
@@ -141,6 +175,9 @@ def fact_problems(story, fact):
     bad = number_problems(text, ev)
     if bad:
         out.append(f"numbers not in the primary text {bad}")
+    out += unit_problems(text, ev)
+    if fact.get("src") and stale_period(fact["src"], fact.get("period", ""), _story_day(story, now)):
+        out.append(f"period {fact.get('period') or 'missing'} is older than the {fact['src']} window")
     out += copy.tells(text)
     for rx, why in ((desk.SLOP, "stock phrase"), (copy.HYPE, "hype"), (copy.NOT_BUT, "not X but Y")):
         if rx.search(text):
@@ -155,11 +192,20 @@ def fact_problems(story, fact):
     return out
 
 
-def gate_facts(story, facts):
+def _story_day(story, now):
+    """The day a fact must be fresh against: the story's own date, else `now`, else today."""
+    try:
+        d = datetime.fromisoformat(story["published"])
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except (KeyError, TypeError, ValueError):
+        return now or datetime.now(timezone.utc)
+
+
+def gate_facts(story, facts, now=None):
     """(kept, dropped): at most MAX_FACTS, no two alike, each one past fact_problems."""
     kept, dropped = [], []
     for f in facts:
-        why = fact_problems(story, f)
+        why = fact_problems(story, f, now)
         if why:
             dropped.append({"text": f.get("text", "")[:120], "why": why})
         elif any(copy.repeats(f["text"], k["text"], share=0.8) and copy._numbers(f["text"]) == copy._numbers(k["text"]) for k in kept):
@@ -202,10 +248,34 @@ def fresh(period, now, days):
     return (now - d).days <= days
 
 
-def _fact(text, label, url, evidence, kind, data_url=""):
+# How old a source's period may be, in days, before its figure is no longer "the latest". One table for every adapter, read
+# twice: by the adapter before it builds a sentence and by gate_facts before one is kept (a 2010 Microsoft quarter in a
+# 2026 story got through because the SEC adapter had no window at all).
+FRESH_DAYS = {"eurostat": 130, "ecb": 400, "bls": 100, "ons": 100, "sec": 460,
+              "fred:FEDFUNDS": 75, "fred:A191RL1Q225SBEA": 200, "fred:DFEDTAR": 10}
+
+
+def stale_period(src, period, now):
+    """True when a fact of source `src` for `period` is older than the source's window, has no readable period, or lies
+    after `now`. A source with no window (a regulator's release) is never stale here."""
+    days = FRESH_DAYS.get(src)
+    if days is None:
+        return False
+    if not period or not fresh(period, now, days):
+        return True
+    try:
+        d = datetime.strptime((period + "-01")[:10] if len(period) == 7 else period[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return True
+    return d > now + timedelta(days=1)
+
+
+def _fact(text, label, url, evidence, kind, data_url="", src="", period=""):
     f = {"text": text, "label": label, "url": url, "evidence": re.sub(r"\s+", " ", evidence).strip()[:900], "kind": kind}
     if data_url:
         f["data_url"] = data_url
+    if src:
+        f["src"], f["period"] = src, period
     return f
 
 
@@ -226,13 +296,13 @@ def eurostat(ctx, ds, q, geo, name, what, unit_word):
     times = sorted(d["dimension"]["time"]["category"]["index"], key=lambda t: d["dimension"]["time"]["category"]["index"][t])
     vals = [d["value"].get(str(i)) for i in range(len(times))]
     rows = [(t, v) for t, v in zip(times, vals) if v is not None]
-    if len(rows) < 2 or not fresh(rows[-1][0], ctx.now, 130):
+    if len(rows) < 2 or stale_period("eurostat", rows[-1][0], ctx.now):
         ctx.note(f"eurostat {ds} {geo}: no fresh print")
         return []
     (pt, pv), (t, v) = rows[-2], rows[-1]
     text = f"Eurostat puts {what} in {name} at {v}{unit_word} for {month_year(t)}, against {pv}{unit_word} in {month_year(pt)}."
     ev = f"Eurostat {ds} {geo} {d.get('label', '')}: time {pt} value {pv}; time {t} value {v}; updated {d.get('updated', '')}"
-    return [_fact(text, "Eurostat", EUROSTAT_PAGE.format(ds=ds), ev, "stat", url)]
+    return [_fact(text, "Eurostat", EUROSTAT_PAGE.format(ds=ds), ev, "stat", url, "eurostat", t)]
 
 
 def ecb_rates(ctx):
@@ -243,14 +313,14 @@ def ecb_rates(ctx):
         ser = next(iter(d["dataSets"][0]["series"].values()))["observations"]
         dates = [v["id"] for v in d["structure"]["dimensions"]["observation"][0]["values"]]
         rows = [(dates[int(i)], o[0]) for i, o in sorted(ser.items(), key=lambda x: int(x[0]))]
-        if len(rows) < 2 or not fresh(rows[-1][0], ctx.now, 400):
+        if len(rows) < 2 or stale_period("ecb", rows[-1][0], ctx.now):
             continue
         (pd, pv), (dt, v) = rows[-2], rows[-1]
         text = f"The European Central Bank's {name} has stood at {v}% since {day(dt)}, up from {pv}% on {day(pd)}." if v > pv \
             else f"The European Central Bank's {name} has stood at {v}% since {day(dt)}, down from {pv}% on {day(pd)}." if v < pv \
             else f"The European Central Bank's {name} has stood at {v}% since {day(dt)}."
         ev = f"ECB data portal FM B.U2.EUR.4F.KR.{key}.LEV: {pd} {pv}; {dt} {v}; prepared {d.get('header', {}).get('prepared', '')}"
-        out.append(_fact(text, "European Central Bank", f"https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.{key}.LEV", ev, "stat", url))
+        out.append(_fact(text, "European Central Bank", f"https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.{key}.LEV", ev, "stat", url, "ecb", dt))
     return out[:2]
 
 
@@ -273,20 +343,20 @@ def bls(ctx, series):
         return []
     y, p, v = rows[0]
     period = f"{y}-{p[1:]}"
-    if not fresh(period, ctx.now, 100):
+    if stale_period("bls", period, ctx.now):
         ctx.note(f"bls {series}: no fresh print")
         return []
     name, label, page = BLS_NAMES[series], "U.S. Bureau of Labor Statistics", f"https://data.bls.gov/timeseries/{series}"
     prev = rows[1]
     if series == "LNS14000000":
         text = f"The U.S. unemployment rate was {v}% in {month_year(period)}, against {prev[2]}% in {month_year(prev[0] + '-' + prev[1][1:])}."
-        return [_fact(text, label, page, f"BLS {series}: {prev[0]} {prev[1]} {prev[2]}; {y} {p} {v}", "stat", url)]
+        return [_fact(text, label, page, f"BLS {series}: {prev[0]} {prev[1]} {prev[2]}; {y} {p} {v}", "stat", url, "bls", period)]
     out = []
     if (int(prev[0]), int(prev[1][1:])) == _before(int(y), int(p[1:])):
         mom = round((float(v) / float(prev[2]) - 1) * 100, 1)
         text = (f"The U.S. {name} stood at {v} in {month_year(period)}, {abs(mom)}% {'above' if mom >= 0 else 'below'} "
                 f"the {month_year(prev[0] + '-' + prev[1][1:])} level of {prev[2]}.")
-        out.append(_fact(text, label, page, f"BLS {series} (CPI-U {name}): {prev[0]} {prev[1]} {prev[2]}; {y} {p} {v}; change {v} / {prev[2]} = {mom}%", "stat", url))
+        out.append(_fact(text, label, page, f"BLS {series} (CPI-U {name}): {prev[0]} {prev[1]} {prev[2]}; {y} {p} {v}; change {v} / {prev[2]} = {mom}%", "stat", url, "bls", period))
     # the newest month with a year-ago value: a month BLS did not collect (October 2025) leaves a gap, and a rate is never worked out across one
     for y2, p2, v2 in rows:
         ago = next((x for x in rows if x[0] == str(int(y2) - 1) and x[1] == p2), None)
@@ -294,16 +364,16 @@ def bls(ctx, series):
             change = round((float(v2) / float(ago[2]) - 1) * 100, 1)
             text = (f"The U.S. {name} was {abs(change)}% {'above' if change >= 0 else 'below'} its level a year earlier in "
                     f"{month_year(y2 + '-' + p2[1:])}, at {v2} against {ago[2]}.")
-            out.append(_fact(text, label, page, f"BLS {series} (CPI-U {name}): {ago[0]} {ago[1]} {ago[2]}; {y2} {p2} {v2}; change {v2} / {ago[2]} = {change}%", "stat", url))
+            out.append(_fact(text, label, page, f"BLS {series} (CPI-U {name}): {ago[0]} {ago[1]} {ago[2]}; {y2} {p2} {v2}; change {v2} / {ago[2]} = {change}%", "stat", url, "bls", f"{y2}-{p2[1:]}"))
             break
     return out
 
 
 # Daily market prices (yields, oil) are deliberately absent: FRED prints them two to seven days late, and a "latest" price
 # from Tuesday beside a story about Friday's session reads as a contradiction (found in the 2026-11-28 samples).
-FRED = {  # series -> (agency behind it, what it measures, freshness days)
-    "FEDFUNDS": ("Federal Reserve Board via FRED", "The effective federal funds rate", 75),
-    "A191RL1Q225SBEA": ("U.S. Bureau of Economic Analysis via FRED", "U.S. real GDP growth at an annual rate", 200),
+FRED = {  # series -> (agency behind it, what it measures); the freshness window is in FRESH_DAYS
+    "FEDFUNDS": ("Federal Reserve Board via FRED", "The effective federal funds rate"),
+    "A191RL1Q225SBEA": ("U.S. Bureau of Economic Analysis via FRED", "U.S. real GDP growth at an annual rate"),
 }
 
 
@@ -314,22 +384,22 @@ def _fred_rows(ctx, series):
 
 def fred(ctx, series):
     """FRED's public CSV download: no key is needed or stored (checked 2026-11-28: no FRED secret exists)."""
-    label, what, days = FRED[series]
+    label, what = FRED[series]
     url, rows = _fred_rows(ctx, series)
-    if len(rows) < 2 or not fresh(rows[-1][0], ctx.now, days):
+    if len(rows) < 2 or stale_period(f"fred:{series}", rows[-1][0], ctx.now):
         ctx.note(f"fred {series}: no fresh print")
         return []
     (pd, pv), (dt, v) = rows[-2], rows[-1]
     prep, when = ("in", month_year) if series == "FEDFUNDS" else ("for", lambda d: f"the quarter that began {day(d)}")
     text = f"{what} was {v}% {prep} {when(dt)}, against {pv}% {prep} {when(pd)}."
-    return [_fact(text, label, f"https://fred.stlouisfed.org/series/{series}", f"FRED {series}: {pd} {pv}; {dt} {v}", "stat", url)]
+    return [_fact(text, label, f"https://fred.stlouisfed.org/series/{series}", f"FRED {series}: {pd} {pv}; {dt} {v}", "stat", url, f"fred:{series}", dt)]
 
 
 def fed_target(ctx):
     """The Federal Reserve's target range for the federal funds rate and the day it last moved (FRED DFEDTARL/DFEDTARU:
     the range stands until the FOMC changes it, so a print from a few days ago is still the current one)."""
     (ul, up), (ll, lo) = _fred_rows(ctx, "DFEDTARU"), _fred_rows(ctx, "DFEDTARL")
-    if len(up) < 2 or len(lo) < 2 or not fresh(up[-1][0], ctx.now, 10):
+    if len(up) < 2 or len(lo) < 2 or stale_period("fred:DFEDTAR", up[-1][0], ctx.now):
         ctx.note("fred DFEDTAR: no fresh print")
         return []
     i = len(up) - 1
@@ -342,7 +412,7 @@ def fed_target(ctx):
     if before and low_before:
         text = text[:-1] + f", up from {low_before}% to {before}%." if float(up[-1][1]) > float(before) else text[:-1] + f", down from {low_before}% to {before}%."
         ev += f" from {before}; lower limit before {low_before}"
-    return [_fact(text, "Federal Reserve Board via FRED", "https://fred.stlouisfed.org/series/DFEDTARU", ev, "stat", f"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU")]
+    return [_fact(text, "Federal Reserve Board via FRED", "https://fred.stlouisfed.org/series/DFEDTARU", ev, "stat", f"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU", "fred:DFEDTAR", up[-1][0])]
 
 
 def ons_cpi(ctx):
@@ -353,12 +423,13 @@ def ons_cpi(ctx):
         return []
     p, c = rows[-2], rows[-1]
     when = lambda r: f"{r['month']} {r['year']}"  # noqa: E731
-    if not fresh(f"{c['year']}-{MONTHS.index(c['month']) + 1:02d}", ctx.now, 100):
+    period = f"{c['year']}-{MONTHS.index(c['month']) + 1:02d}"
+    if stale_period("ons", period, ctx.now):
         ctx.note("ons cpi: no fresh print")
         return []
     text = f"The Office for National Statistics puts annual consumer price inflation at {c['value']}% for {when(c)}, against {p['value']}% in {when(p)}."
     ev = f"ONS D7G7 {d.get('description', {}).get('title', '')}: {p['date']} {p['value']}; {c['date']} {c['value']}; updated {c.get('updateDate', '')}"
-    return [_fact(text, "UK Office for National Statistics", "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23", ev, "stat", url)]
+    return [_fact(text, "UK Office for National Statistics", "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23", ev, "stat", url, "ons", period)]
 
 
 def macro_plan(story):
@@ -449,18 +520,32 @@ def _days(a, b):
     return (datetime.strptime(b, "%Y-%m-%d") - datetime.strptime(a, "%Y-%m-%d")).days
 
 
-def sec_concept(ctx, cik, tags, ua):
-    """(latest, year_ago) rows of the first tag with a quarterly or annual value in a 10-Q or 10-K."""
+def sec_concept(ctx, cik, tags, ua, ref=None):
+    """(tag, latest, year_ago) for the first tag with a recent quarterly or annual value in a 10-Q or 10-K, else (None, None, None).
+    A company stops using a tag when the standard changes (Microsoft's last "Revenues" value of that era is fiscal 2010), so
+    a tag whose newest period is older than the SEC window is skipped, not used: the next tag is tried. Rows are deduplicated
+    by period (start, end) with the latest filing winning, a restated value replaces the first print, and `ref` (the story's
+    day, default now) is the day the period must be recent against."""
+    ref = ref or ctx.now
     for tag in tags:
         try:
             d = ctx.json(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/{tag}.json", ua)
         except Exception:  # noqa: BLE001  a company that does not use this tag
             continue
-        rows = [r for r in d.get("units", {}).get("USD", []) if r.get("form") in ("10-Q", "10-K") and r.get("start") and r.get("end")
-                and (80 <= _days(r["start"], r["end"]) <= 100 or 350 <= _days(r["start"], r["end"]) <= 380)]
-        if not rows:
+        by_period = {}
+        for r in d.get("units", {}).get("USD", []):
+            if r.get("form") not in ("10-Q", "10-K") or not r.get("start") or not r.get("end") or not r.get("filed") or "val" not in r:
+                continue
+            if not (80 <= _days(r["start"], r["end"]) <= 100 or 350 <= _days(r["start"], r["end"]) <= 380):
+                continue
+            k = (r["start"], r["end"])
+            if k not in by_period or r["filed"] > by_period[k]["filed"]:
+                by_period[k] = r
+        rows = list(by_period.values())
+        recent = [r for r in rows if not stale_period("sec", r["end"], ref)]
+        if not recent:
             continue
-        last = max(rows, key=lambda r: (r["end"], r["filed"]))
+        last = max(recent, key=lambda r: (r["end"], r["filed"]))
         span = 90 if _days(last["start"], last["end"]) < 200 else 365
         prior = [r for r in rows if abs(_days(r["end"], last["end"]) - 365) <= 12 and abs(_days(r["start"], r["end"]) - span) <= 15]
         return tag, last, (max(prior, key=lambda r: r["filed"]) if prior else None)
@@ -480,7 +565,7 @@ def sec_company(story, ctx):
     out = []
     for tags, what in ((("Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"), "revenue"),
                        (("NetIncomeLoss", "ProfitLoss"), "net income")):
-        tag, last, prior = sec_concept(ctx, cik, tags, ua)
+        tag, last, prior = sec_concept(ctx, cik, tags, ua, _story_day(story, ctx.now))
         if not last:
             continue
         span = "quarter" if _days(last["start"], last["end"]) < 200 else "year"
@@ -497,7 +582,7 @@ def sec_company(story, ctx):
         acc = last["accn"].replace("-", "")
         page = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc}/{last['accn']}-index.htm"
         out.append(_fact(text + ".", "U.S. Securities and Exchange Commission (EDGAR)", page, ev, "filing",
-                         f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/{tag}.json"))
+                         f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/us-gaap/{tag}.json", "sec", last["end"]))
     sub = ctx.json(f"https://data.sec.gov/submissions/CIK{cik:010d}.json", ua)
     rec = sub.get("filings", {}).get("recent", {})
     pub = (story.get("published") or ctx.now.isoformat())[:10]
@@ -730,7 +815,7 @@ def enrich_story(story, ctx):
             facts += adapter(story, ctx)
         except Exception as e:  # noqa: BLE001  a dead source costs its own facts only
             ctx.note(f"{adapter.__name__}: {type(e).__name__}: {e}")
-    kept, dropped = gate_facts(story, facts)
+    kept, dropped = gate_facts(story, facts, ctx.now)
     story["enrich_dropped"] = dropped
     if len(kept) >= MIN_FACTS:
         story["enrich"] = {"facts": kept, "at": ctx.now.isoformat(timespec="seconds")}
@@ -802,9 +887,11 @@ def check_context(story, rows):
         best = max(facts, key=lambda f: len(mine & copy._stems(f["text"], short=True)) / max(1, len(mine)))
         if len(mine & copy._stems(best["text"], short=True)) / max(1, len(mine)) < 0.3:
             continue
-        kept.append({"text": x, "label": best["label"], "url": best["url"], "evidence": pool[:900], "kind": best["kind"]})
+        kept.append({"text": x, "label": best["label"], "url": best["url"], "evidence": pool[:900], "kind": best["kind"],
+                     **{k: best[k] for k in ("src", "period") if k in best}})
     if len(kept) < MIN_FACTS:
-        kept = [{"text": f["text"], "label": f["label"], "url": f["url"], "evidence": f["evidence"], "kind": f["kind"]} for f in facts]
+        kept = [{"text": f["text"], "label": f["label"], "url": f["url"], "evidence": f["evidence"], "kind": f["kind"],
+                 **{k: f[k] for k in ("src", "period") if k in f}} for f in facts]
     return kept[:MAX_FACTS]
 
 
@@ -818,8 +905,14 @@ def primary_sources(rows):
     return out
 
 
-def audit(rows):
-    """Problems with the context a post carries: each row needs a label, an https link, and numbers its evidence holds."""
+SEC_END = re.compile(r"\bto (\d{4}-\d{2}-\d{2}) val\b")
+
+
+def audit(rows, ref=None):
+    """Problems with the context a post carries: each row needs a label, an https link, numbers its evidence holds in the
+    unit the source gave them, and a period inside its source's window against `ref` (the post's date; default now). A row
+    saved before facts carried a period is read from its SEC evidence line."""
+    ref = ref or datetime.now(timezone.utc)
     out = []
     for r in rows or []:
         if not r.get("label") or not str(r.get("url", "")).startswith("https://"):
@@ -827,4 +920,11 @@ def audit(rows):
         bad = number_problems(r.get("text", ""), r.get("evidence", ""))
         if bad:
             out.append(f"context numbers not in the primary text {bad}")
+        out += [f"context unit: {x}" for x in unit_problems(r.get("text", ""), r.get("evidence", ""))]
+        src, period = r.get("src"), r.get("period", "")
+        if not src and str(r.get("evidence", "")).startswith("SEC EDGAR ") and "submissions" not in r["evidence"][:40]:
+            m = SEC_END.search(r["evidence"])
+            src, period = "sec", m.group(1) if m else ""
+        if src and stale_period(src, period, ref):
+            out.append(f"context period {period or 'missing'} is older than the {src} window")
     return out
