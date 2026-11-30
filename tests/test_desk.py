@@ -97,6 +97,7 @@ class Tmp(unittest.TestCase):
                 "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons", "dek": "The lab said the model runs on its own chips.",
                 "body": "The company trained it over several months on licensed data. Customers can reach it through the existing "
                         "interface from Monday."}
+        post["photo_meta"] = photometa.build(post["photo_file"], post["credit"])
         post.update(kw)
         (d / "post.json").write_text(json.dumps(post))
         return d / "post.json"

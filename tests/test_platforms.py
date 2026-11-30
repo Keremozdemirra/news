@@ -10,7 +10,7 @@ from datetime import timedelta
 from pathlib import Path
 from unittest import mock
 
-from aidaily import desk, platforms
+from aidaily import desk, photometa, platforms
 
 # the shipped desk.json switches some growth features on; these tests turn on only what each test needs
 _growth = mock.patch.dict(desk.CONFIG["growth"], {k: False for k in desk.CONFIG["growth"] if isinstance(desk.CONFIG["growth"][k], bool)})
@@ -67,6 +67,7 @@ def post(**kw):
                  "post on its own accounts named the booth in San Jose where the founders met.",
          "caption": "x\n\nReported by CNBC.\n\nWant the sources? Comment SOURCE",
          "photo_file": "Harbour at dusk.jpg", "photo_kind": "scene", "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons"}
+    p["photo_meta"] = photometa.build(p["photo_file"], p["credit"])
     p.update(kw)
     return p
 
