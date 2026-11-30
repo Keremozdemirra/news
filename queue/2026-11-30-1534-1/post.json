@@ -1,0 +1,120 @@
+{
+ "id": "2026-11-30-1534-1",
+ "batch": "2026-11-30-1534",
+ "n": 1,
+ "created": "2026-11-30T15:34:34+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple licenses news from CNN, Condé Nast and LA Times for Siri AI\n\nApple (NASDAQ: AAPL)\n\nThe publishers include the Associated Press, The Atlantic, Axios and the Australian Broadcasting Corporation, Apple said Monday. Apple announced the commercial partnerships on Monday. Meta, Anthropic and OpenAI have already struck similar deals with publishers. Apple's partners range from major media brands to local outlets. Users who ask Siri for news get reporting sourced from the partner outlets.\n\nReported by The Verge; Variety; TechCrunch.\n\nSend this to a colleague who covers Apple.\n\n#ai #apple\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/",
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+ ],
+ "headlines": [
+  "Apple licenses news from CNN, Condé Nast and LA Times for Siri AI"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "GPU blade with glycol cooling (54685994424).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A liquid-cooled GPU server blade laid out in parts",
+ "score": 9.954,
+ "figure": "",
+ "company": "Apple",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AAPL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "Apple",
+  "CNN",
+  "Condé Nast"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Apple",
+  "Condé Nast"
+ ],
+ "dek": "The publishers include the Associated Press, The Atlantic, Axios and the Australian Broadcasting Corporation, Apple said Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Apple announced the commercial partnerships on Monday. Meta, Anthropic and OpenAI have already struck similar deals with publishers. Apple's partners range from major media brands to local outlets. Users who ask Siri for news get reporting sourced from the partner outlets.",
+ "supported": "91852dda70ba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Variety",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-11-30T14:54:30+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-11-30T15:05:53+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-11-30T15:15:41+00:00"
+  ]
+ ],
+ "consequence": "News publishers gain licensing deals with Apple, and Siri users get answers drawn from named outlets.",
+ "context": [],
+ "source_urls": [
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/"
+ ],
+ "credit": "Photo: Steve Jurvetson, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "GPU blade with glycol cooling (54685994424).jpg",
+ "logo_meta": [
+  {
+   "name": "Apple",
+   "file": "Apple logo black.svg",
+   "licence": "Public domain",
+   "creator": "Original:  Rob Janoff",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "Condé Nast",
+   "file": "Condé Nast logo.svg",
+   "licence": "Public domain",
+   "creator": "Condé Nast",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cond%C3%A9_Nast_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Steve Jurvetson",
+  "licence": "CC BY 4.0",
+  "file": "GPU blade with glycol cooling (54685994424).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:GPU_blade_with_glycol_cooling_%2854685994424%29.jpg",
+  "title": "GPU blade with glycol cooling (54685994424)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T15:34:34+00:00",
+ "story": ""
+}
