@@ -1,4 +1,5 @@
-import { comeBack, topArticle, said, contrast } from "./again.js";
+import { comeBack, topArticle, said, contrast, puzzleOfDay } from "./again.js";
+let LATE = "";      // the date of a catch-up play (?day=), "" for today's puzzle
 import { rankOf } from "./rank.js";
 import * as snd from "./sound.js";
 
@@ -288,8 +289,10 @@ function finish() {
     stats.sumCorrect = (stats.sumCorrect || 0) + correct;
     stats.best = Math.max(stats.best || 0, points);
     const y = new Date(Date.parse(data.date + "T00:00:00Z") - 864e5).toISOString().slice(0, 10);
-    stats.streak = stats.last === y ? (stats.streak || 0) + 1 : stats.last === data.date ? (stats.streak || 1) : 1;
-    stats.last = data.date;
+    if (!LATE) {        // a catch-up play counts above, for the statistics, and never here
+      stats.streak = stats.last === y ? (stats.streak || 0) + 1 : stats.last === data.date ? (stats.streak || 1) : 1;
+      stats.last = data.date;
+    } else stats.days[data.date].late = true;
     stats.days[data.date].counted = true;
     save(stats);
   }
@@ -331,11 +334,11 @@ function renderEnd(rec) {
     sub.append(`${plain(q.a.kind, q.a.value)} and ${plain(q.b.kind, q.b.value)}. You said ${r[1]}. `, link(q.a, "A"), " · ", link(q.b, "B")); li.append(sub); ol.appendChild(li);
   });
   const played = stats.played || 1, sd = $("stats"); sd.textContent = "";
-  for (const [k, v] of [["Played", played], ["Day streak", stats.streak || 1], ["Best score", stats.best ?? rec.score], ["Avg right", ((stats.sumCorrect ?? correct) / played).toFixed(1)]]) {
+  for (const [k, v] of [["Played", played], ["Day streak", stats.streak || (LATE ? 0 : 1)], ["Best score", stats.best ?? rec.score], ["Avg right", ((stats.sumCorrect ?? correct) / played).toFixed(1)]]) {
     const d = mk("div"); d.append(mk("dd", "num", String(v)), mk("dt", "", k)); sd.appendChild(d);
   }
   $("share-text").textContent = `Face the Figure No. ${data.no}\n${correct}/${rounds.length} · chain ${rec.run} · ${rec.score} pts\n${res.map((r) => (r[0] ? "🟩" : "🟥")).join("")}\nhttps://boardread.news/play/face-the-figure/?utm_source=share`;
-  comeBack({ slug: "face-the-figure", own: { label: "Face the Figure streak", n: stats.streak || 1 }, played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false).map(([k]) => k)), today: data.date });
+  comeBack({ slug: "face-the-figure", own: { label: "Face the Figure streak", n: stats.streak || (LATE ? 0 : 1) }, played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false && !d.late).map(([k]) => k)), today: data.date, score: `${correct}/${rounds.length}`, late: LATE });
   topArticle();
   $("credit").textContent = data.credit;
   clearInterval(cdT); cdT = setInterval(countdown, 1000); countdown();
@@ -362,11 +365,12 @@ async function share() {
 
 // ---------------------------------------------------------------- boot
 async function boot() {
-  try { data = await (await fetch("assets/data/today.json", { cache: "no-cache" })).json(); }
+  try { const got = await puzzleOfDay(); LATE = got.late; data = await got.res.json(); }
   catch { $("stage").innerHTML = '<p class="fail">Today’s figures did not load. Reload to try again.</p>'; app.dataset.phase = "play"; return; }
 
   $("issue").textContent = `No. ${data.no} · ${new Date(data.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })}`;
   if (stats.streak && stats.last) $("intro-fine").textContent = `Day streak ${stats.streak}. Best score ${stats.best}.`;
+  if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
 
   const sb = $("sound");
   const setSound = (on) => { const v = snd.setEnabled(on); sb.setAttribute("aria-pressed", v); sb.setAttribute("aria-label", v ? "Sound on" : "Sound off"); try { localStorage.setItem("ftf:sound", v ? "1" : "0"); } catch { /* ignore */ } };
@@ -401,7 +405,7 @@ async function boot() {
 // opened in those first minutes, asks for it once a minute and loads it when it is there (never in mid-game).
 function watchNextDay() {
   setInterval(async () => {
-    if (document.hidden || new Date().toISOString().slice(0, 10) <= data.date || !(phase === "end" || phase === "intro")) return;
+    if (LATE || document.hidden || new Date().toISOString().slice(0, 10) <= data.date || !(phase === "end" || phase === "intro")) return;
     try { const d = await (await fetch("assets/data/today.json", { cache: "no-store" })).json(); if (d.date > data.date) location.reload(); } catch { /* offline: try again next minute */ }
   }, 60000);
 }

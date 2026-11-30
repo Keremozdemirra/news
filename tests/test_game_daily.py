@@ -279,6 +279,78 @@ class History(unittest.TestCase):
         self.assertEqual({g[0] for g in play.GAMES}, set(play.WINDOW))
 
 
+class DayLine(unittest.TestCase):
+    """E114, 30 Nov: after the second game, one line for the day, built on the device from br:play."""
+    def test_the_line_names_each_finished_game_its_score_and_the_streak(self):
+        import subprocess
+        js = """import { dayLine } from '%s';
+const p = { days: { '2026-11-29': ['topfloor'], '2026-11-30': ['tickerflip', 'face-the-figure', 'topfloor'] },
+            scores: { '2026-11-30': { tickerflip: '3/6', 'face-the-figure': '7/10', topfloor: 'floor 62' } } };
+const two = { days: { '2026-11-30': ['tickerflip', 'topfloor'] }, scores: { '2026-11-30': { tickerflip: 'X/6', topfloor: 'floor 9' } } };
+const one = { days: { '2026-11-30': ['tickerflip'] }, scores: { '2026-11-30': { tickerflip: '3/6' } } };
+console.log(JSON.stringify([dayLine(p, '2026-11-30'), dayLine(two, '2026-11-30'), dayLine(one, '2026-11-30'), dayLine({ days: {} }, '2026-11-30')]));
+""" % (ROOT / "games" / "topfloor" / "js" / "again.js")
+        out = subprocess.run(["node", "--input-type=module", "-e", js], capture_output=True, text=True, timeout=60)
+        self.assertEqual(json.loads(out.stdout), ["Boardread 30 Nov: Topfloor floor 62, Tickerflip 3/6, Face the Figure 7/10, day streak 2",
+                                                  "Boardread 30 Nov: Topfloor floor 9, Tickerflip X/6, day streak 1", "", ""], out.stderr)
+
+    def test_every_end_screen_carries_the_line_a_copy_button_and_its_score(self):
+        for slug, score in (("tickerflip", 'score: extraNo ? "" : `${win ? guesses.length : "X"}/${ROWS}`'), ("face-the-figure", "score: `${correct}/${rounds.length}`"),
+                            ("topfloor", "score: `floor ${F}`")):
+            page = (ROOT / "games" / slug / "index.html").read_text()
+            for needle in ('id="e-all" hidden', 'id="e-all-text"', 'id="e-all-copy"'):
+                self.assertIn(needle, page, slug)
+            self.assertIn(score, "".join(f.read_text() for f in (ROOT / "games" / slug / "js").glob("*.js")), slug)
+        again = (ROOT / "games" / "topfloor" / "js" / "again.js").read_text()
+        self.assertIn("https://boardread.news/play/?utm_source=share", again)
+        self.assertNotIn("fetch(\"http", again, "the line is built on the device and sent nowhere")
+
+
+class CatchUp(unittest.TestCase):
+    """E116, 30 Nov: a finished day stays playable for a week; a late play counts for a game's statistics, never a streak."""
+    def test_a_late_play_never_touches_a_streak_or_the_shared_day_record(self):
+        again = (ROOT / "games" / "topfloor" / "js" / "again.js").read_text()
+        self.assertIn("const rec = late ? readPlay() : mark(", again)
+        self.assertIn("assets/data/days/${want}.json", again)
+        self.assertIn('want < new Date().toISOString().slice(0, 10)', again, "only a day that is over")
+        for slug, guard in (("topfloor", "if (!LATE) {"), ("face-the-figure", "if (!LATE) {"), ("tickerflip", "if (LATE) {")):
+            js = "".join(f.read_text() for f in (ROOT / "games" / slug / "js").glob("*.js") if f.name != "again.js")
+            self.assertIn(guard, js, slug)
+            self.assertIn("puzzleOfDay()", js, slug)
+            self.assertIn("late: LATE", js, slug)
+            self.assertIn("!d.late", js, f"{slug}: a late day is not handed over as a played day")
+            self.assertIn("if (LATE || document.hidden", js, f"{slug}: a catch-up page must not reload itself for the new day")
+
+    def test_the_build_keeps_a_week_of_finished_puzzles_and_lists_them(self):
+        import os
+        was, live = os.environ.get("DESK_SITE_OFFLINE"), dict(play.LIVE)
+        os.environ["DESK_SITE_OFFLINE"] = "1"
+        try:
+            play.LIVE.clear()
+            for slug in play.WINDOW:
+                play.LIVE[slug] = json.loads((ROOT / "games" / slug / "assets" / "data" / "today.json").read_text())
+            day = play.LIVE["tickerflip"]["date"]
+            nxt = (dt.date.fromisoformat(day) + dt.timedelta(days=1)).isoformat()
+            with tempfile.TemporaryDirectory() as tmp:
+                out = Path(tmp)
+                (out / "play").mkdir()
+                kept = play.keep_days(out, nxt)
+                self.assertEqual(kept, {slug: [day] for slug in play.WINDOW})
+                for slug in play.WINDOW:
+                    self.assertEqual(json.loads((out / "play" / slug / "assets" / "data" / "days" / f"{day}.json").read_text())["date"], day)
+                html = play.catch_up_body(kept)
+                for slug in play.WINDOW:
+                    self.assertIn(f'/play/{slug}/?day={day}', html)
+                self.assertIn("does not count for a streak", html)
+                self.assertEqual(play.keep_days(out, day), {slug: [] for slug in play.WINDOW}, "today's puzzle is not a catch-up day")
+                late = (dt.date.fromisoformat(day) + dt.timedelta(days=play.CATCH_UP + 1)).isoformat()
+                self.assertEqual(play.keep_days(out, late), {slug: [] for slug in play.WINDOW}, "older than a week is gone")
+        finally:
+            play.LIVE.clear(); play.LIVE.update(live)
+            os.environ.pop("DESK_SITE_OFFLINE") if was is None else os.environ.__setitem__("DESK_SITE_OFFLINE", was)
+        self.assertIn("/play/catch-up/", play.hub_body())
+
+
 class Archive(unittest.TestCase):
     """E041, 30 Nov: a finished day keeps a page: the answers and where they came from, as text a crawler can read."""
     def setUp(self):

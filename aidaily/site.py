@@ -1385,7 +1385,7 @@ def privacy_page():
 <li><b>Only if you install Boardread as an app</b> (Add to Home Screen, Install): a cache with the site's own styles, scripts, fonts and icons and the last front page you opened, so the app opens without a network. In a browser tab nothing is cached. Uninstall the app or clear the site data to remove it.</li>
 
 <li><b>tickerflip:v1, topfloor:v1, ftf:v1</b>: your results and streak in each daily game.</li>
-<li><b>br:play</b>: which of the day's games you finished, by date, so the Play page, the front page and each game's end screen can show "Done", your day streak and the game to play next. Written when you finish a game; the last 60 days you played are kept, older ones are removed. Stored on the basis of § 25 (2) no. 2 TDDDG: it is strictly necessary for the game function you asked for.</li>
+<li><b>br:play</b>: which of the day's games you finished and your score in each, by date, so the Play page, the front page and each game's end screen can show "Done", your day streak and the game to play next. Written when you finish a game; the last 60 days you played are kept, older ones are removed. Stored on the basis of § 25 (2) no. 2 TDDDG: it is strictly necessary for the game function you asked for.</li>
 <li><b>tickerflip:misses, topfloor:misses</b>: your last wrong guesses (up to 200), so the game can say which ones you got wrong before.</li>
 <li><b>tickerflip:sound, topfloor:sound, ftf:sound, boardread:hc</b>: sound on or off, and high-contrast colours in the games, after you set them (an older <b>tickerflip:hc</b> is still read).</li>
 </ul>

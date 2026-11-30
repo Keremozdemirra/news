@@ -232,6 +232,148 @@ def build_archive(out, sm, today):
     return len(days)
 
 
+CATCH_UP = 7        # days a finished puzzle stays playable: yesterday and the six before it
+
+
+def keep_days(out, today):
+    """Keep each game's last CATCH_UP finished puzzles playable at /play/<slug>/assets/data/days/<date>.json (the games
+    load one with ?day=). The files are carried from build to build by reading them back from the live site, listed in
+    /play/days.json; the puzzle the live site still serves from a finished day joins them. Returns {slug: [dates]}."""
+    first = (dt.date.fromisoformat(today) - dt.timedelta(days=CATCH_UP)).isoformat()
+    listed, kept = read_state("days.json"), {}
+    for slug, _, _, _ in live():
+        folder = out / "play" / slug / "assets" / "data" / "days"
+        have = {}
+        live_one = LIVE.get(slug)
+        if isinstance(live_one, dict) and first <= str(live_one.get("date", "")) < today:
+            have[live_one["date"]] = json.dumps(live_one, ensure_ascii=False, separators=(",", ":"))
+        for day in listed.get(slug, []) if isinstance(listed.get(slug), list) else []:
+            if not (isinstance(day, str) and first <= day < today) or day in have:
+                continue
+            try:
+                import urllib.request
+                req = urllib.request.Request(f"{S.SITE}/play/{slug}/assets/data/days/{day}.json", headers={"User-Agent": "BoardreadSiteBuild/1"})
+                with urllib.request.urlopen(req, timeout=20) as f:
+                    text = f.read().decode("utf-8")
+                if json.loads(text).get("date") == day:
+                    have[day] = text
+            except Exception as e:      # noqa: BLE001  a day that cannot be carried over is dropped, the build goes on
+                print(f"play: {slug} catch-up day {day} not carried over ({type(e).__name__})")
+        if have:
+            folder.mkdir(parents=True, exist_ok=True)
+            for day, text in have.items():
+                (folder / f"{day}.json").write_text(text)
+        kept[slug] = sorted(have, reverse=True)
+    (out / "play" / "days.json").write_text(json.dumps(kept, separators=(",", ":")))
+    return kept
+
+
+def catch_up_body(kept):
+    """The last week's puzzles, a row per day with a link per game."""
+    names = {slug: title for slug, title, _, _ in GAMES}
+    rows = []
+    for day in sorted({d for days in kept.values() for d in days}, reverse=True):
+        links = " · ".join(f'<a href="{S.BASE}/play/{slug}/?day={day}">{S.E(names[slug])}</a>' for slug in names if day in kept.get(slug, []))
+        rows.append(f'<li><b>{day_title(day)}</b><br>{links}</li>')
+    body = (f'<ul>{"".join(rows)}</ul>' if rows
+            else "<p>A day's puzzles can be played here for a week after the day is over. The first ones appear after today's close at midnight UTC.</p>")
+    return (S.pagehead("Catch up", "Missed a day? The last seven days of puzzles, free to play.")
+            + f'<div class="prose"><p>A catch-up play counts for your statistics in each game. It does not count for a streak.</p>{body}'
+              f'<p><a href="{S.BASE}/play/archive/">Answers of past days</a> · <a href="{S.BASE}/play/">Play today\'s</a></p></div>')
+
+
+TEASER = 1200       # the teaser picture is a square: Telegram, Threads and Bluesky all show a square whole
+LINE = {"topfloor": "Seven questions. The rarer your answer, the higher the lift goes.", "tickerflip": "One word from today's news. Six guesses.",
+        "face-the-figure": "Higher or lower? Each figure meets the next."}
+FTF_KIND = {"usd": "Annual revenue · USD", "eur": "Annual revenue · EUR", "gbp": "Annual revenue · GBP", "people": "People", "founded": "Year founded"}
+
+
+def teaser(slug, dest):
+    """Draw the day's teaser for the games post: what the game's first screen shows anyone who opens it, and nothing
+    else. Tickerflip: the empty board, as many letters wide as the word. Face the Figure: the first pair, the first
+    figure open and the second sealed. Topfloor: the first question. Build-time only, with Pillow, like dated_share;
+    without Pillow or the font there is no teaser and the games post falls back to its plain form. True when drawn."""
+    try:
+        puzzle = json.loads((dest / "assets" / "data" / "today.json").read_text())
+        when = dt.date.fromisoformat(puzzle["date"])
+        from PIL import Image, ImageDraw, ImageFont
+        W, M, INK, SOFT, RULE = TEASER, 96, (17, 17, 17), (105, 105, 105), (200, 200, 200)
+        im = Image.new("RGB", (W, W), (255, 255, 255))
+        d = ImageDraw.Draw(im)
+        font = lambda size: ImageFont.truetype(str(SHARE_FONT), size)
+
+        def caps(text, x, y, size=24, fill=SOFT, track=3.0):
+            f = font(size)
+            for ch in text.upper():
+                d.text((x, y), ch, font=f, fill=fill)
+                x += f.getlength(ch) + track
+            return x
+
+        def wrap(text, f, width):
+            lines, cur = [], ""
+            for word in text.split():
+                if cur and f.getlength(f"{cur} {word}") > width:
+                    lines.append(cur); cur = word
+                else:
+                    cur = f"{cur} {word}".strip()
+            return lines + [cur] if cur else lines
+
+        def para(text, y, size, fill=INK, width=W - 2 * M, x=M, gap=1.14, most=4):
+            f = font(size)
+            for line in wrap(text, f, width)[:most]:
+                d.text((x, y), line, font=f, fill=fill); y += int(size * gap)
+            return y
+        title = next(t for s_, t, _, _ in GAMES if s_ == slug)
+        caps(f"No. {puzzle['no']} · {when:%a} {when.day} {when:%b %Y}", M, M)
+        d.text((M, M + 44), title, font=font(92), fill=INK)
+        d.line([(M, M + 176), (W - M, M + 176)], fill=INK, width=4)
+        top = M + 236
+        if slug == "tickerflip":
+            n, rows, gap = int(puzzle["len"]), int(puzzle.get("tries", 6)), 14
+            cell = min((W - 2 * M - gap * (n - 1)) // n, (W - top - 250 - gap * (rows - 1)) // rows)
+            x0 = (W - (cell * n + gap * (n - 1))) // 2
+            for r in range(rows):
+                for c in range(n):
+                    x, y = x0 + c * (cell + gap), top + r * (cell + gap)
+                    d.rectangle([x, y, x + cell, y + cell], outline=RULE, width=3)
+        elif slug == "face-the-figure":
+            r = puzzle["rounds"][0]
+            a, b = r["a"], r["b"]
+            caps(FTF_KIND.get(r["kind"], r.get("what", "")), M, top)
+            q = (f"Was {b['subject']} founded later or earlier than {a['subject']}?" if r["kind"] == "founded"
+                 else f"Is {b['subject']} higher or lower than {a['subject']}?")
+            y = para(q, top + 52, 64) + 56
+            mid = W // 2
+            d.line([(M, y), (W - M, y)], fill=INK, width=3)
+            d.line([(mid, y), (mid, y + 300)], fill=RULE, width=2)
+            for x, f_, sealed in ((M, a, False), (mid + 40, b, True)):
+                para(f_["subject"], y + 36, 40, width=mid - M - 60, x=x, most=2)
+                if sealed:
+                    for k in range(0, 300, 24):          # a dashed box, the sealed figure
+                        d.line([(x + k, y + 170), (x + min(k + 12, 300), y + 170)], fill=INK, width=3)
+                        d.line([(x + k, y + 270), (x + min(k + 12, 300), y + 270)], fill=INK, width=3)
+                    for k in range(0, 100, 24):
+                        d.line([(x, y + 170 + k), (x, y + 170 + min(k + 12, 100))], fill=INK, width=3)
+                        d.line([(x + 300, y + 170 + k), (x + 300, y + 170 + min(k + 12, 100))], fill=INK, width=3)
+                    d.text((x + 132, y + 184), "?", font=font(64), fill=INK)
+                else:
+                    d.text((x, y + 176), figure_text(f_), font=font(72), fill=INK)
+        elif slug == "topfloor":
+            caps(f"Question 1 of {len(puzzle['prompts'])}", M, top)
+            y = para(puzzle["prompts"][0]["text"], top + 52, 84) + 60
+            d.rectangle([M, y, W - M, y + 120], outline=INK, width=4)
+        else:
+            return False
+        d.line([(M, W - 190), (W - M, W - 190)], fill=RULE, width=2)
+        para(LINE[slug], W - 164, 30, fill=SOFT, most=2)
+        caps(f"boardread.news/play/{slug}", M, W - M - 22, size=24, fill=INK)
+        im.save(dest / "assets" / "teaser.jpg", "JPEG", quality=88, optimize=True)
+        return True
+    except Exception as e:  # noqa: BLE001  a day without a teaser is a day with the plain games post
+        print(f"play: {slug} teaser not drawn ({type(e).__name__})")
+        return False
+
+
 def copy_games(out):
     """Copy every live game to /play/<slug>/ and refresh its daily puzzle; returns the slugs copied."""
     done = []
@@ -263,6 +405,7 @@ def copy_games(out):
             record(history, slug, today_json)
         dated_share(slug, dest)
         secure(dest / "index.html")
+        teaser(slug, dest)
         done.append(slug)
     (out / "play" / "history.json").write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
     return done
@@ -315,7 +458,8 @@ def hub_body():
     # Done, the day streak and the next game are filled in by assets/play.js from this device's own record (br:play)
     return (S.pagehead("Play", "A new puzzle every day.")
             + f'<p class="playline" data-play-line hidden></p><ul class="games">{"".join(rows)}</ul>'
-            + f'<p class="playmore"><a href="{S.BASE}/play/archive/">Past puzzles and their answers</a></p>'
+            + f'<p class="playmore"><a href="{S.BASE}/play/catch-up/">Missed a day? Catch up on the last seven</a> · '
+              f'<a href="{S.BASE}/play/archive/">Past puzzles and their answers</a></p>'
             + f'<script defer src="{S.BASE}/assets/play.js?v={S.ASSET_V}"></script>')
 
 
@@ -327,7 +471,11 @@ def build(out, shown, sm):
     sm.append((S.SITE + "/play/", latest))
     for slug in copy_games(out):
         sm.append((f"{S.SITE}/play/{slug}/", latest))
-    build_archive(out, sm, dt.datetime.now(dt.timezone.utc).date().isoformat())
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    build_archive(out, sm, today)
+    S.put(out, "/play/catch-up/", S.page("Catch up · boardread.", catch_up_body(keep_days(out, today)), "The last seven days of Boardread's puzzles, free to play.",
+                                         "/play/catch-up/", active="play", styles=("views", "play")))
+    sm.append((S.SITE + "/play/catch-up/", None))
     # the end screens link to the article that leads the day: one small file, rewritten with every build
     top = (S.by_score(S.window(shown)) or shown)[:1]
     if top:

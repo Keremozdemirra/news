@@ -1,4 +1,5 @@
-import { comeBack, topArticle, said, contrast } from "./again.js";
+import { comeBack, topArticle, said, contrast, puzzleOfDay } from "./again.js";
+let LATE = "";      // the date of a catch-up play (?day=), "" for today's puzzle
 import * as snd from "./sound.js";
 import * as T from "./tower.js";
 import { spring } from "./spring.js";
@@ -272,8 +273,10 @@ function finish() {
     stats.sum = (stats.sum || 0) + F;
     stats.best = Math.max(stats.best || 0, F);
     const y = new Date(Date.parse(data.date + "T00:00:00Z") - 864e5).toISOString().slice(0, 10);
-    stats.streak = stats.last === y ? (stats.streak || 0) + 1 : stats.last === data.date ? (stats.streak || 1) : 1;
-    stats.last = data.date;
+    if (!LATE) {        // a catch-up play counts above, for the statistics, and never here
+      stats.streak = stats.last === y ? (stats.streak || 0) + 1 : stats.last === data.date ? (stats.streak || 1) : 1;
+      stats.last = data.date;
+    } else stats.days[data.date].late = true;
     stats.days[data.date].counted = true;
     save(stats);
   }
@@ -327,11 +330,11 @@ function renderEnd(rec) {
     li.append(sub); ol.appendChild(li);
   });
   const played = stats.played || 1, sd = $("stats"); sd.textContent = "";
-  for (const [k, v] of [["Played", played], ["Streak", stats.streak || 1], ["Best", stats.best ?? F], ["Average", Math.round((stats.sum ?? F) / played)]]) {
+  for (const [k, v] of [["Played", played], ["Streak", stats.streak || (LATE ? 0 : 1)], ["Best", stats.best ?? F], ["Average", Math.round((stats.sum ?? F) / played)]]) {
     const d = mk("div"); d.append(mk("dd", "num", String(v)), mk("dt", "", k)); sd.appendChild(d);
   }
   $("again").hidden = practice; $("e-top").hidden = true;
-  if (!practice) comeBack({ slug: "topfloor", own: { label: "Topfloor streak", n: stats.streak || 1 }, played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false).map(([k]) => k)), today: data.date });
+  if (!practice) comeBack({ slug: "topfloor", own: { label: "Topfloor streak", n: stats.streak || (LATE ? 0 : 1) }, played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false && !d.late).map(([k]) => k)), today: data.date, score: `floor ${F}`, late: LATE });
   topArticle();
   $("share-text").textContent = shareText(rec);
   $("credit").textContent = data.credit;
@@ -380,8 +383,9 @@ function fit() {
 }
 async function boot() {
   try {
-    const res = await fetch("assets/data/today.json", { cache: "no-cache" });
-    data = await res.json();
+    const got = await puzzleOfDay();
+    LATE = got.late;
+    data = await got.res.json();
   } catch (e) {
     $("stage").innerHTML = '<p class="fail">Today’s building did not load. Reload to try again.</p>';
     app.dataset.phase = "prompt"; return;
@@ -400,6 +404,7 @@ async function boot() {
   const d = new Date(data.date + "T12:00:00Z");
   $("issue").textContent = `No. ${data.no} · ${d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })}`;
   if (stats.streak && stats.last) $("intro-fine").textContent = `Streak ${stats.streak}. Best floor ${stats.best}.`;
+  if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
 
   const sb = $("sound");
   const setSound = (on) => { const v = snd.setEnabled(on); sb.setAttribute("aria-pressed", v); sb.setAttribute("aria-label", v ? "Sound on" : "Sound off"); try { localStorage.setItem("topfloor:sound", v ? "1" : "0"); } catch { /* ignore */ } };
@@ -443,7 +448,7 @@ async function boot() {
 // opened in those first minutes, asks for it once a minute and loads it when it is there (never in mid-game).
 function watchNextDay() {
   setInterval(async () => {
-    if (document.hidden || new Date().toISOString().slice(0, 10) <= data.date || !(phase === "end" || phase === "intro")) return;
+    if (LATE || document.hidden || new Date().toISOString().slice(0, 10) <= data.date || !(phase === "end" || phase === "intro")) return;
     try { const d = await (await fetch("assets/data/today.json", { cache: "no-store" })).json(); if (d.date > data.date) location.reload(); } catch { /* offline: try again next minute */ }
   }, 60000);
 }

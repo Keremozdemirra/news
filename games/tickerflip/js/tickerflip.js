@@ -1,4 +1,5 @@
-import { comeBack, topArticle, said, contrast } from "./again.js";
+import { comeBack, topArticle, said, contrast, puzzleOfDay } from "./again.js";
+let LATE = "";      // the date of a catch-up play (?day=), "" for today's puzzle
 import { Tile, TURN } from "./flap.js";
 import * as snd from "./sound.js";
 
@@ -222,7 +223,10 @@ function recordStats(win) {
   if (s.counted[data.date]) return;
   s.counted[data.date] = 1;
   s.played++;
-  if (win) {
+  if (LATE) {         // a catch-up play: the count and the guess distribution, never the streak
+    if (win) { s.wins++; s.dist[guesses.length - 1]++; } else s.dist[6]++;
+    if (store.days[data.date]) store.days[data.date].late = true;
+  } else if (win) {
     s.wins++;
     const y = new Date(Date.parse(data.date + "T00:00:00Z") - 864e5).toISOString().slice(0, 10);
     s.streak = s.lastWin === y ? s.streak + 1 : 1;
@@ -262,8 +266,9 @@ function renderEnd(win) {
   }
   // stats
   const s = store.stats, sd = $("stats"); sd.innerHTML = "";
-  const y = new Date(Date.parse(data.date + "T00:00:00Z") - 864e5).toISOString().slice(0, 10);
-  const streak = s.lastWin === data.date || s.lastWin === y ? s.streak : 0;
+  const at = LATE ? new Date().toISOString().slice(0, 10) : data.date;      // a catch-up play shows the streak as it stands today
+  const y = new Date(Date.parse(at + "T00:00:00Z") - 864e5).toISOString().slice(0, 10);
+  const streak = s.lastWin === at || s.lastWin === y ? s.streak : 0;
   for (const [k, v] of [["Played", s.played], ["Win %", s.played ? Math.round((s.wins / s.played) * 100) : 0], ["Streak", streak], ["Best streak", s.best]]) {
     const div = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd");
     dt.textContent = k; dd.textContent = v; div.append(dt, dd); sd.appendChild(div);
@@ -278,7 +283,7 @@ function renderEnd(win) {
     const num = document.createElement("span"); num.className = "d-n"; num.textContent = v;
     bar.appendChild(num); row.append(lab, bar); dist.appendChild(row);
   });
-  comeBack({ slug: "tickerflip", own: { label: "Win streak", n: streak }, played: new Set(Object.entries(store.days || {}).filter(([, d]) => d.s && d.s !== "play").map(([k]) => k)), today: data.date });
+  comeBack({ slug: "tickerflip", own: { label: "Win streak", n: streak }, played: new Set(Object.entries(store.days || {}).filter(([, d]) => d.s && d.s !== "play" && !d.late).map(([k]) => k)), today: data.date, late: LATE, score: extraNo ? "" : `${win ? guesses.length : "X"}/${ROWS}` });
   topArticle();
   $("share-text").textContent = shareText(win);
   const done = store.extras?.d === data.date ? store.extras.done : [], left = (daily.more || []).map((m, k) => k + 1).filter((k) => !done.includes(k));
@@ -360,8 +365,9 @@ function startExtra(k) {
 async function boot() {
   let words = "", more = "";
   try {
-    const [res, wr, wm] = await Promise.all([fetch("assets/data/today.json", { cache: "no-cache" }), fetch("assets/data/words.txt"), fetch("assets/data/words-more.txt")]);
-    data = await res.json(); words = await wr.text();
+    const [res, wr, wm] = await Promise.all([puzzleOfDay(), fetch("assets/data/words.txt"), fetch("assets/data/words-more.txt")]);
+    LATE = res.late;
+    data = await res.res.json(); words = await wr.text();
     if (wm.ok) more = await wm.text();        // Webster's Second and company names
   } catch (e) {
     $("stage").innerHTML = '<p class="fail">Today’s word did not load. Reload to try again.</p>';
@@ -381,6 +387,7 @@ async function boot() {
     const streak = st.lastWin === y || st.lastWin === data.date ? st.streak : 0;
     $("intro-fine").textContent = `Played ${st.played}. Streak ${streak}. Best streak ${st.best}.`;
   }
+  if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
 
   // sound toggle
   const sb = $("sound");
@@ -435,7 +442,7 @@ function fit() {
 // opened in those first minutes, asks for it once a minute and loads it when it is there (never in mid-game).
 function watchNextDay() {
   setInterval(async () => {
-    if (document.hidden || new Date().toISOString().slice(0, 10) <= data.date || !(phase === "end" || phase === "intro")) return;
+    if (LATE || document.hidden || new Date().toISOString().slice(0, 10) <= data.date || !(phase === "end" || phase === "intro")) return;
     try { const d = await (await fetch("assets/data/today.json", { cache: "no-store" })).json(); if (d.date > data.date) location.reload(); } catch { /* offline: try again next minute */ }
   }, 60000);
 }

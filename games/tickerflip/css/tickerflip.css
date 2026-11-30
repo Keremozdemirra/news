@@ -159,6 +159,8 @@ a { color: inherit; }
 .day-more { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 10px; font: 500 14px/1.3 var(--f); color: var(--soft); }
 .day-more a { color: var(--ink); font-weight: 600; text-underline-offset: 3px; }
 .day-more .own { white-space: nowrap; }
+.all { display: grid; gap: 12px; padding: 16px 0 4px; border-top: 1px solid var(--rule); margin-top: 14px; }
+.all-text { font: 500 16px/1.4 var(--serif); user-select: all; }
 .week { list-style: none; padding: 0; display: flex; gap: 6px; }
 .week li { display: grid; justify-items: center; gap: 6px; font: 600 10px/1 var(--f); color: var(--soft); }
 .week li::after { content: ""; width: 18px; height: 18px; border: 1.5px solid var(--faint); }

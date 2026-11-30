@@ -360,5 +360,120 @@ class Share(unittest.TestCase):
                 self.assertNotIn(leak, line, (slug, leak))
 
 
+
+JPEG = b"\xff\xd8\xff" + b"0" * 4000
+
+
+def teaser_opener(day=DAY, missing=()):
+    """The site with a teaser picture per game, as play.py draws them at build."""
+    plain = site_opener(day)
+
+    def opener(req, timeout=None, context=None):
+        if "/assets/teaser.jpg" in req.full_url:
+            if any(f"/play/{m}/" in req.full_url for m in missing):
+                raise OSError("404")
+            return Resp(JPEG)
+        return plain(req, timeout=timeout, context=context)
+    return opener
+
+
+class Album(Telegram):
+    def call(self, method, params):
+        self.calls.append((method, params))
+        return [{"message_id": 42}, {"message_id": 43}, {"message_id": 44}] if method == "sendMediaGroup" else {"message_id": 42}
+
+
+class Teasers(unittest.TestCase):
+    """E112, 30 Nov: one numbered teaser picture per game, each game's line linking to its own page."""
+    def test_telegram_sends_an_album_whose_caption_links_each_game(self):
+        tg = Album()
+        with on():
+            sent = run(clients(telegram=tg), opener=teaser_opener(), limit=1)
+        self.assertEqual(list(sent), ["telegram"])
+        method, params = tg.calls[-1]
+        self.assertEqual(method, "sendMediaGroup")
+        self.assertEqual([m["media"] for m in params["media"]], [f"https://boardread.news/play/{s}/assets/teaser.jpg?d={DAY.isoformat()}" for s in games_post.LINES])
+        cap = params["media"][0]["caption"]
+        self.assertTrue(cap.startswith("<b>" + TITLE.replace("'", "&#x27;") + "</b>") or cap.startswith("<b>" + TITLE + "</b>"), cap)
+        for slug, name in games_post.LINES.items():
+            self.assertIn(f'<a href="https://boardread.news/play/{slug}/">{name} No. ', cap)
+        self.assertTrue(params["disable_notification"])
+
+    def test_threads_sends_a_carousel_of_three_and_names_each_address(self):
+        th = Threads()
+        with on():
+            run({"threads": th}, opener=teaser_opener())
+        posts = [c for c in th.calls if c[0] != "publish"]
+        self.assertEqual([c[1].get("media_type") for c in posts], ["IMAGE", "IMAGE", "IMAGE", "CAROUSEL"])
+        self.assertTrue(all(c[1].get("is_carousel_item") == "true" for c in posts[:3]))
+        self.assertEqual(posts[3][1]["children"], "c1,c1,c1")
+        text = posts[3][1]["text"]
+        self.assertEqual(text.split("\n")[0], TITLE)
+        for slug in games_post.LINES:
+            self.assertIn(f"https://boardread.news/play/{slug}/", text)
+
+    def test_bluesky_posts_three_images_with_a_link_per_game(self):
+        bs = Bluesky()
+        with on():
+            run({"bluesky": bs}, opener=teaser_opener())
+        record = bs.calls[-1][1]["record"]
+        self.assertEqual(record["embed"]["$type"], "app.bsky.embed.images")
+        self.assertEqual(len(record["embed"]["images"]), 3)
+        self.assertTrue(all(i["alt"] for i in record["embed"]["images"]))
+        raw = record["text"].encode("utf-8")
+        self.assertEqual(record["text"].split("\n")[0], TITLE)
+        self.assertLessEqual(len(record["text"]), 300)
+        for f, slug in zip(record["facets"], games_post.LINES):
+            self.assertEqual(raw[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode(), f"boardread.news/play/{slug}/")
+            self.assertEqual(f["features"][0]["uri"], f"https://boardread.news/play/{slug}/")
+
+    def test_the_link_of_each_game_carries_the_channel_with_the_utm_switch(self):
+        with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "utm": True}}):
+            self.assertEqual(games_post.game_link("tickerflip", "threads"), "https://boardread.news/play/tickerflip/?utm_source=threads&utm_medium=social")
+
+    def test_one_teaser_missing_means_the_plain_post_everywhere(self):
+        tg, th = Telegram(), Threads()
+        with on():
+            run({"telegram": tg, "threads": th}, opener=teaser_opener(missing=("topfloor",)))
+        self.assertEqual(tg.calls[-1][0], "sendPhoto")
+        self.assertEqual([c[1].get("media_type") for c in th.calls if c[0] != "publish"], ["IMAGE"])
+
+    def test_facebook_keeps_its_link_post(self):
+        fb = Facebook()
+        with on():
+            run({"facebook": fb}, opener=teaser_opener())
+        self.assertEqual(fb.calls[-1][1]["link"], "https://boardread.news/play/")
+
+    def test_no_answer_in_the_album_texts(self):
+        nos = games_post.numbers(puzzles())
+        texts = [games_post.lines_with_links(nos, DAY, "threads"), games_post.bluesky_text(nos, DAY)[0]] + [games_post.alt(s, 1) for s in games_post.LINES]
+        for t in texts:
+            self.assertNotIn("zebra", t.lower())
+            self.assertNotIn("striped", t.lower())
+
+
+class TeaserPicture(unittest.TestCase):
+    """The pictures are drawn at site build from what each game's first screen shows."""
+    def test_a_teaser_is_drawn_for_every_game_and_holds_no_answer_field(self):
+        import inspect, shutil, tempfile
+        from aidaily import play
+        try:
+            import PIL  # noqa: F401
+        except ImportError:
+            self.skipTest("Pillow is a build-time extra")
+        with tempfile.TemporaryDirectory() as tmp:
+            for slug in games_post.LINES:
+                dest = Path(tmp) / slug
+                (dest / "assets" / "data").mkdir(parents=True)
+                shutil.copy(ROOT / "games" / slug / "assets" / "data" / "today.json", dest / "assets" / "data" / "today.json")
+                self.assertTrue(play.teaser(slug, dest), slug)
+                data = (dest / "assets" / "teaser.jpg").read_bytes()
+                self.assertEqual(data[:3], b"\xff\xd8\xff")
+                self.assertLess(len(data), 1_000_000, "Bluesky takes pictures up to a megabyte")
+        src = inspect.getsource(play.teaser)
+        for field in ('puzzle["a"]', '"answer"', '"rare"', '"easy"', '"articles"', 'b["value"]', "figure_text(b"):
+            self.assertNotIn(field, src, "the teaser must not read a field that holds an answer")
+
+
 if __name__ == "__main__":
     unittest.main()

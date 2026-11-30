@@ -10,8 +10,13 @@ that platform is done for the day. When the feed cannot be read, nothing is sent
 post less than social_spacing_minutes ago, or is cooling down, waits for a later run.
 
 The text is built from the game names and puzzle numbers alone. No field of a puzzle that holds a word, a figure,
-a subject or an answer is read here, so the post cannot give one away. The picture is one game's share image
-(its start screen), a different game each day.
+a subject or an answer is read here, so the post cannot give one away.
+
+On Telegram, Threads and Bluesky the post is three pictures, one teaser per game, each game's line linking to its own
+page (E112). The teasers are drawn at site build by aidaily/play.py teaser() and show only what each game's first
+screen shows anyone: the empty Tickerflip board, Face the Figure's first pair with its second figure sealed,
+Topfloor's first question. This module only reads their addresses. While a teaser is not on the site, the post is
+the plain one: the lines, the /play/ link and one game's share image. Facebook keeps its link post.
 
 Only the platform clients' own calls are used; platforms.py is not changed by this module.
 """
@@ -79,6 +84,40 @@ def image(nos, day):
     slugs = [s for s in LINES if s in nos]
     slug = slugs[day.toordinal() % len(slugs)]
     return f"{site()}/play/{slug}/assets/share.jpg" if (play.GAMES_DIR / slug / "assets" / "share.jpg").exists() else None
+
+
+def game_link(slug, channel=""):
+    url = f"{site()}/play/{slug}/"
+    return url + f"?utm_source={channel}&utm_medium=social" if channel and desk.growth("utm") else url
+
+
+def lines_with_links(nos, day, channel=""):
+    """Title line, blank, then a line per game ending in that game's own address."""
+    return "\n".join([title(day), ""] + [f"{LINES[slug]} No. {nos[slug]}: {game_link(slug, channel)}" for slug in LINES if slug in nos])
+
+
+def teaser_urls(nos, day):
+    return [(slug, f"{site()}/play/{slug}/assets/teaser.jpg?d={day.isoformat()}") for slug in LINES if slug in nos]
+
+
+def teasers(nos, day, opener=urllib.request.urlopen):
+    """[(slug, url, bytes)] when every game's teaser is on the site as a JPEG, else None: all three or the plain post."""
+    out = []
+    try:
+        for slug, url in teaser_urls(nos, day):
+            with opener(urllib.request.Request(url, headers={"User-Agent": "BoardreadGamesPost/1"}), timeout=20, context=CTX) as f:
+                data = f.read()
+            if not isinstance(data, bytes) or data[:3] != b"\xff\xd8\xff":
+                return None
+            out.append((slug, url, data))
+    except Exception:  # noqa: BLE001  not there yet: the plain post goes out
+        return None
+    return out if len(out) == len([s_ for s_ in LINES if s_ in nos]) and len(out) >= 2 else None
+
+
+def alt(slug, no):
+    return {"tickerflip": f"Tickerflip No. {no}: an empty board, six rows.", "topfloor": f"Topfloor No. {no}: the first of seven questions.",
+            "face-the-figure": f"Face the Figure No. {no}: two companies, one figure shown and one sealed."}[slug]
 
 
 def live_puzzles(day, opener=urllib.request.urlopen):
@@ -149,10 +188,16 @@ def seen_bluesky(c, day):
 
 
 # ---------------------------------------------------------------- send
-def send_telegram(c, nos, day):
+def send_telegram(c, nos, day, pics=None):
     chat, pic = c.env["TG_CHANNEL"], image(nos, day)
     quiet = {"chat_id": chat, "parse_mode": "HTML", "disable_notification": True}
-    if pic:
+    if pics:        # an album: the caption of its first photo is the post, each game's line a link to that game
+        cap = "\n".join([f"<b>{html.escape(title(day), quote=False)}</b>", ""]
+                        + [f'<a href="{html.escape(game_link(slug, "telegram"))}">{html.escape(f"{LINES[slug]} No. {nos[slug]}", quote=False)}</a>' for slug, _, _ in pics])
+        media = [{"type": "photo", "media": url} for _, url, _ in pics]
+        media[0].update(caption=cap, parse_mode="HTML")
+        got = c.call("sendMediaGroup", {"chat_id": chat, "media": media, "disable_notification": True})[0]
+    elif pic:
         got = c.call("sendPhoto", {**quiet, "photo": pic, "caption": telegram_html(nos, day)})
     else:
         got = c.call("sendMessage", {**quiet, "text": telegram_html(nos, day), "disable_web_page_preview": True,
@@ -160,9 +205,17 @@ def send_telegram(c, nos, day):
     return {"id": str(got["message_id"]), "url": f"https://t.me/{chat.lstrip('@')}/{got['message_id']}" if chat.startswith("@") else ""}
 
 
-def send_threads(c, nos, day):
+def send_threads(c, nos, day, pics=None):
     uid, pic, words = c.env["THREADS_USER_ID"], image(nos, day), text(nos, day, "threads")
-    params = {"media_type": "IMAGE", "image_url": pic, "text": words} if pic else {"media_type": "TEXT", "text": words}
+    if pics:        # a carousel of the three teasers; the text names each game with its own address
+        kids = []
+        for _, url, _ in pics:
+            kid = c.call("POST", f"{uid}/threads", {"media_type": "IMAGE", "image_url": url, "is_carousel_item": "true"})["id"]
+            c.wait(kid)
+            kids.append(kid)
+        params = {"media_type": "CAROUSEL", "children": ",".join(kids), "text": lines_with_links(nos, day, "threads")}
+    else:
+        params = {"media_type": "IMAGE", "image_url": pic, "text": words} if pic else {"media_type": "TEXT", "text": words}
     container = c.call("POST", f"{uid}/threads", params)["id"]
     c.wait(container)
     media = c.publish(container)
@@ -173,17 +226,42 @@ def send_threads(c, nos, day):
     return {"id": media, "url": url}
 
 
-def send_facebook(c, nos, day):
+def send_facebook(c, nos, day, pics=None):
     """A link post: Facebook draws the card from the games page's own preview tags."""
     c.page_token()
     pid = c.call(f"{c.env['FB_PAGE_ID']}/feed", {"message": text(nos, day, "facebook"), "link": link("facebook")})["id"]
     return {"id": pid, "url": f"https://www.facebook.com/{pid}"}
 
 
-def send_bluesky(c, nos, day):
-    """The body as the post, the link as its card, the share image as the card's picture when it is small enough."""
+def bluesky_text(nos, day):
+    """(text, facets): a line per game ending in its short address, which links to the game with the channel's label."""
+    out, facets = title(day) + "\n", []
+    for slug in LINES:
+        if slug not in nos:
+            continue
+        shown = f"{site().split('://')[-1]}/play/{slug}/"
+        out += f"\n{LINES[slug]} No. {nos[slug]}: "
+        start = len(out.encode("utf-8"))
+        out += shown
+        facets.append({"index": {"byteStart": start, "byteEnd": start + len(shown.encode("utf-8"))},
+                       "features": [{"$type": "app.bsky.richtext.facet#link", "uri": game_link(slug, "bluesky")}]})
+    return out, facets
+
+
+def send_bluesky(c, nos, day, pics=None):
+    """The body as the post, the link as its card, the share image as the card's picture when it is small enough.
+    With teasers: the three pictures as the post's images and each game's address a link in the text."""
     sess = c.xrpc("com.atproto.server.createSession", {"identifier": c.env["BSKY_HANDLE"], "password": c.env["BSKY_APP_PASSWORD"]})
     jwt, did = sess["accessJwt"], sess["did"]
+    if pics and all(len(data) <= c.MAX_BYTES for _, _, data in pics):
+        words, facets = bluesky_text(nos, day)
+        images = [{"alt": alt(slug, nos[slug]), "image": c.xrpc("com.atproto.repo.uploadBlob", None, jwt, raw=data, mime="image/jpeg")["blob"],
+                   "aspectRatio": {"width": 1, "height": 1}} for slug, _, data in pics]
+        record = {"$type": "app.bsky.feed.post", "text": words, "facets": facets, "langs": ["en"],
+                  "createdAt": dt.datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
+                  "embed": {"$type": "app.bsky.embed.images", "images": images}}
+        got = c.xrpc("com.atproto.repo.createRecord", {"repo": did, "collection": "app.bsky.feed.post", "record": record}, jwt)
+        return {"id": got["uri"], "url": f"https://bsky.app/profile/{c.env['BSKY_HANDLE']}/post/{got['uri'].rsplit('/', 1)[-1]}"}
     card = {"uri": link("bluesky"), "title": "Boardread games", "description": "Topfloor, Tickerflip, Face the Figure. New every day."}
     pic = image(nos, day)
     if pic:
@@ -234,9 +312,10 @@ def run(send=False, clients=None, opener=urllib.request.urlopen, day=None, minut
         return {}
     nos = numbers(puzzles)
     names = [n for n in PLATFORMS if desk.CONFIG.get("platforms", {}).get(n)]
+    pics = teasers(nos, day, opener)
     if not send:
-        print(text(nos, day))
-        print(f"\npicture: {image(nos, day) or 'none'}")
+        print(lines_with_links(nos, day) if pics else text(nos, day))
+        print("\npictures: " + ", ".join(url for _, url, _ in pics) if pics else f"\npicture: {image(nos, day) or 'none'}")
         print(f"dry run: nothing sent. With --send it goes to: {', '.join(names) or 'no platform'}.")
         return {}
     if not desk.growth("games_post"):
@@ -268,7 +347,7 @@ def run(send=False, clients=None, opener=urllib.request.urlopen, day=None, minut
             print(f"games post: {name} already has it, {seen['url']}")
             continue
         try:
-            sent[name] = SEND[name](client, nos, day)
+            sent[name] = SEND[name](client, nos, day, pics)
             print(f"games post: {name} sent, {sent[name]['url'] or sent[name]['id']}")
             if len(sent) >= limit:      # one platform a run: the four posts go out runs apart, never as a burst
                 break
