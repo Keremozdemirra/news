@@ -62,6 +62,9 @@ class Features(Tmp):
     def rows(self):
         return sorted([p for p, _ in desk.posts()], key=lambda p: p["published"], reverse=True)
 
+    def test_the_company_link_is_the_whole_phrase(self):
+        self.assertIn('<a href="/c/sap/">About SAP</a>', self.read("s/2026-11-26-0900-1/index.html"))  # "SAP" alone: a 30 px tap target
+
     def test_coverage_meter_counts_newsrooms_without_the_aggregator(self):
         h = self.read("s/2026-11-26-0900-1/index.html")
         self.assertIn("2 newsrooms", h)

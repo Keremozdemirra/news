@@ -1283,7 +1283,8 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     company = ""
     if name:
         if co_slug(name) in cos:
-            company = f'<span>About <a href="{BASE}/c/{co_slug(name)}/">{E(name)}</a></span>'
+            # the whole phrase is the link: "Apple" alone was a 36 px target on a phone (webcheck, 2026-11-30)
+            company = f'<span><a href="{BASE}/c/{co_slug(name)}/">About {E(name)}</a></span>'
         elif more_on(p, name, rows):  # a search that finds nothing else is a dead end, and a name the text never uses is unexplained
             company = f'<span><a href="{BASE}/search/?q={urllib.parse.quote(name)}" rel="nofollow">More on {E(name)}</a></span>'
         if ticker_of(p):
