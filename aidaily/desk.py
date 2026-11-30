@@ -2993,6 +2993,19 @@ def telegram_quiz_text(q):
     return "Which is bigger?", list(q["options"]), q["answer"], f"{figs} From stories on {SITE_DOMAIN()}."[:200]
 
 
+def telegram_quiz_reveal_text(q):
+    """The reply under the poll (parse_mode HTML): the answer, both figures, the story page of each as its source and
+    the /play/ link. Sent hours after the poll, so the answer is never visible while people are voting."""
+    import html as html_
+    from . import games_post, platforms
+    (first, mf), (second, ms) = q["first"], q["second"]
+    right = q["options"][q["answer"]]
+    rows = [f'{html_.escape(m[0])}: {html_.escape(p["figure"].strip())} (<a href="{html_.escape(platforms.story_page(p, "telegram"), quote=True)}">'
+            f'source</a>)' for p, m in ((first, mf), (second, ms))]
+    return "\n".join([f"<b>Answer: {html_.escape(right)}</b>", *rows, "",
+                      f'Play today\'s games: <a href="{html_.escape(games_post.link("telegram"), quote=True)}">{html_.escape(games_post.link("telegram"))}</a>'])
+
+
 def SITE_DOMAIN():
     return re.sub(r"^https?://", "", CONFIG.get("site_url", "")).rstrip("/")
 
@@ -3025,10 +3038,26 @@ def telegram_quiz(factories=None):
     except platforms.Missing:
         return
     history = [h for h in state.get("history", []) if h.get("date", "") >= cut]
-    state = {"date": today, "attempted": now().isoformat(timespec="seconds"), "pair": pair, "history": history}
+    text = telegram_quiz_text(q)
+    # the channel itself is the record: a run that read stale state must find the poll another run already sent. When
+    # the channel cannot be read, nothing is sent and nothing is marked: an unknown is never a reason to post twice
+    if hasattr(client, "find_quiz"):
+        try:
+            found = client.find_quiz(now().replace(hour=0, minute=0, second=0, microsecond=0), text[0])
+        except Exception as e:  # noqa: BLE001
+            print(f"telegram quiz not sent: the channel could not be checked ({str(e)[:160]})")
+            return
+        if isinstance(found, dict) and found.get("id"):
+            _save(STATE / "tgquiz.json", {"date": today, "pair": pair, "history": history + [{"date": today, "pair": pair}],
+                                          "id": found["id"], "url": found.get("url"), "found_live": True,
+                                          "reveal": telegram_quiz_reveal_text(q)})
+            print(f"telegram quiz already in the channel ({found.get('url')}), recorded")
+            return
+    state = {"date": today, "attempted": now().isoformat(timespec="seconds"), "pair": pair, "history": history,
+             "reveal": telegram_quiz_reveal_text(q)}
     _save(STATE / "tgquiz.json", state)
     try:
-        got = client.quiz(*telegram_quiz_text(q))
+        got = client.quiz(*text)
         state.update(id=got.get("id"), url=got.get("url"), at=now().isoformat(timespec="seconds"))
         state["history"] = history + [{"date": today, "pair": pair}]
         print(f"telegram quiz sent: {got.get('url') or got.get('id')}")
@@ -3038,6 +3067,48 @@ def telegram_quiz(factories=None):
             _save(STATE / "cooldown-telegram.json", {"until": (now() + timedelta(hours=COOLDOWN_HOURS)).isoformat(timespec="seconds"),
                                                      "error": str(e)[:300]})
         print(f"telegram quiz failed, not retried: {str(e)[:200]}")
+    _save(STATE / "tgquiz.json", state)
+
+
+TG_QUIZ_REVEAL_HOUR = 19
+
+
+def telegram_quiz_reveal(factories=None):
+    """Once, at or after growth.telegram_quiz_reveal_hour (UTC, the 19:00 slot) or on a later day: the poll is closed and
+    its votes logged to state/tgquiz-votes.json, then the answer goes out as a reply under it. Same switch as the poll.
+    The reveal is marked before the send and never retried; a failed stop never holds back the reply."""
+    from . import platforms
+    if not growth("telegram_quiz") or not CONFIG.get("platforms", {}).get("telegram") or paused() or platform_cooldown("telegram"):
+        return
+    state = _load(STATE / "tgquiz.json", {})
+    today = f"{now():%Y-%m-%d}"
+    if not state.get("id") or not state.get("reveal") or state.get("revealed") or state.get("reveal_attempted"):
+        return
+    if state.get("date") == today and now().hour < int(CONFIG["growth"].get("telegram_quiz_reveal_hour", TG_QUIZ_REVEAL_HOUR)):
+        return
+    try:
+        client = (factories or platforms.CLIENTS)["telegram"]()
+    except platforms.Missing:
+        return
+    state["reveal_attempted"] = now().isoformat(timespec="seconds")
+    _save(STATE / "tgquiz.json", state)
+    try:
+        votes = client.quiz_votes(state["id"])
+        log = _load(STATE / "tgquiz-votes.json", [])
+        _save(STATE / "tgquiz-votes.json", log + [{"date": state["date"], "id": state["id"], **votes}])
+        state["votes"] = votes
+    except Exception as e:  # noqa: BLE001
+        state["votes_error"] = str(e)[:300]
+    try:
+        got = client.quiz_reveal(state["id"], state["reveal"])
+        state.update(revealed=got.get("id"), revealed_at=now().isoformat(timespec="seconds"))
+        print(f"telegram quiz answer sent as a reply to {state['id']}")
+    except Exception as e:  # noqa: BLE001
+        state["reveal_error"] = str(e)[:300]
+        if platforms.BLOCKED.search(str(e)):
+            _save(STATE / "cooldown-telegram.json", {"until": (now() + timedelta(hours=COOLDOWN_HOURS)).isoformat(timespec="seconds"),
+                                                     "error": str(e)[:300]})
+        print(f"telegram quiz answer failed, not retried: {str(e)[:200]}")
     _save(STATE / "tgquiz.json", state)
 
 
@@ -3653,6 +3724,10 @@ def publish(client=None, dry=False):
             evening_digest()
         except Exception as e:  # noqa: BLE001
             print(f"evening digest crashed: {str(e)[:200]}")
+        try:
+            telegram_quiz_reveal()
+        except Exception as e:  # noqa: BLE001
+            print(f"telegram quiz answer crashed: {str(e)[:200]}")
         try:
             telegram_quiz()
         except Exception as e:  # noqa: BLE001

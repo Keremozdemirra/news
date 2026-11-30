@@ -220,6 +220,7 @@
     "release_cards": true,
     "telegram_quiz": true,
     "telegram_quiz_hour": 13,
+    "telegram_quiz_reveal_hour": 19,
     "so_what": false,
     "by_source": false,
     "enrich": true,

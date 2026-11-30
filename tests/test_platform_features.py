@@ -34,6 +34,30 @@ class QuizCall(Env):
         self.assertTrue(body["disable_notification"] and body["is_anonymous"])
         self.assertEqual(len(body["explanation"]), 200)
         self.assertEqual(got, {"id": "7", "url": "https://t.me/chan/7"})
+    def test_reveal_is_a_silent_reply_to_the_poll(self):
+        opener = Fake({"sendMessage": {"ok": True, "result": {"message_id": 8}}})
+        got = platforms.Telegram(opener=opener).quiz_reveal("7", "<b>Answer</b>")
+        body = json.loads(opener.seen[0].data)
+        self.assertEqual(body["reply_parameters"]["message_id"], 7)
+        self.assertTrue(body["disable_notification"])
+        self.assertEqual((body["parse_mode"], got), ("HTML", {"id": "8"}))
+
+    def test_stop_poll_returns_the_tally(self):
+        opener = Fake({"stopPoll": {"ok": True, "result": {"total_voter_count": 5, "options": [{"voter_count": 4}, {"voter_count": 1}]}}})
+        got = platforms.Telegram(opener=opener).quiz_votes("7")
+        self.assertEqual(json.loads(opener.seen[0].data)["message_id"], 7)
+        self.assertEqual(got, {"total": 5, "options": [4, 1]})
+
+    def test_find_quiz_reads_the_preview_and_fails_closed(self):
+        page = ('<div class="tgme_container"><div data-post="chan/4"><div class="tgme_widget_message_poll_question">Which is bigger?</div>'
+                '<time datetime="%s"></time></div></div>' % desk.now().isoformat()).encode()
+        tg = platforms.Telegram(opener=Fake({"t.me/s/chan": page}))
+        got = tg.find_quiz(desk.now() - timedelta(hours=1), "Which is bigger?")
+        self.assertEqual(got["id"], "4")
+        self.assertIsNone(tg.find_quiz(desk.now() + timedelta(hours=1), "Which is bigger?"))
+        with self.assertRaises(platforms.PlatformError):
+            platforms.Telegram(opener=Fake({"t.me/s/chan": b"<html>moved</html>"})).find_quiz(desk.now(), "Which is bigger?")
+
 
     def test_text_names_companies_and_gives_both_figures_after(self):
         q, opts, ans, why = desk.telegram_quiz_text(question())
@@ -53,11 +77,24 @@ class DailyQuiz(Env):
             def quiz(self_, *a):
                 outer.sent.append(a)
                 return {"id": "9", "url": "https://t.me/chan/9"}
+
+            def find_quiz(self_, since, question):
+                return outer.live
+
+            def quiz_votes(self_, qid):
+                outer.stopped.append(qid)
+                return {"total": 5, "options": [4, 1]}
+
+            def quiz_reveal(self_, qid, text):
+                outer.replies.append((qid, text))
+                return {"id": "10"}
+        self.live, self.stopped, self.replies = None, [], []
         self.factories = {"telegram": TG}
         t = desk.now().replace(hour=14, minute=0)
         self.extra = [mock.patch.object(desk, "now", lambda: t), mock.patch.object(desk, "pick_bigger", lambda d, w: question()),
                       mock.patch.object(desk, "_published", lambda h: []),
-                      mock.patch.dict(desk.CONFIG["growth"], {"telegram_quiz": True, "telegram_quiz_hour": 13})]
+                      mock.patch.dict(desk.CONFIG["growth"], {"telegram_quiz": True, "telegram_quiz_hour": 13,
+                                                              "telegram_quiz_reveal_hour": 19})]
         for p in self.extra:
             p.start()
 
@@ -100,6 +137,75 @@ class DailyQuiz(Env):
         self.assertIn("error", json.loads((desk.STATE / "tgquiz.json").read_text()))
         desk.telegram_quiz(self.factories)
         self.assertEqual(self.sent, [])
+
+    def test_a_poll_already_in_the_channel_is_recorded_not_sent_again(self):
+        self.live = {"id": "4", "url": "https://t.me/chan/4"}
+        desk.telegram_quiz(self.factories)
+        self.assertEqual(self.sent, [])
+        self.assertEqual(json.loads((desk.STATE / "tgquiz.json").read_text())["id"], "4")
+
+    def test_an_unreadable_channel_sends_and_marks_nothing(self):
+        outer = self
+
+        class Blind(self.factories["telegram"]):
+            def find_quiz(self_, since, question):
+                raise platforms.PlatformError("telegram channel page: HTTP 500")
+        desk.telegram_quiz({"telegram": Blind})
+        self.assertEqual(self.sent, [])
+        self.assertFalse((desk.STATE / "tgquiz.json").exists())
+
+    def reveal_at(self, hour):
+        t = desk.now().replace(hour=hour, minute=0)
+        return mock.patch.object(desk, "now", lambda: t)
+
+    def test_answer_waits_for_its_hour_then_goes_once_as_a_reply_with_sources_and_play_link(self):
+        desk.telegram_quiz(self.factories)
+        with self.reveal_at(15):
+            desk.telegram_quiz_reveal(self.factories)
+        self.assertEqual(self.replies, [])
+        with self.reveal_at(19):
+            desk.telegram_quiz_reveal(self.factories)
+            desk.telegram_quiz_reveal(self.factories)
+        self.assertEqual(len(self.replies), 1)
+        qid, text = self.replies[0]
+        self.assertEqual(qid, "9")
+        self.assertIn("Answer: OpenAI valuation", text)
+        self.assertIn("OpenAI: $300B", text)
+        self.assertIn("/s/a/", text)
+        self.assertIn("/s/b/", text)
+        self.assertIn("/play/", text)
+        self.assertEqual(self.stopped, ["9"])
+        self.assertEqual(json.loads((desk.STATE / "tgquiz-votes.json").read_text())[0]["options"], [4, 1])
+        self.assertEqual(json.loads((desk.STATE / "tgquiz.json").read_text())["revealed"], "10")
+
+    def test_no_answer_for_a_poll_that_was_never_sent_or_with_the_switch_off(self):
+        with self.reveal_at(20):
+            desk.telegram_quiz_reveal(self.factories)
+            desk.telegram_quiz(self.factories)
+            with mock.patch.dict(desk.CONFIG["growth"], {"telegram_quiz": False}):
+                desk.telegram_quiz_reveal(self.factories)
+        self.assertEqual(self.replies, [])
+
+    def test_a_failed_stop_does_not_hold_back_the_answer(self):
+        class NoStop(self.factories["telegram"]):
+            def quiz_votes(self_, qid):
+                raise platforms.PlatformError("telegram stopPoll: HTTP 400")
+        desk.telegram_quiz(self.factories)
+        with self.reveal_at(19):
+            desk.telegram_quiz_reveal({"telegram": NoStop})
+        self.assertEqual(len(self.replies), 1)
+        self.assertIn("votes_error", json.loads((desk.STATE / "tgquiz.json").read_text()))
+
+    def test_a_failed_reply_is_not_retried(self):
+        class NoReply(self.factories["telegram"]):
+            def quiz_reveal(self_, qid, text):
+                raise platforms.PlatformError("telegram sendMessage: HTTP 400")
+        desk.telegram_quiz(self.factories)
+        with self.reveal_at(19):
+            for _ in range(2):
+                desk.telegram_quiz_reveal({"telegram": NoReply})
+            desk.telegram_quiz_reveal(self.factories)
+        self.assertEqual(self.replies, [])
 
 
 class ReelTrial(Env):

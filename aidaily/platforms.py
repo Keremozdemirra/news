@@ -1058,6 +1058,45 @@ class Telegram(Client):
         username = (got.get("chat") or {}).get("username") or (chat.lstrip("@") if chat.startswith("@") else "")
         return {"id": str(got["message_id"]), "url": f"https://t.me/{username}/{got['message_id']}" if username else ""}
 
+    def find_quiz(self, since, question):
+        """Today's quiz poll already in the channel, or None. Read from the public web preview like find_digest: a poll
+        whose question is `question` and that is not older than `since`. Raises when the page cannot be read: an
+        unknown is never a reason to post a second poll."""
+        import html as html_
+        chat = self.env["TG_CHANNEL"]
+        name = chat.lstrip("@") if chat.startswith("@") else (self.call("getChat", {"chat_id": chat}).get("username") or "")
+        if not name:
+            raise PlatformError("telegram: a private channel cannot be checked for an earlier quiz")
+        page = self._open(urllib.request.Request(f"{self.PUBLIC}/s/{name}", headers={"User-Agent": "Mozilla/5.0"}),
+                          "telegram channel page").decode("utf-8", "replace")
+        if "tgme_" not in page:  # an error page or a redirect is not proof that nothing was sent
+            raise PlatformError("telegram: the channel page did not load")
+        for block in page.split('data-post="')[1:]:
+            mid = block.split('"', 1)[0].rsplit("/", 1)[-1]
+            when = re.search(r'<time[^>]*datetime="([^"]+)"', block)
+            seen = desk._stamp(when.group(1)) if when else None
+            ask = re.search(r'class="tgme_widget_message_poll_question"[^>]*>(.*?)</div>', block, re.S)
+            text = html_.unescape(re.sub(r"<[^>]+>", "", ask.group(1))).strip() if ask else ""
+            if seen and seen >= since and text == question:
+                return {"id": mid, "url": f"https://t.me/{name}/{mid}"}
+        return None
+
+    def quiz_reveal(self, quiz_id, text):
+        """The answer as a silent reply under the poll (docs read 2026-11-30: core.telegram.org/bots/api#sendmessage,
+        reply_parameters with message_id; allow_sending_without_reply sends it even if the poll was deleted)."""
+        got = self.call("sendMessage", {"chat_id": self.env["TG_CHANNEL"], "text": text, "parse_mode": "HTML",
+                                        "reply_parameters": {"message_id": int(quiz_id), "allow_sending_without_reply": True},
+                                        "disable_notification": True, "disable_web_page_preview": True,
+                                        "link_preview_options": {"is_disabled": True}})
+        return {"id": str(got["message_id"])}
+
+    def quiz_votes(self, quiz_id):
+        """Close the poll and return its tally (docs read 2026-11-30: core.telegram.org/bots/api#stoppoll returns the
+        stopped Poll; total_voter_count and PollOption.voter_count). The Bot API has no read of a live poll's count, so
+        closing it is the one way the bot can log the votes."""
+        got = self.call("stopPoll", {"chat_id": self.env["TG_CHANNEL"], "message_id": int(quiz_id)})
+        return {"total": got.get("total_voter_count"), "options": [o.get("voter_count") for o in got.get("options", [])]}
+
     def digest(self, posts):
         """The evening digest: one silent text message, links not expanded."""
         got = self.call("sendMessage", {"chat_id": self.env["TG_CHANNEL"], "text": digest_text(posts), "parse_mode": "HTML",
