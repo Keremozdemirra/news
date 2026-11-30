@@ -1018,6 +1018,22 @@ class Telegram(Client):
             raise PlatformError(self._scrub(f"telegram {method}: {json.dumps(got)[:300]}"))
         return got["result"]
 
+    def upload(self, method, params, field, data, filename="card.jpg"):
+        """The same call with one file sent as multipart/form-data ("Sending files": upload, up to 10 MB for photos)."""
+        import uuid
+        edge = uuid.uuid4().hex
+        parts = [f'--{edge}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n'
+                 f'{json.dumps(v) if isinstance(v, (dict, list, bool)) else v}\r\n'.encode() for k, v in params.items()]
+        parts.append(f'--{edge}\r\nContent-Disposition: form-data; name="{field}"; filename="{filename}"\r\n'
+                     f'Content-Type: image/jpeg\r\n\r\n'.encode() + data + b"\r\n")
+        req = urllib.request.Request(f"{self.host}/bot{self.env['TG_BOT_TOKEN']}/{method}",
+                                     data=b"".join(parts) + f"--{edge}--\r\n".encode(), method="POST",
+                                     headers={"Content-Type": f"multipart/form-data; boundary={edge}"})
+        got = json.loads(self._open(req, f"telegram {method}"))
+        if not got.get("ok"):
+            raise PlatformError(self._scrub(f"telegram {method}: {json.dumps(got)[:300]}"))
+        return got["result"]
+
     PUBLIC = os.environ.get("TG_PUBLIC_HOST", "https://t.me")
 
     def find(self, post):
@@ -1114,7 +1130,16 @@ class Telegram(Client):
             first = self.call("sendMessage", {"chat_id": chat, "text": caption, "parse_mode": "HTML", **silent,
                                               "link_preview_options": opts, "disable_web_page_preview": not arm})
         elif len(urls) == 1:
-            first = self.call("sendPhoto", {"chat_id": chat, "photo": urls[0], "caption": caption, "parse_mode": "HTML", **silent})
+            params = {"chat_id": chat, "caption": caption, "parse_mode": "HTML", **silent}
+            try:
+                first = self.call("sendPhoto", {**params, "photo": urls[0]})
+            except PlatformError as e:
+                # Telegram's own fetch of the URL can fail while the file is served (2026-11-30 21:00, 1830-1:
+                # "failed to get HTTP URL content", the same JPEG answered 200 minutes later); the refusal sent
+                # nothing, so the bytes go up directly instead
+                if "failed to get HTTP URL content" not in str(e) and "wrong file identifier" not in str(e):
+                    raise
+                first = self.upload("sendPhoto", params, "photo", self.fetch(urls[0]))
         else:
             media = [{"type": "photo", "media": u} for u in urls]
             media[0].update(caption=caption, parse_mode="HTML")  # an album shows the caption of its first photo

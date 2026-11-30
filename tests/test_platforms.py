@@ -471,6 +471,27 @@ class Clients(Env):
         self.assertIn("<b>", b["caption"])
         self.assertFalse([r for r in fake.seen if "sendMediaGroup" in r.full_url])
 
+    def test_telegram_uploads_the_photo_when_its_url_fetch_fails(self):
+        # 2026-11-30 21:00: Telegram could not fetch a JPEG that was being served, and the slot went empty
+        def photo(req):
+            if req.headers.get("Content-type", "").startswith("multipart/form-data"):
+                return {"ok": True, "result": {"message_id": 8, "chat": {"username": "chan"}}}
+            raise http_error(400, '{"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}')
+        fake = Fake({"sendPhoto": photo, "raw.example": b"\xff\xd8jpeg-bytes"})
+        got = platforms.Telegram(opener=fake).post(post())
+        self.assertEqual(got, {"id": "8", "url": "https://t.me/chan/8", "format": "photo"})
+        sends = [r for r in fake.seen if "sendPhoto" in r.full_url]
+        self.assertEqual(len(sends), 2)
+        self.assertIn(b"\xff\xd8jpeg-bytes", sends[1].data)
+        self.assertIn(b'name="caption"', sends[1].data)
+        self.assertIn(b'name="disable_notification"\r\n\r\ntrue', sends[1].data)
+
+    def test_telegram_other_photo_refusals_are_not_uploaded(self):
+        fake = Fake({"sendPhoto": http_error(400, '{"ok":false,"description":"Bad Request: caption is too long"}')})
+        with self.assertRaises(platforms.PlatformError):
+            platforms.Telegram(opener=fake).post(post(cards=["card.jpg"]))
+        self.assertEqual(len(fake.seen), 1)
+
     def tg_sent(self, **kw):
         fake = Fake({"sendMediaGroup": {"ok": True, "result": [{"message_id": 7, "chat": {"username": "chan"}}]},
                      "sendPhoto": {"ok": True, "result": {"message_id": 7, "chat": {"username": "chan"}}}})
