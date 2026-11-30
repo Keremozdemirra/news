@@ -11,8 +11,8 @@
  ],
  "clear_since": null,
  "active": {
-  "stuck": "1 post(s) due for 9h but not published, and Instagram is not cooling down.",
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46424193413)).",
-  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46424776114)). The desk keeps running that code."
+  "stuck": "1 post(s) due for 10h but not published, and Instagram is not cooling down.",
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46428164489)).",
+  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46428249817)). The desk keeps running that code."
  }
 }
