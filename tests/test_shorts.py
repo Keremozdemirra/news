@@ -80,6 +80,9 @@ class TitleGate(unittest.TestCase):
 
     def test_the_gate(self):
         self.assertEqual(SH.title_problems("Thailand bans chemical exports to Myanmar mines"), [])
+        self.assertTrue(SH.title_problems("29 seats go unopposed in the state election"))  # a number alone names no one
+        self.assertTrue(SH.title_problems("Nvidia stock CRASHES after the chip ban news"))  # shouting
+        self.assertEqual(SH.title_problems("TSMC lifts its forecast on AI chip demand"), [])
         self.assertTrue(SH.title_problems("Oil falls"))  # too short
         self.assertTrue(SH.title_problems("Thailand bans chemical exports to Myanmar and"))  # cut mid-phrase
         self.assertTrue(SH.title_problems("Thailand bans chemical exports to Myanmar mines…"))
@@ -88,6 +91,7 @@ class TitleGate(unittest.TestCase):
     def test_the_title_repeats_the_claim_when_it_passes(self):
         p = post(headlines=["Spain holds snap election, its fifth general vote in over a decade, after budget defeat"])
         self.assertEqual(SH.short_title(p, "Spain holds its fifth general vote in a decade"), "Spain holds its fifth general vote in a decade")
+        self.assertLessEqual(len(SH.title(p)), 50)
         self.assertEqual(SH.short_title(p, "Spain votes"), SH.title(p))  # a claim that fails the gate gives way
 
 
@@ -308,4 +312,4 @@ class Windows(unittest.TestCase):
         self.assertEqual(SH.title(post(headlines=["India finds second unsafe Bisleri water sample, this time with bacteria"])),
                          "India finds second unsafe Bisleri water sample")
         self.assertEqual(SH.title(post(headlines=["Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli strike"])),
-                         "Hamas says Izzeldeen al-Hayya survived Israeli strike")
+                         "Hamas says Izzeldeen al-Hayya survived")  # 50 characters since E126; no dangling "Israeli"

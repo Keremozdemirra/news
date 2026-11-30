@@ -329,8 +329,8 @@ def _clean(s):
     return re.sub(r"[<>]", "", s or "").strip()
 
 
-TITLE_TARGET = 58  # characters: the whole title shows under a Short on a phone; the news, never a teaser
-TITLE_RANGE = (31, 58)  # the title gate (2026-11-30): a named subject and what happened, cut only at a word
+TITLE_TARGET = 50  # characters: the whole title shows under a Short on a phone; the news, never a teaser
+TITLE_RANGE = (31, 50)  # the title gate (2026-11-30): a named subject and what happened, cut only at a word
 COMMA = re.compile(r",\s|;\s")
 CLAUSE = re.compile(r"\s(?:as|after|amid|while|despite|with|over|following|ahead of|before)\s", re.I)
 PHRASE = re.compile(r"\s(?:to|in|for|on|at|by|from|into|against)\s", re.I)
@@ -345,17 +345,23 @@ def title(post):
     # an aside between two commas goes first: "Hamas says Izzeldeen al-Hayya, son of its chief, survived Israeli
     # strike" keeps its verb as "Hamas says Izzeldeen al-Hayya survived Israeli strike"
     m = re.search(r",\s[^,]{3,40},\s", t)
-    if m and len(t) - len(m.group(0)) + 1 <= TITLE_TARGET:
-        return (t[:m.start()] + " " + t[m.end():]).strip()
+    if m:
+        t = (t[:m.start()] + " " + t[m.end():]).strip()
+        if len(t) <= TITLE_TARGET:
+            return t
     # then a comma ("..., this time with bacteria" must not leave ", this time"), a linking word, a phrase
     for pattern in (COMMA, CLAUSE, PHRASE):
         cuts = [m.start() for m in pattern.finditer(t) if 20 <= m.start() <= TITLE_TARGET]
         if cuts:
             return t[:max(cuts)].rstrip(",;: ")
-    return t[:TITLE_TARGET + 1].rsplit(" ", 1)[0].rstrip(",;:")  # at a word, never mid-word, no ellipsis (E065)
+    cut = t[:TITLE_TARGET + 1].rsplit(" ", 1)[0].rstrip(",;:")  # at a word, never mid-word, no ellipsis (E065)
+    # a demonym cut from its noun reads broken ("survived Israeli"): it goes with the noun
+    if re.search(r"\s[A-Z][a-z]+(?:i|ian|ese|ish|an)$", cut):
+        cut = cut.rsplit(" ", 1)[0]
+    return cut
 
 
-def title_problems(t):
+def title_problems(t, source=""):
     """Why a Short title fails the gate, or []: 31 to 58 characters, a named subject (a name or a number), cut at a
     word (no ellipsis, no dangling joining word)."""
     out = []
@@ -364,16 +370,28 @@ def title_problems(t):
     if t.endswith(("…", "...")) or re.search(r"\b(?:and|or|of|to|the|a|an|in|on|for|with|by|as|at|from|than)$", t, re.I):
         out.append("title is cut mid-phrase")
     from . import spoken
-    if not (spoken.names(t) or re.search(r"\d", t) or re.match(r"[A-Z][a-z]+\b", t)):
+    # a name, not a number alone (E126: the hits in the teardown led with someone or something people know)
+    if not (spoken.names(t) or re.match(r"[A-Z][a-z]+\b", t)):
         out.append("title names no subject")
+    # a word in capitals in the story's own headline is its name there (GPS, BYD), not emphasis
+    named = set(re.findall(r"\b[A-Z]{3,}\b", source or ""))
+    shout = [w for w in re.findall(r"\b[A-Z]{3,}\b", t) if w not in ACRONYMS and w not in named]
+    if shout:
+        out.append("title shouts: " + ", ".join(shout))
     return out
+
+
+# all-caps words a title may carry: names written that way, not emphasis (E126)
+ACRONYMS = {"USA", "CEO", "CFO", "IPO", "GDP", "ECB", "IMF", "NATO", "OPEC", "SEC", "FBI", "CIA", "NASA", "BYD", "TSMC",
+            "AMD", "IBM", "HSBC", "UBS", "BBC", "CNN", "WHO", "WTO", "OECD", "EPA", "FDA", "FTC", "DOJ", "NBA", "NFL", "FIFA",
+            "UEFA", "BMW", "SAP", "LVMH", "UAW", "OPM", "ESG", "CBAM", "API", "GPU", "CPU", "EV", "EVS", "LNG", "AGM", "ETF"}
 
 
 def short_title(post, claim=""):
     """The claim on frame 0 when it passes the title gate (E067: the title repeats it), else the shortened headline,
     else "" (the Short is not made)."""
     for t in (_clean(claim), title(post)):
-        if t and not title_problems(t):
+        if t and not title_problems(t, post["headlines"][0]):
             return t
     return ""
 
@@ -840,7 +858,7 @@ def run(http=_http, render=build):
                     from . import covers as CO
                     job["claim"] = CO.CLAIM[0] if info.get("hook_cover") else ""
                     if not short_title(post, job["claim"]):
-                        raise ValueError("title gate: " + "; ".join(title_problems(title(post))))
+                        raise ValueError("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
                 break
             except Exception as e:  # noqa: BLE001
                 note_failure(st, job["structure"], e)

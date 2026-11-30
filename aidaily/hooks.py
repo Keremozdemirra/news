@@ -20,7 +20,8 @@ HYPE = {"shocking", "insane", "exposed", "secret", "secrets", "unbelievable", "y
 PROMPT = """You write the first frame of a short news video. Use ONLY the words and facts in PUBLISHED.
 
 1. CLAIM: one full sentence that states what happened: a named subject, a verb, and what it did or what it means,
-   30 to 95 characters, 4 to 14 words, taken from the headline, the summary and WHAT IT MEANS. When WHAT IT MEANS
+   30 to 95 characters (best 30 to 50: then it is also the video's title), 4 to 14 words, taken from the headline,
+   the summary and WHAT IT MEANS. When WHAT IT MEANS
    names an effect on prices, costs, jobs, customers or a market, the claim says that effect. True and plain: no hype, no question,
    no exclamation mark. Example: "Thailand bans chemical exports to Myanmar's rare earth mines".
 2. KEY: the one word of the CLAIM to highlight: its number, or the name it is about.
