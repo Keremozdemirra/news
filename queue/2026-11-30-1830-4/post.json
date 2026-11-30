@@ -1,0 +1,106 @@
+{
+ "id": "2026-11-30-1830-4",
+ "batch": "2026-11-30-1830",
+ "n": 4,
+ "created": "2026-11-30T18:30:55+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "NYC New York City's financial district.JPG",
+   "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Benoît Prieur",
+    "licence": "CC0",
+    "file": "NYC New York City's financial district.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NYC_New_York_City%27s_financial_district.JPG",
+    "title": "NYC New York City's financial district",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Summit Therapeutics shares jump after lung cancer drug beats Keytruda in trial\n\nIvonescimab outperformed Merck's Keytruda in a late-stage study, and Summit shares rose more than 70% in premarket trading. The study was closely watched, and the drug cut the risk of disease progression.\n\nReported by Bloomberg; CNBC.\n\nSend this to a colleague who covers Summit Therapeutics.\n\n#business #summittherapeutics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video",
+  "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html"
+ ],
+ "headlines": [
+  "Summit Therapeutics shares jump after lung cancer drug beats Keytruda in trial"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "NYC New York City's financial district.JPG",
+ "photo_kind": "place",
+ "photo_alt": "Pills in blister pack",
+ "score": 8.297,
+ "figure": "",
+ "company": "Summit Therapeutics",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Keytruda",
+ "orgs": [
+  "Summit Therapeutics",
+  "Merck & Co.",
+  "FDA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ivonescimab outperformed Merck's Keytruda in a late-stage study, and Summit shares rose more than 70% in premarket trading.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The study was closely watched, and the drug cut the risk of disease progression.",
+ "supported": "b70782948f6e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-11-30T15:17:21+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-11-30T17:21:47+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video",
+  "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html"
+ ],
+ "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+ "credit_file": "NYC New York City's financial district.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Benoît Prieur",
+  "licence": "CC0",
+  "file": "NYC New York City's financial district.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:NYC_New_York_City%27s_financial_district.JPG",
+  "title": "NYC New York City's financial district",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause 'after lung cancer drug beats Keytruda in trial' is not in the dek or report",
+  "headline claims a win the dek and report do not state"
+ ]
+}

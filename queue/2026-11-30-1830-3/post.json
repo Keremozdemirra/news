@@ -1,0 +1,110 @@
+{
+ "id": "2026-11-30-1830-3",
+ "batch": "2026-11-30-1830",
+ "n": 3,
+ "created": "2026-11-30T18:30:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "GoslingBFI081223 (22 of 30) (53388157347) (cropped).jpg",
+   "credit": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Raph_PH",
+    "licence": "CC BY 2.0",
+    "file": "GoslingBFI081223 (22 of 30) (53388157347) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg",
+    "title": "GoslingBFI081223 (22 of 30) (53388157347) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lucasfilm releases first trailer for Star Wars: Starfighter with Ryan Gosling\n\nThe trailer appears to open a new timeline in the Star Wars galaxy, The Verge said. The footage includes familiar Star Wars staples such as spaceship action. Starfighter is the next major Star Wars project.\n\nReported by Engadget; Polygon; The Verge.\n\nSend this to a colleague who covers Lucasfilm.\n\n#business #lucasfilm\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/"
+ ],
+ "links": [
+  "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
+  "https://www.polygon.com/star-wars-starfighter-official-trailer/",
+  "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling"
+ ],
+ "headlines": [
+  "Lucasfilm releases first trailer for Star Wars: Starfighter with Ryan Gosling"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "GoslingBFI081223 (22 of 30) (53388157347) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.954,
+ "figure": "",
+ "company": "Lucasfilm",
+ "ticker": null,
+ "person": "Ryan Gosling",
+ "person_role": "Canadian actor, star of Star Wars: Starfighter",
+ "image_query": "movie theater",
+ "orgs": [
+  "Lucasfilm",
+  "Disney"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The trailer appears to open a new timeline in the Star Wars galaxy, The Verge said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The footage includes familiar Star Wars staples such as spaceship action. Starfighter is the next major Star Wars project.",
+ "supported": "26a9973adada",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Polygon",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "Polygon",
+   "2026-11-30T17:04:05+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-11-30T17:19:12+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-11-30T18:09:15+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
+  "https://www.polygon.com/star-wars-starfighter-official-trailer/",
+  "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling"
+ ],
+ "credit": "Photo: Raph_PH, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "GoslingBFI081223 (22 of 30) (53388157347) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Raph_PH",
+  "licence": "CC BY 2.0",
+  "file": "GoslingBFI081223 (22 of 30) (53388157347) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg",
+  "title": "GoslingBFI081223 (22 of 30) (53388157347) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a first the dek and report do not state"
+ ]
+}
