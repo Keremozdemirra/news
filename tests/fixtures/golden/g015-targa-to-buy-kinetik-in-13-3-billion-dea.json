@@ -1,0 +1,37 @@
+{
+ "id": "g015",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint",
+  "url": "https://www.cnbc.com/2026/11/30/targa-to-buy-kinetik.html",
+  "summary": "Targa Resources said on Monday it agreed to acquire Kinetik Holdings in a cash-and-stock deal valued at about $13.3 billion, including $4.1 billion of net […]",
+  "source": "CNBC",
+  "published": "2026-11-30T12:06:39+00:00",
+  "category": "funding",
+  "outlets": [
+   "Bloomberg Markets",
+   "CNBC World",
+   "The Wall Street Journal Business"
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik",
+   "https://www.cnbc.com/2026/11/30/targa-to-buy-kinetik.html",
+   "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f"
+  ],
+  "reports": [
+   {
+    "outlet": "Bloomberg",
+    "title": "Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik",
+    "summary": "Targa Resources Corp. is acquiring Kinetik Holdings Inc., a listed pipeline company part-owned by Blackstone Inc., for $13.3 billion to expand in the Permian Basin."
+   },
+   {
+    "outlet": "The Wall Street Journal",
+    "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
+    "summary": "Targa Resources plans to acquire Kinetik Holdings in a cash-and-stock deal valued at $13.3 billion, including about $4.1 billion in debt."
+   }
+  ]
+ }
+}

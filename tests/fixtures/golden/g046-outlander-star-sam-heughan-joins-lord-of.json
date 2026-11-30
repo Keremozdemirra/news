@@ -1,0 +1,30 @@
+{
+ "id": "g046",
+ "topic": "World",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
+  "url": "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/",
+  "summary": "Now that “Outlander” is over, Sam Heughan is heading to Middle-Earth. Warner Bros. revealed via social media on Monday that the Scottish actor has joined […]",
+  "source": "Variety",
+  "published": "2026-11-30T09:39:53+00:00",
+  "category": "news",
+  "outlets": [
+   "IGN",
+   "Variety"
+  ],
+  "links": [
+   "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/",
+   "https://www.ign.com/articles/first-look-at-sam-heughan-as-one-of-the-last-woodmen-of-mirkwood-in-the-lord-of-the-rings-the-hunt-for-gollum"
+  ],
+  "reports": [
+   {
+    "outlet": "IGN",
+    "title": "First Look at Sam Heughan as One of the Last Woodmen of Mirkwood in The Lord of the Rings: The Hunt for Gollum",
+    "summary": "Warner Bros. has revealed a first look at Outlander star Sam Heughan as Berric in The Lord of the Rings: The Hunt for Gollum."
+   }
+  ]
+ }
+}

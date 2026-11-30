@@ -1,0 +1,22 @@
+{
+ "id": "g084",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "This startup says AI agents are tripping over each other. It raised $5.5 million from A16z to help them work together.",
+  "url": "https://www.businessinsider.com/alike-startup-funding-ai-coding-agents-work-together-a16z-2026-11",
+  "summary": "Alike built a system to coordinate agents and ensure they don't duplicate tasks and contradict one another. Alike Alike raised $5.5 million to coordinate AI […]",
+  "source": "Business Insider",
+  "published": "2026-11-30T11:01:01+00:00",
+  "category": "funding",
+  "outlets": [
+   "Business Insider Tech"
+  ],
+  "links": [
+   "https://www.businessinsider.com/alike-startup-funding-ai-coding-agents-work-together-a16z-2026-11"
+  ],
+  "reports": []
+ }
+}

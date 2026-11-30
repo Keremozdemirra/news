@@ -1,12 +1,13 @@
 {
+ "written": true,
  "id": "k01",
  "topic": "World",
  "frozen": "2026-11-30",
- "from": "2026-11-27 deep review P0: a Zelenskyy headline over a report about a drone over Latvia. Input as tests/test_writer_quality.py holds it.",
+ "from": "2026-11-27 deep review P0: a Zelenskyy headline over a report about a drone over Latvia. Input written from those facts, as tests/test_writer_quality.py holds it.",
  "story": {
   "title": "Zelenskyy compares Trump calling Putin a friend to befriending Hitler in WW2",
   "url": "https://example.com/k01",
-  "summary": "Ukraine's president says the comments are strange and urges Washington to increase pressure on Moscow. Overnight, Nato fighter jets and an interceptor drone were scrambled in Latvia after a drone briefly entered its airspace near the Russian border.",
+  "summary": "Ukraine's president calls the comments strange and urges Washington to increase pressure on Moscow. Overnight, Nato fighter jets and an interceptor drone took off in Latvia after a drone briefly entered its airspace close to the Russian border.",
   "source": "Kyiv Independent",
   "category": "world"
  },

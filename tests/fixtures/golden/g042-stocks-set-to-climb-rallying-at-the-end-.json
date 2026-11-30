@@ -1,0 +1,32 @@
+{
+ "id": "g042",
+ "topic": "Markets",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Stocks Set to Climb, Rallying at the End of Another Month of Declines",
+  "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+  "summary": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
+  "source": "The New York Times",
+  "published": "2026-11-30T11:37:56+00:00",
+  "category": "markets",
+  "outlets": [
+   "FT Companies",
+   "FT Markets",
+   "FT World",
+   "The New York Times Business"
+  ],
+  "links": [
+   "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+   "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html"
+  ],
+  "reports": [
+   {
+    "outlet": "FT",
+    "title": "US tech stocks set to rise at end of bruising month",
+    "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain"
+   }
+  ]
+ }
+}

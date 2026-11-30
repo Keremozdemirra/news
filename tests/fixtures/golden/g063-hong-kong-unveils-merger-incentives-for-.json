@@ -1,0 +1,22 @@
+{
+ "id": "g063",
+ "topic": "Tech",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Hong Kong unveils merger incentives for well-established schools",
+  "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
+  "summary": "Hong Kong education authorities will offer more incentives to encourage mergers among well-established schools, including flexible use of campus premises, transferring remaining government subsidies from […]",
+  "source": "South China Morning Post",
+  "published": "2026-11-30T09:45:43+00:00",
+  "category": "launch",
+  "outlets": [
+   "South China Morning Post World"
+  ],
+  "links": [
+   "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools"
+  ],
+  "reports": []
+ }
+}

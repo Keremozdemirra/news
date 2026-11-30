@@ -6,7 +6,7 @@
  "story": {
   "title": "Bank of England warns of growing financial risks from ‘opaque’ AI financing – business live",
   "url": "https://www.theguardian.com/business/live/2026/nov/26/nvidia-chip-shipments-south-east-asia-stock-dentists-live-updates",
-  "summary": "UK central bank says the very rapid expansion and broadening of funding for AI industry poses a threat to financial stability A shopping centre in London that was due to be knocked down and replaced with a retail emporium and more than 1,000 apartments has been paused , dealing another blow to the government’s housing targets. Lewisham council’s Green administration, which swept into power in May, insisted a larger number of affordable homes should be included in plans agreed last year with Labour officials. Continue reading...",
+  "summary": "UK central bank says the very rapid expansion and broadening of funding for AI industry poses a threat to financial stability A shopping centre in […]",
   "source": "The Guardian Business",
   "published": "2026-11-26T13:00:21+00:00",
   "category": "funding",
@@ -16,5 +16,6 @@
   "links": [
    "https://www.theguardian.com/business/live/2026/nov/26/nvidia-chip-shipments-south-east-asia-stock-dentists-live-updates"
   ]
- }
+ },
+ "extract": 25
 }

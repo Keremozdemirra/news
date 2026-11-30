@@ -1,0 +1,22 @@
+{
+ "id": "g065",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Spanish general election 2026: full results",
+  "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+  "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez Elections were held […]",
+  "source": "The Guardian",
+  "published": "2026-11-30T07:44:45+00:00",
+  "category": "policy",
+  "outlets": [
+   "The Guardian World"
+  ],
+  "links": [
+   "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+  ],
+  "reports": []
+ }
+}

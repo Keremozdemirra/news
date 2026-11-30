@@ -37,6 +37,7 @@ class KnownFailures(unittest.TestCase):
         for k in got.values():
             self.assertTrue(k["expect"]["absent"] and k["bad_row"]["headline"] and k["from"], k["id"])
             self.assertTrue(k["story"]["url"].startswith("https://example.com/"), k["id"])  # written for the set, no feed text
+            self.assertIs(k["written"], True, k["id"])
 
     def test_the_copy_that_went_out_is_caught_today(self):
         for k in known():
@@ -101,6 +102,14 @@ class PromptHash(unittest.TestCase):
                 self.assertFalse(quality.measured(path))
                 self.assertIn("the writer prompt or model changed since the last golden-set run: run quality-eval",
                               quality.problems(T, path))
+
+    def test_full_needs_the_local_inputs_and_says_where_they_come_from(self):
+        import subprocess
+        import sys
+        with tempfile.TemporaryDirectory() as d:
+            r = subprocess.run([sys.executable, "-m", "aidaily", "quality-eval", "--full", d], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("scripts/freeze_golden.py writes them", r.stdout)
 
     def test_a_push_that_touches_the_writer_runs_the_set_when_the_hash_changed(self):
         wf = (ROOT / ".github" / "workflows" / "quality-eval.yml").read_text()

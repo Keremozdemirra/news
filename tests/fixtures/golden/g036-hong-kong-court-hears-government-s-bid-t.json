@@ -1,0 +1,30 @@
+{
+ "id": "g036",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Hong Kong court hears government's bid to seize millions in assets from Jimmy Lai",
+  "url": "https://www.channelnewsasia.com/east-asia/hong-kong-bid-seize-jimmy-lai-assets-6592101",
+  "summary": "A lawyer representing the Hong Kong government said the case is about cutting off a known source of financing for criminal activities that endanger national […]",
+  "source": "CNA",
+  "published": "2026-11-30T05:52:00+00:00",
+  "category": "policy",
+  "outlets": [
+   "CNA Asia",
+   "The Straits Times Asia"
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/east-asia/hong-kong-bid-seize-jimmy-lai-assets-6592101",
+   "https://www.straitstimes.com/asia/east-asia/hong-kong-court-hears-governments-bid-to-seize-millions-in-assets-from-jimmy-lai"
+  ],
+  "reports": [
+   {
+    "outlet": "The Straits Times",
+    "title": "Hong Kong court hears government’s bid to seize millions in assets from Jimmy Lai",
+    "summary": "A lawyer representing the government said it is about cutting off a known source of financing for criminal activities."
+   }
+  ]
+ }
+}

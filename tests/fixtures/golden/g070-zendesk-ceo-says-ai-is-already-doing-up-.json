@@ -1,0 +1,22 @@
+{
+ "id": "g070",
+ "topic": "Markets",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Zendesk CEO says AI is already doing up to 90% of its customer service and a second IPO lurks in its future",
+  "url": "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/",
+  "summary": "Tom Eggemeier survived a bruising $10.2 billion private equity buyout and a battered SaaS sector. His bet on \"outcome-based\" AI pricing could redraw the software […]",
+  "source": "Fortune",
+  "published": "2026-11-30T08:08:00+00:00",
+  "category": "markets",
+  "outlets": [
+   "Fortune"
+  ],
+  "links": [
+   "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/"
+  ],
+  "reports": []
+ }
+}

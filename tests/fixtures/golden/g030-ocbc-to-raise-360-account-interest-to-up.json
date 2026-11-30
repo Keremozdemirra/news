@@ -1,0 +1,30 @@
+{
+ "id": "g030",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "OCBC to raise 360 Account interest to up to 5.25% per annum from Dec 1",
+  "url": "https://www.straitstimes.com/business/ocbc-to-raise-360-account-interest-rate-to-up-to-5-25-per-annum-from-dec-1",
+  "summary": "Customers can earn up to 5.25% per annum on the first $100,000, up from 4.45% previously.",
+  "source": "The Straits Times",
+  "published": "2026-11-30T08:18:53+00:00",
+  "category": "business",
+  "outlets": [
+   "CNA Business",
+   "The Straits Times Business"
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/singapore/ocbc-raise-interest-rates-savings-360-account-dec-1-6592086",
+   "https://www.straitstimes.com/business/ocbc-to-raise-360-account-interest-rate-to-up-to-5-25-per-annum-from-dec-1"
+  ],
+  "reports": [
+   {
+    "outlet": "CNA",
+    "title": "OCBC to raise 360 Account interest rate to up to 5.25% from Dec 1",
+    "summary": "The bank is raising bonus interest rates for salary crediting, saving, credit card spending and maintaining large account balances."
+   }
+  ]
+ }
+}

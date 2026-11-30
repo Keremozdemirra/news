@@ -1,0 +1,22 @@
+{
+ "id": "g087",
+ "topic": "Tech",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
+  "url": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
+  "summary": "Open-weight artificial intelligence model developer Reflection AI Inc. today released an open-source safety benchmark and two new safeguards for its Beam model. Iris Cyber Probe […]",
+  "source": "SiliconANGLE",
+  "published": "2026-11-30T12:00:29+00:00",
+  "category": "launch",
+  "outlets": [
+   "SiliconANGLE AI"
+  ],
+  "links": [
+   "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/"
+  ],
+  "reports": []
+ }
+}

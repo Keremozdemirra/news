@@ -1,4 +1,4 @@
-"""The golden set: the real writer on 12 frozen inputs, so a model change is measured before it is chosen.
+"""The golden set: the real writer on 100 frozen inputs, so a prompt or model change is measured before it lands (E022).
 
 tests/fixtures/golden/ holds 12 stories as the feeds gave them (title, the summary we already store, source,
 category), a mix of topics. `python3 -m aidaily quality-eval` runs the writer's real prompt on them in batches, checks
@@ -25,6 +25,9 @@ from . import copy, desk
 from .drift import CATEGORIES, classes
 
 GOLDEN = desk.HERE / "tests" / "fixtures" / "golden"
+# the same inputs with the feeds' whole text: on this Mac only, never committed (the repo is public and holds extracts
+# of EXTRACT words); `quality-eval --full` replays them before a prompt or model change (scripts/freeze_golden.py)
+FULL = Path.home() / "agents" / "projects" / "loopbrief-desk-fixtures" / "golden"
 BATCH = 4          # stories per call: the daily run sends a handful at a time, not all twelve at once
 KEEP_RUNS = 20
 STALE_DAYS = 10    # the weekly run is overdue after this many days
@@ -35,7 +38,8 @@ def load_golden(folder=None):
     known failures (E022), each with an "expect" the story carries as "_expect" (the writer never sees it)."""
     rows = []
     folder = Path(folder or GOLDEN)
-    for f in sorted(folder.glob("g*.json")) + sorted(folder.glob("k*.json")):
+    # the known failures are written for the set and live only in the repo, whichever folder the inputs come from
+    for f in sorted(folder.glob("g*.json")) + sorted(GOLDEN.glob("k*.json")):
         d = json.loads(f.read_text())
         story = dict(d["story"], _expect=d["expect"]) if d.get("expect") else d["story"]
         rows.append((d["id"], d.get("topic", ""), story))

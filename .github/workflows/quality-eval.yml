@@ -1,10 +1,10 @@
 name: quality-eval
-# Manual, and weekly through the tick (Monday): the real writer on the 12 frozen stories in tests/fixtures/golden, to
+# Manual, weekly through the tick (Monday) and on a writer change: the real writer on the 100-item set in tests/fixtures/golden, to
 # state/quality-eval.json. The pass rate of the pinned model is compared with the stored baseline; below it is a
 # `quality-drift` problem in the Desk health check. To compare models before switching, run it with `model` set to the
 # candidate ID (recorded as a comparison, never the baseline), change copy.MODEL if it is better, then run once more
 # with set_baseline=yes. It has its own concurrency group: a desk run waiting its turn must never be replaced by it.
-# Nothing here can post: no platform secret is in this job. Cost: three small calls.
+# Nothing here can post: no platform secret is in this job. Cost: 25 calls of 4 stories (100 inputs, quality.BATCH).
 on:
   # E022: a push to main that touches the writer runs the set when the prompt or model hash changed (--if-changed exits
   # at once otherwise), so every prompt or model change is measured and a known failure that comes back is named
@@ -32,7 +32,7 @@ jobs:
       contents: write
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

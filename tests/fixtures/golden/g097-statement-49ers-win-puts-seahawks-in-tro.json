@@ -1,0 +1,23 @@
+{
+ "id": "g097",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Statement 49ers win puts Seahawks in trouble - NFL week 12",
+  "url": "https://www.bbc.co.uk/sport/american-football/articles/c6n907xq1x44o?at_medium=RSS&at_campaign=rss",
+  "summary": "The San Francisco 49ers produced a fine comeback to beat the Seattle Seahawks in week 12 and leave the Super Bowl champions in danger of […]",
+  "source": "BBC Sport",
+  "published": "2026-11-30T06:51:35+00:00",
+  "category": "sport",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/sport/american-football/articles/c6n907xq1x44o?at_medium=RSS&at_campaign=rss"
+  ],
+  "reports": [],
+  "lane": "sport"
+ }
+}

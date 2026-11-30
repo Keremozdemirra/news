@@ -1,0 +1,39 @@
+{
+ "id": "g035",
+ "topic": "Tech",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Amazon challenges Microsoft with document, spreadsheet apps",
+  "url": "https://www.straitstimes.com/business/amazon-challenges-microsoft-with-document-spreadsheet-apps",
+  "summary": "Quick Docs is in testing with customers now, and Quick Sheets and Quick Slides will launch in January 2027.",
+  "source": "The Straits Times",
+  "published": "2026-11-30T09:15:00+00:00",
+  "category": "launch",
+  "outlets": [
+   "Bloomberg Technology",
+   "CNBC Technology",
+   "CNBC Top News",
+   "CNBC World",
+   "The Straits Times Business"
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps",
+   "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "https://www.straitstimes.com/business/amazon-challenges-microsoft-with-document-spreadsheet-apps"
+  ],
+  "reports": [
+   {
+    "outlet": "Bloomberg",
+    "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
+    "summary": "Amazon.com Inc. is taking another swing at workplace applications, with AI-powered word processing and spreadsheet apps that will compete head-to-head with offerings from Seattle-area rival […]"
+   },
+   {
+    "outlet": "CNBC",
+    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+    "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services."
+   }
+  ]
+ }
+}

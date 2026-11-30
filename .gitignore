@@ -13,3 +13,8 @@ brand/sample-posts/
 media/
 _site/
 .media-remote/
+
+# E022: whole feed text never enters the public repo; it lives in ~/agents/projects/loopbrief-desk-fixtures/
+tests/fixtures/full/
+*.full.json
+state/quality-eval-full.json

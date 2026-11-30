@@ -1,0 +1,22 @@
+{
+ "id": "g078",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Kepler furthers position in global space-data race with $615-million raise",
+  "url": "https://www.theglobeandmail.com/business/economy/article-kepler-communications-615-million-raise-georgian/",
+  "summary": "The Series D funding was led by Toronto venture capital firm Georgian and included three Crown corporations",
+  "source": "The Globe and Mail",
+  "published": "2026-11-30T12:00:00+00:00",
+  "category": "business",
+  "outlets": [
+   "The Globe and Mail Business"
+  ],
+  "links": [
+   "https://www.theglobeandmail.com/business/economy/article-kepler-communications-615-million-raise-georgian/"
+  ],
+  "reports": []
+ }
+}

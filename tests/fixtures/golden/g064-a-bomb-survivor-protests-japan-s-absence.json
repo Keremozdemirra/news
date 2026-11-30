@@ -1,0 +1,22 @@
+{
+ "id": "g064",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "A-bomb survivor protests Japan’s absence from nuclear arms ban talks",
+  "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/a-bomb-survivor-angry-japan-absence-nuke-ban-talks/",
+  "summary": "Setsuko Thurlow says the government \"has a special responsibility\" to convey the experiences of the hibakusha to the world.",
+  "source": "The Japan Times",
+  "published": "2026-11-30T07:49:00+00:00",
+  "category": "policy",
+  "outlets": [
+   "The Japan Times"
+  ],
+  "links": [
+   "https://www.japantimes.co.jp/news/2026/11/30/japan/a-bomb-survivor-angry-japan-absence-nuke-ban-talks/"
+  ],
+  "reports": []
+ }
+}

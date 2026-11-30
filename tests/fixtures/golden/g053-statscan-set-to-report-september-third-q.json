@@ -1,0 +1,22 @@
+{
+ "id": "g053",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Statscan set to report September, third-quarter GDP figures",
+  "url": "https://www.theglobeandmail.com/business/article-september-and-third-quarter-gdp-numbers-statistics-canada/",
+  "summary": "Agency’s early estimates pointed to 0.1% slowdown in September, 1.3% annualized gains in the quarter",
+  "source": "The Globe and Mail",
+  "published": "2026-11-30T11:49:33+00:00",
+  "category": "business",
+  "outlets": [
+   "The Globe and Mail Business"
+  ],
+  "links": [
+   "https://www.theglobeandmail.com/business/article-september-and-third-quarter-gdp-numbers-statistics-canada/"
+  ],
+  "reports": []
+ }
+}

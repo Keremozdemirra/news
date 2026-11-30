@@ -1,0 +1,33 @@
+{
+ "id": "g016",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Oil Heads for Its First Monthly Decline Since June",
+  "url": "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video",
+  "summary": "Oil is set for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply […]",
+  "source": "Bloomberg",
+  "published": "2026-11-30T10:54:22+00:00",
+  "category": "funding",
+  "outlets": [
+   "Bloomberg Markets",
+   "CNA Business",
+   "CNBC Top News",
+   "CNBC World"
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video",
+   "https://www.channelnewsasia.com/business/oil-gains-heads-first-monthly-loss-june-middle-east-exports-6591711",
+   "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+  ],
+  "reports": [
+   {
+    "outlet": "CNBC",
+    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains."
+   }
+  ]
+ }
+}

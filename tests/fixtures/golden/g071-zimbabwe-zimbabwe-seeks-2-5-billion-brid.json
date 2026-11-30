@@ -1,0 +1,22 @@
+{
+ "id": "g071",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Zimbabwe: Zimbabwe Seeks $2.5 Billion Bridge Loan From Europe to Clear Debt",
+  "url": "https://allafrica.com/stories/202611300199.html",
+  "summary": "[New Zimbabwe] Zimbabwe is pursuing a $2.5 billion short-term loan from Germany, France and the UK to wipe out past due balances with major multilaterals.",
+  "source": "AllAfrica",
+  "published": "2026-11-30T10:14:39+00:00",
+  "category": "business",
+  "outlets": [
+   "AllAfrica Business"
+  ],
+  "links": [
+   "https://allafrica.com/stories/202611300199.html"
+  ],
+  "reports": []
+ }
+}

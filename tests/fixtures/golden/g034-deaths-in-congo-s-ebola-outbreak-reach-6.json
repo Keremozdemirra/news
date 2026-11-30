@@ -1,0 +1,38 @@
+{
+ "id": "g034",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Deaths in Congo’s Ebola outbreak reach 6,000",
+  "url": "https://www.france24.com/en/video/20261130-deaths-in-congo-s-ebola-outbreak-reach-6-000",
+  "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation, according to the […]",
+  "source": "France 24",
+  "published": "2026-11-30T11:42:03+00:00",
+  "category": "statement",
+  "outlets": [
+   "Africanews",
+   "France 24",
+   "South China Morning Post World"
+  ],
+  "links": [
+   "http://www.africanews.com/2026/11/30/health-centre-in-eastern-drc-attacked-as-ebola-deaths-top-6000/",
+   "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+   "https://www.france24.com/en/video/20261130-deaths-in-congo-s-ebola-outbreak-reach-6-000",
+   "https://www.scmp.com/news/world/africa/article/3376306/congo-ebola-deaths-pass-6000-while-attacks-health-workers-disrupt-response"
+  ],
+  "reports": [
+   {
+    "outlet": "South China Morning Post",
+    "title": "Congo Ebola deaths pass 6,000, attacks on health workers disrupt response",
+    "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation, according to the […]"
+   },
+   {
+    "outlet": "Africanews",
+    "title": "Health centre in eastern DRC attacked as Ebola deaths top 6,000",
+    "summary": "A health clinic in the eastern Congolese city of Beni found itself on the frontline of the battle against Ebola on Sunday when an unidentified […]"
+   }
+  ]
+ }
+}

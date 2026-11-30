@@ -1,0 +1,44 @@
+{
+ "id": "g020",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
+  "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+  "summary": "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs. But he remains popular […]",
+  "source": "The New York Times",
+  "published": "2026-11-30T10:57:54+00:00",
+  "category": "policy",
+  "outlets": [
+   "Al Jazeera",
+   "BBC World",
+   "Bloomberg Politics",
+   "The New York Times World"
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+   "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+   "https://www.bloomberg.com/news/articles/2026-11-30/philippines-rodrigo-duterte-icc-trial-begins-over-drug-war-killings",
+   "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+  ],
+  "reports": [
+   {
+    "outlet": "Bloomberg",
+    "title": "Philippines’ Rodrigo Duterte ICC Trial Begins Over Drug War Killings",
+    "summary": "Former Philippine President Rodrigo Duterte denied guilt for alleged crimes against humanity before the International Criminal Court on Monday, in a landmark case that makes […]"
+   },
+   {
+    "outlet": "BBC",
+    "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+    "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
+   },
+   {
+    "outlet": "Al Jazeera",
+    "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+    "summary": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people."
+   }
+  ]
+ }
+}

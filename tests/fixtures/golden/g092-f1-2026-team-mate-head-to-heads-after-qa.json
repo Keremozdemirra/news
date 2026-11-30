@@ -1,0 +1,23 @@
+{
+ "id": "g092",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "F1 2026 team-mate head-to-heads after Qatar GP",
+  "url": "https://www.skysports.com/f1/news/12040/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
+  "summary": "The 2026 Formula 1 head-to-heads with all of the latest Qualifying, Sprint and Grand Prix scores in each of the 11 teams.",
+  "source": "Sky Sports",
+  "published": "2026-11-30T11:10:00+00:00",
+  "category": "sport",
+  "outlets": [
+   "Sky Sports"
+  ],
+  "links": [
+   "https://www.skysports.com/f1/news/12040/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season"
+  ],
+  "reports": [],
+  "lane": "sport"
+ }
+}

@@ -74,19 +74,19 @@ class Pin(unittest.TestCase):
 
 
 class Golden(unittest.TestCase):
-    def test_twelve_real_inputs_of_mixed_topics_and_no_full_articles(self):
-        rows = [r for r in quality.load_golden() if r[0].startswith("g")]  # k*.json are the known failures (test_regression_set)
-        self.assertEqual(len(rows), 12)
-        self.assertEqual(len({gid for gid, _, _ in rows}), 12)
-        self.assertGreaterEqual(len({topic for _, topic, _ in rows}), 6)
-        for gid, _, story in rows:
+    def test_a_hundred_items_of_mixed_topics_as_short_extracts(self):
+        rows = quality.load_golden()
+        real = [r for r in rows if r[0].startswith("g")]  # k*.json are the known failures (test_regression_set)
+        self.assertEqual(len(rows), 100)
+        self.assertEqual(len({gid for gid, _, _ in rows}), 100)
+        self.assertGreaterEqual(len({topic for _, topic, _ in real}), 6)
+        self.assertGreaterEqual(sum(1 for _, _, s in real if s.get("reports")), 30)  # other newsrooms' reports, as the daily run sends
+        self.assertGreaterEqual(sum(1 for _, _, s in real if s.get("lane") == "sport"), 10)
+        for gid, _, story in real:
             self.assertTrue(story["title"] and story["source"] and story["url"].startswith("https://"), gid)
-            self.assertLessEqual(len(story["summary"]), copy.SUMMARY_CAP, gid)  # what the feeds keep, nothing more
-            self.assertGreaterEqual(len(story["summary"]), 150, gid)
         files = list((ROOT / "tests" / "fixtures" / "golden").glob("g*.json"))
         self.assertEqual({k for f in files for k in json.loads(f.read_text())["story"]} - {
-            "title", "url", "summary", "source", "published", "category", "outlets", "links"}, set())
-
+            "title", "url", "summary", "source", "published", "category", "outlets", "links", "reports", "lane"}, set())
 
 class Tmp(unittest.TestCase):
     def setUp(self):

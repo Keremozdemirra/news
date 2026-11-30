@@ -1,0 +1,32 @@
+{
+ "id": "g029",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Daiichi Life raises bid to value Challenger at $5.5 billion",
+  "url": "https://www.japantimes.co.jp/business/2026/11/30/companies/daiichi-life-challenger-bid-raise/",
+  "summary": "A deal would give Daiichi Life control of Australia's largest provider of annuities in the nation's fast-growing retirement market.",
+  "source": "The Japan Times",
+  "published": "2026-11-30T03:08:00+00:00",
+  "category": "funding",
+  "outlets": [
+   "CNA Business",
+   "The Japan Times",
+   "The Straits Times Business"
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/business/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-shares-rise-6591301",
+   "https://www.japantimes.co.jp/business/2026/11/30/companies/daiichi-life-challenger-bid-raise/",
+   "https://www.straitstimes.com/business/japans-daiichi-life-raises-bid-to-value-australias-challenger-at-s4-7-billion"
+  ],
+  "reports": [
+   {
+    "outlet": "The Straits Times",
+    "title": "Japan’s Daiichi Life raises bid to value Australia’s Challenger at $4.7 billion",
+    "summary": "Daiichi Life offered A$12.40 per share for the remaining 79.5% of its stock that it doesn’t already own."
+   }
+  ]
+ }
+}

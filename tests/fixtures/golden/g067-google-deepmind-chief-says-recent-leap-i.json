@@ -1,0 +1,24 @@
+{
+ "id": "g067",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+  "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+  "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+  "source": "FT",
+  "published": "2026-11-30T09:31:01+00:00",
+  "category": "statement",
+  "outlets": [
+   "FT Companies",
+   "Google News AI Search"
+  ],
+  "links": [
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkE2NDA5SGJhXzNoUGptbmM2UW5vdUlJQ1BMVnhiRVFCcEJZRlF6ajBPWXFjeUZPYVNzRHowa19Vc3k1NTYxM196U0lLRVp0bE0xMFpGRHMwU0JWSUdqTlNuWW12cFFmM2Fsem5HcXI5blh1SXVISFhSWl9DUXBHdWxIUkdzT0FFaFU1S0o5cGFQaEdlOVR4aUVlMHVZdmVEc1E?oc=5",
+   "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1"
+  ],
+  "reports": []
+ }
+}

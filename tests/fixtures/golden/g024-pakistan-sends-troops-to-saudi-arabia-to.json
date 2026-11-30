@@ -1,0 +1,52 @@
+{
+ "id": "g024",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+  "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
+  "source": "Al Jazeera",
+  "published": "2026-11-30T09:43:01+00:00",
+  "category": "statement",
+  "outlets": [
+   "Al Jazeera",
+   "Bloomberg Technology",
+   "FT World",
+   "The New York Times World",
+   "The Straits Times Asia"
+  ],
+  "links": [
+   "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+   "https://www.bloomberg.com/news/videos/2026-11-30/horizons-middle-east-africa-11-30-2026-video",
+   "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1",
+   "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
+   "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+   "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says"
+  ],
+  "reports": [
+   {
+    "outlet": "Bloomberg",
+    "title": "Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Intensify",
+    "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global […]"
+   },
+   {
+    "outlet": "The Straits Times",
+    "title": "Pakistan deploys troops in Saudi Arabia, army says",
+    "summary": "LAHORE, Nov 29 - Pakistan sent army troops for deployment in Saudi Arabia on Saturday, a day after a high-level meeting of the Mecca Alliance […]"
+   },
+   {
+    "outlet": "The New York Times",
+    "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+    "summary": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs."
+   },
+   {
+    "outlet": "FT",
+    "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
+    "summary": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks"
+   }
+  ]
+ }
+}

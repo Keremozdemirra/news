@@ -6,7 +6,7 @@
  "story": {
   "title": "Jensen Huang's Nvidia return just gave Denny's a viral marketing moment",
   "url": "https://www.businessinsider.com/dennys-jensen-huang-nvidia-plaque-return-marketing-move-2026-11",
-  "summary": "Jensen Huang donned a Denny's apron at Nvidia GTC in 2025. Emma Cosgrove/Business Insider Denny's used Jensen Huang's return to Nvidia to reshare its role in the company's origin story. The chain said it reinstalled a plaque at the booth where Nvidia's three founders first met. Huang, a former dishwasher at Denny's, has repeatedly called the diner brand his \"alma mater.\" Denny's turned Jensen Huang 's return into a very public serving of nostalgia. In social media posts on Wednesday, the diner chain used the Nvidia CEO's comeback to remind the internet that Huang once washed dishes, bussed tab",
+  "summary": "Jensen Huang donned a Denny's apron at Nvidia GTC in 2025. Emma Cosgrove/Business Insider Denny's used Jensen Huang's return to Nvidia to reshare its role […]",
   "source": "Business Insider",
   "published": "2026-11-26T12:08:54+00:00",
   "category": "statement",
@@ -37,5 +37,6 @@
    "https://www.wsj.com/finance/stocks/jensen-huang-trump-and-the-11-days-that-rocked-nvidia-604fff0b?mod=rss_markets_main",
    "https://www.wsj.com/tech/ai/jensen-huangs-vision-for-the-new-nvidia-is-a-lot-like-the-old-one-d0d4abc3?mod=pls_whats_news_us_business_f"
   ]
- }
+ },
+ "extract": 25
 }

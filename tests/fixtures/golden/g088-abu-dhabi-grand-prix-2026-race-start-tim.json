@@ -1,0 +1,28 @@
+{
+ "id": "g088",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
+  "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
+  "summary": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles […]",
+  "source": "ESPN",
+  "published": "2026-11-30T12:03:54+00:00",
+  "category": "sport",
+  "outlets": [
+   "BBC Sport",
+   "ESPN",
+   "Sky Sports"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+   "https://www.espn.com/f1/story/_/id/50530095/qatar-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
+   "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
+   "https://www.skysports.com/f1/news/12040/13617188/abu-dhabi-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-live-on-sky-sports"
+  ],
+  "reports": [],
+  "lane": "sport"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "g094",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Seattle crossed line with wife insults - Juszczyk",
+  "url": "https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo?at_medium=RSS&at_campaign=rss",
+  "summary": "San Francisco 49ers full-back Kyle Juszczyk says some Seattle Seahawks players \"crossed the line\" with derogatory comments about his wife.",
+  "source": "BBC Sport",
+  "published": "2026-11-30T11:47:02+00:00",
+  "category": "sport",
+  "outlets": [
+   "BBC Sport",
+   "CBS Sports"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo?at_medium=RSS&at_campaign=rss",
+   "https://www.cbssports.com/nfl/news/49ers-seahawks-kyle-juszczyk-nick-emmanwori-comments-wife/"
+  ],
+  "reports": [
+   {
+    "outlet": "CBS Sports",
+    "title": "49ers' Kyle Juszczyk says Nick Emmanwori 'crossed the line' with comments about his wife",
+    "summary": "Juszczyk alleged that Emmanwori made vulgar remarks about his wife during a postgame confrontation"
+   }
+  ],
+  "lane": "sport"
+ }
+}

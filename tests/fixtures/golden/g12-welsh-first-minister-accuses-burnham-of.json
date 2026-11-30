@@ -6,7 +6,7 @@
  "story": {
   "title": "Welsh first minister accuses Burnham of ‘casually’ rejecting devolution calls",
   "url": "https://www.theguardian.com/politics/2026/nov/26/welsh-first-minister-rhun-ap-iorwerth-andy-burnham-devolution-wales",
-  "summary": "Rhun ap Iorwerth says PM is treating Wales with less respect than English regions and has ‘let himself down’ UK politics live – latest updates The Welsh first minister has launched a fierce attack on Andy Burnham, accusing him of “casually” rejecting calls to hand over more powers to the Welsh government. In an interview with the Guardian, Rhun ap Iorwerth said Burnham was treating Wales with less respect than he was showing to English regions, had little understanding of how devolution worked in Wales and had “let himself down”. Continue reading...",
+  "summary": "Rhun ap Iorwerth says PM is treating Wales with less respect than English regions and has ‘let himself down’ UK politics live – latest updates […]",
   "source": "The Guardian Politics",
   "published": "2026-11-26T11:09:33+00:00",
   "category": "launch",
@@ -16,5 +16,6 @@
   "links": [
    "https://www.theguardian.com/politics/2026/nov/26/welsh-first-minister-rhun-ap-iorwerth-andy-burnham-devolution-wales"
   ]
- }
+ },
+ "extract": 25
 }

@@ -1,0 +1,22 @@
+{
+ "id": "g081",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "EU must lead on robotics, Commission AI envoy says",
+  "url": "https://www.politico.eu/article/eu-must-lead-on-robotics-commission-ai-envoy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "summary": "Jim Hagemann Snabe has unveiled his preliminary recommendations for deploying AI to yield the highest value for Europe.",
+  "source": "Politico Europe",
+  "published": "2026-11-30T11:17:15+00:00",
+  "category": "policy",
+  "outlets": [
+   "Politico Europe"
+  ],
+  "links": [
+   "https://www.politico.eu/article/eu-must-lead-on-robotics-commission-ai-envoy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  ],
+  "reports": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "g037",
+ "topic": "World",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Bus carrying students and school staff crashes in Myanmar, killing 24",
+  "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+  "summary": "Bus was returning the group to Mandalay when it veered off a mountain road and plunged into a ravine.",
+  "source": "Al Jazeera",
+  "published": "2026-11-30T10:12:29+00:00",
+  "category": "news",
+  "outlets": [
+   "Al Jazeera",
+   "CNA Asia",
+   "The Straits Times Asia"
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
+   "https://www.channelnewsasia.com/asia/myanmar-bus-crash-student-school-staff-ravine-killed-6592191",
+   "https://www.straitstimes.com/asia/se-asia/myanmar-bus-crashes-into-ravine-killing-at-least-24"
+  ],
+  "reports": [
+   {
+    "outlet": "The Straits Times",
+    "title": "Myanmar bus crashes into ravine, killing at least 24",
+    "summary": "The bus was transporting 38 people when it veered off the road at a bend."
+   },
+   {
+    "outlet": "CNA",
+    "title": "Bus carrying students and school staff crashes in Myanmar ravine, killing 24 people",
+    "summary": "Rescuers said the students on the bus were 16 to 18 years old."
+   }
+  ]
+ }
+}

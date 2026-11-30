@@ -63,7 +63,7 @@ jobs:
             if [ "$(date -u +%H)" = 03 ] && [ $(( $(date +%s) / 300 % 12 )) = 0 ]; then
               gh workflow run webcheck.yml --ref main -f full=yes >/dev/null 2>&1 || echo "$(date -u +%H:%M) webcheck.yml not started"
             fi
-            # once a week, Monday after 07:00 UTC: the golden-set eval (quality-eval.yml, three small model calls), checked in
+            # once a week, Monday after 07:00 UTC: the golden-set eval (quality-eval.yml, 25 model calls on the 100-input set), checked in
             # the first five-minute slot of each hour until one run exists today; its own concurrency group keeps it from
             # replacing a waiting desk run
             if [ "$(date -u +%u)" = 1 ] && [ "$((10#$(date -u +%H)))" -ge 7 ] && [ $(( $(date +%s) / 300 % 12 )) = 0 ]; then

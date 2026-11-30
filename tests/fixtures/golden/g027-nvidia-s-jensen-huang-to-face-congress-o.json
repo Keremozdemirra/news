@@ -1,0 +1,40 @@
+{
+ "id": "g027",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Nvidia’s Jensen Huang To Face Congress Over China Chip Questions",
+  "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-pulse-11-30-2026-video",
+  "summary": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based […]",
+  "source": "Bloomberg",
+  "published": "2026-11-30T11:49:39+00:00",
+  "category": "policy",
+  "outlets": [
+   "BBC Business",
+   "BBC Technology",
+   "BBC World",
+   "Bloomberg Markets",
+   "FT Companies",
+   "FT World"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "https://www.bloomberg.com/news/videos/2026-11-30/the-pulse-11-30-2026-video",
+   "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1"
+  ],
+  "reports": [
+   {
+    "outlet": "FT",
+    "title": "Nvidia’s Huang heads to Washington facing tough questions",
+    "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips"
+   },
+   {
+    "outlet": "BBC",
+    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+   }
+  ]
+ }
+}

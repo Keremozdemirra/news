@@ -1,0 +1,23 @@
+{
+ "id": "g089",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Controversy overshadows thriller between Premier League's top two teams",
+  "url": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
+  "summary": "Arsenal and Man City gave us a top-of-the-table thriller with lots to dig into -- instead everyone's talking about the referee.",
+  "source": "ESPN",
+  "published": "2026-11-30T12:15:03+00:00",
+  "category": "sport",
+  "outlets": [
+   "ESPN"
+  ],
+  "links": [
+   "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league"
+  ],
+  "reports": [],
+  "lane": "sport"
+ }
+}

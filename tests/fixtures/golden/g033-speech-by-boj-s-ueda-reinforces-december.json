@@ -1,0 +1,32 @@
+{
+ "id": "g033",
+ "topic": "World",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Speech by BOJ’s Ueda reinforces December rate hike bets",
+  "url": "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/",
+  "summary": "The Bank of Japan governor was speaking to local business leaders in Nagoya ahead of the central bank's Dec. 17-18 meeting.",
+  "source": "The Japan Times",
+  "published": "2026-11-30T04:15:00+00:00",
+  "category": "news",
+  "outlets": [
+   "Bloomberg Economics",
+   "CNA Business",
+   "The Japan Times"
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next",
+   "https://www.channelnewsasia.com/business/boj-chief-signals-strong-chance-december-rate-hike-6591656",
+   "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/"
+  ],
+  "reports": [
+   {
+    "outlet": "Bloomberg",
+    "title": "BOJ’s Ueda Speech Reinforces December Rate Hike Bets",
+    "summary": "Bank of Japan Governor Kazuo Ueda said the central bank will decide on interest rates at every policy meeting, including the next one, effectively reinforcing […]"
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "g093",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Which Premier League players are close to yellow-card suspensions?",
+  "url": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
+  "summary": "Seventeen players are on the brink of a one-match ban in the 2026-27 Premier League.",
+  "source": "BBC Sport",
+  "published": "2026-11-30T10:18:41+00:00",
+  "category": "sport",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss"
+  ],
+  "reports": [],
+  "lane": "sport"
+ }
+}

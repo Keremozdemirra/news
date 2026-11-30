@@ -30,9 +30,10 @@ def row(**kw):
 
 
 ZELENSKYY = ("Zelenskyy compares Trump calling Putin a friend to befriending Hitler in WW2",
-             "Ukraine's president says the comments are strange and urges Washington to increase pressure on Moscow. "
-             "Overnight, Nato fighter jets and an interceptor drone were scrambled in Latvia after a drone briefly "
-             "entered its airspace near the Russian border.")
+             # written for the test from the facts of the 2026-11-27 P0, not the feed's own text
+             "Ukraine's president calls the comments strange and urges Washington to increase pressure on Moscow. "
+             "Overnight, Nato fighter jets and an interceptor drone took off in Latvia after a drone briefly "
+             "entered its airspace close to the Russian border.")
 
 
 class HeadlineSupport(unittest.TestCase):

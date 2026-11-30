@@ -1,0 +1,22 @@
+{
+ "id": "g052",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
+  "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+  "summary": "The dollar rose as tech stocks recovered and the markets bet on a December Fed rate rise.",
+  "source": "The Wall Street Journal",
+  "published": "2026-11-30T12:11:00+00:00",
+  "category": "business",
+  "outlets": [
+   "The Wall Street Journal Markets"
+  ],
+  "links": [
+   "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main"
+  ],
+  "reports": []
+ }
+}

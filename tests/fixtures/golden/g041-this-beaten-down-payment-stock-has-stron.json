@@ -1,0 +1,29 @@
+{
+ "id": "g041",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
+  "url": "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html",
+  "summary": "UBS upgraded Affirm to buy from neutral with a $90 target, citing early BNPL penetration, growth opportunities and a stronger risk-reward after the pullback.",
+  "source": "CNBC",
+  "published": "2026-11-30T11:39:11+00:00",
+  "category": "business",
+  "outlets": [
+   "CNBC Investing",
+   "CNBC Top News"
+  ],
+  "links": [
+   "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html"
+  ],
+  "reports": [
+   {
+    "outlet": "CNBC Investing",
+    "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
+    "summary": "UBS upgraded Affirm to buy from neutral with a $90 target, citing early BNPL penetration, growth opportunities and a stronger risk-reward after the pullback."
+   }
+  ]
+ }
+}

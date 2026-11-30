@@ -1,0 +1,46 @@
+{
+ "id": "g026",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+  "url": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
+  "summary": "SpaceX on Sunday rejected a Washington Post report that Iran used Starlink satellite internet services in ​attacks on US ‌forces after the United States and […]",
+  "source": "France 24",
+  "published": "2026-11-30T11:37:09+00:00",
+  "category": "statement",
+  "outlets": [
+   "Business Insider Tech",
+   "CNBC Technology",
+   "CNBC Top News",
+   "CNBC World",
+   "France 24",
+   "TechCrunch Main"
+  ],
+  "links": [
+   "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "https://www.businessinsider.com/spacex-denies-report-starlink-helped-iran-attack-us-troops-2026-11",
+   "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false"
+  ],
+  "reports": [
+   {
+    "outlet": "Business Insider",
+    "title": "SpaceX denies report that its Starlink services helped Iran attack US troops",
+    "summary": "SpaceX has denied a report that Iran used its Starlink services to aid its attack on US troops. credit should read Dmytro Smolienko/ Ukrinform/Future Publishing […]"
+   },
+   {
+    "outlet": "CNBC",
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+   },
+   {
+    "outlet": "TechCrunch",
+    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+   }
+  ]
+ }
+}

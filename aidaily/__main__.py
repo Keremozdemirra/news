@@ -213,6 +213,9 @@ def main(argv=None):
     qe.add_argument("--set-baseline", action="store_true", help="this run of the pinned model becomes the baseline")
     qe.add_argument("--out", help="also write the report here")
     qe.add_argument("--if-changed", action="store_true", help="only when the prompt or model differs from the last pinned run (E022)")
+    qe.add_argument("--full", nargs="?", const="", default=None, metavar="DIR",
+                    help="replay the whole-text inputs kept on this Mac (default ~/agents/projects/loopbrief-desk-fixtures/golden); "
+                         "written to state/quality-eval-full.json, apart from the CI runs and their baseline")
     sub.add_parser("drift", help="print the writer-quality numbers for the latest day against the 7 days before it")
     rd = sub.add_parser("redirects", help="write meta-refresh stubs for the old address (keremozdemir.de/news/...) into DIR")
     rd.add_argument("dir")
@@ -365,7 +368,14 @@ def main(argv=None):
         if args.if_changed and not args.model and quality.measured():
             print(f"quality-eval: prompt and model unchanged since the last run ({quality.prompt_hash()}), nothing to do")
             return 0
-        report = quality.run(args.model, args.set_baseline)
+        if args.full is not None:
+            folder = Path(args.full or quality.FULL)
+            if not any(folder.glob("g*.json")):
+                print(f"quality-eval --full: no inputs in {folder} (scripts/freeze_golden.py writes them)")
+                return 1
+            report = quality.run(args.model, False, path=quality.desk.STATE / "quality-eval-full.json", golden=quality.load_golden(folder))
+        else:
+            report = quality.run(args.model, args.set_baseline)
         text = json.dumps(report, indent=1, ensure_ascii=False)
         if args.out:
             Path(args.out).write_text(text + "\n")

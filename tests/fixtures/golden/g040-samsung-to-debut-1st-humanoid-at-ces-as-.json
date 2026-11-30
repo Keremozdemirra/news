@@ -1,0 +1,30 @@
+{
+ "id": "g040",
+ "topic": "Tech",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Samsung to debut 1st humanoid at CES as LG readies Nvidia-backed robot",
+  "url": "https://www.koreaherald.com/article/10954234",
+  "summary": "Samsung Electronics and LG Electronics have spent decades fighting over TVs, refrigerators and washing machines. Their next contest walks on two legs. Samsung's first in-house […]",
+  "source": "The Korea Herald",
+  "published": "2026-11-30T15:49:44+00:00",
+  "category": "launch",
+  "outlets": [
+   "Bloomberg Technology",
+   "The Korea Herald Business"
+  ],
+  "links": [
+   "https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january",
+   "https://www.koreaherald.com/article/10954234"
+  ],
+  "reports": [
+   {
+    "outlet": "Bloomberg",
+    "title": "Samsung Prepares First Humanoid Robot Reveal for CES in January",
+    "summary": "Samsung Electronics Co. is preparing to unveil its first humanoid robot as early as the CES technology show in January, marking its entry into a […]"
+   }
+  ]
+ }
+}

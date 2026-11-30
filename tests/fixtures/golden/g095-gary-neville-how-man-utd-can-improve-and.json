@@ -1,0 +1,31 @@
+{
+ "id": "g095",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Gary Neville: How Man Utd can improve and what they need in January",
+  "url": "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
+  "summary": "Gary Neville has shared his insights on how Manchester United can improve under Mauricio Pochettino and has urged the club to sign defenders in January.",
+  "source": "Sky Sports",
+  "published": "2026-11-30T11:20:00+00:00",
+  "category": "sport",
+  "outlets": [
+   "BBC Sport",
+   "Sky Sports"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+   "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window"
+  ],
+  "reports": [
+   {
+    "outlet": "BBC Sport",
+    "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+    "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua […]"
+   }
+  ],
+  "lane": "sport"
+ }
+}

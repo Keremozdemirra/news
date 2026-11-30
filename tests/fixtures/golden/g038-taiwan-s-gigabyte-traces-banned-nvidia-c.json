@@ -1,0 +1,30 @@
+{
+ "id": "g038",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
+  "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+  "summary": "A Gigabyte-made server containing 72 restricted Nvidia chips was reportedly found at a Shanghai data centre. The Taiwanese firm says it should not have been […]",
+  "source": "CNA",
+  "published": "2026-11-30T04:58:32+00:00",
+  "category": "policy",
+  "outlets": [
+   "CNA Asia",
+   "The Straits Times Asia"
+  ],
+  "links": [
+   "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+   "https://www.straitstimes.com/asia/east-asia/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer"
+  ],
+  "reports": [
+   {
+    "outlet": "The Straits Times",
+    "title": "Taiwan’s Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+    "summary": "Gigabyte said the equipment should not have ended up in Shanghai and that it did not know how it had got there."
+   }
+  ]
+ }
+}

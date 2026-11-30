@@ -1,0 +1,46 @@
+{
+ "id": "g023",
+ "topic": "Business",
+ "frozen": "2026-11-30",
+ "from": "2026-11-30 digest.json",
+ "extract": 25,
+ "story": {
+  "title": "United Fidelity Bank shut in biggest U.S. bank failure in 2 years, First Citizens buys assets",
+  "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+  "summary": "United Fidelity Bank was closed by U.S. regulators on Friday, with First Citizens Bank buying the lender's assets.",
+  "source": "CNBC",
+  "published": "2026-11-30T10:32:59+00:00",
+  "category": "funding",
+  "outlets": [
+   "CNBC Top News",
+   "CNBC World",
+   "Fortune",
+   "NPR Business",
+   "The Guardian Business",
+   "The Guardian World"
+  ],
+  "links": [
+   "https://fortune.com/2026/11/30/united-fidelity-bank-failure-apartment-loans-analysis/",
+   "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+   "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+   "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+  ],
+  "reports": [
+   {
+    "outlet": "The Guardian",
+    "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+    "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity […]"
+   },
+   {
+    "outlet": "Fortune",
+    "title": "‘The bank grew very quickly’: How United Fidelity’s affordable-housing bet became 2026’s biggest bank failure",
+    "summary": "United Fidelity's apartment loans went from almost no reported problems to 80% nonaccrual in one quarter."
+   },
+   {
+    "outlet": "NPR",
+    "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+    "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC."
+   }
+  ]
+ }
+}
