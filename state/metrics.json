@@ -245,15 +245,16 @@
    "alarms": []
   },
   "2026-11-30": {
-   "attempted": 15,
-   "rejected": 3,
+   "attempted": 23,
+   "rejected": 6,
    "voice_rejected": 0,
-   "copied_cut": 10,
+   "copied_cut": 16,
    "rejected_by": {
-    "other": 3
+    "other": 5,
+    "headline_copy": 1
    },
    "models": {
-    "claude-sonnet-5-5": 15
+    "claude-sonnet-5-5": 23
    }
   }
  }

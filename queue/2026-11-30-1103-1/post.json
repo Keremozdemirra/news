@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-30-1103-1",
+ "batch": "2026-11-30-1103",
+ "n": 1,
+ "created": "2026-11-30T11:03:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tata Sons board approves plan to list the company, person familiar says\n\nMajority shareholder Tata Trusts objects and has taken the power struggle at the $185-billion conglomerate to court. Tata Trusts put Tata Sons at ₹12.1 trillion in the lawsuit. Those figures imply a valuation of ₹3 crore per share.\n\nReported by Bloomberg; Mint.\n\nSend this to a colleague who covers Tata Sons.\n\n#business #tatasons\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
+  "https://www.livemint.com/companies/news/tata-sons-listing-valuation-board-meeting-agenda-tata-trusts-11795959286365.html"
+ ],
+ "headlines": [
+  "Tata Sons board approves plan to list the company, person familiar says"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.628,
+ "figure": "",
+ "company": "Tata Sons",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bombay House Mumbai",
+ "orgs": [
+  "Tata Sons",
+  "Tata Trusts"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Tata Sons"
+ ],
+ "dek": "Majority shareholder Tata Trusts objects and has taken the power struggle at the $185-billion conglomerate to court.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Tata Trusts put Tata Sons at ₹12.1 trillion in the lawsuit. Those figures imply a valuation of ₹3 crore per share.",
+ "supported": "72e23fbf2c0c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Mint"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
+  "https://www.livemint.com/companies/news/tata-sons-listing-valuation-board-meeting-agenda-tata-trusts-11795959286365.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
