@@ -133,7 +133,7 @@ class Features(Tmp):
     def test_company_page_needs_two_stories_and_story_pages_link_to_it(self):
         page = self.read("c/sap/index.html")
         self.assertLess(page.index("SAP explores"), page.index("SAP names a new chief"))  # newest first
-        self.assertIn("co-sap.svg", page)
+        self.assertNotIn("co-sap.svg", page)  # the newest SAP article is job cuts: no mark over a critical story
         self.assertIn(f'href="{site.BASE}/c/sap/"', self.read("s/2026-11-26-0900-1/index.html"))
         self.assertEqual(sorted(p.name for p in (self.out / "c").iterdir()), ["sap"])
 

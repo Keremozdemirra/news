@@ -9,7 +9,7 @@ import shutil
 from datetime import datetime, time, timedelta, timezone
 from email.utils import format_datetime
 
-from . import desk, entities, markets, outlets, play
+from . import desk, entities, markets, outlets, photometa, play
 from . import site as S
 from . import views as V
 
@@ -260,9 +260,20 @@ def how_page(shown, everything=None):
 </div>"""
 
 
-def company_logo(out, slug, posts):
-    """Copy the first licensed logo a company's articles carry to img/co-<slug>.<ext>; its site path, or ''."""
+def company_logo(out, slug, posts, name=""):
+    """Copy the company's own sourced logo to img/co-<slug>.<ext>; its site path, or ''.
+
+    Only an article whose first logo is this company's and has a stored source counts: a stored logo.* is the card's
+    first logo, which may belong to another company the headline names (/c/nvidia/ showed Gigabyte's mark). No logo
+    when the newest article is a critical story (job cuts, bankruptcy, lawsuit), as on the cards."""
+    if posts and photometa.critical(posts[0].get("headlines", [""])[0]):
+        return ""
+    key = name.strip().lower()
     for p in posts:
+        first = next((n for n in p.get("logo_names") or [] if n), "")
+        sourced = {(m.get("name") or "").strip().lower() for m in p.get("logo_meta") or [] if isinstance(m, dict)}
+        if key and (first.strip().lower() != key or key not in sourced):
+            continue
         for name in ("logo.svg", "logo.png", "logo.jpg"):
             f = desk.MEDIA / p["id"] / name
             if f.exists():
@@ -365,7 +376,7 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
         sm.append((S.SITE + path, latest))
     (out / "img").mkdir(exist_ok=True)
     for slug, (name, rows) in cos.items():
-        S.put(out, f"/c/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, company_logo(out, slug, rows)),
+        S.put(out, f"/c/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, company_logo(out, slug, rows, name)),
                                          f"Every Boardread article about {name}, newest first.", f"/c/{slug}/",
                                          feed=(f"boardread. {name}", f"/c/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
         feed_for(out, rows, f"/c/{slug}/", f"boardread. {name}", f"{S.SITE}/c/{slug}/")

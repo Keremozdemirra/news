@@ -247,3 +247,38 @@ class Backfill(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CompanyPageLogo(unittest.TestCase):
+    """/c/nvidia/ showed Gigabyte's mark: the stored logo is the card's first logo, not the page company's."""
+
+    def run_logo(self, posts, name):
+        from aidaily import sitepages
+        with tempfile.TemporaryDirectory() as d:
+            media, out = Path(d) / "media", Path(d) / "out"
+            (out / "img").mkdir(parents=True)
+            for p in posts:
+                (media / p["id"]).mkdir(parents=True)
+                (media / p["id"] / "logo.svg").write_text("<svg/>")
+            with mock.patch.object(desk, "MEDIA", media):
+                return sitepages.company_logo(out, "co", posts, name)
+
+    def post(self, pid, head, names, sourced):
+        return {"id": pid, "headlines": [head], "logo_names": names, "logo_meta": [{"name": n} for n in sourced]}
+
+    def test_another_company_logo_is_not_used(self):
+        p = self.post("a", "Gigabyte raises outlook on Nvidia demand", ["Gigabyte", "Nvidia"], ["Gigabyte", "Nvidia"])
+        self.assertEqual(self.run_logo([p], "Nvidia"), "")
+
+    def test_own_sourced_logo_is_used(self):
+        p = self.post("a", "Nvidia beats estimates", ["Nvidia"], ["Nvidia"])
+        self.assertTrue(self.run_logo([p], "Nvidia").endswith("/img/co-co.svg"))
+
+    def test_unsourced_logo_is_not_used(self):
+        p = self.post("a", "Nvidia beats estimates", ["Nvidia"], [])
+        self.assertEqual(self.run_logo([p], "Nvidia"), "")
+
+    def test_no_logo_over_a_critical_newest_story(self):
+        crit = self.post("b", "Norse Atlantic files for bankruptcy", ["Norse Atlantic"], ["Norse Atlantic"])
+        old = self.post("a", "Norse Atlantic adds a route", ["Norse Atlantic"], ["Norse Atlantic"])
+        self.assertEqual(self.run_logo([crit, old], "Norse Atlantic"), "")
