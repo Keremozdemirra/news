@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from aidaily import desk, entities, scenes, templates, views
+from aidaily import desk, entities, photometa, scenes, templates, views
 
 PARROT = "Turquoise-fronted amazon (Amazona aestiva) head.JPG"
 TOPICS = {"AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "Culture"}
@@ -88,7 +88,8 @@ class Licence(unittest.TestCase):
 
     def test_audit_holds_a_sharealike_or_ai_photo_already_in_the_queue(self):
         base = {"headlines": ["Global stocks rally"], "topic": "Markets", **REPORT, "caption": "x #news",
-                "photo_file": "Harbour.jpg", "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons"}
+                "photo_file": "Harbour.jpg", "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons",
+                "photo_meta": photometa.build("Harbour.jpg", "Photo: A, CC BY 4.0, via Wikimedia Commons")}
         self.assertEqual(desk.audit(base), [])
         self.assertTrue(any("ShareAlike" in p for p in desk.audit({**base, "credit": "Photo: A, CC BY-SA 4.0, via Wikimedia Commons"})))
         self.assertTrue(any("AI-made" in p for p in desk.audit({**base, "photo_file": "AI generated image of Loab.jpg"})))
@@ -110,7 +111,8 @@ class OtherPeoplesNames(unittest.TestCase):
 
     def test_audit_holds_them_in_the_queue_but_not_a_vetted_scene(self):
         base = {"headlines": ["OpenAI corrects billing mistake"], "topic": "AI", **REPORT, "caption": "x #news",
-                "company": "OpenAI", "photo_file": "Virginia Tech - data center.jpg", "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons"}
+                "company": "OpenAI", "photo_file": "Virginia Tech - data center.jpg", "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons",
+                "photo_meta": photometa.build("Virginia Tech - data center.jpg", "Photo: A, CC BY 4.0, via Wikimedia Commons")}
         self.assertTrue(any("Virginia Tech" in p for p in desk.audit(base)))
         self.assertEqual(desk.audit({**base, "photo_kind": "scene"}), [])
 
@@ -273,7 +275,8 @@ class Always(unittest.TestCase):
 class Gate(unittest.TestCase):
     def post(self, **kw):
         p = {"headlines": ["Global stocks rally"], "topic": "Markets", **REPORT, "caption": "x #news",
-             "photo_file": "Container cranes.jpg", "credit": "Photo: A, CC BY 4.0", "photo_kind": "scene"}
+             "photo_file": "Container cranes.jpg", "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons", "photo_kind": "scene"}
+        p["photo_meta"] = photometa.build(p["photo_file"], p["credit"])
         return {**p, **kw}
 
     def test_a_post_without_a_photo_is_held(self):

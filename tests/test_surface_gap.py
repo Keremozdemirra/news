@@ -2,7 +2,7 @@
 on them must come from the article's own text. A ticker, a hashtag and the credit lines are not claims."""
 import unittest
 
-from aidaily import copy, desk
+from aidaily import copy, desk, photometa
 
 POST = {"headlines": ["Taiwan votes Saturday in local elections"], "dek": "More than 11,000 officials are on the ballot.",
         "body": "Voters go to the polls on Saturday, Nov 28.", "sources": ["The Guardian"]}
@@ -40,7 +40,10 @@ class InTheAudit(unittest.TestCase):
                         "operator that plans a network in orbit.",
                 "dek": "The approval covers a network meant to run data centers in orbit.",
                 "caption": "FCC clears SpaceX\n\n#news #business #spacex", "photo_file": "SpaceX headquarters, Hawthorne.jpg",
-                "credit": "Photo: NASA"}
+                "credit": "Photo: NASA, Public domain, via Wikimedia Commons"}
+        post["photo_meta"] = photometa.build(post["photo_file"], post["credit"])
+        post["logo_meta"] = [{"name": "SpaceX", "source": "public-domain", "licence": "Public domain",
+                              "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo.svg"}]
         self.assertEqual(desk.audit(post), [])
         post["caption"] = "FCC clears SpaceX for 4,000 more satellites\n\n#news"
         self.assertTrue(any("caption states numbers the article does not" in p for p in desk.audit(post)))

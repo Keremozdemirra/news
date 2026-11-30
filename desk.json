@@ -227,6 +227,8 @@
     "carousel_extended": true,
     "send_prompt": true,
     "alt_text": true,
+    "photo_meta": true,
+    "logo_gate": true,
     "keyword_caption": true,
     "daily_reel": false,
     "reel_hour": 18,

@@ -13,7 +13,7 @@ import html
 import re
 from datetime import datetime, timezone
 
-from . import entities, scenes
+from . import entities, photometa, scenes
 
 FONTS = "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800&display=swap"
 BRAND = {"name": "boardread.", "handle": "@boardread"}
@@ -132,29 +132,37 @@ def assets(story, fetch=True):
         co = story.get("company", "")
         # a club or event is a subject for a photo; its badge is a trademark, so sport shows no logo
         sport = story.get("lane") == "sport" or story.get("topic") == "Sport"
-        lg = None if sport else entities.logo(co, story.get("company_domain", ""), fetch=fetch)
-        bk = entities.logo(story.get("backer", ""), fetch=fetch) if story.get("backer") and not sport else None
+        head_ = (story.get("headline") or story.get("title") or "").lower()
+        # a lawsuit, a death, fraud or layoffs: the company is named in type and its mark stays off (E028)
+        crit = bool(photometa.critical(head_)) and photometa.on("logo_gate")
+        nologo = sport or crit
+        lg = None if nologo else entities.logo(co, story.get("company_domain", ""), fetch=fetch)
+        bk = entities.logo(story.get("backer", ""), fetch=fetch) if story.get("backer") and not nologo else None
+        lg = lg if lg and entities.logo_meta(co) else None
+        bk = bk if bk and entities.logo_meta(story.get("backer", "")) else None
         # a logo says "this story is about us": only an organisation the headline names gets one. BCG was quoted
         # in an FCC/SpaceX story and its logo on the card read as if BCG were the news.
-        head_ = (story.get("headline") or story.get("title") or "").lower()
         names = []
-        for n in ([] if sport else [co, story.get("backer", "")] + list(story.get("orgs") or [])):
+        for n in ([] if nologo else [co, story.get("backer", "")] + list(story.get("orgs") or [])):
             if n and n.lower() not in {x.lower() for x in names} and in_headline(n, head_):
                 names.append(n)
-        logos, logo_names = [], []
+        logos, logo_names, logo_meta = [], [], []
         # the main company without a logo of its own: another organisation's logo alone would read as its story
         if co and co in names and not lg:
             names = []
         for n in names[:3]:
             f = lg if n == co else entities.logo(n, fetch=fetch)
-            if f:
+            meta = entities.logo_meta(n) if f else None
+            if f and meta:  # a logo with no stored source is not drawn
                 logos.append(f.as_uri())
                 logo_names.append(n)
+                logo_meta.append(meta)
         ph, credit, file_, kind, alt = pick_photo(story, head_, co, fetch, sport)
         # a ticker names a listed company, so it follows the logo rule: the story's own company, named in the headline
         tk = entities.ticker(co, fetch=fetch) if co and co in names else None
         story["_assets"] = {"logo": lg.as_uri() if lg else "", "backer": bk.as_uri() if bk else "", "ticker": tk,
-                            "logos": logos, "logo_names": logo_names, "photo": ph.as_uri() if ph else "",
+                            "logos": logos, "logo_names": logo_names, "logo_meta": logo_meta,
+                            "photo": ph.as_uri() if ph else "",
                             "credit": credit, "file": file_, "kind": kind, "alt": alt}
     return story["_assets"]
 

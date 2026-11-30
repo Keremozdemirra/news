@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 from unittest import mock
 
 os.environ.setdefault("DESK_SITE_OFFLINE", "1")
-from aidaily import copy, desk, platforms, rank, reel, site
+from aidaily import copy, desk, photometa, platforms, rank, reel, site
 from test_desk import Tmp, story
 from test_platforms import SECRETS
 
@@ -138,9 +138,10 @@ class Photos(unittest.TestCase):
     def test_audit_lets_a_scene_stand_and_holds_a_foreign_team_file(self):
         post = {"headlines": ["Steelers owner backs McCarthy"], "topic": "Sport", "tier": "web", "status": "web", "body": "Art Rooney II spoke to reporters in Pittsburgh. He said the coach keeps his job through the end of the season.",
                 "dek": "The owner spoke after the quarterback's interview.",
-                "photo_file": "Aaron Rodgers Packers OCT2021 (cropped).jpg", "credit": "c", "person": "Aaron Rodgers", "caption": "c", "logo_names": []}
+                "photo_file": "Aaron Rodgers Packers OCT2021 (cropped).jpg", "credit": "Photo: c, CC0, via Wikimedia Commons", "person": "Aaron Rodgers", "caption": "c", "logo_names": []}
         self.assertTrue(any("Packers" in p for p in desk.audit(post)))
         post.update(photo_file="Inter&Co Stadium gridiron football configuration.jpg", photo_kind="scene", person="")
+        post["photo_meta"] = photometa.build(post["photo_file"], post["credit"])
         self.assertEqual(desk.audit(post), [])
 
 

@@ -1340,6 +1340,7 @@ def standards_page():
 <li><b>AI writes, code checks.</b> An AI model writes each article from the source text. Every number must appear in the source. Commentary is rejected before publishing. Every article says "Written by AI from the sources listed".</li>
 <li><b>No original reporting.</b> Boardread summarises named reporting and has no anonymous sources of its own.</li>
 <li><b>Photos are credited.</b> Images are licensed and credited under the picture. A photo shows the topic. It may not show the event.</li>
+<li><b>Logos are their owners' marks.</b> A company logo is used only from a public-domain source or the company's own press kit, with the source kept on record, and never on a story about a lawsuit, a death, fraud or layoffs. Boardread is not affiliated with, endorsed by or sponsored by any company whose name or logo appears here.</li>
 <li><b>Times are UTC.</b></li>
 <li><b>Topics we skip.</b> The desk does not cover deaths, violence or abuse.</li>
 </ul>

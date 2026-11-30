@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from aidaily import copy, desk, entities as E, rank, templates as T
+from aidaily import copy, desk, entities as E, photometa, rank, templates as T
 
 NOW = datetime(2026, 11, 26, 18, tzinfo=timezone.utc)
 
@@ -514,8 +514,11 @@ class Audit(unittest.TestCase):
                      "shipments resume once each buyer confirms where the servers will run.",
              "dek": "The chipmaker stopped server sales to Malaysia, Singapore, Thailand and Vietnam.",
              "caption": "Nvidia halts chip shipments to Southeast Asia\n\n#tech #news",
-             "photo_file": "NVIDIA Headquarters.jpg", "credit_file": "NVIDIA Headquarters.jpg", "credit": "Photo: X",
+             "photo_file": "NVIDIA Headquarters.jpg", "credit_file": "NVIDIA Headquarters.jpg", "credit": "Photo: X, CC0, via Wikimedia Commons",
              "photo_kind": "company"}
+        p["photo_meta"] = photometa.build(p["photo_file"], p["credit"])
+        p["logo_meta"] = [{"name": "Nvidia", "file": "Nvidia logo.svg", "licence": "Public domain", "source": "public-domain",
+                           "source_url": "https://commons.wikimedia.org/wiki/File:Nvidia_logo.svg"}]
         p.update(kw)
         return p
 

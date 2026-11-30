@@ -272,15 +272,54 @@ def photo_ok(info):
     return True, f"Photo: {creator(artist) or 'Wikimedia Commons'}, {lic.strip()}, via Wikimedia Commons"
 
 
+LOGO_SOURCES_FILE = Path(__file__).resolve().parent / "logo_sources.json"
+PD_LICENCE = re.compile(r"^(CC0(?: 1\.0)?|Public domain)$", re.I)
+
+
+def press_kit(name):
+    """The press-kit entry stored for a company ({file, url, retrieved}), or None. A logo from a brand's own press kit
+    is added by hand to logo_sources.json with the kit's page and the day it was read; nothing is scraped."""
+    try:
+        kits = json.loads(LOGO_SOURCES_FILE.read_text()).get("press_kit", {})
+    except (OSError, ValueError):
+        return None
+    k = kits.get(name.strip().lower())
+    return k if k and k.get("file") and str(k.get("url", "")).startswith("https://") and k.get("retrieved") else None
+
+
+def logo_meta(name):
+    """The stored source of a company's logo: {name, file, licence, creator, source, source_url, retrieved}, or None.
+    A logo is drawn only when this exists (E028)."""
+    k = press_kit(name) if name else None
+    if k:
+        return {"name": name, "file": k["file"], "licence": "press kit", "creator": name, "source": "press-kit",
+                "source_url": k["url"], "retrieved": k["retrieved"]}
+    side = CACHE / f"logo-{_slug(name)}.json"
+    try:
+        return json.loads(side.read_text())
+    except (OSError, ValueError):
+        return None
+
+
 def logo(name, domain="", fetch=True):
-    """Path to a cached logo file, or None."""
+    """Path to a cached logo file, or None. A logo needs a stored source: a public-domain Commons file (its page and
+    licence kept beside it) or a press-kit entry. A cached file with no stored source is not used."""
     if not name:
         return None
     CACHE.mkdir(parents=True, exist_ok=True)
+    kit = press_kit(name)
+    if kit:
+        p = Path(__file__).resolve().parent.parent / kit["file"]
+        if p.exists():
+            return p
     for ext in ("svg", "png", "jpg", "none"):
         p = CACHE / f"logo-{_slug(name)}.{ext}"
         if p.exists():
-            return None if ext == "none" else p
+            if ext == "none":
+                return None
+            if logo_meta(name):
+                return p
+            break  # a logo cached before sources were stored: fetch it again, with its source, or go without
     if not fetch:
         return None
     try:
@@ -294,10 +333,15 @@ def logo(name, domain="", fetch=True):
         f = pick_logo(label or name, claims)
         if not f:
             raise LookupError("no logo on Wikidata")
-        # the same licence gate as a photo (CC0, public domain, CC BY), and nothing scraped from a website
+        # the same licence gate as a photo, and then only public domain or CC0: a CC BY logo is still the brand's
+        # trademark and its credit would read as the brand's consent. Nothing is scraped from a website.
         url = _commons_info(f, width=600 if not f.lower().endswith(".svg") else None)
-        if not photo_ok(url)[0]:
+        ok, credit = photo_ok(url)
+        lic = url.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "").strip()
+        if not ok:
             raise LookupError(f"logo {f!r} fails the licence check")
+        if not PD_LICENCE.match(lic):
+            raise LookupError(f"logo {f!r} is {lic!r}, not public domain")
         src = url.get("thumburl") or url["url"]
         ext = "svg" if f.lower().endswith(".svg") else "png"
         data = _get(src, raw=True)
@@ -307,6 +351,9 @@ def logo(name, domain="", fetch=True):
             data = s.encode()
         p = CACHE / f"logo-{_slug(name)}.{ext}"
         p.write_bytes(data)
+        (CACHE / f"logo-{_slug(name)}.json").write_text(json.dumps(
+            {"name": name, "file": f, "licence": lic, "creator": credit.removeprefix("Photo: ").rsplit(", ", 2)[0],
+             "source": "public-domain", "source_url": file_page(f), "retrieved": datetime.now(timezone.utc).date().isoformat()}))
         return p
     except LookupError:  # a real miss is recorded so the next run does not ask again
         (CACHE / f"logo-{_slug(name)}.none").write_text("")

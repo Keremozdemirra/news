@@ -13,7 +13,7 @@ import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from aidaily import desk, entities as E, render as R, templates as T  # noqa: E402
+from aidaily import desk, entities as E, photometa, render as R, templates as T  # noqa: E402
 
 
 
@@ -58,12 +58,13 @@ def repick(pid, dry=False, keep=False):
     if not file_:
         print(f"{pid}: no photo passes; left as it is")
         return False
-    logos = [E.logo(n) for n in post.get("logo_names") or []]
-    logos = [x for x in logos if x]
+    names = [n for n in post.get("logo_names") or [] if E.logo(n) and E.logo_meta(n)]  # a logo without a stored source is dropped
+    logos = [E.logo(n) for n in names]
     story["_assets"] = {"logo": logos[0].as_uri() if logos else "", "backer": "", "ticker": post.get("ticker"),
-                        "logos": [x.as_uri() for x in logos], "logo_names": post.get("logo_names") or [],
+                        "logos": [x.as_uri() for x in logos], "logo_names": names, "logo_meta": [E.logo_meta(n) for n in names],
                         "photo": ph.as_uri(), "credit": credit, "file": file_, "kind": kind, "alt": alt}
-    new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "")  # the old photo's alt never describes the new one
+    new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "",
+               photo_meta=photometa.build(file_, credit), logo_names=names, logo_meta=story["_assets"]["logo_meta"])  # the old photo's alt never describes the new one
     # only what the photo decides: an old post's other notes (a caption from before the SOURCE flag) are not this fix's
     problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit"))]
     print(f"{pid}: {post.get('photo_file')!r} -> {file_!r} ({kind}){' HELD: ' + '; '.join(problems) if problems else ''}")

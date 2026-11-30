@@ -7,7 +7,7 @@ from datetime import timedelta
 from pathlib import Path
 from unittest import mock
 
-from aidaily import copy, desk, instagram
+from aidaily import copy, desk, instagram, photometa
 
 # the shipped desk.json switches growth features on; these tests pin the plain behaviour they were written for
 _growth = mock.patch.dict(desk.CONFIG["growth"], {k: False for k in desk.CONFIG["growth"] if isinstance(desk.CONFIG["growth"][k], bool)})
@@ -1902,12 +1902,29 @@ class Audit(Tmp):
                      "operator that plans a network in orbit.",
              "dek": "The approval covers a network meant to run data centers in orbit.",
              "caption": "FCC clears SpaceX\n\n#news #business #spacex", "photo_file": "SpaceX headquarters, Hawthorne.jpg",
-             "credit": "Photo: NASA"}
+             "credit": "Photo: NASA, Public domain, via Wikimedia Commons"}
+        p["photo_meta"] = photometa.build(p["photo_file"], p["credit"])
+        p["logo_meta"] = [{"name": "SpaceX", "file": "SpaceX logo.svg", "licence": "Public domain", "source": "public-domain",
+                           "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo.svg"}]
         p.update(kw)
         return p
 
     def test_clean_post_passes(self):
         self.assertEqual(desk.audit(self.good()), [])
+
+    def test_photo_and_logo_provenance_hold_the_post(self):
+        """E027/E028: the audit reads the stored provenance back, behind its two desk.json switches."""
+        with mock.patch.dict(desk.CONFIG["growth"], {"photo_meta": False, "logo_gate": False}):
+            self.assertEqual(desk.audit(self.good(photo_meta=None, logo_meta=[])), [])
+        on = mock.patch.dict(desk.CONFIG["growth"], {"photo_meta": True, "logo_gate": True})
+        on.start()
+        self.addCleanup(on.stop)
+        self.assertTrue(any("no photo_meta" in x for x in desk.audit(self.good(photo_meta=None))))
+        self.assertTrue(any("credit differs" in x for x in desk.audit(self.good(credit="Photo: Other, CC0, via Wikimedia Commons"))))
+        sa = "Photo: A, CC BY-SA 4.0, via Wikimedia Commons"
+        self.assertTrue(any("allowed list" in x for x in desk.audit(self.good(credit=sa, photo_meta=photometa.build("SpaceX headquarters, Hawthorne.jpg", sa)))))
+        self.assertTrue(any("no stored source" in x for x in desk.audit(self.good(logo_meta=[]))))
+        self.assertTrue(any("critical story" in x for x in desk.audit(self.good(headlines=["SpaceX sued over launch licence"]))))
 
     def test_each_mistake_holds_the_post(self):
         self.assertIn("logo for Boston Consulting Group, which the headline does not name",

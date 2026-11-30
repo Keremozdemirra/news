@@ -5,7 +5,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from unittest import mock
 
-from aidaily import copy, desk, entities, rank, site, sitepages, views
+from aidaily import copy, desk, entities, photometa, rank, site, sitepages, views
 
 TWO = "The company said the change reaches every customer this week. Its rivals have not announced a matching plan so far."
 
@@ -88,7 +88,8 @@ class Thin(unittest.TestCase):
 
     def test_audit_holds_a_thin_or_orphan_report(self):
         base = {"headlines": ["Lab ships a model"], "topic": "Tech", "photo_file": "Harbour at dusk.jpg", "photo_kind": "scene",
-                "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons", "caption": "x #news", "dek": "It runs on its own chips."}
+                "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons", "caption": "x #news", "dek": "It runs on its own chips.",
+                "photo_meta": photometa.build("Harbour at dusk.jpg", "Photo: A, CC BY 4.0, via Wikimedia Commons")}
         self.assertTrue(any("too thin" in p for p in desk.audit({**base, "body": ""})))
         self.assertTrue(any("leaning" in p for p in desk.audit({**base, "body": "It concerns the chips. " + TWO})))
         self.assertEqual(desk.audit({**base, "body": TWO}), [])

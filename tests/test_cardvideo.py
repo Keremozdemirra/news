@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest import mock
 
 from aidaily import cardvideo as CV
-from aidaily import desk, instagram, render
+from aidaily import desk, instagram, photometa, render
 from test_desk import FakeIG, Tmp
 
 
@@ -84,7 +84,7 @@ CREDIT = "Photo: Jane Roe, CC BY 4.0, via Wikimedia Commons"
 
 def video(**kw):
     v = {"shape": "card", "file": "video.mp4", "cover": "cover.jpg", "spec": [], "headline": "Lab ships a model",
-         "photo_file": "Roe.jpg", "credit": CREDIT}
+         "photo_file": "Roe.jpg", "credit": CREDIT, "photo_meta": photometa.build("Roe.jpg", CREDIT)}
     v.update(kw)
     return v
 
@@ -109,7 +109,7 @@ class VideoIG(FakeIG):
 
 class Publish(Tmp):
     def post(self, **v):
-        return self.write_post("a", photo_file="Roe.jpg", credit=CREDIT, video=video(**v))
+        return self.write_post("a", photo_file="Roe.jpg", credit=CREDIT, photo_meta=photometa.build("Roe.jpg", CREDIT), video=video(**v))
 
     def test_video_card_goes_first_from_jsdelivr(self):
         p = self.post()

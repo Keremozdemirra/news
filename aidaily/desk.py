@@ -26,7 +26,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from . import copy, github, rank, redact
+from . import copy, github, photometa, rank, redact
 from . import render as R
 
 HERE = Path(__file__).resolve().parent.parent
@@ -1089,6 +1089,11 @@ def audit(post):
         problems.append(f"photo file names {E.foreign_team(pf, head_ + ' ' + post.get('body', ''))}, a team the article does not name")
     if post.get("photo_file") and not post.get("credit"):
         problems.append("photo without a credit line")
+    # E027/E028: where each picture came from is stored with the post and must be the credit that is drawn
+    if growth("photo_meta"):
+        problems += photometa.check_post(post)
+    if growth("logo_gate"):
+        problems += photometa.logo_problems(post)
     # the credit line must be the card photo's own: a second lookup once paired one photo with another's credit
     # a scene must still be on the vetted list and fit the article: a place-named scene only on an article about
     # that place, a ballot box only on an election (scenes.fits)
@@ -2595,7 +2600,14 @@ def queue(day_dir, batch=None, render=True):
                                 if not re.search(r"news\.google\.|news\.ycombinator\.|producthunt\.|techmeme\.|(?://|\.)(twitter|x)\.com/", u)][:5],
                 "credit": m.get("credit", s.get("_assets", {}).get("credit", "")),
                 "credit_file": m.get("photo_file") if "credit" in m else s.get("_assets", {}).get("file", ""),
-                "photo_kind": s.get("_assets", {}).get("kind", "")}
+                "photo_kind": s.get("_assets", {}).get("kind", ""),
+                "logo_meta": s.get("_assets", {}).get("logo_meta", [])}
+        # the file the credit belongs to, and what Commons says about it, kept so the audit can read it back
+        meta = photometa.build(post["credit_file"] or post["photo_file"], post["credit"])
+        if meta:
+            post["photo_meta"] = meta
+        for ph in post.get("photos") or []:
+            ph["meta"] = photometa.build(ph.get("file"), ph.get("credit"))
         ctas += bool(cta)
         if video:
             post["video"] = video
