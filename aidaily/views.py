@@ -143,20 +143,30 @@ def front(shown, cos, m, sport=()):
     ranked = front_rank(S.window(shown))
     top = ranked[:TOP_N]
     lead = top[0]
-    shot = S.pic(lead, eager=True, ratio="16/9")
-    lead_html = (f'<div class="leadrow"><a class="story-link" href="{S.href(lead)}"><span class="kick">{E(S.topic(lead))}</span>'
-                 f'<h2 class="h-xl">{E(lead["headlines"][0])}</h2><p class="dek">{E(lead.get("dek", ""))}</p>'
-                 f'{S.meta(S.row_time(lead), S.cover(lead))}{shot}{photo_cap(lead) if shot else ""}</a></div>')
-    rows = f'<ol>{"".join(S.listing_row(p) for p in top[1:])}</ol>' if top[1:] else ""
-    inner = (S.updated_line() + f'<div class="topstories">{lead_html}{rows}'
+    # every photo is an archive photo; a portrait one beside the headline reads as a face pulled from stock, so a lead with a
+    # face runs text first with the picture at the side, and a scene keeps the full column (design audit 2026-11-30)
+    side = bool(S.PHOTOS.get(lead["id"], {}).get("face"))
+    shot = S.pic(lead, eager=True, ratio="4/5" if side else "3/2")
+    lead_html = (f'<div class="leadrow{" side" if side and shot else ""}"><a class="story-link" href="{S.href(lead)}"><div class="lt">'
+                 f'<span class="kick">{E(S.topic(lead))}</span><h2 class="h-xl">{E(lead["headlines"][0])}</h2>'
+                 f'<p class="dek">{E(lead.get("dek", ""))}</p>{S.meta(S.row_time(lead), S.cover(lead))}{S.updated_line()}</div>'
+                 f'{f"<div class=lp>{shot}{photo_cap(lead)}</div>" if shot else ""}</a></div>')
+    # the next two as a middle tier, headline and summary, before the rows
+    tier = "".join(f'<a class="story-link tcell" href="{S.href(p)}"><span class="kick">{E(S.topic(p))}</span><h3 class="h-l">{E(p["headlines"][0])}</h3>'
+                   f'<p class="dek">{E(p.get("dek", ""))}</p>{S.meta(S.row_time(p), S.cover(p))}</a>' for p in top[1:3])
+    tier = f'<div class="tier">{tier}</div>' if tier else ""
+    rows = f'<ol>{"".join(S.listing_row(p) for p in top[3:])}</ol>' if top[3:] else ""
+    inner = (f'<div class="topstories">{lead_html}{tier}{rows}'
              f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></div>')
-    return f'<div class="frontgrid">{panel(inner)}{rail(shown)}</div>' + puzzles_block("inrow") + S.join_prompt("site-front")
+    return (f'<div class="frontgrid">{panel(inner)}{rail(shown, exclude={p["id"] for p in top[:3]})}</div>'
+            + puzzles_block("inrow") + S.join_prompt("site-front"))
 
 
-def rail(shown):
+def rail(shown, exclude=()):
     """Beside the panel on a desktop: the newest stories with their age, as many rows as fit the panel's height (the stylesheet trims
-    the rest), ending with "All latest". The panel is already in importance order, so the rail is only the clock. A phone drops it."""
-    latest = sorted(shown, key=lambda p: p["published"], reverse=True)[:8]
+    the rest), ending with "All latest". The panel is already in importance order, so the rail is only the clock. A phone drops it.
+    exclude: the ids the panel's top already shows (the lead and its tier), so no story appears twice above the fold."""
+    latest = sorted((p for p in shown if p["id"] not in exclude), key=lambda p: p["published"], reverse=True)[:8]
     return (f'<aside class="frail latest" aria-label="Latest"><h2 class="sh"><a href="{S.BASE}/latest/">Latest</a></h2>{latest_list(latest)}'
             f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></aside>' if shown else "")
 

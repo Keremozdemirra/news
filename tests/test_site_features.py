@@ -250,7 +250,7 @@ class Chrome(Features):
         h = self.read("index.html")
         for group in ("<h2>Sections</h2>", "<h2>Boardread</h2>", "<h2>Legal</h2>", '<h2><a href="/follow/">Follow</a></h2>'):
             self.assertIn(group, h)
-        self.assertIn('Written by AI from the sources listed. <a href="/corrections/">Corrections</a>:', h)
+        self.assertIn('Written by AI from named newsrooms. <a href="/corrections/">Corrections (', h)  # one line, links only
 
     def test_numbers_page_shows_the_figure_and_no_oil_row_without_a_key(self):
         h = self.read("numbers/index.html")
@@ -469,7 +469,7 @@ class FrontBuilt(Features):
         rows = [fake(f"Zorblax{i:02d} announces a plan for the day", ("Economy", "Tech", "Business", "World", "AI", "Politics")[i % 6], 3, 9, id=f"s{i}",
                      published=f"2026-11-26T{22 - i // 3:02d}:{(i % 3) * 20:02d}:00+00:00") for i in range(40)]
         h = views.front(rows, {}, None)
-        ids = re.findall(r'<a class="(?:row[^"]*|story-link)" href="[^"]*/s/([^/]+)/"', h)
+        ids = re.findall(r'<a class="(?:row[^"]*|story-link(?: tcell)?)" href="[^"]*/s/([^/]+)/"', h)  # rows, the lead and its tier
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(ids), views.TOP_N)
 

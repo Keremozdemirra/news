@@ -34,10 +34,11 @@ class Ranking(unittest.TestCase):
         ids = re.findall(r'/s/([^/"]+)/', panel)
         ranked = [p["id"] for p in views.front_rank(site.window(rows))[:views.TOP_N]]
         self.assertEqual(list(dict.fromkeys(ids)), ranked)  # the lead, then the rows, in the one importance order
-        self.assertEqual(panel.count('class="row'), views.TOP_N - 1)
+        self.assertEqual(panel.count('class="story-link tcell"'), 2)  # the middle tier: the two after the lead
+        self.assertEqual(panel.count('class="row'), views.TOP_N - 3)
         for gone in ('class="sect"', 'class="sportblk"', 'class="top5"', 'class="rates', 'class="chips"'):
             self.assertNotIn(gone, html)  # no section blocks: the sections are in the masthead
-        self.assertEqual(html.count('class="leadrow"'), 1)
+        self.assertEqual(len(re.findall(r'class="leadrow[" ]', html)), 1)
         self.assertIn('href="/latest/">All latest news</a>', html)
 
     def test_the_rail_is_latest_only_as_tall_as_the_panel_and_ends_with_all_latest(self):
@@ -394,7 +395,8 @@ class Corrected(Features):
                   "s/2026-11-26-0900-1/index.html", "privacy/index.html"):
             h = self.read(f)
             self.assertIn('<a href="/corrections/">Corrections (2)</a>', h, f)
-            self.assertIn("1 correction and 1 withdrawal so far.", h, f)
+        for f in ("standards/index.html", "corrections/index.html"):  # the count in words where corrections are the subject
+            self.assertIn("1 correction and 1 withdrawal so far.", self.read(f), f)
         self.assertIn("This article was withdrawn", self.read("s/2026-11-26-0900-1/index.html"))
         self.assertEqual(site.count_line({}), "No corrections yet.")
         self.assertEqual(site.count_line({"a": [{"id": "a"}, {"id": "a"}]}), "2 corrections so far.")
@@ -532,7 +534,7 @@ class Built(Features):
         self.assertNotIn("Single source", h)
         self.assertLess(h.index('class="mt art-meta"'), h.index('class="srcs"'))  # the date line, then the sources
         self.assertNotIn('class="byline"', h)
-        self.assertEqual(h.count("written by AI") + h.count("Written by AI"), 2, "said once in the end note, once in the footer")
+        self.assertEqual(h.count("written by AI") + h.count("Written by AI"), 1, "said once, in the end note; the footer says it on other pages")
         ld = json.loads(re.findall(r'<script type="application/ld\+json">(.*?)</script>', h)[0])
         self.assertEqual([c["name"] for c in ld["citation"]], ["CNBC", "Financial Times"])
         self.assertEqual(ld["citation"][0]["url"], "https://www.cnbc.com/a")

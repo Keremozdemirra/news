@@ -539,18 +539,18 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <header class="mh"><div class="bar"><div class="wrap barin">
 <div class="bl">{menu_html(active)}{SEARCH_LINK.replace("{b}", BASE)}</div>
 {word}
-<div class="br"><ul class="chans" aria-label="Boardread on other channels">{"".join(f'<li>{chan(a["name"], a["url"])}</li>' for a in accounts())}</ul>{THEME_BTN}</div>
+<div class="br">{THEME_BTN}</div>
 </div></div>
 <div class="wrap">{section_nav(active)}{markets.strip(MARKETS, BASE) if front or path in TICKER_PAGES else ""}</div></header>
 <main id="main" class="wrap {main_class}">{body}</main>
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><h2>Sections</h2><ul>{foot_sections}</ul></div>
-<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow Boardread</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li>{trust.footer_link(BASE)}<li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}</ul></div>
+<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow Boardread</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li>{trust.footer_link(BASE)}<li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}{f'<li><a href="{E(PREFERRED_URL)}" rel="noopener">Google preferred source</a></li>' if not BASE else ''}<li><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></li></ul></div>
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
 <div><h2><a href="{BASE}/follow/">Follow</a></h2><ul>{follow_links}</ul></div>
 </div>
-<div class="foot-base"><span>Written by AI from the sources listed. <a href="{BASE}/corrections/">Corrections</a>: {count_line()} Report an error: <a href="{BASE}/contact/">contact</a>. All times UTC.{crypto_credit()} &copy; {now.year} Boardread.</span><span><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></span></div>
+<div class="foot-base"><span>{'' if og_type == "article" else 'Written by AI from named newsrooms. '}<a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a> &middot; <a href="{BASE}/contact/">Report an error</a> &middot; All times UTC.{crypto_credit()} &copy; {now.year} Boardread.</span></div>
 </footer>{READER if reader else ""}</body></html>"""
 
 
@@ -850,12 +850,13 @@ def pagehead(title, sub=""):
 def share_links(p):
     u, h = f"{SITE}/s/{p['id']}/", p["headlines"][0]
     q = lambda s: urllib.parse.quote(s, safe="")  # noqa: E731
-    items = (("X", f"https://x.com/intent/post?text={q(h)}&url={q(u)}"),
-             ("Bluesky", f"https://bsky.app/intent/compose?text={q(h + ' ' + u)}"),
+    # X last: its two-letter label inside a 44 px target leaves no hole in the row when nothing follows it
+    items = (("Bluesky", f"https://bsky.app/intent/compose?text={q(h + ' ' + u)}"),
              ("LinkedIn", f"https://www.linkedin.com/sharing/share-offsite/?url={q(u)}"),
              ("WhatsApp", f"https://wa.me/?text={q(h + ' ' + u)}"),
              # core.telegram.org/widgets/share, read 2026-11-30: a plain link, url and text URL-encoded
-             ("Telegram", f"https://t.me/share/url?url={q(u)}&text={q(h)}"))
+             ("Telegram", f"https://t.me/share/url?url={q(u)}&text={q(h)}"),
+             ("X", f"https://x.com/intent/post?text={q(h)}&url={q(u)}"))
     web = "".join(f'<a class="web" href="{E(h2)}" target="_blank" rel="noopener noreferrer" aria-label="Share on {n}">{n}</a>' for n, h2 in items)
     # the script shows "Copy link", or on a phone with a share sheet the one "Share" button in place of the four links
     return ('<div class="share" role="group" aria-label="Share this article">'
@@ -1301,9 +1302,8 @@ def story(p, rows, cos=None, counts=None, ppl=None):
 {how_made(p, counts)}
 <div class="reportedby">{insta}</div>
 {ctx}{number_box(p)}{promises.article_block(p, rows)}{explainers.links_html(explainers.for_story(p), BASE)}
-{share_links(p)}
-{join_prompt()}{preferred_line()}</div>
-{more}{prevnext}</article>"""
+{share_links(p)}</div>
+{more}{prevnext}{join_prompt()}</article>"""  # the Telegram box once, after Related (design audit 2026-11-30)
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + "/"},
         {"@type": "ListItem", "position": 2, "name": topic(p), "item": f"{SITE}{topic_path(topic(p))}"},
