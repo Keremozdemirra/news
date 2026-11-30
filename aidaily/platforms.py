@@ -209,6 +209,14 @@ def threads_reply_text(post):
     return f"Sources: {story_page(post, 'threads')}"
 
 
+def threads_plain_reply_text(post):
+    """The source reply without a link, for the one retry after Threads refused the linked one: the newsrooms by
+    name and where the story lives."""
+    names = [n for n in (post.get("sources") or []) if n][:3]
+    lead = f"Sources: {', '.join(names)}." if names else "Sources are named and linked"
+    return f"{lead} Full story on {desk.brand_domain()}" if names else f"{lead} on {desk.brand_domain()}"
+
+
 def threads_tag(post):
     """One topic tag (Threads uses a single one): 1-50 characters, no periods or ampersands. desk.json
     threads_topic_tags may name a Threads community tag per topic (it can hold spaces); else the hashtag word."""
@@ -261,8 +269,26 @@ def bluesky_text(post):
     field, so the card's title and description are the text alternative."""
     dek = post.get("dek") or ""
     extra = [x for x in why_it_matters(post) if not _same_line(x, dek) and not _same_line(x, _head(post))][:1]
-    text = extra[0] if extra and len(extra[0]) <= 280 else _head(post)[:300]
+    # E055: a sentence that does not name the subject ("The company said...") reads as orphaned in a feed
+    text = extra[0] if extra and len(extra[0]) <= 280 and names_subject(post, extra[0]) else _head(post)[:300]
     return _plus_tag(text, bluesky_tag(post), cash=cashtag(post))
+
+
+def subjects(post):
+    """Who the story is about: the company, the person and the organisations on the record, else the capitalised
+    words of the headline after its first (the first is capitalised anyway)."""
+    named = [n for n in (post.get("company"), post.get("person"), *(post.get("orgs") or [])) if n]
+    if named:
+        return named
+    return [w for w in re.findall(r"[A-Z][\w&'.-]+", _head(post))[1:] if len(w) > 2 and w not in ("The", "And", "For")]
+
+
+def names_subject(post, sentence):
+    """Whether the sentence names the story's subject (any of subjects(), or its first word, e.g. "Nvidia" for
+    "Nvidia Corp"). A story with no subject on record passes."""
+    names = subjects(post)
+    low = sentence.lower()
+    return not names or any(re.search(r"(?<!\w)" + re.escape(n.split()[0].lower()) + r"(?!\w)", low) for n in names)
 
 
 def bluesky_video_text(post):
@@ -591,11 +617,19 @@ class Threads(Client):
         except PlatformError:
             link = ""  # the post is live; losing its id here would make the desk post it again
         got = {"id": media, "url": link}
-        # the reply never undoes the post: its outcome is stored beside it, and it is not retried
+        # the reply never undoes the post: its outcome is stored beside it. A refused reply (4xx: nothing went out)
+        # is tried once more as plain text with no address (E056, 2026-11-30); any other failure may have posted, so
+        # it is not retried
         try:
             got["reply"] = self.reply(media, threads_reply_text(post))
         except Exception as e:  # noqa: BLE001
             got["reply_error"] = self._scrub(str(e))[:300]
+            if refused(e):
+                try:
+                    got["reply"] = self.reply(media, threads_plain_reply_text(post))
+                    got["reply_plain"] = True
+                except Exception as e2:  # noqa: BLE001
+                    got["reply_error"] += " | plain: " + self._scrub(str(e2))[:200]
         return got
 
     def reply(self, to_id, text):

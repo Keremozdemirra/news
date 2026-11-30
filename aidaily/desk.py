@@ -2912,6 +2912,12 @@ def platform_skip(post, name):
     other = story_sent_to(post, name)
     if other:
         return f"{name} carried this story in the last {CONFIG.get('story_repeat_hours', 24)} hours ({other})"
+    floor = (CONFIG.get("platform_min_score") or {}).get(name)
+    if floor is not None and (post.get("score") or 0) < floor:
+        return f"below {name}'s score floor {floor}"
+    other = subject_sent_to(post, name)
+    if other:
+        return f"{name} posted about the same subject in the last {CONFIG['subject_repeat_hours'][name]} hours ({other})"
     if name == "bluesky" and bluesky_link_cards_full() and photo_less_text(post) and not platforms.video_for(post, name):
         return "bluesky has had its link cards and this post has no image"
     return ""
@@ -2935,6 +2941,25 @@ def story_sent_to(post, name):
         if not stamp or stamp <= cut or not (slot.get("id") or slot.get("attempted")):
             continue
         if same_story(me, key(q)):
+            return q["id"]
+    return ""
+
+
+def subject_sent_to(post, name):
+    """E055: one post per event cluster per subject_repeat_hours[name] (Bluesky 6): the id of a post this platform
+    took in that window about the same company or person, or "". Wider than story_sent_to, which needs the same
+    link or headline: two angles on one Nvidia event in a morning count once here."""
+    hours = (CONFIG.get("subject_repeat_hours") or {}).get(name)
+    mine = {n.lower() for n in (post.get("company"), post.get("person")) if n}
+    if not hours or not mine:
+        return ""
+    cut = now() - timedelta(hours=hours)
+    for q, _ in posts():
+        if q.get("id") == post.get("id"):
+            continue
+        slot = (q.get("platforms") or {}).get(name) or {}
+        stamp = _stamp(slot.get("at") or slot.get("attempted") or "")
+        if stamp and stamp > cut and mine & {n.lower() for n in (q.get("company"), q.get("person")) if n}:
             return q["id"]
     return ""
 

@@ -159,6 +159,12 @@
     "telegram": ["Business", "Markets", "Economy"]
   },
   "bluesky_link_cards_daily_max": 2,
+  "platform_min_score": {
+    "bluesky": 9.5
+  },
+  "subject_repeat_hours": {
+    "bluesky": 6
+  },
   "telegram_sign_off": "t.me/boardread",
   "story_repeat_hours": 24,
   "facebook_daily_min": 2,

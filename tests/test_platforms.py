@@ -83,7 +83,12 @@ class Env(unittest.TestCase):
         self.patches = [mock.patch.object(desk, "QUEUE", root / "queue"), mock.patch.object(desk, "STATE", root / "state"),
                         mock.patch.dict(os.environ, {**SECRETS, "DESK_MEDIA_BASE": "https://raw.example/r/media"}),
                         mock.patch.dict(desk.CONFIG, {"platforms": {n: True for n in platforms.NAMES},
-                                                      "mirror_delay_minutes": {}, "slot_jitter_minutes": 0})]
+                                                      "mirror_delay_minutes": {}, "slot_jitter_minutes": 0}),
+                        # the 2026-11-30 pacing has its own tests (test_pacing), as in test_desk.Tmp
+                        mock.patch.dict(desk.CONFIG, {"platform_daily_max": {}, "platform_slots_utc": {}, "platform_topics": {},
+                                                      "story_repeat_hours": 0, "instagram_feed_daily_max": 99,
+                                                      "bluesky_link_cards_daily_max": None, "platform_min_score": {},
+                                                      "subject_repeat_hours": {}})]
         for p in self.patches:
             p.start()
 
@@ -226,6 +231,13 @@ class Text(Env):
             self.assertEqual(tags, {"$MS": "$MS", "Markets": "#Markets"})
         self.assertEqual(platforms.cashtag(post(ticker={"exchange": "NYSE", "symbol": "BRK.B"})), "")
 
+    def test_bluesky_text_uses_the_headline_when_the_next_fact_does_not_name_the_subject(self):
+        """E055: "The company said it would..." under a link card names no one."""
+        p = post(company="Denny's", body="The company said it would add a plaque at every booth. Shares rose 2%.")
+        self.assertTrue(platforms.bluesky_text(p)[0].startswith("Denny's reshares Nvidia origin story"))
+        self.assertTrue(platforms.bluesky_text(post(company="Denny's"))[0].startswith("Denny's used Jensen Huang's return"))
+        self.assertTrue(platforms.names_subject(post(), "Anything at all.") or platforms.subjects(post()))
+
     def test_bluesky_text_falls_back_to_the_headline(self):
         t, _ = platforms.bluesky_text(post(dek="", body=""))
         self.assertTrue(t.startswith("Denny's reshares Nvidia origin story"))
@@ -272,7 +284,7 @@ class Clients(Env):
                 return {"status": "FINISHED", "permalink": "https://www.threads.com/@x/post/abc"} if "m9" in req.full_url \
                     else {"status": "FINISHED"}
             if b"reply_to_id" in req.data:
-                if reply_fails:
+                if reply_fails and (reply_fails != "link" or b"https" in req.data):
                     raise http_error(400, "no threads_manage_replies tt-secret")
                 return {"id": "rc1"}
             return {"id": "c1"}
@@ -324,6 +336,15 @@ class Clients(Env):
         self.assertNotIn("reply", got)
         self.assertIn("threads_manage_replies", got["reply_error"])
         self.assertNotIn("tt-secret", got["reply_error"])
+
+    def test_a_refused_source_reply_is_tried_once_as_plain_text(self):
+        """E056, 2026-11-30: failed source replies; the retry names the newsrooms and carries no address."""
+        fake, calls = self.threads_fake(reply_fails="link")
+        got = platforms.Threads(opener=fake, sleep=lambda s: None).post(post(sources=["CNBC"]))
+        self.assertEqual((got["reply"], got["reply_plain"]), ({"id": "r9"}, True))
+        texts = [urllib.parse.parse_qs(c.data.decode())["text"][0] for c in calls if b"reply_to_id" in (c.data or b"")]
+        self.assertEqual(len(texts), 2)
+        self.assertEqual(texts[1], "Sources: CNBC. Full story on boardread.news")
 
     def test_facebook_is_a_short_link_post_without_hashtags(self):
         n = []

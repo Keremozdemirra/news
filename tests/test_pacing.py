@@ -22,7 +22,8 @@ class Pacing(Tmp):
     def setUp(self):
         super().setUp()
         keys = ("platform_daily_max", "platform_slots_utc", "platform_topics", "story_repeat_hours",
-                "instagram_feed_daily_max", "bluesky_link_cards_daily_max")
+                "instagram_feed_daily_max", "bluesky_link_cards_daily_max", "platform_min_score",
+                "subject_repeat_hours")
         real = mock.patch.dict(desk.CONFIG, {k: REAL[k] for k in keys})
         real.start()
         self.addCleanup(real.stop)
@@ -92,7 +93,7 @@ class Pacing(Tmp):
             post["platforms"]["bluesky"]["format"] = "link"
             path.write_text(json.dumps(post))
         self.assertTrue(desk.bluesky_link_cards_full())
-        bare, _ = self.p("b9", "Copper hits a record", topic="Markets")
+        bare, _ = self.p("b9", "Copper hits a record", topic="Markets", score=12)
         with mock.patch.object(desk, "photo_less_text", return_value=True):
             self.assertIn("link cards", desk.platform_skip(bare, "bluesky"))
         with mock.patch.object(desk, "photo_less_text", return_value=False):
@@ -125,3 +126,16 @@ class Pacing(Tmp):
             desk.evening_digest({"telegram": mock.Mock(return_value=client)})
         ids = {p["id"] for p in client.digest.call_args[0][0]}
         self.assertEqual(ids, {"d0", "d1", "d2", "d3"})
+
+    def test_bluesky_floor_and_one_post_per_subject_in_six_hours(self):
+        """E055: Bluesky took two angles on one event within the hour; a low-score story fills a slot a better one wanted."""
+        first, path = self.p("n1", "Nvidia beats revenue forecasts", topic="Markets", company="Nvidia", score=12)
+        path.write_text(json.dumps(sent(first, "bluesky", hours_ago=2)))
+        again, _ = self.p("n2", "Nvidia shares climb after the results", topic="Markets", company="Nvidia", score=12)
+        self.assertIn("same subject", desk.platform_skip(again, "bluesky"))
+        self.assertEqual(desk.subject_sent_to(again, "threads"), "")  # Bluesky only
+        later = json.loads(path.read_text())
+        path.write_text(json.dumps(sent(later, "bluesky", hours_ago=7)))
+        self.assertEqual(desk.platform_skip(again, "bluesky"), "")
+        low, _ = self.p("l1", "Copper edges higher", topic="Markets", score=9.0)
+        self.assertIn("score floor", desk.platform_skip(low, "bluesky"))

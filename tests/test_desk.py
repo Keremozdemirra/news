@@ -78,7 +78,8 @@ class Tmp(unittest.TestCase):
                         # test_pacing turns the real values back on
                         mock.patch.dict(desk.CONFIG, {"platform_daily_max": {}, "platform_slots_utc": {}, "platform_topics": {},
                                                         "story_repeat_hours": 0, "instagram_feed_daily_max": 99,
-                                                        "bluesky_link_cards_daily_max": None})]
+                                                        "bluesky_link_cards_daily_max": None,
+                                                        "platform_min_score": {}, "subject_repeat_hours": {}})]
         for p in self.patches:
             p.start()
         self.root = root
