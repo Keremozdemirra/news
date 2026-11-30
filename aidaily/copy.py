@@ -77,6 +77,9 @@ way: not every one with "The company".
 A story with a "primary source" line is that institution's own statement: its facts are the institution's ("the ECB
 said", "the Bank of Japan's statement"), the institution is named before any newsroom, and no sentence says a newsroom
 or this site announced, released or published what the institution did.
+A crime or misconduct put to a named person or company is an allegation: say who makes it ("X says", "accused of",
+"charged with"), never state it as fact, and give the accused's response when a source has one ("denies", "declined to
+comment"). A court's own finding is stated as the court's.
 When the newsrooms give different figures for the same thing (one says 61-28, another 63-28), never pick one: leave
 the figure out, or give both with who says which.
 A figure the source gives as it stood at a moment (turnout by 6 p.m., early results, 40% of votes counted, an exit
@@ -803,6 +806,7 @@ def verify(story, copy):
     problems += [f"period: {why}" for why in label_gaps(story, copy).values()]
     problems += provisional_gaps(story, copy)
     problems += source_conflicts(story, copy)
+    problems += allegation_problems(story, copy)
     for field in ("headline", "dek", "x_post", "linkedin_post"):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
     if GAP.search(copy.get("headline", "")):
@@ -1069,6 +1073,44 @@ def risk_hold(headline, dek, newsrooms, primary, second_pass):
     rooms = len(set(newsrooms or []) - {primary}) + (1 if primary else 0)
     missing = [w for w, ok in (("two newsrooms", rooms >= 2), ("a second-pass yes", second_pass == "yes")) if not ok]
     return f"risk class {kind} needs {' and '.join(missing)}" if missing else ""
+
+
+# E024: a crime or misconduct put to a named party is an allegation until a court decides it. The copy says who alleges
+# it ("X says", "accused of", "charged with"), carries the accused's response when a source gives one, and the story is
+# held when no source gives a response. A court's finding is a fact the court states, not an allegation.
+MISCONDUCT = re.compile(r"\b(?:fraud\w*|brib\w*|corrupt\w*|embezzl\w*|launder\w*|stole|stolen|stealing|rigg\w*|harass\w*|"
+                        r"abus(?:e|ed|ing)\b|assault\w*|misled|misleading|collu\w*|(?:market|share|stock|price|currency) manipulation|manipulat(?:ed|ing) (?:the |its |their )?(?:shares?|stocks?|prices?|markets?|accounts?|results?|data)|smuggl\w*|trafficking|extort\w*|"
+                        r"insider trading|cover(?:ed)?[- ]up|plot\w* to|conspir\w*|murder\w*|rape\w*|war crimes?|"
+                        r"misconduct|wrongdoing|price[- ]fixing|cartel)\b", re.I)
+ATTRIBUTED = re.compile(r"\b(?:says?|said|alleg\w*|accus\w*|according to|charged with|charges?|prosecutors?|lawsuit|suit\b|"
+                        r"claims?|claimed|indictment|indicted|complaint|investigat\w*|probe|suspected|suspicion|denies|denied|"
+                        r"sues?|sued|countersues?)\b", re.I)
+COURT_FOUND = re.compile(r"\b(?:court|judge|jury|tribunal)\b.*\b(?:found|ruled|convicted|upheld|sentenced)\b|\b(?:convicted|"
+                         r"sentenced|pleaded guilty|found guilty)\b", re.I)
+RESPONSE = re.compile(r"\b(?:den(?:y|ies|ied)|rejected (?:the|all) (?:allegations?|accusations?|claims?)|declined to comment|"
+                      r"did not (?:immediately )?respond|no immediate comment|could not be reached|has not commented|"
+                      r"called the (?:allegations?|claims?|charges?|lawsuit) \w+|said (?:it|he|she|they) (?:would|will) "
+                      r"(?:fight|contest|defend)|pleaded not guilty|has denied|have denied)\b", re.I)
+
+
+def allegation_problems(story, copy):
+    """Why the copy's allegations may not go out: one stated as fact, a response the sources give left out, or no
+    response in any source (the story is held)."""
+    sents = [(f, x) for f in ("headline", "dek", "linkedin_post")
+             for x in sentences(body_of(copy.get(f)) if f == "linkedin_post" else copy.get(f) or "")]
+    # a named party: a capitalised word past the sentence's first ("Police target a ring of smugglers" names no one)
+    named = lambda x: re.search(r"(?<!^)(?<![.!?]\s)\b[A-Z][\w'’.-]*", x.strip()[1:]) is not None  # noqa: E731
+    claims = [(f, x) for f, x in sents if MISCONDUCT.search(x) and not COURT_FOUND.search(x) and named(x)]
+    if not claims:
+        return []
+    out = [f"{f}: states an allegation as fact; say who alleges it: {x[:80]!r}" for f, x in claims if not ATTRIBUTED.search(x)]
+    src = source_text(story)
+    if RESPONSE.search(src):
+        if not any(RESPONSE.search(x) for _, x in sents):
+            out.append(f"the sources give the response ({RESPONSE.search(src).group(0)!r}); the copy leaves it out")
+    else:
+        out.append("an allegation with no response from the accused in any source: held")
+    return out
 
 
 def write(stories, runner=subprocess.run):

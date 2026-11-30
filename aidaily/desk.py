@@ -1022,6 +1022,10 @@ def audit(post):
                              post.get("second_pass") if copy.switch("second_pass") else "yes")
         if why:
             problems.append(why)
+    # E024: an allegation stated as fact (the response rule needs the sources and is the writer's check, copy.verify)
+    if (post.get("created") or "") >= E023_FROM:
+        problems += [x for x in copy.allegation_problems({}, {"headline": head_, "dek": post.get("dek"), "linkedin_post": post.get("body")})
+                     if "as fact" in x]
     two = copy.two_stories(head_)
     if two:
         problems.append(f"headline: two stories in one ({two})")
