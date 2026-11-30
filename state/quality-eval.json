@@ -1,15 +1,15 @@
 {
  "baseline": {
-  "at": "2026-11-30T09:30:05+00:00",
+  "at": "2026-11-30T09:49:01+00:00",
   "model": "claude-sonnet-5-5",
   "served": [
    "claude-sonnet-5-5"
   ],
   "cli": "2.1.319",
   "total": 12,
-  "passed": 8,
-  "pass_rate": 0.6667,
-  "median_report_words": 24.5
+  "passed": 6,
+  "pass_rate": 0.5,
+  "median_report_words": 25.5
  },
  "runs": [
   {
@@ -372,6 +372,195 @@
      "report_words": 17,
      "dek_words": 15,
      "headline_chars": 71
+    }
+   ],
+   "comparison": false,
+   "errored": false
+  },
+  {
+   "at": "2026-11-30T09:49:01+00:00",
+   "model": "claude-sonnet-5-5",
+   "served": [
+    "claude-sonnet-5-5"
+   ],
+   "cli": "2.1.319",
+   "total": 12,
+   "passed": 6,
+   "call_errors": 0,
+   "pass_rate": 0.5,
+   "holds": {
+    "thin": 5,
+    "no_dek": 0,
+    "voice_tells": 0,
+    "gaps": 0,
+    "fact_mismatch": 0,
+    "copied_run": 0,
+    "headline_copy": 0,
+    "other": 1
+   },
+   "median_report_words": 25.5,
+   "report_words": [
+    23,
+    28,
+    29,
+    26,
+    15,
+    25
+   ],
+   "stories": [
+    {
+     "id": "g01",
+     "topic": "Business",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 71
+    },
+    {
+     "id": "g02",
+     "topic": "AI",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 10 words beyond the dek)"
+     ],
+     "report_words": 10,
+     "dek_words": 13,
+     "headline_chars": 66
+    },
+    {
+     "id": "g03",
+     "topic": "Tech",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 7 words beyond the dek)"
+     ],
+     "report_words": 7,
+     "dek_words": 19,
+     "headline_chars": 67
+    },
+    {
+     "id": "g04",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 17,
+     "headline_chars": 80
+    },
+    {
+     "id": "g05",
+     "topic": "AI",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 23,
+     "dek_words": 21,
+     "headline_chars": 71
+    },
+    {
+     "id": "g06",
+     "topic": "Economy",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 28,
+     "dek_words": 21,
+     "headline_chars": 50
+    },
+    {
+     "id": "g07",
+     "topic": "Business",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 29,
+     "dek_words": 12,
+     "headline_chars": 73
+    },
+    {
+     "id": "g08",
+     "topic": "World",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 26,
+     "dek_words": 20,
+     "headline_chars": 61
+    },
+    {
+     "id": "g09",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 12,
+     "headline_chars": 69
+    },
+    {
+     "id": "g10",
+     "topic": "Markets",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 15,
+     "dek_words": 9,
+     "headline_chars": 68
+    },
+    {
+     "id": "g11",
+     "topic": "Economy",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 16,
+     "headline_chars": 69
+    },
+    {
+     "id": "g12",
+     "topic": "Politics",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 25,
+     "dek_words": 15,
+     "headline_chars": 76
     }
    ],
    "comparison": false,
