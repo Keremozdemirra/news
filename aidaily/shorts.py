@@ -424,6 +424,9 @@ def description(post, credit):
         credit = entities.clean_credit(credit)
         edited = re.search(r"\bCC BY\b", credit) and not credit.endswith("Edited")
         lines += ["", _clean(credit) + (". Edited" if edited else "")]
+        lic = re.search(r"\bCC BY \d(?:\.\d)?", credit)
+        if lic and entities.licence_url(lic.group(0)):
+            lines.append(f"Licence: {entities.licence_url(lic.group(0))}")
     if desk.lane(post):  # the series name, fixed for four weeks (algorithms-2026-11-30.md action 4)
         lines += ["", f"Boardread · {desk.lane(post)}"]
     lines += ["", hashtags(post)]

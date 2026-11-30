@@ -355,14 +355,14 @@ def _logo_block(uri, name, h=60, invert=False):
     return _logo_tile(uri, int(h * 2.4))
 
 
-def _foot(story, brand, dark=False, edited=False):
+def _foot(story, brand, dark=False, edited=True):
     grey = GREY_DARK if dark else GREY
     credit = entities.clean_credit(assets(story)["credit"])
     # the card says it too, not only the site: no photo the desk finds is of this event
     if credit.startswith("Photo:"):
         credit = f'{entities.archive_label(assets(story).get("kind", ""), story.get("topic", ""))} {credit}'
     if edited and credit and re.search(r"\bCC BY\b", credit) and not credit.endswith("Edited"):
-        credit += ". Edited"  # CC BY 4.0 3(a)(1)(B): say the material was modified; a moving crop is a modification
+        credit += ". Edited"  # CC BY 4.0 3(a)(1)(B): say the material was modified; a crop with text over it is one, still or moving
     # archive footage says so where it can be read on a phone; a photo credit stays small
     # 22 px is the least a credit may be on a 1080 px card and still be read on a phone (visual gate, gate.py)
     size = 22
@@ -414,7 +414,7 @@ def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
 <div style="position:absolute;left:72px;right:{side}px;bottom:{bottom}px;display:flex;flex-direction:column">
 <span class="c-meta" style="font-size:26px;color:#D6D6D6">{_breaking(story, True)}{_meta_html(_meta_card(story), WHITE)}</span>
 <h1 class="c-head" style="margin:{22 if tall else 28}px 0 {56 if tall else 60}px;font-size:{_size(title, 88, 78, 66) if tall else _size(title, 98, 86, 72)}px;font-weight:800;line-height:1.02;letter-spacing:{TRACK}">{t(title)}</h1>
-<div class="c-foot">{_foot(story, brand, dark=True, edited=motion)}</div></div>'''}</div></body></html>"""
+<div class="c-foot">{_foot(story, brand, dark=True)}</div></div>'''}</div></body></html>"""
     if kind == "figure":
         # one way to set a big figure: "C$8.5 billion" from the copy step reads "C$8.5B", like every other card
         fig = short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)

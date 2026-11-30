@@ -27,6 +27,9 @@ UA = {"User-Agent": UA_STRING}
 OK_LICENCES = re.compile(r"^(CC BY \d(?:\.\d)?|CC0(?: 1\.0)?|Public domain)$", re.I)
 # public domain in the United States only, or only as a scan of an artwork: not public domain where the brand publishes
 US_ONLY = re.compile(r"\b(pd-us(?!gov)[\w-]*|uraa|pd-art|pd-scan|pd-1923|pd-us-expired|pd-us-no-notice|pd-us-not-renewed)\b", re.I)
+# Commons' extmetadata gives every public-domain file License "pd"; which kind it is shows only in its categories
+# ("PD US no notice", "PD US expired", "PD-Art (PD-old-100)", "PD-ineligible-USonly"). Checked 2026-11-30.
+US_ONLY_CAT = re.compile(r"(?:^|\|)\s*(?:PD[ -]US(?![ -]?Gov)[^|]*|PD[ -]Art[^|]*|PD[ -]scan[^|]*|PD[ -]1923[^|]*|[^|]*URAA[^|]*|PD[ -]ineligible[ -]USonly[^|]*)\s*(?=\||$)", re.I)
 # a made-up picture is not a photo, whatever the file is called: the title, description or a category says so
 AI_MADE = re.compile(r"ai[- ]generated|generated (by|with|using) (an? )?(ai|artificial)|midjourney|dall[-· ]?e|stable diffusion|"
                      r"\bflux\b|\bimagen\b|firefly|\bai art\b|ai-art|artificial intelligence art|text-to-image", re.I)
@@ -264,7 +267,8 @@ def photo_ok(info):
     exif = " ".join(str(m.get("value", "")) for m in (info.get("metadata") or []) if m.get("name") in ("Copyright", "Artist"))
     credit_line = re.sub(r"<[^>]+>", "", meta.get("Credit", {}).get("value", ""))
     terms = " ".join(meta.get(k, {}).get("value", "") for k in ("License", "UsageTerms", "LicenseUrl"))
-    if (not OK_LICENCES.match(lic.strip()) or US_ONLY.search(terms) or re.search(r"\b(SA|NC|ND)\b", lic)
+    cats = re.sub(r"<[^>]+>", "", meta.get("Categories", {}).get("value", ""))
+    if (not OK_LICENCES.match(lic.strip()) or US_ONLY.search(terms) or US_ONLY_CAT.search(cats) or re.search(r"\b(SA|NC|ND)\b", lic)
             or AGENCIES.search(" ".join((artist, exif, credit_line)))):
         return False, ""
     said = " ".join(re.sub(r"<[^>]+>", " ", meta.get(k, {}).get("value", "")) for k in ("ImageDescription", "ObjectName", "Categories"))

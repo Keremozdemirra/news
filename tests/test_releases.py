@@ -40,6 +40,7 @@ class Releases(unittest.TestCase):
         self.assertEqual(c["countries"][1], {"code": "FR", "name": "France", "value": -0.2, "previous": 0.0, "change": -0.2})
         self.assertEqual((c["released"], c["source"]["name"], c["period_label"]), ("2026-11-30", "Eurostat", "Q3 2026"))
         self.assertIn("namq_10_gdp", c["source"]["url"])
+        self.assertIn("calculated by Boardread", c["source"]["note"])
 
     def test_idempotent_across_runs_and_revisions(self):
         ans = {"gdp": FULL, "hicp": doc([1] * 6, "2026-10-01T11:00:00+0100"), "unemployment": doc([1] * 6, "2026-10-01T11:00:00+0100")}

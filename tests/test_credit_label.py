@@ -44,6 +44,17 @@ class Licence(unittest.TestCase):
         self.assertTrue(entities.photo_ok(self.info("Public domain", "pd-usgov"))[0])
         self.assertFalse(entities.photo_ok(self.info("CC BY 4.0", artist="Xinhua"))[0])
 
+    def test_us_only_public_domain_is_read_from_the_categories(self):
+        """Commons gives every public-domain file License "pd"; the kind shows only in its categories (read 2026-11-30)."""
+        def pd(cats):
+            return {"extmetadata": {"LicenseShortName": {"value": "Public domain"}, "License": {"value": "pd"},
+                                    "Categories": {"value": cats}, "Artist": {"value": "A"}}}
+        for cats in ("PD US no notice|Images from the Library of Congress", "PD-Art (PD-old-100)|Swans",
+                     "PD US expired|PD France", "PD-ineligible-USonly"):
+            self.assertFalse(entities.photo_ok(pd(cats))[0], cats)
+        for cats in ("PD US Government|NASA", "PD NASA", "Harbours"):
+            self.assertTrue(entities.photo_ok(pd(cats))[0], cats)
+
     def test_an_address_is_never_the_credited_creator(self):
         self.assertEqual(entities.photo_ok(self.info("CC BY 4.0", artist="http://www.president.gov.ua/,"))[1],
                          "Photo: president.gov.ua, CC BY 4.0, via Wikimedia Commons")

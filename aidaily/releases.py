@@ -90,7 +90,9 @@ def card_for(ind, got, seen, now):
     return {"key": f"{ind['id']}-{period}", "indicator": ind["id"], "title": f"{ind['name']}, {period_label(period)}",
             "subtitle": ind["subtitle"], "unit": ind["unit"], "period": period, "period_label": period_label(period),
             "released": got["updated"].date().isoformat(), "countries": rows,
-            "source": {"name": "Eurostat", "dataset": ind["dataset"], "url": PAGE.format(ds=ind["dataset"])},
+            "source": {"name": "Eurostat", "dataset": ind["dataset"], "url": PAGE.format(ds=ind["dataset"]),
+                       # Eurostat copyright notice (read 2026-11-30): modifications to the data must be stated to the reader
+                       "note": "Change on the previous period calculated by Boardread from Eurostat data."},
             "tag": ind["tag"], "created": now.isoformat(timespec="seconds")}
 
 
