@@ -1,0 +1,105 @@
+{
+ "id": "2026-11-30-1458-1",
+ "batch": "2026-11-30-1458",
+ "n": 1,
+ "created": "2026-11-30T14:58:39+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Lagarde, Christine (official portrait 2011).jpg",
+   "credit": "Photo: Français : Fonds monétaire international (identité du photographe non mentionnée), Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Français : Fonds monétaire international (identité du photographe non mentionnée)",
+    "licence": "Public domain",
+    "file": "Lagarde, Christine (official portrait 2011).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lagarde%2C_Christine_%28official_portrait_2011%29.jpg",
+    "title": "Lagarde, Christine (official portrait 2011)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ECB President Lagarde appears before European Parliament committee\n\nChristine Lagarde took part in a hearing of the Committee on Economic and Monetary Affairs, the European Central Bank said.\n\nReported by European Central Bank.\n\nSend this to a colleague who tracks the economy.\n\n#economy #christinelagarde\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+ ],
+ "links": [
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+ ],
+ "headlines": [
+  "ECB President Lagarde appears before European Parliament committee"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Lagarde, Christine (official portrait 2011).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.428,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Christine Lagarde",
+ "person_role": "French lawyer, European Central Bank president",
+ "image_query": "",
+ "orgs": [
+  "European Parliament"
+ ],
+ "venue": "European Parliament",
+ "logo_names": [],
+ "dek": "Christine Lagarde took part in a hearing of the Committee on Economic and Monetary Affairs, the European Central Bank said.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "",
+ "supported": "d7f09cdc1763",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Central Bank"
+ ],
+ "context": [
+  {
+   "text": "The ECB's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-11-30T14:56:49.813+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  },
+  {
+   "text": "The ECB's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-11-30T14:56:49.813+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  }
+ ],
+ "source_urls": [
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+ ],
+ "credit": "Photo: Français : Fonds monétaire international (identité du photographe non mentionnée), Public domain, via Wikimedia Commons",
+ "credit_file": "Lagarde, Christine (official portrait 2011).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Français : Fonds monétaire international (identité du photographe non mentionnée)",
+  "licence": "Public domain",
+  "file": "Lagarde, Christine (official portrait 2011).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lagarde%2C_Christine_%28official_portrait_2011%29.jpg",
+  "title": "Lagarde, Christine (official portrait 2011)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T14:58:39+00:00",
+ "story": ""
+}
