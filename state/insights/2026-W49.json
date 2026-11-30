@@ -1,8 +1,8 @@
 {
  "week": "2026-W49",
  "window_days": 30,
- "posts": 174,
- "measured": 21,
+ "posts": 177,
+ "measured": 23,
  "account": {
   "followers_count": 17
  },
@@ -10,7 +10,7 @@
   "Instagram": 17,
   "Threads": 2,
   "Facebook": 0,
-  "Bluesky": 3,
+  "Bluesky": 6,
   "Telegram": 3
  },
  "missing": {},
@@ -35,8 +35,8 @@
     "lift": 0.958
    },
    "Business": {
-    "n": 6,
-    "lift": 1.0
+    "n": 7,
+    "lift": 0.971
    },
    "Economy": {
     "n": 4,
@@ -47,8 +47,8 @@
     "lift": 1.0
    },
    "Politics": {
-    "n": 4,
-    "lift": 1.0
+    "n": 5,
+    "lift": 0.967
    },
    "Tech": {
     "n": 3,
@@ -77,12 +77,12 @@
     "lift": 1.0
    },
    "news": {
-    "n": 4,
-    "lift": 1.0
+    "n": 5,
+    "lift": 0.967
    },
    "policy": {
-    "n": 3,
-    "lift": 0.962
+    "n": 4,
+    "lift": 0.929
    },
    "statement": {
     "n": 6,
@@ -91,12 +91,12 @@
   },
   "format": {
    "carousel": {
-    "n": 15,
-    "lift": 0.96
+    "n": 16,
+    "lift": 0.942
    },
    "video carousel": {
-    "n": 2,
-    "lift": 1.0
+    "n": 3,
+    "lift": 0.962
    },
    "video reel": {
     "n": 3,
@@ -109,20 +109,20 @@
   },
   "visual": {
    "photo": {
-    "n": 21,
-    "lift": 0.935
+    "n": 23,
+    "lift": 0.909
    }
   },
   "series": {
    "other": {
-    "n": 21,
-    "lift": 0.935
+    "n": 23,
+    "lift": 0.909
    }
   },
   "tier": {
    "instagram": {
-    "n": 20,
-    "lift": 0.933
+    "n": 22,
+    "lift": 0.906
    },
    "web": {
     "n": 1,
@@ -143,8 +143,8 @@
     "lift": 0.938
    },
    "18-21": {
-    "n": 2,
-    "lift": 1.0
+    "n": 4,
+    "lift": 0.929
    },
    "21-24": {
     "n": 2,
@@ -160,8 +160,8 @@
      "lift": 0.958
     },
     "Business": {
-     "n": 6,
-     "lift": 1.0
+     "n": 7,
+     "lift": 0.971
     },
     "Economy": {
      "n": 4,
@@ -172,8 +172,8 @@
      "lift": 1.0
     },
     "Politics": {
-     "n": 4,
-     "lift": 1.0
+     "n": 5,
+     "lift": 0.967
     },
     "Tech": {
      "n": 3,
@@ -202,12 +202,12 @@
      "lift": 1.0
     },
     "news": {
-     "n": 4,
-     "lift": 1.0
+     "n": 5,
+     "lift": 0.967
     },
     "policy": {
-     "n": 3,
-     "lift": 0.962
+     "n": 4,
+     "lift": 0.929
     },
     "statement": {
      "n": 6,
@@ -216,12 +216,12 @@
    },
    "format": {
     "carousel": {
-     "n": 15,
-     "lift": 0.96
+     "n": 16,
+     "lift": 0.942
     },
     "video carousel": {
-     "n": 2,
-     "lift": 1.0
+     "n": 3,
+     "lift": 0.962
     },
     "video reel": {
      "n": 3,
@@ -234,20 +234,20 @@
    },
    "visual": {
     "photo": {
-     "n": 21,
-     "lift": 0.935
+     "n": 23,
+     "lift": 0.909
     }
    },
    "series": {
     "other": {
-     "n": 21,
-     "lift": 0.935
+     "n": 23,
+     "lift": 0.909
     }
    },
    "tier": {
     "instagram": {
-     "n": 20,
-     "lift": 0.933
+     "n": 22,
+     "lift": 0.906
     },
     "web": {
      "n": 1,
@@ -268,8 +268,8 @@
      "lift": 0.938
     },
     "18-21": {
-     "n": 2,
-     "lift": 1.0
+     "n": 4,
+     "lift": 0.929
     },
     "21-24": {
      "n": 2,
@@ -283,7 +283,8 @@
    "statement": 0.938
   },
   "after": {
-   "statement": 0.938
+   "statement": 0.938,
+   "news": 0.967
   }
  },
  "learned": {
@@ -296,7 +297,7 @@
    "digest_hour": 19,
    "quiet_hours": {},
    "ramp_hold": false,
-   "updated": "2026-11-30T18:22:33+00:00"
+   "updated": "2026-11-30T20:47:30+00:00"
   }
  },
  "guard_rails": {
@@ -344,7 +345,7 @@
     },
     "after": {
      "n": 8,
-     "median": 0.0
+     "median": 0.5
     }
    }
   }
