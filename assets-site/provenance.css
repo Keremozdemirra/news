@@ -4,7 +4,7 @@
 .pv{font:inherit;color:inherit;letter-spacing:inherit;text-align:inherit;background:none;border:0;padding:0;margin:0;display:inline;cursor:text}
 .pv-js .pv{cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
 .pv-js .pv::after{content:"";position:absolute;inset:-.6em -.3em}
-.pv:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:2px}
+.pv:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .pv[aria-expanded="true"]{text-decoration-style:solid}
 .pv-js .pv-notes{display:none}
 .pv-notes{margin:var(--s3) 0 var(--s2)}
