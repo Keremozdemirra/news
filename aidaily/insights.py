@@ -6,6 +6,8 @@ into ranking and timing within guard rails. Standard library only.
             Bluesky (likes, reposts, quotes, replies; the public AppView, no login) and Telegram (views and
             subscribers read from the channel's own public page t.me/s/<channel>, no bot token). Each result lands in
             post.json under "metrics"/<platform>, with the time it was read. A platform without secrets is skipped.
+  early     every publish run: each Instagram post at 24 h and 72 h (reach, follows, profile activity, Reels watch
+            time) into state/insights/checkpoints.json, once the token holds the insights permission (checkpoints()).
   analyse   one number per post and platform (the platform's own engagement measure), divided by that platform's
             median over the window, so a Threads post and a Telegram post can be compared: 1.0 is a typical post.
             Grouped by topic, rank category, format, visual (photo or text card), tier and UTC hour.
@@ -862,3 +864,82 @@ def shorts_average(log):
         n, total = out.get(r["per_day"], (0, 0))
         out[r["per_day"]] = (n + 1, total + r["views_48h"])
     return {k: (n, round(t / n)) for k, (n, t) in out.items()}
+
+
+# Each Instagram post read at 24 h and 72 h after publishing: the early numbers that say what a post did before the
+# weekly read blends them. Needs the insights permission on IG_TOKEN; until Meta grants it every read is refused, so a
+# refusal pauses the reads for REFUSED_PAUSE and they start by themselves once the permission is there.
+CHECKPOINTS = (24, 72)
+CHECKPOINT_WINDOW = 24     # hours after a checkpoint in which it may still be read (age is recorded with the numbers)
+CHECKPOINT_METRICS = ("reach", "views", "saved", "shares", "likes", "comments", "total_interactions", "follows",
+                      "profile_visits", "profile_activity")
+REEL_METRICS = ("ig_reels_avg_watch_time", "ig_reels_video_view_total_time")
+CHECKPOINT_READS = 3       # posts read per publish run: each costs one or two Graph calls from the shared budget
+CHECKPOINT_KEEP_DAYS = 30
+REFUSED_PAUSE = timedelta(hours=6)
+PERMISSION = re.compile(r"\(#10\)|\"code\":\s*10\b|\(#200\)|permission", re.I)
+
+
+def _checkpoint_file():
+    return desk.STATE / "insights" / "checkpoints.json"
+
+
+def checkpoints(client=None, limit=CHECKPOINT_READS):
+    """Read the Instagram posts that crossed 24 h or 72 h and have no numbers for it yet; returns how many were read.
+    Stored per post in state/insights/checkpoints.json: {"posts": {id: {"24h": {metrics, at, age_h}}}, "refused": ...}."""
+    if os.environ.get("DESK_PUBLISH") != "1" or not desk.configured() or desk.cooldown_until():
+        return 0  # the publish workflow only, like the daily counter
+    state = desk._load(_checkpoint_file(), {"posts": {}})
+    t = desk.now()
+    refused = desk._stamp((state.get("refused") or {}).get("at", ""))
+    if refused and t - refused < REFUSED_PAUSE:
+        return 0
+    todo = []
+    for p, _ in desk.posts():
+        at = desk._stamp(p.get("published", "")) if p.get("media_id") and p.get("status") == "published" else None
+        if not at or p.get("kind") == "story":
+            continue
+        age = (t - at).total_seconds() / 3600
+        have = state["posts"].get(p["id"], {})
+        for h in CHECKPOINTS:
+            if h <= age < h + CHECKPOINT_WINDOW and f"{h}h" not in have:
+                todo.append((age - h, p, h, age))
+    if not todo:
+        return 0
+    if client is None:
+        from .instagram import Client
+        client = Client()
+    from .instagram import IGError
+    read = 0
+    for _, p, h, age in sorted(todo, key=lambda r: -r[0])[:limit]:  # the one closest to leaving its window first
+        try:
+            rows = client.call("GET", f"{p['media_id']}/insights", {"metric": ",".join(CHECKPOINT_METRICS)}).get("data", [])
+            got = _metric_rows(rows)
+        except IGError as e:
+            if desk.note_block(e):
+                break
+            if PERMISSION.search(str(e)):
+                state["refused"] = {"at": t.isoformat(timespec="seconds"), "why": str(e)[:200]}
+                print(f"checkpoints: insights refused, next try after {REFUSED_PAUSE.total_seconds() / 3600:.0f}h ({str(e)[:120]})")
+                break
+            raw = client.media_insights(p["media_id"], metrics=CHECKPOINT_METRICS)  # one metric this media lacks
+            got = {k: v for k, v in raw.items() if k != "_errors"}
+        blocked = False
+        if p.get("video") or p.get("kind") == "reel":
+            try:
+                got.update(_metric_rows(client.call("GET", f"{p['media_id']}/insights", {"metric": ",".join(REEL_METRICS)}).get("data", [])))
+            except IGError as e:
+                blocked = desk.note_block(e)  # the main numbers are still kept; the reel ones are simply absent
+        if got:
+            state["posts"].setdefault(p["id"], {})[f"{h}h"] = {**got, "at": t.isoformat(timespec="seconds"), "age_h": round(age, 1)}
+            state.pop("refused", None)
+            read += 1
+        if blocked:
+            break
+    cut = t - timedelta(days=CHECKPOINT_KEEP_DAYS)
+    state["posts"] = {k: v for k, v in state["posts"].items()
+                      if any((desk._stamp(r.get("at", "")) or t) > cut for r in v.values())}
+    desk._save(_checkpoint_file(), state)
+    if read:
+        print(f"checkpoints: {read} post(s) read")
+    return read

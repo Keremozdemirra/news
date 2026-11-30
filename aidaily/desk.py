@@ -3526,6 +3526,11 @@ def publish(client=None, dry=False):
         except Exception as e:  # noqa: BLE001  a counting failure never touches publishing
             print(f"daily metrics crashed: {str(e)[:200]}")
         try:
+            from . import insights
+            insights.checkpoints()
+        except Exception as e:  # noqa: BLE001  a counting failure never touches publishing
+            print(f"checkpoints crashed: {str(e)[:200]}")
+        try:
             fb_stories()
         except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
             print(f"facebook stories crashed: {str(e)[:200]}")
