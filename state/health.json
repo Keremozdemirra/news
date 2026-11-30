@@ -1,6 +1,8 @@
 {
  "since": {
-  "stuck": "2026-11-30T05:30:21+00:00"
+  "stuck": "2026-11-30T05:30:21+00:00",
+  "wf-webcheck": "2026-11-30T11:51:14+00:00",
+  "quality-drift": "2026-11-30T11:51:14+00:00"
  },
  "issue": 39,
  "reported": [
@@ -8,6 +10,8 @@
  ],
  "clear_since": null,
  "active": {
-  "stuck": "4 post(s) due for 8h but not published, and Instagram is not cooling down."
+  "stuck": "3 post(s) due for 8h but not published, and Instagram is not cooling down.",
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46411777183)).",
+  "quality-drift": "Writer quality drift golden-set pass rate 6/15 (40%) on 2026-11-30 is below the baseline 6/12 (50%, set 2026-11-30); one run can be noise, run quality-eval again to confirm | known failures came back in the golden set on 2026-11-30: k01"
  }
 }
