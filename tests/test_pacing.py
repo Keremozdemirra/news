@@ -107,7 +107,7 @@ class Pacing(Tmp):
         self.assertEqual(got["instagram"]["before"], {"n": 1, "median": 400})
         self.assertEqual(got["instagram"]["after"], {"n": 1, "median": 900})
         self.assertEqual(got["bluesky"]["after"]["median"], 4)
-        self.assertEqual(json.loads(Path("state/pace.json").read_text())["pacing_start"], start)
+        self.assertEqual(json.loads(Path(__file__).resolve().parent.parent.joinpath("state", "pace.json").read_text())["pacing_start"], start)
 
     def test_the_digest_skips_off_lane_stories_and_ones_telegram_carried_today(self):
         """E086: a roundup is a post, so a story Telegram already carried today does not come back in the digest."""
