@@ -217,6 +217,7 @@
     "Tech": "Does this change what you build or buy?"
   },
   "growth": {
+    "second_pass": true,
     "games_post": true,
     "release_cards": true,
     "europe_lane": false,

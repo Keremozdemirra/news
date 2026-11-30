@@ -114,6 +114,8 @@ def evaluate(golden, model=None, ask=copy.ask_claude, batch=BATCH):
         try:
             rows = ask(copy.request(stories), model=model)
             rejected = dict(copy.apply(stories, rows))
+            if copy.switch("second_pass"):  # E021: the set measures the gate the desk runs
+                rejected.update(copy.second_pass(stories, ask=ask)[0])
         except Exception as e:  # noqa: BLE001  a failed call fails its batch: it is a result, not a crash
             rows, rejected = [], {}
             for s in stories:

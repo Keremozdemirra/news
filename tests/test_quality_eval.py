@@ -158,8 +158,9 @@ class Eval(Tmp):
     def test_the_batches_are_the_size_the_daily_run_sends(self):
         sizes = []
         with mock.patch.object(copy, "apply", self.fake_apply(8)):
-            quality.evaluate(self.golden, ask=lambda prompt, model=None: sizes.append(len(re.findall(r"(?m)^id: \d+$", prompt))) or [])
-        self.assertEqual(sizes, [4, 4])
+            quality.evaluate(self.golden, ask=lambda prompt, model=None: (model != copy.CHECK_MODEL and sizes.append(
+                len(re.findall(r"(?m)^id: \d+$", prompt)))) or [])
+        self.assertEqual(sizes, [4, 4])  # the writer's calls; the second pass (E021) adds one per batch
 
     def test_the_first_run_of_the_pinned_model_is_the_baseline_and_later_runs_leave_it(self):
         self.run_eval(6)

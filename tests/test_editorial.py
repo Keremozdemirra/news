@@ -565,11 +565,15 @@ class FinishKeepsAssets(unittest.TestCase):
             class A:
                 out, date = d, "2026-11-26"
             # finish also adds the writer's counters to state/metrics.json (drift.py): into the temp dir, not the repo's
+            # no test reaches the model: the second pass (E021) finds its call refused, holds nothing and finish goes on
+            def no_model(*a, **kw):
+                raise RuntimeError("no model in tests")
             with mock.patch.object(render, "pack", side_effect=pack), mock.patch("aidaily.review.write", return_value="r"), \
-                    mock.patch.object(desk, "STATE", Path(d) / "state"):
+                    mock.patch.object(desk, "STATE", Path(d) / "state"), mock.patch.object(copy, "call", no_model):
                 M.finish(A())
             final = json.loads((day / "digest.json").read_text())["final"]["top"][0]
             self.assertEqual(final["_assets"]["file"], "Meloni.jpg")
+            self.assertEqual(json.loads((Path(d) / "state" / "second-pass.json").read_text())["runs"][-1]["unchecked"], 1)
             self.assertEqual(json.loads((Path(d) / "state" / "metrics.json").read_text())["writer"][f"{desk.now():%Y-%m-%d}"]["attempted"], 1)
 
 
