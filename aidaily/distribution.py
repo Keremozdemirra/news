@@ -85,7 +85,8 @@ def pin_text():
         "",
         f"Every post links its sources on {site.split('://')[-1]}. Every number is "
         "checked against the source text before anything is posted.",
-        f"Corrections and standards: {site}/standards/",
+        f"Corrections: {site}/corrections/ (standards: {site}/standards/)",
+        f"Today's games: {site}/play/",
         "",
         "Also on: " + ", ".join(f"{a['name']} {a['url']}" for a in others),
         f"Every channel and what it sends: {site}/follow/",
@@ -93,6 +94,34 @@ def pin_text():
         f"Find posts by topic: {tags}",
     ]
     return "\n".join(lines)
+
+
+def short_pin_text():
+    """The same post for Bluesky (300 characters) and Threads (500): what it is, sources, corrections, games, follow."""
+    site = desk.CONFIG["site_url"]
+    host = site.split("://")[-1]
+    return (f"Boardread: the news that moves business, written by AI from named newsrooms. Every article links its "
+            f"sources and every number is checked against them.\n\nCorrections: {host}/corrections/\n"
+            f"Daily games: {host}/play/\nAll channels: {host}/follow/")
+
+
+def bsky_pin(send=False, client=None):
+    """E079: post the short pinned text on Bluesky and pin it on the profile. Dry run unless send."""
+    text = short_pin_text()
+    if not send:
+        print(text)
+        print(f"\n{len(text)} characters. dry run: nothing posted. Add --send to post it and pin it on the profile.")
+        return None
+    from . import platforms
+    got = (client or platforms.Bluesky()).pin(text)
+    print(f"pinned {got['uri']}")
+    return got
+
+
+def threads_pin_text():
+    """No pin is mentioned in the Threads posts, publishing reference or profiles docs (developers.facebook.com/docs/threads,
+    read 2026-11-30), so the owner posts this and pins it in the app."""
+    return short_pin_text()
 
 
 def pin(send=False, client=None):

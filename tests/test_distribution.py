@@ -223,3 +223,45 @@ class PreviewTest(unittest.TestCase):
                 self.assertIn("/s/2026-11-30-", params["link_preview_options"]["url"])
         self.assertEqual(set(arms.values()), {True, False})
         self.assertFalse(desk.CONFIG.get("growth", {}).get("tg_preview_test"))  # ships off: Kerem's 2026-11-29 rule stands until he turns it on
+
+
+class Pins(unittest.TestCase):
+    """E079: one pinned post on Telegram, Bluesky and Threads: what Boardread is, sources, corrections, games."""
+
+    def test_texts_name_sources_corrections_and_games_and_fit(self):
+        for t, cap in ((distribution.pin_text(), 4096), (distribution.short_pin_text(), 300)):
+            self.assertIn("/corrections/", t)
+            self.assertIn("/play/", t)
+            self.assertIn("sources", t)
+            self.assertLessEqual(len(t), cap)
+
+    def test_bsky_pin_is_a_dry_run_unless_sent(self):
+        with mock.patch.object(platforms, "Bluesky") as cls:
+            self.assertIsNone(distribution.bsky_pin())
+            cls.assert_not_called()
+
+    def test_bsky_pin_posts_with_link_facets_then_pins_on_the_profile(self):
+        calls = []
+        with mock.patch.dict("os.environ", {"BSKY_HANDLE": "boardread.news", "BSKY_APP_PASSWORD": "p"}):
+            bs = platforms.Bluesky()
+
+        def xrpc(name, body, jwt=None, **k):
+            calls.append((name, body))
+            if name.endswith("createSession"):
+                return {"accessJwt": "j", "did": "did:plc:me"}
+            if name.endswith("createRecord"):
+                return {"uri": "at://did:plc:me/app.bsky.feed.post/1", "cid": "c1"}
+            return {}
+        bs.xrpc = xrpc
+        bs._open = lambda req, label: json.dumps({"value": {"$type": "app.bsky.actor.profile", "description": "Bio."}, "cid": "p0"}).encode()
+        got = bs.pin(distribution.short_pin_text())
+        post = calls[1][1]["record"]
+        links = [f["features"][0]["uri"] for f in post["facets"]]
+        self.assertIn("https://boardread.news/corrections/", links)
+        for f in post["facets"]:
+            raw = post["text"].encode()[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode()
+            self.assertTrue(f["features"][0]["uri"].endswith(raw))
+        put = calls[2][1]
+        self.assertEqual(put["record"]["pinnedPost"], {"uri": "at://did:plc:me/app.bsky.feed.post/1", "cid": "c1"})
+        self.assertEqual((put["record"]["description"], put["swapRecord"]), ("Bio.", "p0"))
+        self.assertEqual(got["cid"], "c1")

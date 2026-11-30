@@ -211,6 +211,8 @@ def main(argv=None):
     gp.add_argument("--send", action="store_true")
     tp = sub.add_parser("telegram-pin", help="print the Telegram pinned post; --send posts it silently and pins it")
     tp.add_argument("--send", action="store_true")
+    bp = sub.add_parser("bsky-pin", help="print the Bluesky pinned post (and the Threads one, which is pinned by hand); --send posts and pins it on Bluesky")
+    bp.add_argument("--send", action="store_true")
     ix = sub.add_parser("indexnow", help="after a deploy: send the pages new since LIVE_SITEMAP to IndexNow (Bing, Yandex)")
     ix.add_argument("dir", nargs="?", default="_site")
     ix.add_argument("live", nargs="?", default="live-sitemap.xml")
@@ -478,6 +480,12 @@ def main(argv=None):
     if args.cmd == "provenance-backfill":
         from . import provenance
         print(json.dumps(provenance.backfill(args.days, write=not args.dry)))
+        return 0
+    if args.cmd == "bsky-pin":
+        from . import distribution
+        distribution.bsky_pin(send=args.send)
+        if not args.send:
+            print("\nThreads (post and pin it in the app; the Threads API docs show no pin):\n" + distribution.threads_pin_text())
         return 0
     if args.cmd == "indexnow":
         from . import indexnow, site

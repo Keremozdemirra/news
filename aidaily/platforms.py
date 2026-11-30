@@ -842,6 +842,33 @@ class Bluesky(Client):
         self.xrpc("com.atproto.repo.putRecord", body, jwt=jwt)
         return "set"
 
+    def pin(self, text):
+        """E079: one post, its links made clickable, then pinned: the profile record's pinnedPost is a strongRef to it
+        (atproto lexicon app.bsky.actor.profile, read through DeepWiki 2026-11-30). The profile is written back whole
+        with swapRecord, as in ensure_bot_label. Returns {"uri", "cid"}."""
+        sess = self.xrpc("com.atproto.server.createSession",
+                         {"identifier": self.env["BSKY_HANDLE"], "password": self.env["BSKY_APP_PASSWORD"]})
+        jwt, did = sess["accessJwt"], sess["did"]
+        facets = []
+        for m in re.finditer(r"(?:https?://)?[a-z0-9.-]+\.[a-z]{2,}/[^\s]*", text):
+            start = len(text[:m.start()].encode("utf-8"))
+            uri = m.group(0) if m.group(0).startswith("http") else "https://" + m.group(0)
+            facets.append({"index": {"byteStart": start, "byteEnd": start + len(m.group(0).encode("utf-8"))},
+                           "features": [{"$type": "app.bsky.richtext.facet#link", "uri": uri}]})
+        record = {"$type": "app.bsky.feed.post", "text": text, "facets": facets, "langs": ["en"],
+                  "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")}
+        post = self.xrpc("com.atproto.repo.createRecord", {"repo": did, "collection": "app.bsky.feed.post", "record": record}, jwt=jwt)
+        req = urllib.request.Request(f"{self.host}/xrpc/com.atproto.repo.getRecord?" + urllib.parse.urlencode(
+            {"repo": did, "collection": "app.bsky.actor.profile", "rkey": "self"}), headers={"Authorization": f"Bearer {jwt}"})
+        got = json.loads(self._open(req, "bluesky getRecord"))
+        profile = got.get("value") or {"$type": "app.bsky.actor.profile"}
+        profile["pinnedPost"] = {"uri": post["uri"], "cid": post["cid"]}
+        body = {"repo": did, "collection": "app.bsky.actor.profile", "rkey": "self", "record": profile}
+        if got.get("cid"):
+            body["swapRecord"] = got["cid"]
+        self.xrpc("com.atproto.repo.putRecord", body, jwt=jwt)
+        return {"uri": post["uri"], "cid": post["cid"]}
+
     APPVIEW = os.environ.get("BSKY_APPVIEW", "https://public.api.bsky.app")
 
     def find(self, post):
