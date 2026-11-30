@@ -432,3 +432,4 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .joinbtn{display:inline-flex;align-items:center;min-height:44px}
 .share a,.share button{min-width:44px}
 .foot h2 a,.related h2 a{display:inline-flex;align-items:center;min-height:44px}
+.body a.ent{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}

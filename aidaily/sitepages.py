@@ -144,18 +144,18 @@ def company_logo(out, slug, posts):
     return ""
 
 
-def company_page(name, slug, rows, logo):
+def company_page(name, slug, rows, logo, base="c"):
     items = "".join(f'<li><time datetime="{S.iso(p["published"])}">{S.day_label(S.day_of(p["published"]))}</time>'
                     f'<a href="{S.href(p)}"><span class="h-m">{E(p["headlines"][0])}</span><span class="dek">{E(p.get("dek", ""))}</span>'
                     f'{S.meta(E(S.topic(p)), S.cover(p))}</a></li>' for p in rows)
     head = S.pagehead(name, f"{len(rows)} {'article' if len(rows) == 1 else 'articles'} since {S.day_label(S.day_of(rows[-1]['published']))}, newest first.")
-    tks = {(t["exchange"], t["symbol"]) for t in (S.ticker_of(p) for p in rows) if t}
+    tks = {(t["exchange"], t["symbol"]) for t in (S.ticker_of(p) for p in rows) if t} if base == "c" else set()  # a person has no ticker
     if len(tks) == 1:  # a company whose articles disagree shows no ticker
         head = head.replace("</h1>", f'</h1><p class="meta">{S.ticker_html(next(t for t in (S.ticker_of(p) for p in rows) if t))}</p>', 1)
     if logo:
         head = head.replace('<div class="pagehead">', f'<div class="pagehead"><img class="cologo" src="{logo}" alt="" height="56">', 1)
     return (head + f'<div class="prose wide"><ol class="timeline">{items}</ol>'
-            f'<p class="meta"><a href="{S.BASE}/c/{slug}/feed.xml">Follow {E(name)} by RSS</a></p></div>')
+            f'<p class="meta"><a href="{S.BASE}/{base}/{slug}/feed.xml">Follow {E(name)} by RSS</a></p></div>')
 
 
 def feed_for(out, shown_rows, path, title, link):
@@ -200,7 +200,7 @@ def build_views(out, shown, sm, m, days):
             sm.append((S.SITE + path, latest))
 
 
-def build(out, shown, sm, cos, everything=None):
+def build(out, shown, sm, cos, everything=None, ppl=None):
     """Pages: /brief/ and its dated archive, /quiz/, /how-it-works/, /c/<slug>/ and the per-topic and per-company feeds."""
     latest = S.iso(shown[0]["published"]) if shown else None
     m = S.MARKETS
@@ -234,6 +234,14 @@ def build(out, shown, sm, cos, everything=None):
         feed_for(out, rows, f"/c/{slug}/", f"boardread. {name}", f"{S.SITE}/c/{slug}/")
         if len(rows) >= S.MIN_HUB:
             sm.append((f"{S.SITE}/c/{slug}/", S.iso(rows[0]["published"])))
+    # E039: a page per person in two or more articles, out of the index until it holds MIN_HUB of them, like a company's
+    for slug, (name, rows) in (ppl or {}).items():
+        S.put(out, f"/p/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, "", base="p"),
+                                         f"Every Boardread article that names {name}, newest first.", f"/p/{slug}/",
+                                         feed=(f"boardread. {name}", f"/p/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
+        feed_for(out, rows, f"/p/{slug}/", f"boardread. {name}", f"{S.SITE}/p/{slug}/")
+        if len(rows) >= S.MIN_HUB:
+            sm.append((f"{S.SITE}/p/{slug}/", S.iso(rows[0]["published"])))
     for t in S.NEWS_ORDER:  # Sport is built by site.build, which has its articles
         rows = [p for p in shown if S.topic(p) == t]
         feed_for(out, rows, S.topic_path(t), f"boardread. {t}", f"{S.SITE}{S.topic_path(t)}")

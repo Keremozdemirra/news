@@ -158,6 +158,27 @@ class Companies(unittest.TestCase):
         self.assertIn("nvidia", site.companies([*tagged, loose]))
         self.assertEqual(len(site.companies([*tagged, loose])["nvidia"][1]), 3)
 
+    def test_an_article_that_names_a_company_in_its_text_joins_its_page(self):
+        rows = [fake("a", "Nvidia lifts its forecast", company="Nvidia"), fake("b", "Chip stocks rise", body="Nvidia led the gains."),
+                fake("c", "Shares rise", body="NvidiaX is another firm.")]
+        self.assertEqual([p["id"] for p in site.companies(rows)["nvidia"][1]], ["a", "b"])
+
+    def test_people_in_two_articles_get_a_page_and_one_word_names_do_not(self):
+        rows = [fake("a", "Jensen Huang speaks", person="Jensen Huang"), fake("b", "Chips", body="Jensen Huang said demand holds."),
+                fake("c", "Madonna tours", person="Madonna"), fake("d", "Madonna again", person="Madonna")]
+        got = site.people(rows)
+        self.assertEqual(list(got), ["jensen-huang"])
+        self.assertEqual(len(got["jensen-huang"][1]), 2)
+        self.assertEqual(site.people(rows, exclude={"jensen-huang"}), {})
+
+    def test_the_first_mention_links_once_and_never_inside_another_link(self):
+        used = set()
+        targets = {"Meta": "/c/meta/", "Meta Platforms": "/c/meta-platforms/", "Jensen Huang": "/p/jensen-huang/"}
+        one = site.link_mentions("Meta Platforms and Jensen Huang met. Meta said so.", targets, used)
+        self.assertEqual(one, '<a class="ent" href="/c/meta-platforms/">Meta Platforms</a> and <a class="ent" href="/p/jensen-huang/">'
+                              'Jensen Huang</a> met. <a class="ent" href="/c/meta/">Meta</a> said so.')
+        self.assertEqual(site.link_mentions("Jensen Huang again.", targets, used), "Jensen Huang again.")  # once per article
+
     def test_a_plain_word_is_not_a_company(self):
         tagged = [fake("a", "Block cuts jobs", company="Block"), fake("b", "Block shares fall", company="Block")]
         loose = fake("c", "Road block ends")
@@ -382,6 +403,25 @@ class Corrected(Features):
         self.assertEqual(site.load_corrections(), {})
         (desk.HERE / "corrections.json").write_text(json.dumps([{"id": "x"}, {"id": "y", "time": "nonsense"}, "str"]))
         self.assertEqual(site.load_corrections(), {})
+
+
+class Entities(Features):
+    def test_person_page_is_built_noindex_until_it_holds_enough_and_mentions_link_to_it(self):
+        import shutil
+        post(self, "2026-11-26-1000-1", 0.5, headlines=["Jensen Huang sees demand"], person="Jensen Huang", topic="Tech",
+             body="Jensen Huang said demand holds.\nSAP was not mentioned by him.")
+        post(self, "2026-11-26-1000-2", 0.6, headlines=["Chips rally"], topic="Markets", body="Shares rose after Jensen Huang spoke.")
+        shutil.rmtree(self.out)
+        stub = lambda *a: a[-1].write_bytes(b"jpg") or True  # noqa: E731
+        with mock.patch.object(site, "og_image", side_effect=stub), mock.patch.object(site, "share_card", side_effect=stub):
+            self.out = site.build(self.root / "_site4")
+        h = self.read("p/jensen-huang/index.html")
+        self.assertIn("Jensen Huang", h)
+        self.assertIn('content="noindex"', h)  # two articles: under MIN_HUB
+        self.assertNotIn("/p/jensen-huang/</loc>", self.read("sitemap.xml"))
+        art = self.read("s/2026-11-26-1000-2/index.html")
+        self.assertIn('<a class="ent" href="/p/jensen-huang/">Jensen Huang</a>', art)
+        self.assertIn('<a class="ent" href="/c/sap/">SAP</a>', self.read("s/2026-11-26-1000-1/index.html"))
 
 
 class Built(Features):

@@ -1042,15 +1042,59 @@ def co_slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+def mentions(name, p):
+    """True when the headline, summary or report names `name` as a whole word, in its own capitals."""
+    text = " ".join([p["headlines"][0], p.get("dek") or "", p.get("body") or ""])
+    return bool(re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text))
+
+
 def companies(rows, minimum=2):
-    """{slug: (name, [stories newest first])} for companies with at least `minimum` articles. rows is newest first."""
+    """{slug: (name, [stories newest first])} for companies with at least `minimum` articles: the articles tagged with the
+    company, and (E039) the ones that name it in their text. rows is newest first."""
     by_slug, names = {}, {}
     for p in rows:
         n = co_of(p)
         if n and co_slug(n):
             by_slug.setdefault(co_slug(n), []).append(p)
             names.setdefault(co_slug(n), n)
+    for slug, name in names.items():
+        if len(name) >= 4 and not views.english(name):  # "Apple" the fruit is not, "Meta" the prefix is not checked here
+            tagged = {id(p) for p in by_slug[slug]}
+            by_slug[slug] = [p for p in rows if id(p) in tagged or mentions(name, p)]
     return {k: (names[k], v) for k, v in by_slug.items() if len(v) >= minimum}
+
+
+def people(rows, minimum=2, exclude=()):
+    """{slug: (name, [stories newest first])} for the people the desk tagged (post "person") who appear in at least
+    `minimum` articles, tagged or named in the text (E039). `exclude`: slugs already taken by a company."""
+    names = {}
+    for p in rows:
+        n = (p.get("person") or "").strip()
+        if len(n.split()) >= 2 and co_slug(n) not in exclude:  # a full name: one word matches too much
+            names.setdefault(co_slug(n), n)
+    out = {}
+    for slug, name in names.items():
+        got = [p for p in rows if (p.get("person") or "").strip() == name or mentions(name, p)]
+        if len(got) >= minimum:
+            out[slug] = (name, got)
+    return out
+
+
+def link_mentions(html_text, targets, used):
+    """The first mention of each name in `targets` ({name: url}) across an article's paragraphs becomes a link to its page.
+    html_text is already escaped; `used` collects the names linked so far, so a name is linked once per article."""
+    for name, url in sorted(targets.items(), key=lambda kv: -len(kv[0])):
+        if name in used:
+            continue
+        pat = re.compile(rf"(?<![\w-]){re.escape(E(name))}(?![\w-])")
+        parts = re.split(r"(<a\b.*?</a>)", html_text, flags=re.S)  # never inside a link made for a longer name
+        for i, part in enumerate(parts):
+            if not part.startswith("<a") and pat.search(part):
+                parts[i] = pat.sub(lambda m: f'<a class="ent" href="{url}">{m.group(0)}</a>', part, count=1)
+                used.add(name)
+                break
+        html_text = "".join(parts)
+    return html_text
 
 
 def feeds_scanned():
@@ -1109,8 +1153,8 @@ def how_made(p, counts):
             f'<a href="{report_link(p)}" rel="noopener nofollow">Report an error</a></p></div></details>')
 
 
-def story(p, rows, cos=None, counts=None):
-    """One article page. rows is every shown article, newest first; cos is companies(rows)."""
+def story(p, rows, cos=None, counts=None, ppl=None):
+    """One article page. rows is every shown article, newest first; cos is companies(rows), ppl is people(rows)."""
     cos = companies(rows) if cos is None else cos
     counts = counts or desk_counts(rows)
     names = seat_list(p)
@@ -1128,7 +1172,11 @@ def story(p, rows, cos=None, counts=None):
              + "".join(f'<li>{E(r["text"])} <a href="{E(r["url"])}" rel="noopener" target="_blank">{E(r["label"])}</a></li>' for r in lines)
              + "</ul></section>") if lines else ""
     insta = f'<p class="reported"><a href="{E(p["permalink"])}" rel="noopener" target="_blank">The post on Instagram &nearr;</a></p>' if p.get("permalink") else ""
-    paras = "".join(f"<p>{E(x)}</p>" for x in (p.get("body") or "").split("\n") if x.strip())
+    # E039: the first mention of a company or person with a page of their own links to it
+    ppl = people(rows, exclude=cos) if ppl is None else ppl
+    targets = {**{n: f"{BASE}/c/{s}/" for s, (n, _) in cos.items()}, **{n: f"{BASE}/p/{s}/" for s, (n, _) in ppl.items()}}
+    used = set()
+    paras = "".join(f"<p>{link_mentions(E(x), targets, used)}</p>" for x in (p.get("body") or "").split("\n") if x.strip())
     alt = photo_alt(p)
     fig = (f'<figure>{pic(p, eager=True, ratio="16/9", alt=alt)}'
            f'<figcaption class="meta">{credit_html(p)}</figcaption></figure>') if p.get("_hires") else ""
@@ -1578,8 +1626,9 @@ def build(out=desk.HERE / "_site"):
         paged(out, topic_path(t), rows, t, TOPICS[t], pagehead(t, TOPICS[t]), t.lower(), aside(rows), sm,
               feed=(f"boardread. {t}", f"{topic_path(t)}feed.xml"), own=t)
     cos, counts = companies(news), desk_counts(shown)
+    ppl = people(news, exclude=cos)
     for p in shown:
-        put(out, f"/s/{p['id']}/", story(p, sport if is_sport(p) else news, cos, counts))
+        put(out, f"/s/{p['id']}/", story(p, sport if is_sport(p) else news, cos, counts, ppl))
         if indexable(p):
             sm.append((f"{SITE}/s/{p['id']}/", iso(modified(p))))
     days = {}
@@ -1649,7 +1698,7 @@ def build(out=desk.HERE / "_site"):
          format_datetime(dt(top[0]["published"]) + (timedelta(days=1) if wk != this_week else timedelta())),
          " · ".join(p["headlines"][0] for p in top), {"category": "Weekly"}) for wk, top in weekly], self_path="/weekly.xml"))
     from . import sitepages  # imports this module, so only once it is loaded
-    sitepages.build(out, news, sm, cos, everything=shown)
+    sitepages.build(out, news, sm, cos, everything=shown, ppl=ppl)
     sitepages.feed_for(out, sport, "/sport/", "boardread. Sport", f"{SITE}/sport/")
     (out / "sitemap.xml").write_text(urlset([(u, m) for u, m in sm if m is not None and worth_listing(out, u)]))
     (out / "news-sitemap.xml").write_text(news_sitemap(shown, datetime.now(timezone.utc)))
