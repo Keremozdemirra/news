@@ -360,6 +360,33 @@ class Health(Tmp):
         self.assertEqual(gh.closed, [1])
         self.assertTrue(gh.issues[-1]["title"].startswith("Weekly health"))
 
+    def test_weekly_writes_one_file_with_numbers_changes_blocks_and_the_owner_list(self):
+        desk._save(desk.STATE / "followers.json", {"Instagram": 17, "Telegram": 3, "Bluesky": "?"})
+        desk._save(desk.STATE / "week.json", {"followers_total": 15, "date": "2026-11-23"})
+        desk._save(desk.STATE / "insights" / "2026-W49.json", {"errors": {"instagram": {"count": 40, "first": "(#10) Application does not have permission"}}})
+        desk._save(desk.STATE / "telegram-invites.json", {"links": {}, "error": "not enough rights"})
+        self.post()
+        gh = FakeGH()
+        calls = []
+        real = gh._call
+        gh._call = lambda m, p, b=None: (calls.append(p) or [{"commit": {"message": "site: a change\n\nbody"}},
+                                                              {"commit": {"message": "desk: publish 2026-11-30"}}]) if p.startswith("commits?") else real(m, p, b)
+        with mock.patch.dict(desk.CONFIG, {"weekly_reminders": [["Weekly: check Instagram Account Status", "Settings. Close this issue when done."]]}):
+            body = status.weekly(gh=gh, runs={})
+        files = list((desk.HERE / "reports").glob("week-*.md"))
+        self.assertEqual(len(files), 1)
+        text = files[0].read_text()
+        self.assertEqual(text.strip(), body.strip())
+        for want in ("## Three numbers", "**Followers: 20**, +5 since 2026-11-23", "**Articles on the site:", "**Posts sent:",
+                     "## What changed", "- site: a change", "## Blocked", "Instagram insights: (#10)", "## Your 5-minute list",
+                     "- [ ] Weekly: check Instagram Account Status. Settings.", "re-authorise the Meta app", "Invite users via link"):
+            self.assertIn(want, text)
+        self.assertNotIn("desk: publish", text)
+        self.assertNotIn("Close this issue", text)
+        self.assertTrue(calls[0].startswith("commits?author="))
+        self.assertEqual(desk._load(desk.STATE / "week.json", {})["followers_total"], 20)
+        self.assertEqual(len([i for i in gh.issues if i["title"].startswith("Weekly health")]), 1)  # one issue, no reminder issues
+
 
 class DeleteCommand(Tmp):
     def test_a_refused_delete_does_not_stop_the_others(self):

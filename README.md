@@ -62,6 +62,8 @@ GitHub may start a scheduled run up to half an hour late.
 
 Each Monday `python3 -m aidaily insights` reads per-post numbers from every connected platform into `post.json` (`metrics`) and writes `state/insights/<week>.json`. Each number is compared with that platform's 30-day median. The results feed three things, each inside fixed limits: category weights for ranking, the Telegram digest hour, and quiet hours for web-tier social posts. When per-post Instagram sends fall, the volume ramp holds. `python3 -m aidaily seo _site` audits a build for Google; the site workflow prints it on every run. Plans, the legal reasoning and the owner's checklists are in `brand/growth/`.
 
+The owner reads one file a week: `reports/week-<date>.md`, written by the Monday `weekly` run and sent as the "Weekly health" issue. It holds three numbers (followers with the change, articles on the site, posts sent), what changed (commits by a person), what is blocked, and a 5-minute list of what only the owner can do. The `weekly_reminders` in `desk.json` go into that list; they no longer open issues of their own.
+
 ## Secrets and settings
 
 | Name | Kind | Used by |

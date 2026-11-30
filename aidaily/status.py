@@ -394,7 +394,10 @@ def weekly(gh=github, runs=None, meta_expiry=None):
     if tokens:
         lines += ["", "Token dates: " + ", ".join(f"{k} {v}" for k, v in tokens.items()) + "."]
     lines += ["", f"Status page: {desk.CONFIG['site_url'].rstrip('/')}/status/"]
-    body = "\n".join(lines)
+    body = week_file(t, cut, per, ig, web, found, meta_expiry, gh) + "\n\n## Details\n\n" + "\n".join(lines)
+    path = desk.HERE / "reports" / f"week-{t:%Y-%m-%d}.md"  # read at call time: the tests move desk.HERE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(body + "\n")
     if not gh.enabled():
         print(body)
         return body
@@ -406,6 +409,85 @@ def weekly(gh=github, runs=None, meta_expiry=None):
         print(f"weekly health: issue not opened: {str(e)[:160]}")
     print(body)
     return body
+
+
+# E060: the one weekly file for the owner, reports/week-<date>.md, written every Monday by the weekly workflow and sent as
+# the Monday issue. It replaces the separate reminder issues (desk.json weekly_reminders now land in its 5-minute list).
+AUTOMATED = ("desk:", "markets:", "Merge ")  # commit subjects the workflows write; "what changed" is the rest
+
+
+def _changes(since, gh):
+    """Subjects of the week's commits by a person, newest first: the repository owner's commits through the API, else the
+    local log (a full clone), without the workflows' own commits."""
+    subjects = []
+    if gh.enabled():
+        try:
+            got = gh._call("GET", f"commits?author={github.owner()}&since={iso(since)}&per_page=100")
+            subjects = [c["commit"]["message"].split("\n", 1)[0] for c in got] if isinstance(got, list) else []
+        except (RuntimeError, KeyError, TypeError):
+            subjects = []
+    if not subjects:
+        try:
+            out = subprocess.run(["git", "log", f"--since={iso(since)}", "--no-merges", "--format=%s"], cwd=desk.HERE,
+                                 capture_output=True, text=True, timeout=30).stdout
+            subjects = out.splitlines()
+        except (OSError, subprocess.SubprocessError):
+            subjects = []
+    return [s for s in subjects if s.strip() and not s.startswith(AUTOMATED)]
+
+
+def _insight_errors():
+    """Per platform, the first refusal the newest weekly insights file recorded: {platform: text}."""
+    files = sorted((desk.STATE / "insights").glob("*.json"))
+    errs = (desk._load(files[-1], {}).get("errors") or {}) if files else {}
+    return {k: (v or {}).get("first", "") for k, v in errs.items() if (v or {}).get("count")}
+
+
+def owner_list(insight_errors=None):
+    """The things only the owner can do this week, each a few minutes: the standing reminders, then what the state says
+    is waiting on a permission or a setting."""
+    items = [f"{t}. {b.replace('Close this issue when done.', '').strip()}" for t, b in desk.CONFIG.get("weekly_reminders", [])]
+    errs = _insight_errors() if insight_errors is None else insight_errors
+    meta = sorted(n for n, e in errs.items() if n in ("instagram", "facebook") and ("#10" in e or "permission" in e.lower() or "HTTP 400" in e))
+    if meta:
+        items.append(f"Meta refuses the insights reads for {' and '.join(n.capitalize() for n in meta)}: re-authorise the Meta app "
+                     "with the insights permissions and store the new token.")
+    inv = desk._load(desk.STATE / "telegram-invites.json", {})
+    if inv.get("error"):
+        items.append("Telegram refused the invite links: give the bot the \"Invite users via link\" admin right in the channel.")
+    return items
+
+
+def week_file(t, cut, per, ig, web, found, meta_expiry, gh):
+    """Three numbers, what changed, what is blocked, the owner's 5-minute list."""
+    fol = {k: v for k, v in desk._load(desk.STATE / "followers.json", {}).items() if isinstance(v, int)}
+    mem = desk._load(desk.STATE / "week.json", {})
+    total = sum(fol.values())
+    before = mem.get("followers_total")
+    change = f", {total - before:+d} since {mem.get('date')}" if isinstance(before, int) else ", first count"
+    articles = sum(1 for p, _ in desk.posts() if p.get("status") in ("published", "web")
+                   and (desk._stamp(p.get("published", "")) or cut) > cut)
+    sent = ig + sum(per.values())
+    if total or not isinstance(before, int):
+        desk._save(desk.STATE / "week.json", {"followers_total": total, "date": f"{t:%Y-%m-%d}"})
+    lines = [f"# Boardread, week to {t:%Y-%m-%d}", "", "## Three numbers", "",
+             f"- **Followers: {total:,}**{change} ({', '.join(f'{k} {v:,}' for k, v in fol.items()) or 'not read yet'}).",
+             f"- **Articles on the site: {articles}** in 7 days ({web} of them on the site only).",
+             f"- **Posts sent: {sent}** in 7 days (Instagram {ig}, " + ", ".join(f"{n.capitalize()} {c}" for n, c in per.items()) + ")."]
+    changed = _changes(cut, gh)
+    lines += ["", "## What changed", ""] + ([f"- {s}" for s in changed[:20]] or ["- Nothing outside the desk's own runs."])
+    if len(changed) > 20:
+        lines.append(f"- and {len(changed) - 20} more")
+    errs = _insight_errors()
+    blocked = [m for _, m in found] + [f"{k.capitalize()} insights: {v[:140]}" for k, v in errs.items()]
+    for name, d in (meta_expiry or {}).items():
+        end = (d or {}).get("expires")
+        if end and (end - t) <= timedelta(days=10):
+            blocked.append(f"The {name} token expires {end:%Y-%m-%d}.")
+    lines += ["", "## Blocked", ""] + ([f"- {b}" for b in blocked] or ["- Nothing."])
+    todo = owner_list(errs)
+    lines += ["", "## Your 5-minute list", ""] + ([f"- [ ] {x}" for x in todo] or ["- Nothing this week."])
+    return "\n".join(lines)
 
 
 # the page
