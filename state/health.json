@@ -14,7 +14,7 @@
  "active": {
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46458924652)).",
   "silent-instagram": "Instagram has sent nothing for 6 hours (last at 30 Nov 10:32 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:18 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:20 UTC).",
   "quality-drift": "Writer quality drift the writer prompt or model changed since the last golden-set run: run quality-eval"
  }
 }
