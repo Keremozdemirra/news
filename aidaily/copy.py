@@ -122,11 +122,15 @@ Fields:
 - x_post: max 240 characters, headline plus one fact, no hashtags, no link
 - linkedin_post: the report, printed under the headline and the dek. Two sentences when one newsroom reported the
   story (nothing under "also reported"); three to five when two or more newsrooms each add a fact the others lack.
+  A business story (topic AI, Tech, Business, Markets or Economy) that two or more newsrooms reported gets a report
+  of 80 to 120 words, built only from what the sources say: the context they give, the earlier or comparable figure,
+  who is affected, what happens next. No padding and no background the sources do not give: when they hold fewer
+  facts, write fewer words.
   Every sentence is a fact that is in neither the headline nor the dek (a sentence that says either again is
   deleted), except the restated key figure or result the dek rule asks for, which carries its new detail. Use every such fact the listed reports hold: who, what, how much, when, where, what was said, what
   happens next as the sources state it; no fact that only one sentence of a source half-states. Say each fact in
   your own words: never copy a run of seven words or more from a source, and quote at most one statement in the
-  whole post, under 15 words, with its speaker. The dek and these sentences together stay under 600 characters.
+  whole post, under 15 words, with its speaker. The dek and these sentences together stay under 600 characters (900 for the 80-to-120-word business report).
   Each sentence states its fact in the natural direction, with the actor first and a plain verb: "Clariant sells its
   adsorbents business to Minerals Technologies", never "Minerals Technologies is the buyer of the adsorbents
   business" (no "X is the buyer, seller or owner of").
