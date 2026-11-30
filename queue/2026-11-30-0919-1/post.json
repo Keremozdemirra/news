@@ -1,0 +1,70 @@
+{
+ "id": "2026-11-30-0919-1",
+ "batch": "2026-11-30-0919",
+ "n": 1,
+ "created": "2026-11-30T09:19:28+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Yemisi Magdalena Ogunleye in 2024 World Athletics Indoor Championships.jpg",
+   "credit": "Photo: filip bossuyt, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "World Athletics names Sawe's London Marathon run its moment of the year\n\nKenya's Sabastian Sawe ran 1hr 59min 30sec in April, the first sub-two-hour time in an official race. Sawe narrowly beat Britain's Josh Kerr, whose mile world record finished second in the vote.\n\nReported by BBC Sport; The Guardian.\n\nSend this to a colleague who covers World Athletics.\n\n#worldathletics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/nov/29/sabastian-sawe-london-marathon-josh-kerr-masai-russell-world-athletics-awards"
+ ],
+ "headlines": [
+  "World Athletics names Sawe's London Marathon run its moment of the year"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Yemisi Magdalena Ogunleye in 2024 World Athletics Indoor Championships.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.083,
+ "figure": "1hr 59min 30sec",
+ "company": "World Athletics",
+ "ticker": null,
+ "person": "Sabastian Sawe",
+ "person_role": "Kenyan marathon runner, world record holder",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Kenya's Sabastian Sawe ran 1hr 59min 30sec in April, the first sub-two-hour time in an official race.",
+ "body": "Sawe narrowly beat Britain's Josh Kerr, whose mile world record finished second in the vote.",
+ "supported": "cf5ed979e0c6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/nov/29/sabastian-sawe-london-marathon-josh-kerr-masai-russell-world-athletics-awards"
+ ],
+ "credit": "Photo: filip bossuyt, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Yemisi Magdalena Ogunleye in 2024 World Athletics Indoor Championships.jpg",
+ "status": "web",
+ "published": "2026-11-30T09:19:28+00:00",
+ "story": ""
+}
