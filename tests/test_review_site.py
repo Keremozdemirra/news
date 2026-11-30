@@ -424,6 +424,24 @@ class Entities(Features):
         self.assertIn('<a class="ent" href="/c/sap/">SAP</a>', self.read("s/2026-11-26-1000-1/index.html"))
 
 
+class CardRetry(Features):
+    def test_a_card_chrome_failed_to_draw_is_tried_again_before_og_default(self):
+        import shutil
+        tries = {}
+
+        def flaky(p, photo, dest):
+            tries[p["id"]] = tries.get(p["id"], 0) + 1
+            if tries[p["id"]] == 1:
+                return False  # the first draw fails, as under load
+            dest.write_bytes(b"jpg")
+            return True
+        shutil.rmtree(self.out)
+        with mock.patch.object(site, "share_card", side_effect=flaky), mock.patch.object(site, "og_image", return_value=False):
+            self.out = site.build(self.root / "_site5")
+        self.assertTrue(tries and all(n == 2 for n in tries.values()))
+        self.assertNotIn("og-default", re.search(r'og:image" content="([^"]+)"', self.read("s/2026-11-26-0700-1/index.html")).group(1))
+
+
 class Built(Features):
     """A real build: the pages and feeds the review found wrong."""
 

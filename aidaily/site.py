@@ -1615,6 +1615,11 @@ def build(out=desk.HERE / "_site"):
         for p, ok in zip(shown, pool.map(card, shown)):
             if ok:
                 p["_og"] = True
+    # E096: a card Chrome failed to draw among six at once gets one more try on its own, so an article without a photo
+    # does not fall back to og-default.png (26 of 162 did in a busy local build on 2026-11-30)
+    for p in shown:
+        if not p.get("_og") and card(p):
+            p["_og"] = True
     global MARKETS
     # DESK_SITE_OFFLINE=1 builds from the last good copy of the rates without touching the network (tests, a plane)
     MARKETS = markets.load(live=os.environ.get("DESK_SITE_OFFLINE") != "1")

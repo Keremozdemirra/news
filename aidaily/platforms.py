@@ -969,6 +969,11 @@ class Bluesky(Client):
         return {"id": got["uri"], "url": f"https://bsky.app/profile/{self.env['BSKY_HANDLE']}/post/{rkey}", "format": "image"}
 
 
+def preview_arm(post):
+    """E096 test arm, fixed per post so a retry lands in the same arm: True shows the link preview."""
+    return zlib.crc32(post.get("id", "").encode()) % 2 == 1
+
+
 # Telegram channel
 # Docs read 2026-11-26: core.telegram.org/bots/api (sendPhoto, sendMediaGroup with 2-10 InputMediaPhoto, sendMessage, disable_notification,
 # link_preview_options (disable_web_page_preview is no longer listed; both are sent),
@@ -1071,10 +1076,16 @@ class Telegram(Client):
         chat, caption = self.env["TG_CHANNEL"], telegram_caption(post)
         # routine posts are silent; only a breaking story (score at the desk's breaking bar) notifies subscribers
         silent = {"disable_notification": not is_breaking(post)}
+        arm = None
         if desk.photo_less_text(post):
-            # a card with no photo goes as text with its link, no preview image (Kerem, 2026-11-29)
+            # a card with no photo goes as text with its link, no preview image (Kerem, 2026-11-29). E096: with
+            # desk.json growth.tg_preview_test on, half the text posts (fixed by the post id) show the article's own
+            # og:image as a large link preview instead, and the post records which arm it was in, for the views comparison
+            arm = preview_arm(post) if desk.growth("tg_preview_test") else None
+            opts = ({"is_disabled": False, "url": story_page(post, "telegram"), "prefer_large_media": True} if arm
+                    else {"is_disabled": True})
             first = self.call("sendMessage", {"chat_id": chat, "text": caption, "parse_mode": "HTML", **silent,
-                                              "link_preview_options": {"is_disabled": True}, "disable_web_page_preview": True})
+                                              "link_preview_options": opts, "disable_web_page_preview": not arm})
         elif len(urls) == 1:
             first = self.call("sendPhoto", {"chat_id": chat, "photo": urls[0], "caption": caption, "parse_mode": "HTML", **silent})
         else:
@@ -1082,7 +1093,8 @@ class Telegram(Client):
             media[0].update(caption=caption, parse_mode="HTML")  # an album shows the caption of its first photo
             first = self.call("sendMediaGroup", {"chat_id": chat, "media": media, **silent})[0]
         username = (first.get("chat") or {}).get("username") or (chat.lstrip("@") if chat.startswith("@") else "")
-        return {"id": str(first["message_id"]), "url": f"https://t.me/{username}/{first['message_id']}" if username else ""}
+        got = {"id": str(first["message_id"]), "url": f"https://t.me/{username}/{first['message_id']}" if username else ""}
+        return {**got, "preview": arm} if arm is not None else got
 
     def pin(self, text):
         """Send one silent message and pin it. Channels never notify on a pin (core.telegram.org/bots/api#pinchatmessage);

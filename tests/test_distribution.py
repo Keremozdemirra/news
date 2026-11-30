@@ -189,3 +189,37 @@ class ShareAndPreferred(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PreviewTest(unittest.TestCase):
+    """E096: with growth.tg_preview_test on, half the text-only Telegram posts show the article's own og:image as the link preview."""
+
+    def send(self, pid, on):
+        calls = []
+        with mock.patch.dict("os.environ", {"TG_BOT_TOKEN": "t", "TG_CHANNEL": "@boardread"}):
+            tg = platforms.Telegram()
+        tg.call = lambda m, p: calls.append((m, p)) or {"message_id": 7, "chat": {"username": "boardread"}}
+        post = {"id": pid, "headlines": ["H"], "topic": "Markets", "cards": []}
+        with mock.patch.object(desk, "photo_less_text", return_value=True), \
+                mock.patch.object(platforms, "telegram_caption", return_value="c"), \
+                mock.patch.dict(desk.CONFIG, {"growth": {"tg_preview_test": on}}):
+            got = tg.post_stills(post)
+        return got, calls[0][1]
+
+    def test_off_keeps_previews_off_and_records_nothing(self):
+        got, params = self.send("2026-11-30-1", False)
+        self.assertEqual(params["link_preview_options"], {"is_disabled": True})
+        self.assertNotIn("preview", got)
+
+    def test_on_splits_by_post_and_records_the_arm(self):
+        arms = {}
+        for i in range(12):
+            pid = f"2026-11-30-{i}"
+            got, params = self.send(pid, True)
+            arms[pid] = got["preview"]
+            self.assertEqual(got["preview"], platforms.preview_arm({"id": pid}))
+            self.assertEqual(params["link_preview_options"]["is_disabled"], not got["preview"])
+            if got["preview"]:
+                self.assertIn("/s/2026-11-30-", params["link_preview_options"]["url"])
+        self.assertEqual(set(arms.values()), {True, False})
+        self.assertFalse(desk.CONFIG.get("growth", {}).get("tg_preview_test"))  # ships off: Kerem's 2026-11-29 rule stands until he turns it on
