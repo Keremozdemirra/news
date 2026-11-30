@@ -1,0 +1,110 @@
+{
+ "id": "2026-11-30-2350-1",
+ "batch": "2026-11-30-2350",
+ "n": 1,
+ "created": "2026-11-30T23:50:20+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Donald Trump official portrait (cropped).jpg",
+   "credit": "Photo: Shealeah Craighead, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Shealeah Craighead",
+    "licence": "Public domain",
+    "file": "Donald Trump official portrait (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_%28cropped%29.jpg",
+    "title": "Donald Trump official portrait (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Board of Peace officials brief Trump on Gaza ceasefire in Washington\n\nDonald Trump · World\n\nTrump's aides have grown frustrated by delays and pressed Israeli Prime Minister Benjamin Netanyahu to move ahead with the truce. The US-backed ceasefire plan remains stalled over Hamas's disarmament, a transitional administration and Gaza's reconstruction.\n\nReported by The New York Times; South China Morning Post; France 24.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #boardofpeace\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+ ],
+ "links": [
+  "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+  "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments"
+ ],
+ "headlines": [
+  "Board of Peace officials brief Trump on Gaza ceasefire in Washington"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Donald Trump official portrait (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.95,
+ "figure": "",
+ "company": "Board of Peace",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, 47th president of the United States",
+ "image_query": "Gaza Strip",
+ "orgs": [
+  "Board of Peace",
+  "United Nations",
+  "Hamas"
+ ],
+ "venue": "United Nations Security Council",
+ "logo_names": [],
+ "dek": "Trump's aides have grown frustrated by delays and pressed Israeli Prime Minister Benjamin Netanyahu to move ahead with the truce.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The US-backed ceasefire plan remains stalled over Hamas's disarmament, a transitional administration and Gaza's reconstruction.",
+ "supported": "519716d74ead",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "South China Morning Post",
+  "France 24"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-11-30T19:33:56+00:00"
+  ],
+  [
+   "France 24",
+   "2026-11-30T20:59:57+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-11-30T23:28:16+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+  "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+  "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments"
+ ],
+ "credit": "Photo: Shealeah Craighead, Public domain, via Wikimedia Commons",
+ "credit_file": "Donald Trump official portrait (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Shealeah Craighead",
+  "licence": "Public domain",
+  "file": "Donald Trump official portrait (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_%28cropped%29.jpg",
+  "title": "Donald Trump official portrait (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T23:50:20+00:00",
+ "story": ""
+}

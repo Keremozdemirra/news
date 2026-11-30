@@ -1,0 +1,136 @@
+{
+ "id": "2026-11-30-2350-2",
+ "batch": "2026-11-30-2350",
+ "n": 2,
+ "created": "2026-11-30T23:50:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "A hand rests on a laptop keyboard, pressing a key.jpg",
+   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "file": "A hand rests on a laptop keyboard, pressing a key.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:A_hand_rests_on_a_laptop_keyboard%2C_pressing_a_key.jpg",
+    "title": "A hand rests on a laptop keyboard, pressing a key",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cybersecurity firms turn away hack victims as AI-driven breaches rise\n\nSome cybersecurity companies reported breaches rising between 30% and 100% last month. The cybersecurity industry is struggling to keep up as AI tools speed up hacking campaigns.\n\nReported by The Japan Times; CNA; CNBC.\n\nSend this to a colleague who follows tech.\n\n#tech #cybersecurity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/01/tech/cyber-firms-hack-victims-ai-attacks/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-6592661",
+  "https://www.cnbc.com/2026/11/30/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge.html",
+  "https://www.japantimes.co.jp/business/2026/12/01/tech/cyber-firms-hack-victims-ai-attacks/"
+ ],
+ "headlines": [
+  "Cybersecurity firms turn away hack victims as AI-driven breaches rise"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "A hand rests on a laptop keyboard, pressing a key.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A hand resting on a laptop keyboard",
+ "score": 9.792,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server room",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Some cybersecurity companies reported breaches rising between 30% and 100% last month.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The cybersecurity industry is struggling to keep up as AI tools speed up hacking campaigns.",
+ "supported": "123e8b5b1472",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNA",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-11-30T11:08:16+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-11-30T15:01:51+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-11-30T22:29:00+00:00"
+  ]
+ ],
+ "consequence": "Hack victims seeking help find some cybersecurity firms unable to take their cases.",
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 62,
+    "s": "30%",
+    "quote": "… with many putting the upswing between 30% and 100%.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/tech/cyber-firms-hack-victims-ai-attacks/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 70,
+    "s": "100%",
+    "quote": "… with many putting the upswing between 30% and 100%.",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/tech/cyber-firms-hack-victims-ai-attacks/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/01/tech/cyber-firms-hack-victims-ai-attacks/",
+  "https://www.channelnewsasia.com/business/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-6592661",
+  "https://www.cnbc.com/2026/11/30/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge.html"
+ ],
+ "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "A hand rests on a laptop keyboard, pressing a key.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Shixart1985",
+  "licence": "CC BY 2.0",
+  "file": "A hand rests on a laptop keyboard, pressing a key.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:A_hand_rests_on_a_laptop_keyboard%2C_pressing_a_key.jpg",
+  "title": "A hand rests on a laptop keyboard, pressing a key",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause 'as AI-driven breaches rise' is not in the dek or report"
+ ]
+}
