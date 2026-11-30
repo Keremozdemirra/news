@@ -1,5 +1,7 @@
 {
  "since": {
+  "wf-webcheck": "2026-11-30T14:40:24+00:00",
+  "wf-ci": "2026-11-30T14:40:24+00:00",
   "silent-instagram": "2026-11-30T13:50:20+00:00",
   "silent-threads": "2026-11-30T14:00:23+00:00",
   "silent-bluesky": "2026-11-30T14:21:20+00:00",
@@ -16,11 +18,13 @@
  ],
  "clear_since": null,
  "active": {
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46440704318)).",
+  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46440704466)). The desk keeps running that code.",
   "silent-instagram": "Instagram has sent nothing for 4 hours (last at 30 Nov 10:32 UTC).",
   "silent-threads": "Threads has sent nothing for 4 hours (last at 30 Nov 10:51 UTC).",
   "silent-bluesky": "Bluesky has sent nothing for 3 hours (last at 30 Nov 11:10 UTC).",
   "silent-telegram": "Telegram has sent nothing for 4 hours (last at 30 Nov 10:51 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:30 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:40 UTC).",
   "quality-drift": "Writer quality drift golden-set pass rate 13/100 (13%) on 2026-11-30 is below the baseline 15/100 (15%, set 2026-11-30); one run can be noise, run quality-eval again to confirm"
  }
 }
