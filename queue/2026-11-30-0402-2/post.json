@@ -1,0 +1,68 @@
+{
+ "id": "2026-11-30-0402-2",
+ "batch": "2026-11-30-0402",
+ "n": 2,
+ "created": "2026-11-30T04:02:50+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Japan chief sees strong chance of December rate hike\n\nUnderlying inflation has roughly reached the central bank's 2% target. The Bank of Japan must now focus on keeping inflation from overshooting the 2% level.\n\nReported by The Straits Times; CNA.\n\nSend this to a colleague who tracks the economy.\n\n#economy #interestrates\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/boj-chief-signals-strong-chance-december-rate-hike-6591656",
+  "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike"
+ ],
+ "headlines": [
+  "Bank of Japan chief sees strong chance of December rate hike"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Japan Kobe Branch.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 9.152,
+ "figure": "2%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Japanese economist, Bank of Japan governor",
+ "image_query": "Bank of Japan headquarters",
+ "orgs": [
+  "Bank of Japan"
+ ],
+ "venue": "Bank of Japan",
+ "logo_names": [
+  "Bank of Japan"
+ ],
+ "dek": "Underlying inflation has roughly reached the central bank's 2% target.",
+ "body": "The Bank of Japan must now focus on keeping inflation from overshooting the 2% level.",
+ "supported": "26e553f560a9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+  "https://www.channelnewsasia.com/business/boj-chief-signals-strong-chance-december-rate-hike-6591656"
+ ],
+ "credit": "Photo: Suikotei, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bank of Japan Kobe Branch.jpg",
+ "status": "web",
+ "published": "2026-11-30T04:02:50+00:00",
+ "story": ""
+}

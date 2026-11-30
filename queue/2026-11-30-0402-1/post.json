@@ -1,0 +1,76 @@
+{
+ "id": "2026-11-30-0402-1",
+ "batch": "2026-11-30-0402",
+ "n": 1,
+ "created": "2026-11-30T04:02:46+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kim Jong Un accepts Xi Jinping's invitation to visit China\n\nState media in both countries announced the state visit on Monday and gave no date. The trip is Kim's seventh to China since he took office in 2011. Kim would meet Xi for the second time this year, after Xi visited Pyongyang in June. The visit is expected to focus on expanding cooperation. Kim has rejected offers to meet President Donald Trump.\n\nReported by BBC; Bloomberg; The Straits Times; The Japan Times and 3 more.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #kimjongun\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi",
+  "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+  "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
+  "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+  "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation"
+ ],
+ "headlines": [
+  "Kim Jong Un accepts Xi Jinping's invitation to visit China"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Palais des Nations unies, à Genève.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Flags in front of the Palais des Nations in Geneva",
+ "score": 10.935,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kim Jong Un",
+ "person_role": "North Korean leader",
+ "image_query": "Great Hall of the People",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "State media in both countries announced the state visit on Monday and gave no date.",
+ "body": "The trip is Kim's seventh to China since he took office in 2011. Kim would meet Xi for the second time this year, after Xi visited Pyongyang in June. The visit is expected to focus on expanding cooperation. Kim has rejected offers to meet President Donald Trump.",
+ "supported": "f9bb97a7046c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg",
+  "The Straits Times",
+  "The Japan Times",
+  "France 24",
+  "The New York Times",
+  "CNBC"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi",
+  "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+  "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/"
+ ],
+ "credit": "Photo: Groov3, CC0, via Wikimedia Commons",
+ "credit_file": "Palais des Nations unies, à Genève.jpg",
+ "status": "web",
+ "published": "2026-11-30T04:02:46+00:00",
+ "story": ""
+}

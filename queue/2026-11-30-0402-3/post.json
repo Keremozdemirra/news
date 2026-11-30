@@ -1,0 +1,66 @@
+{
+ "id": "2026-11-30-0402-3",
+ "batch": "2026-11-30-0402",
+ "n": 3,
+ "created": "2026-11-30T04:02:52+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bengaluru startup Astrobase raises $75M to build reusable rockets\n\nAstrobase targets its first orbital launch in 2029. Astrobase's plans center on Everest, an 800-kilonewton cryogenic rocket engine. Everest runs on liquid oxygen and methane. The engine uses the same combustion cycle as SpaceX's Raptor. Astrobase is modeling its rockets on SpaceX's reusable design.\n\nReported by Mint; TechCrunch.\n\nSend this to a colleague who covers Astrobase.\n\n#business #astrobase\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+  "https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html"
+ ],
+ "headlines": [
+  "Bengaluru startup Astrobase raises $75M to build reusable rockets"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Office Building Off Old Street (215200145).jpeg",
+ "photo_kind": "scene",
+ "photo_alt": "An office block lit at dusk",
+ "score": 8.598,
+ "figure": "$75M",
+ "company": "Astrobase",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Raptor rocket engine",
+ "orgs": [
+  "Astrobase",
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Astrobase targets its first orbital launch in 2029.",
+ "body": "Astrobase's plans center on Everest, an 800-kilonewton cryogenic rocket engine. Everest runs on liquid oxygen and methane. The engine uses the same combustion cycle as SpaceX's Raptor. Astrobase is modeling its rockets on SpaceX's reusable design.",
+ "supported": "4d5e56a4e261",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "TechCrunch"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html",
+  "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+ ],
+ "credit": "Photo: Francisco Anzola, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Office Building Off Old Street (215200145).jpeg",
+ "status": "web",
+ "published": "2026-11-30T04:02:52+00:00",
+ "story": ""
+}

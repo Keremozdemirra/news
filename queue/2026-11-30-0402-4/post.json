@@ -1,0 +1,61 @@
+{
+ "id": "2026-11-30-0402-4",
+ "batch": "2026-11-30-0402",
+ "n": 4,
+ "created": "2026-11-30T04:02:54+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong tourism chief says arts and sports funding should yield returns\n\nRosanna Law · Politics\n\nLaw gave the keynote on Monday at the Redefining Hong Kong: Culture & Sports 2026 forum. Law said public funding for the sectors should produce tangible or intangible results.\n\nReported by South China Morning Post.\n\nSend this to a colleague who follows policy.\n\n#politics #rosannalaw\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief"
+ ],
+ "links": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief"
+ ],
+ "headlines": [
+  "Hong Kong tourism chief says arts and sports funding should yield returns"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "Industrial production line operating in a large modern factory.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A production line in a factory hall",
+ "score": 8.437,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Rosanna Law",
+ "person_role": "Hong Kong Secretary for Culture, Sports and Tourism",
+ "image_query": "Hong Kong Cultural Centre",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Law gave the keynote on Monday at the Redefining Hong Kong: Culture & Sports 2026 forum.",
+ "body": "Law said public funding for the sectors should produce tangible or intangible results.",
+ "supported": "77d6f8756fbf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief"
+ ],
+ "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Industrial production line operating in a large modern factory.jpg",
+ "status": "web",
+ "published": "2026-11-30T04:02:54+00:00",
+ "story": ""
+}
