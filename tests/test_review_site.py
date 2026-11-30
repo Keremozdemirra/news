@@ -442,6 +442,23 @@ class CardRetry(Features):
         self.assertNotIn("og-default", re.search(r'og:image" content="([^"]+)"', self.read("s/2026-11-26-0700-1/index.html")).group(1))
 
 
+class Briefs(Features):
+    def test_every_day_has_a_dated_brief_in_the_sitemap_with_markup_and_an_archive_lists_them(self):
+        import json as J
+        sm = self.read("sitemap.xml")
+        days = sorted({p["published"][:10] for p in self.rows()}, reverse=True)
+        arc = self.read("brief/archive/index.html")
+        self.assertIn("/brief/archive/</loc>", sm)
+        for d in days:
+            self.assertIn(f"/brief/{d}/</loc>", sm)
+            self.assertIn(f'href="/brief/{d}/"', arc)
+            h = self.read(f"brief/{d}/index.html")
+            lds = [J.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h)]
+            self.assertTrue(any(x.get("@type") == "CollectionPage" and x.get("mainEntity") for x in lds), d)
+            self.assertIn('href="/follow/"', h)
+        self.assertIn('href="/brief/archive/"', self.read("brief/index.html"))
+
+
 class Built(Features):
     """A real build: the pages and feeds the review found wrong."""
 

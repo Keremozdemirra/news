@@ -64,7 +64,24 @@ def brief_page(shown, day, m=None, puzzle=False):
     stop = (f'<div class="stop"><b>&ndash; 30 &ndash;</b><p>That’s the brief.{f" {more} more from today on the Board." if more > 0 else ""}</p>'
             f'<a class="btn" href="{S.BASE}/board/">The Board</a> {f'<a class="btn alt" href="{S.BASE}/play/">Play today\'s games</a>' if "play" in S.SHIPPED else ""}</div>')
     head = V.head(S.day_label(day), "In brief", "The day’s top stories.")
+    # E108: the way to get it every day (the email sign-up waits for a provider; until then the channels that send it)
+    head += (f'<p class="bfollow">Every day at <a href="{S.BASE}/brief/{day}/">its own address</a>; all of them in '
+             f'<a href="{S.BASE}/brief/archive/">the brief archive</a>. Get the evening top stories: <a href="{S.BASE}/follow/">follow Boardread</a>.</p>')
     return f'<div class="bf">{head}<div class="bcol">{puzzle_module() if puzzle else ""}{items}{stop}</div><div class="bside">{markets.rates_box(m, S.BASE) if m else ""}</div></div>'
+
+
+def brief_teaser(shown, day):
+    """A brief in one line for the archive: its first three sections, then its lead headline."""
+    rows = brief_rows(shown, day)
+    topics = list(dict.fromkeys(S.topic(p) for p in rows))[:3]
+    return ", ".join(topics), (rows[0]["headlines"][0] if rows else "")
+
+
+def brief_archive(shown, days):
+    """/brief/archive/ (E108): every dated brief, newest first, with its three sections and its lead."""
+    items = "".join(f'<li><a href="{S.BASE}/brief/{d}/"><b>{E(S.day_label(d))}</b><span class="kick">{E(brief_teaser(shown, d)[0])}</span>'
+                    f'<span>{E(brief_teaser(shown, d)[1])}</span></a></li>' for d in days)
+    return S.pagehead("The brief archive", "Every day's brief at its own address, newest first.") + f'<div class="prose"><ul class="brief-list">{items}</ul></div>'
 
 
 def quiz_questions(shown):
@@ -318,12 +335,18 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     days = list(dict.fromkeys(S.day_of(p["published"]) for p in shown))
     if shown:
         earlier = ('<div class="prose past-wrap"><h2>Earlier briefs</h2><ul class="past">'
-                   + "".join(f'<li><a href="{S.BASE}/brief/{d}/">{S.day_label(d)}</a></li>' for d in days[1:30]) + "</ul></div>") if days[1:] else ""
+                   + "".join(f'<li><a href="{S.BASE}/brief/{d}/">{S.day_label(d)}</a></li>' for d in days[1:30]) + f'</ul><p><a href="{S.BASE}/brief/archive/">The brief archive</a></p></div>') if days[1:] else ""
         S.put(out, "/brief/", S.page("The brief · boardread.", brief_page(shown, brief_day(shown, days), m, puzzle=True) + earlier,
               "The day’s top stories, one block each.", "/brief/", active="brief"))
+        S.put(out, "/brief/archive/", S.page("The brief archive · boardread.", brief_archive(shown, days),
+              "Every day's Boardread brief at its own address, newest first.", "/brief/archive/", active="brief",
+              ld=S.collection_ld("The brief archive", "Every day's Boardread brief, newest first.", "/brief/archive/")))
+        sm.append((f"{S.SITE}/brief/archive/", latest))
         for d in days:
-            S.put(out, f"/brief/{d}/", S.page(f"The brief, {S.day_label(d)} · boardread.", brief_page(shown, d, m),
-                                              f"The top articles of {S.day_label(d)}, one block each.", f"/brief/{d}/", active="brief"))
+            desc = f"The top articles of {S.day_label(d)}, one block each."
+            S.put(out, f"/brief/{d}/", S.page(f"The brief, {S.day_label(d)} · boardread.", brief_page(shown, d, m), desc,
+                                              f"/brief/{d}/", active="brief",
+                                              ld=S.collection_ld(f"The brief, {S.day_label(d)}", desc, f"/brief/{d}/", brief_rows(shown, d))))
             sm.append((f"{S.SITE}/brief/{d}/", S.iso(brief_rows(shown, d)[0]["published"])))
     else:
         S.put(out, "/brief/", S.page("The brief · boardread.", S.pagehead("The brief") + '<div class="empty">No brief yet.</div>',
