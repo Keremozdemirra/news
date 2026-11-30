@@ -98,7 +98,11 @@ Fields:
   (the United States, Australia, Canada, France, Italy, Spain, the Philippines, Argentina, Brazil, Mexico) and
   "Congress" only for the United States and Latin America. This holds in the dek and the report too
 - dek: one sentence, max 140 characters, the most useful extra fact (not a restatement of the headline); it
-  sums up the story the headline names, so it never leads with a company or person the headline leaves out
+  sums up the story the headline names, so it never leads with a company or person the headline leaves out.
+  The headline's key figure or result (the number, the winner and score, the decision, the cause) is stated again
+  in the dek or in the report's first sentence, in other words and with the detail the source gives around it: the
+  period, the earlier figure, the margin, who decided. "GDP falls 0.2%" becomes "Output shrank 0.2% in the third
+  quarter after flat growth in the second". A reader who skips the headline still has the fact
 - company: {company_rule}
 - company_domain: that company's website domain if you are certain of it, like "redqueen.bio" ("" if unsure;
   it is checked against the site's own title before use)
@@ -119,7 +123,7 @@ Fields:
 - linkedin_post: the report, printed under the headline and the dek. Two sentences when one newsroom reported the
   story (nothing under "also reported"); three to five when two or more newsrooms each add a fact the others lack.
   Every sentence is a fact that is in neither the headline nor the dek (a sentence that says either again is
-  deleted). Use every such fact the listed reports hold: who, what, how much, when, where, what was said, what
+  deleted), except the restated key figure or result the dek rule asks for, which carries its new detail. Use every such fact the listed reports hold: who, what, how much, when, where, what was said, what
   happens next as the sources state it; no fact that only one sentence of a source half-states. Say each fact in
   your own words: never copy a run of seven words or more from a source, and quote at most one statement in the
   whole post, under 15 words, with its speaker. The dek and these sentences together stay under 600 characters.
