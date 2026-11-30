@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-30-1312-1",
+ "batch": "2026-11-30-1312",
+ "n": 1,
+ "created": "2026-11-30T13:12:14+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Man Utd ready to add to January transfer funds\n\nManchester United want to strengthen the squad and stave off a Premier League relegation battle. Manchester United target Richarlison in January, according to BBC Sport's gossip column.\n\nReported by Sky Sports; BBC Sport.\n\nSend this to a colleague who follows sport.\n\n#sport #manchesterunited\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
+  "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season"
+ ],
+ "headlines": [
+  "Man Utd ready to add to January transfer funds"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Old Trafford stadium - panoramio.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.544,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "Old Trafford",
+ "logo_names": [],
+ "dek": "Manchester United want to strengthen the squad and stave off a Premier League relegation battle.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Manchester United target Richarlison in January, according to BBC Sport's gossip column.",
+ "supported": "42b0a9694a52",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
+  "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window"
+ ],
+ "credit": "Photo: Alexander Kachkaev, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Old Trafford stadium - panoramio.jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Old Trafford stadium - panoramio.jpg' does not name the company the story is about"
+ ]
+}
