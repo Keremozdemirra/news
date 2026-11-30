@@ -3,6 +3,8 @@
   "stuck": "2026-11-30T05:30:21+00:00",
   "wf-webcheck": "2026-11-30T13:00:29+00:00",
   "silent-instagram": "2026-11-30T13:50:20+00:00",
+  "silent-threads": "2026-11-30T14:00:23+00:00",
+  "silent-shorts": "2026-11-30T14:00:23+00:00",
   "quality-drift": "2026-11-30T13:50:20+00:00"
  },
  "issue": 39,
@@ -15,6 +17,8 @@
   "stuck": "1 post(s) due for 10h but not published, and Instagram is not cooling down.",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46429218329)).",
   "silent-instagram": "Instagram has sent nothing for 3 hours (last at 30 Nov 10:32 UTC).",
+  "silent-threads": "Threads has sent nothing for 3 hours (last at 30 Nov 10:51 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 14:00 UTC).",
   "quality-drift": "Writer quality drift golden-set pass rate 13/100 (13%) on 2026-11-30 is below the baseline 15/100 (15%, set 2026-11-30); one run can be noise, run quality-eval again to confirm"
  }
 }
