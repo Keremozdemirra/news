@@ -265,7 +265,7 @@
     "reel_trial": "",
     "utm": false,
     "tg_preview_test": false,
-    "shorts": true,
+    "shorts": false,
     "shorts_per_day": 4,
     "shorts_windows": [[9, 12], [13, 16], [17, 20], [21, 24]],
     "shorts_spacing_minutes": 180,
