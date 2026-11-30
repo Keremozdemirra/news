@@ -70,5 +70,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
   "title": "Office Building Off Old Street (215200145)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "Mint",
+    "TechCrunch"
+   ],
+   "figures": [
+    "$75M"
+   ]
+  }
  }
 }

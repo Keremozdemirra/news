@@ -58,5 +58,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_US_Open_2025_%28cropped%29.jpg",
   "title": "Jannik Sinner US Open 2025 (cropped)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/nov/26/jannik-sinner-ruled-out-australian-open-knee-injury"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/c6x29q88r9v5o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/tennis/story/_/id/50599895/jannik-sinner-missing-2027-australian-open-rehab-knee"
+   }
+  ],
+  "differences": []
  }
 }

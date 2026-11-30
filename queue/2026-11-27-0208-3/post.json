@@ -97,5 +97,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
   "title": "UK Polling Booth 2011",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/new-zealands-ruling-coalition-falls-just-short-of-majority-in-final-election-count"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c670278qk879o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "differences": []
  }
 }

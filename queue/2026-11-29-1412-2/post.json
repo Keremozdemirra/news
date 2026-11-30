@@ -121,5 +121,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Duterte_%28cropped%29.jpg",
   "title": "Vice President Sara Duterte (cropped)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/philippines-vp-duterte-impeachment-testify-6590636"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/philippines-vp-duterte-to-testify-in-her-impeachment-trial-lawyer-says"
+   }
+  ],
+  "differences": []
  }
 }

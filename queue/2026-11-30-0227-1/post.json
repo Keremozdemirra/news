@@ -145,5 +145,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Den_Haag_Peace_Palace_%281%29.jpg",
   "title": "Den Haag Peace Palace (1)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/myanmar-nationalists-un-genocide/"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/myanmar-nationalists-protest-un-courts-genocide-ruling"
+   }
+  ],
+  "differences": []
  }
 }

@@ -80,5 +80,28 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg",
   "title": "Palais des Nations unies, à Genève",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+   },
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
+   },
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/"
+   }
+  ],
+  "differences": []
  }
 }

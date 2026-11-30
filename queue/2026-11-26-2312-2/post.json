@@ -61,5 +61,48 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Acrisure_Stadium_2024.jpg",
   "title": "Acrisure Stadium 2024",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "differ",
+  "sources": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50605070/steelers-owner-disappointed-rodgers-backs-mccarthy"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/steelers-president-mike-mccarthy-after-aaron-rodgers-insubordination/"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/nov/25/aaron-rodgers-steelers-mike-mccarthy-nfl"
+   }
+  ],
+  "differences": [
+   {
+    "metric": "Minute",
+    "rows": [
+     {
+      "outlet": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50605070/steelers-owner-disappointed-rodgers-backs-mccarthy",
+      "figure": "34-minute",
+      "quote": "made a litany of accusations in a 34-minute interview on \"The Pat McAfee Show\""
+     },
+     {
+      "outlet": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/steelers-president-mike-mccarthy-after-aaron-rodgers-insubordination/",
+      "figure": "35-minute",
+      "quote": "went scorched earth on McCarthy during a 35-minute interview on \"The Pat McAfee Show.\" \"I"
+     },
+     {
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2026/nov/25/aaron-rodgers-steelers-mike-mccarthy-nfl",
+      "figure": "34-minute",
+      "quote": "made the sensational allegations during a surprise 34-minute appearance on ESPN’s The Pat McAfee Show"
+     }
+    ]
+   }
+  ]
  }
 }

@@ -75,5 +75,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg",
   "title": "A view of the server room at The National Archives",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-asia/indias-election-body-website-flaw-exposing-voter-data-fixed-after-reuters-findings"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/exclusive-indias-election-body-website-flaw-exposing-voter-data-fixed-after-reuters-findings-6587051"
+   }
+  ],
+  "differences": []
  }
 }

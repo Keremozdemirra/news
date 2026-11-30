@@ -121,5 +121,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Office_Building_Off_Old_Street_%28215200145%29.jpeg",
   "title": "Office Building Off Old Street (215200145)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/"
+   },
+   {
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/environment/article/2026/11/28/earthquake-multiple-aftershocks-rattle-los-angeles_6790852_114.html"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "The Japan Times",
+    "Le Monde in English"
+   ],
+   "figures": [
+    "5.0 earthquake"
+   ]
+  }
  }
 }

@@ -121,5 +121,24 @@
    "source_url": "https://commons.wikimedia.org/wiki/File:Bisleri_logo.svg",
    "retrieved": "2026-11-30"
   }
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/india-bisleri-bottled-water-bacteria-6589171"
+   },
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/south-asia/article/3376119/india-finds-unsafe-bisleri-sample-due-bacteria-amid-bottled-water-crackdown"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/south-asia/indias-bottled-water-crackdown-widens-as-new-bisleri-sample-found-with-bacteria"
+   }
+  ],
+  "differences": []
+ }
 }

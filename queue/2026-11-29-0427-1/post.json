@@ -92,5 +92,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Den_Haag_Peace_Palace_%281%29.jpg",
   "title": "Den Haag Peace Palace (1)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says"
+   }
+  ],
+  "differences": []
  }
 }

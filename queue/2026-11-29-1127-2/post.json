@@ -68,5 +68,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Alley_of_flags_UNO_Geneva.jpg",
   "title": "Alley of flags UNO Geneva",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable"
+   }
+  ],
+  "differences": []
  }
 }

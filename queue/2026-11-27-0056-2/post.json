@@ -58,5 +58,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:George_Russell%2C_Silverstone_2021_%2851349521638%29_%28cropped%29.jpg",
   "title": "George Russell, Silverstone 2021 (51349521638) (cropped)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/f1/story/_/id/50472135/george-russell-max-verstappen-rivalry-qatar-grand-prix-formula-1"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/c5lykr98yd88o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/nov/26/ill-do-my-talking-on-the-track-says-russell-after-verstappen-jibe"
+   }
+  ],
+  "differences": []
  }
 }

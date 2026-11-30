@@ -73,5 +73,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Old_Trafford_stadium_-_panoramio.jpg",
   "title": "Old Trafford stadium - panoramio",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "differences": []
  }
 }

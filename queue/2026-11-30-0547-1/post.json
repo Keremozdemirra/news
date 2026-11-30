@@ -81,5 +81,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Inter%26Co_Stadium_gridiron_football_configuration.jpg",
   "title": "Inter&Co Stadium gridiron football configuration",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/"
+   },
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
+   }
+  ],
+  "differences": []
  }
 }

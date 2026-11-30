@@ -138,5 +138,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
   "title": "UK Polling Booth 2011",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/"
+   },
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports"
+   }
+  ],
+  "differences": []
  }
 }

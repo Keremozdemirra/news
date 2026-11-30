@@ -60,5 +60,20 @@
  "story": "",
  "held": [
   "no photo"
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi"
+   }
+  ],
+  "differences": []
+ }
 }

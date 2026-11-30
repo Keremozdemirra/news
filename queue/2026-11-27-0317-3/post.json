@@ -67,5 +67,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Old_port_cranes_at_Port_of_Antwerp%2C_pic-054.JPG",
   "title": "Old port cranes at Port of Antwerp, pic-054",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/japan-central-bank-calls-for-safeguards-against-digital-money-ai-risks"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/boj-calls-safeguards-against-digital-money-ai-risks-6586491"
+   }
+  ],
+  "differences": []
  }
 }

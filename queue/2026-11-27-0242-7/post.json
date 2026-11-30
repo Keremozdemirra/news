@@ -60,5 +60,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Conference_Room_%28_V8A4834-CC%29.jpg",
   "title": "NOIRLab HQ Conference Room ( V8A4834-CC)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/japans-jera-enters-talks-with-anthropic-meta-to-build-data-centres-nikkei-reports"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/japans-jera-enters-talks-anthropic-meta-build-data-centres-nikkei-reports-6586021"
+   }
+  ],
+  "differences": []
  }
 }

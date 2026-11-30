@@ -69,5 +69,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Liberty_Stadium_interior_-_3.jpg",
   "title": "Liberty Stadium interior - 3",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report"
+   },
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "The Guardian",
+    "Sky Sports"
+   ],
+   "figures": [
+    "3-0"
+   ]
+  }
  }
 }

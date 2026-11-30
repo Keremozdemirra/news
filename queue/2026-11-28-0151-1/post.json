@@ -63,5 +63,20 @@
  "story": "",
  "held": [
   "no photo"
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckjre1p5g4l7o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/cricket/news/12040/13617351/nathan-lyon-dropped-by-australia-for-their-test-series-against-new-zealand"
+   }
+  ],
+  "differences": []
+ }
 }

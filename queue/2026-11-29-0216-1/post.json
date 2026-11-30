@@ -85,5 +85,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:George_Russell%2C_Formel_3_2015_%28cropped%29.JPG",
   "title": "George Russell, Formel 3 2015 (cropped)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/f1/news/12040/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1"
+   }
+  ],
+  "differences": []
  }
 }

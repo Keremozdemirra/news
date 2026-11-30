@@ -66,5 +66,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Boxing_ring%2C_MGM_Grand.jpg",
   "title": "Boxing ring, MGM Grand",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/boxing/story/_/id/50626164/agit-kabayel-nelson-hysa-defends-wbc-heavyweight-title"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "differences": []
  }
 }

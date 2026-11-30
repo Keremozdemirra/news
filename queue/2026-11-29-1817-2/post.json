@@ -109,5 +109,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Theatre_Royal_Auditorium%2C_Portsmouth.jpg",
   "title": "Theatre Royal Auditorium, Portsmouth",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/"
+   },
+   {
+    "outlet": "Polygon",
+    "url": "https://www.polygon.com/hexed-opening-weekend-box-office/"
+   }
+  ],
+  "differences": []
  }
 }

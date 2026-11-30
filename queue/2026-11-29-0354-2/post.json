@@ -86,5 +86,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:UK_Polling_Booth_2011.JPG",
   "title": "UK Polling Booth 2011",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
+   },
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches"
+   }
+  ],
+  "differences": []
  }
 }

@@ -111,5 +111,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg",
   "title": "Palais des Nations unies, à Genève",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
+   },
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says"
+   }
+  ],
+  "differences": []
  }
 }

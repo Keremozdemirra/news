@@ -108,5 +108,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:PROANTAR_-_Miss%C3%A3o_Programa_Ant%C3%A1rtico_XXXVII_%C3%A0_esta%C3%A7%C3%A3o_Antartica_Comandante_Ferraz_11_03_2019_%2846645107704%29.jpg",
   "title": "PROANTAR - Missão Programa Antártico XXXVII à estação Antartica Comandante Ferraz 11 03 2019 (46645107704)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+   },
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+   },
+   {
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/international/article/2026/11/29/israel-approves-initial-pilot-deployment-of-gaza-stabilization-force_6791545_4.html"
+   }
+  ],
+  "differences": []
  }
 }

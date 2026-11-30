@@ -93,5 +93,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg",
   "title": "Elon Musk (54816836217) (cropped 2) (b)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/elon-musk-spacex-pledge-share-each-to-active-trump-account-2026-11"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html"
+   }
+  ],
+  "differences": []
  }
 }

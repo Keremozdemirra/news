@@ -60,5 +60,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Conference_Room_%286V6A0258-CC%29.jpg",
   "title": "NOIRLab HQ Conference Room (6V6A0258-CC)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/trump-tower-planned-hanoi-6587151"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/trump-tower-planned-for-hanoi-sources"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "CNA",
+    "The Straits Times"
+   ],
+   "figures": [
+    "three Trump"
+   ]
+  }
  }
 }

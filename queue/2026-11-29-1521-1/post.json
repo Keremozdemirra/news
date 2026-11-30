@@ -104,5 +104,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Burnaby_Refinery.jpg",
   "title": "Burnaby Refinery",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+   }
+  ],
+  "differences": []
  }
 }

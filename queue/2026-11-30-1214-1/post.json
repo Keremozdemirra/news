@@ -66,5 +66,30 @@
  "story": "",
  "held": [
   "no photo"
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/11/30/senegals-president-faye-says-parliamentary-rejection-of-budget-bill-carries-no-legal-weigh/"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "BBC",
+    "Africanews"
+   ],
+   "figures": [
+    "$2.2bn"
+   ]
+  }
+ }
 }

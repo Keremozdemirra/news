@@ -100,5 +100,20 @@
   "title": "El Alto International Airport main hall",
   "source": "wikimedia-commons"
  },
- "logo_meta": []
+ "logo_meta": [],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-bus-2091-rdf"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html"
+   }
+  ],
+  "differences": []
+ }
 }

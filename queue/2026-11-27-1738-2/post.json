@@ -147,5 +147,30 @@
    "source_url": "https://commons.wikimedia.org/wiki/File:Palantir_Technologies_logo.svg",
    "retrieved": "2026-11-30"
   }
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "Politico Europe",
+    "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/poland-signs-contract-palantir-worth-300-million-over-5-years-6587816"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "Politico Europe",
+    "CNA"
+   ],
+   "figures": [
+    "$300M"
+   ]
+  }
+ }
 }

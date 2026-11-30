@@ -82,5 +82,20 @@
   "title": "Fence and soccer goal in the north field in Brastad 2",
   "source": "wikimedia-commons"
  },
- "logo_meta": []
+ "logo_meta": [],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+   }
+  ],
+  "differences": []
+ }
 }

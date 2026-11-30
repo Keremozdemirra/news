@@ -78,5 +78,28 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
   "title": "Glass office tower seen from below, São Paulo",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/indonesia-prabowo-listyo-former-police-chief-kill-6591896"
+   },
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him"
+   }
+  ],
+  "differences": []
  }
 }

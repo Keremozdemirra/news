@@ -69,5 +69,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg",
   "title": "Data center roof",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/software-firm-sap-flags-security-incident-says-no-evidence-of-customer-data-breach"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/sap-flags-security-incident-says-no-evidence-unauthorized-access-customer-data-6586986"
+   }
+  ],
+  "differences": []
  }
 }

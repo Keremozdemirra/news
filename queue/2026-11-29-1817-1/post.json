@@ -131,5 +131,20 @@
    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
    "retrieved": "2026-11-30"
   }
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+   },
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/"
+   }
+  ],
+  "differences": []
+ }
 }

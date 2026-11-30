@@ -89,5 +89,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
   "title": "Glass office tower seen from below, São Paulo",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "Africanews",
+    "url": "http://www.africanews.com/2026/11/26/guinea-bissau-delays-elections-for-two-years-to-2028/"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "Africanews",
+    "BBC"
+   ],
+   "figures": [
+    "two years"
+   ]
+  }
  }
 }

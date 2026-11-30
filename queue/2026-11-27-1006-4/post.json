@@ -62,5 +62,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
   "title": "Google Head Office Kondapur Hyderabad",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
+   },
+   {
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu"
+   }
+  ],
+  "differences": []
  }
 }

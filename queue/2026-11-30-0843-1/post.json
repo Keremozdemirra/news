@@ -75,5 +75,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Alley_of_flags_UNO_Geneva.jpg",
   "title": "Alley of flags UNO Geneva",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816"
+   },
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth"
+   }
+  ],
+  "differences": []
  }
 }

@@ -71,5 +71,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_SpaceX_headquarters.jpg",
   "title": "Entrance to SpaceX headquarters",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/11/26/musk-says-will-give-two-spacex-shares-to-every-child-in-america"
+   },
+   {
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/investing/article-musk-pledges-two-spacex-shares-for-every-us-child-in-18-billion-ai/"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "Euronews",
+    "The Globe and Mail"
+   ],
+   "figures": [
+    "two SpaceX"
+   ]
+  }
  }
 }

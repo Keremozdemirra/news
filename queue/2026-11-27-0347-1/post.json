@@ -82,5 +82,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:DSC02266_Construction_Site%2C_Haus_der_Digitalisierung_Montanuniversit%C3%A4t_Leoben%2C_2023-08.jpg",
   "title": "DSC02266 Construction Site, Haus der Digitalisierung Montanuniversität Leoben, 2023-08",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/markets/article/3375931/hong-kongs-home-prices-fall-october-rents-hit-record-high"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/bankers-pay-up-for-hong-kong-apartments-as-rents-hit-new-highs"
+   }
+  ],
+  "differences": []
  }
 }

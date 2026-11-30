@@ -75,5 +75,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_3.jpg",
   "title": "Emirates Stadium 3",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report"
+   }
+  ],
+  "differences": []
  }
 }

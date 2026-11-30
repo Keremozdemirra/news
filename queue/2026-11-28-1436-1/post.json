@@ -83,5 +83,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Francesca_Albanese.jpg",
   "title": "Francesca Albanese",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
+   },
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories"
+   }
+  ],
+  "differences": []
  }
 }

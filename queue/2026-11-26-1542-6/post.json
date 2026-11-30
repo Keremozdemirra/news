@@ -55,5 +55,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul%2C_November_2017.jpeg",
   "title": "Kathy Hochul, November 2017",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/"
+   },
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/11/25/new-york-bans-ai-toys-amid-concern-after-stuffed-animals-going-rogue/"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "Engadget",
+    "SiliconANGLE"
+   ],
+   "figures": [
+    "five-year"
+   ]
+  }
  }
 }

@@ -96,5 +96,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_Brussels.jpg",
   "title": "Berlaymont building in Brussels",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-6592631"
+   },
+   {
+    "outlet": "Politico Europe",
+    "url": "https://www.politico.eu/article/meta-to-let-users-report-illegal-content-in-two-clicks-in-agreement-with-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+   }
+  ],
+  "differences": []
  }
 }

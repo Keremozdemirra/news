@@ -98,5 +98,20 @@
    "source_url": "https://commons.wikimedia.org/wiki/File:Gigabyte_Technology_Logo.svg",
    "retrieved": "2026-11-30"
   }
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/east-asia/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer"
+   }
+  ],
+  "differences": []
+ }
 }

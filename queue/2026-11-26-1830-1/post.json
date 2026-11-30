@@ -61,5 +61,28 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
   "title": "Biggest Rockstar Games fan ever - Flickr - Sergey Galyonkin",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2329177/workers-gta-6-studio-rockstar-games-vote-against-union-recognition/"
+   },
+   {
+    "outlet": "ign.com",
+    "url": "https://www.ign.com/articles/rockstar-games-issues-statement-as-union-vote-fails"
+   },
+   {
+    "outlet": "Polygon",
+    "url": "https://www.polygon.com/rockstar-game-workers-union-vote-gta-6/"
+   },
+   {
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb"
+   }
+  ],
+  "differences": []
  }
 }

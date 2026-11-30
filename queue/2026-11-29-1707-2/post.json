@@ -84,5 +84,31 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Stade_Jean_Bouin_Angers_2.JPG",
   "title": "Stade Jean Bouin Angers 2",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "ESPN",
+    "BBC Sport"
+   ],
+   "figures": [
+    "five goals",
+    "38 minutes"
+   ]
+  }
  }
 }

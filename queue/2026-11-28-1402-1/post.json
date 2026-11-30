@@ -157,5 +157,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_nefteplatforma.jpg",
   "title": "Caspian Sea nefteplatforma",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+   }
+  ],
+  "differences": []
  }
 }

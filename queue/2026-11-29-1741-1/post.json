@@ -151,5 +151,20 @@
     "at": "2026-11-30T15:13:11+00:00"
    }
   }
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+   },
+   {
+    "outlet": "Politico Europe",
+    "url": "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+   }
+  ],
+  "differences": []
  }
 }

@@ -68,5 +68,20 @@
    "source_url": "https://commons.wikimedia.org/wiki/File:1Password_wordmark_blue_2023.svg",
    "retrieved": "2026-11-30"
   }
- ]
+ ],
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2329013/1password-hacked-but-users-vaults-are-safe/"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/"
+   }
+  ],
+  "differences": []
+ }
 }

@@ -71,5 +71,42 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:The_Olympic_Rings_in_Tokyo_04.jpg",
   "title": "The Olympic Rings in Tokyo 04",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "differ",
+  "sources": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/soccer/news/uswnt-qualifies-for-world-cup-with-dominant-8-0-win-over-el-salvador/"
+   },
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot"
+   }
+  ],
+  "differences": [
+   {
+    "metric": "Minute of Kennedy Wesley's opening goal",
+    "rows": [
+     {
+      "outlet": "CBS Sports",
+      "url": "https://www.cbssports.com/soccer/news/uswnt-qualifies-for-world-cup-with-dominant-8-0-win-over-el-salvador/",
+      "figure": "eight minutes",
+      "quote": "The USWNT only needed eight minutes to take the lead via Kennedy Wesley,"
+     },
+     {
+      "outlet": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot",
+      "figure": "nine minutes",
+      "quote": "defender Kennedy Wesley opened the scoring nine minutes into the match Friday, when she redirected"
+     }
+    ]
+   }
+  ]
  }
 }

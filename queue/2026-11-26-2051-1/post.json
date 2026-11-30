@@ -62,5 +62,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Ibiza_ISS035-E-007431.jpg",
   "title": "Ibiza ISS035-E-007431",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-coast/a-80059054?maca=en-rss-en-world-4025-rdf"
+   }
+  ],
+  "differences": []
  }
 }

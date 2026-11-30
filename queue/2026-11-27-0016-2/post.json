@@ -56,5 +56,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Soccer_goal_low_angle.jpg",
   "title": "Soccer goal low angle",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx62pnz1evv4o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/13616913/dominic-calvert-lewis-leeds-striker-signs-new-deal-until-2029-with-premier-league-club"
+   }
+  ],
+  "differences": []
  }
 }

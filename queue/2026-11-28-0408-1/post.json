@@ -80,5 +80,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium.jpg",
   "title": "SoFi Stadium",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/chargers-poised-to-start-dj-uiagalelei-with-justin-herbert-ruled-out-for-week-12/"
+   },
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol"
+   }
+  ],
+  "differences": []
  }
 }

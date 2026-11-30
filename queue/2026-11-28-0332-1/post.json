@@ -66,5 +66,38 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Football_%286869489634%29.jpg",
   "title": "Football (6869489634)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "differ",
+  "sources": [
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/college-football/news/baylor-hires-jeff-traylor-utsa-coaching-carousel/"
+   },
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-robert-traylor"
+   }
+  ],
+  "differences": [
+   {
+    "metric": "Score or record",
+    "rows": [
+     {
+      "outlet": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/baylor-hires-jeff-traylor-utsa-coaching-carousel/",
+      "figure": "61-28",
+      "quote": "The Roadrunners went 61-28 under Traylor's watch, including three 10-win seasons."
+     },
+     {
+      "outlet": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-robert-traylor",
+      "figure": "63-28",
+      "quote": "Traylor, 58, is 63-28 in seven years at UTSA."
+     }
+    ]
+   }
+  ]
  }
 }

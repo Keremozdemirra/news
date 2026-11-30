@@ -104,5 +104,28 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg",
   "title": "Jensen Huang Stanford 2026-04-30 010 (cropped)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/dennys-jensen-huang-nvidia-plaque-return-marketing-move-2026-11"
+   },
+   {
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/11/26/dennys-jensen-huang-nvidia-plaque-booth-waiting/"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html"
+   }
+  ],
+  "differences": []
  }
 }

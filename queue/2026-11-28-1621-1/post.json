@@ -86,5 +86,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Twickenham_Stadium_2010.jpg",
   "title": "Twickenham Stadium 2010",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/rugby-union/wales-vs-japan/report/111702"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/live/2026/nov/28/wales-v-japan-nations-championship-rugby-union-live"
+   }
+  ],
+  "differences": []
  }
 }

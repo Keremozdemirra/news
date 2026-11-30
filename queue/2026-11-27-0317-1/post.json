@@ -75,5 +75,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Colorful_Old_Oil_Barrels.jpg",
   "title": "Colorful Old Oil Barrels",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/11/27/australia-gas-reserve-law-lng/"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australian-parliament-passes-government-plan-to-reserve-20-of-lng-for-domestic-market"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "The Japan Times",
+    "The Straits Times"
+   ],
+   "figures": [
+    "20%"
+   ]
+  }
  }
 }

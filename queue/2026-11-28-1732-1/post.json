@@ -71,5 +71,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Tennis_line_markings_%28Unsplash%29.jpg",
   "title": "Tennis line markings (Unsplash)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/tennis/news/12040/13617448/davis-cup-tennis-great-britain-knocked-out-in-semi-finals-as-carlos-alcaraz-thrashes-arthur-fery-to-set-up-spain-italy-final"
+   }
+  ],
+  "differences": []
  }
 }

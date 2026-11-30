@@ -60,5 +60,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Lone_office_worker_%28Unsplash%29.jpg",
   "title": "Lone office worker (Unsplash)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/swiggys-quick-commerce-arm-instamart-to-lay-off-340-employees-amid-restructuring-ai-push-11795759734638.html"
+   },
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/11/26/sap-reportedly-plans-to-lay-off-10000-employees-amid-ai-push/"
+   }
+  ],
+  "differences": []
  }
 }

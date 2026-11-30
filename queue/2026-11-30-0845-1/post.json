@@ -81,5 +81,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Fence_and_soccer_goal_in_the_north_field_in_Brastad_2.jpg",
   "title": "Fence and soccer goal in the north field in Brastad 2",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball"
+   },
+   {
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "differences": []
  }
 }

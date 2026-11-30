@@ -118,5 +118,30 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Al_Shabani_at_the_acquisition_of_Dangote_Cement_by_ICD_in_2014_%28cropped%29.jpg",
   "title": "Al Shabani at the acquisition of Dangote Cement by ICD in 2014 (cropped)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "agree",
+  "sources": [
+   {
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/people/who-is-aliko-dangote-africa-s-richest-man-taking-mega-refinery-public-in-blockbuster-ipo-net-worth-career-education-11795919650185.html"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html"
+   }
+  ],
+  "differences": [],
+  "agree": {
+   "n": 2,
+   "outlets": [
+    "Mint",
+    "CNBC"
+   ],
+   "figures": [
+    "$47 billion"
+   ]
+  }
  }
 }

@@ -133,5 +133,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:20200417_Quartier_Eurobahnhof_01.jpg",
   "title": "20200417 Quartier Eurobahnhof 01",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/video/20261127-spain-election-housing-crisis-and-immigration-dominate-final-campaign-debate"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "differences": []
  }
 }

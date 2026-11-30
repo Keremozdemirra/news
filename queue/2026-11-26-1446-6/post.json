@@ -89,5 +89,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:GIB_Bags_New.JPG",
   "title": "GIB Bags New",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea"
+   }
+  ],
+  "differences": []
  }
 }

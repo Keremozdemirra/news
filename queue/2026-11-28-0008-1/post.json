@@ -68,5 +68,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2016_2.jpg",
   "title": "Emirates Stadium 2016 2",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city"
+   },
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case"
+   }
+  ],
+  "differences": []
  }
 }

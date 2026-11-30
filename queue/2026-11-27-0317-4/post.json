@@ -98,5 +98,24 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Alley_of_flags_UNO_Geneva.jpg",
   "title": "Alley of flags UNO Geneva",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/europe/article/3375978/trump-says-he-urged-putin-pull-back-all-military-aggression-europe"
+   },
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/trump-urges-putin-to-end-military-aggression-in-europe"
+   },
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/27/world/trump-putin-military-aggression/"
+   }
+  ],
+  "differences": []
  }
 }

@@ -62,5 +62,38 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait_%28half-body_crop%29.jpg",
   "title": "President Rodrigo Duterte portrait (half-body crop)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "differ",
+  "sources": [
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/duterte-icc-trial-families/"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/families-of-slain-filipinos-seek-justice-as-dutertes-icc-trial-set-to-start"
+   }
+  ],
+  "differences": [
+   {
+    "metric": "Murders Duterte faces allegations relating to",
+    "rows": [
+     {
+      "outlet": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/27/asia-pacific/duterte-icc-trial-families/",
+      "figure": "85 murders",
+      "quote": "faces allegations relating to 85 murders and 2 attempted murders from 2011 to 2018, including"
+     },
+     {
+      "outlet": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/families-of-slain-filipinos-seek-justice-as-dutertes-icc-trial-set-to-start",
+      "figure": "84 murders",
+      "quote": "faces allegations relating to 84 murders and 2 attempted murders from 2011 to 2018, including"
+     }
+    ]
+   }
+  ]
  }
 }

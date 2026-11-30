@@ -151,5 +151,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_Victoria_Tower_Gardens_South_2020.jpg",
   "title": "Palace of Westminster Victoria Tower Gardens South 2020",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027"
+   }
+  ],
+  "differences": []
  }
 }

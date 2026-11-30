@@ -107,5 +107,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait.jpg",
   "title": "President Rodrigo Duterte portrait",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+   }
+  ],
+  "differences": []
  }
 }

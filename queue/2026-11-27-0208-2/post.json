@@ -83,5 +83,28 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Silas_2015_%28Unsplash%29.jpg",
   "title": "João Silas 2015 (Unsplash)",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/myanmar-will-not-comply-icj-rohingya-genocide-ruling-6584511"
+   },
+   {
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/politics/myanmar-comply-genocide-ruling/"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/myanmar-says-it-will-not-fully-comply-with-icj-genocide-orders"
+   }
+  ],
+  "differences": []
  }
 }

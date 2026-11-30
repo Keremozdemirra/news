@@ -67,5 +67,20 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Alley_of_flags_UNO_Geneva.jpg",
   "title": "Alley of flags UNO Geneva",
   "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/bondi-beach-attack-hero-receives-australias-highest-bravery-award"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
+   }
+  ],
+  "differences": []
  }
 }
