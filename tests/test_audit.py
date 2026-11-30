@@ -49,3 +49,11 @@ class Audit(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Pin(unittest.TestCase):
+    def test_the_block_lists_every_file_hash_once(self):
+        import pin
+        body = {"urls": [{"digests": {"sha256": "b" * 64}}, {"digests": {"sha256": "a" * 64}}, {"digests": {"sha256": "a" * 64}}]}
+        got = pin.block("Pkg", "1.2.3", opener=lambda url, timeout=None, context=None: Resp(json.dumps(body).encode()))
+        self.assertEqual(got, f"Pkg==1.2.3 \\\n    --hash=sha256:{'a' * 64} \\\n    --hash=sha256:{'b' * 64}")
