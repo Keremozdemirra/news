@@ -129,19 +129,11 @@ def shoot_layer(html_text, png, w, h):
     """render.shoot() on a transparent ground."""
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(html_text)
-    # headless Chrome now and then exits 2 on a busy machine; one more try with a fresh profile before giving up
-    for attempt in (1, 2):
-        try:
-            with tempfile.TemporaryDirectory() as profile:
-                subprocess.run([R.CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={profile}",
-                                f"--window-size={w},{h}", "--default-background-color=00000000", "--virtual-time-budget=6000",
-                                f"--screenshot={png}", f"file://{f.name}"], check=True, capture_output=True, timeout=60)
-            break
-        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
-            if attempt == 2:
-                Path(f.name).unlink(missing_ok=True)
-                raise
-    Path(f.name).unlink()
+    try:
+        R.chrome(["--hide-scrollbars", f"--window-size={w},{h}", "--default-background-color=00000000",
+                  "--virtual-time-budget=6000", f"--screenshot={png}", f"file://{f.name}"], out=png)
+    finally:
+        Path(f.name).unlink(missing_ok=True)
 
 
 def reveal(name, idx):

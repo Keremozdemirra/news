@@ -356,19 +356,9 @@ def _shoot(html_text, png, transparent, tries=3):
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(html_text)
     try:
-        for n in range(tries):
-            with tempfile.TemporaryDirectory() as prof:
-                cmd = [R.CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={prof}",
-                       f"--window-size={W},{H}", "--virtual-time-budget=2500", f"--screenshot={png}"]
-                if transparent:
-                    cmd.append("--default-background-color=00000000")
-                try:
-                    subprocess.run(cmd + [f"file://{f.name}"], check=True, capture_output=True, timeout=90)
-                    if Path(png).exists():
-                        return
-                except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
-                    if n == tries - 1:
-                        raise
+        R.chrome(["--hide-scrollbars", f"--window-size={W},{H}", "--virtual-time-budget=2500", f"--screenshot={png}"]
+                 + (["--default-background-color=00000000"] if transparent else []) + [f"file://{f.name}"],
+                 out=png, timeout=90, tries=tries)
     finally:
         Path(f.name).unlink()
 

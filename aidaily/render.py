@@ -36,23 +36,42 @@ def jpeg(png, quality=92):
     return out
 
 
+# Chrome's own message when it finished the page but not its shutdown in time: on a busy machine it then exits
+# non-zero although the screenshot or the DOM is complete (seen 2026-11-30 with the load average above 25)
+TEARDOWN = "Teardown watchdog expired"
+
+
+def chrome(args, out=None, timeout=60, tries=2):
+    """Headless Chrome with a profile of its own per call (several renders can run at once without fighting over one);
+    returns its stdout. `out` is the file the call must write. A second try: Chrome now and then aborts on start
+    (SIGABRT, 2026-11-26), and one crash must not cost a run's posts. A non-zero exit is accepted only when the work is
+    there (the file written by this call, or the DOM on stdout) and Chrome says its teardown timed out."""
+    for attempt in range(1, tries + 1):
+        if out is not None:
+            Path(out).unlink(missing_ok=True)  # so a file found afterwards was written by this call
+        with tempfile.TemporaryDirectory() as profile:
+            try:
+                r = subprocess.run([CHROME, "--headless=new", "--disable-gpu", f"--user-data-dir={profile}", *args],
+                                   capture_output=True, text=True, errors="replace", timeout=timeout)
+            except subprocess.TimeoutExpired:
+                if attempt == tries:
+                    raise
+                continue
+        done = Path(out).exists() and Path(out).stat().st_size > 0 if out is not None else bool(r.stdout.strip())
+        if r.returncode == 0 or (done and TEARDOWN in r.stderr):
+            return r.stdout
+        if attempt == tries:
+            raise subprocess.CalledProcessError(r.returncode, [CHROME, *args], r.stdout, r.stderr)
+
+
 def shoot(html_text, png, w, h):
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(html_text)
-    # a profile of its own per call: several renders can run at once (the site's share cards) without fighting over one
-    # a second try: headless Chrome now and then aborts on start (SIGABRT, 2026-11-26), and one crash must not
-    # cost a whole run's posts
-    for attempt in (1, 2):
-        with tempfile.TemporaryDirectory() as profile:
-            try:
-                subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={profile}",
-                                f"--window-size={w},{h}", "--virtual-time-budget=6000", f"--screenshot={png}", f"file://{f.name}"],
-                               check=True, capture_output=True, timeout=60)
-                break
-            except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
-                if attempt == 2:
-                    raise
-    Path(f.name).unlink()
+    try:
+        chrome(["--hide-scrollbars", f"--window-size={w},{h}", "--virtual-time-budget=6000", f"--screenshot={png}",
+                f"file://{f.name}"], out=png)
+    finally:
+        Path(f.name).unlink(missing_ok=True)
 
 
 def pdf(html_text, out_pdf):

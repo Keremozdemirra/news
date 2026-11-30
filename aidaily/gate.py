@@ -79,10 +79,11 @@ def measure(html, fmt):
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "g.html"
         f.write_text(html.replace("</body>", MEASURE, 1) if "</body>" in html else html + MEASURE)
-        with tempfile.TemporaryDirectory() as profile:
-            dom = subprocess.run([R.CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={profile}",
-                                  f"--window-size={w},{h}", "--virtual-time-budget=6000", "--dump-dom", f.as_uri()],
-                                 capture_output=True, text=True, timeout=90).stdout
+        try:
+            dom = R.chrome(["--hide-scrollbars", f"--window-size={w},{h}", "--virtual-time-budget=6000", "--dump-dom", f.as_uri()],
+                           timeout=90)
+        except subprocess.CalledProcessError as e:  # a crash with the DOM half written still reports below what it can
+            dom = e.output or ""
     m = re.search(r'data-gate="([^"]*)"', dom)
     if not m:
         raise RuntimeError("the page did not report its layout")
