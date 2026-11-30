@@ -1377,6 +1377,7 @@ def privacy_page():
 <p>Boardread writes a few small items to your browser's local storage. None of it is a cookie, none of it is ever sent anywhere, and I cannot read it. Clear your site data and it is gone.</p>
 <ul>
 <li><b>br:theme</b>: "light" or "dark", after you press the theme button.</li>
+<li><b>Only if you install Boardread as an app</b> (Add to Home Screen, Install): a cache with the site's own styles, scripts, fonts and icons and the last front page you opened, so the app opens without a network. In a browser tab nothing is cached. Uninstall the app or clear the site data to remove it.</li>
 
 <li><b>tickerflip:v1, topfloor:v1, ftf:v1</b>: your results and streak in each daily game.</li>
 <li><b>br:play</b>: which of the day's games you finished, by date, so the Play page, the front page and each game's end screen can show "Done", your day streak and the game to play next. Written when you finish a game; the last 60 days you played are kept, older ones are removed. Stored on the basis of § 25 (2) no. 2 TDDDG: it is strictly necessary for the game function you asked for.</li>
@@ -1708,9 +1709,10 @@ def build(out=desk.HERE / "_site"):
     sitepages.feed_for(out, sport, "/sport/", "boardread. Sport", f"{SITE}/sport/")
     (out / "sitemap.xml").write_text(urlset([(u, m) for u, m in sm if m is not None and worth_listing(out, u)]))
     (out / "news-sitemap.xml").write_text(news_sitemap(shown, datetime.now(timezone.utc)))
-    (out / "manifest.webmanifest").write_text(json.dumps({"name": "Boardread", "short_name": "Boardread", "description": TAGLINE, "start_url": BASE + "/", "scope": BASE + "/",
-        "display": "browser", "background_color": "#ffffff", "theme_color": "#ffffff",
-        "icons": [{"src": f"{BASE}/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": f"{BASE}/icon-512.png", "sizes": "512x512", "type": "image/png"}]}))
+    from . import offline  # E052: an installable app with an offline front page
+    (out / "manifest.webmanifest").write_text(json.dumps(offline.manifest(BASE, TAGLINE)))
+    fonts = sorted(f.name for f in (ASSETS / "fonts").glob("*.woff2"))
+    (out / "sw.js").write_text(offline.worker(BASE, ASSET_V, FONT_V, fonts))
     (out / "llms.txt").write_text(llms_txt(shown, news))
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n")
     (out / ".nojekyll").write_text("")

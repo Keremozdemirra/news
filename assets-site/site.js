@@ -210,3 +210,14 @@
     run();
   }).catch(function () { status.textContent = "Search could not load."; });
 })();
+
+/* The installed app only (E052): an offline copy of the front page and the site's own files. In a browser tab nothing is
+   registered and nothing is stored, so a visit leaves no cache on the device (§ 25 TDDDG). */
+(function () {
+  "use strict";
+  var app = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
+  if (!app || !("serviceWorker" in navigator)) return;
+  var link = document.querySelector('link[rel="manifest"]');
+  var base = link ? link.getAttribute("href").replace(/manifest\.webmanifest$/, "") : "/";
+  navigator.serviceWorker.register(base + "sw.js", { scope: base }).catch(function () {});
+})();
