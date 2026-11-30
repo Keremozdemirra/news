@@ -25,7 +25,14 @@ jobs:
           python3 -m pip install -q --user --break-system-packages -r requirements-build.txt playwright==1.65.2
           google-chrome --version && node --version && ffmpeg -version | head -1
       - name: Tests
-        run: python3 scripts/ci_tests.py ${{ matrix.shard }} 3
+        run: python3 scripts/coverage.py run ${{ matrix.shard }} 3 coverage-${{ matrix.shard }}.json
+      - name: Keep this shard's coverage
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: coverage-${{ matrix.shard }}
+          path: coverage-${{ matrix.shard }}.json
+          retention-days: 3
       - name: Render one card
         if: matrix.shard == 0
         run: |
@@ -34,3 +41,18 @@ jobs:
           R.shoot(R.T.daily_cover('26 Nov 2026', ['Lab ships a model', 'Startup raises money', 'Court rules on data']), '/tmp/cover.png', 1080, 1350)
           print(R.jpeg('/tmp/cover.png'))"
           file /tmp/cover.jpg
+  # The shards' lines together against the floor: a change that drops tested code shows here (README, "Test coverage").
+  coverage:
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: coverage-*
+          merge-multiple: true
+      - name: Coverage floor
+        run: |
+          python3 scripts/coverage.py report coverage-*.json --table >> "$GITHUB_STEP_SUMMARY"
+          python3 scripts/coverage.py report coverage-*.json --floor 83

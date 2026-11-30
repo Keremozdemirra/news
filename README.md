@@ -93,6 +93,18 @@ Instagram fetches each JPEG from its raw URL on the `media` branch, which is why
 | `scripts/media.sh` | the `media` branch: one commit of the JPEGs Instagram fetches and the thumbnails the pages show, pruned by age |
 | `queue/`, `state/` | every post, reply and weekly number, committed by the workflows |
 
+## Test coverage
+
+`scripts/coverage.py` measures which lines of `aidaily/` the tests run, with the standard library alone. Every CI run merges its three shards and fails below the floor: 83% (measured 83.9% on 2026-11-30, [run](https://github.com/Keremozdemirra/news/actions/runs/46406704786); the per-module table is in each run's summary). Code the tests start in a subprocess is not counted, which is why `__main__.py` and the video tools read low.
+
+The number check has its own golden set: `tests/fixtures/numbers.json`, 279 cases frozen from the 2026-11-26 run by `scripts/golden_numbers.py`. 55 are real (the writer's copy, published posts, the desk's rewrites, a story's own sentence) and must pass. 224 change one number (a digit, tenfold, another scale such as "m" for "bn") and must be caught by name, or write it another way ("bn" for "billion") and must pass.
+
+<details><summary>Coverage by module, 2026-11-30</summary>
+
+{table}
+
+</details>
+
 ## Local run
 
 ```bash

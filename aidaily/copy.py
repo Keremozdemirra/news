@@ -432,6 +432,34 @@ def _numbers(text):
     return {n.replace(",", "") for n in NUM.findall(text or "")}
 
 
+# "$40m" against a source's "$40bn" has the same digits: the scale word after a number is part of the claim
+SCALED = re.compile(r"(\d+(?:[.,]\d+)?)\s?(%|per ?cent\b|bn\b|billion\b|b\b|mn\b|million\b|m\b|tn\b|trillion\b|k\b|thousand\b)?",
+                    re.I)
+SCALE = {"%": "%", "percent": "%", "per cent": "%", "bn": "bn", "billion": "bn", "b": "bn", "mn": "m", "million": "m",
+         "m": "m", "tn": "tn", "trillion": "tn", "k": "k", "thousand": "k"}
+
+
+def _scaled(text):
+    """{number: {scale or None}} for every number in the text."""
+    out = {}
+    for n, unit in SCALED.findall(text or ""):
+        out.setdefault(n.replace(",", ""), set()).add(SCALE.get(unit.lower()) if unit else None)
+    return out
+
+
+def scale_gaps(text, source):
+    """Numbers the source states only with another scale: the copy's "$40m" where the source says "$40bn". A number
+    the source also gives bare, or that the copy gives bare, is not judged: there is nothing to contradict."""
+    src, out = _scaled(source), set()
+    for n, scales in _scaled(text).items():
+        have = src.get(n)
+        if not have or None in have:
+            continue
+        if any(sc and sc not in have for sc in scales):
+            out.add(n)
+    return out
+
+
 _NOT_CLAIMS = re.compile(r"\([A-Z]{2,6}:\s?\w+\)|#\w+|@\w+|https?://\S+")
 
 
@@ -608,6 +636,9 @@ def verify(story, copy):
         extra = _numbers(text) - src
         if extra:
             problems.append(f"{field}: numbers not in source {sorted(extra)}")
+        wrong = scale_gaps(text, source_text(story)) - extra
+        if wrong:
+            problems.append(f"{field}: numbers with another scale in the source {sorted(wrong)}")
     problems += [f"period: {why}" for why in period_gaps(story, copy).values()]
     for field in ("headline", "dek", "x_post", "linkedin_post"):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
