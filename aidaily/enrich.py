@@ -577,7 +577,9 @@ def sec_company(story, ctx):
         ev = f"SEC EDGAR {tag} CIK{cik:010d} {last['form']} filed {last['filed']}: {last['start']} to {last['end']} val {last['val']}"
         if prior:
             pv = prior["val"]
-            text += f", against {money(abs(pv) if pv < 0 else pv)} a year earlier"
+            # a negative net income is a loss in words, whichever year it is; a bare amount would read as a profit
+            text += f", against a net loss of {money(abs(pv))} a year earlier" if what == "net income" and pv < 0 \
+                else f", against {money(pv)} a year earlier"
             ev += f"; year earlier {prior['start']} to {prior['end']} val {prior['val']}"
         acc = last["accn"].replace("-", "")
         page = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc}/{last['accn']}-index.htm"

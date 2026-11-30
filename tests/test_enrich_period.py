@@ -78,6 +78,34 @@ class SecPeriod(NoNetwork):
         self.assertTrue(all(enrich.fact_problems(s, f) == [] for f in facts))
 
 
+class LossSigns(NoNetwork):
+    S = story("Acme Robotics beats estimates", published="2026-11-26T09:00:00+00:00")
+
+    def net_income_text(self, now_val, prior_val):
+        cur = row("2026-07-01", "2026-09-30", now_val, "2026-10-28")
+        pri = row("2025-07-01", "2025-09-30", prior_val, "2025-10-29")
+        facts = enrich.sec_company(self.S, concept_ctx({"NetIncomeLoss": [pri, cur]}))
+        (f,) = [x for x in facts if "net " in x["text"] and x["kind"] == "filing"]
+        self.assertEqual(enrich.fact_problems(self.S, f), [])
+        return f["text"]
+
+    def test_loss_to_profit(self):
+        t = self.net_income_text(50_000_000, -30_000_000)
+        self.assertIn("net income of $50.0 million", t)
+        self.assertIn("against a net loss of $30.0 million a year earlier", t)
+
+    def test_profit_to_loss(self):
+        t = self.net_income_text(-125_000_000, 310_000_000)
+        self.assertIn("net loss of $125.0 million", t)
+        self.assertIn("against $310.0 million a year earlier", t)
+
+    def test_loss_to_loss(self):
+        t = self.net_income_text(-125_000_000, -310_000_000)
+        self.assertIn("net loss of $125.0 million", t)
+        self.assertIn("against a net loss of $310.0 million a year earlier", t)
+        self.assertNotIn("-", t.split("quarter")[0])
+
+
 class EverySourceHasAWindow(NoNetwork):
     CASES = {"eurostat": ("2026-10", "2025-12"), "ecb": ("2026-03-15", "2024-06-01"), "bls": ("2026-10", "2026-04"),
              "ons": ("2026-10", "2026-04"), "sec": ("2026-09-30", "2010-12-31"), "fred:FEDFUNDS": ("2026-10-01", "2026-05-01"),
