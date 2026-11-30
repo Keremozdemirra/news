@@ -281,7 +281,9 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         if desk.growth("hook_covers") and narrate is not False:
             from . import covers
             try:
-                cover_html = covers.make_cover(post, story, photo)
+                # E124: Shorts alternate frame-0 variants A (the full claim) and B (key word + short claim)
+                n = sum(1 for v in _state().get("attempted", {}).values() if v.get("hook_cover"))
+                cover_html = covers.make_cover(post, story, photo, variant="B" if n % 2 else "A")
             except Exception as e:  # noqa: BLE001  a cover failure costs the cover, never the Short
                 print(f"shorts: no cover: {str(e)[:160]}")
         # a frame that fails the visual gate costs the Short: set on black it would show no picture (the plain band is

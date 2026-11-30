@@ -25,8 +25,9 @@ PROMPT = """You write the first frame of a short news video. Use ONLY the words 
    names an effect on prices, costs, jobs, customers or a market, the claim says that effect. True and plain: no hype, no question,
    no exclamation mark. Example: "Thailand bans chemical exports to Myanmar's rare earth mines".
 2. KEY: the one word of the CLAIM to highlight: its number, or the name it is about.
+3. SHORT: the same claim as a complete sentence of 3 to 6 words and at most 45 characters, with the KEY in it.
 
-Return JSON only: {{"claim": "...", "key": "..."}}
+Return JSON only: {{"claim": "...", "key": "...", "short": "..."}}
 
 PUBLISHED:
 Headline: {headline}
@@ -34,6 +35,7 @@ Summary: {dek}
 What it means: {so_what}
 """
 
+SHORT = [""]  # the last write()'s 3-6 word claim for the E124 test, or ""
 CLAIM_CHARS, CLAIM_WORDS = (30, 95), (4, 14)  # E067, 2026-11-30: a full-sentence claim on frame 0, the title repeats it
 FUNCTION = {"a", "an", "the", "to", "of", "in", "on", "for", "with", "by", "at", "and", "as", "from", "its", "it", "is",
             "are", "was", "were", "has", "have", "after", "over", "into", "than", "that", "this", "their", "his", "her"}
@@ -112,6 +114,10 @@ def write(post, ask, tries=3):
         except ValueError:
             got = {}
         claim, key = (got.get("claim") or "").strip().rstrip("."), (got.get("key") or "").strip()
+        short = (got.get("short") or "").strip().rstrip(".")
+        # E124 variant B's short claim: kept only when it passes the same checks at its own length
+        SHORT[0] = short if short and 3 <= len(short.split()) <= 6 and len(short) <= 45 and not [
+            p for p in gate(short, key, published, post["headlines"][0]) if "words" not in p and "characters" not in p] else ""
         problems = gate(claim, key, published, post["headlines"][0])
         if not problems and not faithful(claim, f"{post['headlines'][0]}. {means}".strip(". "), ask):
             problems = ["the claim, read alone, suggests something the headline does not say: state what happened, "

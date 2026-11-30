@@ -82,7 +82,14 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
             f'color:{GREY}">A BOARDREAD STORY</div>')
     row = "".join(_chip(c) for c in chips(story))
     pic_mode = bool(photo_uri or cutout_uri)
-    if pic_mode:
+    if pic_mode and "\n" in hook:
+        # E124 variant B: the key word set huge, the short claim under it
+        big, rest = hook.split("\n", 1)
+        hook_html = (f'<div data-fit data-max="300" data-min="140" data-lines="1" data-lh="0.92" style="font-size:300px;'
+                     f'font-weight:800;line-height:0.92;letter-spacing:-0.04em">{T.e(big)}</div>'
+                     f'<div data-fit data-max="104" data-min="64" data-lines="3" data-lh="1.05" style="margin-top:20px;'
+                     f'font-size:104px;font-weight:800;line-height:1.05;letter-spacing:-0.02em">{T.e(rest)}</div>')
+    elif pic_mode:
         # the claim (E067/E070): a full sentence at the top, set large, one word in a white box (the brand is black and
         # white, so the highlight is inverse type, not a colour)
         said = T.e(hook)
@@ -164,6 +171,15 @@ def today_card(items, day_label, fmt="feed"):
         f'<span style="font-size:30px;color:{GREY}">{T.e(T.domain())}</span></div></div></body></html>')
 
 
+def shorten_claim(claim, words=6, chars=45):
+    """The claim's first clause when it is a sentence of six words or fewer and 45 characters, else "" (variant B
+    then falls back to A): a cut mid-phrase would say something the claim does not."""
+    first = re.split(r",|;| as | after | while | because ", claim)[0].strip()
+    if len(first.split()) <= words and len(first) <= chars and len(first.split()) >= 3:
+        return first
+    return ""
+
+
 CLAIM = ["", ""]  # the last cover's claim and highlighted word: the Short's title repeats the claim (E067)
 LAST_KIND = [""]  # the kind of the last cover made (photo, number, type), recorded on the post
 COVER_SECONDS = 1.3  # the cover holds the first 1.3 s, opaque over the running video, then fades to it
@@ -210,7 +226,7 @@ def cover_photo(post, story=None, fetch=True):
     return Path(ph), E.clean_credit(credit), file_, kind
 
 
-def make_cover(post, story, photo_path=None, ask=None, fetch=True):
+def make_cover(post, story, photo_path=None, ask=None, fetch=True, variant="A"):
     """The first frame of a Reel or Short, or None: a licensed photo of the story's subject (the card's when it fits,
     else cover_photo) under a claim of eight words or fewer: the hook (hooks.gate and the faithfulness read), or the
     headline itself when the hook is refused and the headline is short enough. The rendered frame passes the visual
@@ -237,6 +253,11 @@ def make_cover(post, story, photo_path=None, ask=None, fetch=True):
         claim, key, template = head_, "", "headline"
     hook, line = claim, ""
     CLAIM[0], CLAIM[1] = claim, key
+    if variant == "B" and key and key.lower() in claim.lower():
+        # E124 test, variant B: the key word huge and the claim cut to six words or fewer; the full claim stays the title
+        short = (HK.SHORT[0] if template == "claim" else "") or shorten_claim(claim)
+        if short:
+            hook, key, template = f"{key}\n{short}", key, template + "-b"
     story = dict(story, company=post.get("company", story.get("company", "")), person=post.get("person", story.get("person", "")))
     # frame 0 of a video is a licensed photo (Kerem, 2026-11-29/30): the card's when it shows the story, else the
     # cover search; with neither there is no cover, never a number or type frame
