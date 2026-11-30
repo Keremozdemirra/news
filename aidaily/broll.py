@@ -28,7 +28,9 @@ UA = "boardread.news build (+https://boardread.news/about/)"
 
 
 def load():
-    return json.loads(DATA.read_text())
+    data = json.loads(DATA.read_text())
+    from . import pdclips  # the public-domain federal tier (E046): the same fields, so pick() ranks it with the rest
+    return {**data, "clips": data["clips"] + pdclips.clips()}
 
 
 def credit(clip):

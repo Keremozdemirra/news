@@ -62,9 +62,11 @@ class Library(unittest.TestCase):
         ids = [c["id"] for c in clips]
         self.assertEqual(len(ids), len(set(ids)))
         for c in clips:
-            for k in ("file", "path", "source", "licence", "author", "page", "match", "seconds", "checked"):
+            fed = c.get("tier") == "pd-federal"  # the US federal tier (pdclips.py) is checked in test_pdclips: it has a url, not a Commons path
+            for k in (("url", "terms") if fed else ("file", "path")) + ("source", "licence", "author", "page", "match", "seconds", "checked"):
                 self.assertTrue(c.get(k) not in (None, ""), f"{c['id']}: {k}")
-            self.assertRegex(c["licence"], r"^(CC0|CC BY \d\.\d|Public domain)$", c["id"])
+            if not fed:
+                self.assertRegex(c["licence"], r"^(CC0|CC BY \d\.\d|Public domain)$", c["id"])
             self.assertFalse(c.get("people"), c["id"])
             self.assertGreaterEqual(c["seconds"] - c.get("start", 0), 8, c["id"])
 

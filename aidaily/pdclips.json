@@ -1,0 +1,72 @@
+{
+ "_about": "Public-domain footage tier (E046): clips from US federal agencies, each watched frame by frame. Merged into the broll library by pdclips.clips(); broll.pick() then treats them like any other archive clip. Every clip records its source, licence, the licence's own page and the page of the clip.",
+ "_checked_terms": {
+  "nasa": {
+   "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "read": "2026-11-30",
+   "says": "NASA content generally is not subject to copyright in the United States; news outlets may use it without permission, subject to the guidelines (no implied endorsement, no NASA insignia as ours, no identifiable people used commercially)."
+  }
+ },
+ "clips": [
+  {
+   "id": "iss-hurricane-erin",
+   "tier": "pd-federal",
+   "source": "nasa",
+   "agency": "NASA Johnson Space Center",
+   "nasa_id": "jsc2025m000148-Hurricane_Erin_Seen_From_International_Space_Station",
+   "url": "https://images-assets.nasa.gov/video/jsc2025m000148-Hurricane_Erin_Seen_From_International_Space_Station/jsc2025m000148-Hurricane_Erin_Seen_From_International_Space_Station~large.mp4",
+   "licence": "NASA media, not subject to copyright in the US",
+   "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "author": "NASA",
+   "page": "https://images.nasa.gov/details/jsc2025m000148-Hurricane_Erin_Seen_From_International_Space_Station",
+   "date": "2025-08-19",
+   "start": 8,
+   "seconds": 70,
+   "people": false,
+   "match": "\\b(hurricanes?|tropical storms?|typhoons?|cyclones?|storm surge|monsoon|extreme weather)\\b",
+   "alt": "A hurricane's cloud mass seen from the International Space Station",
+   "checked": "2026-11-30",
+   "audio": false
+  },
+  {
+   "id": "gpm-hurricane-season",
+   "tier": "pd-federal",
+   "source": "nasa",
+   "agency": "NASA Goddard Space Flight Center",
+   "nasa_id": "GSFC_20190603_GPM_m13216_Atlantic_Hurricane_Season",
+   "url": "https://images-assets.nasa.gov/video/GSFC_20190603_GPM_m13216_Atlantic_Hurricane_Season/GSFC_20190603_GPM_m13216_Atlantic_Hurricane_Season~large.mp4",
+   "licence": "NASA media, not subject to copyright in the US",
+   "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "author": "NASA Goddard Space Flight Center",
+   "page": "https://images.nasa.gov/details/GSFC_20190603_GPM_m13216_Atlantic_Hurricane_Season",
+   "date": "2019-06-03",
+   "start": 20,
+   "seconds": 34,
+   "people": false,
+   "match": "\\b(hurricanes?|tropical storms?|typhoons?|cyclones?|weather forecast\\w*|rainfall|flood\\w*)\\b",
+   "alt": "Satellite radar and rainfall views of a hurricane",
+   "checked": "2026-11-30",
+   "audio": false
+  },
+  {
+   "id": "iss-earth-views",
+   "tier": "pd-federal",
+   "source": "nasa",
+   "agency": "NASA Headquarters",
+   "nasa_id": "Earth Views from the International Space Station",
+   "url": "https://images-assets.nasa.gov/video/Earth%20Views%20from%20the%20International%20Space%20Station/Earth%20Views%20from%20the%20International%20Space%20Station~large.mp4",
+   "licence": "NASA media, not subject to copyright in the US",
+   "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "author": "NASA",
+   "page": "https://images.nasa.gov/details/Earth%20Views%20from%20the%20International%20Space%20Station",
+   "date": "2019-04-30",
+   "start": 18,
+   "seconds": 100,
+   "people": false,
+   "match": "\\b(orbit(?:al|ing)?|satellites?|space agency|space agencies|climate change|global warming|spacecraft)\\b",
+   "alt": "Earth's coastline and clouds seen from the International Space Station",
+   "checked": "2026-11-30",
+   "audio": false
+  }
+ ]
+}
