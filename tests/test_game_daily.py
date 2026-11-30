@@ -279,5 +279,64 @@ class History(unittest.TestCase):
         self.assertEqual({g[0] for g in play.GAMES}, set(play.WINDOW))
 
 
+class Archive(unittest.TestCase):
+    """E041, 30 Nov: a finished day keeps a page: the answers and where they came from, as text a crawler can read."""
+    def setUp(self):
+        self.live = dict(play.LIVE)
+        play.LIVE.clear()
+        for slug in play.WINDOW:
+            play.LIVE[slug] = json.loads((ROOT / "games" / slug / "assets" / "data" / "today.json").read_text())
+        self.day = play.LIVE["tickerflip"]["date"]
+
+    def tearDown(self):
+        play.LIVE.clear(); play.LIVE.update(self.live)
+
+    def test_a_day_is_filed_only_once_it_is_over(self):
+        self.assertEqual(play.file_past_days({}, self.day)["days"], {}, "today's answers never go in")
+        days = play.file_past_days({}, "2099-01-01")["days"]
+        self.assertEqual(set(days[self.day]), set(play.WINDOW))
+        kept = {"days": {self.day: {"tickerflip": {"no": 1, "word": "FIRST", "articles": []}}}}
+        self.assertEqual(play.file_past_days(kept, "2099-01-01")["days"][self.day]["tickerflip"]["word"], "FIRST", "what was filed stays as filed")
+
+    def test_the_day_page_gives_every_answer_and_its_source_as_text(self):
+        import base64, re
+        games = play.file_past_days({}, "2099-01-01")["days"][self.day]
+        html = play.archive_day_body(self.day, games)
+        word = base64.b64decode(play.LIVE["tickerflip"]["a"]).decode()[::-1].upper()
+        self.assertIn(f"The word was <b>{word}</b>", html)
+        for a in play.LIVE["tickerflip"]["articles"]:
+            self.assertIn(a["url"], html)
+        for p in play.LIVE["topfloor"]["prompts"]:
+            self.assertIn(play.S.E(p["text"]), html)
+        for r in play.LIVE["face-the-figure"]["rounds"]:
+            self.assertIn(r["a"]["src"]["url"].replace("&", "&amp;"), html)
+            self.assertIn(play.S.E(r["b"]["subject"]) + " was " + r["answer"], html)
+        self.assertNotIn("<script", html, "a text page")
+        self.assertGreater(len(re.sub(r"<[^>]+>", " ", html).split()), 150)
+
+    def test_the_build_writes_the_index_a_page_per_day_and_the_sitemap_rows(self):
+        import os
+        was = os.environ.get("DESK_SITE_OFFLINE")
+        os.environ["DESK_SITE_OFFLINE"] = "1"
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                out, sm = Path(tmp), []
+                (out / "play").mkdir()
+                self.assertEqual(play.build_archive(out, sm, "2099-01-01"), 1)
+                index = (out / "play" / "archive" / "index.html").read_text()
+                page = (out / "play" / "archive" / self.day / "index.html").read_text()
+                self.assertIn(f"/play/archive/{self.day}/", index)
+                self.assertIn("<h1", page)
+                self.assertIn(f'rel="canonical" href="{play.S.SITE}/play/archive/{self.day}/"', page)
+                self.assertIn((f"{play.S.SITE}/play/archive/{self.day}/", f"{self.day}T23:59:59Z"), sm)
+                self.assertEqual(list(json.loads((out / "play" / "archive.json").read_text())["days"]), [self.day])
+                sm2 = []
+                play.build_archive(out, sm2, self.day)           # on the day itself nothing of it is published
+                self.assertEqual(json.loads((out / "play" / "archive.json").read_text())["days"], {})
+        finally:
+            os.environ.pop("DESK_SITE_OFFLINE") if was is None else os.environ.__setitem__("DESK_SITE_OFFLINE", was)
+        self.assertIn("/play/archive/", play.hub_body())
+
+
 if __name__ == "__main__":
     unittest.main()

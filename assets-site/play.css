@@ -11,3 +11,5 @@ a.game:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
 .game.done .gm{color:var(--soft);font-weight:500;border-bottom-color:var(--rule)}
 .playline{margin:var(--s3,24px) 0 0;font:500 15px/1.4 var(--f);color:var(--soft)}
 .playline a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.playmore{margin:0 0 var(--s5,48px);font:500 15px/1.4 var(--f)}
+.playmore a{color:var(--ink);text-underline-offset:3px}
