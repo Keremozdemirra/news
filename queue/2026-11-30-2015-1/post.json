@@ -1,0 +1,74 @@
+{
+ "id": "2026-11-30-2015-1",
+ "batch": "2026-11-30-2015",
+ "n": 1,
+ "created": "2026-11-30T20:16:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Two Democrats in Congress move to bar US leaders from prediction markets\n\nThe bill, due for introduction Monday, would limit other officials from betting on events tied to their line of work. Multiple political candidates and federal staffers have placed bets on platforms such as Kalshi and Polymarket. The bill responds to concerns about the lack of regulation of prediction markets, which people use to wager on events from sports to elections.\n\nReported by The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials"
+ ],
+ "headlines": [
+  "Two Democrats in Congress move to bar US leaders from prediction markets"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.365,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Kalshi",
+  "Polymarket"
+ ],
+ "venue": "United States Congress",
+ "logo_names": [],
+ "dek": "The bill, due for introduction Monday, would limit other officials from betting on events tied to their line of work.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Multiple political candidates and federal staffers have placed bets on platforms such as Kalshi and Polymarket. The bill responds to concerns about the lack of regulation of prediction markets, which people use to wager on events from sports to elections.",
+ "supported": "73e3ec93da31",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T19:21:58+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

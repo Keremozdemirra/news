@@ -1,0 +1,94 @@
+{
+ "id": "2026-11-30-2015-2",
+ "batch": "2026-11-30-2015",
+ "n": 2,
+ "created": "2026-11-30T20:16:04+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Netflix hires Pamela Abdy and Michael De Luca to run a new film label\n\nThe label will produce five movies a year. Abdy and De Luca led the film studio at Warner Bros. before Netflix hired them.\n\nReported by The New York Times; Mint.\n\nSend this to a colleague who covers Netflix.\n\n#business #netflix\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/netflix-hires-former-warner-bros-film-chiefs-for-new-label-11796064025424.html",
+  "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html"
+ ],
+ "headlines": [
+  "Netflix hires Pamela Abdy and Michael De Luca to run a new film label"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.013,
+ "figure": "",
+ "company": "Netflix",
+ "ticker": null,
+ "person": "Michael De Luca",
+ "person_role": "American film producer, former Warner Bros. film chief",
+ "image_query": "",
+ "orgs": [
+  "Netflix",
+  "Warner Bros."
+ ],
+ "venue": "",
+ "logo_names": [
+  "Netflix"
+ ],
+ "dek": "The label will produce five movies a year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Abdy and De Luca led the film studio at Warner Bros. before Netflix hired them.",
+ "supported": "ce7082c10522",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-11-30T18:40:24+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-11-30T19:13:19+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
+  "https://www.livemint.com/companies/netflix-hires-former-warner-bros-film-chiefs-for-new-label-11796064025424.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Netflix",
+   "file": "Netflix 2015 logo.svg",
+   "licence": "Public domain",
+   "creator": "TM/®Netflix Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
