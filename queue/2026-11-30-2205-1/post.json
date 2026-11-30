@@ -1,0 +1,91 @@
+{
+ "id": "2026-11-30-2205-1",
+ "batch": "2026-11-30-2205",
+ "n": 1,
+ "created": "2026-11-30T22:05:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Merz urges Ukraine not to widen the war after strikes on Russian ships\n\nFriedrich Merz · World\n\nGermany keeps its military support for Kyiv, the chancellor said, and wants the war to end as soon as possible. Merz said on Monday that Ukrainian strikes on Russian vessels in the Baltic Sea and off Libya may be legitimate, but \"we do not want it.\" He stressed the need to prevent further escalation. Italy cautioned Ukraine against widening the war, Al Jazeera reported, as European states reiterated support for Kyiv.\n\nReported by France 24; Politico Europe; Al Jazeera.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #friedrichmerz\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+  "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+  "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Merz urges Ukraine not to widen the war after strikes on Russian ships"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Red container cranes at a busy port",
+ "score": 9.939,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Friedrich Merz",
+ "person_role": "German chancellor, CDU leader",
+ "image_query": "Baltic Sea cargo ship",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Germany keeps its military support for Kyiv, the chancellor said, and wants the war to end as soon as possible.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Merz said on Monday that Ukrainian strikes on Russian vessels in the Baltic Sea and off Libya may be legitimate, but \"we do not want it.\" He stressed the need to prevent further escalation. Italy cautioned Ukraine against widening the war, Al Jazeera reported, as European states reiterated support for Kyiv.",
+ "supported": "725c74aeb9f3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "France 24",
+  "Politico Europe",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-11-30T15:50:48+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-11-30T19:50:30+00:00"
+  ],
+  [
+   "France 24",
+   "2026-11-30T21:39:44+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+  "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+  "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Quintin Soloviev",
+  "licence": "CC BY 4.0",
+  "file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg",
+  "title": "Cranes at the Port of Halifax (Nova Scotia)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T22:05:56+00:00",
+ "story": ""
+}

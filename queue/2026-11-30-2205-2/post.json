@@ -1,0 +1,98 @@
+{
+ "id": "2026-11-30-2205-2",
+ "batch": "2026-11-30-2205",
+ "n": 2,
+ "created": "2026-11-30T22:05:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic plans to announce quantum algorithm that breaks ML-KEM\n\nAnthropic (NASDAQ: ANT) · AI\n\nML-KEM, called Kyber, is a widely used post-quantum encryption standard from NIST. Anthropic plans to announce the discovery, the Guardian reported, citing a source. The findings point to risks for future systems. Anthropic, maker of the Claude chatbot, delays its next model to reduce a safety threat.\n\nReported by The Wall Street Journal; The Guardian; MarketWatch.\n\nSend this to a colleague who covers Anthropic.\n\n#ai #anthropic\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main"
+ ],
+ "links": [
+  "https://www.techmeme.com/261130/p45#a261130p45",
+  "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
+  "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories"
+ ],
+ "headlines": [
+  "Anthropic plans to announce quantum algorithm that breaks ML-KEM"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.162,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "quantum computer",
+ "orgs": [
+  "Anthropic",
+  "NIST"
+ ],
+ "venue": "National Institute of Standards and Technology",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "ML-KEM, called Kyber, is a widely used post-quantum encryption standard from NIST.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anthropic plans to announce the discovery, the Guardian reported, citing a source. The findings point to risks for future systems. Anthropic, maker of the Claude chatbot, delays its next model to reduce a safety threat.",
+ "supported": "73c6e5c6c5e2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal",
+  "The Guardian",
+  "MarketWatch"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T21:15:00+00:00"
+  ],
+  [
+   "The Wall Street Journal",
+   "2026-11-30T21:59:00+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
+  "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-11-30"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

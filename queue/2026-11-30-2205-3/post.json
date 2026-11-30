@@ -1,0 +1,119 @@
+{
+ "id": "2026-11-30-2205-3",
+ "batch": "2026-11-30-2205",
+ "n": 3,
+ "created": "2026-11-30T22:06:02+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Apple Park aerial view, June 2024.jpg",
+   "credit": "Photo: Nils Huenerfuerst, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nils Huenerfuerst",
+    "licence": "CC0",
+    "file": "Apple Park aerial view, June 2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view%2C_June_2024.jpg",
+    "title": "Apple Park aerial view, June 2024",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spyware app UltraMob stayed on Apple's App Store for six months\n\nResearchers say Italy's Robco developed the app, which was disguised as a network utility. UltraMob could access an iPhone's microphone, photos, videos and WhatsApp chats. Researchers describe it as government malware, 404 Media reported.\n\nReported by Engadget; 404 Media.\n\nSend this to a colleague who covers Apple.\n\n#tech #apple\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/"
+ ],
+ "links": [
+  "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+  "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+  "https://www.techmeme.com/261130/p35#a261130p35"
+ ],
+ "headlines": [
+  "Spyware app UltraMob stayed on Apple's App Store for six months"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Apple Park aerial view, June 2024.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Mannequins in a clothing shop window",
+ "score": 8.117,
+ "figure": "",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "Apple",
+  "Robco",
+  "404 Media"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Researchers say Italy's Robco developed the app, which was disguised as a network utility.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "UltraMob could access an iPhone's microphone, photos, videos and WhatsApp chats. Researchers describe it as government malware, 404 Media reported.",
+ "supported": "641736b494f8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "404 Media"
+ ],
+ "coverage": [
+  [
+   "404 Media",
+   "2026-11-30T17:30:00+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-11-30T21:42:31+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 128,
+    "s": "404",
+    "quote": "… Lorenzo Franceschi-Bicchierai/404 Media …",
+    "outlet": "404 Media",
+    "url": "https://www.techmeme.com/261130/p35#a261130p35",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+  "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/"
+ ],
+ "credit": "Photo: Nils Huenerfuerst, CC0, via Wikimedia Commons",
+ "credit_file": "Apple Park aerial view, June 2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nils Huenerfuerst",
+  "licence": "CC0",
+  "file": "Apple Park aerial view, June 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view%2C_June_2024.jpg",
+  "title": "Apple Park aerial view, June 2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T22:06:02+00:00",
+ "story": ""
+}

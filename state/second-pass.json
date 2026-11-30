@@ -131,6 +131,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T22:05:13+00:00",
+   "checked": 8,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T22:06:27+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -269,6 +281,14 @@
    "text": "Bertrand was Louis Vuitton's deputy before the appointment.",
    "why": "Source says only 'Deputy Bertrand'; no Louis Vuitton deputy role stated",
    "at": "2026-11-30T20:54:11+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50646952/fifa-women-world-cup-ticket-sales-starts",
+   "headline": "FIFA puts 2027 Women's World Cup tickets on sale from Dec. 1",
+   "claim": "H",
+   "text": "FIFA puts 2027 Women's World Cup tickets on sale from Dec. 1",
+   "why": "Dek and report never state the Dec. 1 sale date",
+   "at": "2026-11-30T22:06:27+00:00"
   }
  ]
 }
