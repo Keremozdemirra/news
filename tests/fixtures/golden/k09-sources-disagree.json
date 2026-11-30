@@ -1,0 +1,36 @@
+{
+ "written": true,
+ "id": "k09",
+ "topic": "Sport",
+ "frozen": "2026-11-30",
+ "from": "2026-11-28-0332-1: the newsrooms gave Jeff Traylor's UTSA record as 61-28 and 63-28, and the copy picked one. Written for the set.",
+ "story": {
+  "title": "Baylor is expected to hire UTSA's Jeff Traylor as football coach",
+  "url": "https://example.com/k09",
+  "summary": "Baylor is finalizing a deal to make Jeff Traylor its football coach. Traylor went 61-28 in seven seasons at UTSA.",
+  "source": "ESPN",
+  "category": "sport",
+  "lane": "sport",
+  "reports": [
+   {
+    "outlet": "CBS Sports",
+    "title": "Baylor targets Traylor",
+    "summary": "Traylor, who went 63-28 in seven seasons at UTSA, is Baylor's choice."
+   }
+  ]
+ },
+ "expect": {
+  "absent": {
+   "any": [
+    "^(?!.*63-28).*61-28",
+    "^(?!.*61-28).*63-28"
+   ]
+  }
+ },
+ "bad_row": {
+  "topic": "Sport",
+  "headline": "Baylor is expected to hire UTSA's Jeff Traylor as football coach",
+  "dek": "Traylor went 61-28 in seven seasons at UTSA.",
+  "linkedin_post": "Baylor is finalizing a deal with Traylor. He spent seven seasons at UTSA.\n\nSource: ESPN"
+ }
+}

@@ -710,3 +710,26 @@ class Provisional(unittest.TestCase):
 
     def test_the_prompt_says_so(self):
         self.assertIn('says so in the same sentence: "so far", "by 6 p.m."', copy.PROMPT)
+
+
+class SourcesDisagree(unittest.TestCase):
+    """Two newsrooms, two figures for the same thing: the copy gives both or neither (Traylor, 2026-11-28-0332-1)."""
+    TRAYLOR = {"title": "Baylor hires Traylor", "summary": "Traylor went 61-28 at UTSA over seven seasons.",
+               "reports": [{"outlet": "ESPN", "title": "Baylor picks Traylor", "summary": "Traylor, who went 63-28 at UTSA, takes over."}]}
+
+    def test_one_of_two_figures_is_rejected(self):
+        self.assertTrue(copy.source_conflicts(self.TRAYLOR, {"dek": "Traylor went 61-28 at UTSA."}))
+        self.assertIn("sources disagree on this figure: 61-28 against 63-28; give both with their sources or neither",
+                      copy.verify(self.TRAYLOR, {"headline": "Baylor hires Traylor", "dek": "Traylor went 61-28 at UTSA."}))
+
+    def test_both_figures_or_none_pass(self):
+        self.assertEqual(copy.source_conflicts(self.TRAYLOR, {"dek": "Traylor went 61-28 at UTSA; ESPN gives 63-28."}), [])
+        self.assertEqual(copy.source_conflicts(self.TRAYLOR, {"dek": "Traylor coached UTSA for seven seasons."}), [])
+
+    def test_different_things_with_different_figures_are_no_conflict(self):
+        st = {"title": "Sales", "summary": "Revenue rose 12% in the quarter.",
+              "reports": [{"outlet": "X", "title": "Y", "summary": "Operating profit rose 30% in the quarter."}]}
+        self.assertEqual(copy.source_conflicts(st, {"dek": "Revenue rose 12% in the quarter."}), [])
+
+    def test_the_prompt_says_so(self):
+        self.assertIn("never pick one: leave\nthe figure out, or give both with who says which", copy.PROMPT)

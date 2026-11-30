@@ -77,6 +77,8 @@ way: not every one with "The company".
 A story with a "primary source" line is that institution's own statement: its facts are the institution's ("the ECB
 said", "the Bank of Japan's statement"), the institution is named before any newsroom, and no sentence says a newsroom
 or this site announced, released or published what the institution did.
+When the newsrooms give different figures for the same thing (one says 61-28, another 63-28), never pick one: leave
+the figure out, or give both with who says which.
 A figure the source gives as it stood at a moment (turnout by 6 p.m., early results, 40% of votes counted, an exit
 poll) says so in the same sentence: "so far", "by 6 p.m.", "with 40% counted", "provisional". Never as a final result.
 A currency conversion the source gives goes in parentheses right after the figure it converts, once, on its first
@@ -736,6 +738,54 @@ def provisional_gaps(story, copy):
     return out
 
 
+# two newsrooms giving different figures for the same thing (Traylor's record 61-28 against 63-28, 2026-11-28): the copy
+# drops the figure or gives both with who says which. A figure is matched to its thing by the words just before it.
+FIGURE = re.compile(r"(?<![\w.])(\d{1,3}-\d{1,3}(?!\d)|" + CURRENCY + r"\s?\d+(?:[.,]\d+)?\s?(?:%|per ?cent\b|bn\b|billion\b|"
+                    r"mn\b|million\b|m\b|tn\b|trillion\b)?)", re.I)
+
+
+def _figures(text):
+    """[(kind, value, the content stems of the four words before it)] for each score or quantity in a text; years skipped."""
+    out = []
+    for sent in sentences(text):
+        for m in FIGURE.finditer(sent):
+            raw = m.group(1).strip()
+            digits = re.sub(r"[^\d.,-]", "", raw).replace(",", "")
+            if not re.search(r"\d", digits) or re.fullmatch(r"(?:19|20)\d\d", digits):
+                continue
+            kind = "score" if re.fullmatch(r"\d{1,3}-\d{1,3}", raw) else (
+                "pct" if re.search(r"%|per ?cent", raw, re.I) else "money" if re.search(r"[$€£¥]|USD|EUR|GBP", raw) else
+                "scaled" if re.search(r"[a-z]", raw, re.I) else "count")
+            if kind == "count":
+                continue  # a bare count ("3 astronauts") rarely names its thing in the four words before it
+            before = " ".join(re.findall(r"[\w'’]+", sent[:m.start()])[-4:])
+            out.append((kind, digits.rstrip(".-"), _stems(before)))
+    return out
+
+
+def source_conflicts(story, copy):
+    """A figure in the copy that one source gives and another source contradicts for the same thing (same kind, two or
+    more of the same words just before it), when the copy does not give both."""
+    texts = [f"{story.get('title', '')}. {story.get('summary', '')}"] + [f"{r.get('title', '')}. {r.get('summary', '')}"
+                                                                        for r in story.get("reports") or []]
+    per = [_figures(t) for t in texts]
+    mine = " ".join(copy.get(f) or "" for f in ("headline", "dek", "linkedin_post", "x_post"))
+    out = []
+    for kind, val, ctx in _figures(mine):
+        if len(ctx) < 2:
+            continue
+        said = {v for figs in per for k, v, c in figs if k == kind and len(c & ctx) >= 2}
+        if val in said and len(said) > 1:
+            other = sorted(said - {val})
+            if not all(o in _figures_values(mine) for o in other):
+                out.append(f"sources disagree on this figure: {val} against {', '.join(other)}; give both with their sources or neither")
+    return sorted(set(out))
+
+
+def _figures_values(text):
+    return {v for _, v, _ in _figures(text)}
+
+
 def verify(story, copy):
     """Numbers in the copy must exist in the source text. Returns a list of problems."""
     src = _numbers(source_text(story))
@@ -752,6 +802,7 @@ def verify(story, copy):
     problems += [f"period: {why}" for why in period_gaps(story, copy).values()]
     problems += [f"period: {why}" for why in label_gaps(story, copy).values()]
     problems += provisional_gaps(story, copy)
+    problems += source_conflicts(story, copy)
     for field in ("headline", "dek", "x_post", "linkedin_post"):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
     if GAP.search(copy.get("headline", "")):
