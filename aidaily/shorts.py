@@ -33,6 +33,7 @@ from pathlib import Path
 
 from . import cardvideo as CV
 from . import desk
+from . import ownshort
 from . import platforms as P
 from . import templates as T
 from . import video as V
@@ -261,6 +262,9 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             except Exception as e:  # noqa: BLE001
                 print(f"shorts: narration skipped, silent Short: {str(e)[:200]}")
                 nar = None
+        own_kind = None
+        if cfg("shorts_own_element", True):
+            plan, own_kind = ownshort.add(plan, post, layout)
         if layout == "plain":
             # every video carries a photo or footage (Kerem, 2026-11-29): no Short of type on black
             raise ValueError("no photo or footage of the story: no Short")
@@ -280,7 +284,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                           focus_xy=(fx, fy), footage=footage, voice=voice_cues)
         total = plan[1]
     if info is not None:
-        info.update(structure=structure, layout=layout, seconds=total, narrated=bool(nar), hook_cover=(covers.LAST_KIND[0] or True) if cover_html else False,
+        info.update(structure=structure, layout=layout, seconds=total, narrated=bool(nar), element=own_kind, hook_cover=(covers.LAST_KIND[0] or True) if cover_html else False,
                     **({"voice": nar.name} if nar and nar.name else {}))
     return out_mp4, credit
 
@@ -496,6 +500,9 @@ def candidates():
         # something of our own on every Short (2026-11-30, YouTube's originality rule): a figure against its baseline, two
         # figures side by side, or primary-source facts the desk added; a story with none is not made a Short
         if cfg("shorts_original_gate", True) and not original(p):
+            continue
+        # and the Short carries it: a chart, a timeline or the newsrooms' own facts, drawn by ownshort.py (E042)
+        if cfg("shorts_own_element", True) and not ownshort.element(p):
             continue
         rows.append(p)
     rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0), p.get("published", "")), reverse=True)

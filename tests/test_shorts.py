@@ -20,7 +20,8 @@ def post(**kw):
     p = {"id": "a", "headlines": ["Spain holds snap election, its fifth general vote in over a decade"],
          "dek": "Center-right leader Alberto Núñez Feijóo is bidding to end Pedro Sánchez's eight-year run in power.",
          "body": "Sánchez called the snap vote, arguing his minority government needs broader support.",
-         "sources": ["Bloomberg", "France 24"], "topic": "Politics", "photo_file": "Roe.jpg", "credit": CREDIT}
+         "sources": ["Bloomberg", "France 24"], "topic": "Politics", "photo_file": "Roe.jpg", "credit": CREDIT,
+         "coverage": [["Bloomberg", "2026-11-28T06:00:00+00:00"], ["France 24", "2026-11-28T06:20:00+00:00"]]}
     p.update(kw)
     return p
 

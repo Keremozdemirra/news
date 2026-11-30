@@ -205,6 +205,7 @@
     "trial_new_layout_runs": 3,
     "seconds": 8,
     "footage": true,
+    "footage_pd": true,
     "platforms": {"threads": true, "bluesky": true, "telegram": true, "facebook": true}
   },
   "threads_questions": {
@@ -248,6 +249,7 @@
     "shorts_max_age_hours": 12,
     "shorts_privacy": "public",
     "shorts_ai_line": true,
+    "shorts_own_element": true,
     "caption_ai_line": true,
     "hook_covers": true,
     "today_card": true,
