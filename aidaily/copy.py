@@ -802,8 +802,9 @@ CHECK_MODEL = "claude-haiku-5-5"
 CHECK_PROMPT = """You check news copy against its sources. You did not write it and you owe it nothing.
 For each story you get its SOURCES (the only facts allowed) and numbered CLAIMS from the finished copy.
 Answer each claim "yes" or "no":
-- H (the headline): "yes" only when the DEK and REPORT lines given with it state what the headline asserts: the same
-  result, figure, cause and actor. A headline fact that only the sources state, and the copy does not, is "no".
+- H (the headline): "no" when the SOURCES do not support the headline, or the DEK or REPORT contradicts it, or neither
+  of them states the headline's main claim (who did what, and the result or figure it turns on). A detail of the
+  headline the dek and report leave out (a weekday, a duration, an adjective) is still "yes" when the sources state it.
 - S1, S2 ... (report sentences): "yes" only when the SOURCES state the sentence's facts: the same numbers, names,
   periods and direction, any hedge the source makes ("plans to", "could", "people familiar") kept, nothing added.
   A sentence about a different event than the headline's is "no".
