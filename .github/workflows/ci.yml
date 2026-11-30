@@ -10,23 +10,27 @@ jobs:
   test:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    # The render and video tests take most of the time; three shards keep each job near three minutes.
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       # Without these the render, video and share-image tests skip themselves and CI proves nothing about them.
-      # google-chrome and node ship on the runner image; the step fails here if that ever changes.
+      # google-chrome and node ship on the runner image (the page-turn tests drive that Chrome through Playwright); the step fails here if that ever changes.
       - name: Tools the tests need
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
-          python3 -m pip install -q --user --break-system-packages -r requirements-build.txt
+          python3 -m pip install -q --user --break-system-packages -r requirements-build.txt playwright==1.65.2
           google-chrome --version && node --version && ffmpeg -version | head -1
       - name: Tests
-        run: python3 -m unittest discover -s tests
+        run: python3 scripts/ci_tests.py ${{ matrix.shard }} 3
       - name: Render one card
+        if: matrix.shard == 0
         run: |
           python3 -c "
           from aidaily import render as R
           R.shoot(R.T.daily_cover('26 Nov 2026', ['Lab ships a model', 'Startup raises money', 'Court rules on data']), '/tmp/cover.png', 1080, 1350)
           print(R.jpeg('/tmp/cover.png'))"
           file /tmp/cover.jpg
-      - name: Render one video card in both shapes and check it against Instagram's spec
-        run: python3 -m unittest discover -s tests -p "test_cardvideo.py" && python3 -m unittest discover -s tests -p "test_shorts.py"
