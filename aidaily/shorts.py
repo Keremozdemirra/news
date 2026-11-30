@@ -534,7 +534,10 @@ def candidates():
         if not has_consequence(p):
             continue
         rows.append(p)
-    rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0), p.get("published", "")), reverse=True)
+    # E128: strategy, governance and personnel news stays out of the Short slot unless a household name leads it
+    rows = [p for p in rows if not (PERSONNEL.search(p["headlines"][0]) and recognised(p) < 2)]
+    rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0) + RECOGNISED_BONUS * recognised(p)
+                             + (EFFECT_BONUS if EFFECT.search(consequence(p)) else 0), p.get("published", "")), reverse=True)
     # the element we made (ownshort, E042) decides among the top three, never whether there is a Short: only about 40%
     # of stories have one, and YouTube's cadence comes first (2026-11-30)
     if cfg("shorts_own_element", True):
@@ -553,6 +556,29 @@ BASELINE = re.compile(r"\b(?:from|up from|down from|compared with|versus|vs\.?|t
 FIGURE = re.compile(r"[$€£]?\d[\d.,]*\s?(?:%|percent|billion|million|trillion|bn|m\b)", re.I)
 CONSEQUENCE = re.compile(r"\b(?:prices?|costs?|jobs?|layoffs?|shares?|stocks?|revenue|profits?|sales|fines?|tariffs?|"
                          r"investors?|customers?|users?|market|billion|million|deal|ban)\b", re.I)
+
+
+RECOGNISED_BONUS, EFFECT_BONUS = 1.0, 1.0  # E122, E128 (yt-shorts-teardown-2026-11-30.md rules 1 and 7)
+EFFECT = re.compile(r"\b(?:prices?|pay|paid|costs?|cheaper|dearer|fees?|bills?|jobs?|layoffs?|wages?|salar(?:y|ies)|"
+                    r"products?|phones?|cars?|flights?|fares?|rents?|mortgages?|savings)\b", re.I)
+PERSONNEL = re.compile(r"\b(?:appoints?|appointed|names? .{0,30}(?:as|chief|head|ceo)|steps? down|resigns?|successor|"
+                       r"board|governance|strategy|reshuffle|chairman|chairwoman|chief executive)\b", re.I)
+
+
+def recognised(post):
+    """2 for a household name leading the story (a listed head of government, central banker or official, or a
+    well-known company in the headline's first words), 1 for one named anywhere in the headline, 0 otherwise (E122)."""
+    from . import entities as E
+    from . import people
+    head_ = post["headlines"][0]
+    lead = " ".join(head_.split()[:4])
+    listed = {people.norm(n) for sides in people.GROUPS.values() for names in sides.values() for n in names}
+    who = post.get("person") or ""
+    if (who and people.norm(who) in listed and people.norm(who).split()[-1] in people.norm(lead)) or E.BRANDS.search(lead):
+        return 2
+    if (who and people.norm(who) in listed) or E.BRANDS.search(head_):
+        return 1
+    return 0
 
 
 def has_consequence(post):

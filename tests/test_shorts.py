@@ -109,6 +109,13 @@ class Original(unittest.TestCase):
         self.assertTrue(SH.has_consequence(post(consequence="Customers pay more for bottled water.")))
         self.assertFalse(SH.has_consequence(post(so_what="")))
 
+    def test_recognisable_leads_and_money_effects_rank_up(self):
+        self.assertEqual(SH.recognised(post(headlines=["Nvidia lifts forecast on AI demand"], person="")), 2)
+        self.assertEqual(SH.recognised(post(headlines=["Trump says tariffs will rise"], person="Donald Trump")), 2)
+        self.assertEqual(SH.recognised(post(headlines=["Small lender raises capital"], person="")), 0)
+        self.assertTrue(SH.EFFECT.search("Customers pay more for bottled water."))
+        self.assertTrue(SH.PERSONNEL.search("Acme appoints new chief executive"))
+
     def test_the_lane_weighting(self):
         self.assertTrue(SH.favoured(post(topic="AI", headlines=["OpenAI cuts prices for its API"], dek="")))
         self.assertFalse(SH.favoured(post(topic="Politics", headlines=["Spain holds snap election"], dek="")))
