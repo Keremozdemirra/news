@@ -89,13 +89,15 @@
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3k52vr5zj22",
    "url": "https://bsky.app/profile/boardread.news/post/3n3k52vr5zj22",
    "at": "2026-11-30T16:18:14+00:00",
-   "format": "image"
+   "format": "image",
+   "removed": "2026-11-30T19:08:34+00:00"
   },
   "telegram": {
    "id": "69",
    "url": "https://t.me/boardread/69",
    "at": "2026-11-30T16:18:16+00:00",
-   "format": "photo"
+   "format": "photo",
+   "removed": "2026-11-30T19:08:34+00:00"
   }
  },
  "metrics": {
