@@ -1,0 +1,75 @@
+{
+ "id": "2026-11-30-1244-1",
+ "batch": "2026-11-30-1244",
+ "n": 1,
+ "created": "2026-11-30T12:44:45+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "US Dollar banknotes I.jpg",
+   "credit": "Photo: Milad Mosapoor, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Stocks finish their strongest Thanksgiving week since 2008\n\nThe S&P 500 plunged on Cyber Monday in 2008, the last time stocks had a Thanksgiving week this strong. Jensen Huang heads to Capitol Hill and Salesforce reports earnings. The jobs report lands Friday, ahead of the Fed's December decision.\n\nReported by MarketWatch; The Verge.\n\nSend this to a colleague who follows markets.\n\n#markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories"
+ ],
+ "links": [
+  "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+  "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+  "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+ ],
+ "headlines": [
+  "Stocks finish their strongest Thanksgiving week since 2008"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "US Dollar banknotes I.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A fan of US dollar banknotes on a table",
+ "score": 8.426,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock exchange trading floor",
+ "orgs": [
+  "Salesforce",
+  "Fed"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "The S&P 500 plunged on Cyber Monday in 2008, the last time stocks had a Thanksgiving week this strong.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Jensen Huang heads to Capitol Hill and Salesforce reports earnings. The jobs report lands Friday, ahead of the Fed's December decision.",
+ "supported": "a635937c508f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "MarketWatch",
+  "The Verge"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+  "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+  "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+ ],
+ "credit": "Photo: Milad Mosapoor, Public domain, via Wikimedia Commons",
+ "credit_file": "US Dollar banknotes I.jpg",
+ "status": "web",
+ "published": "2026-11-30T12:44:45+00:00",
+ "story": ""
+}
