@@ -77,8 +77,8 @@ class Golden(unittest.TestCase):
     def test_a_hundred_items_of_mixed_topics_as_short_extracts(self):
         rows = quality.load_golden()
         real = [r for r in rows if r[0].startswith("g")]  # k*.json are the known failures (test_regression_set)
-        self.assertEqual(len(rows), 100)
-        self.assertEqual(len({gid for gid, _, _ in rows}), 100)
+        self.assertGreaterEqual(len(rows), 100)  # 97 frozen inputs and the known failures, which only grow
+        self.assertEqual(len({gid for gid, _, _ in rows}), len(rows))
         self.assertGreaterEqual(len({topic for _, topic, _ in real}), 6)
         self.assertGreaterEqual(sum(1 for _, _, s in real if s.get("reports")), 30)  # other newsrooms' reports, as the daily run sends
         self.assertGreaterEqual(sum(1 for _, _, s in real if s.get("lane") == "sport"), 10)

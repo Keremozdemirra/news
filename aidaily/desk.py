@@ -1006,6 +1006,11 @@ def audit(post):
         problems += craft_problems(post, head_)
     if (post.get("created") or "") >= HEAD_FROM:
         problems += headline_claims(head_, post.get("dek"), post.get("body"))
+    # a newsroom or this site never "announces" what an institution did: we report its statement (2026-11-30)
+    for field, text in (("headline", head_), ("dek", post.get("dek")), ("body", post.get("body"))):
+        said = copy.newsroom_announces(text, post.get("sources"))
+        if said:
+            problems.append(f"{field} has a newsroom announce the news: {said!r}")
     if post.get("topic") not in TOPICS:
         problems.append(f"topic {post.get('topic')!r} is not one of the nine")
     if not social_allowed(post) and (post.get("tier") != "web" or post.get("status") not in ("web", "held")):

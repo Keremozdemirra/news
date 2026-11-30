@@ -33,7 +33,8 @@ class KnownFailures(unittest.TestCase):
 
     def test_the_named_failures_are_in_the_set(self):
         got = {k["id"]: k for k in known()}
-        self.assertEqual(sorted(got), ["k01", "k02", "k03"])  # Zelenskyy, Japan Senate, RBA report; Microsoft 2010 is below
+        # Zelenskyy, Japan Senate, RBA report, a newsroom "announcing" a central bank's statement; Microsoft 2010 is below
+        self.assertEqual(sorted(got), ["k01", "k02", "k03", "k04"])
         for k in got.values():
             self.assertTrue(k["expect"]["absent"] and k["bad_row"]["headline"] and k["from"], k["id"])
             self.assertTrue(k["story"]["url"].startswith("https://example.com/"), k["id"])  # written for the set, no feed text
@@ -48,8 +49,10 @@ class KnownFailures(unittest.TestCase):
             self.assertTrue(passed, f"{k['id']} would go out again: {why} / {story.get('headline')!r} / {story.get('linkedin_post')!r}")
 
     def test_a_known_failure_in_the_writers_copy_is_named(self):
-        story = {"copy_status": "ok", "headline": "Japan's Senate rejects a motion", "dek": "A dek.",
-                 "linkedin_post": "The vote was narrow.\n\nSource: X", "_expect": {"absent": {"any": [r"\bSenate\b"]}}}
+        report = ("Lawmakers voted down the censure motion by a narrow margin on Friday. Opposition parties said they would keep "
+                  "pursuing the education minister over the funding scandal.\n\nSource: X")
+        story = {"copy_status": "ok", "headline": "Japan's Senate rejects a motion", "dek": "The chamber voted the motion down.",
+                 "linkedin_post": report, "_expect": {"absent": {"any": [r"\bSenate\b"]}}}
         self.assertEqual(quality.judge(story), (False, ["known failure back: headline matches '\\\\bSenate\\\\b'"]))
         self.assertEqual(quality.judge(dict(story, headline="Japan's upper house rejects a motion")), (True, []))
         self.assertEqual(quality.judge(dict(story, copy_status="fallback")), (True, []))  # held is caught
@@ -57,11 +60,12 @@ class KnownFailures(unittest.TestCase):
 
     def test_a_mismatch_counts_only_under_the_headline_it_once_sat_under(self):
         expect = {"when": {"headline": "Zelenskyy"}, "absent": {"body": ["Latvia"]}}
-        base = {"copy_status": "ok", "dek": "A dek.", "_expect": expect}
-        self.assertFalse(quality.judge(dict(base, headline="Zelenskyy compares Trump to a WW2 leader",
-                                            linkedin_post="Jets flew over Latvia.\n\nSource: X"))[0])
-        self.assertTrue(quality.judge(dict(base, headline="Nato jets scrambled after a drone enters Latvian airspace",
-                                           linkedin_post="Jets flew over Latvia.\n\nSource: X"))[0])
+        report = ("Nato fighter jets flew over Latvia overnight after a drone entered its airspace. The drone crossed near the "
+                  "Russian border and left within minutes, the defence ministry said.\n\nSource: X")
+        base = {"copy_status": "ok", "dek": "Latvia's army said the drone crossed near the Russian border.", "_expect": expect,
+                "linkedin_post": report}
+        self.assertFalse(quality.judge(dict(base, headline="Zelenskyy compares Trump to a WW2 leader"))[0])
+        self.assertTrue(quality.judge(dict(base, headline="Nato jets scrambled after a drone enters Latvian airspace"))[0])
 
     def test_microsoft_2010_is_held_by_the_enrich_period_window(self):
         # the fourth named failure is not the writer's: the SEC adapter took a 2010 quarter. Its regression lives with

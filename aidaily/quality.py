@@ -79,8 +79,12 @@ def judge(story):
         return (True, []) if expect and not status.startswith("call failed") else (False, [f"copy {status}"])
     why = [w for w in [copy.thin(story)] if w] + desk.headline_claims(story.get("headline") or "", story.get("dek"),
                                                                        FIELDS["body"](story))
+    outlets = [story.get("source")] + [r.get("outlet") for r in story.get("reports") or []]
+    why += [f"{f} has a newsroom announce the news: {said!r}" for f, get in FIELDS.items()
+            if (said := copy.newsroom_announces(get(story), outlets))]
     if expect:
-        back = known_problems(story, expect)
+        # the desk's own gates holding it is the failure caught; only copy that would go out is read for the pattern
+        back = [] if why else known_problems(story, expect)
         return (not back), back
     return (not why), why
 

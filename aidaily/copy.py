@@ -74,6 +74,9 @@ several newsrooms give, and a report names a newsroom at most once, only for a c
 the source hedges ("Reuters reported the revival, citing people familiar with the matter"). A hedged claim ("in talks",
 "could", "plans to") is never written as a plain fact. Reports do not all open the same
 way: not every one with "The company".
+A story with a "primary source" line is that institution's own statement: its facts are the institution's ("the ECB
+said", "the Bank of Japan's statement"), the institution is named before any newsroom, and no sentence says a newsroom
+or this site announced, released or published what the institution did.
 A currency conversion the source gives goes in parentheses right after the figure it converts, once, on its first
 mention: "405.8 billion won ($303 million)". Never a sentence of its own, never one you work out yourself.
 A percentage names its period as the source states it ("year on year", "on the month", "quarter on quarter",
@@ -834,10 +837,24 @@ def block(stories):
         s["id"] = i
         also = "".join(f"\n- {r['outlet']}: {r['title']}. {r['summary'][:SUMMARY_CAP]}" for r in s.get("reports") or [])
         facts = (s.get("enrich") or {}).get("facts") or [] if switch("enrich") else []
-        out.append(f"id: {i}\noutlet: {s['source']}\ntitle: {s['title']}\nsummary: {s.get('summary', '')[:SUMMARY_CAP]}"
+        primary = (f"\nprimary source: {s['primary']} (the institution's own statement; the newsrooms report it)"
+                   if s.get("primary") and s.get("primary_urls") else "")
+        out.append(f"id: {i}\noutlet: {s['source']}{primary}\ntitle: {s['title']}\nsummary: {s.get('summary', '')[:SUMMARY_CAP]}"
                    + (f"\nalso reported:{also}" if also else "")
                    + ("\nprimary facts:" + "".join(f"\n- F{n}: {f['text']} (source: {f['label']})" for n, f in enumerate(facts, 1)) if facts else ""))
     return "\n\n".join(out)
+
+
+def newsroom_announces(text, outlets):
+    """A sentence that has a newsroom or this site announce what an institution did ("Reuters announced the ECB's
+    decision", "announced by Boardread"): we and the newsrooms report a statement, we do not make it."""
+    names = [n for n in list(outlets or []) + ["Boardread"] if n and len(n) > 2]
+    if not names:
+        return ""
+    rx = "|".join(re.escape(n) for n in sorted(set(names), key=len, reverse=True))
+    m = re.search(rf"\b(?:announced|released|unveiled|published|issued)\s+(?:by|on)\s+(?:the\s+)?(?:{rx})\b"
+                  rf"|\b(?:{rx})(?:'s)?\s+(?:announced|announces|released|releases|unveiled|unveils|issued|issues)\b", text or "", re.I)
+    return m.group(0) if m else ""
 
 
 def write(stories, runner=subprocess.run):
