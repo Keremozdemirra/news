@@ -522,7 +522,13 @@ CONSEQUENCE = re.compile(r"\b(?:prices?|costs?|jobs?|layoffs?|shares?|stocks?|re
 
 def has_consequence(post):
     """E063: the checked "what it means" line (copy.check_so_what), or the switch is off."""
-    return not cfg("shorts_need_consequence", True) or bool((post.get("so_what") or "").strip())
+    return not cfg("shorts_need_consequence", True) or bool(consequence(post))
+
+
+def consequence(post):
+    """The checked what-it-means line: kept on the post as "consequence" while the public so_what display stays off
+    (Kerem, 2026-11-26), or the displayed so_what when it is on."""
+    return (post.get("consequence") or post.get("so_what") or "").strip()
 
 
 def original(post):

@@ -102,7 +102,7 @@ class Original(unittest.TestCase):
 
     def test_a_short_needs_what_it_means(self):
         # E063: the checked so_what line, unless the switch is off
-        self.assertTrue(SH.has_consequence(post(so_what="Customers pay more for bottled water.")))
+        self.assertTrue(SH.has_consequence(post(consequence="Customers pay more for bottled water.")))
         self.assertFalse(SH.has_consequence(post(so_what="")))
 
     def test_the_lane_weighting(self):

@@ -100,8 +100,9 @@ def faithful(hook, headline, ask):
 
 def write(post, ask, tries=3):
     """(claim, key, problems): the model writes, the gate checks, up to two retries with its findings."""
-    published = f"{post['headlines'][0]} {post.get('dek', '')} {post.get('so_what', '')}"
-    prompt = PROMPT.format(headline=post["headlines"][0], dek=post.get("dek", ""), so_what=post.get("so_what", "") or "(none)")
+    means = (post.get("consequence") or post.get("so_what") or "").strip()
+    published = f"{post['headlines'][0]} {post.get('dek', '')} {means}"
+    prompt = PROMPT.format(headline=post["headlines"][0], dek=post.get("dek", ""), so_what=means or "(none)")
     claim, key, problems = "", "", ["not written"]
     for _ in range(tries):
         m = re.search(r"\{.*\}", ask(prompt) or "", re.S)
@@ -111,7 +112,7 @@ def write(post, ask, tries=3):
             got = {}
         claim, key = (got.get("claim") or "").strip().rstrip("."), (got.get("key") or "").strip()
         problems = gate(claim, key, published, post["headlines"][0])
-        if not problems and not faithful(claim, f"{post['headlines'][0]}. {post.get('so_what', '')}".strip(". "), ask):
+        if not problems and not faithful(claim, f"{post['headlines'][0]}. {means}".strip(". "), ask):
             problems = ["the claim, read alone, suggests something the headline does not say: state what happened, "
                         "who did what, in the headline's own terms"]
         if not problems:

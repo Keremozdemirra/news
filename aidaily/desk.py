@@ -2601,6 +2601,7 @@ def queue(day_dir, batch=None, render=True):
                 # what the photo was picked from, so a later repick asks the same questions (plan item 8)
                 "person_role": s.get("person_role", ""), "image_query": s.get("image_query", ""),
                 "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s), "coverage": s.get("timeline") or [],
+                **({"consequence": s["so_what"]} if s.get("so_what") else {}),
                 "context": (s.get("context") or []) if growth("enrich") else [],
                 **({"provenance": pv} if (pv := provenance.for_story(s, m["headline"], s.get("dek", ""), body(s))) else {}),
                 **({"short": True} if copy.short({"linkedin_post": s.get("linkedin_post"), "context": (s.get("context") or []) if growth("enrich") else []}) else {}),

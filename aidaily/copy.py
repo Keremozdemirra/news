@@ -923,7 +923,7 @@ def prompt(block, lane="news", recent=()):
     sport = lane == "sport"
     tail = ("\n\nRECENT (already posted, for same_event only):\n" + "\n".join(f"R{i}: {h}" for i, h in enumerate(recent, 1))
             if recent else "")
-    return PROMPT.format(stories=block, recent=tail, extra_fields=(SO_WHAT_FIELD if switch("so_what") else "") + (BY_SOURCE_FIELD if switch("by_source") else "")
+    return PROMPT.format(stories=block, recent=tail, extra_fields=(SO_WHAT_FIELD if switch("so_what") or switch("so_what_for_shorts") else "") + (BY_SOURCE_FIELD if switch("by_source") else "")
                          + (CONTEXT_FIELD if switch("enrich") and "\nprimary facts:" in block else ""),
                          audience=SPORT_AUDIENCE if sport else AUDIENCE, relevant=SPORT_RELEVANT if sport else RELEVANT,
                          topic_rule=SPORT_TOPIC_RULE if sport else TOPIC_RULE,
@@ -1764,7 +1764,7 @@ def apply(stories, reply_rows):
             # (desk.detail_text, cap_report)
             # an unchecked sentence is never shown: any problem leaves the field empty and the story as it was
             s["so_what"] = ""
-            if switch("so_what") and s.get("lane") != "sport":
+            if (switch("so_what") or switch("so_what_for_shorts")) and s.get("lane") != "sport":
                 sw = (c.get("so_what") or "").strip()
                 if sw and not check_so_what(s, c, sw):
                     s["so_what"] = sw
