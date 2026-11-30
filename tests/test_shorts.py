@@ -100,6 +100,11 @@ class Original(unittest.TestCase):
         self.assertTrue(SH.original(post(dek="Nothing numeric.", body="", context=[{"text": "x"}])))
         self.assertFalse(SH.original(post(headlines=["Spain holds snap election"], dek="Sánchez called the vote.", body="He wants support.")))
 
+    def test_a_short_needs_what_it_means(self):
+        # E063: the checked so_what line, unless the switch is off
+        self.assertTrue(SH.has_consequence(post(so_what="Customers pay more for bottled water.")))
+        self.assertFalse(SH.has_consequence(post(so_what="")))
+
     def test_the_lane_weighting(self):
         self.assertTrue(SH.favoured(post(topic="AI", headlines=["OpenAI cuts prices for its API"], dek="")))
         self.assertFalse(SH.favoured(post(topic="Politics", headlines=["Spain holds snap election"], dek="")))

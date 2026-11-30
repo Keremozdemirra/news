@@ -20,7 +20,8 @@ HYPE = {"shocking", "insane", "exposed", "secret", "secrets", "unbelievable", "y
 PROMPT = """You write the first frame of a short news video. Use ONLY the words and facts in PUBLISHED.
 
 1. CLAIM: one full sentence that states what happened: a named subject, a verb, and what it did or what it means,
-   30 to 95 characters, 4 to 14 words, taken from the headline and the summary. True and plain: no hype, no question,
+   30 to 95 characters, 4 to 14 words, taken from the headline, the summary and WHAT IT MEANS. When WHAT IT MEANS
+   names an effect on prices, costs, jobs, customers or a market, the claim says that effect. True and plain: no hype, no question,
    no exclamation mark. Example: "Thailand bans chemical exports to Myanmar's rare earth mines".
 2. KEY: the one word of the CLAIM to highlight: its number, or the name it is about.
 
@@ -29,6 +30,7 @@ Return JSON only: {{"claim": "...", "key": "..."}}
 PUBLISHED:
 Headline: {headline}
 Summary: {dek}
+What it means: {so_what}
 """
 
 CLAIM_CHARS, CLAIM_WORDS = (30, 95), (4, 14)  # E067, 2026-11-30: a full-sentence claim on frame 0, the title repeats it
@@ -98,8 +100,8 @@ def faithful(hook, headline, ask):
 
 def write(post, ask, tries=3):
     """(claim, key, problems): the model writes, the gate checks, up to two retries with its findings."""
-    published = f"{post['headlines'][0]} {post.get('dek', '')}"
-    prompt = PROMPT.format(headline=post["headlines"][0], dek=post.get("dek", ""))
+    published = f"{post['headlines'][0]} {post.get('dek', '')} {post.get('so_what', '')}"
+    prompt = PROMPT.format(headline=post["headlines"][0], dek=post.get("dek", ""), so_what=post.get("so_what", "") or "(none)")
     claim, key, problems = "", "", ["not written"]
     for _ in range(tries):
         m = re.search(r"\{.*\}", ask(prompt) or "", re.S)
@@ -109,7 +111,7 @@ def write(post, ask, tries=3):
             got = {}
         claim, key = (got.get("claim") or "").strip().rstrip("."), (got.get("key") or "").strip()
         problems = gate(claim, key, published, post["headlines"][0])
-        if not problems and not faithful(claim, post["headlines"][0], ask):
+        if not problems and not faithful(claim, f"{post['headlines'][0]}. {post.get('so_what', '')}".strip(". "), ask):
             problems = ["the claim, read alone, suggests something the headline does not say: state what happened, "
                         "who did what, in the headline's own terms"]
         if not problems:

@@ -504,6 +504,9 @@ def candidates():
         # and the Short carries it: a chart, a timeline or the newsrooms' own facts, drawn by ownshort.py (E042)
         if cfg("shorts_own_element", True) and not ownshort.element(p):
             continue
+        # E063, 2026-11-30: a Short says what the story means for someone (the checked so_what line); none, no Short
+        if not has_consequence(p):
+            continue
         rows.append(p)
     rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0), p.get("published", "")), reverse=True)
     return rows
@@ -515,6 +518,11 @@ BASELINE = re.compile(r"\b(?:from|up from|down from|compared with|versus|vs\.?|t
 FIGURE = re.compile(r"[$€£]?\d[\d.,]*\s?(?:%|percent|billion|million|trillion|bn|m\b)", re.I)
 CONSEQUENCE = re.compile(r"\b(?:prices?|costs?|jobs?|layoffs?|shares?|stocks?|revenue|profits?|sales|fines?|tariffs?|"
                          r"investors?|customers?|users?|market|billion|million|deal|ban)\b", re.I)
+
+
+def has_consequence(post):
+    """E063: the checked "what it means" line (copy.check_so_what), or the switch is off."""
+    return not cfg("shorts_need_consequence", True) or bool((post.get("so_what") or "").strip())
 
 
 def original(post):
