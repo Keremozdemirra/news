@@ -399,6 +399,22 @@ class Built(Features):
         self.assertIn("/weekly.xml", re.search(r'<atom:link href="([^"]+)"', x).group(1))
         self.assertGreaterEqual(len(ET.fromstring(x).findall(".//item")), 1)
 
+    def test_follow_page_lists_every_channel_with_a_reason_and_is_linked(self):
+        h = self.read("follow/index.html")
+        rows = re.findall(r'<li><a href="[^"]+"[^>]*><span class="who">.*?</a></li>', h)
+        names = [a["name"] for a in site.accounts()] + ["RSS", "Weekly"]
+        self.assertEqual(len(rows), len(names) + bool(desk.CONFIG.get("newsletter_url")))
+        for n in names:
+            self.assertIn(f"<b>{n}</b>", h)
+        for n in site.FOLLOW_WHY:
+            if n in names:
+                self.assertIn(site.E(site.FOLLOW_WHY[n]), h)
+        self.assertIn("/follow/</loc>", self.read("sitemap.xml"))
+        for f in ("index.html", "about/index.html", "latest/index.html"):
+            self.assertGreaterEqual(self.read(f).count('href="/follow/"'), 3, f)  # menu, footer heading, footer list (+ about)
+        art = next(p for p in (self.out / "s").iterdir() if (p / "index.html").exists())
+        self.assertIn('<a href="/follow/">All channels</a>', (art / "index.html").read_text())
+
     def test_search_results_are_not_indexed(self):
         self.assertIn('content="noindex"', self.read("search/index.html"))
 

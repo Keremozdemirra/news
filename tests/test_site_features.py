@@ -245,7 +245,7 @@ class Chrome(Features):
 
     def test_footer_has_four_groups_and_one_line(self):
         h = self.read("index.html")
-        for group in ("<h2>Sections</h2>", "<h2>Boardread</h2>", "<h2>Legal</h2>", "<h2>Follow</h2>"):
+        for group in ("<h2>Sections</h2>", "<h2>Boardread</h2>", "<h2>Legal</h2>", '<h2><a href="/follow/">Follow</a></h2>'):
             self.assertIn(group, h)
         self.assertIn('Written by AI from the sources listed. <a href="/corrections/">Corrections</a>:', h)
 

@@ -88,6 +88,7 @@ def pin_text():
         f"Corrections and standards: {site}/standards/",
         "",
         "Also on: " + ", ".join(f"{a['name']} {a['url']}" for a in others),
+        f"Every channel and what it sends: {site}/follow/",
         "",
         f"Find posts by topic: {tags}",
     ]

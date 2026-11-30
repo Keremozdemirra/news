@@ -72,7 +72,7 @@ class SiteMeta(Tmp):
         self.assertIn('content="noindex"', (out / "t" / "tech" / "index.html").read_text())
         # a page with no honest date (the prose pages) carries no lastmod; every other page carries one
         undated = {u.find("s:loc", NS).text.rsplit("/", 2)[-2] for u in ET.parse(out / "sitemap.xml").getroot() if u.find("s:lastmod", NS) is None}
-        self.assertEqual(undated, {"about", "standards", "contact", "impressum", "privacy"})
+        self.assertEqual(undated, {"about", "standards", "contact", "follow", "impressum", "privacy"})
         news = ET.parse(out / "news-sitemap.xml").getroot()
         self.assertEqual(len(news), 1)
         self.assertEqual(news.find(".//n:name", NS).text, "Boardread")

@@ -436,7 +436,7 @@ def crypto_credit():
 # The menu panel: everything that is not a section. Key is what a page passes as active.
 NAV = [("/latest/", "Latest", "latest"), ("/brief/", "Brief", "brief"), ("/board/", "Board", "board"), ("/feed/", "Feed", "feed"),
        ("/paper/", "Yesterday\u2019s paper", "paper"), ("/numbers/", "Numbers", "numbers"), ("/play/", "Play", "play"),
-       ("/week/", "Week", "week"), ("/about/", "About", "about"), ("/how-it-works/", "How it works", "how")]
+       ("/week/", "Week", "week"), ("/follow/", "Follow", "follow"), ("/about/", "About", "about"), ("/how-it-works/", "How it works", "how")]
 
 
 THEME_BTN = ('<button type="button" class="themebtn" aria-label="Switch to the dark theme" aria-pressed="false">'
@@ -534,9 +534,9 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><h2>Sections</h2><ul>{foot_sections}</ul></div>
-<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li><li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}</ul></div>
+<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow Boardread</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li><li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}</ul></div>
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
-<div><h2>Follow</h2><ul>{follow_links}</ul></div>
+<div><h2><a href="{BASE}/follow/">Follow</a></h2><ul>{follow_links}</ul></div>
 </div>
 <div class="foot-base"><span>Written by AI from the sources listed. <a href="{BASE}/corrections/">Corrections</a>: {count_line()} Report an error: <a href="{BASE}/contact/">contact</a>. All times UTC.{crypto_credit()} &copy; {now.year} Boardread.</span><span><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></span></div>
 </footer>{READER if reader else ""}</body></html>"""
@@ -673,14 +673,37 @@ def topic_block(t, rows, used=()):
             f'{meta(t_tag(feat), cover(feat))}</a></article><ul class="list">{"".join(item(p) for p in rest)}</ul></div></section>')
 
 
-def follow_block():
+# /follow/: why a reader would pick each channel, one line each, saying only what the desk does there. A channel in desk.json
+# accounts without a line here still gets its row, without the reason.
+FOLLOW_WHY = {
+    "Telegram": "Every top report as it lands. Routine posts are silent, breaking news notifies, and a digest comes each evening.",
+    "Instagram": "The day's main stories as picture cards, and a daily reel.",
+    "Threads": "Short text posts, with the sources in a reply.",
+    "Bluesky": "Short posts that link the full article.",
+    "Facebook": "The day's stories on the Boardread page.",
+    "YouTube": "Short videos on the day's main stories.",
+}
+
+
+def follow_page():
+    """/follow/ (E051): one row per channel, Telegram first, then the feeds that need no account."""
     fol, nl = stats(), desk.CONFIG.get("newsletter_url")
-    links = "".join(f'<li><a href="{E(a["url"])}" rel="me noopener" aria-label="{E(a["name"])}"><span class="who">{mark(a["name"])}<span>{E(a["name"])}</span></span>'
-                    + (f'<span>{fol[a["name"]]:,} followers</span>' if isinstance(fol.get(a["name"]), int) else "<span>&nearr;</span>")
-                    + "</a></li>" for a in accounts())
-    letter = f'<a class="nl" href="{E(nl)}">Get the weekly Top 10 by email</a>' if nl else ""
-    return (f'<section class="follow" aria-labelledby="fh"><h2 id="fh">Follow Boardread</h2>'
-            f'<p>The same stories on the channels you already use.</p><ul>{links}</ul>{letter}</section>')
+    accts = sorted(accounts(), key=lambda a: a["name"] != "Telegram")
+
+    def row(name, url, why, extra="", me=True):
+        count = f'<span class="n">{fol[name]:,} followers</span>' if isinstance(fol.get(name), int) else ""
+        rel = ' rel="me noopener"' if me else ""
+        line = f'<span class="why">{E(why)}</span>' if why else ""
+        return f'<li><a href="{E(url)}"{rel}><span class="who">{mark(name)}<b>{E(name)}</b>{count}</span>{line}{extra}</a></li>'
+    rows = "".join(row(a["name"], tg_invite("site-follow") if a["name"] == "Telegram" else a["url"], FOLLOW_WHY.get(a["name"], ""))
+                   for a in accts)
+    rows += row("RSS", f"{BASE}/feed.xml", "Every article except Sport, in any feed reader. No account needed.", me=False)
+    rows += row("Weekly", f"{BASE}/weekly.xml", "The week's top ten in one feed item, once a week.", me=False)
+    if nl:
+        rows += row("Email", nl, "The weekly top ten by email.", me=False)
+    return (pagehead("Follow Boardread", "The same stories, on the channel you already use.")
+            + f'<ul class="follow-list">{rows}</ul>'
+            + f'<p class="follow-more">Sections and companies have their own feeds; see <a href="{BASE}/about/">About</a>.</p>')
 
 
 def tg_invite(place):
@@ -701,7 +724,7 @@ def join_prompt(place="site-article"):
     if not tg:
         return ""
     others = "".join(f'<a href="{E(accts[n])}" rel="me noopener">{E(n)}</a>' for n in ("YouTube", "Bluesky", "Instagram", "Threads") if n in accts)
-    also = '<p class="also">Also on ' + others + "</p>" if others else ""
+    also = '<p class="also">' + ("Also on " + others if others else "") + f'<a href="{BASE}/follow/">All channels</a></p>'
     return ('<aside class="join" aria-label="Follow Boardread"><p><b>Get the news as it lands.</b> The day\'s top reports go to our Telegram channel.</p>'
             f'<a class="joinbtn" href="{E(tg)}" rel="me noopener">Join on Telegram</a>{also}</aside>')
 
@@ -1247,7 +1270,7 @@ def about_page():
 <h2>Limits</h2>
 <p>Boardread does no original reporting. It summarises named newsrooms and says which. Opinion and speculation are not published.</p>
 <h2>Follow</h2>
-<p>Boardread is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company.</p>
+<p>Boardread is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. <a href="{BASE}/follow/">Which channel suits you</a>.</p>
 {PREFERRED}<p>Boardread is run by {OPERATOR["name"]}.</p>
 <p>See the <a href="{BASE}/standards/">editorial standards and corrections policy</a>, the <a href="{BASE}/contact/">contact page</a> and the <a href="{BASE}{LEGAL['impressum']}">Impressum</a>.</p>
 </div>"""
@@ -1602,6 +1625,7 @@ def build(out=desk.HERE / "_site"):
     for key, title, fn, d in (("about", "About", about_page, "What Boardread is and how the desk works."),
                               ("standards", "Editorial standards and corrections", standards_page, "What a Boardread article promises and how corrections work."),
                               ("contact", "Contact", contact_page, "Corrections, tips and questions."),
+                              ("follow", "Follow Boardread", follow_page, "Every channel Boardread is on, and what each one sends."),
                               ("impressum", "Impressum", impressum_page, "Legal notice for boardread.news."),
                               ("privacy", "Privacy", privacy_page, "What Boardread collects, what your browser stores and what happens to a SOURCE comment.")):
         about_ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": title, "url": f"{SITE}/{key}/", "inLanguage": "en",

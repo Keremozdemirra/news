@@ -3459,7 +3459,7 @@ def bluesky_bot_label(factories=None):
 
 
 # Where a Telegram join on the site came from: one named invite link per place, made once (telegram_invites).
-INVITE_PLACES = ("site-article", "site-front", "site-about")
+INVITE_PLACES = ("site-article", "site-front", "site-about", "site-follow")
 
 
 def telegram_invites(factories=None):

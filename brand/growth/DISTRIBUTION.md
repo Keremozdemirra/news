@@ -46,7 +46,8 @@ Articles end with a plain link "Add Boardread as a preferred source on Google", 
 
 ## Cross-links and UTM
 
-- Profiles: every bio should name the site and the other channels (`brand/PROFILE.md`). By hand.
+- Profiles: every bio links `boardread.news/follow/`, the one page that lists every channel and what it sends (`brand/PROFILE.md`). By hand.
+- `/follow/` is linked from the menu, the footer (heading and list), the About page, the join box under articles and on the front page, and the Telegram pinned post. Its Telegram row uses its own invite link (`site-follow`).
 - Site: the masthead and footer already link all channels.
 - UTM: built, off (`growth.utm`). Turn on together with a counter that reads landing URLs; see `MEASUREMENT.md` §3.
 

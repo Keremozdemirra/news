@@ -69,6 +69,7 @@ class Pin(unittest.TestCase):
         self.assertIn("#markets", t)
         self.assertIn("Bluesky https://", t)
         self.assertNotIn("Telegram https://", t)
+        self.assertIn("/follow/", t)
         self.assertLessEqual(len(t), 4096)  # sendMessage text limit
 
     def test_pin_is_a_dry_run_unless_sent(self):
@@ -141,7 +142,7 @@ class Invites(Tmp):
         (desk.STATE / "telegram-invites.json").write_text(json.dumps(st))
         self.fail_on = None
         self.run_()
-        self.assertEqual(self.made, ["site-front", "site-about"])  # the article link is never made twice
+        self.assertEqual(self.made, ["site-front", "site-about", "site-follow"])  # the article link is never made twice
 
     def test_client_calls_create_chat_invite_link_with_a_name(self):
         with mock.patch.dict("os.environ", {"TG_BOT_TOKEN": "t", "TG_CHANNEL": "@boardread"}):
