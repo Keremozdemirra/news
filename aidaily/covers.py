@@ -152,6 +152,7 @@ def today_card(items, day_label, fmt="feed"):
         f'<span style="font-size:30px;color:{GREY}">{T.e(T.domain())}</span></div></div></body></html>')
 
 
+FRAME0_WORDS = 8  # the claim on a video's first frame (algorithms-2026-11-30.md, action 1)
 LAST_KIND = [""]  # the kind of the last cover made (photo, number, type), recorded on the post
 COVER_SECONDS = 1.3  # the cover holds the first 1.3 s, opaque over the running video, then fades to it
 
@@ -198,40 +199,48 @@ def cover_photo(post, story=None, fetch=True):
 
 
 def make_cover(post, story, photo_path=None, ask=None, fetch=True):
-    """The cover page for a Reel or Short, or None: a photo of the story's subject (the card's when it fits, else
-    cover_photo), else the key number set large, else type alone. The hook passes hooks.gate and the faithfulness
-    read, and the rendered cover passes the visual gate, or there is no cover. LAST_KIND says which kind it was."""
+    """The first frame of a Reel or Short, or None: a licensed photo of the story's subject (the card's when it fits,
+    else cover_photo) under a claim of eight words or fewer: the hook (hooks.gate and the faithfulness read), or the
+    headline itself when the hook is refused and the headline is short enough. The rendered frame passes the visual
+    gate, or there is no cover. LAST_KIND says which template it was (photo-hook, photo-headline)."""
     from . import cardvideo as CV
     from . import entities as E
     from . import gate as G
     from . import hooks as HK
     from . import render as R
+    LAST_KIND[0] = ""
     if ask is None:
         from .copy import ask_text as ask
     try:
         hook, line, problems = HK.write(post, ask)
-    except Exception as e:  # noqa: BLE001  no model, no cover: the video keeps its usual first frame
-        print(f"cover: no hook ({str(e)[:120]})")
-        return None
+    except Exception as e:  # noqa: BLE001  no model: the headline is the claim when it is short enough
+        hook, line, problems = "", "", [f"no hook ({str(e)[:120]})"]
+    template = "hook"
     if problems:
-        print(f"cover: hook refused ({problems[0][:120]})")
-        return None
+        head_ = post["headlines"][0]
+        if len(head_.split()) > FRAME0_WORDS:
+            print(f"cover: hook refused ({problems[0][:120]}); the headline is too long for frame 0")
+            return None
+        # the headline states what happened in eight words or fewer: it is the claim (checked copy, no new words)
+        hook, line, template = head_, "", "headline"
+    # frame 0 carries a claim of eight words or fewer (algorithms-2026-11-30.md, action 1): the line under the hook
+    # stays only when both fit
+    if len(hook.split()) + len(line.split()) > FRAME0_WORDS:
+        line = ""
     story = dict(story, company=post.get("company", story.get("company", "")), person=post.get("person", story.get("person", "")))
-    # a photo of the subject first, then the key number, type alone last (Kerem, 2026-11-28)
-    photo, credit, focus, kind = "", "", (0.5, 0.35), "type"
+    # frame 0 of a video is a licensed photo (Kerem, 2026-11-29/30): the card's when it shows the story, else the
+    # cover search; with neither there is no cover, never a number or type frame
+    photo, credit, focus, kind, when = "", "", (0.5, 0.35), "photo", ""
     if photo_path and CV.photo_fits(story):
         fx, fy, _, _ = CV.reel_focus(story)
-        photo, credit, focus, kind = Path(photo_path).resolve().as_uri(), E.clean_credit((story.get("_assets") or {}).get("credit", "")), (fx, fy), "photo"
+        photo, credit, focus = Path(photo_path).resolve().as_uri(), E.clean_credit((story.get("_assets") or {}).get("credit", "")), (fx, fy)
     else:
         got = cover_photo(post, story, fetch=fetch)
-        if got:
-            photo, credit, kind = got[0].resolve().as_uri(), got[1], "photo"
-        elif key_number(hook, story):
-            kind = "number"
-    when = ""
-    if kind == "type" and post.get("published"):
-        from datetime import datetime
-        when = datetime.fromisoformat(post["published"]).strftime("%-d %B %Y")
+        if not got:
+            print("cover: no licensed photo for frame 0; no cover")
+            return None
+        photo, credit = got[0].resolve().as_uri(), got[1]
+    kind = f"photo-{template}"
     html = cover(story, hook, line, photo, credit, "reel", focus, when=when)
     with tempfile.TemporaryDirectory() as tmp:
         png = Path(tmp) / "cover.png"

@@ -82,16 +82,37 @@ class CoverOrder(unittest.TestCase):
         return html, CO.LAST_KIND[0]
 
     def test_the_card_photo_when_it_shows_the_subject(self):
-        self.assertEqual(self.make(fits=True)[1], "photo")
+        self.assertEqual(self.make(fits=True)[1], "photo-hook")
 
-    def test_another_photo_of_the_subject_before_the_number_or_type(self):
+    def test_another_photo_of_the_subject_when_the_card_photo_is_a_stand_in(self):
         from pathlib import Path
         html, kind = self.make(found=(Path("/tmp/b.jpg"), "Photo: someone, CC BY 4.0"), hook="29 SEATS UNOPPOSED", head="GPS wins 29 seats unopposed")
-        self.assertEqual(kind, "photo")
+        self.assertEqual(kind, "photo-hook")
         self.assertIn("CC BY 4.0", html)
 
-    def test_the_number_next_then_type_with_its_date(self):
-        self.assertEqual(self.make(hook="29 SEATS UNOPPOSED", head="GPS wins 29 seats unopposed")[1], "number")
-        html, kind = self.make()
-        self.assertEqual(kind, "type")
-        self.assertIn("28 November 2026", html)
+    def test_frame_0_is_never_a_number_or_type_card(self):
+        # 2026-11-30: every video's first frame is a licensed photo; with none there is no cover
+        self.assertEqual(self.make(hook="29 SEATS UNOPPOSED", head="GPS wins 29 seats unopposed"), (None, ""))
+        self.assertEqual(self.make(), (None, ""))
+
+    def test_frame_0_claim_is_eight_words_or_fewer(self):
+        html, _ = self.make(fits=True)  # a 3-word hook and a 5-word line fit together
+        self.assertIn("A sample had bacteria.", html)
+        from aidaily import covers as CO
+        self.assertEqual(CO.FRAME0_WORDS, 8)
+
+    def test_a_refused_hook_falls_back_to_a_short_headline_only(self):
+        import json
+        from unittest import mock
+        from aidaily import covers as CO
+        def ask(p):
+            return "MISLEADING" if p.startswith("A news cover") else json.dumps({"hook": "SAMPLE FAILS", "line": "x"})
+        with mock.patch("aidaily.cardvideo.photo_fits", return_value=True), \
+                mock.patch("aidaily.cardvideo.reel_focus", return_value=(0.5, 0.4, None, None)), \
+                mock.patch("aidaily.render.shoot"), mock.patch("aidaily.gate.check", return_value=[]):
+            short = CO.make_cover({"headlines": ["Bisleri sample fails India water test"], "dek": "D."}, {"headline": "x"}, "/tmp/x.jpg", ask=ask)
+            self.assertEqual(CO.LAST_KIND[0], "photo-headline")
+            self.assertIn("Bisleri sample fails India water test", short)
+            longer = CO.make_cover({"headlines": ["India finds a second unsafe Bisleri water sample, this time with bacteria"],
+                                    "dek": "D."}, {"headline": "x"}, "/tmp/x.jpg", ask=ask)
+            self.assertIsNone(longer)
