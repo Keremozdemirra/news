@@ -1,0 +1,74 @@
+{
+ "id": "2026-11-30-0117-1",
+ "batch": "2026-11-30-0117",
+ "n": 1,
+ "created": "2026-11-30T01:17:29+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "UK Polling Booth 2011.JPG",
+   "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Spain's People's Party and Vox beat Sánchez's Socialists in election\n\nPedro Sánchez is the sitting prime minister. The People's Party looks to govern together with Vox, a far-right party.\n\nReported by Buenos Aires Times; Bloomberg.\n\nSend this to a colleague who covers Vox.\n\n#politics #vox #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml"
+ ],
+ "links": [
+  "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml",
+  "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox"
+ ],
+ "headlines": [
+  "Spain's People's Party and Vox beat Sánchez's Socialists in election"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "UK Polling Booth 2011.JPG",
+ "photo_kind": "scene",
+ "photo_alt": "Empty wooden voting booths at a polling station",
+ "score": 8.08,
+ "figure": "",
+ "company": "Vox",
+ "ticker": null,
+ "person": "",
+ "person_role": "Spanish politician, People's Party leader",
+ "image_query": "Palacio de las Cortes",
+ "orgs": [
+  "Vox",
+  "Socialists"
+ ],
+ "venue": "Congress of Deputies",
+ "logo_names": [],
+ "dek": "Pedro Sánchez is the sitting prime minister.",
+ "body": "The People's Party looks to govern together with Vox, a far-right party.",
+ "supported": "942ac997add9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Buenos Aires Times",
+  "Bloomberg"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml",
+  "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox"
+ ],
+ "credit": "Photo: Microchip08, CC0, via Wikimedia Commons",
+ "credit_file": "UK Polling Booth 2011.JPG",
+ "status": "queued",
+ "publish_after": "2026-11-30T01:14:25+00:00",
+ "story": ""
+}
