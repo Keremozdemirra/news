@@ -1,0 +1,63 @@
+{
+ "id": "2026-11-30-0512-2",
+ "batch": "2026-11-30-0512",
+ "n": 2,
+ "created": "2026-11-30T05:12:27+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Marape says Papua New Guinea shut Taiwan office to gain China's help at UN\n\nJames Marape · Politics\n\nMarape ties the move to Bougainville's push for independence. Marape says China has access to other permanent members of the UN Security Council that Papua New Guinea does not. A parliamentary vote is scheduled for Wednesday.\n\nReported by Al Jazeera; The Straits Times.\n\nSend this to a colleague who follows policy.\n\n#politics #jamesmarape\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+  "https://www.straitstimes.com/asia/australianz/papua-new-guinea-leader-says-closed-taiwan-office-to-secure-china-backing"
+ ],
+ "headlines": [
+  "Marape says Papua New Guinea shut Taiwan office to gain China's help at UN"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Papua New Guinean Prime Minister James Marape speaks to the press in Port Moresby, Papua New Guinea on May 22, 2023 - 52922397744 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.106,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "James Marape",
+ "person_role": "Papua New Guinea prime minister",
+ "image_query": "",
+ "orgs": [],
+ "venue": "National Parliament of Papua New Guinea",
+ "logo_names": [],
+ "dek": "Marape ties the move to Bougainville's push for independence.",
+ "body": "Marape says China has access to other permanent members of the UN Security Council that Papua New Guinea does not. A parliamentary vote is scheduled for Wednesday.",
+ "supported": "cacf4d66d308",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+  "https://www.straitstimes.com/asia/australianz/papua-new-guinea-leader-says-closed-taiwan-office-to-secure-china-backing"
+ ],
+ "credit": "Photo: U.S. Department of State, Public domain, via Wikimedia Commons",
+ "credit_file": "Papua New Guinean Prime Minister James Marape speaks to the press in Port Moresby, Papua New Guinea on May 22, 2023 - 52922397744 (cropped).jpg",
+ "status": "web",
+ "published": "2026-11-30T05:12:27+00:00",
+ "story": ""
+}

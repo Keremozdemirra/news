@@ -1,0 +1,83 @@
+{
+ "id": "2026-11-30-0512-1",
+ "batch": "2026-11-30-0512",
+ "n": 1,
+ "created": "2026-11-30T05:12:22+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Gigabyte ties server reportedly found in China to a Malaysian customer\n\nA Gigabyte-made server with 72 restricted Nvidia chips was reportedly at a Shanghai data center. Gigabyte says the server should not have ended up at the Shanghai site. Gigabyte says it does not know how the equipment got there.\n\nReported by CNA; The Straits Times.\n\nSend this to a colleague who covers Gigabyte.\n\n#tech #gigabyte\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+  "https://www.straitstimes.com/asia/east-asia/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer"
+ ],
+ "headlines": [
+  "Gigabyte ties server reportedly found in China to a Malaysian customer"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Tech",
+ "photo_file": "Datacenter Server Racks (22370909788).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A server room with empty racks",
+ "score": 9.636,
+ "figure": "",
+ "company": "Gigabyte",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server rack",
+ "orgs": [
+  "Gigabyte",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Gigabyte"
+ ],
+ "dek": "A Gigabyte-made server with 72 restricted Nvidia chips was reportedly at a Shanghai data center.",
+ "body": "Gigabyte says the server should not have ended up at the Shanghai site. Gigabyte says it does not know how the equipment got there.",
+ "supported": "456a8599a3d3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "context": [
+  {
+   "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+   "kind": "filing"
+  },
+  {
+   "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing"
+  }
+ ],
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546",
+  "https://www.straitstimes.com/asia/east-asia/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer"
+ ],
+ "credit": "Photo: Carl Lender from Sunrise, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Datacenter Server Racks (22370909788).jpg",
+ "status": "web",
+ "published": "2026-11-30T05:12:22+00:00",
+ "story": ""
+}
