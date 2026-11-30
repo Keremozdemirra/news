@@ -139,7 +139,20 @@
           if (i !== ans) b.classList.add("wrong");
           q.querySelector(".ans").open = true;
           asked++; if (i === ans) right++;
-          if (asked === total) tally.textContent = right + " of " + total + " right.";
+          if (asked === total) {
+            tally.textContent = right + " of " + total + " right.";
+            var share = quiz.querySelector("[data-quiz-share]");
+            if (share) {       // the score as one line with the page's address: copied, or handed to the phone's share sheet
+              share.parentNode.hidden = false;
+              share.addEventListener("click", function () {
+                var line = share.getAttribute("data-label") + ": " + right + "/" + total + "\n" + share.getAttribute("data-url"), was = share.textContent;
+                var said = function (t) { share.textContent = t; setTimeout(function () { share.textContent = was; }, 1600); };
+                if (navigator.share && window.matchMedia && matchMedia("(pointer: coarse)").matches) { navigator.share({ text: line }).catch(function () {}); return; }
+                if (navigator.clipboard) navigator.clipboard.writeText(line).then(function () { said("Copied"); }, function () { said(line); });
+                else said(line);
+              });
+            }
+          }
         });
       });
     });

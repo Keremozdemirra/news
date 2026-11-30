@@ -442,7 +442,7 @@ def crypto_credit():
 # The main navigation. Key is what a page passes as active; Play is the daily games hub.
 # The menu panel: everything that is not a section. Key is what a page passes as active.
 NAV = [("/latest/", "Latest", "latest"), ("/brief/", "Brief", "brief"), ("/board/", "Board", "board"), ("/feed/", "Feed", "feed"),
-       ("/paper/", "Yesterday\u2019s paper", "paper"), ("/numbers/", "Numbers", "numbers"), ("/play/", "Play", "play"),
+       ("/paper/", "Yesterday\u2019s paper", "paper"), ("/numbers/", "Numbers", "numbers"), ("/play/", "Play", "play"), ("/quiz/", "Quiz", "quiz"),
        ("/week/", "Week", "week"), ("/follow/", "Follow", "follow"), ("/about/", "About", "about"), ("/how-it-works/", "How it works", "how")]
 
 
@@ -458,7 +458,8 @@ SHIPPED = {"numbers", "board", "feed", "paper", "play"}
 
 
 def nav_items():
-    return [(h, n, k) for h, n, k in NAV if k not in ("board", "feed", "paper", "numbers", "play") or k in SHIPPED]
+    # the quiz is in the menu beside the games (E115); before Play ships its page stays at its address, unlinked
+    return [(h, n, k) for h, n, k in NAV if k not in ("board", "feed", "paper", "numbers", "play", "quiz") or k in SHIPPED or (k == "quiz" and "play" in SHIPPED)]
 
 
 def menu_html(active):

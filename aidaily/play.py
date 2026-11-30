@@ -458,7 +458,8 @@ def hub_body():
     # Done, the day streak and the next game are filled in by assets/play.js from this device's own record (br:play)
     return (S.pagehead("Play", "A new puzzle every day.")
             + f'<p class="playline" data-play-line hidden></p><ul class="games">{"".join(rows)}</ul>'
-            + f'<p class="playmore"><a href="{S.BASE}/play/catch-up/">Missed a day? Catch up on the last seven</a> · '
+            + f'<p class="playmore"><a href="{S.BASE}/quiz/">Today\'s quiz</a> · <a href="{S.BASE}/quiz/week/">The week quiz</a> · '
+              f'<a href="{S.BASE}/play/catch-up/">Missed a day? Catch up on the last seven</a> · '
               f'<a href="{S.BASE}/play/archive/">Past puzzles and their answers</a></p>'
             + f'<script defer src="{S.BASE}/assets/play.js?v={S.ASSET_V}"></script>')
 

@@ -4,8 +4,9 @@ company, and how the desk works with live counts. site.build() calls build() onc
 The quiz questions come from desk.pick_*, the same selection the Instagram quiz articles use, so a question that cannot
 be asked honestly (too few companies, no money figures to compare) is simply not on the page."""
 import json
+import re
 import shutil
-from datetime import timedelta
+from datetime import datetime, time, timedelta, timezone
 from email.utils import format_datetime
 
 from . import desk, entities, markets, outlets, play
@@ -61,6 +62,97 @@ def quiz_questions(shown):
     return [q for q in qs if q]
 
 
+WEEK_QUIZ_N = 10    # questions in the week quiz
+WEEK_QUIZ_MIN = 5   # fewer than this pass the gate: no week quiz rather than a thin one
+
+
+def week_end(now):
+    """The Friday the week quiz belongs to: the latest Friday noon UTC that has passed. The quiz covers the seven days
+    before it, so it comes out every Friday at noon and stays until the next one."""
+    day = now.date()
+    back = (day.weekday() - 4) % 7
+    end = datetime.combine(day - timedelta(days=back), time(12), tzinfo=timezone.utc)
+    return end if end <= now else end - timedelta(days=7)
+
+
+def gate(q):
+    """The fact check a question passes before it is asked. Every question must be answerable from a published article
+    that still stands as published: None when it passes, else the reason it was dropped."""
+    posts, options = q.get("posts") or [], [str(o) for o in q.get("options") or []]
+    if not posts or any(S.CORRECTIONS.get(p["id"]) for p in posts):
+        return "an article of it was corrected or withdrawn"
+    if any(not outlets.source_mix(p) for p in posts):
+        return "an article of it names no source"
+    if not 2 <= len(options) <= 4 or len({o.strip().lower() for o in options}) != len(options) or not 0 <= q.get("answer", -1) < len(options):
+        return "its options are not distinct"
+    right, head = options[q["answer"]], posts[0]["headlines"][0]
+    if q["type"] == "fill":
+        blank = q["question"].replace(",", "")
+        if right not in head or "___" not in q["question"] or re.sub(r"[^\d.]", "", right) in blank:
+            return "the figure is not the headline's own, or the blank still shows it"
+    elif q["type"] == "company":
+        text = " ".join([head, posts[0].get("dek") if isinstance(posts[0].get("dek"), str) else "", posts[0].get("body") or ""]).lower()
+        if right not in head or right in q["question"] or any(o.lower() in text for o in options if o != right):
+            return "a second option fits the article"
+    elif q["type"] == "bigger":
+        (_, mf), (_, ms) = q["first"], q["second"]
+        if mf[1] != ms[1] or mf[2] != ms[2] or mf[3] == ms[3] or (mf[3] > ms[3]) != (q["answer"] == 0):
+            return "the two figures do not compare"
+    elif q["type"] == "whois":
+        if not posts[0].get("person") or right != posts[0]["person"]:
+            return "the portrait is not named by its article"
+    return None
+
+
+def week_quiz_questions(shown, now=None):
+    """(questions, the Friday): up to WEEK_QUIZ_N questions from the week's published articles, no article asked twice,
+    each through gate(). The same pickers as the daily quiz, run article by article down the week's ranking."""
+    now = now or datetime.now(timezone.utc)
+    end = week_end(now)
+    week = [p for p in shown if end - timedelta(days=7) <= S.dt(p["published"]) < end]
+    day, used, qs = end.date().isoformat(), set(), []
+
+    def take(q, most, kind):
+        if q and sum(x["type"] == kind for x in qs) < most and not any(p["id"] in used for p in q["posts"]) and gate(q) is None:
+            qs.append(q)
+            used.update(p["id"] for p in q["posts"])
+    rest = lambda: [p for p in week if p["id"] not in used]
+    for _ in range(2):
+        take(desk.pick_bigger(day, rest()), 2, "bigger")
+    take(desk.pick_whois(day, week, rest(), has_photo=lambda p: p.get("_hires")), 1, "whois")
+    ranked = sorted(week, key=lambda p: -desk._score(p))
+    for most_company, most_fill in ((4, 4), (WEEK_QUIZ_N, WEEK_QUIZ_N)):          # a mix first, then whatever fills the ten
+        for p in ranked:
+            if len(qs) >= WEEK_QUIZ_N:
+                break
+            if p["id"] in used:
+                continue
+            take(desk.pick_company(day, [p], week), most_company, "company")
+            if p["id"] not in used:
+                take(desk.pick_fill(day, [p]), most_fill, "fill")
+    qs = qs[:WEEK_QUIZ_N]
+    return (desk._order(day, qs, key=lambda q: q["posts"][0]["id"]) if len(qs) >= WEEK_QUIZ_MIN else []), end
+
+
+def _share(label, path):
+    """The score line and its share button; site.js fills the score and shows the button when every question is answered."""
+    return (f'<p class="tally" aria-live="polite"></p><p class="qshare" hidden><button type="button" class="btn" data-quiz-share '
+            f'data-label="{E(label)}" data-url="{S.SITE}{path}?utm_source=share">Share your score</button></p>')
+
+
+def week_quiz_page(shown, now=None):
+    qs, end = week_quiz_questions(shown, now)
+    first = end - timedelta(days=7)
+    span = f"{first.day} {first:%b} to {end.day} {end:%b %Y}"
+    if not qs:
+        return (S.pagehead("Week quiz", f"{span}.") + f'<div class="empty">No week quiz for this week: too few questions passed the fact check. '
+                f'<a href="{S.BASE}/quiz/">Today\'s quiz</a></div>')
+    return (S.pagehead("Week quiz", f"{span}. {len(qs)} questions from the week's articles, out every Friday at noon UTC.")
+            + f'<div class="quiz" data-quiz>{"".join(_question(i, q) for i, q in enumerate(qs, 1))}'
+            + _share(f"Boardread week quiz {end.day} {end:%b}", "/quiz/week/")
+            + f'<p class="meta"><a href="{S.BASE}/quiz/">Today\'s quiz</a> · <a href="{S.BASE}/play/">Today\'s puzzles</a></p></div>')
+
+
 def _question(i, q):
     posts = q["posts"]
     if q["type"] == "bigger":
@@ -90,10 +182,12 @@ def quiz_page(shown):
     qs = quiz_questions(shown)
     if not qs:
         return S.pagehead("Quiz", "Today's questions.") + '<div class="empty">No quiz yet.</div>'
-    day = S.day_label(S.day_of(shown[0]["published"]))
+    iso = S.day_of(shown[0]["published"])
+    day, short = S.day_label(iso), f"{int(iso[8:])} {datetime.strptime(iso, '%Y-%m-%d'):%b}"
     return (S.pagehead("Today's quiz", f"{day}. Every question comes from a story on the site.")
             + f'<div class="quiz" data-quiz>{"".join(_question(i, q) for i, q in enumerate(qs, 1))}'
-              f'<p class="tally" aria-live="polite"></p></div>')
+            + _share(f"Boardread quiz {short}", "/quiz/")
+            + f'<p class="meta"><a href="{S.BASE}/quiz/week/">The week quiz</a> · <a href="{S.BASE}/play/">Today\'s puzzles</a></p></div>')
 
 
 def how_page(shown, everything=None):
@@ -221,8 +315,11 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     if "play" in S.SHIPPED:
         play.build(out, shown, sm)
     # the questions of the day keep their address beside the games, so no old link breaks
-    S.put(out, "/quiz/", S.page("Today's quiz · boardread.", quiz_page(shown), "Questions built from today's articles, each answer linked to its sources.", "/quiz/", active="play"))
+    S.put(out, "/quiz/", S.page("Today's quiz · boardread.", quiz_page(shown), "Questions built from today's articles, each answer linked to its sources.", "/quiz/", active="quiz"))
     sm.append((S.SITE + "/quiz/", latest))
+    S.put(out, "/quiz/week/", S.page("Week quiz · boardread.", week_quiz_page(shown), "Ten questions from the week's articles, each answer linked to its sources.",
+                                     "/quiz/week/", active="quiz"))
+    sm.append((S.SITE + "/quiz/week/", latest))
     S.put(out, "/how-it-works/", S.page("How it works · boardread.", how_page(shown, everything), "How the desk turns feeds into articles, with live counts.", "/how-it-works/"))
     for path in ("/brief/", "/how-it-works/"):
         sm.append((S.SITE + path, latest))
