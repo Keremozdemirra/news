@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-30-1345-2",
+ "batch": "2026-11-30-1345",
+ "n": 2,
+ "created": "2026-11-30T13:45:11+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK adds £2.2bn to Ajax armored vehicle program after noise review\n\nThe program, initially budgeted at £6.3bn, runs nine years late, junior defence minister Luke Pollard told MPs. Pollard says the program is still necessary and told MPs the extra funding is needed to bring Ajax into service. The review lists failures in quality control and safety oversight, and in how willing the military was to listen to its own personnel.\n\nReported by The Guardian; Financial Times.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/uk-news/2026/nov/30/british-army-handed-billions-defence-ajax-programme"
+ ],
+ "links": [
+  "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
+  "https://www.theguardian.com/uk-news/2026/nov/30/british-army-handed-billions-defence-ajax-programme"
+ ],
+ "headlines": [
+  "UK adds £2.2bn to Ajax armored vehicle program after noise review"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.089,
+ "figure": "£2.2bn",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Ajax armoured vehicle",
+ "orgs": [
+  "Ministry of Defence"
+ ],
+ "venue": "Ministry of Defence (United Kingdom)",
+ "logo_names": [],
+ "dek": "The program, initially budgeted at £6.3bn, runs nine years late, junior defence minister Luke Pollard told MPs.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Pollard says the program is still necessary and told MPs the extra funding is needed to bring Ajax into service. The review lists failures in quality control and safety oversight, and in how willing the military was to listen to its own personnel.",
+ "supported": "149330c1e1e2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/uk-news/2026/nov/30/british-army-handed-billions-defence-ajax-programme",
+  "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 2.2 is not in the dek or report",
+  "no photo"
+ ]
+}
