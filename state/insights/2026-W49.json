@@ -1,8 +1,8 @@
 {
  "week": "2026-W49",
  "window_days": 30,
- "posts": 156,
- "measured": 16,
+ "posts": 164,
+ "measured": 17,
  "account": {
   "followers_count": 17
  },
@@ -16,11 +16,11 @@
  "missing": {},
  "errors": {
   "instagram": {
-   "count": 38,
+   "count": 40,
    "first": "instagram insights refused: GET 18044469863684176/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fb"
   },
   "facebook": {
-   "count": 14,
+   "count": 15,
    "first": "facebook: HTTP 400"
   }
  },
@@ -45,8 +45,8 @@
     "lift": 1.0
    },
    "Politics": {
-    "n": 3,
-    "lift": 1.0
+    "n": 4,
+    "lift": 0.964
    },
    "Tech": {
     "n": 3,
@@ -71,8 +71,8 @@
     "lift": 1.0
    },
    "news": {
-    "n": 3,
-    "lift": 1.0
+    "n": 4,
+    "lift": 0.964
    },
    "policy": {
     "n": 2,
@@ -85,8 +85,8 @@
   },
   "format": {
    "carousel": {
-    "n": 12,
-    "lift": 1.0
+    "n": 13,
+    "lift": 0.978
    },
    "video carousel": {
     "n": 2,
@@ -103,14 +103,14 @@
   },
   "visual": {
    "photo": {
-    "n": 16,
-    "lift": 1.0
+    "n": 17,
+    "lift": 0.981
    }
   },
   "tier": {
    "instagram": {
-    "n": 15,
-    "lift": 1.0
+    "n": 16,
+    "lift": 0.981
    },
    "web": {
     "n": 1,
@@ -118,6 +118,10 @@
    }
   },
   "hour_utc": {
+   "06-09": {
+    "n": 1,
+    "lift": 0.955
+   },
    "12-15": {
     "n": 1,
     "lift": 1.0
@@ -156,8 +160,8 @@
      "lift": 1.0
     },
     "Politics": {
-     "n": 3,
-     "lift": 1.0
+     "n": 4,
+     "lift": 0.964
     },
     "Tech": {
      "n": 3,
@@ -182,8 +186,8 @@
      "lift": 1.0
     },
     "news": {
-     "n": 3,
-     "lift": 1.0
+     "n": 4,
+     "lift": 0.964
     },
     "policy": {
      "n": 2,
@@ -196,8 +200,8 @@
    },
    "format": {
     "carousel": {
-     "n": 12,
-     "lift": 1.0
+     "n": 13,
+     "lift": 0.978
     },
     "video carousel": {
      "n": 2,
@@ -214,14 +218,14 @@
    },
    "visual": {
     "photo": {
-     "n": 16,
-     "lift": 1.0
+     "n": 17,
+     "lift": 0.981
     }
    },
    "tier": {
     "instagram": {
-     "n": 15,
-     "lift": 1.0
+     "n": 16,
+     "lift": 0.981
     },
     "web": {
      "n": 1,
@@ -229,6 +233,10 @@
     }
    },
    "hour_utc": {
+    "06-09": {
+     "n": 1,
+     "lift": 0.955
+    },
     "12-15": {
      "n": 1,
      "lift": 1.0
@@ -254,15 +262,15 @@
  },
  "learned": {
   "before": {
-   "digest_hour": null,
-   "quiet_hours": null,
-   "ramp_hold": null
+   "digest_hour": 19,
+   "quiet_hours": {},
+   "ramp_hold": false
   },
   "after": {
    "digest_hour": 19,
    "quiet_hours": {},
    "ramp_hold": false,
-   "updated": "2026-11-30T06:02:22+00:00"
+   "updated": "2026-11-30T10:43:07+00:00"
   }
  },
  "guard_rails": {
