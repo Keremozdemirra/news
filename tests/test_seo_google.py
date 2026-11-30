@@ -15,7 +15,9 @@ NOW = datetime(2026, 11, 28, 8, 0, tzinfo=timezone.utc)
 
 
 def art(i="a", sources=("Reuters", "BBC"), published="2026-11-28T06:00:00+00:00"):
-    return {"id": i, "headlines": [f"Headline {i}"], "dek": "Dek.", "published": published, "sources": list(sources), "topic": "Markets"}
+    # long enough and linked to two sites, so only the newsroom count decides (the word bar has its own tests)
+    return {"id": i, "headlines": [f"Headline {i}"], "dek": "Dek.", "body": " ".join(["word"] * site.MIN_WORDS), "published": published,
+            "sources": list(sources), "source_urls": [f"https://{n.strip().lower()}.example/x" for n in sources], "topic": "Markets"}
 
 
 def png(w, h):

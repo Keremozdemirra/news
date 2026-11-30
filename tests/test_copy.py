@@ -185,6 +185,8 @@ class ShortArticles(unittest.TestCase):
         p = {"dek": self.DEK, "body": "The upgrade moves the long-term foreign currency rating to BB, its first rise since 2005.",
              "sources": ["Reuters", "Bloomberg"]}
         self.assertTrue(copy.short(p))
-        self.assertTrue(site.indexable(p))
-        self.assertFalse(site.indexable(dict(p, short=True)))
+        self.assertFalse(site.indexable(p))  # under site.MIN_WORDS words of its own
+        long = dict(p, body=p["body"] + " word" * site.MIN_WORDS, source_urls=["https://reuters.com/a", "https://bloomberg.com/b"])
+        self.assertTrue(site.indexable(long))
+        self.assertFalse(site.indexable(dict(long, short=True)))
         self.assertFalse(copy.short(dict(p, body=p["body"] + " Treasury welcomed the decision on Saturday.")))

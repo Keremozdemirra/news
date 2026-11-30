@@ -158,14 +158,72 @@ def content_problems(p):
 # What Google may index. Google's spam policy on scaled content abuse (developers.google.com/search/docs/essentials/spam-policies)
 # targets many pages that add nothing over their sources, so an article built from a single newsroom and a hub with a handful of rows
 # stay on the site for readers but are marked noindex and left out of both sitemaps. One constant each, so the bar can move.
+# MIN_WORDS (excellence audit E005, 2026-11-30): 27 of the latest 40 articles were 30 words or fewer. Short articles keep being
+# published and posted (Kerem wants more news, shorter); only those with about 80 words of their own reach search.
 MIN_SOURCES = 2
 MIN_HUB = 3
+MIN_WORDS = 80
+WORD = re.compile(r"[A-Za-z0-9][\w'’.,%$-]*")
+
+
+MIN_PAGE_WORDS = 60  # a sitemap page under this many words of its own (in <main>, menus and the closed how-made panel aside) is left out
+PAGE_SKIP = re.compile(r"<(script|style|nav|header|footer|details)\b.*?</\1>", re.S | re.I)
+
+
+def page_words(html_text):
+    """Words a reader sees in a built page's <main>: navigation, scripts and the closed how-made panel are not counted."""
+    m = re.search(r"<main\b.*?</main>", html_text, re.S | re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", PAGE_SKIP.sub(" ", m.group(0) if m else html_text)))
+    return len(WORD.findall(text))
+
+
+def worth_listing(out, url):
+    """True when the built page at a sitemap url has MIN_PAGE_WORDS words: an archive index, a quiz or a games page with
+    a few dozen words stays on the site but is not offered to search engines."""
+    f = Path(out) / urllib.parse.urlsplit(url).path[len(urllib.parse.urlsplit(SITE).path.rstrip("/")):].lstrip("/") / "index.html"
+    return not f.exists() or page_words(f.read_text()) >= MIN_PAGE_WORDS
+
+
+def own_words(p):
+    """Words the desk wrote for the article: the dek, the report and the so-what line. Headline, source names and the
+    page's fixed text do not count."""
+    return len(WORD.findall(" ".join(p.get(k) or "" for k in ("dek", "body", "so_what"))))
+
+
+def linked_sources(p):
+    """Distinct sites the article links as its sources."""
+    return len({outlets.host(u) for u in p.get("source_urls") or p.get("urls") or [] if outlets.host(u)})
+
+
+# Search is sent business news only (E005, 2026-11-30). Sport, culture, politics and world articles are still published and
+# posted, but reach search only with a business angle in the headline or dek: a company, a market, a money figure or a regulation.
+OFF_BUSINESS = {"Sport", "Culture", "Politics", "World"}
+BUSINESS_ANGLE = re.compile(
+    # "won" is left out (the verb wins too often in sport) and "trade" and "deal" count only in their business senses
+    r"[$€£¥]\s?\d|\d\s?(?:bn|m|billion|million|trillion)\b|\b(?:dollars?|euros?|pounds|yen|yuan|rupees?)\b"
+    r"|\b(?:shares?|stocks?|markets?|bonds?|yields?|index|indices|investors?|IPO|earnings|revenue|profit|sales|prices?|inflation"
+    r"|GDP|economy|economic|tariffs?|trade (?:war|talks|deal|deficit|surplus|barriers?)|exports?|imports?|budget|tax(?:es)?"
+    r"|merger|takeover|acquisition|acquires|to buy|stake|funding|sponsor\w*|broadcast rights|transfer fee|valuation|banks?"
+    r"|interest rates?|oil|gas|energy|regulat\w*|antitrust|competition authority|sanctions?|fined?|fines|licen[cs]e|subsid\w+"
+    r"|ban on|CEO|chief executive|company|companies|firm|startup|Inc|Corp|plc|Ltd|chipmakers?|chips?|carmaker|airline|lender"
+    r"|insurer|retailer|bankrupt\w*|layoffs?|jobs)\b", re.I)
+
+
+def business_angle(p):
+    """True for a business section, or for another section's article with a listed company (a ticker) or whose headline or dek
+    carries a money figure, a market, a company word or a regulation. The post's company field is no signal here: it names
+    clubs, parties and coalitions too."""
+    if topic(p) not in OFF_BUSINESS:
+        return True
+    return bool(p.get("ticker") or BUSINESS_ANGLE.search(" ".join([(p.get("headlines") or [""])[0], p.get("dek") or ""])))
 
 
 def indexable(p):
-    """True when the article is built from at least MIN_SOURCES distinct newsrooms, the least a synthesis needs to add something,
-    and is not marked short (copy.short: a dek and one report sentence), which readers get but search does not."""
-    return len(outlets.newsrooms(p)) >= MIN_SOURCES and not p.get("short")
+    """True when the article is built from at least MIN_SOURCES distinct newsrooms and links as many sites, carries MIN_WORDS
+    words of its own, has a business angle, and is not marked short (copy.short: a dek and one report sentence). The rest are
+    for readers only: on the site and on social, noindex and out of both sitemaps."""
+    return (len(outlets.newsrooms(p)) >= MIN_SOURCES and linked_sources(p) >= MIN_SOURCES and own_words(p) >= MIN_WORDS
+            and not p.get("short") and business_angle(p))
 
 
 def modified(p):
@@ -992,8 +1050,9 @@ def number_box(p):
 
 
 def how_made(p, counts):
-    """The per-story panel: what the desk read and which fixed checks the text passed. Every published article has
-    passed them (copy.verify and desk.audit run before a post is queued and again before it is published)."""
+    """One short disclosure line that opens into the per-article panel: what the desk read and which fixed checks the text
+    passed. Every published article has passed them (copy.verify and desk.audit run before a post is queued and again before it
+    is published). The panel is the same on every article, so it stays closed: readers who want it open it."""
     rooms = outlets.newsrooms(p)
     fig = (p.get("figure") or "").strip()
     checks = ["Numbers: each one appears in the source text."
@@ -1001,13 +1060,14 @@ def how_made(p, counts):
               "Sentences: each is compared with the source text, and any that is mostly absent from it is rejected.",
               "Photo: " + ("licensed for reuse, with the credit shown." if p.get("credit") else "none on this article."),
               "Audit: topic, photo, hashtags and stock phrases."]
-    return (f'<details class="made"><summary>How this article was made</summary><div class="made-body">'
+    return (f'<details class="made"><summary>Written by AI from the sources listed and checked by code. <span class="how">How it was made</span></summary><div class="made-body">'
             f'<p>An AI model wrote it from the text of {len(rooms)} newsroom{"" if len(rooms) == 1 else "s"}{", plus the primary sources listed under Primary sources," if p.get("context") else ""} and had no other input. '
             f'Code checked it before it went up.</p>'
             f'<dl><dt>Feeds scanned</dt><dd>{counts["feeds"]} feeds, every 30 minutes</dd>'
             f'<dt>Newsrooms used</dt><dd>{E(", ".join(rooms)) or "none listed"}</dd>'
             f'<dt>Checks passed</dt><dd><ul>{"".join(f"<li>{E(c)}</li>" for c in checks)}</ul></dd></dl>'
-            f'<p><a href="{BASE}/how-it-works/">How the desk works</a></p></div></details>')
+            f'<p><a href="{BASE}/how-it-works/">How the desk works</a> · <a href="{BASE}/standards/">Standards</a> · '
+            f'<a href="{report_link(p)}" rel="noopener nofollow">Report an error</a></p></div></details>')
 
 
 def story(p, rows, cos=None, counts=None):
@@ -1067,12 +1127,11 @@ def story(p, rows, cos=None, counts=None):
 <div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">Boardread</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}</header>
 {fig}
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}
-<p class="disclose">Written by AI from the sources listed. Numbers are checked against the source text before publishing. <a href="{BASE}/standards/">How we work</a>. <a href="{report_link(p)}" rel="noopener nofollow">Report an error</a>.</p>
+{how_made(p, counts)}
 <div class="reportedby">{insta}</div>
 {ctx}{number_box(p)}
 {share_links(p)}
-{join_prompt()}{preferred_line()}
-{how_made(p, counts)}</div>
+{join_prompt()}{preferred_line()}</div>
 {more}{prevnext}</article>"""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + "/"},
@@ -1552,7 +1611,7 @@ def build(out=desk.HERE / "_site"):
     from . import sitepages  # imports this module, so only once it is loaded
     sitepages.build(out, news, sm, cos, everything=shown)
     sitepages.feed_for(out, sport, "/sport/", "boardread. Sport", f"{SITE}/sport/")
-    (out / "sitemap.xml").write_text(urlset([(u, m) for u, m in sm if m is not None]))
+    (out / "sitemap.xml").write_text(urlset([(u, m) for u, m in sm if m is not None and worth_listing(out, u)]))
     (out / "news-sitemap.xml").write_text(news_sitemap(shown, datetime.now(timezone.utc)))
     (out / "manifest.webmanifest").write_text(json.dumps({"name": "Boardread", "short_name": "Boardread", "description": TAGLINE, "start_url": BASE + "/", "scope": BASE + "/",
         "display": "browser", "background_color": "#ffffff", "theme_color": "#ffffff",

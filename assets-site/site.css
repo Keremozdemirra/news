@@ -274,11 +274,11 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
 .numbox h2{font:800 19px/1.2 var(--f);letter-spacing:-.015em;margin-bottom:6px}
 .numbox .big{font:800 clamp(52px,8vw,88px)/1 var(--f);letter-spacing:-.05em;font-variant-numeric:tabular-nums;margin:4px 0 8px}
 .numbox .cap{font:400 16px/1.5 var(--f);color:var(--soft);max-width:34rem}
-.made{max-width:var(--measure);margin-top:30px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.made summary{cursor:pointer;padding:14px 0;font:600 16px var(--f);list-style:none;display:flex;justify-content:space-between}
+.made{max-width:var(--measure);margin-top:30px;padding-top:14px;border-top:1px solid var(--rule)}
+.made summary{cursor:pointer;font:400 14.5px/1.55 var(--f);color:var(--soft);list-style:none}
 .made summary::-webkit-details-marker{display:none}
-.made summary::after{content:"+";font-weight:400;color:var(--faint)}
-.made[open] summary::after{content:"\2212"}
+.made summary .how{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.made summary:hover .how{color:var(--ink)}
 .made-body{padding:0 0 16px;font:400 15.5px/1.55 var(--f);color:var(--soft)}
 .made-body dl{margin:12px 0;border-top:1px solid var(--rule)}
 .made-body dt{font:600 14px var(--f);color:var(--ink);padding-top:12px}

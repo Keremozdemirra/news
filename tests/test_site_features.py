@@ -90,7 +90,7 @@ class Features(Tmp):
 
     def test_how_made_panel_and_how_it_works_page_carry_live_counts(self):
         h = self.read("s/2026-11-26-0900-1/index.html")
-        for s in ("How this article was made", "Checks passed", "Financial Times"):
+        for s in ("Written by AI from the sources listed", "How it was made", "Checks passed", "Financial Times"):
             self.assertIn(s, h)
         self.assertEqual(site.desk_counts(self.rows())["stories"], 12)
         page = self.read("how-it-works/index.html")

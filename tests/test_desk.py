@@ -43,7 +43,7 @@ def story(i, cat="launch", status="ok", headline=None):
              "photo_file": "Harbour at dusk.jpg", "photo_kind": "scene"},
             {"url": f"https://x/{i}", "title": h, "dek": f"It does thing {i}.", "copy_status": status, "outlets": [f"Outlet {i}"],
              # an article needs a report of two sentences beyond the dek (copy.thin)
-             "linkedin_post": "The company said the change reaches every customer this week. Its rivals have not announced "
+             "linkedin_post": "The company said the change reaches every customer this week, a decision a court blocked once. Its rivals have not announced "
                               f"a matching plan so far.\n\nSource: Outlet {i}",
              "score": 9.0, "_assets": {"credit": "Photo: A, CC BY 4.0, via Wikimedia Commons"}})
 
@@ -65,6 +65,10 @@ class Tmp(unittest.TestCase):
                         # every fixture counts as pictured; the visual rule has its own tests (VisualRule)
                         mock.patch("aidaily.desk.visual_of", return_value="photo"),
                         mock.patch("aidaily.desk.recent_photos", return_value={}),  # E009 repeat check: its own tests
+                        # fixture articles are a line or two: the search bars on words have their own tests (test_editorial_wave1)
+                        mock.patch("aidaily.site.MIN_WORDS", 0), mock.patch("aidaily.site.MIN_PAGE_WORDS", 0),
+                        mock.patch("aidaily.site.linked_sources", lambda p: 2),
+                        mock.patch("aidaily.site.business_angle", lambda p: True),
                         mock.patch.dict(desk.CONFIG, {"story_concepts": True, "ig_gap_minutes": 0, "slot_jitter_minutes": 0,
                                                         "story_jitter_minutes": 0, "story_spacing_minutes": 0,
                                                         "mirror_delay_minutes": {}})]  # InstagramGap and test_ig_mix test these

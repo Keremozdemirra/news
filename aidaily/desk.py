@@ -913,6 +913,76 @@ def craft_problems(post, head_):
     return out
 
 
+# E004 (excellence audit, 2026-11-30): a headline may not assert a result, a cause or a total the dek and report do not
+# carry. Three fixed checks, each a reason string: a number the text never states, a cause clause ("after ...", "amid
+# ...") whose words are mostly absent, an outcome verb (wins, falls, record) with no word of its kind in the text.
+HEAD_FROM = "2026-11-30T11:00:00"
+CAUSE = re.compile(r"\b(?:after|amid|over|as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
+# outcome words, by kind: a headline word of a kind needs a word of the same kind in the dek or report
+OUTCOMES = {
+    "a rise": r"ris|rose|climb|jump|surg|soar|gain|rall|increas|higher|up\b|boost|grow|grew|rebound|spike|leap|lift|high",
+    "a fall": r"fall|fell|drop|plung|tumbl|slump|slid|sink|sank|declin|lower|down\b|loss|lose|lost|shed|decreas|shrink|shrank|slip|sag|dip|crash|low",
+    "a win": r"\bwin|\bwon\b|beat|victor|defeat|triumph|clinch|seal|edge|overc[ao]me|thrash|rout|sweep|swept",
+    "a defeat": r"\blos[et]|\bloss|beaten|defeat|knock(?:ed)? out|eliminat",
+    "a record": r"record|all-time|first time|highest|lowest|biggest|largest|most since|least since",
+    "a first": r"\bfirst\b|never before|maiden|debut",
+    "an approval": r"approv|clear|pass|back|sign|green-?light|ratif|endorse|vot|authori[sz]|permi|allow|grant",
+    "a rejection": r"reject|block|veto|refus|den[iy]|vot|strike down|struck down|halt|ban|bar|exclu|defeat|fail|upheld|uphold",
+    "a resignation": r"resign|quit|step(?:s|ped)? down|leav|depart|oust|fire|sack|exit",
+    "a deal": r"deal|agree|acqui|buy|bought|purchas|merg|takeover|bid|sell|sold|sale",
+    "a settlement": r"settl|agree|resolv|deal",
+    "a lawsuit": r"\bsue|\bsued\b|lawsuit|suit\b|court|legal action|claim",
+    "a death": r"\bdie|\bdead\b|death|kill|fatal",
+    "a total": r"total|in all|combined|altogether|overall|sum|together",
+}
+HEAD_OUTCOME = {
+    "a rise": r"\b(?:rises?|rose|climbs?|jumps?|surges?|soars?|gains?|rall(?:y|ies)|spikes?|leaps?|rebounds?)\b",
+    "a fall": r"\b(?:falls?|fell|drops?|plunges?|tumbles?|slumps?|slides?|sinks?|sank|declines?|slips?|dips?|crash(?:es)?|shrinks?)\b",
+    "a win": r"\b(?:(?<!to )wins?|(?<![\d.] )(?<!billion )(?<!million )(?<!trillion )won|beats?|clinch(?:es)?|triumphs?)\b",
+    "a defeat": r"\b(?:loses?|lost|beaten|crash(?:es)? out|knocked out)\b",
+    "a record": r"\b(?:records?|all-time|highest|lowest|biggest|largest)\b",
+    "a first": r"\bfirst\b",
+    "an approval": r"\b(?:approves|approved|clears|cleared|passes|passed|ratif(?:y|ies)|green-?lights?)\b",
+    "a rejection": r"\b(?:rejects|(?<!be )rejected|blocks|blocked|vetoes|vetoed|refuses|refused|denies|denied|strikes down|struck down|bans|banned)\b",
+    "a resignation": r"\b(?:resigns?|quits?|steps? down|ousted|fired|sacked)\b",
+    "a deal": r"\b(?:buys?|acquires?|to buy|to acquire|agrees? to|sells?|merges?|takes? over)\b",
+    "a settlement": r"\b(?:settles?|settlement)\b",
+    "a lawsuit": r"\b(?:sues?|sued|lawsuit)\b",
+    "a death": r"\b(?:dies|died|dead|killed|(?<!to )kills?)\b",
+    "a total": r"\b(?:total|in all|combined|altogether)\b",
+}
+NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
+
+
+def _numbers_of(text):
+    """The numbers of a text as values without separators: "$1,200" and "1200" are one figure, "5bn" and "5 billion"
+    share the 5. A year or a score is a number too."""
+    out = set()
+    for n in NUMBER.findall(text or ""):
+        n = n.replace(",", "")
+        out.add(n.rstrip("0").rstrip(".") if "." in n else n)
+    return out
+
+
+def headline_claims(head_, dek, body):
+    """Claims of the headline that the dek and report do not carry, as short reasons; [] when every one is carried."""
+    text = f"{dek or ''} {body or ''}"
+    low, out = text.lower(), []
+    numbers = _numbers_of(text)
+    # words: "Q3", "G7" and "5G" are names, not figures; a number spelled in the text ("three") is not checked here
+    for n in sorted(_numbers_of(re.sub(r"\b[A-Za-z]+\d+\w*|\b\d+[A-Za-z]{2,}\d*\b(?<!bn)(?<!m)", " ", head_)) - numbers):
+        out.append(f"headline number {n} is not in the dek or report")
+    have = copy._stems(text, short=True)
+    for m in CAUSE.finditer(head_):
+        clause = copy._stems(m.group(1))
+        if len(clause) >= 2 and len(clause & have) * 2 < len(clause):
+            out.append(f"headline cause {m.group(0).strip()!r} is not in the dek or report")
+    for kind, pat in HEAD_OUTCOME.items():
+        if re.search(pat, head_, re.I) and not re.search(OUTCOMES[kind], low):
+            out.append(f"headline claims {kind} the dek and report do not state")
+    return out
+
+
 def audit(post):
     """Fixed checks a post must pass before it is queued and again before it is published. Any problem holds it."""
     if post.get("kind") == "data":
@@ -934,6 +1004,8 @@ def audit(post):
             problems.append(f"{field} has a gap where a word is missing: {gap.group(0)!r}")
     if (post.get("created") or "") >= CRAFT_FROM:
         problems += craft_problems(post, head_)
+    if (post.get("created") or "") >= HEAD_FROM:
+        problems += headline_claims(head_, post.get("dek"), post.get("body"))
     if post.get("topic") not in TOPICS:
         problems.append(f"topic {post.get('topic')!r} is not one of the nine")
     if not social_allowed(post) and (post.get("tier") != "web" or post.get("status") not in ("web", "held")):
