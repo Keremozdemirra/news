@@ -24,7 +24,7 @@ GitHub may start a scheduled run up to half an hour late.
 ## Watching it
 
 - `/status/` on the site (and `/status/status.json`): last run of every workflow, last post and today's count per platform, cooldowns, the queue, and the last day's errors as HTTP status and platform code. The site rebuilds it at least hourly; if the page says it has not been rebuilt for a while, the desk has stopped.
-- One issue, "Desk health: needs attention", opened by the `publish` run when something will not fix itself (a platform rejecting its token, posts stuck, a workflow failing again and again, no tick running, the site hours behind). A problem must last 20 minutes first; the issue gets one comment when the list changes and closes itself after 30 clear minutes. Cooldowns and single failed runs never open it.
+- One issue, "Desk health: needs attention", opened by the `publish` run when something will not fix itself (a platform rejecting its token, posts stuck, a workflow failing again and again, the tests failing on main, no tick running, the site hours behind). A problem must last 20 minutes first; the issue gets one comment when the list changes and closes itself after 30 clear minutes. Cooldowns and single failed desk runs never open it; one red test run on main does.
 - Every Monday the `weekly` run opens "Weekly health" with the week's posts per platform, failures and token dates, and closes last week's.
 - Duplicates: before any send, Instagram, Threads, Facebook and Bluesky are checked for the post already being live, so a lost status commit is recorded and the post stays single. Telegram cannot be read back by a bot; there the marker written before the send is the only guard.
 

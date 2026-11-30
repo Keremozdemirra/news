@@ -26,6 +26,7 @@ from . import desk, drift, github, liveness
 
 WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "ci", "webcheck")
 DESK_WORKFLOWS = ("daily", "publish", "engage", "weekly", "site", "crosspost")
+TRUNK_ONLY = ("ci",)
 HOLD_MINUTES = 20
 CLEAR_MINUTES = 30
 ISSUE_TITLE = "Desk health: needs attention"
@@ -184,7 +185,9 @@ def fetch_runs(per=30):
     out = {}
     for name in WORKFLOWS:
         try:
-            got = github._call("GET", f"actions/workflows/{name}.yml/runs?per_page={per}")
+            # ci runs on every branch's push; only main's runs say whether the trunk is broken
+            only = "&branch=main" if name in TRUNK_ONLY else ""
+            got = github._call("GET", f"actions/workflows/{name}.yml/runs?per_page={per}{only}")
         except Exception as e:  # noqa: BLE001  a workflow that cannot be read is shown as unknown
             print(f"runs of {name}: {str(e)[:120]}")
             continue
@@ -261,6 +264,10 @@ def problems(snap, live_site=None):
     wc = snap["workflows"].get("webcheck")
     if wc and wc["failure_streak"] >= 1 and wc["last_status"] == "failure" and (desk._stamp(wc["last_run"] or "") or t) > t - timedelta(hours=48):
         out.append(("wf-webcheck", f"The browser checks on the site or the games failed ([latest run]({wc['last_url']}))."))
+    # a red ci on main means the next desk run deploys code whose tests fail; it stays a finding until main is green again
+    ci = snap["workflows"].get("ci")
+    if ci and ci["failure_streak"] >= 1:  # the last completed run: a push being tested does not hide a red one
+        out.append(("wf-ci", f"The tests fail on main ([latest run]({ci['last_url']})). The desk keeps running that code."))
     tick = snap["workflows"].get("tick")
     if tick is not None and not tick["active"]:
         out.append(("clock", "No tick run is queued or running, so nothing is scheduled. Start one: "

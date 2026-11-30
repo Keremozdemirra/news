@@ -275,6 +275,27 @@ class InHealth(Base):
             old = {**red, "last_run": ago(hours=60)}
             self.assertEqual(status.problems(self.snap(webcheck=old, tick=self.wf(0))), [])
 
+    def test_a_red_ci_run_on_main_is_a_finding_until_main_is_green(self):
+        with mock.patch.object(status, "now", lambda: T):
+            red = self.wf(1, last_status="failure", last_run=ago(hours=30))
+            got = status.problems(self.snap(ci=red, tick=self.wf(0)))
+            self.assertEqual([k for k, _ in got], ["wf-ci"])
+            self.assertIn("fail on main", got[0][1])
+            self.assertEqual(status.problems(self.snap(ci={**red, "failure_streak": 0, "last_status": "success"}, tick=self.wf(0))), [])
+            # a push being tested does not hide the red run before it: the last completed run decides
+            got = status.problems(self.snap(ci={**red, "last_status": "in_progress"}, tick=self.wf(0)))
+            self.assertEqual([k for k, _ in got], ["wf-ci"])
+
+    def test_only_mains_ci_runs_are_read(self):
+        seen = []
+        def call(method, path, *a, **k):
+            seen.append(path)
+            return {"workflow_runs": []}
+        with mock.patch.object(status.github, "enabled", lambda: True), mock.patch.object(status.github, "_call", call):
+            status.fetch_runs(per=5)
+        self.assertIn("actions/workflows/ci.yml/runs?per_page=5&branch=main", seen)
+        self.assertIn("actions/workflows/publish.yml/runs?per_page=5", seen)
+
     def test_a_paused_desk_is_silent_on_purpose(self):
         self.sent("threads", hours=5)
         with mock.patch.object(status, "now", lambda: T):
