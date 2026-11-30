@@ -1,0 +1,71 @@
+{
+ "id": "2026-11-30-0843-1",
+ "batch": "2026-11-30-0843",
+ "n": 1,
+ "created": "2026-11-30T08:43:35+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pakistan's Muhammad Zeeshan Ali returns to Earth from China's space station\n\nAli is the first foreigner to fly on a Chinese space mission; two Chinese astronauts came back with him. The Shenzhou 23 capsule landed in China's Inner Mongolia region on Monday. Ali helped carry out four experiments during the mission.\n\nReported by Al Jazeera; The Straits Times; France 24; CNA.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #muhammadzeeshanali\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816",
+  "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+  "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth"
+ ],
+ "headlines": [
+  "Pakistan's Muhammad Zeeshan Ali returns to Earth from China's space station"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Alley of flags UNO Geneva.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "National flags along the approach to the UN in Geneva",
+ "score": 9.509,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Muhammad Zeeshan Ali",
+ "person_role": "Pakistani astronaut, Shenzhou 23 crew member",
+ "image_query": "Shenzhou spacecraft",
+ "orgs": [
+  "Xinhua"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ali is the first foreigner to fly on a Chinese space mission; two Chinese astronauts came back with him.",
+ "body": "The Shenzhou 23 capsule landed in China's Inner Mongolia region on Monday. Ali helped carry out four experiments during the mission.",
+ "supported": "41e599c4f29b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "France 24",
+  "CNA"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816",
+  "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+  "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth"
+ ],
+ "credit": "Photo: Tinux, CC0, via Wikimedia Commons",
+ "credit_file": "Alley of flags UNO Geneva.jpg",
+ "status": "web",
+ "published": "2026-11-30T08:43:35+00:00",
+ "story": ""
+}

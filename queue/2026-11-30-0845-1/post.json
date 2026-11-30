@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-30-0845-1",
+ "batch": "2026-11-30-0845",
+ "n": 1,
+ "created": "2026-11-30T08:45:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Fence and soccer goal in the north field in Brastad 2.jpg",
+   "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Man City to write to Pro Ref over VAR decisions against Arsenal\n\nManchester City, Enzo Maresca · Sport\n\nArsenal draw with Man City after a late equaliser from Jurrien Timber. Enzo Maresca says he is awaiting \"an apology\" after the match. VAR was involved in several key decisions during the game.\n\nReported by ESPN; BBC Sport.\n\nSend this to a colleague who follows markets.\n\n#manchestercity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball"
+ ],
+ "headlines": [
+  "Man City to write to Pro Ref over VAR decisions against Arsenal"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Fence and soccer goal in the north field in Brastad 2.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Football goals on a grass field",
+ "score": 8.16,
+ "figure": "",
+ "company": "Manchester City",
+ "ticker": null,
+ "person": "Enzo Maresca",
+ "person_role": "Italian football manager, Manchester City head coach",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Arsenal draw with Man City after a late equaliser from Jurrien Timber.",
+ "body": "Enzo Maresca says he is awaiting \"an apology\" after the match. VAR was involved in several key decisions during the game.",
+ "supported": "2d5e99fb236a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
+  "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: W.carter, CC0, via Wikimedia Commons",
+ "credit_file": "Fence and soccer goal in the north field in Brastad 2.jpg",
+ "status": "web",
+ "published": "2026-11-30T08:45:32+00:00",
+ "story": ""
+}
