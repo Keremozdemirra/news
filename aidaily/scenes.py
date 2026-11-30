@@ -16,6 +16,9 @@ DATA = Path(__file__).with_name("scenes.json")
 MIN_WIDTH = 1400  # a card is 1080 wide
 RECENT = timedelta(hours=8)  # a scene is not shown twice inside this: one ballot box ran on three posts in a day
 FALLBACK_TOPICS = ("Business", "World")
+# only these sections may borrow another section's scenes: a Politics story fell to a glass office tower (Prabowo) and
+# an office block (Netanyahu) in the craft review of 2026-11-30
+FALLBACK_FOR = ("Business", "Markets", "Economy", "Tech", "AI", "World")
 
 
 def load():
@@ -123,7 +126,7 @@ def entries(headline, topic, data=None, sport=False, title=None):
     rule = best_rule(data["rules"], title, headline)
     if rule:
         out.append(rule["files"])
-    for t in (topic,) + FALLBACK_TOPICS:
+    for t in (topic,) + (FALLBACK_TOPICS if topic in FALLBACK_FOR else ()):
         if t in data["topics"] and data["topics"][t] not in out:
             out.append(data["topics"][t])
     # a retired file is never picked, whichever list still names it (the audit holds one already on a post)

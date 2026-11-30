@@ -669,11 +669,13 @@
    },
    {
     "file": "Caja registradora - Cash Register (17012506459).jpg",
-    "alt": "The keys of a shop cash register"
+    "alt": "The keys of a shop cash register",
+    "needs": "\\b(retail\\w*|consumers?|spending|sales|shoppers?|stores?|prices?|inflation|cash)\\b"
    },
    {
     "file": "Cash register (3537693467).jpg",
-    "alt": "Number keys of an old cash register"
+    "alt": "Number keys of an old cash register",
+    "needs": "\\b(retail\\w*|consumers?|spending|sales|shoppers?|stores?|prices?|inflation|cash)\\b"
    }
   ],
   "Politics": [
@@ -783,20 +785,24 @@
    {
     "file": "Katrin Radio Tower.jpg",
     "alt": "A radio tower on a mountain ridge",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(telecom\\w*|5G|networks?|broadcast\\w*|radio|spectrum|satellites?|mobile|wireless|antennas?|carriers?)\\b"
    },
    {
     "file": "Datacenter Server Racks (22370909788).jpg",
-    "alt": "A server room with empty racks"
+    "alt": "A server room with empty racks",
+    "needs": "\\b(data ?cent(?:er|re)s?|cloud|servers?|chips?|semiconductors?|GPUs?|hosting)\\b"
    },
    {
     "file": "A hand rests on a laptop keyboard, pressing a key.jpg",
-    "alt": "A hand resting on a laptop keyboard"
+    "alt": "A hand resting on a laptop keyboard",
+    "needs": "\\b(software|apps?|laptops?|computers?|cyber\\w*|passwords?|users?|accounts?|hack\\w*|platforms?)\\b"
    },
    {
     "file": "20250702 Pico del Inglés.jpg",
     "alt": "A cell tower rising out of fog",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(telecom\\w*|5G|networks?|broadcast\\w*|radio|spectrum|satellites?|mobile|wireless|antennas?|carriers?)\\b"
    }
   ],
   "AI": [
@@ -807,7 +813,8 @@
    {
     "file": "Robots at Tepia (83269).jpg",
     "alt": "A tracked robot carrying a crate",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(robots?|robotics|humanoids?|automation|drones?)\\b"
    },
    {
     "file": "BESM-6 (London Science Museum).jpg",
@@ -846,7 +853,8 @@
    },
    {
     "file": "Industrial production line operating in a large modern factory.jpg",
-    "alt": "A production line in a factory hall"
+    "alt": "A production line in a factory hall",
+    "needs": "\\b(factory|factories|manufactur\\w+|plants?|production|industrial|output|steel|mills?|assembly)\\b"
    },
    {
     "file": "Two iPhones (1091302).jpg",
@@ -858,12 +866,14 @@
    {
     "file": "Alley of flags UNO Geneva.jpg",
     "alt": "National flags along the approach to the UN in Geneva",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(UN|U\\.N\\.|United Nations|Security Council|General Assembly|UNESCO|UNICEF|WHO|World Health Organization|diplomat\\w*|ambassadors?|envoys?|treat(?:y|ies)|peace talks|ceasefire)\\b"
    },
    {
     "file": "Palais des Nations unies, à Genève.jpg",
     "alt": "Flags in front of the Palais des Nations in Geneva",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(UN|U\\.N\\.|United Nations|Security Council|General Assembly|UNESCO|UNICEF|WHO|World Health Organization|Geneva|human rights council)\\b"
    },
    {
     "file": "Den Haag Peace Palace (1).jpg",
@@ -884,12 +894,14 @@
    {
     "file": "Auditorium Theatre (11284674035).jpg",
     "alt": "A theatre auditorium with a lit proscenium",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(theat(?:er|re)s?|stage|plays?|musicals?|opera|ballet|broadway|concerts?|orchestra)\\b"
    },
    {
     "file": "Theatre Royal Auditorium, Portsmouth.jpg",
     "alt": "A theatre auditorium with a balcony and empty seats",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(theat(?:er|re)s?|cinemas?|films?|movies?|box office|premiere|Hollywood|stage|musicals?|opera|broadway)\\b"
    },
    {
     "file": "Estantería de la Biblioteca Vasconcelos.jpg",
@@ -903,7 +915,8 @@
    {
     "file": "Asikkala Library interior 5.jpg",
     "alt": "A public library with open shelves",
-    "generic": true
+    "generic": true,
+    "needs": "\\b(books?|librar(?:y|ies)|authors?|novels?|literary|literature|publish\\w+|bookshops?|prize)\\b"
    }
   ],
   "Sport": [

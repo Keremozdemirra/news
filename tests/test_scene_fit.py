@@ -26,7 +26,8 @@ class Fit(unittest.TestCase):
                          "Sikorskiego Street 6A.jpg", gb)
         # the Connecticut voting machine (its ballot reads "Morris, Connecticut, 2006") is retired: a generic fallback instead
         self.assertNotIn("Example voting booth.jpg", gb)
-        self.assertIn("Alley of flags UNO Geneva.jpg", gb)
+        # the Geneva flags are for United Nations stories only (craft review 2026-11-30)
+        self.assertNotIn("Alley of flags UNO Geneva.jpg", gb)
         fed = files(scenes.entries("Fed is poised to raise rates despite stock turmoil", "Economy", DATA))
         self.assertIn("US Dollar banknotes I.jpg", fed)
         self.assertNotIn("Pile of Euro Notes (5856649637).jpg", fed)
@@ -119,8 +120,9 @@ class Retired(unittest.TestCase):
         self.assertIn("Hinchliffe Stadium (Paterson, NJ).jpg", entities.never_use())
 
     def test_the_fallback_topics_always_have_a_picture(self):
-        # no text-only card (Kerem): Business and World, the topics every story falls back on, keep files any story may carry
-        for t in scenes.FALLBACK_TOPICS:
+        # Business keeps files any company story may carry; World's generic flags now need a United Nations story, and
+        # Politics, Culture and Sport borrow nothing (craft review 2026-11-30)
+        for t in ("Business",):
             self.assertGreaterEqual(len([i for i in DATA["topics"][t] if not i.get("place") and not i.get("needs")]), 2, t)
 
 
@@ -161,7 +163,8 @@ class SceneTags(unittest.TestCase):
                 _, _, f, _ = scenes.photo("Taiwan votes Saturday in local elections", "Politics", set(), batch=batch)
                 got.append(f)
                 batch.add(f)
-        self.assertEqual(len(got), len(set(got)))
+        named = [f for f in got if f]  # a story with no scene left goes without one
+        self.assertEqual(len(named), len(set(named)))
 
 
 class LastRung(unittest.TestCase):

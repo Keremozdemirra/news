@@ -14,7 +14,8 @@ WEB_HEADLINES = [
     ("Global stocks rally as investors shrug off new U.S. tariffs and AI jitters", "Markets", "", ""),
     ("Hugging Face introduces llama.cpp benchmark dashboard for AMD Ryzen and Radeon", "AI", "", ""),
     ("Mandelson tried to influence Starmer's cabinet reshuffle, new documents reveal", "Politics", "", ""),
-    ("Jared Kushner says Gaza can be built into 'something new'", "World", "Jared Kushner", ""),
+    # Gaza's rebuilding has no vetted picture: the Geneva flags are for United Nations stories (craft review 2026-11-30)
+    ("UN Security Council votes on a Gaza ceasefire resolution", "World", "", ""),
     ("UK Neet number falls below a million, still near its highest in a decade", "Economy", "", ""),
     ("1Password reports a data breach and says user vaults are safe", "Tech", "", "1Password"),
     ("Maltese-flagged tanker Med Emre capsizes off Ibiza, killing a crew member", "World", "", ""),

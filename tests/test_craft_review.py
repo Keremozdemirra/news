@@ -179,5 +179,120 @@ class ShortSlide(unittest.TestCase):
         self.assertEqual(re.search(r'data-max="(\d+)"', grown).group(1), "120")
 
 
+
+class Fallback(unittest.TestCase):
+    """The gate's failure tries the other photo layouts before pure type (coordinator decision 2026-11-30)."""
+
+    def run_card(self, fails):
+        import tempfile
+        from pathlib import Path
+        from aidaily import feedlayouts as FL
+        from aidaily import render as R
+        seen = []
+        tmp = Path(tempfile.mkdtemp())
+
+        def shoot(page, png, w, h):
+            Path(png).write_bytes(b"x")
+
+        def gate(page, png, s, lay, prev, fmt="feed"):
+            seen.append(lay)
+            return ["text over the face"] if lay in fails else []
+
+        s = {"headline": "h", "title": "h", "_assets": {}}
+        with mock.patch.object(FL, "choose", return_value="photo"), mock.patch.object(FL, "photo_fit", return_value="high"), \
+                mock.patch.object(FL, "html", side_effect=lambda st, name: name), mock.patch.object(FL, "credits", return_value=[]), \
+                mock.patch.object(R, "shoot", shoot), mock.patch.object(R, "jpeg", return_value=tmp / "j.jpg"), \
+                mock.patch.object(R.T, "assets", return_value={}), mock.patch.object(desk, "_gate", gate):
+            (tmp / "j.jpg").write_bytes(b"x")
+            lay, _ = desk._card(tmp, {}, s, "")
+        return lay, seen, s
+
+    def test_a_failed_full_photo_falls_to_the_strip(self):
+        lay, seen, s = self.run_card({"photo"})
+        self.assertEqual((lay, seen), ("type", ["photo", "type"]))
+        self.assertFalse(s.get("_safe"))
+
+    def test_pure_type_only_after_both_fail(self):
+        lay, seen, s = self.run_card({"photo", "type"})
+        self.assertEqual(seen[:2], ["photo", "type"])
+        self.assertTrue(s.get("_safe"))
+        self.assertEqual(lay, "type")
+
+
+class VettedScenes(unittest.TestCase):
+    def fits(self, headline, topic):
+        return [i["file"] for items in scenes.entries(headline, topic, scenes.load()) for i in items]
+
+    def test_geneva_flags_only_on_a_united_nations_story(self):
+        for f in ("Alley of flags UNO Geneva.jpg", "Palais des Nations unies, à Genève.jpg"):
+            self.assertNotIn(f, self.fits("Pakistan's army sends troops to Saudi Arabia to bolster its defenses", "World"))
+            self.assertNotIn(f, self.fits("Pakistan's astronaut returns to Earth from China's space station", "World"))
+        self.assertIn("Alley of flags UNO Geneva.jpg", self.fits("UN Security Council votes on Gaza ceasefire", "World"))
+
+    def test_a_politics_story_does_not_borrow_an_office_block(self):
+        self.assertEqual(self.fits("Indonesia's Prabowo accuses ex-police chief of plot to kill him", "Politics"), [])
+        self.assertEqual(self.fits("Netanyahu and Eisenkot reach no agreement on a unity government", "Politics"), [])
+
+    def test_an_office_tower_only_in_the_business_section(self):
+        tower = "Glass office tower seen from below, São Paulo.jpg"
+        self.assertNotIn(tower, self.fits("Hong Kong tourism chief says arts funding should yield returns", "Politics"))
+        self.assertIn(tower, self.fits("Hanwha Life's overseas units supply about 17% of net profit", "Business"))
+
+    def test_every_generic_scene_carries_a_condition(self):
+        for topic, items in scenes.load()["topics"].items():
+            for i in items:
+                if i.get("generic") and topic not in ("Sport", "Politics", "Business"):
+                    self.assertTrue(i.get("needs") or i.get("place"), i["file"])
+
+
+class Backwards(unittest.TestCase):
+    def test_a_fact_said_backwards_is_a_tell(self):
+        self.assertTrue(copy.tells("Minerals Technologies is the buyer of the adsorbents business."))
+        self.assertFalse(copy.tells("Clariant sells its adsorbents business to Minerals Technologies."))
+
+
+
+class EventCap(unittest.TestCase):
+    def posts(self, rows):
+        from pathlib import Path
+        return mock.patch.object(desk, "posts", return_value=[(r, Path("x")) for r in rows])
+
+    def row(self, headline, dek="", status="published", topic="Politics", hours=3, **kw):
+        t = (desk.now() - timedelta(hours=hours)).isoformat()
+        return dict({"headlines": [headline], "dek": dek, "status": status, "topic": topic, "created": t, "score": 9.5}, **kw)
+
+    def test_a_third_post_on_one_election_stays_on_the_site(self):
+        rows = [self.row("Spanish voters head to the polls to renew both chambers of Parliament"),
+                self.row("Spain's election turnout reaches a record 67.7% at 6 p.m. local time", "Pedro Sánchez faces a verdict.")]
+        m = {"headline": "Spain election survey shows PP and Vox likely to win a majority"}
+        s = {"topic": "Politics", "dek": "Spain held a snap election on Sunday."}
+        with self.posts(rows):
+            self.assertTrue(desk.event_crowded(m, s))
+        with self.posts(rows[:1]):
+            self.assertFalse(desk.event_crowded(m, s))
+
+    def test_an_unrelated_story_or_another_section_is_not_the_same_event(self):
+        rows = [self.row("Spain's election turnout reaches a record 67.7%"), self.row("Spanish voters head to the polls")]
+        with self.posts(rows):
+            self.assertFalse(desk.event_crowded({"headline": "Indonesia's Prabowo accuses ex-police chief of plot"}, {"topic": "Politics"}))
+            self.assertFalse(desk.event_crowded({"headline": "Spain's economy grows 0.6%"}, {"topic": "Economy"}))
+
+    def test_posts_older_than_a_day_and_site_only_posts_do_not_count(self):
+        rows = [self.row("Spain's election turnout reaches a record", hours=30),
+                self.row("Spanish voters head to the polls", status="web", score=7.0),
+                self.row("Spain election night", status="web", event_capped=True)]
+        with self.posts(rows):
+            self.assertFalse(desk.event_crowded({"headline": "Spain election survey shows PP ahead"}, {"topic": "Politics"}))
+
+    def test_a_capped_post_is_kept_off_every_social_path(self):
+        self.assertFalse(desk.social_allowed({"topic": "Politics", "event_capped": True}))
+        self.assertTrue(desk.social_allowed({"topic": "Politics"}))
+
+    def test_recurring_names_alone_do_not_make_an_event(self):
+        rows = [self.row("Trump says China talks continue"), self.row("Trump signs order on China chips")]
+        with self.posts(rows):
+            self.assertFalse(desk.event_crowded({"headline": "Trump praises China trade deal"}, {"topic": "Politics"}))
+
+
 if __name__ == "__main__":
     unittest.main()

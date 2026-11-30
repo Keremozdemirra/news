@@ -116,6 +116,9 @@ Fields:
   happens next as the sources state it; no fact that only one sentence of a source half-states. Say each fact in
   your own words: never copy a run of seven words or more from a source, and quote at most one statement in the
   whole post, under 15 words, with its speaker. The dek and these sentences together stay under 600 characters.
+  Each sentence states its fact in the natural direction, with the actor first and a plain verb: "Clariant sells its
+  adsorbents business to Minerals Technologies", never "Minerals Technologies is the buyer of the adsorbents
+  business" (no "X is the buyer, seller or owner of").
   The first sentence names its subject: never open with "It", "This", "They", "These", "Together" or "also".
   Every sentence is about the story the headline names: nothing from another story ("Separately, ..."), nothing
   about the source article itself ("named in the report's headline"). Each sentence complete and grammatical,
@@ -322,6 +325,8 @@ TELLS = (
         r"\b(?:spark(?:s|ed|ing)?|fuel(?:s|ed|ing|led|ling)?)\s+(?:fresh |new |growing |further )?(?:concerns?|fears?|questions|"
         r"speculation|debate|worries|outrage|backlash|tensions)\b|\bcasts? doubt\b|\bshines? a light\b|\bpaves? the way\b|"
         r"\bsets? the stage\b|\bmarks? a (?:new|major|significant|turning|shift|notable|dramatic|sharp)\b", re.I)),
+    ("fact backwards", re.compile(
+        r"\b(?:is|are|was|were|remains?) (?:the|a|an) (?:buyers?|sellers?|acquirers?|owners?|purchasers?|vendors?|seller of record) of\b", re.I)),
     ("stock opener", re.compile(
         r"\bamid\b|\bcomes? as\b|\bcame as\b|\bin a move\b|\bagainst the backdrop\b|\bat a time when\b|"
         r"\bin an? (?:bid|effort|attempt) to\b", re.I)),

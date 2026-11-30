@@ -135,6 +135,8 @@ def social_allowed(item):
     post the owner withdrew, and for a post whose card shows no photo (Kerem, 2026-11-30: "no posts without visuals,
     anywhere": such a story stays on the site)."""
     item = item or {}
+    if item.get("event_capped"):  # the event already had its two social posts today (event_crowded)
+        return False
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
         return False
     if item.get("layout") in PHOTOLESS_LAYOUTS:
@@ -801,6 +803,76 @@ TOPICS = {"AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "
 
 # names of series the desk may not publish as daily prints (aidaily/markets.py): indices, crypto, metals
 LICENSED = ("S&P", "Dow", "Nasdaq", "DAX", "FTSE", "Nikkei", "Euro Stoxx", "Bitcoin", "Ether", "Gold", "Silver")
+
+
+# One event gets at most EVENT_CAP social posts in 24 hours; the site still carries every article (craft review
+# 2026-11-30: five posts on one Spanish election in 14 hours). Two stories are one event when they are in the same
+# section and share a named entity, a country counting under its adjective too ("Spanish" is Spain). Entities that
+# recur in unrelated news every day (Trump, China, the EU) are shared only in pairs.
+EVENT_CAP = 2
+DEMONYMS = {"spanish": "spain", "swiss": "switzerland", "israeli": "israel", "iranian": "iran", "russian": "russia",
+            "chinese": "china", "japanese": "japan", "indian": "india", "french": "france", "german": "germany",
+            "british": "britain", "ukrainian": "ukraine", "korean": "korea", "turkish": "turkey", "dutch": "netherlands",
+            "italian": "italy", "polish": "poland", "greek": "greece", "brazilian": "brazil", "mexican": "mexico",
+            "canadian": "canada", "australian": "australia", "american": "america", "saudi": "saudi", "yemeni": "yemen",
+            "pakistani": "pakistan", "indonesian": "indonesia", "philippine": "philippines", "taiwanese": "taiwan"}
+MEGA_ENTITIES = frozenset({"trump", "us", "america", "china", "russia", "iran", "israel", "ukraine", "eu", "europe", "india",
+                           "japan", "britain", "uk", "gaza", "congress", "senate", "washington", "beijing", "moscow",
+                           "european", "union", "united", "states", "white", "house", "pentagon", "nato", "un"})
+GENERIC_CAPS = frozenset({"the", "prime", "minister", "president", "chief", "ceo", "group", "company", "inc", "corp", "ltd",
+                          "bank", "party", "news", "day", "state", "government", "court", "city", "national", "first",
+                          "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "january", "february",
+                          "march", "april", "may", "june", "july", "august", "september", "october", "november", "december",
+                          "early", "after", "over", "says", "will", "its", "his", "her", "their", "new", "more", "this"})
+
+
+def event_entities(m, s):
+    """The named entities that tie a story to an event: capitalised words of the headline and dek (a sentence's first
+    word only when it is a country's adjective), and the story's person, company and organisations."""
+    text = unicodedata.normalize("NFC", " ".join([m.get("headline") or s.get("headline") or "", s.get("dek") or m.get("dek") or ""]))
+    out = set()
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        for i, raw in enumerate(re.findall(r"[A-Za-z\u00c0-\u024f][\w'\u2019.-]*", sent)):
+            w = unicodedata.normalize("NFKD", raw).encode("ascii", "ignore").decode().lower().strip(".'-")
+            w = re.sub(r"(?:'|\u2019)s$|s(?:'|\u2019)$", "", w)
+            if w in DEMONYMS:
+                out.add(DEMONYMS[w])
+            elif raw[:1].isupper() and (i > 0 or w in DEMONYMS.values()) and len(w) > 2 and w not in GENERIC_CAPS:
+                out.add(w)
+    for f in ("person", "company"):
+        for part in re.findall(r"[A-Za-z]{3,}", s.get(f) or ""):
+            if part.lower() not in GENERIC_CAPS:
+                out.add(unicodedata.normalize("NFKD", part).encode("ascii", "ignore").decode().lower())
+    return out
+
+
+def same_event(a, b):
+    """a, b: (topic, entities). Same section, one shared distinctive entity or two shared recurring ones."""
+    if a[0] != b[0]:
+        return False
+    shared = a[1] & b[1]
+    return len(shared - MEGA_ENTITIES) >= 1 or len(shared & MEGA_ENTITIES) >= 2
+
+
+def event_crowded(m, s, cap=None):
+    """True when the story's event already has `cap` social posts (Instagram, or web at or above the social bar) in the
+    last 24 hours."""
+    cap = EVENT_CAP if cap is None else cap
+    mine = (s.get("topic") or m.get("topic") or "", event_entities(m, s))
+    if not mine[1]:
+        return False
+    cut = (now() - timedelta(hours=24)).isoformat()
+    n = 0
+    for p, _ in posts():
+        if p.get("kind") or p.get("event_capped") or not p.get("headlines") or (p.get("created") or "") < cut:
+            continue
+        carried = (p.get("status") in ("published", "queued")
+                   or (p.get("status") == "web" and (p.get("score") or 0) >= CONFIG["social_min_score"]))
+        if not carried:
+            continue
+        theirs = (p.get("topic") or "", event_entities({"headline": p["headlines"][0]}, p))
+        n += same_event(mine, theirs)
+    return n >= cap
 
 
 # Craft review 2026-11-30: checks added after the review apply to posts created from here on, so a post already in the
@@ -2069,6 +2141,18 @@ def _card(img, m, s, prev):
         page = FL.html(s, lay)
         R.shoot(page, png, 1080, 1350)
         problems = _gate(page, png, s, lay, prev)
+        if problems and FL.photo_fit(s) == "high":
+            # a story whose photo fits is not given up for pure type at the first failure: the single full photo,
+            # then the photo strip over the headline, each gated again (craft review 2026-11-30: a person's photo
+            # was lost on Marape, the Bank of Japan and Piastri). The variety rule does not apply to the retry.
+            for other in [c for c in ("photo", "type") if c != lay]:
+                print(f"{img.name}: visual gate on {lay}: {'; '.join(problems)[:200]}; trying {other}")
+                page2 = FL.html(s, other)
+                R.shoot(page2, png, 1080, 1350)
+                again = _gate(page2, png, s, other, "")
+                if not again:
+                    lay, problems = other, []
+                    break
         if problems:
             # the safest card: pure type, no photo, no logo; if that fails too the post is held (audit reads "gate")
             print(f"{img.name}: visual gate on {lay}: {'; '.join(problems)[:300]}; rendering pure type")
@@ -2274,6 +2358,10 @@ def queue(day_dir, batch=None, render=True):
     for m, s in ranked:
         video, ig_stills = None, False
         web = m["url"] not in room_urls or not social_allowed(s)
+        capped = not web and event_crowded(m, s)
+        if capped:
+            print(f"event cap: {m['headline'][:60]} stays on the site (the event has {EVENT_CAP} social posts in 24 hours)")
+            web = True
         if not web:
             # a fixed offset of up to slot_jitter_minutes either way, never closer than spacing_minutes to the last slot
             when = (max(earliest, slot + gap) if slot else earliest) + timedelta(minutes=jitter(f"{batch}-{n + 1}", CONFIG.get("slot_jitter_minutes", 0)))
@@ -2382,6 +2470,8 @@ def queue(day_dir, batch=None, render=True):
             if ig_stills:
                 post["ig_stills"] = True
             check_video(post)
+        if capped:
+            post["event_capped"] = True
         if web:
             post.update(status="web", published=now().isoformat(timespec="seconds"), story="")
         else:
