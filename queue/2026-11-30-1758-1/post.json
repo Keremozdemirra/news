@@ -1,0 +1,162 @@
+{
+ "id": "2026-11-30-1758-1",
+ "batch": "2026-11-30-1758",
+ "n": 1,
+ "created": "2026-11-30T17:58:14+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "New York Stock Exchange Flag.jpg",
+   "credit": "Photo: Balon Greyjoy, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Balon Greyjoy",
+    "licence": "CC0",
+    "file": "New York Stock Exchange Flag.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg",
+    "title": "New York Stock Exchange Flag",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tesla and SpaceX are working on an all-stock merger, WSJ reports\n\nTesla (NASDAQ: TSLA) · Business\n\nElon Musk's companies have swapped intellectual property and cash over the past couple of years, Business Insider reports. The firms have shared employees and bought batteries, software and vehicles from one another. SpaceX contributed to the debut of Tesla's Roadster. CLSA calls Tesla a buy and says its shares could grow strongly.\n\nReported by Business Insider; The Wall Street Journal; CNBC Investing; Bloomberg.\n\nSend this to a colleague who covers Tesla.\n\n#business #tesla #mergers\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/elon-musk-inc-company-connections-tesla-spacex-xai-boring-2026-2"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-11-30/spacex-and-tesla-close-in-on-merger-wsj-video",
+  "https://www.businessinsider.com/elon-musk-inc-company-connections-tesla-spacex-xai-boring-2026-2",
+  "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html",
+  "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f"
+ ],
+ "headlines": [
+  "Tesla and SpaceX are working on an all-stock merger, WSJ reports"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "New York Stock Exchange Flag.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Wall Street",
+ "score": 10.543,
+ "figure": "",
+ "company": "Tesla",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "TSLA"
+ },
+ "person": "",
+ "person_role": "American businessman, CEO of Tesla and SpaceX",
+ "image_query": "Tesla Roadster",
+ "orgs": [
+  "Tesla",
+  "SpaceX",
+  "xAI"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Tesla",
+  "SpaceX"
+ ],
+ "dek": "Elon Musk's companies have swapped intellectual property and cash over the past couple of years, Business Insider reports.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The firms have shared employees and bought batteries, software and vehicles from one another. SpaceX contributed to the debut of Tesla's Roadster. CLSA calls Tesla a buy and says its shares could grow strongly.",
+ "supported": "8cae8c9dfbf2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "The Wall Street Journal",
+  "CNBC Investing",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-11-29T21:38:00+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-11-30T12:25:40+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-11-30T14:34:58+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-11-30T17:16:16+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, against $28.09 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Tesla's net income for that quarter was $787.0 million, against $1.37 billion a year earlier, according to its 10-Q filed Oct 22, 2026.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "source_urls": [
+  "https://www.businessinsider.com/elon-musk-inc-company-connections-tesla-spacex-xai-boring-2026-2",
+  "https://www.bloomberg.com/news/videos/2026-11-30/spacex-and-tesla-close-in-on-merger-wsj-video",
+  "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html",
+  "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f"
+ ],
+ "credit": "Photo: Balon Greyjoy, CC0, via Wikimedia Commons",
+ "credit_file": "New York Stock Exchange Flag.jpg",
+ "logo_meta": [
+  {
+   "name": "Tesla",
+   "file": "Tesla Motors.svg",
+   "licence": "Public domain",
+   "creator": "Tesla",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+   "retrieved": "2026-11-30"
+  },
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-11-30"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Balon Greyjoy",
+  "licence": "CC0",
+  "file": "New York Stock Exchange Flag.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg",
+  "title": "New York Stock Exchange Flag",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'New York Stock Exchange Flag.jpg' is not a news photo of the subject"
+ ]
+}

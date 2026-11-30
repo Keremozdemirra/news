@@ -47,6 +47,18 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T17:57:45+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T17:58:34+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -89,6 +101,46 @@
    "text": "Former shoe salesman Massimiliano Alvini coaches free-scoring Frosinone",
    "why": "Dek and report never mention Alvini or coaching Frosinone",
    "at": "2026-11-30T16:43:13+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
+   "headline": "Nvidia creates three senior compliance and security roles ahead of hearings",
+   "claim": "S1",
+   "text": "Huang testifies at two congressional hearings this week, after his exit and return as CEO.",
+   "why": "Sources say 'reinstated'; no exit stated; 'testifies' inferred.",
+   "at": "2026-11-30T17:57:45+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+   "headline": "US tech stocks rise on the last day of a volatile November",
+   "claim": "H",
+   "text": "US tech stocks rise on the last day of a volatile November",
+   "why": "Neither dek nor report states tech stocks rising.",
+   "at": "2026-11-30T17:57:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video",
+   "headline": "Summit's lung cancer drug beats Merck's Keytruda in a late-stage trial",
+   "claim": "H",
+   "text": "Summit's lung cancer drug beats Merck's Keytruda in a late-stage trial",
+   "why": "Neither dek nor report mentions beating Keytruda.",
+   "at": "2026-11-30T17:57:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/venezuela-s-machado-plans-new-oil-law-to-unleash-investment-boom",
+   "headline": "Venezuela's Machado proposes energy law overhaul if she becomes president",
+   "claim": "H",
+   "text": "Venezuela's Machado proposes energy law overhaul if she becomes president",
+   "why": "Dek and report are empty; the main claim is not stated.",
+   "at": "2026-11-30T17:57:45+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+   "headline": "Norway coach Gemma Grainger aims to end Wales' World Cup hopes",
+   "claim": "H",
+   "text": "Norway coach Gemma Grainger aims to end Wales' World Cup hopes",
+   "why": "Dek and report are empty; neither states the headline claim.",
+   "at": "2026-11-30T17:58:34+00:00"
   }
  ]
 }
