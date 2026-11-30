@@ -34,6 +34,9 @@ class Pacing(Tmp):
 
     def test_bluesky_and_threads_caps_hold_and_free_up_after_a_day(self):
         self.assertEqual(desk.CONFIG["platform_daily_max"], {"bluesky": 5, "threads": 5, "telegram": 6})
+        slots = mock.patch.dict(desk.CONFIG, {"platform_slots_utc": {}})  # the rolling cap, for a platform without slots
+        slots.start()
+        self.addCleanup(slots.stop)
         for i in range(5):
             post, path = self.p(f"b{i}", f"Distinct headline number {i} about topic {i}")
             path.write_text(json.dumps(sent(post, "bluesky")))
@@ -64,18 +67,30 @@ class Pacing(Tmp):
         self.assertEqual(desk.feed_room(), 0)
 
     def test_telegram_posts_once_per_fixed_slot(self):
-        base = desk.now().replace(hour=10, minute=5, second=0, microsecond=0)
+        self.assertEqual(desk.CONFIG["platform_slots_utc"]["telegram"], [7, 10, 13, 15, 17, 21])
+        base = desk.now().replace(hour=10, minute=30, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base.replace(hour=5)):
-            self.assertFalse(desk.slot_open("telegram"))  # before the 06:00 slot
+            self.assertFalse(desk.slot_open("telegram"))  # before the 07:00 slot
         with mock.patch.object(desk, "now", return_value=base):
             self.assertTrue(desk.slot_open("telegram"))
             post, path = self.p("t1", "Fed holds rates at 4%", topic="Markets")
-            path.write_text(json.dumps(sent(post, "telegram", at=base.replace(hour=9, minute=40))))
-            self.assertFalse(desk.slot_open("telegram"))  # the 09:00 slot is used
+            path.write_text(json.dumps(sent(post, "telegram", at=base.replace(minute=5))))
+            self.assertFalse(desk.slot_open("telegram"))  # the 10:00 slot is used
             self.assertEqual(desk.platform_room("telegram"), 0)
-        with mock.patch.object(desk, "now", return_value=base.replace(hour=11, minute=2)):
+        with mock.patch.object(desk, "now", return_value=base.replace(hour=13, minute=2)):
             self.assertTrue(desk.slot_open("telegram"))
-        self.assertTrue(desk.slot_open("threads"))
+
+    def test_a_morning_burst_does_not_silence_a_platform_with_slots(self):
+        # 30 Nov: six posts before 11:00 UTC used the rolling cap and kept Bluesky, Threads and Telegram quiet all day
+        base = desk.now().replace(hour=18, minute=10, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base):
+            for i in range(6):
+                post, path = self.p(f"m{i}", f"Morning headline {i} about company {i}", topic="Markets")
+                path.write_text(json.dumps(sent(post, "bluesky", at=base.replace(hour=6, minute=5 * i))))
+            self.assertEqual(desk.platform_room("bluesky"), 1)  # the 18:00 slot is free
+            post, path = self.p("e1", "Evening headline about the close", topic="Markets")
+            path.write_text(json.dumps(sent(post, "bluesky", at=base.replace(minute=2))))
+            self.assertEqual(desk.platform_room("bluesky"), 0)  # and once it is used, nothing until 21:00
 
     def test_bluesky_and_telegram_keep_to_business_economy_and_markets(self):
         world, _ = self.p("w1", "Election called in Ruritania", topic="Politics")
@@ -87,6 +102,9 @@ class Pacing(Tmp):
         self.assertTrue(desk.topic_allowed(biz, "telegram"))
 
     def test_bluesky_takes_two_link_cards_a_day_then_images(self):
+        slots = mock.patch.dict(desk.CONFIG, {"platform_slots_utc": {}})  # the link-card rule, whatever the hour
+        slots.start()
+        self.addCleanup(slots.stop)
         for i in range(2):
             post, path = self.p(f"l{i}", f"Link card story {i} about markets {i}", topic="Markets")
             post = sent(post, "bluesky")

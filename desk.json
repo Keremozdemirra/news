@@ -152,7 +152,9 @@
   },
   "instagram_feed_daily_max": 1,
   "platform_slots_utc": {
-    "telegram": [6, 9, 11, 13, 15, 17]
+    "telegram": [7, 10, 13, 15, 17, 21],
+    "bluesky": [8, 12, 15, 18, 21],
+    "threads": [9, 13, 16, 19, 22]
   },
   "platform_topics": {
     "bluesky": ["Business", "Markets", "Economy"],

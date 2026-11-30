@@ -2883,6 +2883,10 @@ def platform_room(name):
     got a median of 0-8 likes while the leaders post 0.5-3 (competitor scan of the same day)."""
     if not slot_open(name):
         return 0
+    if (CONFIG.get("platform_slots_utc") or {}).get(name):
+        # a platform with slots is paced by them (one post per slot), not by the rolling count: posts sent in a
+        # morning burst must not silence it until the next morning (30 Nov: all three were quiet from 11:00 UTC)
+        return 1
     cap = (CONFIG.get("platform_daily_max") or {}).get(name)
     return None if cap is None else max(0, cap - platform_sent_last_24h(name))
 
