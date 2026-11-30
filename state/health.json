@@ -6,7 +6,8 @@
  },
  "issue": 39,
  "reported": [
-  "stuck"
+  "stuck",
+  "wf-webcheck"
  ],
  "clear_since": null,
  "active": {
