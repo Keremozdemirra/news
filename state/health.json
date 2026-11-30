@@ -7,6 +7,7 @@
  },
  "issue": 39,
  "reported": [
+  "silent-facebook",
   "silent-instagram",
   "silent-shorts",
   "wf-ci"
@@ -15,7 +16,7 @@
  "active": {
   "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46470802164)). The desk keeps running that code.",
   "silent-instagram": "Instagram has sent nothing for 8 hours (last at 30 Nov 10:32 UTC).",
-  "silent-facebook": "Facebook has sent nothing for 8 hours (last at 30 Nov 10:00 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 18:20 UTC)."
+  "silent-facebook": "Facebook has sent nothing for 9 hours (last at 30 Nov 10:00 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 18:32 UTC)."
  }
 }
