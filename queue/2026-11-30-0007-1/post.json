@@ -103,6 +103,23 @@
    "at": "2026-11-30T00:50:19+00:00",
    "video": true,
    "format": "video"
+  },
+  "threads": {
+   "id": "17926348521226124",
+   "url": "https://www.threads.com/@boardread/post/DgWLL0KIDew",
+   "at": "2026-11-30T01:01:30+00:00",
+   "reply": {
+    "id": "18053331455817068"
+   },
+   "video": true,
+   "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3ijtwwbq62m",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3ijtwwbq62m",
+   "at": "2026-11-30T01:01:40+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
