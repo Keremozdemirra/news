@@ -4,15 +4,16 @@ on:
   schedule:
     - cron: "1 6 * * 1"
   workflow_dispatch:
-permissions:
-  contents: write
-  issues: write
-  actions: read   # the health report reads the run list
+permissions: {}  # none by default; each job states what it needs
 concurrency:
   group: desk
   cancel-in-progress: false
 jobs:
   weekly:
+    permissions:
+      contents: write
+      issues: write
+      actions: read   # the health report reads the run list
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 20

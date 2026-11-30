@@ -7,13 +7,14 @@ on:
       ids:
         description: "Post ids, separated by spaces"
         required: true
-permissions:
-  contents: write
+permissions: {}  # none by default; each job states what it needs
 concurrency:
   group: desk
   cancel-in-progress: false
 jobs:
   crosspost:
+    permissions:
+      contents: write
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

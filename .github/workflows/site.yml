@@ -12,16 +12,17 @@ on:
       auto:
         description: "yes when the tick starts it: build only if the inputs changed, like a workflow_run"
         default: "no"
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-  actions: read   # the status page lists the last runs
+permissions: {}  # none by default; each job states what it needs
 concurrency:
   group: site
   cancel-in-progress: false
 jobs:
   build:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      actions: read   # the status page lists the last runs
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment:
@@ -30,6 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
           ref: main
       - name: Changed?
         id: changed
@@ -117,6 +119,8 @@ jobs:
   # workflow every ten minutes, so it is the second pair of eyes on the first. Red (an e-mail, and wf-site in the health
   # issue) when no publish run was created in the last 45 minutes and the desk is not paused.
   alive:
+    permissions:
+      actions: read   # the run list only
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 3

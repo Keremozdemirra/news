@@ -5,10 +5,11 @@ on:
   workflow_run:
     workflows: [tick]
     types: [completed]
-permissions:
-  actions: write
+permissions: {}  # none by default; each job states what it needs
 jobs:
   restart:
+    permissions:
+      actions: write
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 5

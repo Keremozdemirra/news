@@ -6,14 +6,15 @@ on:
   schedule:
     - cron: "6,36 * * * *"
   workflow_dispatch:
-permissions:
-  contents: write
-  issues: write
+permissions: {}  # none by default; each job states what it needs
 concurrency:
   group: desk
   cancel-in-progress: false
 jobs:
   daily:
+    permissions:
+      contents: write
+      issues: write
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 30

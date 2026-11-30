@@ -9,13 +9,14 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
-permissions:
-  actions: write
+permissions: {}  # none by default; each job states what it needs
 concurrency:
   group: tick
   cancel-in-progress: false
 jobs:
   tick:
+    permissions:
+      actions: write
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 350

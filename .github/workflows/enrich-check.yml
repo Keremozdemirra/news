@@ -2,15 +2,17 @@ name: enrich-check
 # Manual only. One look at the SEC EDGAR path with the declared contact; prints facts, never the address.
 on:
   workflow_dispatch:
-permissions:
-  contents: read
+permissions: {}  # none by default; each job states what it needs
 jobs:
   check:
+    permissions:
+      contents: read
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
           ref: main
       - name: Look at EDGAR
         env:

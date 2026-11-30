@@ -22,13 +22,14 @@ on:
         type: choice
         options: ["no", "yes"]
         default: "no"
-permissions:
-  contents: write
+permissions: {}  # none by default; each job states what it needs
 concurrency:
   group: quality-eval
   cancel-in-progress: false
 jobs:
   eval:
+    permissions:
+      contents: write
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
