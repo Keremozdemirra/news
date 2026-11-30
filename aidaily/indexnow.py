@@ -4,6 +4,7 @@ POST JSON {host, key, keyLocation, urlList} to https://api.indexnow.org/indexnow
 proven by a text file holding it at keyLocation; up to 10,000 URLs per call; 200 or 202 means received."""
 import json
 import re
+import time
 import urllib.request
 from pathlib import Path
 
@@ -36,14 +37,20 @@ def ping(site, urls, opener=urllib.request.urlopen):
         return getattr(r, "status", 200)
 
 
-def main(site_dir, live_sitemap_file, site):
+def main(site_dir, live_sitemap_file, site, wait=10):
     built = (Path(site_dir) / "sitemap.xml").read_text()
     live = Path(live_sitemap_file).read_text() if Path(live_sitemap_file).exists() else ""
     urls = new_urls(built, live)
-    try:
-        status = ping(site, urls)
-    except Exception as e:  # noqa: BLE001
-        print(f"indexnow: not sent ({type(e).__name__}: {str(e)[:120]})")
-        return 0  # a missed ping never fails the deploy; the next new page is sent with the next build
+    # a page missed here is never sent: the next deploy's live sitemap already lists it, so one retry after a blip
+    for attempt in (1, 2):
+        try:
+            status = ping(site, urls)
+            break
+        except Exception as e:  # noqa: BLE001
+            if attempt == 1:
+                time.sleep(wait)
+                continue
+            print(f"::warning::indexnow: {len(urls)} new page(s) not sent ({type(e).__name__}: {str(e)[:120]})")
+            return 0  # a missed ping never fails the deploy
     print(f"indexnow: {len(urls)} new page(s)" + (f", HTTP {status}" if urls else ", nothing to send"))
     return 0

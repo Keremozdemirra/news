@@ -1,8 +1,10 @@
+import contextlib
 import io
 import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from aidaily import indexnow
 
@@ -48,12 +50,31 @@ class IndexNow(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             Path(d, "sitemap.xml").write_text(SM.format('<url><loc>https://b.news/s/c/</loc></url>'))
             Path(d, "live.xml").write_text(SM.format(""))
-            orig = indexnow.ping
-            indexnow.ping = lambda *a, **k: (_ for _ in ()).throw(OSError("down"))
-            try:
-                self.assertEqual(indexnow.main(d, str(Path(d, "live.xml")), "https://b.news"), 0)
-            finally:
-                indexnow.ping = orig
+            calls = []
+            def down(*a, **k):
+                calls.append(1)
+                raise OSError("down")
+            out = io.StringIO()
+            with mock.patch.object(indexnow, "ping", down), contextlib.redirect_stdout(out):
+                self.assertEqual(indexnow.main(d, str(Path(d, "live.xml")), "https://b.news", wait=0), 0)
+            self.assertEqual(len(calls), 2)
+            self.assertIn("::warning::indexnow: 1 new page(s) not sent", out.getvalue())
+
+    def test_one_blip_is_retried(self):
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, "sitemap.xml").write_text(SM.format('<url><loc>https://b.news/s/c/</loc></url>'))
+            Path(d, "live.xml").write_text(SM.format(""))
+            calls = []
+            def flaky(site, urls):
+                calls.append(urls)
+                if len(calls) == 1:
+                    raise OSError("blip")
+                return 200
+            out = io.StringIO()
+            with mock.patch.object(indexnow, "ping", flaky), contextlib.redirect_stdout(out):
+                indexnow.main(d, str(Path(d, "live.xml")), "https://b.news", wait=0)
+            self.assertEqual(calls, [["https://b.news/s/c/"]] * 2)
+            self.assertIn("1 new page(s), HTTP 200", out.getvalue())
 
 
 if __name__ == "__main__":
