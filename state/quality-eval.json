@@ -799,6 +799,261 @@
    ],
    "comparison": false,
    "errored": false
+  },
+  {
+   "at": "2026-11-30T11:55:05+00:00",
+   "model": "claude-sonnet-5-5",
+   "served": [
+    "claude-sonnet-5-5"
+   ],
+   "cli": "2.1.319",
+   "prompt_hash": "680d947180af",
+   "known_failures_back": [],
+   "total": 15,
+   "passed": 5,
+   "call_errors": 0,
+   "pass_rate": 0.3333,
+   "holds": {
+    "thin": 5,
+    "no_dek": 0,
+    "voice_tells": 0,
+    "gaps": 0,
+    "fact_mismatch": 0,
+    "copied_run": 0,
+    "headline_copy": 0,
+    "other": 5
+   },
+   "median_report_words": 0,
+   "report_words": [
+    16,
+    14,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "id": "g01",
+     "topic": "Business",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 71
+    },
+    {
+     "id": "g02",
+     "topic": "AI",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline number 40 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 17,
+     "headline_chars": 73
+    },
+    {
+     "id": "g03",
+     "topic": "Tech",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 11 words beyond the dek)",
+      "headline number 1 is not in the dek or report"
+     ],
+     "report_words": 11,
+     "dek_words": 14,
+     "headline_chars": 75
+    },
+    {
+     "id": "g04",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline number 2021 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 18,
+     "headline_chars": 62
+    },
+    {
+     "id": "g05",
+     "topic": "AI",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 11 words beyond the dek)",
+      "headline number 42 is not in the dek or report"
+     ],
+     "report_words": 11,
+     "dek_words": 8,
+     "headline_chars": 72
+    },
+    {
+     "id": "g06",
+     "topic": "Economy",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline number 2026 is not in the dek or report",
+      "headline number 77000 is not in the dek or report"
+     ],
+     "report_words": 28,
+     "dek_words": 17,
+     "headline_chars": 53
+    },
+    {
+     "id": "g07",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline number 8.7 is not in the dek or report"
+     ],
+     "report_words": 29,
+     "dek_words": 13,
+     "headline_chars": 73
+    },
+    {
+     "id": "g08",
+     "topic": "World",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 16,
+     "dek_words": 21,
+     "headline_chars": 73
+    },
+    {
+     "id": "g09",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 10,
+     "headline_chars": 69
+    },
+    {
+     "id": "g10",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline cause 'after peptide maker outlines growth plans' is not in the dek or report",
+      "headline claims a fall the dek and report do not state"
+     ],
+     "report_words": 16,
+     "dek_words": 12,
+     "headline_chars": 60
+    },
+    {
+     "id": "g11",
+     "topic": "Economy",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 14,
+     "dek_words": 16,
+     "headline_chars": 69
+    },
+    {
+     "id": "g12",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline claims a first the dek and report do not state"
+     ],
+     "report_words": 23,
+     "dek_words": 15,
+     "headline_chars": 77
+    },
+    {
+     "id": "k01",
+     "topic": "World",
+     "passed": true,
+     "status": "ok",
+     "copy": {
+      "headline": "Zelenskyy likens Trump's friendship talk about Putin to befriending Hitler",
+      "dek": "",
+      "body": "",
+      "context": ""
+     },
+     "reasons": [],
+     "problems": [],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 74
+    },
+    {
+     "id": "k02",
+     "topic": "Politics",
+     "passed": true,
+     "status": "ok",
+     "copy": {
+      "headline": "Japan's House of Councillors votes down censure of Education Minister Seki",
+      "dek": "Key opposition parties say they will keep pursuing accountability.",
+      "body": "",
+      "context": ""
+     },
+     "reasons": [],
+     "problems": [],
+     "report_words": 0,
+     "dek_words": 9,
+     "headline_chars": 74
+    },
+    {
+     "id": "k03",
+     "topic": "Economy",
+     "passed": true,
+     "status": "ok",
+     "copy": {
+      "headline": "Reserve Bank of Australia official says operational risk in finance is climbing",
+      "dek": "",
+      "body": "",
+      "context": ""
+     },
+     "reasons": [],
+     "problems": [],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 79
+    }
+   ],
+   "comparison": false,
+   "errored": false
   }
  ]
 }
