@@ -1,0 +1,108 @@
+{
+ "id": "2026-11-30-1028-1",
+ "batch": "2026-11-30-1028",
+ "n": 1,
+ "created": "2026-11-30T10:29:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Morgan Stanley Tower St Petersburg Florida 2025.jpg",
+   "credit": "Photo: Tatiraju.rishabh, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Morgan Stanley's Wilson says investors should buy US stocks now\n\nMorgan Stanley (NYSE: MS), Michael Wilson · Markets\n\nMorgan Stanley strategists see a rally because the Fed is unlikely to raise rates by as much as markets expect.\n\nReported by Bloomberg.\n\nSend this to a colleague who covers Morgan Stanley.\n\nBoardread · Markets\n\n#markets #morganstanley\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear"
+ ],
+ "headlines": [
+  "Morgan Stanley's Wilson says investors should buy US stocks now"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Morgan Stanley Tower St Petersburg Florida 2025.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.192,
+ "figure": "",
+ "company": "Morgan Stanley",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "MS"
+ },
+ "person": "Michael Wilson",
+ "person_role": "American strategist, Morgan Stanley chief US equity strategist",
+ "image_query": "Federal Reserve building",
+ "orgs": [
+  "Morgan Stanley",
+  "Federal Reserve"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [
+  "Morgan Stanley"
+ ],
+ "dek": "Morgan Stanley strategists see a rally because the Fed is unlikely to raise rates by as much as markets expect.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "",
+ "supported": "99722daa62d0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-11-29 3.75; DFEDTARU 2026-11-29 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in October 2026, against 3.75% in September 2026. FRED FEDFUNDS: 2026-09-01 3.75; 2026-10-01 3.88",
+   "kind": "stat"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in October 2026, against 3.75% in September 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-11-29 3.75; DFEDTARU 2026-11-29 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in October 2026, against 3.75% in September 2026. FRED FEDFUNDS: 2026-09-01 3.75; 2026-10-01 3.88",
+   "kind": "stat"
+  }
+ ],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear"
+ ],
+ "credit": "Photo: Tatiraju.rishabh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Morgan Stanley Tower St Petersburg Florida 2025.jpg",
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Morgan Stanley's Wilson says investors should buy US stocks now",
+  "photo_file": "Morgan Stanley Tower St Petersburg Florida 2025.jpg",
+  "credit": "Photo: Tatiraju.rishabh, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 10.4,
+  "layout": "photo-bottom",
+  "lane": "Markets"
+ },
+ "lane": "Markets",
+ "status": "queued",
+ "publish_after": "2026-11-30T10:23:29+00:00",
+ "story": ""
+}
