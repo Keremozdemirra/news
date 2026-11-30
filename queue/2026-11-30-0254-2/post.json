@@ -81,6 +81,12 @@
    "url": "https://t.me/boardread/66",
    "at": "2026-11-30T04:20:17+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3ivj2o4lr2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3ivj2o4lr2i",
+   "at": "2026-11-30T04:30:20+00:00",
+   "format": "link"
   }
  }
 }
