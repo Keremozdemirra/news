@@ -4288,6 +4288,1500 @@
    ],
    "comparison": false,
    "errored": false
+  },
+  {
+   "at": "2026-11-30T13:42:25+00:00",
+   "model": "claude-sonnet-5-5",
+   "served": [
+    "claude-sonnet-5-5"
+   ],
+   "cli": "2.1.319",
+   "prompt_hash": "0a4cf53e8436",
+   "known_failures_back": [],
+   "total": 100,
+   "passed": 13,
+   "call_errors": 0,
+   "pass_rate": 0.13,
+   "holds": {
+    "thin": 46,
+    "no_dek": 14,
+    "voice_tells": 1,
+    "gaps": 0,
+    "fact_mismatch": 1,
+    "copied_run": 0,
+    "headline_copy": 1,
+    "other": 24
+   },
+   "median_report_words": 18,
+   "report_words": [
+    17,
+    34,
+    48,
+    21,
+    34,
+    24,
+    16,
+    21,
+    18,
+    14,
+    0,
+    0,
+    0
+   ],
+   "stories": [
+    {
+     "id": "g01",
+     "topic": "Business",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 71
+    },
+    {
+     "id": "g013",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline claims a first the dek and report do not state"
+     ],
+     "report_words": 39,
+     "dek_words": 21,
+     "headline_chars": 73
+    },
+    {
+     "id": "g014",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline claims a win the dek and report do not state"
+     ],
+     "report_words": 37,
+     "dek_words": 19,
+     "headline_chars": 62
+    },
+    {
+     "id": "g015",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline number 13.3 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 13,
+     "headline_chars": 73
+    },
+    {
+     "id": "g016",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 10 words beyond the dek)",
+      "headline cause 'as Middle East exports recover' is not in the dek or report"
+     ],
+     "report_words": 10,
+     "dek_words": 21,
+     "headline_chars": 71
+    },
+    {
+     "id": "g017",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline claims a first the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 16,
+     "headline_chars": 60
+    },
+    {
+     "id": "g018",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline claims a resignation the dek and report do not state"
+     ],
+     "report_words": 18,
+     "dek_words": 18,
+     "headline_chars": 56
+    },
+    {
+     "id": "g019",
+     "topic": "World",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 17,
+     "dek_words": 19,
+     "headline_chars": 50
+    },
+    {
+     "id": "g02",
+     "topic": "AI",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 22,
+     "headline_chars": 69
+    },
+    {
+     "id": "g020",
+     "topic": "Politics",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 34,
+     "dek_words": 19,
+     "headline_chars": 63
+    },
+    {
+     "id": "g021",
+     "topic": "Business",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 48,
+     "dek_words": 23,
+     "headline_chars": 65
+    },
+    {
+     "id": "g022",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 8 words beyond the dek)"
+     ],
+     "report_words": 8,
+     "dek_words": 22,
+     "headline_chars": 74
+    },
+    {
+     "id": "g023",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline claims a deal the dek and report do not state"
+     ],
+     "report_words": 36,
+     "dek_words": 19,
+     "headline_chars": 74
+    },
+    {
+     "id": "g024",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 5,
+     "headline_chars": 55
+    },
+    {
+     "id": "g025",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 9,
+     "headline_chars": 73
+    },
+    {
+     "id": "g026",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline claims a rejection the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 16,
+     "headline_chars": 78
+    },
+    {
+     "id": "g027",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 7 words beyond the dek)"
+     ],
+     "report_words": 7,
+     "dek_words": 21,
+     "headline_chars": 59
+    },
+    {
+     "id": "g028",
+     "topic": "Tech",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 6 words beyond the dek)"
+     ],
+     "report_words": 6,
+     "dek_words": 9,
+     "headline_chars": 71
+    },
+    {
+     "id": "g029",
+     "topic": "Business",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 21,
+     "dek_words": 16,
+     "headline_chars": 73
+    },
+    {
+     "id": "g03",
+     "topic": "Tech",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline number 1 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 20,
+     "headline_chars": 64
+    },
+    {
+     "id": "g030",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline number 1 is not in the dek or report",
+      "headline number 360 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 65
+    },
+    {
+     "id": "g031",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 9,
+     "headline_chars": 73
+    },
+    {
+     "id": "g032",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline claims a rejection the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 13,
+     "headline_chars": 72
+    },
+    {
+     "id": "g033",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 10 words beyond the dek)"
+     ],
+     "report_words": 10,
+     "dek_words": 18,
+     "headline_chars": 62
+    },
+    {
+     "id": "g034",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 17,
+     "headline_chars": 50
+    },
+    {
+     "id": "g035",
+     "topic": "Tech",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 34,
+     "dek_words": 8,
+     "headline_chars": 74
+    },
+    {
+     "id": "g036",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 62
+    },
+    {
+     "id": "g037",
+     "topic": "World",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 69
+    },
+    {
+     "id": "g038",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline claims a rejection the dek and report do not state"
+     ],
+     "report_words": 23,
+     "dek_words": 18,
+     "headline_chars": 72
+    },
+    {
+     "id": "g039",
+     "topic": "Politics",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 24,
+     "dek_words": 17,
+     "headline_chars": 60
+    },
+    {
+     "id": "g04",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 22,
+     "headline_chars": 65
+    },
+    {
+     "id": "g040",
+     "topic": "Tech",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline claims a first the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 13,
+     "headline_chars": 71
+    },
+    {
+     "id": "g041",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 11 words beyond the dek)",
+      "headline number 90 is not in the dek or report",
+      "headline claims a deal the dek and report do not state"
+     ],
+     "report_words": 11,
+     "dek_words": 18,
+     "headline_chars": 50
+    },
+    {
+     "id": "g042",
+     "topic": "Markets",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 16,
+     "dek_words": 22,
+     "headline_chars": 45
+    },
+    {
+     "id": "g043",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 11 words beyond the dek)"
+     ],
+     "report_words": 11,
+     "dek_words": 8,
+     "headline_chars": 70
+    },
+    {
+     "id": "g044",
+     "topic": "World",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [
+      "voice_tells"
+     ],
+     "problems": [
+      "headline: title case headline",
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 80
+    },
+    {
+     "id": "g045",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline claims a fall the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 13,
+     "headline_chars": 50
+    },
+    {
+     "id": "g046",
+     "topic": "World",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 21,
+     "dek_words": 20,
+     "headline_chars": 68
+    },
+    {
+     "id": "g047",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 15,
+     "headline_chars": 64
+    },
+    {
+     "id": "g048",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 17,
+     "headline_chars": 73
+    },
+    {
+     "id": "g049",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 47
+    },
+    {
+     "id": "g05",
+     "topic": "AI",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 22,
+     "headline_chars": 72
+    },
+    {
+     "id": "g050",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline claims a deal the dek and report do not state"
+     ],
+     "report_words": 14,
+     "dek_words": 19,
+     "headline_chars": 49
+    },
+    {
+     "id": "g051",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 19,
+     "headline_chars": 61
+    },
+    {
+     "id": "g052",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline cause 'as tech stocks recover' is not in the dek or report",
+      "headline claims a rise the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 35
+    },
+    {
+     "id": "g053",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 19,
+     "headline_chars": 68
+    },
+    {
+     "id": "g054",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline cause 'as RBI is set to raise rates again' is not in the dek or report",
+      "headline claims a win the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 66
+    },
+    {
+     "id": "g055",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 16,
+     "headline_chars": 56
+    },
+    {
+     "id": "g056",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline cause \"over Noel Tata's dissent\" is not in the dek or report"
+     ],
+     "report_words": 15,
+     "dek_words": 12,
+     "headline_chars": 59
+    },
+    {
+     "id": "g057",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 19,
+     "headline_chars": 54
+    },
+    {
+     "id": "g058",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 8 words beyond the dek)",
+      "headline number 5.3 is not in the dek or report",
+      "headline number 8 is not in the dek or report"
+     ],
+     "report_words": 8,
+     "dek_words": 17,
+     "headline_chars": 66
+    },
+    {
+     "id": "g059",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 13,
+     "headline_chars": 65
+    },
+    {
+     "id": "g06",
+     "topic": "Economy",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline number 77000 is not in the dek or report",
+      "headline claims a fall the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 52
+    },
+    {
+     "id": "g060",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline number 138 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 54
+    },
+    {
+     "id": "g061",
+     "topic": "Tech",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 45
+    },
+    {
+     "id": "g062",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline number 2030 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 22,
+     "headline_chars": 56
+    },
+    {
+     "id": "g063",
+     "topic": "Tech",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 64
+    },
+    {
+     "id": "g064",
+     "topic": "Politics",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [
+      "headline_copy"
+     ],
+     "problems": [
+      "headline: copies a source headline ('bomb survivor protests japans absence nuclear arms ban talks')"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 68
+    },
+    {
+     "id": "g065",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 18,
+     "headline_chars": 60
+    },
+    {
+     "id": "g066",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 18,
+     "headline_chars": 72
+    },
+    {
+     "id": "g067",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline claims a rise the dek and report do not state"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 67
+    },
+    {
+     "id": "g068",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 15,
+     "headline_chars": 65
+    },
+    {
+     "id": "g069",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 15,
+     "headline_chars": 64
+    },
+    {
+     "id": "g07",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 6 words beyond the dek)",
+      "headline number 8.7 is not in the dek or report"
+     ],
+     "report_words": 6,
+     "dek_words": 18,
+     "headline_chars": 69
+    },
+    {
+     "id": "g070",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline number 90 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 20,
+     "headline_chars": 72
+    },
+    {
+     "id": "g071",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline number 2.5 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 72
+    },
+    {
+     "id": "g072",
+     "topic": "World",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 80
+    },
+    {
+     "id": "g073",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 55
+    },
+    {
+     "id": "g074",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 16,
+     "headline_chars": 59
+    },
+    {
+     "id": "g075",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 10 words beyond the dek)"
+     ],
+     "report_words": 10,
+     "dek_words": 10,
+     "headline_chars": 70
+    },
+    {
+     "id": "g076",
+     "topic": "Business",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "headline too long",
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 80
+    },
+    {
+     "id": "g077",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek",
+      "headline number 480 is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 66
+    },
+    {
+     "id": "g078",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 15,
+     "headline_chars": 46
+    },
+    {
+     "id": "g079",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [],
+     "problems": [
+      "headline number 500 is not in the dek or report"
+     ],
+     "report_words": 18,
+     "dek_words": 12,
+     "headline_chars": 61
+    },
+    {
+     "id": "g08",
+     "topic": "World",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 10 words beyond the dek)"
+     ],
+     "report_words": 10,
+     "dek_words": 14,
+     "headline_chars": 73
+    },
+    {
+     "id": "g080",
+     "topic": "Markets",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 80
+    },
+    {
+     "id": "g081",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 68
+    },
+    {
+     "id": "g082",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 16,
+     "headline_chars": 54
+    },
+    {
+     "id": "g083",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "no_dek"
+     ],
+     "problems": [
+      "no dek"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 62
+    },
+    {
+     "id": "g084",
+     "topic": "Business",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 18,
+     "dek_words": 17,
+     "headline_chars": 59
+    },
+    {
+     "id": "g085",
+     "topic": "Business",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 10 words beyond the dek)",
+      "headline claims a first the dek and report do not state"
+     ],
+     "report_words": 10,
+     "dek_words": 17,
+     "headline_chars": 62
+    },
+    {
+     "id": "g086",
+     "topic": "Markets",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "headline too long"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 80
+    },
+    {
+     "id": "g087",
+     "topic": "Tech",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 11,
+     "headline_chars": 79
+    },
+    {
+     "id": "g088",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 80
+    },
+    {
+     "id": "g089",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 71
+    },
+    {
+     "id": "g09",
+     "topic": "Markets",
+     "passed": true,
+     "status": "ok",
+     "reasons": [],
+     "problems": [],
+     "report_words": 14,
+     "dek_words": 13,
+     "headline_chars": 69
+    },
+    {
+     "id": "g090",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 80
+    },
+    {
+     "id": "g091",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 55
+    },
+    {
+     "id": "g092",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 46
+    },
+    {
+     "id": "g093",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [
+      "fact_mismatch"
+     ],
+     "problems": [
+      "figure: numbers not in source ['17']",
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 66
+    },
+    {
+     "id": "g094",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 49
+    },
+    {
+     "id": "g095",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 67
+    },
+    {
+     "id": "g096",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 59
+    },
+    {
+     "id": "g097",
+     "topic": "Sport",
+     "passed": false,
+     "status": "fallback",
+     "reasons": [],
+     "problems": [
+      "not relevant to the audience"
+     ],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 58
+    },
+    {
+     "id": "g10",
+     "topic": "Markets",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)",
+      "headline cause 'after Swiss peptide maker outlines higher spending' is not in the dek or report"
+     ],
+     "report_words": 0,
+     "dek_words": 20,
+     "headline_chars": 69
+    },
+    {
+     "id": "g11",
+     "topic": "Economy",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (0 sentences, 0 words beyond the dek)"
+     ],
+     "report_words": 0,
+     "dek_words": 20,
+     "headline_chars": 70
+    },
+    {
+     "id": "g12",
+     "topic": "Politics",
+     "passed": false,
+     "status": "ok",
+     "reasons": [
+      "thin"
+     ],
+     "problems": [
+      "report too thin (1 sentences, 8 words beyond the dek)"
+     ],
+     "report_words": 8,
+     "dek_words": 15,
+     "headline_chars": 65
+    },
+    {
+     "id": "k01",
+     "topic": "World",
+     "passed": true,
+     "status": "ok",
+     "copy": {
+      "headline": "Zelenskyy calls Trump's remarks on Putin strange",
+      "dek": "Zelenskyy urges Washington to increase pressure on Moscow.",
+      "body": "",
+      "context": ""
+     },
+     "reasons": [],
+     "problems": [],
+     "report_words": 0,
+     "dek_words": 8,
+     "headline_chars": 48
+    },
+    {
+     "id": "k02",
+     "topic": "Politics",
+     "passed": true,
+     "status": "ok",
+     "copy": {
+      "headline": "Japan's House of Councillors votes down censure of Education Minister Seki",
+      "dek": "Key opposition parties say they will keep pursuing accountability.",
+      "body": "",
+      "context": ""
+     },
+     "reasons": [],
+     "problems": [],
+     "report_words": 0,
+     "dek_words": 9,
+     "headline_chars": 74
+    },
+    {
+     "id": "k03",
+     "topic": "Economy",
+     "passed": true,
+     "status": "ok",
+     "copy": {
+      "headline": "RBA official says AI and cyber threats are raising operational risk",
+      "dek": "",
+      "body": "",
+      "context": ""
+     },
+     "reasons": [],
+     "problems": [],
+     "report_words": 0,
+     "dek_words": 0,
+     "headline_chars": 67
+    }
+   ],
+   "comparison": false,
+   "errored": false
   }
  ]
 }
