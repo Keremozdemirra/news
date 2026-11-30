@@ -395,6 +395,18 @@ def facebook_lede(post):
 FACEBOOK_LEDE = 120
 
 
+def log_link_experiment(post, fb_id):
+    """E102: every Facebook link post is one row of an experiment (Meta has tested a link cap on Pages), so a Page notice or a
+    reach drop can be read against the posts that preceded it. Notices are added to the row by hand. Never fails a send."""
+    try:
+        path = desk.STATE / "fb-link-experiment.json"
+        rows = desk._load(path, [])
+        rows.append({"at": desk.now().isoformat(timespec="seconds"), "post": post["id"], "fb_id": fb_id, "notice": None})
+        desk._save(path, rows[-200:])
+    except (OSError, ValueError, KeyError):
+        pass
+
+
 def _images(post):
     return [desk.media_url(post["id"], c) for c in post["cards"]]
 
@@ -701,17 +713,18 @@ class Facebook(Client):
         the preview from the page's Open Graph tags (developers.facebook.com/docs/pages-api/posts), so the message
         leaves the headline to the preview. Photo post: POST /{page-id}/photos with url and caption
         (developers.facebook.com/docs/graph-api/reference/page/photos/), the card with the headline and the address
-        in the text. Alternating halves the link posts: Meta has been testing a monthly cap on them for Pages
+        in the text. At most one link post a day (E102, logged by log_link_experiment): Meta has been testing a monthly cap on them for Pages
         since December 2025 (TechCrunch 2025-12-17; publisher Pages excluded then)."""
         self.page_token()
         page = self.page_id()
-        if (desk.platform_formats("facebook") or ["photo"])[-1] == "link":
+        if "link" in desk.platform_formats("facebook"):  # E102: at most one link post a day, the rest are photos
             alts = desk.alt_texts(post) or []
             got = self.call(f"{page}/photos", {"url": _images(post)[0], "caption": facebook_text(post),
                                                **({"alt_text_custom": alts[0]} if alts else {})})
             pid = got.get("post_id") or got["id"]
             return {"id": pid, "url": f"https://www.facebook.com/{pid}", "format": "photo"}
         pid = self.call(f"{page}/feed", {"message": facebook_link_text(post), "link": story_page(post, "facebook")})["id"]
+        log_link_experiment(post, pid)
         return {"id": pid, "url": f"https://www.facebook.com/{pid}", "format": "link"}
 
     def last_story_at(self):

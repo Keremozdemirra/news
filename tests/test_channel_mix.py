@@ -121,6 +121,22 @@ class Mix(Tmp):
         self.assertIn(desk.story_url(ppost()["id"]), sent["caption"][0])  # find() still sees the post
         self.assertTrue(sent["url"][0].endswith(ppost()["cards"][0]))
 
+    def test_facebook_link_post_is_one_a_day_and_logged_as_an_experiment(self):
+        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "Boardread", "access_token": "page-tok"}]},
+                     "/111/feed": {"id": "111_7"}, "/111/photos": {"id": "ph1", "post_id": "111_8"}})
+        with mock.patch.dict(os.environ, SECRETS):
+            first = platforms.Facebook(opener=fake).post_stills(ppost())
+        self.assertEqual(first["format"], "link")
+        log = json.loads((desk.STATE / "fb-link-experiment.json").read_text())
+        self.assertEqual([(r["post"], r["fb_id"], r["notice"]) for r in log], [(ppost()["id"], "111_7", None)])
+        # the link went out earlier today, a photo went out after it: the next one is still not a link
+        self.sent("a", "facebook", "link", 300)
+        self.sent("b", "facebook", "photo", 30)
+        with mock.patch.dict(os.environ, SECRETS):
+            second = platforms.Facebook(opener=fake).post_stills(ppost())
+        self.assertEqual(second["format"], "photo")
+        self.assertEqual(len(json.loads((desk.STATE / "fb-link-experiment.json").read_text())), 1)
+
 
 class ShortsText(Tmp):
     def test_link_first_and_topic_hashtags(self):
