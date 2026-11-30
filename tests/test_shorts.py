@@ -253,6 +253,31 @@ class Run(Choice):
         self.assertIn("bad", SH._state()["attempted"]["a"]["error"])
         self.assertEqual(SH.candidates(), [])
 
+    def test_stories_without_a_fitting_photo_do_not_block_the_structure(self):
+        # 30 Nov: three such refusals in the day's first 20 minutes blocked "story" until midnight; the afternoon's
+        # good stories were never tried and every run logged "no candidate"
+        for i, score in enumerate((12.0, 11.0, 10.0, 9.5)):
+            self.good(f"p{i}", headlines=[f"Distinct headline number {i} about a different event"], score=score)
+        refuse = {"p0", "p1", "p2"}
+        built = []
+
+        def render(p, out, **kw):
+            if p["id"] in refuse:
+                raise SH.PostRefused("no photo or footage of the story: no Short")
+            built.append(p["id"])
+            Path(out).write_bytes(b"mp4")
+            return Path(out), CREDIT
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]), \
+                mock.patch.object(SH, "plain_ok", return_value=True):
+            for _ in range(3):
+                self.assertIsNone(SH.run(Fake(), render=render))
+            st = SH._state()
+            self.assertFalse(SH.structure_blocked(st, "story"))
+            self.assertEqual(sorted(st["refused"][f"{desk.now():%Y-%m-%d}"]), ["p0", "p1", "p2"])
+            self.assertEqual(st.get("failures", {}), {})
+            self.assertEqual(SH.run(Fake(), render=render), "vid1")
+        self.assertEqual(built, ["p3"])
+
     def test_no_secrets_no_attempt(self):
         self.good()
         with mock.patch.dict("os.environ", {k: "" for k in ENV}):

@@ -204,6 +204,12 @@ def narrator(folder, narrate=None, voice_id=None, post=None):
     return voice.Narrator(folder, key, vid, name=name)
 
 
+class PostRefused(ValueError):
+    """This story cannot be this Short (no fitting photo, licence, too little copy). Unlike a render or tool failure it
+    says nothing about the structure: run() sets the story aside for the day and tries the next one, and does not count
+    it toward structure_blocked (three of these in the first 20 minutes of 30 Nov blocked "story" for all 24 hours)."""
+
+
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id=None,
           script=None):
     """Render a post-based Short in `structure` (shortforms.py). Returns (path, credit); raises when the post cannot
@@ -215,18 +221,18 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg not found")
     if not post.get("photo_file") or not V.photo_ok({"credit": post.get("credit", "")}):
-        raise ValueError("no photo under CC0, CC BY or public domain")
+        raise PostRefused("no photo under CC0, CC BY or public domain")
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         photo, credit = source_photo(post, tmp / "photo.jpg", fetch)
         if not V.photo_ok({"credit": credit}):
-            raise ValueError("photo licence does not allow an edited video")
+            raise PostRefused("photo licence does not allow an edited video")
         story = story_from(post, photo, credit)
         why = CV.eligible(story)
         if why:
-            raise ValueError(why)
+            raise PostRefused(why)
         clip = clip if clip is not None else choose_footage(post, SF.MAX_SECONDS, fetch)
         footage = None
         if clip:
@@ -252,7 +258,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                 structure = name
                 break
         if not plan:
-            raise ValueError("not enough published copy for a 20-second Short")
+            raise PostRefused("not enough published copy for a 20-second Short")
         # narration: a spoken script (spoken.py), never the screen text read out; a script that fails its gate, or a
         # refused voice, leaves the Short silent
         nar, voice_cues = narrator(tmp, narrate, voice_id, post), None
@@ -275,7 +281,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             plan, own_kind = ownshort.add(plan, post, layout)
         if layout == "plain":
             # every video carries a photo or footage (Kerem, 2026-11-29): no Short of type on black
-            raise ValueError("no photo or footage of the story: no Short")
+            raise PostRefused("no photo or footage of the story: no Short")
         fx, fy = CV.reel_focus(story)[:2] if not footage else (0.5, 0.5)
         cover_html = None
         if desk.growth("hook_covers") and narrate is not False:
@@ -524,9 +530,12 @@ def candidates():
     tried, seen = used_stories(st)
     since = desk.now() - timedelta(hours=float(cfg("shorts_max_age_hours", 12)))
     floor = float(desk.CONFIG.get("social_min_score", 0) or 0)
+    refused = (st.get("refused") or {}).get(f"{desk.now():%Y-%m-%d}") or {}
     rows = []
     for p, _ in desk.posts():
         if p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p):
+            continue
+        if p["id"] in refused:
             continue
         if p["id"] in tried or _norm(p["headlines"][0]) in seen or (p.get("score") or 0) < floor:
             continue
@@ -702,6 +711,13 @@ def structure_blocked(st, name, limit=3):
     """A structure that failed `limit` times today is not tried again today; the others still are."""
     day = f"{desk.now():%Y-%m-%d}"
     return ((st.get("failures") or {}).get(day) or {}).get(name, 0) >= limit
+
+
+def note_refused(st, key, why):
+    """A story set aside for today: candidates() skips it, and the structure is not counted as failed."""
+    day = f"{desk.now():%Y-%m-%d}"
+    st["refused"] = {day: {**((st.get("refused") or {}).get(day) or {}), key: str(why)[:200]}}  # only today's are kept
+    st["build_error"] = f"{key}: {str(why)[-300:]}"
 
 
 def note_failure(st, name, why):
@@ -892,6 +908,8 @@ def run(http=_http, render=build):
         mp4 = job = None
         for job in jobs:
             post, info, clip = job.get("post"), {"structure": job["structure"]}, None
+            if post and post["id"] in ((st.get("refused") or {}).get(day) or {}):
+                continue  # another structure of this story was refused a moment ago: it fails the same way
             try:
                 out = Path(tmp) / f"short-{job['structure']}.mp4"
                 if not post:
@@ -917,6 +935,11 @@ def run(http=_http, render=build):
                     if not short_title(post, job["claim"]):
                         raise ValueError("title gate: " + "; ".join(title_problems(title(post), post["headlines"][0])))
                 break
+            except PostRefused as e:
+                note_refused(st, post["id"], e)
+                _save(st)
+                print(f"shorts: {post['id']} set aside for today, the next story is tried next run: {str(e)[-200:]}")
+                mp4 = None
             except Exception as e:  # noqa: BLE001
                 note_failure(st, job["structure"], e)
                 if isinstance(e, CV.GateFail):
