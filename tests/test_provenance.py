@@ -139,11 +139,8 @@ class Page(Tmp):
         self.assertNotRegex(h, r"\son(click|load|error)=")
 
     def test_the_switch_off_leaves_the_page_as_it_was(self):
-        self.sw.stop()
-        try:
+        with mock.patch.object(copy, "switch", return_value=False):  # off whatever desk.json says
             h = self.render()
-        finally:
-            self.sw.start()
         self.assertNotIn('class="pv"', h)
         self.assertNotIn("pv-notes", h)
         self.assertNotIn("provenance.js", h)

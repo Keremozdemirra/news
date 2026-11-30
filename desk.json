@@ -244,7 +244,7 @@
     "crosscheck_log": true,
     "replay": false,
     "enrich": true,
-    "provenance": false,
+    "provenance": true,
     "edit_history": true,
     "trust_page": false,
     "redline": false,
