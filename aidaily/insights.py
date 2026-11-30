@@ -25,7 +25,7 @@ import statistics
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 from . import desk
 from .feeds import CTX
@@ -790,5 +790,33 @@ def daily(factories=None, day=None):
                          **({"missing": missing} if missing else {}), **({"errors": errors} if errors else {}),
                          **({"notes": notes} if notes else {})}
     data["days"] = dict(sorted(data["days"].items())[-90:])
+    data["shorts"] = shorts_views(data.get("shorts") or {}, youtube)
     desk._save(path, data)
     return table
+
+
+SHORT_AGE_HOURS = 48  # Shorts are compared at the same age: their views 48 hours after upload
+
+
+def shorts_views(log, youtube, st=None):
+    """{video id: {at, views_48h, per_day}}: each Short's views once it is 48 hours old, with the daily cap it went
+    out under, so the average per Short at 2 a day and at 4 a day can be compared (Kerem asked for 4 on 2026-11-30;
+    the research said 1). Swipe-away needs the YouTube Analytics scope and is not read."""
+    st = st if st is not None else desk._load(desk.STATE / "shorts.json", {})
+    cut = desk.now() - timedelta(hours=SHORT_AGE_HOURS)
+    for v in (st.get("attempted") or {}).values():
+        vid, at = v.get("video_id"), v.get("at", "")
+        if not vid or vid in log or not at or datetime.fromisoformat(at) > cut or vid not in (youtube or {}):
+            continue
+        if "views" in youtube[vid]:
+            log[vid] = {"at": at, "views_48h": youtube[vid]["views"], "per_day": 4 if at >= "2026-11-30" else 2}
+    return log
+
+
+def shorts_average(log):
+    """{per_day: (count, average views at 48 h)}."""
+    out = {}
+    for r in log.values():
+        n, total = out.get(r["per_day"], (0, 0))
+        out[r["per_day"]] = (n + 1, total + r["views_48h"])
+    return {k: (n, round(t / n)) for k, (n, t) in out.items()}

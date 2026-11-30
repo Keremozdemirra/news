@@ -154,3 +154,27 @@ class Lanes(Env):
         p = post(topic="Markets", headlines=["Oil falls as OPEC meets"], dek="Brent fell 2%.")
         self.assertIn("Boardread · Markets", SH.description(p, ""))
         self.assertEqual(SH.metadata(p, "")["snippet"]["tags"][0], "Markets")
+
+
+class ShortsViews(Env):
+    """Views per Short at 48 hours, by the daily cap they went out under."""
+
+    def test_logged_at_48_hours_and_averaged_by_cap(self):
+        from datetime import timedelta
+        old = (desk.now() - timedelta(hours=72)).isoformat(timespec="seconds")
+        young = (desk.now() - timedelta(hours=5)).isoformat(timespec="seconds")
+        st = {"attempted": {"a": {"video_id": "v1", "at": "2026-11-27T14:03:39+00:00"},
+                            "b": {"video_id": "v2", "at": old}, "c": {"video_id": "v3", "at": young}}}
+        log = insights.shorts_views({}, {"v1": {"views": 1200}, "v2": {"views": 300}, "v3": {"views": 50}}, st)
+        self.assertEqual(set(log), {"v1", "v2"})  # the young one waits for its 48 hours
+        self.assertEqual(log["v1"]["per_day"], 2)
+        avg = insights.shorts_average(log)
+        self.assertEqual(sum(n for n, _ in avg.values()), 2)
+
+    def test_slide_2_stands_alone(self):
+        # Instagram may resurface a carousel at slide 2: it carries the headline, who reported it and the brand
+        from aidaily import templates as T
+        html = T.detail({"headline": "Acme cuts 500 jobs", "title": "Acme cuts 500 jobs", "_assets": {}, "topic": "Business"},
+                        "Acme said on Monday it will cut 500 jobs.", ["Reuters"])
+        for part in ("Acme cuts 500 jobs", "Reported by Reuters", T.BRAND["name"]):
+            self.assertIn(part, html)
