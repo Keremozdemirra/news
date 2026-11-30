@@ -105,6 +105,21 @@ def prepare(args):
     return 0
 
 
+def second_pass(chosen):
+    """E021: the independent check on the copy that passed; its rejections go to state/second-pass.json."""
+    from . import desk
+    checked = sum(1 for s in chosen if s.get("copy_status") == "ok")
+    rejected, log = copy.second_pass(chosen)
+    store = desk._load(desk.STATE / "second-pass.json", {"runs": [], "rejections": []})
+    store["runs"] = (store.get("runs") or [])[-199:] + [{"at": desk.now().isoformat(timespec="seconds"), "checked": checked,
+                                                        "held": len(rejected),
+                                                        "unchecked": sum(1 for s in chosen if s.get("second_pass") == "unchecked")}]
+    store["rejections"] = (store.get("rejections") or [])[-(300 - len(log)):] + [dict(r, at=store["runs"][-1]["at"]) for r in log]
+    desk._save(desk.STATE / "second-pass.json", store)
+    print(f"second pass: {checked} checked, {len(rejected)} held" + "".join(f"\n  held {r['claim']}: {r['headline'][:70]} ({r['why']})" for r in log))
+    return rejected
+
+
 def finish(args):
     """Check the session's copy against the sources, render the pack and the review page. Posts nothing."""
     from . import desk, render, review
@@ -117,6 +132,8 @@ def finish(args):
     reply = out / "copy.json"
     if reply.exists():
         rejected = copy.apply(chosen, json.loads(reply.read_text()))
+        if copy.switch("second_pass"):
+            rejected += second_pass(chosen)
         note = f"copy: {len(chosen) - len(rejected)} written, {len(rejected)} fell back to source headline"
     else:  # no session answered: ship source headlines, flagged for review
         rejected = copy.apply(chosen, [])

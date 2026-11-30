@@ -794,6 +794,77 @@ def block(stories):
     return "\n\n".join(out)
 
 
+# E021: a second, independent pass. Its own prompt and its own model read only the sources and the finished copy (never
+# the writer's prompt), and answer yes or no for the headline against the dek and report, and for each report sentence
+# against the sources. One "no" holds the story. Measured 2026-11-30: one call per writer batch, about a quarter of the
+# writer's usage (shorter prompt, one-word answers), under the 30% the desk allows.
+CHECK_MODEL = "claude-haiku-5-5"
+CHECK_PROMPT = """You check news copy against its sources. You did not write it and you owe it nothing.
+For each story you get its SOURCES (the only facts allowed) and numbered CLAIMS from the finished copy.
+Answer each claim "yes" or "no":
+- H (the headline): "yes" only when the DEK and REPORT lines given with it state what the headline asserts: the same
+  result, figure, cause and actor. A headline fact that only the sources state, and the copy does not, is "no".
+- S1, S2 ... (report sentences): "yes" only when the SOURCES state the sentence's facts: the same numbers, names,
+  periods and direction, any hedge the source makes ("plans to", "could", "people familiar") kept, nothing added.
+  A sentence about a different event than the headline's is "no".
+When you answer "no", give the reason in at most 12 words.
+Return a JSON array only, one object per story: {{"id": 0, "H": "yes", "S1": "no", "why": {{"S1": "source says 12%, copy 21%"}}}}
+
+{stories}"""
+
+
+def check_block(stories):
+    """The checker's view: each story's sources and its claims, numbered; (block, {id: [claim keys]})."""
+    out, keys = [], {}
+    for i, s in enumerate(stories):
+        report = sentences(body_of(s.get("linkedin_post")))
+        keys[i] = ["H"] + [f"S{n}" for n in range(1, len(report) + 1)]
+        also = "".join(f"\n- {r['outlet']}: {r['title']}. {r.get('summary', '')[:SUMMARY_CAP]}" for r in s.get("reports") or [])
+        out.append(f"id: {i}\nSOURCES:\n- {s.get('source', '')}: {s.get('title', '')}. {s.get('summary', '')[:SUMMARY_CAP]}{also}\n"
+                   f"CLAIMS:\nH: {s.get('headline', '')}\nDEK: {s.get('dek', '')}\nREPORT: {' '.join(report)}"
+                   + "".join(f"\nS{n}: {x}" for n, x in enumerate(report, 1)))
+    return "\n\n".join(out), keys
+
+
+def second_pass(stories, ask=None, model=None):
+    """Runs the second check on every story whose copy passed (copy_status "ok") and holds any with a "no" (fall_back, as
+    apply does for a rejected story). Returns (rejected [(title, problems)], log rows). A failed
+    or unreadable call checks nothing and holds nothing: the story keeps "second_pass": "unchecked" (E023 decides what a
+    risky story needs then)."""
+    todo = [s for s in stories if s.get("copy_status") == "ok"]
+    if not todo:
+        return [], []
+    block, keys = check_block(todo)
+    try:
+        rows = {r.get("id"): r for r in (ask or ask_claude)(CHECK_PROMPT.format(stories=block), model=model or CHECK_MODEL)
+                if isinstance(r, dict)}
+    except Exception as e:  # noqa: BLE001  the checker failing must not stop the run
+        for s in todo:
+            s["second_pass"] = "unchecked"
+        return [], [{"url": "", "claim": "", "verdict": "error", "why": str(e)[:200]}]
+    rejected, log = [], []
+    for i, s in enumerate(todo):
+        row = rows.get(i)
+        if not row:
+            s["second_pass"] = "unchecked"
+            continue
+        noes = [k for k in keys[i] if str(row.get(k, "")).strip().lower().startswith("no")]
+        if not noes:
+            s["second_pass"] = "yes"
+            continue
+        why = row.get("why") if isinstance(row.get("why"), dict) else {}
+        report = sentences(body_of(s.get("linkedin_post")))
+        problems = [f"second pass: {k} not supported ({str(why.get(k, '')).strip()[:80] or 'no reason given'})" for k in noes]
+        for k in noes:
+            text = s.get("headline", "") if k == "H" else report[int(k[1:]) - 1]
+            log.append({"url": s.get("url", ""), "headline": s.get("headline", ""), "claim": k, "text": text,
+                        "why": str(why.get(k, ""))[:120]})
+        fall_back(s)
+        s["second_pass"] = "no"
+        rejected.append((s.get("title", ""), problems))
+    return rejected, log
+
+
 def write(stories, runner=subprocess.run):
     """Adds headline, dek, company, figure, x_post, linkedin_post to each story in place.
 
