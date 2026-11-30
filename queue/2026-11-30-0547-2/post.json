@@ -1,0 +1,63 @@
+{
+ "id": "2026-11-30-0547-2",
+ "batch": "2026-11-30-0547",
+ "n": 2,
+ "created": "2026-11-30T05:47:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Maharashtra power utility likely to file for IPO as early as this week\n\nMaharashtra State Electricity Distribution Co. could raise as much as $1 billion in the offering. Maharashtra is India's richest state. The details come from people familiar with the matter.\n\nReported by Bloomberg.\n\nSend this to a colleague who covers Maharashtra State Electricity Distribution Co..\n\n#business #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week"
+ ],
+ "headlines": [
+  "Maharashtra power utility likely to file for IPO as early as this week"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Aerial View - Rosskopf1.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Wind turbines on forested hills",
+ "score": 8.24,
+ "figure": "",
+ "company": "Maharashtra State Electricity Distribution Co.",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "electricity substation",
+ "orgs": [
+  "Maharashtra State Electricity Distribution Co."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Maharashtra State Electricity Distribution Co. could raise as much as $1 billion in the offering.",
+ "body": "Maharashtra is India's richest state. The details come from people familiar with the matter.",
+ "supported": "e43c1efc06af",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week"
+ ],
+ "credit": "Photo: Taxiarchos228, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Aerial View - Rosskopf1.jpg",
+ "status": "web",
+ "published": "2026-11-30T05:47:22+00:00",
+ "story": ""
+}

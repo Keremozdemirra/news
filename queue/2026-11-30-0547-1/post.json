@@ -1,0 +1,69 @@
+{
+ "id": "2026-11-30-0547-1",
+ "batch": "2026-11-30-0547",
+ "n": 1,
+ "created": "2026-11-30T05:47:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Inter&Co Stadium gridiron football configuration.jpg",
+   "credit": "Photo: Keiteay, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Browns quarterback Deshaun Watson leaves on a cart with a leg injury\n\nCleveland Browns · Sport\n\nCoach Todd Monken says the Browns believe the injury is significant. The injury came in the closing minutes of Cleveland's loss to the Las Vegas Raiders on Sunday. A replay angle appears to show Watson's left knee hyperextending before he was carted off. Monken says Watson will undergo testing.\n\nReported by CBS Sports; ESPN.\n\nSend this to a colleague who tracks global risk.\n\n#clevelandbrowns\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
+  "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
+ ],
+ "headlines": [
+  "Browns quarterback Deshaun Watson leaves on a cart with a leg injury"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Inter&Co Stadium gridiron football configuration.jpg",
+ "photo_kind": "place",
+ "photo_alt": "An American football stadium",
+ "score": 8.07,
+ "figure": "",
+ "company": "Cleveland Browns",
+ "ticker": null,
+ "person": "Deshaun Watson",
+ "person_role": "American NFL quarterback, Cleveland Browns",
+ "image_query": "Huntington Bank Field",
+ "orgs": [],
+ "venue": "Huntington Bank Field",
+ "logo_names": [],
+ "dek": "Coach Todd Monken says the Browns believe the injury is significant.",
+ "body": "The injury came in the closing minutes of Cleveland's loss to the Las Vegas Raiders on Sunday. A replay angle appears to show Watson's left knee hyperextending before he was carted off. Monken says Watson will undergo testing.",
+ "supported": "b60babf991bc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "ESPN"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
+  "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury"
+ ],
+ "credit": "Photo: Keiteay, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Inter&Co Stadium gridiron football configuration.jpg",
+ "status": "web",
+ "published": "2026-11-30T05:47:57+00:00",
+ "story": ""
+}
