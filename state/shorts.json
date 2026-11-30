@@ -47,13 +47,29 @@
    ],
    "video_id": "XAj4QC6jmkc",
    "url": "https://youtube.com/shorts/XAj4QC6jmkc"
+  },
+  "2026-11-30-1830-1": {
+   "at": "2026-11-30T19:45:12+00:00",
+   "headline": "Nvidia creates three compliance roles ahead of Huang's congressional hearings",
+   "structure": "story",
+   "hook_cover": "photo-claim",
+   "layout": "photo-bottom",
+   "lane": "Big companies",
+   "claim": "Banned countries face tighter Nvidia checks on its most advanced AI chips",
+   "claim_words": 12,
+   "title": "Nvidia creates three compliance roles",
+   "recognised": 2,
+   "consequence": true,
+   "media": "2026-11-30-1945-short-2026-11-30-1830-1",
+   "video_id": "ZbncuosURdw",
+   "url": "https://youtube.com/shorts/ZbncuosURdw"
   }
  },
  "build_date": "2026-11-28",
  "build_failures": 0,
  "build_error": "story: text in the app's zone (0, 0, 119, 1920): '$96.22 billion'; text in the app's zone (881, 0, 1080, 1920): '$46.74 billion'",
  "build_error_cleared": "2026-11-28: the brief's gate refusals no longer count as build failures",
- "last_structure": "brief",
+ "last_structure": "story",
  "brief_day": "2026-11-29",
  "failures": {
   "2026-11-30": {}
