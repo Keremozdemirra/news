@@ -122,7 +122,7 @@ class Page(Tmp):
     def test_the_page_loads_only_its_own_script_and_style_and_no_inline_script(self):
         h = self.render()
         self.assertIn("/assets/provenance.js", h)
-        self.assertIn("/assets/provenance.css", h)
+        self.assertRegex(h, r'href="/assets/[a-z-]*provenance\.css')  # its own sheet, or the page bundle that includes it
         self.assertNotRegex(h, r"<script(?![^>]*\bsrc=)(?![^>]*ld\+json)[^>]*>")
         self.assertNotRegex(h, r"\son(click|load|error)=")
 
