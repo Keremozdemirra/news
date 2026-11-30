@@ -74,5 +74,13 @@
  "attempted": "2026-11-30T04:10:16+00:00",
  "published": "2026-11-30T04:10:38+00:00",
  "media_id": "18136840592505308",
- "permalink": "https://www.instagram.com/p/DgWg8t6DUsJ/"
+ "permalink": "https://www.instagram.com/p/DgWg8t6DUsJ/",
+ "platforms": {
+  "telegram": {
+   "id": "66",
+   "url": "https://t.me/boardread/66",
+   "at": "2026-11-30T04:20:17+00:00",
+   "format": "photo"
+  }
+ }
 }
