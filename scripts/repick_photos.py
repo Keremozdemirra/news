@@ -1,7 +1,11 @@
 """Pick a post's photo again under today's rules and re-render its card, detail slide and thumbnails, keeping its
 checked copy, status and schedule.
 
-usage: python3 scripts/repick_photos.py [--audit] [--dry] [--keep-photo] [ID ...]
+usage: python3 scripts/repick_photos.py [--audit] [--dry] [--keep-photo] [--logos-only] [ID ...]
+--logos-only renders the card and slide again from the photo already stored for the post, with its credit and photo
+record untouched, and only the logos changed: one without a stored source is dropped, and so is every one on a
+lawsuit, death, fraud or layoffs story. Nothing is fetched for the photo, so a photo the audit would hold now (a
+scene that does not fit, a licence that changed) stays as the reader saw it and is for repick --audit to decide.
 --keep-photo renders the card and slide again with the photo the post has (after a headline correction)
 --audit takes every queued, web or held post whose scene photo audit now holds (a scene that does not fit the
 article, a retired one, another sport's). Run `scripts/media.sh pull` first and `scripts/media.sh push` after.
@@ -27,7 +31,7 @@ def failing():
     return out
 
 
-def repick(pid, dry=False, keep=False):
+def repick(pid, dry=False, keep=False, logos_only=False):
     path = desk.QUEUE / pid / "post.json"
     post = json.loads(path.read_text())
     head_ = post["headlines"][0]
@@ -43,7 +47,13 @@ def repick(pid, dry=False, keep=False):
     T.USED.clear()
     T.USED.update(desk.used_photos() - {post.get("photo_file")})
     T.USED.add(post.get("photo_file"))  # never the photo being replaced
-    if keep:
+    if logos_only:
+        ph = desk.MEDIA / pid / "photo.jpg"
+        if not ph.exists():
+            print(f"{pid}: no stored photo.jpg; left as it is")
+            return False
+        credit, file_, kind, alt = post.get("credit", ""), post.get("photo_file", ""), post.get("photo_kind", ""), post.get("photo_alt", "")
+    elif keep:
         # the photo the record names, fetched again: a hand-edited record (2312-2: CC0 stadium in post.json, BY-SA Rodgers
         # still on the card) gets its card drawn from the record, with the credit read from Commons now
         file_, kind, alt = post["photo_file"], post.get("photo_kind", ""), post.get("photo_alt", "")
@@ -65,11 +75,16 @@ def repick(pid, dry=False, keep=False):
     story["_assets"] = {"logo": logos[0].as_uri() if logos else "", "backer": "", "ticker": post.get("ticker"),
                         "logos": [x.as_uri() for x in logos], "logo_names": names, "logo_meta": [E.logo_meta(n) for n in names],
                         "photo": ph.as_uri(), "credit": credit, "file": file_, "kind": kind, "alt": alt}
-    new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "",
-               photo_meta=photometa.build(file_, credit), logo_names=names, logo_meta=story["_assets"]["logo_meta"])  # the old photo's alt never describes the new one
-    # only what the photo decides: an old post's other notes (a caption from before the SOURCE flag) are not this fix's
-    problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit"))]
-    print(f"{pid}: {post.get('photo_file')!r} -> {file_!r} ({kind}){' HELD: ' + '; '.join(problems) if problems else ''}")
+    if logos_only:
+        new = dict(post, logo_names=names, logo_meta=story["_assets"]["logo_meta"])
+        problems = photometa.logo_problems(new)
+    else:
+        new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "",
+                   photo_meta=photometa.build(file_, credit), logo_names=names, logo_meta=story["_assets"]["logo_meta"])  # the old photo's alt never describes the new one
+        # only what the photo decides: an old post's other notes (a caption from before the SOURCE flag) are not this fix's
+        problems = [x for x in desk.audit(new) if any(w in x for w in ("photo", "scene", "credit"))]
+    print(f"{pid}: {post.get('photo_file')!r} -> {file_!r} ({kind}), logos {post.get('logo_names') or []} -> {names}"
+          f"{' HELD: ' + '; '.join(problems) if problems else ''}")
     if dry or problems:
         return False
     img = desk.MEDIA / pid
@@ -83,7 +98,8 @@ def repick(pid, dry=False, keep=False):
         R.jpeg(png)
         png.unlink()
     R.thumb(img / "card.jpg", img / "thumb.jpg", 540)
-    R.thumb(Path(urllib.parse.unquote(urllib.parse.urlparse(ph.as_uri()).path)), img / "photo.jpg", 1400)
+    if not logos_only:
+        R.thumb(Path(urllib.parse.unquote(urllib.parse.urlparse(ph.as_uri()).path)), img / "photo.jpg", 1400)
     desk._save(path, new)
     return True
 
@@ -94,6 +110,7 @@ if __name__ == "__main__":
     a.add_argument("--audit", action="store_true")
     a.add_argument("--dry", action="store_true")
     a.add_argument("--keep-photo", action="store_true")
+    a.add_argument("--logos-only", action="store_true")
     args = a.parse_args()
     for pid in (failing() if args.audit else []) + args.ids:
-        repick(pid, dry=args.dry, keep=args.keep_photo)
+        repick(pid, dry=args.dry, keep=args.keep_photo, logos_only=args.logos_only)
