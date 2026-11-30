@@ -114,3 +114,20 @@ class ShortsCadence(Env):
         self.assertTrue(all(b - a >= 3 for a, b in zip(starts, starts[1:])))
         with mock.patch.dict(desk.CONFIG, {"growth": g}):
             self.assertEqual(SH.per_day(), 4)
+
+
+class LoopAndLength(Env):
+    """algorithms-2026-11-30.md actions 5 and 6: Shorts under 45 s; the last frame flows back into the first."""
+
+    def test_the_cover_returns_over_the_last_frames(self):
+        from aidaily import cardvideo as CV, covers as CO
+        pages = [("<base>", 0.0, None, "base")]
+        got = CV.with_cover(pages, "<cover>", 20.0)
+        self.assertIn(("<cover>", 0.0, CO.COVER_SECONDS, "cover"), got)
+        self.assertIn(("<cover>", round(20.0 - CV.LOOP_SECONDS, 2), None, "end"), got)
+        self.assertEqual(CV.with_cover(pages, "<cover>"), pages + [("<cover>", 0.0, CO.COVER_SECONDS, "cover")])
+        self.assertEqual(CV.with_cover(pages, None, 20.0), pages)
+
+    def test_the_planner_caps_shorts_at_45_seconds(self):
+        from aidaily import shortforms as SF
+        self.assertLessEqual(SF.MAX_SECONDS, 45.0)

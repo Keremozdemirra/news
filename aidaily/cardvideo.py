@@ -263,12 +263,18 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
     return out_mp4
 
 
-def with_cover(pages, cover_html):
-    """The pages with the cover laid on top for its first COVER_SECONDS (an opaque frame, faded out to the video)."""
+LOOP_SECONDS = 0.6  # the cover fades back in over the last 0.6 s, so the last frame flows into the first
+
+
+def with_cover(pages, cover_html, total=None):
+    """The pages with the cover laid on top for its first COVER_SECONDS (an opaque frame, faded out to the video), and,
+    given the video's length, faded in again for its last LOOP_SECONDS: the last frame is frame 0, so the loop is
+    seamless (algorithms-2026-11-30.md action 6)."""
     if not cover_html:
         return pages
     from . import covers as CO
-    return list(pages) + [(cover_html, 0.0, CO.COVER_SECONDS, "cover")]
+    tail = [(cover_html, round(total - LOOP_SECONDS, 2), None, "end")] if total and total > CO.COVER_SECONDS + 2 * LOOP_SECONDS else []
+    return list(pages) + [(cover_html, 0.0, CO.COVER_SECONDS, "cover")] + tail
 
 
 def build_gated(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=None, cover_html=None):
@@ -291,7 +297,7 @@ def build_reel(story, out_mp4, layout, footage=None, cover_html=None):
     pages = [(RC.layer(story, layout, name), t_in, t_out, "base" if name == "base" else "end" if name == "end" else "text")
              for name, t_in, t_out in parts]
     fx, fy, _, _ = reel_focus(story) if not footage else (0.5, 0.5, False, None)
-    return build_sequence(out_mp4, with_cover(pages, cover_html), total, RC.GEO[layout]["band"], photo=photo_path(story),
+    return build_sequence(out_mp4, with_cover(pages, cover_html, total), total, RC.GEO[layout]["band"], photo=photo_path(story),
                           focus_xy=(fx, fy), footage=footage)
 
 

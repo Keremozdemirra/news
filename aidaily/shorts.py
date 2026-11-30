@@ -274,7 +274,9 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
                 print(f"shorts: no cover: {str(e)[:160]}")
         # a frame that fails the visual gate costs the Short: set on black it would show no picture (the plain band is
         # empty), and every video carries a photo or footage (Kerem, 2026-11-29)
-        CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html), plan[1], RC.GEO[layout]["band"], photo=photo,
+        if plan[1] > SF.MAX_SECONDS:  # under 45 s, always (algorithms-2026-11-30.md action 5)
+            raise ValueError(f"Short would run {plan[1]:.1f} s, over {SF.MAX_SECONDS:.0f}")
+        CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html, plan[1]), plan[1], RC.GEO[layout]["band"], photo=photo,
                           focus_xy=(fx, fy), footage=footage, voice=voice_cues)
         total = plan[1]
     if info is not None:
