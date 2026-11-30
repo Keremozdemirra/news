@@ -323,6 +323,7 @@ class CatchUp(unittest.TestCase):
             self.assertIn("late: LATE", js, slug)
             self.assertIn("!d.late", js, f"{slug}: a late day is not handed over as a played day")
             self.assertIn("if (LATE || document.hidden", js, f"{slug}: a catch-up page must not reload itself for the new day")
+            self.assertIn("if (GONE) $(\"intro-fine\").textContent = \"That day's puzzle is no longer on file", js, f"{slug}: a day that is gone is said to be gone")
 
     def test_the_build_keeps_a_week_of_finished_puzzles_and_lists_them(self):
         import os

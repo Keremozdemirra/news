@@ -1,4 +1,5 @@
 import { comeBack, topArticle, said, contrast, puzzleOfDay } from "./again.js";
+let GONE = "";      // a day asked for with ?day= that is not on file any more
 let LATE = "";      // the date of a catch-up play (?day=), "" for today's puzzle
 import { rankOf } from "./rank.js";
 import * as snd from "./sound.js";
@@ -365,12 +366,13 @@ async function share() {
 
 // ---------------------------------------------------------------- boot
 async function boot() {
-  try { const got = await puzzleOfDay(); LATE = got.late; data = await got.res.json(); }
+  try { const got = await puzzleOfDay(); LATE = got.late; GONE = got.gone; data = await got.res.json(); }
   catch { $("stage").innerHTML = '<p class="fail">Today’s figures did not load. Reload to try again.</p>'; app.dataset.phase = "play"; return; }
 
   $("issue").textContent = `No. ${data.no} · ${new Date(data.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })}`;
   if (stats.streak && stats.last) $("intro-fine").textContent = `Day streak ${stats.streak}. Best score ${stats.best}.`;
   if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
+  if (GONE) $("intro-fine").textContent = "That day's puzzle is no longer on file (a week is kept). This is today's.";
 
   const sb = $("sound");
   const setSound = (on) => { const v = snd.setEnabled(on); sb.setAttribute("aria-pressed", v); sb.setAttribute("aria-label", v ? "Sound on" : "Sound off"); try { localStorage.setItem("ftf:sound", v ? "1" : "0"); } catch { /* ignore */ } };

@@ -40,13 +40,15 @@ export function dayLine(p, today) {
 
 // Catch-up: ?day=YYYY-MM-DD plays a finished day of the last week from assets/data/days/<day>.json. Returns the puzzle
 // and late, the day's date when it is a catch-up play ("" for today's). A late play counts for the game's own
-// statistics and never for a streak; a day that is not on file falls back to today's puzzle.
+// statistics and never for a streak. A day that is not on file (older than a week, or never dealt) falls back to today's
+// puzzle and comes back as gone, so the page can say so.
 export async function puzzleOfDay() {
   const want = new URLSearchParams(location.search).get("day");
   if (want && /^\d{4}-\d\d-\d\d$/.test(want) && want < new Date().toISOString().slice(0, 10)) {
-    try { const r = await fetch(`assets/data/days/${want}.json`, { cache: "no-cache" }); if (r.ok) return { res: r, late: want }; } catch { /* today's instead */ }
+    try { const r = await fetch(`assets/data/days/${want}.json`, { cache: "no-cache" }); if (r.ok) return { res: r, late: want, gone: "" }; } catch { /* today's instead */ }
+    return { res: await fetch("assets/data/today.json", { cache: "no-cache" }), late: "", gone: want };
   }
-  return { res: await fetch("assets/data/today.json", { cache: "no-cache" }), late: "" };
+  return { res: await fetch("assets/data/today.json", { cache: "no-cache" }), late: "", gone: "" };
 }
 
 // slug: this game; own: { label, n }, the game's own streak, shown as a stat beside the day's; played: a Set of ISO dates

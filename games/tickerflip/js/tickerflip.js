@@ -1,4 +1,5 @@
 import { comeBack, topArticle, said, contrast, puzzleOfDay } from "./again.js";
+let GONE = "";      // a day asked for with ?day= that is not on file any more
 let LATE = "";      // the date of a catch-up play (?day=), "" for today's puzzle
 import { Tile, TURN } from "./flap.js";
 import * as snd from "./sound.js";
@@ -366,7 +367,7 @@ async function boot() {
   let words = "", more = "";
   try {
     const [res, wr, wm] = await Promise.all([puzzleOfDay(), fetch("assets/data/words.txt"), fetch("assets/data/words-more.txt")]);
-    LATE = res.late;
+    LATE = res.late; GONE = res.gone;
     data = await res.res.json(); words = await wr.text();
     if (wm.ok) more = await wm.text();        // Webster's Second and company names
   } catch (e) {
@@ -388,6 +389,7 @@ async function boot() {
     $("intro-fine").textContent = `Played ${st.played}. Streak ${streak}. Best streak ${st.best}.`;
   }
   if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
+  if (GONE) $("intro-fine").textContent = "That day's puzzle is no longer on file (a week is kept). This is today's.";
 
   // sound toggle
   const sb = $("sound");

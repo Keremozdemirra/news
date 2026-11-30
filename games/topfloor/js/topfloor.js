@@ -1,4 +1,5 @@
 import { comeBack, topArticle, said, contrast, puzzleOfDay } from "./again.js";
+let GONE = "";      // a day asked for with ?day= that is not on file any more
 let LATE = "";      // the date of a catch-up play (?day=), "" for today's puzzle
 import * as snd from "./sound.js";
 import * as T from "./tower.js";
@@ -389,7 +390,7 @@ function fit() {
 async function boot() {
   try {
     const got = await puzzleOfDay();
-    LATE = got.late;
+    LATE = got.late; GONE = got.gone;
     data = await got.res.json();
   } catch (e) {
     $("stage").innerHTML = '<p class="fail">Today’s building did not load. Reload to try again.</p>';
@@ -410,6 +411,7 @@ async function boot() {
   $("issue").textContent = `No. ${data.no} · ${d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })}`;
   if (stats.streak && stats.last) $("intro-fine").textContent = `Streak ${stats.streak}. Best floor ${stats.best}.`;
   if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
+  if (GONE) $("intro-fine").textContent = "That day's puzzle is no longer on file (a week is kept). This is today's.";
 
   const sb = $("sound");
   const setSound = (on) => { const v = snd.setEnabled(on); sb.setAttribute("aria-pressed", v); sb.setAttribute("aria-label", v ? "Sound on" : "Sound off"); try { localStorage.setItem("topfloor:sound", v ? "1" : "0"); } catch { /* ignore */ } };
