@@ -1,16 +1,13 @@
 {
  "since": {
-  "stuck": "2026-11-30T05:30:21+00:00",
-  "quality-drift": "2026-11-30T11:51:14+00:00"
+  "stuck": "2026-11-30T05:30:21+00:00"
  },
  "issue": 39,
  "reported": [
-  "quality-drift",
   "stuck"
  ],
  "clear_since": null,
  "active": {
-  "stuck": "2 post(s) due for 9h but not published, and Instagram is not cooling down.",
-  "quality-drift": "Writer quality drift golden-set pass rate 5/15 (33%) on 2026-11-30 is below the baseline 6/12 (50%, set 2026-11-30); one run can be noise, run quality-eval again to confirm"
+  "stuck": "2 post(s) due for 9h but not published, and Instagram is not cooling down."
  }
 }
