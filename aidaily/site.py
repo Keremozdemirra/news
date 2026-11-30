@@ -17,7 +17,7 @@ an origin with a path (https://keremozdemir.de/news) puts everything under that 
   /play/                 the games hub; /play/<slug>/ one game, copied from games/<slug>/ (see aidaily/play.py)
   /about/ /standards/ /contact/ /impressum/ /privacy/ /404.html
   /feed.xml /weekly.xml /sitemap.xml /news-sitemap.xml /robots.txt
-  /og/<id>.jpg           the 1200x630 link-preview image of a article, cut from its photo at build time
+  /og/<id>.jpg           the 1200x630 link-preview image of an article, cut from its photo at build time
 """
 import hashlib
 import html
@@ -120,13 +120,29 @@ def report_link(p):
             f'&body={q(f"Article: {SITE}/s/{p["id"]}/" + chr(10) * 2 + "What is wrong:" + chr(10) + chr(10) + "What it should say, with a source:")}')
 
 
+def correction_count(rows=None):
+    """(fixes, withdrawals) so far: the numbers the footer, the standards page and /corrections/ show."""
+    flat = [c for v in (CORRECTIONS if rows is None else rows).values() for c in v]
+    gone = sum(1 for c in flat if c.get("withdrawn"))
+    return len(flat) - gone, gone
+
+
+def count_line(rows=None):
+    fixed, gone = correction_count(rows)
+    if not fixed and not gone:
+        return "No corrections yet."
+    parts = [f"{fixed} correction{'s' * (fixed != 1)}"] + ([f"{gone} withdrawal{'s' * (gone != 1)}"] if gone else [])
+    return " and ".join(parts) + " so far."
+
+
 def corrections_page(rows):
     """/corrections/: every correction and withdrawal, newest first; "No corrections yet." says so when there are none."""
     flat = sorted((c for v in rows.values() for c in v), key=lambda c: dt(c["time"]), reverse=True)
     items = "".join(f'<li><time datetime="{iso(c["time"])}">{when(c["time"])}</time> <a href="{BASE}/s/{E(c["id"])}/">{E(c["id"])}</a> '
                     f'<span>{E(correction_text(c))}</span></li>' for c in flat)
     return pagehead("Corrections", "Every fix and withdrawal, newest first.") + (
-        f'<div class="prose"><ol class="timeline">{items}</ol></div>' if items else '<div class="prose"><p>No corrections yet.</p></div>')
+        f'<div class="prose"><p>{count_line(rows)}</p><ol class="timeline">{items}</ol></div>' if items
+        else '<div class="prose"><p>No corrections yet.</p></div>')
 
 
 def tombstone(c):
@@ -459,7 +475,7 @@ SEARCH_LINK = (f'<a class="iconbtn" href="{{b}}/search/" aria-label="Search"><sv
 def page(title, body, desc="", path="/", image=None, og_type="website", ld=None, og_title=None, active="", front=False,
          noindex=False, rel=None, main_class="", feed=None, styles=("views",), scripts=(), body_class="", canonical=None, reader=False):
     """Every page. path is relative to the site root and becomes the canonical and og:url; image is the
-    site-relative link-preview image (the shared default when a article has no photo). rel: {"prev": path, "next": path}.
+    site-relative link-preview image (the shared default when an article has no photo). rel: {"prev": path, "next": path}.
     styles and scripts name extra files of assets/ (views, paper, play / paper, play) loaded only by the pages that use them."""
     url = SITE + (canonical or path)  # canonical: a page that repeats another one (/paper/) points at the original
     img = ORIGIN + (image or DEFAULT_OG)
@@ -518,11 +534,11 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><h2>Sections</h2><ul>{foot_sections}</ul></div>
-<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards and corrections</a></li><li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}</ul></div>
+<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li><li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}</ul></div>
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
 <div><h2>Follow</h2><ul>{follow_links}</ul></div>
 </div>
-<div class="foot-base"><span>Written by AI from the sources listed. Corrections: <a href="{BASE}/contact/">contact</a>. All times UTC.{crypto_credit()} &copy; {now.year} Boardread.</span><span><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></span></div>
+<div class="foot-base"><span>Written by AI from the sources listed. <a href="{BASE}/corrections/">Corrections</a>: {count_line()} Report an error: <a href="{BASE}/contact/">contact</a>. All times UTC.{crypto_credit()} &copy; {now.year} Boardread.</span><span><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></span></div>
 </footer>{READER if reader else ""}</body></html>"""
 
 
@@ -584,7 +600,7 @@ def by(p):
 
 
 def coverage(p):
-    """Distinct newsrooms behind a article, aggregators not counted."""
+    """Distinct newsrooms behind an article, aggregators not counted."""
     return len(outlets.newsrooms(p))
 
 
@@ -645,7 +661,7 @@ def sec_head(label, link=None, more="", level=2):
 
 
 def topic_block(t, rows, used=()):
-    """One topic: a featured article and up to three more. A article already shown higher on the page is passed over."""
+    """One topic: a featured article and up to three more. An article already shown higher on the page is passed over."""
     fresh = [p for p in rows[:12] if p not in used] or rows[:12]
     feat = max(fresh, key=lambda p: (bool(p.get("_hires")), p.get("score", 0)))
     if isinstance(used, list):
@@ -948,7 +964,7 @@ def related(p, rows, n=3, exclude=()):
 
 
 def co_of(p):
-    """The company a article is about: the tagged company, else the first logo name the headline carries."""
+    """The company an article is about: the tagged company, else the first logo name the headline carries."""
     return ((p.get("company") or "").strip() or next((n for n in p.get("logo_names") or [] if n), "")).strip()
 
 
@@ -1249,7 +1265,7 @@ def standards_page():
 <li><b>Topics we skip.</b> The desk does not cover deaths, violence or abuse.</li>
 </ul>
 <h2>Corrections</h2>
-<p>Every fix and withdrawal is on the <a href="{BASE}/corrections/">corrections page</a>. If an article gets a fact, name or number wrong, send the link and the correct information. We check the source first. If the source disagrees with the article, the article is corrected or withdrawn. If the source was corrected, the article follows.</p>
+<p>Every fix and withdrawal is on the <a href="{BASE}/corrections/">corrections page</a>. {count_line()} If an article gets a fact, name or number wrong, send the link and the correct information. We check the source first. If the source disagrees with the article, the article is corrected or withdrawn. If the source was corrected, the article follows.</p>
 <ul>{contact_lines()}</ul>
 <h2>Who is responsible</h2>
 <p>The operator named in the <a href="{BASE}{LEGAL['impressum']}">Impressum</a> is responsible for the site and for what the desk writes.</p>
@@ -1495,7 +1511,7 @@ def build(out=desk.HERE / "_site"):
             p["_hires"] = p["_thumb"] = True
         # no photo: the story is a text row. media/<id>/thumb.jpg is a crop of the Instagram card with the headline
         # set into it, so it is never used as a picture on the site (it showed "Global stocks" in a tile)
-        shown.append(p)  # a article without any picture still has a page: text is the story
+        shown.append(p)  # an article without any picture still has a page: text is the story
     # every story gets a card: the photo-less ones carry the same headline and meter, so a shared link is never the generic image
     def card(p):
         photo = out / "img" / f"{p['id']}.jpg"  # the photo as the site shows it, so a shared card looks like the site

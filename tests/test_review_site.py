@@ -365,6 +365,18 @@ class Corrected(Features):
         for f in ("sitemap.xml", "news-sitemap.xml", "feed.xml", "search.json", "latest/index.html", "index.html"):
             self.assertNotIn("SAP explores at least 10,000 job cuts" if f != "sitemap.xml" and f != "news-sitemap.xml" else "/s/2026-11-26-0900-1/", self.read(f), f)
 
+    def test_every_page_type_links_corrections_with_the_count(self):
+        self.build_with([{"id": "2026-11-26-0900-1", "time": "2026-11-27T09:30:00+00:00", "wrong": "a", "right": "b"},
+                         {"id": "2026-11-26-0900-1", "time": "2026-11-27T10:30:00+00:00", "right": "Gone.", "withdrawn": True}])
+        for f in ("index.html", "latest/index.html", "about/index.html", "standards/index.html", "corrections/index.html",
+                  "s/2026-11-26-0900-1/index.html", "privacy/index.html"):
+            h = self.read(f)
+            self.assertIn('<a href="/corrections/">Corrections (2)</a>', h, f)
+            self.assertIn("1 correction and 1 withdrawal so far.", h, f)
+        self.assertIn("This article was withdrawn", self.read("s/2026-11-26-0900-1/index.html"))
+        self.assertEqual(site.count_line({}), "No corrections yet.")
+        self.assertEqual(site.count_line({"a": [{"id": "a"}, {"id": "a"}]}), "2 corrections so far.")
+
     def test_a_broken_file_is_no_corrections(self):
         (desk.HERE / "corrections.json").write_text("{not json")
         self.assertEqual(site.load_corrections(), {})

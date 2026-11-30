@@ -247,7 +247,7 @@ class Chrome(Features):
         h = self.read("index.html")
         for group in ("<h2>Sections</h2>", "<h2>Boardread</h2>", "<h2>Legal</h2>", "<h2>Follow</h2>"):
             self.assertIn(group, h)
-        self.assertIn("Written by AI from the sources listed. Corrections:", h)
+        self.assertIn('Written by AI from the sources listed. <a href="/corrections/">Corrections</a>:', h)
 
     def test_numbers_page_shows_the_figure_and_no_oil_row_without_a_key(self):
         h = self.read("numbers/index.html")
