@@ -1,0 +1,94 @@
+{
+ "id": "2026-11-30-0007-1",
+ "batch": "2026-11-30-0007",
+ "n": 1,
+ "created": "2026-11-30T00:08:39+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Nvidia CEO Jensen Huang is due to testify before Congress this week\n\nHuang is scheduled to appear before three House committees in closed sessions Tuesday and a Senate committee in public Thursday. The House panels meeting Huang on Tuesday include the intelligence and foreign affairs committees. Nvidia holds its Washington, D.C., GTC customer conference from Tuesday through Thursday.\n\nReported by The Information; The Verge; The Wall Street Journal.\n\nSend this to a colleague who covers Nvidia.\n\n#politics #nvidia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week"
+ ],
+ "links": [
+  "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbFNnRHlZbVlodFg0cUx1MmY4andVdnVUSTYwbWdEQ0R3QWxJMTV0VjRZUHpndUtHcmo2SXZVaGRVaFFwMEVNWUtQMWdoM1Z2OVl6dWk1MFRCdGJjQklLc0VER3ljd21qMTVCSTVlWG1SWGplNGJTWHJaMlhIenhYQ0F0N0k2bzA1WUFpeFdlaw?oc=5",
+  "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f"
+ ],
+ "headlines": [
+  "Nvidia CEO Jensen Huang is due to testify before Congress this week"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Politics",
+ "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.295,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO",
+ "image_query": "",
+ "orgs": [
+  "Nvidia",
+  "Salesforce",
+  "Snowflake"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "Huang is scheduled to appear before three House committees in closed sessions Tuesday and a Senate committee in public Thursday.",
+ "body": "The House panels meeting Huang on Tuesday include the intelligence and foreign affairs committees. Nvidia holds its Washington, D.C., GTC customer conference from Tuesday through Thursday.",
+ "supported": "60379bb48216",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Information",
+  "The Verge",
+  "The Wall Street Journal"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Nvidia CEO Jensen Huang is due to testify before Congress this week",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 12.4,
+  "layout": "photo-top",
+  "hook_cover": "photo"
+ },
+ "status": "queued",
+ "publish_after": "2026-11-30T00:15:24+00:00",
+ "story": ""
+}
