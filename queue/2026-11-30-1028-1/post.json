@@ -127,6 +127,13 @@
    "at": "2026-11-30T10:51:28+00:00",
    "video": true,
    "format": "video"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3jluz2vws2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3jluz2vws2i",
+   "at": "2026-11-30T11:10:43+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
