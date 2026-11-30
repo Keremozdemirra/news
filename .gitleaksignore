@@ -1,2 +1,5 @@
 # IndexNow key: public by protocol (served at https://boardread.news/<key>.txt), not a credential.
 375dd7c81e824ed85201f68a547666351af4d2dc:aidaily/indexnow.py:generic-api-key:10
+# Topfloor word lists (29 Nov 2026): Finnish film-company names and an Indonesian airport name, not credentials
+9864b83c6807cc8512650522b37e97d8462d7301:games/topfloor/assets/data/lists/film-studio.json:generic-api-key:1
+9864b83c6807cc8512650522b37e97d8462d7301:games/topfloor/assets/data/lists/airport.json:asana-client-secret:1
