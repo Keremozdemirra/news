@@ -97,6 +97,60 @@ PCT = re.compile(r"(\d+(?:\.\d+)?)\s?(?:%|percent\b)")
 COUNT = re.compile(r"(?<![\w$€£.])(\d[\d,]*(?:\.\d+)?)\s?(trillion|billion|million|thousand)?\s+((?:[A-Za-z][\w&'-]*\s?){1,2})")
 PEOPLE = re.compile(r"^(job cuts?|jobs|workers|employees|staff|roles|layoffs?|people)\b", re.I)
 SYM = {"$": "usd", "€": "eur", "£": "gbp"}
+# What a story's number measures, read from the words of its own sentence. Two story figures meet only when they
+# measure the same thing in the same unit (a deal against a deal, inflation against inflation); a number whose
+# sentence names none of these has no partner and is left out. First match wins, so the narrow ones come first.
+_UP = r"(?:jump|rise|rose|risen|climb|surge|soar|gain|grow|grew|increase|up)\w*"
+_DOWN = r"(?:fall|fell|drop|slump|slide|slid|sink|sank|plunge|decline|tumble|down|lose|lost)\w*"
+MONEY_NOUNS = [
+    ("fine", "Fine or settlement", r"\b(?:fine[sd]?|penalt(?:y|ies)|settle(?:s|d|ment)?|damages)\b"),
+    ("deal", "Deal value", r"\b(?:deal|acquisition|acquire[sd]?|buys?|buying|bought|takeover|merger|bid|buyout)\b"),
+    ("funding", "Money raised", r"\b(?:raise[sd]?|raising|funding|fundraise|round|ipo|listing)\b"),
+    ("valuation", "Valuation", r"\b(?:valuation|value[sd]?|worth|market (?:cap|value|capitalisation|capitalization))\b"),
+    ("profit", "Profit", r"\b(?:profit|net income|earnings)\b"),
+    ("revenue", "Revenue", r"\b(?:revenue|sales|turnover)\b"),
+    ("investment", "Investment", r"\b(?:invest(?:s|ed|ing|ment)?|spend(?:s|ing)?|capex)\b"),
+]
+PCT_NOUNS = [
+    ("inflation", "Inflation rate", r"\binflation\b"),
+    ("unemployment", "Unemployment rate", r"\b(?:unemployment|jobless)\b"),
+    ("stake", "Stake", r"\bstake\b"),
+    ("tariff", "Tariff", r"\b(?:tariffs?|dut(?:y|ies)|levy)\b"),
+    ("rate", "Interest rate", r"\b(?:interest rates?|policy rate|key rate|benchmark rate|rate (?:cut|hike|rise))\b"),
+    ("shares", "Share price move", rf"\b(?:shares?|stock)\b.*\b(?:{_UP}|{_DOWN})\b|\b(?:{_UP}|{_DOWN})\b.*\b(?:shares?|stock)\b"),
+    ("profit-change", "Change in profit", rf"\b(?:profit|net income|earnings)\b.*\b(?:{_UP}|{_DOWN})\b"),
+    ("revenue-change", "Change in revenue", rf"\b(?:revenue|sales|turnover)\b.*\b(?:{_UP}|{_DOWN})\b"),
+    ("growth", "Economic growth", r"\b(?:gdp|economy (?:grew|grows|expanded|expands|shrank|shrinks)|economic growth)\b"),
+]
+JOB_NOUNS = [
+    ("job-cuts", "Jobs cut", r"\b(?:cuts?|cutting|layoffs?|lay(?:s|ing)? off|laid off|axe[sd]?|slash(?:es|ed)?|shed(?:s|ding)?|redundanc(?:y|ies))\b"),
+    ("jobs-added", "Jobs added", r"\b(?:hire[sd]?|hiring|adds?|adding|create[sd]?|creating|recruit(?:s|ing)?)\b"),
+]
+
+
+def sentence(text, at):
+    """The sentence of text that holds position at: a number is read with its own words, not its neighbour's."""
+    a = max(text.rfind(". ", 0, at), text.rfind("; ", 0, at)) + 1
+    ends = [e for e in (text.find(". ", at), text.find("; ", at)) if e != -1]
+    return text[a:min(ends) if ends else len(text)].strip(" .;")
+
+
+def nearest(nouns, sent, at):
+    """A sum of money belongs to the word that leads up to it ("revenue rose to", "valued at", "to buy X for"); only
+    when no such word comes before it does the first one after it count ("a $5 billion deal")."""
+    before, after = [], []
+    for key, label, pat in nouns:
+        for m in re.finditer(pat, sent, re.I):
+            (before if m.end() <= at else after).append((m.start(), key, label))
+    hit = max(before) if before else min(after) if after else None
+    return (hit[1], hit[2]) if hit else (None, None)
+
+
+def noun_of(nouns, sent):
+    for key, label, pat in nouns:
+        if re.search(pat, sent, re.I):
+            return key, label
+    return None, None
 
 
 def article_url(d):
@@ -115,28 +169,38 @@ def article_figures(d):
     url = article_url(d)
     if not url or not head:
         return []
-    subject = d.get("company") or (d.get("logo_names") or [None])[0] or d.get("topic") or "Boardread"
+    # a card is headed by who the figure belongs to; a story about no named company ("Economy", "AI") has no such head
+    subject = d.get("company") or (d.get("logo_names") or [None])[0]
+    if not subject:
+        return []
     created = str(d.get("created", ""))[:4] or "2026"
     base = {"subject": subject, "headline": head, "year": int(created), "src": {"name": "Boardread", "url": url, "label": "Boardread story"}}
     out, seen = [], set()
     for m in MONEY.finditer(text):
         v = float(m.group(2).replace(",", "")) * MULT.get((m.group(3) or "").lower(), 1)
         k = SYM[m.group(1)]
-        if v >= 1e6 and (k, v) not in seen:
-            seen.add((k, v)); out.append({**base, "kind": k, "value": v, "what": "Figure in the story", "show": m.group(0).strip()})
+        claim = sentence(text, m.start())
+        noun, label = nearest(MONEY_NOUNS, claim, claim.find(m.group(0).strip()))
+        if v >= 1e6 and noun and (k, v) not in seen:
+            seen.add((k, v)); out.append({**base, "kind": k, "value": v, "what": label, "noun": noun, "claim": claim, "show": m.group(0).strip()})
     for m in PCT.finditer(text):
         v = float(m.group(1))
-        if ("pct", v) not in seen:
-            seen.add(("pct", v)); out.append({**base, "kind": "pct", "value": v, "what": "Figure in the story", "show": m.group(0)})
+        claim = sentence(text, m.start())
+        noun, label = noun_of(PCT_NOUNS, claim)
+        if noun and ("pct", v) not in seen:
+            seen.add(("pct", v)); out.append({**base, "kind": "pct", "value": v, "what": label, "noun": noun, "claim": claim, "show": m.group(0)})
     for m in COUNT.finditer(text):
         raw, mult, noun = m.group(1), (m.group(2) or "").lower(), m.group(3).strip()
         v = float(raw.replace(",", "")) * MULT.get(mult, 1)
         if re.fullmatch(r"(19|20)\d\d", raw) or v < 10 or ("count", v) in seen:
             continue
         # only counts that are people can meet a Wikidata headcount; other units have no partner
-        if PEOPLE.match(noun):
+        claim = sentence(text, m.start())
+        job, label = noun_of(JOB_NOUNS, claim)
+        if PEOPLE.match(noun) and job:
             seen.add(("count", v))
-            out.append({**base, "kind": "people", "value": v, "what": "Jobs in the story", "show": f"{raw} {mult} {PEOPLE.match(noun).group(1)}".replace("  ", " ").strip()})
+            out.append({**base, "kind": "people", "value": v, "what": label, "noun": job, "claim": claim,
+                        "show": f"{raw} {mult} {PEOPLE.match(noun).group(1)}".replace("  ", " ").strip()})
     return out
 
 
@@ -367,6 +431,9 @@ def build_pairs(figs):
                 # only meets another story's figure, a company's reported figure only another reported one
                 if (a["src"]["name"] == "Boardread") != (b["src"]["name"] == "Boardread"):
                     continue
+                # and two story figures only when they measure the same thing: inflation is no partner for a profit jump
+                if a.get("noun") != b.get("noun"):
+                    continue
                 d, ok = gap(a, b)
                 # a 2022 figure against a 2025 figure is not a fair duel; founding years are fixed points
                 if kind != "founded" and abs(a["year"] - b["year"]) > MAX_YEAR_APART:
@@ -405,7 +472,7 @@ def choose(pairs, rng, max_ratio=MAX_RATIO):
 
 def public(f):
     keep = {k: f[k] for k in ("kind", "subject", "what", "value", "year", "src") if k in f}
-    for k in ("headline", "show", "unit"):
+    for k in ("headline", "show", "unit", "noun", "claim"):
         if k in f:
             keep[k] = f[k]
     return keep
@@ -425,7 +492,8 @@ def chain(figs, pairs, rng, tries=6000, max_ratio=MAX_RATIO):
 
     Nodes are subjects (a company is weighed once and never comes back), an edge is a valid pair of
     one kind. When the next round is another kind, the same company stays in pan A with its figure
-    for that kind. Returns [(a, b, link)], link in start / same / turn."""
+    for that kind. Returns [(a, b, link)], link in start / same / turn (build() may end the run with one "story" link:
+    two figures from the news that carry nothing over)."""
     fig = {}
     for f in figs:
         fig.setdefault((subject_key(f), f["kind"]), f)
@@ -523,6 +591,14 @@ def build(date, queue, avoid=None):
         if not links:
             cap, links = RELAXED_RATIO, chain(news + wd, pairs, rng, max_ratio=RELAXED_RATIO)
     report.append(f"figures at most {cap}x apart")
+    # The day's last round comes from the day's news when two stories measure the same thing: story figures share no
+    # company with the reported ones, so the chain cannot reach them; one pair closes the run instead, as a new start.
+    told = [p for p in pairs if p["news"] == 2 and p["ratio"] <= cap]
+    if links and told:
+        p = rng.choice(sorted(told, key=lambda p: (p["a"]["headline"], p["b"]["headline"])))
+        a, b = (p["a"], p["b"]) if rng.random() < 0.5 else (p["b"], p["a"])
+        links = links[:-1] + [(a, b, "story")]
+        report.append(f"closing round from the news: {a['what']} ({a['show']} / {b['show']})")
     if links:
         report.append(f"chain of {len(links)} links, {sum(1 for l in links if l[2] == 'turn')} column changes")
         for a, b, link in links:

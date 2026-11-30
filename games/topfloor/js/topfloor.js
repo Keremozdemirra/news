@@ -331,7 +331,7 @@ function renderEnd(rec) {
     const d = mk("div"); d.append(mk("dd", "num", String(v)), mk("dt", "", k)); sd.appendChild(d);
   }
   $("again").hidden = practice; $("e-top").hidden = true;
-  if (!practice) comeBack({ streak: stats.streak || 1, label: "Day streak", played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false).map(([k]) => k)), today: data.date });
+  if (!practice) comeBack({ slug: "topfloor", own: { label: "Topfloor streak", n: stats.streak || 1 }, played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false).map(([k]) => k)), today: data.date });
   topArticle();
   $("share-text").textContent = shareText(rec);
   $("credit").textContent = data.credit;

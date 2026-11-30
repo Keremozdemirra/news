@@ -52,14 +52,23 @@ function setFig(fig, kind, v) {
 
 // ---------------------------------------------------------------- copy
 const KIND = { usd: "Annual revenue · USD", eur: "Annual revenue · EUR", gbp: "Annual revenue · GBP", people: "People", founded: "Year founded", pct: "Percentage" };
+const UNIT = { usd: "USD", eur: "EUR", gbp: "GBP", pct: "per cent", people: "people" };
+// a round of two story figures says what both measure ("Deal value · USD"); each card then carries its own claim
+const story = (r) => !!(r.a.noun && r.a.noun === r.b.noun);
+const kindLine = (r) => (story(r) ? `${r.what} · ${UNIT[r.kind] || ""}` : KIND[r.kind] || r.what);
 const SUBS = { founded: ["later", "earlier"] };
 function srcLine(f) {
   const lab = f.src.name === "Wikidata" ? (f.kind === "founded" ? "" : SYM[f.kind] ? `FY${f.year} · ` : `${f.year} · `) : `${f.year} · `;
   return `${lab}<a href="${f.src.url}" target="_blank" rel="noopener">${f.src.name}</a>`;
 }
+// A sealed card's claim keeps its words and hides every number in it: "Clariant agrees to buy Ashland for ?".
+const NUMBERS = /[$€£]?\d[\d,.]*\s?(?:trillion|billion|million|thousand|percent|bn|tn|m|k|%)?(?![a-z])/gi;
+const claimOf = (f, sealed) => { const c = f.claim || f.headline || f.what; return sealed ? c.replace(NUMBERS, "?") : c; };
+function unseal() { pb.classList.remove("sealed"); if (pb._f) pb.querySelector(".what").textContent = claimOf(pb._f, false); }
 function fill(card, f, sealed) {
   card.querySelector(".subj").textContent = f.subject;
-  card.querySelector(".what").textContent = f.headline || f.what;
+  card._f = f;
+  card.querySelector(".what").textContent = claimOf(f, sealed);
   const fig = card.querySelector(".fig");
   fig.dataset.k = ""; fig.dataset.len = "";
   card.classList.toggle("sealed", sealed);
@@ -130,12 +139,13 @@ function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add
 
 // ---------------------------------------------------------------- rounds
 function startRound(i) {
-  const carried = phase === "result" && i > 0 && R[i].link !== "turn";      // the figure just revealed moves over to A
+  const carried = phase === "result" && i > 0 && R[i].link !== "turn" && R[i].link !== "story";      // the figure just revealed moves over to A
   idx = i; locked = false;
   const r = R[i];
   screen("play");
-  $("kind").textContent = KIND[r.kind] || r.what;
-  $("q").textContent = r.kind === "founded" ? `Was ${r.b.subject} founded later or earlier than ${r.a.subject}?` : `Is ${r.b.subject} higher or lower than ${r.a.subject}?`;
+  $("kind").textContent = kindLine(r);
+  $("q").textContent = r.kind === "founded" ? `Was ${r.b.subject} founded later or earlier than ${r.a.subject}?`
+    : story(r) ? `${r.what}: is ${r.b.subject} higher or lower than ${r.a.subject}?` : `Is ${r.b.subject} higher or lower than ${r.a.subject}?`;
   const sub = SUBS[r.kind] || ["more", "less"];
   $("k-up").querySelector(".kl").textContent = r.kind === "founded" ? "Later" : "Higher";
   $("k-down").querySelector(".kl").textContent = r.kind === "founded" ? "Earlier" : "Lower";
@@ -156,6 +166,7 @@ function startRound(i) {
 // ---------------------------------------------------------------- practice: a chain dealt from the day's figures, until a miss
 const fair = (a, b) => {
   if (a.kind !== b.kind || a.k === b.k || (a.src.name === "Boardread") !== (b.src.name === "Boardread")) return false;
+  if ((a.noun || "") !== (b.noun || "")) return false;      // two story figures only when they measure the same thing
   if (a.kind === "founded") return Math.abs(a.value - b.value) >= data.rules.year_gap;
   const hi = Math.max(a.value, b.value), lo = Math.min(a.value, b.value);
   return lo > 0 && (hi - lo) / hi >= data.rules.gap && hi / lo <= (data.rules.ratio || 15) && Math.abs(a.year - b.year) <= data.rules.years_apart;
@@ -203,11 +214,11 @@ function pick(choice) {
   const fig = pb.querySelector(".fig"), end = r.b.value, from = r.kind === "founded" ? end - 24 : end * 0.2;
   const land = () => { setFig(fig, r.b.kind, end); pb.querySelector(".src").innerHTML = srcLine(r.b); settle(choice); };
   const [wa, wb] = shares(r);
-  if (RM || !fig.animate) { pb.classList.remove("sealed"); bars(wa, wb, 0); land(); return; }
+  if (RM || !fig.animate) { unseal(); bars(wa, wb, 0); land(); return; }
   bars(wa, wb, COUNT + 220);
   // the seal closes to a line, opens as the figure, and the figure runs up to its value
   fig.animate([{ transform: "scaleY(1)" }, { transform: "scaleY(0.04)" }], { duration: 90, easing: "cubic-bezier(0.55, 0, 0.85, 0.3)" }).onfinish = () => {
-    pb.classList.remove("sealed");
+    unseal();
     setFig(fig, r.b.kind, from);
     fig.animate([{ transform: "scaleY(0.04)" }, { transform: "scaleY(1)" }], { duration: 130, easing: EASE });
     const t0 = performance.now(); let last = 0;
@@ -324,7 +335,7 @@ function renderEnd(rec) {
     const d = mk("div"); d.append(mk("dd", "num", String(v)), mk("dt", "", k)); sd.appendChild(d);
   }
   $("share-text").textContent = `Face the Figure No. ${data.no}\n${correct}/${rounds.length} · chain ${rec.run} · ${rec.score} pts\n${res.map((r) => (r[0] ? "🟩" : "🟥")).join("")}\nhttps://boardread.news/play/face-the-figure/?utm_source=share`;
-  comeBack({ streak: stats.streak || 1, label: "Day streak", played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false).map(([k]) => k)), today: data.date });
+  comeBack({ slug: "face-the-figure", own: { label: "Face the Figure streak", n: stats.streak || 1 }, played: new Set(Object.entries(stats.days || {}).filter(([, d]) => d.done !== false).map(([k]) => k)), today: data.date });
   topArticle();
   $("credit").textContent = data.credit;
   clearInterval(cdT); cdT = setInterval(countdown, 1000); countdown();

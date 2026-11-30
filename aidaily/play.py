@@ -180,12 +180,14 @@ def hub_body():
     rows = []
     for slug, title, blurb, is_live in GAMES:
         if is_live and (GAMES_DIR / slug / "index.html").exists():
-            rows.append(f'<li><a class="game" href="{S.BASE}/play/{slug}/"><span class="gt">{S.E(title)}</span>'
-                        f'<span class="gd">{S.E(blurb)}</span><span class="gm">Play today</span></a></li>')
+            rows.append(f'<li><a class="game" data-game="{slug}" href="{S.BASE}/play/{slug}/"><span class="gt" data-name>{S.E(title)}</span>'
+                        f'<span class="gd">{S.E(blurb)}</span><span class="gm" data-state data-todo="Play today">Play today</span></a></li>')
         else:
             rows.append(f'<li><div class="game soon"><span class="gt">{S.E(title)}</span><span class="gm">Coming soon</span></div></li>')
+    # Done, the day streak and the next game are filled in by assets/play.js from this device's own record (br:play)
     return (S.pagehead("Play", "A new puzzle every day.")
-            + f'<ul class="games">{"".join(rows)}</ul>')
+            + f'<p class="playline" data-play-line hidden></p><ul class="games">{"".join(rows)}</ul>'
+            + f'<script defer src="{S.BASE}/assets/play.js?v={S.ASSET_V}"></script>')
 
 
 def build(out, shown, sm):

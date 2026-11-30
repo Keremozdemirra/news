@@ -278,7 +278,7 @@ function renderEnd(win) {
     const num = document.createElement("span"); num.className = "d-n"; num.textContent = v;
     bar.appendChild(num); row.append(lab, bar); dist.appendChild(row);
   });
-  comeBack({ streak, label: "Win streak", played: new Set(Object.entries(store.days || {}).filter(([, d]) => d.s && d.s !== "play").map(([k]) => k)), today: data.date });
+  comeBack({ slug: "tickerflip", own: { label: "Win streak", n: streak }, played: new Set(Object.entries(store.days || {}).filter(([, d]) => d.s && d.s !== "play").map(([k]) => k)), today: data.date });
   topArticle();
   $("share-text").textContent = shareText(win);
   const done = store.extras?.d === data.date ? store.extras.done : [], left = (daily.more || []).map((m, k) => k + 1).filter((k) => !done.includes(k));

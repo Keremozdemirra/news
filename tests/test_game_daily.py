@@ -16,6 +16,8 @@ def load(slug):
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     sys.path.pop(0)
+    if slug == "face-the-figure":       # thirty days of chains: fewer tries per day find a chain as well and take a tenth of the time
+        mod.chain.__defaults__ = (600, mod.MAX_RATIO)
     return mod
 
 
@@ -123,6 +125,139 @@ class CountryOnThePage(unittest.TestCase):
         worker = (js / "lists.worker.js").read_text()
         self.assertIn("p.cc ? cut(d, p.cc, rules) : d.entries", worker)
         self.assertIn("r[2] = r[1] >= known ? cuts.filter((c) => i / n >= c).length : 4", worker, "the same ranking as build_data.py cut()")
+
+
+class StoryFigures(unittest.TestCase):
+    """E006, 30 Nov: a story's number met any other number of its unit (France's inflation against a profit jump).
+    Two story figures meet only when they measure the same thing in the same unit, and each card says its claim."""
+    def setUp(self):
+        self.ftf = load("face-the-figure")
+
+    def figures(self, head, dek=""):
+        return self.ftf.article_figures({"id": "2026-11-30-0001", "headlines": [head], "dek": dek, "company": "Acme", "created": "2026-11-30T08:00:00Z", "status": "published",
+                                         "permalink": "https://boardread.news/s/2026-11-30-0001/"})
+
+    def test_a_number_is_read_with_the_words_of_its_own_sentence(self):
+        cases = [("Clariant agrees to buy Ashland for $4.7 billion", "", "usd", "deal"),
+                 ("EU approves Deutsche Boerse's €5.3 billion Allfunds deal", "", "eur", "deal"),
+                 ("Astrobase raises $75M to build reusable rockets", "", "usd", "funding"),
+                 ("Forbes valued Tether at about $200 billion earlier this year", "", "usd", "valuation"),
+                 ("Dangote Refinery IPO could value the company at about $47 billion", "", "usd", "valuation"),
+                 ("Musinsa profit jumps", "Revenue rose 34.2 percent to 405.8 billion won ($303 million), and operating profit reached 19.6 billion won", "usd", "revenue"),
+                 ("France's inflation slows to 2.9% in November as energy prices fall", "", "pct", "inflation"),
+                 ("Musinsa third-quarter operating profit jumps 67% on foreign shopper spending", "", "pct", "profit-change"),
+                 ("France enters recession after GDP falls 0.2% in third quarter", "", "pct", "growth"),
+                 ("SAP explores at least 10,000 job cuts", "", "people", "job-cuts")]
+        for head, dek, kind, noun in cases:
+            got = [(f["kind"], f["noun"]) for f in self.figures(head, dek)]
+            self.assertIn((kind, noun), got, head)
+            for f in self.figures(head, dek):
+                self.assertTrue(f["claim"] and f["what"] and f["show"] in f["claim"].replace("  ", " ") or f["kind"] == "people", f)
+
+    def test_a_number_that_names_no_measure_has_no_partner(self):
+        self.assertEqual(self.figures("OpenAI corrects GPT-6.2 billing mistake; Astra limits hit 40% faster"), [])
+        self.assertEqual(self.figures("India's Modi government revives plan to expand Parliament", "Seats would rise by 50%"), [])
+
+    def test_unlike_story_figures_never_pair(self):
+        figs = (self.figures("France's inflation slows to 2.9% in November") + self.figures("Musinsa operating profit jumps 67% on foreign spending")
+                + self.figures("Black Friday sales rise 5.8% this year") + self.figures("Clariant agrees to buy Ashland for $4.7 billion")
+                + self.figures("Astrobase raises $75M to build reusable rockets"))
+        for i, f in enumerate(figs):
+            f["subject"], f["headline"] = f"Co{i}", f"h{i}"
+        self.assertEqual(self.ftf.build_pairs(figs), [])
+
+    def test_thirty_days_of_chains_hold_no_unrelated_pair(self):
+        ftf = self.ftf
+        posts = ftf.read_queue(ROOT / "queue")
+        self.assertGreater(sum(len(ftf.article_figures(d)) for d in posts), 5, "the queue has story figures to deal")
+        r, figs = random.Random(5), []
+        for i in range(40):
+            name = f"Co{i:02d}"
+            base = {"qid": "Q" + name, "subject": name, "year": 2026, "headline": "", "src": {"name": "Wikidata", "url": "https://example.org/" + name, "label": "Wikidata"}}
+            figs.append({**base, "kind": "usd", "value": float(r.uniform(1e8, 9e11)), "what": ftf.WHAT["usd"]})
+            figs.append({**base, "kind": "people", "value": float(r.randint(200, 900000)), "what": ftf.WHAT["people"]})
+        ftf.wikidata_pool = lambda *a, **k: figs
+        dealt = []
+
+        def deal(day, avoid):
+            dealt.append(ftf.build(day, ROOT / "queue", avoid)[0])
+            return dealt[-1]
+        self.assertEqual(len(run("face-the-figure", deal, ftf.keys_of)), DAYS)
+        story = 0
+        for data in dealt:
+            for rd in (data or {}).get("rounds", []):
+                a, b = rd["a"], rd["b"]
+                self.assertEqual(a["src"]["name"] == "Boardread", b["src"]["name"] == "Boardread")
+                if a["src"]["name"] == "Boardread":
+                    story += 1
+                    self.assertEqual(a["kind"], b["kind"])
+                    self.assertTrue(a.get("noun"), a)
+                    self.assertEqual(a["noun"], b["noun"], f"{a['claim']} / {b['claim']}")
+                    self.assertEqual(rd["what"], a["what"])
+                    self.assertTrue(a.get("claim") and b.get("claim"))
+                    self.assertEqual(rd["link"], "story", "story figures share no company with reported ones: they close the run")
+                    self.assertIs(rd, data["rounds"][-1])
+        self.assertGreater(story, 0, "no story round was dealt, so the rule was not exercised")
+
+    def test_a_story_about_no_named_company_gives_no_figure(self):
+        d = {"id": "x", "headlines": ["France's inflation slows to 2.9% in November"], "topic": "Economy", "created": "2026-11-30T08:00:00Z",
+             "permalink": "https://boardread.news/s/x/"}
+        self.assertEqual(self.ftf.article_figures(d), [])
+
+    def test_the_page_names_the_measure_and_shows_each_claim(self):
+        js = (ROOT / "games" / "face-the-figure" / "js" / "ftf.js").read_text()
+        self.assertIn("f.claim || f.headline || f.what", js)
+        self.assertIn('sealed ? c.replace(NUMBERS, "?") : c', js, "a sealed card must not print its own figure in its claim")
+        self.assertEqual(js.count("unseal();"), 2, "both reveal paths show the whole claim again")
+        self.assertIn("`${r.what}: is ${r.b.subject} higher or lower than ${r.a.subject}?`", js)
+        self.assertIn('(a.noun || "") !== (b.noun || "")', js, "the practice chain pairs by the same rule")
+
+
+class OneStreak(unittest.TestCase):
+    """E007 and E008, 30 Nov: one record of the day across the games (br:play), one streak on the hub, the front page
+    and the three end screens: the days in a row on which any game was finished."""
+    def test_the_streak_counts_days_with_any_finished_game(self):
+        import subprocess
+        js = """import { dayStreak, GAMES } from '%s';
+const d = { '2026-11-27': ['topfloor'], '2026-11-28': ['tickerflip'], '2026-11-29': ['face-the-figure', 'topfloor'], '2026-11-30': ['tickerflip'], '2026-11-25': ['topfloor'] };
+console.log(JSON.stringify([dayStreak(d, '2026-11-30'), dayStreak(d, '2026-11-29'), dayStreak(d, '2026-12-01'), dayStreak({ '2026-11-30': [] }, '2026-11-30'), GAMES.map((g) => g[0])]));
+""" % (ROOT / "games" / "topfloor" / "js" / "again.js")
+        out = subprocess.run(["node", "--input-type=module", "-e", js], capture_output=True, text=True, timeout=60)
+        self.assertEqual(json.loads(out.stdout), [4, 3, 0, 0, [g[0] for g in play.GAMES]], out.stderr)
+
+    def test_the_end_screens_and_the_site_read_one_key_the_same_way(self):
+        again = (ROOT / "games" / "topfloor" / "js" / "again.js").read_text()
+        site = (ROOT / "assets-site" / "play.js").read_text()
+        for text in (again, site):
+            self.assertIn('"br:play"', text)
+            self.assertIn("864e5", text)
+        self.assertNotIn("setItem", site, "the hub and the front page only read")
+        for slug in play.WINDOW:
+            page = (ROOT / "games" / slug / "index.html").read_text()
+            for needle in ('id="e-streak"', 'id="e-next"', 'id="e-own"'):
+                self.assertIn(needle, page, slug)
+            js = "".join(f.read_text() for f in (ROOT / "games" / slug / "js").glob("*.js"))
+            self.assertIn(f'comeBack({{ slug: "{slug}", own: {{ label: "', js, slug)
+        self.assertEqual(again.count('"Day streak"'), 1, "the one streak has one label; a game's own streak has another")
+
+    def test_the_hub_and_the_front_page_carry_the_marks_the_script_fills(self):
+        from aidaily import views
+        for html in (play.hub_body(), views.puzzles_block("inrow")):
+            for slug in play.WINDOW:
+                self.assertIn(f'data-game="{slug}"', html)
+            self.assertIn("data-play-line hidden", html)
+            self.assertIn("data-state", html)
+            self.assertIn("/assets/play.js?v=", html)
+
+    def test_the_privacy_page_lists_the_key_its_purpose_and_its_lifetime(self):
+        from aidaily import site
+        import inspect
+        text = inspect.getsource(site)
+        i = text.index("<li><b>br:play</b>")
+        entry = text[i:text.index("</li>", i)]
+        for needle in ("finished", "day streak", "60 days", "TDDDG", "strictly necessary"):
+            self.assertIn(needle, entry)
+        self.assertIn("boardread:hc", text)
 
 
 class History(unittest.TestCase):

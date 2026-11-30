@@ -374,6 +374,8 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .puzzles ul{list-style:none;margin:0;padding:0}.puzzles li{border-bottom:1px solid var(--rule)}
 .puzzles a{display:flex;align-items:center;min-height:44px;font:600 var(--t-row)/1.25 var(--serif);color:var(--ink)}
 .puzzles .sh{margin-bottom:0}
+.puzzles .st{margin-left:10px;font:500 13px/1 var(--f);color:var(--soft)}.puzzles .st:empty{display:none}
+.puzzles .playline{margin:8px 0 0;font:500 14px/1.4 var(--f);color:var(--soft)}.puzzles .playline a{display:inline;min-height:0;font:600 14px/1.4 var(--f);text-decoration:underline;text-underline-offset:3px}
 .puzzles .sh a{display:inline-block;min-height:0;font:700 15px/1.3 var(--f)}
 .puzzles.inlead{display:none}.puzzles.inrow ul{display:flex;flex-wrap:wrap;gap:0 var(--s4)}.puzzles.inrow li{border-bottom:0}
 @media(max-width:900px){

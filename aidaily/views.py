@@ -121,13 +121,16 @@ def latest_list(rows):
 
 
 def puzzles_block(cls=""):
-    """"Today's puzzles": one link per live game. Static: no state about the visitor. Empty while no game is live."""
+    """"Today's puzzles": one link per live game; empty while no game is live. Built without any state; assets/play.js
+    then marks the games this reader finished today and adds the streak line, from the device's own br:play."""
     from . import play
     games = play.live() if "play" in S.SHIPPED else []
     if not games:
         return ""
-    items = "".join(f'<li><a href="{S.BASE}/play/{slug}/">{E(title)}</a></li>' for slug, title, _, _ in games)
-    return f'<section class="puzzles {cls}" aria-label="Today\'s puzzles"><h2 class="sh"><a href="{S.BASE}/play/">Today\'s puzzles</a></h2><ul>{items}</ul></section>'
+    items = "".join(f'<li><a data-game="{slug}" href="{S.BASE}/play/{slug}/"><span data-name>{E(title)}</span><span class="st" data-state></span></a></li>'
+                    for slug, title, _, _ in games)
+    return (f'<section class="puzzles {cls}" aria-label="Today\'s puzzles"><h2 class="sh"><a href="{S.BASE}/play/">Today\'s puzzles</a></h2><ul>{items}</ul>'
+            f'<p class="playline" data-play-line hidden></p><script defer src="{S.BASE}/assets/play.js?v={S.ASSET_V}"></script></section>')
 
 
 TOP_N = 14  # the stories in the front page's panel: the lead and the headlines after it, most important first

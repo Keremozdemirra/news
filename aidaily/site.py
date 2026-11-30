@@ -1233,8 +1233,9 @@ def privacy_page():
 <li><b>br:theme</b>: "light" or "dark", after you press the theme button.</li>
 
 <li><b>tickerflip:v1, topfloor:v1, ftf:v1</b>: your results and streak in each daily game.</li>
+<li><b>br:play</b>: which of the day's games you finished, by date, so the Play page, the front page and each game's end screen can show "Done", your day streak and the game to play next. Written when you finish a game; the last 60 days you played are kept, older ones are removed. Stored on the basis of § 25 (2) no. 2 TDDDG: it is strictly necessary for the game function you asked for.</li>
 <li><b>tickerflip:misses, topfloor:misses</b>: your last wrong guesses (up to 200), so the game can say which ones you got wrong before.</li>
-<li><b>tickerflip:sound, topfloor:sound, ftf:sound, tickerflip:hc</b>: sound on or off, and high-contrast colours in Tickerflip, after you set them.</li>
+<li><b>tickerflip:sound, topfloor:sound, ftf:sound, boardread:hc</b>: sound on or off, and high-contrast colours in the games, after you set them (an older <b>tickerflip:hc</b> is still read).</li>
 </ul>
 <p>Sharing a game result copies text with your score and a link ending <b>?utm_source=share</b> to your clipboard. Links Boardread posts on social media can end in <b>utm_source=&lt;platform&gt;</b>. Nothing on this site reads those labels.</p>
 <p>The Telegram links on articles, the front page and the About page are separate Telegram invite links, one per place. Inside Telegram, the channel's admins can see how many people joined through each link and which accounts they were, as Telegram shows for any channel. The site and the program that runs it read and store none of this.</p>
