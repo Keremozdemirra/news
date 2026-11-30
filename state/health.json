@@ -1,6 +1,6 @@
 {
  "since": {
-  "wf-webcheck": "2026-11-30T16:18:27+00:00",
+  "wf-ci": "2026-11-30T16:30:27+00:00",
   "silent-instagram": "2026-11-30T13:50:20+00:00",
   "silent-shorts": "2026-11-30T14:00:23+00:00",
   "quality-drift": "2026-11-30T16:18:27+00:00"
@@ -12,9 +12,9 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46458924652)).",
+  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46462505670)). The desk keeps running that code.",
   "silent-instagram": "Instagram has sent nothing for 6 hours (last at 30 Nov 10:32 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:20 UTC).",
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:30 UTC).",
   "quality-drift": "Writer quality drift the writer prompt or model changed since the last golden-set run: run quality-eval"
  }
 }
