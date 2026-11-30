@@ -42,13 +42,25 @@ class Tracing(unittest.TestCase):
         self.assertIsNone(provenance.build("Group raises $40m in debt for expansion", "", "", src, []))
         self.assertIsNotNone(provenance.build("Group raises $40bn in debt for expansion", "", "", src, []))
 
-    def test_a_quote_is_at_most_25_words_and_keeps_the_figure(self):
+    def test_a_quote_is_at_most_12_words_and_keeps_the_figure(self):
         long = " ".join(["word"] * 40) + " revenue of 5.2% in the quarter " + " ".join(["more"] * 40)
         q = provenance.quote(long, "5.2%")
-        self.assertLessEqual(len(q.replace("…", "").split()), 25)
+        self.assertLessEqual(len(q.replace("…", " ").split()), 12)
         self.assertIn("5.2%", q)
+        self.assertTrue(q.startswith("… ") and q.endswith(" …"))
         got = provenance.build("Revenue of 5.2% in the quarter", "", "", [{"outlet": "AP", "text": long}], [])
-        self.assertLessEqual(len(got["items"][0]["quote"].replace("…", "").split()), 25)
+        self.assertLessEqual(len(got["items"][0]["quote"].replace("…", " ").split()), 12)
+
+    def test_the_clause_that_holds_the_figure_is_the_quote(self):
+        s = ("The company, which has struggled with weak demand in Europe for two years, said revenue rose 5.2% "
+             "in the quarter, beating what analysts had expected.")
+        self.assertEqual(provenance.quote(s, "5.2%"), "… said revenue rose 5.2% in the quarter …")
+
+    def test_a_stored_quote_over_the_cap_is_never_shown(self):
+        long_q = " ".join(["word"] * 20) + " 3.75%"
+        pg = provenance.Page({"headlines": ["3M gains 3.75%"], "provenance": {"items": [
+            {"f": "h", "i": 0, "at": 10, "s": "3.75%", "quote": long_q, "outlet": "AP", "url": ""}]}}, site.E, {})
+        self.assertEqual(pg.notes_, [])
 
     def test_a_primary_only_figure_is_one_source_and_gets_no_confirmed_mark(self):
         got = provenance.build("Rate range is 4.00%", "", "", [], CONTEXT)

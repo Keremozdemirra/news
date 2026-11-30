@@ -2,8 +2,8 @@
 trace to a sentence of its sources becomes a button that shows that sentence, the outlet, the primary source where
 enrichment found one, and how many sources hold the figure.
 
-What is stored (post.json "provenance") is the figure's position and one quoted sentence of at most 25 words, never a
-source's whole text (E022: feed text stays out of the public repo). A figure no source sentence holds is left plain: a
+What is stored (post.json "provenance") is the figure's position and one quoted clause of at most 12 words around it, with
+an ellipsis where it was cut, never a source's whole sentence or text (E022: feed text stays out of the public repo). A figure no source sentence holds is left plain: a
 button that says "source unknown" is worse than none. The match reuses enrich.py's gate (number_problems,
 unit_problems) and copy.scale_gaps, so a figure matches a source only where the desk's own checks would let it through.
 
@@ -18,7 +18,11 @@ from . import copy, enrich
 
 SWITCH = "provenance"
 VERSION = 1
-QUOTE_WORDS = 25    # the most words of any one source sentence the page repeats
+# Legal pass 2026-11-30: the quote is evidence for our figure (§ 51 UrhG, attributed and linked, § 63) and stays a very
+# short extract (§ 87g(2) Nr. 4 UrhG): the clause that holds the figure, 12 words at most. Stored quotes over the cap are
+# never shown, so a change of this number can only shorten what the page repeats.
+QUOTE_WORDS = 12    # the most words of any one source sentence the page repeats
+CLAUSE = re.compile(r"\s*(?:[,;:()]|\s[–—-]\s)\s*")  # where a sentence divides into clauses
 MIN_SHARED = 2      # content stems the article's sentence and the source's sentence must share before a number counts as the same fact
 ASSETS = ("provenance.css", "provenance.js")
 OPEN, SEP, CLOSE = "", "", ""   # private-use marks around a figure while the text is escaped and linked
@@ -75,10 +79,16 @@ def same_fact(article_sentence, source_sentence):
 
 
 def quote(sentence, fig, limit=QUOTE_WORDS):
-    """The sentence, or the `limit` words of it around the figure."""
+    """The clause of `sentence` that holds the figure, or the `limit` words of it around the figure, marked "…" where cut."""
     words = sentence.split()
     if len(words) <= limit:
         return " ".join(words)
+    digits = re.sub(r"\D", "", fig)
+    parts = [c for c in CLAUSE.split(sentence) if c.strip()]
+    clause = next((c for c in parts if digits and digits in re.sub(r"\D", "", c)), "")
+    if clause and len(clause.split()) <= limit:
+        first, last = parts[0] == clause, parts[-1] == clause
+        return ("" if first else "… ") + " ".join(clause.split()) + ("" if last else " …")
     digits = re.sub(r"\D", "", fig)
     at = next((i for i, w in enumerate(words) if digits and digits in re.sub(r"\D", "", w)), 0)
     start = max(0, min(at - limit // 2, len(words) - limit))
@@ -171,7 +181,8 @@ class Page:
         for it in raw:
             t = texts.get((it.get("f"), it.get("i")), "")
             s, at = it.get("s") or "", it.get("at")
-            if not (isinstance(at, int) and s and t[at:at + len(s)] == s and it.get("quote")):
+            if not (isinstance(at, int) and s and t[at:at + len(s)] == s and it.get("quote")
+                    and len(it["quote"].replace("…", " ").split()) <= QUOTE_WORDS):
                 continue
             key = (it["s"], it["quote"], it.get("outlet", ""))
             if key not in self.ids:
