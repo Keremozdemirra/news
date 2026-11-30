@@ -185,6 +185,11 @@ def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, 
             except Exception:  # noqa: BLE001  a file that will not load moves on to the next
                 continue
             return p, credit, f, item.get("alt", "")
+    # no scene fits: the reviewed offline pool (E045) is tried next, behind desk.json growth.photo_pool; it too
+    # answers nothing rather than repeat a picture inside the run
+    from . import photopool
+    if not sport and photopool.enabled():
+        return photopool.pick(headline, topic, used, last, batch, title=title)
     # a batch that has used every fitting file leaves the story without a scene: it goes to the site as a type card
     # rather than repeat a picture inside the run (craft review 2026-11-30, with scenes._recent)
     return None, "", "", ""

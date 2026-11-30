@@ -256,6 +256,10 @@ def photo_fit(story):
         return "high"
     title = story.get("headline") or story.get("title") or (story.get("headlines") or [""])[0]
     text = " ".join([title, story.get("dek", ""), story.get("summary", ""), story.get("body", "")])
+    from . import photopool
+    pooled = next((i for i in photopool.load()["photos"] if i["file"] == file_), None)
+    if pooled:  # a pool photo is generic by nature: high only when its beat is what the article is about
+        return "high" if photopool.fits(pooled, title, text) else "low"
     data = scenes.load()
     items = [i for r in data["rules"] for i in r["files"]] + [i for t in data["topics"].values() for i in t]
     # a generic scene only ever comes from the vetted list: a file not on it (an older post without photo_kind, a
