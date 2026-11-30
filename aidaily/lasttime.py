@@ -866,12 +866,17 @@ def slide_chart(card):
 
 
 def slide_context(card):
+    pairs = [(c["name"], c["value"]) for c in card["chips"]]
+    when = "" if card["record"] else month_year(d_(card["earlier_date"]), card["freq"])
+    head = f"What else stood at {when}" if pairs else "The two readings"
+    if not pairs:   # a quarterly or record card has no other series to read at that date: show the comparison itself
+        pairs = [(f"Latest, {card['obs_label']}", card["value_text"])]
+        pairs += [(f"{'Last this ' + ('high' if card['direction'] == 'high' else 'low')}, {card['earlier_label']}", card["earlier_text"])] if card["earlier_date"] \
+            else [("Series starts", card["history_start"][:4])]
     rows = "".join(
         f'<div style="display:flex;justify-content:space-between;align-items:baseline;padding:34px 0;border-bottom:1px solid {T.LINE}">'
-        f'<span style="font-size:42px;font-weight:700">{T.t(c["name"])}</span>'
-        f'<span class="num" style="font-size:60px;font-weight:800;letter-spacing:-0.03em">{T.t(c["value"])}</span></div>' for c in card["chips"])
-    when = "" if card["record"] else month_year(d_(card["earlier_date"]))
-    head = f"What else stood at {when}" if rows else "How this was checked"
+        f'<span style="font-size:42px;font-weight:700">{T.t(n)}</span>'
+        f'<span class="num" style="font-size:60px;font-weight:800;letter-spacing:-0.03em">{T.t(v)}</span></div>' for n, v in pairs)
     how = [f"Compared at the series' own frequency ({card['freq']}) and unit, {ADJ_WORDS[card['adj']]}."]
     if card["missing"]:
         how.append("No reading was published for " + ", ".join(card["missing"]) + (f" and {card['missing_more']} more" if card.get("missing_more") else "") + ".")

@@ -408,6 +408,13 @@ class Hooks(unittest.TestCase):
         self.assertNotIn("#economy #data", res["snippet"]["description"].split("\n\n")[2])
         self.assertTrue(res["status"]["containsSyntheticMedia"])
 
+    def test_the_context_slide_of_a_card_with_no_chips_shows_the_two_readings(self):
+        card = dict(self.CARD, adj="SA", missing=[], direction="high", fetched="2026-11-30", updated="2026-11-06", publisher="A Bureau", name="Unemployment")
+        html_ = L.slide_context(card)
+        self.assertIn("The two readings", html_)
+        self.assertIn("March 2008", html_)
+        self.assertIn("5.0%", html_)
+
     def test_site_block_names_the_series_and_shows_only_recent_cards(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "c.json"
