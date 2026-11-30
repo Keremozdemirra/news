@@ -143,6 +143,18 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T22:39:38+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-11-30T22:41:35+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -289,6 +301,14 @@
    "text": "FIFA puts 2027 Women's World Cup tickets on sale from Dec. 1",
    "why": "Dek and report never state the Dec. 1 sale date",
    "at": "2026-11-30T22:06:27+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+   "headline": "Florence court orders Netflix to pay more than €400,000 over a David joke",
+   "claim": "H",
+   "text": "Florence court orders Netflix to pay more than €400,000 over a David joke",
+   "why": "Neither dek nor report states the court's €400,000 payment order.",
+   "at": "2026-11-30T22:39:38+00:00"
   }
  ]
 }

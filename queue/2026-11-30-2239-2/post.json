@@ -1,0 +1,99 @@
+{
+ "id": "2026-11-30-2239-2",
+ "batch": "2026-11-30-2239",
+ "n": 2,
+ "created": "2026-11-30T22:41:15+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Donald Trump official portrait.jpg",
+   "credit": "Photo: Shealeah Craighead, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Shealeah Craighead",
+    "licence": "Public domain",
+    "file": "Donald Trump official portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+    "title": "Donald Trump official portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Filings show nearly a dozen ties between Trump family and Nvidia\n\nDonald Trump · Politics\n\nThe ties include Trump's own Nvidia stock, according to the filings. The family holds stakes in data center and AI companies that work with Nvidia. The New York Times says the ties create new concerns about conflicts of interest.\n\nReported by New York Times; The New York Times.\n\nSend this to a colleague who follows policy.\n\n#politics #nvidia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261130/p48#a261130p48"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+  "https://www.techmeme.com/261130/p48#a261130p48"
+ ],
+ "headlines": [
+  "Filings show nearly a dozen ties between Trump family and Nvidia"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump official portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.453,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American president, Republican politician",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ties include Trump's own Nvidia stock, according to the filings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The family holds stakes in data center and AI companies that work with Nvidia. The New York Times says the ties create new concerns about conflicts of interest.",
+ "supported": "0ddb541accbb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "New York Times",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-11-30T16:00:22+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-11-30T22:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+ ],
+ "credit": "Photo: Shealeah Craighead, Public domain, via Wikimedia Commons",
+ "credit_file": "Donald Trump official portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Shealeah Craighead",
+  "licence": "Public domain",
+  "file": "Donald Trump official portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+  "title": "Donald Trump official portrait",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-11-30T22:41:15+00:00",
+ "story": ""
+}

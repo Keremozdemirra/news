@@ -1,0 +1,142 @@
+{
+ "id": "2026-11-30-2239-1",
+ "batch": "2026-11-30-2239",
+ "n": 1,
+ "created": "2026-11-30T22:41:09+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Australian Old Parliament House Speaker's Chair.jpg",
+   "credit": "Photo: DraftSaturn15, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "DraftSaturn15",
+    "licence": "CC BY 4.0",
+    "file": "Australian Old Parliament House Speaker's Chair.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Australian_Old_Parliament_House_Speaker%27s_Chair.jpg",
+    "title": "Australian Old Parliament House Speaker's Chair",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia's Greens back Labor's EU trade deal, giving it Senate support\n\nThe Greens back the agreement for its climate and economic benefits. Labor no longer needs to negotiate with a divided Coalition, whose infighting had risked stalling the deal. The deal is worth $10bn a year, according to Guardian Australia.\n\nReported by The Guardian; ABC News Australia.\n\nSend this to a colleague who tracks the economy.\n\nBoardread · Markets\n\n#economy #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236",
+  "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal"
+ ],
+ "headlines": [
+  "Australia's Greens back Labor's EU trade deal, giving it Senate support"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Australian Old Parliament House Speaker's Chair.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 8.901,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Parliament House Canberra",
+ "orgs": [
+  "The Greens",
+  "European Union",
+  "Coalition"
+ ],
+ "venue": "Parliament of Australia",
+ "logo_names": [],
+ "dek": "The Greens back the agreement for its climate and economic benefits.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Labor no longer needs to negotiate with a divided Coalition, whose infighting had risked stalling the deal. The deal is worth $10bn a year, according to Guardian Australia.",
+ "supported": "b5f7b6857551",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ABC News Australia"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-11-30T18:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-11-30T20:54:51+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 126,
+    "s": "$10bn",
+    "quote": "… help the Albanese government secure its $10bn-a-year free trade deal with the …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+  "https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236"
+ ],
+ "credit": "Photo: DraftSaturn15, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Australian Old Parliament House Speaker's Chair.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "DraftSaturn15",
+  "licence": "CC BY 4.0",
+  "file": "Australian Old Parliament House Speaker's Chair.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Australian_Old_Parliament_House_Speaker%27s_Chair.jpg",
+  "title": "Australian Old Parliament House Speaker's Chair",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Australia's Greens back Labor's EU trade deal, giving it Senate support",
+  "photo_file": "Australian Old Parliament House Speaker's Chair.jpg",
+  "credit": "Photo: DraftSaturn15, CC BY 4.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 12.27,
+  "footage": {
+   "id": "container-ship-at-sea",
+   "credit": "Archive footage, not from this event. Video: Estormiz, CC0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Angela_Oulu_20210724.webm",
+   "licence": "CC0"
+  },
+  "layout": "lower",
+  "hook_cover": "photo-claim",
+  "lane": "Markets"
+ },
+ "lane": "Markets",
+ "status": "web",
+ "published": "2026-11-30T22:41:09+00:00",
+ "story": ""
+}
