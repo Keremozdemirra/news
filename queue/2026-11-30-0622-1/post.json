@@ -1,0 +1,60 @@
+{
+ "id": "2026-11-30-0622-1",
+ "batch": "2026-11-30-0622",
+ "n": 1,
+ "created": "2026-11-30T06:22:16+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Piastri finishes third at Qatar Grand Prix for a second straight podium\n\nOscar Piastri · Sport\n\nMcLaren's team boss says the Australian is definitely back after a late-season revival following a trying year. Kimi Antonelli, the new world champion, won the Qatar Grand Prix at Lusail by more than half a minute. Mercedes teammate George Russell finished behind him in the penultimate race of the season.\n\nReported by The Guardian.\n\nSend this to a colleague who follows markets.\n\n#mclaren\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026"
+ ],
+ "headlines": [
+  "Piastri finishes third at Qatar Grand Prix for a second straight podium"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2025 ImolaGP Oscar Piastri (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 7.55,
+ "figure": "",
+ "company": "McLaren",
+ "ticker": null,
+ "person": "Oscar Piastri",
+ "person_role": "Australian racing driver, McLaren Formula 1 driver",
+ "image_query": "Lusail International Circuit",
+ "orgs": [],
+ "venue": "Lusail International Circuit",
+ "logo_names": [],
+ "dek": "McLaren's team boss says the Australian is definitely back after a late-season revival following a trying year.",
+ "body": "Kimi Antonelli, the new world champion, won the Qatar Grand Prix at Lusail by more than half a minute. Mercedes teammate George Russell finished behind him in the penultimate race of the season.",
+ "supported": "69d6082028a4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/nov/30/oscar-piastri-podium-mclaren-qatar-f1-grand-prix-2026"
+ ],
+ "credit": "Photo: Buczkowiak94, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "2025 ImolaGP Oscar Piastri (cropped).jpg",
+ "status": "web",
+ "published": "2026-11-30T06:22:16+00:00",
+ "story": ""
+}
