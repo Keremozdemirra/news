@@ -39,9 +39,7 @@
   "Norse Atlantic"
  ],
  "venue": "",
- "logo_names": [
-  "Norse Atlantic"
- ],
+ "logo_names": [],
  "dek": "The Norwegian low-cost airline, founded only a few years ago, had struggled to turn a profit before fuel prices spiked.",
  "body": "Norse Atlantic said it failed to secure funding. Soaring fuel costs, driven by the war in Iran, strained its operations. The company filed on Friday.",
  "so_what": "",
@@ -101,5 +99,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:El_Alto_International_Airport_main_hall.jpg",
   "title": "El Alto International Airport main hall",
   "source": "wikimedia-commons"
- }
+ },
+ "logo_meta": []
 }

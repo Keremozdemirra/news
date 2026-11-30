@@ -58,7 +58,9 @@ def repick(pid, dry=False, keep=False):
     if not file_:
         print(f"{pid}: no photo passes; left as it is")
         return False
-    names = [n for n in post.get("logo_names") or [] if E.logo(n) and E.logo_meta(n)]  # a logo without a stored source is dropped
+    # a logo without a stored source is dropped, and so is every logo on a lawsuit, death, fraud or layoffs story (E028)
+    crit = bool(photometa.critical(" ".join(post.get("headlines") or []))) and photometa.on("logo_gate")
+    names = [] if crit else [n for n in post.get("logo_names") or [] if E.logo(n) and E.logo_meta(n)]
     logos = [E.logo(n) for n in names]
     story["_assets"] = {"logo": logos[0].as_uri() if logos else "", "backer": "", "ticker": post.get("ticker"),
                         "logos": [x.as_uri() for x in logos], "logo_names": names, "logo_meta": [E.logo_meta(n) for n in names],
