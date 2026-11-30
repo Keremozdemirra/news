@@ -69,7 +69,7 @@ def key_number(hook, story):
     return T._headline_figure(story) if story.get("headline") else ""
 
 
-def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0.35), cutout_uri="", when=""):
+def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0.35), cutout_uri="", when="", key=""):
     """A 1080x1920 cover that fills the frame:
       - with a photo of the story's subject (cardvideo.photo_fits): the text in the upper half, the photo cropped
         on its focal point filling the lower half, its credit on the frame;
@@ -82,9 +82,21 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
             f'color:{GREY}">A BOARDREAD STORY</div>')
     row = "".join(_chip(c) for c in chips(story))
     pic_mode = bool(photo_uri or cutout_uri)
-    hook_html = (f'<div data-fit data-max="330" data-min="110" data-lines="3" data-lh="0.9" style="font-size:330px;'
-                 f'font-weight:800;line-height:0.9;letter-spacing:-0.035em;text-transform:uppercase;text-wrap:balance">'
-                 f'{T.e(hook)}</div>')
+    if pic_mode:
+        # the claim (E067/E070): a full sentence at the top, set large, one word in a white box (the brand is black and
+        # white, so the highlight is inverse type, not a colour)
+        said = T.e(hook)
+        if key and key.lower() in hook.lower():
+            i = hook.lower().index(key.lower())
+            said = (T.e(hook[:i]) + f'<span data-key style="background:{PAPER};color:{INK};padding:0 0.12em;'
+                    f'box-decoration-break:clone;-webkit-box-decoration-break:clone">{T.e(hook[i:i + len(key)])}</span>'
+                    + T.e(hook[i + len(key):]))
+        hook_html = (f'<div data-fit data-max="150" data-min="72" data-lines="5" data-lh="1.02" style="font-size:150px;'
+                     f'font-weight:800;line-height:1.02;letter-spacing:-0.025em;text-wrap:balance">{said}</div>')
+    else:
+        hook_html = (f'<div data-fit data-max="330" data-min="110" data-lines="3" data-lh="0.9" style="font-size:330px;'
+                     f'font-weight:800;line-height:0.9;letter-spacing:-0.035em;text-transform:uppercase;text-wrap:balance">'
+                     f'{T.e(hook)}</div>')
     size = 50 if pic_mode else (76 if len(line) < 70 else 66)
     line_html = f'<div style="margin-top:30px;font-size:{size}px;font-weight:500;line-height:1.13;color:#e9e9e7">{T.t(line)}</div>'
     more = (f'<div style="margin-top:22px;font-size:34px;font-weight:500;color:{GREY}">Full story: '
@@ -152,7 +164,7 @@ def today_card(items, day_label, fmt="feed"):
         f'<span style="font-size:30px;color:{GREY}">{T.e(T.domain())}</span></div></div></body></html>')
 
 
-FRAME0_WORDS = 8  # the claim on a video's first frame (algorithms-2026-11-30.md, action 1)
+CLAIM = ["", ""]  # the last cover's claim and highlighted word: the Short's title repeats the claim (E067)
 LAST_KIND = [""]  # the kind of the last cover made (photo, number, type), recorded on the post
 COVER_SECONDS = 1.3  # the cover holds the first 1.3 s, opaque over the running video, then fades to it
 
@@ -208,25 +220,23 @@ def make_cover(post, story, photo_path=None, ask=None, fetch=True):
     from . import gate as G
     from . import hooks as HK
     from . import render as R
-    LAST_KIND[0] = ""
+    LAST_KIND[0], CLAIM[0], CLAIM[1] = "", "", ""
     if ask is None:
         from .copy import ask_text as ask
     try:
-        hook, line, problems = HK.write(post, ask)
-    except Exception as e:  # noqa: BLE001  no model: the headline is the claim when it is short enough
-        hook, line, problems = "", "", [f"no hook ({str(e)[:120]})"]
-    template = "hook"
+        claim, key, problems = HK.write(post, ask)
+    except Exception as e:  # noqa: BLE001  no model: the headline is the claim when it is a sentence of the right length
+        claim, key, problems = "", "", [f"no claim ({str(e)[:120]})"]
+    template = "claim"
     if problems:
         head_ = post["headlines"][0]
-        if len(head_.split()) > FRAME0_WORDS:
-            print(f"cover: hook refused ({problems[0][:120]}); the headline is too long for frame 0")
+        if not HK.CLAIM_CHARS[0] <= len(head_) <= HK.CLAIM_CHARS[1]:
+            print(f"cover: claim refused ({problems[0][:120]}); the headline is not 30-95 characters")
             return None
-        # the headline states what happened in eight words or fewer: it is the claim (checked copy, no new words)
-        hook, line, template = head_, "", "headline"
-    # frame 0 carries a claim of eight words or fewer (algorithms-2026-11-30.md, action 1): the line under the hook
-    # stays only when both fit
-    if len(hook.split()) + len(line.split()) > FRAME0_WORDS:
-        line = ""
+        # the checked headline is the claim (E067): a full sentence that states what happened
+        claim, key, template = head_, "", "headline"
+    hook, line = claim, ""
+    CLAIM[0], CLAIM[1] = claim, key
     story = dict(story, company=post.get("company", story.get("company", "")), person=post.get("person", story.get("person", "")))
     # frame 0 of a video is a licensed photo (Kerem, 2026-11-29/30): the card's when it shows the story, else the
     # cover search; with neither there is no cover, never a number or type frame
@@ -241,7 +251,7 @@ def make_cover(post, story, photo_path=None, ask=None, fetch=True):
             return None
         photo, credit = got[0].resolve().as_uri(), got[1]
     kind = f"photo-{template}"
-    html = cover(story, hook, line, photo, credit, "reel", focus, when=when)
+    html = cover(story, hook, line, photo, credit, "reel", focus, when=when, key=key)
     with tempfile.TemporaryDirectory() as tmp:
         png = Path(tmp) / "cover.png"
         R.shoot(html, png, W, H)

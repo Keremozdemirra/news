@@ -65,6 +65,8 @@ class Tmp(unittest.TestCase):
                         # every fixture counts as pictured; the visual rule has its own tests (VisualRule)
                         mock.patch("aidaily.desk.visual_of", return_value="photo"),
                         mock.patch("aidaily.desk.recent_photos", return_value={}),  # E009 repeat check: its own tests
+                        mock.patch("aidaily.shorts.original", return_value=True),  # the originality gate: its own tests
+                        mock.patch("aidaily.shorts.title_problems", return_value=[]),  # the title gate: its own tests
                         # fixture articles are a line or two: the search bars on words have their own tests (test_editorial_wave1)
                         mock.patch("aidaily.site.MIN_WORDS", 0), mock.patch("aidaily.site.MIN_PAGE_WORDS", 0),
                         mock.patch("aidaily.site.linked_sources", lambda p: 2),

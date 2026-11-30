@@ -13,28 +13,33 @@ HAVE = shutil.which("ffmpeg") and (Path(render.CHROME).exists() if render.CHROME
 
 
 class Gate(unittest.TestCase):
-    def test_true_short_hooks_pass(self):
-        self.assertEqual(HK.gate("29 SEATS UNOPPOSED", "GPS needs 13 of the 53 remaining seats.", PUB), [])
+    """E067: frame 0 states what happened in one sentence of 30 to 95 characters, from the headline's own words."""
 
-    def test_hype_new_words_numbers_and_length_fail(self):
-        for hook, why in (("SHOCKING WIN", "hype"), ("30 SEATS", "number"), ("LANDSLIDE VICTORY", "not in the published"),
-                          ("GPS", "words"), ("GPS WINS BIG?", "question")):
-            self.assertTrue(any(why in p for p in HK.gate(hook, "GPS needs 13 seats.", PUB)), hook)
+    def test_a_true_full_sentence_claim_passes(self):
+        self.assertEqual(HK.gate("Sarawak's GPS wins a record 29 seats unopposed", "29", PUB), [])
 
-    def test_a_hook_that_misleads_read_alone_is_rewritten_or_refused(self):
+    def test_hype_new_words_numbers_length_and_key_fail(self):
+        for claim, key, why in (("Shocking win for GPS in Sarawak seats", "", "hype"),
+                                ("Sarawak's GPS wins a record 30 seats unopposed", "", "number"),
+                                ("Sarawak's GPS wins a landslide victory today", "", "not in the published"),
+                                ("GPS wins", "", "characters"),
+                                ("Does Sarawak's GPS win 29 seats unopposed?", "", "question"),
+                                ("Sarawak's GPS wins a record 29 seats unopposed", "Malaysia", "highlighted")):
+            self.assertTrue(any(why in p for p in HK.gate(claim, key, PUB)), claim)
+
+    def test_a_claim_that_misleads_read_alone_is_rewritten_or_refused(self):
         calls = []
 
         def ask(prompt):
             calls.append(prompt)
             if prompt.startswith("A news cover"):
                 return "MISLEADING"
-            return '{"hook": "29 SEATS UNOPPOSED", "line": "GPS needs 13 of the 53 remaining seats."}'
-        hook, line, probs = HK.write({"headlines": ["Sarawak's GPS wins a record 29 state seats unopposed on nomination day"],
+            return '{"claim": "Sarawak\'s GPS wins a record 29 seats unopposed", "key": "29"}'
+        claim, key, probs = HK.write({"headlines": ["Sarawak's GPS wins a record 29 state seats unopposed on nomination day"],
                                       "dek": "GPS needs 13 of the 53 remaining seats."}, ask)
-        self.assertTrue(probs)  # refused after three tries: no hook cover is made
+        self.assertTrue(probs)  # refused after three tries
         self.assertIn("read alone", probs[0])
-        self.assertIn("29 SEATS UNOPPOSED", probs[0])
-        self.assertFalse([c for c in calls if "noun phrase" in c])  # a hook states what happened, never a label (2026-11-30)
+        self.assertFalse([c for c in calls if "noun phrase" in c])  # a claim states what happened, never a label
 
 
 class Covers(unittest.TestCase):
@@ -67,13 +72,16 @@ if __name__ == "__main__":
 class CoverOrder(unittest.TestCase):
     """A photo of the subject first, then the key number, type alone last (Kerem, 2026-11-28)."""
 
-    def make(self, fits=False, found=None, hook="UNSAFE BISLERI SAMPLE", head="India finds second unsafe Bisleri water sample"):
+    CLAIM = "India finds a second unsafe Bisleri water sample"
+
+    def make(self, fits=False, found=None, hook=None, head="India finds second unsafe Bisleri water sample, with bacteria"):
         import json
         from unittest import mock
         from aidaily import covers as CO
-        post = {"headlines": [head], "dek": "A sample contained bacteria.",
+        hook = hook or self.CLAIM
+        post = {"headlines": [head], "dek": "A second sample contained bacteria.",
                 "published": "2026-11-28T08:41:47+00:00", "topic": "Business", "company": "Bisleri"}
-        ask = lambda p: "FAITHFUL" if "FAITHFUL or MISLEADING" in p else json.dumps({"hook": hook, "line": "A sample had bacteria."})  # noqa: E731
+        ask = lambda p: "FAITHFUL" if "FAITHFUL or MISLEADING" in p else json.dumps({"claim": hook, "key": "Bisleri"})  # noqa: E731
         with mock.patch("aidaily.cardvideo.photo_fits", return_value=fits), \
                 mock.patch("aidaily.cardvideo.reel_focus", return_value=(0.5, 0.4, None, None)), \
                 mock.patch("aidaily.covers.cover_photo", return_value=found), \
@@ -82,37 +90,35 @@ class CoverOrder(unittest.TestCase):
         return html, CO.LAST_KIND[0]
 
     def test_the_card_photo_when_it_shows_the_subject(self):
-        self.assertEqual(self.make(fits=True)[1], "photo-hook")
+        html, kind = self.make(fits=True)
+        self.assertEqual(kind, "photo-claim")
+        self.assertIn("data-key", html)  # the highlighted word (E070)
 
     def test_another_photo_of_the_subject_when_the_card_photo_is_a_stand_in(self):
         from pathlib import Path
-        html, kind = self.make(found=(Path("/tmp/b.jpg"), "Photo: someone, CC BY 4.0"), hook="29 SEATS UNOPPOSED", head="GPS wins 29 seats unopposed")
-        self.assertEqual(kind, "photo-hook")
+        html, kind = self.make(found=(Path("/tmp/b.jpg"), "Photo: someone, CC BY 4.0"))
+        self.assertEqual(kind, "photo-claim")
         self.assertIn("CC BY 4.0", html)
 
     def test_frame_0_is_never_a_number_or_type_card(self):
         # 2026-11-30: every video's first frame is a licensed photo; with none there is no cover
-        self.assertEqual(self.make(hook="29 SEATS UNOPPOSED", head="GPS wins 29 seats unopposed"), (None, ""))
         self.assertEqual(self.make(), (None, ""))
 
-    def test_frame_0_claim_is_eight_words_or_fewer(self):
-        html, _ = self.make(fits=True)  # a 3-word hook and a 5-word line fit together
-        self.assertIn("A sample had bacteria.", html)
+    def test_the_claim_is_kept_for_the_title(self):
         from aidaily import covers as CO
-        self.assertEqual(CO.FRAME0_WORDS, 8)
+        self.make(fits=True)
+        self.assertEqual(CO.CLAIM, [self.CLAIM, "Bisleri"])
 
-    def test_a_refused_hook_falls_back_to_a_short_headline_only(self):
+    def test_a_refused_claim_falls_back_to_a_headline_of_30_to_95_characters(self):
         import json
         from unittest import mock
         from aidaily import covers as CO
         def ask(p):
-            return "MISLEADING" if p.startswith("A news cover") else json.dumps({"hook": "SAMPLE FAILS", "line": "x"})
+            return "MISLEADING" if p.startswith("A news cover") else json.dumps({"claim": "Sample fails", "key": ""})
         with mock.patch("aidaily.cardvideo.photo_fits", return_value=True), \
                 mock.patch("aidaily.cardvideo.reel_focus", return_value=(0.5, 0.4, None, None)), \
                 mock.patch("aidaily.render.shoot"), mock.patch("aidaily.gate.check", return_value=[]):
-            short = CO.make_cover({"headlines": ["Bisleri sample fails India water test"], "dek": "D."}, {"headline": "x"}, "/tmp/x.jpg", ask=ask)
+            got = CO.make_cover({"headlines": ["Bisleri sample fails India water test"], "dek": "D."}, {"headline": "x"}, "/tmp/x.jpg", ask=ask)
             self.assertEqual(CO.LAST_KIND[0], "photo-headline")
-            self.assertIn("Bisleri sample fails India water test", short)
-            longer = CO.make_cover({"headlines": ["India finds a second unsafe Bisleri water sample, this time with bacteria"],
-                                    "dek": "D."}, {"headline": "x"}, "/tmp/x.jpg", ask=ask)
-            self.assertIsNone(longer)
+            self.assertIn("Bisleri sample fails India water test", got)
+            self.assertIsNone(CO.make_cover({"headlines": ["Bisleri fails"], "dek": "D."}, {"headline": "x"}, "/tmp/x.jpg", ask=ask))

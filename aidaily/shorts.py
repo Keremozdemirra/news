@@ -317,7 +317,8 @@ def _clean(s):
     return re.sub(r"[<>]", "", s or "").strip()
 
 
-TITLE_TARGET = 60  # characters: the whole title shows under a Short on a phone; the news, never a teaser
+TITLE_TARGET = 58  # characters: the whole title shows under a Short on a phone; the news, never a teaser
+TITLE_RANGE = (31, 58)  # the title gate (2026-11-30): a named subject and what happened, cut only at a word
 COMMA = re.compile(r",\s|;\s")
 CLAUSE = re.compile(r"\s(?:as|after|amid|while|despite|with|over|following|ahead of|before)\s", re.I)
 PHRASE = re.compile(r"\s(?:to|in|for|on|at|by|from|into|against)\s", re.I)
@@ -339,7 +340,30 @@ def title(post):
         cuts = [m.start() for m in pattern.finditer(t) if 20 <= m.start() <= TITLE_TARGET]
         if cuts:
             return t[:max(cuts)].rstrip(",;: ")
-    return t[:TITLE_TARGET - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return t[:TITLE_TARGET + 1].rsplit(" ", 1)[0].rstrip(",;:")  # at a word, never mid-word, no ellipsis (E065)
+
+
+def title_problems(t):
+    """Why a Short title fails the gate, or []: 31 to 58 characters, a named subject (a name or a number), cut at a
+    word (no ellipsis, no dangling joining word)."""
+    out = []
+    if not TITLE_RANGE[0] <= len(t) <= TITLE_RANGE[1]:
+        out.append(f"title has {len(t)} characters, not {TITLE_RANGE[0]}-{TITLE_RANGE[1]}")
+    if t.endswith(("…", "...")) or re.search(r"\b(?:and|or|of|to|the|a|an|in|on|for|with|by|as|at|from|than)$", t, re.I):
+        out.append("title is cut mid-phrase")
+    from . import spoken
+    if not (spoken.names(t) or re.search(r"\d", t) or re.match(r"[A-Z][a-z]+\b", t)):
+        out.append("title names no subject")
+    return out
+
+
+def short_title(post, claim=""):
+    """The claim on frame 0 when it passes the title gate (E067: the title repeats it), else the shortened headline,
+    else "" (the Short is not made)."""
+    for t in (_clean(claim), title(post)):
+        if t and not title_problems(t):
+            return t
+    return ""
 
 
 def hashtags(post):
@@ -382,12 +406,12 @@ def _fit_description(text):
 AI_LINE = "Written by AI from the sources listed."
 
 
-def metadata(post, credit):
+def metadata(post, credit, claim=""):
     """The videos resource for insert. containsSyntheticMedia is set although the pictures are real: the text is
     written by AI, and the flag is the conservative choice (YouTube says it does not limit reach,
     support.google.com/youtube/answer/14328491)."""
     tags = [x for x in (desk.lane(post), post.get("topic"), "business news", "news") if x]
-    return {"snippet": {"title": title(post), "description": description(post, credit), "categoryId": NEWS_CATEGORY,
+    return {"snippet": {"title": short_title(post, claim) or title(post), "description": description(post, credit), "categoryId": NEWS_CATEGORY,
                         "tags": tags, "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": _status()}
 
@@ -424,7 +448,7 @@ def metadata_job(job, credit=""):
         url = desk.CONFIG["site_url"] + "/numbers/" + ("?utm_source=youtube&utm_medium=social" if desk.growth("utm") else "")
         return _resource(title_, [f"More numbers: {url}", "", caption, f"{src}. Chart drawn by Boardread from the published series.",
                                   "", "#Shorts #Markets #Economy"])
-    return metadata(job["post"], credit)
+    return metadata(job["post"], credit, job.get("claim", ""))
 
 
 # choice
@@ -469,9 +493,37 @@ def candidates():
         # a picture of the story or a clip, or a story big enough to carry its type (Kerem, 2026-11-29)
         if not desk.visual_of(p) and p.get("visual") != "exempt":
             continue
+        # something of our own on every Short (2026-11-30, YouTube's originality rule): a figure against its baseline, two
+        # figures side by side, or primary-source facts the desk added; a story with none is not made a Short
+        if cfg("shorts_original_gate", True) and not original(p):
+            continue
         rows.append(p)
-    rows.sort(key=lambda p: (p.get("score") or 0, p.get("published", "")), reverse=True)
+    rows.sort(key=lambda p: ((p.get("score") or 0) + (LANE_BONUS if favoured(p) else 0), p.get("published", "")), reverse=True)
     return rows
+
+
+LANE_BONUS = 1.0  # a weighting, not a filter: tech, AI and policy stories with a business consequence go first
+BASELINE = re.compile(r"\b(?:from|up from|down from|compared with|versus|vs\.?|than|a year earlier|year on year|"
+                      r"last (?:year|month|quarter)|record|highest|lowest|since)\b[^.]*\d|\d[^.]*\b(?:from|than|versus|vs\.?)\b[^.]*\d", re.I)
+FIGURE = re.compile(r"[$€£]?\d[\d.,]*\s?(?:%|percent|billion|million|trillion|bn|m\b)", re.I)
+CONSEQUENCE = re.compile(r"\b(?:prices?|costs?|jobs?|layoffs?|shares?|stocks?|revenue|profits?|sales|fines?|tariffs?|"
+                         r"investors?|customers?|users?|market|billion|million|deal|ban)\b", re.I)
+
+
+def original(post):
+    """True when the Short can carry something of our own: primary-source facts (enrich), a figure set against its
+    baseline, or two figures to compare."""
+    if post.get("context"):
+        return True
+    text = " ".join([post["headlines"][0], post.get("dek", ""), post.get("body", "")])
+    return bool(BASELINE.search(text)) or len(set(FIGURE.findall(text))) >= 2
+
+
+def favoured(post):
+    """Tech, AI or policy news with a business consequence (the lane research of 2026-11-30)."""
+    lane_ = desk.lane(post)
+    head_ = post["headlines"][0] + " " + post.get("dek", "")
+    return (lane_ == "Tech & security" or post.get("topic") in ("AI", "Tech", "Politics")) and bool(CONSEQUENCE.search(head_))
 
 
 def brief_pool():
@@ -746,6 +798,11 @@ def run(http=_http, render=build):
                 spec = CV.audit_file(mp4, "reel") if Path(mp4).stat().st_size else ["empty file"]
                 if spec:
                     raise ValueError("; ".join(spec))
+                if post:
+                    from . import covers as CO
+                    job["claim"] = CO.CLAIM[0] if info.get("hook_cover") else ""
+                    if not short_title(post, job["claim"]):
+                        raise ValueError("title gate: " + "; ".join(title_problems(title(post))))
                 break
             except Exception as e:  # noqa: BLE001
                 note_failure(st, job["structure"], e)

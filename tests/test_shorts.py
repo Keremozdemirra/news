@@ -69,8 +69,39 @@ class Metadata(unittest.TestCase):
         p = post(headlines=["<b>" + "word " * 40 + "</b>"], dek="é" * 6000)
         self.assertLessEqual(len(SH.title(p)), 100)
         self.assertNotIn("<", SH.title(p))
-        self.assertTrue(SH.title(p).endswith("…"))
+        self.assertFalse(SH.title(p).endswith("…"))  # cut at a word, never an ellipsis (E065)
+        self.assertLessEqual(len(SH.title(p)), SH.TITLE_TARGET)
         self.assertLessEqual(len(SH.description(p, CREDIT).encode("utf-8")), 5000)
+
+
+class TitleGate(unittest.TestCase):
+    """2026-11-30: a named subject and what happened, 31 to 58 characters, cut at a word; the claim when it fits."""
+
+    def test_the_gate(self):
+        self.assertEqual(SH.title_problems("Thailand bans chemical exports to Myanmar mines"), [])
+        self.assertTrue(SH.title_problems("Oil falls"))  # too short
+        self.assertTrue(SH.title_problems("Thailand bans chemical exports to Myanmar and"))  # cut mid-phrase
+        self.assertTrue(SH.title_problems("Thailand bans chemical exports to Myanmar mines…"))
+        self.assertTrue(SH.title_problems("x" * 70))
+
+    def test_the_title_repeats_the_claim_when_it_passes(self):
+        p = post(headlines=["Spain holds snap election, its fifth general vote in over a decade, after budget defeat"])
+        self.assertEqual(SH.short_title(p, "Spain holds its fifth general vote in a decade"), "Spain holds its fifth general vote in a decade")
+        self.assertEqual(SH.short_title(p, "Spain votes"), SH.title(p))  # a claim that fails the gate gives way
+
+
+class Original(unittest.TestCase):
+    """Every Short carries something of our own; tech, AI and policy stories with a business consequence go first."""
+
+    def test_a_figure_against_its_baseline_or_two_figures_or_enrich_facts(self):
+        self.assertTrue(SH.original(post(dek="Inflation slowed to 2.9% from 3.4% in October.", body="")))
+        self.assertTrue(SH.original(post(dek="Revenue rose to $4 billion and profit to $1 billion.", body="")))
+        self.assertTrue(SH.original(post(dek="Nothing numeric.", body="", context=[{"text": "x"}])))
+        self.assertFalse(SH.original(post(headlines=["Spain holds snap election"], dek="Sánchez called the vote.", body="He wants support.")))
+
+    def test_the_lane_weighting(self):
+        self.assertTrue(SH.favoured(post(topic="AI", headlines=["OpenAI cuts prices for its API"], dek="")))
+        self.assertFalse(SH.favoured(post(topic="Politics", headlines=["Spain holds snap election"], dek="")))
 
 
 class Choice(Tmp):
