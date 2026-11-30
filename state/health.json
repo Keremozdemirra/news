@@ -2,8 +2,10 @@
  "since": {
   "stuck": "2026-11-30T05:30:21+00:00"
  },
- "issue": null,
- "reported": [],
+ "issue": 39,
+ "reported": [
+  "stuck"
+ ],
  "clear_since": null,
  "active": {
   "stuck": "1 post(s) due for 2h but not published, and Instagram is not cooling down."
