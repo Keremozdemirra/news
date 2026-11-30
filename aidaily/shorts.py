@@ -303,6 +303,9 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
 def build_plain(job, out_mp4, narrate=None, voice_id=None, info=None):
     """Render a Short with no photo (the brief and the number of the day). Returns (path, "")."""
     from . import shortforms as SF
+    if job["structure"] == "lasttime":
+        from . import lasttime
+        return lasttime.build_short(job, out_mp4), ""
 
     def make(say):
         if job["structure"] == "brief":
@@ -468,6 +471,9 @@ def home_url():
 
 def metadata_job(job, credit=""):
     """The videos resource for any Short: the post's own, or the brief's and the number of the day's."""
+    if job["structure"] == "lasttime":
+        from . import lasttime
+        return lasttime.metadata(job)
     if job["structure"] == "brief":
         from . import shortforms as SF
         title_, _ = SF.brief_timeline(job["posts"], outlets_line, job["markets"])
@@ -667,6 +673,11 @@ def plan_jobs(st=None):
         if len(posts) == 3:
             avail["brief"] = {"structure": "brief", "key": f"brief-{day}", "posts": posts, "markets": markets}
     jobs = [avail[n] for n in SF.ranked(avail, st.get("last_structure")) if not structure_blocked(st, n)]
+    if desk.growth("last_time_short") and not structure_blocked(st, "lasttime"):
+        from . import lasttime  # a chart Short, off by default: type on a drawn chart, no photo (growth.last_time_short)
+        job = lasttime.short_job(st)
+        if job:
+            jobs.insert(0, job)
     if not structure_blocked(st, "replay"):  # the day's Checked Short (replay.py), tried first when the switch is on
         from . import replay
         job = replay.plan(st)

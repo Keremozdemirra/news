@@ -654,6 +654,17 @@ def business_lane(args, out, digest, picked):
             print(f"revisions: {len(made)} new receipt(s){': ' + ', '.join(c['key'] for c in made) if made else ''}")
         except Exception as e:  # noqa: BLE001
             print(f"revisions step failed: {e}")
+    # "Last time": once a UTC day from growth.last_time_hour, at most one card (aidaily/lasttime.py); a failure changes nothing
+    if desk.growth("last_time"):
+        try:
+            from . import lasttime
+            if lasttime.due():
+                made = lasttime.run()
+                print(f"lasttime: {made['claim'] if made else 'no card today'}")
+            if desk.growth("last_time_ig"):
+                lasttime.queue_pending()
+        except Exception as e:  # noqa: BLE001
+            print(f"lasttime step failed: {e}")
     (out / "copy-request.md").write_text(copy.request(picked, desk.recent_headlines()))
     (out / "chosen.json").write_text(json.dumps(picked, indent=1))
     try:

@@ -279,7 +279,11 @@
     "shorts_voice_per_day": 2,
     "shorts_voice_model": "eleven_v4",
     "threads_question": false,
-    "promises": false
+    "promises": false,
+    "last_time": false,
+    "last_time_hour": 3,
+    "last_time_ig": false,
+    "last_time_short": false
   },
   "send_prompts": [
     {

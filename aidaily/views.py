@@ -383,6 +383,8 @@ def numbers_page(shown, m):
                     + (f'<section class="msec"><h2 class="sh">US Treasury yield curve</h2><div class="cvbig">{curve}</div>'
                        f'<p class="what">Yields on US government debt from one month to thirty years; a curve that slopes down can signal expected rate cuts or a slowdown.</p>'
                        f'<p class="attr">Solid: {markets.dmy(m["curve"][-1]["date"])}' + (f', dashed: {markets.dmy(m["curve"][-2]["date"])}' if len(m["curve"]) > 1 else "") + f'. Per cent. {markets.SRC_UST}</p></section>' if m.get("curve") else ""))
+    from . import lasttime  # "Last time" cards, shown only with growth.last_time on and a card in the last 30 days
+    official += lasttime.site_block()
     sub = "Figures from the news, then the official rate series." if grid else "The official rate series."
     from . import explainers  # E040: what each series is, one page each
     held = explainers.with_data(m)  # next to the figures, only the series this build has figures for
