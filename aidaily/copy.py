@@ -272,6 +272,28 @@ def drop_gaps(c):
     return cut
 
 
+# a dek that only says what its subject is ("Ashland is listed in New York.", "Pedro Sanchez is the sitting prime
+# minister.", "gave the view on bonds"): it adds nothing the headline had not, and on the card it reads as filler
+# (craft review 2026-11-30)
+LOW_INFO = re.compile(r"\b(?:is|are) (?:listed|based|headquartered) in\b|\b(?:is|are) (?:the|a) (?:sitting|current|incumbent|"
+                      r"outgoing|key|major|leading) \w+(?: \w+)?\.?$|\bgave (?:the|its|his|her|their) (?:view|views|outlook|"
+                      r"opinion)\b|\b(?:recently|currently)\.$", re.I)
+
+
+def idle_dek(dek):
+    """The dek says nothing new: it only identifies its subject ("X is listed in New York", "the sitting prime minister")."""
+    dek = (dek or "").strip()
+    return bool(dek) and LOW_INFO.search(dek) is not None
+
+
+def drop_idle_dek(c):
+    """A dek that adds nothing is left out; the card and the slide run without one (the dek is optional). True when cut."""
+    if idle_dek(c.get("dek")):
+        c["dek"] = ""
+        return True
+    return False
+
+
 def plain(text):
     """The safe rewrites: filler openers, intensifier adverbs, a padding "also", wordy phrases. Digits, names and
     the "Source:" line are never touched."""
@@ -1382,6 +1404,7 @@ def apply(stories, reply_rows):
                     # spaces only: the report's blank line before "Source:" must survive
                     c[f] = plain(remove_hype(f, c[f]))
             drop_gaps(c)
+            drop_idle_dek(c)
             if not c.get("x_post"):
                 c["x_post"] = c.get("headline", "")
         problems = verify(s, c) if c else ["no copy returned"]

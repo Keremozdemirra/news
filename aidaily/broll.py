@@ -52,6 +52,10 @@ def fits(clip, headline, min_seconds=0):
         return False
     if not re.search(clip["match"], headline or "", re.I):
         return False
+    # one weak word is no subject: "arms export rules" put a container ship behind a Swiss referendum (craft review
+    # 2026-11-30). The scene photos' scoring applies: a strong term counts in full, a weak one half.
+    if scenes.rule_score(clip, headline, headline) < 2:
+        return False
     if clip.get("skip") and re.search(clip["skip"], headline or "", re.I):
         return False
     return scenes.fits(clip, headline)

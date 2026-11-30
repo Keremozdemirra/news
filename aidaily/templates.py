@@ -36,7 +36,10 @@ def typo(s):
     s = re.sub(r"(^|[\s(\[{\u2014-])'", "\\1\u2018", s)     # opening single
     s = s.replace("'", "\u2019")                               # closing single, and plural possessive
     s = re.sub(r'(^|[\s(\[{\u2014-])"', "\\1\u201c", s)     # opening double
-    return s.replace('"', "\u201d")
+    s = s.replace('"', "\u201d")
+    # a word joiner after the hyphen of a compound keeps its halves on one line: "10-" over "man", "ex-" over
+    # "police" and a "1-" over "0" scoreline were set that way on published cards (craft review 2026-11-30)
+    return re.sub(r"(?<=[A-Za-z0-9])-(?=[A-Za-z0-9])", "-\u2060", s)
 
 
 def t(s):
@@ -453,12 +456,14 @@ def _hook(story, title):
             f'line-height:1.28;color:{GREY}">{t(dek)}</div>')
 
 
-def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True):
+def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True, fill=False):
     """Second slide of a single-story post: the checked report text and who reported it.
     A checked "what it means" sentence, when there is one, sits under the report with a small label.
     end: the carousel's last slide, which carries the follow and site ask; otherwise the wordmark row. The report
     text shrinks in the browser if it would push the foot off the slide (a long report did, 2026-11-28, and the
-    gate held the post)."""
+    gate held the post). fill: the report grows until the slide is full, for a report so short that even its largest
+    stepped size leaves an empty band (gate.DEAD): a two-sentence report left two fifths of the slide white (craft
+    review 2026-11-30)."""
     from . import feedlayouts as FL
     a = assets(story)
     title = story.get("headline") or story["title"]
@@ -466,6 +471,8 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
     n = len(body or "")
     # a short report set at body size left a third of the slide empty (post QA 2026-11-27): it steps up instead
     size = 68 if n < 220 else 60 if n < 300 else 52 if n < 380 else 44 if n < 520 else 38
+    if fill:
+        size = 120
     meaning = ""
     if so_what:
         size = max(size - 6, 34)  # the extra block needs the room

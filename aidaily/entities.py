@@ -1022,6 +1022,12 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if teams:
                 if foreign_team(f"{f} {desc} {cats}", allow + " " + text):
                     continue
+                # a club or country name searched alone finds a cathedral, a signpost, a street: for a sport story
+                # a photo found by that name is accepted only when the file itself names a ground (craft review
+                # 2026-11-30: a "Public Right of Way" sign for England's cricket win, a Barcelona cathedral statue
+                # for a match report). A venue lookup is already resolved by its Wikidata class.
+                if not is_person and not place and not GROUND.search(f):
+                    continue
             # an archive scan from 1920 is free to use and wrong for today's news
             when = (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")
             year = re.search(r"\b(1[89]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))
@@ -1049,6 +1055,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
     return None, "", ""
 
 
+GROUND = re.compile(r"\b(stadi(?:um|a)|stade|estadio|stadion|arena|ground|oval|park|field|pitch|course|circuit|speedway|"
+                    r"court|dome|coliseum|bowl|velodrome|ice rink|racecourse|lord'?s|wembley|anfield|old trafford)\b", re.I)
 RANK_AMONG = 3  # photos of one subject compared for strength; more would trade relevance for looks
 
 

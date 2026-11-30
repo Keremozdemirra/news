@@ -7,12 +7,14 @@ same refinery twice in a day, and a list that runs out starts over with the file
 import json
 import re
 import zlib
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import entities
 
 DATA = Path(__file__).with_name("scenes.json")
 MIN_WIDTH = 1400  # a card is 1080 wide
+RECENT = timedelta(hours=8)  # a scene is not shown twice inside this: one ballot box ran on three posts in a day
 FALLBACK_TOPICS = ("Business", "World")
 
 
@@ -37,8 +39,12 @@ def fits(item, text):
 def sport_of(text, data):
     """The sport an article is about: its sport rule, or a football club it names; '' when neither says."""
     for rule in data["sport"]:
-        if re.search(rule["match"], text or "", re.I):
+        # a rule's skip keeps it off an article of another sport: a ski "World Cup" is no football match
+        if re.search(rule["match"], text or "", re.I) and not (rule.get("skip") and re.search(rule["skip"], text or "", re.I)):
             return rule["id"]
+    # a league's club names are read only when no skip says the article is another sport
+    if any(r.get("skip") and re.search(r["skip"], text or "", re.I) for r in data["sport"]):
+        return ""
     for kind, rx in LEAGUES:
         if rx.search(text or ""):
             return kind
@@ -135,6 +141,15 @@ def order(items, used, last=None, seed=""):
     return fresh + sorted((i for i in ring if i["file"] in used), key=lambda i: last.get(i["file"], ""))
 
 
+def _recent(last, f):
+    """The file was used by a post inside RECENT. `last` maps a file to the ISO time it last ran."""
+    t = (last or {}).get(f)
+    try:
+        return bool(t) and datetime.now(timezone.utc) - datetime.fromisoformat(t) < RECENT
+    except (TypeError, ValueError):
+        return False
+
+
 def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, title=None, batch=(), _again=False):
     """(path, credit, file, alt) of the scene photo to use, or four empty strings when nothing could be fetched.
     A file already in `batch` (this run's cards) is never used twice: the next list is tried instead. The voting
@@ -151,6 +166,11 @@ def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, 
             if f in seen or f in batch:
                 continue
             seen.add(f)
+            # the same stand-in twice in a few hours reads as the desk running out of pictures (craft review
+            # 2026-11-30: one UK polling booth under a Spanish, a Swiss and a second Spanish election story); the
+            # story waits for the next list, or goes without a scene and is held to the web tier
+            if _recent(last, f):
+                continue
             try:
                 info = entities._commons_info(f, width=MIN_WIDTH)
                 ok, credit = entities.photo_ok(info)

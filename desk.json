@@ -56,7 +56,8 @@
     "Economy": "#economy",
     "Politics": "#politics",
     "World": "#worldnews",
-    "Culture": "#entertainment"
+    "Culture": "#entertainment",
+    "Sport": "#sport"
   },
   "bluesky_topic_tags": {
     "AI": "AI",
@@ -261,6 +262,12 @@
       "line": "Send this to a colleague who tracks global risk.",
       "topics": [
         "World"
+      ]
+    },
+    {
+      "line": "Send this to a colleague who follows sport.",
+      "topics": [
+        "Sport"
       ]
     },
     {

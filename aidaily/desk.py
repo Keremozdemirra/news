@@ -256,7 +256,18 @@ def outlets(m, s):
     for o in map(outlet, [m["source"]] + list(names)):
         if o and o not in out and o not in CONFIG["not_sources"]:
             out.append(o)
-    return out
+    # one newsroom under two section names reads as two ("CNBC; CNBC Investing", craft review 2026-11-30)
+    seen, kept = set(), []
+    for o in out:
+        fam = OUTLET_FAMILY.match(o)
+        if fam and fam.group(1).lower() in seen:
+            continue
+        seen.add(fam.group(1).lower()) if fam else None
+        kept.append(o)
+    return kept
+
+
+OUTLET_FAMILY = re.compile(r"^(CNBC|BBC|Bloomberg|Reuters|Al Jazeera|NPR|DW)\b", re.I)
 
 
 def reported_by(names, cap=4):
@@ -273,7 +284,8 @@ def growth(name):
 
 # the section tag and a second form of it, so two posts in the same section need not carry the same set
 TOPIC_ALT = {"AI": "#artificialintelligence", "Tech": "#technology", "Business": "#companies", "Markets": "#investing",
-             "Economy": "#macro", "Politics": "#government", "World": "#geopolitics", "Culture": "#culture"}
+             "Economy": "#macro", "Politics": "#government", "World": "#geopolitics", "Culture": "#culture",
+             "Sport": "#sports"}
 # a subject the headline names, as a tag people search
 SUBJECT_TAGS = (("inflation", "#inflation"), ("tariff", "#tariffs"), ("election", "#elections"), ("vote", "#elections"),
                 ("oil", "#oil"), ("crude", "#oil"), ("recession", "#recession"), ("gdp", "#gdp"), ("ipo", "#ipo"),
@@ -284,7 +296,8 @@ SUBJECT_TAGS = (("inflation", "#inflation"), ("tariff", "#tariffs"), ("election"
 
 
 def _tag(name):
-    t = re.sub(r"[^a-z0-9]", "", (name or "").lower())
+    # accents fold first: "Pedro Sánchez" is #pedrosanchez, not the broken #pedrosnchez (craft review 2026-11-30)
+    t = re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower())
     return f"#{t}" if 2 < len(t) < 25 else ""
 
 
@@ -403,19 +416,26 @@ def wants_source_cta(m, web, given):
     return source_cta_count() + given < CONFIG.get("source_cta_daily", 3)
 
 
+COMPANY_TOPICS = ("AI", "Tech", "Business", "Markets", "Economy")
+
+
 def send_line(m, s):
     """The closing line. With send_prompt on, one of the approved lines in desk.json that names a kind of colleague
     close to the topic; the pick is a hash of the headline, so a rerun of the same story gives the same line
     and different stories rotate through the set."""
     if not growth("send_prompt"):
         return CONFIG["send_line"]
-    # a named company makes the ask concrete ("covers Nvidia"); only one the headline itself names
-    co = (s.get("company") or "").strip()
-    if co and CONFIG.get("send_company_line") and R.T.in_headline(co, (m.get("headline") or "").lower()):
-        return CONFIG["send_company_line"].format(company=co)
     topic = s.get("topic") or ""
+    # a named company makes the ask concrete ("covers Nvidia"); only one the headline itself names, and only in a
+    # business section: "covers England" and "covers Saudi-led coalition" read as a template filled in (craft review
+    # 2026-11-30). A trailing full stop of the name ("Co.") would double the line's own.
+    co = (s.get("company") or "").strip().rstrip(".")
+    if (co and topic in COMPANY_TOPICS and CONFIG.get("send_company_line")
+            and R.T.in_headline(co, (m.get("headline") or "").lower())):
+        return CONFIG["send_company_line"].format(company=co)
     rows = [r["line"] for r in CONFIG.get("send_prompts", []) if topic in r.get("topics", [])]
-    rows = rows or [r["line"] for r in CONFIG.get("send_prompts", [])]
+    # a section with no line of its own gets the plain closing line, never another section's ("follows markets" under
+    # a ski race)
     if not rows:
         return CONFIG["send_line"]
     return rows[zlib.crc32((m.get("headline") or "").encode()) % len(rows)]
@@ -783,6 +803,35 @@ TOPICS = {"AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "
 LICENSED = ("S&P", "Dow", "Nasdaq", "DAX", "FTSE", "Nikkei", "Euro Stoxx", "Bitcoin", "Ether", "Gold", "Silver")
 
 
+# Craft review 2026-11-30: checks added after the review apply to posts created from here on, so a post already in the
+# queue under the older rules is not held for them.
+CRAFT_FROM = "2026-11-30T10:00:00"
+SEND_ASK = re.compile(r"Send this to a colleague who (?:covers (.+?)|(?:follows|tracks|builds)[^.\n]*)\.", re.I)
+
+
+def craft_problems(post, head_):
+    """Faults the 2026-11-30 craft review found in published posts, as fixed checks: a send-this ask that does not
+    belong to the post's section, a dek that only identifies its subject, one newsroom listed twice."""
+    out = []
+    topic, cap = post.get("topic") or "", post.get("caption") or ""
+    ask = SEND_ASK.search(cap)
+    if ask:
+        if ask.group(1):
+            if topic not in COMPANY_TOPICS:
+                out.append(f"send ask names {ask.group(1)!r} on a {topic} post")
+        elif ask.group(0) not in [r["line"] for r in CONFIG.get("send_prompts", []) if topic in r.get("topics", [])]:
+            out.append(f"send ask {ask.group(0)!r} is not a {topic} line")
+    dek = (post.get("dek") or "").strip()
+    if copy.idle_dek(dek):
+        out.append(f"dek says nothing the headline did not: {dek!r}")
+    m = re.search(r"Reported by ([^\n]+?)\.(?:\n|$)", cap)
+    if m:
+        fams = [f.group(1).lower() for f in map(OUTLET_FAMILY.match, [x.strip() for x in m.group(1).split(";")]) if f]
+        if len(fams) != len(set(fams)):
+            out.append(f"one newsroom listed twice: {m.group(1)!r}")
+    return out
+
+
 def audit(post):
     """Fixed checks a post must pass before it is queued and again before it is published. Any problem holds it."""
     if post.get("kind") == "data":
@@ -794,11 +843,16 @@ def audit(post):
     head_ = post["headlines"][0]
     # a sentence with a hole in it: a word or quote taken out leaves "describe the walkovers as ." (live on Instagram,
     # 2026-11-28-0736-1). Any text a slide prints is checked for punctuation that follows a space or another stop.
-    for field in ("body", "dek", "so_what"):
-        gap = re.search(r"\w\s+[.,;:!?](?=\s|$)|[,;:]\s*\.|\(\s*\)|\b(?:as|of|the|a|an|to|by|with|for|and|or|than)\s*\.(?=\s|$)",
-                        post.get(field) or "")
+    # the headline and the caption are checked too, and a doubled full stop ("Distribution Co..", from a name that ends
+    # in one) is a hole of the same kind
+    for field, text in (("body", post.get("body")), ("dek", post.get("dek")), ("so_what", post.get("so_what")),
+                        ("headline", head_), ("caption", post.get("caption"))):
+        gap = re.search(r"\w\s+[.,;:!?](?=\s|$)|[,;:]\s*\.|\(\s*\)|\b(?:as|of|the|a|an|to|by|with|for|and|or|than)\s*\.(?=\s|$)"
+                        r"|(?<![.\d])\.\.(?![.\d])", text or "")
         if gap:
             problems.append(f"{field} has a gap where a word is missing: {gap.group(0)!r}")
+    if (post.get("created") or "") >= CRAFT_FROM:
+        problems += craft_problems(post, head_)
     if post.get("topic") not in TOPICS:
         problems.append(f"topic {post.get('topic')!r} is not one of the nine")
     if not social_allowed(post) and (post.get("tier") != "web" or post.get("status") not in ("web", "held")):
@@ -2246,7 +2300,14 @@ def queue(day_dir, batch=None, render=True):
             detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=so_what(s), label=CONFIG.get('so_what_label', 'What it means'),
                                      end=not extra_slides(m, s, web, ctas))
             R.shoot(detail_page, png, 1080, 1350)
-            s["_gate"] = (s.get("_gate") or []) + [f"detail slide: {x}" for x in _gate(detail_page, None, None, "", "")]
+            gaps = _gate(detail_page, png, None, "", "")
+            if any(x.startswith("empty band") for x in gaps):
+                # a short report leaves the slide half white: it is set again, grown until the slide is full
+                detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=so_what(s),
+                                         label=CONFIG.get('so_what_label', 'What it means'), end=not extra_slides(m, s, web, ctas), fill=True)
+                R.shoot(detail_page, png, 1080, 1350)
+                gaps = _gate(detail_page, png, None, "", "")
+            s["_gate"] = (s.get("_gate") or []) + [f"detail slide: {x}" for x in gaps]
             R.jpeg(png)
             png.unlink()
             for name, html in extra_slides(m, s, web, ctas):

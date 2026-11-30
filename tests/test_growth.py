@@ -135,7 +135,7 @@ class SendPrompt(unittest.TestCase):
 
     def test_on_picks_an_approved_line_for_the_topic_and_is_stable(self):
         approved = {r["line"]: r["topics"] for r in desk.CONFIG["send_prompts"]}
-        self.assertEqual(len(approved), 7)
+        self.assertEqual(len(approved), 8)
         with on(send_prompt=True):
             for topic in ("AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "Culture"):
                 seen = set()

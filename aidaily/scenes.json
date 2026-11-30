@@ -49,7 +49,7 @@
   },
   {
    "id": "cricket",
-   "match": "\\b(cricket|test match|odi|ashes|wicket|innings)\\b",
+   "match": "\\b(cricket|test match|odi|t20i?|twenty20|ashes|wickets?|innings|bowler|batsman|batsmen)\\b",
    "files": [
     {
      "file": "Adelaide Oval (23183793744).jpg",
@@ -98,6 +98,7 @@
   {
    "id": "football",
    "match": "\\b(football|soccer|premier league|champions league|europa league|bundesliga|la liga|serie a|world cup|striker|goalkeeper|midfielder|manager|transfer|fc|united|city)\\b",
+   "skip": "\\b(ski(?:ing|er|ers)?|slalom|alpine|biathlon|snowboard\\w*|downhill|luge|bobsl\\w+|curling|rugby|baseball|ice hockey|swimming|athletics|marathon|cycling|tour de france)\\b",
    "files": [
     {
      "file": "Football (6869489634).jpg",
