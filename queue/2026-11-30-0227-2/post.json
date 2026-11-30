@@ -1,0 +1,92 @@
+{
+ "id": "2026-11-30-0227-2",
+ "batch": "2026-11-30-0227",
+ "n": 2,
+ "created": "2026-11-30T02:28:07+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "President Rodrigo Duterte portrait.jpg",
+   "credit": "Photo: Government of the Philippines, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Rodrigo Duterte goes on trial at the ICC for drug war killings\n\nDuterte has been held in a detention center in the Netherlands since his arrest on an ICC warrant and deportation in March 2025. The trial opens Monday in The Hague. Duterte once said he would be \"happy to slaughter\" millions of drug addicts. Duterte remains popular in the Philippines.\n\nReported by Bloomberg; The Guardian; The New York Times; South China Morning Post.\n\nSend this to a colleague who follows policy.\n\n#politics #rodrigoduterte\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/philippines-rodrigo-duterte-icc-trial-begins-over-drug-war-killings"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/philippines-rodrigo-duterte-icc-trial-begins-over-drug-war-killings",
+  "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+  "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc",
+  "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+ ],
+ "headlines": [
+  "Rodrigo Duterte goes on trial at the ICC for drug war killings"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "President Rodrigo Duterte portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 10.041,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Rodrigo Duterte",
+ "person_role": "Filipino politician, former President of the Philippines",
+ "image_query": "International Criminal Court building",
+ "orgs": [
+  "International Criminal Court"
+ ],
+ "venue": "International Criminal Court",
+ "logo_names": [],
+ "dek": "Duterte has been held in a detention center in the Netherlands since his arrest on an ICC warrant and deportation in March 2025.",
+ "body": "The trial opens Monday in The Hague. Duterte once said he would be \"happy to slaughter\" millions of drug addicts. Duterte remains popular in the Philippines.",
+ "supported": "13c560f299f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Guardian",
+  "The New York Times",
+  "South China Morning Post"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/philippines-rodrigo-duterte-icc-trial-begins-over-drug-war-killings",
+  "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+  "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc",
+  "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+ ],
+ "credit": "Photo: Government of the Philippines, Public domain, via Wikimedia Commons",
+ "credit_file": "President Rodrigo Duterte portrait.jpg",
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Rodrigo Duterte goes on trial at the ICC for drug war killings",
+  "photo_file": "President Rodrigo Duterte portrait.jpg",
+  "credit": "Photo: Government of the Philippines, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-11-30T03:22:00+00:00",
+ "story": ""
+}

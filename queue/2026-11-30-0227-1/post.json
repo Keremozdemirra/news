@@ -1,0 +1,73 @@
+{
+ "id": "2026-11-30-0227-1",
+ "batch": "2026-11-30-0227",
+ "n": 1,
+ "created": "2026-11-30T02:27:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Den Haag Peace Palace (1).jpg",
+   "credit": "Photo: dierk schaefer, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Hundreds of Myanmar nationalists rally against ICJ genocide ruling\n\nDemonstrators led by Buddhist monks accuse the court of an anti-Buddhist ruling on the Rohingya. The International Court of Justice found in November that Myanmar committed genocide against its Rohingya minority. Myanmar has always denied the charge and says its actions targeted an armed insurgency.\n\nReported by The Japan Times; The Straits Times; Al Jazeera.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/myanmar-nationalists-un-genocide/"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/myanmar-nationalists-un-genocide/",
+  "https://www.straitstimes.com/asia/se-asia/myanmar-nationalists-protest-un-courts-genocide-ruling"
+ ],
+ "headlines": [
+  "Hundreds of Myanmar nationalists rally against ICJ genocide ruling"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "Den Haag Peace Palace (1).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The Peace Palace in The Hague, seat of the world court",
+ "score": 10.451,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Peace Palace Hague",
+ "orgs": [],
+ "venue": "International Court of Justice",
+ "logo_names": [],
+ "dek": "Demonstrators led by Buddhist monks accuse the court of an anti-Buddhist ruling on the Rohingya.",
+ "body": "The International Court of Justice found in November that Myanmar committed genocide against its Rohingya minority. Myanmar has always denied the charge and says its actions targeted an armed insurgency.",
+ "supported": "71486810643b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times",
+  "Al Jazeera"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/myanmar-nationalists-un-genocide/",
+  "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+  "https://www.straitstimes.com/asia/se-asia/myanmar-nationalists-protest-un-courts-genocide-ruling"
+ ],
+ "credit": "Photo: dierk schaefer, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Den Haag Peace Palace (1).jpg",
+ "status": "queued",
+ "publish_after": "2026-11-30T02:37:00+00:00",
+ "story": ""
+}

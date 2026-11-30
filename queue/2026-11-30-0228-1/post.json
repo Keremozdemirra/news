@@ -1,0 +1,66 @@
+{
+ "id": "2026-11-30-0228-1",
+ "batch": "2026-11-30-0228",
+ "n": 1,
+ "created": "2026-11-30T02:28:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Soccer goal low angle.jpg",
+   "credit": "Photo: Jrcla2, Public domain, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Camille Rast wins Killington World Cup slalom, Shiffrin finishes third\n\nRast beats Colturi by 0.09 seconds after a strong second run on Sunday in Vermont. Mikaela Shiffrin's five-race slalom win streak ends, and she becomes the first skier to reach 100 podiums in one discipline. Rast was third after the opening run, 0.18 seconds behind Shiffrin, and took silver behind her at this year's Milano Cortina Olympics.\n\nReported by The Guardian.\n\nSend this to a colleague who follows markets.\n\n#camillerast\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington"
+ ],
+ "links": [
+  "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington"
+ ],
+ "headlines": [
+  "Camille Rast wins Killington World Cup slalom, Shiffrin finishes third"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Soccer goal low angle.jpg",
+ "photo_kind": "place",
+ "photo_alt": "The Olympic rings",
+ "score": 8.349,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Camille Rast",
+ "person_role": "Swiss alpine skier, World Cup slalom racer",
+ "image_query": "Killington Resort",
+ "orgs": [],
+ "venue": "Killington Ski Resort",
+ "logo_names": [],
+ "dek": "Rast beats Colturi by 0.09 seconds after a strong second run on Sunday in Vermont.",
+ "body": "Mikaela Shiffrin's five-race slalom win streak ends, and she becomes the first skier to reach 100 podiums in one discipline. Rast was third after the opening run, 0.18 seconds behind Shiffrin, and took silver behind her at this year's Milano Cortina Olympics.",
+ "supported": "ca6c2c57d6f3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington"
+ ],
+ "credit": "Photo: Jrcla2, Public domain, via Wikimedia Commons",
+ "credit_file": "Soccer goal low angle.jpg",
+ "status": "web",
+ "published": "2026-11-30T02:28:27+00:00",
+ "story": ""
+}
