@@ -47,6 +47,31 @@ class Rank(unittest.TestCase):
         self.assertEqual(stories[0]["category"], "business")
 
 
+class PrimarySource(unittest.TestCase):
+    SRC = dict(SRC, ecb={"name": "European Central Bank", "category": "business", "primary": True})
+
+    def test_primary_item_leads_and_is_cited_first(self):
+        items = [it("ECB cuts rates by a quarter point", "tc", url="https://tc/a"),
+                 it("ECB cuts rates by a quarter point today", "ecb", url="https://ecb/z")]
+        s = rank.rank(items, self.SRC, now=NOW)[0]
+        self.assertEqual(s["url"], "https://ecb/z")
+        self.assertEqual(s["links"][0], "https://ecb/z")
+        self.assertEqual(s["primary"], "European Central Bank")
+        self.assertEqual(s["primary_urls"], ["https://ecb/z"])
+
+    def test_primary_story_outranks_the_same_story_without_it(self):
+        base = [it("Council approves new steel quota rules", "tc"), it("Council approves new steel quota rules today", "biz")]
+        with_p = base + [it("Council approves new steel quota rules again", "ecb")]
+        without = base + [it("Council approves new steel quota rules again", "hn")]
+        a = rank.rank(with_p, self.SRC, now=NOW)[0]["score"]
+        b = rank.rank(without, dict(self.SRC, hn={"name": "Other Desk", "category": "business"}), now=NOW)[0]["score"]
+        self.assertAlmostEqual(a - b, rank.PRIMARY_BONUS, places=2)
+
+    def test_lab_still_wins_the_primary_label(self):
+        items = [it("OpenAI releases GPT-6", "oa"), it("OpenAI releases GPT-6 model", "ecb")]
+        self.assertEqual(rank.rank(items, self.SRC, now=NOW)[0]["primary"], "OpenAI")
+
+
 class Research(unittest.TestCase):
     def test_papers_rank_below_news(self):
         src = dict(SRC, ax={"name": "arXiv", "category": "research"})

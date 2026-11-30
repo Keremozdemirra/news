@@ -1603,7 +1603,8 @@
    "status_code": 200,
    "items_seen": null,
    "latest_item_date": null,
-   "notes": "Board press releases; public domain, cite the Board (federalreserve.gov/disclaimer.htm). Tested 2026-11-28."
+   "notes": "Board press releases; public domain, cite the Board (federalreserve.gov/disclaimer.htm). Tested 2026-11-28.",
+   "primary": true
   },
   {
    "id": "sec-press",
@@ -1614,7 +1615,8 @@
    "status_code": 200,
    "items_seen": null,
    "latest_item_date": null,
-   "notes": "SEC press releases; US federal government work. Tested 2026-11-28."
+   "notes": "SEC press releases; US federal government work. Tested 2026-11-28.",
+   "primary": true
   },
   {
    "id": "bea-releases",
@@ -1625,7 +1627,99 @@
    "status_code": 200,
    "items_seen": null,
    "latest_item_date": null,
-   "notes": "BEA releases; public domain unless marked (bea.gov/help/faq/145). Tested 2026-11-28."
+   "notes": "BEA releases; public domain unless marked (bea.gov/help/faq/145). Tested 2026-11-28.",
+   "primary": true
+  },
+  {
+   "id": "ecb-press",
+   "name": "European Central Bank",
+   "publisher": "European Central Bank",
+   "category": "business",
+   "url": "https://www.ecb.europa.eu/rss/press.html",
+   "type": "rss",
+   "primary": true,
+   "status_code": 200,
+   "items_seen": null,
+   "latest_item_date": null,
+   "notes": "ECB press releases, speeches and interviews; reuse with attribution (ecb.europa.eu/services/disclaimer). Tested 2026-11-30."
+  },
+  {
+   "id": "boe-news",
+   "name": "Bank of England",
+   "publisher": "Bank of England",
+   "category": "business",
+   "url": "https://www.bankofengland.co.uk/rss/news",
+   "type": "rss",
+   "primary": true,
+   "status_code": 200,
+   "items_seen": null,
+   "latest_item_date": null,
+   "notes": "Bank of England news and statements; headlines and links only. Tested 2026-11-30."
+  },
+  {
+   "id": "boj-whatsnew",
+   "name": "Bank of Japan",
+   "publisher": "Bank of Japan",
+   "category": "business",
+   "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+   "type": "rss",
+   "primary": true,
+   "status_code": 200,
+   "items_seen": null,
+   "latest_item_date": null,
+   "notes": "Bank of Japan what's new (English): releases, speeches, statistics. Tested 2026-11-30."
+  },
+  {
+   "id": "rba-media",
+   "name": "Reserve Bank of Australia",
+   "publisher": "Reserve Bank of Australia",
+   "category": "business",
+   "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+   "type": "rss",
+   "primary": true,
+   "status_code": 200,
+   "items_seen": null,
+   "latest_item_date": null,
+   "notes": "RBA media releases; low volume, a few a month. Tested 2026-11-30."
+  },
+  {
+   "id": "ec-presscorner",
+   "name": "European Commission",
+   "publisher": "European Commission",
+   "category": "business",
+   "url": "https://ec.europa.eu/commission/presscorner/api/rss",
+   "type": "rss",
+   "primary": true,
+   "status_code": 200,
+   "items_seen": null,
+   "latest_item_date": null,
+   "notes": "Commission press corner, latest 10 releases; reuse with attribution (Decision 2011/833/EU). Tested 2026-11-30."
+  },
+  {
+   "id": "fed-monetary",
+   "name": "Federal Reserve",
+   "publisher": "Federal Reserve",
+   "category": "business",
+   "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+   "type": "rss",
+   "primary": true,
+   "status_code": 200,
+   "items_seen": null,
+   "latest_item_date": null,
+   "notes": "Board monetary policy releases (FOMC statements, minutes); public domain. Tested 2026-11-30."
+  },
+  {
+   "id": "boc-press",
+   "name": "Bank of Canada",
+   "publisher": "Bank of Canada",
+   "category": "business",
+   "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+   "type": "rss",
+   "primary": true,
+   "status_code": 200,
+   "items_seen": null,
+   "latest_item_date": null,
+   "notes": "Bank of Canada press releases; headline and link only. Tested 2026-11-30."
   }
  ],
  "dead": [
@@ -1892,6 +1986,50 @@
    "items_seen": 49,
    "latest_item_date": "Thu, 24 Sep 2026 08:21:19 -0400",
    "notes": "404 on 2026-11-26; the rssindex endpoint and finance.yahoo.com/rss/topstories both return 404"
+  },
+  {
+   "id": "sec-8k",
+   "name": "SEC EDGAR current 8-K filings",
+   "category": "business",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&output=atom",
+   "type": "rss",
+   "status_code": null,
+   "items_seen": 0,
+   "latest_item_date": null,
+   "notes": "403 Undeclared Automated Tool: SEC requires a contact address in the User-Agent; none is configured. The sec-press feed works. Checked 2026-11-30."
+  },
+  {
+   "id": "eurostat-updates",
+   "name": "Eurostat data updates",
+   "category": "business",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+   "type": "rss",
+   "status_code": null,
+   "items_seen": 0,
+   "latest_item_date": null,
+   "notes": "200 but lists dataset refreshes (codes such as AEI_PESTUSE), not releases; no Euro indicators feed found. Checked 2026-11-30."
+  },
+  {
+   "id": "bundesbank-latest",
+   "name": "Bundesbank",
+   "category": "business",
+   "url": "https://www.bundesbank.de/service/rss/en/633306/feed.rss",
+   "type": "rss",
+   "status_code": null,
+   "items_seen": 0,
+   "latest_item_date": null,
+   "notes": "200 but auction notices; the Topics feed (633312) carries re-stamped old pages. No press release feed. Checked 2026-11-30."
+  },
+  {
+   "id": "destatis-news",
+   "name": "Destatis",
+   "category": "business",
+   "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
+   "type": "rss",
+   "status_code": null,
+   "items_seen": 0,
+   "latest_item_date": null,
+   "notes": "200 but German only; the English path returns 404. Checked 2026-11-30."
   }
  ],
  "tested_at": "2026-11-26"

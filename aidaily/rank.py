@@ -202,6 +202,14 @@ def cluster(items):
     return stories
 
 
+PRIMARY_BONUS = 1.5  # a story the institution itself published outranks one only newsrooms report
+
+
+def is_primary(item, sources):
+    """The item comes from the institution's own feed (a central bank, a regulator, a statistics office): sources.json marks it."""
+    return bool(sources.get(item["source_id"], {}).get("primary"))
+
+
 def score_story(story, sources, now=None):
     now = now or datetime.now(timezone.utc)
     items = story["items"]
@@ -228,6 +236,8 @@ def score_story(story, sources, now=None):
         return round(base + breadth + recency + engage + big, 3), "sport", newest
     cat = classify(lead["title"], lead.get("summary", ""))
     bonus = {"launch": 0.3, "funding": 0.5, "policy": 0.5, "markets": 0.3}.get(cat, 0.0)
+    if any(is_primary(i, sources) and not SOFT.search(i["title"]) for i in items):
+        bonus += PRIMARY_BONUS
     return round(base + breadth + recency + engage + hard + bonus - soft, 3), cat, newest
 
 
@@ -250,7 +260,8 @@ def pick_lead(items, sources):
     order = {"lab": 0, "news": 1, "funding": 1, "world": 1, "politics": 1, "business": 1, "culture": 2, "sport": 1,
              "newsletter": 2, "research": 3, "community": 4}
     # a column or an explainer never carries the headline while a news report of the same event is in the cluster
-    return min(items, key=lambda i: (bool(SOFT.search(i["title"])),
+    # the institution's own release carries the headline and the link ahead of any newsroom's report of it
+    return min(items, key=lambda i: (bool(SOFT.search(i["title"])), not is_primary(i, sources),
                                      order.get(sources.get(i["source_id"], {}).get("category"), 5),
                                      -(i["published"].timestamp() if i.get("published") else 0)))
 
@@ -271,6 +282,7 @@ def rank(items, sources, now=None, max_age_h=36):
         score, cat, newest = score_story(s, sources, now)
         lead = pick_lead(s["items"], sources)
         biz = all(sources.get(i["source_id"], {}).get("category") == "business" for i in s["items"])
+        primary_urls = {i["url"] for i in s["items"] if is_primary(i, sources)}
         out.append({
             "score": score, "category": "business" if biz and not is_ai(lead) else cat,
             "title": lead["title"], "url": lead["url"], "summary": lead.get("summary", ""),
@@ -281,7 +293,8 @@ def rank(items, sources, now=None, max_age_h=36):
             # The card's count and the detail slide's list both come from this, so they cannot disagree.
             "newsrooms": [p for p, _ in trace([i for i in s["items"]
                                                if sources.get(i["source_id"], {}).get("category") != "community"], sources)],
-            "links": sorted({i["url"] for i in s["items"]}),
+            # the institution's own page first: the article cites it before any newsroom
+            "links": sorted({i["url"] for i in s["items"]}, key=lambda u: (u not in primary_urls, u)),
             # links inside the items' own text: only a primary-source link is ever followed (enrich.py)
             "hrefs": sorted({h for i in s["items"] for h in i.get("hrefs", [])})[:12],
             # what the other newsrooms wrote: the copy step reads them and checks every word against them, so a
@@ -292,7 +305,9 @@ def rank(items, sources, now=None, max_age_h=36):
             "timeline": trace(s["items"], sources),
             # the lab's own feed carried it: announced, not reported
             "primary": next((sources[i["source_id"]]["name"] for i in s["items"]
-                             if sources.get(i["source_id"], {}).get("category") == "lab"), ""),
+                             if sources.get(i["source_id"], {}).get("category") == "lab"), "")
+                       or next((sources[i["source_id"]]["name"] for i in s["items"] if is_primary(i, sources)), ""),
+            "primary_urls": sorted(primary_urls),
         })
     out.sort(key=lambda s: -s["score"])
     return diversify(out)
