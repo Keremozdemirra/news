@@ -40,9 +40,23 @@ def _stem(w):
     return re.sub(r"(ing|ed|es|s)$", "", w.lower())
 
 
-def gate(claim, key, published):
+def names_only(hook, headline):
+    """True for a hook that is only a name ("PALESTINIAN AUTHORITY"): no digit, and every word is capitalised
+    somewhere in the headline past its first word, so the hook says who and not what happened. Kerem's phone
+    numbers of 2026-11-29: that cover got 84 Reel views, the photo covers with an event got up to 131."""
+    if re.search(r"\d", hook):
+        return False
+    tokens = re.findall(r"[A-Za-z0-9'$%.-]+", headline)[1:]
+    proper = {t.strip(".,").lower() for t in tokens if t[:1].isupper()}
+    words = [w.strip(".,").lower() for w in hook.split()]
+    return bool(words) and all(w in proper for w in words)
+
+
+def gate(claim, key, published, headline=""):
     problems = []
     words = claim.split()
+    if headline and names_only(claim, headline):
+        problems.append("the claim is only a name: say what happened (a verb, a number, or the thing that happened)")
     if not CLAIM_WORDS[0] <= len(words) <= CLAIM_WORDS[1]:
         problems.append(f"claim has {len(words)} words, not {CLAIM_WORDS[0]}-{CLAIM_WORDS[1]}")
     if not CLAIM_CHARS[0] <= len(claim) <= CLAIM_CHARS[1]:
@@ -94,7 +108,7 @@ def write(post, ask, tries=3):
         except ValueError:
             got = {}
         claim, key = (got.get("claim") or "").strip().rstrip("."), (got.get("key") or "").strip()
-        problems = gate(claim, key, published)
+        problems = gate(claim, key, published, post["headlines"][0])
         if not problems and not faithful(claim, post["headlines"][0], ask):
             problems = ["the claim, read alone, suggests something the headline does not say: state what happened, "
                         "who did what, in the headline's own terms"]
