@@ -535,6 +535,14 @@ def business_lane(args, out, digest, picked):
             print(f"enrich: {sum(1 for _, n in done if n >= enrich.MIN_FACTS)} of {len(done)} stories got primary facts; {'; '.join(ctx.notes[:4])}")
         except Exception as e:  # noqa: BLE001
             print(f"enrich step failed: {e}")
+    # release-day comparison tiles for the card renderers (state/release-cards.json, aidaily/releases.py); a failure changes nothing
+    if desk.growth("release_cards"):
+        try:
+            from . import releases
+            made = releases.run()
+            print(f"releases: {len(made)} new comparison card(s){': ' + ', '.join(c['key'] for c in made) if made else ''}")
+        except Exception as e:  # noqa: BLE001
+            print(f"releases step failed: {e}")
     (out / "copy-request.md").write_text(copy.request(picked, desk.recent_headlines()))
     (out / "chosen.json").write_text(json.dumps(picked, indent=1))
     try:

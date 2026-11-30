@@ -195,6 +195,7 @@
   },
   "growth": {
     "games_post": true,
+    "release_cards": true,
     "telegram_quiz": true,
     "telegram_quiz_hour": 13,
     "so_what": false,
