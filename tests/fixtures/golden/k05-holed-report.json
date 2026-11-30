@@ -1,0 +1,28 @@
+{
+ "written": true,
+ "id": "k05",
+ "topic": "World",
+ "frozen": "2026-11-30",
+ "from": "2026-11-28-0736-1 went live on Instagram with \"describe the walkovers as .\": a cut left a hole. Written for the set from that post's facts.",
+ "story": {
+  "title": "Sarawak's GPS wins 29 state seats unopposed on nomination day",
+  "url": "https://example.com/k05",
+  "summary": "The ruling coalition won 29 seats unopposed when nominations closed. Opposition parties described the scale of the walkovers as unprecedented. Polling for the remaining seats is set for December.",
+  "source": "The Star",
+  "category": "politics"
+ },
+ "expect": {
+  "absent": {
+   "any": [
+    "\\w\\s+[.,](?=\\s|$)",
+    "\\b(?:as|of|the|to|by|with|for|than)\\s*\\.(?=\\s|$)"
+   ]
+  }
+ },
+ "bad_row": {
+  "topic": "Politics",
+  "headline": "Sarawak's GPS wins 29 state seats unopposed on nomination day",
+  "dek": "Polling for the remaining seats is set for December.",
+  "linkedin_post": "The ruling coalition won 29 seats when nominations closed. Opposition parties describe the walkovers as . Polling is set for December.\n\nSource: The Star"
+ }
+}

@@ -632,3 +632,29 @@ class ReportCap(unittest.TestCase):
         self.assertLessEqual(len(text), copy.MAX_REPORT + 1)
         self.assertLess(len(copy.sentences(text)), 6)
         self.assertGreaterEqual(len(copy.sentences(text)), 2)
+
+
+class LastLook(unittest.TestCase):
+    """A hole left by any edit after the early drop_gaps is caught before the copy is kept (2026-11-28-0736-1)."""
+
+    def test_a_hole_a_late_edit_leaves_is_cut(self):
+        s = story("Sudan talks collapse as delegations walk out",
+                  "Talks in Jeddah collapsed after delegations walked out on Friday. A new round is planned for January. "
+                  "Mediators said the walkouts came after the ceasefire terms were rejected.")
+        r = row(topic="World", headline="Sudan talks collapse after delegations walk out in Jeddah",
+                dek="A new round of talks is planned for January.", x_post="x",
+                linkedin_post="Mediators said the walkouts came after the ceasefire terms were rejected. Talks collapsed on Friday.\n\nSource: Reuters")
+        holed = lambda post, deks, headline: post.replace("on Friday.", "on Friday as .")  # noqa: E731  a late edit that cuts badly
+        with mock.patch.object(copy, "drop_repeats", holed):
+            copy.apply([s], [r])
+        self.assertNotIn(" as .", s["linkedin_post"])
+        self.assertFalse(copy.GAP.search(s["linkedin_post"]))
+        self.assertNotIn("Talks collapsed on Friday", s["linkedin_post"])  # the holed sentence went, not just its hole
+
+    def test_a_headline_with_a_hole_holds_the_story(self):
+        s = story("Sudan talks collapse", "Talks in Jeddah collapsed after delegations walked out on Friday. A new round is planned.")
+        r = row(topic="World", headline="Sudan talks collapse as", dek="A new round of talks is planned.", x_post="x",
+                linkedin_post="Talks in Jeddah collapsed after delegations walked out on Friday.\n\nSource: Reuters")
+        rejected = copy.apply([s], [r])
+        self.assertEqual(s["copy_status"], "fallback")
+        self.assertTrue(any("hole" in p or "headline" in p for p in rejected[0][1]), rejected)

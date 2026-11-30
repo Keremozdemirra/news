@@ -1664,6 +1664,14 @@ def apply(stories, reply_rows):
             if switch("enrich") and s.get("enrich"):
                 from . import enrich  # imported here because enrich imports this module
                 s["context"] = enrich.check_context(s, c.get("context"))
+            # the last look before the copy is kept: every step above may cut words, and a cut can leave a hole that the
+            # early drop_gaps never saw ("the scale of the walkovers as ." went live on 2026-11-28). A holed sentence
+            # goes; a holed headline holds the story.
+            drop_gaps(s)
+            if holed(s["headline"]):
+                rejected.append((s["title"], [f"headline has a hole: {s['headline']!r}"]))
+                fall_back(s)
+                continue
             # what is left to show must stand behind the headline; a headline over another story's report is withheld
             gap = headline_gap(s["headline"], s.get("dek", ""), s.get("linkedin_post", ""), s)
             if gap:
