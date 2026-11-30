@@ -139,9 +139,12 @@ class Choice(unittest.TestCase):
         self.assertNotIn("card shows Donald Trump", problems)
 
 
-SAFE = """<script>window.addEventListener('load',()=>setTimeout(()=>{const r=[...document.querySelectorAll(
+# measured once the page's headline fit has run (feedlayouts.FIT marks the body data-fitted): measured 300 ms after
+# load, a busy machine caught the headline at its first estimate, before the fit, and failed main (2026-11-30)
+SAFE = """<script>(function wait(n){const ready=!document.querySelector('[data-fill]')||document.body.hasAttribute('data-fitted');
+if(!ready&&n<100){return setTimeout(()=>wait(n+1),50)}const r=[...document.querySelectorAll(
 '[data-text],[data-credit],h1,[data-portrait]')].map(e=>{const b=e.getBoundingClientRect();return [e.tagName,b.left,b.top,b.right,b.bottom]});
-document.body.setAttribute('data-rects',JSON.stringify(r))},300))</script></body>"""
+document.body.setAttribute('data-rects',JSON.stringify(r))})(0)</script></body>"""
 
 
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
