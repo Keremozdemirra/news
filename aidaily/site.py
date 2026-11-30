@@ -32,7 +32,7 @@ from email.utils import format_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import desk, explainers, focus, history, markets, outlets, provenance, seo, trust
+from . import desk, diff, explainers, focus, history, markets, outlets, provenance, seo, trust
 
 E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 # DESK_SITE_URL builds the same pages for another address (a local preview, a staging host) without touching desk.json
@@ -1297,7 +1297,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
 <div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">Boardread</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}{history.badge(p, BASE)}</header>
 {fig}
-<div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}
+<div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}{diff.box(p)}
 {how_made(p, counts)}
 <div class="reportedby">{insta}</div>
 {ctx}{number_box(p)}{explainers.links_html(explainers.for_story(p), BASE)}

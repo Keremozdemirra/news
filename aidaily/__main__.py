@@ -231,6 +231,11 @@ def main(argv=None):
     sw = sub.add_parser("sourcewatch", help="nightly: re-fetch the pages of the last 72 h of articles and flag a changed source")
     sw.add_argument("--ack", metavar="POST_ID", help="the change was harmless: clear its flag")
     sub.add_parser("history", help="recompute state/history.json (every article's dated versions) from the full git history")
+    sd = sub.add_parser("source-diff", help="newsroom diff: fill source_diffs on the last DAYS days of posts (and make the cards)")
+    sd.add_argument("--days", type=int, default=7)
+    sd.add_argument("--id", action="append", help="only this post (repeatable)")
+    sd.add_argument("--force", action="store_true", help="redo posts that already have a record")
+    sd.add_argument("--cards", metavar="DIR", help="write each share card (diff.jpg) into DIR/<post id>/")
     sub.add_parser("corrections-push", help="carry new corrections to Bluesky, Threads, Telegram and Instagram (desk.json propagate_corrections)")
     he = sub.add_parser("health", help="check what needs the owner; open, update or close the one health issue")
     he.add_argument("--weekly", action="store_true", help="the Monday report issue instead")
@@ -448,6 +453,22 @@ def main(argv=None):
         for f in flags:
             print(f"sourcewatch: {f['post']} {f['kind']} at {f['url']}: {f['detail']}")
         print(f"sourcewatch: {len(flags)} new flag(s), {len(sourcewatch.open_flags())} open")
+        return 0
+    if args.cmd == "source-diff":
+        from datetime import timedelta
+        from . import desk, diff
+        cut = desk.now() - timedelta(days=args.days)
+        rows = [(p, path) for p, path in desk.posts() if p.get("kind") != "story" and p.get("status") not in ("deleted", None)
+                and (desk._stamp(p.get("created", "")) or cut) >= cut]
+        done = diff.backfill(rows, force=args.force, only=set(args.id or []))
+        for pid, status in done:
+            print(f"source-diff: {pid} {status}")
+            if args.cards and status == "differ":
+                post = next(p for p, _ in rows if p["id"] == pid)
+                out = Path(args.cards) / pid
+                out.mkdir(parents=True, exist_ok=True)
+                print(f"source-diff: card {out / diff.render_card(post, out)}")
+        print(f"source-diff: {len(done)} post(s) checked, {sum(1 for _, s in done if s == 'differ')} with a difference")
         return 0
     if args.cmd == "corrections-push":
         from . import corrections_push

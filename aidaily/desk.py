@@ -2646,6 +2646,17 @@ def queue(day_dir, batch=None, render=True):
         for ph in post.get("photos") or []:
             ph["meta"] = photometa.build(ph.get("file"), ph.get("credit"))
         ctas += bool(cta)
+        # newsroom diff (growth.source_diff): where the outlets differ on a figure, exported for the writer and editors
+        # and shown on the article; a story with a verified difference also gets its share card. Never fails the post.
+        if growth("source_diff"):
+            from . import diff as newsdiff
+            if sd := newsdiff.for_story(m, s):
+                post["source_diffs"] = sd
+                if render and sd["status"] == "differ":
+                    try:
+                        post["diff_card"] = newsdiff.render_card({**post, "published": now().isoformat(timespec="seconds")}, out)
+                    except Exception as e:  # noqa: BLE001
+                        print(f"{out.name}: diff card not made: {str(e)[:120]}")
         if video:
             post["video"] = video
             if video.get("shape") == "reel" and lane(post):

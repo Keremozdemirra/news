@@ -459,3 +459,9 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 .datacard .prevnext a,.datacard p a{display:inline-flex;align-items:center;min-height:44px}
 /* a phone reads the front page as one page: no scroll box inside it (QA 2026-11-30) */
 @media(max-width:1000px){.newspanel{height:auto;overflow:visible}}
+.diffbox{margin:var(--s3) 0 var(--s2);padding-top:var(--s1);border-top:2px solid var(--ink)}.diffbox h2{font:600 var(--t-h3,22px)/1.2 var(--serif);margin:0 0 var(--s1)}
+.diffbox .dm{font:600 14px/1.4 var(--f);margin:0 0 .4em}.diffbox ul{list-style:none;margin:0 0 var(--s2);padding:0}
+.diffbox li{display:grid;grid-template-columns:minmax(0,1fr);gap:.15em;margin:0 0 .8em;font:400 var(--t-body)/1.5 var(--serif)}
+.diffbox li a{font:600 14px/1.3 var(--f);text-decoration:underline;text-underline-offset:3px}.diffbox li b{font:800 clamp(28px,6vw,40px)/1.05 var(--f);letter-spacing:-.03em}
+.diffbox q{quotes:"\201C" "\201D";color:var(--soft)}.diffok{margin:var(--s2) 0;font:500 14px/1.45 var(--f);color:var(--soft)}
+@media(min-width:720px){.diffbox li{grid-template-columns:9rem 7rem minmax(0,1fr);align-items:baseline;gap:var(--s1)}}
