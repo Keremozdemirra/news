@@ -8,7 +8,8 @@ and the numbers themselves. The next night's fetch is compared with it:
   correction note  the page gained "correction", "editor's note" or "updated to" wording it did not have before
 
 Only those two flag an article: a number our text repeats, or the publisher saying it corrected itself. A page that cannot
-be fetched (paywall, 403, robots.txt) is recorded as unreachable and never flagged. The first night after publication
+be fetched (paywall, 403, robots.txt) is recorded as unreachable and never flagged. A page on a domain that reserves text
+and data mining (tdm.py) is not fetched at all, and one whose own markup declares the reservation is dropped unread. The first night after publication
 sets the baseline, so a change in the first hours goes unseen; this is a nightly net, not a live monitor.
 
 Flags go to state/sourcewatch.json and surface through status.problems() as one `source-changed` finding, which the health
@@ -23,7 +24,7 @@ import urllib.robotparser
 from datetime import timedelta
 from urllib.parse import urlsplit
 
-from . import desk, feeds
+from . import desk, feeds, tdm
 
 HOURS = 72
 MAX_URLS = 150
@@ -153,11 +154,21 @@ def run(t=None, fetcher=None, path=None, articles=None):
     state = desk._load(path, {"urls": {}, "flags": [], "acked": []})
     articles = recent_articles(t) if articles is None else articles
     urls, added = state.get("urls", {}), []
+    reservations = tdm.load()
     for url, posts in list(articles.items())[:MAX_URLS]:
-        page = fetcher.page(url)
         rec = urls.setdefault(url, {"posts": [], "first": t.isoformat(timespec="seconds")})
         rec["posts"] = sorted({p["id"] for p in posts} | set(rec["posts"]))
         rec["last"] = t.isoformat(timespec="seconds")
+        if tdm.is_reserved(url, tdm.reserved_domains(reservations)):  # a TDM reservation: not fetched, not fingerprinted
+            rec.pop("fp", None)
+            rec["reserved"] = True
+            continue
+        page = fetcher.page(url)
+        if page is not None and tdm.note_page(reservations, url, page, {}, t):
+            desk._save(tdm.path(), reservations)
+            rec.pop("fp", None)
+            rec["reserved"] = True
+            continue
         if page is None:
             rec["reachable"] = False
             continue

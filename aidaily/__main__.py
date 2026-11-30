@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import copy, feeds, rank
+from . import copy, feeds, rank, tdm
 
 HERE = Path(__file__).resolve().parent.parent
 DEFAULT_SOURCES = HERE / "sources.json"
@@ -67,6 +67,7 @@ def run(args):
         if err:
             errors.append(f"{src['id']}\t{err}")
         items += got
+    items = tdm.drop(items)  # a publisher's TDM reservation: none of its text is read (legal pass D2)
     # sport is ranked on its own: it never competes with business for a slot, and its cap is separate
     is_sport = lambda i: sources.get(i["source_id"], {}).get("category") == "sport"  # noqa: E731
     stories = rank.rank([i for i in items if not is_sport(i)], sources)
@@ -460,6 +461,10 @@ def main(argv=None):
         if args.ack:
             sourcewatch.ack(args.ack)
             return 0
+        st = tdm.refresh(tdm.source_domains(load_sources(DEFAULT_SOURCES)))
+        print(f"tdm: {len(tdm.reserved_domains(st))} of {len(st)} domains on record reserve text and data mining: "
+              + (", ".join(sorted(tdm.reserved_domains(st))) or "none")
+              + f"; {len(tdm.unreadable_domains(st))} refused the check and are tried again tomorrow")
         flags = sourcewatch.run()
         for f in flags:
             print(f"sourcewatch: {f['post']} {f['kind']} at {f['url']}: {f['detail']}")

@@ -257,6 +257,9 @@ def backfill(days=7, items=None, write=True, now=None):
         with ThreadPoolExecutor(max_workers=12) as ex:
             got = list(ex.map(feeds.fetch, srcs.values()))
         items = {i["url"]: i for rows, _ in got for i in rows}
+    from . import tdm
+    reserved = tdm.reserved_domains()
+    items = {u: i for u, i in items.items() if not tdm.is_reserved(u, reserved)}  # TDM reservation: no quote from it
     cut = (now or datetime.now(timezone.utc)) - timedelta(days=days)
     stats = {"posts": 0, "traced": 0, "figures": 0, "without_text": 0}
     for post, path in desk.posts():

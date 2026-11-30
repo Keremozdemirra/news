@@ -318,11 +318,12 @@ def gather(urls, fetcher, feed_text=None):
     """[{"outlet", "url", "text"}], one per outlet, for the article URLs given. `fetcher.page(url)` is the polite fetch
     of sourcewatch (robots.txt, a pause); `feed_text` is {outlet key: title and summary} for an outlet whose page is
     out of reach, used only when it is long enough to hold a figure."""
-    from . import outlets, sourcewatch
-    out, seen = [], set()
+    from . import outlets, sourcewatch, tdm
+    out, seen, reserved = [], set(), tdm.reserved_domains()
     for u in dict.fromkeys(urls or []):
         o = outlets.outlet_of(u)
-        if not u.startswith("http") or sourcewatch.SKIP_HOSTS.search(u) or outlets.is_aggregator(o) or o.lower() in seen:
+        if (not u.startswith("http") or sourcewatch.SKIP_HOSTS.search(u) or outlets.is_aggregator(o) or o.lower() in seen
+                or tdm.is_reserved(u, reserved)):
             continue
         text = page_text(fetcher.page(u) or "")
         if not text and feed_text:
