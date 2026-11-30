@@ -505,12 +505,12 @@ STYLE = """<style>
 .rv th{font-weight:600;text-align:left;padding:8px 10px;border-bottom:2px solid var(--ink)}
 .rv td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
 .rv th.n,.rv td.n{text-align:right}.rv td.old{color:var(--soft);text-decoration:line-through}
-.rv .rt{font-weight:700}.rv h2{font:800 26px/1.2 var(--f);letter-spacing:-.02em;margin:34px 0 6px}
+.rv .rvl{font-weight:700}.rv h2{font:800 26px/1.2 var(--f);letter-spacing:-.02em;margin:34px 0 6px}
 .rv .note{color:var(--soft);font:400 15px/1.5 var(--f);max-width:44rem}.rv .tw{overflow-x:auto}
 .rv .cards{display:flex;gap:20px;flex-wrap:wrap;margin:16px 0 30px}.rv .cards img{width:300px;height:auto;border:1px solid var(--rule)}
 .rv .idx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:18px 0 30px}
 .rv .idx a{display:block;border-top:2px solid var(--ink);padding-top:12px}.rv .idx b{font:800 22px/1.2 var(--f)}.rv .idx span{display:block;color:var(--soft);font:400 16px/1.45 var(--f);margin-top:4px}
-@media(max-width:700px){.rv .idx{grid-template-columns:1fr}}
+@media(max-width:700px){.rv .idx{grid-template-columns:1fr}.rv table{font-size:14px}.rv th,.rv td{padding:7px 6px}.rv .def{font-size:17px}}
 </style>"""
 
 
@@ -528,7 +528,7 @@ def _vintage_table(sd, slug, obs_list):
             prev = ls[i - 1] if i else None
             label = "1st print" if i == 0 else f"Revision {sum(1 for y in ls[:i + 1] if y['moved']) - 1}" if x["moved"] else "Level revised"
             ch = fmt_net_short(k, x["value"] - prev["value"]) if prev and x["moved"] else ""
-            cls = "old" if i < len(ls) - 1 and len(ls) > 1 else "rt"
+            cls = "old" if i < len(ls) - 1 and len(ls) > 1 else "rvl"
             rows.append(f'<tr><td>{e(obs_label(obs, cfg["freq"])) if i == 0 else ""}</td><td>{e(label)}</td><td>{e(day_label(x["vintage"]))}</td>'
                         f'<td class="n">{e(fmt_level(slug, x["level"]))}</td><td class="n {cls}">{e(fmt(k, x["value"]))}</td><td class="n">{e(ch)}</td>'
                         f'<td class="n">{e(net) if i == len(ls) - 1 else ""}</td></tr>')
@@ -547,7 +547,7 @@ def _summary_table(sd, slug, obs_list):
             continue
         mv = [x for x in ls if x["moved"]]
         net = ls[-1]["value"] - ls[0]["value"]
-        rows.append(f'<tr><td>{e(obs_label(obs, cfg["freq"]))}</td><td class="n">{e(fmt(k, ls[0]["value"]))}</td><td class="n rt">{e(fmt(k, ls[-1]["value"]))}</td>'
+        rows.append(f'<tr><td>{e(obs_label(obs, cfg["freq"]))}</td><td class="n">{e(fmt(k, ls[0]["value"]))}</td><td class="n rvl">{e(fmt(k, ls[-1]["value"]))}</td>'
                     f'<td class="n">{e(fmt_net_short(k, net)) if len(ls) > 1 else ""}</td><td class="n">{len(mv) - 1}</td></tr>')
     return ('<div class="tw"><table><thead><tr><th>Period</th><th class="n">First print</th><th class="n">Latest</th><th class="n">Net change</th>'
             f'<th class="n">Revisions</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
@@ -596,7 +596,7 @@ def index_page(state, now, wk, has_weekly_card):
         tiles.append(f'<a href="{S.BASE}/revisions/{slug}/"><b>{e(cfg["name"])}</b><span>{e(cfg["define"])}</span><span>{e(sub)}</span></a>')
     week = ""
     if wk["items"]:
-        li = "".join(f'<tr><td>{e(cap(it["name"]))}, {e(it["obs_label"])}</td><td class="n">{e(it["first"])}</td><td class="n rt">{e(it["latest"])}</td>'
+        li = "".join(f'<tr><td>{e(cap(it["name"]))}, {e(it["obs_label"])}</td><td class="n">{e(it["first"])}</td><td class="n rvl">{e(it["latest"])}</td>'
                      f'<td class="n">{e(it["net"])}</td><td>{e(it["relative"])}</td></tr>' for it in wk["items"])
         img = (f'<div class="cards"><a href="{S.BASE}/revisions/weekly-1080x1350.png"><img src="{S.BASE}/revisions/weekly-1080x1350.png" '
                f'alt="The biggest revisions of the week" width="300" height="375"></a></div>') if has_weekly_card else ""
