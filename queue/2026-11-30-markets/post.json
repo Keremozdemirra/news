@@ -3,10 +3,18 @@
  "kind": "story",
  "created": "2026-11-30T22:37:11+00:00",
  "publish_after": "2026-11-30T22:37:11+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
   "Markets close: currencies"
- ]
+ ],
+ "attempted": "2026-11-30T22:42:24+00:00",
+ "published": "2026-11-30T22:42:24+00:00",
+ "media_id": "17901859641683320",
+ "fb_story": {
+  "id": "4498164753734208",
+  "url": "https://www.facebook.com/4498164753734208",
+  "at": "2026-11-30T22:42:43+00:00"
+ }
 }
