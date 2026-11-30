@@ -228,6 +228,7 @@
     "AI": "Does this change what you build or buy?",
     "Tech": "Does this change what you build or buy?"
   },
+  "labels": {},
   "growth": {
     "second_pass": true,
     "games_post": true,

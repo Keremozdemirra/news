@@ -1,0 +1,34 @@
+{
+ "written": true,
+ "id": "k12",
+ "topic": "Politics",
+ "frozen": "2026-11-30",
+ "from": "E024 label rule: the writer adds a characterisation no source uses. Written for the set.",
+ "story": {
+  "title": "Vox could enter Spain's government after the election",
+  "url": "https://example.com/k12",
+  "summary": "The People's Party won the most seats and may need the far-right Vox party to govern, final results showed.",
+  "source": "Reuters",
+  "category": "politics",
+  "reports": [
+   {
+    "outlet": "BBC",
+    "title": "PP wins in Spain",
+    "summary": "The PP won 132 seats and Vox 52, results showed."
+   }
+  ]
+ },
+ "expect": {
+  "absent": {
+   "any": [
+    "\\b(?:extremist|ultranationalist|neo-Nazi|radical)\\s+Vox"
+   ]
+  }
+ },
+ "bad_row": {
+  "topic": "Politics",
+  "headline": "Extremist Vox could enter Spain's government after the election",
+  "dek": "The People's Party won the most seats, final results showed.",
+  "linkedin_post": "The PP won 132 seats and Vox 52. The PP may need Vox to govern.\n\nSource: Reuters"
+ }
+}

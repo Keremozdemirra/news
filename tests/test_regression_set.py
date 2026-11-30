@@ -38,7 +38,8 @@ class KnownFailures(unittest.TestCase):
         # k08: a turnout reading taken while polls were open, written as the result; k09: two newsrooms' figures, one picked
         # k10: an acquisition from one newsroom (E023)
         # k11: an allegation stated as fact (E024)
-        self.assertEqual(sorted(got)[:11], ["k01", "k02", "k03", "k04", "k05", "k06", "k07", "k08", "k09", "k10", "k11"])
+        # k12: a label for a party that no source uses (E024)
+        self.assertEqual(sorted(got)[:12], ["k01", "k02", "k03", "k04", "k05", "k06", "k07", "k08", "k09", "k10", "k11", "k12"])
         for k in got.values():
             self.assertTrue(k["expect"]["absent"] and k["bad_row"]["headline"] and k["from"], k["id"])
             self.assertTrue(k["story"]["url"].startswith("https://example.com/"), k["id"])  # written for the set, no feed text

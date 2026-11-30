@@ -80,6 +80,7 @@ or this site announced, released or published what the institution did.
 A crime or misconduct put to a named person or company is an allegation: say who makes it ("X says", "accused of",
 "charged with"), never state it as fact, and give the accused's response when a source has one ("denies", "declined to
 comment"). A court's own finding is stated as the court's.
+A party or group gets no label of your own: use the newsrooms' label for it ("far-right", "Iran-backed") or none.
 When the newsrooms give different figures for the same thing (one says 61-28, another 63-28), never pick one: leave
 the figure out, or give both with who says which.
 A figure the source gives as it stood at a moment (turnout by 6 p.m., early results, 40% of votes counted, an exit
@@ -807,6 +808,7 @@ def verify(story, copy):
     problems += provisional_gaps(story, copy)
     problems += source_conflicts(story, copy)
     problems += allegation_problems(story, copy)
+    problems += label_problems(story, copy)
     for field in ("headline", "dek", "x_post", "linkedin_post"):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
     if GAP.search(copy.get("headline", "")):
@@ -1110,6 +1112,39 @@ def allegation_problems(story, copy):
             out.append(f"the sources give the response ({RESPONSE.search(src).group(0)!r}); the copy leaves it out")
     else:
         out.append("an allegation with no response from the accused in any source: held")
+    return out
+
+
+# E024: how a party or group is labelled. desk.json "labels" ({"Vox": "far-right"}) is the house table, set by the
+# owner; for a name not in it, the copy may use only a label the sources themselves use. The writer never adds a
+# characterisation of its own ("extremist", "far-right") to a named party or group.
+LABEL_WORDS = (r"far-right|far-left|hard-right|hard-left|extreme-right|extreme-left|right-wing|left-wing|centre-right|"
+               r"center-right|centre-left|center-left|radical|populist|ultranationalist|nationalist|terrorist|extremist|"
+               r"militant|Islamist|neo-Nazi|anti-immigrant|separatist|rebel|[A-Z][a-z]+-backed|pro-[A-Z][a-z]+")
+_LABELLED = re.compile(rf"\b({LABEL_WORDS})\s+(?:(?:party|group|movement|militia|faction)\s+)?((?:[A-Z][\w'’.-]+\s?){{1,3}})"
+                       rf"|\b((?:[A-Z][\w'’.-]+\s?){{1,3}}),\s+(?:an?|the)\s+({LABEL_WORDS})\b")
+
+
+def label_table():
+    try:
+        return {k.lower(): v.lower() for k, v in (json.loads((HERE / "desk.json").read_text()).get("labels") or {}).items()}
+    except (OSError, ValueError):
+        return {}
+
+
+def label_problems(story, copy):
+    """A label on a named party or group that is neither the house table's nor one the sources use for it."""
+    table, src = label_table(), source_text(story).lower()
+    out = []
+    for field in ("headline", "dek", "linkedin_post"):
+        for m in _LABELLED.finditer(copy.get(field) or ""):
+            label, name = (m.group(1), m.group(2)) if m.group(1) else (m.group(4), m.group(3))
+            label, name = label.lower(), name.strip()
+            house = next((v for k, v in table.items() if k in name.lower()), None)
+            if house is not None and label != house:
+                out.append(f"{field}: labels {name} {label!r}; the house label is {house!r}")
+            elif house is None and label not in src:
+                out.append(f"{field}: labels {name} {label!r}, which no source does")
     return out
 
 

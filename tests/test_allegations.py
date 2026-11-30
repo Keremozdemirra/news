@@ -52,3 +52,31 @@ class NamedOnly(unittest.TestCase):
     def test_a_sentence_that_names_no_one_is_no_allegation(self):
         self.assertEqual(copy.allegation_problems({"title": "t", "summary": "Police broke up a ring."},
                                                   {"headline": "Police target a ring of smugglers"}), [])
+
+
+class Labels(unittest.TestCase):
+    """A party or group carries the house label (desk.json "labels"), or one the sources use, or none."""
+    SRC = {"title": "Spain votes", "summary": "The far-right Vox party could enter government. Houthi rebels fired at ships."}
+
+    def test_a_label_the_sources_use_or_none_passes(self):
+        for h in ("Spain's far-right Vox could enter government", "Spain's Vox party could enter government",
+                  "Houthi rebels fire at ships"):
+            self.assertEqual(copy.label_problems(self.SRC, {"headline": h}), [], h)
+
+    def test_a_label_of_the_writers_own_is_rejected(self):
+        self.assertEqual(copy.label_problems(self.SRC, {"headline": "Spain's extremist Vox could enter government"}),
+                         ["headline: labels Vox 'extremist', which no source does"])
+        self.assertEqual(copy.label_problems(self.SRC, {"dek": "Vox, a populist party, could join."}),
+                         ["dek: labels Vox 'populist', which no source does"])
+
+    def test_the_house_table_overrides(self):
+        from unittest import mock
+        with mock.patch.object(copy, "label_table", lambda: {"vox": "hard-right"}):
+            self.assertEqual(copy.label_problems(self.SRC, {"headline": "Spain's far-right Vox could enter government"}),
+                             ["headline: labels Vox 'far-right'; the house label is 'hard-right'"])
+            self.assertEqual(copy.label_problems(self.SRC, {"headline": "Spain's hard-right Vox could enter government"}), [])
+
+    def test_the_table_starts_empty_for_the_owner(self):
+        import json
+        self.assertEqual(json.loads((desk.HERE / "desk.json").read_text())["labels"], {})
+        self.assertIn("A party or group gets no label of your own", copy.PROMPT)
