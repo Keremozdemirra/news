@@ -141,10 +141,11 @@ def count_line(rows=None):
     return " and ".join(parts) + " so far."
 
 
-def corrections_page(rows):
+def corrections_page(rows, titles=None):
     """/corrections/: every correction and withdrawal, newest first; "No corrections yet." says so when there are none."""
     flat = sorted((c for v in rows.values() for c in v), key=lambda c: dt(c["time"]), reverse=True)
-    items = "".join(f'<li><time datetime="{iso(c["time"])}">{when(c["time"])}</time> <a href="{BASE}/s/{E(c["id"])}/">{E(c["id"])}</a> '
+    titles = titles or {}
+    items = "".join(f'<li><time datetime="{iso(c["time"])}">{when(c["time"])}</time> <a href="{BASE}/s/{E(c["id"])}/">{E(titles.get(c["id"]) or c["id"])}</a> '
                     f'<span>{E(correction_text(c))}</span></li>' for c in flat)
     return pagehead("Corrections", "Every fix and withdrawal, newest first.") + (
         f'<div class="prose"><p>{count_line(rows)}</p><ol class="timeline">{items}</ol></div>' if items
@@ -696,7 +697,8 @@ def follow_page():
     accts = sorted(accounts(), key=lambda a: a["name"] != "Telegram")
 
     def row(name, url, why, extra="", me=True):
-        count = f'<span class="n">{fol[name]:,} followers</span>' if isinstance(fol.get(name), int) else ""
+        # A channel with a handful of followers reads as a confession, so the count appears from 100.
+        count = f'<span class="n">{fol[name]:,} followers</span>' if isinstance(fol.get(name), int) and fol[name] >= 100 else ""
         rel = ' rel="me noopener"' if me else ""
         line = f'<span class="why">{E(why)}</span>' if why else ""
         return f'<li><a href="{E(url)}"{rel}><span class="who">{mark(name)}<b>{E(name)}</b>{count}</span>{line}{extra}</a></li>'
@@ -1693,7 +1695,7 @@ def build(out=desk.HERE / "_site"):
     for slug, (q, *_rest) in explainers.EXPLAINERS.items():
         put(out, f"/explain/{slug}/", page(f"{q} · boardread.", explainers.page(slug, MARKETS, news, BASE), q, f"/explain/{slug}/"))
         sm.append((f"{SITE}/explain/{slug}/", ""))
-    put(out, "/corrections/", page("Corrections · boardread.", corrections_page(CORRECTIONS), "Errors fixed and articles withdrawn.", "/corrections/"))
+    put(out, "/corrections/", page("Corrections · boardread.", corrections_page(CORRECTIONS, {q["id"]: (q.get("headlines") or [""])[0] for q in news}), "Errors fixed and articles withdrawn.", "/corrections/"))
     sm.append((SITE + "/corrections/", iso(max((c["time"] for v in CORRECTIONS.values() for c in v), key=dt)) if CORRECTIONS else (iso(shown[0]["published"]) if shown else None)))
     for i, c in withdrawn.items():  # the address stays: a tombstone, out of the index and out of every list
         put(out, f"/s/{i}/", page("Withdrawn · boardread.", tombstone(c), "This article was withdrawn.", f"/s/{i}/", noindex=True))
