@@ -1,7 +1,7 @@
 {
  "week": "2026-W49",
  "window_days": 30,
- "posts": 164,
+ "posts": 165,
  "measured": 17,
  "account": {
   "followers_count": 17
@@ -18,13 +18,15 @@
   "instagram": {
    "count": 40,
    "first": "instagram insights refused: GET 18044469863684176/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fb"
-  },
-  "facebook": {
-   "count": 15,
-   "first": "facebook: HTTP 400"
   }
  },
- "notes": [],
+ "notes": [
+  "facebook: comments: needs pages_read_user_content on the token",
+  "facebook: reactions: needs pages_read_user_content on the token",
+  "facebook: reach: Meta returned no insights (the token needs read_insights)",
+  "facebook: facebook: HTTP 400 · code 100 · (#100) Tried accessing nonexisting field (shares)",
+  "facebook: reactions: facebook: HTTP 400 · code 100 · (#100) Tried accessing nonexisting field (reactions)"
+ ],
  "signals": [],
  "all": {
   "topic": {
@@ -270,7 +272,7 @@
    "digest_hour": 19,
    "quiet_hours": {},
    "ramp_hold": false,
-   "updated": "2026-11-30T10:43:07+00:00"
+   "updated": "2026-11-30T12:38:18+00:00"
   }
  },
  "guard_rails": {
