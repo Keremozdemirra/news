@@ -1,0 +1,104 @@
+{
+ "id": "2026-11-30-2314-1",
+ "batch": "2026-11-30-2314",
+ "n": 1,
+ "created": "2026-11-30T23:15:02+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Ulf Kristersson on 29 June 2023.jpg",
+   "credit": "Photo: European Commission (Christophe Licoppe), CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "European Commission (Christophe Licoppe)",
+    "licence": "CC BY 4.0",
+    "file": "Ulf Kristersson on 29 June 2023.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ulf_Kristersson_on_29_June_2023.jpg",
+    "title": "Ulf Kristersson on 29 June 2023",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kristersson returns as Sweden's prime minister to lead minority government\n\nUlf Kristersson · Politics\n\nKristersson was re-elected on Monday after a key party in the left-leaning bloc switched sides. The government is likely to need Sweden Democrats support to pass legislation.\n\nReported by Le Monde in English; The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics #ulfkristersson\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html",
+  "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+ ],
+ "headlines": [
+  "Kristersson returns as Sweden's prime minister to lead minority government"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Ulf Kristersson on 29 June 2023.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.15,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Ulf Kristersson",
+ "person_role": "Swedish politician, Prime Minister of Sweden",
+ "image_query": "Riksdag building",
+ "orgs": [
+  "Sweden Democrats"
+ ],
+ "venue": "Riksdag",
+ "logo_names": [],
+ "dek": "Kristersson was re-elected on Monday after a key party in the left-leaning bloc switched sides.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The government is likely to need Sweden Democrats support to pass legislation.",
+ "supported": "d1edb95291f7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T16:04:22+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-11-30T23:03:55+00:00"
+  ]
+ ],
+ "consequence": "The Sweden Democrats hold leverage over the government's legislation because it depends on their votes.",
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html",
+  "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+ ],
+ "credit": "Photo: European Commission (Christophe Licoppe), CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Ulf Kristersson on 29 June 2023.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "European Commission (Christophe Licoppe)",
+  "licence": "CC BY 4.0",
+  "file": "Ulf Kristersson on 29 June 2023.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ulf_Kristersson_on_29_June_2023.jpg",
+  "title": "Ulf Kristersson on 29 June 2023",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause \"as Sweden's prime minister to lead minority government\" is not in the dek or report"
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "2026-11-30-2315-1",
+ "batch": "2026-11-30-2315",
+ "n": 1,
+ "created": "2026-11-30T23:15:50+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "OAKA Basketball Arena in December 2024.jpg",
+   "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Skywalkerr42",
+    "licence": "CC0",
+    "file": "OAKA Basketball Arena in December 2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
+    "title": "OAKA Basketball Arena in December 2024",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NBA awards 2028 All-Star Game to Miami, home of the Heat\n\nMiami Heat, Adam Silver · Sport\n\nMiami last hosted the event in 1990, and it is only the second time the city has held it in the franchise's history. The NBA made the announcement Monday, after the choice had been known for weeks. The game will be played at the Heat's home arena. Silver says Miami is a perfect host.\n\nReported by ESPN; CBS Sports.\n\nSend this to a colleague who follows sport.\n\n#sport #miamiheat\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/",
+  "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend"
+ ],
+ "headlines": [
+  "NBA awards 2028 All-Star Game to Miami, home of the Heat"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "OAKA Basketball Arena in December 2024.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 8.131,
+ "figure": "",
+ "company": "Miami Heat",
+ "ticker": null,
+ "person": "Adam Silver",
+ "person_role": "American NBA commissioner",
+ "image_query": "Kaseya Center",
+ "orgs": [],
+ "venue": "Kaseya Center",
+ "logo_names": [],
+ "dek": "Miami last hosted the event in 1990, and it is only the second time the city has held it in the franchise's history.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The NBA made the announcement Monday, after the choice had been known for weeks. The game will be played at the Heat's home arena. Silver says Miami is a perfect host.",
+ "supported": "004dfb82c66f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-11-30T20:08:04+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-11-30T22:57:48+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend",
+  "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/"
+ ],
+ "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
+ "credit_file": "OAKA Basketball Arena in December 2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Skywalkerr42",
+  "licence": "CC0",
+  "file": "OAKA Basketball Arena in December 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
+  "title": "OAKA Basketball Arena in December 2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 2028 is not in the dek or report",
+  "photo 'OAKA Basketball Arena in December 2024.jpg' is of a person the story does not name"
+ ]
+}
