@@ -162,8 +162,11 @@
   },
   "bluesky_link_cards_daily_max": 2,
   "platform_min_score": {
-    "bluesky": 9.5
+    "bluesky": 8.0,
+    "threads": 8.0,
+    "telegram": 8.0
   },
+  "social_visual_layouts": ["number"],
   "subject_repeat_hours": {
     "bluesky": 6
   },

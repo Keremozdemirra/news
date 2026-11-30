@@ -182,10 +182,27 @@ class Social(Tmp):
     def run_social(self):
         return desk.web_social(self.fact)
 
-    def test_only_bluesky_and_threads_never_telegram_or_facebook(self):
+    def test_bluesky_threads_and_telegram_never_facebook(self):
+        """Telegram takes web-tier stories since 2026-11-30: its slots went empty when only lead or mirror posts reached it."""
         self.web("a", desk.CONFIG["social_min_score"])
-        self.assertEqual(self.run_social(), 1)
-        self.assertEqual(sorted(self.sent), [("bluesky", "a"), ("threads", "a")])
+        self.assertEqual(self.run_social(), 3)
+        self.assertEqual(sorted(self.sent), [("bluesky", "a"), ("telegram", "a"), ("threads", "a")])
+
+    def test_each_platform_takes_its_own_best_story(self):
+        """2026-11-30: one pick for all platforms left Bluesky and Telegram idle when the best story was outside their lane."""
+        self.web("tech", 12, topic="Tech")
+        self.web("biz", 10, topic="Business")
+        with mock.patch.dict(desk.CONFIG, {"platform_topics": {"bluesky": ["Business"], "telegram": ["Business"]}}):
+            self.assertEqual(self.run_social(), 3)
+        self.assertEqual(sorted(self.sent), [("bluesky", "biz"), ("telegram", "biz"), ("threads", "tech")])
+
+    def test_a_number_card_is_a_visual_and_a_type_card_is_not(self):
+        self.web("num", 12, layout="number", figure="$4.7 billion")
+        self.web("typ", 13, layout="type")
+        self.run_social()
+        self.assertEqual({i for _, i in self.sent}, {"num"})
+        with mock.patch.dict(desk.CONFIG, {"social_visual_layouts": []}):
+            self.assertFalse(desk.social_allowed({"layout": "number", "topic": "Business"}))
 
     def test_below_social_min_score_stays_on_the_site_only(self):
         p = self.web("a", desk.CONFIG["social_min_score"] - 0.1)
@@ -202,13 +219,13 @@ class Social(Tmp):
         self.assertEqual(self.run_social(), 0)  # inside social_spacing_minutes
         self.assertEqual({i for _, i in self.sent}, {"high"})
         # each platform also keeps its own spacing (lead_spacing_minutes), the longer of the two
-        gap = max(desk.CONFIG["social_spacing_minutes"], *(desk.lead_spacing(n).seconds // 60 for n in desk.WEB_PLATFORMS)) + 1
+        gap = max(desk.CONFIG["social_spacing_minutes"], *(desk.lead_spacing(n).seconds // 60 for n in desk.WEB_SOCIAL)) + 1
         sent = desk.QUEUE / "high" / "post.json"
         got = json.loads(sent.read_text())
         for slot in got["platforms"].values():
             slot["at"] = stamp(minutes=gap)
         sent.write_text(json.dumps(got))
-        self.assertEqual(self.run_social(), 1)
+        self.assertEqual(self.run_social(), 3)
         self.assertEqual({i for _, i in self.sent}, {"high", "low"})
 
     def test_a_post_is_never_sent_twice(self):
@@ -220,10 +237,10 @@ class Social(Tmp):
                 slot["at"] = stamp(hours=3)
             p.write_text(json.dumps(got))
         self.assertEqual(self.run_social(), 0)
-        self.assertEqual(len(self.sent), 2)
+        self.assertEqual(len(self.sent), 3)
 
     def test_an_attempted_marker_without_a_result_is_not_retried(self):
-        p = self.web("a", 12, platforms={"bluesky": {"attempted": stamp(hours=2)}, "threads": {"attempted": stamp(hours=2)}})
+        p = self.web("a", 12, platforms={n: {"attempted": stamp(hours=2)} for n in desk.WEB_SOCIAL})
         self.assertEqual(self.run_social(), 0)
         self.assertEqual(self.sent, [])
         self.assertIn("attempted", json.loads(p.read_text())["platforms"]["bluesky"])
@@ -232,11 +249,11 @@ class Social(Tmp):
         desk._save(desk.STATE / "cooldown-bluesky.json", {"until": (desk.now() + timedelta(hours=3)).isoformat()})
         p = self.web("a", 12)
         self.run_social()
-        self.assertEqual(self.sent, [("threads", "a")])
+        self.assertEqual(sorted(self.sent), [("telegram", "a"), ("threads", "a")])
         self.assertNotIn("bluesky", json.loads(p.read_text())["platforms"])  # still open once the cooldown ends
 
-    def test_both_in_cooldown_means_nothing_is_attempted(self):
-        for n in ("bluesky", "threads"):
+    def test_all_in_cooldown_means_nothing_is_attempted(self):
+        for n in desk.WEB_SOCIAL:
             desk._save(desk.STATE / f"cooldown-{n}.json", {"until": (desk.now() + timedelta(hours=3)).isoformat()})
         self.web("a", 12)
         self.assertEqual(self.run_social(), 0)
@@ -247,7 +264,7 @@ class Social(Tmp):
 
     def test_switched_off_platforms_are_skipped(self):
         self.web("a", 12)
-        with mock.patch.dict(desk.CONFIG, {"platforms": {"threads": False, "bluesky": True}}):
+        with mock.patch.dict(desk.CONFIG, {"platforms": {"threads": False, "bluesky": True, "telegram": False}}):
             self.run_social()
         self.assertEqual(self.sent, [("bluesky", "a")])
 

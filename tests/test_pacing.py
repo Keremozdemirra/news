@@ -155,5 +155,5 @@ class Pacing(Tmp):
         later = json.loads(path.read_text())
         path.write_text(json.dumps(sent(later, "bluesky", hours_ago=7)))
         self.assertEqual(desk.platform_skip(again, "bluesky"), "")
-        low, _ = self.p("l1", "Copper edges higher", topic="Markets", score=9.0)
+        low, _ = self.p("l1", "Copper edges higher", topic="Markets", score=7.9)  # under the 8.0 floor
         self.assertIn("score floor", desk.platform_skip(low, "bluesky"))

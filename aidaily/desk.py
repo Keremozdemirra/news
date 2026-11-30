@@ -148,7 +148,7 @@ def social_allowed(item):
         return False
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
         return False
-    if item.get("layout") in PHOTOLESS_LAYOUTS:
+    if item.get("layout") in PHOTOLESS_LAYOUTS and not social_visual(item):
         return False
     if item.get("topic") not in NO_SOCIAL_TOPICS:
         return True
@@ -2342,10 +2342,17 @@ def card_photo_less(post):
     return post.get("layout") in PHOTOLESS_LAYOUTS
 
 
+def social_visual(post):
+    """A card layout with no photo that still counts as a visual on social (desk.json social_visual_layouts: the
+    number card, its figure set large; 2026-11-30, the coordinating session: number cards and charts are visuals,
+    type-only cards are not). Such a card goes as the image; it is no photo for the photo rules."""
+    return post.get("layout") in (CONFIG.get("social_visual_layouts") or [])
+
+
 def photo_less_text(post):
     """True when a text platform sends the post as text with its link, not as a card image: a card with no photo,
     unless it is the day's one exempt top story (Kerem, 2026-11-29: "posts without a visual as few as possible")."""
-    return card_photo_less(post) and post.get("visual") != "exempt"
+    return card_photo_less(post) and post.get("visual") != "exempt" and not social_visual(post)
 
 
 VISUAL_KINDS = ("person", "company", "place", "venue", "name")
@@ -3315,6 +3322,7 @@ def _cross_post(post, path):
 # The channels without tight limits: web-tier posts go here and nowhere else. Facebook and Telegram stay with
 # what Instagram published.
 WEB_PLATFORMS = ("threads", "bluesky")
+WEB_SOCIAL = WEB_PLATFORMS + ("telegram",)  # Telegram takes web-tier stories too (2026-11-30)
 
 
 # Facebook's score bar and daily cap move with the clock (facebook_min_score_now, a rolling 24 h): a post held by
@@ -3330,37 +3338,51 @@ def _slot_done(post, name):
 
 
 def web_social(factories=None):
-    """One web-tier post per run to Bluesky and Threads, spaced social_spacing_minutes apart so they never burst.
+    """Web-tier posts to Threads, Bluesky and Telegram (WEB_SOCIAL): each platform takes its own best eligible post,
+    one per run, spaced social_spacing_minutes after its last web send, so a slot never goes empty while a story
+    qualifies (2026-11-30: one post per run for all platforms left Bluesky and Telegram idle whenever the day's
+    best story was outside their lane, and Telegram never took web posts at all).
 
-    Only posts at or above social_min_score and still younger than max_publish_age_hours; the highest score first.
-    A platform in cooldown is left alone. The per-platform markers in cross_post keep every post from going
-    out twice. Returns 1 when a post was offered to the platforms, else 0."""
-    names = [n for n in WEB_PLATFORMS if CONFIG.get("platforms", {}).get(n)]
+    A post qualifies at the platform's floor (social_floor), while still younger than max_publish_age_hours, when its
+    card has a visual (social_allowed) and platform_skip has no objection. The per-platform markers in cross_post
+    keep every post from going out twice. Returns how many sends were offered."""
+    from . import insights
+    names = [n for n in WEB_SOCIAL if CONFIG.get("platforms", {}).get(n)]
     # a platform that just took a post (lead, mirror or web) waits out its own spacing
-    names = [n for n in names if _lead_slot(n) <= now() and platform_room(n) != 0]
+    names = [n for n in names if _lead_slot(n) <= now() and platform_room(n) != 0 and not platform_cooldown(n)]
     if not names:
         return 0
     web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and social_allowed(p)]
-    stamps = [_stamp(((p.get("platforms") or {}).get(n) or {}).get(k) or "") for p, _ in web for n in WEB_PLATFORMS for k in ("at", "attempted")]
-    last = max((s for s in stamps if s), default=None)
-    gap = timedelta(minutes=CONFIG.get("social_spacing_minutes", 0))
-    if last and now() - last < gap:
-        print(f"web posts: spacing, next after {last + gap:%H:%M} UTC")
-        return 0
     cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
-    ready = [(p, path) for p, path in web
-             if (p.get("score") or 0) >= CONFIG["social_min_score"] and (_stamp(p.get("published", "")) or cut) > cut
-             and any(not _slot_done(p, n) and not platform_cooldown(n) and not platform_skip(p, n) for n in names)]
-    # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
-    # except a breaking story
-    from . import insights
-    if now().hour in set(insights.learned_value("quiet_hours", [])):
-        ready = [(p, path) for p, path in ready if (p.get("score") or 0) >= CONFIG["breaking_score"]]
-    if not ready:
-        return 0
-    post, path = min(ready, key=lambda r: (-(r[0].get("score") or 0), r[0].get("published", "")))
-    cross_post(post, path, factories, names=names)
-    return 1
+    gap = timedelta(minutes=CONFIG.get("social_spacing_minutes", 0))
+    quiet = now().hour in set(insights.learned_value("quiet_hours", []))
+    sent = 0
+    for name in names:
+        stamps = [_stamp(((p.get("platforms") or {}).get(name) or {}).get(k) or "") for p, _ in web for k in ("at", "attempted")]
+        last = max((x for x in stamps if x), default=None)
+        if last and now() - last < gap:
+            print(f"web posts: {name} spacing, next after {last + gap:%H:%M} UTC")
+            continue
+        ready = [(p, path) for p, path in web
+                 if (p.get("score") or 0) >= social_floor(name) and (_stamp(p.get("published", "")) or cut) > cut
+                 and not _slot_done(p, name) and not platform_skip(p, name)]
+        # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
+        # except a breaking story
+        if quiet and name in WEB_PLATFORMS:
+            ready = [(p, path) for p, path in ready if (p.get("score") or 0) >= CONFIG["breaking_score"]]
+        if not ready:
+            continue
+        post, path = min(ready, key=lambda r: (-(r[0].get("score") or 0), r[0].get("published", "")))
+        cross_post(post, path, factories, names=[name])
+        sent += 1
+    return sent
+
+
+def social_floor(name):
+    """The lowest score a web-tier story may have to fill this platform's slot (desk.json platform_min_score, else
+    social_min_score). Slots and the best-first order keep the count and the quality; the floor only keeps out what
+    is not worth a post at all."""
+    return (CONFIG.get("platform_min_score") or {}).get(name, CONFIG["social_min_score"])
 
 
 # While Instagram cannot post (an action block or no connection), the due, audit-clean queued posts go to the other

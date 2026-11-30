@@ -180,7 +180,8 @@ class Lead(Tmp):
         self.assertEqual(desk.web_social(self.fact), 0)
         self.assertNotIn("platforms", self.load(w))
         with self.at(45):
-            self.assertEqual(desk.web_social(self.fact), 1)
+            self.assertGreaterEqual(desk.web_social(self.fact), 1)  # each platform once its own spacing has passed
+            self.assertIn("threads", self.load(w)["platforms"])
 
     def test_no_duplicates_when_instagram_resumes(self):
         p = self.post("a", 11.0)
