@@ -144,5 +144,32 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
   "title": "Industrial production line operating in a large modern factory",
   "source": "wikimedia-commons"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 33,
+    "s": "$400 million",
+    "quote": "… the local port authority resumed a $400 million financing program halted by …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10952994",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "$5.8 billion",
+    "quote": "Hyundai Steel and Posco’s $5.8 billion electric arc furnace project in Louisiana …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10952994",
+    "primary": null,
+    "n": 1
+   }
+  ]
  }
 }
