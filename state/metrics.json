@@ -207,6 +207,43 @@
   }
  },
  "writer": {
+  "2026-11-29": {
+   "posts": 47,
+   "held": 6,
+   "holds": {
+    "thin": 0,
+    "no_dek": 0,
+    "voice_tells": 1,
+    "gaps": 1,
+    "fact_mismatch": 0,
+    "copied_run": 0,
+    "headline_copy": 0
+   },
+   "shares": {
+    "thin": 0.0,
+    "no_dek": 0.0,
+    "voice_tells": 0.0213,
+    "gaps": 0.0213,
+    "fact_mismatch": 0.0,
+    "copied_run": 0.0,
+    "headline_copy": 0.0
+   },
+   "median_report_words": 22,
+   "baseline": {
+    "posts": 165,
+    "shares": {
+     "thin": 0.2061,
+     "no_dek": 0.0,
+     "voice_tells": 0.0,
+     "gaps": 0.0061,
+     "fact_mismatch": 0.0303,
+     "copied_run": 0.0,
+     "headline_copy": 0.0
+    },
+    "median_report_words": 25
+   },
+   "alarms": []
+  },
   "2026-11-30": {
    "attempted": 7,
    "rejected": 2,
