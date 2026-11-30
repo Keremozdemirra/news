@@ -1244,7 +1244,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     # the sources, as a block under the byline: names and links only, never their text; one newsroom is said to be one
     sources = (f'<p class="srcs"><b>Sources:</b> <span>{outlets_line}</span>' + (' <span class="tag">Single source</span>' if len(names) == 1 else "") + "</p>") if names else ""
     # primary-source facts (growth.enrich): a section built only from them, and each source named by its agency or company
-    from . import enrich
+    from . import enrich, promises
     lines = p.get("context") or []
     prim = enrich.primary_sources(lines)
     primary = (f'<p class="srcs prim"><b>Primary sources:</b> <span>' + ", ".join(f'<a href="{E(u)}" rel="noopener" target="_blank">{E(l)}</a>' for l, u in prim)
@@ -1300,7 +1300,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}{diff.box(p)}
 {how_made(p, counts)}
 <div class="reportedby">{insta}</div>
-{ctx}{number_box(p)}{explainers.links_html(explainers.for_story(p), BASE)}
+{ctx}{number_box(p)}{promises.article_block(p, rows)}{explainers.links_html(explainers.for_story(p), BASE)}
 {share_links(p)}
 {join_prompt()}{preferred_line()}</div>
 {more}{prevnext}</article>"""
@@ -1821,6 +1821,8 @@ def build(out=desk.HERE / "_site"):
          " · ".join(p["headlines"][0] for p in top), {"category": "Weekly"}) for wk, top in weekly], self_path="/weekly.xml"))
     from . import sitepages  # imports this module, so only once it is loaded
     sitepages.build(out, news, sm, cos, everything=shown, ppl=ppl)
+    from . import promises  # the promise ledger (growth.promises): pages from state/promises.json, nothing when off
+    promises.build(out, shown, sm)
     sitepages.feed_for(out, sport, "/sport/", "boardread. Sport", f"{SITE}/sport/")
     if europe.enabled():
         sitepages.feed_for(out, eu, EUROPE_PATH, "boardread. Europe", f"{SITE}{EUROPE_PATH}")

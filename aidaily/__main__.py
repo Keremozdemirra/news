@@ -225,6 +225,10 @@ def main(argv=None):
     sub.add_parser("feeds", help="daily read of about 10 Bluesky business feeds: does a Boardread post appear (E084)")
     sub.add_parser("token", help="extend the Instagram token, warn before it expires")
     sub.add_parser("markets", help="refresh state/markets.json from the official sources (never fails)")
+    pr = sub.add_parser("promises", help="the promise ledger: new claims from recent posts, due claims scored against primary data (growth.promises)")
+    pr.add_argument("--days", type=int, default=3, help="read posts published in the last N days (backfill: 7)")
+    pr.add_argument("--resolve-only", action="store_true")
+    pr.add_argument("--extract-only", action="store_true")
     sub.add_parser("site", help="build the news pages into _site/, the status page included")
     st = sub.add_parser("status", help="write status.json and the status page into DIR")
     st.add_argument("dir")
@@ -393,6 +397,13 @@ def main(argv=None):
         except Exception as e:  # noqa: BLE001 (the markets data must never fail a workflow; the last good file stays)
             print(f"markets: not refreshed ({e!r})")
         return 0
+    if args.cmd == "promises":
+        from . import promises
+        try:
+            return promises.run(args.days, args.resolve_only, args.extract_only)
+        except Exception as e:  # noqa: BLE001 (the ledger must never fail a workflow; the last good file stays)
+            print(f"promises: not run ({e!r})")
+            return 0
     if args.cmd == "site":
         from . import site, status
         out = site.build()
