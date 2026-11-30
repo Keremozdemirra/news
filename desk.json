@@ -60,6 +60,16 @@
     "Sport": "#sport"
   },
   "bluesky_topic_tags": {
+    "AI": "AI",
+    "Tech": "Tech",
+    "Business": "Business",
+    "Markets": "Markets",
+    "Economy": "Economy",
+    "Politics": "Politics",
+    "World": "WorldNews",
+    "Culture": "Entertainment"
+  },
+  "bluesky_feed_tags": {
     "Business": "Investing",
     "Markets": "Markets",
     "Economy": "Markets"

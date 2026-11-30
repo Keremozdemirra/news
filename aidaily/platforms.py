@@ -218,9 +218,9 @@ def threads_tag(post):
 
 
 def bluesky_tag(post):
-    """At most one tag, and only one a finance feed follows (desk.json bluesky_topic_tags: #Markets, #Investing; E082,
+    """At most one tag, and only one a finance feed follows (desk.json bluesky_feed_tags: #Markets, #Investing; E082,
     2026-11-30): a topic without one gets no tag, never #Politics or #WorldNews."""
-    return re.sub(r"[^A-Za-z0-9_]", "", (desk.CONFIG.get("bluesky_topic_tags") or {}).get(post.get("topic") or "") or "")
+    return re.sub(r"[^A-Za-z0-9_]", "", (desk.CONFIG.get("bluesky_feed_tags") or {}).get(post.get("topic") or "") or "")
 
 
 def cashtag(post):

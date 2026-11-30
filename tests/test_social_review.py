@@ -54,10 +54,11 @@ class Ticker(Env):
         p = post(company="Meituan", ticker={"exchange": "HKEX", "symbol": "3690"},
                  headlines=["Meituan posts earnings beat as price war cools"])
         text, facets = platforms.bluesky_video_text(p)
-        self.assertIn("Meituan (HKEX: 3690)", text)
-        self.assertTrue(text.startswith("Meituan (HKEX: 3690) posts earnings beat"))  # no card here: the headline leads
-        self.assertTrue(text.endswith("#Business"))
+        # Bluesky gives a ticker as a $cashtag facet (E083); "3690" starts with a digit, so none, and no exchange text
+        self.assertNotIn("HKEX", text)
+        self.assertTrue(text.startswith("Meituan posts earnings beat"))  # no card here: the headline leads
+        self.assertTrue(text.endswith("#Investing"))
         tag = facets[-1]["index"]
-        self.assertEqual(text.encode()[tag["byteStart"]:tag["byteEnd"]].decode(), "#Business")
+        self.assertEqual(text.encode()[tag["byteStart"]:tag["byteEnd"]].decode(), "#Investing")
         idx = facets[0]["index"]
         self.assertEqual(text.encode()[idx["byteStart"]:idx["byteEnd"]].decode(), facets[0]["features"][0]["uri"])

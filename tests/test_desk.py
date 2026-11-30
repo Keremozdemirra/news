@@ -73,7 +73,12 @@ class Tmp(unittest.TestCase):
                         mock.patch("aidaily.site.business_angle", lambda p: True),
                         mock.patch.dict(desk.CONFIG, {"story_concepts": True, "ig_gap_minutes": 0, "slot_jitter_minutes": 0,
                                                         "story_jitter_minutes": 0, "story_spacing_minutes": 0,
-                                                        "mirror_delay_minutes": {}})]  # InstagramGap and test_ig_mix test these
+                                                        "mirror_delay_minutes": {}}),  # InstagramGap and test_ig_mix test these
+                        # the 2026-11-30 pacing (caps, slots, lanes, one story a day, one feed post) has its own tests:
+                        # test_pacing turns the real values back on
+                        mock.patch.dict(desk.CONFIG, {"platform_daily_max": {}, "platform_slots_utc": {}, "platform_topics": {},
+                                                        "story_repeat_hours": 0, "instagram_feed_daily_max": 99,
+                                                        "bluesky_link_cards_daily_max": None})]
         for p in self.patches:
             p.start()
         self.root = root

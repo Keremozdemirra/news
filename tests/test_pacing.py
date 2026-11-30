@@ -15,7 +15,18 @@ def sent(post, name, hours_ago=1, at=None):
     return post
 
 
+REAL = json.loads(Path(__file__).resolve().parent.parent.joinpath("desk.json").read_text())
+
+
 class Pacing(Tmp):
+    def setUp(self):
+        super().setUp()
+        keys = ("platform_daily_max", "platform_slots_utc", "platform_topics", "story_repeat_hours",
+                "instagram_feed_daily_max", "bluesky_link_cards_daily_max")
+        real = mock.patch.dict(desk.CONFIG, {k: REAL[k] for k in keys})
+        real.start()
+        self.addCleanup(real.stop)
+
     def p(self, pid, head, **kw):
         path = self.write_post(pid, headlines=[head], urls=[f"https://x/{pid}"], **kw)
         return json.loads(path.read_text()), path
