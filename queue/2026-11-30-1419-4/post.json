@@ -1,0 +1,78 @@
+{
+ "id": "2026-11-30-1419-4",
+ "batch": "2026-11-30-1419",
+ "n": 4,
+ "created": "2026-11-30T14:19:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Two iPhones (1091302).jpg",
+   "credit": "Photo: Dariusz Sankowski, CC0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple brings back Product(RED) with five red devices for the holidays\n\nApple (NASDAQ: AAPL) · Business\n\nThe lineup covers the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2. The Product(RED) partnership raises money to fight AIDS. The HomePod mini 2 has red mesh and a matching power cable. The AirPods Max 2 come in silver with red accents. The Apple Watch Series 12 has a titanium case and a custom red band.\n\nReported by Bloomberg; The Verge.\n\nSend this to a colleague who covers Apple.\n\n#business #apple\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/apple-debuts-product-red-homepod-mini-airpods-max-and-airtag"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/apple-debuts-product-red-homepod-mini-airpods-max-and-airtag",
+  "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag"
+ ],
+ "headlines": [
+  "Apple brings back Product(RED) with five red devices for the holidays"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "Two iPhones (1091302).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Two smartphones on a dark surface",
+ "score": 8.4,
+ "figure": "",
+ "company": "Apple",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AAPL"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "HomePod mini",
+ "orgs": [
+  "Apple",
+  "Product(RED)"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Apple"
+ ],
+ "dek": "The lineup covers the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "The Product(RED) partnership raises money to fight AIDS. The HomePod mini 2 has red mesh and a matching power cable. The AirPods Max 2 come in silver with red accents. The Apple Watch Series 12 has a titanium case and a custom red band.",
+ "supported": "8ac38818dd5a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Verge"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/apple-debuts-product-red-homepod-mini-airpods-max-and-airtag",
+  "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag"
+ ],
+ "credit": "Photo: Dariusz Sankowski, CC0, via Wikimedia Commons",
+ "credit_file": "Two iPhones (1091302).jpg",
+ "status": "web",
+ "published": "2026-11-30T14:19:57+00:00",
+ "story": ""
+}

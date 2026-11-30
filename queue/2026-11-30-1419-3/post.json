@@ -1,0 +1,65 @@
+{
+ "id": "2026-11-30-1419-3",
+ "batch": "2026-11-30-1419",
+ "n": 3,
+ "created": "2026-11-30T14:19:54+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK government rejects call to extend positions of trust rules to employers\n\nDarren Jones, who served as Keir Starmer's chief secretary, had urged ministers to act through secondary legislation. The Ministry of Justice rejected the call, which targets employers and managers who have sex with staff aged 16 or 17. Jones wants young workers protected from exploitation at work.\n\nReported by The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics #darrenjones\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff"
+ ],
+ "links": [
+  "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff"
+ ],
+ "headlines": [
+  "UK government rejects call to extend positions of trust rules to employers"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.453,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Darren Jones",
+ "person_role": "British Labour politician, Chief Secretary to the Prime Minister",
+ "image_query": "102 Petty France",
+ "orgs": [
+  "Ministry of Justice"
+ ],
+ "venue": "Ministry of Justice (United Kingdom)",
+ "logo_names": [],
+ "dek": "Darren Jones, who served as Keir Starmer's chief secretary, had urged ministers to act through secondary legislation.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "The Ministry of Justice rejected the call, which targets employers and managers who have sex with staff aged 16 or 17. Jones wants young workers protected from exploitation at work.",
+ "supported": "70433aca47c9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

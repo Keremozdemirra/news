@@ -1,0 +1,70 @@
+{
+ "id": "2026-11-30-1419-2",
+ "batch": "2026-11-30-1419",
+ "n": 2,
+ "created": "2026-11-30T14:19:52+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Cash register (3537693467).jpg",
+   "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
+   "name": ""
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Canada's economy grows at an annualized 2.2% in the third quarter\n\nOutput expanded at an annualized 2.2% in the third quarter, faster than expected. Investment in residential and non-residential structures rose in the third quarter. Government and business spending led the growth.\n\nReported by Bloomberg; The Globe and Mail.\n\nSend this to a colleague who tracks the economy.\n\n#economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/canada-economy-grew-2-2-in-third-quarter-beating-expectations"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/canada-economy-grew-2-2-in-third-quarter-beating-expectations",
+  "https://www.theglobeandmail.com/business/article-september-and-third-quarter-gdp-numbers-statistics-canada/"
+ ],
+ "headlines": [
+  "Canada's economy grows at an annualized 2.2% in the third quarter"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Cash register (3537693467).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Number keys of an old cash register",
+ "score": 9.344,
+ "figure": "2.2%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "residential construction",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Output expanded at an annualized 2.2% in the third quarter, faster than expected.",
+ "copy_model": "claude-sonnet-5-5",
+ "body": "Investment in residential and non-residential structures rose in the third quarter. Government and business spending led the growth.",
+ "supported": "d30891ece25c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Globe and Mail"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/canada-economy-grew-2-2-in-third-quarter-beating-expectations",
+  "https://www.theglobeandmail.com/business/article-september-and-third-quarter-gdp-numbers-statistics-canada/"
+ ],
+ "credit": "Photo: Håkan Dahlström from Malmö, Sweden, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Cash register (3537693467).jpg",
+ "status": "web",
+ "published": "2026-11-30T14:19:52+00:00",
+ "story": ""
+}
