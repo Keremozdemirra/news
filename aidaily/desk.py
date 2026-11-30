@@ -3351,6 +3351,17 @@ def _slot_done(post, name):
     return bool(slot.get("id") or skipped or slot.get("attempted"))
 
 
+def facebook_needs_web():
+    """The Page is under its daily minimum (facebook_daily_min, counted from facebook_floor_hour UTC), so it may take a
+    web-tier story too. Its only other source is a post Instagram carries, and since instagram_feed_daily_max went to 1
+    (30 Nov 13:14 UTC) that is one post a day: the minimum could not be reached and the Page sent nothing after 10:00.
+    The same bar applies (platforms.facebook_skip: facebook_min_score_now, facebook_daily_max), and social_allowed
+    still keeps photoless cards off. Once the minimum is met the Page is back to the day's biggest news only."""
+    return (now().hour >= CONFIG.get("facebook_floor_hour", 10)
+            and platform_sent_last_24h("facebook", since=now().replace(hour=0, minute=0, second=0, microsecond=0))
+            < CONFIG.get("facebook_daily_min", 0))
+
+
 def web_social(factories=None):
     """Web-tier posts to Threads, Bluesky and Telegram (WEB_SOCIAL): each platform takes its own best eligible post,
     one per run, spaced social_spacing_minutes after its last web send, so a slot never goes empty while a story
@@ -3360,8 +3371,10 @@ def web_social(factories=None):
     A post qualifies at the platform's floor (social_floor), while still younger than max_publish_age_hours, when its
     card has a visual (social_allowed) and platform_skip has no objection. The per-platform markers in cross_post
     keep every post from going out twice. Returns how many sends were offered."""
-    from . import insights
+    from . import insights, platforms
     names = [n for n in WEB_SOCIAL if CONFIG.get("platforms", {}).get(n)]
+    if CONFIG.get("platforms", {}).get("facebook") and facebook_needs_web():
+        names.append("facebook")
     # a platform that just took a post (lead, mirror or web) waits out its own spacing
     names = [n for n in names if _lead_slot(n) <= now() and platform_room(n) != 0 and not platform_cooldown(n)]
     if not names:
@@ -3379,7 +3392,8 @@ def web_social(factories=None):
             continue
         ready = [(p, path) for p, path in web
                  if (p.get("score") or 0) >= social_floor(name) and (_stamp(p.get("published", "")) or cut) > cut
-                 and not _slot_done(p, name) and not platform_skip(p, name)]
+                 and not _slot_done(p, name) and not platform_skip(p, name)
+                 and not (name == "facebook" and platforms.facebook_skip(p))]
         # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
         # except a breaking story
         if quiet and name in WEB_PLATFORMS:

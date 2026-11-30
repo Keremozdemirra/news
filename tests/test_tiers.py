@@ -160,7 +160,8 @@ class WebNeverGoesToInstagram(Tmp):
 class Social(Tmp):
     def setUp(self):
         super().setUp()
-        extra = [mock.patch.dict(os.environ, SECRETS), mock.patch.dict(desk.CONFIG, {"platforms": {n: True for n in platforms.NAMES}, "lead_when_ig_blocked": False})]
+        extra = [mock.patch.dict(os.environ, SECRETS), mock.patch.dict(desk.CONFIG, {"platforms": {n: True for n in platforms.NAMES}, "lead_when_ig_blocked": False,
+                                                                       "facebook_daily_min": 0})]  # the Page's web path has its own tests
         for p in extra:
             p.start()
             self.addCleanup(p.stop)
@@ -187,6 +188,40 @@ class Social(Tmp):
         self.web("a", desk.CONFIG["social_min_score"])
         self.assertEqual(self.run_social(), 3)
         self.assertEqual(sorted(self.sent), [("bluesky", "a"), ("telegram", "a"), ("threads", "a")])
+
+    def test_facebook_takes_a_web_story_only_to_reach_its_daily_minimum(self):
+        """30 Nov: Instagram's feed cap went to 1 a day, Facebook's only source with it, and the Page sat empty from 10:00 UTC."""
+        self.web("a", 9.5, layout="photo")
+        self.web("typ", 13, layout="type")  # photoless: never
+        cfg = {"facebook_floor_hour": 0, "facebook_daily_min": 1, "facebook_min_score": 12, "platform_slots_utc": {}}
+        with mock.patch.dict(desk.CONFIG, cfg):
+            self.run_social()
+            self.assertEqual([x for x in self.sent if x[0] == "facebook"], [("facebook", "a")])
+            self.sent.clear()
+            p = desk.QUEUE / "a" / "post.json"
+            got = json.loads(p.read_text())
+            got["platforms"]["facebook"]["at"] = stamp(minutes=1)  # the minimum is met: back to the day's biggest news (12)
+            p.write_text(json.dumps(got))
+            self.web("b", 9.6, layout="photo")
+            self.run_social()
+            self.assertNotIn("facebook", [n for n, _ in self.sent])
+
+    def test_facebook_waits_for_its_floor_hour_and_keeps_its_score_bar(self):
+        self.web("a", 9.5, layout="photo")
+        with mock.patch.dict(desk.CONFIG, {"facebook_floor_hour": 24, "facebook_daily_min": 2, "platform_slots_utc": {}}):
+            self.run_social()
+        self.assertNotIn("facebook", [n for n, _ in self.sent])
+        # the bar is min(facebook_min_score, social_min_score) while under the minimum: 8.0 is under it
+        with mock.patch.dict(desk.CONFIG, {"facebook_floor_hour": 0, "facebook_daily_min": 2, "facebook_min_score": 12,
+                                           "social_min_score": 9.0, "platform_slots_utc": {}}):
+            self.sent.clear()
+            self.web("low", 8.0, layout="photo")
+            for pid in ("a",):  # leave only the low story open to the Page
+                got = json.loads((desk.QUEUE / pid / "post.json").read_text())
+                got.setdefault("platforms", {})["facebook"] = {"skipped": "test"}
+                (desk.QUEUE / pid / "post.json").write_text(json.dumps(got))
+            self.run_social()
+        self.assertNotIn("facebook", [n for n, _ in self.sent])
 
     def test_each_platform_takes_its_own_best_story(self):
         """2026-11-30: one pick for all platforms left Bluesky and Telegram idle when the best story was outside their lane."""
