@@ -202,7 +202,7 @@ def archive_day_body(day, games):
         rows = "".join(f'<li>{E(r["what"])}. {side(r["a"])}; {side(r["b"])}. {E(r["b"]["s"])} was {E(r["answer"])}.</li>' for r in f["rounds"])
         parts.append(f'<h2>Face the Figure No. {f["no"]}</h2><p>Each figure against the next: higher or lower.</p><ol>{rows}</ol>')
     return (S.pagehead(f"Puzzles of {day_title(day)}", "The answers and where they came from.")
-            + f'<div class="prose">{"".join(parts)}<p><a href="{S.BASE}/play/archive/">All past puzzles</a> · <a href="{S.BASE}/play/">Play today\'s</a></p></div>')
+            + f'<div class="prose">{"".join(parts)}<p class="playfoot"><a href="{S.BASE}/play/archive/">All past puzzles</a> · <a href="{S.BASE}/play/">Play today\'s</a></p></div>')
 
 
 def archive_index_body(days):
@@ -275,11 +275,11 @@ def catch_up_body(kept):
     for day in sorted({d for days in kept.values() for d in days}, reverse=True):
         links = " · ".join(f'<a href="{S.BASE}/play/{slug}/?day={day}">{S.E(names[slug])}</a>' for slug in names if day in kept.get(slug, []))
         rows.append(f'<li><b>{day_title(day)}</b><br>{links}</li>')
-    body = (f'<ul>{"".join(rows)}</ul>' if rows
+    body = (f'<ul class="playdays">{"".join(rows)}</ul>' if rows
             else "<p>A day's puzzles can be played here for a week after the day is over. The first ones appear after today's close at midnight UTC.</p>")
     return (S.pagehead("Catch up", "Missed a day? The last seven days of puzzles, free to play.")
             + f'<div class="prose"><p>A catch-up play counts for your statistics in each game. It does not count for a streak.</p>{body}'
-              f'<p><a href="{S.BASE}/play/archive/">Answers of past days</a> · <a href="{S.BASE}/play/">Play today\'s</a></p></div>')
+              f'<p class="playfoot"><a href="{S.BASE}/play/archive/">Answers of past days</a> · <a href="{S.BASE}/play/">Play today\'s</a></p></div>')
 
 
 TEASER = 1200       # the teaser picture is a square: Telegram, Threads and Bluesky all show a square whole

@@ -323,7 +323,7 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
 .opt.right::before{color:var(--paper)}
 .opt.wrong{text-decoration:line-through;color:var(--faint)}
 .ans{margin-top:14px}
-.ans summary{cursor:pointer;font:600 15px var(--f);color:var(--soft)}
+.ans summary{cursor:pointer;font:600 15px var(--f);color:var(--soft);padding:13px 0}
 .ans .right{font:800 20px/1.3 var(--f);letter-spacing:-.02em;margin:10px 0 8px}
 .from li{padding:8px 0;border-top:1px solid var(--rule)}
 .from li>a b{font:600 16px/1.35 var(--f)}

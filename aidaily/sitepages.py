@@ -36,7 +36,23 @@ def brief_words(rows):
     return words, round(words / 3.4)
 
 
-def brief_page(shown, day, m=None):
+def puzzle_module(today=None):
+    """"Today's puzzle", the first block of the day's brief (E119): one of the games, another each day, with its teaser
+    picture (the blank state play.teaser() draws at build). The same block is what a brief by e-mail opens with.
+    Empty while Play is not shipped."""
+    games = play.live() if "play" in S.SHIPPED else []
+    if not games:
+        return ""
+    today = today or datetime.now(timezone.utc).date()
+    slug, title, line, _ = games[today.toordinal() % len(games)]
+    href = f"{S.BASE}/play/{slug}/"
+    return (f'<aside class="bpuzzle" aria-label="Today\'s puzzle"><div><div class="cap dm">Today\'s puzzle</div>'
+            f'<h2><a class="hl" href="{href}">{E(title)}</a></h2><p>{E(line)}</p><a class="more" href="{href}">Play it</a></div>'
+            f'<a class="tz" href="{href}" tabindex="-1" aria-hidden="true"><img src="{S.BASE}/play/{slug}/assets/teaser.jpg?d={today.isoformat()}" '
+            f'alt="" width="1200" height="1200" loading="lazy" decoding="async"></a></aside>')
+
+
+def brief_page(shown, day, m=None, puzzle=False):
     """The brief of a day: a finite column of the top articles, one block each, ending with the closing mark."""
     rows = brief_rows(shown, day)
     words, sec = brief_words(rows)
@@ -47,7 +63,7 @@ def brief_page(shown, day, m=None):
     stop = (f'<div class="stop"><b>&ndash; 30 &ndash;</b><p>That’s the brief.{f" {more} more from today on the Board." if more > 0 else ""}</p>'
             f'<a class="btn" href="{S.BASE}/board/">The Board</a> {f'<a class="btn alt" href="{S.BASE}/play/">Play today\'s games</a>' if "play" in S.SHIPPED else ""}</div>')
     head = V.head(S.day_label(day), "In brief", "The day’s top stories.")
-    return f'<div class="bf">{head}<div class="bcol">{items}{stop}</div><div class="bside">{markets.rates_box(m, S.BASE) if m else ""}</div></div>'
+    return f'<div class="bf">{head}<div class="bcol">{puzzle_module() if puzzle else ""}{items}{stop}</div><div class="bside">{markets.rates_box(m, S.BASE) if m else ""}</div></div>'
 
 
 def quiz_questions(shown):
@@ -302,7 +318,7 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     if shown:
         earlier = ('<div class="prose past-wrap"><h2>Earlier briefs</h2><ul class="past">'
                    + "".join(f'<li><a href="{S.BASE}/brief/{d}/">{S.day_label(d)}</a></li>' for d in days[1:30]) + "</ul></div>") if days[1:] else ""
-        S.put(out, "/brief/", S.page("The brief · boardread.", brief_page(shown, brief_day(shown, days), m) + earlier,
+        S.put(out, "/brief/", S.page("The brief · boardread.", brief_page(shown, brief_day(shown, days), m, puzzle=True) + earlier,
               "The day’s top stories, one block each.", "/brief/", active="brief"))
         for d in days:
             S.put(out, f"/brief/{d}/", S.page(f"The brief, {S.day_label(d)} · boardread.", brief_page(shown, d, m),

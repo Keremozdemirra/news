@@ -10,6 +10,7 @@ a.game:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
 @media(max-width:900px){.games{grid-template-columns:1fr;max-width:640px}}
 .game.done .gm{color:var(--soft);font-weight:500;border-bottom-color:var(--rule)}
 .playline{margin:var(--s3,24px) 0 0;font:500 15px/1.4 var(--f);color:var(--soft)}
-.playline a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.playline a{color:var(--ink);font-weight:600;text-underline-offset:3px;display:inline-block;padding:13px 0;margin:-13px 0}
 .playmore{margin:0 0 var(--s5,48px);font:500 15px/1.4 var(--f)}
-.playmore a{color:var(--ink);text-underline-offset:3px}
+.playmore a{color:var(--ink);text-underline-offset:3px;display:inline-block;padding:13px 0}
+.playdays a,.playfoot a{display:inline-block;padding:13px 0}

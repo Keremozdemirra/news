@@ -138,5 +138,26 @@ class Linked(unittest.TestCase):
         self.assertNotIn("fetch(", js[js.index("[data-quiz-share]"):js.index("[data-quiz-share]") + 900], "nothing is sent anywhere")
 
 
+class PuzzleInTheBrief(unittest.TestCase):
+    """E119, 30 Nov: "Today's puzzle" opens the day's brief, with the game's blank state as the teaser."""
+    def test_the_module_names_one_game_links_it_and_shows_its_teaser(self):
+        day = dt.date(2026, 12, 1)
+        html = P.puzzle_module(day)
+        slug, title, _, _ = play.live()[day.toordinal() % len(play.live())]
+        self.assertIn("Today's puzzle", html.replace("\\'", "'"))
+        self.assertIn(f'href="{S.BASE}/play/{slug}/"', html)
+        self.assertIn(f'/play/{slug}/assets/teaser.jpg?d=2026-12-01', html)
+        self.assertIn(S.E(title), html)
+        self.assertNotIn("<script", html)
+        self.assertEqual(len({P.puzzle_module(day + dt.timedelta(days=k)).split("/play/")[1].split("/")[0] for k in range(3)}), 3, "another game each day")
+
+    def test_only_the_days_brief_carries_it_and_only_once_play_is_shipped(self):
+        import inspect
+        src = inspect.getsource(P.build)
+        self.assertEqual(src.count("puzzle=True"), 1, "the dated briefs of earlier days are an archive: no puzzle of today on them")
+        with mock.patch.object(S, "SHIPPED", {"numbers"}):
+            self.assertEqual(P.puzzle_module(), "")
+
+
 if __name__ == "__main__":
     unittest.main()
