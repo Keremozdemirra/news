@@ -20,12 +20,12 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46453102197)).",
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46455466481)).",
   "silent-instagram": "Instagram has sent nothing for 5 hours (last at 30 Nov 10:32 UTC).",
   "silent-threads": "Threads has sent nothing for 5 hours (last at 30 Nov 10:51 UTC).",
   "silent-bluesky": "Bluesky has sent nothing for 5 hours (last at 30 Nov 11:10 UTC).",
   "silent-telegram": "Telegram has sent nothing for 5 hours (last at 30 Nov 10:51 UTC).",
   "silent-stories": "No story went out for 4 hours (last 30 Nov 12:20 UTC).",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 15:50 UTC)."
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 16:00 UTC)."
  }
 }
