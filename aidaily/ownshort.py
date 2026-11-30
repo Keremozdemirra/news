@@ -192,8 +192,16 @@ def _panel(title, inner, foot=""):
             f'margin-bottom:20px">{T.e(title)}</div>{inner}{foot}</div>')
 
 
+def _fit_px(text, room, max_px, em):
+    """The largest font size, at most max_px and at least 24, at which `text` (em = its width in font sizes per
+    character, measured high for Franklin 800) stays inside `room` px."""
+    return max(24, min(max_px, int(room / (em * max(len(text), 1)))))
+
+
 def bars_svg(rows, w=688, h=290):
-    """Two bars from zero, the older one grey, with the figure above each and its label below."""
+    """Two bars from zero, the older one grey, with the figure above each and its label below. Each text is centred on
+    its bar and sized so it ends inside the svg: the panel sits in x 120..880, and "$96.22 billion" at 52 px, centred on
+    a 250 px bar, ran out past both (gate refusal, 30 Nov 2026). The figures take the unit short ("$96.22B")."""
     top = max(v for _, _, v in rows)
     bw, gap = 250, w - 2 * 250
     out = [f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" style="display:block">']
@@ -203,10 +211,12 @@ def bars_svg(rows, w=688, h=290):
         bh = max(14, (base - 70) * v / top)
         colour = INK if i == 0 else "#5b6470"
         out.append(f'<rect x="{x}" y="{base - bh:.1f}" width="{bw}" height="{bh:.1f}" rx="8" fill="{colour}"/>')
-        out.append(f'<text x="{x + bw / 2}" y="{base - bh - 12:.1f}" fill="{INK}" font-size="52" font-weight="800" '
-                   f'font-family="Libre Franklin" text-anchor="middle">{T.e(shown)}</text>')
-        out.append(f'<text x="{x + bw / 2}" y="{h - 10}" fill="{MUTED}" font-size="32" font-family="Libre Franklin" '
-                   f'text-anchor="middle">{T.e(lab)}</text>')
+        shown = T.short_figure(shown)
+        room = 2 * min(x + bw / 2, w - (x + bw / 2)) - 8  # a centred text may grow to the nearer edge of the svg
+        out.append(f'<text x="{x + bw / 2}" y="{base - bh - 12:.1f}" fill="{INK}" font-size="{_fit_px(shown, room, 52, 0.66)}" '
+                   f'font-weight="800" font-family="Libre Franklin" text-anchor="middle">{T.e(shown)}</text>')
+        out.append(f'<text x="{x + bw / 2}" y="{h - 10}" fill="{MUTED}" font-size="{_fit_px(lab, room, 32, 0.6)}" '
+                   f'font-family="Libre Franklin" text-anchor="middle">{T.e(lab)}</text>')
     out.append(f'<line x1="0" y1="{base}" x2="{w}" y2="{base}" stroke="#3a3a3a" stroke-width="2"/></svg>')
     return "".join(out)
 

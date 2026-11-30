@@ -1,7 +1,13 @@
+import re
 import unittest
 from datetime import datetime, timedelta, timezone
 
-from aidaily import desk, ownshort as O, reelcard as RC, shortforms as SF
+import shutil
+from pathlib import Path
+
+from aidaily import desk, gate, ownshort as O, reelcard as RC, render, shortforms as SF
+
+HAVE = shutil.which("ffmpeg") and (Path(render.CHROME).exists() if render.CHROME.startswith("/") else shutil.which(render.CHROME))
 
 FACT = {"text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, "
                 "against $46.74 billion a year earlier.", "label": "U.S. Securities and Exchange Commission (EDGAR)"}
@@ -36,8 +42,28 @@ class Compare(unittest.TestCase):
 
     def test_the_bars_are_in_proportion(self):
         svg = O.bars_svg(O.comparison(FACT["text"]))
-        self.assertIn("$96.22 billion", svg)
+        self.assertIn("$96.22B", svg)  # the unit short, every other character as published (templates.short_figure)
         self.assertEqual(svg.count("<rect"), 2)
+
+    def test_a_long_figure_is_sized_to_stay_inside_the_svg(self):
+        # "$96.22 billion" at a fixed 52 px, centred on a 250 px bar, ran 100 px past each side of the svg (30 Nov 2026)
+        rows = [("Latest", "$96.22 billion", 96.2), ("A year earlier", "$46.74 billion", 46.7)]
+        for size, text in re.findall(r'font-size="(\d+)"[^>]*>([^<]+)</text>', O.bars_svg(rows)):
+            self.assertLessEqual(0.6 * int(size) * len(text), 250, text)
+
+
+@unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
+class CompareGate(unittest.TestCase):
+    def test_the_nvidia_comparison_passes_the_reel_gate(self):
+        # the exact fact that was refused on 30 Nov 2026 (run 46495876751): text at x<120 and x>880
+        rows = O.comparison(FACT["text"])
+        html = RC.page("middle", O.compare_html(rows, FACT))
+        self.assertEqual(gate.layout_problems(gate.measure(html, "reel"), "reel"), [])
+
+    def test_long_labels_and_figures_pass_too(self):
+        rows = [("Quarter to July", "$1,234.56 billion", 1234.56), ("The same quarter last year", "$999.99 billion", 999.99)]
+        html = RC.page("middle", O.compare_html(rows, FACT))
+        self.assertEqual(gate.layout_problems(gate.measure(html, "reel"), "reel"), [])
 
 
 class Pick(unittest.TestCase):
