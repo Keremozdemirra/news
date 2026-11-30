@@ -873,10 +873,12 @@ def slide_context(card):
         pairs = [(f"Latest, {card['obs_label']}", card["value_text"])]
         pairs += [(f"{'Last this ' + ('high' if card['direction'] == 'high' else 'low')}, {card['earlier_label']}", card["earlier_text"])] if card["earlier_date"] \
             else [("Series starts", card["history_start"][:4])]
+    big = len(pairs) < 3   # fewer rows: set them larger so the slide has no empty band (the visual gate's 15 %)
+    pad, lab, val = (70, 46, 84) if big else (34, 42, 60)
     rows = "".join(
-        f'<div style="display:flex;justify-content:space-between;align-items:baseline;padding:34px 0;border-bottom:1px solid {T.LINE}">'
-        f'<span style="font-size:42px;font-weight:700">{T.t(n)}</span>'
-        f'<span class="num" style="font-size:60px;font-weight:800;letter-spacing:-0.03em">{T.t(v)}</span></div>' for n, v in pairs)
+        f'<div style="display:flex;justify-content:space-between;align-items:baseline;padding:{pad}px 0;border-bottom:1px solid {T.LINE}">'
+        f'<span style="font-size:{lab}px;font-weight:700">{T.t(n)}</span>'
+        f'<span class="num" style="font-size:{val}px;font-weight:800;letter-spacing:-0.03em">{T.t(v)}</span></div>' for n, v in pairs)
     how = [f"Compared at the series' own frequency ({card['freq']}) and unit, {ADJ_WORDS[card['adj']]}."]
     if card["missing"]:
         how.append("No reading was published for " + ", ".join(card["missing"]) + (f" and {card['missing_more']} more" if card.get("missing_more") else "") + ".")
@@ -885,7 +887,7 @@ def slide_context(card):
         how.append(card["note"])
     inner = (f'<div style="margin-top:48px;font-size:74px;font-weight:800;line-height:1.02;letter-spacing:-0.035em">{T.t(head)}</div>'
              f'<div style="margin-top:30px">{rows}</div>'
-             f'<div style="margin-top:44px;font-size:34px;line-height:1.38;color:{T.GREY}">{T.t(" ".join(how))}</div>' + credit(card, 26))
+             f'<div style="margin-top:52px;font-size:{38 if big else 34}px;line-height:1.38;color:{T.GREY}">{T.t(" ".join(how))}</div>' + credit(card, 26))
     return T._paper(kicker(card), inner)
 
 
