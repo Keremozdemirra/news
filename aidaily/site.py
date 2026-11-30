@@ -32,7 +32,7 @@ from email.utils import format_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import desk, explainers, focus, markets, outlets, seo
+from . import desk, explainers, focus, markets, outlets, provenance, seo
 
 E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 # DESK_SITE_URL builds the same pages for another address (a local preview, a staging host) without touching desk.json
@@ -353,7 +353,7 @@ def stats():
     return followers
 
 
-ASSET_FILES = ("theme.js", "site.css", "views.css", "paper.css", "play.css", "reader.css", "site.js", "paper.js", "play.js", "reader.js")
+ASSET_FILES = ("theme.js", "site.css", "views.css", "paper.css", "play.css", "reader.css", "site.js", "paper.js", "play.js", "reader.js", *provenance.ASSETS)
 ASSET_V = hashlib.sha1(b"".join((ASSETS / f).read_bytes() for f in ASSET_FILES if (ASSETS / f).exists())).hexdigest()[:8]
 # the serif file is cached for a long time: its URL changes with its bytes
 FONT_V = hashlib.sha1((ASSETS / "fonts" / "Newsreader-var.woff2").read_bytes()).hexdigest()[:8]
@@ -1184,7 +1184,9 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     ppl = people(rows, exclude=cos) if ppl is None else ppl
     targets = {**{n: f"{BASE}/c/{s}/" for s, (n, _) in cos.items()}, **{n: f"{BASE}/p/{s}/" for s, (n, _) in ppl.items()}}
     used = set()
-    paras = "".join(f"<p>{link_mentions(E(x), targets, used)}</p>" for x in (p.get("body") or "").split("\n") if x.strip())
+    prov = provenance.for_page(p, E, dict(outlets.source_mix(p)))  # growth.provenance: traced figures become buttons
+    ph = (lambda f, i, raw, link=lambda h: h: prov.html(f, i, raw, link)) if prov else (lambda f, i, raw, link=lambda h: h: link(E(raw)))
+    paras = "".join(f"<p>{ph('b', i, x, lambda h: link_mentions(h, targets, used))}</p>" for i, x in enumerate((p.get("body") or "").split("\n")) if x.strip())
     alt = photo_alt(p)
     fig = (f'<figure>{pic(p, eager=True, ratio="16/9", alt=alt)}'
            f'<figcaption class="meta">{credit_html(p)}</figcaption></figure>') if p.get("_hires") else ""
@@ -1218,10 +1220,10 @@ def story(p, rows, cos=None, counts=None, ppl=None):
                     f'{E(correction_text(c))}</aside>' for c in CORRECTIONS.get(p["id"], []))
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
-<h1>{E(p['headlines'][0])}</h1>{f'<p class="dek">{E(p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
+<h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
 <div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">Boardread</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}</header>
 {fig}
-<div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}
+<div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}
 {how_made(p, counts)}
 <div class="reportedby">{insta}</div>
 {ctx}{number_box(p)}{explainers.links_html(explainers.for_story(p), BASE)}
@@ -1235,7 +1237,8 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     # no dek: the first sentence of the report, then the headline, so no page goes out without a description
     desc = (p.get("dek") or "").strip() or next((x for x in (p.get("body") or "").split("\n") if x.strip()), "") or p["headlines"][0]
     return page(f'{p["headlines"][0]} · boardread.', body, desc, f"/s/{p['id']}/", image, "article",
-                [article_ld(p, image), crumbs], p["headlines"][0], active=topic(p).lower(), noindex=not indexable(p))
+                [article_ld(p, image), crumbs], p["headlines"][0], active=topic(p).lower(), noindex=not indexable(p),
+                **(prov.assets() if prov else {}))
 
 
 # ---------------------------------------------------------------- feeds

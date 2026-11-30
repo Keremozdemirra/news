@@ -26,7 +26,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from . import copy, github, photometa, rank, redact
+from . import copy, github, photometa, provenance, rank, redact
 from . import render as R
 
 HERE = Path(__file__).resolve().parent.parent
@@ -2599,6 +2599,7 @@ def queue(day_dir, batch=None, render=True):
                 "person_role": s.get("person_role", ""), "image_query": s.get("image_query", ""),
                 "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s),
                 "context": (s.get("context") or []) if growth("enrich") else [],
+                **({"provenance": pv} if (pv := provenance.for_story(s, m["headline"], s.get("dek", ""), body(s))) else {}),
                 **({"short": True} if copy.short({"linkedin_post": s.get("linkedin_post"), "context": (s.get("context") or []) if growth("enrich") else []}) else {}),
                 # aggregators and discussion boards point at reporting; the page links the reporting itself
                 "source_urls": [u for u in [m["url"]] + [x for x in s.get("links", []) if x != m["url"]]

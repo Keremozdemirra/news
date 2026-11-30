@@ -1,0 +1,29 @@
+/* Number provenance (growth.provenance). Without the script a traced figure is plain text and the note list stays open at the end of the
+   article; the script adds .pv-js to <html>, which styles the buttons and tucks the list away. Nothing here changes a line's box. */
+.pvw{position:relative}
+.pv{font:inherit;color:inherit;letter-spacing:inherit;text-align:inherit;background:none;border:0;padding:0;margin:0;display:inline;cursor:text}
+.pv-js .pv{cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
+.pv-js .pv::after{content:"";position:absolute;inset:-.6em -.3em}
+.pv:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:2px}
+.pv[aria-expanded="true"]{text-decoration-style:solid}
+.pv-js .pv-notes{display:none}
+.pv-notes{margin:var(--s3) 0 var(--s2)}
+.pv-notes h2{font:600 var(--t-h3,22px)/1.2 var(--serif);margin:0 0 var(--s1)}
+.pv-notes ul{margin:0;padding-left:1.2em}
+.pv-notes li{font:400 15px/1.5 var(--f);margin:0 0 .7em}
+.pv-notes .pv-fig{font-weight:600}
+.pv-notes .pv-q{font-family:var(--serif);quotes:"\201c" "\201d"}
+.pv-notes .pv-src,.pv-notes .pv-pri,.pv-notes .pv-conf{display:block;color:var(--soft);font-size:13px}
+.pv-notes a{text-decoration:underline;text-underline-offset:3px}
+.pv-conf::before{content:"\2713\00a0"}
+.pv-pop{position:absolute;z-index:40;left:0;top:calc(100% + 8px);width:min(22rem,calc(100vw - 32px));box-sizing:border-box;padding:12px 38px 12px 14px;
+  background:var(--paper);color:var(--ink);border:1px solid var(--ink);box-shadow:0 6px 24px rgba(0,0,0,.18);
+  font:400 14px/1.45 var(--f);letter-spacing:0;text-align:left;text-transform:none;text-decoration:none;white-space:normal}
+.pv-pop[hidden]{display:none}
+.pv-pop .pv-fig{display:block;font-weight:600;font-size:15px;margin-bottom:2px}
+.pv-pop .pv-q{display:block;font:400 15px/1.45 var(--serif);quotes:"\201c" "\201d"}
+.pv-pop .pv-src,.pv-pop .pv-pri,.pv-pop .pv-conf{display:block;margin-top:6px;color:var(--soft);font-size:13px}
+.pv-pop a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.pv-x{position:absolute;top:2px;right:2px;width:36px;height:36px;border:0;background:none;color:var(--ink);font:400 22px/1 var(--f);cursor:pointer}
+.pv-x:focus-visible{outline:2px solid var(--ink);outline-offset:-4px}
+@media (max-width:600px){.pv-pop{position:fixed;left:12px;right:12px;top:auto;bottom:12px;width:auto}}

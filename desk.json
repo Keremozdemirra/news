@@ -224,6 +224,7 @@
     "so_what": false,
     "by_source": false,
     "enrich": true,
+    "provenance": false,
     "carousel_extended": true,
     "send_prompt": true,
     "alt_text": true,
