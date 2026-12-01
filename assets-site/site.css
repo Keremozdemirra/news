@@ -398,3 +398,8 @@ picture{display:contents}
 .signup-note a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:420px){.signup-row{flex-direction:column;gap:8px}.signup input[type=email]{border-right:1px solid var(--ink)}}
 @media print{.foot-signup{display:none}}
+
+/* an ad slot (growth.adsense): a plain label, then a box that keeps its height before and after the ad loads, so nothing below moves */
+.ad{margin:32px 0;padding-top:8px;border-top:1px solid var(--rule)}
+.ad-lab{font:400 12px/1.5 var(--f);color:var(--faint);margin:0 0 6px}
+.ad .adsbygoogle{display:block;width:100%;height:280px;overflow:hidden;background:var(--wash)}

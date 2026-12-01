@@ -1,5 +1,6 @@
 {
   "adsense_pub": "pub-5377850198821989",
+  "adsense_slots": {},
   "name": "boardread",
   "handle": "@boardread",
   "veto_hours": 0,
@@ -232,6 +233,7 @@
   },
   "labels": {},
   "growth": {
+    "adsense": false,
     "second_pass": true,
     "games_post": true,
     "release_cards": true,

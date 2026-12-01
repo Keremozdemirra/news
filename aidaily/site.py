@@ -24,6 +24,7 @@ import html
 import json
 import os
 import re
+import secrets
 import shutil
 import subprocess
 import urllib.parse
@@ -46,6 +47,43 @@ CSP = ("default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'se
 SECURITY_META = (f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
                  '<meta name="referrer" content="strict-origin-when-cross-origin">')
 ORIGIN = "/".join(SITE.split("/")[:3])
+
+# Google AdSense, behind growth.adsense (off until Google approves the site). Only the front page and articles carry it; the games,
+# status, legal and privacy pages keep SECURITY_META. Consent in the EEA and UK is Google's own certified CMP (Privacy & messaging,
+# European regulations message), which the same tag serves, so the site builds no banner of its own.
+# Google supports only a nonce-based strict CSP for the ad code, not a host list, because "the domains that the AdSense ad code uses
+# change over time" (support.google.com/adsense/answer/16283098, read 2026-12-01), so an ad page swaps the policy for Google's
+# documented one. GitHub Pages cannot vary a response, so the nonce is fresh per page and per build: content that reaches the build
+# from a feed cannot know it.
+ADSENSE_CLIENT = "ca-" + (desk.CONFIG.get("adsense_pub") or "")
+ADSENSE_JS = f"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}"
+AD_CSP = "object-src 'none'; script-src 'nonce-{n}' 'unsafe-inline' 'unsafe-eval' 'strict-dynamic' https: http:; base-uri 'none'"
+SCRIPT_TAG = re.compile(r"<script(?=[\s>])")
+
+
+def ads_on():
+    return desk.growth("adsense") and bool(desk.CONFIG.get("adsense_pub"))
+
+
+def ad_slot(where):
+    """One manual ad unit ("article": after the article body, "front": after the front page's first section), or "" while ads are
+    off or desk.json adsense_slots has no id for it yet. The stylesheet fixes the unit's height, Google's "fixed height" form of a
+    responsive unit (support.google.com/adsense/answer/9183363, read 2026-12-01, which drops data-ad-format), so nothing moves."""
+    slot = str((desk.CONFIG.get("adsense_slots") or {}).get(where) or "")
+    if not ads_on() or not slot:
+        return ""
+    return (f'<aside class="ad ad-{where}" aria-label="Advertisement"><p class="ad-lab">Advertisement</p>'
+            f'<ins class="adsbygoogle" data-ad-client="{E(ADSENSE_CLIENT)}" data-ad-slot="{E(slot)}"></ins></aside>')
+
+
+def with_ads(html_):
+    """An ad page: Google's policy in place of the strict one, the ad tag in the head, and the nonce on every script tag."""
+    n = secrets.token_urlsafe(18)
+    html_ = html_.replace(SECURITY_META, SECURITY_META.replace(CSP, AD_CSP.format(n=n)), 1)
+    tag = f'<script async src="{E(ADSENSE_JS)}" crossorigin="anonymous"></script>'
+    tag += f'<script src="{BASE}/assets/ads.js?v={ASSET_V}" defer></script>' if 'class="adsbygoogle"' in html_ else ""
+    html_ = html_.replace("</head>", tag + "</head>", 1)
+    return SCRIPT_TAG.sub(f'<script nonce="{n}"', html_)
 
 SIGNUP_URL = "https://buttondown.com/api/emails/embed-subscribe/boardread"
 BUTTONDOWN_PRIVACY = "https://buttondown.com/legal/privacy"
@@ -369,7 +407,8 @@ def stats():
     return followers
 
 
-ASSET_FILES = ("theme.js", "site.css", "views.css", "paper.css", "play.css", "reader.css", "trust.css", "site.js", "paper.js", "play.js", "reader.js", *provenance.ASSETS)
+ASSET_FILES = ("theme.js", "site.css", "views.css", "paper.css", "play.css", "reader.css", "trust.css", "site.js", "paper.js", "play.js", "reader.js",
+               "ads.js", *provenance.ASSETS)
 ASSET_V = hashlib.sha1(b"".join((ASSETS / f).read_bytes() for f in ASSET_FILES if (ASSETS / f).exists())).hexdigest()[:8]
 # the serif file is cached for a long time: its URL changes with its bytes
 FONT_V = hashlib.sha1((ASSETS / "fonts" / "Newsreader-var.woff2").read_bytes()).hexdigest()[:8]
@@ -497,10 +536,11 @@ SEARCH_LINK = (f'<a class="iconbtn" href="{{b}}/search/" aria-label="Search"><sv
 
 
 def page(title, body, desc="", path="/", image=None, og_type="website", ld=None, og_title=None, active="", front=False,
-         noindex=False, rel=None, main_class="", feed=None, styles=("views",), scripts=(), body_class="", canonical=None, reader=False):
+         noindex=False, rel=None, main_class="", feed=None, styles=("views",), scripts=(), body_class="", canonical=None, reader=False, ads=False):
     """Every page. path is relative to the site root and becomes the canonical and og:url; image is the
     site-relative link-preview image (the shared default when an article has no photo). rel: {"prev": path, "next": path}.
-    styles and scripts name extra files of assets/ (views, paper, play / paper, play) loaded only by the pages that use them."""
+    styles and scripts name extra files of assets/ (views, paper, play / paper, play) loaded only by the pages that use them.
+    ads: a page that may carry Google ads (the front page and articles); it does only while growth.adsense is on."""
     url = SITE + (canonical or path)  # canonical: a page that repeats another one (/paper/) points at the original
     img = ORIGIN + (image or DEFAULT_OG)
     tall = 675 if (image or "").startswith(f"{BASE}/og/card-") else OG_H  # the number of the day is 16:9 (datacard.H)
@@ -524,7 +564,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
         styles, scripts = (*styles, "reader"), (*scripts, "reader")
     css = f'<link rel="stylesheet" href="{BASE}/assets/{css_bundle(("site", *styles))}?v={ASSET_V}">'
     js = "".join(f'<script src="{BASE}/assets/{n}.js?v={ASSET_V}" defer></script>' for n in scripts)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+    out = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {SECURITY_META}
 <meta name="color-scheme" content="light dark">
@@ -567,6 +607,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <div class="foot-signup">{signup_form("foot")}</div>
 <div class="foot-base"><span>{'' if og_type == "article" else 'Written by AI from named newsrooms. '}<a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a> &middot; <a href="{BASE}/contact/">Report an error</a> &middot; All times UTC.{crypto_credit()} &copy; {now.year} BoardRead.</span></div>
 </footer>{READER if reader else ""}</body></html>"""
+    return with_ads(out) if ads and ads_on() else out
 
 
 # the full-screen layer a story opens in from a list (reader.js fills it); hidden until a headline is tapped, and a plain link without the script
@@ -1335,7 +1376,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
 <div class="reportedby">{insta}</div>
 {ctx}{number_box(p)}{promises.article_block(p, rows)}{explainers.links_html(explainers.for_story(p), BASE)}
 {share_links(p)}</div>
-{more}{prevnext}{join_prompt()}</article>"""  # the Telegram box once, after Related (design audit 2026-11-30)
+{ad_slot("article")}{more}{prevnext}{join_prompt()}</article>"""  # the Telegram box once, after Related (design audit 2026-11-30)
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + "/"},
         {"@type": "ListItem", "position": 2, "name": topic(p), "item": f"{SITE}{topic_path(topic(p))}"},
@@ -1343,7 +1384,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     # no dek: the first sentence of the report, then the headline, so no page goes out without a description
     desc = (p.get("dek") or "").strip() or next((x for x in (p.get("body") or "").split("\n") if x.strip()), "") or p["headlines"][0]
     return page(f'{p["headlines"][0]} · BoardRead', body, desc, f"/s/{p['id']}/", image, "article",
-                [article_ld(p, image), crumbs], p["headlines"][0], active=topic(p).lower(), noindex=not indexable(p),
+                [article_ld(p, image), crumbs], p["headlines"][0], active=topic(p).lower(), noindex=not indexable(p), ads=True,
                 **(prov.assets() if prov else {}))
 
 
@@ -1482,16 +1523,48 @@ def impressum_page():
 </div>"""
 
 
+# the privacy page's own words while ads are off; growth.adsense swaps in the ADS_ texts below
+NOT_DO = '<p>No analytics. No advertising. No tracking pixel, no embeds, no social buttons that load anything (the share buttons are plain links and send nothing until you click one). The site sets no cookies and has no cookie banner. Fonts, photos and scripts all come from boardread.news itself. Opening a page does not send your address to Google or anyone else, and every request a page makes goes to boardread.news, except the email signup form, which sends nothing until you submit it (see Email signup below). I checked this by loading the front page, an article, the games, search and the numbers page and listing every request.</p>'
+OTHERS_END = "<p>Links in articles lead to the newsrooms' own sites, which have their own policies. Nothing is sold, and nothing here is used to profile you.</p>"
+# growth.adsense: what changes once the front page and articles carry Google ads. What Google requires a site to disclose
+# (support.google.com/adsense/answer/1348695) and the revocation link AdSense adds by itself (answer/14852903), both read 2026-12-01.
+ADS_PRIVACY_DATE = "1 December 2026"
+GOOGLE_PARTNER_SITES = "https://policies.google.com/technologies/partner-sites"
+GOOGLE_AD_SETTINGS = "https://adssettings.google.com/"
+ADS_NOT_DO = ("<p>No analytics. No tracking pixel, no embeds, no social buttons that load anything (the share buttons are plain links and "
+              "send nothing until you click one). BoardRead itself sets no cookies. Fonts, photos and scripts come from boardread.news itself, "
+              "except Google's ad code on the front page and on articles (see Advertising below). The games, the legal pages and this page "
+              "load nothing from Google.</p>")
+ADS_SECTION = ("<h2 id=\"advertising\">Advertising</h2>"
+               "<p>The front page and articles show ads from Google AdSense, run by Google Ireland Limited, Gordon House, Barrow Street, "
+               "Dublin 4, Ireland. Opening one of those pages makes your browser load Google's ad code, so Google receives your IP address, "
+               "the page address and information about your browser.</p>"
+               "<p>Google and its partners use cookies and similar technologies to show ads, to measure them and to prevent fraud. Third-party "
+               "vendors, including Google, use cookies to serve ads based on your earlier visits to this and other sites, if you allow it.</p>"
+               "<p>In the EEA, the UK and Switzerland, Google shows a consent message before that. What Google and its partners may store on "
+               "your device and use is up to your choices in that message (Art. 6 (1)(a) GDPR, § 25 (1) TDDDG). Under \"Manage options\" it "
+               "lists the partners, with a link to each one's own policy. You can change or withdraw your choice at any time with the "
+               "\"Privacy and cookie settings\" link that Google adds to the pages with ads.</p>"
+               f"<p>How Google handles this data: <a href=\"{GOOGLE_PARTNER_SITES}\" rel=\"noopener\">How Google uses information from sites or "
+               f"apps that use our services</a>. You can turn off personalised ads from Google in its <a href=\"{GOOGLE_AD_SETTINGS}\" "
+               "rel=\"noopener\">ad settings</a>. Google LLC in the United States is certified under the EU-U.S. Data Privacy Framework "
+               "(Art. 45 GDPR). AdSense shows me totals only, such as page views, clicks and earnings, and nothing about you.</p>")
+ADS_PARTY = "<li><b>Google:</b> the ads on the front page and articles, and the consent message that comes with them (above).</li>"
+ADS_OTHERS = ("<p>Links in articles lead to the newsrooms' own sites, which have their own policies. BoardRead sells nothing about you. "
+              "What Google's ads do is described under Advertising above.</p>")
+
+
 def privacy_page():
     o = OPERATOR
+    ads = ads_on()
     imp = f'<a href="{BASE}{LEGAL["impressum"]}">Impressum</a>'
-    return pagehead("Privacy", "What this site does with your data. Short version: almost nothing.") + f"""<div class="prose">
-<p>Last updated 30 November 2026.</p>
+    return pagehead("Privacy", "What this site does with your data, and what the Google ads on it do." if ads else "What this site does with your data. Short version: almost nothing.") + f"""<div class="prose">
+<p>Last updated {ADS_PRIVACY_DATE if ads else "30 November 2026"}.</p>
 <h2>Who is responsible</h2>
 <p>{E(o["name"])}, {E(o["street"])}, {E(o["city"])}, {E(o["country"])}. Email: <a href="mailto:{E(o["email"])}">{E(o["email"])}</a>. Write to that address about anything on this page. There is no data protection officer; a site of this size does not need one. (Art. 4 No. 7 and Art. 13 (1)(a) GDPR.) The full details are in the {imp}.</p>
 <h2>What this site does not do</h2>
-<p>No analytics. No advertising. No tracking pixel, no embeds, no social buttons that load anything (the share buttons are plain links and send nothing until you click one). The site sets no cookies and has no cookie banner. Fonts, photos and scripts all come from boardread.news itself. Opening a page does not send your address to Google or anyone else, and every request a page makes goes to boardread.news, except the email signup form, which sends nothing until you submit it (see Email signup below). I checked this by loading the front page, an article, the games, search and the numbers page and listing every request.</p>
-<h2>Hosting</h2>
+{ADS_NOT_DO if ads else NOT_DO}
+{ADS_SECTION if ads else ""}<h2>Hosting</h2>
 <p>BoardRead is served by GitHub Pages, run by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. GitHub documents that <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages" rel="noopener">when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes</a>. I never see those logs. The reason is having a website that stays up and is safe from abuse (Art. 6 (1)(f) GDPR). GitHub is in the United States and is certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR); see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. Subscribing to the RSS feeds is an ordinary request and is logged the same way.</p>
 <h2>What your browser remembers</h2>
 <p>BoardRead writes a few small items to your browser's local storage. None of it is a cookie, none of it is ever sent anywhere, and I cannot read it. Clear your site data and it is gone.</p>
@@ -1530,9 +1603,9 @@ def privacy_page():
 <li><b>GitHub:</b> hosting, the project repository and the automation that builds the site (above).</li>
 <li><b>Meta:</b> the Instagram, Threads and Facebook APIs (above).</li>
 <li><b>Anthropic:</b> the comment text and caption described above, for non-SOURCE comments only. See its <a href="https://www.anthropic.com/legal/privacy" rel="noopener">privacy policy</a>.</li>
-<li><b>IndexNow and Google Search Console:</b> after a deploy, the list of new page addresses goes to IndexNow search engines, and Search Console shows me how Google crawls the site. Neither receives anything about visitors.</li>
+{ADS_PARTY if ads else ""}<li><b>IndexNow and Google Search Console:</b> after a deploy, the list of new page addresses goes to IndexNow search engines, and Search Console shows me how Google crawls the site. Neither receives anything about visitors.</li>
 </ul>
-<p>Links in articles lead to the newsrooms' own sites, which have their own policies. Nothing is sold, and nothing here is used to profile you.</p>
+{ADS_OTHERS if ads else OTHERS_END}
 <h2>Your rights</h2>
 <p>You can ask what I hold about you (Art. 15 GDPR), have it corrected (Art. 16) or deleted (Art. 17), restrict what I do with it (Art. 18) and receive it in a portable form (Art. 20). Art. 19 obliges me to tell recipients about a correction or deletion. In practice I hold your emails and, for 14 days, a mark of your comment if it was answered. To make a request, write to the address above; I answer within a month.</p>
 <p>You can also complain to a supervisory authority (Art. 77 GDPR). For Munich that is the <a href="https://www.lda.bayern.de/" rel="noopener">Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)</a>. How the articles are written is described in the {imp} and on the <a href="{BASE}/standards/">standards page</a>.</p>
@@ -1754,9 +1827,9 @@ def build(out=desk.HERE / "_site"):
         site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "inLanguage": "en",
                    "publisher": seo.organization(SITE, NAME, accounts())}
         put(out, "/", page(f"BoardRead · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
-                           image=card_img))
+                           image=card_img, ads=True))
     else:
-        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True))
+        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True, ads=True))
     sm.append((SITE + "/", iso(shown[0]["published"]) if shown else None))
     top5 = lambda rows: ranked(by_score(window(rows))[:5], 5)  # noqa: E731
     aside = lambda rows: (sec_head("Most important", level=2) + top5(rows)) if len(rows) > 3 else ""  # noqa: E731

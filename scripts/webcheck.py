@@ -95,6 +95,9 @@ class Page:
     def __init__(self, browser, base, viewport, scheme, motion="no-preference"):
         w, h = VIEWPORTS[viewport]
         self.ctx = browser.new_context(viewport={"width": w, "height": h}, color_scheme=scheme, reduced_motion=motion)
+        # every other host is blocked the way an ad blocker would: with growth.adsense on, Google's tag answers a local page or an
+        # unapproved slot with 400s, and the check is about this site's own pages, which then show the reserved, empty ad box
+        self.ctx.route(lambda url: not url.startswith(base), lambda r: r.abort("blockedbyclient"))
         self.page = self.ctx.new_page()
         self.base, self.errors, self.bad = base, [], []
         self.page.on("console", lambda m: self.errors.append(m.text) if m.type == "error" else None)

@@ -33,7 +33,7 @@
     }).then(function (t) {
       var doc = new DOMParser().parseFromString(t, "text/html"), art = doc.querySelector("article.art");
       if (!art) throw new Error("no article");
-      art.querySelectorAll(".prevnext, .related").forEach(function (n) { n.remove(); });
+      art.querySelectorAll(".prevnext, .related, .ad").forEach(function (n) { n.remove(); });
       return { node: document.importNode(art, true), title: doc.title };
     });
     cache[url].catch(function () { delete cache[url]; });
