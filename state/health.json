@@ -1,7 +1,11 @@
 {
- "since": {},
+ "since": {
+  "stuck": "2026-12-01T12:40:30+00:00"
+ },
  "issue": null,
  "reported": [],
  "clear_since": null,
- "active": {}
+ "active": {
+  "stuck": "2 post(s) due for 2h but not published, and Instagram is not cooling down."
+ }
 }
