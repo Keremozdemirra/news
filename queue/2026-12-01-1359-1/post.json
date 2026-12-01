@@ -20,7 +20,7 @@
   }
  ],
  "gate": [],
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo+",
  "cards": [
   "card.jpg",
@@ -101,10 +101,10 @@
   "title": "Kristen Michal in 2024 (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-01T13:59:52+00:00",
  "story": "",
- "publish_after": "2026-12-01T20:13:31+00:00",
- "slot_fill": false,
- "slot_fill_refused": "headline over the face on a card drawn before the face gate (1 Dec)"
+ "publish_after": "2026-12-01T20:50:53+00:00",
+ "slot_fill": true,
+ "owner_approved": "Kerem, 1 Dec: post it"
 }
