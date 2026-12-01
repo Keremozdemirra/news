@@ -1,9 +1,7 @@
 {
  "since": {},
- "issue": 58,
- "reported": [
-  "wf-webcheck"
- ],
- "clear_since": "2026-12-01T19:30:25+00:00",
+ "issue": null,
+ "reported": [],
+ "clear_since": null,
  "active": {}
 }
