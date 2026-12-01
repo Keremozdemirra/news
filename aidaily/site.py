@@ -199,7 +199,15 @@ def corrections_page(rows, titles=None):
     """/corrections/: every correction and withdrawal, newest first; "No corrections yet." says so when there are none."""
     flat = sorted((c for v in rows.values() for c in v), key=lambda c: dt(c["time"]), reverse=True)
     titles = titles or {}
-    items = "".join(f'<li><time datetime="{iso(c["time"])}">{when(c["time"])}</time> <a href="{BASE}/s/{E(c["id"])}/">{E(titles.get(c["id"]) or c["id"])}</a> '
+    # an article that is on the site (titles) or withdrawn (its address keeps a tombstone) is linked; a held story that
+    # never went live has no page, so its correction names it without a link (1 Dec: a dead link failed webcheck)
+    linked = set(titles) | {i for i, v in rows.items() if any(c.get("withdrawn") for c in v)}
+    names = {**{q["id"]: (q.get("headlines") or [""])[0] for q, _ in desk.posts()}, **titles}
+
+    def name(c):
+        text = E(names.get(c["id"]) or c["id"])
+        return f'<a href="{BASE}/s/{E(c["id"])}/">{text}</a>' if c["id"] in linked else text
+    items = "".join(f'<li><time datetime="{iso(c["time"])}">{when(c["time"])}</time> {name(c)} '
                     f'<span>{E(correction_text(c))}</span></li>' for c in flat)
     return pagehead("Corrections", "Every fix and withdrawal, newest first.") + (
         f'<div class="prose"><p>{count_line(rows)}</p>{trust.corrections_note(BASE)}<ol class="timeline">{items}</ol></div>' if items

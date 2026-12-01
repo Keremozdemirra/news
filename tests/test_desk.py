@@ -2259,6 +2259,7 @@ class Hardening(Tmp):
 
     def test_the_committed_cooldown_blocks_until_the_known_time(self):
         real = json.loads((Path(__file__).resolve().parent.parent / "state" / "cooldown.json").read_text())
+        real = real.get("was", real)  # recover.py clears an expired cooldown and keeps the old record under "was"
         # set for 16:15; Kerem ended it early on 2026-11-27, so it may end sooner but never later
         self.assertLessEqual(real["until"], "2026-11-27T16:15:00+00:00")
         self.assertEqual(real["error"], "manual: Instagram action block 2026-11-26")

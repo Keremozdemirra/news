@@ -262,3 +262,15 @@ class AdsTxt(unittest.TestCase):
         src = inspect.getsource(site)
         self.assertIn('"ads.txt"', src)
         self.assertEqual(desk.CONFIG.get("adsense_pub"), "pub-5377850198821989")
+
+
+class CorrectionLinks(unittest.TestCase):
+    def test_a_correction_to_a_story_never_published_has_no_dead_link(self):
+        rows = {"live-1": [{"id": "live-1", "time": "2026-12-01T10:00:00+00:00", "wrong": "a", "right": "b"}],
+                "held-1": [{"id": "held-1", "time": "2026-12-01T11:00:00+00:00", "wrong": "a", "right": "b"}]}
+        from unittest import mock as _m
+        with _m.patch.object(desk, "posts", return_value=[({"id": "held-1", "headlines": ["Held story"]}, None)]):
+            h = site.corrections_page(rows, {"live-1": "Live story"})
+        self.assertIn('/s/live-1/">Live story</a>', h)
+        self.assertIn("Held story", h)
+        self.assertNotIn("/s/held-1/", h)
