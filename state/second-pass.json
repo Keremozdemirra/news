@@ -503,6 +503,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T15:44:21+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T15:44:50+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -881,6 +893,22 @@
    "text": "Treasuries fall, pushing the 10-year yield above 5%",
    "why": "Neither dek nor report says Treasuries fell or yield topped 5%",
    "at": "2026-12-01T15:10:23+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f?syn-25a6b1a6=1",
+   "headline": "India's Lok Sabha passes Modi's bill to enlarge Parliament",
+   "claim": "H",
+   "text": "India's Lok Sabha passes Modi's bill to enlarge Parliament",
+   "why": "Sources say Parliament voted; none names Lok Sabha",
+   "at": "2026-12-01T15:44:21+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/01/opec-is-not-breaking-up-says-saudi-energy-minister-after-reports-of-iraq-leaving/",
+   "headline": "Saudi energy minister denies OPEC is falling apart after Iraq exit report",
+   "claim": "S1",
+   "text": "Questions about the group's stability and cohesion have grown since then, CNBC reported.",
+   "why": "Source ties growing questions to UAE's May exit, not Iraq report",
+   "at": "2026-12-01T15:44:21+00:00"
   }
  ]
 }
