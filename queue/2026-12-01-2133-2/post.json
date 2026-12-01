@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-01-2133-2",
+ "batch": "2026-12-01-2133",
+ "n": 2,
+ "created": "2026-12-01T21:33:44+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bankrupt Character.AI plans to sell user data for $10M to an unnamed buyer\n\nCharacter.AI was once worth more than $1 billion. The attorneys general argue that the buyer would not have to honor the chatbot's privacy policy.\n\nEarlier on BoardRead: On 26 Nov: 42 state AGs move to stop Character.AI from selling user chats.\n\nReported by TechCrunch.\n\nSend this to a colleague who covers Character.AI.\n\n#business #characterai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+ ],
+ "headlines": [
+  "Bankrupt Character.AI plans to sell user data for $10M to an unnamed buyer"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.473,
+ "figure": "$10M",
+ "company": "Character.AI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Character.AI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Character.AI was once worth more than $1 billion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The attorneys general argue that the buyer would not have to honor the chatbot's privacy policy.",
+ "supported": "fd5ee374b62d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-01T21:21:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-26-1542-1/",
+  "ref": "2026-11-26-1542-1",
+  "text": "On 26 Nov: 42 state AGs move to stop Character.AI from selling user chats."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 50,
+    "s": "$10M",
+    "quote": "… is poised to sell user data for $10M to an anonymous bidder.",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 10 is not in the dek or report",
+  "no photo",
+  "caption states numbers the article does not: ['26', '42']"
+ ]
+}

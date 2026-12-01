@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-01-2133-1",
+ "batch": "2026-12-01-2133",
+ "n": 1,
+ "created": "2026-12-01T21:33:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate Democrats re-elect Chuck Schumer as their leader\n\nSchumer, who has led Senate Democrats since 2017, beat Maryland Sen. Chris Van Hollen, 38 votes to 12, the Associated Press reported. Senate Democrats voted on Tuesday for the upcoming Congress. Van Hollen had argued that new leadership was needed to keep the party's midterm election promises. Schumer, 76, represents New York.\n\nReported by The Guardian; NPR; Le Monde in English; Al Jazeera.\n\nSend this to a colleague who follows policy.\n\n#politics #chuckschumer\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/01/chuck-schumer-reelected-as-senate-democratic-leader_6793105_4.html",
+  "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+  "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+  "https://www.theguardian.com/us-news/2026/nov/30/chuck-schumer-democrats-chris-van-hollen"
+ ],
+ "headlines": [
+  "Senate Democrats re-elect Chuck Schumer as their leader"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 10.065,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Chuck Schumer",
+ "person_role": "American politician, US Senator from New York, Senate Democratic leader",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "Associated Press"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Schumer, who has led Senate Democrats since 2017, beat Maryland Sen. Chris Van Hollen, 38 votes to 12, the Associated Press reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Senate Democrats voted on Tuesday for the upcoming Congress. Van Hollen had argued that new leadership was needed to keep the party's midterm election promises. Schumer, 76, represents New York.",
+ "supported": "f11785a3944f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "NPR",
+  "Le Monde in English",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T12:00:56+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-01T10:00:00+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-01T17:15:20+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-01T21:02:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 87,
+    "s": "38",
+    "quote": "… with 38 votes in favor versus 12 for Van Hollen …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 99,
+    "s": "12",
+    "quote": "… with 38 votes in favor versus 12 for Van Hollen …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+  "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/01/chuck-schumer-reelected-as-senate-democratic-leader_6793105_4.html",
+  "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+  "https://www.theguardian.com/us-news/2026/nov/30/chuck-schumer-democrats-chris-van-hollen"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
