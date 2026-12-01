@@ -35,7 +35,15 @@ MIN_WIKI = 40       # drop a pool prompt thinner than this
 MIN_BOARDREAD = 6   # drop the BoardRead prompt thinner than this
 TIER_CUTS = [0.10, 0.30, 0.60, 0.85]  # share of entries more familiar than this one, per tier edge
 KNOWN = 3           # sitelinks from which an entry is ranked, as in build_lists.py
-BROAD_MIN = 4       # of the six list prompts a day, at least this many are whole categories; the rest name a country
+# Kerem on his phone, 1 Dec 2026, at "Name a software company from Canada": "sorular zor zaten, her cevap nis". A question
+# is asked only when its FAME_N best known answers are names a general reader has met, and fame is measured, not judged:
+# the number of Wikipedia language editions that write about the FAME_N-th best known answer (Wikidata sitelinks, the
+# lists as built 29 Nov 2026). Software from Canada scores 22 and is out; car makers from Germany 73, banks from the
+# United Kingdom 33. The cuts are ours, set on that table and checked by a cold play of ten days.
+FAME_N = 8
+LEVELS = [("easy", 50), ("medium", 35), ("harder", 25)]     # the floor of each level; under the last, never asked
+SLOTS = [("easy", 3), ("medium", 2), ("harder", 1)]         # questions 1-3, 4-5, 6; the seventh is the news question
+MAX_PLACES = 2      # questions a day that name a country
 COUNTRY_KNOWN = 12  # a country prompt needs this many answers ten Wikipedias write about, or nobody can start
 PLACE = {"US": "the United States", "GB": "the United Kingdom", "NL": "the Netherlands", "PH": "the Philippines", "AE": "the United Arab Emirates",
          "CZ": "the Czech Republic", "CN": "China", "KR": "South Korea", "RU": "Russia", "TR": "Turkey", "DO": "the Dominican Republic"}
@@ -67,6 +75,16 @@ def sparql(query, cache_key):
     data = http(SPARQL + "?format=json&query=" + urllib.parse.quote(query))["results"]["bindings"]
     f.write_text(json.dumps(data))
     return data
+
+
+def fame(rows):
+    """How well known the FAME_N-th best known answer is: the Wikipedias that write about it. 0 for a shorter list."""
+    sl = sorted((r[1] for r in rows), reverse=True)
+    return sl[FAME_N - 1] if len(sl) >= FAME_N else 0
+
+
+def level(f):
+    return next((name for name, floor in LEVELS if f >= floor), None)
 
 
 def load_list(pid):
@@ -215,8 +233,7 @@ def build(date: dt.date, queue: Path, avoid=None, shown=None):
             report.append(f"dropped {pid}: no list or too thin")
             return None
         e = d["entries"]
-        report.append(f"kept {pid}: {d['n']} answers")
-        return {"id": pid, "text": d["text"], "src": d["src"], "n": d["n"], "rare": pick_rare(e, f"{date}|{pid}"), "easy": pick_easy(e, pid),
+        return {"id": pid, "text": d["text"], "src": d["src"], "n": d["n"], "fame": fame(e), "level": level(fame(e)), "rare": pick_rare(e, f"{date}|{pid}"), "easy": pick_easy(e, pid),
                 "list": f"assets/data/lists/{pid}.json", "generic": GENERIC.get(pid, "").split()}
     def from_country(pid, cc):
         d = lists[pid] = lists.get(pid) or load_list(pid)
@@ -224,38 +241,51 @@ def build(date: dt.date, queue: Path, avoid=None, shown=None):
         if len(rows) < MIN_WIKI or sum(r[1] >= 10 for r in rows) < COUNTRY_KNOWN:
             return None
         where = PLACE.get(cc) or d.get("cn", {}).get(cc, cc)
-        return {"id": f"{pid}:{cc}", "text": f"{d['text']} {'in' if pid == 'airport' else 'from'} {where}", "src": d["src"], "n": len(rows),
+        return {"id": f"{pid}:{cc}", "fame": fame(rows), "level": level(fame(rows)), "text": f"{d['text']} {'in' if pid == 'airport' else 'from'} {where}", "src": d["src"], "n": len(rows),
                 "rare": pick_rare(rows, f"{date}|{pid}|{cc}"), "easy": pick_easy(rows, pid, cc=cc), "list": f"assets/data/lists/{pid}.json", "cc": cc, "where": where,
                 "generic": GENERIC.get(pid, "").split()}
-    # one or two of the six name a country; the others are whole categories, so the day stays answerable
-    broad = 6 - rng.choice([1, 2])
+    # Easy first: three questions anybody can start on, two in the middle, the harder ones last. A category comes back
+    # only after the others of its level had their day, whichever form it took (whole, or one country of it).
+    def last(pid):
+        return max([avoid.get(pid, "")] + [d for k, d in avoid.items() if k.startswith(pid + ":")])
+    offer = {lv: [] for lv, _ in LEVELS}
     for pid, text, qid in order:
-        if len(prompts) == broad:
-            break
-        p = from_list(pid)
-        if p:
-            prompts.append(p)
-    taken = {p["id"] for p in prompts}
-    places = [(pid, cc) for pid, _, _ in POOL if pid not in taken
-              for cc in sorted(((lists.get(pid) or lists.setdefault(pid, load_list(pid))) or {}).get("cc", {})) if f"{pid}:{cc}" not in avoid]
-    rng.shuffle(places)
-    for pid, cc in places:
-        if len(prompts) == 6:
-            break
-        if pid in taken:
-            continue        # one prompt per category a day
-        p = from_country(pid, cc)
-        if p:
-            prompts.append(p); taken.add(pid)
-            report.append(f"kept {p['id']}: {p['n']} answers")
-    for pid, text, qid in order:        # no country left unused in the window: whole categories fill the day
-        if len(prompts) == 6:
-            break
-        if pid not in taken:
-            p = from_list(pid)
-            if p:
-                prompts.append(p); taken.add(pid)
-    rng.shuffle(prompts)
+        d = lists[pid] = lists.get(pid) or load_list(pid)
+        if not d or d["n"] < MIN_WIKI:
+            report.append(f"dropped {pid}: no list or too thin")
+            continue
+        lv = level(fame(d["entries"]))
+        if lv:
+            offer[lv].append((pid, None))
+        else:
+            report.append(f"dropped {pid}: its {FAME_N}th best known answer is in {fame(d['entries'])} Wikipedias")
+        for cc in sorted(d.get("cc", {})):
+            lv = level(fame(cut(d, cc)))
+            if lv and f"{pid}:{cc}" not in avoid:
+                offer[lv].append((pid, cc))
+    taken, places = set(), 0
+
+    def deal(lv, want, place_first=False):
+        nonlocal places
+        rows = offer[lv][:]
+        rng.shuffle(rows)
+        rows.sort(key=lambda r: (last(r[0]), r[1] is not None))     # longest unseen first; of two as old, the whole category
+        if place_first:
+            rows.sort(key=lambda r: r[1] is None)
+        got = 0
+        for pid, cc in rows:
+            if got == want:
+                break
+            if pid in taken or (cc and places == MAX_PLACES):
+                continue
+            q = from_country(pid, cc) if cc else from_list(pid)
+            if q:
+                prompts.append(q); taken.add(pid); got += 1; places += bool(cc)
+                report.append(f"{lv}: {q['id']}, {q['n']} answers, fame {q['fame']}")
+        return got
+    for lv, want in SLOTS:
+        if deal(lv, want) < want:
+            report.append(f"{lv}: short of {want}")
 
     # today's BoardRead: widen the window one day at a time until there are enough companies
     names, span = {}, 0
@@ -279,12 +309,10 @@ def build(date: dt.date, queue: Path, avoid=None, shown=None):
         report.append(f"kept boardread: {len(entries)} companies (window {span} d)")
     else:
         report.append(f"dropped boardread: {len(rows)} companies")
-        for pid, text, qid in [p for p in order if p[0] not in taken]:
-            p = from_list(pid)
-            if p:
-                prompts.append(p)
-                report.append(f"filled with {pid}")
-                break
+        # no news question today: one more list closes the round. A country where one is left, so the few whole
+        # categories of the harder level are not asked twice as often
+        if not deal("harder", 1, True) and not deal("medium", 1, True):
+            deal("easy", 1)
     # BoardRead closes the round when present
     prompts.sort(key=lambda p: p["id"] == "boardread")
     # the practice building draws from every list, today's or not

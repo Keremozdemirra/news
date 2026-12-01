@@ -87,21 +87,56 @@ class Daily(unittest.TestCase):
         self.assertFalse([x for x in reports if "every pair" in x], "the pool was wide enough: no day may fall back")
         self.assertTrue(all(len(v) >= ftf.CHAIN_MIN for v in days.values()))
 
-    def test_topfloor_rotates_its_categories_and_names_a_country_once_or_twice_a_day(self):
+    def test_topfloor_asks_what_a_reader_can_answer_easy_first_and_rotates_its_categories(self):
+        """Kerem on his phone, 1 Dec 2026, at "Name a software company from Canada": the questions are hard and every
+        answer is niche. Fame is measured (the Wikipedias that write about the eighth best known answer), the first
+        three questions are the easy ones, and nothing under the floor is asked."""
         top = load("topfloor")
         top.wd_lookup = lambda names: {}            # no network: the BoardRead prompt gives way to one more list
-        days = run("topfloor", lambda day, avoid: top.build(day, ROOT / "queue", avoid)[0], top.keys_of)
+        asked = {}
+        def deal(day, avoid):
+            data = top.build(day, ROOT / "queue", avoid)[0]
+            asked[day.isoformat()] = data["prompts"]
+            return data
+        days = run("topfloor", deal, top.keys_of)
         self.assertGreaterEqual(len(top.POOL), 24, "the pool of whole categories")
+        floor = dict(top.LEVELS)
         for day, keys in days.items():
-            broad, place = [k for k in keys if ":" not in k], [k for k in keys if ":" in k]
+            ps = asked[day]
             self.assertEqual(len(keys), 7, day)
-            self.assertGreaterEqual(len(broad), top.BROAD_MIN, f"{day}: {keys}")
-            self.assertIn(len(place), (1, 2), f"{day}: {keys}")
+            self.assertEqual([p["level"] for p in ps[:5]], ["easy"] * 3 + ["medium"] * 2, f"{day}: {keys}")
+            self.assertTrue(all(p["level"] in ("harder", "medium") for p in ps[5:]), f"{day}: {keys}")
+            for p in ps:
+                rows = top.cut(top.load_list(p["id"].split(":")[0]), p["cc"]) if p.get("cc") else top.load_list(p["id"])["entries"]
+                known = sorted((r[1] for r in rows), reverse=True)[:top.FAME_N]
+                self.assertEqual(p["fame"], known[-1])
+                self.assertGreaterEqual(known[-1], floor[p["level"]], f"{day}: {p['id']}: eight answers this well known")
+            self.assertNotIn("software:CA", keys)
+            self.assertLessEqual(sum(":" in k for k in keys), top.MAX_PLACES, f"{day}: {keys}")
             self.assertEqual(len({k.split(":")[0] for k in keys}), 7, f"{day}: one prompt per category a day, {keys}")
         gap, key = gaps({d: [k for k in v if ":" not in k] for d, v in days.items()})
         self.assertIsNotNone(gap)
         self.assertGreaterEqual(gap, 4, f"{key} came back after {gap} days")
         self.assertEqual(gaps({d: [k for k in v if ":" in k] for d, v in days.items()}), (None, None), "a country prompt came back inside 30 days")
+
+    def test_fame_is_the_eighth_best_known_answer_and_the_owner_s_examples_fall_where_he_put_them(self):
+        top = load("topfloor")
+        self.assertEqual(top.fame([["a", n] for n in (3, 90, 40, 12, 70, 55, 8, 61, 30, 5)]), 8)
+        self.assertEqual(top.fame([["a", 99]] * 7), 0, "fewer than eight answers: nobody can be sure to know one")
+        self.assertEqual([top.level(f) for f in (120, 50, 49, 35, 34, 25, 24, 0)], ["easy", "easy", "medium", "medium", "harder", "harder", None, None])
+        of = lambda pid, cc: top.level(top.fame(top.cut(top.load_list(pid), cc)))
+        self.assertIsNone(of("software", "CA"), "software companies from Canada: not asked")
+        self.assertEqual(of("carmaker", "DE"), "easy")
+        self.assertIsNotNone(of("bank", "GB"))
+        for pid, _, _ in top.POOL:
+            self.assertIsNotNone(top.level(top.fame(top.load_list(pid)["entries"])), f"{pid}: a whole category under the floor would never be asked")
+
+    def test_no_answer_is_shown_before_the_question_is_over(self):
+        js = (ROOT / "games/topfloor/js/topfloor.js").read_text()
+        shown = [ln for ln in js.splitlines() if "p.easy" in ln or "rareLine(p)" in ln]
+        self.assertEqual(len(shown), 3, "the familiar answers once, the rare example twice")
+        for ln in shown:
+            self.assertRegex(ln, r'\$\("r-(rare|extra)"\)|sub\.append', "only on the result of a finished question and in the review")
 
     def test_a_country_prompt_has_thirty_answers_and_ranks_them_among_themselves(self):
         top = load("topfloor")
