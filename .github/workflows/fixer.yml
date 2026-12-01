@@ -78,10 +78,10 @@ jobs:
           name: fixer-input
           path: ${{ runner.temp }}/in
       # the same tools as ci, so the suite the agent runs is the suite the gate runs; bubblewrap is what the CLI's
-      # subprocess scrub runs the agent's commands in (it refuses to start without it)
+      # subprocess scrub runs the agent's commands in (it refuses to start without it), socat its sandbox needs
       - name: Tools
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg bubblewrap
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg bubblewrap socat
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
           npm install -g --silent @anthropic-ai/claude-code@2.1.319
       # The only secret in this workflow outside GITHUB_TOKEN. The subprocess scrub keeps it out of the Bash commands
