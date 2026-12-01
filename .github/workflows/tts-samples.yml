@@ -2,6 +2,11 @@ name: tts-samples
 # Manual only. Narrator audition: renders one news read with shortlisted ElevenLabs Voice Library voices (no premade defaults) and uploads the MP3s as an artifact. Writes nothing to the repo.
 on:
   workflow_dispatch:
+    inputs:
+      voices:
+        description: "Comma-separated Voice Library ids to render; 'discover' lists the library only; empty renders the built-in shortlist"
+        required: false
+        default: ""
 permissions: {}  # none by default; each job states what it needs
 jobs:
   render:
@@ -17,6 +22,7 @@ jobs:
       - name: Render samples
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          VOICES: ${{ inputs.voices }}
         run: 'python3 scripts/tts_samples.py'
       - name: Upload
         if: always()

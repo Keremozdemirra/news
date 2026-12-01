@@ -39,6 +39,8 @@ CANDIDATES = [
     ("GplsSlEJFQ7WURzi1r8V", "The Professional News Anchor", "us", "female"),
     ("iBo5PWT1qLiEyqhM7TrG", "Liberty", "mid-atlantic", "female"),
 ]
+SEARCH_TERMS = ("news", "newsreader", "anchor", "broadcaster", "broadcast", "presenter", "journalist", "reporter", "documentary",
+                "newscaster", "radio", "correspondent")
 LIBRARY_FIELDS = ("name", "voice_id", "category", "accent", "gender", "age", "use_case", "descriptive", "usage_character_count_1y",
                   "usage_character_count_7d", "cloned_by_count", "free_users_allowed", "rate", "fiat_rate", "notice_period",
                   "is_added_by_user", "featured", "description")
@@ -114,11 +116,34 @@ def main():
     (OUT / "library-top.json").write_text(json.dumps(top, indent=2))
     print(f"library top voices listed: {len(top)}")
 
+    # broadcast-style library voices beyond the top lists, with usage, so the less common ones can be chosen
+    pool = {v["voice_id"]: v for v in top}
+    for term in SEARCH_TERMS:
+        for accent in ("american", "british"):
+            st, sh = call("GET", "/v1/shared-voices", key, query={"page_size": 100, "language": "en", "search": term,
+                                                                   "accent": accent, "sort": "usage_character_count_1y"})
+            if st != 200:
+                print(f"library search {term}/{accent}: HTTP {st} {detail(sh)}")
+                continue
+            for v in sh.get("voices", []):
+                pool.setdefault(v["voice_id"], dict({k: v.get(k) for k in LIBRARY_FIELDS}, found_by=f"{term}/{accent}"))
+    (OUT / "library-pool.json").write_text(json.dumps(sorted(pool.values(), key=lambda v: -(v.get("usage_character_count_1y") or 0)), indent=2))
+    print(f"library pool: {len(pool)} voices")
+    asked = [x.strip() for x in os.environ.get("VOICES", "").split(",") if x.strip()]
+    asked = [x for x in asked if x == "discover" or re.fullmatch(r"[A-Za-z0-9]{10,40}", x)]  # ids go into a URL path
+    if asked == ["discover"]:
+        (OUT / "manifest.json").write_text(json.dumps(report, indent=2))
+        return 0
+    chosen = [(vid, (pool.get(vid) or {}).get("name") or vid, accent_tag((pool.get(vid) or {}).get("accent")),
+               slug((pool.get(vid) or {}).get("gender"))) for vid in asked] if asked else CANDIDATES
+
     picks = []
-    for vid, name, accent, gender in CANDIDATES:
-        meta = None
-        st, sh = call("GET", "/v1/shared-voices", key, query={"page_size": 30, "search": name.split(" - ")[0].split(" (")[0]})
-        if st == 200:
+    for vid, name, accent, gender in chosen:
+        meta = pool.get(vid)
+        st = 200
+        if not meta:
+            st, sh = call("GET", "/v1/shared-voices", key, query={"page_size": 30, "search": name.split(" - ")[0].split(" (")[0]})
+        if st == 200 and not meta:
             meta = next(({k: v.get(k) for k in LIBRARY_FIELDS} for v in sh.get("voices", []) if v.get("voice_id") == vid), None)
         print(f"candidate {name} ({vid}): " + (json.dumps({k: (meta or {}).get(k) for k in (
             "category", "accent", "gender", "usage_character_count_1y", "cloned_by_count", "free_users_allowed", "rate")})
