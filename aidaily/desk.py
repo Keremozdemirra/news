@@ -3105,12 +3105,19 @@ def evening_digest(factories=None):
     if _load(STATE / "digest.json", {}).get("date") == today or platform_cooldown("telegram"):
         return
     cut = now() - timedelta(hours=24)
-    top = sorted((p for p, _ in posts() if p.get("status") == "published" and p.get("kind") not in ("story", "data") and social_allowed(p)
-                  and p.get("headlines") and (_stamp(p.get("published", "")) or cut) > cut
-                  # E086: a roundup is a post too, so the channel's lane holds and a story it carried today stays out
-                  and topic_allowed(p, "telegram") and not _slot_done(p, "telegram") and not story_sent_to(p, "telegram")),
+
+    def carried(p):
+        slot = (p.get("platforms") or {}).get("telegram") or {}
+        return bool(slot.get("id")) and (_stamp(slot.get("at") or "") or cut) > cut
+    # the day's roundup: what Instagram published and what the channel itself carried, in the channel's lane (E086).
+    # Repeats are the point of a roundup: leaving out what Telegram carried emptied the pool once Telegram mirrored every
+    # Instagram post in its lane, and no digest went out on 30 Nov or 1 Dec 2026
+    top = sorted((p for p, _ in posts() if (p.get("status") == "published" or (p.get("status") == "web" and carried(p)))
+                  and p.get("kind") not in ("story", "data") and social_allowed(p)
+                  and p.get("headlines") and (_stamp(p.get("published", "")) or cut) > cut and topic_allowed(p, "telegram")),
                  key=lambda p: p.get("score") or 0, reverse=True)[:DIGEST_SIZE]
     if len(top) < DIGEST_MIN:
+        print(f"evening digest not sent: {len(top)} stories in the channel's lane in 24 hours, {DIGEST_MIN} needed")
         return
     try:
         client = (factories or platforms.CLIENTS)["telegram"]()

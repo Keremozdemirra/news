@@ -166,22 +166,26 @@ class Pacing(Tmp):
         self.assertEqual(got["bluesky"]["after"]["median"], 4)
         self.assertEqual(json.loads(Path(__file__).resolve().parent.parent.joinpath("state", "pace.json").read_text())["pacing_start"], start)
 
-    def test_the_digest_skips_off_lane_stories_and_ones_telegram_carried_today(self):
-        """E086: a roundup is a post, so a story Telegram already carried today does not come back in the digest."""
+    def test_the_digest_skips_off_lane_stories_but_carries_what_telegram_already_sent(self):
+        """The digest is a roundup of the day. E086 left out every story Telegram had carried, and with Telegram mirroring
+        every Instagram post in its lane the pool was empty: no digest on 30 Nov or 1 Dec 2026 (30 Nov 19:05: 8 Instagram
+        posts in 24 hours, 3 in the lane, all 3 already on Telegram). A web-tier story Telegram carried counts too."""
         at = desk.now().replace(hour=19, minute=30)
         pub = (at - timedelta(hours=2)).isoformat(timespec="seconds")
-        for i in range(4):
+        for i in range(2):
             self.write_post(f"d{i}", status="published", score=9, topic="Markets", published=pub,
                             headlines=[f"Distinct market story {i} on topic {i}"], urls=[f"https://x/d{i}"])
         self.write_post("pol", status="published", score=20, topic="Politics", published=pub, headlines=["Vote called"], urls=["https://x/p"])
         carried, path = self.p("d9", "Copper hits a record high", topic="Markets", status="published", score=15, published=pub)
         path.write_text(json.dumps(sent(carried, "telegram", at=at - timedelta(hours=3))))
+        web, path = self.p("w1", "Euro zone factory orders rise", topic="Economy", status="web", tier="web", score=8.5, published=pub)
+        path.write_text(json.dumps(sent(web, "telegram", at=at - timedelta(hours=4))))
+        self.p("w2", "Bond yields edge lower", topic="Markets", status="web", tier="web", score=11, published=pub)  # site only
         client = mock.Mock()
         client.digest.return_value = {"id": "1"}
         with mock.patch.object(desk, "now", return_value=at), mock.patch.dict(desk.CONFIG, {"platforms": {"telegram": True}}):
             desk.evening_digest({"telegram": mock.Mock(return_value=client)})
-        ids = {p["id"] for p in client.digest.call_args[0][0]}
-        self.assertEqual(ids, {"d0", "d1", "d2", "d3"})
+        self.assertEqual([p["id"] for p in client.digest.call_args[0][0]], ["d9", "d0", "d1", "w1"])
 
     @mock.patch.dict(desk.CONFIG, {"platform_slots_utc": {}})  # the subject and floor rules, whatever the hour
     def test_bluesky_floor_and_one_post_per_subject_in_six_hours(self):
