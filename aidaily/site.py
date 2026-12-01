@@ -57,7 +57,8 @@ def signup_form(where):
             f'<label for="em-{where}">Email address</label>'
             f'<div class="signup-row"><input type="email" id="em-{where}" name="email" autocomplete="email" required>'
             f'<input type="hidden" name="embed" value="1"><button type="submit">Get the daily email</button></div>'
-            f'<p class="signup-note">One email a day. Unsubscribe in one click.</p></form>')
+            f'<p class="signup-note">One email a day. Unsubscribe in one click. '
+            f'<a href="{BASE}/privacy/#email-signup">How we handle your email</a></p></form>')
 
 NAME = "BoardRead"
 TAGLINE = "The news that moves business"
@@ -1489,7 +1490,7 @@ def privacy_page():
 </ul>
 <p>Sharing a game result copies text with your score and a link ending <b>?utm_source=share</b> to your clipboard. Links BoardRead posts on social media can end in <b>utm_source=&lt;platform&gt;</b>. Nothing on this site reads those labels.</p>
 <p>The Telegram links on articles, the front page and the About page are separate Telegram invite links, one per place. Inside Telegram, the channel's admins can see how many people joined through each link and which accounts they were, as Telegram shows for any channel. The site and the program that runs it read and store none of this.</p>
-<h2>Email signup</h2>
+<h2 id="email-signup">Email signup</h2>
 <p>If you sign up for the daily email, the form sends your email address to Buttondown, which processes it on my behalf as my processor to send the newsletter. Buttondown handles data under its own <a href="{BUTTONDOWN_PRIVACY}" rel="noopener">privacy policy</a>. The legal basis is your consent (Art. 6 (1)(a) GDPR). You can withdraw consent at any time through the unsubscribe link in every email; the address is then removed from the list. BoardRead does not store the address anywhere else.</p>
 <h2>Contact</h2>
 <p>If you email me, I get your email address and what you write. It stays in my mailbox while the conversation lasts and as long afterwards as the law requires (Art. 6 (1)(b) and (f) GDPR). If you open an issue on the project's GitHub page, your GitHub name and text are public on GitHub, which handles them under its own privacy statement.</p>

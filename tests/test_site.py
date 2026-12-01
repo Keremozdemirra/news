@@ -184,6 +184,7 @@ class SitePages(SiteMeta):
             self.assertIn('<input type="email"', h)
             self.assertIn("Get the daily email", h)
             self.assertIn("One email a day. Unsubscribe in one click.", h)
+            self.assertIn("/privacy/#email-signup", h)
             self.assertIn("form-action 'self' https://buttondown.com", h)  # the CSP lets the form leave the site
         priv = (out / "privacy" / "index.html").read_text()
         for s in ("Buttondown", "https://buttondown.com/legal/privacy", "Art. 6 (1)(a) GDPR", "unsubscribe link"):
