@@ -215,6 +215,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T02:08:49+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T02:09:36+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -385,6 +397,22 @@
    "text": "Amazon's Trainium4 chip joins efforts by AMD, Microsoft and other companies to dethrone Nvidia or at least dent its dominance.",
    "why": "source says companies are hoping; copy drops the hedge",
    "at": "2026-12-01T00:58:52+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
+   "headline": "Washington says new Chinese rules raise risks for US companies",
+   "claim": "S1",
+   "text": "Recent turmoil around Huang has raised concerns about US AI chips reaching China.",
+   "why": "Sentence concerns Huang's turmoil, a different event than the warning.",
+   "at": "2026-12-01T02:08:49+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/",
+   "headline": "Japan's firms raise capital spending 2.2% from the prior quarter",
+   "claim": "H",
+   "text": "Japan's firms raise capital spending 2.2% from the prior quarter",
+   "why": "Source's 2.2% excludes software; headline drops that qualifier.",
+   "at": "2026-12-01T02:08:49+00:00"
   }
  ]
 }

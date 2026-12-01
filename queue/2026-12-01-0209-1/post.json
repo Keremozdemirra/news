@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-01-0209-1",
+ "batch": "2026-12-01-0209",
+ "n": 1,
+ "created": "2026-12-01T02:09:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kansas judge delays Nidal Hasan's execution by firing squad\n\nMattivi ruled in Kansas City on Monday after Hasan asked for more time to pursue a legal challenge. Hasan would have been the first person executed by the U.S. military since 1961. President Donald Trump approved the execution in October. Trump administration officials are moving to appeal the ruling, the Guardian reported.\n\nReported by The New York Times; CNBC; South China Morning Post; The Guardian and 3 more.\n\nSend this to a colleague who follows policy.\n\n#politics #nidalhasan\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html",
+  "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+  "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3376357/us-judge-delays-firing-squad-execution-fort-hood-shooter-nidal-hasan",
+  "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter"
+ ],
+ "headlines": [
+  "Kansas judge delays Nidal Hasan's execution by firing squad"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 11.932,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Nidal Hasan",
+ "person_role": "American former Army major convicted of the 2009 Fort Hood shooting",
+ "image_query": "Fort Hood entrance",
+ "orgs": [
+  "Fort Hood"
+ ],
+ "venue": "Fort Hood",
+ "logo_names": [],
+ "dek": "Mattivi ruled in Kansas City on Monday after Hasan asked for more time to pursue a legal challenge.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Hasan would have been the first person executed by the U.S. military since 1961. President Donald Trump approved the execution in October. Trump administration officials are moving to appeal the ruling, the Guardian reported.",
+ "supported": "1ec71dc93a33",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNBC",
+  "South China Morning Post",
+  "The Guardian",
+  "France 24",
+  "Al Jazeera",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-11-30T22:30:31+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-11-30T22:57:31+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-11-30T23:34:17+00:00"
+  ],
+  [
+   "France 24",
+   "2026-11-30T23:54:46+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-11-30T23:59:43+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-01T00:21:48+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-01T01:41:38+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+  "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html",
+  "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
