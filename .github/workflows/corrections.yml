@@ -1,8 +1,8 @@
 name: corrections
-# Carries a new corrections.json entry to the social posts of the article: a reply on Bluesky and Threads, an edit of the
-# Telegram message, a comment on the Instagram post (the API cannot edit a caption). It also refreshes state/history.json, the
-# ledger behind the public edit history. Nothing is sent before approval: a new correction becomes a draft in
-# state/corrections-push.json, and `python3 -m aidaily corrections approve <id>` committed to main releases it. Starts when
+# Carries a new corrections.json entry to the social posts of the article as one fixed line, "Thanks — this has been
+# corrected: <article url>": a reply on Bluesky, Threads and Telegram, a comment on the Instagram post. It also refreshes
+# state/history.json, the ledger behind the public edit history. Each correction is first a draft in
+# state/corrections-push.json; a draft that is the template exactly is approved on the spot, any other text never posts. Starts when
 # corrections.json or that state file changes on main, and every hour to retry a channel that refused; with nothing pending it changes nothing. Off with
 # desk.json propagate_corrections=false.
 on:

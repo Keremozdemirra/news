@@ -76,8 +76,7 @@ class Push(unittest.TestCase):
         self.cfile = d / "corrections.json"
         self.cfile.write_text(json.dumps([FIX]))
         self.state = d / "state.json"
-        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00",
-                                          "approved": {cp.key(FIX): {"text": cp._fingerprint(FIX)}}}))
+        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00"}))
         self.fakes = {"bluesky": Bsky(), "threads": Threads(), "telegram": Telegram(), "instagram": IG()}
         self.patches = [mock.patch.object(desk, "QUEUE", d / "queue"), mock.patch.dict(desk.CONFIG, {"propagate_corrections": True})]
         for p in self.patches:
@@ -88,17 +87,22 @@ class Push(unittest.TestCase):
         f = fakes or self.fakes
         return cp.run(NOW, {k: (lambda v=v: v) for k, v in f.items()}, self.state, self.cfile)
 
-    def test_every_channel_gets_the_correction_with_the_corrections_page(self):
+    def test_every_channel_gets_the_fixed_template_and_nothing_else(self):
         out = self.go()
         self.assertEqual(sorted((c, o) for _, c, o in out), [(c, "sent") for c in sorted(cp.CHANNELS)])
-        text = self.fakes["bluesky"].created[0]["text"]
-        self.assertTrue(text.startswith("Correction: The rate was 4.4 percent") and text.endswith("/corrections/"))
-        self.assertEqual(self.fakes["bluesky"].created[0]["reply"]["parent"], {"uri": POST["platforms"]["bluesky"]["id"], "cid": "bafy"})
-        self.assertEqual(self.fakes["threads"].sent[0][0], "t1")
+        want = "Thanks — this has been corrected: " + P.story_page(POST)
+        self.assertEqual(cp.reply_text(POST), want)
+        rec = self.fakes["bluesky"].created[0]
+        self.assertEqual(rec["text"], want)
+        self.assertEqual(rec["reply"]["parent"], {"uri": POST["platforms"]["bluesky"]["id"], "cid": "bafy"})
+        self.assertEqual(rec["facets"][0]["features"][0]["uri"], P.story_page(POST))
+        self.assertEqual(self.fakes["threads"].sent[0], ("t1", want))
         method, params = self.fakes["telegram"].calls[0]
-        self.assertEqual((method, params["message_id"]), ("editMessageCaption", 42))
-        self.assertIn("<b>Correction</b>: The rate was 4.4 percent", params["caption"])
-        self.assertEqual(self.fakes["instagram"].calls[0][:2], ("POST", "179/comments"))
+        self.assertEqual((method, params["text"], params["reply_parameters"]), ("sendMessage", want, {"message_id": 42}))
+        self.assertEqual(self.fakes["instagram"].calls[0], ("POST", "179/comments", {"message": want}))
+        # the correction's own wording (free text) reaches no channel
+        sent = json.dumps([rec, self.fakes["threads"].sent, self.fakes["telegram"].calls, self.fakes["instagram"].calls])
+        self.assertNotIn("4.4 percent", sent)
 
     def test_second_run_touches_nothing(self):
         self.go()
@@ -109,7 +113,7 @@ class Push(unittest.TestCase):
         self.assertTrue(all(done[c].get("at") for c in cp.CHANNELS))
 
     def test_a_failed_channel_is_retried_alone_and_stops_after_five(self):
-        self.fakes["telegram"] = Telegram(fail="telegram editMessageCaption: HTTP 400: Bad Request: chat not found")
+        self.fakes["telegram"] = Telegram(fail="telegram sendMessage: HTTP 400: Bad Request: chat not found")
         out = dict((c, o) for _, c, o in self.go())
         self.assertTrue(out["telegram"].startswith("failed") and out["bluesky"] == "sent")
         for _ in range(6):
@@ -117,12 +121,8 @@ class Push(unittest.TestCase):
         self.assertEqual(len(self.fakes["bluesky"].created), 1)
         self.assertEqual(len(self.fakes["telegram"].calls), 5)
 
-    def test_not_modified_counts_as_done(self):
-        self.fakes["telegram"] = Telegram(fail="telegram editMessageCaption: Bad Request: message is not modified")
-        self.assertEqual(dict((c, o) for _, c, o in self.go())["telegram"], "sent")
-
     def test_bluesky_reply_already_in_the_thread_is_not_sent_twice(self):
-        text = cp.note(FIX, 290)
+        text = cp.reply_text(POST)
         self.fakes["bluesky"] = Bsky(thread=[{"post": {"uri": "at://x/y/z", "record": {"text": text}}}])
         self.go()
         self.assertEqual(self.fakes["bluesky"].created, [])
@@ -139,89 +139,95 @@ class Push(unittest.TestCase):
         with mock.patch.dict(desk.CONFIG, {"propagate_corrections": False}):
             self.assertEqual(self.go(), [])
 
-    def test_long_caption_gets_a_reply_instead_of_an_edit(self):
-        with mock.patch.object(cp, "_telegram_text", return_value=None):
-            self.go()
-        method, params = self.fakes["telegram"].calls[0]
-        self.assertEqual((method, params["reply_parameters"]), ("sendMessage", {"message_id": 42}))
 
 
 class Gate(unittest.TestCase):
-    """D1: a correction reply is a draft until approved; only the approved text goes out."""
+    """D1 drafts stay; a draft that is the fixed template exactly is approved on the spot, any other text never posts."""
     go = Push.go
 
     def setUp(self):
         Push.setUp(self)
-        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00"}))
         self.k = cp.key(FIX)
 
     def sent(self):
         f = self.fakes
         return len(f["bluesky"].created) + len(f["threads"].sent) + len(f["telegram"].calls) + len(f["instagram"].calls)
 
-    def test_nothing_goes_out_before_approval_and_the_draft_shows_each_channels_text(self):
-        with mock.patch("builtins.print"):
-            out = self.go()
-            self.go()
-        self.assertEqual(self.sent(), 0)
-        self.assertEqual(len(out), 1)
-        self.assertIn(f"corrections approve {self.k}", out[0][2])
-        [(k, d)] = cp.list_drafts(self.state)
-        self.assertEqual((k, d["post"]), (self.k, POST["id"]))
-        self.assertEqual(sorted(d["channels"]), sorted(cp.CHANNELS))
-        self.assertEqual(d["channels"]["bluesky"], cp.note(FIX, 290))
-        self.assertNotIn("corrections", json.loads(self.post_path.read_text()))
-
-    def test_approve_releases_it_on_the_next_run_and_the_draft_leaves_the_list(self):
+    def test_a_template_draft_is_kept_and_auto_approved(self):
         with mock.patch("builtins.print"):
             self.go()
-            cp.decide(self.k, "approve", by="manager", now=NOW, state_path=self.state)
-            self.assertEqual(cp.list_drafts(self.state), [])
-            out = self.go()
-        self.assertEqual(sorted(c for _, c, o in out if o == "sent"), sorted(cp.CHANNELS))
         st = json.loads(self.state.read_text())
-        self.assertEqual(st["approved"][self.k]["by"], "manager")
+        d = st["drafts"][self.k]
+        self.assertEqual(sorted(d["channels"]), sorted(cp.CHANNELS))
+        self.assertTrue(all(t == cp.reply_text(POST) for t in d["channels"].values()))
+        self.assertEqual((st["approved"][self.k]["by"], st["approved"][self.k]["text"]), ("template", d["text"]))
+        self.assertEqual(self.sent(), 4)
+        self.assertEqual(cp.list_drafts(self.state), [])
 
-    def test_a_text_changed_after_approval_goes_back_to_draft(self):
-        with mock.patch("builtins.print"):
+    def test_any_other_text_stays_a_draft_and_never_posts(self):
+        off = lambda post, c: {ch: cp.reply_text(post) + " Sorry!" for ch in cp.CHANNELS}  # noqa: E731
+        with mock.patch.object(cp, "drafts_text", off), mock.patch("builtins.print"):
+            out = self.go()
             self.go()
-            cp.decide(self.k, "approve", state_path=self.state)
-            self.cfile.write_text(json.dumps([dict(FIX, right="The rate was 4.5 percent, not 4.2.")]))
+            # a manual approval does not release it either
+            cp.decide(self.k, "approve", by="manager", now=NOW, state_path=self.state)
             self.go()
         self.assertEqual(self.sent(), 0)
+        self.assertIn("never sent", out[0][2])
+        self.assertNotIn("corrections", json.loads(self.post_path.read_text()))
         [(k, d)] = cp.list_drafts(self.state)
-        self.assertIn("4.5 percent", d["channels"]["threads"])
+        self.assertEqual(k, self.k)
+
+    def test_one_odd_channel_holds_the_whole_correction(self):
+        def off(post, c):
+            got = {ch: cp.reply_text(post) for ch in cp.CHANNELS}
+            got["telegram"] = "Thanks - this has been corrected: " + P.story_page(post)  # a hyphen, not the dash
+            return got
+        with mock.patch.object(cp, "drafts_text", off), mock.patch("builtins.print"):
+            self.go()
+        self.assertEqual(self.sent(), 0)
+
+    def test_the_sender_refuses_a_non_template_text(self):
+        post = dict(POST, corrections={self.k: {"bluesky": {"id": "at://x", "at": "2026-11-30T16:00:00+00:00"}}})
+        self.post_path.write_text(json.dumps(post))
+        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00",
+                                          "drafts": {self.k: {"post": POST["id"], "text": cp._fingerprint(FIX),
+                                                              "channels": {"threads": "Correction: free text"}}}}))
+        with mock.patch.object(cp, "_draft", return_value=False), mock.patch("builtins.print"):
+            out = dict((c, o) for _, c, o in self.go())
+        self.assertTrue(out["threads"].startswith("failed: refused"))
+        self.assertEqual(self.fakes["threads"].sent, [])
 
     def test_rejected_is_never_sent_and_an_unknown_id_is_refused(self):
+        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00", "rejected": {self.k: {"by": "manager"}}}))
         with mock.patch("builtins.print"):
             self.go()
-            cp.decide(self.k, "reject", state_path=self.state)
-            self.go()
         self.assertEqual(self.sent(), 0)
-        self.assertEqual(cp.list_drafts(self.state), [])
         with self.assertRaises(KeyError):
             cp.decide("nope", "approve", state_path=self.state)
 
-    def test_a_correction_already_out_before_the_gate_keeps_retrying(self):
+    def test_a_correction_already_out_before_the_gate_keeps_retrying_with_the_template(self):
         post = dict(POST, corrections={self.k: {"bluesky": {"id": "at://x", "at": "2026-11-30T16:00:00+00:00"},
                                                 "telegram": {"error": "chat not found", "tries": 1}}})
         self.post_path.write_text(json.dumps(post))
         with mock.patch("builtins.print"):
             out = dict((c, o) for _, c, o in self.go())
         self.assertEqual(out.get("telegram"), "sent")
+        self.assertEqual(self.fakes["telegram"].calls[0][1]["text"], cp.reply_text(POST))
         self.assertEqual(self.fakes["bluesky"].created, [])
 
-    def test_the_cli_lists_and_approves(self):
+    def test_the_cli_lists_and_records(self):
         from aidaily import __main__ as M
-        with mock.patch("builtins.print"):
+        off = lambda post, c: {"threads": "Correction: free text"}  # noqa: E731
+        with mock.patch.object(cp, "drafts_text", off), mock.patch("builtins.print"):
             self.go()
         with mock.patch.object(desk, "STATE", self.state.parent), mock.patch.object(cp, "STATE", self.state.name), \
                 mock.patch("builtins.print") as pr:
             self.assertEqual(M.main(["corrections", "list"]), 0)
             self.assertIn("1 draft(s)", pr.call_args_list[-1][0][0])
             self.assertEqual(M.main(["corrections", "approve", self.k, "--by", "manager"]), 0)
+            self.assertIn("only a draft whose text is the fixed template", pr.call_args_list[-1][0][0])
             self.assertEqual(M.main(["corrections", "approve", "nope"]), 1)
-        self.assertEqual(cp.list_drafts(self.state), [])
 
 
 if __name__ == "__main__":

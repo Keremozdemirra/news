@@ -511,7 +511,7 @@ def main(argv=None):
             return 1
         verb = "approved" if args.action == "approve" else "rejected"
         print(f"corrections: {args.id} for {d['post']} {verb} by {args.by}"
-              + ("; commit state/corrections-push.json to main and the corrections workflow sends it" if verb == "approved" else "; it will not be sent"))
+              + ("; recorded, but only a draft whose text is the fixed template is ever sent" if verb == "approved" else "; it will not be sent"))
         return 0
     if args.cmd == "corrections-push":
         from . import corrections_push

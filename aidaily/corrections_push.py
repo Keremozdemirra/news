@@ -1,25 +1,25 @@
 """Carry a correction to the social posts of the article it corrects (desk.json "propagate_corrections").
 
-corrections.json is the record; this puts the same note where the readers of the original post are:
+corrections.json is the record; this puts one fixed line where the readers of the original post are, the TEMPLATE
+"Thanks — this has been corrected: <article url>" and nothing else (owner's rule 2026-12-01: no free text, no model text):
 
-  Bluesky    a reply under the original post, with a link to /corrections/
+  Bluesky    a reply under the original post
   Threads    a reply under the original post (the same reply call the desk's first-comment line uses)
-  Telegram   the channel message is edited: the correction is added under the original caption (editMessageCaption, or
-             editMessageText for a text post); when the caption has no room, a reply message under it instead
-  Instagram  the Graph API cannot edit a published caption (a media object accepts comment_enabled only), so the note
+  Telegram   a reply message under the channel message (the caption is no longer edited: that put free text in it)
+  Instagram  the Graph API cannot edit a published caption (a media object accepts comment_enabled only), so the line
              goes as a comment from the account under the post, the one place the API allows
 
 Idempotent: every channel's outcome is stored on the post (post["corrections"][key][channel]) and a done channel is never
-touched again; a Telegram edit is rebuilt from the same inputs, so a repeat is "message is not modified", counted as done;
-a Bluesky reply is also looked up in the post's thread before it is sent. A refusal is stored with its reason and retried
+touched again; a Bluesky reply is also looked up in the post's thread before it is sent. A refusal is stored with its reason and retried
 by the next run, five times at most. Corrections from before the first run (state/corrections-push.json "since") and
 withdrawals (the posts are taken down by `aidaily withdraw`) are left alone.
 
-Approval gate (decision 2026-12-01, legal pass D1): nothing goes out on its own. A new correction is saved as a draft in
-state/corrections-push.json "drafts", with the exact text each channel would get, and is sent only once
-`python3 -m aidaily corrections approve <id>` has recorded an approval for that very text ("approved"); a correction whose
-text changes after approval goes back to draft. `corrections list` shows the drafts, `corrections reject <id>` keeps one
-from ever being sent. A correction that already reached a channel before the gate keeps being retried where it failed.
+Draft gate (legal pass D1, then the template rule of 2026-12-01): every new correction is still saved as a draft in
+state/corrections-push.json "drafts", with the exact text each channel would get. A draft whose every text equals the
+TEMPLATE exactly is approved on the spot ("approved", by "template") and goes out in the same run; any other text stays a
+draft and is never sent, a manual `corrections approve` included, and the sender refuses any text that is not the template.
+`corrections reject <id>` keeps one from ever being sent. A correction that already reached a channel before the gate
+keeps being retried where it failed, with the template.
 """
 import hashlib
 import re
@@ -37,45 +37,53 @@ def key(c):
     return hashlib.sha1(f"{c.get('id')}|{c.get('time')}".encode()).hexdigest()[:10]
 
 
-def corrections_url():
-    return desk.CONFIG["site_url"].rstrip("/") + "/corrections/"
+TEMPLATE = "Thanks — this has been corrected: {url}"
 
 
-def note(c, limit):
-    """'Correction: <what is right>' with the corrections page address, cut to `limit` characters."""
-    tail = " " + corrections_url()
-    body = re.sub(r"\s+", " ", c.get("right", "")).strip()
-    text = f"Correction: {body}"
-    if len(text) + len(tail) > limit:
-        text = text[:limit - len(tail) - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-    return text + tail
+def reply_text(post):
+    """The one line a correction may put on a channel: the template with the article's own page."""
+    return TEMPLATE.format(url=P.story_page(post))
 
 
 def drafts_text(post, c):
     """{channel: text} the correction would put on each channel the post is on: what the approver reads."""
     plat = post.get("platforms") or {}
-    out = {}
-    if (plat.get("bluesky") or {}).get("id", "").startswith("at://"):
-        out["bluesky"] = note(c, 290)
-    if (plat.get("threads") or {}).get("id"):
-        out["threads"] = note(c, 450)
-    if (plat.get("telegram") or {}).get("id"):
-        out["telegram"] = "Correction: " + re.sub(r"\s+", " ", c.get("right", "")).strip() + " (added under the original message)"
-    if post.get("media_id") and post.get("status") == "published" and post.get("kind") != "story":
-        out["instagram"] = note(c, 1000)
-    return out
+    on = {"bluesky": (plat.get("bluesky") or {}).get("id", "").startswith("at://"),
+          "threads": bool((plat.get("threads") or {}).get("id")),
+          "telegram": bool((plat.get("telegram") or {}).get("id")),
+          "instagram": bool(post.get("media_id") and post.get("status") == "published" and post.get("kind") != "story")}
+    return {ch: reply_text(post) for ch in CHANNELS if on[ch]}
+
+
+def is_template(post, channels):
+    """True when every text of a draft is the fixed template for this post, character for character."""
+    return bool(channels) and all(t == reply_text(post) for t in channels.values())
 
 
 def _fingerprint(c):
     return hashlib.sha1(re.sub(r"\s+", " ", c.get("right", "")).strip().encode()).hexdigest()[:12]
 
 
-def approved(state, post, c):
-    """True when this correction may go out: approved for its current text, or already out on a channel before the gate."""
-    a = (state.get("approved") or {}).get(key(c))
-    if a and a.get("text") == _fingerprint(c):
-        return True
+def already_out(post, c):
+    """True when this correction reached a channel before the gate: its other channels keep being retried."""
     return any(v.get("at") for v in ((post.get("corrections") or {}).get(key(c)) or {}).values() if isinstance(v, dict))
+
+
+def approved(state, post, c, now=None):
+    """True when this correction may go out: its draft is the template exactly (approved on the spot and recorded), or it
+    was already out on a channel before the gate. A manual approval of any other text releases nothing."""
+    if (state.get("rejected") or {}).get(key(c)):
+        return False
+    if already_out(post, c):
+        return True
+    d = (state.get("drafts") or {}).get(key(c)) or {}
+    if not is_template(post, d.get("channels") or {}):
+        return False
+    a = (state.get("approved") or {}).get(key(c)) or {}
+    if a.get("by") != "template" or a.get("text") != d.get("text"):
+        state.setdefault("approved", {})[key(c)] = {"at": (now or desk.now()).isoformat(timespec="seconds"), "by": "template",
+                                                    "text": d.get("text"), "post": post["id"]}
+    return True
 
 
 def _draft(state, post, c, now):
@@ -95,8 +103,9 @@ def list_drafts(state_path=None):
     """[(id, draft)] waiting for approval, oldest first."""
     state = desk._load(state_path or desk.STATE / STATE, {})
     ok, no = state.get("approved") or {}, state.get("rejected") or {}
+    # only a template approval releases a draft, so a manual approval does not take one off the list
     rows = [(k, d) for k, d in (state.get("drafts") or {}).items()
-            if k not in no and (ok.get(k) or {}).get("text") != d.get("text")]
+            if k not in no and not ((ok.get(k) or {}).get("by") == "template" and ok[k].get("text") == d.get("text"))]
     return sorted(rows, key=lambda r: r[1].get("created", ""))
 
 
@@ -133,15 +142,13 @@ def pending(since, path=None):
     return out
 
 
-# one function per channel: (client, post, correction, all corrections of the post up to this one) -> {"id": ...} or None
-# when there is nothing to do there
+# one function per channel: (client, post, the draft's text) -> {"id": ...} or None when there is nothing to do there
 
-def _bluesky(client, post, c, notes):
+def _bluesky(client, post, text):
     slot = (post.get("platforms") or {}).get("bluesky") or {}
     uri = slot.get("id", "")
     if not uri.startswith("at://") or slot.get("removed"):
         return None
-    text = note(c, 290)
     repo, coll, rkey = uri[5:].split("/", 2)
     # already sent (a state commit lost): the original's thread holds a reply with this very text
     try:
@@ -158,7 +165,7 @@ def _bluesky(client, post, c, notes):
                        {"identifier": client.env["BSKY_HANDLE"], "password": client.env["BSKY_APP_PASSWORD"]})
     record = {"$type": "app.bsky.feed.post", "text": text, "langs": ["en"], "reply": {"root": (parent["value"].get("reply") or {}).get("root", ref), "parent": ref},
               "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")}
-    url = corrections_url()
+    url = P.story_page(post)
     start = text.encode().find(url.encode())
     if start >= 0:
         record["facets"] = [{"index": {"byteStart": start, "byteEnd": start + len(url.encode())},
@@ -168,52 +175,28 @@ def _bluesky(client, post, c, notes):
     return {"id": got.get("uri", "")}
 
 
-def _threads(client, post, c, notes):
+def _threads(client, post, text):
     slot = (post.get("platforms") or {}).get("threads") or {}
     if not slot.get("id") or slot.get("removed"):
         return None
-    return client.reply(slot["id"], note(c, 450))
+    return client.reply(slot["id"], text)
 
 
-def _telegram_text(post, notes):
-    """The original caption with every correction so far under it, or None when they do not fit in 1024 characters."""
-    base = P.telegram_caption(post)
-    extra = "".join(f"\n\n<b>Correction</b>: {P._h(re.sub(chr(10), ' ', n))}" for n in notes)
-    text = base + extra
-    return text if P._visible(text) <= 1024 else None
-
-
-def _telegram(client, post, c, notes):
+def _telegram(client, post, text):
     slot = (post.get("platforms") or {}).get("telegram") or {}
     if not slot.get("id") or slot.get("removed"):
         return None
-    chat, mid = client.env["TG_CHANNEL"], int(slot["id"])
-    # each correction shortened to what the caption can carry; the full text is on the corrections page
-    texts = [re.sub(r"\s+", " ", x.get("right", "")).strip() for x in notes]
-    for room in (400, 240, 140, 80):
-        text = _telegram_text(post, [t if len(t) <= room else t[:room - 1].rsplit(" ", 1)[0] + "…" for t in texts])
-        if text:
-            break
-    if text:
-        method = "editMessageText" if desk.photo_less_text(post) else "editMessageCaption"
-        params = {"chat_id": chat, "message_id": mid, "parse_mode": "HTML"}
-        params.update({"text": text, "link_preview_options": {"is_disabled": True}} if method == "editMessageText" else {"caption": text})
-        try:
-            client.call(method, params)
-        except P.PlatformError as e:
-            if "message is not modified" not in str(e):  # the same edit twice: already done
-                raise
-        return {"id": str(mid), "mode": "edit"}
-    got = client.call("sendMessage", {"chat_id": chat, "text": note(c, 900), "reply_parameters": {"message_id": mid},
+    mid = int(slot["id"])
+    got = client.call("sendMessage", {"chat_id": client.env["TG_CHANNEL"], "text": text, "reply_parameters": {"message_id": mid},
                                       "disable_notification": True, "link_preview_options": {"is_disabled": True}})
     return {"id": str(got["message_id"]), "mode": "reply"}
 
 
-def _instagram(client, post, c, notes):
+def _instagram(client, post, text):
     media = post.get("media_id")
     if not media or post.get("status") != "published" or post.get("kind") == "story":
         return None
-    return {"id": client.call("POST", f"{media}/comments", {"message": note(c, 1000)})["id"]}
+    return {"id": client.call("POST", f"{media}/comments", {"message": text})["id"]}
 
 
 SEND = {"bluesky": _bluesky, "threads": _threads, "telegram": _telegram, "instagram": _instagram}
@@ -231,20 +214,18 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
         desk._save(sp, state)
     since = desk._stamp(state["since"])
     todo = pending(since, corrections_path)
-    by_post = {}
-    for post, _, c in todo:
-        by_post.setdefault(post["id"], []).append(c)
     results, clients, gated = [], {}, []
     for post, path, c in todo:
-        if not approved(state, post, c):
-            if (state.get("rejected") or {}).get(key(c)):
-                continue
-            if _draft(state, post, c, now):
-                results.append((post["id"], key(c), "draft: awaits `python3 -m aidaily corrections approve " + key(c) + "`"))
-            gated.append(key(c))
+        if (state.get("rejected") or {}).get(key(c)):
+            continue
+        fresh = False if already_out(post, c) else _draft(state, post, c, now)
+        gated.append(key(c))
+        if not approved(state, post, c, now):
+            if fresh:
+                results.append((post["id"], key(c), "draft: its text is not the fixed template, so it is never sent"))
             continue
         done = post.setdefault("corrections", {}).setdefault(key(c), {})
-        notes = [x for x in by_post[post["id"]] if x["time"] <= c["time"]]
+        texts = ((state.get("drafts") or {}).get(key(c)) or {}).get("channels") or {}
         for ch in CHANNELS:
             slot = done.get(ch, {})
             if slot.get("at") or slot.get("skipped") or slot.get("tries", 0) >= MAX_TRIES:
@@ -252,7 +233,10 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
             try:
                 if ch not in clients:
                     clients[ch] = (factories or {}).get(ch, lambda ch=ch: _client(ch))()
-                got = SEND[ch](clients[ch], post, c, notes)
+                text = texts.get(ch, reply_text(post))
+                if text != reply_text(post):  # the last guard: nothing but the template ever reaches a channel
+                    raise ValueError("refused: the text is not the fixed correction template")
+                got = SEND[ch](clients[ch], post, text)
                 if got is None:
                     done[ch] = {"skipped": "no copy of the post there"}
                     results.append((post["id"], ch, "skipped"))
