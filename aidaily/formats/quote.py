@@ -56,7 +56,7 @@ def make(post, text, url=None, publisher=None):
 
 def _size(q):
     n = len(q)
-    return 74 if n < 90 else 66 if n < 150 else 58 if n < 210 else 50
+    return 96 if n < 70 else 84 if n < 100 else 74 if n < 150 else 62 if n < 210 else 54
 
 
 def _day(d):
@@ -64,25 +64,26 @@ def _day(d):
 
 
 def card(c):
-    inner = (ST.kicker("Quote", _day(c["date"]))
-             + f'<div style="margin-top:18px;font-size:190px;line-height:0.8;font-weight:800;color:{ST.ACCENT};height:110px">“</div>'
-             + f'<div style="margin-top:14px;font-size:{_size(c["quote"])}px;font-weight:600;line-height:1.16;letter-spacing:-0.02em">{T.t(c["quote"])}</div>'
-             + f'<div style="margin-top:52px;padding-top:30px;border-top:2px solid {ST.RULE}">'
-               f'<div style="font-size:46px;font-weight:700;letter-spacing:-0.02em">{T.t(c["person"])}</div>'
-               f'<div style="margin-top:6px;font-size:32px;color:{ST.MUTED};font-weight:500">{T.t(c["role"])}</div></div>'
-             + ST.credit(f'Source: {c["publisher"]}, {_day(c["date"])}', margin=26))
-    return ST.shell(inner, foot="Word for word from the source")
+    inner = (f'<div>{ST.kicker("Quote", _day(c["date"]))}'
+             f'<div style="margin-top:30px;font-size:200px;line-height:0.62;height:100px;font-weight:800;color:{ST.ACCENT}">\u201c</div></div>'
+             f'<div style="flex:1;display:flex;align-items:center"><div style="font-size:{_size(c["quote"])}px;font-weight:600;line-height:1.16;'
+             f'letter-spacing:-0.02em">{T.t(c["quote"])}</div></div>'
+             f'<div><div style="padding-top:30px;border-top:2px solid {ST.RULE}">'
+             f'<div style="font-size:48px;font-weight:700;letter-spacing:-0.02em">{T.t(c["person"])}</div>'
+             f'<div style="margin-top:6px;font-size:34px;color:{ST.MUTED};font-weight:500">{T.t(c["role"])}</div></div>'
+             + ST.credit(f'Source: {c["publisher"]}, {_day(c["date"])}', margin=24) + "</div>")
+    return ST.shell(inner, foot="Word for word from the source", spread=True)
 
 
 def context(c):
     para = c["paragraph"]
-    inner = (ST.kicker("In context", _day(c["date"]))
-             + ST.headline(c["headline"], size=56, margin=22)
-             + f'<div style="margin-top:36px;padding:30px 0 30px 32px;border-left:4px solid {ST.ACCENT};font-size:34px;line-height:1.38;color:{ST.TEXT}">'
-               f'{T.t(para[:520] + ("…" if len(para) > 520 else ""))}</div>'
-             + ST.small("The paragraph above is the source's own text, unchanged.", 28, margin=22)
-             + ST.credit(f'{c["publisher"]}, {_day(c["date"])}: {S.short_url(c["url"], 60)}', margin=22))
-    return ST.shell(inner, foot="Read the full story at the source")
+    shown = para[:520] + ("\u2026" if len(para) > 520 else "")
+    inner = (f'<div>{ST.kicker("In context", _day(c["date"]))}{ST.headline(c["headline"], size=64, margin=22)}</div>'
+             f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center">'
+             f'<div style="padding:30px 0 30px 32px;border-left:4px solid {ST.ACCENT};font-size:{54 if len(shown) < 260 else 46}px;line-height:1.36;color:{ST.TEXT}">{T.t(shown)}</div>'
+             + ST.small("The paragraph above is the source's own text, unchanged.", 28, margin=22) + "</div>"
+             + f'<div>{ST.credit(f"{c['publisher']}, {_day(c['date'])}: {S.short_url(c['url'], 60)}", margin=0)}</div>')
+    return ST.shell(inner, foot="Read the full story at the source", spread=True)
 
 
 def build(c):

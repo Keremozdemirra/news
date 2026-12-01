@@ -259,7 +259,8 @@
      "evidence": [
       {
        "source": "ecb",
-       "quote": "2026 16 Sep. 2.50 2.65 - 2.90"
+       "quote": "2026 16 Sep. 2.50 2.65 - 2.90",
+       "table": true
       }
      ]
     },

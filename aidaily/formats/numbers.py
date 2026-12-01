@@ -54,7 +54,7 @@ def candidates(text):
                 if YEAR.match(f) or not S.figure_in_text(f, text) or f in seen:
                     continue
                 c = clause(sent, f)
-                if c and f in c and c in text:
+                if c and c[:1].isupper() and f in c and c in text:   # a whole sentence or clause, not a mid-sentence fragment
                     out.append((f, c, len(re.findall(r"\d", f))))
                     seen.add(f)
                 break   # one figure per sentence: three different pieces of the story
@@ -85,30 +85,30 @@ def _clause_html(c, f):
 
 
 def cover(d):
-    inner = (ST.kicker("By the numbers", _day(d["date"])) + ST.headline(d["headline"], size=76, margin=30)
-             + ST.small("Three figures from the reporting, each as the source prints it.", 34, margin=36)
-             + f'<div style="margin-top:44px;display:flex;gap:30px;align-items:baseline;padding-top:30px;border-top:2px solid {ST.RULE}">'
-             + "".join(f'<span class="num" style="font-size:{64 if len(x["figure"]) < 9 else 52}px;font-weight:800;letter-spacing:-0.03em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</span>'
-                       for i, x in enumerate(d["figures"])) + "</div>")
-    return ST.shell(inner, foot="3 figures, sourced")
+    row = "".join(f'<span class="num" style="font-size:{72 if len(x["figure"]) < 9 else 54}px;font-weight:800;letter-spacing:-0.03em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</span>'
+                  for i, x in enumerate(d["figures"]))
+    inner = (f'<div>{ST.kicker("By the numbers", _day(d["date"]))}{ST.headline(d["headline"], size=80, margin=30)}'
+             f'{ST.small("Three figures from the reporting, each as the source prints it.", 36, margin=34)}</div>' + ST.ghost("3") +
+             f'<div style="padding-top:30px;border-top:2px solid {ST.RULE};display:flex;flex-wrap:wrap;gap:12px 40px;align-items:baseline">{row}</div>')
+    return ST.shell(inner, foot="3 figures, sourced", spread=True)
 
 
 def figures(d):
     rows = "".join(
-        f'<div style="padding:34px 0;border-bottom:1px solid {ST.RULE}">'
+        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid {ST.RULE}">'
         f'<div class="num" style="font-size:112px;font-weight:800;line-height:1;letter-spacing:-0.04em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</div>'
         f'<div style="margin-top:14px;font-size:34px;line-height:1.35;color:{ST.MUTED}">{_clause_html(x["clause"], x["figure"])}</div></div>'
         for i, x in enumerate(d["figures"]))
-    return ST.shell(ST.kicker("By the numbers", _day(d["date"])) + f'<div style="margin-top:10px;border-top:2px solid {ST.RULE}">{rows}</div>',
-                    foot="Lines are the source's own words")
+    inner = (ST.kicker("By the numbers", _day(d["date"])) + f'<div style="margin-top:14px;border-top:2px solid {ST.RULE};flex:1;display:flex;flex-direction:column">{rows}</div>')
+    return ST.shell(inner, foot="Lines are the source's own words", spread=True)
 
 
 def source(d):
-    inner = (ST.kicker("Source", _day(d["date"])) + ST.headline(d["headline"], size=52, margin=24)
+    inner = (f'<div>{ST.kicker("Source", _day(d["date"]))}{ST.headline(d["headline"], size=58, margin=24)}'
              + ST.small(f'Every figure and line on the last slide is printed in this {d["publisher"]} article of {_day(d["date"])}. '
-                        "Lines are cut from the article's sentences without changing a word.", 34, margin=34)
-             + ST.credit(f'{d["publisher"]}, {_day(d["date"])}: {S.short_url(d["url"], 64)}', margin=34))
-    return ST.shell(inner, foot="Read the full story at the source")
+                        "Lines are cut from the article's sentences without changing a word.", 38, margin=34) + "</div>" + ST.ghost("\u2713")
+             + f'<div style="padding-top:26px;border-top:2px solid {ST.RULE}">{ST.credit(f"{d['publisher']}, {_day(d['date'])}: {S.short_url(d['url'], 64)}", margin=0)}</div>')
+    return ST.shell(inner, foot="Read the full story at the source", spread=True)
 
 
 def build(d):

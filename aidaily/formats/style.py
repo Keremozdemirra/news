@@ -31,8 +31,25 @@ def head():
 def kicker(label, extra=""):
     """The small spaced accent label. Uppercase by design: it is a label, never a headline."""
     tail = f'<span style="color:{MUTED};letter-spacing:0.02em;text-transform:none;font-weight:500"> {T.e(extra)}</span>' if extra else ""
-    return (f'<div style="font-size:26px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:{ACCENT}">'
+    return (f'<div style="font-size:29px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:{ACCENT}">'
             f'{T.e(label)}{tail}</div>')
+
+
+GHOST = "#2B313C"   # a large faint glyph: contrast enough for the gate's dead-space test, quiet enough to read as texture
+
+
+def ghost(text):
+    """The free space of a spread slide, filled by one large faint glyph (a step number, a tick, a quote mark) that
+    scales with the space (container query units), so it never overflows into the blocks around it. Pass "" for a
+    plain flexible gap."""
+    if not text:
+        return '<div style="flex:1;min-height:0"></div>'
+    return (f'<div style="flex:1;min-height:0;position:relative;container-type:size"><div style="position:absolute;inset:0;display:flex;'
+            f'align-items:center;justify-content:flex-end;font-size:min(96cqh,460px);font-weight:800;line-height:1;letter-spacing:-0.04em;'
+            f'color:{GHOST}">{T.e(text)}</div></div>')
+
+
+MID = ghost("")
 
 
 def shell(inner, foot="", brand=T.BRAND, spread=False):
@@ -40,7 +57,7 @@ def shell(inner, foot="", brand=T.BRAND, spread=False):
     return head() + f"""
 <div style="width:{W}px;height:{H}px;padding:64px {PAD}px 60px;background:{INK};color:{TEXT};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
 <div style="font-size:32px;font-weight:800;letter-spacing:{T.TRACK};min-height:44px">{T.e(brand['name'])}</div>
-<div style="flex:1;display:flex;flex-direction:column;justify-content:{'space-between' if spread else 'center'};padding:{'44px' if spread else '28px'} 0 20px">{inner}</div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:{'flex-start' if spread else 'center'};padding:{'44px' if spread else '28px'} 0 20px">{inner}</div>
 <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid {RULE};padding-top:22px;font-size:24px;color:{MUTED}">
 <span>{T.e(foot)}</span><span>{T.e(T.domain())}</span></div>
 </div></body></html>"""

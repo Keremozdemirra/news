@@ -12,7 +12,7 @@ from . import render as FR
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
 QUOTES = ("2026-12-01-1324-2", "2026-12-01-0959-3")
-NUMBERS = ("2026-11-30-0402-3", "2026-12-01-0135-1")
+NUMBERS = ("2026-11-30-0117-1", "2026-12-01-0135-1")
 
 
 def post(i):

@@ -110,8 +110,9 @@ def cover(ds, rows, label):
                f'letter-spacing:-0.04em;color:{ST.ACCENT}">{T.t(hero)}</span>'
                f'<span style="font-size:48px;font-weight:700">{T.t(first["name"])}</span></div>'
              + ST.small(f"{len(rows)} entries, each with its source and date. Swipe.", 32, margin=34) + "</div>")
-    also = "  \u00b7  ".join(f"{r['name']} {_shown(r, ds)}" for r in rows[1:4])
-    inner = inner.replace(f'</div><div style="padding-top:34px;border-top', f'</div><div style="font-size:36px;line-height:1.4;color:{ST.MUTED};font-weight:500"><span style="color:{ST.TEXT};font-weight:700">Also in the list</span><br>{T.t(also)}</div><div style="padding-top:34px;border-top', 1)
+    names = [f"{r['name']} {_shown(r, ds)}" for r in rows[1:4]]
+    also = "  \u00b7  ".join(names if sum(map(len, names)) <= 40 else names[:2])   # one line at this size
+    inner = inner.replace(f'</div><div style="padding-top:34px;border-top', f'</div>{ST.MID}<div style="font-size:36px;line-height:1.4;color:{ST.MUTED};font-weight:500"><span style="color:{ST.TEXT};font-weight:700">Also in the list</span><br>{T.t(also)}</div>{ST.MID}<div style="padding-top:34px;border-top', 1)
     return ST.shell(inner, foot=f"{len(rows)} rows, sourced", spread=True)
 
 
