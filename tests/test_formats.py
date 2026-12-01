@@ -251,10 +251,12 @@ class Schedule(unittest.TestCase):
     def at(self, y, m, d, h, mi=0):
         return datetime(y, m, d, h, mi, tzinfo=timezone.utc)
 
-    def test_every_switch_ships_off(self):
+    def test_the_quote_card_ships_off_and_the_switches_are_booleans(self):
+        # quote cards reuse a source's sentences: off until the quotation-rights check; the other four were turned on 2 Dec 2026
         cfg = json.loads((Path(desk.__file__).resolve().parent.parent / "desk.json").read_text())["growth"]
         for name in schedule.SWITCH.values():
-            self.assertIs(cfg[name], False)
+            self.assertIsInstance(cfg[name], bool)
+        self.assertIs(cfg["format_quote"], False)
 
     def test_nothing_is_due_with_the_switches_off(self):
         self.assertIsNone(schedule.due(self.at(2026, 12, 1, 17, 5))[0])
