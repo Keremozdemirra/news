@@ -136,7 +136,9 @@ def pending(since, path=None):
         if c.get("withdrawn") or not t or t < since or c["id"] not in posts:
             continue
         post, pp = posts[c["id"]]
-        if not (post.get("platforms") or post.get("media_id")):
+        # on a channel means a copy there: a story that never went out (only a skipped or refused slot) would leave a
+        # draft with no channel, listed as waiting for approval for ever
+        if not drafts_text(post, c):
             continue
         out.append((post, pp, c))
     return out

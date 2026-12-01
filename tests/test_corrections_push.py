@@ -135,6 +135,14 @@ class Push(unittest.TestCase):
         self.cfile.write_text(json.dumps([dict(FIX, withdrawn=True)]))
         self.assertEqual(self.go(), [])
 
+    def test_a_correction_to_a_story_that_never_went_out_leaves_no_draft(self):
+        # only refused or skipped slots, no Instagram post: nothing to correct anywhere, and no draft waiting for ever
+        self.post_path.write_text(json.dumps(dict(POST, status="web", media_id="", platforms={
+            "telegram": {"error": "HTTP 400", "refused": "2026-12-01T07:00:00+00:00", "refusals": 1},
+            "threads": {"skipped": "outside its lane"}})))
+        self.assertEqual(self.go(), [])
+        self.assertEqual(cp.list_drafts(self.state), [])
+
     def test_off_by_the_flag(self):
         with mock.patch.dict(desk.CONFIG, {"propagate_corrections": False}):
             self.assertEqual(self.go(), [])
