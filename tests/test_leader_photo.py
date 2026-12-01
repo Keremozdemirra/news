@@ -126,11 +126,14 @@ class Audit(unittest.TestCase):
 
     def test_the_score_floors_still_apply_to_a_cover(self):
         low = record(score=6.0, platforms={})
+        # the floor is pinned here: other tests in the same shard change CONFIG, and a CI shard once saw no bluesky floor
+        floors = dict(desk.CONFIG.get("platform_min_score") or {}, bluesky=7.0)
         with mock.patch.object(desk, "topic_allowed", return_value=True), mock.patch.object(desk, "platform_room", return_value=1), \
-                mock.patch.object(desk, "story_sent_to", return_value=""), mock.patch("aidaily.europe.hold", return_value=""):
+                mock.patch.object(desk, "story_sent_to", return_value=""), mock.patch("aidaily.europe.hold", return_value=""), \
+                mock.patch.dict(desk.CONFIG, {"platform_min_score": floors}):
             self.assertIn("score floor", desk.platform_skip(low, "bluesky"))
-        self.assertEqual(desk.social_floor("bluesky"), desk.CONFIG["platform_min_score"]["bluesky"])
-        self.assertGreater(desk.social_floor("facebook"), 0)
+            self.assertEqual(desk.social_floor("bluesky"), 7.0)
+            self.assertGreater(desk.social_floor("facebook"), 0)
 
     def test_a_leader_photo_passes_when_the_headline_names_the_company(self):
         got = desk.audit(record(photo_file="Dario Amodei 2025.jpg", photo_kind="person", credit="Photo: X, CC BY 4.0, via Wikimedia Commons",
