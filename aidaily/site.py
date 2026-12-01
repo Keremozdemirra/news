@@ -1870,6 +1870,10 @@ def build(out=desk.HERE / "_site"):
     fonts = sorted(f.name for f in (ASSETS / "fonts").glob("*.woff2"))
     (out / "sw.js").write_text(offline.worker(BASE, ASSET_V, FONT_V, fonts))
     (out / "llms.txt").write_text(llms_txt(shown, news))
+    # AdSense seller record (IAB ads.txt). It also proves site ownership to AdSense without loading any Google
+    # script; the ad script itself waits for a consent banner (Kerem's account, 1 Dec 2026)
+    if desk.CONFIG.get("adsense_pub"):
+        (out / "ads.txt").write_text(f"google.com, {desk.CONFIG['adsense_pub']}, DIRECT, f08c47fec0942fa0\n")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n")
     (out / ".nojekyll").write_text("")
     print(f"site: {len(shown)} articles, {len(weeks)} weeks -> {out}")

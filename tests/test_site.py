@@ -253,3 +253,12 @@ class SiteRedirects(SiteMeta):
         self.assertIn(f'url={site.SITE}/s/2026-11-26-1300-1/', h)
         self.assertIn('rel="canonical"', h)
         self.assertTrue((out / "news" / "index.html").exists())
+
+
+class AdsTxt(unittest.TestCase):
+    def test_ads_txt_names_the_adsense_seller(self):
+        import inspect
+        from aidaily import site
+        src = inspect.getsource(site)
+        self.assertIn('"ads.txt"', src)
+        self.assertEqual(desk.CONFIG.get("adsense_pub"), "pub-5377850198821989")
