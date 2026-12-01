@@ -586,5 +586,11 @@
   "how": "",
   "readable": true,
   "checked": "2026-11-30T23:02:02+00:00"
+ },
+ "politico.com": {
+  "reserved": false,
+  "how": "",
+  "readable": true,
+  "checked": "2026-12-01T19:18:22+00:00"
  }
 }

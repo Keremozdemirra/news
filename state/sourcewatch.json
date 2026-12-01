@@ -1,0 +1,4208 @@
+{
+ "urls": {
+  "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot": {
+   "posts": [
+    "2026-11-28-1946-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss": {
+   "posts": [
+    "2026-11-28-1946-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "fef8c5ac",
+    "title_nums": [],
+    "sents": {
+     "c0f8d2ec": [
+      "24"
+     ],
+     "fd860e73": [
+      "6",
+      "14"
+     ],
+     "ca8309c3": [
+      "27"
+     ],
+     "c599a2f5": [
+      "53",
+      "120",
+      "48"
+     ]
+    },
+    "marks": 0,
+    "chars": 3499
+   }
+  },
+  "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal": {
+   "posts": [
+    "2026-11-28-1946-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first": {
+   "posts": [
+    "2026-11-28-1946-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027": {
+   "posts": [
+    "2026-11-28-2021-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.straitstimes.com/asia/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027": {
+   "posts": [
+    "2026-11-28-2021-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "6c2ba1b0",
+    "title_nums": [],
+    "sents": {
+     "467e74eb": [
+      "2"
+     ],
+     "e60e4367": [
+      "29",
+      "03",
+      "32",
+      "29",
+      "05",
+      "38",
+      "28"
+     ],
+     "347ba446": [
+      "28"
+     ],
+     "c49044d8": [
+      "28",
+      "11"
+     ],
+     "0ce2ec90": [
+      "06"
+     ]
+    },
+    "marks": 0,
+    "chars": 1781
+   }
+  },
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": {
+   "posts": [
+    "2026-11-28-2056-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "c531dda0",
+    "title_nums": [],
+    "sents": {
+     "2e55ebe5": [
+      "5"
+     ],
+     "814d6546": [
+      "5.2",
+      "5",
+      "5.2",
+      "5.5"
+     ],
+     "663fd53b": [
+      "1"
+     ]
+    },
+    "marks": 0,
+    "chars": 5072
+   }
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video": {
+   "posts": [
+    "2026-11-28-2207-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.straitstimes.com/asia/east-asia/taiwans-ruling-dpp-concedes-taipei-race-gains-key-cities": {
+   "posts": [
+    "2026-11-28-2207-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "67dd530b",
+    "title_nums": [],
+    "sents": {
+     "fd214194": [
+      "28",
+      "09",
+      "45",
+      "28",
+      "11",
+      "18"
+     ],
+     "914b45a6": [
+      "44"
+     ],
+     "f6ddd1e2": [
+      "48%"
+     ],
+     "b26bf326": [
+      "47%"
+     ],
+     "8d830430": [
+      "14",
+      "22"
+     ],
+     "5d939bce": [
+      "30",
+      "23"
+     ],
+     "99c9ceab": [
+      "28"
+     ],
+     "944194b7": [
+      "47"
+     ]
+    },
+    "marks": 0,
+    "chars": 3583
+   }
+  },
+  "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss": {
+   "posts": [
+    "2026-11-28-2331-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "bfa62b1d",
+    "title_nums": [],
+    "sents": {
+     "02421ea8": [
+      "143",
+      "5.6",
+      "24"
+     ],
+     "d40ae5b7": [
+      "400"
+     ],
+     "90851d72": [
+      "34",
+      "47000"
+     ],
+     "d947b747": [
+      "50"
+     ],
+     "24b5fe0b": [
+      "5"
+     ]
+    },
+    "marks": 0,
+    "chars": 2631
+   }
+  },
+  "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods": {
+   "posts": [
+    "2026-11-28-2331-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/": {
+   "posts": [
+    "2026-11-29-0002-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "55860876",
+    "title_nums": [],
+    "sents": {
+     "f7e71e97": [
+      "5"
+     ]
+    },
+    "marks": 0,
+    "chars": 1153
+   }
+  },
+  "https://www.lemonde.fr/en/environment/article/2026/11/28/earthquake-multiple-aftershocks-rattle-los-angeles_6790852_114.html": {
+   "posts": [
+    "2026-11-29-0002-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "b22766ea",
+    "title_nums": [
+     "5.0"
+    ],
+    "sents": {
+     "979c15c1": [
+      "5.0"
+     ],
+     "55d7a10f": [
+      "100"
+     ],
+     "b80a05e7": [
+      "40"
+     ],
+     "5346a3b6": [
+      "3000"
+     ],
+     "edbc04a3": [
+      "530"
+     ]
+    },
+    "marks": 0,
+    "chars": 3300
+   }
+  },
+  "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says": {
+   "posts": [
+    "2026-11-29-0036-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/": {
+   "posts": [
+    "2026-11-29-0036-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "b205da2c",
+    "title_nums": [],
+    "sents": {
+     "59ee315d": [
+      "1"
+     ],
+     "1816ed16": [
+      "28"
+     ],
+     "663fd53b": [
+      "1"
+     ]
+    },
+    "marks": 0,
+    "chars": 3772
+   }
+  },
+  "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html": {
+   "posts": [
+    "2026-11-29-0036-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "3102b9bb",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1510
+   }
+  },
+  "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/": {
+   "posts": [
+    "2026-11-29-0036-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5fcbeea9",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 2358
+   }
+  },
+  "https://www.straitstimes.com/asia/australianz/bondi-beach-attack-hero-receives-australias-highest-bravery-award": {
+   "posts": [
+    "2026-11-29-0036-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "c3b9adb4",
+    "title_nums": [],
+    "sents": {
+     "596e00cc": [
+      "4"
+     ],
+     "36a8800a": [
+      "29"
+     ],
+     "04302a7a": [
+      "29",
+      "07",
+      "37",
+      "29",
+      "05",
+      "31",
+      "29"
+     ],
+     "2360944d": [
+      "15"
+     ]
+    },
+    "marks": 0,
+    "chars": 1864
+   }
+  },
+  "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb": {
+   "posts": [
+    "2026-11-29-0036-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.koreaherald.com/article/10951658": {
+   "posts": [
+    "2026-11-29-0106-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e3c3b13e",
+    "title_nums": [
+     "50"
+    ],
+    "sents": {
+     "88086493": [
+      "29",
+      "10",
+      "00",
+      "00"
+     ],
+     "de98abda": [
+      "50"
+     ],
+     "cccb1ed5": [
+      "5",
+      "3.7"
+     ],
+     "f76f31ed": [
+      "9.258"
+     ],
+     "7c123b25": [
+      "25",
+      "12"
+     ],
+     "a0a15912": [
+      "50"
+     ],
+     "0148fd3f": [
+      "67"
+     ]
+    },
+    "marks": 0,
+    "chars": 3236
+   }
+  },
+  "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html": {
+   "posts": [
+    "2026-11-29-0141-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "7c4b0988",
+    "title_nums": [
+     "50%"
+    ],
+    "sents": {
+     "5cf34e09": [
+      "50"
+     ],
+     "a9c62870": [
+      "90",
+      "0.018",
+      "0.039"
+     ],
+     "94473a10": [
+      "24"
+     ],
+     "552cf70d": [
+      "2"
+     ],
+     "96c7b3ca": [
+      "38%"
+     ],
+     "b1f22e9d": [
+      "1.4",
+      "800"
+     ],
+     "a59ddeff": [
+      "2"
+     ],
+     "6e666913": [
+      "3"
+     ],
+     "17ddf409": [
+      "5"
+     ],
+     "c1cae85e": [
+      "6"
+     ],
+     "71246ec1": [
+      "7"
+     ],
+     "2f3b69a9": [
+      "8"
+     ],
+     "94ea072f": [
+      "9"
+     ],
+     "8015f66e": [
+      "10"
+     ],
+     "fdce3aa0": [
+      "11"
+     ],
+     "7e45ef9d": [
+      "12"
+     ]
+    },
+    "marks": 0,
+    "chars": 6152
+   }
+  },
+  "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html": {
+   "posts": [
+    "2026-11-29-0141-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "1503b3a2",
+    "title_nums": [
+     "50%"
+    ],
+    "sents": {
+     "e718e67d": [
+      "0.016",
+      "50%",
+      "0.037"
+     ],
+     "16e91d14": [
+      "0.30"
+     ],
+     "94473a10": [
+      "24"
+     ],
+     "b5be9c4f": [
+      "2"
+     ],
+     "96c7b3ca": [
+      "38%"
+     ],
+     "92b92809": [
+      "1.4",
+      "800"
+     ]
+    },
+    "marks": 0,
+    "chars": 2692
+   }
+  },
+  "https://www.straitstimes.com/business/trump-backed-world-liberty-crypto-token-falls-around-50-overnight": {
+   "posts": [
+    "2026-11-29-0141-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "8dc7e2cd",
+    "title_nums": [
+     "50%"
+    ],
+    "sents": {
+     "6a173cd5": [
+      "24"
+     ],
+     "ad8f4baa": [
+      "29",
+      "12",
+      "47",
+      "29",
+      "04",
+      "46"
+     ],
+     "79473903": [
+      "24",
+      "94%"
+     ],
+     "964604a0": [
+      "94",
+      "1"
+     ],
+     "051dad75": [
+      "45"
+     ],
+     "071f1bfd": [
+      "5.4",
+      "2.9"
+     ]
+    },
+    "marks": 0,
+    "chars": 3156
+   }
+  },
+  "https://www.skysports.com/f1/news/12040/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position": {
+   "posts": [
+    "2026-11-29-0216-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "f7c4d6aa",
+    "title_nums": [],
+    "sents": {
+     "f94f3f76": [
+      "4",
+      "2.30",
+      "28",
+      "19",
+      "21"
+     ],
+     "67f83bef": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "15"
+     ],
+     "2a14adce": [
+      "27"
+     ],
+     "5e080159": [
+      "1"
+     ],
+     "3e084829": [
+      "20"
+     ],
+     "bdf682af": [
+      "29",
+      "11.55",
+      "2.30",
+      "4",
+      "6",
+      "7",
+      "1"
+     ]
+    },
+    "marks": 0,
+    "chars": 6829
+   }
+  },
+  "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-29-0216-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "8e20609b",
+    "title_nums": [],
+    "sents": {
+     "f2c82bb9": [
+      "0.128"
+     ],
+     "03f39186": [
+      "0.480",
+      "0.07"
+     ],
+     "888c6c38": [
+      "0.041"
+     ],
+     "e7498b6d": [
+      "12",
+      "1",
+      "5",
+      "0.116"
+     ],
+     "45a75724": [
+      "0.4",
+      "0.5",
+      "0.6"
+     ],
+     "a8ea592e": [
+      "1.260"
+     ],
+     "ead824fb": [
+      "1"
+     ],
+     "980b37a9": [
+      "1",
+      "21.695",
+      "2"
+     ],
+     "788c43f1": [
+      "0.596",
+      "6"
+     ],
+     "ce96d2ff": [
+      "0.637",
+      "7"
+     ],
+     "206c8de0": [
+      "1.337",
+      "9"
+     ],
+     "e81dcee2": [
+      "1.439"
+     ]
+    },
+    "marks": 0,
+    "chars": 4140
+   }
+  },
+  "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1": {
+   "posts": [
+    "2026-11-29-0216-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live": {
+   "posts": [
+    "2026-11-29-0216-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.espn.com/soccer/story/_/id/50625346/jude-bellingham-diving-real-madrid-alaves-defeat": {
+   "posts": [
+    "2026-11-29-0251-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "8df58e0a",
+    "title_nums": [],
+    "sents": {
+     "5e6d57e4": [
+      "2",
+      "1"
+     ],
+     "40170405": [
+      "24",
+      "25"
+     ]
+    },
+    "marks": 0,
+    "chars": 1651
+   }
+  },
+  "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more": {
+   "posts": [
+    "2026-11-29-0251-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "9cebdff0",
+    "title_nums": [],
+    "sents": {
+     "9ee31950": [
+      "1",
+      "30",
+      "16",
+      "33"
+     ]
+    },
+    "marks": 0,
+    "chars": 162
+   }
+  },
+  "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga": {
+   "posts": [
+    "2026-11-29-0251-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.livemint.com/companies/people/who-is-aliko-dangote-africa-s-richest-man-taking-mega-refinery-public-in-blockbuster-ipo-net-worth-career-education-11795919650185.html": {
+   "posts": [
+    "2026-11-29-0354-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "f1f1a400",
+    "title_nums": [],
+    "sents": {
+     "469d7d0e": [
+      "1"
+     ],
+     "e8bca801": [
+      "120",
+      "54"
+     ],
+     "22fab8de": [
+      "525",
+      "0.39"
+     ],
+     "06f197db": [
+      "47"
+     ],
+     "adcfa20c": [
+      "17",
+      "30",
+      "2.1"
+     ],
+     "1abdb85f": [
+      "48"
+     ],
+     "66c8676a": [
+      "30"
+     ],
+     "349462c7": [
+      "2",
+      "1.47",
+      "525",
+      "65.2",
+      "47.3"
+     ],
+     "d1aefe1c": [
+      "83.5%",
+      "6.5%"
+     ],
+     "3754c9f8": [
+      "10"
+     ],
+     "d503cf0c": [
+      "69"
+     ],
+     "bb4838dc": [
+      "20"
+     ],
+     "e0660e71": [
+      "650000"
+     ],
+     "ebad2c48": [
+      "28",
+      "53.8",
+      "35"
+     ],
+     "3e8ae94b": [
+      "20",
+      "650000",
+      "700000"
+     ]
+    },
+    "marks": 0,
+    "chars": 4758
+   }
+  },
+  "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html": {
+   "posts": [
+    "2026-11-29-0354-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "0b4f9a96",
+    "title_nums": [],
+    "sents": {
+     "39e6688d": [
+      "1"
+     ],
+     "5b66e7ed": [
+      "120",
+      "54"
+     ],
+     "0ceed7b5": [
+      "525",
+      "0.39"
+     ],
+     "6d68fb20": [
+      "47"
+     ],
+     "586c9eed": [
+      "10"
+     ],
+     "901317fe": [
+      "20",
+      "650000",
+      "700000"
+     ],
+     "f4954b88": [
+      "1.4"
+     ],
+     "d69c1f29": [
+      "400000",
+      "50%"
+     ],
+     "66346568": [
+      "575000",
+      "550000"
+     ]
+    },
+    "marks": 0,
+    "chars": 4335
+   }
+  },
+  "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says": {
+   "posts": [
+    "2026-11-29-0354-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches": {
+   "posts": [
+    "2026-11-29-0354-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.cricinfo.com/ci/content/story/1564577.html?ex_cid=OTC-RSS": {
+   "posts": [
+    "2026-11-29-0355-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.bbc.co.uk/sport/cricket/scorecard/e-242452?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-29-0355-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "a9f87a8e",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 0
+   }
+  },
+  "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens": {
+   "posts": [
+    "2026-11-29-0427-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-29-0427-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "65e6dffb",
+    "title_nums": [],
+    "sents": {
+     "ae4b4c9e": [
+      "21",
+      "35"
+     ],
+     "56a5b9b8": [
+      "20"
+     ],
+     "f23b61a6": [
+      "20",
+      "00",
+      "13",
+      "30",
+      "10",
+      "20"
+     ],
+     "6cf007fd": [
+      "700000"
+     ]
+    },
+    "marks": 0,
+    "chars": 2183
+   }
+  },
+  "https://www.straitstimes.com/asia/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says": {
+   "posts": [
+    "2026-11-29-0427-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5f2185cc",
+    "title_nums": [
+     "30"
+    ],
+    "sents": {
+     "c2fea060": [
+      "28",
+      "08",
+      "32",
+      "28",
+      "08",
+      "32",
+      "28",
+      "30"
+     ],
+     "d4eae5b0": [
+      "3"
+     ],
+     "b3a9200a": [
+      "500",
+      "12",
+      "20",
+      "15327",
+      "6653",
+      "1",
+      "6467",
+      "562",
+      "848",
+      "100000",
+      "3.5"
+     ]
+    },
+    "marks": 0,
+    "chars": 2715
+   }
+  },
+  "https://www.straitstimes.com/asia/se-asia/air-strike-on-myanmar-wedding-venue-kills-several-witness-images": {
+   "posts": [
+    "2026-11-29-0427-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "02d76183",
+    "title_nums": [
+     "3"
+    ],
+    "sents": {
+     "97232849": [
+      "28"
+     ],
+     "acf201b2": [
+      "28",
+      "08",
+      "03",
+      "29",
+      "04",
+      "19",
+      "30",
+      "28"
+     ],
+     "d0d93324": [
+      "20"
+     ],
+     "c9807f7f": [
+      "28"
+     ],
+     "4e5c4376": [
+      "29"
+     ],
+     "942f9e49": [
+      "100000"
+     ],
+     "abebafef": [
+      "17"
+     ],
+     "100844e0": [
+      "21",
+      "40"
+     ],
+     "f5e5bbcc": [
+      "28"
+     ],
+     "9aa732f5": [
+      "62",
+      "17"
+     ],
+     "6c76d5ea": [
+      "28"
+     ],
+     "2015871d": [
+      "28",
+      "19"
+     ],
+     "0ac49286": [
+      "26"
+     ],
+     "a68e68ba": [
+      "26",
+      "29",
+      "20"
+     ]
+    },
+    "marks": 0,
+    "chars": 4815
+   }
+  },
+  "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say": {
+   "posts": [
+    "2026-11-29-0502-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "a3a0362a",
+    "title_nums": [],
+    "sents": {
+     "af74e192": [
+      "116",
+      "91",
+      "30"
+     ],
+     "af773479": [
+      "31"
+     ],
+     "ebf322c9": [
+      "50",
+      "173"
+     ],
+     "d5901624": [
+      "200"
+     ],
+     "82ecad30": [
+      "4",
+      "3",
+      "10",
+      "13"
+     ]
+    },
+    "marks": 0,
+    "chars": 2081
+   }
+  },
+  "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/": {
+   "posts": [
+    "2026-11-29-0502-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "38b03955",
+    "title_nums": [
+     "10",
+     "13"
+    ],
+    "sents": {
+     "15f89963": [
+      "27",
+      "7",
+      "13"
+     ],
+     "a8f51298": [
+      "116",
+      "91"
+     ],
+     "76340ebb": [
+      "62"
+     ],
+     "0b0e5bf6": [
+      "1"
+     ],
+     "065c58f1": [
+      "4",
+      "3"
+     ],
+     "7d0292e1": [
+      "10",
+      "13"
+     ],
+     "2d957138": [
+      "24"
+     ],
+     "f5ea51a1": [
+      "50",
+      "173"
+     ],
+     "2b83df3d": [
+      "100"
+     ],
+     "1f297173": [
+      "7",
+      "13"
+     ],
+     "884fc93b": [
+      "17.1",
+      "36.8%"
+     ],
+     "e479f090": [
+      "16.7",
+      "7.2",
+      "3.1"
+     ]
+    },
+    "marks": 0,
+    "chars": 3590
+   }
+  },
+  "https://www.livemint.com/companies/news/tata-sons-listing-back-on-the-table-board-set-to-push-ipo-proposal-despite-noel-tata-opposition-11795924540903.html": {
+   "posts": [
+    "2026-11-29-0536-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "718255aa",
+    "title_nums": [],
+    "sents": {
+     "e2ce74c1": [
+      "30"
+     ],
+     "07aeef9f": [
+      "30"
+     ],
+     "277fbfd9": [
+      "28%"
+     ],
+     "9ae3a369": [
+      "23%"
+     ],
+     "a74ee181": [
+      "18%"
+     ],
+     "c94e6467": [
+      "17"
+     ],
+     "d3471c3b": [
+      "27"
+     ],
+     "6a87cadc": [
+      "31"
+     ],
+     "482c5ef5": [
+      "12"
+     ]
+    },
+    "marks": 0,
+    "chars": 5528
+   }
+  },
+  "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1": {
+   "posts": [
+    "2026-11-29-0611-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1": {
+   "posts": [
+    "2026-11-29-0646-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.livemint.com/companies/people/who-is-vitaly-bezrodnykh-russian-billionaire-with-secret-multibillion-dollar-stake-in-tether-report-11795925884343.html": {
+   "posts": [
+    "2026-11-29-0646-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "3a915146",
+    "title_nums": [],
+    "sents": {
+     "eb9df5e2": [
+      "1"
+     ],
+     "21065acd": [
+      "56"
+     ],
+     "4fd9bde5": [
+      "4.5",
+      "174"
+     ],
+     "a59ddeff": [
+      "2"
+     ],
+     "6e666913": [
+      "3"
+     ],
+     "17ddf409": [
+      "5"
+     ],
+     "c1cae85e": [
+      "6"
+     ],
+     "71246ec1": [
+      "7"
+     ],
+     "2f3b69a9": [
+      "8"
+     ],
+     "94ea072f": [
+      "9"
+     ],
+     "8015f66e": [
+      "10"
+     ],
+     "fdce3aa0": [
+      "11"
+     ],
+     "7e45ef9d": [
+      "12"
+     ]
+    },
+    "marks": 0,
+    "chars": 6219
+   }
+  },
+  "https://www.espn.com/boxing/story/_/id/50626164/agit-kabayel-nelson-hysa-defends-wbc-heavyweight-title": {
+   "posts": [
+    "2026-11-29-0722-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e90a2051",
+    "title_nums": [],
+    "sents": {
+     "30223e4b": [
+      "2"
+     ],
+     "e1e99d0d": [
+      "42"
+     ],
+     "328d1782": [
+      "28",
+      "0",
+      "20"
+     ],
+     "6d7a4377": [
+      "11"
+     ],
+     "cee6ba14": [
+      "34",
+      "50000"
+     ],
+     "ce942653": [
+      "25",
+      "1",
+      "23",
+      "23",
+      "25"
+     ],
+     "a5932cc4": [
+      "42"
+     ],
+     "85099402": [
+      "11"
+     ]
+    },
+    "marks": 0,
+    "chars": 3401
+   }
+  },
+  "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-29-0722-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "0d7d40ff",
+    "title_nums": [],
+    "sents": {
+     "a446e158": [
+      "20",
+      "28",
+      "53000"
+     ],
+     "8fe08826": [
+      "34"
+     ],
+     "e084faba": [
+      "42"
+     ],
+     "68a740fd": [
+      "28"
+     ],
+     "c10a0703": [
+      "11"
+     ],
+     "603dd7b4": [
+      "23",
+      "25"
+     ],
+     "9d5d95af": [
+      "12"
+     ]
+    },
+    "marks": 0,
+    "chars": 4120
+   }
+  },
+  "https://www.koreaherald.com/article/10952994": {
+   "posts": [
+    "2026-11-29-0906-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "b1a4407d",
+    "title_nums": [
+     "5.8"
+    ],
+    "sents": {
+     "082789d0": [
+      "29",
+      "17",
+      "27",
+      "49"
+     ],
+     "88086493": [
+      "29",
+      "17",
+      "52",
+      "24"
+     ],
+     "dd8a24f3": [
+      "400",
+      "5.8",
+      "400"
+     ],
+     "2ceee759": [
+      "50"
+     ],
+     "978ecb54": [
+      "400"
+     ],
+     "75256f3e": [
+      "16"
+     ],
+     "09e8deab": [
+      "400",
+      "900",
+      "500"
+     ],
+     "276005d0": [
+      "3.6"
+     ],
+     "3aa82602": [
+      "400"
+     ],
+     "d29b0df1": [
+      "70000"
+     ],
+     "96f738c8": [
+      "50"
+     ],
+     "55764c99": [
+      "7.37",
+      "2.7",
+      "1.8",
+      "900000"
+     ],
+     "1fb912b3": [
+      "1.4",
+      "800000",
+      "600000"
+     ],
+     "0148fd3f": [
+      "67"
+     ]
+    },
+    "marks": 0,
+    "chars": 4675
+   }
+  },
+  "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html": {
+   "posts": [
+    "2026-11-29-0941-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html": {
+   "posts": [
+    "2026-11-29-0941-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5805d7a8",
+    "title_nums": [],
+    "sents": {
+     "a8ab3867": [
+      "0.4%",
+      "3.8%"
+     ],
+     "e30170db": [
+      "1049",
+      "5.9%",
+      "990"
+     ],
+     "c3dd5fb3": [
+      "3.2%"
+     ],
+     "e8e0c01a": [
+      "1"
+     ],
+     "bcf6e37f": [
+      "22",
+      "82.5",
+      "9.1%"
+     ],
+     "ac66a50f": [
+      "30",
+      "357",
+      "84",
+      "6%"
+     ],
+     "7b9ef760": [
+      "8%"
+     ],
+     "f70ffbc5": [
+      "87%"
+     ],
+     "fb52dda6": [
+      "82%"
+     ],
+     "238e0d7e": [
+      "624",
+      "1200"
+     ],
+     "0989cc5a": [
+      "40%"
+     ],
+     "cf84b316": [
+      "5"
+     ]
+    },
+    "marks": 0,
+    "chars": 6885
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says": {
+   "posts": [
+    "2026-11-29-0941-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-29-0942-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "bcf48b6b",
+    "title_nums": [],
+    "sents": {
+     "f294e396": [
+      "16",
+      "14",
+      "13",
+      "7",
+      "6",
+      "5",
+      "4"
+     ],
+     "f3bdbee7": [
+      "33"
+     ],
+     "272e8a17": [
+      "72",
+      "16"
+     ],
+     "d86b3cf7": [
+      "11",
+      "65"
+     ],
+     "382af40c": [
+      "14"
+     ],
+     "0fb882fd": [
+      "68"
+     ],
+     "17c74a5e": [
+      "12",
+      "13",
+      "14"
+     ]
+    },
+    "marks": 0,
+    "chars": 2396
+   }
+  },
+  "https://www.skysports.com/golf/news/12040/13617877/nicolai-von-dellingshausen-wins-australian-pga-championship-after-coming-through-tense-finish-in-sydney": {
+   "posts": [
+    "2026-11-29-0942-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d72356b1",
+    "title_nums": [],
+    "sents": {
+     "819156a9": [
+      "29",
+      "08",
+      "32",
+      "33"
+     ],
+     "84e155d7": [
+      "72",
+      "16",
+      "272"
+     ],
+     "f5cbeda4": [
+      "14"
+     ],
+     "7ed690ad": [
+      "12",
+      "13",
+      "14"
+     ],
+     "1068a9cd": [
+      "69",
+      "14",
+      "70",
+      "65"
+     ],
+     "0cd9bccd": [
+      "68",
+      "13",
+      "68",
+      "71"
+     ],
+     "5d079a07": [
+      "25",
+      "72",
+      "13"
+     ],
+     "72f91c98": [
+      "71",
+      "18",
+      "30",
+      "15"
+     ],
+     "20e41be2": [
+      "63"
+     ],
+     "ba4127df": [
+      "1700"
+     ]
+    },
+    "marks": 0,
+    "chars": 2873
+   }
+  },
+  "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes": {
+   "posts": [
+    "2026-11-29-1017-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports": {
+   "posts": [
+    "2026-11-29-1052-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss": {
+   "posts": [
+    "2026-11-29-1052-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "14d58964",
+    "title_nums": [],
+    "sents": {
+     "e847765a": [
+      "100"
+     ]
+    },
+    "marks": 0,
+    "chars": 2359
+   }
+  },
+  "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks": {
+   "posts": [
+    "2026-11-29-1052-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says": {
+   "posts": [
+    "2026-11-29-1052-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "99d42096",
+    "title_nums": [],
+    "sents": {
+     "d3305270": [
+      "29",
+      "05",
+      "02",
+      "29",
+      "05",
+      "02",
+      "29"
+     ],
+     "f7ef492c": [
+      "30000",
+      "40000"
+     ]
+    },
+    "marks": 0,
+    "chars": 1967
+   }
+  },
+  "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers": {
+   "posts": [
+    "2026-11-29-1127-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.lemonde.fr/en/international/article/2026/11/29/spain-s-parliamentary-elections-carry-risk-of-far-right-entering-government_6791017_4.html": {
+   "posts": [
+    "2026-11-29-1127-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "7545c2aa",
+    "title_nums": [],
+    "sents": {
+     "826a749c": [
+      "38.7",
+      "29"
+     ],
+     "5104667d": [
+      "50"
+     ],
+     "039fb59c": [
+      "81.61%"
+     ],
+     "bacc532f": [
+      "2.49"
+     ],
+     "edf38344": [
+      "2.49"
+     ],
+     "edbc04a3": [
+      "530"
+     ]
+    },
+    "marks": 0,
+    "chars": 2861
+   }
+  },
+  "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556": {
+   "posts": [
+    "2026-11-29-1127-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "197ec319",
+    "title_nums": [],
+    "sents": {
+     "c34ce1c8": [
+      "18"
+     ],
+     "4c33f7b6": [
+      "29"
+     ],
+     "cd3570bd": [
+      "4"
+     ]
+    },
+    "marks": 0,
+    "chars": 3945
+   }
+  },
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-lee-says-north-korea-china-summit-hard-to-predict-though-desirable": {
+   "posts": [
+    "2026-11-29-1127-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "72665537",
+    "title_nums": [],
+    "sents": {
+     "9096b30d": [
+      "29",
+      "04",
+      "27",
+      "29",
+      "06",
+      "04",
+      "29"
+     ],
+     "be5589dc": [
+      "29",
+      "27"
+     ],
+     "cd3570bd": [
+      "4"
+     ]
+    },
+    "marks": 0,
+    "chars": 2372
+   }
+  },
+  "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/": {
+   "posts": [
+    "2026-11-29-1304-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d993e110",
+    "title_nums": [],
+    "sents": {
+     "4dce7a9e": [
+      "12",
+      "00"
+     ]
+    },
+    "marks": 0,
+    "chars": 1143
+   }
+  },
+  "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports": {
+   "posts": [
+    "2026-11-29-1304-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.koreaherald.com/article/10952940": {
+   "posts": [
+    "2026-11-29-1337-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "32b5d51b",
+    "title_nums": [],
+    "sents": {
+     "88086493": [
+      "29",
+      "16",
+      "16",
+      "24"
+     ],
+     "8dfab0a0": [
+      "146.6",
+      "109.8",
+      "17"
+     ],
+     "fee8897a": [
+      "46.7",
+      "46.1",
+      "38.8"
+     ],
+     "acd087ba": [
+      "40"
+     ],
+     "570305c8": [
+      "2.08",
+      "40",
+      "1.49"
+     ],
+     "8df0f582": [
+      "865.6",
+      "12.6"
+     ],
+     "0148fd3f": [
+      "67"
+     ]
+    },
+    "marks": 0,
+    "chars": 3599
+   }
+  },
+  "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS": {
+   "posts": [
+    "2026-11-29-1412-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow": {
+   "posts": [
+    "2026-11-29-1412-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "ec5facfe",
+    "title_nums": [],
+    "sents": {
+     "7a3d61aa": [
+      "119",
+      "57",
+      "182",
+      "18",
+      "3",
+      "28",
+      "3",
+      "1",
+      "8.15",
+      "29",
+      "12",
+      "15"
+     ],
+     "64bd079d": [
+      "119",
+      "57",
+      "18",
+      "182",
+      "30",
+      "18"
+     ],
+     "f3842525": [
+      "16"
+     ],
+     "b1017f5c": [
+      "12",
+      "25",
+      "0"
+     ],
+     "5af8b208": [
+      "181",
+      "7",
+      "20",
+      "50",
+      "28",
+      "33",
+      "29",
+      "2",
+      "39",
+      "2",
+      "44",
+      "174",
+      "7",
+      "20",
+      "182",
+      "119",
+      "57",
+      "18",
+      "16",
+      "3",
+      "28",
+      "1",
+      "24",
+      "1",
+      "26"
+     ],
+     "64d8eecc": [
+      "9",
+      "32",
+      "4",
+      "7",
+      "7",
+      "3"
+     ],
+     "2a836976": [
+      "33",
+      "29",
+      "23",
+      "19",
+      "150"
+     ],
+     "79441989": [
+      "50",
+      "28",
+      "23",
+      "14",
+      "20",
+      "9",
+      "77"
+     ],
+     "05ad6949": [
+      "1",
+      "14",
+      "18"
+     ],
+     "735f1b24": [
+      "12",
+      "12",
+      "6",
+      "14"
+     ],
+     "853df88e": [
+      "8.15"
+     ]
+    },
+    "marks": 0,
+    "chars": 5464
+   }
+  },
+  "https://www.channelnewsasia.com/asia/philippines-vp-duterte-impeachment-testify-6590636": {
+   "posts": [
+    "2026-11-29-1412-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "87631955",
+    "title_nums": [],
+    "sents": {
+     "0c6945f7": [
+      "5"
+     ],
+     "7ac8eb25": [
+      "4"
+     ]
+    },
+    "marks": 0,
+    "chars": 2661
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/philippine-vice-president-duterte-to-testify-in-her-impeachment-trial": {
+   "posts": [
+    "2026-11-29-1412-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.straitstimes.com/asia/se-asia/philippines-vp-duterte-to-testify-in-her-impeachment-trial-lawyer-says": {
+   "posts": [
+    "2026-11-29-1412-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "befe896f",
+    "title_nums": [],
+    "sents": {
+     "55c4885b": [
+      "29",
+      "08",
+      "02",
+      "29",
+      "10",
+      "06",
+      "4",
+      "29"
+     ]
+    },
+    "marks": 0,
+    "chars": 1989
+   }
+  },
+  "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds": {
+   "posts": [
+    "2026-11-29-1412-3"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html": {
+   "posts": [
+    "2026-11-29-1446-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "4c8eb472",
+    "title_nums": [],
+    "sents": {
+     "b508beb1": [
+      "3%",
+      "0.9%"
+     ]
+    },
+    "marks": 0,
+    "chars": 4011
+   }
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss": {
+   "posts": [
+    "2026-11-29-1446-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "92bdefc8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 284
+   }
+  },
+  "https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html": {
+   "posts": [
+    "2026-11-29-1446-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "af2ce4b7",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 0
+   }
+  },
+  "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report": {
+   "posts": [
+    "2026-11-29-1447-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710": {
+   "posts": [
+    "2026-11-29-1447-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "698bf021",
+    "title_nums": [
+     "3",
+     "0"
+    ],
+    "sents": {
+     "1e624a02": [
+      "29",
+      "14",
+      "14",
+      "3",
+      "0"
+     ],
+     "cce13300": [
+      "19"
+     ],
+     "bc694c62": [
+      "2",
+      "4",
+      "0",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0",
+      "1",
+      "1"
+     ],
+     "c3247baa": [
+      "20"
+     ],
+     "9e3012b1": [
+      "69"
+     ],
+     "6b63917e": [
+      "6",
+      "250"
+     ]
+    },
+    "marks": 0,
+    "chars": 4618
+   }
+  },
+  "https://www.straitstimes.com/asia/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist": {
+   "posts": [
+    "2026-11-29-1521-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "57335dc2",
+    "title_nums": [],
+    "sents": {
+     "bb9f73a2": [
+      "29",
+      "11",
+      "02",
+      "29",
+      "11",
+      "49",
+      "29"
+     ],
+     "dd3fc546": [
+      "29"
+     ],
+     "1bed60fa": [
+      "29"
+     ],
+     "4b216081": [
+      "29"
+     ],
+     "3928d412": [
+      "100"
+     ],
+     "188b9074": [
+      "5",
+      "5%"
+     ],
+     "13b39629": [
+      "29"
+     ]
+    },
+    "marks": 0,
+    "chars": 2744
+   }
+  },
+  "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html": {
+   "posts": [
+    "2026-11-29-1521-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d1ad5e6d",
+    "title_nums": [],
+    "sents": {
+     "44461419": [
+      "4.9"
+     ],
+     "dccd7ca1": [
+      "4"
+     ],
+     "aef160b7": [
+      "4%"
+     ],
+     "39117aed": [
+      "100"
+     ],
+     "f02298ea": [
+      "5"
+     ],
+     "eebb420a": [
+      "2"
+     ],
+     "1e95047b": [
+      "1.13",
+      "1.2%",
+      "95.44"
+     ],
+     "cf1da489": [
+      "9",
+      "100"
+     ],
+     "7755fbb5": [
+      "83.08",
+      "60",
+      "0.7%"
+     ],
+     "489fe1e0": [
+      "3%",
+      "0.9%"
+     ]
+    },
+    "marks": 0,
+    "chars": 4503
+   }
+  },
+  "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1": {
+   "posts": [
+    "2026-11-29-1521-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government": {
+   "posts": [
+    "2026-11-29-1521-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.livemint.com/companies/news/louis-vuitton-plans-china-leadership-change-amid-sales-slump-daniel-dicicco-may-exit-role-11795965920286.html": {
+   "posts": [
+    "2026-11-29-1556-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d0648a5c",
+    "title_nums": [],
+    "sents": {
+     "9e66e8cb": [
+      "5%"
+     ],
+     "97821b91": [
+      "38%"
+     ],
+     "fea795eb": [
+      "12"
+     ],
+     "a59ddeff": [
+      "2"
+     ],
+     "6e666913": [
+      "3"
+     ],
+     "17ddf409": [
+      "5"
+     ],
+     "c1cae85e": [
+      "6"
+     ],
+     "71246ec1": [
+      "7"
+     ],
+     "2f3b69a9": [
+      "8"
+     ],
+     "94ea072f": [
+      "9"
+     ],
+     "8015f66e": [
+      "10"
+     ],
+     "fdce3aa0": [
+      "11"
+     ],
+     "7e45ef9d": [
+      "12"
+     ]
+    },
+    "marks": 0,
+    "chars": 5203
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge": {
+   "posts": [
+    "2026-11-29-1556-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.telegraph.co.uk/football/2026/11/29/premier-league-live-score-latest-sunderland-spurs-newcastle/": {
+   "posts": [
+    "2026-11-29-1707-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563": {
+   "posts": [
+    "2026-11-29-1707-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "0b5df6f1",
+    "title_nums": [
+     "0",
+     "2"
+    ],
+    "sents": {
+     "e8e7aa28": [
+      "2",
+      "0",
+      "10",
+      "12",
+      "29",
+      "16",
+      "14",
+      "2",
+      "0",
+      "10"
+     ],
+     "2a135a69": [
+      "12"
+     ],
+     "e51d51b6": [
+      "10"
+     ],
+     "5ebb75e4": [
+      "30",
+      "35"
+     ],
+     "afbb273f": [
+      "70",
+      "1",
+      "0"
+     ],
+     "80efa8b9": [
+      "10",
+      "10"
+     ],
+     "7ea0e6f3": [
+      "10"
+     ],
+     "b76669ac": [
+      "526",
+      "3",
+      "1"
+     ],
+     "13a307cc": [
+      "1",
+      "0"
+     ],
+     "041722c7": [
+      "71"
+     ],
+     "8d245547": [
+      "6",
+      "1"
+     ]
+    },
+    "marks": 0,
+    "chars": 6258
+   }
+  },
+  "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report": {
+   "posts": [
+    "2026-11-29-1707-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five": {
+   "posts": [
+    "2026-11-29-1707-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "0ffcbd53",
+    "title_nums": [],
+    "sents": {
+     "ad55d007": [
+      "11",
+      "1"
+     ],
+     "90942496": [
+      "38",
+      "5",
+      "2"
+     ],
+     "e1be426b": [
+      "43",
+      "1",
+      "1"
+     ],
+     "2e1cf8a0": [
+      "64",
+      "70",
+      "76",
+      "81"
+     ],
+     "b0a97845": [
+      "23"
+     ],
+     "dfd24ebd": [
+      "11"
+     ]
+    },
+    "marks": 0,
+    "chars": 1261
+   }
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-29-1707-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5f1b25c2",
+    "title_nums": [
+     "38"
+    ],
+    "sents": {
+     "3a42f8f7": [
+      "38",
+      "5",
+      "2",
+      "1"
+     ],
+     "ca219f19": [
+      "43",
+      "1",
+      "1"
+     ],
+     "fc580a4b": [
+      "64",
+      "70",
+      "76",
+      "81"
+     ],
+     "ee65d53a": [
+      "25",
+      "1"
+     ],
+     "d1ae4be0": [
+      "1"
+     ],
+     "2aa023eb": [
+      "11"
+     ]
+    },
+    "marks": 0,
+    "chars": 1331
+   }
+  },
+  "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez": {
+   "posts": [
+    "2026-11-29-1741-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+   "posts": [
+    "2026-11-29-1741-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "de6d3dec",
+    "title_nums": [],
+    "sents": {
+     "7031343e": [
+      "45.7%",
+      "2"
+     ],
+     "feca28cc": [
+      "40.48%",
+      "42%"
+     ],
+     "b893081d": [
+      "39"
+     ],
+     "6f3e4f8a": [
+      "16",
+      "71.8%"
+     ],
+     "52af67a7": [
+      "80.2%",
+      "66.23%"
+     ]
+    },
+    "marks": 0,
+    "chars": 1562
+   }
+  },
+  "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+   "posts": [
+    "2026-11-29-1741-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "3ae0d2aa",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1005
+   }
+  },
+  "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss": {
+   "posts": [
+    "2026-11-29-1741-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "cafb6906",
+    "title_nums": [
+     "1000"
+    ],
+    "sents": {
+     "f2bd9dbc": [
+      "1000"
+     ],
+     "87b3ac49": [
+      "1000",
+      "700"
+     ],
+     "141626ae": [
+      "190"
+     ],
+     "ee106566": [
+      "2500",
+      "1300",
+      "300"
+     ],
+     "5bfe97b9": [
+      "11"
+     ],
+     "7d2d73a1": [
+      "25000",
+      "41000"
+     ]
+    },
+    "marks": 0,
+    "chars": 2563
+   }
+  },
+  "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island": {
+   "posts": [
+    "2026-11-29-1741-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/": {
+   "posts": [
+    "2026-11-29-1817-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "21608611",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1530
+   }
+  },
+  "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/": {
+   "posts": [
+    "2026-11-29-1817-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "814f2ba0",
+    "title_nums": [],
+    "sents": {
+     "2e2b95bf": [
+      "99%",
+      "99.99%"
+     ]
+    },
+    "marks": 0,
+    "chars": 2982
+   }
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video": {
+   "posts": [
+    "2026-11-29-1817-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/": {
+   "posts": [
+    "2026-11-29-1817-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "94bdcb42",
+    "title_nums": [],
+    "sents": {
+     "8a6ea875": [
+      "83.6",
+      "4018"
+     ],
+     "37318be1": [
+      "39.5",
+      "3382",
+      "26.4"
+     ],
+     "973352b4": [
+      "3",
+      "32",
+      "3725",
+      "20"
+     ],
+     "767902be": [
+      "231",
+      "419.18"
+     ],
+     "2515a2f5": [
+      "10",
+      "363"
+     ],
+     "1bf7bce1": [
+      "218",
+      "24%"
+     ],
+     "65a9c29a": [
+      "293",
+      "2",
+      "422",
+      "2",
+      "19%"
+     ],
+     "e8268137": [
+      "2",
+      "2",
+      "2",
+      "31",
+      "18"
+     ],
+     "b4798f6a": [
+      "25",
+      "50",
+      "57"
+     ],
+     "8fa4bbaa": [
+      "200"
+     ],
+     "957fe17d": [
+      "2",
+      "76",
+      "26"
+     ],
+     "c6945e0d": [
+      "21",
+      "62",
+      "60.6"
+     ],
+     "1fca8110": [
+      "90"
+     ],
+     "3dbffd41": [
+      "330"
+     ],
+     "0662490a": [
+      "522",
+      "310"
+     ],
+     "2ba67ec5": [
+      "29%"
+     ],
+     "9d38ac5d": [
+      "61%",
+      "51%",
+      "35"
+     ],
+     "e25aa5cc": [
+      "4.1",
+      "252",
+      "5.8",
+      "550"
+     ],
+     "a0870f5b": [
+      "200"
+     ],
+     "0745b150": [
+      "7",
+      "4"
+     ],
+     "4bbc64ce": [
+      "12",
+      "8.4"
+     ],
+     "4ba4ee75": [
+      "47",
+      "107",
+      "38"
+     ],
+     "19e2ac74": [
+      "9.7",
+      "6.8"
+     ],
+     "cfd4355d": [
+      "30",
+      "22.7"
+     ]
+    },
+    "marks": 0,
+    "chars": 7859
+   }
+  },
+  "https://www.polygon.com/hexed-opening-weekend-box-office/": {
+   "posts": [
+    "2026-11-29-1817-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "aa69a763",
+    "title_nums": [],
+    "sents": {
+     "fa8f4f03": [
+      "32"
+     ],
+     "77e3ae9d": [
+      "139"
+     ],
+     "6ae7df18": [
+      "83.5"
+     ],
+     "38ad9041": [
+      "39.5"
+     ],
+     "9c439f2b": [
+      "2",
+      "2"
+     ],
+     "bff3b141": [
+      "3"
+     ]
+    },
+    "marks": 0,
+    "chars": 1886
+   }
+  },
+  "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election": {
+   "posts": [
+    "2026-11-29-1852-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "cebb30c6",
+    "title_nums": [
+     "15"
+    ],
+    "sents": {
+     "9b25f789": [
+      "28",
+      "15",
+      "28"
+     ],
+     "c75d397c": [
+      "1"
+     ],
+     "bc79abc2": [
+      "67"
+     ],
+     "ff6d3098": [
+      "100"
+     ],
+     "cdd6c059": [
+      "631"
+     ],
+     "a54584af": [
+      "76",
+      "16"
+     ]
+    },
+    "marks": 0,
+    "chars": 4399
+   }
+  },
+  "https://www.telegraph.co.uk/football/2026/11/29/arsenal-vs-man-city-live-score-latest-premier-league-update/": {
+   "posts": [
+    "2026-11-29-2002-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554": {
+   "posts": [
+    "2026-11-29-2002-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e3164385",
+    "title_nums": [
+     "2",
+     "2"
+    ],
+    "sents": {
+     "108eae21": [
+      "2",
+      "2",
+      "29",
+      "18",
+      "44",
+      "2",
+      "2"
+     ],
+     "28b1f6d2": [
+      "97"
+     ],
+     "44e04ef3": [
+      "90",
+      "6"
+     ],
+     "9a4b7616": [
+      "2",
+      "1",
+      "83"
+     ],
+     "e64304c0": [
+      "12"
+     ],
+     "2f5fe83d": [
+      "2",
+      "2"
+     ],
+     "d4b61824": [
+      "30"
+     ],
+     "cadb3194": [
+      "6",
+      "1"
+     ]
+    },
+    "marks": 0,
+    "chars": 8148
+   }
+  },
+  "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights": {
+   "posts": [
+    "2026-11-29-2002-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e0be8359",
+    "title_nums": [
+     "2",
+     "2"
+    ],
+    "sents": {
+     "84ac3052": [
+      "29",
+      "18",
+      "58"
+     ]
+    },
+    "marks": 0,
+    "chars": 97
+   }
+  },
+  "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report": {
+   "posts": [
+    "2026-11-29-2002-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era": {
+   "posts": [
+    "2026-11-29-2036-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-29-2037-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "7f476d00",
+    "title_nums": [],
+    "sents": {
+     "8cee78e4": [
+      "1",
+      "5"
+     ]
+    },
+    "marks": 0,
+    "chars": 305
+   }
+  },
+  "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund": {
+   "posts": [
+    "2026-11-29-2037-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+   "posts": [
+    "2026-11-29-2112-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "7e0dda3e",
+    "title_nums": [],
+    "sents": {
+     "bfb44794": [
+      "134",
+      "350",
+      "52"
+     ],
+     "669cd5ee": [
+      "186"
+     ],
+     "eeb0357b": [
+      "79.6%",
+      "116"
+     ]
+    },
+    "marks": 0,
+    "chars": 3422
+   }
+  },
+  "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss": {
+   "posts": [
+    "2026-11-29-2112-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "baaca80f",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 0
+   }
+  },
+  "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html": {
+   "posts": [
+    "2026-11-29-2332-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "66b00014",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 593
+   }
+  },
+  "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians": {
+   "posts": [
+    "2026-11-29-2332-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.lemonde.fr/en/international/article/2026/11/29/israel-approves-initial-pilot-deployment-of-gaza-stabilization-force_6791545_4.html": {
+   "posts": [
+    "2026-11-29-2332-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "6d2ab282",
+    "title_nums": [],
+    "sents": {
+     "4b7a8b45": [
+      "29"
+     ],
+     "0c396b93": [
+      "60%"
+     ],
+     "76b8409e": [
+      "7"
+     ],
+     "edbc04a3": [
+      "530"
+     ]
+    },
+    "marks": 0,
+    "chars": 2023
+   }
+  },
+  "https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week": {
+   "posts": [
+    "2026-11-30-0007-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": {
+   "posts": [
+    "2026-11-30-0007-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "26ef1885",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1419
+   }
+  },
+  "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f": {
+   "posts": [
+    "2026-11-30-0007-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml": {
+   "posts": [
+    "2026-11-30-0117-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "7c1bbead",
+    "title_nums": [],
+    "sents": {
+     "333932e6": [
+      "186",
+      "176",
+      "350"
+     ],
+     "f55875fc": [
+      "11"
+     ],
+     "75209a24": [
+      "116",
+      "121"
+     ],
+     "9d23b58b": [
+      "79.5",
+      "40"
+     ],
+     "53fde793": [
+      "80000"
+     ],
+     "fbe99613": [
+      "2.6"
+     ],
+     "97b0a55f": [
+      "0.9"
+     ],
+     "cceb69cf": [
+      "2.2",
+      "2.5"
+     ],
+     "3c05bc46": [
+      "124",
+      "100.7"
+     ],
+     "71624826": [
+      "35",
+      "97"
+     ],
+     "ca02185b": [
+      "12"
+     ],
+     "03505061": [
+      "10",
+      "60",
+      "100"
+     ]
+    },
+    "marks": 0,
+    "chars": 4842
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox": {
+   "posts": [
+    "2026-11-30-0117-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/myanmar-nationalists-un-genocide/": {
+   "posts": [
+    "2026-11-30-0227-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "c4cd92c6",
+    "title_nums": [],
+    "sents": {
+     "5cd00521": [
+      "1"
+     ]
+    },
+    "marks": 0,
+    "chars": 1213
+   }
+  },
+  "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss": {
+   "posts": [
+    "2026-11-30-0227-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5dd5ee46",
+    "title_nums": [],
+    "sents": {
+     "17e8080d": [
+      "19"
+     ]
+    },
+    "marks": 0,
+    "chars": 2589
+   }
+  },
+  "https://www.straitstimes.com/asia/se-asia/myanmar-nationalists-protest-un-courts-genocide-ruling": {
+   "posts": [
+    "2026-11-30-0227-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "3e4031ea",
+    "title_nums": [],
+    "sents": {
+     "bd60d48b": [
+      "29"
+     ],
+     "561dce75": [
+      "29",
+      "03",
+      "35",
+      "29",
+      "08",
+      "18",
+      "29"
+     ],
+     "e88c516e": [
+      "29"
+     ],
+     "9193013a": [
+      "19"
+     ],
+     "ce9efc11": [
+      "700000"
+     ]
+    },
+    "marks": 0,
+    "chars": 4179
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/philippines-rodrigo-duterte-icc-trial-begins-over-drug-war-killings": {
+   "posts": [
+    "2026-11-30-0227-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html": {
+   "posts": [
+    "2026-11-30-0227-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc": {
+   "posts": [
+    "2026-11-30-0227-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs": {
+   "posts": [
+    "2026-11-30-0227-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington": {
+   "posts": [
+    "2026-11-30-0228-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "5888b0a8",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 36
+   }
+  },
+  "https://www.japantimes.co.jp/business/2026/11/30/economy/blackrock-japan-upbeat-jgbs/": {
+   "posts": [
+    "2026-11-30-0254-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "77274223",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 1194
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields": {
+   "posts": [
+    "2026-11-30-0254-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.channelnewsasia.com/business/australias-financial-system-faces-rising-risks-ai-central-banker-says-6591786": {
+   "posts": [
+    "2026-11-30-0254-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "b6b7c3a6",
+    "title_nums": [],
+    "sents": {
+     "eab4a94a": [
+      "1"
+     ],
+     "3055100b": [
+      "30"
+     ]
+    },
+    "marks": 0,
+    "chars": 1623
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/operational-risk-to-australian-financial-system-rising-rba-says": {
+   "posts": [
+    "2026-11-30-0254-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss": {
+   "posts": [
+    "2026-11-30-0402-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e51995cc",
+    "title_nums": [],
+    "sents": {
+     "0fb4a718": [
+      "15"
+     ],
+     "0d2a21c0": [
+      "10"
+     ],
+     "1b823ec3": [
+      "01",
+      "00",
+      "17",
+      "00"
+     ],
+     "88cf2aa2": [
+      "14",
+      "00"
+     ],
+     "5d7df596": [
+      "90%"
+     ]
+    },
+    "marks": 0,
+    "chars": 5301
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi": {
+   "posts": [
+    "2026-11-30-0402-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html": {
+   "posts": [
+    "2026-11-30-0402-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "715f0291",
+    "title_nums": [],
+    "sents": {
+     "0914f080": [
+      "80"
+     ],
+     "eddd799f": [
+      "4"
+     ]
+    },
+    "marks": 0,
+    "chars": 1902
+   }
+  },
+  "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china": {
+   "posts": [
+    "2026-11-30-0402-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reserved": true
+  },
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/": {
+   "posts": [
+    "2026-11-30-0402-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "45f79f31",
+    "title_nums": [],
+    "sents": {
+     "4f99bc77": [
+      "14"
+     ]
+    },
+    "marks": 0,
+    "chars": 1431
+   }
+  },
+  "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike": {
+   "posts": [
+    "2026-11-30-0402-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "8a30cddd",
+    "title_nums": [],
+    "sents": {
+     "f64bc3af": [
+      "2%"
+     ],
+     "e348c4a9": [
+      "30",
+      "11",
+      "55",
+      "30",
+      "01",
+      "19",
+      "30"
+     ],
+     "f26735df": [
+      "2%"
+     ],
+     "a342aef8": [
+      "2%"
+     ],
+     "cc0ce05b": [
+      "1.5%",
+      "1.25%",
+      "17",
+      "18"
+     ],
+     "8949a0df": [
+      "10"
+     ],
+     "0c434815": [
+      "1.25%"
+     ],
+     "6e199858": [
+      "2%"
+     ],
+     "0981104f": [
+      "1.5%",
+      "1.75%"
+     ],
+     "ac621a8a": [
+      "1.75%",
+      "2%"
+     ],
+     "c3115bef": [
+      "2%"
+     ],
+     "9b9505c3": [
+      "2%"
+     ]
+    },
+    "marks": 0,
+    "chars": 4667
+   }
+  },
+  "https://www.channelnewsasia.com/business/boj-chief-signals-strong-chance-december-rate-hike-6591656": {
+   "posts": [
+    "2026-11-30-0402-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "2cbaa4c6",
+    "title_nums": [],
+    "sents": {
+     "c1150bc4": [
+      "30"
+     ],
+     "0b0ab488": [
+      "30"
+     ],
+     "839f9a4f": [
+      "2"
+     ],
+     "d6cd2ff9": [
+      "2"
+     ],
+     "b4f670dc": [
+      "1.5",
+      "1.25",
+      "17",
+      "18"
+     ],
+     "4fa6a29d": [
+      "10"
+     ],
+     "84d82239": [
+      "1.25"
+     ],
+     "d8b50a92": [
+      "2"
+     ],
+     "22988ff0": [
+      "1.5",
+      "1.75"
+     ],
+     "a4050555": [
+      "1.75",
+      "2.0"
+     ]
+    },
+    "marks": 0,
+    "chars": 5241
+   }
+  },
+  "https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html": {
+   "posts": [
+    "2026-11-30-0402-3"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "b8ffdcda",
+    "title_nums": [
+     "75"
+    ],
+    "sents": {
+     "0e9ecbeb": [
+      "75"
+     ],
+     "d2b0b27f": [
+      "84"
+     ],
+     "006d44dd": [
+      "500"
+     ],
+     "16f5840d": [
+      "800"
+     ],
+     "2b282b0e": [
+      "80%",
+      "3"
+     ],
+     "abb195d4": [
+      "60"
+     ],
+     "d7b1252d": [
+      "9"
+     ],
+     "476c5f58": [
+      "10",
+      "360"
+     ],
+     "5c476b63": [
+      "150",
+      "300",
+      "5",
+      "7",
+      "50"
+     ],
+     "b79848df": [
+      "440"
+     ],
+     "a59ddeff": [
+      "2"
+     ],
+     "6e666913": [
+      "3"
+     ],
+     "17ddf409": [
+      "5"
+     ],
+     "c1cae85e": [
+      "6"
+     ],
+     "71246ec1": [
+      "7"
+     ],
+     "2f3b69a9": [
+      "8"
+     ],
+     "94ea072f": [
+      "9"
+     ],
+     "8015f66e": [
+      "10"
+     ],
+     "fdce3aa0": [
+      "11"
+     ],
+     "7e45ef9d": [
+      "12"
+     ]
+    },
+    "marks": 0,
+    "chars": 6189
+   }
+  },
+  "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/": {
+   "posts": [
+    "2026-11-30-0402-3"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "4cf57fa3",
+    "title_nums": [
+     "75"
+    ],
+    "sents": {
+     "913b3a6c": [
+      "75"
+     ],
+     "bd53b265": [
+      "84"
+     ],
+     "bef36136": [
+      "10",
+      "360"
+     ],
+     "f89831a8": [
+      "800"
+     ],
+     "6cc70929": [
+      "80%",
+      "3"
+     ],
+     "1df9f50e": [
+      "9"
+     ],
+     "45e57235": [
+      "9",
+      "22.8"
+     ],
+     "36d2ed60": [
+      "60"
+     ],
+     "fb4133be": [
+      "25"
+     ],
+     "ae64fd7a": [
+      "440"
+     ],
+     "7485127c": [
+      "150",
+      "300"
+     ],
+     "2acd9303": [
+      "50"
+     ],
+     "663fd53b": [
+      "1"
+     ]
+    },
+    "marks": 0,
+    "chars": 6388
+   }
+  },
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief": {
+   "posts": [
+    "2026-11-30-0402-4"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546": {
+   "posts": [
+    "2026-11-30-0512-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e643ae55",
+    "title_nums": [],
+    "sents": {
+     "e4071a51": [
+      "72"
+     ],
+     "c991325f": [
+      "30"
+     ],
+     "a8bbbb68": [
+      "30"
+     ],
+     "aec83bdf": [
+      "6",
+      "2.5",
+      "72"
+     ],
+     "d6e2efa1": [
+      "270"
+     ]
+    },
+    "marks": 0,
+    "chars": 5661
+   }
+  },
+  "https://www.straitstimes.com/asia/east-asia/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer": {
+   "posts": [
+    "2026-11-30-0512-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "e954ebb4",
+    "title_nums": [],
+    "sents": {
+     "d70cfb14": [
+      "30",
+      "12",
+      "10",
+      "30",
+      "12",
+      "34",
+      "30"
+     ],
+     "cfbba0b5": [
+      "6%",
+      "30",
+      "2.5%"
+     ],
+     "38fafb7f": [
+      "27",
+      "72"
+     ],
+     "eb3b76cb": [
+      "270",
+      "348.41"
+     ]
+    },
+    "marks": 0,
+    "chars": 4402
+   }
+  },
+  "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss": {
+   "posts": [
+    "2026-11-30-0512-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "d4d5dd3e",
+    "title_nums": [],
+    "sents": {},
+    "marks": 0,
+    "chars": 2361
+   }
+  },
+  "https://www.straitstimes.com/asia/australianz/papua-new-guinea-leader-says-closed-taiwan-office-to-secure-china-backing": {
+   "posts": [
+    "2026-11-30-0512-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "4a2110c1",
+    "title_nums": [],
+    "sents": {
+     "18f44441": [
+      "30",
+      "10",
+      "13",
+      "30",
+      "06",
+      "04",
+      "30"
+     ],
+     "545c0307": [
+      "30"
+     ],
+     "bf77c78f": [
+      "2"
+     ]
+    },
+    "marks": 0,
+    "chars": 3047
+   }
+  },
+  "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/": {
+   "posts": [
+    "2026-11-30-0547-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "78bc4c6c",
+    "title_nums": [],
+    "sents": {
+     "8b2b58ec": [
+      "16",
+      "13"
+     ],
+     "a6a9eb15": [
+      "31",
+      "10",
+      "11",
+      "6",
+      "4"
+     ],
+     "09607392": [
+      "2388"
+     ],
+     "50c5cc21": [
+      "11"
+     ],
+     "e1880b7f": [
+      "22",
+      "10",
+      "11"
+     ],
+     "56b129c1": [
+      "6",
+      "5"
+     ],
+     "a008476d": [
+      "8"
+     ]
+    },
+    "marks": 0,
+    "chars": 4074
+   }
+  },
+  "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury": {
+   "posts": [
+    "2026-11-30-0547-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "44399bde",
+    "title_nums": [],
+    "sents": {
+     "aaf51f72": [
+      "16",
+      "13"
+     ],
+     "42d39507": [
+      "6"
+     ],
+     "52edf402": [
+      "6",
+      "5",
+      "6",
+      "5"
+     ],
+     "f88e865f": [
+      "7"
+     ],
+     "7291816b": [
+      "31"
+     ],
+     "35034a44": [
+      "230"
+     ],
+     "1b167282": [
+      "1",
+      "15",
+      "4"
+     ],
+     "34e1040e": [
+      "212",
+      "326",
+      "65%",
+      "2388"
+     ],
+     "8629a9d8": [
+      "292"
+     ],
+     "1c48ae24": [
+      "29"
+     ],
+     "a9de91bf": [
+      "6",
+      "4"
+     ],
+     "6ec93c91": [
+      "9"
+     ],
+     "49f13ac3": [
+      "19",
+      "31",
+      "297",
+      "23",
+      "22"
+     ],
+     "3e4a6ca0": [
+      "8",
+      "3"
+     ]
+    },
+    "marks": 0,
+    "chars": 3990
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week": {
+   "posts": [
+    "2026-11-30-0547-2"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/": {
+   "posts": [
+    "2026-11-30-0621-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "b37b5f3f",
+    "title_nums": [],
+    "sents": {
+     "b375772d": [
+      "1.5"
+     ],
+     "fe4857fa": [
+      "18320"
+     ],
+     "cc9b51a8": [
+      "18395"
+     ]
+    },
+    "marks": 0,
+    "chars": 3075
+   }
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/indonesia-s-prabowo-says-former-police-chief-wanted-to-kill-him": {
+   "posts": [
+    "2026-11-30-0621-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.channelnewsasia.com/asia/indonesia-prabowo-listyo-former-police-chief-kill-6591896": {
+   "posts": [
+    "2026-11-30-0621-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "ab88fdf9",
+    "title_nums": [],
+    "sents": {
+     "ce2dd195": [
+      "29"
+     ],
+     "04be4b5f": [
+      "28"
+     ],
+     "a48cf000": [
+      "29"
+     ],
+     "51e92bc0": [
+      "3",
+      "20"
+     ]
+    },
+    "marks": 0,
+    "chars": 4907
+   }
+  },
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot": {
+   "posts": [
+    "2026-11-30-0621-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": false
+  },
+  "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him": {
+   "posts": [
+    "2026-11-30-0621-1"
+   ],
+   "first": "2026-12-01T19:18:23+00:00",
+   "last": "2026-12-01T19:18:23+00:00",
+   "reachable": true,
+   "fp": {
+    "title": "445ca17b",
+    "title_nums": [],
+    "sents": {
+     "2911cabf": [
+      "29"
+     ],
+     "300e3e82": [
+      "30",
+      "12",
+      "30",
+      "30",
+      "03",
+      "49"
+     ],
+     "4fda9869": [
+      "29"
+     ],
+     "0c8a5094": [
+      "1.5",
+      "1.94"
+     ],
+     "ff06c61f": [
+      "30"
+     ],
+     "1fda934a": [
+      "26"
+     ],
+     "7780207e": [
+      "30"
+     ],
+     "cee69d79": [
+      "29"
+     ],
+     "331bb3b0": [
+      "18320",
+      "30"
+     ],
+     "cc9b51a8": [
+      "18395"
+     ]
+    },
+    "marks": 0,
+    "chars": 3254
+   }
+  }
+ },
+ "flags": [],
+ "acked": []
+}
