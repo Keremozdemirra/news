@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-01-0409-1",
+ "batch": "2026-12-01-0409",
+ "n": 1,
+ "created": "2026-12-01T04:09:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Luka Doncic (51914951721) (cropped1).jpg",
+   "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "file": "Luka Doncic (51914951721) (cropped1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_%2851914951721%29_%28cropped1%29.jpg",
+    "title": "Luka Doncic (51914951721) (cropped1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Doncic asks NBA to spare Spurs fan who shoved him, sources say\n\nLuka Doncic · Sport\n\nDoncic contacted the fan personally on Monday, according to the sources. Doncic urged the league office not to discipline the fan, ESPN reported, citing sources. The shove followed a confrontation.\n\nReported by ESPN.\n\nSend this to a colleague who follows sport.\n\n#sport #nba\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50649672/sources-luka-asked-nba-not-discipline-spurs-fan-shove"
+ ],
+ "links": [
+  "https://www.espn.com/nba/story/_/id/50649672/sources-luka-asked-nba-not-discipline-spurs-fan-shove"
+ ],
+ "headlines": [
+  "Doncic asks NBA to spare Spurs fan who shoved him, sources say"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Luka Doncic (51914951721) (cropped1).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.485,
+ "figure": "",
+ "company": "NBA",
+ "ticker": null,
+ "person": "Luka Doncic",
+ "person_role": "Slovenian basketball player, NBA guard",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Doncic contacted the fan personally on Monday, according to the sources.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Doncic urged the league office not to discipline the fan, ESPN reported, citing sources. The shove followed a confrontation.",
+ "supported": "bd8e056c8e0f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-01T02:35:51+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50649672/sources-luka-asked-nba-not-discipline-spurs-fan-shove"
+ ],
+ "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Luka Doncic (51914951721) (cropped1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Erik Drost",
+  "licence": "CC BY 2.0",
+  "file": "Luka Doncic (51914951721) (cropped1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_%2851914951721%29_%28cropped1%29.jpg",
+  "title": "Luka Doncic (51914951721) (cropped1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T04:09:47+00:00",
+ "story": ""
+}

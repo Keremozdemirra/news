@@ -263,6 +263,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T04:09:01+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T04:09:40+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -489,6 +501,30 @@
    "text": "The project would test an alternative for an industry that is meeting a growing backlash, Bloomberg reported.",
    "why": "source says industry is facing backlash, copy says meeting it",
    "at": "2026-12-01T03:53:26+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+   "headline": "Sara Brenner takes over as acting leader of the FDA",
+   "claim": "S1",
+   "text": "Kennedy Jr., as temporary head of the agency.",
+   "why": "Sources name Brenner as temporary head, not Kennedy Jr.",
+   "at": "2026-12-01T04:09:01+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/samsung-heavy-aims-for-worlds-first-large-floating-data-centre",
+   "headline": "Samsung Heavy expects order for a large floating data center in Texas",
+   "claim": "S1",
+   "text": "Samsung Heavy Industries, a South Korean shipbuilder, would build what it calls the world's first large floating data center.",
+   "why": "Source says Samsung expects to win the order; copy drops that hedge.",
+   "at": "2026-12-01T04:09:01+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+   "headline": "Bank of Japan reports sources of November current account balance changes",
+   "claim": "H",
+   "text": "Bank of Japan reports sources of November current account balance changes",
+   "why": "Dek and report are empty; no copy states the headline's claim.",
+   "at": "2026-12-01T04:09:01+00:00"
   }
  ]
 }
