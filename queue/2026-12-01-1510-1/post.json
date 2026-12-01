@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-01-1510-1",
+ "batch": "2026-12-01-1510",
+ "n": 1,
+ "created": "2026-12-01T15:11:00+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Commission says Cyprus meets Schengen membership conditions\n\nThe Council now decides on applying the Schengen rules in Cyprus and lifting internal border controls. The Commission said Cyprus has taken all the measures needed, completing a step toward welcoming it to the Schengen area.\n\nReported by European Commission; Politico Europe.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639",
+  "https://www.politico.eu/article/cyprus-ready-to-join-schengen-european-commission/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "European Commission says Cyprus meets Schengen membership conditions"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 10.017,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "Berlaymont building",
+ "logo_names": [],
+ "dek": "The Council now decides on applying the Schengen rules in Cyprus and lifting internal border controls.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Commission said Cyprus has taken all the measures needed, completing a step toward welcoming it to the Schengen area.",
+ "supported": "baac161c11e1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-01T10:58:05+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-01T14:09:45+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639",
+  "https://www.politico.eu/article/cyprus-ready-to-join-schengen-european-commission/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

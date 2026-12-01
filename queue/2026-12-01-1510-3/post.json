@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-01-1510-3",
+ "batch": "2026-12-01-1510",
+ "n": 3,
+ "created": "2026-12-01T15:11:09+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nasdaq Tower May 2026.jpg",
+   "credit": "Photo: Nielsoncaetanosalmeron, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nielsoncaetanosalmeron",
+    "licence": "CC BY 4.0",
+    "file": "Nasdaq Tower May 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg",
+    "title": "Nasdaq Tower May 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nasdaq edges higher at the open as chip and crypto stocks lead\n\nU.S. stocks were ticking higher in early trading as markets continued to stabilize.\n\nReported by The Wall Street Journal.\n\nSend this to a colleague who covers Nasdaq.\n\n#markets #nasdaq #crypto\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5",
+  "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "Nasdaq edges higher at the open as chip and crypto stocks lead"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Nasdaq Tower May 2026.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.43,
+ "figure": "",
+ "company": "Nasdaq",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Nasdaq"
+ ],
+ "venue": "Nasdaq",
+ "logo_names": [
+  "Nasdaq"
+ ],
+ "dek": "U.S. stocks were ticking higher in early trading as markets continued to stabilize.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "bcc596cd3d03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-12-01T08:46:18+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-01T14:48:46+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nasdaq reported revenue of $2.39 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.98 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 2393000000; year earlier 2025-07-01 to 2025-09-30 val 1979000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Nasdaq reported net income of $540.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $423.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 540000000; year earlier 2025-07-01 to 2025-09-30 val 423000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "source_urls": [
+  "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+ ],
+ "credit": "Photo: Nielsoncaetanosalmeron, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Nasdaq Tower May 2026.jpg",
+ "logo_meta": [
+  {
+   "name": "Nasdaq",
+   "file": "NASDAQ Logo.svg",
+   "licence": "Public domain",
+   "creator": "Nasdaq",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NASDAQ_Logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Nielsoncaetanosalmeron",
+  "licence": "CC BY 4.0",
+  "file": "Nasdaq Tower May 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg",
+  "title": "Nasdaq Tower May 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause 'as chip and crypto stocks lead' is not in the dek or report"
+ ]
+}

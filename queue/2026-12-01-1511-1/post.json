@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-01-1511-1",
+ "batch": "2026-12-01-1511",
+ "n": 1,
+ "created": "2026-12-01T15:11:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%283%29_%287677839366%29.jpg",
+    "title": "2012 Olympic Football - Old Trafford (3) (7677839366)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jason Wilcox leaves Manchester United after two and a half years\n\nWilcox spent two and a half years as Manchester United's director of football, according to BBC Sport. Sources told ESPN that Wilcox is set to leave the role. Sky Sports News understands he has already left.\n\nReported by ESPN; Sky Sports; BBC Sport.\n\nSend this to a colleague who follows sport.\n\n#sport #manchesterunited\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
+  "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+ ],
+ "headlines": [
+  "Jason Wilcox leaves Manchester United after two and a half years"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 8.96,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "Jason Wilcox",
+ "person_role": "English football executive, Manchester United director of football",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "Old Trafford",
+ "logo_names": [],
+ "dek": "Wilcox spent two and a half years as Manchester United's director of football, according to BBC Sport.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sources told ESPN that Wilcox is set to leave the role. Sky Sports News understands he has already left.",
+ "supported": "a927f22032da",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-01T12:10:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-01T14:27:16+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-01T14:52:50+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
+  "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "2012 Olympic Football - Old Trafford (3) (7677839366).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%283%29_%287677839366%29.jpg",
+  "title": "2012 Olympic Football - Old Trafford (3) (7677839366)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T15:11:38+00:00",
+ "story": ""
+}
