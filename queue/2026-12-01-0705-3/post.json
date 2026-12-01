@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-01-0705-3",
+ "batch": "2026-12-01-0705",
+ "n": 3,
+ "created": "2026-12-01T07:05:29+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Inland Empire CA 20230909 204403616.jpg",
+   "credit": "Photo: Sony 1992, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Sony 1992",
+    "licence": "CC0",
+    "file": "Inland Empire CA 20230909 204403616.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Inland_Empire_CA_20230909_204403616.jpg",
+    "title": "Inland Empire CA 20230909 204403616",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's FTC orders Simmons-K to fix unfair contract terms with retailers\n\nThe Fair Trade Commission said Tuesday that the mattress maker forced retailers to accept unfair contract terms. The commission began investigating local furniture manufacturers in June 2025 after industry concerns about unfair practices in dealings with retailers.\n\nReported by The Korea Herald.\n\nSend this to a colleague who covers Simmons-K.\n\n#business #simmonsk\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10955553"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10955553"
+ ],
+ "headlines": [
+  "South Korea's FTC orders Simmons-K to fix unfair contract terms with retailers"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Inland Empire CA 20230909 204403616.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Shops on the floors of a mall atrium",
+ "score": 8.5,
+ "figure": "",
+ "company": "Simmons-K",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "mattress",
+ "orgs": [
+  "Simmons-K",
+  "Fair Trade Commission"
+ ],
+ "venue": "Korea Fair Trade Commission",
+ "logo_names": [],
+ "dek": "The Fair Trade Commission said Tuesday that the mattress maker forced retailers to accept unfair contract terms.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The commission began investigating local furniture manufacturers in June 2025 after industry concerns about unfair practices in dealings with retailers.",
+ "supported": "1182379fd298",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-01T15:44:41+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10955553"
+ ],
+ "credit": "Photo: Sony 1992, CC0, via Wikimedia Commons",
+ "credit_file": "Inland Empire CA 20230909 204403616.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Sony 1992",
+  "licence": "CC0",
+  "file": "Inland Empire CA 20230909 204403616.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Inland_Empire_CA_20230909_204403616.jpg",
+  "title": "Inland Empire CA 20230909 204403616",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T07:05:29+00:00",
+ "story": ""
+}

@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-01-0705-5",
+ "batch": "2026-12-01-0705",
+ "n": 5,
+ "created": "2026-12-01T07:05:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Caja registradora - Cash Register (17012506459).jpg",
+   "credit": "Photo: Microsiervos, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Microsiervos",
+    "licence": "CC BY 2.0",
+    "file": "Caja registradora - Cash Register (17012506459).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Caja_registradora_-_Cash_Register_%2817012506459%29.jpg",
+    "title": "Caja registradora - Cash Register (17012506459)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's exports hit a record $121.6 billion in November on chip sales\n\nTotal exports more than doubled from a year earlier, while chip shipments rose 265% year on year to $62.98 billion. That left a trade surplus of $48.61 billion in November. Demand for AI chips from Samsung and SK Hynix drove the gain.\n\nReported by The Korea Herald; Financial Times.\n\nSend this to a colleague who tracks the economy.\n\n#economy #semiconductors\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10954753"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10954753",
+  "https://www.techmeme.com/261201/p3#a261201p3"
+ ],
+ "headlines": [
+  "South Korea's exports hit a record $121.6 billion in November on chip sales"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Caja registradora - Cash Register (17012506459).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "The keys of a shop cash register",
+ "score": 8.17,
+ "figure": "$121.6B",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Ministry of Trade, Industry and Resources",
+  "Samsung",
+  "SK Hynix"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Total exports more than doubled from a year earlier, while chip shipments rose 265% year on year to $62.98 billion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "That left a trade surplus of $48.61 billion in November. Demand for AI chips from Samsung and SK Hynix drove the gain.",
+ "supported": "9df930dafa11",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "Financial Times",
+   "2026-12-01T06:40:00+00:00"
+  ],
+  [
+   "The Korea Herald",
+   "2026-12-01T09:20:42+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "$121.6 billion",
+    "quote": "… over 100 percent to a record $121.6 billion in November from a …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10954753",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 79,
+    "s": "265%",
+    "quote": "Semiconductor exports jumped 265 percent on-year to $62.98 billion last month …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10954753",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "$62.98 billion",
+    "quote": "Semiconductor exports jumped 265 percent on-year to $62.98 billion last month …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10954753",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 29,
+    "s": "$48.61 billion",
+    "quote": "… resulting in a trade surplus of $48.61 billion. …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10954753",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "South Korea's exports hit a record $121.6 billion in November on chip sales",
+  "figure": "$121.6 billion",
+  "rows": [
+   {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10954753",
+    "span": "over 100 percent to a record $121.6 billion in November from a",
+    "figure": "$121.6 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261201/p3#a261201p3",
+    "span": "South Korea's November exports doubled YoY to $121.6B on AI-driven chip demand",
+    "figure": "$121.6 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10954753"
+ ],
+ "credit": "Photo: Microsiervos, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Caja registradora - Cash Register (17012506459).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Microsiervos",
+  "licence": "CC BY 2.0",
+  "file": "Caja registradora - Cash Register (17012506459).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Caja_registradora_-_Cash_Register_%2817012506459%29.jpg",
+  "title": "Caja registradora - Cash Register (17012506459)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 121.6 is not in the dek or report",
+  "headline claims a record the dek and report do not state",
+  "report opens leaning on a sentence that is not there: 'That left a trade surplus of $48.61 billion in November.'"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-01-0705-2",
+ "batch": "2026-12-01-0705",
+ "n": 2,
+ "created": "2026-12-01T07:05:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong judges delay ruling on Jimmy Lai asset seizure by up to six months\n\nLai's lawyer says the bid goes beyond the scope of the national security law and related rules. Lai, the former media boss, is jailed in Hong Kong for national security offenses. The High Court heard his lawyers' submissions on Monday. The lawyers say Lai would be punished twice if the government confiscates property linked to his convictions.\n\nReported by The Straits Times; South China Morning Post.\n\nSend this to a colleague who follows policy.\n\n#politics #jimmylai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/judges-postpone-ruling-on-jimmy-lai-asset-seizure-for-up-to-6-months"
+ ],
+ "links": [
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376327/double-penalised-jimmy-lai-fights-hk123-million-asset-seizure",
+  "https://www.straitstimes.com/asia/east-asia/judges-postpone-ruling-on-jimmy-lai-asset-seizure-for-up-to-6-months"
+ ],
+ "headlines": [
+  "Hong Kong judges delay ruling on Jimmy Lai asset seizure by up to six months"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.065,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jimmy Lai",
+ "person_role": "Hong Kong media tycoon, Apple Daily founder",
+ "image_query": "High Court Building Hong Kong",
+ "orgs": [
+  "High Court"
+ ],
+ "venue": "High Court of Hong Kong",
+ "logo_names": [],
+ "dek": "Lai's lawyer says the bid goes beyond the scope of the national security law and related rules.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lai, the former media boss, is jailed in Hong Kong for national security offenses. The High Court heard his lawyers' submissions on Monday. The lawyers say Lai would be punished twice if the government confiscates property linked to his convictions.",
+ "supported": "102dea3cc2fa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-11-30T13:25:21+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T06:22:37+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/judges-postpone-ruling-on-jimmy-lai-asset-seizure-for-up-to-6-months",
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376327/double-penalised-jimmy-lai-fights-hk123-million-asset-seizure"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

@@ -323,6 +323,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T07:04:43+00:00",
+   "checked": 12,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T07:06:05+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -605,6 +617,14 @@
    "text": "Chinese municipal financing arm offers higher yield on bond sale",
    "why": "Neither dek nor report states the higher yield offer.",
    "at": "2026-12-01T05:52:40+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/01/democrats-trump-tariffs/",
+   "headline": "US Democrats debate which Trump tariffs to repeal and which to keep",
+   "claim": "S1",
+   "text": "Democrats want to repeal tariffs that hurt households.",
+   "why": "Source says Democrats weigh repeal; copy says they want it.",
+   "at": "2026-12-01T07:04:43+00:00"
   }
  ]
 }

@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-01-0705-4",
+ "batch": "2026-12-01-0705",
+ "n": 4,
+ "created": "2026-12-01T07:05:33+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "J.P. Morgan says the 10-year Treasury yield could hit 5.10% in early 2027\n\nTreasury yields closed higher, and J.P. Morgan says they have room to climb further. J.P. Morgan said the 10-year yield could rise to 5.10% by the end of the first quarter of 2027.\n\nReported by The Wall Street Journal.\n\nSend this to a colleague who covers J.P. Morgan.\n\n#markets #jpmorgan\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main"
+ ],
+ "links": [
+  "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "J.P. Morgan says the 10-year Treasury yield could hit 5.10% in early 2027"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.231,
+ "figure": "5.10%",
+ "company": "J.P. Morgan",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Treasury building Washington",
+ "orgs": [
+  "J.P. Morgan"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Treasury yields closed higher, and J.P. Morgan says they have room to climb further.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "J.P. Morgan said the 10-year yield could rise to 5.10% by the end of the first quarter of 2027.",
+ "supported": "dd431c856b0e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-12-01T06:36:00+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 54,
+    "s": "5.10%",
+    "quote": "U.S. 10-Year Treasury Yield Could Rise to 5.10% by End-First Quarter 2027.",
+    "outlet": "The Wall Street Journal",
+    "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 49,
+    "s": "5.10%",
+    "quote": "U.S. 10-Year Treasury Yield Could Rise to 5.10% by End-First Quarter 2027.",
+    "outlet": "The Wall Street Journal",
+    "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

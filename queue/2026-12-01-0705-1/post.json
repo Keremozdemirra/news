@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-01-0705-1",
+ "batch": "2026-12-01-0705",
+ "n": 1,
+ "created": "2026-12-01T07:05:20+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic finds a theoretical way to crack advanced encryption\n\nAnthropic (NASDAQ: ANT)\n\nDiscoveries made by Anthropic's AI could point to future weaknesses in post-quantum encryption standards. The theoretical method solves complex math used in encryption. Cryptographers around the world have raised security concerns since Anthropic's announcement. Some experts worry the weakness could eventually be exploited.\n\nReported by Politico Europe; NPR; Financial Times.\n\nSend this to a colleague who covers Anthropic.\n\n#ai #anthropic\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnBnVjdnMXY2dFYyWGdta1FHMlVqeF9vYk9TRm5ZRU01clNyZFUtcWRwTUoycVI0dkMyWDMtWHRpRV9mWlJtNmZRNHJQWVZjTHdJUWJLM09yRWcweGdwNlRzcHgtZ09DUVBrWFBpaXVNNEpDVzdERDRPbWtBdzQzOVNTcmZvLVg0NEVlNjhNVDNVM1d0ek9UZFZocVpIXzhiVVRzdW1WNUpjVUs5ODMxcA?oc=5",
+  "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+  "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+  "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Anthropic finds a theoretical way to crack advanced encryption"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.565,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "computer server",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Discoveries made by Anthropic's AI could point to future weaknesses in post-quantum encryption standards.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The theoretical method solves complex math used in encryption. Cryptographers around the world have raised security concerns since Anthropic's announcement. Some experts worry the weakness could eventually be exploited.",
+ "supported": "aaeeda0df3c2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "NPR",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "WXXI News",
+   "2026-11-30T20:10:00+00:00"
+  ],
+  [
+   "NPR",
+   "2026-11-30T20:10:35+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-01T02:05:39+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-01T06:32:27+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+  "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
