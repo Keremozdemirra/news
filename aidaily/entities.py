@@ -97,6 +97,20 @@ def _role_words(text):
     return {w[:6] for w in re.findall(r"[a-z]+", _fold(text or "").lower()) if len(w) > 2 and w not in ROLE_STOP}
 
 
+# the words a Wikidata description is made of when it says only nationality and trade: "British politician"
+GENERIC_ROLE = set("american british politician businessman businesswoman executive born".split())
+
+
+def _generic_fits(description, role):
+    """A description that is only nationality and trade ("British politician") and agrees with the role on both.
+    _role_words drops those words, so such a description shared nothing with any role, and the person had no photo:
+    Andy Burnham and Darren Jones on 30 Nov and 1 Dec. A namesake with a description of their own ("Archaeologist",
+    "Welsh footballer") still has to share a word with the role."""
+    desc = set(re.findall(r"[a-z]+", _fold(description).lower())) - {"the", "of", "and", "a", "an"}
+    said = set(re.findall(r"[a-z]+", _fold(role).lower()))
+    return bool(desc) and desc <= GENERIC_ROLE and desc - {"born"} <= said and bool(desc & said - {"american", "british"})
+
+
 def person_entity(name, role):
     """(label, claims) of the person the story means, or (None, {}). Several people share a name: the top search
     hit for "Andrew Bailey" is an FBI deputy director, and his portrait once ran on a Bank of England governor's
@@ -111,7 +125,7 @@ def person_entity(name, role):
         label = h.get("label") or h.get("display", {}).get("label", {}).get("value", "")
         if not _role_words(name) <= _role_words(label):
             continue  # another name altogether
-        if want & _role_words(h.get("description", "")):
+        if want & _role_words(h.get("description", "")) or _generic_fits(h.get("description", ""), role):
             qid = h["id"]
             ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")["entities"][qid]
             # a human (Q5), never a film, a band or a ship that carries the name
@@ -554,7 +568,8 @@ def photo(person, fetch=True):
         return None, ""
 
 
-NOT_PHOTO = re.compile(r"logo|icon|wordmark|map|flag|diagram|chart|screenshot|interface|extension|extention|seal|"
+# "flag" and not "flagship": Louis Vuitton's own flagship store (CC BY 2.0) was thrown out as a flag on 29 Nov
+NOT_PHOTO = re.compile(r"logo|icon|wordmark|map|flag(?!ship)|diagram|chart|screenshot|interface|extension|extention|seal|"
                        r"coat of arms|signature|poster|banner|approved|official ball|match ball|"
                        # a made-up picture is not a news photo: "AI generated image of Loab" reached a Character.AI story
                        r"ai.generated|midjourney|dall.e|stable diffusion|\bflux\b|\bimagen\b|firefly|ai art|render|rendering|concept art|mockup|"
@@ -909,6 +924,17 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
                         and not GROUP.search(own.sub("", f)) and not PEOPLE_ART.search(f)]
         SEARCHED.update(f for f in searched if f not in category)
     else:
+        if company:
+            # the image Wikidata gives the company itself: a search hit needs a premises word in its title, and the
+            # company's own pick (the Louis Vuitton flagship, Glico's Running Man sign) often has none; fresh_photo
+            # still checks its licence, size, date and who is in it. Its title must name the company: "Post Office"
+            # resolves to the generic post office, whose image is a sorting room anywhere
+            try:
+                _, claims = company_entity(subject)
+                files += [f for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]
+                          and phrase_in(_fold(subject).lower(), _fold(f := x["mainsnak"]["datavalue"]["value"]).lower())]
+            except Exception:  # noqa: BLE001  no entity, no image: the search below still runs
+                pass
         q = urllib.parse.quote(f"{subject} filetype:bitmap")
         got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
                    f"&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]

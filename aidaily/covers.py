@@ -198,12 +198,13 @@ def credit_line(credit, kind="", topic=""):
     return f"{E.archive_label(kind, topic)} {credit}"
 
 
-def cover_photo(post, story=None, fetch=True):
+def cover_photo(post, story=None, fetch=True, avoid=()):
     """(path, credit) of a licensed photo of the story's own subject for a cover whose card photo is a stand-in, or
     None. Kerem, 2026-11-28: "with images as much as possible". Tried in order: the named person, the company the
     headline names, the named institution or ground (the same lookups as the card, but a photo used on a recent post
     may come back: a repeat beats no picture), then a hand-vetted view of a place the headline names. Never a
-    ShareAlike or AI-made file."""
+    ShareAlike or AI-made file. `avoid`: files to pass over for the subject's next photo (the cards' last 48 hours,
+    which the desk refuses to repeat: the top hit came back and the story went without a picture)."""
     from . import entities as E
     from . import feedlayouts as FL
     from . import scenes
@@ -220,7 +221,7 @@ def cover_photo(post, story=None, fetch=True):
         if not subject[0]:
             continue
         try:
-            found = E.fresh_photo([subject], set(), fetch=True, allow=head_ + " " + co, teams=sport)
+            found = E.fresh_photo([subject], set(avoid), fetch=True, allow=head_ + " " + co, teams=sport)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             found = (None, "", "")
         if found[2]:
@@ -228,7 +229,7 @@ def cover_photo(post, story=None, fetch=True):
             break
     if not found[2]:
         try:
-            ph, credit, file_, _ = scenes.photo(head_ + " " + post.get("dek", ""), post.get("topic", ""), set(), fetch=True,
+            ph, credit, file_, _ = scenes.photo(head_ + " " + post.get("dek", ""), post.get("topic", ""), set(avoid), fetch=True,
                                                 data=FL._places_only(head_), sport=sport, title=head_)
             found, kind = (ph, credit, file_), "place"
         except Exception:  # noqa: BLE001

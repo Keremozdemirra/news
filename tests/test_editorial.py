@@ -326,6 +326,48 @@ class Photos(unittest.TestCase):
             self.assertEqual(E.person_entity("Andrew Bailey", "Australian cricketer"), (None, {}))
         self.assertEqual(E.person_entity("Andrew Bailey", ""), (None, {}))  # no role, no guess
 
+    def test_a_description_of_nationality_and_trade_alone_still_matches_the_role(self):
+        # "British politician" shared no word with any role once the stop words went: Andy Burnham and Darren Jones
+        # had no photo on 30 Nov and 1 Dec although Commons has CC BY portraits of both
+        hits = {"search": [{"id": "Q9", "label": "Andy Burnham", "description": "Archaeologist and prehistorian"},
+                           {"id": "Q2", "label": "Andy Burnham", "description": "British politician"}]}
+        human = {"P18": ["x"], "P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q5"}}}}]}
+        ent = {"entities": {"Q2": {"labels": {"en": {"value": "Andy Burnham"}}, "claims": human}}}
+        with mock.patch.object(E, "_get", side_effect=[hits, ent]):
+            self.assertEqual(E.person_entity("Andy Burnham", "British Prime Minister, Labour politician")[1], human)
+        jones = {"search": [{"id": "Q3", "label": "Darren Jones", "description": "British politician (born 1986)"}]}
+        ent3 = {"entities": {"Q3": {"labels": {"en": {"value": "Darren Jones"}}, "claims": human}}}
+        with mock.patch.object(E, "_get", side_effect=[jones, ent3]):
+            self.assertEqual(E.person_entity("Darren Jones", "British Labour politician, Chief Secretary")[1], human)
+        # the trade must agree: a British politician is not the British economist the story means
+        with mock.patch.object(E, "_get", return_value=jones):
+            self.assertEqual(E.person_entity("Darren Jones", "British economist"), (None, {}))
+        # and a namesake with a description of their own still has to share a word with the role
+        with mock.patch.object(E, "_get", return_value={"search": [{"id": "Q5", "label": "Darren Jones",
+                                                                     "description": "Welsh footballer (born 1983)"}]}):
+            self.assertEqual(E.person_entity("Darren Jones", "British Labour politician"), (None, {}))
+
+    def test_a_company_photo_can_be_the_image_wikidata_gives_the_company(self):
+        # a search hit needs a premises word in its title; Glico's own Wikidata image ("Ezaki Glico.jpg", CC BY 3.0)
+        # has none, and the Running Man sign story went without a photo on 30 Nov
+        claims = {"P18": [{"mainsnak": {"datavalue": {"value": "Ezaki Glico.jpg"}}}]}
+        with mock.patch.object(E, "company_entity", return_value=("Ezaki Glico", claims)), \
+                mock.patch.object(E, "_get", return_value={"query": {"search": [{"title": "File:Ezaki Glico logo.jpg"}]}}):
+            self.assertEqual(E.candidates("Ezaki Glico", company=True), ["Ezaki Glico.jpg"])
+        with mock.patch.object(E, "company_entity", side_effect=LookupError("none")), \
+                mock.patch.object(E, "_get", return_value={"query": {"search": []}}):
+            self.assertEqual(E.candidates("Ezaki Glico", company=True), [])
+        # the image of the generic thing the name also means is not the company's
+        generic = {"P18": [{"mainsnak": {"datavalue": {"value": "Postal facility interior.jpg"}}}]}
+        with mock.patch.object(E, "company_entity", return_value=("post office", generic)), \
+                mock.patch.object(E, "_get", return_value={"query": {"search": []}}):
+            self.assertEqual(E.candidates("Post Office", company=True), [])
+        # a flagship store is a photo, a flag is not
+        lv = {"P18": [{"mainsnak": {"datavalue": {"value": "Louis Vuitton flagship store at Avenue des Champs-Elysees.jpg"}}}]}
+        with mock.patch.object(E, "company_entity", return_value=("Louis Vuitton", lv)), \
+                mock.patch.object(E, "_get", return_value={"query": {"search": [{"title": "File:Louis Vuitton flag.jpg"}]}}):
+            self.assertEqual(E.candidates("Louis Vuitton", company=True), ["Louis Vuitton flagship store at Avenue des Champs-Elysees.jpg"])
+
     def test_company_photo_only_when_the_headline_names_it(self):
         s = {"headline": "Ontario's Ford and Unifor urge Ottawa to scrap emissions rules", "company": "Stellantis"}
         seen = []

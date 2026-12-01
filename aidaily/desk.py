@@ -2449,7 +2449,7 @@ def ensure_visual(m, s, fetch=True):
             from . import covers
             found = covers.cover_photo({"headlines": look["headlines"], "dek": look["dek"], "company": s.get("company", ""),
                                         "person": s.get("person", ""), "person_role": s.get("person_role", ""),
-                                        "venue": s.get("venue", ""), "topic": s.get("topic", "")})
+                                        "venue": s.get("venue", ""), "topic": s.get("topic", "")}, avoid=recent)
         except Exception as e:  # noqa: BLE001
             print(f"visual search failed: {str(e)[:120]}")
             found = None

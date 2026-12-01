@@ -237,6 +237,24 @@ class PhotoRepeat(Env):
         from aidaily import feedlayouts as FL
         self.assertEqual(FL.photo_fit(dict(s, _assets={"photo": "file:///x.jpg", "file": "Tower.jpg", "kind": "company"})), "low")
 
+    def test_the_second_search_passes_over_a_repeated_photo_for_the_subjects_next_one(self):
+        """1 Dec: the search for Jensen Huang returned the portrait a card showed the day before, the desk refused
+        the repeat, and the story went without a photo although Commons has more licensed portraits of him."""
+        from aidaily import entities as E
+        files = ["Jensen Huang 2026 (cropped).jpg", "Jensen Huang 2025 (cropped).jpg"]
+
+        def fresh(subjects, used, **kw):
+            f = next(x for x in files if x not in used)
+            return Path("/tmp/" + f), "Photo: A, CC BY 2.0, via Wikimedia Commons", f
+        m = {"headline": "House Republicans drop a committee from Jensen Huang briefing", "photo_kind": "scene",
+             "photo_file": "Capitol.jpg", "score": 9, "url": "u"}
+        s = {"dek": "D.", "person": "Jensen Huang", "person_role": "Nvidia chief executive"}
+        with mock.patch.object(desk, "recent_photos", return_value={files[0]: "a"}), \
+                mock.patch.object(desk, "video_cfg", return_value=False), mock.patch.object(E, "fresh_photo", side_effect=fresh):
+            self.assertEqual(desk.ensure_visual(m, s), "photo+")
+        self.assertEqual(m["photo_file"], files[1])
+        self.assertIn("CC BY 2.0", m["credit"])
+
     def test_the_audit_fails_a_social_post_that_repeats_a_photo(self):
         with mock.patch.object(desk, "posts", return_value=self.rows()):
             probs = desk.audit(dict(self.rows()[1][0], tier="instagram", status="queued"))
