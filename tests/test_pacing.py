@@ -224,6 +224,41 @@ class Pacing(Tmp):
         self.assertIn("score floor", desk.platform_skip(low, "bluesky"))
 
 
+class NothingSent(Pacing):
+    """95 publish runs (30 Nov 19:50 to 1 Dec 14:10) logged no reason when a platform's slot was open and nothing went:
+    the empty Instagram feed and Telegram's lost 21:00 slot could only be explained by replaying the queue by hand."""
+
+    def test_an_open_slot_that_sends_nothing_says_why_with_counts(self):
+        import io
+        from contextlib import redirect_stdout
+        base = desk.now().replace(hour=13, minute=20, second=0, microsecond=0)
+        at = (base - timedelta(hours=1)).isoformat(timespec="seconds")
+        old = (base - timedelta(hours=20)).isoformat(timespec="seconds")
+        with mock.patch.object(desk, "now", return_value=base):
+            for i, topic in enumerate(["Politics", "World"]):
+                self.p(f"o{i}", f"Off lane story {i} about place {i}", topic=topic, status="web", tier="web", score=9, published=at)
+            self.p("low", "Copper edges higher", topic="Markets", status="web", tier="web", score=7.5, published=at)
+            self.p("stale", "Bond yields fall", topic="Markets", status="web", tier="web", score=9, published=old)
+            with redirect_stdout(io.StringIO()) as out:
+                got = desk.nothing_sent_report(["telegram"], before={"telegram": None})
+        line = out.getvalue().strip()
+        self.assertEqual(got["telegram"], {"outside its lane": 2, "below its score floor": 1, "older than 12 hours": 1})
+        self.assertTrue(line.startswith("telegram: slot open, nothing sent: 4 stories looked at"), line)
+        self.assertIn("2 outside its lane", line)
+
+    def test_a_platform_that_sent_or_is_between_slots_says_nothing(self):
+        import io
+        from contextlib import redirect_stdout
+        base = desk.now().replace(hour=11, minute=20, second=0, microsecond=0)  # Telegram's 10:00 slot
+        with mock.patch.object(desk, "now", return_value=base):
+            post, path = self.p("t1", "Fed holds rates at 4%", topic="Markets")
+            path.write_text(json.dumps(sent(post, "telegram", at=base.replace(minute=5))))
+            with redirect_stdout(io.StringIO()) as out:
+                desk.nothing_sent_report(["telegram"], before={"telegram": None})  # it sent this run
+                desk.nothing_sent_report(["telegram"], before={"telegram": base.replace(minute=5)})  # the slot is used
+        self.assertEqual(out.getvalue(), "")
+
+
 class SlotFill(Pacing):
     """1 Dec 2026: an open Instagram slot waited for a fresh batch while photo stories sat on the site."""
 

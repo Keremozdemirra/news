@@ -3515,6 +3515,48 @@ def web_social(factories=None):
     return sent
 
 
+SKIP_WORDS = (("outside", "outside its lane"), ("score floor", "below its score floor"), ("carried this story", "story carried in 24 hours"),
+              ("same subject", "same subject recently"), ("link cards", "no image and link cards used"))
+
+
+def nothing_sent_report(names, before):
+    """One line per platform whose slot was open this run and that sent nothing, with the stories looked at counted by
+    the reason each stayed off. 95 publish runs (30 Nov 19:50 to 1 Dec 14:10) said nothing when a slot went unused, so
+    an empty feed could only be explained by replaying the queue by hand. `before`: {name: _last_sent(name)} taken before
+    this run's sends. Returns {name: {reason: count}} for the platforms it spoke about."""
+    from collections import Counter
+    from . import platforms
+    t, out = now(), {}
+    fresh = t - timedelta(hours=CONFIG["max_publish_age_hours"])
+    day = t - timedelta(hours=24)
+    pool = [p for p, _ in posts() if p.get("status") in ("web", "published") and p.get("kind") not in NO_CROSSPOST
+            and social_allowed(p) and (_stamp(p.get("published", "")) or day) > day]
+    for name in names:
+        if (not CONFIG.get("platforms", {}).get(name) or _last_sent(name) != before.get(name) or platform_cooldown(name)
+                or platform_room(name) == 0 or _lead_slot(name) > t):
+            continue  # it sent, it is between slots or spacing, or it is cooling down: nothing to explain
+        why = Counter()
+        for p in pool:
+            if _slot_done(p, name):
+                why["already sent there"] += 1
+            elif (_stamp(p.get("published", "")) or fresh) <= fresh:
+                why[f"older than {CONFIG['max_publish_age_hours']} hours"] += 1
+            elif skip := platform_skip(p, name):
+                why[next((label for word, label in SKIP_WORDS if word in skip), skip[:40])] += 1
+            elif name == "facebook" and platforms.facebook_skip(p):
+                why[f"Page: {platforms.facebook_skip(p)}"] += 1
+            elif p.get("status") == "web" and ((p.get("score") or 0) < social_floor(name) or name not in WEB_SOCIAL + ("facebook",)):
+                why["below its score floor" if name in WEB_SOCIAL + ("facebook",) else "site-only story"] += 1
+            elif p.get("status") == "web" and name == "facebook" and not facebook_needs_web():
+                why["site-only story (the Page is at its minimum)"] += 1
+            else:
+                why["eligible, not picked this run"] += 1
+        out[name] = dict(why)
+        print(f"{name}: slot open, nothing sent: {len(pool)} stories looked at"
+              + ("; " + ", ".join(f"{n} {r}" for r, n in why.most_common()) if why else ""))
+    return out
+
+
 def social_floor(name):
     """The lowest score a web-tier story may have to fill this platform's slot (desk.json platform_min_score, else
     social_min_score). Slots and the best-first order keep the count and the quality; the floor only keeps out what
@@ -4002,6 +4044,8 @@ def publish(client=None, dry=False):
             europe.decide()
         except Exception as e:  # noqa: BLE001  the Europe pick never reaches publishing
             print(f"europe pick crashed: {str(e)[:200]}")
+        from . import platforms as platforms_
+        before = {n: _last_sent(n) for n in platforms_.NAMES}
         if lead_active(client):
             try:
                 lead_social()
@@ -4036,6 +4080,10 @@ def publish(client=None, dry=False):
             web_social()
         except Exception as e:  # noqa: BLE001  a web-tier problem never reaches the Instagram flow
             print(f"web posts crashed: {str(e)[:200]}")
+        try:
+            nothing_sent_report(platforms_.NAMES, before)
+        except Exception as e:  # noqa: BLE001  a report never touches publishing
+            print(f"nothing-sent report crashed: {str(e)[:200]}")
         try:
             retry_unchecked()
         except Exception as e:  # noqa: BLE001
