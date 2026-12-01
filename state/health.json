@@ -4,8 +4,10 @@
   "wf-ci": "2026-12-01T21:00:57+00:00",
   "quality-drift": "2026-12-01T21:00:57+00:00"
  },
- "issue": null,
- "reported": [],
+ "issue": 60,
+ "reported": [
+  "wf-webcheck"
+ ],
  "clear_since": null,
  "active": {
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46737935560)).",
