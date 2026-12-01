@@ -110,9 +110,18 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     # what a photo may show: the names in the headline and dek, and the story's own company, venue and organisations
     named = title + ". " + (story.get("dek") or story.get("summary") or "")
     known = [co or "", story.get("venue") or ""] + list(story.get("orgs") or [])
-    for tag, subject in [("person", (story.get("person", ""), True, role)),
-                         ("company", (story.get("image_query", "") if sport else own_co, False)),
-                         ("place", (venue, False, None, "venue"))]:
+    from . import leaders
+    # every other entity the story names, then the company's leader: "no photo" is never a reason to hold (owner, 2026-12-01)
+    chances = [(tag, subject, None) for tag, subject in [("person", (story.get("person", ""), True, role)),
+                                                          ("company", (story.get("image_query", "") if sport else own_co, False)),
+                                                          ("place", (venue, False, None, "venue"))]]
+    if not sport:
+        try:
+            chances += leaders.more_subjects(story, head_, co)
+        except Exception:  # noqa: BLE001  a lookup of the extra subjects never costs the card its own
+            pass
+    story.pop("_leader", None)
+    for tag, subject, leader in chances:
         rejected = set()
         for _ in range(4):
             ph, credit, file_ = entities.fresh_photo([subject], USED | rejected, fetch=fetch, allow=allow, teams=sport)
@@ -132,6 +141,9 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
             ph, credit, file_ = None, "", ""
         if file_:
             kind = tag
+            if leader:
+                story["_leader"] = {"name": leader[0], "company": leader[1]}
+                alt = leaders.alt_text(*leader)
             break
     if not file_ and fetch:
         ph, credit, file_, alt = scenes.photo(named, story.get("topic", ""), USED, LAST, fetch=fetch, sport=sport,

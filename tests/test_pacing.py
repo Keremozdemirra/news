@@ -292,7 +292,7 @@ class SlotFill(Pacing):
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
             self.web("w1", "Samsung phones face US import limits", score=8.5)
             self.web("w2", "Xpeng expects robot profit to top cars", score=8.1)
-            self.web("w3", "A type card story", layout="type", score=9.5)          # no photo: never
+            self.web("w3", "A type card story", layout="type", score=9.5, photo_file="", photo_kind="")  # a cover waits for a photo story
             self.web("w4", "An old photo story", hours_ago=12, score=9.0)           # too old
             self.web("w5", "A low photo story", score=6.0)                           # under min_score
             self.web("w6", "A stock scene story", score=9.9, photo_kind="scene")    # not a photo of its subject

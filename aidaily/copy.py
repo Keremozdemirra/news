@@ -554,7 +554,7 @@ def surface_gap(post):
                              + list(post.get("sources") or [])))
     out = {}
     for field in ("caption", "figure", "so_what"):
-        lines = [l for l in str(post.get(field) or "").splitlines() if not re.match(r"\s*(?:Reported by|Source:)", l)]
+        lines = [l for l in str(post.get(field) or "").splitlines() if not re.match(r"\s*(?:Reported by|Source:|Earlier on BoardRead:)", l)]
         extra = _numbers(_NOT_CLAIMS.sub(" ", "\n".join(lines))) - base
         if extra:
             out[field] = sorted(extra, key=float)
@@ -1630,6 +1630,22 @@ def fingerprint(headline, dek, post):
     return hashlib.sha1("\n".join([headline or "", dek or "", body_of(post)]).encode()).hexdigest()[:12]
 
 
+def trim_unsupported_cause(headline, dek, post):
+    """The headline without a trailing cause clause ("... as chip and crypto stocks lead") whose words the dek and report
+    barely hold (desk.headline_claims would hold the post for it). A cause the text does not carry is cut, not argued with:
+    the clause is the writer's gloss, the rest of the headline is the news. Unchanged when less than four words would
+    remain, or when the cut leaves a dangling word."""
+    from . import desk  # desk imports this module; resolved at call time
+    have = _stems(f"{dek or ''} {body_of(post)}", short=True)
+    for m in desk.CAUSE.finditer(headline):
+        clause = _stems(m.group(1))
+        if len(clause) >= 2 and len(clause & have) * 2 < len(clause) and not headline[m.end():].strip(" .,;:"):
+            cut = headline[:m.start()].rstrip(" ,;:")
+            if len(cut.split()) >= 4 and not re.search(r"\b(?:to|of|the|a|an|and|or|for|at|in|on|by|with|as|than)$", cut, re.I):
+                return cut
+    return headline
+
+
 def headline_gap(headline, dek, post, story=None):
     """Why the dek and report do not support the headline, or "". The headline is the claim; the dek and report
     are what stands behind it. When they share none of its numbers, none of its names and almost none of its
@@ -1912,6 +1928,8 @@ def apply(stories, reply_rows):
                 rejected.append((s["title"], [f"headline has a hole: {s['headline']!r}"]))
                 fall_back(s)
                 continue
+            # a cause clause the report does not carry is cut from the headline, not held for (2026-12-01: 9 of 21 holds)
+            s["headline"] = trim_unsupported_cause(s["headline"], s.get("dek", ""), s.get("linkedin_post", ""))
             # what is left to show must stand behind the headline; a headline over another story's report is withheld
             gap = headline_gap(s["headline"], s.get("dek", ""), s.get("linkedin_post", ""), s)
             if gap:

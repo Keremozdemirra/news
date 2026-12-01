@@ -216,11 +216,18 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
     head_ = post["headlines"][0]
     co = post.get("company") or ""
     sport = post.get("topic") == "Sport"
-    subjects = [(post.get("person", ""), True, post.get("person_role") or None),
-                (co if co and T.in_headline(co, head_.lower()) else "", False),
-                (post.get("venue", ""), False, None, "venue")]
+    chances = [("person", (post.get("person", ""), True, post.get("person_role") or None), None),
+               ("company", (co if co and T.in_headline(co, head_.lower()) else "", False), None),
+               ("place", (post.get("venue", ""), False, None, "venue"), None)]
+    if not sport:  # every other entity the story names, then the company's leader (leaders.py)
+        from . import leaders
+        try:
+            chances += leaders.more_subjects(dict(post, headline=head_), head_, co)
+        except Exception:  # noqa: BLE001
+            pass
     found, kind = (None, "", ""), ""
-    for subject, tag in zip(subjects, ("person", "company", "place")):
+    post.pop("_leader", None)
+    for tag, subject, leader in chances:
         if not subject[0]:
             continue
         try:
@@ -229,6 +236,8 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
             found = (None, "", "")
         if found[2]:
             kind = tag
+            if leader:
+                post["_leader"] = {"name": leader[0], "company": leader[1]}
             break
     if not found[2]:
         try:

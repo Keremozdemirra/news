@@ -281,9 +281,10 @@ class Gate(unittest.TestCase):
         p["photo_meta"] = photometa.build(p["photo_file"], p["credit"])
         return {**p, **kw}
 
-    def test_a_post_without_a_photo_is_held(self):
+    def test_a_post_without_a_photo_is_not_held_for_it(self):
+        # owner, 2026-12-01: a missing photo changes the layout, never the publish decision
         self.assertEqual(desk.audit(self.post()), [])
-        self.assertIn("no photo", desk.audit(self.post(photo_file="", credit="", photo_kind="")))
+        self.assertNotIn("no photo", desk.audit(self.post(photo_file="", credit="", photo_kind="")))
 
     def test_the_front_page_shows_an_archive_scene_with_its_caption(self):
         # Kerem, 2026-11-27: a related archive photo is fine under a headline; the caption says what it is

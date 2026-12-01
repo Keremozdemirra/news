@@ -1,5 +1,5 @@
-"""Kerem, 2026-11-29: posts without a visual as few as possible. A card with no photo goes to the text platforms
-as text with its link; only the day's one exempt top story keeps its type card as an image."""
+"""Cards without a photo. Kerem, 2026-11-29 sent them to the text platforms as text; since 2026-12-01 (owner: a missing photo
+changes the layout, never the publish decision) they are typographic covers and go out as images."""
 import json
 import urllib.parse
 from pathlib import Path
@@ -14,42 +14,12 @@ def bare(**kw):
 
 
 class TextPlatforms(Env):
-    def test_telegram_sends_text_without_a_preview(self):
-        f = Fake({"sendMessage": {"ok": True, "result": {"message_id": 8, "chat": {"username": "chan"}}}})
-        got = platforms.Telegram(opener=f).post_stills(bare())
-        sent = json.loads(f.seen[0].data)
-        self.assertIn("sendMessage", f.seen[0].full_url)
-        self.assertTrue(sent["link_preview_options"]["is_disabled"])
-        self.assertEqual(got["id"], "8")
+    """Owner, 2026-12-01: a card with no photo is a typographic cover, sent as its image like every other card (the text-only
+    path of 2026-11-29 is off). The platforms' photo path is covered by their own tests."""
 
-    def test_telegram_keeps_the_photo_for_a_photo_card_and_the_exempt_story(self):
-        for p in (post(layout="photo"), bare(visual="exempt")):
-            f = Fake({"sendPhoto": {"ok": True, "result": {"message_id": 9, "chat": {"username": "chan"}}}})
-            platforms.Telegram(opener=f).post_stills(p)
-            self.assertIn("sendPhoto", f.seen[0].full_url)
-
-    def test_threads_sends_text(self):
-        seen = []
-
-        def out(req):
-            seen.append(req)
-            if "threads_publish" in req.full_url:
-                return {"id": "m9"}
-            return {"status": "FINISHED"} if req.get_method() == "GET" else {"id": "c1"}
-        with mock.patch.object(desk, "platform_formats", return_value=["text"]):
-            platforms.Threads(opener=Fake({"/v1.0/": out}), sleep=lambda s: None).post_stills(bare())
-        first = urllib.parse.parse_qs(seen[0].data.decode())
-        self.assertEqual(first["media_type"], ["TEXT"])
-        self.assertNotIn("image_url", first)
-
-    def test_bluesky_link_card_has_no_thumbnail(self):
-        f = Fake({"createSession": {"accessJwt": "jwt", "did": "did:plc:me"},
-                  "createRecord": {"uri": "at://did:plc:me/app.bsky.feed.post/r1"}})
-        platforms.Bluesky(opener=f, sleep=lambda s: None).post_stills(bare())
-        rec = json.loads(f.seen[-1].data)["record"]
-        self.assertNotIn("thumb", rec["embed"]["external"])
-        self.assertFalse([r for r in f.seen if "uploadBlob" in r.full_url or "/og/" in r.full_url])
-
+    def test_no_platform_sends_a_cover_as_text(self):
+        for p in (bare(), bare(visual="exempt"), post(layout="photo")):
+            self.assertFalse(desk.photo_less_text(p))
 
 class Cap(Env):
     def test_no_photo_less_story_even_at_the_top(self):
@@ -78,26 +48,25 @@ class Metrics(Env):
                 post(id="b", layout="photo", media_id="2", published=at, platforms={"telegram": {"id": "2", "at": at}})]
         t = insights.day_table(rows, {}, day, shorts_state={})
         self.assertEqual((t["instagram"]["photo_less"], t["instagram"]["photo_less_share"]), (1, 0.5))
-        self.assertEqual(t["telegram"]["photo_less"], 0)  # sent as text
+        self.assertEqual(t["telegram"]["photo_less"], 1)  # sent as its card image, like every cover
 
 
 class Anywhere(Env):
     """Kerem, 2026-11-30: no social post without a visual on any platform; such a story stays on the site."""
 
-    def test_a_photo_less_card_is_off_every_social_path(self):
-        self.assertFalse(desk.social_allowed(post(layout="type")))
-        self.assertFalse(desk.social_allowed(post(layout="number")))
+    def test_a_photo_less_card_is_a_cover_and_goes_to_social(self):
+        self.assertTrue(desk.social_allowed(post(layout="type")))
+        self.assertTrue(desk.social_allowed(post(layout="number")))
         self.assertTrue(desk.social_allowed(post(layout="photo")))
         self.assertTrue(desk.social_allowed({"topic": "Business"}))  # a story before its card is drawn
 
-    def test_web_social_and_mirrors_skip_it(self):
+    def test_web_social_sends_a_cover_when_no_photo_story_is_ready(self):
         at = desk.now().isoformat()
         self.stored(post(id="w1", status="web", tier="web", layout="type", score=12, published=at, created=at))
         sent = []
         with mock.patch.object(desk, "cross_post", side_effect=lambda p, path, f=None, names=None: sent.append(p["id"])):
             desk.web_social()
-            desk.mirror_social()
-        self.assertEqual(sent, [])
+        self.assertTrue(sent)
 
 
 class ShortsCadence(Env):

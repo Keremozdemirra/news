@@ -26,7 +26,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
-from . import copy, github, photometa, provenance, rank, redact
+from . import copy, github, leaders, photometa, provenance, rank, redact
 from . import render as R
 
 HERE = Path(__file__).resolve().parent.parent
@@ -149,8 +149,8 @@ def social_allowed(item):
         return False
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
         return False
-    if item.get("layout") in PHOTOLESS_LAYOUTS:
-        return False
+    # a card without a photo is a typographic cover and goes out like any other: a missing photo changes the layout, never
+    # the publish decision (owner, 2026-12-01; it replaced the 2026-11-30 "no social post without a visual" rule)
     # a post whose words a copy editor would send back stays on the site (postcheck.py, audit 2026-12-01); a story
     # format has its own frames and no report
     if not item.get("kind") and "body" in item and (item.get("headlines") or item.get("headline")):
@@ -1012,17 +1012,17 @@ def craft_problems(post, head_):
 # carry. Three fixed checks, each a reason string: a number the text never states, a cause clause ("after ...", "amid
 # ...") whose words are mostly absent, an outcome verb (wins, falls, record) with no word of its kind in the text.
 HEAD_FROM = "2026-11-30T11:00:00"
-CAUSE = re.compile(r"\b(?:after|amid|over|as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
+CAUSE = re.compile(r"\b(?:after|amid|(?<!takes )(?<!take )(?<!took )(?<!taking )over|(?<!over )(?<!serves )(?<!named )(?<!appointed )(?<!acts )(?<!hired )as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
 # outcome words, by kind: a headline word of a kind needs a word of the same kind in the dek or report
 OUTCOMES = {
     "a rise": r"ris|rose|climb|jump|surg|soar|gain|rall|increas|higher|up\b|boost|grow|grew|rebound|spike|leap|lift|high",
     "a fall": r"fall|fell|drop|plung|tumbl|slump|slid|sink|sank|declin|lower|down\b|loss|lose|lost|shed|decreas|shrink|shrank|slip|sag|dip|crash|low",
     "a win": r"\bwin|\bwon\b|beat|victor|defeat|triumph|clinch|seal|edge|overc[ao]me|thrash|rout|sweep|swept",
     "a defeat": r"\blos[et]|\bloss|beaten|defeat|knock(?:ed)? out|eliminat",
-    "a record": r"record|all-time|first time|highest|lowest|biggest|largest|most since|least since",
+    "a record": r"record|all-time|first time|highest|lowest|biggest|largest|most since|least since|histor(?:ic|ically) (?:low|high|level|weak|strong)",
     "a first": r"\bfirst\b|never before|maiden|debut",
     "an approval": r"approv|clear|pass|back|sign|green-?light|ratif|endorse|vot|authori[sz]|permi|allow|grant",
-    "a rejection": r"reject|block|veto|refus|den[iy]|vot|strike down|struck down|halt|ban|bar|exclu|defeat|fail|upheld|uphold",
+    "a rejection": r"reject|block|veto|refus|declin(?:e|es|ed|ing) to|den[iy]|vot|strike down|struck down|halt|ban|bar|exclu|defeat|fail|upheld|uphold",
     "a resignation": r"resign|quit|step(?:s|ped)? down|leav|depart|oust|fire|sack|exit",
     "a deal": r"deal|agree|acqui|buy|bought|purchas|merg|takeover|bid|sell|sold|sale",
     "a settlement": r"settl|agree|resolv|deal",
@@ -1036,11 +1036,11 @@ HEAD_OUTCOME = {
     "a win": r"\b(?:(?<!to )wins?|(?<![\d.] )(?<!billion )(?<!million )(?<!trillion )won|beats?|clinch(?:es)?|triumphs?)\b",
     "a defeat": r"\b(?:loses?|lost|beaten|crash(?:es)? out|knocked out)\b",
     "a record": r"\b(?:records?|all-time|highest|lowest|biggest|largest)\b",
-    "a first": r"\bfirst\b",
-    "an approval": r"\b(?:approves|approved|clears|cleared|passes|passed|ratif(?:y|ies)|green-?lights?)\b",
+    "a first": r"(?<!New Zealand )(?<!bat )(?<!bowl )(?<!field )(?<!batting )(?<!bowling )\bfirst\b(?!\s+(?:ODI|Test|T20I?|leg|round|day|half|innings|quarter|session|set|minister|lady|deputy|vice)\b)",
+    "an approval": r"\b(?:approves|approved|clears|cleared|(?:passes|passed)(?!\s+(?:[A-ZÀ-Þ][\w.'’-]*\s?)+\s+(?:in|on)\s+(?:a |an |the )?(?:\w+\s){0,3}(?:poll|survey|ranking|standings|index|list))|ratif(?:y|ies)|green-?lights?)\b",
     "a rejection": r"\b(?:rejects|(?<!be )rejected|blocks|blocked|vetoes|vetoed|refuses|refused|denies|denied|strikes down|struck down|bans|banned)\b",
     "a resignation": r"\b(?:resigns?|quits?|steps? down|ousted|fired|sacked)\b",
-    "a deal": r"\b(?:buys?|acquires?|to buy|to acquire|agrees? to|sells?|merges?|takes? over)\b",
+    "a deal": r"\b(?:buys?|acquires?|to buy|to acquire|agrees? to|sells?|merges?|takes? over(?! as\b))\b",
     "a settlement": r"\b(?:settles?|settlement)\b",
     "a lawsuit": r"\b(?:sues?|sued|lawsuit)\b",
     "a death": r"\b(?:dies|died|dead|killed|(?<!to )kills?)\b",
@@ -1059,14 +1059,33 @@ def _numbers_of(text):
     return out
 
 
-def headline_claims(head_, dek, body):
-    """Claims of the headline that the dek and report do not carry, as short reasons; [] when every one is carried."""
+# a plain year ("in 2026") is a label, not a claimed figure; "5,102" and "$2026" are figures
+YEAR = re.compile(r"(?<![\d,.$€£])(?:19|20)\d\d(?!\d|,\d|\.\d|\s?(?:%|bn\b|m\b|k\b|million|billion|trillion|percent))")
+# "Channel 4", "Formula 1", "Apollo 11": a capitalised name and its number are a name; months and weekdays are dates
+NAME_NUMBER = re.compile(r"\b(?!(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|January|February|March|April|June|July|August|"
+                         r"September|October|November|December|Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b)[A-Z][a-z]{2,}\s\d{1,2}\b(?![.,]?\d)")
+WORD_NUMBERS = {w: str(i) for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+                                                "fifteen sixteen seventeen eighteen nineteen twenty".split(), 1)}
+
+
+def _numbers_in_words(text):
+    """Small numbers a text spells out ("thirteen", "four"), as digits."""
+    return {WORD_NUMBERS[w] for w in re.findall(r"[a-z]+", (text or "").lower()) if w in WORD_NUMBERS}
+
+
+def headline_claims(head_, dek, body, numbers_grounded=False):
+    """Claims of the headline that the dek and report do not carry, as short reasons; [] when every one is carried.
+    numbers_grounded: the writer already checked every number of this very text against the source (copy.verify, the
+    `supported` fingerprint). A number the source states but the report left out (drop_repeats cuts the sentence that
+    restates the headline) is then no invented figure, and is not held for it."""
     text = f"{dek or ''} {body or ''}"
     low, out = text.lower(), []
-    numbers = _numbers_of(text)
+    numbers = _numbers_of(text) | _numbers_in_words(text)
     # words: "Q3", "G7" and "5G" are names, not figures; a number spelled in the text ("three") is not checked here
-    for n in sorted(_numbers_of(re.sub(r"\b[A-Za-z]+\d+\w*|\b\d+[A-Za-z]{2,}\d*\b(?<!bn)(?<!m)", " ", head_)) - numbers):
-        out.append(f"headline number {n} is not in the dek or report")
+    plain = NAME_NUMBER.sub(" ", YEAR.sub(" ", re.sub(r"\b[A-Za-z]+\d+\w*|\b\d+[A-Za-z]{2,}\d*\b(?<!bn)(?<!m)", " ", head_)))
+    if not numbers_grounded:
+        for n in sorted(_numbers_of(plain) - numbers):
+            out.append(f"headline number {n} is not in the dek or report")
     have = copy._stems(text, short=True)
     for m in CAUSE.finditer(head_):
         clause = copy._stems(m.group(1))
@@ -1109,7 +1128,8 @@ def audit(post):
     if (post.get("created") or "") >= CRAFT_FROM:
         problems += craft_problems(post, head_)
     if (post.get("created") or "") >= HEAD_FROM:
-        problems += headline_claims(head_, post.get("dek"), post.get("body"))
+        problems += headline_claims(head_, post.get("dek"), post.get("body"), numbers_grounded=bool(post.get("supported")) and
+                                    post["supported"] == copy.fingerprint(head_, post.get("dek", ""), post.get("body", "")))
     # E023: a risk-class post needs two newsrooms and the second pass's yes (posts written from E023_FROM carry it)
     if (post.get("created") or "") >= E023_FROM:
         why = copy.risk_hold(head_, post.get("dek"), post.get("sources"), post.get("primary"),
@@ -1153,9 +1173,14 @@ def audit(post):
         problems.append("ShareAlike photo: a card with text over it would bind the card to that licence")
     if pf and E.AI_MADE.search(pf):
         problems.append(f"photo {pf!r} is AI-made")
-    # no post without a picture: the card, the site article and every crosspost carry it
-    if not pf:
-        problems.append("no photo")
+    # a missing photo changes the card's layout (a typographic cover), never the publish decision (owner, 2026-12-01)
+    # a leader's photo stands for the company only when the headline names that company and no one else (leaders.py)
+    ld = post.get("leader")
+    if pf and ld and (post.get("person") or not R.T.in_headline(ld.get("company", ""), head_.lower())
+                      or leaders.for_story({"headline": head_, "company": post.get("company", "")})[0] != ld.get("name")):
+        problems.append(f"photo of {ld.get('name')} as the face of {ld.get('company')}, which the headline does not name alone")
+    if pf and post.get("photo_kind") == "person" and not post.get("person") and not ld:
+        problems.append(f"photo {pf!r} is of a person the story does not name")
     # a photo of the company's own name must show the company, not the bird, fruit or river that shares the word
     if pf and post.get("company") and not post.get("person") and post.get("photo_kind", "company") in ("company", "") \
             and not E.company_context(pf, post["company"]):
@@ -2524,9 +2549,10 @@ def card_photo_less(post):
 
 
 def photo_less_text(post):
-    """True when a text platform sends the post as text with its link, not as a card image: a card with no photo,
-    unless it is the day's one exempt top story (Kerem, 2026-11-29: "posts without a visual as few as possible")."""
-    return card_photo_less(post) and post.get("visual") != "exempt"
+    """Always False: a card without a photo is a typographic cover and every platform sends it as its card image. It was
+    True for a photo-less card until 2026-12-01 (Kerem, 2026-11-29: "posts without a visual as few as possible"); the
+    owner's rule since then: a missing photo changes the layout, never the publish decision."""
+    return False  # a typographic cover is sent as its card image everywhere (owner, 2026-12-01)
 
 
 VISUAL_KINDS = ("person", "company", "place", "venue", "name")
@@ -2617,9 +2643,12 @@ def ensure_visual(m, s, fetch=True):
     if fetch:
         try:
             from . import covers
-            found = covers.cover_photo({"headlines": look["headlines"], "dek": look["dek"], "company": s.get("company", ""),
-                                        "person": s.get("person", ""), "person_role": s.get("person_role", ""),
-                                        "venue": s.get("venue", ""), "topic": s.get("topic", "")}, avoid=recent)
+            ask = {"headlines": look["headlines"], "dek": look["dek"], "company": s.get("company", ""),
+                   "person": s.get("person", ""), "person_role": s.get("person_role", ""),
+                   "venue": s.get("venue", ""), "topic": s.get("topic", ""), "orgs": s.get("orgs", [])}
+            found = covers.cover_photo(ask, avoid=recent)
+            if found and ask.get("_leader"):
+                s["_leader"] = ask["_leader"]
         except Exception as e:  # noqa: BLE001
             print(f"visual search failed: {str(e)[:120]}")
             found = None
@@ -2702,8 +2731,7 @@ def queue(day_dir, batch=None, render=True):
     _EXEMPT_BATCH.clear()
     for m, s in ranked:
         m["_visual"] = ensure_visual(m, s, fetch=render)
-    room_urls = {m["url"] for m, s in [r for r in ranked if _row_score(r) >= CONFIG["min_score"]
-                                       and r[0]["_visual"] != "none"][:ig_room]}
+    room_urls = {m["url"] for m, s in [r for r in ranked if _row_score(r) >= CONFIG["min_score"]][:ig_room]}
     _note_visual([m["_visual"] for m, _ in ranked])
     batch = batch or now().strftime("%Y-%m-%d-%H%M")
     earliest = now() + timedelta(hours=CONFIG["veto_hours"])
@@ -2743,10 +2771,6 @@ def queue(day_dir, batch=None, render=True):
             R.jpeg(day_dir / "pack" / m["file"]).replace(img / "card.jpg")
             tier = "web" if web else "instagram"
             layout, photos = _card(img, m, s, prev[tier])
-            if layout in PHOTOLESS_LAYOUTS and not web:
-                # the card ended up without its photo (the visual gate's type fallback): no social post without one
-                print(f"{out.name}: card has no photo; site only")
-                web, tier = True, "web"
             prev[tier] = layout
             png = img / "detail.png"
             note_label, note, note_src = detail_note(s)
@@ -2821,6 +2845,7 @@ def queue(day_dir, batch=None, render=True):
                 "score": m.get("score", 0), "figure": s.get("figure", ""), "company": s.get("company", ""),
                 "ticker": s.get("_assets", {}).get("ticker"),
                 "person": s.get("person", ""),
+                **({"leader": s["_leader"]} if s.get("_leader") else {}),
                 # what the photo was picked from, so a later repick asks the same questions (plan item 8)
                 "person_role": s.get("person_role", ""), "image_query": s.get("image_query", ""),
                 "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "second_pass": s.get("second_pass", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s), "coverage": s.get("timeline") or [],
@@ -3688,7 +3713,8 @@ def web_social(factories=None):
             ready = [(p, path) for p, path in ready if (p.get("score") or 0) >= CONFIG["breaking_score"]]
         if not ready:
             continue
-        post, path = min(ready, key=lambda r: (-(r[0].get("score") or 0), r[0].get("published", "")))
+        # a photo card first, a typographic cover when no photo story is ready; the score decides within each
+        post, path = min(ready, key=lambda r: (card_photo_less(r[0]), -(r[0].get("score") or 0), r[0].get("published", "")))
         cross_post(post, path, factories, names=[name])
         sent += 1
     return sent
