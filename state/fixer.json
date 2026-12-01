@@ -1,0 +1,3 @@
+[
+{"at": "2026-12-01T21:23:51+00:00", "problem": "[wf-webcheck] The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46737935560)).", "action": "issue", "sha": "", "keys": ["wf-ci", "wf-site", "wf-webcheck"]}
+]
