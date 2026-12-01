@@ -102,9 +102,57 @@ def record(history, slug, puzzle_path):
 
 
 LIVE = {}       # slug -> the puzzle the live site served when this build looked
+SHOWN = {}      # set by build(): "ids" and "heads" of the articles that have a page on the site; empty means not known
 BEHIND = {}     # slug -> the date of the puzzle this build serves, for a game with no puzzle for today
 # what a game's puzzle script learned upstream, handed from one build to the next through the site (CI keeps no cache)
 CARRY = {"face-the-figure": "lookups.json"}
+
+
+def renamed(x):
+    """A kept puzzle or archive entry in the name the site carries now. The owner made it BoardRead on 1 Dec 2026; a
+    puzzle stays the whole day and a finished one for months, so the files of before said Boardread on the page."""
+    if isinstance(x, str):
+        return x.replace("Boardread", "BoardRead")
+    if isinstance(x, list):
+        return [renamed(v) for v in x]
+    return {k: renamed(v) for k, v in x.items()} if isinstance(x, dict) else x
+
+
+def on_site(url):
+    """True when an article address of ours leads to a page this build writes (or when the build does not know)."""
+    m = re.search(r"/s/([\w-]+)/?$", url or "")
+    return "ids" not in SHOWN or bool(m and m.group(1) in SHOWN["ids"])
+
+
+def tidy(slug, puzzle, past=False):
+    """A puzzle the site already published, as it may stay up: renamed, and without any article that has no page now
+    (held back, withdrawn, taken down). None when today's cannot stand without that article and must be dealt again;
+    a finished day (past) is never dealt again, it only loses the links.
+
+    Tickerflip's extra words keep their place when their article goes: a player's finished extras are stored by number."""
+    p = renamed(puzzle)
+    if "ids" not in SHOWN or not isinstance(p, dict):
+        return p
+    heads = SHOWN["heads"]
+    if slug == "tickerflip":
+        arts = [a for a in p.get("articles", []) if on_site(a.get("url"))]
+        if p.get("articles") and not arts and not past:
+            return None
+        p["articles"] = arts
+        p["more"] = [dict(m, articles=[a for a in m.get("articles", []) if on_site(a.get("url"))]) for m in p.get("more", [])]
+    elif slug == "face-the-figure":
+        gone = lambda f: isinstance(f, dict) and f.get("src", {}).get("name") == "BoardRead" and f.get("headline") not in heads
+        if not past and any(gone(r.get(s)) for r in p.get("rounds", []) for s in ("a", "b")):
+            return None
+        if not past and "pool" in p:
+            p["pool"] = [f for f in p["pool"] if not gone(f)]
+    elif slug == "topfloor" and not past:
+        for q in p.get("prompts", []):
+            if q.get("src") == "boardread":
+                q["entries"] = [e for e in q.get("entries", []) if len(e) < 6 or e[5] in heads]
+                names = {e[0] for e in q["entries"]}
+                q.update(n=len(q["entries"]), rare=[x for x in q.get("rare", []) if x in names], easy=[x for x in q.get("easy", []) if x in names])
+    return p
 
 
 def read_state(name):
@@ -223,7 +271,10 @@ def archive_index_body(days):
 def build_archive(out, sm, today):
     """Write /play/archive.json, the index and one page per finished day; returns the number of days."""
     archive = file_past_days(read_state("archive.json"), today)
-    days = {d: g for d, g in archive.get("days", {}).items() if d < today and g}
+    days = renamed({d: g for d, g in archive.get("days", {}).items() if d < today and g})
+    for g in days.values():      # an article taken off the site since is not linked from a finished day either
+        if isinstance(g.get("tickerflip"), dict):
+            g["tickerflip"]["articles"] = [a for a in g["tickerflip"].get("articles", []) if on_site(a.get("url"))]
     (out / "play" / "archive.json").write_text(json.dumps({"v": 1, "days": days}, ensure_ascii=False, separators=(",", ":")))
     S.put(out, "/play/archive/", S.page("Past puzzles · BoardRead", archive_index_body(days), "Answers and sources of BoardRead's past daily puzzles.",
                                         "/play/archive/", active="play", styles=("views", "play")))
@@ -250,7 +301,7 @@ def keep_days(out, today):
         have = {}
         live_one = LIVE.get(slug)
         if isinstance(live_one, dict) and first <= str(live_one.get("date", "")) < today:
-            have[live_one["date"]] = json.dumps(live_one, ensure_ascii=False, separators=(",", ":"))
+            have[live_one["date"]] = json.dumps(tidy(slug, live_one, past=True), ensure_ascii=False, separators=(",", ":"))
         for day in listed.get(slug, []) if isinstance(listed.get(slug), list) else []:
             if not (isinstance(day, str) and first <= day < today) or day in have:
                 continue
@@ -260,7 +311,7 @@ def keep_days(out, today):
                 with urllib.request.urlopen(req, timeout=20) as f:
                     text = f.read().decode("utf-8")
                 if json.loads(text).get("date") == day:
-                    have[day] = text
+                    have[day] = json.dumps(tidy(slug, json.loads(text), past=True), ensure_ascii=False, separators=(",", ":"))
             except Exception as e:      # noqa: BLE001  a day that cannot be carried over is dropped, the build goes on
                 print(f"play: {slug} catch-up day {day} not carried over ({type(e).__name__})")
         if have:
@@ -412,11 +463,18 @@ def copy_games(out):
                 carry.write_text(json.dumps(read_state(f"{slug}/assets/data/{CARRY[slug]}"), ensure_ascii=False, separators=(",", ":")))
                 more = ["--lookups", str(carry)]
             kept = published_today(slug, today_json)       # the committed copy shows the format this code writes
-            if kept is not None:
-                today_json.write_text(kept)                 # today's puzzle is already out: no new deal, no upstream calls
+            stands = tidy(slug, json.loads(kept)) if kept is not None else None
+            if kept is not None and stands is None:
+                print(f"play: {slug}: today's puzzle rests on an article that has no page any more, dealing a new one")
+            if stands is not None:                          # today's puzzle is already out: no new deal, no upstream calls
+                today_json.write_text(json.dumps(stands, ensure_ascii=False, separators=(",", ":")))
             else:
                 tmp, avoid = dest / "assets" / "data" / "today.new.json", dest / "assets" / "data" / "avoid.json"
                 avoid.write_text(json.dumps(avoid_of(history, slug, today)))
+                shown = dest / "assets" / "data" / "shown.json"
+                if "ids" in SHOWN:
+                    shown.write_text(json.dumps(sorted(SHOWN["ids"])))
+                    more += ["--shown", str(shown)]
                 try:
                     r = subprocess.run([sys.executable, str(script), "--out", str(tmp), "--avoid", str(avoid), *more], capture_output=True, text=True, timeout=240)
                     ok, why = r.returncode == 0 and tmp.exists(), (r.stderr or r.stdout).strip()[-200:]
@@ -428,6 +486,7 @@ def copy_games(out):
                     tmp.unlink(missing_ok=True)
                     stale_puzzle(slug, today_json, committed, today, why)
                 avoid.unlink(missing_ok=True)
+                shown.unlink(missing_ok=True)
             record(history, slug, today_json)
         dated_share(slug, dest)
         secure(dest / "index.html")
@@ -463,7 +522,7 @@ def stale_puzzle(slug, today_json, committed, today, why):
     last = LIVE.get(slug)
     try:
         if same_day_same_puzzle(json.loads(committed), last, last.get("date")):     # the live one, in this code's format
-            today_json.write_text(json.dumps(last, ensure_ascii=False, separators=(",", ":")))
+            today_json.write_text(json.dumps(tidy(slug, last, past=True), ensure_ascii=False, separators=(",", ":")))
     except (AttributeError, ValueError):
         pass
     try:
@@ -573,6 +632,8 @@ def hub_card(out):
 def build(out, shown, sm):
     """Called by sitepages.build once 'play' is in SHIPPED."""
     latest = S.iso(shown[0]["published"]) if shown else None
+    SHOWN.clear()
+    SHOWN.update(ids={p["id"] for p in shown}, heads={h for p in shown for h in ([p["headlines"]] if isinstance(p.get("headlines"), str) else p.get("headlines") or [])})
     games = copy_games(out)
     card = hub_card(out)  # dated, so a share preview fetches the new day's card
     S.put(out, "/play/", S.page("Play · BoardRead", hub_body(), "Daily puzzles from BoardRead.", "/play/", image=card,

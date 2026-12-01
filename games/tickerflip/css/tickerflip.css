@@ -88,6 +88,13 @@ a { color: inherit; }
 .krow:nth-child(2) { padding: 0 5%; }
 .key { position: relative; flex: 1 1 0; min-width: 0; height: var(--kh); display: grid; place-items: center; border: 0; background: var(--wash); font: 600 15px/1 var(--f); padding: 0; touch-action: manipulation; transition: transform 100ms var(--ease); }
 .key.wide { flex: 1.55 1 0; font-size: 12px; letter-spacing: 0.04em; }
+/* Ten keys across a phone: 44 px each would need 440 px, so the rows run edge to edge with 2 px between keys and each key
+   also takes the taps that land in the gaps around it. At 390 px a key answers on 39 x 60 px (33 px wide before 1 Dec 2026). */
+@media (max-width: 520px) {
+  .kb { padding-left: 2px; padding-right: 2px; }
+  .krow { gap: 2px; }
+  .key::before { content: ""; position: absolute; inset: calc(var(--gap) / -2) -1px; }
+}
 .key:active { transform: scale(0.94); }
 .key .kmark { display: none; }
 .key[data-k="correct"] { background: var(--ok); color: #fff; }

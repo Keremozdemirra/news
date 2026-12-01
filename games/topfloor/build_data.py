@@ -130,7 +130,18 @@ def pick_easy(entries, pid, k=2, cc=""):
     return (own + [e[0] for e in entries if ok(e[0]) and e[0] not in own])[:k]
 
 
-def boardread_names(queue: Path, date: dt.date):
+def load_shown(path):
+    """The ids of the articles that have a page on the site, from the site build; None when no list was given.
+
+    A post's status says what the desk did with it, not whether a reader can open it: on 30 Nov 2026 a published
+    article held back from the site for an empty body was cited by Tickerflip, and its link was a 404."""
+    try:
+        return set(json.loads(Path(path).read_text())) if path else None
+    except (OSError, ValueError):
+        sys.exit(f"the list of shown articles at {path} cannot be read")
+
+
+def boardread_names(queue: Path, date: dt.date, shown=None):
     """Companies named in published or queued posts created on `date` (held posts are not public)."""
     found = {}
     for f in sorted(queue.glob("*/post.json")):
@@ -139,6 +150,8 @@ def boardread_names(queue: Path, date: dt.date):
         except Exception:
             continue
         if not str(d.get("created", "")).startswith(date.isoformat()) or d.get("status") == "held":
+            continue
+        if shown is not None and d.get("id") not in shown:
             continue
         head = (d.get("headlines") or [""])[0]
         for name in [d.get("company"), *(d.get("logo_names") or [])]:
@@ -187,7 +200,7 @@ def keys_of(data):
     return [p["id"] for p in data["prompts"] if p["id"] != "boardread"]
 
 
-def build(date: dt.date, queue: Path, avoid=None):
+def build(date: dt.date, queue: Path, avoid=None, shown=None):
     avoid = avoid or {}
     rng = random.Random(int(hashlib.sha256(f"topfloor|{date.isoformat()}".encode()).hexdigest(), 16))
     order = POOL[:]
@@ -249,7 +262,7 @@ def build(date: dt.date, queue: Path, avoid=None):
     while len(names) < MIN_BOARDREAD and span < 4:
         names = {}
         for d in range(span + 1):
-            names.update(boardread_names(queue, date - dt.timedelta(days=d)))
+            names.update(boardread_names(queue, date - dt.timedelta(days=d), shown))
         span += 1
     looked = wd_lookup([n for n, _ in names.values()])
     rows, heads = [], {}
@@ -290,12 +303,13 @@ def main():
     ap.add_argument("--queue", default=str(HERE.parent.parent / "queue"))
     ap.add_argument("--out", default=str(HERE / "assets/data/today.json"))
     ap.add_argument("--avoid", help="JSON {category: last day used}")
+    ap.add_argument("--shown", help="JSON list of the article ids that have a page on the site: no other article is used")
     ap.add_argument("--keys", help="print the history keys of this puzzle file and stop")
     a = ap.parse_args()
     if a.keys:
         print(json.dumps(keys_of(json.loads(Path(a.keys).read_text()))))
         return
-    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid))
+    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid), load_shown(a.shown))
     if len(data["prompts"]) < 7:
         print("\n".join(report), file=sys.stderr)
         sys.exit(f"only {len(data['prompts'])} prompts built, need 7")

@@ -220,7 +220,18 @@ def article_figures(d):
     return out
 
 
-def read_queue(queue):
+def load_shown(path):
+    """The ids of the articles that have a page on the site, from the site build; None when no list was given.
+
+    A post's status says what the desk did with it, not whether a reader can open it: on 30 Nov 2026 a published
+    article held back from the site for an empty body was cited by Tickerflip, and its link was a 404."""
+    try:
+        return set(json.loads(Path(path).read_text())) if path else None
+    except (OSError, ValueError):
+        sys.exit(f"the list of shown articles at {path} cannot be read")
+
+
+def read_queue(queue, shown=None):
     posts = []
     for f in sorted(queue.glob("*/post.json")):
         try:
@@ -228,6 +239,8 @@ def read_queue(queue):
         except Exception:
             continue
         if d.get("status") in SKIP_STATUS or not d.get("headlines") or str(d["headlines"][0]).startswith("About "):
+            continue
+        if shown is not None and d.get("id") not in shown:
             continue
         posts.append(d)
     return posts
@@ -689,10 +702,10 @@ def keys_of(data):
     return [pair_key(r["a"], r["b"], r["kind"]) for r in data["rounds"]]
 
 
-def build(date, queue, avoid=None, lookups=None):
+def build(date, queue, avoid=None, lookups=None, shown=None):
     avoid = avoid or {}
     report = []
-    posts = read_queue(queue)
+    posts = read_queue(queue, shown)
     report.append(f"posts read {len(posts)}")
     news = []
     for d in posts:
@@ -768,6 +781,7 @@ def main():
     ap.add_argument("--out", default=str(HERE / "assets/data/today.json"))
     ap.add_argument("--avoid", help="JSON {key: last day used}: pairs not to deal again")
     ap.add_argument("--lookups", help="JSON, what earlier builds learned from Wikidata: read, brought up to date and written back")
+    ap.add_argument("--shown", help="JSON list of the article ids that have a page on the site: no other article is used")
     ap.add_argument("--keys", help="print the history keys of this puzzle file and stop")
     a = ap.parse_args()
     if a.keys:
@@ -780,7 +794,7 @@ def main():
         except (OSError, ValueError):
             lookups = None
         lookups = lookups if isinstance(lookups, dict) else {}
-    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid), lookups)
+    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid), lookups, load_shown(a.shown))
     if a.lookups:           # also when no puzzle came of it: the next build starts from what this one learned
         Path(a.lookups).write_text(json.dumps(lookups, ensure_ascii=False, separators=(",", ":")))
     print("\n".join(report))

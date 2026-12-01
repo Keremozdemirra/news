@@ -72,14 +72,25 @@ def ticker_of(t) -> str:
     return t.strip() if isinstance(t, str) else ""
 
 
-def load_posts(queue: Path):
+def load_shown(path):
+    """The ids of the articles that have a page on the site, from the site build; None when no list was given.
+
+    A post's status says what the desk did with it, not whether a reader can open it: on 30 Nov 2026 a published
+    article held back from the site for an empty body was cited by Tickerflip, and its link was a 404."""
+    try:
+        return set(json.loads(Path(path).read_text())) if path else None
+    except (OSError, ValueError):
+        sys.exit(f"the list of shown articles at {path} cannot be read")
+
+
+def load_posts(queue: Path, shown=None):
     posts = []
     for f in sorted(queue.glob("*/post.json")):
         try:
             d = json.loads(f.read_text())
         except Exception:
             continue
-        if d.get("status") not in LIVE or d.get("kind") == "story":
+        if d.get("status") not in LIVE or d.get("kind") == "story" or (shown is not None and d.get("id") not in shown):
             continue
         heads = d.get("headlines") or []
         if isinstance(heads, str):
@@ -146,10 +157,10 @@ def keys_of(data):
     return [word_key(base64.b64decode(data["a"]).decode()[::-1])]
 
 
-def build(date: dt.date, queue: Path, words: Path, avoid=None):
+def build(date: dt.date, queue: Path, words: Path, avoid=None, shown=None):
     avoid = avoid or {}
     dic = load_words(words)
-    posts = load_posts(queue)
+    posts = load_posts(queue, shown)
     pool, span = {}, 0
     while span < MAX_WINDOW:
         days = {(date - dt.timedelta(days=i)).isoformat() for i in range(span + 1)}
@@ -220,12 +231,13 @@ def main():
     ap.add_argument("--out", default=str(HERE / "assets/data/today.json"))
     ap.add_argument("--show-answer", action="store_true", help="print the answer (for testing only)")
     ap.add_argument("--avoid", help="JSON {key: last day used}: words not to deal again")
+    ap.add_argument("--shown", help="JSON list of the article ids that have a page on the site: no other article is used")
     ap.add_argument("--keys", help="print the history keys of this puzzle file and stop")
     a = ap.parse_args()
     if a.keys:
         print(json.dumps(keys_of(json.loads(Path(a.keys).read_text()))))
         return
-    data, answer, report = build(dt.date.fromisoformat(a.date), Path(a.queue), Path(a.words), load_avoid(a.avoid))
+    data, answer, report = build(dt.date.fromisoformat(a.date), Path(a.queue), Path(a.words), load_avoid(a.avoid), load_shown(a.shown))
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))

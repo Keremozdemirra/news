@@ -54,7 +54,7 @@ class Daily(unittest.TestCase):
 
         def deal(day, avoid):
             # the hardest case: every day sees the same articles, so the same candidates
-            tf.load_posts = lambda q: [{**p, "day": day.isoformat()} for p in posts]
+            tf.load_posts = lambda q, shown=None: [{**p, "day": day.isoformat()} for p in posts]
             return tf.build(day, ROOT / "queue", words, avoid)[0]
         days = run("tickerflip", deal, tf.keys_of)
         self.assertEqual(gaps(days), (None, None), "a word came back inside 30 days")
@@ -74,7 +74,7 @@ class Daily(unittest.TestCase):
             figs.append({**base, "kind": "usd", "value": float(r.uniform(1e8, 9e11)), "what": ftf.WHAT["usd"]})
             figs.append({**base, "kind": "people", "value": float(r.randint(200, 900000)), "what": ftf.WHAT["people"]})
             figs.append({**base, "kind": "founded", "value": float(r.randint(1850, 2022)), "year": 2000, "what": ftf.WHAT["founded"]})
-        ftf.read_queue = lambda q: []
+        ftf.read_queue = lambda q, shown=None: []
         ftf.wikidata_pool = lambda *a, **k: figs
         reports = []
 
@@ -602,6 +602,140 @@ console.log(JSON.stringify([behind('2026-11-27', ''), behind(now, ''), behind('2
                     if f.name != "again.js":
                         shutil.copy(f, dest / "js" / f.name)
                 self.assertNotEqual(play.stamp(dest), v, "another build, another address")
+
+
+class OnlyArticlesWithAPage(unittest.TestCase):
+    """Site audit, 1 Dec 2026: Tickerflip's extra words cited article 2026-11-30-1028-1, published by the desk and held
+    back from the site for an empty body, so the link was a 404. A game uses only what a reader can open, and a puzzle
+    already out loses the article too. Same day: the owner's spelling is BoardRead, on the tab and in every credit."""
+
+    def setUp(self):
+        self.shown = dict(play.SHOWN)
+        self.addCleanup(lambda: (play.SHOWN.clear(), play.SHOWN.update(self.shown)))
+
+    def queue(self, tmp, posts):
+        for d in posts:
+            (Path(tmp) / d["id"]).mkdir()
+            (Path(tmp) / d["id"] / "post.json").write_text(json.dumps(d))
+        return Path(tmp)
+
+    def post(self, pid, head, company):
+        return {"id": pid, "status": "published", "created": "2026-12-01T08:00:00+00:00", "headlines": [head], "company": company,
+                "dek": f"{company} said revenue rose to $4.7 billion.", "body": "Text.", "sources": ["Reuters"], "source_urls": ["https://example.com/a"]}
+
+    def test_no_builder_uses_an_article_without_a_page(self):
+        day = dt.date(2026, 12, 1)
+        with tempfile.TemporaryDirectory() as tmp:
+            q = self.queue(tmp, [self.post("2026-12-01-0800-1", "Siemens lifts its outlook after record orders", "Siemens"),
+                                 self.post("2026-12-01-0900-1", "Zalando plans a buyback as profit climbs", "Zalando")])
+            shown = {"2026-12-01-0800-1"}
+            flip = load("tickerflip")
+            self.assertEqual({x["id"] for x in flip.load_posts(q, shown)}, shown)
+            self.assertEqual(len(flip.load_posts(q)), 2, "no list given: the script alone still reads the queue")
+            data, _, _ = flip.build(day, q, ROOT / "games/tickerflip/assets/data/words.txt", shown=shown)
+            self.assertNotIn("0900-1", json.dumps(data))
+            self.assertNotIn("zalando", data["extra"])
+            self.assertEqual({d["id"] for d in load("face-the-figure").read_queue(q, shown)}, shown)
+            self.assertEqual([n for n, _ in load("topfloor").boardread_names(q, day, shown).values()], ["Siemens"])
+            for slug in play.WINDOW:
+                src = (ROOT / "games" / slug / "build_data.py").read_text()
+                self.assertIn('"--shown"', src, slug)
+                self.assertIn("load_shown(a.shown)", src, slug)
+
+    def test_the_site_build_hands_every_script_the_list(self):
+        seen = {}
+
+        def fake(cmd, **kw):
+            if "--shown" in cmd:
+                seen[Path(cmd[1]).parent.name] = json.loads(Path(cmd[cmd.index("--shown") + 1]).read_text())
+            return mock.Mock(returncode=1, stdout="", stderr="stopped by the test")
+        play.SHOWN.clear()
+        play.SHOWN.update(ids={"2026-12-01-0800-1"}, heads={"A"})
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict("os.environ", {"DESK_SITE_OFFLINE": "0"}), \
+                mock.patch.object(play, "published_today", return_value=None), mock.patch.object(play, "read_state", return_value={}), \
+                mock.patch.object(play, "teaser"), mock.patch.object(play.subprocess, "run", side_effect=fake), mock.patch("builtins.print"):
+            play.copy_games(Path(tmp))
+            self.assertEqual(seen, {slug: ["2026-12-01-0800-1"] for slug in play.WINDOW})
+            self.assertEqual(list(Path(tmp).rglob("shown.json")), [], "the list is the build's, it is not published")
+
+    def test_a_puzzle_already_out_loses_the_article(self):
+        play.SHOWN.clear()
+        play.SHOWN.update(ids={"2026-11-30-0227-2"}, heads={"On the site"})
+        art = lambda i: {"id": i, "h": "H", "src": "Reuters", "url": f"https://boardread.news/s/{i}/"}
+        flip = {"date": "2026-12-01", "articles": [art("2026-11-30-0227-2")], "credit": "every word in Boardread's articles.",
+                "more": [{"a": "x", "articles": [art("2026-11-30-1028-1"), art("2026-11-30-0227-2")]}, {"a": "y", "articles": [art("2026-11-30-1028-1")]}]}
+        out = play.tidy("tickerflip", flip)
+        self.assertEqual([[a["id"] for a in m["articles"]] for m in out["more"]], [["2026-11-30-0227-2"], []], "an extra word keeps its number")
+        self.assertEqual(out["credit"], "every word in BoardRead's articles.")
+        gone = dict(flip, articles=[art("2026-11-30-1028-1")])
+        self.assertIsNone(play.tidy("tickerflip", gone), "the day's word rests on that article alone: a new deal")
+        self.assertEqual(play.tidy("tickerflip", gone, past=True)["articles"], [], "a finished day is never dealt again")
+        card = lambda head: {"subject": "S", "headline": head, "src": {"name": "Boardread", "url": "https://example.com/", "label": "Boardread story"}}
+        wd = {"subject": "W", "src": {"name": "Wikidata", "url": "https://www.wikidata.org/wiki/Q1", "label": "Wikidata"}}
+        ftf = {"date": "2026-12-01", "rounds": [{"a": card("On the site"), "b": wd}], "pool": [card("On the site"), card("Withdrawn"), wd]}
+        kept = play.tidy("face-the-figure", ftf)
+        self.assertEqual([f.get("headline") for f in kept["pool"]], ["On the site", None])
+        self.assertEqual(kept["rounds"][0]["a"]["src"], {"name": "BoardRead", "url": "https://example.com/", "label": "BoardRead story"})
+        self.assertIsNone(play.tidy("face-the-figure", dict(ftf, rounds=[{"a": card("Withdrawn"), "b": wd}])))
+        top = {"date": "2026-12-01", "prompts": [{"id": "boardread", "src": "boardread", "text": "Name a company in today’s Boardread", "n": 2, "rare": ["B"], "easy": ["A", "B"],
+                                                   "entries": [["A", 9, 0, ["a"], [], "On the site"], ["B", 3, 1, ["b"], [], "Withdrawn"]]}]}
+        q = play.tidy("topfloor", top)["prompts"][0]
+        self.assertEqual((q["text"], q["n"], q["rare"], q["easy"], [e[0] for e in q["entries"]]), ("Name a company in today’s BoardRead", 1, [], ["A"], ["A"]))
+        play.SHOWN.clear()
+        self.assertEqual(play.tidy("tickerflip", gone)["articles"][0]["id"], "2026-11-30-1028-1", "a build that does not know the site's articles removes nothing")
+
+    def test_the_kept_puzzle_of_the_day_is_tidied_or_dealt_again(self):
+        art = lambda i: {"id": i, "h": "H", "src": "", "url": f"https://boardread.news/s/{i}/"}
+        committed = json.loads((ROOT / "games/tickerflip/assets/data/today.json").read_text())
+        live = dict(committed, date="2026-12-01", credit="Boardread's articles", articles=[art("gone-1")], more=[])
+        ran = []
+
+        def fake(cmd, **kw):
+            ran.append(Path(cmd[1]).parent.name)
+            return mock.Mock(returncode=1, stdout="", stderr="stopped by the test")
+        for ids, dealt in (({"gone-1"}, False), ({"other"}, True)):
+            ran.clear(); play.SHOWN.clear(); play.SHOWN.update(ids=ids, heads=set())
+            with tempfile.TemporaryDirectory() as tmp, mock.patch.dict("os.environ", {"DESK_SITE_OFFLINE": "0"}), \
+                    mock.patch.object(play, "GAMES", [g for g in play.GAMES if g[0] == "tickerflip"]), mock.patch.object(play, "read_state", return_value={}), \
+                    mock.patch.object(play, "published_today", return_value=json.dumps(live)), mock.patch.object(play, "record"), \
+                    mock.patch.object(play, "teaser"), mock.patch.object(play.subprocess, "run", side_effect=fake), mock.patch("builtins.print"):
+                play.copy_games(Path(tmp))
+                served = json.loads((Path(tmp) / "play/tickerflip/assets/data/today.json").read_text())
+            self.assertEqual("tickerflip" in ran, dealt)
+            if not dealt:
+                self.assertEqual((served["credit"], served["date"]), ("BoardRead's articles", "2026-12-01"))
+
+    def test_the_archive_does_not_link_an_article_taken_off_the_site(self):
+        play.SHOWN.clear()
+        play.SHOWN.update(ids={"here-1"}, heads=set())
+        day = {"tickerflip": {"no": 4, "word": "RALLY", "clue": "a word from a headline", "articles": [
+            {"h": "Here", "src": "", "url": "https://boardread.news/s/here-1/"}, {"h": "Gone", "src": "", "url": "https://boardread.news/s/gone-1/"}]},
+            "topfloor": {"no": 4, "prompts": [{"text": "Name a company in today’s Boardread", "n": 7, "easy": [], "rare": [], "src": "boardread"}]}}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(play, "read_state", return_value={"v": 1, "days": {"2026-11-30": day}}), \
+                mock.patch.object(play.S, "put") as put, mock.patch.dict(play.LIVE, {}, clear=True):
+            (Path(tmp) / "play").mkdir()
+            play.build_archive(Path(tmp), [], "2026-12-01")
+            text = (Path(tmp) / "play/archive.json").read_text() + "".join(str(c.args[2]) for c in put.call_args_list)
+        self.assertNotIn("gone-1", text)
+        self.assertIn("here-1", text)
+        self.assertNotIn("Boardread", text)
+
+    def test_the_name_is_BoardRead_everywhere_a_game_writes_it(self):
+        for slug in play.WINDOW:
+            page = (ROOT / "games" / slug / "index.html").read_text()
+            self.assertRegex(page, r"<title>[^<|]+ · BoardRead</title>", f"{slug}: the tab reads like every other page of the site")
+            for f in [ROOT / "games" / slug / "build_data.py", ROOT / "games" / slug / "index.html", *(ROOT / "games" / slug / "js").glob("*.js")]:
+                said = [ln for ln in f.read_text().splitlines() if "Boardread" in ln and "User-Agent" not in ln]
+                self.assertEqual(said, [], f"{f.name}: the name is BoardRead")
+
+    def test_a_phone_key_is_as_wide_as_ten_in_a_row_allow(self):
+        css = (ROOT / "games/tickerflip/css/tickerflip.css").read_text()
+        phone = css[css.index("@media (max-width: 520px)"):]
+        phone = phone[:phone.index("\n}\n")]
+        self.assertIn(".krow { gap: 2px; }", phone)
+        self.assertIn(".kb { padding-left: 2px; padding-right: 2px; }", phone)
+        self.assertIn(".key::before", phone, "taps in the gaps count for the nearest key")
+        self.assertGreaterEqual((390 - 4 - 9 * 2) / 10, 36.5, "the visible key at 390 px")
 
 
 if __name__ == "__main__":
