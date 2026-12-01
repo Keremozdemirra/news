@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-01-1915-1",
+ "batch": "2026-12-01-1915",
+ "n": 1,
+ "created": "2026-12-01T19:15:35+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI is on pace to burn $45 billion in cash in 2026, The Information says\n\nOpenAI is spending aggressively to keep pace with rivals such as Anthropic. The people familiar say OpenAI is on track to burn $40 billion in cash in 2027.\n\nReported by Bloomberg; The Information.\n\nSend this to a colleague who covers OpenAI.\n\n#ai #openai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
+  "https://www.techmeme.com/261201/p40#a261201p40"
+ ],
+ "headlines": [
+  "OpenAI is on pace to burn $45 billion in cash in 2026, The Information says"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.131,
+ "figure": "$45B",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "Anthropic",
+  "The Information"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI is spending aggressively to keep pace with rivals such as Anthropic.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The people familiar say OpenAI is on track to burn $40 billion in cash in 2027.",
+ "supported": "f5b1f05677c0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Information"
+ ],
+ "coverage": [
+  [
+   "The Information",
+   "2026-12-01T18:55:02+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-01T18:57:08+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "$45 billion",
+    "quote": "OpenAI’s Cash Burn to Hit $45 Billion in 2026, Information Says.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "OpenAI is on pace to burn $45 billion in cash in 2026, The Information says",
+  "figure": "$45 billion",
+  "rows": [
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
+    "span": "OpenAI is on pace to burn through $45 billion in cash this",
+    "figure": "$45 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Information",
+    "url": "https://www.techmeme.com/261201/p40#a261201p40",
+    "span": "OpenAI is on track to burn $45B in cash this year",
+    "figure": "$45 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 2026 is not in the dek or report",
+  "headline number 45 is not in the dek or report",
+  "no photo"
+ ]
+}

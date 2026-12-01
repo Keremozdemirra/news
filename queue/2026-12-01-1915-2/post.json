@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-01-1915-2",
+ "batch": "2026-12-01-1915",
+ "n": 2,
+ "created": "2026-12-01T19:15:40+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cannes mayor Lisnard passes Mélenchon in new French presidential poll\n\nDavid Lisnard · Politics\n\nThe right-wing mayor of Cannes ranks ahead of the far-left leader in the latest poll for the presidential election. Mélenchon's La France Insoumise struck a deal with the Greens, while his far-right rival leads polls for the 2027 election, the FT reported.\n\nReported by Politico Europe; Financial Times.\n\nSend this to a colleague who follows policy.\n\n#politics #davidlisnard\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/surging-right-wing-lisnard-leapfrogs-far-lefts-melenchon-in-new-french-presidential-poll/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1",
+  "https://www.politico.eu/article/surging-right-wing-lisnard-leapfrogs-far-lefts-melenchon-in-new-french-presidential-poll/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "Cannes mayor Lisnard passes Mélenchon in new French presidential poll"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.068,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "David Lisnard",
+ "person_role": "French politician, mayor of Cannes",
+ "image_query": "",
+ "orgs": [
+  "La France Insoumise",
+  "Greens"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The right-wing mayor of Cannes ranks ahead of the far-left leader in the latest poll for the presidential election.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mélenchon's La France Insoumise struck a deal with the Greens, while his far-right rival leads polls for the 2027 election, the FT reported.",
+ "supported": "4ba1c159d139",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-01T14:41:08+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-01T18:33:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/surging-right-wing-lisnard-leapfrogs-far-lefts-melenchon-in-new-french-presidential-poll/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims an approval the dek and report do not state",
+  "no photo"
+ ]
+}

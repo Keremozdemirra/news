@@ -1,14 +1,6 @@
 {
- "https://www.channelnewsasia.com/east-asia/hong-kong-bid-seize-jimmy-lai-assets-6592101": {
-  "at": "2026-11-30T19:06:53+00:00",
-  "n": 2
- },
  "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f": {
   "at": "2026-11-30T21:29:27+00:00",
-  "n": 2
- },
- "https://www.cnbc.com/2026/11/30/targa-to-buy-kinetik.html": {
-  "at": "2026-11-30T19:06:53+00:00",
   "n": 2
  },
  "https://www.thenationalnews.com/news/uk/2026/11/30/irans-bank-sepah-closes-uk-arm-after-sanctions-pressure/": {
@@ -549,6 +541,26 @@
  },
  "https://www.channelnewsasia.com/business/uk-says-ai-trial-found-more-1300-security-flaws-in-government-systems-6597096": {
   "at": "2026-12-01T18:45:32+00:00",
+  "n": 1
+ },
+ "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa": {
+  "at": "2026-12-01T19:15:27+00:00",
+  "n": 4
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2656": {
+  "at": "2026-12-01T19:15:27+00:00",
+  "n": 1
+ },
+ "https://www.politico.eu/article/france-nicolas-sarkozy-office-raided-over-fifa-world-cup-qatar/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+  "at": "2026-12-01T19:15:27+00:00",
+  "n": 1
+ },
+ "https://businessday.ng/politics/article/court-ruling-throws-sdp-presidential-ticket-into-turmoil-47-days-to-election/": {
+  "at": "2026-12-01T19:15:27+00:00",
+  "n": 1
+ },
+ "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/": {
+  "at": "2026-12-01T19:15:27+00:00",
   "n": 1
  }
 }

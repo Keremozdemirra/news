@@ -557,6 +557,12 @@
    "checked": 9,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T19:15:05+00:00",
+   "checked": 9,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -984,6 +990,23 @@
    "text": "India's Lok Sabha passes Modi government's bills to expand parliament",
    "why": "Sources never name India or the Lok Sabha; say 'lower House'.",
    "at": "2026-12-01T18:45:14+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+   "headline": "India's Lok Sabha passes Modi government's bills to expand parliament",
+   "claim": "H",
+   "text": "India's Lok Sabha passes Modi government's bills to expand parliament",
+   "why": "Sources say 'lower House', never name Lok Sabha or India.",
+   "at": "2026-12-01T19:15:05+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
+   "headline": "OpenAI is on pace to burn $45 billion in cash in 2026, The Information says",
+   "claim": "W",
+   "text": "Investors in OpenAI back a company whose 2026 cash burn exceeds its expected 2026 revenue.",
+   "why": "Sources never mention investors backing OpenAI.",
+   "verdict": "line dropped",
+   "at": "2026-12-01T19:15:05+00:00"
   }
  ]
 }
