@@ -5,7 +5,7 @@ from pathlib import Path
 
 FLOWS = sorted((Path(__file__).resolve().parent.parent / ".github" / "workflows").glob("*.yml"))
 # the jobs that never push, so their checkout keeps no token in .git/config
-READ_ONLY = {"ci", "ping", "starter", "enrich-check", "webcheck", "site", "audit"}
+READ_ONLY = {"ci", "ping", "starter", "enrich-check", "webcheck", "site", "audit", "tts-samples"}
 
 
 def jobs(text):
