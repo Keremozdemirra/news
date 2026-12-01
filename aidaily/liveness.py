@@ -55,8 +55,17 @@ def last_sends(rows):
     return out
 
 
-def _window_start(t):
-    return t.replace(hour=DAY[0], minute=0, second=0, microsecond=0)
+def _day_quiet(since, t):
+    """The part of since..t that falls inside the DAY windows, across days. A stall that began yesterday afternoon
+    carries its afternoon hours into this morning, while the night between adds nothing (1 Dec: a 22-hour Instagram
+    stall restarted at 08:00 and looked like one hour, so it was not reported until 11:00)."""
+    total, day = timedelta(0), since.replace(hour=0, minute=0, second=0, microsecond=0)
+    while day <= t:
+        lo, hi = max(since, day + timedelta(hours=DAY[0])), min(t, day + timedelta(hours=DAY[1]))
+        if hi > lo:
+            total += hi - lo
+        day += timedelta(days=1)
+    return total
 
 
 def _cooling(name):
@@ -77,9 +86,8 @@ def silent_platforms(rows, t):
         # a channel with no send for a week is dead or off, not quiet: the credential and error alarms own that case
         if not limit or name not in last or t - last[name] > timedelta(days=7):
             continue
-        # a quiet night is not silence: count from the start of today's window at the earliest
-        since = max(last.get(name) or _window_start(t), _window_start(t))
-        quiet = t - since
+        # a quiet night is not silence, but a stall that spans the night is: count only the day-window hours
+        quiet = _day_quiet(last[name], t)
         if quiet <= timedelta(hours=limit):
             continue
         cooling = _cooling(name)

@@ -55,9 +55,10 @@ class Platforms(Base):
         self.assertEqual(self.keys(liveness.silent_platforms, T), ["silent-threads"])
 
     def test_facebook_has_a_longer_limit_than_the_others(self):
-        self.sent("facebook", hours=30)
-        self.assertEqual(self.keys(liveness.silent_platforms, T), [])  # 7 h since 08:00
-        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=17)), ["silent-facebook"])
+        self.sent("facebook", hours=7)
+        self.sent("threads", hours=7)
+        self.assertEqual(self.keys(liveness.silent_platforms, T), ["silent-threads"])  # 7 h: past 3, not past 8
+        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=17)), ["silent-threads", "silent-facebook"])
 
     def test_instagram_feed_posts_count_as_instagram_sends(self):
         self.post(published=ago(hours=5))
@@ -75,15 +76,29 @@ class Platforms(Base):
         self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=9)), [])
         self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=11, minute=30)), ["silent-threads"])
 
+    def test_a_stall_that_spans_the_night_alarms_at_the_window_start(self):
+        # 1 Dec: Instagram's last feed post was 30 Nov 10:32; the old count restarted at 08:00 and saw one hour at 09:00
+        self.post(published=(T - timedelta(days=1)).replace(hour=10, minute=32).isoformat(timespec="seconds"))
+        morning = T.replace(hour=8, minute=5)
+        self.assertEqual(self.keys(liveness.silent_platforms, morning), ["silent-instagram"])
+        msg = dict(liveness.silent_platforms([p for p, _ in desk.posts()], morning))["silent-instagram"]
+        self.assertIn("for 12 hours", msg)  # 10:32-22:00 yesterday plus 08:00-08:05 today; the night is not counted
+
+    def test_an_evening_send_carries_its_quiet_hours_into_the_morning(self):
+        self.sent("threads", hours=15, minutes=30)  # 23:30 the night before: no day hours yet
+        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=10)), [])
+        self.sent("bluesky", hours=19)  # 20:00 yesterday: 2 h before 22:00, so 08:00 + 1 h is past the 3-hour limit
+        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=9, minute=1)), ["silent-bluesky"])
+
     def test_a_platform_dead_for_a_week_is_not_this_alarm(self):
         self.sent("threads", days=8)
         self.assertEqual(self.keys(liveness.silent_platforms, T), [])
 
     def test_a_cooldown_explains_the_silence_until_twice_the_limit(self):
-        self.sent("telegram", hours=30)
+        self.sent("telegram", hours=6, minutes=30)  # 08:30
         desk._save(desk.STATE / "cooldown-telegram.json", {"until": (T + timedelta(hours=1)).isoformat(), "error": "rate"})
-        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=14, minute=30)), [])  # 6.5 h, limit 3.5
-        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=18, minute=30)), ["silent-telegram"])
+        self.assertEqual(self.keys(liveness.silent_platforms, T), [])  # 6.5 h, limit 3.5
+        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=16)), ["silent-telegram"])
 
     def test_a_platform_switched_off_is_not_watched(self):
         self.sent("threads", hours=6)
