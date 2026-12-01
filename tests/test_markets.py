@@ -213,3 +213,14 @@ class Metals(unittest.TestCase):
             f.write_text(json.dumps({"series": {"gold": [["2026-10-01", 4105.0]]}}))
             with mock.patch.object(markets, "FILE", f), mock.patch.object(markets, "fetch", return_value={}):
                 self.assertEqual(markets.load()["series"]["gold"][-1][1], 4105.0)
+
+
+class TargetCalendar(unittest.TestCase):
+    def test_closing_days_and_easter(self):
+        from datetime import date
+        self.assertEqual([markets._easter(y) for y in (2026, 2027, 2028)], [date(2026, 4, 5), date(2027, 3, 28), date(2028, 4, 16)])
+        closed = [date(2026, 12, 25), date(2026, 12, 26), date(2027, 1, 1), date(2027, 3, 26), date(2027, 3, 29), date(2027, 5, 1),
+                  date(2026, 12, 5)]  # and a Saturday
+        open_ = [date(2026, 12, 24), date(2026, 12, 28), date(2026, 12, 31), date(2027, 1, 4), date(2027, 3, 30)]
+        self.assertTrue(all(markets.ecb_closed(d) for d in closed))
+        self.assertFalse(any(markets.ecb_closed(d) for d in open_))
