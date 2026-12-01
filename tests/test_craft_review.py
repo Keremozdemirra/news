@@ -184,7 +184,14 @@ class ShortSlide(unittest.TestCase):
 class Fallback(unittest.TestCase):
     """The gate's failure tries the other photo layouts before pure type (coordinator decision 2026-11-30)."""
 
-    def run_card(self, fails):
+    def test_a_photo_card_after_a_photo_card_keeps_its_photo(self):
+        # 1 Dec 2026: the variety rule turned every photo story after a photo post into type, which is site only
+        from aidaily import gate
+        lay, seen, s = self.run_card(set(), prev="photo", real_gate=gate)
+        self.assertEqual(lay, "photo")
+        self.assertFalse(s.get("_safe"))
+
+    def run_card(self, fails, prev="", real_gate=None):
         import tempfile
         from pathlib import Path
         from aidaily import feedlayouts as FL
@@ -197,6 +204,8 @@ class Fallback(unittest.TestCase):
 
         def gate(page, png, s, lay, prev, fmt="feed"):
             seen.append(lay)
+            if real_gate is not None and prev and lay == prev:  # the gate's own variety rule
+                return [f"same layout as the previous post ({lay})"]
             return ["text over the face"] if lay in fails else []
 
         s = {"headline": "h", "title": "h", "_assets": {}}
@@ -205,7 +214,7 @@ class Fallback(unittest.TestCase):
                 mock.patch.object(R, "shoot", shoot), mock.patch.object(R, "jpeg", return_value=tmp / "j.jpg"), \
                 mock.patch.object(R.T, "assets", return_value={}), mock.patch.object(desk, "_gate", gate):
             (tmp / "j.jpg").write_bytes(b"x")
-            lay, _ = desk._card(tmp, {}, s, "")
+            lay, _ = desk._card(tmp, {}, s, prev)
         return lay, seen, s
 
     def test_a_failed_full_photo_falls_to_the_strip(self):

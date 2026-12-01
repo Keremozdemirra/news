@@ -2264,7 +2264,9 @@ def _card(img, m, s, prev):
         png = img / "card.png"
         page = FL.html(s, lay)
         R.shoot(page, png, 1080, 1350)
-        problems = _gate(page, png, s, lay, prev)
+        # choose() repeats `prev` only when the story has no other fitting layout (a pictured story keeps its photo).
+        # Gating that repeat for variety sent every photo story to pure type and so off Instagram from 30 Nov 10:32.
+        problems = _gate(page, png, s, lay, prev if lay != prev else "")
         if problems and FL.photo_fit(s) == "high":
             # a story whose photo fits is not given up for pure type at the first failure: the single full photo,
             # then the photo strip over the headline, each gated again (craft review 2026-11-30: a person's photo
