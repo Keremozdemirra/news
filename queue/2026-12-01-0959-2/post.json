@@ -151,6 +151,21 @@
    "url": "https://bsky.app/profile/boardread.news/post/3n3m74okg7p2w",
    "at": "2026-12-01T12:00:21+00:00",
    "format": "link"
+  },
+  "threads": {
+   "id": "18380984443208592",
+   "url": "https://www.threads.com/@boardread/post/DgaCX2eFUDr",
+   "at": "2026-12-01T13:01:32+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18019672526973953"
+   }
+  },
+  "telegram": {
+   "id": "78",
+   "url": "https://t.me/boardread/78",
+   "at": "2026-12-01T13:01:35+00:00",
+   "format": "photo"
   }
  }
 }
