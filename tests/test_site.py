@@ -174,6 +174,21 @@ class SitePages(SiteMeta):
         for s in ("§ 5 DDG", "§ 18 Abs. 2 MStV", "Kerem Özdemir", "80807 München", "§ 36 VSBG"):
             self.assertIn(s, imp)
 
+    def test_email_signup_posts_to_buttondown_and_privacy_names_it(self):
+        out = self.build()
+        action = 'action="https://buttondown.com/api/emails/embed-subscribe/boardread"'
+        for page in ("index.html", "about/index.html"):
+            h = (out / page).read_text()
+            self.assertIn(action, h)
+            self.assertIn('method="post"', h)
+            self.assertIn('<input type="email"', h)
+            self.assertIn("Get the daily email", h)
+            self.assertIn("One email a day. Unsubscribe in one click.", h)
+            self.assertIn("form-action 'self' https://buttondown.com", h)  # the CSP lets the form leave the site
+        priv = (out / "privacy" / "index.html").read_text()
+        for s in ("Buttondown", "https://buttondown.com/legal/privacy", "Art. 6 (1)(a) GDPR", "unsubscribe link"):
+            self.assertIn(s, priv)
+
     def test_newsletter_slot_stays_hidden_until_a_url_exists(self):
         self.assertNotIn("Newsletter", (self.build() / "index.html").read_text())
 

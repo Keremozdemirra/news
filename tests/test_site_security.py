@@ -20,7 +20,9 @@ class Policy(unittest.TestCase):
         self.assertIn("default-src 'none'", S.CSP)
         self.assertIn("script-src 'self';", S.CSP)
         self.assertIn("base-uri 'none'", S.CSP)
-        self.assertNotRegex(S.CSP, r"https?:|\*|'unsafe-eval'")
+        # the one outside host is Buttondown, and only as a form target: nothing loads from it
+        self.assertIn("form-action 'self' https://buttondown.com;", S.CSP)
+        self.assertNotRegex(S.CSP.replace("https://buttondown.com", ""), r"https?:|\*|'unsafe-eval'")
         self.assertNotRegex(S.CSP.split("script-src", 1)[1].split(";")[0], "unsafe-inline")
 
     def test_every_site_page_carries_it(self):

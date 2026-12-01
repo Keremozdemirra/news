@@ -39,12 +39,26 @@ E = lambda s: html.escape(s or "", quote=True)  # noqa: E731
 SITE = (os.environ.get("DESK_SITE_URL") or desk.CONFIG["site_url"]).rstrip("/")
 BASE = "/" + SITE.split("/", 3)[3] if SITE.count("/") >= 3 else ""
 # GitHub Pages sends no custom headers, so the policy travels in a meta tag on every page, the games included
-# (play.secure). Nothing is loaded from another host, so no third-party asset needs an SRI hash.
+# (play.secure). Nothing is loaded from another host, so no third-party asset needs an SRI hash. form-action names Buttondown
+# because the email signup form posts there; that is the only request that leaves the site, and only when a reader submits it.
 CSP = ("default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; "
-       "connect-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'")
+       "connect-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com; base-uri 'none'")
 SECURITY_META = (f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
                  '<meta name="referrer" content="strict-origin-when-cross-origin">')
 ORIGIN = "/".join(SITE.split("/")[:3])
+
+SIGNUP_URL = "https://buttondown.com/api/emails/embed-subscribe/boardread"
+BUTTONDOWN_PRIVACY = "https://buttondown.com/legal/privacy"
+
+
+def signup_form(where):
+    """The daily-email signup. A plain form post to Buttondown (no script, no key); `where` keeps the field ids unique per page."""
+    return (f'<form class="signup" action="{SIGNUP_URL}" method="post">'
+            f'<label for="em-{where}">Email address</label>'
+            f'<div class="signup-row"><input type="email" id="em-{where}" name="email" autocomplete="email" required>'
+            f'<input type="hidden" name="embed" value="1"><button type="submit">Get the daily email</button></div>'
+            f'<p class="signup-note">One email a day. Unsubscribe in one click.</p></form>')
+
 NAME = "BoardRead"
 TAGLINE = "The news that moves business"
 ASSETS = Path(__file__).resolve().parent.parent / "assets-site"
@@ -550,6 +564,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
 <div><h2><a href="{BASE}/follow/">Follow</a></h2><ul>{follow_links}</ul></div>
 </div>
+<div class="foot-signup">{signup_form("foot")}</div>
 <div class="foot-base"><span>{'' if og_type == "article" else 'Written by AI from named newsrooms. '}<a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a> &middot; <a href="{BASE}/contact/">Report an error</a> &middot; All times UTC.{crypto_credit()} &copy; {now.year} BoardRead.</span></div>
 </footer>{READER if reader else ""}</body></html>"""
 
@@ -1404,7 +1419,9 @@ def about_page():
 <p>BoardRead does no original reporting. It summarises named newsrooms and says which. Opinion and speculation are not published.</p>
 <h2>Follow</h2>
 <p>BoardRead is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. <a href="{BASE}/follow/">Which channel suits you</a>.</p>
-{PREFERRED}<p>BoardRead is run by {OPERATOR["name"]}.</p>
+{PREFERRED}<h2>Get the daily email</h2>
+{signup_form("about")}
+<p>BoardRead is run by {OPERATOR["name"]}.</p>
 <p>See the <a href="{BASE}/standards/">editorial standards and corrections policy</a>, the <a href="{BASE}/contact/">contact page</a> and the <a href="{BASE}{LEGAL['impressum']}">Impressum</a>.</p>
 </div>"""
 
@@ -1456,7 +1473,7 @@ def privacy_page():
 <h2>Who is responsible</h2>
 <p>{E(o["name"])}, {E(o["street"])}, {E(o["city"])}, {E(o["country"])}. Email: <a href="mailto:{E(o["email"])}">{E(o["email"])}</a>. Write to that address about anything on this page. There is no data protection officer; a site of this size does not need one. (Art. 4 No. 7 and Art. 13 (1)(a) GDPR.) The full details are in the {imp}.</p>
 <h2>What this site does not do</h2>
-<p>No analytics. No advertising. No tracking pixel, no embeds, no social buttons that load anything (the share buttons are plain links and send nothing until you click one). The site sets no cookies and has no cookie banner. Fonts, photos and scripts all come from boardread.news itself. Opening a page does not send your address to Google or anyone else, and every request a page makes goes to boardread.news. I checked this by loading the front page, an article, the games, search and the numbers page and listing every request.</p>
+<p>No analytics. No advertising. No tracking pixel, no embeds, no social buttons that load anything (the share buttons are plain links and send nothing until you click one). The site sets no cookies and has no cookie banner. Fonts, photos and scripts all come from boardread.news itself. Opening a page does not send your address to Google or anyone else, and every request a page makes goes to boardread.news, except the email signup form, which sends nothing until you submit it (see Email signup below). I checked this by loading the front page, an article, the games, search and the numbers page and listing every request.</p>
 <h2>Hosting</h2>
 <p>BoardRead is served by GitHub Pages, run by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. GitHub documents that <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages" rel="noopener">when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes</a>. I never see those logs. The reason is having a website that stays up and is safe from abuse (Art. 6 (1)(f) GDPR). GitHub is in the United States and is certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR); see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. Subscribing to the RSS feeds is an ordinary request and is logged the same way.</p>
 <h2>What your browser remembers</h2>
@@ -1472,6 +1489,8 @@ def privacy_page():
 </ul>
 <p>Sharing a game result copies text with your score and a link ending <b>?utm_source=share</b> to your clipboard. Links BoardRead posts on social media can end in <b>utm_source=&lt;platform&gt;</b>. Nothing on this site reads those labels.</p>
 <p>The Telegram links on articles, the front page and the About page are separate Telegram invite links, one per place. Inside Telegram, the channel's admins can see how many people joined through each link and which accounts they were, as Telegram shows for any channel. The site and the program that runs it read and store none of this.</p>
+<h2>Email signup</h2>
+<p>If you sign up for the daily email, the form sends your email address to Buttondown, which processes it on my behalf as my processor to send the newsletter. Buttondown handles data under its own <a href="{BUTTONDOWN_PRIVACY}" rel="noopener">privacy policy</a>. The legal basis is your consent (Art. 6 (1)(a) GDPR). You can withdraw consent at any time through the unsubscribe link in every email; the address is then removed from the list. BoardRead does not store the address anywhere else.</p>
 <h2>Contact</h2>
 <p>If you email me, I get your email address and what you write. It stays in my mailbox while the conversation lasts and as long afterwards as the law requires (Art. 6 (1)(b) and (f) GDPR). If you open an issue on the project's GitHub page, your GitHub name and text are public on GitHub, which handles them under its own privacy statement.</p>
 <h2>Social accounts and the SOURCE message</h2>
@@ -1490,6 +1509,7 @@ def privacy_page():
 <p>You can object at any time to this processing of your comment (Art. 21 GDPR). Delete your comment, or write to <a href="mailto:{E(o["email"])}">{E(o["email"])}</a>, and BoardRead will not process it further. To have a message removed that is already in your inbox, delete it in Instagram. BoardRead cannot delete a DM from your account.</p>
 <h2>Other parties</h2>
 <ul>
+<li><b>Buttondown:</b> the email address you enter in the signup form (above).</li>
 <li><b>GitHub:</b> hosting, the project repository and the automation that builds the site (above).</li>
 <li><b>Meta:</b> the Instagram, Threads and Facebook APIs (above).</li>
 <li><b>Anthropic:</b> the comment text and caption described above, for non-SOURCE comments only. See its <a href="https://www.anthropic.com/legal/privacy" rel="noopener">privacy policy</a>.</li>
