@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-01-2339-4",
+ "batch": "2026-12-01-2339",
+ "n": 4,
+ "created": "2026-12-01T23:39:58+00:00",
+ "layout": "split",
+ "photos": [
+  {
+   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+   "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
+   "name": "Google DeepMind",
+   "meta": {
+    "creator": "OutreachPete",
+    "licence": "CC BY 2.0",
+    "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+    "title": "Google Headquarters in Ireland Building Front Entrance",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+   "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
+   "name": "Google",
+   "meta": {
+    "creator": "OutreachPete",
+    "licence": "CC BY 2.0",
+    "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+    "title": "Google Headquarters in Ireland Building Front Entrance",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google DeepMind launches CellGemma model for cancer drug research\n\nCellGemma is a lightweight open-weights model built to predict how human cells will react.\n\nReported by Google DeepMind Blog; ZDNet; SiliconANGLE.\n\nSend this to a colleague who covers Google DeepMind.\n\n#ai #googledeepmind\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+ ],
+ "links": [
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
+  "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/"
+ ],
+ "headlines": [
+  "Google DeepMind launches CellGemma model for cancer drug research"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "photo_kind": "company",
+ "photo_alt": "Google-headquarters",
+ "score": 8.082,
+ "figure": "",
+ "company": "Google DeepMind",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "cancer cells microscope",
+ "orgs": [
+  "Google",
+  "Google DeepMind"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Google DeepMind",
+  "Google"
+ ],
+ "dek": "CellGemma is a lightweight open-weights model built to predict how human cells will react.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8970fe9d3154",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Google DeepMind Blog",
+  "ZDNet",
+  "SiliconANGLE"
+ ],
+ "coverage": [
+  [
+   "ZDNet",
+   "2026-12-01T17:00:13+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-01T17:00:59+00:00"
+  ],
+  [
+   "Google DeepMind Blog",
+   "2026-12-01T17:01:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
+  "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/"
+ ],
+ "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "logo_meta": [
+  {
+   "name": "Google DeepMind",
+   "file": "DeepMind new logo.svg",
+   "licence": "Public domain",
+   "creator": "Google DeepMind",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DeepMind_new_logo.svg",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "Google",
+   "file": "Google 2026 logo.svg",
+   "licence": "Public domain",
+   "creator": "Google LLC",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "OutreachPete",
+  "licence": "CC BY 2.0",
+  "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+  "title": "Google Headquarters in Ireland Building Front Entrance",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Google Headquarters in Ireland Building Front Entrance.jpg' is of a person the story does not name"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-01-2339-2",
+ "batch": "2026-12-01-2339",
+ "n": 2,
+ "created": "2026-12-01T23:39:46+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Brazil Nordest House interior.jpg",
+   "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Wilfredor",
+    "licence": "CC0",
+    "file": "Brazil Nordest House interior.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Brazil_Nordest_House_interior.jpg",
+    "title": "Brazil Nordest House interior",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House votes 419-4 for bill to force release of remaining Epstein files\n\nThe House passed the measure Tuesday, with four votes against it. Lawmakers say the Justice Department is unlawfully withholding millions of documents. Congress voted nearly unanimously more than a year ago to force release of the Epstein files.\n\nReported by The New York Times; Axios.\n\nSend this to a colleague who follows policy.\n\n#politics #house\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+  "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
+ ],
+ "headlines": [
+  "House votes 419-4 for bill to force release of remaining Epstein files"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "Brazil Nordest House interior.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.406,
+ "figure": "419-4",
+ "company": "House",
+ "ticker": null,
+ "person": "",
+ "person_role": "American politician, Republican congressman from Kentucky",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "House",
+  "Justice Department"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "The House passed the measure Tuesday, with four votes against it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lawmakers say the Justice Department is unlawfully withholding millions of documents. Congress voted nearly unanimously more than a year ago to force release of the Epstein files.",
+ "supported": "a9b654611606",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-01T23:02:22+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-01T23:12:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "419",
+    "quote": "The 419-4 vote marks another victory for Rep. Thomas Massie …",
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
+  "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote"
+ ],
+ "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
+ "credit_file": "Brazil Nordest House interior.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Wilfredor",
+  "licence": "CC0",
+  "file": "Brazil Nordest House interior.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Brazil_Nordest_House_interior.jpg",
+  "title": "Brazil Nordest House interior",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T23:39:46+00:00",
+ "story": ""
+}

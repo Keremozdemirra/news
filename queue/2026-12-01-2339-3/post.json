@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-01-2339-3",
+ "batch": "2026-12-01-2339",
+ "n": 3,
+ "created": "2026-12-01T23:39:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Apple Park Inner.jpg",
+   "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nicolapps",
+    "licence": "CC BY 4.0",
+    "file": "Apple Park Inner.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Inner.jpg",
+    "title": "Apple Park Inner",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Claude gets a dedicated Apple Watch app with voice commands\n\nUsers can connect with the chatbot through simple spoken commands on the watch.\n\nReported by TechCrunch; Engadget.\n\nSend this to a colleague who covers Apple.\n\n#ai #apple\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+  "https://www.engadget.com/2329297/apple-watch-smart-stack-how-use-explained/"
+ ],
+ "headlines": [
+  "Claude gets a dedicated Apple Watch app with voice commands"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Apple Park Inner.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Apple Park Inner",
+ "score": 8.14,
+ "figure": "",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Apple Watch",
+ "orgs": [
+  "Apple"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Users can connect with the chatbot through simple spoken commands on the watch.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "fe3147fadb03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-01T17:45:00+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-01T23:25:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+  "https://www.engadget.com/2329297/apple-watch-smart-stack-how-use-explained/"
+ ],
+ "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Apple Park Inner.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nicolapps",
+  "licence": "CC BY 4.0",
+  "file": "Apple Park Inner.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Inner.jpg",
+  "title": "Apple Park Inner",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "report too thin (0 sentences, 0 words beyond the dek)"
+ ]
+}
