@@ -14,6 +14,12 @@ touched again; a Telegram edit is rebuilt from the same inputs, so a repeat is "
 a Bluesky reply is also looked up in the post's thread before it is sent. A refusal is stored with its reason and retried
 by the next run, five times at most. Corrections from before the first run (state/corrections-push.json "since") and
 withdrawals (the posts are taken down by `aidaily withdraw`) are left alone.
+
+Approval gate (decision 2026-12-01, legal pass D1): nothing goes out on its own. A new correction is saved as a draft in
+state/corrections-push.json "drafts", with the exact text each channel would get, and is sent only once
+`python3 -m aidaily corrections approve <id>` has recorded an approval for that very text ("approved"); a correction whose
+text changes after approval goes back to draft. `corrections list` shows the drafts, `corrections reject <id>` keeps one
+from ever being sent. A correction that already reached a channel before the gate keeps being retried where it failed.
 """
 import hashlib
 import re
@@ -43,6 +49,72 @@ def note(c, limit):
     if len(text) + len(tail) > limit:
         text = text[:limit - len(tail) - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
     return text + tail
+
+
+def drafts_text(post, c):
+    """{channel: text} the correction would put on each channel the post is on: what the approver reads."""
+    plat = post.get("platforms") or {}
+    out = {}
+    if (plat.get("bluesky") or {}).get("id", "").startswith("at://"):
+        out["bluesky"] = note(c, 290)
+    if (plat.get("threads") or {}).get("id"):
+        out["threads"] = note(c, 450)
+    if (plat.get("telegram") or {}).get("id"):
+        out["telegram"] = "Correction: " + re.sub(r"\s+", " ", c.get("right", "")).strip() + " (added under the original message)"
+    if post.get("media_id") and post.get("status") == "published" and post.get("kind") != "story":
+        out["instagram"] = note(c, 1000)
+    return out
+
+
+def _fingerprint(c):
+    return hashlib.sha1(re.sub(r"\s+", " ", c.get("right", "")).strip().encode()).hexdigest()[:12]
+
+
+def approved(state, post, c):
+    """True when this correction may go out: approved for its current text, or already out on a channel before the gate."""
+    a = (state.get("approved") or {}).get(key(c))
+    if a and a.get("text") == _fingerprint(c):
+        return True
+    return any(v.get("at") for v in ((post.get("corrections") or {}).get(key(c)) or {}).values() if isinstance(v, dict))
+
+
+def _draft(state, post, c, now):
+    """Save (or refresh) the draft of a correction that waits for approval. Returns True when it is new or its text changed."""
+    k, drafts = key(c), state.setdefault("drafts", {})
+    old = drafts.get(k) or {}
+    if (state.get("rejected") or {}).get(k):
+        return False
+    fresh = old.get("text") != _fingerprint(c)
+    drafts[k] = {"post": post["id"], "headline": (post.get("headlines") or [""])[0], "right": c.get("right", ""),
+                 "text": _fingerprint(c), "channels": drafts_text(post, c),
+                 "created": old.get("created") if not fresh else now.isoformat(timespec="seconds")}
+    return fresh
+
+
+def list_drafts(state_path=None):
+    """[(id, draft)] waiting for approval, oldest first."""
+    state = desk._load(state_path or desk.STATE / STATE, {})
+    ok, no = state.get("approved") or {}, state.get("rejected") or {}
+    rows = [(k, d) for k, d in (state.get("drafts") or {}).items()
+            if k not in no and (ok.get(k) or {}).get("text") != d.get("text")]
+    return sorted(rows, key=lambda r: r[1].get("created", ""))
+
+
+def decide(cid, verdict, by="manager", now=None, state_path=None):
+    """Record an approval or a rejection of draft `cid`. Returns the draft; raises KeyError for an unknown id."""
+    sp = state_path or desk.STATE / STATE
+    state = desk._load(sp, {})
+    d = (state.get("drafts") or {}).get(cid)
+    if not d:
+        raise KeyError(cid)
+    stamp = {"at": (now or desk.now()).isoformat(timespec="seconds"), "by": by, "text": d["text"], "post": d["post"]}
+    if verdict == "approve":
+        state.setdefault("approved", {})[cid] = stamp
+        (state.get("rejected") or {}).pop(cid, None)
+    else:
+        state.setdefault("rejected", {})[cid] = stamp
+    desk._save(sp, state)
+    return d
 
 
 def pending(since, path=None):
@@ -162,8 +234,15 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
     by_post = {}
     for post, _, c in todo:
         by_post.setdefault(post["id"], []).append(c)
-    results, clients = [], {}
+    results, clients, gated = [], {}, []
     for post, path, c in todo:
+        if not approved(state, post, c):
+            if (state.get("rejected") or {}).get(key(c)):
+                continue
+            if _draft(state, post, c, now):
+                results.append((post["id"], key(c), "draft: awaits `python3 -m aidaily corrections approve " + key(c) + "`"))
+            gated.append(key(c))
+            continue
         done = post.setdefault("corrections", {}).setdefault(key(c), {})
         notes = [x for x in by_post[post["id"]] if x["time"] <= c["time"]]
         for ch in CHANNELS:
@@ -187,6 +266,8 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
                 done[ch] = {"error": str(e)[:300], "tries": tries}
                 results.append((post["id"], ch, f"failed: {str(e)[:120]}"))
             desk._save(path, post)  # after every channel: a crash later must not repeat what is already out
+    if gated or state.get("drafts"):
+        desk._save(sp, state)
     for r in results:
         print("corrections: " + " | ".join(r))
     return results

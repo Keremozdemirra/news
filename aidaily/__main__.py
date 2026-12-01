@@ -242,6 +242,10 @@ def main(argv=None):
     sd.add_argument("--force", action="store_true", help="redo posts that already have a record")
     sd.add_argument("--cards", metavar="DIR", help="write each share card (diff.jpg) into DIR/<post id>/")
     sub.add_parser("corrections-push", help="carry new corrections to Bluesky, Threads, Telegram and Instagram (desk.json propagate_corrections)")
+    co = sub.add_parser("corrections", help="the approval gate for correction replies: list the drafts, approve or reject one")
+    co.add_argument("action", choices=["list", "approve", "reject"])
+    co.add_argument("id", nargs="?", help="approve/reject: the draft id that `corrections list` shows")
+    co.add_argument("--by", default="manager", help="who decided, recorded with the decision")
     he = sub.add_parser("health", help="check what needs the owner; open, update or close the one health issue")
     he.add_argument("--weekly", action="store_true", help="the Monday report issue instead")
     qe = sub.add_parser("quality-eval", help="the real writer on the golden stories and the known failures; pass rate, holds and lengths to state/quality-eval.json")
@@ -485,6 +489,27 @@ def main(argv=None):
                 out.mkdir(parents=True, exist_ok=True)
                 print(f"source-diff: card {out / diff.render_card(post, out)}")
         print(f"source-diff: {len(done)} post(s) checked, {sum(1 for _, s in done if s == 'differ')} with a difference")
+        return 0
+    if args.cmd == "corrections":
+        from . import corrections_push as cp
+        if args.action == "list":
+            rows = cp.list_drafts()
+            for k, d in rows:
+                print(f"{k}  post {d['post']}  drafted {d.get('created', '')}\n  headline: {d.get('headline', '')}")
+                for ch, text in (d.get("channels") or {}).items():
+                    print(f"  {ch}: {text}")
+            print(f"corrections: {len(rows)} draft(s) waiting for approval")
+            return 0
+        if not args.id:
+            p.error(f"corrections {args.action} needs a draft id")
+        try:
+            d = cp.decide(args.id, args.action, by=args.by)
+        except KeyError:
+            print(f"corrections: no draft {args.id}; `python3 -m aidaily corrections list` shows the ids")
+            return 1
+        verb = "approved" if args.action == "approve" else "rejected"
+        print(f"corrections: {args.id} for {d['post']} {verb} by {args.by}"
+              + ("; commit state/corrections-push.json to main and the corrections workflow sends it" if verb == "approved" else "; it will not be sent"))
         return 0
     if args.cmd == "corrections-push":
         from . import corrections_push

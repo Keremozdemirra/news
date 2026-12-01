@@ -76,7 +76,8 @@ class Push(unittest.TestCase):
         self.cfile = d / "corrections.json"
         self.cfile.write_text(json.dumps([FIX]))
         self.state = d / "state.json"
-        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00"}))
+        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00",
+                                          "approved": {cp.key(FIX): {"text": cp._fingerprint(FIX)}}}))
         self.fakes = {"bluesky": Bsky(), "threads": Threads(), "telegram": Telegram(), "instagram": IG()}
         self.patches = [mock.patch.object(desk, "QUEUE", d / "queue"), mock.patch.dict(desk.CONFIG, {"propagate_corrections": True})]
         for p in self.patches:
@@ -143,6 +144,84 @@ class Push(unittest.TestCase):
             self.go()
         method, params = self.fakes["telegram"].calls[0]
         self.assertEqual((method, params["reply_parameters"]), ("sendMessage", {"message_id": 42}))
+
+
+class Gate(unittest.TestCase):
+    """D1: a correction reply is a draft until approved; only the approved text goes out."""
+    go = Push.go
+
+    def setUp(self):
+        Push.setUp(self)
+        self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00"}))
+        self.k = cp.key(FIX)
+
+    def sent(self):
+        f = self.fakes
+        return len(f["bluesky"].created) + len(f["threads"].sent) + len(f["telegram"].calls) + len(f["instagram"].calls)
+
+    def test_nothing_goes_out_before_approval_and_the_draft_shows_each_channels_text(self):
+        with mock.patch("builtins.print"):
+            out = self.go()
+            self.go()
+        self.assertEqual(self.sent(), 0)
+        self.assertEqual(len(out), 1)
+        self.assertIn(f"corrections approve {self.k}", out[0][2])
+        [(k, d)] = cp.list_drafts(self.state)
+        self.assertEqual((k, d["post"]), (self.k, POST["id"]))
+        self.assertEqual(sorted(d["channels"]), sorted(cp.CHANNELS))
+        self.assertEqual(d["channels"]["bluesky"], cp.note(FIX, 290))
+        self.assertNotIn("corrections", json.loads(self.post_path.read_text()))
+
+    def test_approve_releases_it_on_the_next_run_and_the_draft_leaves_the_list(self):
+        with mock.patch("builtins.print"):
+            self.go()
+            cp.decide(self.k, "approve", by="manager", now=NOW, state_path=self.state)
+            self.assertEqual(cp.list_drafts(self.state), [])
+            out = self.go()
+        self.assertEqual(sorted(c for _, c, o in out if o == "sent"), sorted(cp.CHANNELS))
+        st = json.loads(self.state.read_text())
+        self.assertEqual(st["approved"][self.k]["by"], "manager")
+
+    def test_a_text_changed_after_approval_goes_back_to_draft(self):
+        with mock.patch("builtins.print"):
+            self.go()
+            cp.decide(self.k, "approve", state_path=self.state)
+            self.cfile.write_text(json.dumps([dict(FIX, right="The rate was 4.5 percent, not 4.2.")]))
+            self.go()
+        self.assertEqual(self.sent(), 0)
+        [(k, d)] = cp.list_drafts(self.state)
+        self.assertIn("4.5 percent", d["channels"]["threads"])
+
+    def test_rejected_is_never_sent_and_an_unknown_id_is_refused(self):
+        with mock.patch("builtins.print"):
+            self.go()
+            cp.decide(self.k, "reject", state_path=self.state)
+            self.go()
+        self.assertEqual(self.sent(), 0)
+        self.assertEqual(cp.list_drafts(self.state), [])
+        with self.assertRaises(KeyError):
+            cp.decide("nope", "approve", state_path=self.state)
+
+    def test_a_correction_already_out_before_the_gate_keeps_retrying(self):
+        post = dict(POST, corrections={self.k: {"bluesky": {"id": "at://x", "at": "2026-11-30T16:00:00+00:00"},
+                                                "telegram": {"error": "chat not found", "tries": 1}}})
+        self.post_path.write_text(json.dumps(post))
+        with mock.patch("builtins.print"):
+            out = dict((c, o) for _, c, o in self.go())
+        self.assertEqual(out.get("telegram"), "sent")
+        self.assertEqual(self.fakes["bluesky"].created, [])
+
+    def test_the_cli_lists_and_approves(self):
+        from aidaily import __main__ as M
+        with mock.patch("builtins.print"):
+            self.go()
+        with mock.patch.object(desk, "STATE", self.state.parent), mock.patch.object(cp, "STATE", self.state.name), \
+                mock.patch("builtins.print") as pr:
+            self.assertEqual(M.main(["corrections", "list"]), 0)
+            self.assertIn("1 draft(s)", pr.call_args_list[-1][0][0])
+            self.assertEqual(M.main(["corrections", "approve", self.k, "--by", "manager"]), 0)
+            self.assertEqual(M.main(["corrections", "approve", "nope"]), 1)
+        self.assertEqual(cp.list_drafts(self.state), [])
 
 
 if __name__ == "__main__":

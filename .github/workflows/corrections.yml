@@ -1,14 +1,16 @@
 name: corrections
 # Carries a new corrections.json entry to the social posts of the article: a reply on Bluesky and Threads, an edit of the
 # Telegram message, a comment on the Instagram post (the API cannot edit a caption). It also refreshes state/history.json, the
-# ledger behind the public edit history. Starts when corrections.json changes
-# on main, and every hour to retry a channel that refused; with nothing pending it changes nothing. Off with
+# ledger behind the public edit history. Nothing is sent before approval: a new correction becomes a draft in
+# state/corrections-push.json, and `python3 -m aidaily corrections approve <id>` committed to main releases it. Starts when
+# corrections.json or that state file changes on main, and every hour to retry a channel that refused; with nothing pending it changes nothing. Off with
 # desk.json propagate_corrections=false.
 on:
   push:
     branches: [main]
     paths:
       - "corrections.json"
+      - "state/corrections-push.json"
   schedule:
     - cron: "41 * * * *"
   workflow_dispatch:
