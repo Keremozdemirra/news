@@ -48,8 +48,9 @@ jobs:
         with:
           path: |
             ~/apt-archives
+            ~/ffmpeg-static
             ~/.npm
-          key: tools-${{ runner.os }}-ffmpeg-claude-v1
+          key: tools-${{ runner.os }}-ffmpeg-claude-v2
       - name: Daily reel
         if: always()
         env:

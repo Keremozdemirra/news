@@ -35,7 +35,8 @@ jobs:
         with:
           path: |
             ~/apt-archives
-          key: tools-${{ runner.os }}-ffmpeg-lean-v1
+            ~/ffmpeg-static
+          key: tools-${{ runner.os }}-ffmpeg-lean-v2
       - name: Tools the tests need
         timeout-minutes: 8
         run: |

@@ -77,7 +77,8 @@ jobs:
         with:
           path: |
             ~/apt-archives
-          key: tools-${{ runner.os }}-ffmpeg-v1
+            ~/ffmpeg-static
+          key: tools-${{ runner.os }}-ffmpeg-v2
       - name: Build
         if: steps.changed.outputs.build == 'yes'
         env:

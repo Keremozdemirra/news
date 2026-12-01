@@ -84,8 +84,9 @@ jobs:
         with:
           path: |
             ~/apt-archives
+            ~/ffmpeg-static
             ~/.npm
-          key: tools-${{ runner.os }}-ffmpeg-lean-sandbox-claude-v1
+          key: tools-${{ runner.os }}-ffmpeg-lean-sandbox-claude-v2
       - name: Tools
         timeout-minutes: 8
         run: |
@@ -179,7 +180,8 @@ jobs:
         with:
           path: |
             ~/apt-archives
-          key: tools-${{ runner.os }}-ffmpeg-lean-v1
+            ~/ffmpeg-static
+          key: tools-${{ runner.os }}-ffmpeg-lean-v2
       - name: Tools
         if: steps.filter.outputs.filter == 'pass'
         timeout-minutes: 8

@@ -42,7 +42,8 @@ jobs:
         with:
           path: |
             ~/apt-archives
-          key: tools-${{ runner.os }}-ffmpeg-v1
+            ~/ffmpeg-static
+          key: tools-${{ runner.os }}-ffmpeg-v2
       - name: Tools
         timeout-minutes: 8
         run: |

@@ -5,18 +5,28 @@
 #   ensure-tools.sh [tool ...]    default: ffmpeg claude
 #   ffmpeg        ffmpeg with its recommends (what the site, publish and webcheck runs used)
 #   ffmpeg-lean   ffmpeg --no-install-recommends (what ci and the fixer used)
+#                 both ffmpeg variants fall back to a pinned static build when apt fails (see static_ffmpeg)
 #   sandbox       bubblewrap and socat (the fixer agent's CLI sandbox)
 #   claude        the claude CLI, pinned
 set -u
 ARCHIVES="${APT_ARCHIVES:-$HOME/apt-archives}"   # the .debs; the workflow caches this directory
+STATIC="${FFMPEG_STATIC_DIR:-$HOME/ffmpeg-static}"   # the extracted binaries; the workflow caches this directory too
+# Second source for ffmpeg, used only when apt fails (1 Dec 2026 ~20:51 UTC: the runner's apt mirror was down, ci red after 2x150 s).
+# BtbN/FFmpeg-Builds, a fixed autobuild tag (never "latest"), the 8.1 branch, linux64 GPL (libx264, aac, libwebp, libvpx, libmp3lame, libopus).
+# sha256 is the one in that release's own checksums.sha256, read 2026-12-01:
+#   https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/checksums.sha256
+FF_TAG=autobuild-2026-11-30-12-45
+FF_FILE=ffmpeg-n8.1.3-1018-g945159fc5b-linux64-gpl-8.1.tar.xz
+FF_SHA256=3bd3f0fbc19de29dc1ab395ca8539cd4f202d6a95be6a7ff7a8e2ddb966f92da
+FF_URL="https://github.com/BtbN/FFmpeg-Builds/releases/download/$FF_TAG/$FF_FILE"
 NET=(-o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20)
 want=("$@"); [ ${#want[@]} -gt 0 ] || want=(ffmpeg claude)
 
-pkgs=(); flags=(); npm_wanted=0; rc=0
+pkgs=(); flags=(); npm_wanted=0; rc=0; ffmpeg_wanted=0
 for t in "${want[@]}"; do
   case "$t" in
-    ffmpeg) command -v ffmpeg >/dev/null || pkgs+=(ffmpeg) ;;
-    ffmpeg-lean) command -v ffmpeg >/dev/null || { pkgs+=(ffmpeg); flags=(--no-install-recommends); } ;;
+    ffmpeg) command -v ffmpeg >/dev/null || { pkgs+=(ffmpeg); ffmpeg_wanted=1; } ;;
+    ffmpeg-lean) command -v ffmpeg >/dev/null || { pkgs+=(ffmpeg); ffmpeg_wanted=1; flags=(--no-install-recommends); } ;;
     sandbox) command -v bwrap >/dev/null && command -v socat >/dev/null || pkgs+=(bubblewrap socat); flags=(--no-install-recommends) ;;
     claude) command -v claude >/dev/null || npm_wanted=1 ;;
     *) echo "unknown tool: $t" >&2; rc=2 ;;
@@ -43,6 +53,43 @@ npm_install() {
   return 1
 }
 
-if [ ${#pkgs[@]} -gt 0 ]; then apt_install || { echo "::error::apt install failed: ${pkgs[*]}"; rc=1; }; fi
+# ffmpeg and ffprobe from the pinned static tarball: a cached copy is reused, a download must match FF_SHA256 before anything is unpacked
+static_ffmpeg() {
+  if ! { [ -x "$STATIC/ffmpeg" ] && [ -x "$STATIC/ffprobe" ] && [ "$(cat "$STATIC/.sha256" 2>/dev/null)" = "$FF_SHA256" ]; }; then
+    local tmp n
+    tmp=$(mktemp -d) || return 1
+    for n in 1 2; do   # one retry, 90 s each: apt may already have spent 300 s of the step's 480
+      curl -fsSL --connect-timeout 20 --max-time 90 -o "$tmp/ff.tar.xz" "$FF_URL" && break
+      echo "::warning::static ffmpeg download attempt $n failed"
+      [ "$n" = 2 ] && { rm -rf "$tmp"; return 1; }
+    done
+    if [ "$(sha256sum "$tmp/ff.tar.xz" | cut -d' ' -f1)" != "$FF_SHA256" ]; then
+      echo "::error::static ffmpeg sha256 mismatch (expected $FF_SHA256)"; rm -rf "$tmp"; return 1
+    fi
+    rm -rf "$STATIC"; mkdir -p "$STATIC"
+    tar -xJf "$tmp/ff.tar.xz" -C "$STATIC" --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe' || { rm -rf "$tmp" "$STATIC"; return 1; }
+    rm -rf "$tmp"
+    "$STATIC/ffmpeg" -version >/dev/null 2>&1 || { echo "::error::static ffmpeg does not run"; rm -rf "$STATIC"; return 1; }
+    echo "$FF_SHA256" > "$STATIC/.sha256"   # written last: a half-made directory is never trusted by the cache
+  fi
+  export PATH="$STATIC:$PATH"
+  [ -z "${GITHUB_PATH:-}" ] || echo "$STATIC" >> "$GITHUB_PATH"   # later steps
+  # this step too: callers run ffmpeg right after this script, and a child process cannot change their PATH
+  sudo ln -sf "$STATIC/ffmpeg" "$STATIC/ffprobe" /usr/local/bin/ 2>/dev/null || true
+  command -v ffmpeg >/dev/null
+}
+
+if [ ${#pkgs[@]} -gt 0 ]; then
+  if ! apt_install; then
+    if [ "$ffmpeg_wanted" = 1 ]; then
+      echo "::warning::apt install failed; trying the pinned static ffmpeg ($FF_TAG)"
+      static_ffmpeg || { echo "::error::apt install failed: ${pkgs[*]}; static ffmpeg failed too"; rc=1; }
+      # the other apt packages (sandbox) have no second source
+      for p in "${pkgs[@]}"; do [ "$p" = ffmpeg ] || { echo "::error::apt install failed: $p"; rc=1; }; done
+    else
+      echo "::error::apt install failed: ${pkgs[*]}"; rc=1
+    fi
+  fi
+fi
 if [ "$npm_wanted" = 1 ]; then npm_install || { echo "::error::claude CLI did not install"; rc=1; }; fi
 exit $rc
