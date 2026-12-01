@@ -1,6 +1,5 @@
 {
  "since": {
-  "wf-webcheck": "2026-12-01T20:50:28+00:00",
   "wf-ci": "2026-12-01T21:00:57+00:00",
   "quality-drift": "2026-12-01T21:00:57+00:00"
  },
@@ -8,10 +7,9 @@
  "reported": [
   "wf-webcheck"
  ],
- "clear_since": null,
+ "clear_since": "2026-12-01T21:20:30+00:00",
  "active": {
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46737935560)).",
-  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46742293960)). The desk keeps running that code.",
+  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46746108374)). The desk keeps running that code.",
   "quality-drift": "Writer quality drift on 2026-12-01: fact mismatch holds 5% (4 of 73 posts) against 2% over the previous 7 days (5 of 289). Writers that day: {'claude-sonnet-5-5': 73}"
  }
 }
