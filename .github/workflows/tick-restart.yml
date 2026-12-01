@@ -29,3 +29,28 @@ jobs:
             sleep $((i * 30))
           done
           echo "::error::could not start a new tick"; exit 1
+  # Health ran only inside publish, which the tick starts, so a stopped clock could not be named. When a tick ends this
+  # runs the same check twice, HOLD_MINUTES apart (a problem must last that long to reach the issue), and commits its state.
+  health:
+    permissions:
+      contents: write   # state/health.json
+      issues: write     # the one "Desk health" issue
+      actions: read     # the run list
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Health
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m aidaily health
+          sleep 1260
+          python3 -m aidaily health
+      - name: Commit
+        if: always()
+        run: |
+          scripts/commit.sh "desk: health $(date -u +%F-%H%M)"

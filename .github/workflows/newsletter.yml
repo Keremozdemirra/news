@@ -6,8 +6,10 @@ on:
     - cron: "30 17 * * 1-5"
   workflow_dispatch:
 permissions: {}  # none by default; each job states what it needs
+# The tick starts it (from 17:30 on weekdays); the cron is a spare. Its own group: in the desk group the next desk run
+# the tick starts would replace it while it waits. state/newsletter.json is its own file, so no desk run writes it.
 concurrency:
-  group: desk
+  group: newsletter
   cancel-in-progress: false
 jobs:
   newsletter:

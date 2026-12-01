@@ -90,6 +90,16 @@ jobs:
                 gh workflow run token-refresh.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) token-refresh.yml not started"
               fi
             fi
+            # weekdays from 17:30 UTC: the daily email, whose workflow had only a cron (GitHub almost never fires them here),
+            # checked every five minutes until one run exists since 17:25 today. It waits in its own concurrency group:
+            # in the desk group the next desk run this loop starts would replace it while it is pending
+            if [ "$(date -u +%u)" -le 5 ] && [ "$(date -u +%H%M)" -ge 1730 ]; then
+              seen=$(gh run list --workflow newsletter.yml --limit 5 --json createdAt \
+                       --jq "[.[] | select(.createdAt >= \"$(date -u +%FT17:25:00Z)\")] | length" 2>/dev/null || echo 1)
+              if [ "$seen" = 0 ]; then
+                gh workflow run newsletter.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) the newsletter not started"
+              fi
+            fi
             # A GitHub outage fails every dispatch; quitting early only turned each outage into a red run (an e-mail)
             # every 100 minutes. The loop rides it out, and the run turns red once, at the end, if it never recovered.
             [ "$fails" -gt "$worst" ] && worst=$fails
