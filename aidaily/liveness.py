@@ -5,7 +5,8 @@ never gets built). 2026-11-27: stories stopped for hours and Facebook went silen
 the owner looked. status.problems() calls problems() here; a problem that lasts HOLD_MINUTES reaches the one
 "Desk health" issue, with no new channel and no new secret.
 
-All times are UTC. The desk only expects posts inside the DAY window, so the night never alarms.
+All times are UTC. The desk only expects posts inside the DAY window: the night starts no alarm, but a stall found by
+the window's end stays named through the night (30 Nov 2026 22:42 the issue closed while Instagram was still silent).
 """
 import re
 from datetime import timedelta
@@ -20,7 +21,11 @@ SHORT_BY_HOUR = 14          # a Short is due by now when growth.shorts is on
 # widest gap was 1.5 h, Telegram's 3 h, Bluesky's 2.2 h; Facebook sends two to four a day from 10:00
 # Since 30 Nov Threads, Bluesky and Telegram post on fixed UTC slots up to 4 hours apart (desk.json platform_slots_utc),
 # so their limit is the widest gap plus half an hour (1 Dec: Bluesky 08:00 -> 12:00 by design alarmed at 11:00)
-SILENCE_HOURS = {"instagram": 3, "threads": 4.5, "bluesky": 4.5, "telegram": 4.5, "facebook": 8}
+SILENCE_HOURS = {"instagram": 3, "threads": 4.5, "bluesky": 4.5, "telegram": 4.5}
+# Facebook follows its plan instead of a gap (facebook_plan): facebook_daily_min posts from facebook_floor_hour, due this many
+# hours later. Since 1 Dec the Page sends both by early afternoon and then only news scoring 12+, so a gap limit alarmed nightly
+FACEBOOK_DUE_HOURS = 4
+NEWSLETTER_BY = (18, 30)    # newsletter.yml sends at 17:30 on weekdays; a weekday without it is named from here
 DUP_HOURS = 48
 EXPIRY_WARN_DAYS = 14
 FEED_KINDS = (None, "", "news", "data")
@@ -47,11 +52,12 @@ def last_sends(rows):
             if slot.get("id"):
                 see(name, slot.get("at"))
         if p.get("kind") == "story":
+            # the two apps apart: one "stories" channel hid a stall on one while the other kept posting
             if p.get("status") == "published":
-                see("stories", p.get("published"))
+                see("ig-stories", p.get("published"))
             fb = p.get("fb_story") or {}
             if fb.get("id"):
-                see("stories", fb.get("at"))
+                see("fb-stories", fb.get("at"))
         elif p.get("status") == "published" and p.get("media_id", True) and p.get("published"):
             see("instagram", p["published"])
     return out
@@ -77,12 +83,12 @@ def _cooling(name):
 
 
 def silent_platforms(rows, t):
-    """[(key, message)] for every enabled channel that has not sent for longer than its limit, inside the day window."""
-    if not DAY[0] <= t.hour < DAY[1]:
-        return []
+    """[(key, message)] for every enabled channel that has not sent for longer than its limit, counting day-window hours
+    only: the night adds nothing, so it starts no alarm, and one found by 22:00 is still named at 03:00."""
     last, out = last_sends(rows), []
     limits = {**SILENCE_HOURS, **(_cfg().get("silence_hours") or {})}
     names = ["instagram"] + [n for n, on in (desk.CONFIG.get("platforms") or {}).items() if on]
+    out += facebook_plan(rows, t) if "facebook" in names else []
     for name in names:
         limit = limits.get(name)
         # a channel with no send for a week is dead or off, not quiet: the credential and error alarms own that case
@@ -102,13 +108,30 @@ def silent_platforms(rows, t):
     return out
 
 
-def _planned_slots(t):
+def facebook_plan(rows, t):
+    """The Page under its daily minimum (facebook_daily_min, counted from midnight UTC) FACEBOOK_DUE_HOURS after
+    facebook_floor_hour, until the day ends; a known cooldown explains it."""
+    want = desk.CONFIG.get("facebook_daily_min", 0)
+    due = desk.CONFIG.get("facebook_floor_hour", 10) + FACEBOOK_DUE_HOURS
+    if not want or t.hour < due or _cooling("facebook"):
+        return []
+    if "facebook" not in last_sends(rows) or t - last_sends(rows)["facebook"] > timedelta(days=7):
+        return []  # dead or off, not behind plan: the credential and error alarms own that case
+    midnight = t.replace(hour=0, minute=0, second=0, microsecond=0)
+    n = sum(1 for p in rows for name, slot in (p.get("platforms") or {}).items()
+            if name == "facebook" and slot.get("id") and (_t(slot.get("at")) or midnight) > midnight)
+    if n >= want:
+        return []
+    return [("silent-facebook", f"Facebook has sent {n} of its {want} posts today (due by {due:02d}:00 UTC).")]
+
+
+def _planned_slots(t, fb=False):
     """Today's planned story times (UTC, with the day's jitter), the way desk.scheduled_stories computes them. Slots
     that share a group build one story a day (a quiz, a feature), so a group counts once, at its latest time."""
     day, out, groups = f"{t:%Y-%m-%d}", [], {}
     for slot, (weekdays, _) in desk.STORY_SLOTS.items():
         at = desk.CONFIG["story_hours"].get(slot)
-        if not at or t.weekday() not in weekdays or slot in desk.FB_ONLY_SLOTS:
+        if not at or t.weekday() not in weekdays or (slot in desk.FB_ONLY_SLOTS and not fb):
             continue
         start = t.replace(hour=int(at[:2]), minute=int(at[3:]), second=0, microsecond=0)
         start += timedelta(minutes=desk.jitter(f"{day}-{slot}", desk.CONFIG.get("story_jitter_minutes", 0)))
@@ -121,21 +144,32 @@ def _planned_slots(t):
 
 
 def silent_stories(rows, t):
-    """A planned story slot is past its time plus a grace period and no story has gone out since it. The timetable
-    differs by weekday (the follow story is Saturday only), so a fixed gap cannot tell a planned 4 h pause from a loss."""
-    if not STORY_FROM <= t.hour < DAY[1] + 1:
-        return []
-    last = last_sends(rows).get("stories")
-    if last is None or t - last > timedelta(days=7):
-        return []  # a desk that never made a story, or stopped on purpose a week ago, has not just lost one
+    """A planned story slot is past its time plus a grace period and no story has gone out since it, for Instagram and
+    for the Page apart. The timetable differs by weekday (the follow story is Saturday only), so a fixed gap cannot tell
+    a planned 4 h pause from a loss. At night the day just ended is judged as at its close, so a miss stays named."""
+    if STORY_FROM <= t.hour < DAY[1] + 1:
+        ref = t
+    else:  # before 09:00 the day that ended is yesterday's; from 23:00 it is today's
+        day = t if t.hour >= DAY[1] + 1 else t - timedelta(days=1)
+        ref = day.replace(hour=DAY[1] + 1, minute=0, second=0, microsecond=0)
+    sends = last_sends(rows)
     grace = timedelta(minutes=_cfg().get("story_grace_minutes", STORY_GRACE_MINUTES))
-    if not any(last < start and start + grace <= t for start in _planned_slots(t)):
-        return []
-    gap = t - last
     cooling = desk.cooldown_until()
-    fb_only = " Instagram is cooling down." if cooling else ""
-    return [("silent-stories", f"No story went out for {gap.total_seconds() / 3600:.0f} hours (last "
-             + f"{last:%d %b %H:%M} UTC" + f").{fb_only}")]
+    out = []
+    for key, fb, app in (("ig-stories", False, "Instagram"), ("fb-stories", True, "the Page")):
+        if fb and not desk.fb_stories_on():
+            continue
+        last = sends.get(key)
+        if last is None or t - last > timedelta(days=7):
+            continue  # a desk that never made a story, or stopped on purpose a week ago, has not just lost one
+        if key == "ig-stories" and cooling:
+            continue  # Instagram cooling down: its stories expire by design, and the cooldown is reported
+        if not any(last < start and start + grace <= ref for start in _planned_slots(ref, fb)):
+            continue
+        gap = t - last
+        out.append((f"silent-{key}", f"No story went out on {app} for {gap.total_seconds() / 3600:.0f} hours (last "
+                    + f"{last:%d %b %H:%M} UTC)."))
+    return out
 
 
 def silent_shorts(t, state=None):
@@ -152,6 +186,21 @@ def silent_shorts(t, state=None):
     why = st.get("build_error") if st.get("build_date") == day else ""
     return [("silent-shorts", f"No YouTube Short has been uploaded today (it is {t:%H:%M} UTC)"
              + (f"; last build error: {re.sub(r'[^ -~]', '', str(why))[:120]}" if why else "") + ".")]
+
+
+def newsletter_missed(t):
+    """A weekday's email not sent by NEWSLETTER_BY (state/newsletter.json carries the date it went for), named until
+    08:00 the next day. newsletter.yml ran on a cron GitHub almost never fires for this repository."""
+    if not desk.growth("newsletter"):
+        return []
+    day = t if (t.hour, t.minute) >= NEWSLETTER_BY else t - timedelta(days=1) if t.hour < DAY[0] else None
+    if day is None or day.weekday() > 4:
+        return []
+    got = desk._load(desk.STATE / "newsletter.json", {})
+    if got.get("date") == f"{day:%Y-%m-%d}" and got.get("id"):
+        return []
+    why = f"; last error: {str(got['error'])[:120]}" if got.get("date") == f"{day:%Y-%m-%d}" and got.get("error") else ""
+    return [("newsletter-missed", f"The newsletter for {day:%a %d %b} was not sent by {NEWSLETTER_BY[0]}:{NEWSLETTER_BY[1]:02d} UTC{why}.")]
 
 
 def norm(headline):
@@ -225,5 +274,5 @@ def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + silent_stories(rows, t) + silent_shorts(t) + duplicates(rows, t) + token_dates(t.date())
+    return (silent_platforms(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + duplicates(rows, t) + token_dates(t.date())
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})))

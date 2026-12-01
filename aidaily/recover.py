@@ -52,7 +52,8 @@ def _recent(alarm, action, t, path=None):
 
 def instagram(t, path=None):
     alarm, action = "silent-instagram", "fill_feed_slot without the subject-photo rule"
-    if _recent(alarm, action, t, path):
+    # the alarm stays named overnight (liveness), but the relaxed pick only runs inside the day window
+    if not liveness.DAY[0] <= t.hour < liveness.DAY[1] or _recent(alarm, action, t, path):
         return None
     got = desk.fill_feed_slot(strict_subject=False)
     return log(alarm, action, f"queued {got}" if got else "no candidate passed the photo, licence and audit gates", t, path)
@@ -108,7 +109,7 @@ def run(t=None, rows=None, live_date=_live_date, path=None):
         if not k.startswith("silent-"):
             continue
         name = k[len("silent-"):]
-        if name in ("stories", "shorts"):
+        if name in ("ig-stories", "fb-stories", "shorts"):
             continue
         got = stale_cooldown(name, t, path)
         if got:

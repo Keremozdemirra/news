@@ -54,11 +54,28 @@ class Platforms(Base):
         self.sent("bluesky", hours=1)
         self.assertEqual(self.keys(liveness.silent_platforms, T), ["silent-threads"])
 
-    def test_facebook_has_a_longer_limit_than_the_others(self):
-        self.sent("facebook", hours=7)
-        self.sent("threads", hours=7)
-        self.assertEqual(self.keys(liveness.silent_platforms, T), ["silent-threads"])  # 7 h: past 4.5, not past 8
-        self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=17)), ["silent-threads", "silent-facebook"])
+    def test_facebook_follows_its_plan_not_a_gap(self):
+        """Since 1 Dec 2026 the Page sends its facebook_daily_min posts by early afternoon (11:13 and 12:53) and then only
+        news scoring 12 or more: an 8-hour gap limit would have alarmed every evening at about 21:00."""
+        cfg = {"facebook_daily_min": 2, "facebook_floor_hour": 10}
+        with mock.patch.dict(desk.CONFIG, cfg):
+            self.sent("facebook", hours=4)   # 11:00 today
+            self.sent("facebook", hours=2)   # 13:00 today
+            self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=21, minute=30)), [])
+            for p in desk.QUEUE.glob("*/post.json"):
+                p.unlink()
+            self.sent("facebook", hours=4)   # one of its two
+            self.assertEqual(self.keys(liveness.silent_platforms, T.replace(hour=13)), [])  # not due yet
+            got = dict(liveness.silent_platforms([p for p, _ in desk.posts()], T))  # 15:00
+            self.assertIn("1 of its 2", got["silent-facebook"])
+
+    def test_a_stall_stays_named_through_the_night(self):
+        """30 Nov 2026 22:42: "all clear, issue closed" while Instagram had sent nothing since 10:32; it was named again
+        the next morning as if it were new."""
+        self.post(published=T.replace(hour=10, minute=32).isoformat(timespec="seconds"))
+        night = T + timedelta(hours=9)  # 00:00 the next day
+        self.assertEqual(self.keys(liveness.silent_platforms, night), ["silent-instagram"])
+        self.assertEqual(self.keys(liveness.silent_platforms, night.replace(hour=4)), ["silent-instagram"])
 
     def test_instagram_feed_posts_count_as_instagram_sends(self):
         self.post(published=ago(hours=5))
@@ -112,7 +129,7 @@ class Stories(Base):
 
     def test_no_story_for_over_three_hours_is_named(self):
         self.story(published=ago(hours=4))
-        self.assertEqual(self.keys(liveness.silent_stories, T), ["silent-stories"])
+        self.assertEqual(self.keys(liveness.silent_stories, T), ["silent-ig-stories"])
 
     def test_a_story_after_the_latest_planned_slot_is_fine(self):
         self.story(published=ago(minutes=20))
@@ -127,22 +144,52 @@ class Stories(Base):
     def test_a_missed_slot_is_named_after_its_grace(self):
         monday = datetime(2026, 11, 30, 20, 45, tzinfo=timezone.utc)  # top5 19:30 +-15, grace 45 min: due by 20:30
         self.story(published=monday.replace(hour=16, minute=11).isoformat())
-        self.assertEqual(self.keys(liveness.silent_stories, monday), ["silent-stories"])
+        self.assertEqual(self.keys(liveness.silent_stories, monday), ["silent-ig-stories"])
         self.story(published=monday.replace(hour=20, minute=10).isoformat())
         self.assertEqual(self.keys(liveness.silent_stories, monday), [])
 
-    def test_a_facebook_story_alone_keeps_the_stories_alive(self):
+    def test_instagram_and_page_stories_are_watched_apart(self):
+        """One "stories" key hid a stall on one app while the other kept posting."""
         self.story(published=ago(hours=9), fb_story={"id": "f", "at": ago(hours=1)})
+        self.assertEqual(self.keys(liveness.silent_stories, T), ["silent-ig-stories"])
+        self.story(published=ago(minutes=30))
         self.assertEqual(self.keys(liveness.silent_stories, T), [])
+        for f in desk.QUEUE.glob("*/post.json"):
+            f.unlink()
+        self.story(published=ago(minutes=10), fb_story={"id": "g", "at": ago(hours=6)})
+        with mock.patch.object(desk, "fb_stories_on", return_value=True):
+            self.assertEqual(self.keys(liveness.silent_stories, T), ["silent-fb-stories"])
+
+    def test_a_missed_story_slot_stays_named_through_the_night(self):
+        monday = datetime(2026, 11, 30, 23, 30, tzinfo=timezone.utc)
+        self.story(published=monday.replace(hour=16, minute=11).isoformat())  # top5 (19:30) and markets (22:00) missed
+        self.assertEqual(self.keys(liveness.silent_stories, monday), ["silent-ig-stories"])
+        self.assertEqual(self.keys(liveness.silent_stories, monday + timedelta(hours=5)), ["silent-ig-stories"])
 
     def test_no_alarm_before_the_first_slots_or_when_stories_were_never_made(self):
         self.story(published=ago(hours=12))
         self.assertEqual(self.keys(liveness.silent_stories, T.replace(hour=7)), [])
-        self.assertEqual(self.keys(liveness.silent_stories, T.replace(hour=23, minute=30)), [])
 
     def test_no_stories_this_week_is_not_this_alarm(self):
         self.story(published=ago(days=9))
         self.assertEqual(self.keys(liveness.silent_stories, T), [])
+
+
+class Newsletter(Base):
+    """newsletter.yml ran on a cron GitHub almost never fires for this repo; a weekday without the email was silent."""
+    def test_a_weekday_without_the_email_is_named_from_1830_until_morning(self):
+        tue = datetime(2026, 12, 1, 18, 29, tzinfo=timezone.utc)
+        with mock.patch.dict(desk.CONFIG["growth"], {"newsletter": True}):
+            self.assertEqual(liveness.newsletter_missed(tue), [])
+            got = liveness.newsletter_missed(tue.replace(minute=31))
+            self.assertEqual([k for k, _ in got], ["newsletter-missed"])
+            self.assertEqual([k for k, _ in liveness.newsletter_missed(tue + timedelta(hours=10))], ["newsletter-missed"])
+            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-01", "id": "em_1", "at": "2026-12-01T17:31:00+00:00"})
+            self.assertEqual(liveness.newsletter_missed(tue.replace(minute=31)), [])
+            sat = datetime(2026, 12, 5, 20, 0, tzinfo=timezone.utc)
+            self.assertEqual(liveness.newsletter_missed(sat), [])
+        with mock.patch.dict(desk.CONFIG["growth"], {"newsletter": False}):
+            self.assertEqual(liveness.newsletter_missed(datetime(2026, 12, 2, 20, 0, tzinfo=timezone.utc)), [])
 
 
 class Shorts(Base):
