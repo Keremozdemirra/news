@@ -2331,7 +2331,7 @@ class CarouselFreshness(unittest.TestCase):
             fresh = [((today - timedelta(days=66 - i)).isoformat(), 2.7 + i / 100) for i in range(66)]
             self.assertEqual(desk._chart_pick({"series": {k: fresh}}, max_age=desk.CLOSE_MAX_DAYS)[1], k)
 
-    def test_the_same_series_is_not_charted_twice_in_a_week(self):
+    def test_every_day_a_different_series_charted_longest_ago_first(self):
         from datetime import date, datetime, timedelta, timezone
         from aidaily import markets
         k1, k2 = list(desk.CHART_KEYS)[:2]
@@ -2343,3 +2343,8 @@ class CarouselFreshness(unittest.TestCase):
         with mock.patch.object(desk, "now", return_value=datetime(2026, 12, 1, 17, tzinfo=timezone.utc)), \
                 mock.patch.object(desk, "posts", return_value=recent):
             self.assertEqual(desk._chart_pick({"series": {k1: big, k2: small}})[1], k2)
+            # both charted before: the one charted longest ago goes first, whatever moved more
+            older = recent + [({"id": "2026-11-20-data", "published": "2026-11-20T17:00:00+00:00",
+                                "caption": f"Chart: {markets.SERIES[k2][0]}, up"}, None)]
+            with mock.patch.object(desk, "posts", return_value=older):
+                self.assertEqual(desk._chart_pick({"series": {k1: big, k2: small}})[1], k2)

@@ -1894,7 +1894,7 @@ def _s_numbers(day, label):
 # do not fit a daily close. Two frames, currencies then rates and energy: eleven rows do not fit one frame at full size.
 FX_KEYS = ("eurusd", "usdjpy", "gbpusd", "eurgbp", "eurtry")
 RATES_ENERGY_KEYS = ("ust2", "ust10", "brent", "wti", "henryhub")
-CHART_KEYS = ("brent", "wti", "ust10", "ust2", "eurusd", "usdjpy", "henryhub")
+CHART_KEYS = ("brent", "wti", "ust10", "ust2", "eurusd", "usdjpy", "henryhub", "gbpusd", "usdcny", "eurgbp", "eurtry", "gasoline")
 CALC_NOTE = {"usdjpy": "USD/JPY", "gbpusd": "GBP/USD", "usdcny": "USD/CNY"}
 
 
@@ -1974,35 +1974,49 @@ def _s_markets(day, label):
     return [first, second]
 
 
-CHART_REPEAT_DAYS = 7
-
-
-def charted_recently(days=CHART_REPEAT_DAYS):
-    """Text of the chart posts (weekday carousel, Sunday chart story) from the last `days` days, for the repeat rule."""
+def chart_history(days=90):
+    """{series name: newest time it was charted} from the chart posts (weekday carousel, Sunday chart story)."""
+    from . import markets
     cut = (now() - timedelta(days=days)).isoformat()
-    return " ".join((p.get("caption") or "") + " " + " ".join(p.get("headlines") or [])
-                    for p, _ in posts() if str(p.get("id", "")).endswith(("-data", "-chart"))
-                    and (p.get("published") or p.get("created") or "") > cut)
+    out = {}
+    for p, _ in posts():
+        if not str(p.get("id", "")).endswith(("-data", "-chart")):
+            continue
+        at = p.get("published") or p.get("created") or ""
+        if at <= cut:
+            continue
+        text = (p.get("caption") or "") + " " + " ".join(p.get("headlines") or [])
+        for k in CHART_KEYS:
+            name = markets.SERIES[k][0]
+            if name in text and at > out.get(name, ""):
+                out[name] = at
+    return out
 
 
 def _chart_pick(m, span=66, max_age=10):
-    """(score, key, points, first, last, pct) of the series that moved most over its last ~3 months (66 prints), or
-    None. A yield's move counts 20 to 1 against a price's percent: 0.25 points of yield ranks with a 5% price move."""
+    """(score, key, points, first, last, pct) of the chart to draw, or None. Every day a different series (Kerem,
+    1 Dec 2026, after natural gas ran on 27 Nov and 1 Dec): the fresh series charted longest ago goes first, one never
+    charted before all others; among equals the biggest mover over ~3 months (66 prints). A yield's move counts 20 to 1
+    against a price's percent: 0.25 points of yield ranks with a 5% price move."""
     from . import markets
-    best = None
-    seen = charted_recently()
+    last = chart_history()
+    best, best_key = None, None
     for k in CHART_KEYS:
-        if markets.SERIES[k][0] in seen:
-            continue  # the same series twice in a week reads as one chart on repeat (natural gas 27 Nov and 1 Dec)
         pts = ((m or {}).get("series") or {}).get(k) or []
-        pts = pts[-span:]
-        if len(pts) < 40 or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age:
+        if not pts or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age:
+            continue
+        # three months by date, not by count: a weekly series (US gasoline) has 66 prints in over a year, and the card
+        # says "3 months"
+        start = date.fromisoformat(pts[-1][0]) - timedelta(days=92)
+        pts = [q for q in pts[-span:] if date.fromisoformat(q[0]) >= start]
+        if len(pts) < 10 or (date.fromisoformat(pts[-1][0]) - date.fromisoformat(pts[0][0])).days < 60:
             continue
         a, b = pts[0][1], pts[-1][1]
         pct = (b - a) / a * 100 if a else 0
         score = abs(b - a) * 20 if markets.SERIES[k][1] == "%" else abs(pct)
-        if best is None or score > best[0]:
-            best = (score, k, pts, a, b, pct)
+        rank = (last.get(markets.SERIES[k][0], ""), -score)
+        if best_key is None or rank < best_key:
+            best, best_key = (score, k, pts, a, b, pct), rank
     return best
 
 
