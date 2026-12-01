@@ -18,7 +18,7 @@ The beats use the Reel's geometry and safe area (reelcard.py), so the text sits 
 """
 import math
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 from . import reelcard as RC
 from . import templates as T
@@ -263,7 +263,7 @@ def data_pick(m, used=(), today=None, max_age_days=4):
     Stands out: the highest or lowest in at least 20 observations, or a daily move of at least 2 standard deviations.
     A series and date already used, or older than max_age_days, is skipped."""
     from . import markets as M
-    today = today or date.today()
+    today = today or datetime.now(timezone.utc).date()  # UTC, the desk's day, not the machine's
     best = None
     for key, pts in (m or {}).get("series", {}).items():
         if key not in M.SERIES or M.SERIES[key][3] == "wb" or len(pts) < 30:

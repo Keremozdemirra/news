@@ -19,7 +19,7 @@ The figure a card prints big ("figure") is the newsrooms' number, not ours, and 
 best() picks one item for the social text: {"type", "label", "text", "source", "url"}. desk stores it on the post as
 "contribution"; postcheck.contribution() names its type. Standard library only."""
 import re
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 from . import copy as C
 
@@ -153,7 +153,8 @@ def data(post, markets):
         return None
     text = f"{_head(post)} {post.get('dek') or ''}"
     when = _when(post)
-    today = when.date() if when else date.today()
+    # the desk's day is UTC; date.today() is the machine's, a day ahead in Europe from 23:00 UTC
+    today = when.date() if when else datetime.now(timezone.utc).date()
     dfr = markets.get("dfr") or {}
     if re.search(ECB, text) and dfr.get("value") is not None and dfr.get("since") and dfr["since"] <= today.isoformat():
         since = date.fromisoformat(dfr["since"])
