@@ -6,7 +6,7 @@
  "reported": [
   "wf-webcheck"
  ],
- "clear_since": "2026-12-01T17:40:28+00:00",
+ "clear_since": null,
  "active": {
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46705142179))."
  }
