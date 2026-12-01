@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-01-2303-1",
+ "batch": "2026-12-01-2303",
+ "n": 1,
+ "created": "2026-12-01T23:03:11+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump official portrait.jpg",
+   "credit": "Photo: Shealeah Craighead, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Shealeah Craighead",
+    "licence": "Public domain",
+    "file": "Donald Trump official portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+    "title": "Donald Trump official portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House passes bill to speed energy permits, sending it to Trump\n\nThe House approved the bipartisan bill Tuesday; it cuts permitting timelines for infrastructure projects and expands power transmission. The White House backs the bill, known as BAAJA. Energy and technology companies want the bill, and the rise of artificial intelligence links their fortunes.\n\nReported by Axios; CNBC.\n\nSend this to a colleague who follows policy.\n\n#politics #house #energy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+  "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+ ],
+ "headlines": [
+  "House passes bill to speed energy permits, sending it to Trump"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump official portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.154,
+ "figure": "",
+ "company": "House",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "power transmission lines",
+ "orgs": [
+  "House",
+  "White House"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "The House approved the bipartisan bill Tuesday; it cuts permitting timelines for infrastructure projects and expands power transmission.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The White House backs the bill, known as BAAJA. Energy and technology companies want the bill, and the rise of artificial intelligence links their fortunes.",
+ "supported": "b722fce699f1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-01T22:39:30+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-01T22:55:08+00:00"
+  ]
+ ],
+ "consequence": "Energy and infrastructure developers face shorter permitting timelines under the bill.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+  "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+ ],
+ "credit": "Photo: Shealeah Craighead, Public domain, via Wikimedia Commons",
+ "credit_file": "Donald Trump official portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Shealeah Craighead",
+  "licence": "Public domain",
+  "file": "Donald Trump official portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+  "title": "Donald Trump official portrait",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Donald Trump official portrait.jpg' is of a person the story does not name"
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-01-2303-2",
+ "batch": "2026-12-01-2303",
+ "n": 2,
+ "created": "2026-12-01T23:03:16+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad_Night_View.jpg",
+    "title": "Google Head Office Kondapur Hyderabad Night View",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google launches Favorites, merging Preferred Sources and Follows\n\nSources a user tags as favorites show up across Google's AI search features, in Top Stories and in the Discover feed. Favorites lets users control which sources appear in Search, News and Discover. Google now shows publishers clicks from Search AI features in Search Console. Earlier this summer, Google gave publishers Preferred Sources, which it hoped would help them fight AI-driven traffic losses.\n\nReported by TechCrunch; ZDNet.\n\nSend this to a colleague who covers Google.\n\n#tech #google\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261201/p53#a261201p53"
+ ],
+ "links": [
+  "https://www.techmeme.com/261201/p53#a261201p53",
+  "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/"
+ ],
+ "headlines": [
+  "Google launches Favorites, merging Preferred Sources and Follows"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Tech",
+ "photo_file": "Google Head Office Kondapur Hyderabad Night View.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.398,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Google headquarters",
+ "orgs": [
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sources a user tags as favorites show up across Google's AI search features, in Top Stories and in the Discover feed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Favorites lets users control which sources appear in Search, News and Discover. Google now shows publishers clicks from Search AI features in Search Console. Earlier this summer, Google gave publishers Preferred Sources, which it hoped would help them fight AI-driven traffic losses.",
+ "supported": "1e4b4941b39e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "ZDNet"
+ ],
+ "coverage": [
+  [
+   "ZDNet",
+   "2026-12-01T14:39:28+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-01T22:35:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Google Head Office Kondapur Hyderabad Night View.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Google Head Office Kondapur Hyderabad Night View.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad_Night_View.jpg",
+  "title": "Google Head Office Kondapur Hyderabad Night View",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T23:03:16+00:00",
+ "story": ""
+}

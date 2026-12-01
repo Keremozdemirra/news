@@ -757,6 +757,16 @@
      "kind": "release"
     }
    ]
+  },
+  {
+   "at": "2026-12-01T23:01:38+00:00",
+   "url": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+   "urls": [
+    "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+    "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

@@ -617,6 +617,12 @@
    "checked": 5,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T23:02:47+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1085,6 +1091,14 @@
    "text": "Marvell shares drop as the pending Lumentum deal weighs on results",
    "why": "source says earnings upbeat; deal clouds the stock, not results.",
    "at": "2026-12-01T22:32:25+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+   "headline": "El Salvador begins mass trial of more than 560 alleged gang members",
+   "claim": "S1",
+   "text": "Prosecutors have not presented evidence against many of the defendants.",
+   "why": "Source says evidence was not presented; copy makes prosecutors the actor",
+   "at": "2026-12-01T23:02:47+00:00"
   }
  ]
 }
