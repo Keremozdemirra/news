@@ -131,8 +131,12 @@
   "title": "Apple Headquarters - panoramio",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-01T10:03:20+00:00",
  "story": "",
- "issue": 53
+ "issue": 53,
+ "attempted": "2026-12-01T10:10:16+00:00",
+ "published": "2026-12-01T10:11:14+00:00",
+ "media_id": "17955608256305867",
+ "permalink": "https://www.instagram.com/p/DgZu8mLkWCF/"
 }
