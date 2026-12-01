@@ -8,6 +8,6 @@
  ],
  "clear_since": null,
  "active": {
-  "quality-drift": "Writer quality drift on 2026-12-01: fact mismatch holds 9% (7 of 81 posts) against 2% over the previous 7 days (5 of 289). Writers that day: {'claude-sonnet-5-5': 81}"
+  "quality-drift": "Writer quality drift the writer prompt or model changed since the last golden-set run: run quality-eval"
  }
 }

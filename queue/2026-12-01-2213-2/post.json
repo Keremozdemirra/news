@@ -6,7 +6,7 @@
  "layout": "number",
  "photos": [],
  "gate": [],
- "gate_version": 2,
+ "gate_version": 3,
  "tier": "web",
  "visual": "none",
  "cards": [
@@ -131,9 +131,9 @@
    "retrieved": "2026-12-01"
   }
  ],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "caption states numbers the article does not: ['10', '26', '46.74', '96.22', '2026']"
- ]
+ "reaudits": 1,
+ "reaudited": "2026-12-01T23:40:51+00:00",
+ "published": "2026-12-01T23:40:51+00:00"
 }

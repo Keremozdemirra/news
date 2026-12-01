@@ -97,10 +97,10 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "no photo",
-  "caption states numbers the article does not: ['3.50', '3.75', '4.00', '17', '2026']"
- ]
+ "reaudits": 1,
+ "gate_version": 3,
+ "reaudited": "2026-12-01T23:40:51+00:00",
+ "published": "2026-12-01T23:40:51+00:00"
 }

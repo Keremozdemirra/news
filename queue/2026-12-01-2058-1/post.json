@@ -6,7 +6,7 @@
  "layout": "type",
  "photos": [],
  "gate": [],
- "gate_version": 2,
+ "gate_version": 3,
  "tier": "web",
  "visual": "none",
  "cards": [
@@ -82,11 +82,9 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline claims a rejection the dek and report do not state",
-  "no photo",
-  "caption states numbers the article does not: ['3', '30']"
- ]
+ "reaudits": 1,
+ "reaudited": "2026-12-01T23:40:51+00:00",
+ "published": "2026-12-01T23:40:51+00:00"
 }

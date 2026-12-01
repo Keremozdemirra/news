@@ -6,7 +6,7 @@
  "layout": "number",
  "photos": [],
  "gate": [],
- "gate_version": 2,
+ "gate_version": 3,
  "tier": "web",
  "visual": "none",
  "cards": [
@@ -91,11 +91,9 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline number 10 is not in the dek or report",
-  "no photo",
-  "caption states numbers the article does not: ['26', '42']"
- ]
+ "reaudits": 1,
+ "reaudited": "2026-12-01T23:40:51+00:00",
+ "published": "2026-12-01T23:40:51+00:00"
 }

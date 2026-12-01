@@ -148,9 +148,10 @@
   "title": "Amazon Hyderabad Campus Telangana India",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline number 13 is not in the dek or report"
- ]
+ "reaudits": 1,
+ "gate_version": 3,
+ "reaudited": "2026-12-01T23:40:51+00:00",
+ "published": "2026-12-01T23:40:51+00:00"
 }

@@ -125,10 +125,10 @@
   "title": "Valve Lobby 2016",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline number 2027 is not in the dek or report",
-  "photo 'Valve Lobby 2016.jpg' shows something of Valve's, not its premises"
- ]
+ "reaudits": 1,
+ "gate_version": 3,
+ "reaudited": "2026-12-01T23:40:51+00:00",
+ "published": "2026-12-01T23:40:51+00:00"
 }

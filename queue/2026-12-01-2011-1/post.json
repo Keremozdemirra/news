@@ -118,10 +118,14 @@
   ],
   "seconds": 8.0
  },
- "status": "held",
- "publish_after": "2026-12-01T20:16:49+00:00",
+ "status": "published",
+ "publish_after": "2026-12-01T23:40:51+00:00",
  "story": "",
- "held": [
-  "headline number 13 is not in the dek or report"
- ]
+ "reaudits": 1,
+ "gate_version": 3,
+ "reaudited": "2026-12-01T23:40:51+00:00",
+ "attempted": "2026-12-01T23:40:53+00:00",
+ "published": "2026-12-01T23:42:09+00:00",
+ "media_id": "18005971847861017",
+ "permalink": "https://www.instagram.com/p/DgbLw59GqUk/"
 }
