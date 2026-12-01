@@ -24,10 +24,12 @@ Rules the build enforces:
     Boardread story of the last KNOWN_DAYS days, or with MIN_SITELINKS Wikipedia language editions
   - when the pool cannot make a chain of six, the day falls back to ten separate pairs
 
-Usage: python3 build_data.py [--date YYYY-MM-DD] [--queue ../../queue] [--out assets/data/today.json]
-Standard library only. Wikidata responses are cached in .cache/ for 24 h.
+Usage: python3 build_data.py [--date YYYY-MM-DD] [--queue ../../queue] [--out assets/data/today.json] [--lookups FILE]
+Standard library only. Wikidata responses are cached in .cache/ for 24 h. The site build has no .cache/: it hands
+over --lookups, the name searches of earlier builds, so a build asks Wikidata only about names it has not seen.
+
 """
-import argparse, datetime as dt, hashlib, json, math, random, re, ssl, sys, time, unicodedata
+import argparse, concurrent.futures, datetime as dt, hashlib, json, math, random, re, ssl, sys, time, unicodedata
 import urllib.parse, urllib.request
 from pathlib import Path
 
@@ -49,6 +51,16 @@ RELAXED_RATIO = 15   # one wider deal for a thin day before the build gives up
 MAX_FOUNDED = 2      # founding-year rounds in a day
 MIN_SITELINKS = 20   # Wikipedia language editions: the floor for a company no list or story of ours names
 KNOWN_DAYS = 30
+# Wikidata is asked two things about the names in our stories, and both grew with the queue until a build ran over the
+# site build's 240 s and the game served a five-day-old puzzle (1 Dec 2026: 998 names searched one after another, then
+# ten class queries of 7 to 80 s each). So both are bounded, and what a build learns is handed to the next (--lookups):
+LOOKUP_DAYS = 30     # only names from stories this recent are searched
+LOOKUP_SECONDS = 60  # all name searches of one build; names not reached wait for the next build (newest stories first)
+LOOKUP_WORKERS = 2   # more than this and Wikidata answers 429
+CLASS_SECONDS = 60   # all "is this a business" queries of one build
+LOOKUP_KEEP = 30     # days an answer is trusted without asking again
+LOOKUP_MISS = 7      # days a name with no item is left alone
+BUSINESS, NOT_BUSINESS = "Q4830453", ("Q66344", "Q327333", "Q7210356")   # central bank, government agency, political organisation
 SKIP_STATUS = {"held", "deleted", "failed", "expired"}
 
 try:
@@ -61,10 +73,10 @@ WHAT = {"usd": "Annual revenue", "eur": "Annual revenue", "gbp": "Annual revenue
 
 
 # ---------------------------------------------------------------- http + cache
-def http(url, retries=3):
+def http(url, retries=3, timeout=60):
     for i in range(retries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60, context=CTX) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout, context=CTX) as r:
                 return json.load(r)
         except Exception:
             if i == retries - 1:
@@ -72,13 +84,13 @@ def http(url, retries=3):
             time.sleep(2 * (i + 1))
 
 
-def cached(key, url):
+def cached(key, url, **how):
     cdir = HERE / ".cache"
     cdir.mkdir(exist_ok=True)
     f = cdir / (hashlib.md5(key.encode()).hexdigest()[:16] + ".json")
     if f.exists() and time.time() - f.stat().st_mtime < 86400:
         return json.loads(f.read_text())
-    data = http(url)
+    data = http(url, **how)
     f.write_text(json.dumps(data))
     return data
 
@@ -225,6 +237,16 @@ def read_queue(queue):
 CAND = re.compile(r"\b([A-Z0-9][\w&'’.-]*(?:\s[A-Z0-9][\w&'’.-]*){0,2})\b")
 
 
+def recent(posts, today, days=LOOKUP_DAYS):
+    """The posts of the last days, newest first; a post without a readable date counts as recent."""
+    def age(d):
+        try:
+            return (today - dt.date.fromisoformat(str(d.get("created", ""))[:10])).days
+        except ValueError:
+            return 0
+    return sorted((d for d in posts if age(d) <= days), key=age)
+
+
 def candidate_names(posts):
     names = {}
     for d in posts:
@@ -242,28 +264,129 @@ def candidate_names(posts):
     return names
 
 
-def wd_companies(names):
-    """name -> Wikidata id when the top hits match the name and the item is a business."""
-    cand = {}
-    for key, (name, d) in names.items():
-        try:
-            r = cached("s|" + key, API + "?action=wbsearchentities&language=en&type=item&limit=4&format=json&search=" + urllib.parse.quote(name))
-        except Exception:
-            continue
-        for hit in r.get("search", []):
-            labels = {norm(hit.get("label", "")), norm(hit.get("match", {}).get("text", ""))}
-            if key in labels:
-                cand[key] = hit["id"]
-                break
-    ids = sorted(set(cand.values()))
-    biz = set()
-    for i in range(0, len(ids), 60):
-        chunk = ids[i:i + 60]
-        q = "SELECT ?x WHERE { VALUES ?x { " + " ".join("wd:" + x for x in chunk) + " } ?x wdt:P31/wdt:P279* wd:Q4830453 . FILTER NOT EXISTS { ?x wdt:P31/wdt:P279* ?bad . VALUES ?bad { wd:Q66344 wd:Q327333 wd:Q7210356 } } }"
-        for b in cached("biz|" + q, SPARQL + "?format=json&query=" + urllib.parse.quote(q))["results"]["bindings"]:
-            biz.add(b["x"]["value"].rsplit("/", 1)[1])
-    return {k: q for k, q in cand.items() if q in biz}
+def search(key, name):
+    """The Wikidata id whose label is this name, "" when no hit carries it. Raises when Wikidata does not answer."""
+    r = cached("s|" + key, API + "?action=wbsearchentities&language=en&type=item&limit=4&format=json&search=" + urllib.parse.quote(name), retries=1, timeout=10)
+    for hit in r.get("search", []):
+        if key in {norm(hit.get("label", "")), norm(hit.get("match", {}).get("text", ""))}:
+            return hit["id"]
+    return ""
 
+
+def fresh(got, today, miss=LOOKUP_MISS):
+    """True when a stored answer [value, ISO day asked] is still to be trusted."""
+    try:
+        return 0 <= (today - dt.date.fromisoformat(got[1])).days <= (LOOKUP_KEEP if got[0] else miss)
+    except (TypeError, ValueError, IndexError):
+        return False
+
+
+def within(seconds, work, jobs, workers):
+    """work(job) for each job on a few threads, for no longer than seconds: yields (job, result), result None for a job
+    that was not started in time ("late") or whose request failed ("down"), with the reason."""
+    stop = time.monotonic() + seconds
+
+    def one(job):
+        if time.monotonic() > stop:
+            return job, None, "late"
+        try:
+            return job, work(job), ""
+        except Exception:               # noqa: BLE001  Wikidata did not answer: asked again by the next build
+            return job, None, "down"
+    with concurrent.futures.ThreadPoolExecutor(workers) as pool:
+        yield from pool.map(one, jobs)
+
+
+def looked_up(names, known, today, report, seconds=LOOKUP_SECONDS, find=None):
+    """key -> Wikidata id for the names, in their order, asking only about names known does not answer and for no
+    longer than seconds. known ({key: [id or "", ISO day asked]}) is brought up to date and loses the names no
+    story carries any more."""
+    find = find or search
+    day, cand, ask = today.isoformat(), {}, []
+    for key, (name, _) in names.items():
+        if not fresh(known.get(key), today):
+            ask.append((key, name))
+        elif known[key][0]:
+            cand[key] = known[key][0]
+    late = down = 0
+    for (key, _), qid, why in within(seconds, lambda job: find(*job), ask, LOOKUP_WORKERS):
+        if qid is None:
+            late, down = late + (why == "late"), down + (why == "down")
+            old = known.get(key)                # an answer past its date beats none while Wikidata is slow
+            if isinstance(old, list) and old and old[0]:
+                cand[key] = old[0]
+            continue
+        known[key] = [qid, day]
+        if qid:
+            cand[key] = qid
+    for key in [k for k in known if k not in names]:
+        del known[key]
+    report.append(f"names searched {len(ask) - late - down} of {len(ask)} new ({late} left for the next build, {down} unanswered), {len(names) - len(ask)} known from earlier builds")
+    return cand
+
+
+def sparql(q):
+    return cached("q|" + q, SPARQL + "?format=json&query=" + urllib.parse.quote(q), retries=1, timeout=30)["results"]["bindings"]
+
+
+def classes_of(ids):
+    """{item id: [the classes it is an instance of]} for one chunk of items; a plain lookup, answered in under a second."""
+    got = {x: [] for x in ids}
+    for b in sparql("SELECT ?x ?c WHERE { VALUES ?x { " + " ".join("wd:" + x for x in ids) + " } ?x wdt:P31 ?c }"):
+        got[b["x"]["value"].rsplit("/", 1)[1]].append(b["c"]["value"].rsplit("/", 1)[1])
+    return got
+
+
+def kinds_of(classes):
+    """{class id: "b" a kind of business, "x" a kind of something a business is not, "bx" both, "-" neither}."""
+    got = {c: "" for c in classes}
+    q = ("SELECT ?c ?t WHERE { VALUES ?c { " + " ".join("wd:" + c for c in classes) + " } VALUES ?t { "
+         + " ".join("wd:" + t for t in (BUSINESS, *NOT_BUSINESS)) + " } ?c wdt:P279* ?t }")
+    for b in sparql(q):
+        c, t = b["c"]["value"].rsplit("/", 1)[1], b["t"]["value"].rsplit("/", 1)[1]
+        got[c] += "b" if t == BUSINESS else "x"
+    return {c: "".join(sorted(set(v))) or "-" for c, v in got.items()}
+
+
+def businesses(ids, items, kinds, today, report, seconds=CLASS_SECONDS, instance=None, kind=None):
+    """The ids that are a business: an instance of a kind of business and of nothing a business is not. items
+    ({id: [its classes, day]}) and kinds ({class: [kind, day]}) are what earlier builds learned and are brought up to
+    date; an item whose class is not known within seconds is left out of this build and asked about by the next."""
+    instance, kind, day = instance or classes_of, kind or kinds_of, today.isoformat()
+    chunks = lambda xs, n: [xs[i:i + n] for i in range(0, len(xs), n)]
+    stop = time.monotonic() + seconds
+    new = [x for x in ids if not fresh(items.get(x), today, LOOKUP_KEEP)]
+    for _, got, _ in within(seconds, instance, chunks(new, 60), 2):
+        for x, cs in (got or {}).items():
+            items[x] = [sorted(cs), day]
+    todo = sorted({c for x in ids for c in (items.get(x) or [[]])[0] if not fresh(kinds.get(c), today)})
+    for _, got, _ in within(max(0, stop - time.monotonic()), kind, chunks(todo, 40), 2):
+        for c, k in (got or {}).items():
+            kinds[c] = [k, day]
+    for x in [x for x in items if x not in ids]:
+        del items[x]
+    biz, unknown = set(), 0
+    for x in ids:
+        cs = (items.get(x) or [None])[0]
+        if cs is None or any(c not in kinds for c in cs):
+            unknown += 1
+            continue
+        ks = "".join(kinds[c][0] for c in cs)
+        if "b" in ks and "x" not in ks:
+            biz.add(x)
+    report.append(f"items classed {len(ids) - unknown} of {len(ids)} ({len(new)} new, {len(todo)} new classes, {unknown} left for the next build)")
+    return biz
+
+
+def wd_companies(names, lookups=None, today=None, report=None):
+    """name -> Wikidata id when the top hits match the name and the item is a business."""
+    lookups, today, report = {} if lookups is None else lookups, today or dt.datetime.now(dt.timezone.utc).date(), [] if report is None else report
+    for part in ("names", "items", "kinds"):
+        if not isinstance(lookups.get(part), dict):
+            lookups[part] = {}
+    cand = looked_up(names, lookups["names"], today, report)
+    biz = businesses(sorted(set(cand.values())), lookups["items"], lookups["kinds"], today, report)
+    return {k: q for k, q in cand.items() if q in biz}
 
 def snak_year(claim, props=("P585",)):
     for p in props:
@@ -377,9 +500,10 @@ def known_subject(subject, editions, listed, named):
     return k in listed or k in named or editions >= MIN_SITELINKS
 
 
-def wikidata_pool(posts, today_year, report, today=None):
-    names = candidate_names(posts)
-    found = wd_companies(names)
+def wikidata_pool(posts, today_year, report, today=None, lookups=None):
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    names = candidate_names(recent(posts, today))
+    found = wd_companies(names, lookups, today, report)
     report.append(f"candidate names {len(names)}, resolved to businesses {len(found)}")
     ids = sorted(set(found.values()))
     ents = {}
@@ -387,7 +511,7 @@ def wikidata_pool(posts, today_year, report, today=None):
         chunk = ids[i:i + 40]
         url = API + "?action=wbgetentities&props=claims|labels|sitelinks&languages=en&format=json&ids=" + "|".join(chunk)
         ents.update(cached("es|" + "|".join(chunk), url)["entities"])
-    listed, named = topfloor_names(), story_companies(posts, today or dt.datetime.now(dt.timezone.utc).date())
+    listed, named = topfloor_names(), story_companies(posts, today)
     figs, unknown = [], []
     for qid in ids:
         ent = ents.get(qid, {})
@@ -565,7 +689,7 @@ def keys_of(data):
     return [pair_key(r["a"], r["b"], r["kind"]) for r in data["rounds"]]
 
 
-def build(date, queue, avoid=None):
+def build(date, queue, avoid=None, lookups=None):
     avoid = avoid or {}
     report = []
     posts = read_queue(queue)
@@ -574,7 +698,7 @@ def build(date, queue, avoid=None):
     for d in posts:
         news.extend(article_figures(d))
     report.append(f"figures from articles {len(news)}: " + ", ".join(f"{f['show']} ({f['kind']})" for f in news))
-    wd = wikidata_pool(posts, dt.datetime.now(dt.timezone.utc).year, report, date)
+    wd = wikidata_pool(posts, dt.datetime.now(dt.timezone.utc).year, report, date, lookups)
     kinds = {}
     for f in wd:
         kinds[f["kind"]] = kinds.get(f["kind"], 0) + 1
@@ -643,12 +767,22 @@ def main():
     ap.add_argument("--queue", default=str(HERE.parent.parent / "queue"))
     ap.add_argument("--out", default=str(HERE / "assets/data/today.json"))
     ap.add_argument("--avoid", help="JSON {key: last day used}: pairs not to deal again")
+    ap.add_argument("--lookups", help="JSON, what earlier builds learned from Wikidata: read, brought up to date and written back")
     ap.add_argument("--keys", help="print the history keys of this puzzle file and stop")
     a = ap.parse_args()
     if a.keys:
         print(json.dumps(keys_of(json.loads(Path(a.keys).read_text()))))
         return
-    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid))
+    lookups = None
+    if a.lookups:
+        try:
+            lookups = json.loads(Path(a.lookups).read_text())
+        except (OSError, ValueError):
+            lookups = None
+        lookups = lookups if isinstance(lookups, dict) else {}
+    data, report = build(dt.date.fromisoformat(a.date), Path(a.queue), load_avoid(a.avoid), lookups)
+    if a.lookups:           # also when no puzzle came of it: the next build starts from what this one learned
+        Path(a.lookups).write_text(json.dumps(lookups, ensure_ascii=False, separators=(",", ":")))
     print("\n".join(report))
     if not data:
         sys.exit("could not build a chain or ten pairs from this pool")

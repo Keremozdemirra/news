@@ -1,4 +1,4 @@
-import { comeBack, topArticle, said, contrast, puzzleOfDay } from "./again.js";
+import { comeBack, topArticle, said, contrast, puzzleOfDay, behind } from "./again.js";
 let GONE = "";      // a day asked for with ?day= that is not on file any more
 let LATE = "";      // the date of a catch-up play (?day=), "" for today's puzzle
 import { Tile, TURN } from "./flap.js";
@@ -390,6 +390,7 @@ async function boot() {
   }
   if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
   if (GONE) $("intro-fine").textContent = "That day's puzzle is no longer on file (a week is kept). This is today's.";
+  if (behind(data.date, LATE)) $("intro-fine").textContent = behind(data.date, LATE);
 
   // sound toggle
   const sb = $("sound");

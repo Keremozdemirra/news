@@ -42,6 +42,12 @@ export function dayLine(p, today) {
 // and late, the day's date when it is a catch-up play ("" for today's). A late play counts for the game's own
 // statistics and never for a streak. A day that is not on file (older than a week, or never dealt) falls back to today's
 // puzzle and comes back as gone, so the page can say so.
+// A puzzle older than the UTC day, when today's was asked for: the day's first build has not gone up yet, or it could
+// not make one. The page says whose day it is showing; "" for today's puzzle and for a catch-up play.
+export function behind(date, late) {
+  if (late || !(date < iso(new Date()))) return "";
+  return `Today's puzzle is not out yet. This is the one from ${new Date(date + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" })}.`;
+}
 export async function puzzleOfDay() {
   const want = new URLSearchParams(location.search).get("day");
   if (want && /^\d{4}-\d\d-\d\d$/.test(want) && want < new Date().toISOString().slice(0, 10)) {
@@ -56,7 +62,7 @@ export async function puzzleOfDay() {
 // score: this game's result today as the day's line says it ("3/6", "7/10", "floor 62"); left out, an earlier one stays
 // late: the date of a catch-up play; nothing is marked then and the streak shown is the one the reader already has
 export function comeBack({ slug, own, played, today, score, late }) {
-  const now = iso(new Date());
+  const now = iso(new Date()), old = behind(today, late);
   const rec = late ? readPlay() : mark(slug, [...played, today], today, score), days = rec.days;
   if (late) today = days[now]?.length ? now : iso(new Date(Date.parse(now + "T12:00:00Z") - 864e5));
   document.getElementById("e-streak-l").textContent = "Day streak";
@@ -78,6 +84,7 @@ export function comeBack({ slug, own, played, today, score, late }) {
     if (late) nx.textContent = "A catch-up play: it is not counted in the streak.";
     else if (todo) { const a = document.createElement("a"); a.href = `/play/${todo[0]}/`; a.textContent = todo[1]; nx.append("Next: ", a); }
     else nx.textContent = "All three done today.";
+    if (old) nx.prepend(old + " ");
   }
   const all = document.getElementById("e-all"), line = late ? "" : dayLine(rec, today);
   if (all) {

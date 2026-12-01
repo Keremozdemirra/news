@@ -14,6 +14,7 @@ import base64
 import datetime as dt
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -101,6 +102,9 @@ def record(history, slug, puzzle_path):
 
 
 LIVE = {}       # slug -> the puzzle the live site served when this build looked
+BEHIND = {}     # slug -> the date of the puzzle this build serves, for a game with no puzzle for today
+# what a game's puzzle script learned upstream, handed from one build to the next through the site (CI keeps no cache)
+CARRY = {"face-the-figure": "lookups.json"}
 
 
 def read_state(name):
@@ -392,6 +396,7 @@ def teaser(slug, dest):
 def copy_games(out):
     """Copy every live game to /play/<slug>/ and refresh its daily puzzle; returns the slugs copied."""
     done = []
+    BEHIND.clear()
     history = read_history()
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     for slug, _, _, _ in live():
@@ -400,6 +405,12 @@ def copy_games(out):
         script = GAMES_DIR / slug / "build_data.py"
         if script.exists() and os.environ.get("DESK_SITE_OFFLINE") != "1":
             today_json = dest / "assets" / "data" / "today.json"
+            committed = today_json.read_text()
+            more = []
+            if slug in CARRY:
+                carry = dest / "assets" / "data" / CARRY[slug]
+                carry.write_text(json.dumps(read_state(f"{slug}/assets/data/{CARRY[slug]}"), ensure_ascii=False, separators=(",", ":")))
+                more = ["--lookups", str(carry)]
             kept = published_today(slug, today_json)       # the committed copy shows the format this code writes
             if kept is not None:
                 today_json.write_text(kept)                 # today's puzzle is already out: no new deal, no upstream calls
@@ -407,7 +418,7 @@ def copy_games(out):
                 tmp, avoid = dest / "assets" / "data" / "today.new.json", dest / "assets" / "data" / "avoid.json"
                 avoid.write_text(json.dumps(avoid_of(history, slug, today)))
                 try:
-                    r = subprocess.run([sys.executable, str(script), "--out", str(tmp), "--avoid", str(avoid)], capture_output=True, text=True, timeout=240)
+                    r = subprocess.run([sys.executable, str(script), "--out", str(tmp), "--avoid", str(avoid), *more], capture_output=True, text=True, timeout=240)
                     ok, why = r.returncode == 0 and tmp.exists(), (r.stderr or r.stdout).strip()[-200:]
                 except subprocess.TimeoutExpired:           # a slow upstream must not take the whole site build down
                     ok, why = False, "the puzzle script ran over 240 s"
@@ -415,15 +426,52 @@ def copy_games(out):
                     tmp.replace(today_json)
                 else:
                     tmp.unlink(missing_ok=True)
-                    print(f"play: {slug} puzzle not refreshed, serving the committed one: {why}")
+                    stale_puzzle(slug, today_json, committed, today, why)
                 avoid.unlink(missing_ok=True)
             record(history, slug, today_json)
         dated_share(slug, dest)
         secure(dest / "index.html")
+        stamp(dest)
         teaser(slug, dest)
         done.append(slug)
     (out / "play" / "history.json").write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")))
     return done
+
+
+def stamp(dest):
+    """One version on every script and stylesheet address of a game, taken from their contents.
+
+    The game's modules import each other by name and the host lets a browser keep each for ten minutes, so right after
+    a deploy a reader could run the new game script against the old shared module: an import that is not there, and a
+    page with no Play button. With the version in the address, a page gets all of one build or all of the next."""
+    import hashlib
+    files = sorted([*dest.glob("js/*.js"), *dest.glob("css/*.css")])
+    v = hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()[:10]
+    for f in dest.glob("js/*.js"):
+        f.write_text(re.sub(r'"(\./[\w.-]+\.js)"', rf'"\1?v={v}"', f.read_text()))
+    page = dest / "index.html"
+    page.write_text(re.sub(r'(src|href)="((?:js|css)/[\w.-]+\.(?:js|css))"', rf'\1="\2?v={v}"', page.read_text()))
+    return v
+
+
+def stale_puzzle(slug, today_json, committed, today, why):
+    """No puzzle could be made for today: the page keeps the last one the site published (the committed one when there
+    is none) and says whose day it is (again.js, behind()); the build log carries an error line, never a quiet note.
+
+    Until 1 Dec 2026 this fell back to the committed puzzle with one log line, and Face the Figure served 27 November's
+    for days without a word on the page."""
+    last = LIVE.get(slug)
+    try:
+        if same_day_same_puzzle(json.loads(committed), last, last.get("date")):     # the live one, in this code's format
+            today_json.write_text(json.dumps(last, ensure_ascii=False, separators=(",", ":")))
+    except (AttributeError, ValueError):
+        pass
+    try:
+        served = json.loads(today_json.read_text()).get("date")
+    except ValueError:
+        served = None
+    BEHIND[slug] = served
+    print(f"::error title=No puzzle for today::play: {slug} has no puzzle for {today}; the page serves the one of {served} and says so. {why}")
 
 
 def secure(page):
@@ -461,13 +509,18 @@ def dated_share(slug, dest):
     return True
 
 
+def todo(slug):
+    """What a game's entry says before it is played: a game with no puzzle for today is not offered as today's."""
+    return "Today's is not out yet" if slug in BEHIND else "Play today"
+
+
 def hub_body():
     """The games as three entries in the site's own type: a rule, the name, one line, and where to go."""
     rows = []
     for slug, title, blurb, is_live in GAMES:
         if is_live and (GAMES_DIR / slug / "index.html").exists():
             rows.append(f'<li><a class="game" data-game="{slug}" href="{S.BASE}/play/{slug}/"><span class="gt" data-name>{S.E(title)}</span>'
-                        f'<span class="gd">{S.E(blurb)}</span><span class="gm" data-state data-todo="Play today">Play today</span></a></li>')
+                        f'<span class="gd">{S.E(blurb)}</span><span class="gm" data-state data-todo="{todo(slug)}">{todo(slug)}</span></a></li>')
         else:
             rows.append(f'<li><div class="game soon"><span class="gt">{S.E(title)}</span><span class="gm">Coming soon</span></div></li>')
     # Done, the day streak and the next game are filled in by assets/play.js from this device's own record (br:play)

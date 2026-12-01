@@ -549,7 +549,7 @@ class Play(Features):
             html = (d / "index.html").read_text()
             for ref in re.findall(r'(?:href|src)="([^"#:]+)"', html):  # every relative asset the page names ships
                 if not ref.endswith("/") and ref != "./" and not ref.startswith("/"):
-                    self.assertTrue((d / ref).exists(), f"{slug}: {ref}")
+                    self.assertTrue((d / ref.split("?")[0]).exists(), f"{slug}: {ref}")     # ?v=: play.stamp()
             css = "".join(f.read_text() for f in (d / "css").glob("*.css"))
             for ref in re.findall(r'url\("\.\./([^"]+)"\)', css):          # and every file its stylesheet names
                 self.assertTrue((d / ref).exists(), f"{slug}: {ref}")

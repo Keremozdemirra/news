@@ -452,5 +452,157 @@ class Archive(unittest.TestCase):
         self.assertIn("/play/archive/", play.hub_body())
 
 
+class NeverStale(unittest.TestCase):
+    """1 Dec 2026: Face the Figure served 27 November's puzzle for days. Its script asked Wikidata about every name in
+    a queue that grows daily (998 searches one after another, then ten class queries of 7 to 80 s), ran over the site
+    build's 240 s, and the build put the committed puzzle up with one log line. Three things hold since: the upstream
+    work is bounded and remembered, a day without a puzzle is an error in the build log, and the page says so."""
+    def setUp(self):
+        self.ftf, self.day = load("face-the-figure"), dt.date(2026, 12, 1)
+
+    def test_a_thousand_names_and_a_slow_wikidata_stay_inside_the_time_given(self):
+        import time
+        names = {f"name{i}": (f"Name{i}", {}) for i in range(1000)}
+        asked = []
+
+        def slow(key, name):
+            asked.append(key)
+            time.sleep(0.02)
+            return "Q" + key[4:] if int(key[4:]) % 2 else ""
+        known, report, t = {}, [], time.monotonic()
+        got = self.ftf.looked_up(names, known, self.day, report, seconds=0.3, find=slow)
+        self.assertLess(time.monotonic() - t, 2, "the searches stop when their time is up, however many names there are")
+        self.assertTrue(0 < len(asked) < 1000 and len(known) == len(asked), report)
+        self.assertEqual(asked[:2], ["name0", "name1"], "the names are asked in the order given: newest stories first")
+        self.assertIn("left for the next build", report[-1])
+        self.assertEqual(got, {k: v[0] for k, v in known.items() if v[0]})
+        before = len(asked)
+        self.ftf.looked_up(names, known, self.day, [], seconds=0.3, find=slow)
+        self.assertFalse(set(asked[before:]) & set(asked[:before]), "a name an earlier build asked about is not asked again")
+
+    def test_what_a_build_learned_is_trusted_for_a_while_and_then_asked_again(self):
+        names = {"nvidia": ("Nvidia", {}), "zzz": ("Zzz", {}), "old": ("Old", {}), "oldmiss": ("Old Miss", {})}
+        ago = lambda n: (self.day - dt.timedelta(days=n)).isoformat()
+        known = {"nvidia": ["Q182477", ago(3)], "zzz": ["", ago(3)], "old": ["Q1", ago(self.ftf.LOOKUP_KEEP + 1)],
+                 "oldmiss": ["", ago(self.ftf.LOOKUP_MISS + 1)], "gone": ["Q9", ago(1)]}
+        asked = []
+        got = self.ftf.looked_up(names, known, self.day, [], find=lambda k, n: asked.append(k) or "Q2")
+        self.assertEqual(sorted(asked), ["old", "oldmiss"])
+        self.assertEqual(got, {"nvidia": "Q182477", "old": "Q2", "oldmiss": "Q2"})
+        self.assertNotIn("gone", known, "a name no story carries any more is dropped from the file")
+
+        def down(k, n):
+            raise OSError("429")
+        known = {"old": ["Q1", ago(self.ftf.LOOKUP_KEEP + 1)]}
+        self.assertEqual(self.ftf.looked_up({"old": ("Old", {}), "new": ("New", {})}, known, self.day, [], find=down), {"old": "Q1"},
+                         "Wikidata not answering costs the new names of one build, never the build")
+
+    def test_a_business_is_told_from_its_classes_and_the_classes_are_remembered(self):
+        calls = []
+        inst = lambda ids: calls.append(("i", tuple(ids))) or {x: {"Q1": ["C1"], "Q2": ["C2"], "Q3": ["C1", "C3"], "Q4": []}[x] for x in ids}
+        kind = lambda cs: calls.append(("k", tuple(cs))) or {c: {"C1": "b", "C2": "-", "C3": "bx"}[c] for c in cs}
+        items, kinds, report = {}, {}, []
+        got = self.ftf.businesses(["Q1", "Q2", "Q3", "Q4"], items, kinds, self.day, report, instance=inst, kind=kind)
+        self.assertEqual(got, {"Q1"}, "a kind of business, and nothing a business is not (a central bank is a bank too)")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(self.ftf.businesses(["Q1", "Q2"], items, kinds, self.day, [], instance=inst, kind=kind), {"Q1"})
+        self.assertEqual(len(calls), 2, "nothing is asked twice")
+        self.assertNotIn("Q3", items)
+
+        def down(_):
+            raise OSError("timed out")
+        report = []
+        self.assertEqual(self.ftf.businesses(["Q1", "Q7"], items, kinds, self.day, report, instance=down, kind=down), {"Q1"},
+                         "an item Wikidata does not class in time sits this build out")
+        self.assertIn("1 left for the next build", report[-1])
+
+    def test_the_site_build_hands_the_lookups_from_one_build_to_the_next(self):
+        src = (ROOT / "aidaily" / "play.py").read_text()
+        self.assertIn("face-the-figure", play.CARRY)
+        self.assertIn('more = ["--lookups", str(carry)]', src)
+        self.assertIn("read_state(f\"{slug}/assets/data/{CARRY[slug]}\")", src, "read back from the live site: CI keeps no cache")
+        seed = json.loads((ROOT / "games" / "face-the-figure" / "assets" / "data" / play.CARRY["face-the-figure"]).read_text())
+        self.assertGreater(len(seed["names"]), 100, "the committed file is the start when the site has none yet")
+        lookups = {}
+        with mock.patch.object(self.ftf, "search", lambda k, n: "Q1"), mock.patch.object(self.ftf, "classes_of", lambda ids: {x: ["C1"] for x in ids}), \
+                mock.patch.object(self.ftf, "kinds_of", lambda cs: {c: "b" for c in cs}):
+            self.assertEqual(self.ftf.wd_companies({"acme": ("Acme", {})}, lookups, self.day, []), {"acme": "Q1"})
+        self.assertEqual((lookups["names"]["acme"][0], lookups["items"]["Q1"][0], lookups["kinds"]["C1"][0]), ("Q1", ["C1"], "b"))
+
+    def test_only_recent_stories_send_names_to_wikidata(self):
+        posts = [{"created": "2026-10-01T08:00:00+00:00", "n": "old"}, {"created": "2026-11-29T08:00:00+00:00", "n": "b"},
+                 {"created": "2026-12-01T08:00:00+00:00", "n": "a"}, {"n": "undated"}]
+        self.assertEqual([d["n"] for d in self.ftf.recent(posts, self.day)], ["a", "undated", "b"])
+
+    def test_a_day_without_a_puzzle_is_an_error_in_the_log_and_keeps_the_last_published_one(self):
+        import contextlib, io
+        committed = (ROOT / "games" / "tickerflip" / "assets" / "data" / "today.json").read_text()
+        last = {**json.loads(committed), "date": "2026-11-30", "no": 4}
+        was, behind = dict(play.LIVE), dict(play.BEHIND)
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                f = Path(tmp) / "today.json"
+                f.write_text(committed)
+                play.LIVE["tickerflip"] = last
+                said = io.StringIO()
+                with contextlib.redirect_stdout(said):
+                    play.stale_puzzle("tickerflip", f, committed, "2026-12-01", "the puzzle script ran over 240 s")
+                self.assertEqual(json.loads(f.read_text())["date"], "2026-11-30", "yesterday's, not the one committed weeks ago")
+                self.assertEqual(play.BEHIND["tickerflip"], "2026-11-30")
+                self.assertTrue(said.getvalue().startswith("::error "), "an annotation on the run, not a line nobody reads")
+                self.assertIn("2026-12-01", said.getvalue())
+                self.assertEqual(play.todo("tickerflip"), "Today's is not out yet")
+                self.assertIn("Today's is not out yet", play.hub_body())
+                play.LIVE["tickerflip"] = {"v": 0, "date": "2026-11-30"}        # another format: not put back up
+                f.write_text(committed)
+                with contextlib.redirect_stdout(io.StringIO()):
+                    play.stale_puzzle("tickerflip", f, committed, "2026-12-01", "x")
+                self.assertEqual(f.read_text(), committed)
+        finally:
+            play.LIVE.clear(); play.LIVE.update(was); play.BEHIND.clear(); play.BEHIND.update(behind)
+        self.assertEqual(play.todo("tickerflip"), "Play today")
+        src = (ROOT / "aidaily" / "play.py").read_text()
+        self.assertNotIn("serving the committed one", src, "the quiet fallback is gone")
+        self.assertIn("stale_puzzle(slug, today_json, committed, today, why)", src)
+
+    def test_a_page_showing_an_older_puzzle_says_whose_day_it_is(self):
+        import subprocess
+        js = """import { behind } from '%s';
+const now = new Date().toISOString().slice(0, 10);
+console.log(JSON.stringify([behind('2026-11-27', ''), behind(now, ''), behind('2026-11-27', '2026-11-27')]));
+""" % (ROOT / "games" / "topfloor" / "js" / "again.js")
+        out = subprocess.run(["node", "--input-type=module", "-e", js], capture_output=True, text=True, timeout=60)
+        self.assertEqual(json.loads(out.stdout), ["Today's puzzle is not out yet. This is the one from 27 November.", "", ""], out.stderr)
+        again = (ROOT / "games" / "topfloor" / "js" / "again.js").read_text()
+        self.assertIn('if (old) nx.prepend(old + " ");', again, "the end screen says it too: a returning player lands there")
+        for slug, main in (("topfloor", "topfloor.js"), ("tickerflip", "tickerflip.js"), ("face-the-figure", "ftf.js")):
+            js = (ROOT / "games" / slug / "js" / main).read_text()
+            self.assertIn('if (behind(data.date, LATE)) $("intro-fine").textContent = behind(data.date, LATE);', js, slug)
+            self.assertEqual((ROOT / "games" / slug / "js" / "again.js").read_text(), again, f"{slug}: one again.js")
+
+
+    def test_a_page_never_runs_the_scripts_of_two_builds(self):
+        import shutil
+        for slug in play.WINDOW:
+            with tempfile.TemporaryDirectory() as tmp:
+                dest = Path(tmp) / slug
+                shutil.copytree(ROOT / "games" / slug, dest, ignore=play.SKIP)
+                v = play.stamp(dest)
+                page = (dest / "index.html").read_text()
+                self.assertEqual(page.count(f'.js?v={v}"'), 1, slug)
+                self.assertEqual(page.count(f'.css?v={v}"'), 1, slug)
+                self.assertIn('src="/assets/theme.js"', page, "the site's own script keeps its address")
+                for f in dest.glob("js/*.js"):
+                    js = f.read_text()
+                    self.assertNotRegex(js, r'"\./[\w.-]+\.js"', f"{slug}/{f.name}: a module or worker named without the version")
+                self.assertIn(f'"./again.js?v={v}"', next(dest.glob("js/*.js")).read_text() + "".join(f.read_text() for f in dest.glob("js/*.js")))
+                (dest / "js" / "again.js").write_text((ROOT / "games" / slug / "js" / "again.js").read_text() + "\n// changed\n")
+                shutil.copy(ROOT / "games" / slug / "index.html", dest / "index.html")
+                for f in (ROOT / "games" / slug / "js").glob("*.js"):
+                    if f.name != "again.js":
+                        shutil.copy(f, dest / "js" / f.name)
+                self.assertNotEqual(play.stamp(dest), v, "another build, another address")
+
+
 if __name__ == "__main__":
     unittest.main()
