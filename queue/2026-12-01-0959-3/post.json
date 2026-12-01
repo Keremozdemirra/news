@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-01-0959-3",
+ "batch": "2026-12-01-0959",
+ "n": 3,
+ "created": "2026-12-01T09:59:30+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+   "credit": "Photo: © House of Commons, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "© House of Commons",
+    "licence": "CC BY 3.0",
+    "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_2.jpg",
+    "title": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK Prime Minister Burnham calls for global AI guardrails\n\nAndy Burnham\n\nBurnham tells Parliament AI's capabilities \"could advance faster than the ability to oversee and control them.\" Burnham says AI is at a tipping point. Burnham warns of significant potential for harm.\n\nReported by ABC News Australia.\n\nSend this to a colleague who builds with AI.\n\n#ai #andyburnham\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wc2lrdmFZLTg3WHJQVGx3aktGM0VQSXJWNUZSZzZ5SWo4Vk04RHlPWW9hMmJ4ZU9pWDRyUDc2WG9razJRNlBEZW9WZDBmemtKcGJ3LVYxeC0zMnN5dy1WZV9YcXhfblNoQTd1RDc1a2tXbjAxUVV3VEdmWQ?oc=5",
+  "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066"
+ ],
+ "headlines": [
+  "UK Prime Minister Burnham calls for global AI guardrails"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.072,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Andy Burnham",
+ "person_role": "British politician, UK prime minister",
+ "image_query": "",
+ "orgs": [],
+ "venue": "Parliament of the United Kingdom",
+ "logo_names": [],
+ "dek": "Burnham tells Parliament AI's capabilities \"could advance faster than the ability to oversee and control them.\"",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Burnham says AI is at a tipping point. Burnham warns of significant potential for harm.",
+ "supported": "80f64444e31a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ABC News Australia"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-11-30T19:36:29+00:00"
+  ],
+  [
+   "Tech Xplore",
+   "2026-12-01T09:20:01+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066"
+ ],
+ "credit": "Photo: © House of Commons, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "© House of Commons",
+  "licence": "CC BY 3.0",
+  "file": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_%28cropped_3x4%29_2.jpg",
+  "title": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T09:59:30+00:00",
+ "story": ""
+}

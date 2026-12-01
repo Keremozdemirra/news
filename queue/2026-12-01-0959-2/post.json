@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-01-0959-2",
+ "batch": "2026-12-01-0959",
+ "n": 2,
+ "created": "2026-12-01T09:59:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Apple Headquarters - panoramio.jpg",
+   "credit": "Photo: Almondox, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Almondox",
+    "licence": "CC BY 3.0",
+    "file": "Apple Headquarters - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Headquarters_-_panoramio.jpg",
+    "title": "Apple Headquarters - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Apple's amended suit accuses OpenAI of taking at least 481 trade secrets\n\nApple alleges OpenAI took the secrets in a talent raid to power its hardware push, according to the filing. Apple filed the amended lawsuit on Monday in federal court in San Jose. Apple wrote that the 481 trade secrets are \"the tip of the iceberg.\" Apple and OpenAI, once partners, have each sued the other over trade secrets.\n\nReported by Business Insider; Bloomberg; Mint.\n\nSend this to a colleague who covers Apple.\n\n#business #apple #trade\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+  "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+  "https://www.livemint.com/companies/news/apple-alleges-openai-stole-481-trade-secrets-through-talent-raid-what-was-allegedly-taken-and-why-does-it-matter-11796097707916.html",
+  "https://www.techmeme.com/261130/p53#a261130p53"
+ ],
+ "headlines": [
+  "Apple's amended suit accuses OpenAI of taking at least 481 trade secrets"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Apple Headquarters - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Apple Headquarters - panoramio",
+ "score": 8.283,
+ "figure": "",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Apple Park",
+ "orgs": [
+  "Apple",
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Apple alleges OpenAI took the secrets in a talent raid to power its hardware push, according to the filing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Apple filed the amended lawsuit on Monday in federal court in San Jose. Apple wrote that the 481 trade secrets are \"the tip of the iceberg.\" Apple and OpenAI, once partners, have each sued the other over trade secrets.",
+ "supported": "42a051fb7abd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Bloomberg",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-11-30T23:40:57+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-01T04:10:34+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-01T05:01:01+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 55,
+    "s": "481",
+    "quote": "Apple says OpenAI stole at least 481 trade secrets in its recruiting …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 93,
+    "s": "481",
+    "quote": "Apple says OpenAI stole at least 481 trade secrets in its recruiting …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+  "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+  "https://www.livemint.com/companies/news/apple-alleges-openai-stole-481-trade-secrets-through-talent-raid-what-was-allegedly-taken-and-why-does-it-matter-11796097707916.html"
+ ],
+ "credit": "Photo: Almondox, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Apple Headquarters - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Almondox",
+  "licence": "CC BY 3.0",
+  "file": "Apple Headquarters - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Headquarters_-_panoramio.jpg",
+  "title": "Apple Headquarters - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-01T10:03:20+00:00",
+ "story": ""
+}

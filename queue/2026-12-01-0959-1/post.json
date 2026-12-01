@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-01-0959-1",
+ "batch": "2026-12-01-0959",
+ "n": 1,
+ "created": "2026-12-01T09:59:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel's Eisenkot says he had a friendly call with Trump\n\nGadi Eisenkot, who hopes to form a government within days, discussed Iran in what is his first known conversation with the US president. Eisenkot spoke with Trump on Tuesday. Netanyahu leads a caretaker government and has pressed to resume strikes on Iran, Israeli sources say. Netanyahu called supporters to a rally on Tuesday and has promoted his relationship with Trump during the campaign.\n\nReported by Al Jazeera; Axios; South China Morning Post.\n\nSend this to a colleague who follows policy.\n\n#politics #gadieisenkot\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
+  "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+  "https://www.scmp.com/news/world/middle-east/article/3376404/israels-eisenkot-speaks-trump-netanyahu-fights-stay-power"
+ ],
+ "headlines": [
+  "Israel's Eisenkot says he had a friendly call with Trump"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.67,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli politician, former military chief of staff",
+ "image_query": "Knesset building",
+ "orgs": [
+  "Axios"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Gadi Eisenkot, who hopes to form a government within days, discussed Iran in what is his first known conversation with the US president.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Eisenkot spoke with Trump on Tuesday. Netanyahu leads a caretaker government and has pressed to resume strikes on Iran, Israeli sources say. Netanyahu called supporters to a rally on Tuesday and has promoted his relationship with Trump during the campaign.",
+ "supported": "e290264f4933",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Axios",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-11-30T11:58:55+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-01T07:27:31+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-01T07:49:53+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
+  "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+  "https://www.scmp.com/news/world/middle-east/article/3376404/israels-eisenkot-speaks-trump-netanyahu-fights-stay-power"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
