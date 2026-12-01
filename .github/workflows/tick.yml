@@ -100,6 +100,15 @@ jobs:
                 gh workflow run newsletter.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) the newsletter not started"
               fi
             fi
+            # 07:00-21:00 UTC, every two hours: the fixer (fixer.yml). Its own cron hardly ever fires here; it exits at
+            # once without calling a model when nothing is wrong
+            if [ "$(date -u +%H)" -ge 7 ] && [ "$(date -u +%H)" -le 21 ]; then
+              seen=$(gh run list --workflow fixer.yml --limit 5 --json createdAt \
+                       --jq "[.[] | select(.createdAt >= \"$(date -u -d '-2 hours' +%FT%H:%M:%SZ)\")] | length" 2>/dev/null || echo 1)
+              if [ "$seen" = 0 ]; then
+                gh workflow run fixer.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) fixer.yml not started"
+              fi
+            fi
             # A GitHub outage fails every dispatch; quitting early only turned each outage into a red run (an e-mail)
             # every 100 minutes. The loop rides it out, and the run turns red once, at the end, if it never recovered.
             [ "$fails" -gt "$worst" ] && worst=$fails
