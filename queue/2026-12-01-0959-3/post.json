@@ -20,7 +20,7 @@
   }
  ],
  "gate": [],
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -90,7 +90,9 @@
   "title": "Official portrait of Andy Burnham MP 2026 (cropped 3x4) 2",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-01T09:59:30+00:00",
- "story": ""
+ "story": "",
+ "publish_after": "2026-12-01T12:00:16+00:00",
+ "slot_fill": true
 }
