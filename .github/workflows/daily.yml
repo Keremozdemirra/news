@@ -36,7 +36,7 @@ jobs:
       # 1 Dec 2026: apt update + install sat silent for 21 minutes here. Now every call has its own timeout and one
       # retry (scripts/ensure-tools.sh), and the step has a ceiling well under the job's, so a stuck mirror fails fast.
       - name: Tools
-        timeout-minutes: 8
+        timeout-minutes: 12
         run: scripts/ensure-tools.sh
       - name: Media branch
         run: scripts/media.sh pull

@@ -88,7 +88,7 @@ jobs:
             ~/.npm
           key: tools-${{ runner.os }}-ffmpeg-lean-sandbox-claude-v2
       - name: Tools
-        timeout-minutes: 8
+        timeout-minutes: 12
         run: |
           scripts/ensure-tools.sh ffmpeg-lean sandbox
           # Ubuntu 24.04's AppArmor blocks the user namespace bubblewrap needs ("setting up uid map: Permission denied",
@@ -184,7 +184,7 @@ jobs:
           key: tools-${{ runner.os }}-ffmpeg-lean-v2
       - name: Tools
         if: steps.filter.outputs.filter == 'pass'
-        timeout-minutes: 8
+        timeout-minutes: 12
         run: |
           scripts/ensure-tools.sh ffmpeg-lean
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt

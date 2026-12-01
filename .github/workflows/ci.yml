@@ -38,7 +38,7 @@ jobs:
             ~/ffmpeg-static
           key: tools-${{ runner.os }}-ffmpeg-lean-v2
       - name: Tools the tests need
-        timeout-minutes: 8
+        timeout-minutes: 12
         run: |
           scripts/ensure-tools.sh ffmpeg-lean
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt

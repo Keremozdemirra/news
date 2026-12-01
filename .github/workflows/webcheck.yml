@@ -45,7 +45,7 @@ jobs:
             ~/ffmpeg-static
           key: tools-${{ runner.os }}-ffmpeg-v2
       - name: Tools
-        timeout-minutes: 8
+        timeout-minutes: 12
         run: |
           scripts/ensure-tools.sh ffmpeg
           python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q --require-hashes -r requirements-test.txt   # drives the Chrome already on the runner; no browser download
