@@ -1,11 +1,7 @@
 {
- "since": {
-  "silent-bluesky": "2026-12-01T11:00:38+00:00"
- },
+ "since": {},
  "issue": null,
  "reported": [],
  "clear_since": null,
- "active": {
-  "silent-bluesky": "Bluesky has sent nothing for 3 hours (last at 01 Dec 08:00 UTC)."
- }
+ "active": {}
 }

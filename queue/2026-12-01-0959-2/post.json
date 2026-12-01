@@ -138,5 +138,13 @@
  "attempted": "2026-12-01T10:10:16+00:00",
  "published": "2026-12-01T10:11:14+00:00",
  "media_id": "17955608256305867",
- "permalink": "https://www.instagram.com/p/DgZu8mLkWCF/"
+ "permalink": "https://www.instagram.com/p/DgZu8mLkWCF/",
+ "platforms": {
+  "facebook": {
+   "id": "1508957942295455_122102151387564316",
+   "url": "https://www.facebook.com/1508957942295455_122102151387564316",
+   "at": "2026-12-01T11:13:38+00:00",
+   "format": "link"
+  }
+ }
 }
