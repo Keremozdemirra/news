@@ -479,6 +479,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T14:35:07+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T14:36:01+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -801,6 +813,14 @@
    "text": "Malawi learns its 2027 Women's World Cup group opponents on 11 December",
    "why": "Neither dek nor report states the group-draw claim.",
    "at": "2026-12-01T13:25:14+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+   "headline": "Jason Wilcox leaves Manchester United after two and a half years",
+   "claim": "S2",
+   "text": "Wilcox is set to leave, sources told ESPN.",
+   "why": "source says set to leave his role, not club",
+   "at": "2026-12-01T14:36:01+00:00"
   }
  ]
 }
