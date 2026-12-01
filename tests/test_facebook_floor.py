@@ -8,7 +8,7 @@ from aidaily import desk, platforms
 class FacebookFloor(unittest.TestCase):
     def setUp(self):
         self.cfg = mock.patch.dict(desk.CONFIG, {"facebook_min_score": 12, "social_min_score": 8.8,
-                                                 "facebook_daily_min": 2, "facebook_floor_hour": 10,
+                                                 "facebook_daily_min": 2, "facebook_floor_hours": [10, 15],
                                                  "facebook_daily_max": 4, "facebook_floor_score": 7.0})
         self.cfg.start()
         self.addCleanup(self.cfg.stop)

@@ -160,8 +160,8 @@
     "threads": [9, 13, 16, 19, 22]
   },
   "platform_topics": {
-    "bluesky": ["Business", "Markets", "Economy"],
-    "telegram": ["Business", "Markets", "Economy"]
+    "bluesky": ["Business", "Markets", "Economy", "AI", "Tech"],
+    "telegram": ["Business", "Markets", "Economy", "AI", "Tech"]
   },
   "bluesky_link_cards_daily_max": 2,
   "platform_min_score": {
@@ -176,7 +176,7 @@
   "story_repeat_hours": 24,
   "facebook_floor_score": 7.0,
   "facebook_daily_min": 2,
-  "facebook_floor_hour": 10,
+  "facebook_floor_hours": [10, 15],
   "lead_when_ig_blocked": true,
   "lead_spacing_minutes": {
     "threads": 40,

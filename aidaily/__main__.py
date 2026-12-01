@@ -122,6 +122,17 @@ def second_pass(chosen):
     return rejected
 
 
+def rejection_lines(rejected):
+    """One line per rejected story with its reasons and the drift class they count under. 192 of 234 rejections on 1 Dec
+    2026 were counted as "other" and the CI log said only how many fell back, so nobody could see which check fired."""
+    from . import drift
+    out = []
+    for title, problems in rejected:
+        kind = ",".join(sorted(set().union(*(drift.classes(x) for x in problems)))) or "other"
+        out.append(f"copy rejected [{kind}]: {str(title)[:60]}: " + " | ".join(str(x)[:140] for x in problems[:3]))
+    return out
+
+
 def finish(args):
     """Check the session's copy against the sources, render the pack and the review page. Posts nothing."""
     from . import desk, render, review
@@ -154,6 +165,8 @@ def finish(args):
         from . import drift
         models = sorted({s.get("copy_model") or "unrecorded" for s in chosen})
         print(f"copy models: {', '.join(models)}")
+        for line in rejection_lines(rejected):
+            print(line)
         try:
             drift.record_writer(chosen, rejected)
         except Exception as e:  # noqa: BLE001  the monitor never costs the run its posts

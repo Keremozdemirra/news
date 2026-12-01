@@ -57,7 +57,7 @@ class Platforms(Base):
     def test_facebook_follows_its_plan_not_a_gap(self):
         """Since 1 Dec 2026 the Page sends its facebook_daily_min posts by early afternoon (11:13 and 12:53) and then only
         news scoring 12 or more: an 8-hour gap limit would have alarmed every evening at about 21:00."""
-        cfg = {"facebook_daily_min": 2, "facebook_floor_hour": 10}
+        cfg = {"facebook_daily_min": 2, "facebook_floor_hours": [10, 10]}
         with mock.patch.dict(desk.CONFIG, cfg):
             self.sent("facebook", hours=4)   # 11:00 today
             self.sent("facebook", hours=2)   # 13:00 today

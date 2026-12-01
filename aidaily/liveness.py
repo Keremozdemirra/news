@@ -22,7 +22,7 @@ SHORT_BY_HOUR = 14          # a Short is due by now when growth.shorts is on
 # Since 30 Nov Threads, Bluesky and Telegram post on fixed UTC slots up to 4 hours apart (desk.json platform_slots_utc),
 # so their limit is the widest gap plus half an hour (1 Dec: Bluesky 08:00 -> 12:00 by design alarmed at 11:00)
 SILENCE_HOURS = {"instagram": 3, "threads": 4.5, "bluesky": 4.5, "telegram": 4.5}
-# Facebook follows its plan instead of a gap (facebook_plan): facebook_daily_min posts from facebook_floor_hour, due this many
+# Facebook follows its plan instead of a gap (facebook_plan): facebook_daily_min posts from facebook_floor_hours, each due this many
 # hours later. Since 1 Dec the Page sends both by early afternoon and then only news scoring 12+, so a gap limit alarmed nightly
 FACEBOOK_DUE_HOURS = 4
 NEWSLETTER_BY = (18, 30)    # newsletter.yml sends at 17:30 on weekdays; a weekday without it is named from here
@@ -110,11 +110,13 @@ def silent_platforms(rows, t):
 
 def facebook_plan(rows, t):
     """The Page under its daily minimum (facebook_daily_min, counted from midnight UTC) FACEBOOK_DUE_HOURS after
-    facebook_floor_hour, until the day ends; a known cooldown explains it."""
-    want = desk.CONFIG.get("facebook_daily_min", 0)
-    due = desk.CONFIG.get("facebook_floor_hour", 10) + FACEBOOK_DUE_HOURS
-    if not want or t.hour < due or _cooling("facebook"):
+    each of facebook_floor_hours, until the day ends; a known cooldown explains it."""
+    # one post per floor hour, each FACEBOOK_DUE_HOURS after its hour (facebook_floor_hours [10, 15]: one by 14:00, two by 19:00)
+    due_hours = [h + FACEBOOK_DUE_HOURS for h in desk.facebook_floor_hours()][:desk.CONFIG.get("facebook_daily_min", 0)]
+    want = sum(1 for h in due_hours if t.hour >= h)
+    if not want or _cooling("facebook"):
         return []
+    due = due_hours[want - 1]
     if "facebook" not in last_sends(rows) or t - last_sends(rows)["facebook"] > timedelta(days=7):
         return []  # dead or off, not behind plan: the credential and error alarms own that case
     midnight = t.replace(hour=0, minute=0, second=0, microsecond=0)

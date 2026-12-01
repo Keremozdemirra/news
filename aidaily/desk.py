@@ -3116,14 +3116,28 @@ def platform_pause(name, error, auth=False):
     print(f"{name}: {'credential rejected' if auth else 'rate limited'}, paused until {until:%Y-%m-%d %H:%M} UTC")
 
 
+def facebook_floor_hours():
+    """The UTC hours the Page's daily posts become due, one per post (desk.json facebook_floor_hours, 1 Dec 2026: [10, 15],
+    so the two do not go out 100 minutes apart). The older single facebook_floor_hour with facebook_daily_min posts counts
+    as that hour repeated, for a desk.json that still has it."""
+    hours = CONFIG.get("facebook_floor_hours")
+    if hours:
+        return sorted(hours)
+    return [CONFIG.get("facebook_floor_hour", 10)] * CONFIG.get("facebook_daily_min", 0)
+
+
+def facebook_owed():
+    """The Page has had fewer posts today (UTC) than its floor hours have come due; facebook_daily_min caps the count."""
+    due = min(sum(1 for h in facebook_floor_hours() if now().hour >= h), CONFIG.get("facebook_daily_min", 0))
+    return platform_sent_last_24h("facebook", since=now().replace(hour=0, minute=0, second=0, microsecond=0)) < due
+
+
 def facebook_min_score_now():
     """The score a post needs for the Facebook Page now. Normally only the day's biggest news goes there; a Page that
-    has had fewer than facebook_daily_min posts today (UTC) takes any social-grade post from facebook_floor_hour UTC,
+    has had fewer posts today (UTC) than its facebook_floor_hours have come due takes any social-grade post,
     so it never sits empty on a quiet day. Today, not the last 24 hours: two posts sent late on 27 Nov kept the bar
     at 12 all of 28 Nov, and the Page sent nothing until evening."""
-    if (now().hour >= CONFIG.get("facebook_floor_hour", 10)
-            and platform_sent_last_24h("facebook", since=now().replace(hour=0, minute=0, second=0, microsecond=0))
-            < CONFIG.get("facebook_daily_min", 0)):
+    if facebook_owed():
         # facebook_floor_score (7.0, the Instagram feed bar): on 1 Dec the day's photo stories scored 8.0-8.5, under the
         # 8.8 social bar, so the Page sent nothing for 15 hours while Instagram posted the same stories
         return min(CONFIG["facebook_min_score"], CONFIG.get("facebook_floor_score", CONFIG["social_min_score"]))
@@ -3179,12 +3193,20 @@ def slot_open(name):
     if not began:
         return False
     start = t.replace(hour=began[-1], minute=0, second=0, microsecond=0)
-    return platform_sent_last_24h(name, since=start) == 0
+    # a send the platform refused (an error and no id) did not use the slot (30 Nov 21:00: Telegram answered "failed to get
+    # HTTP URL content" and the slot stayed closed to midnight). The failed post keeps its marker, so the next run offers
+    # another one; SLOT_FAIL_TRIES failures close the slot, so a platform that is down is not hammered. A marker with no
+    # result at all (no error, no id) is an unknown outcome and still counts.
+    return (platform_sent_last_24h(name, since=start, ignore_failed=True) == 0
+            and platform_failed_since(name, start) < SLOT_FAIL_TRIES)
+
+
+SLOT_FAIL_TRIES = 2  # failed sends inside one slot before it stays closed until the next one
 
 
 def topic_allowed(post, name):
     """Whether the post's topic is in the platform's lane (desk.json platform_topics; E082 Bluesky and E091 Telegram:
-    business, economy and markets only, world and politics stay on the site). No list means every topic."""
+    business, economy, markets, AI and tech; since 1 Dec 2026 AI and tech are in, world and politics stay on the site). No list means every topic."""
     lane = (CONFIG.get("platform_topics") or {}).get(name)
     if name == "telegram" and post.get("region") == "europe":  # E098: the Europe pick is carried whatever its section
         return True
@@ -3271,15 +3293,31 @@ def subject_sent_to(post, name):
     return ""
 
 
-def platform_sent_last_24h(name, since=None):
+def _failed_send(slot):
+    """A send the platform answered with an error and no id: nothing is known to have gone out."""
+    return bool(slot.get("error")) and not slot.get("id")
+
+
+def platform_sent_last_24h(name, since=None, ignore_failed=False):
     """Posts a platform took (or may have taken: a marker without a result counts) in the last 24 hours, or since
-    `since`."""
+    `since`. `ignore_failed` leaves out sends that ended in an error with no id."""
     cut = since or now() - timedelta(hours=24)
     n = 0
     for p, _ in posts():
         slot = (p.get("platforms") or {}).get(name) or {}
         stamp = _stamp(slot.get("at") or slot.get("attempted") or "")
-        if stamp and stamp > cut:
+        if stamp and stamp > cut and not (ignore_failed and _failed_send(slot)):
+            n += 1
+    return n
+
+
+def platform_failed_since(name, since):
+    """Sends since `since` that ended in an error with no id."""
+    n = 0
+    for p, _ in posts():
+        slot = (p.get("platforms") or {}).get(name) or {}
+        stamp = _stamp(slot.get("attempted") or "")
+        if stamp and stamp > since and _failed_send(slot):
             n += 1
     return n
 
@@ -3665,14 +3703,12 @@ def _slot_done(post, name):
 
 
 def facebook_needs_web():
-    """The Page is under its daily minimum (facebook_daily_min, counted from facebook_floor_hour UTC), so it may take a
+    """The Page is under its daily minimum (facebook_daily_min, counted from facebook_floor_hours UTC), so it may take a
     web-tier story too. Its only other source is a post Instagram carries, and when instagram_feed_daily_max was 1
     (30 Nov 13:14 UTC) that was one post a day: the minimum could not be reached and the Page sent nothing after 10:00.
     The same bar applies (platforms.facebook_skip: facebook_min_score_now, facebook_daily_max), and social_allowed
     still keeps photoless cards off. Once the minimum is met the Page is back to the day's biggest news only."""
-    return (now().hour >= CONFIG.get("facebook_floor_hour", 10)
-            and platform_sent_last_24h("facebook", since=now().replace(hour=0, minute=0, second=0, microsecond=0))
-            < CONFIG.get("facebook_daily_min", 0))
+    return facebook_owed()
 
 
 def web_social(factories=None):
@@ -3731,6 +3767,9 @@ def nothing_sent_report(names, before):
     this run's sends. Returns {name: {reason: count}} for the platforms it spoke about."""
     from collections import Counter
     from . import platforms
+    # the spacing check reads the clock again: _lead_slot is never earlier than the moment it is called, so comparing it with
+    # a `t` taken before always said "between spacing" on a live clock and the report never printed in CI (a frozen test
+    # clock and a local replay hid it)
     t, out = now(), {}
     fresh = t - timedelta(hours=CONFIG["max_publish_age_hours"])
     day = t - timedelta(hours=24)
@@ -3738,7 +3777,7 @@ def nothing_sent_report(names, before):
             and social_allowed(p) and (_stamp(p.get("published", "")) or day) > day]
     for name in names:
         if (not CONFIG.get("platforms", {}).get(name) or _last_sent(name) != before.get(name) or platform_cooldown(name)
-                or platform_room(name) == 0 or _lead_slot(name) > t):
+                or platform_room(name) == 0 or _lead_slot(name) > now()):
             continue  # it sent, it is between slots or spacing, or it is cooling down: nothing to explain
         why = Counter()
         for p in pool:

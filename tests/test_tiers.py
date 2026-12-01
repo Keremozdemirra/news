@@ -193,7 +193,7 @@ class Social(Tmp):
         """30 Nov: Instagram's feed cap went to 1 a day, Facebook's only source with it, and the Page sat empty from 10:00 UTC."""
         self.web("a", 9.5, layout="photo")
         self.web("typ", 13, layout="type")  # photoless: never
-        cfg = {"facebook_floor_hour": 0, "facebook_daily_min": 1, "facebook_min_score": 12, "platform_slots_utc": {}}
+        cfg = {"facebook_floor_hours": [0, 0], "facebook_daily_min": 1, "facebook_min_score": 12, "platform_slots_utc": {}}
         with mock.patch.dict(desk.CONFIG, cfg):
             self.run_social()
             self.assertEqual([x for x in self.sent if x[0] == "facebook"], [("facebook", "a")])
@@ -208,11 +208,11 @@ class Social(Tmp):
 
     def test_facebook_waits_for_its_floor_hour_and_keeps_its_score_bar(self):
         self.web("a", 9.5, layout="photo")
-        with mock.patch.dict(desk.CONFIG, {"facebook_floor_hour": 24, "facebook_daily_min": 2, "platform_slots_utc": {}}):
+        with mock.patch.dict(desk.CONFIG, {"facebook_floor_hours": [24, 24], "facebook_daily_min": 2, "platform_slots_utc": {}}):
             self.run_social()
         self.assertNotIn("facebook", [n for n, _ in self.sent])
         # the bar is min(facebook_min_score, facebook_floor_score) while under the minimum: 8.0 is under 9.0
-        with mock.patch.dict(desk.CONFIG, {"facebook_floor_hour": 0, "facebook_daily_min": 2, "facebook_min_score": 12,
+        with mock.patch.dict(desk.CONFIG, {"facebook_floor_hours": [0, 0], "facebook_daily_min": 2, "facebook_min_score": 12,
                                            "facebook_floor_score": 9.0, "platform_slots_utc": {}}):
             self.sent.clear()
             self.web("low", 8.0, layout="photo")
