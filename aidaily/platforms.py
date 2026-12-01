@@ -192,16 +192,22 @@ def threads_question(post):
 
 
 def threads_text(post):
-    """Headline, a short why-it-matters, then the AI line when it is on. No link: Threads shows links poorly in the main post,
-    so the story page goes in a reply. 500 characters, emoji counted by UTF-8 bytes; the topic goes in
-    topic_tag, not as a hashtag in the text."""
+    """Headline, what BoardRead added (contribution.py, "BoardRead check: ..."), a short why-it-matters, then the AI line
+    when it is on. No link: Threads shows links poorly in the main post, so the story page goes in a reply. 500
+    characters, emoji counted by UTF-8 bytes; the topic goes in topic_tag, not as a hashtag in the text."""
+    from . import contribution
     head, tail, ask = _head(post), desk.ai_line(), threads_question(post)
+    added = contribution.line(post)
     sentences = why_it_matters(post) or [x for x in _sentences(post.get("dek"))[:1] if _standalone(x)]
-    while sentences:  # whole sentences give way before any word is cut
-        text = "\n\n".join(x for x in (head, " ".join(sentences), ask, tail) if x)
+    sentences = [x for x in sentences if not added or x not in added]
+    while sentences or added:  # the newsrooms' sentences give way first, then BoardRead's line, before any word is cut
+        text = "\n\n".join(x for x in (head, added, " ".join(sentences), ask, tail) if x)
         if _utf8(text) <= 500:
             return _with_ticker(post, text, 500, _utf8)
-        sentences = sentences[:-1]
+        if sentences:
+            sentences = sentences[:-1]
+        else:
+            added = ""
     return _with_ticker(post, _fit(head, "", tail, 500, measure=_utf8), 500, _utf8)
 
 
@@ -267,7 +273,12 @@ def bluesky_text(post):
     the headline twice, in the text and the card, read as filler). With no such sentence the headline stands
     alone. 300 graphemes; len() counts code points, never fewer. Alt text: app.bsky.embed.external has no alt
     field, so the card's title and description are the text alternative."""
+    from . import contribution
     dek = post.get("dek") or ""
+    # what BoardRead added comes first: its label says whose line it is, so it need not name the subject
+    added = contribution.line(post)
+    if added and len(added) <= 280:
+        return _plus_tag(added, bluesky_tag(post), cash=cashtag(post))
     extra = [x for x in why_it_matters(post) if not _same_line(x, dek) and not _same_line(x, _head(post))][:1]
     # E055: a sentence that does not name the subject ("The company said...") reads as orphaned in a feed
     text = extra[0] if extra and len(extra[0]) <= 280 and names_subject(post, extra[0]) else _head(post)[:300]

@@ -141,8 +141,9 @@ NO_SOCIAL_TOPICS = frozenset({"Sport"})
 
 def social_allowed(item):
     """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, for a
-    post the owner withdrew, and for a post whose card shows no photo (Kerem, 2026-11-30: "no posts without visuals,
-    anywhere": such a story stays on the site)."""
+    post the owner withdrew, for a post whose card shows no photo (Kerem, 2026-11-30: "no posts without visuals,
+    anywhere": such a story stays on the site), and, with growth.require_contribution on, for a post that carries
+    nothing BoardRead added (postcheck.contribution)."""
     item = item or {}
     if item.get("event_capped"):  # the event already had its two social posts today (event_crowded)
         return False
@@ -155,6 +156,12 @@ def social_allowed(item):
     if not item.get("kind") and "body" in item and (item.get("headlines") or item.get("headline")):
         from . import postcheck
         if postcheck.reasons(item):
+            return False
+    # owner, 2026-12-01: a post carries something BoardRead added (contribution.py) or stays on the site, behind
+    # growth.require_contribution; a story format (quiz, game, data card) is BoardRead's own work already
+    if growth("require_contribution") and not item.get("kind") and (item.get("headlines") or item.get("headline")):
+        from . import postcheck
+        if not postcheck.contribution(item):
             return False
     if item.get("topic") not in NO_SOCIAL_TOPICS:
         return True
@@ -378,6 +385,23 @@ def so_what(s):
     return (s.get("so_what") or "") if growth("so_what") else ""
 
 
+def contribution_view(m, s):
+    """The story as contribution.best reads a post, before the post exists."""
+    return {"id": "", "created": now().isoformat(timespec="seconds"), "headlines": [m["headline"]], "dek": s.get("dek", ""),
+            "body": body(s), "company": s.get("company", ""), "person": s.get("person", ""), "topic": s.get("topic", ""),
+            "context": (s.get("context") or []) if growth("enrich") else [], "consequence": s.get("so_what", ""),
+            "url": m["url"], "urls": [m["url"]], "links": s.get("links", [])}
+
+
+def detail_note(s):
+    """(label, sentence, source) under the detail slide's report: what BoardRead added (contribution.py), else the
+    so-what line while growth.so_what is on, else nothing."""
+    c = s.get("contribution")
+    if c:
+        return c["label"], c["text"], c.get("source", "") if c["type"] in ("primary", "data") else ""
+    return CONFIG.get("so_what_label", "What it means"), so_what(s), ""
+
+
 def detail_text(m, s, web, ctas):
     """The detail slide's text: dek and report, minus the dek when another slide already sets it (the text card's
     hook, or the number slide's line) and the report has more to say. No sentence is read twice in one carousel."""
@@ -542,7 +566,11 @@ def caption(m, s, cta=True):
         if kw:
             head_lines += [kw, ""]
     mid = [lead, ""]
-    if growth("so_what") and s.get("so_what"):
+    from . import contribution
+    added = contribution.line({"contribution": s.get("contribution")}) if s.get("contribution") else ""
+    if added:
+        mid += [added, ""]
+    elif growth("so_what") and s.get("so_what"):
         mid += [f"{CONFIG.get('so_what_label', 'What it means')}: {s['so_what']}", ""]
     lines = head_lines + mid + [f"Reported by {reported_by(src)}.", "",
                                 CONFIG["source_line"] if cta else "", send_line(m, s), "", " ".join(hashtags(m, s))]
@@ -2585,8 +2613,13 @@ def queue(day_dir, batch=None, render=True):
     slot, gap = _last_slot(), timedelta(minutes=CONFIG["spacing_minutes"])
     made, n, ctas = [], 0, 0
     prev = {"instagram": _last_layout("instagram"), "web": _last_layout("web")}
+    from . import contribution
+    earlier = [p for p, _ in posts()]
     for m, s in ranked:
         video, ig_stills = None, False
+        # what BoardRead adds to the newsrooms' report: shown on the detail slide, the caption and the text posts, and
+        # read by social_allowed (growth.require_contribution). None: nothing that passes its checks
+        s["contribution"] = contribution.best(contribution_view(m, s), contribution.markets_data(), earlier)
         web = m["url"] not in room_urls or not social_allowed(s)
         capped = not web and event_crowded(m, s)
         if capped:
@@ -2618,14 +2651,15 @@ def queue(day_dir, batch=None, render=True):
                 web, tier = True, "web"
             prev[tier] = layout
             png = img / "detail.png"
-            detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=so_what(s), label=CONFIG.get('so_what_label', 'What it means'),
+            note_label, note, note_src = detail_note(s)
+            detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=note, label=note_label, source=note_src,
                                      end=not extra_slides(m, s, web, ctas))
             R.shoot(detail_page, png, 1080, 1350)
             gaps = _gate(detail_page, png, None, "", "")
             if any(x.startswith("empty band") for x in gaps):
                 # a short report leaves the slide half white: it is set again, grown until the slide is full
-                detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=so_what(s),
-                                         label=CONFIG.get('so_what_label', 'What it means'), end=not extra_slides(m, s, web, ctas), fill=True)
+                detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=note, label=note_label, source=note_src,
+                                         end=not extra_slides(m, s, web, ctas), fill=True)
                 R.shoot(detail_page, png, 1080, 1350)
                 gaps = _gate(detail_page, png, None, "", "")
             s["_gate"] = (s.get("_gate") or []) + [f"detail slide: {x}" for x in gaps]
@@ -2694,6 +2728,7 @@ def queue(day_dir, batch=None, render=True):
                 "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "second_pass": s.get("second_pass", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s), "coverage": s.get("timeline") or [],
                 **({"consequence": s["so_what"]} if s.get("so_what") else {}),
                 "context": (s.get("context") or []) if growth("enrich") else [],
+                "contribution": s.get("contribution"),
                 **({"provenance": pv} if (pv := provenance.for_story(s, m["headline"], s.get("dek", ""), body(s))) else {}),
                 **({"crosscheck": check} if check else {}),
                 **({"short": True} if copy.short({"linkedin_post": s.get("linkedin_post"), "context": (s.get("context") or []) if growth("enrich") else []}) else {}),

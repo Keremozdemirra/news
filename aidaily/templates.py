@@ -504,9 +504,10 @@ def _hook(story, title):
             f'line-height:1.28;color:{GREY}">{t(dek)}</div>')
 
 
-def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True, fill=False):
+def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True, fill=False, source=""):
     """Second slide of a single-story post: the checked report text and who reported it.
-    A checked "what it means" sentence, when there is one, sits under the report with a small label.
+    A labelled note sits under the report when there is one: what BoardRead added (contribution.py: "From the filing",
+    "BoardRead check", "Earlier on BoardRead"), with its source in small type, or the checked "what it means" line.
     end: the carousel's last slide, which carries the follow and site ask; otherwise the wordmark row. The report
     text shrinks in the browser if it would push the foot off the slide (a long report did, 2026-11-28, and the
     gate held the post). fill: the report grows until the slide is full, for a report so short that even its largest
@@ -524,9 +525,11 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
     meaning = ""
     if so_what:
         size = max(size - 6, 34)  # the extra block needs the room
-        meaning = (f'<div style="margin-top:8px;padding-top:36px;border-top:1px solid {LINE}">'
+        # the note never outgrows the report it stands under: a filled slide (size 120) once set it at 110 px
+        meaning = (f'<div style="margin-top:8px;padding-top:36px;padding-bottom:28px;border-top:1px solid {LINE}">'
                    f'<div style="font-size:22px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:{GREY}">{e(label)}</div>'
-                   f'<div style="margin-top:16px;font-size:{max(size - 4, 34)}px;font-weight:700;line-height:1.28;letter-spacing:-0.3px">{t(so_what)}</div></div>')
+                   f'<div style="margin-top:16px;font-size:{min(max(size - 4, 34), 48)}px;font-weight:700;line-height:1.28;letter-spacing:-0.3px">{t(so_what)}</div>'
+                   + (f'<div style="margin-top:14px;font-size:22px;color:{GREY}">Source: {e(source)}</div>' if source else "") + '</div>')
     from . import desk
     src = desk.reported_by(outlets) if outlets else story.get("source", "")
     return head() + f"""

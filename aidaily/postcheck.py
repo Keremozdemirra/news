@@ -7,8 +7,8 @@ lists them; desk.social_allowed keeps a post with any of them on the site, and t
 separately) reads the same list, so a person sees why a post was held.
 
 contribution() answers the owner's other rule of 1 Dec 2026 (every post carries something BoardRead added: a
-primary-source figure, a chart, history, or why it matters). It is reported here for the queue and not yet enforced:
-on 1 Dec nearly every post would fail it, which is the owner's call to switch on (desk.json growth.contribution)."""
+primary-source figure, official data, BoardRead's own archive, or a checked why-it-matters line; contribution.py).
+desk.social_allowed enforces it behind desk.json growth.require_contribution."""
 import re
 
 from . import copy as C
@@ -81,17 +81,11 @@ def reasons(post):
 
 
 def contribution(post):
-    """What BoardRead added to the newsrooms' report, '' when nothing: a checked primary-source figure or context
-    sentence (enrich), a why-it-matters line, or a data chart."""
-    if post.get("context"):
-        return "primary-source context"
-    if (post.get("figure") or "").strip():
-        return "figure"
-    if (post.get("so_what") or "").strip():
-        return "why it matters"
-    if post.get("chart") or post.get("datacard"):
-        return "chart"
-    return ""
+    """What BoardRead added to the newsrooms' report, as one of contribution.NAMES ("primary source", "official data",
+    "archive", "why it matters"), or '' when nothing. The card's big figure is the newsrooms' number and does not count."""
+    from . import contribution as K
+    c = K.of(post)
+    return K.NAMES[c["type"]] if c else ""
 
 
 def review(post):
