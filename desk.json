@@ -288,7 +288,7 @@
     "last_time_ig": false,
     "last_time_short": false,
     "newsletter": true,
-    "fixer": false
+    "fixer": true
   },
   "send_prompts": [
     {
