@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-01-0923-1",
+ "batch": "2026-12-01-0923",
+ "n": 1,
+ "created": "2026-12-01T09:23:49+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dangote Refinery CEO says IPO aims to widen retail share ownership in Africa\n\nDavid Bird hopes a liquid secondary market will let more institutional investors take part. Bird gave the interview in Lagos, Nigeria. He says additional listings would eventually be considered.\n\nReported by Bloomberg.\n\nSend this to a colleague who covers Dangote Refinery.\n\n#markets #dangoterefinery #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-ceo-bird-on-ipo-secondary-listings-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-ceo-bird-on-ipo-secondary-listings-video"
+ ],
+ "headlines": [
+  "Dangote Refinery CEO says IPO aims to widen retail share ownership in Africa"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.249,
+ "figure": "",
+ "company": "Dangote Refinery",
+ "ticker": null,
+ "person": "David Bird",
+ "person_role": "Dangote Refinery chief executive",
+ "image_query": "Dangote Refinery",
+ "orgs": [
+  "Dangote Refinery",
+  "Bloomberg"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "David Bird hopes a liquid secondary market will let more institutional investors take part.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bird gave the interview in Lagos, Nigeria. He says additional listings would eventually be considered.",
+ "supported": "0ee5383b22a5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-01T09:03:03+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-ceo-bird-on-ipo-secondary-listings-video"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
