@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-01-0025-1",
+ "batch": "2026-12-01-0025",
+ "n": 1,
+ "created": "2026-12-01T00:25:57+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "College Board says an attacker may have used AI to breach SAT data\n\nThe breach exposed names and email addresses of students and professionals tied to SAT and Advanced Placement tests. College Board described the incident in a blog post. NPR reported the breach earlier.\n\nReported by The Verge.\n\nSend this to a colleague who covers College Board.\n\n#tech #collegeboard #cybersecurity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ09HYXNmUzRoNXlIby1RU3lsOWlLc1ZKdlRJaS1vNi1GNV9kNUdtSUNJbThJOGZRNW1nYkN3Vl9jZGlub2pEbDJieXZrMEoweG9RNVppZ0JxSS1TSFhMdmR1Q3YxVlBxVUdDeG5ER3hTcllQVFpYZEZ3dkx2MUQzVnVjWFJUUU0zdDBXa2ZOQUhWcmEz?oc=5",
+  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+ ],
+ "headlines": [
+  "College Board says an attacker may have used AI to breach SAT data"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.116,
+ "figure": "",
+ "company": "College Board",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SAT exam",
+ "orgs": [
+  "College Board",
+  "NPR"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The breach exposed names and email addresses of students and professionals tied to SAT and Advanced Placement tests.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "College Board described the incident in a blog post. NPR reported the breach earlier.",
+ "supported": "1fe8a74da7ba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-11-30T20:32:52+00:00"
+  ],
+  [
+   "GovTech",
+   "2026-12-01T00:02:16+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

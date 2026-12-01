@@ -366,6 +366,18 @@
     "median_report_words": 25.0
    },
    "alarms": []
+  },
+  "2026-12-01": {
+   "attempted": 12,
+   "rejected": 3,
+   "voice_rejected": 0,
+   "copied_cut": 7,
+   "rejected_by": {
+    "other": 3
+   },
+   "models": {
+    "claude-sonnet-5-5": 12
+   }
   }
  },
  "shorts": {}

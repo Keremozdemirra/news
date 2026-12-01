@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-01-0027-1",
+ "batch": "2026-12-01-0027",
+ "n": 1,
+ "created": "2026-12-01T00:27:08+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "OAKA Basketball Arena in December 2024.jpg",
+   "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Skywalkerr42",
+    "licence": "CC0",
+    "file": "OAKA Basketball Arena in December 2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
+    "title": "OAKA Basketball Arena in December 2024",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Adam Silver says he is open-minded about shorter NBA games\n\nThe NBA commissioner told ESPN on Monday that he hopes shorter games would reduce injuries among star players. Silver is wary because questions remain about how a shorter game would be put in place.\n\nReported by ESPN.\n\nSend this to a colleague who follows sport.\n\n#sport #nba\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nba/story/_/id/50648576/adam-silver-open-minded-shortening-length-nba-games"
+ ],
+ "links": [
+  "https://www.espn.com/nba/story/_/id/50648576/adam-silver-open-minded-shortening-length-nba-games"
+ ],
+ "headlines": [
+  "Adam Silver says he is open-minded about shorter NBA games"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "OAKA Basketball Arena in December 2024.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 8.491,
+ "figure": "",
+ "company": "NBA",
+ "ticker": null,
+ "person": "Adam Silver",
+ "person_role": "American lawyer, NBA commissioner",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The NBA commissioner told ESPN on Monday that he hopes shorter games would reduce injuries among star players.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Silver is wary because questions remain about how a shorter game would be put in place.",
+ "supported": "ad9f9a857d48",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-11-30T23:51:49+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nba/story/_/id/50648576/adam-silver-open-minded-shortening-length-nba-games"
+ ],
+ "credit": "Photo: Skywalkerr42, CC0, via Wikimedia Commons",
+ "credit_file": "OAKA Basketball Arena in December 2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Skywalkerr42",
+  "licence": "CC0",
+  "file": "OAKA Basketball Arena in December 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:OAKA_Basketball_Arena_in_December_2024.jpg",
+  "title": "OAKA Basketball Arena in December 2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'OAKA Basketball Arena in December 2024.jpg' is of a person the story does not name"
+ ]
+}

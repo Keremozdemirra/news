@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-01-0025-2",
+ "batch": "2026-12-01-0025",
+ "n": 2,
+ "created": "2026-12-01T00:26:01+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Skyline of San Francisco.jpg",
+   "credit": "Photo: Yourusernamewillbepublic2, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Yourusernamewillbepublic2",
+    "licence": "CC0",
+    "file": "Skyline of San Francisco.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_San_Francisco.jpg",
+    "title": "Skyline of San Francisco",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Coris Bank closes $105 million IPO in 2.5 hours as demand exceeds shares\n\nCoris Bank International Côte d'Ivoire · Markets\n\nDemand for shares exceeded the amount available, so subscriptions closed well ahead of the original December 4 deadline. Coris Bourse, the lead arranger of the transaction, said subscriptions ended at 10:30 a.m. on November 30, 2026.\n\nReported by AllAfrica.\n\nSend this to a colleague who covers Coris Bank International Côte d'Ivoire.\n\n#markets #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612010004.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612010004.html"
+ ],
+ "headlines": [
+  "Coris Bank closes $105 million IPO in 2.5 hours as demand exceeds shares"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Skyline of San Francisco.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Skyline of San Francisco",
+ "score": 8.284,
+ "figure": "$105M",
+ "company": "Coris Bank International Côte d'Ivoire",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Abidjan skyline",
+ "orgs": [
+  "Coris Bank International Côte d'Ivoire",
+  "Coris Bourse",
+  "BRVM"
+ ],
+ "venue": "Bourse Régionale des Valeurs Mobilières",
+ "logo_names": [],
+ "dek": "Demand for shares exceeded the amount available, so subscriptions closed well ahead of the original December 4 deadline.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Coris Bourse, the lead arranger of the transaction, said subscriptions ended at 10:30 a.m. on November 30, 2026.",
+ "supported": "9aca58eb909a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-01T00:16:05+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 38,
+    "s": "2.5",
+    "quote": "… closed its public share offering just 2.5 hours after subscriptions opened on …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612010004.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 83,
+    "s": "30",
+    "quote": "… hours after subscriptions opened on November 30, 2026, as demand for the …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612010004.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612010004.html"
+ ],
+ "credit": "Photo: Yourusernamewillbepublic2, CC0, via Wikimedia Commons",
+ "credit_file": "Skyline of San Francisco.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Yourusernamewillbepublic2",
+  "licence": "CC0",
+  "file": "Skyline of San Francisco.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_San_Francisco.jpg",
+  "title": "Skyline of San Francisco",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 105 is not in the dek or report",
+  "headline number 2.5 is not in the dek or report"
+ ]
+}

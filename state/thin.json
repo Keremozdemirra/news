@@ -7,14 +7,6 @@
   "at": "2026-11-30T03:27:34+00:00",
   "n": 2
  },
- "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?mod=rss_markets_main": {
-  "at": "2026-11-30T00:07:24+00:00",
-  "n": 1
- },
- "https://www.channelnewsasia.com/business/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-shares-rise-6591301": {
-  "at": "2026-11-30T00:07:24+00:00",
-  "n": 1
- },
  "https://www.straitstimes.com/business/japans-daiichi-life-raises-bid-to-value-australias-challenger-at-s4-7-billion": {
   "at": "2026-11-30T00:41:55+00:00",
   "n": 2
@@ -505,6 +497,18 @@
  },
  "https://fortune.com/2026/11/30/black-friday-stock-market-rally-third-best-since-1950-2007-1971-recessions/": {
   "at": "2026-11-30T23:50:15+00:00",
+  "n": 1
+ },
+ "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss": {
+  "at": "2026-12-01T00:25:52+00:00",
+  "n": 7
+ },
+ "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main": {
+  "at": "2026-12-01T00:25:52+00:00",
+  "n": 3
+ },
+ "https://www.bangkokpost.com/business/general/3364069/regulator-okays-dual-fuel-tariff-structure": {
+  "at": "2026-12-01T00:25:52+00:00",
   "n": 1
  }
 }
