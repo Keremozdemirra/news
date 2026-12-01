@@ -250,6 +250,9 @@ def new_fact(line, post):
 
 def why(post):
     line = (post.get("consequence") or post.get("so_what") or "").strip()
+    # a post queued since the second pass reads the line carries its verdict; only "yes" counts
+    if post.get("so_what_pass", "yes") != "yes":
+        return None
     if not line or C.repeats(line, f"{_head(post)} {post.get('dek') or ''}", share=0.7) or not new_fact(line, post):
         return None
     return {"type": "why", "label": LABELS["why"], "text": line, "source": "", "url": ""}

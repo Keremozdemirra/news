@@ -240,7 +240,7 @@
     "telegram_quiz": true,
     "telegram_quiz_hour": 13,
     "telegram_quiz_reveal_hour": 19,
-    "so_what": false,
+    "so_what": true,
     "so_what_for_shorts": true,
     "by_source": false,
     "source_diff": false,

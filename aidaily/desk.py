@@ -381,8 +381,15 @@ def report(s):
 
 
 def so_what(s):
-    """The checked "what it means" sentence, or "" while the switch is off or the sentence failed its checks."""
-    return (s.get("so_what") or "") if growth("so_what") else ""
+    """The checked "what it means" sentence, or "" while the switch is off or the sentence failed a check. Shown only when
+    the second pass said "yes" to it (copy.second_pass, "so_what_pass") and it adds a number or name the headline and dek
+    do not hold and the report supports (contribution.new_fact): a line that only rewords the story is not shown."""
+    line = (s.get("so_what") or "").strip()
+    if not growth("so_what") or not line or s.get("so_what_pass") != "yes":
+        return ""
+    from . import contribution
+    view = {"headlines": [s.get("headline") or s.get("title") or ""], "dek": s.get("dek", ""), "body": body(s)}
+    return line if contribution.new_fact(line, view) else ""
 
 
 def contribution_view(m, s):
@@ -390,7 +397,7 @@ def contribution_view(m, s):
     return {"id": "", "created": now().isoformat(timespec="seconds"), "headlines": [m["headline"]], "dek": s.get("dek", ""),
             "body": body(s), "company": s.get("company", ""), "person": s.get("person", ""), "topic": s.get("topic", ""),
             "context": (s.get("context") or []) if growth("enrich") else [], "consequence": s.get("so_what", ""),
-            "url": m["url"], "urls": [m["url"]], "links": s.get("links", [])}
+            **({"so_what_pass": s["so_what_pass"]} if s.get("so_what_pass") else {}), "url": m["url"], "urls": [m["url"]], "links": s.get("links", [])}
 
 
 def detail_note(s):
@@ -570,8 +577,8 @@ def caption(m, s, cta=True):
     added = contribution.line({"contribution": s.get("contribution")}) if s.get("contribution") else ""
     if added:
         mid += [added, ""]
-    elif growth("so_what") and s.get("so_what"):
-        mid += [f"{CONFIG.get('so_what_label', 'What it means')}: {s['so_what']}", ""]
+    elif so_what(s):
+        mid += [f"{CONFIG.get('so_what_label', 'What it means')}: {so_what(s)}", ""]
     lines = head_lines + mid + [f"Reported by {reported_by(src)}.", "",
                                 CONFIG["source_line"] if cta else "", send_line(m, s), "", " ".join(hashtags(m, s))]
     text = re.sub(r"\n{3,}", "\n\n", "\n".join(lines))
@@ -2727,6 +2734,7 @@ def queue(day_dir, batch=None, render=True):
                 "person_role": s.get("person_role", ""), "image_query": s.get("image_query", ""),
                 "orgs": s.get("orgs", []), "venue": s.get("venue", ""), "logo_names": s.get("_assets", {}).get("logo_names", []), "dek": s.get("dek", ""), "copy_model": s.get("copy_model", ""), "second_pass": s.get("second_pass", ""), "body": body(s), "supported": s.get("supported") or None, "by_source": s.get("by_source") or [], "so_what": so_what(s), "sources": outlets(m, s), "coverage": s.get("timeline") or [],
                 **({"consequence": s["so_what"]} if s.get("so_what") else {}),
+                **({"so_what_pass": s["so_what_pass"]} if s.get("so_what_pass") else {}),
                 "context": (s.get("context") or []) if growth("enrich") else [],
                 "contribution": s.get("contribution"),
                 **({"provenance": pv} if (pv := provenance.for_story(s, m["headline"], s.get("dek", ""), body(s))) else {}),

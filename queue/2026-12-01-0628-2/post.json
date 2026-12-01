@@ -65,26 +65,7 @@
    "2026-12-01T04:37:10+00:00"
   ]
  ],
- "context": [
-  {
-   "text": "Post Holdings reported revenue of $8.12 billion for the year ended Sep 30, 2026, in its 10-K filed Nov 19, 2026, against $8.16 billion a year earlier.",
-   "label": "U.S. Securities and Exchange Commission (EDGAR)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/0001530950-26-000101-index.htm",
-   "evidence": "SEC EDGAR Revenues CIK0001530950 10-K filed 2026-11-19: 2025-10-01 to 2026-09-30 val 8120000000; year earlier 2024-10-01 to 2025-09-30 val 8158100000",
-   "kind": "filing",
-   "src": "sec",
-   "period": "2026-09-30"
-  },
-  {
-   "text": "Post Holdings reported net income of $316.6 million for the year ended Sep 30, 2026, in its 10-K filed Nov 19, 2026, against $334.6 million a year earlier.",
-   "label": "U.S. Securities and Exchange Commission (EDGAR)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/0001530950-26-000101-index.htm",
-   "evidence": "SEC EDGAR NetIncomeLoss CIK0001530950 10-K filed 2026-11-19: 2025-10-01 to 2026-09-30 val 316600000; year earlier 2024-10-01 to 2025-09-30 val 334600000",
-   "kind": "filing",
-   "src": "sec",
-   "period": "2026-09-30"
-  }
- ],
+ "context": [],
  "provenance": {
   "v": 1,
   "items": [

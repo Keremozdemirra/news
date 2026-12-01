@@ -675,7 +675,7 @@ def business_lane(args, out, digest, picked):
             from . import enrich
             ctx = enrich.live_ctx()
             done = enrich.run(picked, ctx)
-            print(f"enrich: {sum(1 for _, n in done if n >= enrich.MIN_FACTS)} of {len(done)} stories got primary facts; {'; '.join(ctx.notes[:4])}")
+            print(f"enrich: {len(done)} tried, {sum(1 for s in picked if s.get('enrich'))} of {len(picked)} picked stories carry primary facts; {'; '.join(ctx.notes[:4])}")
         except Exception as e:  # noqa: BLE001
             print(f"enrich step failed: {e}")
     # release-day comparison tiles for the card renderers (state/release-cards.json, aidaily/releases.py); a failure changes nothing

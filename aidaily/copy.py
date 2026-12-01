@@ -989,6 +989,8 @@ Answer each claim "yes" or "no":
 - S1, S2 ... (report sentences): "yes" only when the SOURCES state the sentence's facts: the same numbers, names,
   periods and direction, any hedge the source makes ("plans to", "could", "people familiar") kept, nothing added.
   A sentence about a different event than the headline's is "no".
+- W (the "what it means" line, when there is one): "yes" only when the SOURCES state every number and name in it and
+  the consequence it states follows directly from them, with nothing added and no prediction.
 When you answer "no", give the reason in at most 12 words.
 Return a JSON array only, one object per story: {{"id": 0, "H": "yes", "S1": "no", "why": {{"S1": "source says 12%, copy 21%"}}}}
 
@@ -1000,11 +1002,12 @@ def check_block(stories):
     out, keys = [], {}
     for i, s in enumerate(stories):
         report = sentences(body_of(s.get("linkedin_post")))
-        keys[i] = ["H"] + [f"S{n}" for n in range(1, len(report) + 1)]
+        keys[i] = ["H"] + [f"S{n}" for n in range(1, len(report) + 1)] + (["W"] if s.get("so_what") else [])
         also = "".join(f"\n- {r['outlet']}: {r['title']}. {r.get('summary', '')[:SUMMARY_CAP]}" for r in s.get("reports") or [])
         out.append(f"id: {i}\nSOURCES:\n- {s.get('source', '')}: {s.get('title', '')}. {s.get('summary', '')[:SUMMARY_CAP]}{also}\n"
                    f"CLAIMS:\nH: {s.get('headline', '')}\nDEK: {s.get('dek', '')}\nREPORT: {' '.join(report)}"
-                   + "".join(f"\nS{n}: {x}" for n, x in enumerate(report, 1)))
+                   + "".join(f"\nS{n}: {x}" for n, x in enumerate(report, 1))
+                   + (f"\nW: {s['so_what']}" if s.get("so_what") else ""))
     return "\n\n".join(out), keys
 
 
@@ -1030,7 +1033,14 @@ def second_pass(stories, ask=None, model=None):
         if not row:
             s["second_pass"] = "unchecked"
             continue
-        noes = [k for k in keys[i] if str(row.get(k, "")).strip().lower().startswith("no")]
+        # the "what it means" line is an extra: a "no" costs the line only, and only a "yes" lets it be shown
+        if "W" in keys[i]:
+            s["so_what_pass"] = "yes" if str(row.get("W", "")).strip().lower().startswith("yes") else "no"
+            if s["so_what_pass"] == "no":
+                log.append({"url": s.get("url", ""), "headline": s.get("headline", ""), "claim": "W", "text": s["so_what"],
+                            "why": str((row.get("why") if isinstance(row.get("why"), dict) else {}).get("W", ""))[:120], "verdict": "line dropped"})
+                s["so_what"] = ""
+        noes = [k for k in keys[i] if k != "W" and str(row.get(k, "")).strip().lower().startswith("no")]
         if not noes:
             s["second_pass"] = "yes"
             continue

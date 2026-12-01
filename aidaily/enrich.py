@@ -17,6 +17,7 @@ import json
 import os
 import re
 import ssl
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urlsplit
@@ -25,8 +26,16 @@ from . import copy, feeds
 
 HERE = copy.HERE
 STATE = HERE / "state" / "enrich.json"
-PER_HOUR = 3        # stories enriched per hour: each costs a handful of requests and at most one model call
-MIN_FACTS = 2       # a story with fewer solid facts stays as it is
+# Measured 2026-12-01: a run picks up to 18 stories and runs every 35 minutes; a statistics story costs 1 to 4 keyless
+# requests (0.1 to 2.3 s), a company story up to 7 SEC requests (SEC allows 10 a second), a story with primary links or a
+# regulator up to 3 model calls. At 3 an hour, 1 or 2 of a run's stories were enriched. The binding limits are the run's
+# 30 minutes, the model quota and BLS v1's 25 queries a day, so the wall clock (RUN_SECONDS) and the model (ASK_PER_RUN)
+# are capped per run and a story already tried in the last CACHE_HOURS costs nothing again (see run).
+PER_HOUR = 12       # new stories tried per hour
+RUN_SECONDS = 240   # a run stops trying new stories after this long
+ASK_PER_RUN = 4     # model calls (press_release, regulator) a run may make
+CACHE_HOURS = 24    # a story tried this recently reuses its facts, or its nothing, by any URL it shares
+MIN_FACTS = 2       # a story with fewer solid facts stays as it is, unless its one fact is strong (strong())
 MAX_FACTS = 4
 RUN_WORDS = 6       # a run this long, word for word from the newsroom text or the primary text, is copied
 MAX_WORDS = 30
@@ -51,9 +60,17 @@ class Ctx:
     declare (desk.json "contact_email" or DESK_SEC_CONTACT). Without one the SEC data adapter does not run."""
 
     def __init__(self, get=None, ask=None, now=None, contact=""):
-        self.get, self.ask, self.contact = get or _fetch, ask or copy.ask_text, contact
+        self.get, self._ask, self.contact = get or _fetch, ask or copy.ask_text, contact
         self.now = now or datetime.now(timezone.utc)
-        self.notes, self._memo = [], {}
+        self.notes, self._memo, self.asks = [], {}, 0
+
+    def ask(self, prompt):
+        """The model, at most ASK_PER_RUN times a run; past that an empty answer (no facts), never an error."""
+        if self.asks >= ASK_PER_RUN:
+            self.note("model: the run's calls are spent")
+            return "[]"
+        self.asks += 1
+        return self._ask(prompt)
 
     def note(self, msg):
         self.notes.append(msg)
@@ -213,6 +230,18 @@ def gate_facts(story, facts, now=None):
         else:
             kept.append(f)
     return kept[:MAX_FACTS], dropped
+
+
+
+def strong(fact, now=None):
+    """One fact that may stand alone as a story's context: built from a dated official series or an XBRL filing (it has a
+    source window and a period), linked and named, and clean under audit against the story's day."""
+    return bool(fact.get("src") and fact.get("period") and str(fact.get("url", "")).startswith("https://") and fact.get("label")
+                and copy._numbers(fact.get("text", "")) and not audit([fact], now))
+
+
+def enough(facts, now=None):
+    return len(facts) >= MIN_FACTS or (len(facts) == 1 and strong(facts[0], now))
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -485,15 +514,53 @@ SEC_ITEMS = {"1.01": "an entry into a material agreement", "1.02": "the end of a
              "2.06": "a material impairment", "3.01": "a listing notice", "5.02": "a change of directors or officers",
              "5.07": "shareholder vote results", "7.01": "a Regulation FD disclosure", "8.01": "other events"}
 CORP = re.compile(r"\b(?:inc|corp|corporation|co|company|ltd|limited|plc|holdings|group|the|de|nv|sa|ag|llc|lp|class [a-c])\b\.?", re.I)
+# capitalised words that may follow or precede a company's name without being part of it ("Nvidia CEO Jensen Huang")
+NOT_NAME = {"ceo", "cfo", "coo", "cto", "chief", "chairman", "chair", "boss", "founder", "president", "shares", "stock",
+            "inc", "corp", "co", "ltd", "plc", "holdings", "group", "says", "said", "the", "a", "an"}
 
 
 def _core(name):
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", CORP.sub(" ", name.lower()))).strip()
+    # "AMAZON COM INC" is Amazon.com's registrant name; the headline says "Amazon"
+    return re.sub(r" com$", "", re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", CORP.sub(" ", name.lower()))).strip())
+
+
+def _words(text):
+    """(word, starts a sentence, possessive) for each word, possessives cut ("Nvidia's" -> "Nvidia", True)."""
+    out, start = [], True
+    for w in re.findall(r"[A-Za-z0-9&.'’-]+|[:;!?]", text):
+        if w in ":;!?":
+            start = True
+            continue
+        bare = re.sub(r"['’]s$", "", w)
+        out.append((bare.rstrip("."), start, bare != w))
+        start = w.endswith(".") and len(w) > 2
+    return out
+
+
+def stands_whole(chunk, texts):
+    """True when the words of `chunk` stand somewhere in `texts` as a whole name: the word after them is not another
+    capitalised word of the same name, nor the word before. "Post" in "the Post Office Horizon inquiry" is the first
+    word of another name (2026-12-01-0628-2 printed Post Holdings' 10-K); "Nvidia" in "Nvidia CEO Jensen Huang" stands."""
+    n = len(chunk)
+    name = lambda w: w[:1].isupper() and w.lower() not in NOT_NAME  # noqa: E731
+    for text in texts:
+        ws = _words(text)
+        for i in range(len(ws) - n + 1):
+            if [w for w, _, _ in ws[i:i + n]] != chunk:
+                continue
+            # a possessive ends the name: "Nvidia's Huang"
+            after = ws[i + n][0] if i + n < len(ws) and not ws[i + n - 1][2] else ""
+            before = ws[i - 1][0] if i and not ws[i][1] else ""
+            if not name(after) and not name(before):
+                return True
+    return False
 
 
 def match_registrant(story, tickers):
-    """The SEC registrant a title names: a capitalised name in the title that is a registrant's whole name (or its
-    ticker in brackets in the summary). A word that is also a plain word or surname is not read as a company."""
+    """The SEC registrant a title names: a capitalised name in the title that is a registrant's whole name and stands
+    whole in the title or summary (stands_whole), or its ticker in brackets in the summary. A word that is also a plain
+    word or surname is not read as a company. Of several, the one named first is the story's subject ("Amazon ... to
+    rival Microsoft" is about Amazon); a tie goes to the longer name."""
     rows = list(tickers.values()) if isinstance(tickers, dict) else tickers
     title = story.get("title", "")
     text = f"{title} {story.get('summary', '')}"
@@ -501,18 +568,23 @@ def match_registrant(story, tickers):
         for r in rows:
             if r["ticker"] == m.group(1):
                 return r
-    words = re.findall(r"[A-Za-z0-9&.'-]+", title)
+    words = [w for w, _, _ in _words(title) if w]
     grams = {}
     for n in (3, 2, 1):
         for i in range(len(words) - n + 1):
             chunk = words[i:i + n]
             if chunk[0][0].isupper() and all(w[0].isupper() or w.lower() in ("of", "and", "&") for w in chunk):
-                grams[_core(" ".join(chunk))] = " ".join(chunk)
-    best = None
+                grams.setdefault(_core(" ".join(chunk)), (i, chunk))
+    texts = [title, story.get("summary", ""), story.get("dek", "")]
+    best, key = None, None
     for r in rows:
         core = _core(r["title"])
-        if core in grams and len(core) >= 4 and core not in copy.AMBIGUOUS_BRANDS and core not in copy.FILLER and (best is None or len(core) > len(_core(best["title"]))):
-            best = r
+        if core not in grams or len(core) < 4 or core in copy.AMBIGUOUS_BRANDS or core in copy.FILLER:
+            continue
+        pos, chunk = grams[core]
+        k = (pos, -len(core))
+        if (key is None or k < key) and stands_whole(chunk, texts):
+            best, key = r, k
     return best
 
 
@@ -819,29 +891,68 @@ def enrich_story(story, ctx):
             ctx.note(f"{adapter.__name__}: {type(e).__name__}: {e}")
     kept, dropped = gate_facts(story, facts, ctx.now)
     story["enrich_dropped"] = dropped
-    if len(kept) >= MIN_FACTS:
+    if enough(kept, _story_day(story, ctx.now)):
         story["enrich"] = {"facts": kept, "at": ctx.now.isoformat(timespec="seconds")}
     return kept
 
 
+def urls_of(story):
+    return {u for u in [story.get("url")] + list(story.get("links") or []) if u}
+
+
+def social_bound(story):
+    """A story that will most likely take a social slot: at or above the desk's social bar and not in a site-only topic."""
+    from . import desk
+    return (story.get("score") or 0) >= desk.CONFIG.get("min_score", 0) and story.get("lane") != "sport" \
+        and story.get("category") not in desk.NO_SOCIAL_TOPICS and story.get("topic") not in desk.NO_SOCIAL_TOPICS
+
+
+def reuse(story, state, now):
+    """The facts an earlier run found for this story (any shared URL, within CACHE_HOURS), re-gated against today; None
+    when no run tried it. A story is picked again in the next run, often under another lead URL (2026-11-30-1830-2 was
+    enriched as the CNA report at 17:17 and queued as Techmeme's at 18:30): before this the facts were lost and the
+    hour's budget spent again."""
+    mine = urls_of(story)
+    for r in reversed(state.get("runs", [])):
+        # an attempt logged before facts were kept ("kept" absent) is not a result to reuse
+        if r.get("kept") is None or datetime.fromisoformat(r["at"]) <= now - timedelta(hours=CACHE_HOURS) \
+                or not (set(r.get("urls") or [r.get("url")]) & mine):
+            continue
+        kept, _ = gate_facts(story, r.get("kept") or [], now)
+        if enough(kept, _story_day(story, now)):
+            story["enrich"] = {"facts": kept, "at": r["at"]}
+        return kept
+    return None
+
+
 def run(stories, ctx=None, limit=PER_HOUR, log=True):
-    """Enrich the highest-scored eligible stories, at most `limit` an hour (state/enrich.json counts every attempt,
-    successful or not, so a run that finds nothing still spends its share). Returns [(title, n facts)]."""
+    """Enrich the eligible stories, those bound for social first and then by score, at most `limit` new ones an hour and
+    RUN_SECONDS of trying a run (state/enrich.json counts every attempt, successful or not, so a run that finds nothing
+    still spends its share). A story an earlier run tried takes that run's facts and costs nothing. Returns [(title, n
+    facts)] for the stories tried in this run."""
     ctx = ctx or live_ctx()
     state = _log() if log else {"runs": []}
     budget = limit - used_this_hour(state, ctx.now)
-    done = []
-    for s in sorted(stories, key=lambda s: -s.get("score", 0)):
-        if budget <= 0:
-            break
-        if s.get("enrich") or not eligible(s, ctx):
+    done, start = [], time.monotonic()
+    for s in sorted(stories, key=lambda s: (not social_bound(s), -(s.get("score") or 0))):
+        if s.get("enrich"):
+            continue
+        got = reuse(s, state, ctx.now)
+        if got is not None:
+            ctx.note(f"reused {len(got)} fact(s) for {s.get('title', '')[:40]}")
+            continue
+        if budget <= 0 or time.monotonic() - start > RUN_SECONDS or not eligible(s, ctx):
             continue
         kept = enrich_story(s, ctx)
         budget -= 1
-        state["runs"].append({"at": ctx.now.isoformat(timespec="seconds"), "url": s.get("url", ""), "facts": len(kept)})
+        state["runs"].append({"at": ctx.now.isoformat(timespec="seconds"), "url": s.get("url", ""), "urls": sorted(urls_of(s)),
+                              "facts": len(kept), "kept": kept})
         done.append((s["title"], len(kept)))
     if log:
         state["runs"] = [r for r in state["runs"] if datetime.fromisoformat(r["at"]) > ctx.now - timedelta(hours=48)]
+        for r in state["runs"]:  # facts are kept only as long as they may be reused
+            if datetime.fromisoformat(r["at"]) <= ctx.now - timedelta(hours=CACHE_HOURS):
+                r.pop("kept", None)
         try:
             STATE.parent.mkdir(exist_ok=True)
             STATE.write_text(json.dumps(state, indent=1))
@@ -865,12 +976,14 @@ def heading(story_or_rows):
 def check_context(story, rows):
     """The sentences of the writer's "context" that stand: each one sentence, numbers and words from the story's
     facts only, none copied from the newsroom, none a restatement of the dek or report. Fewer than two valid
-    sentences and the facts' own checked sentences stand in; fewer than two facts, nothing. Returns
+    sentences and the facts' own checked sentences stand in; fewer than two facts, nothing, unless the one fact is strong.
+    A filing fact whose filer the headline and dek do not name (contribution.filer_named) is dropped first. Returns
     [{"text", "label", "url", "evidence", "kind"}]."""
-    from . import desk
-    facts = facts_of(story)
-    if len(facts) < MIN_FACTS:
+    from . import contribution, desk
+    facts = [f for f in facts_of(story) if contribution.filer_named(f, story)]
+    if not enough(facts, _story_day(story, None)):
         return []
+    need = min(MIN_FACTS, len(facts))
     pool = " ".join(f["text"] + " " + f["evidence"] for f in facts)
     rss = copy.source_text(story)
     shown = " ".join([story.get("dek", ""), copy.body_of(story.get("linkedin_post", "")), story.get("headline", "")])
@@ -891,7 +1004,7 @@ def check_context(story, rows):
             continue
         kept.append({"text": x, "label": best["label"], "url": best["url"], "evidence": pool[:900], "kind": best["kind"],
                      **{k: best[k] for k in ("src", "period") if k in best}})
-    if len(kept) < MIN_FACTS:
+    if len(kept) < need:
         kept = [{"text": f["text"], "label": f["label"], "url": f["url"], "evidence": f["evidence"], "kind": f["kind"],
                  **{k: f[k] for k in ("src", "period") if k in f}} for f in facts]
     return kept[:MAX_FACTS]

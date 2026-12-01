@@ -44,11 +44,12 @@ GOOD = "Passengers booked with the carrier cannot fly while all of its flights a
 
 class Defaults(unittest.TestCase):
     def test_shipped_switches_match_the_owners_choices(self):
-        # approved 2026-11-26: alt text and keyword captions on; what-it-means off; send lines and the reel wait
+        # approved 2026-11-26: alt text and keyword captions on; send lines and the reel wait. 2026-12-01: what-it-means
+        # on for feed posts, shown only after the second pass says yes and only when it adds a fact (desk.so_what)
         cfg = json.loads((desk.HERE / "desk.json").read_text())["growth"]
-        for name in ("so_what", "daily_reel"):
+        for name in ("daily_reel",):
             self.assertIs(cfg[name], False, name)
-        for name in ("alt_text", "keyword_caption", "send_prompt"):
+        for name in ("alt_text", "keyword_caption", "send_prompt", "so_what"):
             self.assertIs(cfg[name], True, name)
         self.assertEqual(cfg["reel_trial"], "")
 
@@ -121,12 +122,15 @@ class SoWhat(unittest.TestCase):
 
     def test_caption_line_only_when_on(self):
         m = {"headline": "Lab ships a model", "source": "BBC"}
-        s = {"topic": "AI", "linkedin_post": "It ships.\n\nSource: BBC", "so_what": "Buyers get a new option.", "outlets": ["BBC"]}
-        self.assertNotIn("What it means", desk.caption(m, s))
+        s = {"topic": "AI", "linkedin_post": "It ships to hospitals in Ohio.\n\nSource: BBC", "so_what": "Buyers in Ohio get a new option.",
+             "so_what_pass": "yes", "outlets": ["BBC"]}
+        with mock.patch.dict(desk.CONFIG["growth"], {"so_what": False}):
+            self.assertNotIn("What it means", desk.caption(m, s))
         with on(so_what=True):
-            self.assertIn("What it means: Buyers get a new option.", desk.caption(m, s))
-            self.assertEqual(desk.so_what({"so_what": "x."}), "x.")
-        self.assertEqual(desk.so_what({"so_what": "x."}), "")
+            self.assertIn("What it means: Buyers in Ohio get a new option.", desk.caption(m, s))
+            self.assertEqual(desk.so_what({"so_what": "x."}), "")  # not read by the second pass
+        with mock.patch.dict(desk.CONFIG["growth"], {"so_what": False}):
+            self.assertEqual(desk.so_what(s), "")
 
 
 class SendPrompt(unittest.TestCase):
