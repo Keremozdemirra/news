@@ -1,6 +1,7 @@
 {
  "since": {
-  "wf-webcheck": "2026-12-01T03:10:24+00:00"
+  "wf-webcheck": "2026-12-01T03:10:24+00:00",
+  "silent-stories": "2026-12-01T09:01:41+00:00"
  },
  "issue": 52,
  "reported": [
@@ -8,6 +9,7 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46565269695))."
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46565269695)).",
+  "silent-stories": "No story went out for 10 hours (last 30 Nov 23:20 UTC)."
  }
 }
