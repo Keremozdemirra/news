@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-01-0353-1",
+ "batch": "2026-12-01-0353",
+ "n": 1,
+ "created": "2026-12-01T03:53:39+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Katrin Radio Tower.jpg",
+   "credit": "Photo: AVDLCZ, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "AVDLCZ",
+    "licence": "CC0",
+    "file": "Katrin Radio Tower.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
+    "title": "Katrin Radio Tower",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Canada says AI tools appear involved in intrusion into government networks\n\nThe Office of the Chief Information Officer says it found the unauthorized activity in federal digital networks over the past several weeks. Canada may take some public websites and services offline for a time. Any shutdowns would be precautionary while the government installs security patches. The government says it will notify affected individuals and organizations as quickly as possible.\n\nReported by The Guardian; CNA; The Globe and Mail.\n\nSend this to a colleague who follows tech.\n\n#tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ0sxdWZic0Z5TEVKS3NEYkhfV3BqVTNQZHo3djVRVzFIMWRvaWdBS0x4SlBHYV9hR1RaakxZUjh0MXBpeUpEemJjS2Y2RGZ5R0Z0cG1xakJaUlJxWmgwOHFYS01zbXplZS0zakFkMU85c3JmUzJSY3ZwaUpLcjdFZEtadGxqSk44SlZ1Q29SQnA2dk1ELVlvQ2ZVTk5keEhCNjZGVGVxYVNBZUMwelJaUUdDVEFzLVJSZ2otUjgwVzlPcGs3bENpRGtxcG9lellubHJSUlZGbDNuUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTElaTVBPT0dMeTh2Nld2T2I2OVRNQ01ZakxuUUI1UWFFd3JJNzlCVjNsR2VKQVh1aFZIdk0zZUF5RGN0dVZ1MDVrenJhbVFqMVJZYWkzN1ZPSi1reTlMVkE1VXo5RlNtQWEwUjZORlFKVmZVWFk4LW8yMGhhTlBOcWM5RDJTaWh4amxJWGlSYjV4NFdfa1MxMU90cEo5VkloYllfMWdxOVZNbzJPTFVrQ3NCYXdyVUtqMHpiU0NKWjJoMG5RZUstZWNUMzdOcW85STBxZkZQSjh4a2VUSzNSaHJ6YUQ?oc=5",
+  "https://www.channelnewsasia.com/world/canada-detects-ai-enabled-cyber-intrusion-public-websites-6594701",
+  "https://www.theglobeandmail.com/business/technology/article-federal-government-detects-ai-assisted-cyberattack/",
+  "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+ ],
+ "headlines": [
+  "Canada says AI tools appear involved in intrusion into government networks"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "Katrin Radio Tower.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A radio tower on a mountain ridge",
+ "score": 11.083,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server room",
+ "orgs": [
+  "Office of the Chief Information Officer"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Office of the Chief Information Officer says it found the unauthorized activity in federal digital networks over the past several weeks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Canada may take some public websites and services offline for a time. Any shutdowns would be precautionary while the government installs security patches. The government says it will notify affected individuals and organizations as quickly as possible.",
+ "supported": "74a044bc44fb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CNA",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-01T01:35:00+00:00"
+  ],
+  [
+   "U.S. News & World Report",
+   "2026-12-01T02:19:00+00:00"
+  ],
+  [
+   "Facebook",
+   "2026-12-01T03:00:12+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-01T03:13:38+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-01T03:19:08+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+  "https://www.channelnewsasia.com/world/canada-detects-ai-enabled-cyber-intrusion-public-websites-6594701",
+  "https://www.theglobeandmail.com/business/technology/article-federal-government-detects-ai-assisted-cyberattack/"
+ ],
+ "credit": "Photo: AVDLCZ, CC0, via Wikimedia Commons",
+ "credit_file": "Katrin Radio Tower.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "AVDLCZ",
+  "licence": "CC0",
+  "file": "Katrin Radio Tower.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Katrin_Radio_Tower.jpg",
+  "title": "Katrin Radio Tower",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T03:53:39+00:00",
+ "story": ""
+}

@@ -251,6 +251,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T03:53:26+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T03:53:52+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -461,6 +473,22 @@
    "text": "Huang's recent turmoil has raised concerns about US AI chip diversion to China, CNBC reported.",
    "why": "Sentence concerns Huang's turmoil, not the headline's rules warning.",
    "at": "2026-12-01T03:18:50+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+   "headline": "White House names Sara Brenner acting FDA commissioner",
+   "claim": "S1",
+   "text": "Donald Trump pulled the nomination of Heidi Overton for the post two weeks ago, as support among Senate Republicans appeared to waver.",
+   "why": "source says pull was two weeks before Brenner's appointment, not before now",
+   "at": "2026-12-01T03:53:26+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/samsung-heavy-aims-for-worlds-first-large-floating-data-centre",
+   "headline": "Samsung Heavy aims to build world's first large floating data center in Texas",
+   "claim": "S1",
+   "text": "The project would test an alternative for an industry that is meeting a growing backlash, Bloomberg reported.",
+   "why": "source says industry is facing backlash, copy says meeting it",
+   "at": "2026-12-01T03:53:26+00:00"
   }
  ]
 }
