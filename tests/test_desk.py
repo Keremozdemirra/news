@@ -1754,6 +1754,39 @@ class Formats(Tmp):
         self.assertEqual(list(out), ["last12"])
         self.assertNotIn("Below the social bar", out["last12"])
 
+    def test_todays_web_posts_with_a_licensed_photo_feed_the_stories_when_the_feed_stalls(self):
+        """30 Nov 10:32 to 1 Dec 09:00 no feed post went out; the web tier kept publishing photo stories under the
+        social bar or on a type card, and last12 and number printed "nothing built (too little data)" all morning."""
+        w = _at(1, 7, 10)  # Tuesday: last12 at 06:15, number at 08:30
+        credit = "Photo: A. Person, CC BY 4.0, via Wikimedia Commons"
+
+        def web(n, head, hours_ago, photo=True, **kw):
+            pid = f"2026-11-2x-{n}"
+            kw = {"score": 8.2, "layout": "type", "credit": credit, "photo_file": f"{n}.jpg", "photo_kind": "place", **kw}
+            self.write_post(pid, status="web", tier="web", headlines=[head],
+                            published=(w - timedelta(hours=hours_ago)).isoformat(), **kw)
+            (desk.MEDIA / pid).mkdir(parents=True, exist_ok=True)
+            if photo:
+                (desk.MEDIA / pid / "photo.jpg").write_text("x")
+        web("a", "Xpeng expects robots to outearn cars", 1, layout="photo")
+        web("b", "Malaysia asks the US to name chip importers", 2)
+        web("sa", "Share-alike photo stays out", 1, credit="Photo: B, CC BY-SA 4.0, via Wikimedia Commons")
+        web("none", "No photo stays out", 1, photo=False)
+        web("sport", "Doncic asks NBA to spare a fan", 1, topic="Sport")
+        web("old", "Yesterday's post stays out", 10)  # 21:10 the day before
+        self.assertEqual(self.run_at(w, "last12"), {})  # two are not three
+        web("c", "China to require export licences for robots worth $2.5 billion", 3, figure="$2.5 billion")
+        out = self.run_at(w, "last12")
+        self.assertEqual(list(out), ["last12"])
+        for head in ("Xpeng", "Malaysia", "China"):
+            self.assertIn(head, out["last12"])
+        for head in ("Share-alike", "No photo", "Doncic", "Yesterday"):
+            self.assertNotIn(head, out["last12"])
+        self.assertIn(credit, out["last12"])  # the lead photo goes out with its credit
+        out = self.run_at(w.replace(hour=8, minute=40), "number")
+        self.assertEqual(list(out), ["number"])
+        self.assertIn("$2.5 billion", out["number"])
+
     def test_copy_rules_hold_in_every_format(self):
         """Nothing a reader sees says story, AI, or a stock phrase; question slides end on the same footer."""
         w = _at(2, 11)  # Wednesday: the Fill the number day

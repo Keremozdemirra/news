@@ -1229,11 +1229,20 @@ def _published(hours):
     Threads and Bluesky) at or above social_min_score. Instagram alone starved every story on 2026-11-27: a
     cooldown and the daily cap left 3 Instagram posts in 24 hours beside 48 on the web tier, so each builder
     stayed under its minimum and skipped without a word."""
-    cut = (now() - timedelta(hours=hours)).isoformat()
+    cut, day = (now() - timedelta(hours=hours)).isoformat(), now().strftime("%Y-%m-%d")
     # Sport is website-only: no story format may carry it, so every builder reads its posts through here
-    return [p for p, _ in posts() if (p.get("status") == "published"
-                                      or (p.get("status") == "web" and (p.get("score") or 0) >= CONFIG["social_min_score"]))
-            and p.get("kind") not in ("story", "data", "reel") and p.get("published", "") > cut and social_allowed(p)]
+    return [p for p, _ in posts() if p.get("kind") not in ("story", "data", "reel") and p.get("published", "") > cut
+            and (((p.get("status") == "published"
+                   or (p.get("status") == "web" and (p.get("score") or 0) >= CONFIG["social_min_score"])) and social_allowed(p))
+                 or (p.get("status") == "web" and p["published"][:10] == day and _web_photo_post(p)))]
+
+
+def _web_photo_post(p):
+    """A web-tier post of today that carries its own licensed photo (the credit and licence rules of _photo): a story
+    can show it even when its score sits under social_min_score or its card fell back to a type layout. 30 Nov 10:32
+    to 1 Dec 09:00 the feed stalled, the web tier kept publishing photo stories, and last12 and number built nothing.
+    Every other social rule (sport, withdrawn, event cap) still applies."""
+    return social_allowed({**p, "layout": None}) and bool(_photo(p)[0])
 
 
 def _queue_story(pid, html, title, delay=0, **extra):
