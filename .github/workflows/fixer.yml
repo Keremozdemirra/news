@@ -79,14 +79,22 @@ jobs:
           path: ${{ runner.temp }}/in
       # the same tools as ci, so the suite the agent runs is the suite the gate runs; bubblewrap is what the CLI's
       # subprocess scrub runs the agent's commands in (it refuses to start without it), socat its sandbox needs
+      - name: Tool cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+            ~/.npm
+          key: tools-${{ runner.os }}-ffmpeg-lean-sandbox-claude-v1
       - name: Tools
+        timeout-minutes: 8
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg bubblewrap socat
+          scripts/ensure-tools.sh ffmpeg-lean sandbox
           # Ubuntu 24.04's AppArmor blocks the user namespace bubblewrap needs ("setting up uid map: Permission denied",
           # dry run 46672902610); this throwaway VM lifts that so the agent's commands run inside the sandbox
           sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
-          npm install -g --silent @anthropic-ai/claude-code@2.1.319
+          scripts/ensure-tools.sh claude
       # The only secret in this workflow outside GITHUB_TOKEN. The subprocess scrub keeps it out of the Bash commands
       # the agent runs; the tool list has no web tools; dontAsk denies anything the allow list does not name.
       - name: Agent
@@ -165,10 +173,18 @@ jobs:
       # the filter runs before the patch is applied, so it is the base commit's filter that judges it
       - id: filter
         run: python3 -m aidaily.fixer filter "$RUNNER_TEMP/fix/fix.patch" || true
+      - name: Tool cache
+        if: steps.filter.outputs.filter == 'pass'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+          key: tools-${{ runner.os }}-ffmpeg-lean-v1
       - name: Tools
         if: steps.filter.outputs.filter == 'pass'
+        timeout-minutes: 8
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          scripts/ensure-tools.sh ffmpeg-lean
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
       - id: suite
         if: steps.filter.outputs.filter == 'pass'

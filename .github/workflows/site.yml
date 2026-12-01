@@ -71,6 +71,13 @@ jobs:
       - name: Live sitemap
         if: steps.changed.outputs.build == 'yes'
         run: curl -fsS --max-time 20 "$(python3 -c 'import json; print(json.load(open("desk.json"))["site_url"])')/sitemap.xml" -o live-sitemap.xml || echo "no live sitemap"
+      - name: Tool cache
+        if: steps.changed.outputs.build == 'yes'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+          key: tools-${{ runner.os }}-ffmpeg-v1
       - name: Build
         if: steps.changed.outputs.build == 'yes'
         env:
@@ -81,7 +88,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           # the 1200x630 link-preview images are cut with ffmpeg, which the runner image does not ship
-          command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          scripts/ensure-tools.sh ffmpeg
           # the games' share images get the day's date drawn on (aidaily/play.py); pinned, and a build without it still ships the undated cards
           python3 -m pip install --quiet -r requirements-build.txt || echo "::warning::Pillow did not install; share images go out undated"
           python3 -m aidaily site

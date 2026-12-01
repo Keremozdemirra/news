@@ -30,9 +30,16 @@ jobs:
           persist-credentials: false
       # Without these the render, video and share-image tests skip themselves and CI proves nothing about them.
       # google-chrome and node ship on the runner image (the page-turn tests drive that Chrome through Playwright); the step fails here if that ever changes.
+      - name: Tool cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+          key: tools-${{ runner.os }}-ffmpeg-lean-v1
       - name: Tools the tests need
+        timeout-minutes: 8
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          scripts/ensure-tools.sh ffmpeg-lean
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
           google-chrome --version && node --version && ffmpeg -version | head -1
       - name: Tests

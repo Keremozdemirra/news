@@ -37,9 +37,16 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Tool cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+          key: tools-${{ runner.os }}-ffmpeg-v1
       - name: Tools
+        timeout-minutes: 8
         run: |
-          command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          scripts/ensure-tools.sh ffmpeg
           python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q --require-hashes -r requirements-test.txt   # drives the Chrome already on the runner; no browser download
           # the site build as site.yml runs it: with Pillow, which draws the games' teasers and dated share images
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
