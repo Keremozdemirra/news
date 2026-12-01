@@ -2098,6 +2098,9 @@ def _s_chart(day, label):
 # most, after the ECB fix, inside Instagram's daily cap. It never takes the last room of the day from the news, and it
 # goes nowhere else: no article page, no cross-post, no story of its own.
 
+CAROUSEL_CORE = {"dfr", "ust2", "ust10"}  # the rows the carousel's second frame cannot go without
+
+
 def data_carousel():
     """Queue today's data carousel (queue/<day>-data): slide 1 the series that moved most over three months, slide 2
     the close as a table with each print's own date and the source line; the caption carries every figure as text.
@@ -2142,8 +2145,13 @@ def data_carousel():
     fx, fx_keys, re_rows, re_keys = _close_rows(m, today, every=True, max_days=CLOSE_MAX_DAYS)
     # the carousel's chart is as fresh as its close (CLOSE_MAX_DAYS): on 1 Dec it charted natural gas to 24 Nov
     best = _chart_pick(m, max_age=CLOSE_MAX_DAYS)
-    if len(fx) < 4 or len(re_rows) < 4 or not best:
-        return skip(f"too few prints ({len(fx)} currencies, {len(re_rows)} rates and energy, chart {'found' if best else 'none'})")
+    # owner, 1 Dec 2026 (quality over volume, never a stale print under "close"): the second frame stands on the three
+    # rates (ECB deposit rate, US 2-year, US 10-year); energy and gasoline join only when within CLOSE_MAX_DAYS. Four rows
+    # were required, and with EIA spot prices a week behind that left Monday, and many other days, without a carousel.
+    if len(fx) < 4 or not CAROUSEL_CORE <= set(re_keys) or not best:
+        return skip(f"too few prints ({len(fx)} currencies, {len(re_rows)} rates and energy, "
+                    f"missing {', '.join(sorted(CAROUSEL_CORE - set(re_keys))) or 'none'}, chart {'found' if best else 'none'})")
+    energy = any(markets.SERIES[k][3] == "eia" for k in re_keys if k in markets.SERIES)
     last = _last_slot()
     when = max(t, last + timedelta(minutes=CONFIG["spacing_minutes"] + extra_minutes(pid))) if last else t
     if when > t + timedelta(hours=CONFIG["max_hours_ahead"]):
@@ -2152,7 +2160,7 @@ def data_carousel():
     name, move, first, last_ = _chart_text(k, pts, a, b, pct)
     label = t.strftime("%-d %b")
     keys = fx_keys + re_keys
-    groups = [("Currencies", fx), ("Rates and energy", re_rows)]
+    groups = [("Currencies", fx), ("Rates and energy" if energy else "Rates", re_rows)]
     img = MEDIA / pid
     img.mkdir(parents=True, exist_ok=True)
     held = []

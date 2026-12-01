@@ -1264,6 +1264,59 @@ class Formats(Tmp):
         self.assertEqual(desk.audit(post), [])
         self.assertEqual(len(post["alts"]), 2)
 
+    def _monday_7_dec(self):
+        """Monday 7 Dec 2026 as the feeds leave it: today's ECB fix, Friday's Treasury print, and every EIA print a week
+        old (spot prices and the weekly gasoline price both dated Monday 30 Nov)."""
+        from datetime import date as D
+
+        def run(last, start, step, n=66):
+            end = D.fromisoformat(last)
+            return [[(end - timedelta(days=n - 1 - i)).isoformat(), round(start + i * step, 4)] for i in range(n)]
+        m = {"series": {"eurusd": run("2026-12-07", 1.05, 0.0008), "eurgbp": run("2026-12-07", 0.83, 0.0001),
+                        "eurtry": run("2026-12-07", 47.0, 0.05), "usdjpy": run("2026-12-07", 152.0, 0.12),
+                        "gbpusd": run("2026-12-07", 1.30, 0.0002), "ust2": run("2026-12-04", 4.40, 0.004),
+                        "ust10": run("2026-12-04", 4.70, 0.003), "brent": run("2026-11-30", 80.0, 0.17),
+                        "wti": run("2026-11-30", 76.0, 0.1), "henryhub": run("2026-11-30", 2.8, 0.008),
+                        "gasoline": [["2026-11-23", 3.06], ["2026-11-30", 3.07]]},
+             "dfr": {"value": 2.0, "since": "2026-09-16"}}
+        return m
+
+    def test_a_monday_with_week_old_energy_builds_the_carousel_on_the_three_rates(self):
+        """Owner, 1 Dec 2026: quality over volume, never a stale print under "close". The second frame needs the ECB
+        deposit rate and the two Treasury yields; energy joins only within CLOSE_MAX_DAYS, so a Monday with gasoline seven
+        days old builds a carousel of rates alone (four rows were required, and Monday went without one)."""
+        from datetime import datetime, timezone
+        import contextlib
+        import io
+        made, seen = self.data_at(datetime(2026, 12, 7, 16, 40, tzinfo=timezone.utc), self._monday_7_dec())
+        self.assertEqual(len(made), 1)
+        post = json.loads(Path(made[0]).read_text())
+        cap, close = post["caption"], seen["close"][0]
+        self.assertIn("\nRates\n", cap)
+        self.assertNotIn("Rates and energy", cap + close)
+        self.assertIn(">Rates<", close)
+        for line in ("ECB deposit rate: 2.00%, unchanged since 16 Sep", "US 2-year: ", "US 10-year: "):
+            self.assertIn(line, cap)
+        for stale in ("Brent", "WTI", "Natural gas", "US gasoline", "30 Nov"):
+            self.assertNotIn(stale, cap + close)  # a week-old print is never shown as the close
+        self.assertNotIn("Energy Information", cap + close)
+        # a yield missing too leaves the frame without its anchor: no carousel
+        thin = self._monday_7_dec()
+        del thin["series"]["ust2"]
+        os.remove(made[0])  # the same Monday again, without its carousel
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(self.data_at(datetime(2026, 12, 7, 16, 40, tzinfo=timezone.utc), thin)[0], [])
+        self.assertIn("missing ust2", out.getvalue())
+
+    def test_no_carousel_on_a_target_closing_day(self):
+        from datetime import datetime, timezone
+        import contextlib
+        import io
+        m = self._monday_7_dec()  # fresh prints, but 25 Dec has no ECB fix
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(self.data_at(datetime(2026, 12, 25, 16, 40, tzinfo=timezone.utc), m)[0], [])
+        self.assertIn("TARGET closing day", out.getvalue())
+
     def test_a_data_slide_that_fails_the_visual_gate_holds_the_carousel(self):
         with mock.patch.object(desk, "_gate", side_effect=lambda html, png, *a, **k: ["text off the canvas: 'EUR/TRY'"] if "Rates" in html else []):
             made, _ = self.data_at(_at(0, 16, 40), self._data_close())
