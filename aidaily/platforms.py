@@ -73,10 +73,19 @@ def _fit(head, detail, tail, limit, measure=len):
     def clip(text, room):
         if measure(text) <= room:
             return text
+        # whole sentences first: a cut sentence can say something else ("rose to $3.5…" for "$3.5 billion")
+        sents = _sentences(text)
+        while len(sents) > 1 and measure(" ".join(sents)) > room:
+            sents.pop()
+        if measure(" ".join(sents)) <= room:
+            return " ".join(sents)
         words = text.split()
         while words and measure(" ".join(words) + "…") > room:
             words.pop()
-        return (" ".join(words) + "…") if words else ""
+        # nor a cut that ends on a figure or a small word ("rose to …"), or leaves a comma before the ellipsis
+        while words and (re.search(r"\d", words[-1]) or words[-1].lower() in desk.TRAIL_WORDS):
+            words.pop()
+        return (" ".join(words).rstrip(",;:-–—") + "…") if words else ""
 
     text = build(head, detail)
     if measure(text) <= limit:
@@ -126,7 +135,8 @@ ABBREV = re.compile(r"(?:^|[\s(])(?:[A-Z](?:\.[A-Z])*|Mr|Mrs|Ms|Dr|Prof|Inc|Corp
 
 
 def _sentences(text):
-    parts = [x for x in re.split(r"(?<=[.!?])\s+", (text or "").strip()) if x]
+    # a sentence may end inside its closing quote: 'He said "we will win." The team left.' is two
+    parts = [x for x in re.split(r"(?<=[.!?])\s+|(?<=[.!?][\"”’])\s+", (text or "").strip()) if x]
     out = []
     for x in parts:
         if out and (ABBREV.search(out[-1]) or x[:1].islower()):
@@ -218,7 +228,8 @@ def threads_reply_text(post):
 def threads_plain_reply_text(post):
     """The source reply without a link, for the one retry after Threads refused the linked one: the newsrooms by
     name and where the story lives."""
-    names = [n for n in (post.get("sources") or []) if n][:3]
+    from . import outlets
+    names = outlets.newsrooms(post)[:3]
     lead = f"Sources: {', '.join(names)}." if names else "Sources are named and linked"
     return f"{lead} Full story on {desk.brand_domain()}" if names else f"{lead} on {desk.brand_domain()}"
 
@@ -386,7 +397,9 @@ def telegram_caption(post):
     """A channel post in the house style of news channels (parse_mode HTML): the headline in bold, two sentences
     at most, then one quiet line with the sources link and the topic hashtag (Telegram's post search
     finds channel posts by hashtag). 1024 characters as Telegram counts them, after the markup."""
-    names = [n for n in (post.get("sources") or []) if n][:3]
+    from . import outlets
+    # newsrooms only: "Per Bloomberg, Techmeme" named an aggregator, "New York Times, The New York Times" one paper twice
+    names = [n.lstrip("@") for n in outlets.newsrooms(post)][:3]
     per = f"Per {', '.join(_h(n) for n in names)}" if names else ""
     link = f'<a href="{_h(story_page(post, "telegram"))}">Sources</a>'
     tag = telegram_tag(post)
@@ -431,7 +444,8 @@ def facebook_lede(post):
     head = _head(post).rstrip()
     if len(head) > FACEBOOK_LEDE:
         head = head[:FACEBOOK_LEDE - 1].rsplit(" ", 1)[0].rstrip(",;:")
-    return head if head[-1:] in ".!?" else f"{head}."
+    # a headline that ends in a quoted question or an ellipsis already ends: no 'the end?".' or '….'
+    return head if re.search(r"[.!?…][\"'”’)]?$", head) else f"{head}."
 
 
 FACEBOOK_LEDE = 120

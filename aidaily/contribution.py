@@ -50,6 +50,13 @@ def _day(d):
     return f"{d.day} {d:%b}"
 
 
+def _sentence(text):
+    """The text with one closing full stop: an earlier headline ending in a question keeps its "?" (not "?."), and a
+    source named "U.S. Treasury Dept." gets no second stop."""
+    text = (text or "").strip()
+    return text if re.search(r"[.!?…][\"'”’)]?$", text) else f"{text}."
+
+
 # ---------------------------------------------------------------------------------------------------------------
 # (a) primary source
 
@@ -93,7 +100,8 @@ def primary(post):
 # explainers.EXPLAINERS on purpose: "gold" there finds a gold medal, "euro" finds Euro 2028.
 EIA = "https://www.eia.gov/dnav/"
 SERIES = {
-    "brent": (r"\b(?:oil prices?|crude|Brent|OPEC\+?)\b", "Brent crude was {v} a barrel on {d}",
+    # not "palm oil prices": Brent is not their price
+    "brent": (r"(?<!palm )(?<!olive )(?<!vegetable )\b(?:oil prices?|crude|Brent|OPEC\+?)\b", "Brent crude was {v} a barrel on {d}",
               "EIA", EIA + "pet/hist/RBRTED.htm"),
     "wti": (r"\b(?:WTI|West Texas)\b", "WTI crude was {v} a barrel on {d}", "EIA", EIA + "pet/hist/RWTCD.htm"),
     "henryhub": (r"\bHenry Hub\b|\bU\.?S\.? natural gas\b", "US natural gas at Henry Hub was {v} per MMBtu on {d}",
@@ -113,7 +121,8 @@ SERIES = {
                "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"),
     "eurusd": (r"\beuro\b(?=.*\bdollar\b)|\bdollar\b(?=.*\beuro\b)", "One euro bought {v} on {d}", "ECB reference rates",
                "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"),
-    "eurtry": (r"\blira\b", "One euro bought {v} lira on {d}", "ECB reference rates",
+    # the Turkish lira only: the Lebanese and Syrian pounds are also called lira
+    "eurtry": (r"(?<!Lebanese )(?<!Syrian )\blira\b", "One euro bought {v} lira on {d}", "ECB reference rates",
                "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"),
 }
 ECB = r"\bECB\b|\bEuropean Central Bank\b"
@@ -221,7 +230,7 @@ def archive(post, earlier):
     week = [h for h in hits if when - h[0] <= timedelta(days=WEEK)]
     lead = f"BoardRead's {_ordinal(len(week) + 1)} report on {name} in seven days. " if len(week) >= 2 else ""
     return {"type": "archive", "label": LABELS["archive"], "source": "BoardRead", "url": desk.story_url(q["id"]),
-            "ref": q["id"], "text": f"{lead}On {_day(qt)}: {_head(q).rstrip('.')}."}
+            "ref": q["id"], "text": f"{lead}On {_day(qt)}: {_sentence(_head(q))}"}
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -306,7 +315,7 @@ def line(post, with_source=True):
     text = c["text"].strip()
     src = c.get("source") or ""
     if with_source and c["type"] in ("primary", "data") and src and src.split(" (")[0].lower() not in text.lower():
-        text = f"{text} Source: {src}."
+        text = f"{_sentence(text)} Source: {_sentence(src)}"
     return f"{c['label']}: {text}"
 
 

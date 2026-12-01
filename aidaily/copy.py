@@ -1223,13 +1223,16 @@ def figure_ok(fig, seen):
 
 
 # a full stop that ends an abbreviation ends no sentence: "found on Nov. 3." is one sentence, not two
+# a middle initial too: "John F. Kennedy" was split at "F." into a one-word sentence
 ABBR = re.compile(r"(?:^|\s)(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Mr|Mrs|Ms|Dr|St|Gov|Sen|Rep|Gen|Lt|"
-                  r"Col|Corp|Inc|Ltd|No|vs|[A-Z]\.[A-Z]|U\.S|U\.K|U\.N)\.$")
+                  r"Col|Corp|Inc|Ltd|No|vs|[A-Z]\.[A-Z]|U\.S|U\.K|U\.N|[A-Z])\.$")
 
 
 def sentences(text):
     out = []
-    for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"“‘'])", text or ""):
+    # a sentence may end inside its closing quote ('He said "we will win." The team left.'): left joined, the next
+    # sentence went wherever the quoted one went, cut by strip_copied with it
+    for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"“‘'])|(?<=[.!?][\"”’])\s+(?=[A-Z0-9\"“‘'])", text or ""):
         if not x.strip():
             continue
         if out and ABBR.search(out[-1]):

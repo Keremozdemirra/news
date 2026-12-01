@@ -418,7 +418,10 @@ def hashtags(post):
     description hashtags above the title (support.google.com/youtube/answer/6390658)."""
     topic = re.sub(r"[^A-Za-z0-9]", "", (desk.CONFIG.get("bluesky_topic_tags") or {}).get(post.get("topic") or "", "")
                    or post.get("topic") or "")
-    who = re.sub(r"[^A-Za-z0-9]", "", "".join(w[:1].upper() + w[1:] for w in (post.get("company") or post.get("person") or "").split()))
+    # accents fold first, as desk._tag does: "Pedro Sánchez" is #PedroSanchez, not #PedroSnchez
+    import unicodedata
+    name = unicodedata.normalize("NFKD", post.get("company") or post.get("person") or "").encode("ascii", "ignore").decode()
+    who = re.sub(r"[^A-Za-z0-9]", "", "".join(w[:1].upper() + w[1:] for w in name.split()))
     return " ".join(x for x in ("#Shorts", f"#{topic}" if topic else "", f"#{who}" if 2 < len(who) < 30 else "") if x)
 
 

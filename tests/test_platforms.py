@@ -251,7 +251,8 @@ class Text(Env):
         self.assertLessEqual(platforms._visible(long), 1024)
         self.assertTrue(long.endswith("#business\nt.me/boardread"))
         named = platforms.telegram_caption(post(sources=["Reuters", "FT"]))
-        self.assertIn("Per Reuters, FT · <a href=", named)  # E094: the outlets named inline
+        # E094: the outlets named inline, by their full names (outlets.newsrooms: "FT" is the Financial Times)
+        self.assertIn("Per Reuters, Financial Times · <a href=", named)
 
     def test_digest_text_lists_headlines_with_story_links(self):
         day = desk.datetime(2026, 11, 30, 19, 0, tzinfo=desk.timezone.utc)

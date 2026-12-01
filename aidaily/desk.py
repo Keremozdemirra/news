@@ -294,7 +294,12 @@ def outlets(m, s):
             continue
         seen.add(fam.group(1).lower()) if fam else None
         kept.append(o)
-    return kept
+    # an aggregator or a social handle points at the reporting and is not a newsroom: "Reported by TechCrunch;
+    # @edwinarbus." went to Instagram, where "@edwinarbus" mentions whoever holds that Instagram name (2026-11-28-2056-1).
+    # It stays only when nothing else is left (outlets.newsrooms, the rule the site and the newsletter use), without "@"
+    from . import outlets as O
+    real = [o for o in kept if not O.is_aggregator(o)]
+    return real or [o.lstrip("@") for o in kept]
 
 
 OUTLET_FAMILY = re.compile(r"^(CNBC|BBC|Bloomberg|Reuters|Al Jazeera|NPR|DW)\b", re.I)
@@ -316,13 +321,39 @@ def growth(name):
 TOPIC_ALT = {"AI": "#artificialintelligence", "Tech": "#technology", "Business": "#companies", "Markets": "#investing",
              "Economy": "#macro", "Politics": "#government", "World": "#geopolitics", "Culture": "#culture",
              "Sport": "#sports"}
-# a subject the headline names, as a tag people search
-SUBJECT_TAGS = (("inflation", "#inflation"), ("tariff", "#tariffs"), ("election", "#elections"), ("vote", "#elections"),
-                ("oil", "#oil"), ("crude", "#oil"), ("recession", "#recession"), ("gdp", "#gdp"), ("ipo", "#ipo"),
-                ("earnings", "#earnings"), ("profit", "#earnings"), ("rate", "#interestrates"), ("bank", "#banking"),
-                ("crypto", "#crypto"), ("bitcoin", "#bitcoin"), ("chip", "#semiconductors"), ("hack", "#cybersecurity"),
-                ("breach", "#cybersecurity"), ("merger", "#mergers"), ("acqui", "#mergers"), ("deal", "#dealmaking"),
-                ("trade", "#trade"), ("housing", "#housing"), ("rent", "#housing"), ("energy", "#energy"))
+# a subject the headline names, as a tag people search. Whole words, not prefixes: "bank" tagged a West Bank story
+# #banking, "rent" a computing deal #housing, "acqui" an acquittal #mergers, "trade" a trade-secrets suit #trade, "rate"
+# a jobless rate #interestrates and "vote" a union ballot #elections (edge-case audit 2026-12-01). First match wins.
+SUBJECT_TAGS = (
+    (r"inflation(?:ary)?", "#inflation"), (r"tariffs?", "#tariffs"), (r"elections?|electoral|voters", "#elections"),
+    (r"(?<!palm )(?<!olive )(?<!cooking )(?<!vegetable )(?:oil|oilfields?|crude)", "#oil"), (r"recessions?", "#recession"),
+    (r"gdp", "#gdp"), (r"ipos?", "#ipo"), (r"earnings|(?<![-\w])profits?", "#earnings"),
+    (r"(?:interest|policy|key|benchmark|base|lending|deposit) rates?|rate (?:cuts?|hikes?|decisions?)|"
+     r"(?:raise[sd]?|raising|cuts?|cutting|holds?|holding|lowers?|lowered) (?:interest )?rates", "#interestrates"),
+    (r"central banks?|reserve bank|bank of (?:england|japan|canada|korea|israel|thailand|russia|mexico|france|italy|spain)",
+     "#centralbanks"),
+    (r"(?<!west )(?<!food )(?<!blood )(?<!river )(?<!seed )(?<!sperm )(?:banks?|banking|bankers?)(?! holidays?)", "#banking"),
+    (r"crypto(?:currenc(?:y|ies))?", "#crypto"), (r"bitcoins?", "#bitcoin"),
+    (r"(?<!blue-)(?<!blue )(?<!bargaining )(?:chips?|chipmakers?|semiconductors?)", "#semiconductors"),
+    (r"hack(?:s|ed|ers?|ing)?|cyberattacks?|ransomware|(?:data|security) breach(?:es)?|breach(?:es|ed|ing)?(?=.* data\b)", "#cybersecurity"),
+    (r"mergers?|acquisitions?|acquires?|acquired|acquiring|takeovers?", "#mergers"),
+    (r"(?<!insider )trade(?! secrets?\b)(?! unions?\b)(?! desk\b)(?<!ai trade)(?<!carry trade)", "#trade"),
+    (r"(?<!trade )(?<!peace )(?<!ceasefire )(?<!hostage )(?<!coalition )(?<!plea )(?<!budget )(?<!climate )deals?", "#dealmaking"),
+    (r"housing|rents|rental|renters|home prices|house prices", "#housing"), (r"energy", "#energy"))
+# a headline about deaths or violence: no brand tag the headline itself does not name (a drone attack that killed two
+# Italians went out tagged with their employer, 2026-11-25) and no "send this to a colleague" ask under it
+GRAVE = re.compile(r"\b(?:kill(?:s|ed|ings?)?|dead|deaths?|died|dies|fatal\w*|murder\w*|shooting|stabbing|massacre|"
+                   r"suicide|rape[sd]?|sexual abuse|bodies)\b", re.I)
+
+
+def grave(headline):
+    return bool(GRAVE.search(headline or ""))
+
+
+def subject_tag(headline):
+    """The subject tag the headline names, or ""."""
+    low = " ".join((headline or "").lower().split())
+    return next((t for rx, t in SUBJECT_TAGS if re.search(rf"(?<![\w-])(?:{rx})(?![\w-])", low)), "")
 
 
 def _tag(name):
@@ -360,8 +391,11 @@ def hashtags(m, s):
     topic = s.get("topic") or ""
     section = CONFIG["topic_tags"].get(topic, "")
     head = (m.get("headline") or s.get("headline") or s.get("title") or "").lower()
-    entity = _tag(s.get("company")) or _tag(s.get("person"))
-    subject = next((t for k, t in SUBJECT_TAGS if re.search(rf"\b{k}", head)), "")
+    company = _tag(s.get("company"))
+    if company and grave(head) and not R.T.in_headline((s.get("company") or "").strip(), head):
+        company = ""
+    entity = company or _tag(s.get("person"))
+    subject = subject_tag(head)
     tags = [t for t in dict.fromkeys([section, entity, subject]) if t][:3]
     # only for a real post (it has an id): a caption built outside the queue has no previous post to differ from
     if m.get("id") and TOPIC_ALT.get(topic) and set(tags) == last_post_tags(m["id"]):
@@ -476,7 +510,10 @@ COMPANY_TOPICS = ("AI", "Tech", "Business", "Markets", "Economy")
 def send_line(m, s):
     """The closing line. With send_prompt on, one of the approved lines in desk.json that names a kind of colleague
     close to the topic; the pick is a hash of the headline, so a rerun of the same story gives the same line
-    and different stories rotate through the set."""
+    and different stories rotate through the set. Under a headline about deaths or violence there is no closing ask:
+    "Send this to a colleague who tracks global risk" under "Floods kill at least 34" reads as promotion of a tragedy."""
+    if grave(m.get("headline")):
+        return ""
     if not growth("send_prompt"):
         return CONFIG["send_line"]
     topic = s.get("topic") or ""
@@ -557,7 +594,7 @@ def with_ai_line(text, limit=2200):
     while body and len(body) + len(line) + 2 > limit:
         cut = body.rsplit(" ", 1)[0] if body.rsplit("\n", 1)[-1].startswith("#") and " #" in body.rsplit("\n", 1)[-1] else body.rsplit("\n", 1)[0]
         if cut == body:
-            body = body[:limit - len(line) - 3]
+            body = body[:limit - len(line) - 3].rsplit(" ", 1)[0]  # never half a word or half a link
             break
         body = cut.rstrip()
     return f"{body}\n\n{line}" if body else line
@@ -579,9 +616,20 @@ def caption(m, s, cta=True):
         mid += [added, ""]
     elif so_what(s):
         mid += [f"{CONFIG.get('so_what_label', 'What it means')}: {so_what(s)}", ""]
-    lines = head_lines + mid + [f"Reported by {reported_by(src)}.", "",
-                                CONFIG["source_line"] if cta else "", send_line(m, s), "", " ".join(hashtags(m, s))]
-    text = re.sub(r"\n{3,}", "\n\n", "\n".join(lines))
+    # no "Reported by ." when every name was an aggregator the config drops
+    foot = ([f"Reported by {reported_by(src)}.", ""] if src else []) + [
+        CONFIG["source_line"] if cta else "", send_line(m, s), "", " ".join(hashtags(m, s))]
+
+    def build(lead_):
+        return re.sub(r"\n{3,}", "\n\n", "\n".join(head_lines + [lead_] + mid[1:] + foot))
+    # Instagram's 2,200 characters (the AI line included): the report's last sentences give way first, so the
+    # attribution and the tags are never the part cut off
+    room = 2200 - (len(ai_line()) + 2 if ai_line() else 0)
+    sents = copy.sentences(lead)
+    text = build(lead)
+    while len(text) > room and len(sents) > 1:
+        sents.pop()
+        text = build(" ".join(sents))
     text = text if len(text) <= 2200 else text[:2190].rsplit("\n", 1)[0]
     return with_ai_line(text)
 
@@ -3265,11 +3313,33 @@ def telegram_quiz_text(q):
     blanked headline, the full headline as the explanation."""
     if q.get("type") != "bigger":
         head_ = _head(q["posts"][0])
-        return (f"{q['title']}: {q['question']}"[:300], [o[:100] for o in q["options"]], q["answer"],
-                f"{q['options'][q['answer']]}. {head_}"[:200])
+        return (_clip(f"{q['title']}: {q['question']}", 300), [_clip(o, 100) for o in q["options"]], q["answer"],
+                _clip(f"{_stop(q['options'][q['answer']])} {head_}", 200))
     (first, mf), (second, ms) = q["first"], q["second"]
-    figs = f"{mf[0]}: {first['figure'].strip()}. {ms[0]}: {second['figure'].strip()}."
-    return "Which is bigger?", list(q["options"]), q["answer"], f"{figs} From stories on {SITE_DOMAIN()}."[:200]
+    figs = f"{mf[0]}: {_stop(first['figure'].strip())} {ms[0]}: {_stop(second['figure'].strip())}"
+    tail = f" From stories on {SITE_DOMAIN()}."
+    return "Which is bigger?", list(q["options"]), q["answer"], (figs + tail if len(figs + tail) <= 200 else _clip(figs, 200))
+
+
+def _stop(text):
+    """The text as a sentence: one full stop, never "Inc.." or "?."."""
+    text = (text or "").rstrip()
+    return text if re.search(r"[.!?…][\"'”’)]?$", text) else f"{text}."
+
+
+def _clip(text, limit):
+    """Text within `limit` characters, cut at a word with "…": a Telegram poll field cut mid-word ("Nvidi") or
+    mid-figure ("$3.5" for "$3.5 billion") says something else."""
+    if len(text) <= limit:
+        return text
+    words = text[:limit].split(" ")[:-1]
+    while words and (re.search(r"\d", words[-1]) or words[-1].lower() in TRAIL_WORDS):
+        words.pop()
+    return (" ".join(words).rstrip(",;:-–—") + "…") if words else text[:limit - 1] + "…"
+
+
+# a cut never ends on these: "rose to …", "the …"
+TRAIL_WORDS = {"a", "an", "the", "of", "to", "in", "on", "at", "by", "for", "with", "and", "or", "from", "as", "than", "its"}
 
 
 def telegram_quiz_reveal_text(q):
