@@ -1,6 +1,7 @@
 {
  "since": {
-  "wf-webcheck": "2026-12-01T17:50:29+00:00"
+  "wf-webcheck": "2026-12-01T17:50:29+00:00",
+  "wf-ci": "2026-12-01T18:20:32+00:00"
  },
  "issue": 58,
  "reported": [
@@ -8,6 +9,7 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46705142179))."
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46705142179)).",
+  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46712692755)). The desk keeps running that code."
  }
 }
