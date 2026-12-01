@@ -1973,27 +1973,42 @@ def data_carousel():
     t = now()
     day = t.strftime("%Y-%m-%d")
     pid = f"{day}-data"
-    if not at or paused() or t.weekday() > 4 or (QUEUE / pid / "post.json").exists() or cooldown_until():
+    if not at or paused() or t.weekday() > 4 or (QUEUE / pid / "post.json").exists():
         return []
     start = t.replace(hour=int(at[:2]), minute=int(at[3:]), second=0, microsecond=0)
     if not start <= t < start + timedelta(hours=CONFIG.get("story_grace_hours", 3)):
         return []
+
+    def skip(why):
+        # inside its window every run says why: 30 Nov 2026 had no carousel and no word of why
+        print(f"data carousel not built: {why}")
+        return []
+    if cooldown_until():
+        return skip(f"Instagram is cooling down until {cooldown_until():%H:%M} UTC")
     pending = sum(1 for p, _ in posts() if p.get("status") == "queued" and p.get("kind") != "story")
-    if daily_cap() - published_last_24h() - pending < 2 or feed_room() < 1:  # it takes a feed slot (E068)
-        return []  # the carousel is one of the day's feed posts and never takes the last cap place from the news
+    if daily_cap() - published_last_24h() - pending < 2:
+        # the carousel is one of the day's feed posts and never takes the last cap place from the news
+        return skip(f"the 24-hour cap ({daily_cap()}) leaves the news fewer than two places")
+    if feed_room() < 1:  # it takes a feed slot (E068)
+        hours = sorted((CONFIG.get("platform_slots_utc") or {}).get("instagram") or [])
+        began = [h for h in hours if h <= t.hour]
+        held = _carousel_slot_held(hours, t) if hours else None
+        if began and held and began[-1] < held:
+            return skip(f"the {began[-1]:02d}:00 feed slot is taken; it waits for the {held:02d}:00 slot")
+        return skip("no feed slot is open (a queued post holds it, or the day's feed posts are used)")
     m = markets.load(live=False)
     today = t.date()
     fix = markets.stat(m, "eurusd")
     if not fix or fix[2] != today.isoformat():
-        return []
+        return skip(f"no ECB fix for today yet (latest {fix[2] if fix else 'none'})")
     fx, fx_keys, re_rows, re_keys = _close_rows(m, today, every=True)
     best = _chart_pick(m)
     if len(fx) < 4 or len(re_rows) < 4 or not best:
-        return []
+        return skip(f"too few prints ({len(fx)} currencies, {len(re_rows)} rates and energy, chart {'found' if best else 'none'})")
     last = _last_slot()
     when = max(t, last + timedelta(minutes=CONFIG["spacing_minutes"] + extra_minutes(pid))) if last else t
     if when > t + timedelta(hours=CONFIG["max_hours_ahead"]):
-        return []
+        return skip(f"the schedule is full until {when:%H:%M} UTC")
     _, k, pts, a, b, pct = best
     name, move, first, last_ = _chart_text(k, pts, a, b, pct)
     label = t.strftime("%-d %b")
@@ -2759,14 +2774,15 @@ def _feed_posts():
 
 def _carousel_slot_held(hours, t):
     """The data carousel's feed slot: the first one at or after data_carousel_at, held on weekdays until the carousel is
-    queued or for its first half hour, so a news post cannot take it first; an unbuilt carousel (no ECB fix) then
-    costs the news half an hour of that slot, not the slot."""
+    built (queued, or held by its gate) or until :59 of that slot's hour, so a news post cannot take it first. Half an
+    hour was shorter than the 35 minutes between daily runs, so on some days no run could build it before the news came;
+    an unbuilt carousel (no ECB fix) now costs the news the slot's first hour, not the slot."""
     at = CONFIG.get("data_carousel_at")
     if not at or t.weekday() > 4 or (QUEUE / f"{t:%Y-%m-%d}-data" / "post.json").exists():
         return None
     start = t.replace(hour=int(at[:2]), minute=int(at[3:]), second=0, microsecond=0)
     later = [h for h in hours if h * 60 >= int(at[:2]) * 60 + int(at[3:])]
-    if not later or t >= start.replace(hour=min(later), minute=0) + timedelta(minutes=30):
+    if not later or t >= start.replace(hour=min(later), minute=59):
         return None
     return min(later)
 

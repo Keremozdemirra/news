@@ -101,8 +101,30 @@ class Pacing(Tmp):
         with mock.patch.object(desk, "now", return_value=base):
             self.assertEqual(desk.feed_room(news=True), 0)  # the 17:00 slot waits for the 16:30 carousel
             self.assertEqual(desk.feed_room(), 1)  # the carousel itself takes it
+        # held until the carousel is built or 17:59: half an hour was shorter than the 35-minute gap between daily runs,
+        # so a day whose daily runs fell at 16:55 and 17:30 gave the slot to the news (about one weekday in seven)
         with mock.patch.object(desk, "now", return_value=base.replace(minute=40)):
-            self.assertEqual(desk.feed_room(news=True), 1)  # no carousel after half an hour: the news has the slot
+            self.assertEqual(desk.feed_room(news=True), 0)
+        with mock.patch.object(desk, "now", return_value=base.replace(minute=59)):
+            self.assertEqual(desk.feed_room(news=True), 1)  # no carousel by 17:59: the news has the slot
+        with mock.patch.object(desk, "now", return_value=base.replace(minute=40)):
+            self.write_post(f"{base:%Y-%m-%d}-data", kind="data", status="held", tier="instagram")
+            self.assertEqual(desk.feed_room(news=True), 1)  # built (here held by its gate): the slot is free again
+
+    def test_a_data_carousel_that_is_not_built_says_why(self):
+        """30 Nov 2026: no carousel and no word of why (the one-a-day feed cap had been used by 16:30)."""
+        import io
+        from contextlib import redirect_stdout
+        base = desk.now().replace(hour=16, minute=45, second=0, microsecond=0)
+        while base.weekday() > 4:
+            base -= timedelta(days=1)
+        self.write_post("n14", status="published", tier="instagram", published=base.replace(hour=14, minute=5).isoformat())
+        with mock.patch.object(desk, "now", return_value=base), redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(desk.data_carousel(), [])
+        self.assertIn("data carousel not built: the 14:00 feed slot is taken; it waits for the 17:00 slot", out.getvalue())
+        with mock.patch.object(desk, "now", return_value=base.replace(hour=15)), redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(desk.data_carousel(), [])
+        self.assertEqual(out.getvalue(), "")  # before its hour: nothing to say
 
     def test_telegram_posts_once_per_fixed_slot(self):
         self.assertEqual(desk.CONFIG["platform_slots_utc"]["telegram"], [7, 10, 13, 15, 17, 21])
