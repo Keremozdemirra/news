@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-01-1251-2",
+ "batch": "2026-12-01-1251",
+ "n": 2,
+ "created": "2026-12-01T12:52:01+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Ford World Headquarters under clouds, next to F-150, from parking lot (2).jpg",
+   "credit": "Photo: 42-BRT, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "42-BRT",
+    "licence": "CC BY 4.0",
+    "file": "Ford World Headquarters under clouds, next to F-150, from parking lot (2).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ford_World_Headquarters_under_clouds%2C_next_to_F-150%2C_from_parking_lot_%282%29.jpg",
+    "title": "Ford World Headquarters under clouds, next to F-150, from parking lot (2)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ford to end car production in Germany, cutting 2,300 jobs\n\nFord says production costs in Germany and increased competition leave no viable path to profitable vehicle manufacturing. Ford's end of car production in Cologne leads to the loss of 2,300 jobs.\n\nReported by Politico Europe; The Wall Street Journal; Financial Times.\n\nSend this to a colleague who covers Ford.\n\n#business #ford\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/ford-will-end-car-production-in-germany-as-ailing-auto-industry-suffers-fresh-blow/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+  "https://www.politico.eu/article/ford-will-end-car-production-in-germany-as-ailing-auto-industry-suffers-fresh-blow/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f"
+ ],
+ "headlines": [
+  "Ford to end car production in Germany, cutting 2,300 jobs"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Ford World Headquarters under clouds, next to F-150, from parking lot (2).jpg",
+ "photo_kind": "place",
+ "photo_alt": "Electric car charging points in a car park",
+ "score": 8.948,
+ "figure": "2,300",
+ "company": "Ford",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Ford Cologne plant",
+ "orgs": [
+  "Ford"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Ford says production costs in Germany and increased competition leave no viable path to profitable vehicle manufacturing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ford's end of car production in Cologne leads to the loss of 2,300 jobs.",
+ "supported": "3e1886afe019",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "The Wall Street Journal",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-12-01T11:35:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-01T11:58:29+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-01T12:27:26+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 61,
+    "s": "2,300",
+    "quote": "… making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/ford-will-end-car-production-in-germany-as-ailing-auto-industry-suffers-fresh-blow/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+  "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f"
+ ],
+ "credit": "Photo: 42-BRT, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Ford World Headquarters under clouds, next to F-150, from parking lot (2).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "42-BRT",
+  "licence": "CC BY 4.0",
+  "file": "Ford World Headquarters under clouds, next to F-150, from parking lot (2).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ford_World_Headquarters_under_clouds%2C_next_to_F-150%2C_from_parking_lot_%282%29.jpg",
+  "title": "Ford World Headquarters under clouds, next to F-150, from parking lot (2)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T12:52:01+00:00",
+ "story": ""
+}

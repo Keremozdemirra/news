@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T12:36:33+00:00",
-   "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-   "facts": 1
-  },
-  {
    "at": "2026-11-29T14:11:28+00:00",
    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376195/police-remove-suspected-card-skimming-device-mini-camera-hsbc-atm",
    "facts": 0
@@ -388,6 +383,16 @@
   {
    "at": "2026-12-01T12:13:11+00:00",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+   "facts": 2
+  },
+  {
+   "at": "2026-12-01T12:47:52+00:00",
+   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
+   "facts": 2
+  },
+  {
+   "at": "2026-12-01T12:47:52+00:00",
+   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
    "facts": 2
   }
  ]

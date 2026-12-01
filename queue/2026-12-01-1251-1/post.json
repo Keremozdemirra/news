@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-01-1251-1",
+ "batch": "2026-12-01-1251",
+ "n": 1,
+ "created": "2026-12-01T12:51:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Danantara chief investment officer Pandu Sjahrir resigns\n\nDanantara is Indonesia's sovereign wealth fund, which has quickly become a fixture in the largest economy in south-east Asia. President Prabowo Subianto introduced the fund last February. Danantara is central to Prabowo's target of 8% economic growth.\n\nReported by Financial Times; The Straits Times; South China Morning Post.\n\nSend this to a colleague who covers Danantara.\n\n#business #danantara\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
+  "https://www.scmp.com/week-asia/economics/article/3376452/indonesian-wealth-fund-executive-steps-down-amid-leadership-shake-ups",
+  "https://www.straitstimes.com/asia/se-asia/sovereign-fund-danantara-indonesias-chief-investment-officer-steps-down"
+ ],
+ "headlines": [
+  "Danantara chief investment officer Pandu Sjahrir resigns"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.395,
+ "figure": "",
+ "company": "Danantara",
+ "ticker": null,
+ "person": "Pandu Sjahrir",
+ "person_role": "Indonesian investor, Danantara chief investment officer",
+ "image_query": "Jakarta skyline",
+ "orgs": [
+  "Danantara"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Danantara is Indonesia's sovereign wealth fund, which has quickly become a fixture in the largest economy in south-east Asia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "President Prabowo Subianto introduced the fund last February. Danantara is central to Prabowo's target of 8% economic growth.",
+ "supported": "e70a3dd81f1e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-01T09:10:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-01T11:07:55+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-01T12:07:43+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 106,
+    "s": "8%",
+    "quote": "… to the Indonesian president’s ambitious target of 8 per cent economic growth.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/week-asia/economics/article/3376452/indonesian-wealth-fund-executive-steps-down-amid-leadership-shake-ups",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/0ec972ac-6740-472c-9c43-ae7509a5e496?syn-25a6b1a6=1",
+  "https://www.scmp.com/week-asia/economics/article/3376452/indonesian-wealth-fund-executive-steps-down-amid-leadership-shake-ups",
+  "https://www.straitstimes.com/asia/se-asia/sovereign-fund-danantara-indonesias-chief-investment-officer-steps-down"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a resignation the dek and report do not state",
+  "no photo"
+ ]
+}

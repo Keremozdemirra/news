@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-01-1251-3",
+ "batch": "2026-12-01-1251",
+ "n": 3,
+ "created": "2026-12-01T12:52:07+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Wafer – Unknown 41-661 – John McMaster.jpg",
+   "credit": "Photo: John McMaster, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "John McMaster",
+    "licence": "CC BY 4.0",
+    "file": "Wafer – Unknown 41-661 – John McMaster.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wafer_%E2%80%93_Unknown_41-661_%E2%80%93_John_McMaster.jpg",
+    "title": "Wafer – Unknown 41-661 – John McMaster",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia details Kyber Galaxy, a 72-GPU space system slated for SpaceX launch\n\nNvidia says the Vera Rubin-based hardware matches an Earth-based rack's compute density in a third of the space. Nvidia plans to launch Kyber Galaxy into orbit with SpaceX next year. The 72 Rubin GPUs sit on solar-powered SpaceX satellites. Nvidia designed the hardware for Elon Musk's orbiting AI data centers, Engadget reports. Experts have doubts about Musk's orbital AI data centers.\n\nReported by The Decoder; Engadget.\n\nSend this to a colleague who covers Nvidia.\n\n#tech #nvidia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/"
+ ],
+ "links": [
+  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+  "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
+ ],
+ "headlines": [
+  "Nvidia details Kyber Galaxy, a 72-GPU space system slated for SpaceX launch"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Tech",
+ "photo_file": "Wafer – Unknown 41-661 – John McMaster.jpg",
+ "photo_kind": "place",
+ "photo_alt": "A wafer of micro-chips in gold and blue",
+ "score": 8.43,
+ "figure": "72",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "satellite",
+ "orgs": [
+  "Nvidia",
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nvidia says the Vera Rubin-based hardware matches an Earth-based rack's compute density in a third of the space.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia plans to launch Kyber Galaxy into orbit with SpaceX next year. The 72 Rubin GPUs sit on solar-powered SpaceX satellites. Nvidia designed the hardware for Elon Musk's orbiting AI data centers, Engadget reports. Experts have doubts about Musk's orbital AI data centers.",
+ "supported": "71b605361290",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "Engadget",
+   "2026-12-01T11:34:32+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-01T12:31:34+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "Nvidia reported net income of $59.69 billion for the same quarter, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "72",
+    "quote": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 74,
+    "s": "72",
+    "quote": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX …",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+  "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
+ ],
+ "credit": "Photo: John McMaster, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Wafer – Unknown 41-661 – John McMaster.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "John McMaster",
+  "licence": "CC BY 4.0",
+  "file": "Wafer – Unknown 41-661 – John McMaster.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Wafer_%E2%80%93_Unknown_41-661_%E2%80%93_John_McMaster.jpg",
+  "title": "Wafer – Unknown 41-661 – John McMaster",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T12:52:07+00:00",
+ "story": ""
+}
