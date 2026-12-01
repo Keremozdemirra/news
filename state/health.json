@@ -4,10 +4,10 @@
  },
  "issue": 52,
  "reported": [
-  "wf-webcheck"
+  "silent-instagram"
  ],
- "clear_since": "2026-12-01T09:50:23+00:00",
+ "clear_since": null,
  "active": {
-  "silent-instagram": "Instagram has sent nothing for 13 hours (last at 30 Nov 10:32 UTC)."
+  "silent-instagram": "Instagram has sent nothing for 14 hours (last at 30 Nov 10:32 UTC)."
  }
 }
