@@ -286,7 +286,8 @@
     "last_time": false,
     "last_time_hour": 3,
     "last_time_ig": false,
-    "last_time_short": false
+    "last_time_short": false,
+    "newsletter": true
   },
   "send_prompts": [
     {

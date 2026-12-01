@@ -1,0 +1,31 @@
+name: newsletter
+# Weekdays at 17:30 UTC: the day's brief as one email through Buttondown (switch desk.json growth.newsletter).
+# state/newsletter.json records the day before and after the call, so a rerun or a retry never sends it twice.
+on:
+  schedule:
+    - cron: "30 17 * * 1-5"
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: desk
+  cancel-in-progress: false
+jobs:
+  newsletter:
+    permissions:
+      contents: write   # commits state/newsletter.json
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # main as it is when the job starts, so a run that waited behind another reads that run's state
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Send
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: python3 -m aidaily newsletter --send
+      - name: Commit
+        if: always()
+        run: |
+          scripts/commit.sh "desk: newsletter $(date -u +%F-%H%M)"
