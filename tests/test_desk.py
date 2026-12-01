@@ -2331,6 +2331,13 @@ class CarouselFreshness(unittest.TestCase):
             fresh = [((today - timedelta(days=66 - i)).isoformat(), 2.7 + i / 100) for i in range(66)]
             self.assertEqual(desk._chart_pick({"series": {k: fresh}}, max_age=desk.CLOSE_MAX_DAYS)[1], k)
 
+    def test_a_series_that_did_not_move_is_unchanged_not_down_zero(self):
+        from aidaily import markets
+        price = next(k for k in desk.CHART_KEYS if markets.SERIES[k][1] != "%")
+        pts = [["2026-09-01", 1.1], ["2026-12-01", 1.1]]
+        self.assertTrue(desk._chart_text(price, pts, 1.1, 1.1, 0.0)[1].startswith("Unchanged since"))
+        self.assertTrue(desk._chart_text(price, pts, 1.1, 1.2, 9.1)[1].startswith("Up 9.1%"))
+
     def test_every_day_a_different_series_charted_longest_ago_first(self):
         from datetime import date, datetime, timedelta, timezone
         from aidaily import markets

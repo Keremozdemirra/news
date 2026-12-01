@@ -2075,6 +2075,8 @@ def _chart_text(k, pts, a, b, pct):
     since = markets.dmy(pts[0][0])
     word = "Up" if b > a else "Down"
     move = (f"{word} {abs(b - a):.2f} percentage points since {since}" if unit == "%" else f"{word} {abs(pct):.1f}% since {since}")
+    if move.startswith(("Up 0.00 ", "Down 0.00 ", "Up 0.0%", "Down 0.0%")):
+        move = f"Unchanged since {since}"  # the carousel charts its series however little it moved: never "Down 0.0%"
     return name, move, f"{markets.fmt(k, a)} · {markets.dmy(pts[0][0])}", f"{markets.fmt(k, b)} · {markets.dmy(pts[-1][0])}"
 
 
@@ -2115,6 +2117,8 @@ def data_carousel():
         # inside its window every run says why: 30 Nov 2026 had no carousel and no word of why
         print(f"data carousel not built: {why}")
         return []
+    if markets.ecb_closed(t.date()):
+        return skip("a TARGET closing day: the ECB publishes no reference rates today")
     if cooldown_until():
         return skip(f"Instagram is cooling down until {cooldown_until():%H:%M} UTC")
     pending = sum(1 for p, _ in posts() if p.get("status") == "queued" and p.get("kind") != "story")
@@ -2918,8 +2922,10 @@ def _carousel_slot_held(hours, t):
     built (queued, or held by its gate) or until :59 of that slot's hour, so a news post cannot take it first. Half an
     hour was shorter than the 35 minutes between daily runs, so on some days no run could build it before the news came;
     an unbuilt carousel (no ECB fix) now costs the news the slot's first hour, not the slot."""
+    from . import markets
     at = CONFIG.get("data_carousel_at")
-    if not at or t.weekday() > 4 or (QUEUE / f"{t:%Y-%m-%d}-data" / "post.json").exists():
+    # no fix on a TARGET closing day (25 Dec, 1 Jan, Good Friday...): no carousel to wait for, the news keeps the slot
+    if not at or markets.ecb_closed(t.date()) or (QUEUE / f"{t:%Y-%m-%d}-data" / "post.json").exists():
         return None
     start = t.replace(hour=int(at[:2]), minute=int(at[3:]), second=0, microsecond=0)
     later = [h for h in hours if h * 60 >= int(at[:2]) * 60 + int(at[3:])]
@@ -3967,9 +3973,16 @@ def expire_stale():
     expire_stale_stories()
     cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
     for post, path in posts():
-        if post.get("status") == "queued" and post.get("kind") != "story" and datetime.fromisoformat(post["created"]) < cut:
+        if post.get("status") != "queued" or post.get("kind") == "story":
+            continue
+        # a site story queued into an open slot (fill_feed_slot) is as old as its queueing, not its writing: from its
+        # created time a story held and released late expired the moment it was queued, and lost its site time
+        born = _stamp(post.get("publish_after", "")) if post.get("slot_fill") else None
+        if (born or datetime.fromisoformat(post["created"])) < cut:
             if post.get("attempted") or post.get("kind") == "data":  # the data carousel has no web page to drop to
                 post["status"] = "expired"
+            elif post.get("slot_fill") and post.get("published"):
+                post.update(status="web", tier="web", slot_fill=False)  # back to the site as it was, its time kept
             else:
                 # dated when the desk wrote it: stamped with the hour it dropped, a story from yesterday afternoon
                 # led the brief dated today (2026-11-27)

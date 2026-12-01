@@ -2,7 +2,7 @@
 Threads 5 a day by score, Telegram 6 at fixed UTC slots, one post per story per platform a day, one Instagram feed
 post a day inside its cap, finance lanes on Bluesky and Telegram, and reach per post compared either side."""
 import json
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -95,9 +95,7 @@ class Pacing(Tmp):
             self.assertEqual(desk.feed_room(), 0)
 
     def test_data_carousel_keeps_its_slot_from_the_news(self):
-        base = desk.now().replace(hour=17, minute=5, second=0, microsecond=0)
-        while base.weekday() > 4:
-            base -= timedelta(days=1)
+        base = datetime(2026, 12, 1, 17, 5, tzinfo=timezone.utc)  # a Tuesday with a fix: the real day may be a weekend or a holiday
         with mock.patch.object(desk, "now", return_value=base):
             self.assertEqual(desk.feed_room(news=True), 0)  # the 17:00 slot waits for the 16:30 carousel
             self.assertEqual(desk.feed_room(), 1)  # the carousel itself takes it
@@ -115,9 +113,7 @@ class Pacing(Tmp):
         """30 Nov 2026: no carousel and no word of why (the one-a-day feed cap had been used by 16:30)."""
         import io
         from contextlib import redirect_stdout
-        base = desk.now().replace(hour=16, minute=45, second=0, microsecond=0)
-        while base.weekday() > 4:
-            base -= timedelta(days=1)
+        base = datetime(2026, 12, 1, 16, 45, tzinfo=timezone.utc)  # a Tuesday with a fix: the real day may be a weekend or a holiday
         self.write_post("n14", status="published", tier="instagram", published=base.replace(hour=14, minute=5).isoformat())
         with mock.patch.object(desk, "now", return_value=base), redirect_stdout(io.StringIO()) as out:
             self.assertEqual(desk.data_carousel(), [])
@@ -125,6 +121,21 @@ class Pacing(Tmp):
         with mock.patch.object(desk, "now", return_value=base.replace(hour=15)), redirect_stdout(io.StringIO()) as out:
             self.assertEqual(desk.data_carousel(), [])
         self.assertEqual(out.getvalue(), "")  # before its hour: nothing to say
+
+    def test_on_a_target_closing_day_the_news_keeps_the_carousel_slot(self):
+        """25 Dec and 1 Jan are weekdays without an ECB fix: the 17:00 slot used to wait an hour for a carousel that could
+        not be built, and every run in its window said only that the fix was not in yet."""
+        import io
+        from contextlib import redirect_stdout
+        for day in (datetime(2026, 12, 25, 17, 5, tzinfo=timezone.utc), datetime(2027, 1, 1, 17, 5, tzinfo=timezone.utc),
+                    datetime(2027, 3, 26, 17, 5, tzinfo=timezone.utc)):  # Christmas, New Year, Good Friday 2027
+            with mock.patch.object(desk, "now", return_value=day):
+                self.assertEqual(desk.feed_room(news=True), 1, day)
+            with mock.patch.object(desk, "now", return_value=day.replace(hour=16, minute=45)), redirect_stdout(io.StringIO()) as out:
+                self.assertEqual(desk.data_carousel(), [])
+            self.assertIn("TARGET closing day", out.getvalue())
+        with mock.patch.object(desk, "now", return_value=datetime(2026, 12, 24, 17, 5, tzinfo=timezone.utc)):
+            self.assertEqual(desk.feed_room(news=True), 0)  # Christmas Eve has a fix: the slot waits as on any weekday
 
     def test_telegram_posts_once_per_fixed_slot(self):
         self.assertEqual(desk.CONFIG["platform_slots_utc"]["telegram"], [7, 10, 13, 15, 17, 21])
@@ -300,6 +311,21 @@ class SlotFill(Pacing):
             self.web("boj", "Bank of Japan chief sees strong chance of December rate hike", score=8.2, photo_kind="place",
                      venue="Bank of Japan", photo_file="Bank of Japan Kobe Branch.jpg")
             self.assertEqual(desk.fill_feed_slot(), "boj")
+
+    def test_a_story_written_long_before_it_reached_the_site_keeps_its_slot_and_its_site_time(self):
+        """A story held and released late: written 20 h ago, on the site for 2 h. Measured from its writing, expire_stale
+        dropped it the run after it was queued and stamped its site time back 18 hours."""
+        base = datetime(2026, 12, 2, 10, 20, tzinfo=timezone.utc)
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
+            _, path = self.web("late", "Samsung phones face US import limits", score=8.5,
+                               created=(base - timedelta(hours=20)).isoformat(timespec="seconds"))
+            self.assertEqual(desk.fill_feed_slot(), "late")
+            desk.expire_stale()
+            self.assertEqual(json.loads(path.read_text())["status"], "queued")
+        with mock.patch.object(desk, "now", return_value=base + timedelta(hours=13)):
+            desk.expire_stale()  # never sent: back on the site as it was
+        got = json.loads(path.read_text())
+        self.assertEqual((got["status"], got["tier"], got["published"]), ("web", "web", (base - timedelta(hours=2)).isoformat(timespec="seconds")))
 
     def test_no_fill_before_the_first_slot(self):
         base = desk.now().replace(hour=5, minute=0, second=0, microsecond=0)

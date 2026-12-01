@@ -389,6 +389,28 @@ MAX_AGE_DAYS = {"ecb": 7, "calc": 7, "ust": 7, "eia": 12, "wb": 75}
 WEEKLY_AGE_DAYS = 16
 
 
+def _easter(year):
+    """Easter Sunday of the Gregorian calendar (the anonymous Gregorian algorithm, Meeus/Jones/Butcher)."""
+    a, b, c = year % 19, year // 100, year % 100
+    d, e = b // 4, b % 4
+    g = (8 * b + 13) // 25
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l_ = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l_) // 451
+    month, day = divmod(h + l_ - 7 * m + 114, 31)
+    return date(year, month, day + 1)
+
+
+def ecb_closed(day):
+    """True on a day without ECB reference rates: a weekend or a TARGET closing day. ECB, "T2 opening hours", read
+    2026-12-01 (ecb.europa.eu/paym/target/t2): closed on 1 January, Good Friday, Easter Monday, 1 May, 25 and 26 December."""
+    if day.weekday() > 4 or (day.month, day.day) in ((1, 1), (5, 1), (12, 25), (12, 26)):
+        return True
+    easter = _easter(day.year)
+    return day in (easter - timedelta(days=2), easter + timedelta(days=1))
+
+
 def check_series(key, pts, today=None):
     """Why a series may not be shown, or None. pts: [[iso date, value], ...] oldest first."""
     if key not in SERIES or not pts:
