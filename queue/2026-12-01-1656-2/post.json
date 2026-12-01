@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-01-1656-2",
+ "batch": "2026-12-01-1656",
+ "n": 2,
+ "created": "2026-12-01T16:56:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Air India Airbus A321-211 VT-PPO (21740325122).jpg",
+   "credit": "Photo: Kambui, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kambui",
+    "licence": "CC BY 2.0",
+    "file": "Air India Airbus A321-211 VT-PPO (21740325122).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Air_India_Airbus_A321-211_VT-PPO_%2821740325122%29.jpg",
+    "title": "Air India Airbus A321-211 VT-PPO (21740325122)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Singapore Airlines approves $935 million investment in Air India\n\nThe funding of about ₹8,654 crore ($935 million) lets Singapore Airlines keep its 25.1% stake, and the airline says it supports Air India's business plan. Tata Sons has approved ₹11,500 crore for Air India. Air India is seeking fresh equity as losses mount and it focuses on profitability.\n\nReported by Mint.\n\nSend this to a colleague who covers Air India.\n\n#business #airindia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html"
+ ],
+ "headlines": [
+  "Singapore Airlines approves $935 million investment in Air India"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Air India Airbus A321-211 VT-PPO (21740325122).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.451,
+ "figure": "$935M",
+ "company": "Air India",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Air India aircraft",
+ "orgs": [
+  "Air India",
+  "Singapore Airlines",
+  "Tata Sons"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Air India",
+  "Singapore Airlines"
+ ],
+ "dek": "The funding of about ₹8,654 crore ($935 million) lets Singapore Airlines keep its 25.1% stake, and the airline says it supports Air India's business plan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Tata Sons has approved ₹11,500 crore for Air India. Air India is seeking fresh equity as losses mount and it focuses on profitability.",
+ "supported": "6054414ea663",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-01T16:33:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 28,
+    "s": "$935 million",
+    "quote": "… Singapore Airlines approves $935 million capital infusion amid questions over Temasek exposure.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 22,
+    "s": "8,654",
+    "quote": "… Airlines approved an investment of about ₹8,654 crore in Air India to …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 35,
+    "s": "$935 million",
+    "quote": "… Singapore Airlines approves $935 million capital infusion amid questions over Temasek exposure.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 82,
+    "s": "25.1%",
+    "quote": "… 654 crore in Air India to maintain its 25.1% stake …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 24,
+    "s": "11,500",
+    "quote": "Tata Sons has also approved ₹11,500 crore as Air India seeks fresh …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html"
+ ],
+ "credit": "Photo: Kambui, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Air India Airbus A321-211 VT-PPO (21740325122).jpg",
+ "logo_meta": [
+  {
+   "name": "Air India",
+   "file": "Air India 2023.svg",
+   "licence": "Public domain",
+   "creator": "Air India",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Air_India_2023.svg",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "Singapore Airlines",
+   "file": "Singapore Airlines wordmark.svg",
+   "licence": "Public domain",
+   "creator": "Singapore Airlines Limited",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_wordmark.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kambui",
+  "licence": "CC BY 2.0",
+  "file": "Air India Airbus A321-211 VT-PPO (21740325122).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Air_India_Airbus_A321-211_VT-PPO_%2821740325122%29.jpg",
+  "title": "Air India Airbus A321-211 VT-PPO (21740325122)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T16:56:12+00:00",
+ "story": ""
+}

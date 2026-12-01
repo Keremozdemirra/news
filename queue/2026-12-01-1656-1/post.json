@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-01-1656-1",
+ "batch": "2026-12-01-1656",
+ "n": 1,
+ "created": "2026-12-01T16:56:06+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Raffaele Fitto 2024 (cropped).jpg",
+   "credit": "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "European Commission Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "file": "Raffaele Fitto 2024 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Raffaele_Fitto_2024_%28cropped%29.jpg",
+    "title": "Raffaele Fitto 2024 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fitto presents the 10th Cohesion Report to the press in Brussels\n\nRaffaele Fitto · Politics\n\nExecutive Vice-President Fitto apologized for the delay in presenting the report. The Commission's statement says Fitto could not be in Strasbourg last week.\n\nReported by European Commission.\n\nSend this to a colleague who follows policy.\n\n#politics #raffaelefitto\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655"
+ ],
+ "headlines": [
+  "Fitto presents the 10th Cohesion Report to the press in Brussels"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "Raffaele Fitto 2024 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.86,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Raffaele Fitto",
+ "person_role": "Italian politician, European Commission Executive Vice-President",
+ "image_query": "Berlaymont building",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "Executive Vice-President Fitto apologized for the delay in presenting the report.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Commission's statement says Fitto could not be in Strasbourg last week.",
+ "supported": "85e59b8c9832",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-01T15:59:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655"
+ ],
+ "credit": "Photo: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Raffaele Fitto 2024 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "European Commission Audiovisual Service",
+  "licence": "CC BY 4.0",
+  "file": "Raffaele Fitto 2024 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Raffaele_Fitto_2024_%28cropped%29.jpg",
+  "title": "Raffaele Fitto 2024 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T16:56:06+00:00",
+ "story": ""
+}

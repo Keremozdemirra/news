@@ -527,6 +527,12 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T16:55:30+00:00",
+   "checked": 10,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -921,6 +927,14 @@
    "text": "Questions about the group's stability and cohesion have grown since then, CNBC reported.",
    "why": "Source ties growing questions to UAE's May exit, not Iraq report",
    "at": "2026-12-01T15:44:21+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/india-expand-parliament-lower-house-approve-bill-modi-6596401",
+   "headline": "India's Lok Sabha approves bill to expand parliament and state legislatures",
+   "claim": "H",
+   "text": "India's Lok Sabha approves bill to expand parliament and state legislatures",
+   "why": "Sources say 'lower house'; 'Lok Sabha' is not stated.",
+   "at": "2026-12-01T16:55:30+00:00"
   }
  ]
 }
