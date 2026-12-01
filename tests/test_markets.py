@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
+from datetime import datetime, timezone
 
 from aidaily import markets
 
@@ -32,7 +33,20 @@ def data(with_eia=False):
     return {"series": series, "curve": rows[-2:], "dfr": {"value": 2.5, "since": "2026-09-16"}}
 
 
+class FrozenNow(datetime):
+    """The fixtures are prints of 24-26 Nov 2026: read on that week, not on whatever day the suite runs (a week later the
+    freshness check called them stale and the kept-series test failed)."""
+    @classmethod
+    def now(cls, tz=None):
+        return datetime(2026, 11, 27, 12, tzinfo=timezone.utc).astimezone(tz) if tz else datetime(2026, 11, 27, 12)
+
+
 class Markets(unittest.TestCase):
+    def setUp(self):
+        p = mock.patch.object(markets, "datetime", FrozenNow)
+        p.start()
+        self.addCleanup(p.stop)
+
     def test_euro_rates_for_sterling_and_lira_come_straight_from_the_ecb(self):
         xml = ECB.replace("<Cube currency='CNY' rate='7.7000'/></Cube>\n<Cube time='2026-11-25'>",
                           "<Cube currency='CNY' rate='7.7000'/><Cube currency='TRY' rate='47.2510'/></Cube>\n<Cube time='2026-11-25'>")
@@ -142,6 +156,7 @@ FIXTURES = Path(__file__).parent / "fixtures"
 
 
 class Metals(unittest.TestCase):
+    setUp = Markets.setUp  # the October monthly averages, read in November: 75 days on, the age check holds them
     def pink(self):
         return markets.parse_pink((FIXTURES / "pink_sheet_mini.xlsx").read_bytes())
 
