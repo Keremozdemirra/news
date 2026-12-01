@@ -205,6 +205,11 @@ def main(argv=None):
     sh.add_argument("stage", choices=["due", "run", "render"])
     sh.add_argument("post", nargs="?", help="render: the queue id")
     sh.add_argument("out", nargs="?", help="render: the MP4 to write")
+    vb = sub.add_parser("voiced-brief", help="the voiced 60-90 s brief (switch growth.voiced_video): pick the stories, or render a preview; never uploads")
+    vb.add_argument("stage", choices=["pick", "preview"])
+    vb.add_argument("ids", nargs="*", help="preview: queue ids, best first (default: the picked stories)")
+    vb.add_argument("--out", default="voiced-brief", help="preview: the folder for brief.mp4, info.json and metadata.json")
+    vb.add_argument("--floor", type=float, default=None, help="score floor (default: social_min_score)")
     sub.add_parser("insights", help="weekly numbers from every connected platform, weights and learned timing")
     so = sub.add_parser("seo", help="audit a built site directory for Google News, Discover and Search")
     so.add_argument("dir", nargs="?", default="_site")
@@ -375,6 +380,18 @@ def main(argv=None):
         from . import withdraw
         rows = withdraw.run(args.post, delete=args.delete)
         return 1 if any(r[3].startswith("NOT deleted") and r[0] != "youtube" for r in rows) else 0
+    if args.cmd == "voiced-brief":
+        from . import desk as _desk, voicedbrief
+        posts = [p for p, _ in _desk.posts()]
+        if args.stage == "pick":
+            picked = voicedbrief.pick(posts, voicedbrief.STORIES + 2, floor=args.floor)
+            for p in picked:
+                print(p["id"], p.get("score"), p["headlines"][0][:80])
+            return 0 if picked else 1
+        ids = args.ids or [p["id"] for p in voicedbrief.pick(posts, voicedbrief.STORIES + 2, floor=args.floor)]
+        mp4, info = voicedbrief.preview(ids, args.out)
+        print(mp4, f"{info['seconds']} s, {info['chars']} characters", "problems: " + "; ".join(info["problems"]) if info["problems"] else "audit clean")
+        return 1 if info["problems"] else 0
     if args.cmd == "shorts":
         from . import shorts
         if args.stage == "due":

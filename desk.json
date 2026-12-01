@@ -284,6 +284,7 @@
     "shorts_voice_id": "",
     "shorts_voice_per_day": 2,
     "shorts_voice_model": "eleven_v4",
+    "voiced_video": false,
     "threads_question": false,
     "promises": false,
     "last_time": false,

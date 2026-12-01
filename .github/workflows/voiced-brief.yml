@@ -1,0 +1,46 @@
+name: voiced-brief
+# Manual only. Renders the voiced brief (aidaily/voicedbrief.py) from the stories in the queue and uploads the MP4 as an artifact for review.
+# It never uploads to YouTube and writes nothing to the repo. The ElevenLabs key and the model sign-in reach the one step that needs them.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Queue ids, best first, space separated; empty picks the day's best stories"
+        required: false
+        default: ""
+permissions: {}  # none by default; each job states what it needs
+jobs:
+  render:
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: main
+      - name: Tool cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+            ~/ffmpeg-static
+            ~/.npm
+          key: tools-${{ runner.os }}-ffmpeg-claude-v2
+      - name: Render
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          scripts/ensure-tools.sh ffmpeg claude
+          python3 -m aidaily voiced-brief preview $IDS --out voiced-brief
+      - name: Upload
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: voiced-brief
+          path: voiced-brief/
+          if-no-files-found: warn
+          retention-days: 14
