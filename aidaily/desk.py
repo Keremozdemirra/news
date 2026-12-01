@@ -1974,12 +1974,26 @@ def _s_markets(day, label):
     return [first, second]
 
 
+CHART_REPEAT_DAYS = 7
+
+
+def charted_recently(days=CHART_REPEAT_DAYS):
+    """Text of the chart posts (weekday carousel, Sunday chart story) from the last `days` days, for the repeat rule."""
+    cut = (now() - timedelta(days=days)).isoformat()
+    return " ".join((p.get("caption") or "") + " " + " ".join(p.get("headlines") or [])
+                    for p, _ in posts() if str(p.get("id", "")).endswith(("-data", "-chart"))
+                    and (p.get("published") or p.get("created") or "") > cut)
+
+
 def _chart_pick(m, span=66, max_age=10):
     """(score, key, points, first, last, pct) of the series that moved most over its last ~3 months (66 prints), or
     None. A yield's move counts 20 to 1 against a price's percent: 0.25 points of yield ranks with a 5% price move."""
     from . import markets
     best = None
+    seen = charted_recently()
     for k in CHART_KEYS:
+        if markets.SERIES[k][0] in seen:
+            continue  # the same series twice in a week reads as one chart on repeat (natural gas 27 Nov and 1 Dec)
         pts = ((m or {}).get("series") or {}).get(k) or []
         pts = pts[-span:]
         if len(pts) < 40 or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age:

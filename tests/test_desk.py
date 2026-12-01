@@ -2325,7 +2325,21 @@ class CarouselFreshness(unittest.TestCase):
         k = next(iter(desk.CHART_KEYS))
         today = date(2026, 12, 1)
         stale = [((today - timedelta(days=7 + 66 - i)).isoformat(), 2.7 + i / 100) for i in range(66)]  # ends 24 Nov
-        with mock.patch.object(desk, "now", return_value=datetime(2026, 12, 1, 17, tzinfo=timezone.utc)):
+        with mock.patch.object(desk, "now", return_value=datetime(2026, 12, 1, 17, tzinfo=timezone.utc)), \
+                mock.patch.object(desk, "posts", return_value=[]):
             self.assertIsNone(desk._chart_pick({"series": {k: stale}}, max_age=desk.CLOSE_MAX_DAYS))
             fresh = [((today - timedelta(days=66 - i)).isoformat(), 2.7 + i / 100) for i in range(66)]
             self.assertEqual(desk._chart_pick({"series": {k: fresh}}, max_age=desk.CLOSE_MAX_DAYS)[1], k)
+
+    def test_the_same_series_is_not_charted_twice_in_a_week(self):
+        from datetime import date, datetime, timedelta, timezone
+        from aidaily import markets
+        k1, k2 = list(desk.CHART_KEYS)[:2]
+        today = date(2026, 12, 1)
+        big = [((today - timedelta(days=66 - i)).isoformat(), 1 + i) for i in range(66)]
+        small = [((today - timedelta(days=66 - i)).isoformat(), 100 + i / 100) for i in range(66)]
+        recent = [({"id": "2026-11-28-data", "published": "2026-11-28T17:00:00+00:00",
+                    "caption": f"Chart: {markets.SERIES[k1][0]}, up"}, None)]
+        with mock.patch.object(desk, "now", return_value=datetime(2026, 12, 1, 17, tzinfo=timezone.utc)), \
+                mock.patch.object(desk, "posts", return_value=recent):
+            self.assertEqual(desk._chart_pick({"series": {k1: big, k2: small}})[1], k2)
