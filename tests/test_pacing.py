@@ -283,6 +283,7 @@ class SlotFill(Pacing):
     def web(self, pid, head, hours_ago=2, **kw):
         at = (desk.now() - timedelta(hours=hours_ago)).isoformat(timespec="seconds")
         kw = {"tier": "web", "status": "web", "layout": "photo", "score": 8.0, "published": at, "created": at,
+              "gate_version": desk.gate_version(),
               "photo_file": f"{pid}.jpg", "photo_kind": "company", **kw}
         return self.p(pid, head, **kw)
 
@@ -338,4 +339,10 @@ class SlotFill(Pacing):
         base = desk.now().replace(hour=5, minute=0, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
             self.web("w1", "Samsung phones face US import limits", hours_ago=1)
+            self.assertEqual(desk.fill_feed_slot(), "")
+
+    def test_a_card_drawn_under_an_older_gate_is_not_reoffered(self):
+        base = desk.now().replace(hour=10, minute=20, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
+            self.web("old", "Estonia closes its Friendship Bridge border crossing", score=9.0, gate_version=0)
             self.assertEqual(desk.fill_feed_slot(), "")

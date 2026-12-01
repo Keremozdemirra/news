@@ -2809,7 +2809,7 @@ def queue(day_dir, batch=None, render=True):
             except Exception as e:  # noqa: BLE001  a log failure never costs the post
                 print(f"crosscheck: skipped: {str(e)[:160]}")
         post = {"id": out.name, "batch": batch, "n": n, "created": now().isoformat(timespec="seconds"),
-                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [],
+                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [], "gate_version": gate_version(),
                 "tier": "web" if web else "instagram",
                 **({"visual": m["_visual"]} if m.get("_visual") else {}),
                 "cards": ["card.jpg", "detail.jpg"] + [f"{n}.jpg" for n, _ in extra_slides(m, s, web, ctas)],
@@ -4170,6 +4170,11 @@ def _place_named(p):
     return bool(words) and f" {venue} " in f" {head_} " and all(w in file_ for w in words)
 
 
+def gate_version():
+    from . import gate
+    return gate.GATE_VERSION
+
+
 def fill_feed_slot(dry=False, strict_subject=True):
     """An open Instagram slot takes the best photo story already on the site. A slot used to wait for the next batch to
     bring a fresh photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32
@@ -4189,6 +4194,9 @@ def fill_feed_slot(dry=False, strict_subject=True):
             and social_allowed(p) and (p.get("score") or 0) >= CONFIG["min_score"] and not repeated_on(p)
             # only a photo of the story's own subject: a stock scene (a steel mill under a Samsung phone story) is fine
             # on the site, not as one of Instagram's six
+            # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
+            # had the headline over the PM's mouth
+            and p.get("gate_version", 0) >= gate_version()
             and ((p.get("photo_kind") in ("person", "company") or _place_named(p)) if strict_subject
                  else bool(p.get("photo_kind") and p.get("photo_file")))
             and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])]

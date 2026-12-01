@@ -52,7 +52,7 @@ class Recover(Base):
         self.assertIn("no candidate passed", self.lines()[0]["result"])
 
     def test_the_relaxed_pick_takes_a_scene_photo_but_keeps_the_photo_and_audit_gates(self):
-        base = {"tier": "web", "status": "web", "score": 99, "published": ago(hours=1), "headlines": ["H"]}
+        base = {"tier": "web", "status": "web", "score": 99, "published": ago(hours=1), "headlines": ["H"], "gate_version": desk.gate_version()}
         scene = dict(base, id="scene", photo_kind="scene", photo_file="a.jpg")
         nophoto = dict(base, id="nophoto", photo_kind="scene", photo_file="", score=100)
         failing = dict(base, id="failing", photo_kind="place", photo_file="b.jpg", score=100)

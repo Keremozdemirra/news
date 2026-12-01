@@ -258,6 +258,10 @@ def photo_text_problems(m, story, layout):
     return out
 
 
+# bumped when the visual gate learns a new rule; a card drawn under an older gate is not offered again on its own
+GATE_VERSION = 2
+
+
 def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None):
     """Every problem with one rendered asset. png: its screenshot (for dead space); story: the story it shows (photo
     and logo rules); face: the face box on the canvas, when a photo of a person is drawn under text."""
