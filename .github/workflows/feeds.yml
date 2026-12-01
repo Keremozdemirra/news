@@ -23,4 +23,4 @@ jobs:
         run: python3 -m aidaily feeds
       - name: Commit
         if: always()
-        run: scripts/commit.sh "desk: feeds $(date -u +%F)"
+        run: 'scripts/commit.sh "desk: feeds $(date -u +%F)"'

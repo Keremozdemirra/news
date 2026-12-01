@@ -23,4 +23,4 @@ jobs:
         run: python3 -m aidaily benchmark
       - name: Commit
         if: always()
-        run: scripts/commit.sh "desk: benchmark $(date -u +%G-W%V)"
+        run: 'scripts/commit.sh "desk: benchmark $(date -u +%G-W%V)"'
