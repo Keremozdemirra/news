@@ -346,8 +346,9 @@
   "source_cta_min_score": 12,
   "source_cta_daily": 3,
   "token_expiry": {
-    "threads": "2027-01-25",
-    "facebook": "2027-03-01"
+    "threads": "2027-01-30",
+    "facebook": "2027-03-01",
+    "instagram": "unknown"
   },
   "send_company_line": "Send this to a colleague who covers {company}.",
   "weekly_reminders": [
