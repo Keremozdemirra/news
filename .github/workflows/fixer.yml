@@ -77,10 +77,11 @@ jobs:
         with:
           name: fixer-input
           path: ${{ runner.temp }}/in
-      # the same tools as ci, so the suite the agent runs is the suite the gate runs
+      # the same tools as ci, so the suite the agent runs is the suite the gate runs; bubblewrap is what the CLI's
+      # subprocess scrub runs the agent's commands in (it refuses to start without it)
       - name: Tools
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg bubblewrap
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
           npm install -g --silent @anthropic-ai/claude-code@2.1.319
       # The only secret in this workflow outside GITHUB_TOKEN. The subprocess scrub keeps it out of the Bash commands
@@ -110,19 +111,24 @@ jobs:
             --allowedTools "Read" "Edit" "Write" "Grep" "Glob" "Bash(./check.sh tests)" "Bash(python3 -m unittest *)" \
               "Bash(git status *)" "Bash(git diff *)" "Bash(git log *)" "Bash(git show *)" "Bash(git add *)" "Bash(git commit *)" \
             --permission-mode dontAsk --max-turns 80 --output-format json \
-            < "$RUNNER_TEMP/prompt.txt" > "$RUNNER_TEMP/agent.json" || echo "claude exited $?"
+            < "$RUNNER_TEMP/prompt.txt" > "$RUNNER_TEMP/agent.json" 2> "$RUNNER_TEMP/agent.err" \
+            || { echo "claude exited $?" | tee "$RUNNER_TEMP/agent.failed"; tail -5 "$RUNNER_TEMP/agent.err"; }
       - id: patch
         env:
           BASE: ${{ needs.detect.outputs.base }}
         run: |
           mkdir -p "$RUNNER_TEMP/fix"
-          jq -r '.result // ""' "$RUNNER_TEMP/agent.json" > "$RUNNER_TEMP/fix/diagnosis.md" 2>/dev/null || echo "(no reply)" > "$RUNNER_TEMP/fix/diagnosis.md"
+          jq -r '.result // ""' "$RUNNER_TEMP/agent.json" > "$RUNNER_TEMP/fix/diagnosis.md" 2>/dev/null || true
+          if [ -f "$RUNNER_TEMP/agent.failed" ]; then
+            { echo "VERDICT: human"; echo "The agent did not finish: $(cat "$RUNNER_TEMP/agent.failed")."; tail -c 1500 "$RUNNER_TEMP/agent.err"; } >> "$RUNNER_TEMP/fix/diagnosis.md"
+          fi
           jq -c '{num_turns, total_cost_usd, is_error, modelUsage: (.modelUsage // {} | keys)}' "$RUNNER_TEMP/agent.json" 2>/dev/null || true
           git add -A
           git diff --cached --binary "$BASE" > "$RUNNER_TEMP/fix/fix.patch"
           git log --reverse --format=%s "$BASE..HEAD" | head -1 > "$RUNNER_TEMP/fix/subject.txt"
           verdict=$(head -1 "$RUNNER_TEMP/fix/diagnosis.md" | tr -d '\r' | sed -n 's/^VERDICT: *\(fix\|human\) *$/\1/p')
           [ -s "$RUNNER_TEMP/fix/fix.patch" ] || verdict=human
+          [ -f "$RUNNER_TEMP/agent.failed" ] && verdict=human   # a run cut short (turn limit, crash) never ships
           echo "verdict=${verdict:-human}" >> "$GITHUB_OUTPUT"
           {
             echo "## Agent: ${verdict:-human}"; echo; echo '```'; head -c 6000 "$RUNNER_TEMP/fix/diagnosis.md"; echo '```'
