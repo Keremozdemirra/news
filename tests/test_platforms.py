@@ -485,6 +485,9 @@ class Clients(Env):
         self.assertIn(b"\xff\xd8jpeg-bytes", sends[1].data)
         self.assertIn(b'name="caption"', sends[1].data)
         self.assertIn(b'name="disable_notification"\r\n\r\ntrue', sends[1].data)
+        [line] = json.loads((desk.STATE / "recoveries.json").read_text())
+        self.assertEqual((line["alarm"], line["action"]), ("telegram-photo-url", "upload the photo as a file"))
+        self.assertIn("sent as an upload", line["result"].replace(post()["id"] + " ", ""))
 
     def test_telegram_other_photo_refusals_are_not_uploaded(self):
         fake = Fake({"sendPhoto": http_error(400, '{"ok":false,"description":"Bad Request: caption is too long"}')})

@@ -1140,6 +1140,11 @@ class Telegram(Client):
                 if "failed to get HTTP URL content" not in str(e) and "wrong file identifier" not in str(e):
                     raise
                 first = self.upload("sendPhoto", params, "photo", self.fetch(urls[0]))
+                try:  # the audit line of the self-healing log (recover.py); a failed write never undoes the send
+                    from . import recover
+                    recover.log("telegram-photo-url", "upload the photo as a file", f"sent {post.get('id', '')} as an upload")
+                except Exception as le:  # noqa: BLE001
+                    print(f"recovery log not written: {str(le)[:120]}")
         else:
             media = [{"type": "photo", "media": u} for u in urls]
             media[0].update(caption=caption, parse_mode="HTML")  # an album shows the caption of its first photo

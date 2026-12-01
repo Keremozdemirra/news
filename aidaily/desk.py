@@ -3862,12 +3862,14 @@ def telegram_invites(factories=None):
 SLOT_FILL_HOURS = 8
 
 
-def fill_feed_slot(dry=False):
+def fill_feed_slot(dry=False, strict_subject=True):
     """An open Instagram slot takes the best photo story already on the site. A slot used to wait for the next batch to
     bring a fresh photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32
     to midday). The candidate: published to the site in the last SLOT_FILL_HOURS, a photo card, allowed on social, at or
     above min_score, never sent to Instagram, with no repeat photo and a photo of its own subject (person or company). It is queued now; the publish step's audit still
-    checks it before anything goes out. Returns its id or ""."""
+    checks it before anything goes out. Returns its id or "".
+    strict_subject=False (recover.py, Instagram silent for its alarm limit): any photo kind will do, a stock scene
+    included; the photo itself, social_allowed, the score, the repeat rule and audit() (credit and licence) still hold."""
     if paused() or cooldown_until() or feed_room(news=True) < 1:
         return ""
     if any(p.get("status") == "queued" and p.get("kind") != "story" for p, _ in posts()):
@@ -3879,7 +3881,10 @@ def fill_feed_slot(dry=False):
             and social_allowed(p) and (p.get("score") or 0) >= CONFIG["min_score"] and not repeated_on(p)
             # only a photo of the story's own subject: a stock scene (a steel mill under a Samsung phone story) is fine
             # on the site, not as one of Instagram's six
-            and p.get("photo_kind") in ("person", "company") and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])]
+            and (p.get("photo_kind") in ("person", "company") if strict_subject else bool(p.get("photo_kind") and p.get("photo_file")))
+            and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])]
+    if not strict_subject:
+        rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:
         return ""
     post, path = max(rows, key=lambda r: (r[0].get("score") or 0, r[0].get("published", "")))
@@ -3894,6 +3899,14 @@ def fill_feed_slot(dry=False):
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
     Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down."""
+    # self-healing first (recover.py): only in the publish workflow, since it reads the live site; the unit suite
+    # runs publish() too
+    if not dry and os.environ.get("DESK_PUBLISH") == "1":
+        try:
+            from . import recover
+            recover.run()
+        except Exception as e:  # noqa: BLE001  a failed recovery never stops the publish step
+            print(f"recovery crashed: {str(e)[:200]}")
     if not dry:
         try:
             fill_feed_slot()
