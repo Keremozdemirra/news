@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-01-0849-3",
+ "batch": "2026-12-01-0849",
+ "n": 3,
+ "created": "2026-12-01T08:50:00+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China shuts dozens of golf courses and gives no reason\n\nCourses from Beijing to Sanya are closing on orders, with some citing government notices. Courses in Beijing, Shanghai, Shenzhen, Hainan, Zhejiang and Jiangsu issued notices saying they would close in November and December. Beijing has long seen golf as a symbol of extravagance.\n\nReported by CNA; South China Morning Post.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/china-anti-corruption-drive-golf-course-closures-6595491"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-anti-corruption-drive-golf-course-closures-6595491",
+  "https://www.scmp.com/news/china/politics/article/3376387/anti-corruption-drive-china-takes-another-swing-golf-closing-dozens-courses"
+ ],
+ "headlines": [
+  "China shuts dozens of golf courses and gives no reason"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.118,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "golf course",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Courses from Beijing to Sanya are closing on orders, with some citing government notices.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Courses in Beijing, Shanghai, Shenzhen, Hainan, Zhejiang and Jiangsu issued notices saying they would close in November and December. Beijing has long seen golf as a symbol of extravagance.",
+ "supported": "784e88302af2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-01T06:00:14+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-01T08:27:37+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/china-anti-corruption-drive-golf-course-closures-6595491",
+  "https://www.scmp.com/news/china/politics/article/3376387/anti-corruption-drive-china-takes-another-swing-golf-closing-dozens-courses"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

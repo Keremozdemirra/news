@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-01-0849-1",
+ "batch": "2026-12-01-0849",
+ "n": 1,
+ "created": "2026-12-01T08:49:54+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Wall Street (55314253740).jpg",
+   "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh",
+    "licence": "CC BY 4.0",
+    "file": "Wall Street (55314253740).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+    "title": "Wall Street (55314253740)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Asian tech stocks rise as investors return to AI shares\n\nMost Asian markets gained Tuesday, while analysts questioned whether the rally in artificial intelligence plays would last. US stock futures start December with modest gains. US stocks rose as the AI rebound continued after one of the year's biggest bouts of tech-stock volatility.\n\nReported by Bangkok Post; The Wall Street Journal; Bloomberg.\n\nSend this to a colleague who follows markets.\n\n#markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3364381/most-asian-stocks-rise-as-traders-build-on-tech-rebound"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
+  "https://www.bangkokpost.com/business/general/3364381/most-asian-stocks-rise-as-traders-build-on-tech-rebound",
+  "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+  "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "Asian tech stocks rise as investors return to AI shares"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Wall Street (55314253740).jpg",
+ "photo_kind": "place",
+ "photo_alt": "Financial District May 2010",
+ "score": 10.778,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "stock exchange trading floor",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Most Asian markets gained Tuesday, while analysts questioned whether the rally in artificial intelligence plays would last.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "US stock futures start December with modest gains. US stocks rose as the AI rebound continued after one of the year's biggest bouts of tech-stock volatility.",
+ "supported": "030970d095e6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "The Wall Street Journal",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "WSJ",
+   "2026-11-30T21:53:00+00:00"
+  ],
+  [
+   "The Wall Street Journal",
+   "2026-11-30T21:53:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-11-30T22:06:09+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-01T07:45:00+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3364381/most-asian-stocks-rise-as-traders-build-on-tech-rebound",
+  "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+  "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main"
+ ],
+ "credit": "Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Wall Street (55314253740).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ajay Suresh",
+  "licence": "CC BY 4.0",
+  "file": "Wall Street (55314253740).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+  "title": "Wall Street (55314253740)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "publish_after": "2026-12-01T08:49:50+00:00",
+ "story": "",
+ "held": [
+  "headline cause 'as investors return to AI shares' is not in the dek or report"
+ ]
+}

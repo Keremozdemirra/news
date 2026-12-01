@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-01-0849-2",
+ "batch": "2026-12-01-0849",
+ "n": 2,
+ "created": "2026-12-01T08:49:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic says Claude found weaknesses in US post-quantum encryption standards\n\nAnthropic (NASDAQ: ANT) · AI\n\nAnthropic says none of the weaknesses found so far poses an imminent threat to today's computer systems. The research found a theoretical quantum-computing shortcut in the math behind two US post-quantum cryptography standards.\n\nReported by CNBC; Bloomberg.\n\nSend this to a colleague who covers Anthropic.\n\n#ai #anthropic\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+  "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+ ],
+ "headlines": [
+  "Anthropic says Claude found weaknesses in US post-quantum encryption standards"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.125,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "quantum computer",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Anthropic says none of the weaknesses found so far poses an imminent threat to today's computer systems.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The research found a theoretical quantum-computing shortcut in the math behind two US post-quantum cryptography standards.",
+ "supported": "fa4cc465eefd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-11-30T23:54:36+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T08:30:14+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
