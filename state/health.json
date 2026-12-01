@@ -2,8 +2,10 @@
  "since": {
   "token-instagram": "2026-12-01T16:01:55+00:00"
  },
- "issue": null,
- "reported": [],
+ "issue": 56,
+ "reported": [
+  "token-instagram"
+ ],
  "clear_since": null,
  "active": {
   "token-instagram": "The instagram token's end is unknown: Meta's debug_token needs an app token for it. Store IG_APP_ID and IG_APP_SECRET as secrets (token-refresh.yml then records the date), or put the date in desk.json token_expiry.instagram by hand."
