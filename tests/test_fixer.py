@@ -220,6 +220,18 @@ class Log(unittest.TestCase):
             with self.assertRaises(AssertionError):
                 fixer.record(f, "posted", "", "")
 
+    def test_a_failed_issue_still_logs_the_hand_over_and_turns_the_run_red(self):
+        """Without the line, handed_over() never sees the problem and the next run calls the model on it again."""
+        with tempfile.TemporaryDirectory() as d:
+            log, probs = Path(d) / "fixer.json", Path(d) / "problems.txt"
+            probs.write_text("- [wf-daily] The daily workflow failed 2 time(s).\n")
+            with mock.patch.object(fixer.github, "enabled", return_value=True), \
+                    mock.patch.object(fixer, "needs_human", side_effect=RuntimeError("HTTP 502")), \
+                    mock.patch("sys.stderr"):
+                code = fixer.main(["settle", "--log", str(log), "--ran", "true", "--problems", str(probs)])
+            self.assertEqual(code, 1)
+            self.assertEqual([(r["action"], r["keys"]) for r in json.loads(log.read_text())], [("issue", ["wf-daily"])])
+
 
 if __name__ == "__main__":
     unittest.main()

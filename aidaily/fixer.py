@@ -355,7 +355,14 @@ def main(argv=None):
             why = a.why or "the agent was not confident"
             if action == "reverted":
                 why = f"the fix {a.pushed_sha[:12]} failed ci ({a.ci}) and was reverted"
-            print(f"issue #{needs_human(issue_body(problems, why, diagnosis, url))}")
+            try:
+                print(f"issue #{needs_human(issue_body(problems, why, diagnosis, url))}")
+            except Exception as e:  # noqa: BLE001  the log line still goes in: without it the next run hands the same
+                # problem to the model again inside QUIET_HOURS, and the red run says the issue is missing
+                print(f"::error::fixer: the issue could not be opened: {str(e)[:200]}", file=sys.stderr)
+                keys = re.findall(r"^- \[([^\]]+)\]", problems, re.M)
+                record(a.log, action, first, a.pushed_sha, keys=keys)
+                return 1
         keys = re.findall(r"^- \[([^\]]+)\]", problems, re.M)
         record(a.log, action, first, a.pushed_sha, keys=keys)
         return 0
