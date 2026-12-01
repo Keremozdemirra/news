@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-01-0738-1",
+ "batch": "2026-12-01-0738",
+ "n": 1,
+ "created": "2026-12-01T07:38:46+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Democrats debate which Trump tariffs to repeal and which to keep\n\nParty members want to repeal tariffs that hurt households while keeping those that protect jobs and counter China. Democrats have plans to rein in President Donald Trump's tariff powers. A full-scale rollback is far from certain. The party is debating which import taxes to drop and which to preserve over the long term.\n\nReported by The Japan Times; Bloomberg.\n\nSend this to a colleague who follows policy.\n\n#politics #tariffs\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/01/democrats-trump-tariffs/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/democrats-weigh-trump-tariff-clawback-but-signal-some-will-stay",
+  "https://www.japantimes.co.jp/business/2026/12/01/democrats-trump-tariffs/"
+ ],
+ "headlines": [
+  "Democrats debate which Trump tariffs to repeal and which to keep"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.814,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "shipping container port",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Party members want to repeal tariffs that hurt households while keeping those that protect jobs and counter China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Democrats have plans to rein in President Donald Trump's tariff powers. A full-scale rollback is far from certain. The party is debating which import taxes to drop and which to preserve over the long term.",
+ "supported": "de9669c40bad",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-01T05:01:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-01T05:20:00+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/01/democrats-trump-tariffs/",
+  "https://www.bloomberg.com/news/articles/2026-12-01/democrats-weigh-trump-tariff-clawback-but-signal-some-will-stay"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

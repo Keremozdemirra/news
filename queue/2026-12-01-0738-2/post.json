@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-01-0738-2",
+ "batch": "2026-12-01-0738",
+ "n": 2,
+ "created": "2026-12-01T07:38:51+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Thames Water HQ.jpg",
+   "credit": "Photo: Jim Linwood, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jim Linwood",
+    "licence": "CC BY 2.0",
+    "file": "Thames Water HQ.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Thames_Water_HQ.jpg",
+    "title": "Thames Water HQ",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thames Water creditors offer 40% debt writedown in revised rescue plan\n\nThames Water's senior creditors submitted the revised proposal for the struggling utility. The lenders would write off 40% of its £17 billion debt. They would set aside £1.5 billion to pay for future fines.\n\nReported by Bloomberg; BBC.\n\nSend this to a colleague who covers Thames Water.\n\n#business #thameswater\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown"
+ ],
+ "headlines": [
+  "Thames Water creditors offer 40% debt writedown in revised rescue plan"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Thames Water HQ.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.64,
+ "figure": "40%",
+ "company": "Thames Water",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Thames Water treatment works",
+ "orgs": [
+  "Thames Water"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Thames Water's senior creditors submitted the revised proposal for the struggling utility.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The lenders would write off 40% of its £17 billion debt. They would set aside £1.5 billion to pay for future fines.",
+ "supported": "1759e95eb15e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-01T07:24:33+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-01T07:25:31+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 29,
+    "s": "40%",
+    "quote": "Thames Water Creditors Submit New Plan With 40% Debt Writedown.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 28,
+    "s": "40%",
+    "quote": "Thames Water Creditors Submit New Plan With 40% Debt Writedown.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Thames Water creditors offer 40% debt writedown in revised rescue plan",
+  "figure": "40%",
+  "rows": [
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
+    "span": "rescue proposal offering to write off 40% of their debt",
+    "figure": "40%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+    "span": "The lenders offer to write off 40% of Thames Water's £17bn debt",
+    "figure": "40%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
+  "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Jim Linwood, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Thames Water HQ.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jim Linwood",
+  "licence": "CC BY 2.0",
+  "file": "Thames Water HQ.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Thames_Water_HQ.jpg",
+  "title": "Thames Water HQ",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T07:38:51+00:00",
+ "story": ""
+}
