@@ -278,6 +278,84 @@
    "notes": {
     "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
    }
+  },
+  "2026-12-01": {
+   "at": "2026-12-01T23:10:42+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 5,
+     "followers": 17,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 5,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": 0,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 5,
+     "followers": 7,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 4,
+     "comments": 0,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 6,
+     "followers": 3,
+     "photo_less": 1,
+     "photo_less_share": 0.17,
+     "views": 6,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 0,
+     "narrated": 0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 11,
+     "first": "instagram insights refused: GET 18223615126351983/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fb"
+    },
+    "youtube": {
+     "count": 1,
+     "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {

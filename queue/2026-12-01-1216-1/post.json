@@ -146,5 +146,20 @@
  "slot_fill": true,
  "attempted": "2026-12-01T14:01:08+00:00",
  "media_id": "17954489358055827",
- "permalink": "https://www.instagram.com/p/DgaJWzwkkV_/"
+ "permalink": "https://www.instagram.com/p/DgaJWzwkkV_/",
+ "metrics": {
+  "threads": {
+   "views": 0,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "at": "2026-12-01T23:10:37+00:00"
+  },
+  "facebook": {
+   "shares": 0,
+   "at": "2026-12-01T23:10:40+00:00"
+  }
+ }
 }
