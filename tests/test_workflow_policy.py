@@ -43,6 +43,8 @@ class Policy(unittest.TestCase):
     def test_every_action_is_pinned_to_a_full_commit(self):
         for f in FLOWS:
             for ref in re.findall(r"uses:\s*([^\s#]+)", f.read_text()):
+                if re.fullmatch(r"\./\.github/workflows/[\w-]+\.yml", ref):
+                    continue  # a reusable workflow in this repository runs at the caller's own commit
                 self.assertRegex(ref, r"^[\w.-]+/[\w./-]+@[0-9a-f]{40}$", f"{f.name}: {ref}")
 
     def test_no_trigger_runs_untrusted_code_with_secrets(self):

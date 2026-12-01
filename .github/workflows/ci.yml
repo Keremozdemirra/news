@@ -4,6 +4,13 @@ name: ci
 on:
   push:
   workflow_dispatch:
+  # the fixer (fixer.yml) runs these same jobs on the SHA it pushed: a GITHUB_TOKEN push starts no push workflow
+  workflow_call:
+    inputs:
+      ref:
+        type: string
+        required: false
+        default: ""
 permissions: {}  # none by default; each job states what it needs
 jobs:
   test:
@@ -19,6 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ inputs.ref }}  # empty outside a workflow_call: the pushed commit
           persist-credentials: false
       # Without these the render, video and share-image tests skip themselves and CI proves nothing about them.
       # google-chrome and node ship on the runner image (the page-turn tests drive that Chrome through Playwright); the step fails here if that ever changes.
@@ -54,6 +62,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ inputs.ref }}  # empty outside a workflow_call: the pushed commit
           persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
