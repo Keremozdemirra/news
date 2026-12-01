@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-01-1111-2",
+ "batch": "2026-12-01-1111",
+ "n": 2,
+ "created": "2026-12-01T11:11:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The bank building facade.jpg",
+   "credit": "Photo: DavidT8, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "DavidT8",
+    "licence": "Public domain",
+    "file": "The bank building facade.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_bank_building_facade.jpg",
+    "title": "The bank building facade",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israeli settlers attack churches in two West Bank villages near Ramallah\n\nThe arson attacks follow a surge in settler violence under Benjamin Netanyahu's far-right government, the Financial Times says. The US ambassador to Israel condemned the attacks on churches in Taybeh and Aboud. the attacks targeted Palestinian villages.\n\nReported by Financial Times; BBC; Al Jazeera.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Israeli settlers attack churches in two West Bank villages near Ramallah"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "The bank building facade.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Dime Savings Bank Building 011",
+ "score": 8.953,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Church West Bank",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The arson attacks follow a surge in settler violence under Benjamin Netanyahu's far-right government, the Financial Times says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The US ambassador to Israel condemned the attacks on churches in Taybeh and Aboud. the attacks targeted Palestinian villages.",
+ "supported": "180f7277ec5c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "BBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-01T06:12:20+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-01T09:43:10+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-01T10:49:45+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1",
+  "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: DavidT8, Public domain, via Wikimedia Commons",
+ "credit_file": "The bank building facade.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "DavidT8",
+  "licence": "Public domain",
+  "file": "The bank building facade.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_bank_building_facade.jpg",
+  "title": "The bank building facade",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T11:11:59+00:00",
+ "story": ""
+}

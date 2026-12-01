@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-01-1112-1",
+ "batch": "2026-12-01-1112",
+ "n": 1,
+ "created": "2026-12-01T11:12:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ireland to play Bangladesh in one-off Test at Chelmsford in 2027\n\nEssex's Ambassador Cruise Line Ground becomes the tenth venue in the UK to stage Test cricket. Chelmsford has never hosted a Test match before. The ground staged a successful ODI series in 2023.\n\nReported by ESPNcricinfo; BBC Sport.\n\nSend this to a colleague who follows sport.\n\n#sport #essex\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cricinfo.com/ci/content/story/1565250.html?ex_cid=OTC-RSS"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cm0evxdrvvqqo?at_medium=RSS&at_campaign=rss",
+  "https://www.cricinfo.com/ci/content/story/1565250.html?ex_cid=OTC-RSS"
+ ],
+ "headlines": [
+  "Ireland to play Bangladesh in one-off Test at Chelmsford in 2027"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.129,
+ "figure": "",
+ "company": "Essex",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "County Ground, Chelmsford",
+ "orgs": [],
+ "venue": "County Ground, Chelmsford",
+ "logo_names": [],
+ "dek": "Essex's Ambassador Cruise Line Ground becomes the tenth venue in the UK to stage Test cricket.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Chelmsford has never hosted a Test match before. The ground staged a successful ODI series in 2023.",
+ "supported": "4cee7bc787e0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPNcricinfo",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-01T09:05:59+00:00"
+  ],
+  [
+   "ESPNcricinfo",
+   "2026-12-01T10:52:43+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.cricinfo.com/ci/content/story/1565250.html?ex_cid=OTC-RSS",
+  "https://www.bbc.co.uk/sport/cricket/articles/cm0evxdrvvqqo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 2027 is not in the dek or report",
+  "no photo"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-01-1111-3",
+ "batch": "2026-12-01-1111",
+ "n": 3,
+ "created": "2026-12-01T11:12:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Michael Dell says most Trump Accounts remain unclaimed by parents\n\nDell puts the share not activated at roughly 90%, and Fortune reports that more than 90% of parents have not claimed. Elon Musk and Ray Dalio have contributed to the rollout, and corporations and the Trump administration are donating.\n\nReported by Business Insider; Fortune.\n\nSend this to a colleague who follows policy.\n\n#politics #dell\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/trump-accounts-why-parents-arent-signing-up-policy-experts-2026-11"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/",
+  "https://www.businessinsider.com/trump-accounts-why-parents-arent-signing-up-policy-experts-2026-11"
+ ],
+ "headlines": [
+  "Michael Dell says most Trump Accounts remain unclaimed by parents"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.633,
+ "figure": "",
+ "company": "Dell",
+ "ticker": null,
+ "person": "Michael Dell",
+ "person_role": "American billionaire, Dell Technologies founder",
+ "image_query": "US dollar banknotes",
+ "orgs": [
+  "Dell"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Dell puts the share not activated at roughly 90%, and Fortune reports that more than 90% of parents have not claimed.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Elon Musk and Ray Dalio have contributed to the rollout, and corporations and the Trump administration are donating.",
+ "supported": "19f087beb3db",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-01T08:03:00+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-01T10:53:28+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 45,
+    "s": "90%",
+    "quote": "But roughly 90% of Trump Accounts are unclaimed …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/trump-accounts-why-parents-arent-signing-up-policy-experts-2026-11",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 85,
+    "s": "90%",
+    "quote": "But roughly 90% of Trump Accounts are unclaimed …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/trump-accounts-why-parents-arent-signing-up-policy-experts-2026-11",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.businessinsider.com/trump-accounts-why-parents-arent-signing-up-policy-experts-2026-11",
+  "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

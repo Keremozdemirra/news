@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-01-1112-2",
+ "batch": "2026-12-01-1112",
+ "n": 2,
+ "created": "2026-12-01T11:12:56+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Football (6869489634).jpg",
+   "credit": "Photo: James Boyes from UK, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "James Boyes from UK",
+    "licence": "CC BY 2.0",
+    "file": "Football (6869489634).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Football_%286869489634%29.jpg",
+    "title": "Football (6869489634)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EFL to pilot manager challenges to referee decisions in Jersey Mike's Trophy\n\nEnglish Football League · Sport\n\nFootball Video Support starts in January, and each manager gets at least two challenges per tie. The system covers all 15 ties from the last 16 to the final at Wembley in April. EFL clubs discussed the plan at a league-wide meeting in October. Managers are expected to get two request cards, as in Fifa trials elsewhere.\n\nReported by The Guardian; BBC Sport.\n\nSend this to a colleague who follows sport.\n\n#sport #englishfootballleague\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs"
+ ],
+ "headlines": [
+  "EFL to pilot manager challenges to referee decisions in Jersey Mike's Trophy"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Football (6869489634).jpg",
+ "photo_kind": "place",
+ "photo_alt": "A football on a grass pitch",
+ "score": 8.073,
+ "figure": "",
+ "company": "English Football League",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Wembley Stadium",
+ "orgs": [],
+ "venue": "Wembley Stadium",
+ "logo_names": [],
+ "dek": "Football Video Support starts in January, and each manager gets at least two challenges per tie.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The system covers all 15 ties from the last 16 to the final at Wembley in April. EFL clubs discussed the plan at a league-wide meeting in October. Managers are expected to get two request cards, as in Fifa trials elsewhere.",
+ "supported": "5a23ae19d6df",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-11-30T18:59:27+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-01T10:32:09+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 22,
+    "s": "15",
+    "quote": "… (FVS) will be used for all 15 ties of the Jersey Mike’s …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 44,
+    "s": "16",
+    "quote": "… Jersey Mike’s Trophy from the last 16 until the final at Wembley …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
+  "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: James Boyes from UK, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Football (6869489634).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "James Boyes from UK",
+  "licence": "CC BY 2.0",
+  "file": "Football (6869489634).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Football_%286869489634%29.jpg",
+  "title": "Football (6869489634)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T11:12:56+00:00",
+ "story": ""
+}
