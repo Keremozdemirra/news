@@ -271,15 +271,31 @@ class FacebookPostMetrics(unittest.TestCase):
 
         def refused(req):
             raise http_error(400, _json.dumps({"error": {"code": 10, "message": "(#10) This endpoint requires the 'pages_read_user_content' permission"}}))
-        src, got = self.fb({"777_1/comments": refused, "777_1/reactions": refused,
+        src, got = self.fb({"fields=comments": refused, "fields=reactions": refused,
                             "777_1/insights": {"data": [{"name": "post_total_media_view_unique", "values": [{"value": 57}]}]},
-                            "/777_1?": {"shares": {"count": 3}}})
+                            "fields=shares": {"shares": {"count": 3}}})
         self.assertEqual(got, {"shares": 3, "reach": 57})
         self.assertEqual(src.notes, ["comments: needs pages_read_user_content on the token",
                                      "reactions: needs pages_read_user_content on the token"])
 
     def test_empty_insights_say_which_permission_is_missing(self):
-        src, got = self.fb({"777_1/comments": {"summary": {"total_count": 2}}, "777_1/reactions": {"summary": {"total_count": 5}},
-                            "777_1/insights": {"data": []}, "/777_1?": {}})
+        src, got = self.fb({"fields=comments": {"comments": {"summary": {"total_count": 2}}},
+                            "fields=reactions": {"reactions": {"summary": {"total_count": 5}}},
+                            "777_1/insights": {"data": []}, "fields=shares": {}})
         self.assertEqual(got, {"shares": 0, "comments": 2, "reactions": 5})
         self.assertIn("reach: Meta returned no insights (the token needs read_insights)", src.notes)
+
+    def test_a_node_without_shares_or_reactions_is_not_an_error_and_falls_back_to_likes(self):
+        from test_platforms import http_error
+        import json as _json
+
+        def nofield(name):
+            def f(req):
+                raise http_error(400, _json.dumps({"error": {"code": 100, "message": f"(#100) Tried accessing nonexisting field ({name})"}}))
+            return f
+        src, got = self.fb({"fields=shares": nofield("shares"), "fields=reactions": nofield("reactions"),
+                            "fields=likes": {"likes": {"summary": {"total_count": 4}}},
+                            "fields=comments": {"comments": {"summary": {"total_count": 1}}},
+                            "777_1/insights": {"data": [{"name": "post_total_media_view_unique", "values": [{"value": 9}]}]}})
+        self.assertEqual(got, {"comments": 1, "reactions": 4, "reach": 9})
+        self.assertEqual(src.notes, [])

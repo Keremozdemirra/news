@@ -85,7 +85,7 @@ class Feedback(unittest.TestCase):
 
     def tg_rows(self, good_hour, other_hour):
         rows, day = [], desk.now() - timedelta(days=3)
-        for i in range(6):
+        for i in range(insights.MIN_N + 1):
             rows.append(post(f"g{i}", metrics={"telegram": {"views": 100}}))
             rows[-1]["published"] = day.replace(hour=good_hour).isoformat(timespec="seconds")
             rows.append(post(f"o{i}", metrics={"telegram": {"views": 20}}))
@@ -103,7 +103,7 @@ class Feedback(unittest.TestCase):
     def quiet_rows(self, bad_from=16, score=9.0):
         rows = []
         for h in range(24):
-            for i in range(6):
+            for i in range(insights.MIN_N + 1):
                 v = 200 if h < bad_from else 1
                 p = post(f"{h}-{i}", status="web", score=score, metrics={"bluesky": {"likes": v}})
                 p["published"] = (desk.now() - timedelta(days=3)).replace(hour=h).isoformat(timespec="seconds")
@@ -153,6 +153,15 @@ class FakeSource:
 
     def followers(self):
         return self._followers
+
+
+class Guard(unittest.TestCase):
+    def test_no_weight_moves_under_30_posts_in_a_group(self):
+        table = {"category": {"news": {"n": 29, "lift": 1.4}, "data": {"n": 30, "lift": 1.4}}}
+        got = insights.next_weights(table, {})
+        self.assertNotIn("news", got)
+        self.assertEqual(got["data"], 1.1)
+        self.assertEqual(insights.MIN_N, 30)
 
 
 class Run(Tmp):
@@ -215,6 +224,23 @@ class InstagramReader(Tmp):
         self.assertEqual(len(c.calls), 1)
         self.assertEqual(c.calls[0], ",".join(insights.Instagram.METRICS))
         self.assertEqual(got["reach"], 3)
+
+    def test_a_reel_is_not_asked_for_follows_or_profile_visits(self):
+        c = FakeIG()
+        insights.Instagram(client=c).fetch({"media_id": "1", "kind": "reel"})
+        self.assertEqual(c.calls[0], ",".join(insights.REELS_METRICS))
+        self.assertNotIn("follows", c.calls[0])
+        self.assertNotIn("impressions", c.calls[0])
+
+    def test_a_permission_refusal_is_one_call_with_the_scope_to_grant_then_no_more(self):
+        c = FakeIG(fail='GET 1/insights: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10}}')
+        src = insights.Instagram(client=c)
+        with self.assertRaises(insights.InsightsRefused) as e:
+            src.fetch({"media_id": "1"})
+        self.assertIn("manage_insights", str(e.exception))
+        with self.assertRaises(insights.InsightsRefused):
+            src.fetch({"media_id": "2"})
+        self.assertEqual(len(c.calls), 1)  # no per-metric fallback, no call for the second post
 
     def test_falls_back_per_metric_only_on_a_refusal(self):
         c = FakeIG(fail='GET 1/insights: HTTP 400: {"error":{"code":100}}')

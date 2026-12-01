@@ -33,7 +33,7 @@ from . import desk
 from .feeds import CTX
 
 WINDOW_DAYS = 30
-MIN_N = 5            # posts a group needs before it may change anything
+MIN_N = 30           # posts a group needs before it may change anything (was 5: differences of one view steered the ranking)
 SHRINK = 10          # lift is pulled toward 1 by n / (n + SHRINK)
 WEIGHT_RANGE = (0.8, 1.25)
 WEIGHT_STEP = 0.1    # most a weight moves in one week
@@ -98,9 +98,42 @@ def _metric_rows(rows):
     return out
 
 
+# Metrics per media product type, from developers.facebook.com/docs/instagram-platform/reference/instagram-media/insights
+# (page dated 2026-09-11, read 2026-12-01): follows and profile_visits exist for FEED and STORY only, not REELS;
+# impressions is deprecated for media created after 2024-07-02 and plays/video_views are gone, so none of them is asked.
+FEED_METRICS = ("reach", "saved", "shares", "likes", "comments", "views", "profile_visits", "follows")
+REELS_METRICS = ("reach", "saved", "shares", "likes", "comments", "views")
+
+
+def is_reel(post):
+    return bool(post.get("video")) or post.get("kind") == "reel"
+
+
+def metrics_for(post, wanted=None):
+    """The metrics Meta offers for this post's media type, in the order of `wanted` when given."""
+    allowed = REELS_METRICS if is_reel(post) else FEED_METRICS
+    if wanted is None:
+        return allowed
+    return tuple(m for m in wanted if m in allowed or m not in FEED_METRICS)
+
+
+class InsightsRefused(RuntimeError):
+    """The token cannot read insights at all (Meta error #10 / #200 on every metric): a permission to grant, not a
+    metric name to fix. Raised once, with what to grant, instead of one fallback call per metric per post."""
+
+
+def refusal_hint(err):
+    from .instagram import HOST
+    scope = ("instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com)"
+             if "graph.facebook.com" in HOST else
+             "instagram_business_manage_insights (Instagram API with Instagram Login, graph.instagram.com)")
+    return (f"instagram insights refused on {HOST}: the token needs {scope}, and the Instagram account must be a "
+            f"professional account; a token made for the other host fails with a different code ({str(err)[:120]})")
+
+
 class Instagram(Source):
     name = "instagram"
-    METRICS = ("reach", "saved", "shares", "likes", "comments", "views", "profile_visits", "follows")
+    METRICS = FEED_METRICS
 
     def __init__(self, client=None, opener=urllib.request.urlopen):
         super().__init__(opener)
@@ -110,25 +143,32 @@ class Instagram(Source):
             from .instagram import Client
             client = Client()
         self.client = client
+        self.refused = None
 
     def fetch(self, post):
-        """One call with every metric comma-joined; only when Instagram refuses that call (a metric renamed or
-        not offered for this media type) does it fall back to one call per metric. A block answer is raised
-        untouched, so pull() can hand it to desk.note_block and stop."""
+        """One call with every metric Meta offers for the media type, comma-joined; only when Instagram refuses that
+        call for a reason other than permission (a metric renamed) does it fall back to one call per metric. A block
+        answer is raised untouched, so pull() can hand it to desk.note_block and stop; a permission refusal is
+        remembered, so the remaining posts of the run are not asked at all."""
         if not post.get("media_id"):
             return None
+        if self.refused:
+            raise self.refused
         from .instagram import IGError
+        metrics = metrics_for(post)
         try:
-            rows = self.client.call("GET", f"{post['media_id']}/insights", {"metric": ",".join(self.METRICS)}).get("data", [])
+            rows = self.client.call("GET", f"{post['media_id']}/insights", {"metric": ",".join(metrics)}).get("data", [])
             got = _metric_rows(rows)
         except IGError as e:
             if desk.BLOCKED.search(str(e)):
                 raise
-            raw = self.client.media_insights(post["media_id"], metrics=self.METRICS)
+            if PERMISSION.search(str(e)):
+                self.refused = InsightsRefused(refusal_hint(e))
+                raise self.refused from None
+            raw = self.client.media_insights(post["media_id"], metrics=metrics)
             got = {k: v for k, v in raw.items() if k != "_errors"}
             if not got and raw.get("_errors"):
-                # every metric refused: say why (a missing instagram_manage_insights permission shows here), never
-                # an empty row that looks like zero (no Instagram post had a single metric before 2026-11-28)
+                # every metric refused: say why, never an empty row that looks like zero
                 raise RuntimeError(f"instagram insights refused: {raw['_errors'][0]}")
         return got or None
 
@@ -196,19 +236,26 @@ class Facebook(Source):
         if not slot.get("id"):
             return None
         # each read alone: comment and reaction counts need pages_read_user_content, which the Page token does not
-        # hold (HTTP 400, code 10, 2026-11-30), and that one refusal used to lose the shares and the reach with it
+        # hold (HTTP 400, code 10, 2026-11-30), and that one refusal used to lose the shares and the reach with it.
+        # Counts are read as node fields with summary(total_count) (developers.facebook.com/docs/graph-api/reference/
+        # v27.0/object/reactions, read 2026-12-01); a photo or video node has no `shares` field, and Meta answers
+        # "(#100) nonexisting field" for it: that is a node type without the number, not an error to report.
         out = {}
-        try:
-            out["shares"] = (self.get_json(f"{self.base}/{slot['id']}", {"fields": "shares", "access_token": self.token})
-                             .get("shares") or {}).get("count", 0)
-        except RuntimeError as e:
-            self._note(str(e))
-        for edge in ("comments", "reactions"):
-            try:
-                got = self.get_json(f"{self.base}/{slot['id']}/{edge}", {"summary": "total_count", "limit": 0, "access_token": self.token})
-                out[edge] = (got.get("summary") or {}).get("total_count", 0)
-            except RuntimeError as e:
-                self._note(f"{edge}: " + ("needs pages_read_user_content on the token" if "code 10 " in str(e) else str(e)))
+        for key, exprs in (("shares", ("shares",)),
+                           ("comments", ("comments.summary(total_count).limit(0)",)),
+                           ("reactions", ("reactions.summary(total_count).limit(0)", "likes.summary(total_count).limit(0)"))):
+            for expr in exprs:
+                try:
+                    got = self.get_json(f"{self.base}/{slot['id']}", {"fields": expr, "access_token": self.token})
+                except RuntimeError as e:
+                    if "nonexisting field" in str(e):
+                        continue  # try the next spelling; none of them left means this node does not offer it
+                    self._note(f"{key}: " + ("needs pages_read_user_content on the token" if "code 10 " in str(e) else str(e)))
+                    break
+                field = expr.split(".")[0]
+                node = got.get(field) or {}
+                out[key] = node.get("count", 0) if field == "shares" else (node.get("summary") or {}).get("total_count", 0)
+                break
         try:
             rows = self.get_json(f"{self.base}/{slot['id']}/insights", {"metric": REACH_METRICS, "access_token": self.token})
             reach = _metric_rows(rows.get("data")).get(REACH_METRICS)
@@ -975,7 +1022,7 @@ def checkpoints(client=None, limit=CHECKPOINT_READS):
     read = 0
     for _, p, h, age in sorted(todo, key=lambda r: -r[0])[:limit]:  # the one closest to leaving its window first
         try:
-            rows = client.call("GET", f"{p['media_id']}/insights", {"metric": ",".join(CHECKPOINT_METRICS)}).get("data", [])
+            rows = client.call("GET", f"{p['media_id']}/insights", {"metric": ",".join(metrics_for(p, CHECKPOINT_METRICS))}).get("data", [])
             got = _metric_rows(rows)
         except IGError as e:
             if desk.note_block(e):
@@ -984,10 +1031,10 @@ def checkpoints(client=None, limit=CHECKPOINT_READS):
                 state["refused"] = {"at": t.isoformat(timespec="seconds"), "why": str(e)[:200]}
                 print(f"checkpoints: insights refused, next try after {REFUSED_PAUSE.total_seconds() / 3600:.0f}h ({str(e)[:120]})")
                 break
-            raw = client.media_insights(p["media_id"], metrics=CHECKPOINT_METRICS)  # one metric this media lacks
+            raw = client.media_insights(p["media_id"], metrics=metrics_for(p, CHECKPOINT_METRICS))  # one metric this media lacks
             got = {k: v for k, v in raw.items() if k != "_errors"}
         blocked = False
-        if p.get("video") or p.get("kind") == "reel":
+        if is_reel(p):
             try:
                 got.update(_metric_rows(client.call("GET", f"{p['media_id']}/insights", {"metric": ",".join(REEL_METRICS)}).get("data", [])))
             except IGError as e:
