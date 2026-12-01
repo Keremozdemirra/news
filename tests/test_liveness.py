@@ -192,6 +192,17 @@ class Newsletter(Base):
             self.assertEqual(liveness.newsletter_missed(datetime(2026, 12, 2, 20, 0, tzinfo=timezone.utc)), [])
 
 
+    def test_a_quiet_day_is_not_a_missed_email_and_an_unanswered_send_says_so(self):
+        fri = datetime(2026, 12, 25, 18, 40, tzinfo=timezone.utc)  # Christmas: a weekday with too few stories
+        with mock.patch.dict(desk.CONFIG["growth"], {"newsletter": True}):
+            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-25", "quiet": "2 stories, fewer than 5"})
+            self.assertEqual(liveness.newsletter_missed(fri), [])
+            # marked before the call, killed mid-call: it may have gone out, so the alarm says to look before a resend
+            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-25", "attempted": "2026-12-25T17:31:04+00:00"})
+            (_, msg), = liveness.newsletter_missed(fri)
+            self.assertIn("attempted at 17:31 UTC", msg)
+
+
 class Shorts(Base):
     def shorts(self, **at):
         desk._save(desk.STATE / "shorts.json", {"attempted": {k: {"at": v} for k, v in at.items()}})

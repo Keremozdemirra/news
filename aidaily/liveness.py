@@ -197,9 +197,13 @@ def newsletter_missed(t):
     if day is None or day.weekday() > 4:
         return []
     got = desk._load(desk.STATE / "newsletter.json", {})
-    if got.get("date") == f"{day:%Y-%m-%d}" and got.get("id"):
-        return []
-    why = f"; last error: {str(got['error'])[:120]}" if got.get("date") == f"{day:%Y-%m-%d}" and got.get("error") else ""
+    mine = got.get("date") == f"{day:%Y-%m-%d}"
+    if mine and (got.get("id") or got.get("quiet")):
+        return []  # sent, or a quiet day with fewer stories than an email needs (newsletter.MIN_STORIES)
+    why = f"; last error: {str(got['error'])[:120]}" if mine and got.get("error") else ""
+    if mine and got.get("attempted") and not why:
+        # the state is written before the call: a run killed mid-call may have sent it, and a resend is the worse mistake
+        why = f"; a send was attempted at {got['attempted'][11:16]} UTC and no answer was recorded: check Buttondown before sending"
     return [("newsletter-missed", f"The newsletter for {day:%a %d %b} was not sent by {NEWSLETTER_BY[0]}:{NEWSLETTER_BY[1]:02d} UTC{why}.")]
 
 

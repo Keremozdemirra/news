@@ -189,6 +189,18 @@ class Send(Base):
         self.assertIn("fewer than 5", out)
         self.assertFalse(self.state.exists())
 
+    def test_a_quiet_day_is_recorded_and_a_later_run_still_sends(self):
+        self.rows = self.rows[:2]  # Christmas Day, an empty batch: two stories
+        op = Opener()
+        _, out = self.run_(send=True, opener=op)
+        self.assertEqual(op.posts, [])
+        self.assertIn("fewer than 5", out)
+        saved = json.loads(self.state.read_text())
+        self.assertEqual((saved["date"], bool(saved.get("quiet"))), (DAY, True))
+        self.rows = [row(i) for i in range(1, 9)]  # the evening brings the stories: the day is not marked as sent
+        self.run_(send=True, opener=op)
+        self.assertEqual(len(op.posts), 1)
+
     def test_the_switch_is_on_in_desk_json(self):
         cfg = json.loads((Path(desk.HERE) / "desk.json").read_text())
         self.assertIs(cfg["growth"].get("newsletter"), True)

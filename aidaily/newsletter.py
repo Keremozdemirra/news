@@ -109,7 +109,8 @@ def run(send=False, day=None, opener=urllib.request.urlopen):
     if send and not desk.growth("newsletter"):
         print("newsletter: switched off (desk.json growth.newsletter), nothing sent")
         return None
-    if send and desk._load(STATE, {}).get("date") == day:
+    got = desk._load(STATE, {})
+    if send and got.get("date") == day and not got.get("quiet"):
         print(f"newsletter: already sent for {day}, nothing sent")
         return None
     key = os.environ.get("BUTTONDOWN_API_KEY", "").strip()
@@ -121,8 +122,15 @@ def run(send=False, day=None, opener=urllib.request.urlopen):
     except Exception as e:  # noqa: BLE001  the site build would be blocked too; no email from a broken day
         print(f"newsletter: the day's stories could not be read ({str(e)[:200]}), nothing sent")
         return None
+    if send and len(rows) < MIN_STORIES:
+        # a quiet day (a holiday, an empty batch) is no email by design: recorded, so the health check does not call it
+        # a missed send, and a later run the same day still sends once the day has its stories
+        print(f"newsletter: {len(rows)} stories for {day}, fewer than {MIN_STORIES}, nothing sent")
+        desk._save(STATE, {"date": day, "quiet": f"{len(rows)} stories, fewer than {MIN_STORIES}",
+                           "checked": desk.now().isoformat(timespec="seconds")})
+        return None
     if send:
-        rows = live(rows, opener)
+        rows = live(rows, opener)  # stories the live site does not serve yet are a failure to name, not a quiet day
     if len(rows) < MIN_STORIES:
         print(f"newsletter: {len(rows)} stories for {day}, fewer than {MIN_STORIES}, nothing sent")
         return None
