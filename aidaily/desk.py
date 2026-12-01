@@ -3356,6 +3356,7 @@ def cross_post(post, path, factories=None, names=None):
                 _save(path, post)
                 print(f"{post['id']}: {name}: already live, recorded {live.get('url', '')}")
                 continue
+        refusals = slot.get("refusals", 0)
         post["platforms"][name] = {"attempted": now().isoformat(timespec="seconds")}
         _save(path, post)  # on disk before the call, same as Instagram
         try:
@@ -3371,11 +3372,21 @@ def cross_post(post, path, factories=None, names=None):
                 platform_pause(name, text, auth=True)
             elif platforms.BLOCKED.search(text):
                 platform_pause(name, text)
-            print(f"{post['id']}: {name}: failed, not retried: {text[:200]}")
+            if platforms.refused(e):
+                # an HTTP 4xx answer is a refusal: nothing went out, so the marker goes and the slot stays free. Kept, it
+                # used up the slot (30 Nov 21:00: Telegram "failed to get HTTP URL content", quiet until 07:10)
+                refusals += 1
+                post["platforms"][name] = {"error": text[:300], "refused": now().isoformat(timespec="seconds"), "refusals": refusals}
+                if refusals >= REFUSE_TRIES:
+                    post["platforms"][name]["skipped"] = f"refused {refusals} times"
+                print(f"{post['id']}: {name}: refused, nothing went out ({refusals}/{REFUSE_TRIES}): {text[:200]}")
+            else:
+                print(f"{post['id']}: {name}: failed, not retried: {text[:200]}")
         _save(path, post)
 
 
 CHECK_TRIES = 6  # failed duplicate checks before a platform gives up on one post
+REFUSE_TRIES = 3  # HTTP 4xx refusals before a platform gives up on one post
 RETRY_PER_RUN = 3
 
 

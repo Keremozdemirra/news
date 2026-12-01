@@ -598,6 +598,27 @@ class CrossPost(Env):
         self.run_cross(got, facebook=lambda: retry)
         self.assertEqual(retry.sent, 0)
 
+    def test_a_refusal_sent_nothing_so_it_frees_the_slot_and_is_tried_again(self):
+        """30 Nov 2026 21:00: Telegram answered HTTP 400 "failed to get HTTP URL content" for 2026-11-30-1830-1. Nothing
+        went out, yet the marker stayed: the 21:00 slot counted as used and the channel was quiet until 07:10."""
+        refusal = 'telegram sendPhoto: HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}'
+        with mock.patch.dict(desk.CONFIG, {"platforms": {"telegram": True}}):
+            got = self.run_cross(post(), telegram=lambda: Boom(refusal))
+            slot = got["platforms"]["telegram"]
+            self.assertNotIn("attempted", slot)
+            self.assertEqual(slot["refusals"], 1)
+            self.assertEqual(desk.platform_sent_last_24h("telegram"), 0)
+            self.assertFalse(desk._slot_done(got, "telegram"))
+            retry = Good("telegram")
+            got = self.run_cross(got, telegram=lambda: retry)
+            self.assertEqual((retry.sent, got["platforms"]["telegram"]["id"]), (1, "telegram1"))
+            # a post the platform keeps refusing is given up after REFUSE_TRIES, and says so
+            p = post(id="again")
+            for _ in range(desk.REFUSE_TRIES):
+                p = self.run_cross(p, telegram=lambda: Boom(refusal))
+            self.assertIn("refused", p["platforms"]["telegram"]["skipped"])
+            self.assertTrue(desk._slot_done(p, "telegram"))
+
     def test_marker_saved_before_the_call(self):
         p = post()
         path = self.stored(p)
