@@ -395,6 +395,19 @@ class Photos(unittest.TestCase):
             self.assertEqual(T.assets(s)["logo_names"], [])
 
 
+    def test_one_chip_per_logo_file(self):
+        # 1 Dec 2026: "Samsung" and "Samsung Electronics" drew the same wordmark twice on one card
+        s = {"headline": "US trade panel limits Samsung Electronics phones over Maxell patent", "company": "Samsung",
+             "orgs": ["Samsung", "Samsung Electronics", "Maxell"]}
+        files = {"Samsung": Path("/tmp/samsung.svg"), "Samsung Electronics": Path("/tmp/samsung.svg"), "Maxell": Path("/tmp/maxell.svg")}
+        with mock.patch.object(E, "logo", side_effect=lambda n, *a, **k: files.get(n)), \
+             mock.patch.object(E, "logo_meta", return_value={"source": "x"}), \
+             mock.patch.object(E, "fresh_photo", return_value=(None, "", "")), mock.patch.object(E, "ticker", return_value=None):
+            a = T.assets(s)
+        self.assertEqual(len(a["logos"]), len(set(a["logos"])))
+        self.assertEqual(a["logo_names"], ["Samsung", "Maxell"])
+
+
 class FigureCard(unittest.TestCase):
     def story(self, **kw):
         s = {"headline": "Alberta raises projected surplus to C$8.5 billion", "title": "x", "figure": "C$8.5 billion",

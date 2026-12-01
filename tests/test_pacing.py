@@ -196,3 +196,33 @@ class Pacing(Tmp):
         self.assertEqual(desk.platform_skip(again, "bluesky"), "")
         low, _ = self.p("l1", "Copper edges higher", topic="Markets", score=7.9)  # under the 8.0 floor
         self.assertIn("score floor", desk.platform_skip(low, "bluesky"))
+
+
+class SlotFill(Pacing):
+    """1 Dec 2026: an open Instagram slot waited for a fresh batch while photo stories sat on the site."""
+
+    def web(self, pid, head, hours_ago=2, **kw):
+        at = (desk.now() - timedelta(hours=hours_ago)).isoformat(timespec="seconds")
+        kw = {"tier": "web", "status": "web", "layout": "photo", "score": 8.0, "published": at, "created": at,
+              "photo_file": f"{pid}.jpg", "photo_kind": "company", **kw}
+        return self.p(pid, head, **kw)
+
+    def test_an_open_slot_takes_the_best_photo_story_from_the_site(self):
+        base = desk.now().replace(hour=10, minute=20, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
+            self.web("w1", "Samsung phones face US import limits", score=8.5)
+            self.web("w2", "Xpeng expects robot profit to top cars", score=8.1)
+            self.web("w3", "A type card story", layout="type", score=9.5)          # no photo: never
+            self.web("w4", "An old photo story", hours_ago=12, score=9.0)           # too old
+            self.web("w5", "A low photo story", score=6.0)                           # under min_score
+            self.web("w6", "A stock scene story", score=9.9, photo_kind="scene")    # not a photo of its subject
+            self.assertEqual(desk.fill_feed_slot(), "w1")
+            got = json.loads((desk.QUEUE / "w1" / "post.json").read_text())
+            self.assertEqual((got["tier"], got["status"]), ("instagram", "queued"))
+            self.assertEqual(desk.fill_feed_slot(), "")  # the slot is held by the queued post
+
+    def test_no_fill_before_the_first_slot(self):
+        base = desk.now().replace(hour=5, minute=0, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
+            self.web("w1", "Samsung phones face US import limits", hours_ago=1)
+            self.assertEqual(desk.fill_feed_slot(), "")

@@ -3852,9 +3852,47 @@ def telegram_invites(factories=None):
     return links
 
 
+
+SLOT_FILL_HOURS = 8
+
+
+def fill_feed_slot(dry=False):
+    """An open Instagram slot takes the best photo story already on the site. A slot used to wait for the next batch to
+    bring a fresh photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32
+    to midday). The candidate: published to the site in the last SLOT_FILL_HOURS, a photo card, allowed on social, at or
+    above min_score, never sent to Instagram, with no repeat photo and a photo of its own subject (person or company). It is queued now; the publish step's audit still
+    checks it before anything goes out. Returns its id or ""."""
+    if paused() or cooldown_until() or feed_room(news=True) < 1:
+        return ""
+    if any(p.get("status") == "queued" and p.get("kind") != "story" for p, _ in posts()):
+        return ""
+    cut = now() - timedelta(hours=SLOT_FILL_HOURS)
+    rows = [(p, path) for p, path in posts()
+            if p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
+            and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
+            and social_allowed(p) and (p.get("score") or 0) >= CONFIG["min_score"] and not repeated_on(p)
+            # only a photo of the story's own subject: a stock scene (a steel mill under a Samsung phone story) is fine
+            # on the site, not as one of Instagram's six
+            and p.get("photo_kind") in ("person", "company") and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])]
+    if not rows:
+        return ""
+    post, path = max(rows, key=lambda r: (r[0].get("score") or 0, r[0].get("published", "")))
+    if dry:
+        return post["id"]
+    post.update(tier="instagram", status="queued", publish_after=now().isoformat(timespec="seconds"), slot_fill=True)
+    _save(path, post)
+    print(f"{post['id']}: open Instagram slot, queued from the site: {(post.get('headlines') or [''])[0][:70]}")
+    return post["id"]
+
+
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
     Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down."""
+    if not dry:
+        try:
+            fill_feed_slot()
+        except Exception as e:  # noqa: BLE001  a failed pick never stops the publish step
+            print(f"slot fill crashed: {str(e)[:200]}")
     sent = _publish(client, dry)
     if dry and not paused():
         lead_report()

@@ -165,6 +165,9 @@ def assets(story, fetch=True):
         for n in names[:3]:
             f = lg if n == co else entities.logo(n, fetch=fetch)
             meta = entities.logo_meta(n) if f else None
+            # "Samsung" and "Samsung Electronics" share one wordmark: one chip per logo file (1 Dec 2026, two Samsung chips)
+            if f and f.as_uri() in logos:
+                continue
             if f and meta:  # a logo with no stored source is not drawn
                 logos.append(f.as_uri())
                 logo_names.append(n)
