@@ -82,15 +82,29 @@ class Pin(unittest.TestCase):
 
         def call(method, params):
             calls.append((method, params))
-            return {"message_id": 42} if method == "sendMessage" else True
+            return {"message_id": 42} if method == "sendMessage" else {} if method == "getChat" else True
 
         with mock.patch.dict("os.environ", {"TG_BOT_TOKEN": "t", "TG_CHANNEL": "@boardread"}):
             tg = platforms.Telegram()
         tg.call = call
         self.assertEqual(tg.pin("hello"), {"id": "42"})
-        self.assertEqual([m for m, _ in calls], ["sendMessage", "pinChatMessage"])
-        self.assertTrue(calls[0][1]["disable_notification"])
-        self.assertEqual(calls[1][1], {"chat_id": "@boardread", "message_id": 42, "disable_notification": True})
+        self.assertEqual([m for m, _ in calls], ["getChat", "sendMessage", "pinChatMessage"])
+        self.assertTrue(calls[1][1]["disable_notification"])
+        self.assertEqual(calls[2][1], {"chat_id": "@boardread", "message_id": 42, "disable_notification": True})
+
+    def test_an_existing_pin_is_edited_not_replaced(self):
+        calls = []
+
+        def call(method, params):
+            calls.append((method, params))
+            return {"pinned_message": {"message_id": 7, "text": "Boardread: old"}} if method == "getChat" else True
+
+        with mock.patch.dict("os.environ", {"TG_BOT_TOKEN": "t", "TG_CHANNEL": "@boardread"}):
+            tg = platforms.Telegram()
+        tg.call = call
+        self.assertEqual(tg.pin("BoardRead: new"), {"id": "7", "edited": True})
+        self.assertEqual([m for m, _ in calls], ["getChat", "editMessageText"])
+        self.assertEqual(calls[1][1]["message_id"], 7)
 
 
 

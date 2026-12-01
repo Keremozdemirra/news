@@ -117,12 +117,12 @@ def build(out, sm, m, today=None):
     for i, (d, c) in enumerate(rows):
         prev = rows[i + 1][0] if i + 1 < len(rows) else None
         nxt = rows[i - 1][0] if i else None
-        S.put(out, f"/card/{d}/", S.page(f"The number of the day, {d} · boardread.", page_body(c, d, S.BASE, prev, nxt, image if i == 0 else None),
+        S.put(out, f"/card/{d}/", S.page(f"The number of the day, {d} · BoardRead", page_body(c, d, S.BASE, prev, nxt, image if i == 0 else None),
                                          f"{c['label']}: {markets.fmt(c['key'], c['v'])}, {change_text(c)}.", f"/card/{d}/",
                                          image=image if i == 0 else None, active="numbers"))
         sm.append((f"{S.SITE}/card/{d}/", f"{d}T00:00:00Z"))  # a dated card is fixed once its day is out
     # /card/ is the newest dated card under a short name: canonical to it, out of the sitemap (one copy of each page)
-    S.put(out, "/card/", S.page("The number of the day · boardread.", page_body(newest, newest_day, S.BASE, rows[1][0] if len(rows) > 1 else None, None, image),
+    S.put(out, "/card/", S.page("The number of the day · BoardRead", page_body(newest, newest_day, S.BASE, rows[1][0] if len(rows) > 1 else None, None, image),
                                 f"{newest['label']}: {markets.fmt(newest['key'], newest['v'])}, {change_text(newest)}.", "/card/",
                                 image=image, active="numbers", canonical=f"/card/{newest_day}/"))
     return image

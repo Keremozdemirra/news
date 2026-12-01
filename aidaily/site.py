@@ -538,7 +538,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 {'<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="max-image-preview:large">'}
 <link rel="canonical" href="{E(url)}">{links}
 <link rel="icon" href="{BASE}/icon.svg" type="image/svg+xml"><link rel="icon" href="{BASE}/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png"><link rel="manifest" href="{BASE}/manifest.webmanifest">
-{own_feed}<link rel="alternate" type="application/rss+xml" title="boardread." href="{BASE}/feed.xml">
+{own_feed}<link rel="alternate" type="application/rss+xml" title="BoardRead" href="{BASE}/feed.xml">
 <link rel="sitemap" type="application/xml" href="{BASE}/sitemap.xml">
 <meta property="og:site_name" content="{NAME}"><meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{E(og_title or title)}"><meta property="og:description" content="{E(desc)}">
@@ -1325,7 +1325,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
         {"@type": "ListItem", "position": 3, "name": clip(p["headlines"][0], 110)}]}
     # no dek: the first sentence of the report, then the headline, so no page goes out without a description
     desc = (p.get("dek") or "").strip() or next((x for x in (p.get("body") or "").split("\n") if x.strip()), "") or p["headlines"][0]
-    return page(f'{p["headlines"][0]} · boardread.', body, desc, f"/s/{p['id']}/", image, "article",
+    return page(f'{p["headlines"][0]} · BoardRead', body, desc, f"/s/{p['id']}/", image, "article",
                 [article_ld(p, image), crumbs], p["headlines"][0], active=topic(p).lower(), noindex=not indexable(p),
                 **(prov.assets() if prov else {}))
 
@@ -1592,7 +1592,7 @@ def paged(out, path, rows, title, desc, head, active, aside="", sitemap=None, fe
         if n < total:
             rel["next"] = f"{path}page/{n + 1}/"
         chunk = rows[(n - 1) * PER:n * PER]
-        put(out, here, page(title + (f" · page {n}" if n > 1 else "") + " · boardread.",
+        put(out, here, page(title + (f" · page {n}" if n > 1 else "") + " · BoardRead",
                             head + listing(chunk, path, n, total, aside if n == 1 else "", own, days),
                             desc, here, active=active, rel=rel, feed=feed, ld=collection_ld(title, desc, here, chunk), reader=True, noindex=thin))
         if sitemap is not None and rows and not thin:
@@ -1736,10 +1736,10 @@ def build(out=desk.HERE / "_site"):
     if news:
         site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "inLanguage": "en",
                    "publisher": seo.organization(SITE, NAME, accounts())}
-        put(out, "/", page(f"boardread. · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
+        put(out, "/", page(f"BoardRead · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
                            image=card_img))
     else:
-        put(out, "/", page(f"boardread. · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True))
+        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True))
     sm.append((SITE + "/", iso(shown[0]["published"]) if shown else None))
     top5 = lambda rows: ranked(by_score(window(rows))[:5], 5)  # noqa: E731
     aside = lambda rows: (sec_head("Most important", level=2) + top5(rows)) if len(rows) > 3 else ""  # noqa: E731
@@ -1762,7 +1762,7 @@ def build(out=desk.HERE / "_site"):
     days = {}
     for p in shown:
         days.setdefault(day_of(p["published"]), []).append(p)
-    put(out, "/archive/", page("Archive · boardread.", pagehead("Archive", "Every day of BoardRead, newest first.") + '<div class="prose days">'
+    put(out, "/archive/", page("Archive · BoardRead", pagehead("Archive", "Every day of BoardRead, newest first.") + '<div class="prose days">'
         + "".join(f'<a href="{BASE}/archive/{d}/">{day_label(d)}<span>{len(ps)} {"article" if len(ps) == 1 else "articles"}</span></a>' for d, ps in days.items())
         + "</div>", "Every day of BoardRead.", "/archive/"))
     sm.append((SITE + "/archive/", iso(shown[0]["published"]) if shown else None))
@@ -1783,7 +1783,7 @@ def build(out=desk.HERE / "_site"):
     issues = []
     for wk in sorted(weeks, reverse=True):
         top = sorted(weeks[wk], key=shared, reverse=True)[:10]
-        put(out, f"/week/{wk}/", page(f"Top 10 · {wk} · boardread.", top_list(top, "Top 10", f"Week {wk[-2:]}, {wk[:4]}. Ranked by shares and saves, then news value.", "week"),
+        put(out, f"/week/{wk}/", page(f"Top 10 · {wk} · BoardRead", top_list(top, "Top 10", f"Week {wk[-2:]}, {wk[:4]}. Ranked by shares and saves, then news value.", "week"),
                                       wdesc, f"/week/{wk}/", active="week"))
         sm.append((f"{SITE}/week/{wk}/", iso(max(p["published"] for p in weeks[wk]))))
         if wk != this_week:  # an unfinished week is not an issue yet
@@ -1792,12 +1792,12 @@ def build(out=desk.HERE / "_site"):
     span = (f'{dt(last7[-1]["published"]).strftime("%-d %b")} to {dt(last7[0]["published"]).strftime("%-d %b")}' if last7 else "")
     past = "".join(f'<li><a href="{BASE}/week/{w}/">Week {w[-2:]}, {w[:4]}</a></li>' for w in sorted(weeks, reverse=True) if w != this_week)
     mc = covered_list(news, companies(news), 10)
-    put(out, "/week/", page("This week · boardread.", top_list(sorted(last7, key=lambda p: (views.front_score(p), p["published"]), reverse=True)[:10], "This week",
+    put(out, "/week/", page("This week · BoardRead", top_list(sorted(last7, key=lambda p: (views.front_score(p), p["published"]), reverse=True)[:10], "This week",
                                                                        f"{span}, ranked by news value.", "week")
         + (f'<div class="prose" style="max-width:50rem"><h2>Most covered this week</h2><p>Companies ranked by how many articles named them in the last seven days.</p>{mc}</div>' if mc else "")
         + (f'<div class="prose"><h2>Past weeks</h2><ul>{past}</ul></div>' if past else ""), wdesc, "/week/", active="week"))
     sm.append((SITE + "/week/", iso(shown[0]["published"]) if shown else None))
-    put(out, "/search/", page("Search · boardread.", search_page(), "Search every BoardRead article.", "/search/", active="search", noindex=True))  # one page for every ?q=: not a page to index
+    put(out, "/search/", page("Search · BoardRead", search_page(), "Search every BoardRead article.", "/search/", active="search", noindex=True))  # one page for every ?q=: not a page to index
     (out / "search.json").write_text(search_index(shown))
     for key, title, fn, d in (("about", "About", about_page, "What BoardRead is and how the desk works."),
                               ("standards", "Editorial standards and corrections", standards_page, "What a BoardRead article promises and how corrections work."),
@@ -1807,15 +1807,15 @@ def build(out=desk.HERE / "_site"):
                               ("privacy", "Privacy", privacy_page, "What BoardRead collects, what your browser stores and what happens to a SOURCE comment.")):
         about_ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": title, "url": f"{SITE}/{key}/", "inLanguage": "en",
                     "about": seo.organization(SITE, NAME, accounts())} if key == "about" else None
-        put(out, f"/{key}/", page(f"{title} · boardread.", fn(), d, f"/{key}/", ld=about_ld))
+        put(out, f"/{key}/", page(f"{title} · BoardRead", fn(), d, f"/{key}/", ld=about_ld))
         sm.append((f"{SITE}/{key}/", ""))  # prose that changes when the desk's rules do, not when an article lands
     # E040: the explainers, from the series the build already holds; evergreen, so the sitemap gives them no date
-    put(out, "/explain/", page("Explainers · boardread.", explainers.index(BASE), "The official numbers behind the news: what each one is and who publishes it.", "/explain/"))
+    put(out, "/explain/", page("Explainers · BoardRead", explainers.index(BASE), "The official numbers behind the news: what each one is and who publishes it.", "/explain/"))
     sm.append((SITE + "/explain/", ""))
     for slug, (q, *_rest) in explainers.EXPLAINERS.items():
-        put(out, f"/explain/{slug}/", page(f"{q} · boardread.", explainers.page(slug, MARKETS, news, BASE), q, f"/explain/{slug}/"))
+        put(out, f"/explain/{slug}/", page(f"{q} · BoardRead", explainers.page(slug, MARKETS, news, BASE), q, f"/explain/{slug}/"))
         sm.append((f"{SITE}/explain/{slug}/", ""))
-    put(out, "/corrections/", page("Corrections · boardread.", corrections_page(CORRECTIONS, {q["id"]: (q.get("headlines") or [""])[0] for q in news}), "Errors fixed and articles withdrawn.", "/corrections/"))
+    put(out, "/corrections/", page("Corrections · BoardRead", corrections_page(CORRECTIONS, {q["id"]: (q.get("headlines") or [""])[0] for q in news}), "Errors fixed and articles withdrawn.", "/corrections/"))
     sm.append((SITE + "/corrections/", iso(max((c["time"] for v in CORRECTIONS.values() for c in v), key=dt)) if CORRECTIONS else (iso(shown[0]["published"]) if shown else None)))
     # F3 edit history and F5 trust record (aidaily/history.py, aidaily/trust.py): static pages, each behind its own growth switch
     for path, title, body_, desc, index, lastmod in history.pages(shown, BASE) + trust.pages(shown, BASE, indexable):
@@ -1826,9 +1826,9 @@ def build(out=desk.HERE / "_site"):
         if index:
             sm.append((f"{SITE}{path}", iso(lastmod)))
     for i, c in withdrawn.items():  # the address stays: a tombstone, out of the index and out of every list
-        put(out, f"/s/{i}/", page("Withdrawn · boardread.", tombstone(c), "This article was withdrawn.", f"/s/{i}/", noindex=True))
-    (out / "404.html").write_text(page("Page not found · boardread.", not_found(shown), "That page is not here. Try the front page or search.", "/404.html", noindex=True))
-    (out / "feed.xml").write_text(rss("boardread", SITE + "/", [
+        put(out, f"/s/{i}/", page("Withdrawn · BoardRead", tombstone(c), "This article was withdrawn.", f"/s/{i}/", noindex=True))
+    (out / "404.html").write_text(page("Page not found · BoardRead", not_found(shown), "That page is not here. Try the front page or search.", "/404.html", noindex=True))
+    (out / "feed.xml").write_text(rss("BoardRead", SITE + "/", [
         (p["headlines"][0], f"{SITE}/s/{p['id']}/", format_datetime(dt(p["published"])), p.get("dek", ""),
          {"category": topic(p), "image": f"{BASE}/og/{p['id']}.jpg" if p.get("_og") else None,
           "image_bytes": (out / "og" / f"{p['id']}.jpg").stat().st_size if p.get("_og") else 0})

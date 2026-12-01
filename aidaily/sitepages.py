@@ -311,15 +311,15 @@ def build_views(out, shown, sm, m, days):
     if not shown:
         return
     latest = S.iso(shown[0]["published"])
-    pages = (("/board/", "The Board · boardread.", lambda: V.board(shown, m), "The news as a departures board: newest first, who reported it, the names in the news.", "board"),
-             ("/feed/", "The Feed · boardread.", lambda: V.feed(shown), "The news as cards, biggest first.", "feed"),
-             ("/cover/", "The weekly cover · boardread.", lambda: V.cover_page(shown), "The week’s top stories on one card.", "feed"),
-             ("/numbers/", "The numbers · boardread.", lambda: V.numbers_page(shown, m), "The figures in the news and the official rate series behind them.", "numbers"))
+    pages = (("/board/", "The Board · BoardRead", lambda: V.board(shown, m), "The news as a departures board: newest first, who reported it, the names in the news.", "board"),
+             ("/feed/", "The Feed · BoardRead", lambda: V.feed(shown), "The news as cards, biggest first.", "feed"),
+             ("/cover/", "The weekly cover · BoardRead", lambda: V.cover_page(shown), "The week’s top stories on one card.", "feed"),
+             ("/numbers/", "The numbers · BoardRead", lambda: V.numbers_page(shown, m), "The figures in the news and the official rate series behind them.", "numbers"))
     for path, title, body, desc, active in pages:
         if active not in S.SHIPPED:  # a page is built only once it has shipped, so no menu or link points at a missing page
             continue
         S.put(out, path, S.page(title, body(), desc, path, active=active, body_class="v-" + active,
-                                ld=S.collection_ld(title.replace(" · boardread.", ""), desc, path) if path == "/numbers/" else None))
+                                ld=S.collection_ld(title.replace(" · BoardRead", ""), desc, path) if path == "/numbers/" else None))
         sm.append((S.SITE + path, latest))
     if "paper" not in S.SHIPPED:
         return
@@ -332,7 +332,7 @@ def build_views(out, shown, sm, m, days):
         title = "Yesterday's paper" if main and day < S.today() else f"The paper, {label}{', so far' if day >= S.today() else ''}"
         desc = (f"Yesterday’s news as a paper: the edition of {label}." if main
                 else f"The paper of {label}{', so far' if day >= S.today() else ''}.")
-        S.put(out, path, S.page(f"{title} · boardread.", V.paper_page(shown, m, day, eds, main), desc, path, active="paper",
+        S.put(out, path, S.page(f"{title} · BoardRead", V.paper_page(shown, m, day, eds, main), desc, path, active="paper",
                                 styles=("views", "paper"), scripts=("paper",), body_class="v-paper",
                                 canonical=f"/paper/{day}/" if main else None))
         if not main:
@@ -359,20 +359,20 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     if shown:
         earlier = ('<div class="prose past-wrap"><h2>Earlier briefs</h2><ul class="past">'
                    + "".join(f'<li><a href="{S.BASE}/brief/{d}/">{S.day_label(d)}</a></li>' for d in days[1:30]) + f'</ul><p><a href="{S.BASE}/brief/archive/">The brief archive</a></p></div>') if days[1:] else ""
-        S.put(out, "/brief/", S.page("The brief · boardread.", brief_page(shown, brief_day(shown, days), m, puzzle=True) + earlier,
+        S.put(out, "/brief/", S.page("The brief · BoardRead", brief_page(shown, brief_day(shown, days), m, puzzle=True) + earlier,
               "The day’s top stories, one block each.", "/brief/", active="brief"))
-        S.put(out, "/brief/archive/", S.page("The brief archive · boardread.", brief_archive(shown, days),
+        S.put(out, "/brief/archive/", S.page("The brief archive · BoardRead", brief_archive(shown, days),
               "Every day's BoardRead brief at its own address, newest first.", "/brief/archive/", active="brief",
               ld=S.collection_ld("The brief archive", "Every day's BoardRead brief, newest first.", "/brief/archive/")))
         sm.append((f"{S.SITE}/brief/archive/", latest))
         for d in days:
             desc = f"The top articles of {S.day_label(d)}, one block each."
-            S.put(out, f"/brief/{d}/", S.page(f"The brief, {S.day_label(d)} · boardread.", brief_page(shown, d, m), desc,
+            S.put(out, f"/brief/{d}/", S.page(f"The brief, {S.day_label(d)} · BoardRead", brief_page(shown, d, m), desc,
                                               f"/brief/{d}/", active="brief",
                                               ld=S.collection_ld(f"The brief, {S.day_label(d)}", desc, f"/brief/{d}/", brief_rows(shown, d))))
             sm.append((f"{S.SITE}/brief/{d}/", S.iso(brief_rows(shown, d)[0]["published"])))
     else:
-        S.put(out, "/brief/", S.page("The brief · boardread.", S.pagehead("The brief") + '<div class="empty">No brief yet.</div>',
+        S.put(out, "/brief/", S.page("The brief · BoardRead", S.pagehead("The brief") + '<div class="empty">No brief yet.</div>',
                                      "The day’s top stories.", "/brief/", active="brief"))
     build_views(out, shown, sm, m, days)
     if "play" in S.SHIPPED:
@@ -386,12 +386,12 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     if desk.growth("redline"):  # Filing Redline pages from state/redline/*.json; off until switched on in desk.json
         redline.build_site(out, sm)
     # the questions of the day keep their address beside the games, so no old link breaks
-    S.put(out, "/quiz/", S.page("Today's quiz · boardread.", quiz_page(shown), "Questions built from today's articles, each answer linked to its sources.", "/quiz/", active="quiz"))
+    S.put(out, "/quiz/", S.page("Today's quiz · BoardRead", quiz_page(shown), "Questions built from today's articles, each answer linked to its sources.", "/quiz/", active="quiz"))
     sm.append((S.SITE + "/quiz/", latest))
-    S.put(out, "/quiz/week/", S.page("Week quiz · boardread.", week_quiz_page(shown), "Ten questions from the week's articles, each answer linked to its sources.",
+    S.put(out, "/quiz/week/", S.page("Week quiz · BoardRead", week_quiz_page(shown), "Ten questions from the week's articles, each answer linked to its sources.",
                                      "/quiz/week/", active="quiz"))
     sm.append((S.SITE + "/quiz/week/", latest))
-    S.put(out, "/how-it-works/", S.page("How it works · boardread.", how_page(shown, everything), "How the desk turns feeds into articles, with live counts.", "/how-it-works/"))
+    S.put(out, "/how-it-works/", S.page("How it works · BoardRead", how_page(shown, everything), "How the desk turns feeds into articles, with live counts.", "/how-it-works/"))
     for path in ("/brief/", "/how-it-works/"):
         sm.append((S.SITE + path, latest))
     (out / "img").mkdir(exist_ok=True)
@@ -402,7 +402,7 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
             if old and old != slug:
                 moved(out, f"/{base}/{old}/", f"/{base}/{slug}/")
     for slug, (name, rows) in cos.items():
-        S.put(out, f"/c/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, company_logo(out, slug, rows, name)),
+        S.put(out, f"/c/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, company_logo(out, slug, rows, name)),
                                          f"Every BoardRead article about {name}, newest first.", f"/c/{slug}/",
                                          feed=(f"boardread. {name}", f"/c/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
         feed_for(out, rows, f"/c/{slug}/", f"boardread. {name}", f"{S.SITE}/c/{slug}/")
@@ -410,7 +410,7 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
             sm.append((f"{S.SITE}/c/{slug}/", S.iso(rows[0]["published"])))
     # E039: a page per person in two or more articles, out of the index until it holds MIN_HUB of them, like a company's
     for slug, (name, rows) in (ppl or {}).items():
-        S.put(out, f"/p/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, "", base="p"),
+        S.put(out, f"/p/{slug}/", S.page(f"{name} · BoardRead", company_page(name, slug, rows, "", base="p"),
                                          f"Every BoardRead article that names {name}, newest first.", f"/p/{slug}/",
                                          feed=(f"boardread. {name}", f"/p/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
         feed_for(out, rows, f"/p/{slug}/", f"boardread. {name}", f"{S.SITE}/p/{slug}/")

@@ -268,6 +268,6 @@ def pages(shown, base):
     for p in shown:
         v = versions(p["id"])
         if len(v) > 1:
-            out.append((f"/s/{p['id']}/history/", "Changes to this article · boardread.", history_page(p, base, v),
+            out.append((f"/s/{p['id']}/history/", "Changes to this article · BoardRead", history_page(p, base, v),
                         "Every change to this article, word by word, with the reason.", False, v[-1]["at"]))
     return out

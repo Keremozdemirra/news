@@ -646,9 +646,9 @@ def build(out, sm, now=None):
             except Exception as ex:  # noqa: BLE001
                 print(f"revisions: card {ev['key']}: {type(ex).__name__}: {str(ex)[:100]}")
         cfg = SERIES[slug]
-        S.put(out, f"/revisions/{slug}/", S.page(f"{cfg['name']} revisions · boardread.", series_page(state, slug, now, shown),
+        S.put(out, f"/revisions/{slug}/", S.page(f"{cfg['name']} revisions · BoardRead", series_page(state, slug, now, shown),
                                                  f"{cfg['name']}: the first print and every later vintage, from ALFRED.", f"/revisions/{slug}/"))
         sm.append((f"{S.SITE}/revisions/{slug}/", f"{state['series'][slug].get('last', '')}T00:00:00Z" if state["series"][slug].get("last") else ""))
-    S.put(out, "/revisions/", S.page("Revision receipts · boardread.", index_page(state, now, wk, has_week),
+    S.put(out, "/revisions/", S.page("Revision receipts · BoardRead", index_page(state, now, wk, has_week),
                                      "The first print of US payrolls, CPI, GDP and retail sales, and every later revision.", "/revisions/"))
     sm.append((f"{S.SITE}/revisions/", ""))

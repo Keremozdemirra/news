@@ -1152,6 +1152,14 @@ class Telegram(Client):
         """Send one silent message and pin it. Channels never notify on a pin (core.telegram.org/bots/api#pinchatmessage);
         the bot needs can_pin_messages, or can_edit_messages in a channel."""
         chat = self.env["TG_CHANNEL"]
+        # a pin already in place is edited, not replaced: a second pinned post would sit in the channel feed (1 Dec 2026,
+        # the Boardread -> BoardRead rename). getChat returns the channel's current pinned_message.
+        cur = (self.call("getChat", {"chat_id": chat}) or {}).get("pinned_message") or {}
+        if cur.get("message_id"):
+            if cur.get("text") != text:
+                self.call("editMessageText", {"chat_id": chat, "message_id": cur["message_id"], "text": text,
+                                              "link_preview_options": {"is_disabled": True}})
+            return {"id": str(cur["message_id"]), "edited": cur.get("text") != text}
         got = self.call("sendMessage", {"chat_id": chat, "text": text, "disable_notification": True,
                                         "link_preview_options": {"is_disabled": True}, "disable_web_page_preview": True})
         self.call("pinChatMessage", {"chat_id": chat, "message_id": got["message_id"], "disable_notification": True})

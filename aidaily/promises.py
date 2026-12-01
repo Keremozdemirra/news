@@ -800,7 +800,7 @@ def build(out, shown, sm):
     (out / "assets").mkdir(exist_ok=True)
     (out / "assets" / "promises.css").write_text(CSS)
     latest = S.iso(max(shown, key=lambda p: p["published"])["published"]) if shown else None
-    S.put(out, "/promises/", S.page("The promise ledger · boardread.", index_html(claims, S.BASE, titles),
+    S.put(out, "/promises/", S.page("The promise ledger · BoardRead", index_html(claims, S.BASE, titles),
                                     "Forward-looking claims by companies and central banks, logged when made and scored when due.",
                                     "/promises/", styles=("views", "promises"), body_class="v-promises", noindex=not claims))
     if claims:
@@ -809,7 +809,7 @@ def build(out, shown, sm):
     for c in claims:
         orgs.setdefault(org_slug(c["org"]), (c["org"], []))[1].append(c)
     for slug, (name, cs) in orgs.items():
-        S.put(out, f"/promises/{slug}/", S.page(f"{name} promises · boardread.", org_html(name, cs, S.BASE, titles),
+        S.put(out, f"/promises/{slug}/", S.page(f"{name} promises · BoardRead", org_html(name, cs, S.BASE, titles),
                                                  f"Every forward-looking claim by {name} that BoardRead logged, and how it turned out.",
                                                  f"/promises/{slug}/", styles=("views", "promises"), body_class="v-promises", noindex=len(cs) < 2))
         if len(cs) >= 2:

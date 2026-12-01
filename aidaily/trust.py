@@ -189,6 +189,6 @@ def pages(published, base, indexable=None):
             by_id.setdefault(c["id"], []).append(c)
     m = compute(published, rows, by_id, now, indexable)
     titles = {p["id"]: (p.get("headlines") or [""])[0] for p in rows if p.get("id")}
-    return [("/trust/", "Trust record · boardread.", body(m, base, titles),
+    return [("/trust/", "Trust record · BoardRead", body(m, base, titles),
              "Corrections, sources and held stories: the desk's accuracy record, computed from its own files.", True, now.isoformat(timespec="seconds")),
             ("/trust/trust.json", None, json.dumps(m, indent=1), None, False, None)]

@@ -612,7 +612,7 @@ def write(out_dir, snap=None, runs=None):
         assets = out.parent / "assets"
         assets.mkdir(parents=True, exist_ok=True)
         (assets / "status.js").write_text(SCRIPT)
-        html_ = site.page("Desk status · boardread.", site.pagehead("Desk status", "Is the desk running, and what did it post today.")
+        html_ = site.page("Desk status · BoardRead", site.pagehead("Desk status", "Is the desk running, and what did it post today.")
                           + body, "Whether the BoardRead desk is running.", "/status/", noindex=True, scripts=("status",))
     except Exception as e:  # noqa: BLE001  the page must exist even if the site frame cannot be built
         print(f"status: plain page ({str(e)[:120]})")

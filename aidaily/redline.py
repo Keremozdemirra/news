@@ -789,13 +789,13 @@ def build_site(out, sm, recs=None):
         return
     for rec in recs:
         path = f"/redline/{rec['slug']}/"
-        S.put(out, path, S.page(f"{rec['claim']} · boardread.", page_body(rec),
+        S.put(out, path, S.page(f"{rec['claim']} · BoardRead", page_body(rec),
                                 f"{rec['company']}'s {rec['form']} of {day_text(rec['filed'])}: the clauses added to or dropped from its risk factors, in the company's own words.",
                                 path, active=""))
         sm.append((S.SITE + path, rec["filed"]))
     items = "".join(f'<li><a href="{S.BASE}/redline/{r["slug"]}/">{_e(r["claim"])}</a> <span class="mt">{_e(r["form"])}, {_e(day_text(r["filed"]))}</span></li>'
                     for r in recs)
-    S.put(out, "/redline/", S.page("Filing Redline · boardread.", S.pagehead("Filing Redline", "What companies added to or dropped from the risk factors of their latest filing.")
+    S.put(out, "/redline/", S.page("Filing Redline · BoardRead", S.pagehead("Filing Redline", "What companies added to or dropped from the risk factors of their latest filing.")
                                    + f'<div class="prose"><ul>{items}</ul><p class="mt">{_e(LABEL)}</p></div>',
                                    "What companies added to or dropped from the risk factors of their latest 10-K or 10-Q.", "/redline/"))
     sm.append((S.SITE + "/redline/", recs[0]["filed"]))
