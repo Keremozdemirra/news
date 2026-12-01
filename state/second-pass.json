@@ -455,6 +455,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T13:24:27+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T13:25:14+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -769,6 +781,14 @@
    "text": "Shares in Dangote Petroleum Refinery and Petrochemicals began trading on the Nigerian Exchange on Tuesday.",
    "why": "Describes Nigerian Exchange share debut, not the Nairobi GDR debut",
    "at": "2026-12-01T12:15:54+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/01/malawi-ready-to-scorch-a-trail-at-2027-womens-world-cup",
+   "headline": "Malawi learns its 2027 Women's World Cup group opponents on 11 December",
+   "claim": "H",
+   "text": "Malawi learns its 2027 Women's World Cup group opponents on 11 December",
+   "why": "Neither dek nor report states the group-draw claim.",
+   "at": "2026-12-01T13:25:14+00:00"
   }
  ]
 }

@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-01-1324-1",
+ "batch": "2026-12-01-1324",
+ "n": 1,
+ "created": "2026-12-01T13:24:50+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Prada renames its parent company 1913 Group\n\nThe Italian luxury group's new name takes effect immediately, after its Versace acquisition. The Italian luxury group says the new name reflects its evolution and expanded portfolio.\n\nReported by CNBC; The Wall Street Journal; The Straits Times.\n\nSend this to a colleague who covers 1913 Group.\n\n#business #1913group\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+  "https://www.straitstimes.com/business/companies-markets/prada-and-versace-owner-to-rebrand-as-1913-group",
+  "https://www.wsj.com/business/retail/prada-rebrands-as-1913-group-1180fbec?mod=pls_whats_news_us_business_f"
+ ],
+ "headlines": [
+  "Prada renames its parent company 1913 Group"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.453,
+ "figure": "",
+ "company": "1913 Group",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Prada boutique",
+ "orgs": [
+  "1913 Group",
+  "Prada",
+  "Versace"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Italian luxury group's new name takes effect immediately, after its Versace acquisition.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Italian luxury group says the new name reflects its evolution and expanded portfolio.",
+ "supported": "219d9f746974",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Wall Street Journal",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-12-01T11:35:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T13:00:00+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T13:04:07+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+  "https://www.straitstimes.com/business/companies-markets/prada-and-versace-owner-to-rebrand-as-1913-group",
+  "https://www.wsj.com/business/retail/prada-rebrands-as-1913-group-1180fbec?mod=pls_whats_news_us_business_f"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 1913 is not in the dek or report",
+  "no photo"
+ ]
+}

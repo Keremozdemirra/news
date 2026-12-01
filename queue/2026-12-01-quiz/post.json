@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-01-quiz",
+ "kind": "story",
+ "created": "2026-12-01T13:22:05+00:00",
+ "publish_after": "2026-12-01T13:22:05+00:00",
+ "status": "held",
+ "story": "story.jpg",
+ "urls": [],
+ "headlines": [
+  "Guess the company"
+ ],
+ "refs": [
+  "2026-12-01-1251-2"
+ ],
+ "held": [
+  "visual gate: empty band 23% of the canvas deep"
+ ]
+}

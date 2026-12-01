@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-01-1324-2",
+ "batch": "2026-12-01-1324",
+ "n": 2,
+ "created": "2026-12-01T13:24:56+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped).jpg",
+   "credit": "Photo: Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "file": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Visit_of_S%C3%A9bastien_Martin%2C_French_Minister_Delegate_for_Industry%2C_to_the_European_Commission_-_2025_%28cropped%29.jpg",
+    "title": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France's industry minister warns Paris may block Made in Europe\n\nSébastien Martin objects to including Japan and South Korea in the deal. Martin says: \"Made in Europe makes no sense if it's Made in the World.\"\n\nReported by Politico Europe; Financial Times.\n\nSend this to a colleague who tracks the economy.\n\n#economy #sebastienmartin\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/france-threatens-to-block-made-in-europe-if-korea-and-japan-are-included/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
+  "https://www.politico.eu/article/france-threatens-to-block-made-in-europe-if-korea-and-japan-are-included/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "France's industry minister warns Paris may block Made in Europe"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.034,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sébastien Martin",
+ "person_role": "French industry minister",
+ "image_query": "Berlaymont building",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Sébastien Martin objects to including Japan and South Korea in the deal.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Martin says: \"Made in Europe makes no sense if it's Made in the World.\"",
+ "supported": "4b77e9103c97",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-01T10:43:49+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-01T12:31:06+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/france-threatens-to-block-made-in-europe-if-korea-and-japan-are-included/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Service",
+  "licence": "CC BY 4.0",
+  "file": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Visit_of_S%C3%A9bastien_Martin%2C_French_Minister_Delegate_for_Industry%2C_to_the_European_Commission_-_2025_%28cropped%29.jpg",
+  "title": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T13:24:56+00:00",
+ "story": ""
+}
