@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-01-0319-1",
+ "batch": "2026-12-01-0319",
+ "n": 1,
+ "created": "2026-12-01T03:19:17+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Financial District East Skyline, 2025.jpg",
+   "credit": "Photo: Julian Lupyan, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Julian Lupyan",
+    "licence": "CC0",
+    "file": "Financial District East Skyline, 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Financial_District_East_Skyline%2C_2025.jpg",
+    "title": "Financial District East Skyline, 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "S&P Dow Jones Indices will drop Indonesian stocks with concentrated ownership\n\nThe deletions cover stocks with high shareholder concentration and follow MSCI's review over illiquidity and opaque ownership. Indonesia is stepping up efforts to improve ownership transparency and avoid a potential market downgrade.\n\nReported by The Straits Times; Bloomberg.\n\nSend this to a colleague who covers S&P Dow Jones Indices.\n\n#markets #spdowjonesindices\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/sp-dow-jones-will-cut-closely-held-indonesian-shares-from-indexes"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes",
+  "https://www.straitstimes.com/business/sp-dow-jones-will-cut-closely-held-indonesian-shares-from-indexes"
+ ],
+ "headlines": [
+  "S&P Dow Jones Indices will drop Indonesian stocks with concentrated ownership"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Financial District East Skyline, 2025.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A financial district skyline above autumn trees",
+ "score": 8.459,
+ "figure": "",
+ "company": "S&P Dow Jones Indices",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Indonesia Stock Exchange building",
+ "orgs": [
+  "S&P Dow Jones Indices",
+  "MSCI"
+ ],
+ "venue": "Indonesia Stock Exchange",
+ "logo_names": [],
+ "dek": "The deletions cover stocks with high shareholder concentration and follow MSCI's review over illiquidity and opaque ownership.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Indonesia is stepping up efforts to improve ownership transparency and avoid a potential market downgrade.",
+ "supported": "56933730cf1f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-11-30T23:19:31+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T03:12:00+00:00"
+  ]
+ ],
+ "consequence": "Indonesian companies with high shareholder concentration lose their place in S&P Dow Jones indexes.",
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/sp-dow-jones-will-cut-closely-held-indonesian-shares-from-indexes",
+  "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes"
+ ],
+ "credit": "Photo: Julian Lupyan, CC0, via Wikimedia Commons",
+ "credit_file": "Financial District East Skyline, 2025.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Julian Lupyan",
+  "licence": "CC0",
+  "file": "Financial District East Skyline, 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Financial_District_East_Skyline%2C_2025.jpg",
+  "title": "Financial District East Skyline, 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T03:19:17+00:00",
+ "story": ""
+}

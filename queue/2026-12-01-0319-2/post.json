@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-01-0319-2",
+ "batch": "2026-12-01-0319",
+ "n": 2,
+ "created": "2026-12-01T03:19:22+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
+   "credit": "Photo: Melenn14, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Melenn14",
+    "licence": "CC0",
+    "file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Port_of_Algeciras_2023_and_BF_CARODA_ship.jpg",
+    "title": "Port of Algeciras 2023 and BF CARODA ship",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's government and industry meet over US excess capacity tariffs\n\nThe industry ministry says the task force met Tuesday to plan a response to tariffs the US trade representative announced last Wednesday. The Office of the US Trade Representative announced the tariffs after investigations into 16 economies, including South Korea. The probes, under Section 301 of the Trade Act of 1974, examined trade practices tied to structural excess capacity and production.\n\nReported by The Korea Herald.\n\nSend this to a colleague who tracks the economy.\n\n#economy #tariffs\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10955194"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10955194"
+ ],
+ "headlines": [
+  "South Korea's government and industry meet over US excess capacity tariffs"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
+ "photo_kind": "scene",
+ "photo_alt": "Port of Algeciras 2023 and BF CARODA ship",
+ "score": 8.0,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "shipping container terminal",
+ "orgs": [
+  "Office of the US Trade Representative"
+ ],
+ "venue": "Office of the United States Trade Representative",
+ "logo_names": [],
+ "dek": "The industry ministry says the task force met Tuesday to plan a response to tariffs the US trade representative announced last Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Office of the US Trade Representative announced the tariffs after investigations into 16 economies, including South Korea. The probes, under Section 301 of the Trade Act of 1974, examined trade practices tied to structural excess capacity and production.",
+ "supported": "cb6878b2960a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-01T11:45:34+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 90,
+    "s": "16",
+    "quote": "… announced new tariffs following investigations into 16 economies, including South Korea, under …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10955194",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10955194"
+ ],
+ "credit": "Photo: Melenn14, CC0, via Wikimedia Commons",
+ "credit_file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Melenn14",
+  "licence": "CC0",
+  "file": "Port of Algeciras 2023 and BF CARODA ship.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Port_of_Algeciras_2023_and_BF_CARODA_ship.jpg",
+  "title": "Port of Algeciras 2023 and BF CARODA ship",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T03:19:22+00:00",
+ "story": ""
+}

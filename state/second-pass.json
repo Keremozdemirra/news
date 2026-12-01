@@ -239,6 +239,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T03:18:50+00:00",
+   "checked": 10,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T03:19:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -425,6 +437,30 @@
    "text": "Japan's firms raise capital spending 2.2% from the prior quarter",
    "why": "Source's 2.2% excludes software; headline drops that qualifier.",
    "at": "2026-12-01T02:08:49+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+   "headline": "Trump administration names Sara Brenner acting FDA commissioner",
+   "claim": "S3",
+   "text": "President Donald Trump pulled Heidi Overton's nomination to the post two weeks ago after signs that Senate Republican support was wavering.",
+   "why": "source dates pull two weeks before Brenner's appointment, not today",
+   "at": "2026-12-01T03:18:50+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "headline": "China plans export controls on its most advanced humanoid robots",
+   "claim": "H",
+   "text": "China plans export controls on its most advanced humanoid robots",
+   "why": "source says 'some of' the most advanced robots, not all",
+   "at": "2026-12-01T03:18:50+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
+   "headline": "US says new Chinese rules raise risks for American companies",
+   "claim": "S1",
+   "text": "Huang's recent turmoil has raised concerns about US AI chip diversion to China, CNBC reported.",
+   "why": "Sentence concerns Huang's turmoil, not the headline's rules warning.",
+   "at": "2026-12-01T03:18:50+00:00"
   }
  ]
 }
