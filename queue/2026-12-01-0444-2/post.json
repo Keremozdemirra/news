@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-01-0444-2",
+ "batch": "2026-12-01-0444",
+ "n": 2,
+ "created": "2026-12-01T04:44:49+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AirAsia gets improved payment terms from Petronas, sources say\n\nAirAsia is negotiating credit terms with vendors, aircraft lessors and other key partners, the sources say. AirAsia has received improved terms from an airport operator, the sources say.\n\nReported by The Straits Times; CNA.\n\nSend this to a colleague who covers AirAsia.\n\n#business #airasia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/airasia-gets-improved-payment-terms-from-petronas-airport-operator-sources"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/exclusive-airasia-gets-improved-payment-terms-petronas-airport-operator-sources-say-6595086",
+  "https://www.straitstimes.com/business/airasia-gets-improved-payment-terms-from-petronas-airport-operator-sources"
+ ],
+ "headlines": [
+  "AirAsia gets improved payment terms from Petronas, sources say"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.124,
+ "figure": "",
+ "company": "AirAsia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "AirAsia Airbus A320",
+ "orgs": [
+  "AirAsia",
+  "Petronas"
+ ],
+ "venue": "",
+ "logo_names": [
+  "AirAsia"
+ ],
+ "dek": "AirAsia is negotiating credit terms with vendors, aircraft lessors and other key partners, the sources say.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "AirAsia has received improved terms from an airport operator, the sources say.",
+ "supported": "caefed8e7ed7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-01T03:48:24+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T04:25:00+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/airasia-gets-improved-payment-terms-from-petronas-airport-operator-sources",
+  "https://www.channelnewsasia.com/business/exclusive-airasia-gets-improved-payment-terms-petronas-airport-operator-sources-say-6595086"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "AirAsia",
+   "file": "AirAsia New Logo (2020).svg",
+   "licence": "Public domain",
+   "creator": "AirAsia",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AirAsia_New_Logo_%282020%29.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

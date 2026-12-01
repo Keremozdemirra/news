@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-01-0444-1",
+ "batch": "2026-12-01-0444",
+ "n": 1,
+ "created": "2026-12-01T04:44:46+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Sara Brenner.jpg",
+   "credit": "Photo: Stephanie Chasez / The White House, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Stephanie Chasez / The White House",
+    "licence": "Public domain",
+    "file": "Sara Brenner.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sara_Brenner.jpg",
+    "title": "Sara Brenner",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sara Brenner takes over as acting FDA commissioner\n\nBrenner, until recently the FDA's principal deputy commissioner, returns two weeks after Trump pulled Heidi Overton's nomination for the job. Brenner had been serving as a senior counselor to Health Secretary Robert F. Kennedy Jr. She describes herself as a \"Maha Mom\" and has ties to Kennedy. Trump pulled Overton's nomination after support among Senate Republicans showed signs of wavering.\n\nReported by The Guardian; Bloomberg.\n\nSend this to a colleague who follows policy.\n\n#politics #sarabrenner\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/white-house-appoints-brenner-as-acting-fda-commissioner",
+  "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair"
+ ],
+ "headlines": [
+  "Sara Brenner takes over as acting FDA commissioner"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Sara Brenner.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.849,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sara Brenner",
+ "person_role": "American physician, acting FDA commissioner",
+ "image_query": "FDA headquarters",
+ "orgs": [
+  "Food and Drug Administration",
+  "Department of Health and Human Services"
+ ],
+ "venue": "Food and Drug Administration",
+ "logo_names": [],
+ "dek": "Brenner, until recently the FDA's principal deputy commissioner, returns two weeks after Trump pulled Heidi Overton's nomination for the job.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Brenner had been serving as a senior counselor to Health Secretary Robert F. Kennedy Jr. She describes herself as a \"Maha Mom\" and has ties to Kennedy. Trump pulled Overton's nomination after support among Senate Republicans showed signs of wavering.",
+ "supported": "27cb896cddd1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-01T00:41:13+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-01T02:39:19+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+  "https://www.bloomberg.com/news/articles/2026-12-01/white-house-appoints-brenner-as-acting-fda-commissioner"
+ ],
+ "credit": "Photo: Stephanie Chasez / The White House, Public domain, via Wikimedia Commons",
+ "credit_file": "Sara Brenner.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Stephanie Chasez / The White House",
+  "licence": "Public domain",
+  "file": "Sara Brenner.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sara_Brenner.jpg",
+  "title": "Sara Brenner",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a deal the dek and report do not state"
+ ]
+}
