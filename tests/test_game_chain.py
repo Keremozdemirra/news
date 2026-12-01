@@ -70,7 +70,7 @@ class Chain(unittest.TestCase):
         self.assertIn("h", ans); self.assertIn("l", ans)
 
     def test_a_story_figure_never_meets_a_reported_one(self):
-        figs = [fig("A", "people", 100000), fig("B", "people", 2000), {**fig("Cuts", "people", 10000, src="Boardread"), "qid": "", "headline": "x cuts 10,000 jobs"}]
+        figs = [fig("A", "people", 100000), fig("B", "people", 2000), {**fig("Cuts", "people", 10000, src="BoardRead"), "qid": "", "headline": "x cuts 10,000 jobs"}]
         for p in ftf.build_pairs(figs):
             self.assertEqual(p["a"]["src"]["name"], p["b"]["src"]["name"])
 
@@ -118,7 +118,7 @@ class Selection(unittest.TestCase):
         # Network For Teaching Entrepreneurship: 4 Wikipedia editions on 27 Nov 2026, on no list, in no story's company field
         self.assertFalse(ftf.known_subject("Network For Teaching Entrepreneurship", 4, listed, named))
         self.assertTrue(ftf.known_subject("Microsoft", 178, listed, named), "widely covered")
-        self.assertTrue(ftf.known_subject("Hugging Face", 10, listed, named), "the company of a recent Boardread story")
+        self.assertTrue(ftf.known_subject("Hugging Face", 10, listed, named), "the company of a recent BoardRead story")
         self.assertTrue(ftf.known_subject("Lufthansa", 0, listed, named), "on a Topfloor list")
 
     def test_story_companies_are_the_last_thirty_days_only(self):

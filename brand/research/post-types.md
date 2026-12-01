@@ -1,4 +1,4 @@
-# Post types: what large news accounts post, and what Boardread adds
+# Post types: what large news accounts post, and what BoardRead adds
 
 27 November 2026. Two inputs:
 
@@ -49,7 +49,7 @@ Threads, newest four on each public profile (2026-11-27):
 
 In genre: business, markets, tech, AI, world. Built only from data the desk already holds and may publish.
 
-| Format | Who does it | Boardread | Status |
+| Format | Who does it | BoardRead | Status |
 |---|---|---|---|
 | Breaking label on the card | Bloomberg, CNBC, FT (seen) | "Breaking" chip before the meta line when the score is at `breaking_score` | **Built** (feed cards) |
 | Chart card | Visual Capitalist, Bloomberg, FT | Story "Chart · 3 months": the official series that moved most (Brent, WTI, US 2y/10y, EUR/USD, USD/JPY, Henry Hub), one line, first and last print with dates, publisher credit. Skipped when nothing moved | **Built** (story, Thu and Sat 15:00 UTC) |

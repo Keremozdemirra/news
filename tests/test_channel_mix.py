@@ -111,7 +111,7 @@ class Mix(Tmp):
 
     def test_facebook_photo_post_after_a_link_post(self):
         self.sent("a", "facebook", "link", 30)
-        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "Boardread", "access_token": "page-tok"}]},
+        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "BoardRead", "access_token": "page-tok"}]},
                      "/111/photos": {"id": "ph1", "post_id": "111_5"}})
         with mock.patch.dict(os.environ, SECRETS):
             got = platforms.Facebook(opener=fake).post_stills(ppost())
@@ -122,7 +122,7 @@ class Mix(Tmp):
         self.assertTrue(sent["url"][0].endswith(ppost()["cards"][0]))
 
     def test_facebook_link_post_is_one_a_day_and_logged_as_an_experiment(self):
-        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "Boardread", "access_token": "page-tok"}]},
+        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "BoardRead", "access_token": "page-tok"}]},
                      "/111/feed": {"id": "111_7"}, "/111/photos": {"id": "ph1", "post_id": "111_8"}})
         with mock.patch.dict(os.environ, SECRETS):
             first = platforms.Facebook(opener=fake).post_stills(ppost())
@@ -152,7 +152,7 @@ class BlueskyLabel(Tmp):
     def test_the_bot_label_is_added_once_and_the_profile_kept(self):
         from aidaily import platforms
         calls = []
-        profile = {"value": {"$type": "app.bsky.actor.profile", "displayName": "Boardread", "description": "Bio."}, "cid": "c1"}
+        profile = {"value": {"$type": "app.bsky.actor.profile", "displayName": "BoardRead", "description": "Bio."}, "cid": "c1"}
 
         class Fake(platforms.Bluesky):
             def __init__(self):
@@ -248,7 +248,7 @@ class FacebookMetricsId(unittest.TestCase):
     def test_the_metrics_reader_resolves_a_placeholder_page_id(self):
         from aidaily import insights
         from test_platforms import Fake
-        fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "Boardread", "access_token": "pt"}]},
+        fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "BoardRead", "access_token": "pt"}]},
                      "/777?": {"followers_count": 42}})
         with mock.patch.dict(os.environ, {"FB_PAGE_TOKEN": "x", "FB_PAGE_ID": "BURAYA_ID"}):
             self.assertEqual(insights.Facebook(opener=fake).followers(), 42)
@@ -260,7 +260,7 @@ class FacebookPostMetrics(unittest.TestCase):
     def fb(self, routes):
         from aidaily import insights
         from test_platforms import Fake
-        fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "Boardread", "access_token": "pt"}]}, **routes})
+        fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "BoardRead", "access_token": "pt"}]}, **routes})
         with mock.patch.dict(os.environ, {"FB_PAGE_TOKEN": "x", "FB_PAGE_ID": "777"}):
             src = insights.Facebook(opener=fake)
             return src, src.fetch({"platforms": {"facebook": {"id": "777_1"}}})

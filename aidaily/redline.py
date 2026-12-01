@@ -590,7 +590,7 @@ def scan(edgar, symbols, since, ask=None, root=None, log=print):
 # the carousel (1080x1350), the Short (1080x1920, no voice) and the site page of one filing
 
 INK, PAPER, GREY, DIM = "#121212", "#ffffff", "#9aa0a8", "#c9c9c9"
-CAPTION_TAIL = "A change in the company's filing language only. Boardread does not say why the wording changed."
+CAPTION_TAIL = "A change in the company's filing language only. BoardRead does not say why the wording changed."
 
 
 def _e(s):

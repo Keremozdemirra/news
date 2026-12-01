@@ -3,7 +3,7 @@
 
 Seven prompts per UTC day, deterministic from the date:
   six from the committed answer lists (assets/data/lists/, built by build_lists.py) + one "company in today's
-  Boardread", which is the only part that asks Wikidata at build time.
+  BoardRead", which is the only part that asks Wikidata at build time.
 Rarity comes from Wikipedia sitelink counts, as percentiles inside each prompt
 (statement count breaks ties). No player data is involved; this is an offline
 familiarity score, not a measured player rarity.
@@ -32,7 +32,7 @@ from names import variants, spaced, core, norm, LEGAL, STOP, GENERIC, FUZZ_MIN
 from build_lists import POOL
 
 MIN_WIKI = 40       # drop a pool prompt thinner than this
-MIN_BOARDREAD = 6   # drop the Boardread prompt thinner than this
+MIN_BOARDREAD = 6   # drop the BoardRead prompt thinner than this
 TIER_CUTS = [0.10, 0.30, 0.60, 0.85]  # share of entries more familiar than this one, per tier edge
 KNOWN = 3           # sitelinks from which an entry is ranked, as in build_lists.py
 BROAD_MIN = 4       # of the six list prompts a day, at least this many are whole categories; the rest name a country
@@ -85,7 +85,7 @@ def cut(d, cc):
 
 
 def pack(rows, extra=None):
-    """The Boardread prompt, in the same shape as a list: most familiar first, one key owns one entry."""
+    """The BoardRead prompt, in the same shape as a list: most familiar first, one key owns one entry."""
     order = sorted(rows, key=lambda r: (-r["sl"], -r["st"], r["label"]))
     n, seen, entries = len(order), {}, []
     for i, r in enumerate(order):
@@ -244,7 +244,7 @@ def build(date: dt.date, queue: Path, avoid=None):
                 prompts.append(p); taken.add(pid)
     rng.shuffle(prompts)
 
-    # today's Boardread: widen the window one day at a time until there are enough companies
+    # today's BoardRead: widen the window one day at a time until there are enough companies
     names, span = {}, 0
     while len(names) < MIN_BOARDREAD and span < 4:
         names = {}
@@ -260,7 +260,7 @@ def build(date: dt.date, queue: Path, avoid=None):
             heads[w["id"]] = head
     if len(rows) >= MIN_BOARDREAD:
         entries = pack(rows, heads)
-        prompts.append({"id": "boardread", "text": "Name a company in today’s Boardread", "src": "boardread",
+        prompts.append({"id": "boardread", "text": "Name a company in today’s BoardRead", "src": "boardread",
                         "n": len(entries), "rare": pick_rare(entries, f"{date}|boardread"), "easy": [e[0] for e in entries[:2]],
                         "generic": [], "entries": entries})
         report.append(f"kept boardread: {len(entries)} companies (window {span} d)")
@@ -272,7 +272,7 @@ def build(date: dt.date, queue: Path, avoid=None):
                 prompts.append(p)
                 report.append(f"filled with {pid}")
                 break
-    # Boardread closes the round when present
+    # BoardRead closes the round when present
     prompts.sort(key=lambda p: p["id"] == "boardread")
     # the practice building draws from every list, today's or not
     have = {p["id"]: p for p in prompts}

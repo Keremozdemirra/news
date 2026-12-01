@@ -334,7 +334,7 @@ def digest_text(posts, day=None):
     Groww Digest): the bold title (find_digest matches it, so it stays), the date, a divider, one arrow line per
     article with the headline as the link, a divider, then the channel's address and the brand's other places."""
     when = day or desk.now()
-    lines = ["<b>Today on Boardread</b>", f"{when:%A} {when.day} {when:%B %Y}", DIVIDER]
+    lines = ["<b>Today on BoardRead</b>", f"{when:%A} {when.day} {when:%B %Y}", DIVIDER]
     lines += [f'→ <a href="{_h(story_page(p, "telegram"))}">{_h(_head(p))}</a>' for p in posts]
     foot = [_h(desk.CONFIG["telegram_sign_off"])] if desk.CONFIG.get("telegram_sign_off") else []
     return "\n".join(lines + [DIVIDER] + foot + [_h(x) for x in cross_links("telegram")]).rstrip()
@@ -660,7 +660,7 @@ class Facebook(Client):
     _page_token = None
 
     def page_token(self):
-        """The Boardread Page's own token, never a person's.
+        """The BoardRead Page's own token, never a person's.
 
         The stored token may be the Page token itself or a user token that manages the Page; with a user token
         the Page token is read from /me/accounts (a Page token got through a long-lived user token does not
@@ -678,7 +678,7 @@ class Facebook(Client):
         if pages is not None:
             pick = [p for p in pages if p.get("id") == want] or [p for p in pages if "boardread" in p.get("name", "").lower()]
             if len(pick) != 1 or not pick[0].get("access_token"):
-                raise PlatformError(f"facebook: the token manages {len(pages)} Page(s) and none is clearly Boardread")
+                raise PlatformError(f"facebook: the token manages {len(pages)} Page(s) and none is clearly BoardRead")
             self._page_token, self.page_name = pick[0]["access_token"], pick[0].get("name", "")
             self.env["FB_PAGE_ID"] = str(pick[0]["id"])
         else:

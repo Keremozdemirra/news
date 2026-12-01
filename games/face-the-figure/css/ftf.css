@@ -1,4 +1,4 @@
-/* Face the Figure. Boardread's system: paper and ink, Newsreader for words, Libre Franklin for the interface and
+/* Face the Figure. BoardRead's system: paper and ink, Newsreader for words, Libre Franklin for the interface and
    figures. Flat and square. Right and wrong are words and marks in ink, not colour. One thing moves per round: the
    sealed figure turns over and counts up. Transform and opacity only, 90 to 220 ms, one curve. */
 @font-face { font-family: "Libre Franklin"; font-weight: 400; font-display: swap; src: url("/fonts/LibreFranklin-400.woff2") format("woff2"); }

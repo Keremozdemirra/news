@@ -40,7 +40,7 @@ Do these in order; each takes minutes.
 7. Manual actions and Security issues: check weekly for the first month (the 30-day plan has the slot).
 8. Bing Webmaster Tools → import from Search Console (one click) → also gives IndexNow later.
 9. Google News: there is no application. Publication pages are made automatically since March 2025. Publisher Center is only for Showcase and Reader Revenue. [P] support.google.com/news/publisher-center/answer/15898024
-10. Preferred sources: once Search Console shows the site indexed, add a "Add Boardread as a preferred source on Google" link on /about/. The exact link format is unconfirmed. [U]
+10. Preferred sources: once Search Console shows the site indexed, add a "Add BoardRead as a preferred source on Google" link on /about/. The exact link format is unconfirmed. [U]
 
 ## What to read each week
 

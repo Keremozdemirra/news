@@ -66,7 +66,7 @@ def brief_page(shown, day, m=None, puzzle=False):
     head = V.head(S.day_label(day), "In brief", "The day’s top stories.")
     # E108: the way to get it every day (the email sign-up waits for a provider; until then the channels that send it)
     head += (f'<p class="bfollow">Every day at <a href="{S.BASE}/brief/{day}/">its own address</a>; all of them in '
-             f'<a href="{S.BASE}/brief/archive/">the brief archive</a>. Get the evening top stories: <a href="{S.BASE}/follow/">follow Boardread</a>.</p>')
+             f'<a href="{S.BASE}/brief/archive/">the brief archive</a>. Get the evening top stories: <a href="{S.BASE}/follow/">follow BoardRead</a>.</p>')
     return f'<div class="bf">{head}<div class="bcol">{puzzle_module() if puzzle else ""}{items}{stop}</div><div class="bside">{markets.rates_box(m, S.BASE) if m else ""}</div></div>'
 
 
@@ -183,7 +183,7 @@ def week_quiz_page(shown, now=None):
                 f'<a href="{S.BASE}/quiz/">Today\'s quiz</a></div>')
     return (S.pagehead("Week quiz", f"{span}. {len(qs)} questions from the week's articles, out every Friday at noon UTC.")
             + f'<div class="quiz" data-quiz>{"".join(_question(i, q) for i, q in enumerate(qs, 1))}'
-            + _share(f"Boardread week quiz {end.day} {end:%b}", "/quiz/week/")
+            + _share(f"BoardRead week quiz {end.day} {end:%b}", "/quiz/week/")
             + f'<p class="meta"><a href="{S.BASE}/quiz/">Today\'s quiz</a> · <a href="{S.BASE}/play/">Today\'s puzzles</a></p></div>')
 
 
@@ -220,7 +220,7 @@ def quiz_page(shown):
     day, short = S.day_label(iso), f"{int(iso[8:])} {datetime.strptime(iso, '%Y-%m-%d'):%b}"
     return (S.pagehead("Today's quiz", f"{day}. Every question comes from a story on the site.")
             + f'<div class="quiz" data-quiz>{"".join(_question(i, q) for i, q in enumerate(qs, 1))}'
-            + _share(f"Boardread quiz {short}", "/quiz/")
+            + _share(f"BoardRead quiz {short}", "/quiz/")
             + f'<p class="meta"><a href="{S.BASE}/quiz/week/">The week quiz</a> · <a href="{S.BASE}/play/">Today\'s puzzles</a></p></div>')
 
 
@@ -362,8 +362,8 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
         S.put(out, "/brief/", S.page("The brief · boardread.", brief_page(shown, brief_day(shown, days), m, puzzle=True) + earlier,
               "The day’s top stories, one block each.", "/brief/", active="brief"))
         S.put(out, "/brief/archive/", S.page("The brief archive · boardread.", brief_archive(shown, days),
-              "Every day's Boardread brief at its own address, newest first.", "/brief/archive/", active="brief",
-              ld=S.collection_ld("The brief archive", "Every day's Boardread brief, newest first.", "/brief/archive/")))
+              "Every day's BoardRead brief at its own address, newest first.", "/brief/archive/", active="brief",
+              ld=S.collection_ld("The brief archive", "Every day's BoardRead brief, newest first.", "/brief/archive/")))
         sm.append((f"{S.SITE}/brief/archive/", latest))
         for d in days:
             desc = f"The top articles of {S.day_label(d)}, one block each."
@@ -403,7 +403,7 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
                 moved(out, f"/{base}/{old}/", f"/{base}/{slug}/")
     for slug, (name, rows) in cos.items():
         S.put(out, f"/c/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, company_logo(out, slug, rows, name)),
-                                         f"Every Boardread article about {name}, newest first.", f"/c/{slug}/",
+                                         f"Every BoardRead article about {name}, newest first.", f"/c/{slug}/",
                                          feed=(f"boardread. {name}", f"/c/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
         feed_for(out, rows, f"/c/{slug}/", f"boardread. {name}", f"{S.SITE}/c/{slug}/")
         if len(rows) >= S.MIN_HUB:
@@ -411,7 +411,7 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
     # E039: a page per person in two or more articles, out of the index until it holds MIN_HUB of them, like a company's
     for slug, (name, rows) in (ppl or {}).items():
         S.put(out, f"/p/{slug}/", S.page(f"{name} · boardread.", company_page(name, slug, rows, "", base="p"),
-                                         f"Every Boardread article that names {name}, newest first.", f"/p/{slug}/",
+                                         f"Every BoardRead article that names {name}, newest first.", f"/p/{slug}/",
                                          feed=(f"boardread. {name}", f"/p/{slug}/feed.xml"), noindex=len(rows) < S.MIN_HUB))
         feed_for(out, rows, f"/p/{slug}/", f"boardread. {name}", f"{S.SITE}/p/{slug}/")
         if len(rows) >= S.MIN_HUB:

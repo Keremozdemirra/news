@@ -225,7 +225,7 @@ def main(argv=None):
     bg.add_argument("host", help="the Worker's hostname, e.g. feed.boardread.news")
     bg.add_argument("--send", action="store_true")
     sub.add_parser("benchmark", help="weekly peer numbers from public pages into state/benchmark.json and the Monday file (E120)")
-    sub.add_parser("feeds", help="daily read of about 10 Bluesky business feeds: does a Boardread post appear (E084)")
+    sub.add_parser("feeds", help="daily read of about 10 Bluesky business feeds: does a BoardRead post appear (E084)")
     sub.add_parser("token", help="extend the Instagram token, warn before it expires")
     sub.add_parser("markets", help="refresh state/markets.json from the official sources (never fails)")
     pr = sub.add_parser("promises", help="the promise ledger: new claims from recent posts, due claims scored against primary data (growth.promises)")

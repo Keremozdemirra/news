@@ -46,7 +46,7 @@ class Built(Features):
         for path in json.loads(re.search(r"const SHELL = (\[.*?\]);", js).group(1)):
             self.assertTrue((self.out / path.split("?")[0].lstrip("/")).exists(), path)
         self.assertEqual(json.loads(self.read("manifest.webmanifest"))["display"], "standalone")
-        self.assertIn("Only if you install Boardread as an app", self.read("privacy/index.html"))
+        self.assertIn("Only if you install BoardRead as an app", self.read("privacy/index.html"))
 
 
 if __name__ == "__main__":

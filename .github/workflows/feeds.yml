@@ -1,5 +1,5 @@
 name: feeds
-# Daily, read-only: does a Boardread post appear in about 10 Bluesky business feeds (E084). One line a day in state/feeds.json; no secrets.
+# Daily, read-only: does a BoardRead post appear in about 10 Bluesky business feeds (E084). One line a day in state/feeds.json; no secrets.
 on:
   schedule:
     - cron: "40 8 * * *"

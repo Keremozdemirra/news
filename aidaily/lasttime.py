@@ -60,7 +60,7 @@ SERIES = (
       "U.S. Bureau of Labor Statistics", units="Percent"),
     S("cpi", "fred", "CPIAUCNS", "Consumer price inflation", "U.S. consumer price inflation", "%", 1, "monthly", "NSA",
       "U.S. Bureau of Labor Statistics", units="Index", transform="yoy",
-      note="Annual rate calculated by Boardread from the published CPI-U index (all items, not seasonally adjusted)."),
+      note="Annual rate calculated by BoardRead from the published CPI-U index (all items, not seasonally adjusted)."),
     S("mortgage30", "fred", "MORTGAGE30US", "30-year mortgage rate", "The 30-year U.S. mortgage rate", "%", 2, "weekly", "NSA",
       "Freddie Mac", units="Percent",
       hold="Freddie Mac's content terms for a derived chart are unconfirmed (PMMS data may be syndicated automatically; "

@@ -1,7 +1,7 @@
 """Evergreen explainers (E040): one page per official series the desk already fetches for /numbers/, at /explain/<slug>/.
 
 Each page says what the number is, how its publisher measures it, its latest value and recent path from state/markets.json,
-links the publisher's own page, and lists Boardread's articles that name it. Nothing here is fetched: a series the build
+links the publisher's own page, and lists BoardRead's articles that name it. Nothing here is fetched: a series the build
 has no data for still gets its page, without the value. Every "how it is measured" sentence was read on the linked
 publisher page on 2026-11-30.
 """

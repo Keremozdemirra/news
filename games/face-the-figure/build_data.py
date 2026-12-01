@@ -21,7 +21,7 @@ Rules the build enforces:
     cannot be dealt that way is dealt once more at RELAXED_RATIO
   - at most MAX_FOUNDED rounds ask for a founding year
   - a company from Wikidata must be one a reader can place: on a Topfloor list, the named company of a
-    Boardread story of the last KNOWN_DAYS days, or with MIN_SITELINKS Wikipedia language editions
+    BoardRead story of the last KNOWN_DAYS days, or with MIN_SITELINKS Wikipedia language editions
   - when the pool cannot make a chain of six, the day falls back to ten separate pairs
 
 Usage: python3 build_data.py [--date YYYY-MM-DD] [--queue ../../queue] [--out assets/data/today.json] [--lookups FILE]
@@ -190,7 +190,7 @@ def article_figures(d):
     who = [norm(subject)] + ([first] if len(first) >= 4 else [])       # "Palantir Technologies" is "Palantir" in a headline
     named = lambda sent: any(re.search(rf"\b{re.escape(w)}\b", norm(sent) + " " + norm(head)) for w in who)
     created = str(d.get("created", ""))[:4] or "2026"
-    base = {"subject": subject, "headline": head, "year": int(created), "src": {"name": "Boardread", "url": url, "label": "Boardread story"}}
+    base = {"subject": subject, "headline": head, "year": int(created), "src": {"name": "BoardRead", "url": url, "label": "BoardRead story"}}
     out, seen = [], set()
     for m in MONEY.finditer(text):
         v = float(m.group(2).replace(",", "")) * MULT.get((m.group(3) or "").lower(), 1)
@@ -553,11 +553,11 @@ def build_pairs(figs):
         for i in range(len(lst)):
             for j in range(i + 1, len(lst)):
                 a, b = lst[i], lst[j]
-                if key_of(a) == key_of(b) or (a["src"]["name"] == "Boardread" and b["src"]["name"] == "Boardread" and a["headline"] == b["headline"]):
+                if key_of(a) == key_of(b) or (a["src"]["name"] == "BoardRead" and b["src"]["name"] == "BoardRead" and a["headline"] == b["headline"]):
                     continue
                 # "10,000 job cuts" is not a headcount and a deal size is not a year's revenue: a story's figure
                 # only meets another story's figure, a company's reported figure only another reported one
-                if (a["src"]["name"] == "Boardread") != (b["src"]["name"] == "Boardread"):
+                if (a["src"]["name"] == "BoardRead") != (b["src"]["name"] == "BoardRead"):
                     continue
                 # and two story figures only when they measure the same thing: inflation is no partner for a profit jump
                 if a.get("noun") != b.get("noun"):
@@ -568,7 +568,7 @@ def build_pairs(figs):
                     continue
                 if ok:
                     pairs.append({"a": a, "b": b, "kind": kind, "d": d, "ratio": ratio(a, b),
-                                  "news": (a["src"]["name"] == "Boardread") + (b["src"]["name"] == "Boardread")})
+                                  "news": (a["src"]["name"] == "BoardRead") + (b["src"]["name"] == "BoardRead")})
     return pairs
 
 
@@ -758,7 +758,7 @@ def build(date, queue, avoid=None, lookups=None):
     return {"v": 3, "date": date.isoformat(), "no": (date - LAUNCH).days + 1, "sig": sig,
             "built": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "rounds": rounds, "pool": pool,
             "rules": {"gap": MIN_GAP, "year_gap": MIN_YEAR_GAP, "years_apart": MAX_YEAR_APART, "ratio": cap, "founded": MAX_FOUNDED},
-            "credit": "Figures: Boardread stories and Wikidata (CC0). Each card links to its source. No market data is used."}, report
+            "credit": "Figures: BoardRead stories and Wikidata (CC0). Each card links to its source. No market data is used."}, report
 
 
 def main():

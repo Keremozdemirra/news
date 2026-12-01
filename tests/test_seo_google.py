@@ -58,7 +58,7 @@ class NewsSitemap(unittest.TestCase):
         for tag in ("news:name", "news:language", "news:publication_date", "news:title"):
             self.assertRegex(xml, f"<{tag}>[^<]+</{tag}>")
         self.assertIn("<news:publication_date>2026-11-28T06:00:00Z</news:publication_date>", xml)
-        self.assertNotIn("Boardread</news:title>", xml)  # no publication name in the title
+        self.assertNotIn("BoardRead</news:title>", xml)  # no publication name in the title
 
     def test_only_the_last_two_days(self):
         old = art("old", published=(NOW - timedelta(hours=49)).isoformat())

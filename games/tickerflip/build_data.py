@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the daily Tickerflip puzzle: assets/data/today.json.
 
-The answer is one word taken from Boardread's own articles for the UTC day:
+The answer is one word taken from BoardRead's own articles for the UTC day:
   - the featured company's name (one word, or one word of a longer name),
   - the verified ticker (post["ticker"], when the desk has set one), or
   - a key headline word.
@@ -204,7 +204,7 @@ def build(date: dt.date, queue: Path, words: Path, avoid=None):
         "a": base64.b64encode(answer[::-1].encode()).decode(),
         "kind": pool[answer]["kind"], "clue": stop_hint[pool[answer]["kind"]],
         "articles": arts, "extra": sorted(extra), "more": more,
-        "credit": "Word list: SCOWL via Hunspell en_US (see words-NOTICE.txt), plus every word in Boardread's articles.",
+        "credit": "Word list: SCOWL via Hunspell en_US (see words-NOTICE.txt), plus every word in BoardRead's articles.",
     }
     report = [f"window {span} d, {len(pool)} candidates from {sum(1 for p in posts if p['day'] in days)} articles",
               f"answer index {i} of {len(names)} unused ({len(pool) - len(fresh)} used in the window)", f"kind {data['kind']}, {len(arts)} article(s)",

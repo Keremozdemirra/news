@@ -482,7 +482,7 @@ def week_file(t, cut, per, ig, web, found, meta_expiry, gh):
     sent = ig + sum(per.values())
     if total or not isinstance(before, int):
         desk._save(desk.STATE / "week.json", {"followers_total": total, "date": f"{t:%Y-%m-%d}"})
-    lines = [f"# Boardread, week to {t:%Y-%m-%d}", "", "## Three numbers", "",
+    lines = [f"# BoardRead, week to {t:%Y-%m-%d}", "", "## Three numbers", "",
              f"- **Followers: {total:,}**{change} ({', '.join(f'{k} {v:,}' for k, v in fol.items()) or 'not read yet'}).",
              f"- **Articles on the site: {articles}** in 7 days ({web} of them on the site only).",
              f"- **Posts sent: {sent}** in 7 days (Instagram {ig}, " + ", ".join(f"{n.capitalize()} {c}" for n, c in per.items()) + ")."]
@@ -613,7 +613,7 @@ def write(out_dir, snap=None, runs=None):
         assets.mkdir(parents=True, exist_ok=True)
         (assets / "status.js").write_text(SCRIPT)
         html_ = site.page("Desk status · boardread.", site.pagehead("Desk status", "Is the desk running, and what did it post today.")
-                          + body, "Whether the Boardread desk is running.", "/status/", noindex=True, scripts=("status",))
+                          + body, "Whether the BoardRead desk is running.", "/status/", noindex=True, scripts=("status",))
     except Exception as e:  # noqa: BLE001  the page must exist even if the site frame cannot be built
         print(f"status: plain page ({str(e)[:120]})")
         html_ = f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Desk status</title>{body}'

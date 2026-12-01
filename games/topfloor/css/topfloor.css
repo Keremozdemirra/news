@@ -1,4 +1,4 @@
-/* Topfloor. Boardread's system: paper and ink, Newsreader for words, Libre Franklin for the interface and figures.
+/* Topfloor. BoardRead's system: paper and ink, Newsreader for words, Libre Franklin for the interface and figures.
    Flat and square. The lift is a number and a mark on a five-band scale. One thing moves per answer: the floor
    counts up and the mark slides. Transform and opacity only, 150 to 700 ms for the count, one curve. */
 @font-face { font-family: "Libre Franklin"; font-weight: 400; font-display: swap; src: url("/fonts/LibreFranklin-400.woff2") format("woff2"); }

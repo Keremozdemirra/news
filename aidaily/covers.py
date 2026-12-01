@@ -2,7 +2,7 @@
 "with images as much as possible": a photo cover whenever a licensed photo of the subject exists, the big-number
 cover next, type alone last (make_cover).
 
-Principles taken from a strong news-Reels account and set in Boardread's own system (black and white, Libre Franklin,
+Principles taken from a strong news-Reels account and set in BoardRead's own system (black and white, Libre Franklin,
 flat chips, no colour, no hype):
   - a series mark on every cover, so the grid reads as one publication;
   - a huge 2-4 word hook from the headline (hooks.py), one plain line under it; the full headline is frame 2;
@@ -80,7 +80,7 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
     The series mark sits on top of every cover. cutout_uri: the subject cut out instead of the crop (off until a
     Linux tool is approved; Apple's Vision runs only on a Mac)."""
     mark = (f'<div style="position:absolute;left:{LEFT}px;top:250px;font-size:28px;font-weight:700;letter-spacing:6px;'
-            f'color:{GREY}">{T.e((series or "A Boardread story").upper())}</div>')  # the series mark (E123)
+            f'color:{GREY}">{T.e((series or "A BoardRead story").upper())}</div>')  # the series mark (E123)
     row = "".join(_chip(c) for c in chips(story))
     pic_mode = bool(photo_uri or cutout_uri)
     if pic_mode and "\n" in hook:

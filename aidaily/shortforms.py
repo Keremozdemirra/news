@@ -2,7 +2,7 @@
 
 YouTube's inauthentic-content policy names templated content that gives "the impression of mass production"
 (support.google.com/youtube/answer/1311392, read 2026-11-27). So the Short rotates between structures, each one
-built from what Boardread made or checked, and runs 20 to 45 seconds:
+built from what BoardRead made or checked, and runs 20 to 45 seconds:
 
   story    the headline, two facts from the published dek and body, who reported it
   figure   the story's number set large first, then the headline and a fact

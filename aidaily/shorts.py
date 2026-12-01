@@ -439,7 +439,7 @@ def description(post, credit):
         if lic and entities.licence_url(lic.group(0)):
             lines.append(f"Licence: {entities.licence_url(lic.group(0))}")
     if desk.lane(post):  # the series name, fixed for four weeks (algorithms-2026-11-30.md action 4)
-        lines += ["", f"Boardread · {desk.lane(post)}"]
+        lines += ["", f"BoardRead · {desk.lane(post)}"]
     lines += ["", hashtags(post)]
     return _fit_description("\n".join(lines).strip())
 
@@ -499,7 +499,7 @@ def metadata_job(job, credit=""):
         from . import shortforms as SF
         title_, caption, src, _ = SF.data_timeline(job["m"], job["series"], job["why"])
         url = desk.CONFIG["site_url"] + "/numbers/" + ("?utm_source=youtube&utm_medium=social" if desk.growth("utm") else "")
-        return _resource(title_, [f"More numbers: {url}", "", caption, f"{src}. Chart drawn by Boardread from the published series.",
+        return _resource(title_, [f"More numbers: {url}", "", caption, f"{src}. Chart drawn by BoardRead from the published series.",
                                   "", "#Shorts #Markets #Economy"])
     if job["structure"] == "replay":
         from . import replay

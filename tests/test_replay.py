@@ -236,7 +236,7 @@ class Choice(Tmp):
         for o in ("Reuters", "Bloomberg", "CNBC"):
             self.assertIn(f"- {o}: https://{o.lower()}.example/a", d)
         self.assertTrue(d.rstrip().endswith(SH.AI_LINE))
-        self.assertIn("Boardread · Checked", d)
+        self.assertIn("BoardRead · Checked", d)
         self.assertEqual(m["snippet"]["title"], HEAD)
         self.assertTrue(m["status"]["containsSyntheticMedia"] if "containsSyntheticMedia" in m["status"] else True)
         self.assertLessEqual(len(d.encode()), SH.DESCRIPTION_MAX)

@@ -89,7 +89,7 @@ class Daily(unittest.TestCase):
 
     def test_topfloor_rotates_its_categories_and_names_a_country_once_or_twice_a_day(self):
         top = load("topfloor")
-        top.wd_lookup = lambda names: {}            # no network: the Boardread prompt gives way to one more list
+        top.wd_lookup = lambda names: {}            # no network: the BoardRead prompt gives way to one more list
         days = run("topfloor", lambda day, avoid: top.build(day, ROOT / "queue", avoid)[0], top.keys_of)
         self.assertGreaterEqual(len(top.POOL), 24, "the pool of whole categories")
         for day, keys in days.items():
@@ -190,8 +190,8 @@ class StoryFigures(unittest.TestCase):
         for data in dealt:
             for rd in (data or {}).get("rounds", []):
                 a, b = rd["a"], rd["b"]
-                self.assertEqual(a["src"]["name"] == "Boardread", b["src"]["name"] == "Boardread")
-                if a["src"]["name"] == "Boardread":
+                self.assertEqual(a["src"]["name"] == "BoardRead", b["src"]["name"] == "BoardRead")
+                if a["src"]["name"] == "BoardRead":
                     story += 1
                     self.assertEqual(a["kind"], b["kind"])
                     self.assertTrue(a.get("noun"), a)
@@ -294,8 +294,8 @@ const one = { days: { '2026-11-30': ['tickerflip'] }, scores: { '2026-11-30': { 
 console.log(JSON.stringify([dayLine(p, '2026-11-30'), dayLine(two, '2026-11-30'), dayLine(one, '2026-11-30'), dayLine({ days: {} }, '2026-11-30')]));
 """ % (ROOT / "games" / "topfloor" / "js" / "again.js")
         out = subprocess.run(["node", "--input-type=module", "-e", js], capture_output=True, text=True, timeout=60)
-        self.assertEqual(json.loads(out.stdout), ["Boardread 30 Nov: Topfloor floor 62, Tickerflip 3/6, Face the Figure 7/10, day streak 2",
-                                                  "Boardread 30 Nov: Topfloor floor 9, Tickerflip X/6, day streak 1", "", ""], out.stderr)
+        self.assertEqual(json.loads(out.stdout), ["BoardRead 30 Nov: Topfloor floor 62, Tickerflip 3/6, Face the Figure 7/10, day streak 2",
+                                                  "BoardRead 30 Nov: Topfloor floor 9, Tickerflip X/6, day streak 1", "", ""], out.stderr)
 
     def test_every_end_screen_carries_the_line_a_copy_button_and_its_score(self):
         for slug, score in (("tickerflip", 'score: extraNo ? "" : `${win ? guesses.length : "X"}/${ROWS}`'), ("face-the-figure", "score: `${correct}/${rounds.length}`"),

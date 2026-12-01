@@ -810,7 +810,7 @@ def build(out, shown, sm):
         orgs.setdefault(org_slug(c["org"]), (c["org"], []))[1].append(c)
     for slug, (name, cs) in orgs.items():
         S.put(out, f"/promises/{slug}/", S.page(f"{name} promises · boardread.", org_html(name, cs, S.BASE, titles),
-                                                 f"Every forward-looking claim by {name} that Boardread logged, and how it turned out.",
+                                                 f"Every forward-looking claim by {name} that BoardRead logged, and how it turned out.",
                                                  f"/promises/{slug}/", styles=("views", "promises"), body_class="v-promises", noindex=len(cs) < 2))
         if len(cs) >= 2:
             sm.append((f"{S.SITE}/promises/{slug}/", latest))

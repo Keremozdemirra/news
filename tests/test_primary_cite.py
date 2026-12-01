@@ -22,7 +22,7 @@ class PrimaryCite(unittest.TestCase):
 
     def test_a_newsroom_or_this_site_announcing_is_caught(self):
         for text, outlets in (("Reuters announced the ECB's decision on Thursday.", ["Reuters"]),
-                              ("The rate decision was announced by Boardread.", []),
+                              ("The rate decision was announced by BoardRead.", []),
                               ("The decision was released by the Financial Times.", ["Financial Times"]),
                               ("Bloomberg's announced figures show the cut.", ["Bloomberg"])):
             self.assertTrue(copy.newsroom_announces(text, outlets), text)

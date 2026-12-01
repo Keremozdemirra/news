@@ -1,4 +1,4 @@
-/* Boardread's reader: a headline on a list opens the article in a full-screen layer; up and down move through the list.
+/* BoardRead's reader: a headline on a list opens the article in a full-screen layer; up and down move through the list.
    The article's own page stays the real page (its URL, its markup, what search engines index): the layer only shows that page's
    <article>, fetched from the same site, and the address bar follows it. Without this script a headline is a plain link.
    No dependencies; the only requests are same-origin page fetches. */

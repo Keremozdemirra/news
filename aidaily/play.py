@@ -190,7 +190,7 @@ def archive_day_body(day, games):
         for p in t["prompts"]:
             src = p.get("src", "")
             where = (f' <a href="https://www.wikidata.org/wiki/{E(src.split(":", 1)[1])}" rel="noopener">Wikidata</a>' if src.startswith("wikidata:")
-                     else " Boardread's articles of the day" if src == "boardread" else "")
+                     else " BoardRead's articles of the day" if src == "boardread" else "")
             eg = (f' Best known: {E(", ".join(p["easy"]))}.' if p.get("easy") else "") + (f' Among the rarest: {E(", ".join(p["rare"]))}.' if p.get("rare") else "")
             rows.append(f'<li><b>{E(p["text"])}</b>. {p["n"]:,} answers on file.{eg} Source:{where or " the answer list"}.</li>')
         parts.append(f'<h2>Topfloor No. {t["no"]}</h2><p>Seven questions; the rarer the answer, the higher the lift went.</p><ol>{"".join(rows)}</ol>')
@@ -225,12 +225,12 @@ def build_archive(out, sm, today):
     archive = file_past_days(read_state("archive.json"), today)
     days = {d: g for d, g in archive.get("days", {}).items() if d < today and g}
     (out / "play" / "archive.json").write_text(json.dumps({"v": 1, "days": days}, ensure_ascii=False, separators=(",", ":")))
-    S.put(out, "/play/archive/", S.page("Past puzzles · boardread.", archive_index_body(days), "Answers and sources of Boardread's past daily puzzles.",
+    S.put(out, "/play/archive/", S.page("Past puzzles · boardread.", archive_index_body(days), "Answers and sources of BoardRead's past daily puzzles.",
                                         "/play/archive/", active="play", styles=("views", "play")))
     sm.append((S.SITE + "/play/archive/", f"{max(days)}T23:59:59Z" if days else None))
     for day, games in days.items():
         S.put(out, f"/play/archive/{day}/", S.page(f"Puzzles of {day_title(day)} · boardread.", archive_day_body(day, games),
-                                                   f"Answers and sources of Boardread's puzzles of {day_title(day)}.", f"/play/archive/{day}/",
+                                                   f"Answers and sources of BoardRead's puzzles of {day_title(day)}.", f"/play/archive/{day}/",
                                                    active="play", styles=("views", "play")))
         sm.append((f"{S.SITE}/play/archive/{day}/", f"{day}T23:59:59Z"))
     return len(days)
@@ -575,14 +575,14 @@ def build(out, shown, sm):
     latest = S.iso(shown[0]["published"]) if shown else None
     games = copy_games(out)
     card = hub_card(out)  # dated, so a share preview fetches the new day's card
-    S.put(out, "/play/", S.page("Play · boardread.", hub_body(), "Daily puzzles from Boardread.", "/play/", image=card,
+    S.put(out, "/play/", S.page("Play · boardread.", hub_body(), "Daily puzzles from BoardRead.", "/play/", image=card,
                                 active="play", styles=("views", "play")))
     sm.append((S.SITE + "/play/", latest))
     for slug in games:
         sm.append((f"{S.SITE}/play/{slug}/", latest))
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     build_archive(out, sm, today)
-    S.put(out, "/play/catch-up/", S.page("Catch up · boardread.", catch_up_body(keep_days(out, today)), "The last seven days of Boardread's puzzles, free to play.",
+    S.put(out, "/play/catch-up/", S.page("Catch up · boardread.", catch_up_body(keep_days(out, today)), "The last seven days of BoardRead's puzzles, free to play.",
                                          "/play/catch-up/", active="play", styles=("views", "play")))
     sm.append((S.SITE + "/play/catch-up/", None))
     # the end screens link to the article that leads the day: one small file, rewritten with every build

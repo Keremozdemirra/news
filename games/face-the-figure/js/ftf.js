@@ -167,7 +167,7 @@ function startRound(i) {
 
 // ---------------------------------------------------------------- practice: a chain dealt from the day's figures, until a miss
 const fair = (a, b) => {
-  if (a.kind !== b.kind || a.k === b.k || (a.src.name === "Boardread") !== (b.src.name === "Boardread")) return false;
+  if (a.kind !== b.kind || a.k === b.k || (a.src.name === "BoardRead") !== (b.src.name === "BoardRead")) return false;
   if ((a.noun || "") !== (b.noun || "")) return false;      // two story figures only when they measure the same thing
   if (a.kind === "founded") return Math.abs(a.value - b.value) >= data.rules.year_gap;
   const hi = Math.max(a.value, b.value), lo = Math.min(a.value, b.value);

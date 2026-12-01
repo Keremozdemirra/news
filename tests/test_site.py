@@ -50,7 +50,7 @@ class SiteMeta(Tmp):
         self.assertEqual(ld["@type"], "NewsArticle")
         self.assertLessEqual(len(ld["headline"]), 110)
         self.assertTrue(ld["isAccessibleForFree"])
-        self.assertEqual(ld["author"], {"@type": "Organization", "name": "Boardread", "url": site.SITE + "/about/"})  # the page that says who writes it
+        self.assertEqual(ld["author"], {"@type": "Organization", "name": "BoardRead", "url": site.SITE + "/about/"})  # the page that says who writes it
         self.assertTrue(ld["publisher"]["logo"]["url"].startswith("https://"))
         self.assertTrue(ld["datePublished"].endswith("Z"))
         self.assertIn("Written by AI from the sources listed", h)
@@ -75,7 +75,7 @@ class SiteMeta(Tmp):
         self.assertEqual(undated, {"about", "standards", "contact", "follow", "impressum", "privacy", "explain"} | set(explainers.EXPLAINERS))
         news = ET.parse(out / "news-sitemap.xml").getroot()
         self.assertEqual(len(news), 1)
-        self.assertEqual(news.find(".//n:name", NS).text, "Boardread")
+        self.assertEqual(news.find(".//n:name", NS).text, "BoardRead")
         self.assertEqual(news.find(".//n:language", NS).text, "en")
         self.assertTrue(news.find(".//n:publication_date", NS).text.endswith("Z"))
 
@@ -84,7 +84,7 @@ class SiteMeta(Tmp):
         item = ET.parse(out / "feed.xml").getroot().find("channel/item")
         self.assertEqual(item.find("guid").get("isPermaLink"), "true")
         self.assertTrue(item.find("category").text)
-        self.assertEqual(item.find("{http://purl.org/dc/elements/1.1/}creator").text, "Boardread")
+        self.assertEqual(item.find("{http://purl.org/dc/elements/1.1/}creator").text, "BoardRead")
         enc = item.find("enclosure")
         self.assertEqual((enc.get("type"), enc.get("length")), ("image/jpeg", "3"))
         self.assertTrue(enc.get("url").startswith("https://"))
@@ -111,7 +111,7 @@ class SitePages(SiteMeta):
         self.assertEqual([u.rsplit("-", 1)[1] for u in ld["image"]], ["16x9.jpg", "4x3.jpg", "1x1.jpg"])
         for u in ld["image"]:
             self.assertTrue((out / u.replace(site.ORIGIN + site.BASE, "").lstrip("/")).exists(), u)
-        self.assertIn(f'<span class="by">By <a href="{site.BASE}/about/">Boardread</a></span>', h)  # the byline Google News looks for
+        self.assertIn(f'<span class="by">By <a href="{site.BASE}/about/">BoardRead</a></span>', h)  # the byline Google News looks for
         photoless = json.loads(LD.search((out / "s" / "2026-11-21-1300-1" / "index.html").read_text()).group(1))
         self.assertEqual(len(photoless["image"]), 1)  # no photo: the one share card
         home = (out / "index.html").read_text()
@@ -134,7 +134,7 @@ class SitePages(SiteMeta):
         txt = (out / "llms.txt").read_text()
         lines = txt.splitlines()
         self.assertLess(len(lines), 40)
-        self.assertEqual(lines[0], "# Boardread")
+        self.assertEqual(lines[0], "# BoardRead")
         self.assertTrue(lines[2].startswith("> "))
         for head in ("## Sections", "## Latest", "## Standards", "## Feeds"):
             self.assertIn(head, lines)

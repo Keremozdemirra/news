@@ -37,7 +37,7 @@ Server-free counters (a static page that counts itself) do not exist on GitHub P
 1. Now, no risk: verify Search Console and Bing Webmaster Tools (DNS TXT record). This gives search clicks and impressions per page.
 2. For page counts: move boardread.news DNS from Porkbun to Cloudflare (free plan), proxy the apex and `www` to GitHub Pages, SSL mode "Full (strict)", and leave Web Analytics' automatic beacon injection off. Do it in this order: GitHub must issue the Pages certificate while DNS points straight at GitHub, so turn the orange cloud on only after "Enforce HTTPS" is ticked. [U] Check against Cloudflare's and GitHub's docs on the day. Zone analytics then show requests, visits and countries without any page code.
 3. Lawyer question, only if a client-side counter is ever wanted: "Does a scriptless counting pixel (path only, no-referrer, no storage, aggregate counts at GoatCounter) need consent under § 25 TDDDG, given EDPB Guidelines 2/2023 para 51?" A clear "no" would justify a code change and a review; nothing in the config can switch one on.
-4. Privacy notice: use `privacy-draft.md` for keremozdemir.de/privacy. The site's footer already links that page as Boardread's privacy notice (same operator).
+4. Privacy notice: use `privacy-draft.md` for keremozdemir.de/privacy. The site's footer already links that page as BoardRead's privacy notice (same operator).
 
 ## 5. What the loop computes, and its guard rails
 

@@ -235,7 +235,7 @@ function success(hit) {
   // what the tier means in words; a percentile would mislead, because most of any list is names few people know
   const n = N.toLocaleString("en-US");
   $("r-rare").textContent = ["One of the best known answers.", "A familiar name.", "Past most people’s first thought.", "Few people would name it.", "As rare as answers get."][hit.rank / N < 0.03 ? 0 : Math.max(1, tier)];
-  if (hit.extra) { $("r-extra").hidden = false; $("r-extra").textContent = `In today’s Boardread: “${hit.extra}”`; }
+  if (hit.extra) { $("r-extra").hidden = false; $("r-extra").textContent = `In today’s BoardRead: “${hit.extra}”`; }
   snd.ding(tier);
   setFloor(Math.min(MAXF, Math.round(total / 7)), true, tier === 4);
 }

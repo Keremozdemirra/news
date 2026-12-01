@@ -1,4 +1,4 @@
-/* Boardread's script: copy link, search, "new since your last visit", keyboard shortcuts and the quiz.
+/* BoardRead's script: copy link, search, "new since your last visit", keyboard shortcuts and the quiz.
    No dependencies and no network except the same-origin search index. The only thing stored on the reader's device is
    two timestamps in localStorage (when they last came, and the visit before), which never leave it. */
 (function () {

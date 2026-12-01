@@ -962,8 +962,8 @@ def block(stories):
 
 def newsroom_announces(text, outlets):
     """A sentence that has a newsroom or this site announce what an institution did ("Reuters announced the ECB's
-    decision", "announced by Boardread"): we and the newsrooms report a statement, we do not make it."""
-    names = [n for n in list(outlets or []) + ["Boardread"] if n and len(n) > 2]
+    decision", "announced by BoardRead"): we and the newsrooms report a statement, we do not make it."""
+    names = [n for n in list(outlets or []) + ["BoardRead"] if n and len(n) > 2]
     if not names:
         return ""
     rx = "|".join(re.escape(n) for n in sorted(set(names), key=len, reverse=True))

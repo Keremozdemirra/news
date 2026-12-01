@@ -12,7 +12,7 @@ Uploads go to https://www.youtube.com/@boardread through the YouTube Data API. T
 ## 2. Consent screen
 
 4. **Google Auth Platform > Branding** (the console calls it "OAuth consent screen" in some menus). Click **Get started**:
-   app name `Boardread`, your email as the support address, audience **External**, your email as the contact, accept,
+   app name `BoardRead`, your email as the support address, audience **External**, your email as the contact, accept,
    then **Create**.
 5. **Data access > Add or remove scopes**: tick `.../auth/youtube.upload` (filter on "youtube.upload"), then **Update**
    and **Save**.
@@ -34,7 +34,7 @@ Uploads go to https://www.youtube.com/@boardread through the YouTube Data API. T
    ```
 
    Paste the client ID, then the secret (the secret stays hidden). The browser opens Google's sign-in. Pick the account,
-   then the **Boardread** channel if Google asks. On the warning screen, click **Advanced**, then **Go to Boardread**, then **Continue**.
+   then the **BoardRead** channel if Google asks. On the warning screen, click **Advanced**, then **Go to BoardRead**, then **Continue**.
    The script stores `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN` as GitHub secrets. It prints nothing
    secret and writes nothing to disk.
 

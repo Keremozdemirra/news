@@ -226,7 +226,7 @@ class PreviewTest(unittest.TestCase):
 
 
 class Pins(unittest.TestCase):
-    """E079: one pinned post on Telegram, Bluesky and Threads: what Boardread is, sources, corrections, games."""
+    """E079: one pinned post on Telegram, Bluesky and Threads: what BoardRead is, sources, corrections, games."""
 
     def test_texts_name_sources_corrections_and_games_and_fit(self):
         for t, cap in ((distribution.pin_text(), 4096), (distribution.short_pin_text(), 300)):

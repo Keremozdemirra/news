@@ -257,7 +257,7 @@ class Text(Env):
         day = desk.datetime(2026, 11, 30, 19, 0, tzinfo=desk.timezone.utc)
         t = platforms.digest_text([post(), post(id="b", headlines=["Second"])], day)
         # E099: the same dated shape every evening
-        self.assertTrue(t.startswith("<b>Today on Boardread</b>\nMonday 30 November 2026\n———\n→ <a href=\"https://boardread.news/s/2026-11-26-1446-1/\">Denny&#x27;s"))
+        self.assertTrue(t.startswith("<b>Today on BoardRead</b>\nMonday 30 November 2026\n———\n→ <a href=\"https://boardread.news/s/2026-11-26-1446-1/\">Denny&#x27;s"))
         self.assertIn("\n→ <a", t.split("———")[1])
         self.assertIn("———\nt.me/boardread", t)
         self.assertIn('\n→ <a href="https://boardread.news/s/b/">Second</a>\n', t)
@@ -356,7 +356,7 @@ class Clients(Env):
         def out(req):
             n.append(req.data.decode())
             return {"id": "111_99"}
-        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "Boardread", "access_token": "page-tok"}]}, "/111/": out})
+        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "BoardRead", "access_token": "page-tok"}]}, "/111/": out})
         got = platforms.Facebook(opener=fake).post(post())
         self.assertEqual(got["url"], "https://www.facebook.com/111_99")
         # the stored system-user token only reads the Page; the post goes out with the Page's own token
@@ -378,7 +378,7 @@ class Clients(Env):
         old = os.environ.get("FB_PAGE_ID")
         os.environ["FB_PAGE_ID"] = "BURAYA_ID"
         try:
-            fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "Boardread", "access_token": "pt"}]},
+            fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "BoardRead", "access_token": "pt"}]},
                          "/777/": lambda r: {"id": "ph"} if "/photos" in r.full_url else {"id": "777_1"}})
             got = platforms.Facebook(opener=fake).post(post())
             self.assertEqual(got["id"], "777_1")
@@ -391,7 +391,7 @@ class Clients(Env):
         old = os.environ.get("FB_PAGE_ID")
         os.environ["FB_PAGE_ID"] = "BURAYA_ID"
         try:
-            fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "Boardread", "access_token": "pt"}]},
+            fake = Fake({"me/accounts": {"data": [{"id": "777", "name": "BoardRead", "access_token": "pt"}]},
                          "/777/posts": {"data": []}})
             self.assertIsNone(platforms.Facebook(opener=fake).find(post()))
             self.assertFalse([r for r in fake.seen if "BURAYA_ID" in r.full_url])
@@ -407,7 +407,7 @@ class Clients(Env):
 
     def test_facebook_page_token_used_as_is_only_for_a_page(self):
         fake = Fake({"me/accounts": http_error(400, "nonexisting edge accounts"),
-                     "/me?": {"id": "111", "name": "Boardread", "category": "News & media website"},
+                     "/me?": {"id": "111", "name": "BoardRead", "category": "News & media website"},
                      "/111/": lambda r: {"id": "ph"} if "/photos" in r.full_url else {"id": "111_5"}})
         self.assertEqual(platforms.Facebook(opener=fake).post(post())["id"], "111_5")
         person = Fake({"me/accounts": http_error(400, "x"), "/me?": {"id": "9", "name": "Someone"}})
@@ -513,14 +513,14 @@ class Clients(Env):
         got = platforms.Telegram(opener=fake).digest([post(), post(id="b")])
         self.assertEqual(got, {"id": "41"})
         body = json.loads(fake.seen[0].data)
-        self.assertTrue(body["text"].startswith("<b>Today on Boardread</b>"))
+        self.assertTrue(body["text"].startswith("<b>Today on BoardRead</b>"))
         self.assertEqual(body["parse_mode"], "HTML")
         self.assertIs(body["disable_notification"], True)
         self.assertIs(body["disable_web_page_preview"], True)
         self.assertEqual(body["link_preview_options"], {"is_disabled": True})
 
     def test_errors_never_carry_secrets(self):
-        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "Boardread", "access_token": "page-secret"}]},
+        fake = Fake({"me/accounts": {"data": [{"id": "111", "name": "BoardRead", "access_token": "page-secret"}]},
                      "/feed": http_error(400, "bad token fb-secret here and page-secret")})
         with self.assertRaises(platforms.PlatformError) as cm:
             platforms.Facebook(opener=fake).post(post())
@@ -780,7 +780,7 @@ class Digest(Env):
     def test_find_digest_reads_todays_title_from_the_channel_page(self):
         now = desk.now()
         page = (f'<div data-post="boardread/37"><div class="tgme_widget_message_text js-message_text">'
-                f'<b>Today on Boardread</b><br/><br/>1. <a href="x">Head</a></div><time datetime="{now.isoformat()}"></time></div>').encode()
+                f'<b>Today on BoardRead</b><br/><br/>1. <a href="x">Head</a></div><time datetime="{now.isoformat()}"></time></div>').encode()
         tg = platforms.Telegram(opener=Fake({"t.me/s/chan": page}))
         got = tg.find_digest(now.replace(hour=0, minute=0, second=0, microsecond=0))
         self.assertEqual(got, {"id": "37", "url": "https://t.me/chan/37"})

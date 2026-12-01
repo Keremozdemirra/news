@@ -357,13 +357,13 @@ def metadata(job, credit=""):
         credit = entities.clean_credit(credit)
         edited = re.search(r"\bCC BY\b", credit) and not credit.endswith("Edited")
         lines += ["", SH._clean(credit) + (". Edited" if edited else "")]
-    lines += ["", "Boardread · Checked", "", SH.hashtags(post)]
+    lines += ["", "BoardRead · Checked", "", SH.hashtags(post)]
     text = "\n".join(lines).strip()
     tail = f"\n\n{SH.AI_LINE}"  # always: a Checked Short is a machine's reading of named newsrooms
     while len((text + tail).encode("utf-8")) > SH.DESCRIPTION_MAX:
         text = text[:-50]
     title = SH.short_title(post, log["claim"]) or SH.title(post)
-    tags = ["Boardread Checked", post.get("topic"), "business news", "news"]
+    tags = ["BoardRead Checked", post.get("topic"), "business news", "news"]
     return {"snippet": {"title": title, "description": text + tail, "categoryId": SH.NEWS_CATEGORY, "tags": [x for x in tags if x],
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": SH._status()}

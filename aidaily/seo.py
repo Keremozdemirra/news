@@ -42,7 +42,7 @@ TZ = re.compile(r"(Z|[+-]\d\d:?\d\d)$")
 MAX_HTML = 200_000
 
 
-def organization(site_url, name="Boardread", accounts=()):
+def organization(site_url, name="BoardRead", accounts=()):
     """The publisher as schema.org NewsMediaOrganization: its logo, its own channels (sameAs) and the pages that state
     its standards. Google's Article docs ask for publisher name, url and logo; publishingPrinciples, correctionsPolicy
     and verificationFactCheckingPolicy are schema.org properties of NewsMediaOrganization that point at the pages

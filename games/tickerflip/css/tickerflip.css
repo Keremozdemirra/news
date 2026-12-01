@@ -1,4 +1,4 @@
-/* Tickerflip. Boardread's system: paper and ink, Newsreader for words, Libre Franklin for the interface and figures.
+/* Tickerflip. BoardRead's system: paper and ink, Newsreader for words, Libre Franklin for the interface and figures.
    Flat and square. A letter's state is drawn in ink, not colour: filled is the right place, a heavy foot is in the
    word, greyed out is not in it. Motion is transform and opacity only, 120 to 220 ms, one curve. */
 @font-face { font-family: "Libre Franklin"; font-weight: 400; font-display: swap; src: url("/fonts/LibreFranklin-400.woff2") format("woff2"); }

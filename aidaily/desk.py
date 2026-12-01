@@ -1768,7 +1768,7 @@ def _s_today(day, label):
         from . import covers
         when = datetime.fromisoformat(f"{day}T12:00:00+00:00").strftime("%A %-d %B")
         return [_queue_story(f"{day}-today", covers.today_card([p["headlines"][0] for p in top], when, "story"),
-                             "Today on Boardread: " + "; ".join(p["headlines"][0] for p in top))]
+                             "Today on BoardRead: " + "; ".join(p["headlines"][0] for p in top))]
     seen, tiles = set(), []
     for p in sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):
         key = ((p.get("logo_names") or [p.get("company")])[0] or "").lower()
@@ -2338,9 +2338,9 @@ def lane(post):
 
 def with_lane(caption_text, name):
     """The caption with the lane's segment line just above the hashtags (or at the end)."""
-    if not name or f"Boardread · {name}" in caption_text:
+    if not name or f"BoardRead · {name}" in caption_text:
         return caption_text
-    line = f"Boardread · {name}"
+    line = f"BoardRead · {name}"
     at = caption_text.rfind("\n\n#")
     return caption_text[:at] + f"\n\n{line}" + caption_text[at:] if at >= 0 else caption_text + f"\n\n{line}"
 

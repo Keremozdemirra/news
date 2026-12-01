@@ -248,7 +248,7 @@ class Chrome(Features):
 
     def test_footer_has_four_groups_and_one_line(self):
         h = self.read("index.html")
-        for group in ("<h2>Sections</h2>", "<h2>Boardread</h2>", "<h2>Legal</h2>", '<h2><a href="/follow/">Follow</a></h2>'):
+        for group in ("<h2>Sections</h2>", "<h2>BoardRead</h2>", "<h2>Legal</h2>", '<h2><a href="/follow/">Follow</a></h2>'):
             self.assertIn(group, h)
         self.assertIn('Written by AI from named newsrooms. <a href="/corrections/">Corrections (', h)  # one line, links only
 
@@ -490,11 +490,11 @@ class FrontBuilt(Features):
 
     def test_front_has_no_byline_wall_and_no_quiz_link(self):
         h = self.read("index.html")
-        self.assertNotIn("By the Boardread desk", h)
+        self.assertNotIn("By the BoardRead desk", h)
         # E115 (30 Nov) put the quiz in the menu beside Play; the front page's own columns still carry no quiz link
         self.assertNotIn('href="/quiz/"', h[h.index("<main"):h.index("</main>")])
         self.assertIn('href="/quiz/"', h[:h.index("<main")])
-        self.assertNotIn("Boardread desk, written by AI", self.read("s/2026-11-26-0900-1/index.html"))  # said once, in the end note
+        self.assertNotIn("BoardRead desk, written by AI", self.read("s/2026-11-26-0900-1/index.html"))  # said once, in the end note
 
     def test_front_rates_block_has_one_source_line_and_no_chart(self):
         h = self.read("index.html")
@@ -561,7 +561,7 @@ class Play(Features):
             self.assertRegex(html, rf'property="og:image" content="{re.escape(u)}assets/share\.jpg(\?d=\d{{4}}-\d\d-\d\d)?"', slug)
             self.assertEqual(html.count("<h1"), 1, slug)
             self.assertTrue((d / "assets" / "share.jpg").exists(), slug)
-            self.assertIn('href="/play/"', html, slug)                     # a way back to the hub and to Boardread
+            self.assertIn('href="/play/"', html, slug)                     # a way back to the hub and to BoardRead
             self.assertIn('href="/"', html, slug)
 
     def test_masthead_menu_footer_and_sitemap_name_play(self):

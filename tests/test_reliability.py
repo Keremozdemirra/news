@@ -150,7 +150,7 @@ class CrossPostGuards(Tmp):
         def opener(req, timeout=None, context=None):
             seen.append(req.full_url)
             if "/me/accounts" in req.full_url:
-                return _Resp({"data": [{"id": "111", "name": "Boardread", "access_token": "page-token-value-123"}]})
+                return _Resp({"data": [{"id": "111", "name": "BoardRead", "access_token": "page-token-value-123"}]})
             return _Resp({"data": [{"id": "111_9", "message": f"Lab ships a model\n\nSources: {page}",
                                     "permalink_url": "https://www.facebook.com/111/posts/9"}]})
         fb = platforms.Facebook(opener=opener)

@@ -119,7 +119,7 @@ class WeekQuiz(unittest.TestCase):
             html = P.week_quiz_page(self.posts(12), self.NOW)
         self.assertEqual(html.count('class="q"'), 10)
         self.assertEqual(html.count("https://www.reuters.com/a/"), 10, "each answer names who reported it")
-        self.assertIn('data-label="Boardread week quiz 27 Nov"', html)
+        self.assertIn('data-label="BoardRead week quiz 27 Nov"', html)
         self.assertIn(f'data-url="{S.SITE}/quiz/week/?utm_source=share"', html)
         self.assertIn("20 Nov to 27 Nov 2026", html)
 

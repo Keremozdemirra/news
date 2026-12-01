@@ -187,7 +187,7 @@ def resolve_feed(get, page_url, cache):
 
 
 def check_feeds(get=http, today=None, path=None, own=OWN_HANDLE):
-    """One line a day: which feeds were read, which showed a Boardread post in their latest 100, and which failed."""
+    """One line a day: which feeds were read, which showed a BoardRead post in their latest 100, and which failed."""
     path = path or desk.STATE / "feeds.json"
     day = (today or desk.now()).strftime("%Y-%m-%d")
     old = desk._load(path, {})
@@ -216,7 +216,7 @@ def check_feeds(get=http, today=None, path=None, own=OWN_HANDLE):
         return line
     log = [d for d in old.get("log", []) if d.get("date") != day] + [line]
     desk._save(path, {"latest": {"date": day, "feeds": rows}, "handles": cache, "log": log[-FEED_DAYS:]})
-    print(f"feeds: {line['feeds_read']} of {len(FEEDS)} read, Boardread in {len(line['feeds_with_boardread'])}")
+    print(f"feeds: {line['feeds_read']} of {len(FEEDS)} read, BoardRead in {len(line['feeds_with_boardread'])}")
     return line
 
 
@@ -271,8 +271,8 @@ def feeds_section(state=None):
     week = log[-7:]
     seen = sorted({n for d in week for n in d.get("feeds_with_boardread", [])})
     lines = ["## Bluesky feed appearance", "",
-             f"Days logged: {len(log)} of 14 for the hashtag decision (E084). Last 7 days: Boardread seen in "
-             f"{', '.join(seen) if seen else 'none of the feeds'}.", "", "| Feed | likes | read | Boardread posts | note |", "|---|---|---|---|---|"]
+             f"Days logged: {len(log)} of 14 for the hashtag decision (E084). Last 7 days: BoardRead seen in "
+             f"{', '.join(seen) if seen else 'none of the feeds'}.", "", "| Feed | likes | read | BoardRead posts | note |", "|---|---|---|---|---|"]
     for name, r in latest["feeds"].items():
         lines.append(f"| {name} | {_n(r.get('likes'))} | {_n(r.get('read'))} | {len(r.get('boardread_posts') or [])} | "
                      f"{r.get('error', '')[:50]} |")

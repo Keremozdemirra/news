@@ -123,11 +123,11 @@ class Snapshot(unittest.TestCase):
         f = self.root / "reports" / "week-2026-11-30.md"
         self.assertFalse(benchmark.refresh_report(f))  # status.weekly writes the file first
         f.parent.mkdir()
-        f.write_text("# Boardread\n\n## Details\n\nx\n")
+        f.write_text("# BoardRead\n\n## Details\n\nx\n")
         benchmark.refresh_report(f)
         benchmark.refresh_report(f)
         self.assertEqual(f.read_text().count("## Peer benchmark"), 1)
-        self.assertTrue(f.read_text().startswith("# Boardread"))
+        self.assertTrue(f.read_text().startswith("# BoardRead"))
 
 
 class Feeds(unittest.TestCase):

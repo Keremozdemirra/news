@@ -80,7 +80,7 @@ class ThreadsVideo(VideoEnv):
 
 class FacebookVideo(VideoEnv):
     def routes(self, video):
-        return Fake({"me/accounts": http_error(400, "{}"), "/me?": {"id": "111", "name": "Boardread", "category": "Media"},
+        return Fake({"me/accounts": http_error(400, "{}"), "/me?": {"id": "111", "name": "BoardRead", "category": "Media"},
                      "graph-video.facebook.com": video, "/feed": {"id": "111_2"}})
 
     def test_page_video_from_file_url(self):

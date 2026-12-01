@@ -146,13 +146,13 @@ class Lanes(Env):
 
     def test_the_lane_line_sits_above_the_hashtags(self):
         got = desk.with_lane("Head\n\nReport.\n\n#markets #oil\n\nWritten by AI.", "Markets")
-        self.assertIn("Report.\n\nBoardread · Markets\n\n#markets", got)
+        self.assertIn("Report.\n\nBoardRead · Markets\n\n#markets", got)
         self.assertEqual(desk.with_lane(got, "Markets"), got)
 
     def test_the_short_carries_its_lane_in_description_and_tags(self):
         from aidaily import shorts as SH
         p = post(topic="Markets", headlines=["Oil falls as OPEC meets"], dek="Brent fell 2%.")
-        self.assertIn("Boardread · Markets", SH.description(p, ""))
+        self.assertIn("BoardRead · Markets", SH.description(p, ""))
         self.assertEqual(SH.metadata(p, "")["snippet"]["tags"][0], "Markets")
 
 

@@ -21,13 +21,13 @@ What shipped in code, what the owner does by hand, and what was ruled out. Tags 
 5. Locally, with `BSKY_HANDLE` and `BSKY_APP_PASSWORD` set, run `python3 -m aidaily bsky-feed-record <host>` to see the record, then the same with `--send`.
 6. Add the feed to the "Business & Markets News" starter pack (one of its three feed slots) and pin it on the profile.
 
-Expected value: a durable discovery surface and a reason for other pack makers to include Boardread. Uptake of new feeds depends on likes; no number exists. [U]
+Expected value: a durable discovery surface and a reason for other pack makers to include BoardRead. Uptake of new feeds depends on likes; no number exists. [U]
 
 **Also by hand on Bluesky:** set the `bot` self-label (Settings → Account → Automation label) as the platform research recommends; set the domain handle `@boardread.news` with a DNS TXT record (`_atproto.boardread.news`).
 
 ## Telegram
 
-- **Pinned post.** `python3 -m aidaily telegram-pin` prints it; `--send` posts it silently and pins it (channels never notify on a pin). The bot needs the "Pin messages" right in the channel's admin settings first. Text: what Boardread is, that routine posts are silent and breaking ones notify, the AI disclosure with the source-check rule, the corrections page, the other channels, and the topic hashtags.
+- **Pinned post.** `python3 -m aidaily telegram-pin` prints it; `--send` posts it silently and pins it (channels never notify on a pin). The bot needs the "Pin messages" right in the channel's admin settings first. Text: what BoardRead is, that routine posts are silent and breaking ones notify, the AI disclosure with the source-check rule, the corrections page, the other channels, and the topic hashtags.
 - **Hashtags.** Every channel post now ends with its topic hashtag (`#markets`, `#economy`, ...), so Telegram's post search and in-channel tag taps find it. One tag only: more turns a news post into a tag list.
 - **Digest cross-links.** The evening digest now closes with the site link and the other channels.
 - **Share link.** Every article's share row has a Telegram link (`t.me/share/url?url=…&text=…`, format from core.telegram.org/widgets/share, read 2026-11-30). A plain link: it loads nothing until clicked.
@@ -37,7 +37,7 @@ Expected value: a durable discovery surface and a reason for other pack makers t
 
 ## Google preferred sources
 
-Articles end with a plain link "Add Boardread as a preferred source on Google", and the About page has one sentence with the same link: `https://www.google.com/preferences/source?q=boardread.news` (the "Deeplink implementation" on developers.google.com/search/docs/appearance/preferred-sources, read 2026-11-30). Google's JavaScript button is not used: it loads a script from news.google.com, which the CSP blocks and the privacy page rules out. Only a domain or subdomain is eligible, so a site served from a path shows no link. Check that boardread.news appears when searched in the source preferences tool; until it does, the link opens a tool that cannot find it.
+Articles end with a plain link "Add BoardRead as a preferred source on Google", and the About page has one sentence with the same link: `https://www.google.com/preferences/source?q=boardread.news` (the "Deeplink implementation" on developers.google.com/search/docs/appearance/preferred-sources, read 2026-11-30). Google's JavaScript button is not used: it loads a script from news.google.com, which the CSP blocks and the privacy page rules out. Only a domain or subdomain is eligible, so a site served from a path shows no link. Check that boardread.news appears when searched in the source preferences tool; until it does, the link opens a tool that cannot find it.
 
 ## Threads
 
@@ -78,7 +78,7 @@ Recommendation: CleverReach or Brevo. Start manual: the desk drafts the issue as
 
 > Sign-up box: "Get the day's five stories that move business, with their sources. One email each weekday evening. Unsubscribe any time. We store your email address and the time and IP of your sign-up to prove your consent; details in the privacy notice."
 
-> Confirmation email subject: "Confirm your Boardread subscription". Body: "Click to confirm and start receiving Boardread: [link]. If you did not ask for this, ignore this email and nothing will be sent."
+> Confirmation email subject: "Confirm your BoardRead subscription". Body: "Click to confirm and start receiving BoardRead: [link]. If you did not ask for this, ignore this email and nothing will be sent."
 
 Privacy section: `privacy-draft.md`, "Newsletter". Lawyer questions: the imprint duty in the email, the data-processing agreement with the provider, and whether an English-only notice suffices.
 

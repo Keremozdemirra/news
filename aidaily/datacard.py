@@ -100,7 +100,7 @@ def page_body(c, day, base, prev=None, nxt=None, image=None):
             f'<p class="meta">{E(markets.dlabel(c["key"], c["d"]))}, against the reading before. {E(source(c))}</p>'
             + (f'<p>{E(markets.SERIES[c["key"]][4])} <a href="{base}/explain/{exp}/">What it is and how it is measured</a>.</p>' if exp
                else f'<p>{E(markets.SERIES[c["key"]][4])}</p>')
-            + img + f'<p>A new card every day. <a href="{base}/follow/">Follow Boardread</a> to get it.</p>'
+            + img + f'<p>A new card every day. <a href="{base}/follow/">Follow BoardRead</a> to get it.</p>'
             + (f'<nav class="prevnext" aria-label="Other days">{nav}</nav>' if nav else "") + "</div>")
 
 

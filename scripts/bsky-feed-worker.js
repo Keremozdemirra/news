@@ -1,4 +1,4 @@
-// Boardread's Bluesky custom feed as a Cloudflare Worker (free tier). Deploy steps: brand/growth/DISTRIBUTION.md.
+// BoardRead's Bluesky custom feed as a Cloudflare Worker (free tier). Deploy steps: brand/growth/DISTRIBUTION.md.
 // It answers three things and stores nothing:
 //   /.well-known/did.json                          the did:web document naming this host as a feed generator
 //   /xrpc/app.bsky.feed.describeFeedGenerator      which feed it serves

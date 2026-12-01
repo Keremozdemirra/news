@@ -91,7 +91,7 @@ def main():
         "client_id": client_id, "redirect_uri": redirect, "response_type": "code", "scope": SCOPE,
         "access_type": "offline", "prompt": "consent", "state": state,
         "code_challenge": challenge, "code_challenge_method": "S256"})
-    print("Opening Google sign-in. Choose the Boardread channel when Google asks which account or channel.")
+    print("Opening Google sign-in. Choose the BoardRead channel when Google asks which account or channel.")
     print(f"If no browser opens, paste this address into one:\n{url}\n")
     webbrowser.open(url)
     t.join(timeout=600)

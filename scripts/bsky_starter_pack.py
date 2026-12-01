@@ -1,4 +1,4 @@
-"""Create the Boardread Bluesky starter pack once: a reference list of accounts plus the starter pack record.
+"""Create the BoardRead Bluesky starter pack once: a reference list of accounts plus the starter pack record.
 
 Run by hand through .github/workflows/starter.yml. Creation is not idempotent on Bluesky's side, so the script
 first looks for a pack of the same name on the account and stops if one exists.
@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from aidaily import platforms  # noqa: E402
 
 NAME = "Business & Markets News"
-DESCRIPTION = "Business, markets, economy and tech news from newsrooms on Bluesky, plus Boardread."
+DESCRIPTION = "Business, markets, economy and tech news from newsrooms on Bluesky, plus BoardRead."
 MEMBERS = ["boardread.news", "financialtimes.com", "theverge.com", "reuters.com", "techcrunch.com",
            "wsj.com", "economist.com", "axios.com", "businessinsider.com", "cnbc.com", "opinion.bloomberg.com",
            "fortune.com", "hbr.org", "marketwatch.com"]

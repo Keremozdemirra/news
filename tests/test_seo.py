@@ -10,7 +10,7 @@ from aidaily import desk, seo, site
 SITE = "https://boardread.news"
 ARTICLE = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Fed holds rates",
            "image": ["https://boardread.news/og/a.jpg"], "datePublished": "2026-11-26T10:00:00Z",
-           "author": {"@type": "Organization", "name": "Boardread", "url": "https://boardread.news/about/"},
+           "author": {"@type": "Organization", "name": "BoardRead", "url": "https://boardread.news/about/"},
            "publisher": seo.organization(SITE)}
 
 
@@ -40,7 +40,7 @@ class Audit(unittest.TestCase):
         self.put("s/a/index.html", html("/s/a/", ARTICLE))
         self.put("sitemap.xml", f"<urlset><url><loc>{SITE}/</loc></url><url><loc>{SITE}/s/a/</loc></url></urlset>")
         self.put("robots.txt", f"Sitemap: {SITE}/sitemap.xml\n")
-        self.put("llms.txt", "# Boardread\n\n> The news that moves business.\n")
+        self.put("llms.txt", "# BoardRead\n\n> The news that moves business.\n")
         self.assertEqual(self.found(), [])
         self.assertEqual(self.found("warn"), [])
 
@@ -49,9 +49,9 @@ class Audit(unittest.TestCase):
         self.assertTrue(any("llms.txt" in w or "language-model" in w for w in self.found()))  # missing: an error
         self.put("llms.txt", "no heading\n")
         self.assertTrue(any("H1" in e for e in self.found()))
-        self.put("llms.txt", "# Boardread\n" + "- a\n" * 45)
+        self.put("llms.txt", "# BoardRead\n" + "- a\n" * 45)
         self.assertTrue(any("40 lines" in e for e in self.found()))
-        self.put("llms.txt", "# Boardread\n- a\n")
+        self.put("llms.txt", "# BoardRead\n- a\n")
         self.assertEqual(self.found(), [])
 
     def test_old_address_and_foreign_canonical_are_errors(self):
@@ -70,7 +70,7 @@ class Audit(unittest.TestCase):
 
     def test_article_schema_rules(self):
         bad = dict(ARTICLE, headline="x" * 111, datePublished="2026-11-26T10:00:00", image=["/og/a.jpg"],
-                   author={"name": "Boardread"}, publisher={"name": "Boardread"})
+                   author={"name": "BoardRead"}, publisher={"name": "BoardRead"})
         self.put("s/a/index.html", html("/s/a/", bad))
         errs = " | ".join(self.found())
         for want in ("over 110", "without a timezone", "absolute https", "name and a url", "without a logo"):
@@ -92,7 +92,7 @@ class Audit(unittest.TestCase):
         self.assertTrue(any("news-sitemap.xml" in w for w in warns))
 
     def test_main_exit_code(self):
-        self.put("llms.txt", "# Boardread\n")
+        self.put("llms.txt", "# BoardRead\n")
         self.put("index.html", html("/", canonical=False))
         self.assertEqual(seo.main(self.root, SITE), 1)
         self.put("index.html", html("/"))

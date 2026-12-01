@@ -92,7 +92,7 @@ def card_for(ind, got, seen, now):
             "released": got["updated"].date().isoformat(), "countries": rows,
             "source": {"name": "Eurostat", "dataset": ind["dataset"], "url": PAGE.format(ds=ind["dataset"]),
                        # Eurostat copyright notice (read 2026-11-30): modifications to the data must be stated to the reader
-                       "note": "Change on the previous period calculated by Boardread from Eurostat data."},
+                       "note": "Change on the previous period calculated by BoardRead from Eurostat data."},
             "tag": ind["tag"], "created": now.isoformat(timespec="seconds")}
 
 

@@ -545,7 +545,7 @@ def attribution(m, keys=None):
              if t in tags or (t == "ecb" and "calc" in tags)]
     line = ("Sources: " + "; ".join(names) + ". For information only.") if names else ""
     if "wb" in tags:
-        line += " Metals: monthly averages as published; changes are against the previous month and calculated by Boardread."
+        line += " Metals: monthly averages as published; changes are against the previous month and calculated by BoardRead."
     crosses = [SERIES[k][0] for k in ("usdjpy", "gbpusd", "usdcny") if k in have_series and (not keys or k in keys)]
     if crosses:
         line += f" {', '.join(crosses[:-1])}{' and ' if len(crosses) > 1 else ''}{crosses[-1]}: calculated from ECB reference rates."

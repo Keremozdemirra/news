@@ -6,7 +6,7 @@ content type from the file extension, and the XRPC path has none, so the static 
   - the site build writes /bsky-feed.json (our own Bluesky post URIs, newest first) with skeleton(), a static file;
   - scripts/bsky-feed-worker.js, a 60-line Cloudflare Worker (free tier), serves did.json, describeFeedGenerator and
     getFeedSkeleton from that file; no firehose, no database;
-  - generator_record() is the one record written into the Boardread Bluesky repo that announces the feed. It is
+  - generator_record() is the one record written into the BoardRead Bluesky repo that announces the feed. It is
     printed by default and written only with --send, after the owner has deployed the Worker (brand/growth/DISTRIBUTION.md).
 """
 import json
@@ -15,14 +15,14 @@ from datetime import datetime, timezone
 from . import desk
 
 FEED_RKEY = "boardread"
-FEED_NAME = "Boardread: business news"  # lexicon app.bsky.feed.generator: displayName max 24 graphemes
-FEED_DESC = ("Every Boardread story on Bluesky, newest first: markets, economy, policy, tech and AI, each with its "
+FEED_NAME = "BoardRead: business news"  # lexicon app.bsky.feed.generator: displayName max 24 graphemes
+FEED_DESC = ("Every BoardRead story on Bluesky, newest first: markets, economy, policy, tech and AI, each with its "
              "sources linked.")
 MAX_FEED = 100
 
 
 def skeleton(rows=None, limit=MAX_FEED):
-    """{"feed": [{"post": at-uri}]}: Boardread's own Bluesky posts, newest first, the shape getFeedSkeleton returns."""
+    """{"feed": [{"post": at-uri}]}: BoardRead's own Bluesky posts, newest first, the shape getFeedSkeleton returns."""
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
     got = []
     for p in rows:
@@ -78,7 +78,7 @@ def pin_text():
     others = [a for a in desk.CONFIG.get("accounts", []) if a.get("url") and a["name"] != "Telegram"]
     tags = " ".join(dict.fromkeys(desk.CONFIG["topic_tags"].values()))
     lines = [
-        "Boardread: the news that moves business.",
+        "BoardRead: the news that moves business.",
         "",
         "Markets, economy, policy, world, tech and AI, as it happens. Routine posts arrive silently; only breaking "
         "stories notify. One digest of the day's top stories every evening.",
@@ -100,7 +100,7 @@ def short_pin_text():
     """The same post for Bluesky (300 characters) and Threads (500): what it is, sources, corrections, games, follow."""
     site = desk.CONFIG["site_url"]
     host = site.split("://")[-1]
-    return (f"Boardread: the news that moves business, written by AI from named newsrooms. Every article links its "
+    return (f"BoardRead: the news that moves business, written by AI from named newsrooms. Every article links its "
             f"sources and every number is checked against them.\n\nCorrections: {host}/corrections/\n"
             f"Daily games: {host}/play/\nAll channels: {host}/follow/")
 

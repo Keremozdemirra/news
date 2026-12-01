@@ -29,13 +29,13 @@ export function dayStreak(days, today) {
   return n;
 }
 
-// The day in one line, once two games are done: "Boardread 30 Nov: Tickerflip 3/6, Face the Figure 7/10, day streak 4".
+// The day in one line, once two games are done: "BoardRead 30 Nov: Tickerflip 3/6, Face the Figure 7/10, day streak 4".
 // Built on the device from br:play; "" while fewer than two of today's games have a score.
 export function dayLine(p, today) {
   const got = GAMES.filter(([s]) => p.days[today]?.includes(s) && p.scores?.[today]?.[s]);
   if (got.length < 2) return "";
   const when = new Date(today + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
-  return `Boardread ${when}: ${got.map(([s, name]) => `${name} ${p.scores[today][s]}`).join(", ")}, day streak ${dayStreak(p.days, today)}`;
+  return `BoardRead ${when}: ${got.map(([s, name]) => `${name} ${p.scores[today][s]}`).join(", ")}, day streak ${dayStreak(p.days, today)}`;
 }
 
 // Catch-up: ?day=YYYY-MM-DD plays a finished day of the last week from assets/data/days/<day>.json. Returns the puzzle
@@ -106,7 +106,7 @@ export async function topArticle() {
     const a = await (await fetch("/play/top.json", { cache: "no-cache" })).json();
     if (!a.h || !a.url) return;
     const link = document.createElement("a"); link.href = a.url; link.textContent = a.h;
-    p.textContent = "Today on Boardread: "; p.appendChild(link); p.hidden = false;
+    p.textContent = "Today on BoardRead: "; p.appendChild(link); p.hidden = false;
   } catch { /* offline or no file: the line stays out */ }
 }
 // the share button says what it did, in place, and goes back

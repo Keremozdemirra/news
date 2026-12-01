@@ -1,4 +1,4 @@
-"""Boardread's news site, built from the committed posts after every run.
+"""BoardRead's news site, built from the committed posts after every run.
 
 Static files only. Scripts are two small vanilla files (copy link, search); no third-party requests: photos are
 copied in from the media branch and fonts are self-hosted, so a reader's browser talks to one origin.
@@ -45,7 +45,7 @@ CSP = ("default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'se
 SECURITY_META = (f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
                  '<meta name="referrer" content="strict-origin-when-cross-origin">')
 ORIGIN = "/".join(SITE.split("/")[:3])
-NAME = "Boardread"
+NAME = "BoardRead"
 TAGLINE = "The news that moves business"
 ASSETS = Path(__file__).resolve().parent.parent / "assets-site"
 OG_W, OG_H = 1200, 630
@@ -77,7 +77,7 @@ def topic_path(t):
     """Where a section lives: Sport at /sport/, every other topic at /t/<topic>/."""
     return f"/{t.lower()}/" if t == SPORT else f"/t/{t.lower()}/"
 # Same operator as keremozdemir.de, but both legal pages are this site's own: the Impressum (§ 5 DDG, § 18 Abs. 2 MStV for
-# journalistic content) and the privacy page, which describes what Boardread does, not what the personal site does (2026-11-27)
+# journalistic content) and the privacy page, which describes what BoardRead does, not what the personal site does (2026-11-27)
 LEGAL = {"impressum": "/impressum/", "privacy": "/privacy/"}
 OPERATOR = {"name": "Kerem Özdemir", "street": "Ricarda-Huch-Straße 1", "city": "80807 München", "country": "Germany",
             "email": "kozdemir3523@gmail.com"}
@@ -546,11 +546,11 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><h2>Sections</h2><ul>{foot_sections}</ul></div>
-<div><h2>Boardread</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow Boardread</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li>{trust.footer_link(BASE)}<li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}{f'<li><a href="{E(PREFERRED_URL)}" rel="noopener">Google preferred source</a></li>' if not BASE else ''}<li><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></li></ul></div>
+<div><h2>BoardRead</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow BoardRead</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li>{trust.footer_link(BASE)}<li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}{f'<li><a href="{E(PREFERRED_URL)}" rel="noopener">Google preferred source</a></li>' if not BASE else ''}<li><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></li></ul></div>
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
 <div><h2><a href="{BASE}/follow/">Follow</a></h2><ul>{follow_links}</ul></div>
 </div>
-<div class="foot-base"><span>{'' if og_type == "article" else 'Written by AI from named newsrooms. '}<a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a> &middot; <a href="{BASE}/contact/">Report an error</a> &middot; All times UTC.{crypto_credit()} &copy; {now.year} Boardread.</span></div>
+<div class="foot-base"><span>{'' if og_type == "article" else 'Written by AI from named newsrooms. '}<a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a> &middot; <a href="{BASE}/contact/">Report an error</a> &middot; All times UTC.{crypto_credit()} &copy; {now.year} BoardRead.</span></div>
 </footer>{READER if reader else ""}</body></html>"""
 
 
@@ -728,7 +728,7 @@ FOLLOW_WHY = {
     "Instagram": "The day's main stories as picture cards, and a daily reel.",
     "Threads": "Short text posts, with the sources in a reply.",
     "Bluesky": "Short posts that link the full article.",
-    "Facebook": "The day's stories on the Boardread page.",
+    "Facebook": "The day's stories on the BoardRead page.",
     "YouTube": "Short videos on the day's main stories.",
 }
 
@@ -750,7 +750,7 @@ def follow_page():
     rows += row("Weekly", f"{BASE}/weekly.xml", "The week's top ten in one feed item, once a week.", me=False)
     if nl:
         rows += row("Email", nl, "The weekly top ten by email.", me=False)
-    return (pagehead("Follow Boardread", "The same stories, on the channel you already use.")
+    return (pagehead("Follow BoardRead", "The same stories, on the channel you already use.")
             + f'<ul class="follow-list">{rows}</ul>'
             + f'<p class="follow-more">Sections and companies have their own feeds; see <a href="{BASE}/about/">About</a>.</p>')
 
@@ -774,7 +774,7 @@ def join_prompt(place="site-article"):
         return ""
     others = "".join(f'<a href="{E(accts[n])}" rel="me noopener">{E(n)}</a>' for n in ("YouTube", "Bluesky", "Instagram", "Threads") if n in accts)
     also = '<p class="also">' + ("Also on " + others if others else "") + f'<a href="{BASE}/follow/">All channels</a></p>'
-    return ('<aside class="join" aria-label="Follow Boardread"><p><b>Get the news as it lands.</b> The day\'s top reports go to our Telegram channel.</p>'
+    return ('<aside class="join" aria-label="Follow BoardRead"><p><b>Get the news as it lands.</b> The day\'s top reports go to our Telegram channel.</p>'
             f'<a class="joinbtn" href="{E(tg)}" rel="me noopener">Join on Telegram</a>{also}</aside>')
 
 
@@ -1296,7 +1296,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
-<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">Boardread</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}{history.badge(p, BASE)}</header>
+<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}{history.badge(p, BASE)}</header>
 {fig}
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}{diff.box(p)}
 {how_made(p, counts)}
@@ -1381,17 +1381,17 @@ PREFERRED_URL = f"https://www.google.com/preferences/source?q={urllib.parse.urls
 
 def preferred_line():
     """The article footer's one line pointing at Google's preferred-source page; nothing on a path-served site."""
-    return (f'<p class="pref"><a href="{E(PREFERRED_URL)}" rel="noopener" target="_blank">Add Boardread as a preferred source on Google</a></p>'
+    return (f'<p class="pref"><a href="{E(PREFERRED_URL)}" rel="noopener" target="_blank">Add BoardRead as a preferred source on Google</a></p>'
             if not BASE else "")
 
 
 def about_page():
-    PREFERRED = (f'<p>On Google, you can <a href="{E(PREFERRED_URL)}" rel="noopener">add Boardread as a preferred source</a> '
+    PREFERRED = (f'<p>On Google, you can <a href="{E(PREFERRED_URL)}" rel="noopener">add BoardRead as a preferred source</a> '
                  f'to see its stories more often in Top Stories.</p>\n' if not BASE else "")
     follow = "".join(f', <a href="{E(tg_invite("site-about") if a["name"] == "Telegram" else a["url"])}" rel="me noopener">{E(a["name"])}</a>'
                      for a in accounts())
-    return pagehead("About Boardread", "Business news written by AI, with every source linked.") + f"""<div class="prose">
-<p>Boardread covers markets, the economy, politics, world affairs, technology and AI. Every story links to the original reporting.</p>
+    return pagehead("About BoardRead", "Business news written by AI, with every source linked.") + f"""<div class="prose">
+<p>BoardRead covers markets, the economy, politics, world affairs, technology and AI. Every story links to the original reporting.</p>
 <h2>How it works</h2>
 <ol class="steps">
 <li><div><b>Read.</b> Every 30 minutes the desk fetches {feeds_scanned()} feeds from newsrooms and research labs.</div></li>
@@ -1401,10 +1401,10 @@ def about_page():
 <li><div><b>Publish.</b> Each article names its newsrooms and links to them. Photos are licensed and credited.</div></li>
 </ol>
 <h2>Limits</h2>
-<p>Boardread does no original reporting. It summarises named newsrooms and says which. Opinion and speculation are not published.</p>
+<p>BoardRead does no original reporting. It summarises named newsrooms and says which. Opinion and speculation are not published.</p>
 <h2>Follow</h2>
-<p>Boardread is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. <a href="{BASE}/follow/">Which channel suits you</a>.</p>
-{PREFERRED}<p>Boardread is run by {OPERATOR["name"]}.</p>
+<p>BoardRead is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. <a href="{BASE}/follow/">Which channel suits you</a>.</p>
+{PREFERRED}<p>BoardRead is run by {OPERATOR["name"]}.</p>
 <p>See the <a href="{BASE}/standards/">editorial standards and corrections policy</a>, the <a href="{BASE}/contact/">contact page</a> and the <a href="{BASE}{LEGAL['impressum']}">Impressum</a>.</p>
 </div>"""
 
@@ -1415,9 +1415,9 @@ def standards_page():
 <ul>
 <li><b>Sources are named and linked.</b> Every article lists its newsrooms and links to each original.</li>
 <li><b>AI writes, code checks.</b> An AI model writes each article from the source text. Every number must appear in the source. Commentary is rejected before publishing. Every article says "Written by AI from the sources listed".</li>
-<li><b>No original reporting.</b> Boardread summarises named reporting and has no anonymous sources of its own.</li>
+<li><b>No original reporting.</b> BoardRead summarises named reporting and has no anonymous sources of its own.</li>
 <li><b>Photos are credited.</b> Images are licensed and credited under the picture. A photo shows the topic. It may not show the event.</li>
-<li><b>Logos are their owners' marks.</b> A company logo is used only from a public-domain source or the company's own press kit, with the source kept on record, and never on a story about a lawsuit, a death, fraud or layoffs. Boardread is not affiliated with, endorsed by or sponsored by any company whose name or logo appears here.</li>
+<li><b>Logos are their owners' marks.</b> A company logo is used only from a public-domain source or the company's own press kit, with the source kept on record, and never on a story about a lawsuit, a death, fraud or layoffs. BoardRead is not affiliated with, endorsed by or sponsored by any company whose name or logo appears here.</li>
 <li><b>Times are UTC.</b></li>
 <li><b>Topics we skip.</b> The desk does not cover deaths, violence or abuse.</li>
 </ul>
@@ -1438,13 +1438,13 @@ def impressum_page():
 <h2>Responsible for the content pursuant to § 18 Abs. 2 MStV</h2>
 <p>{E(o["name"])}, address as above.</p>
 <h2>How the articles are made</h2>
-<p>Boardread articles are written by an AI system from the reporting of the newsrooms named on each article, and checked by code before publishing: every number must appear in the source. No person reviews each article before it goes up. Errors are corrected once reported: <a href="{BASE}/standards/">standards and corrections</a>.</p>
+<p>BoardRead articles are written by an AI system from the reporting of the newsrooms named on each article, and checked by code before publishing: every number must appear in the source. No person reviews each article before it goes up. Errors are corrected once reported: <a href="{BASE}/standards/">standards and corrections</a>.</p>
 <h2>Consumer dispute resolution</h2>
 <p>I am neither obliged nor willing to take part in dispute resolution proceedings before a consumer arbitration board (§ 36 VSBG).</p>
 <h2>Links and sources</h2>
 <p>Every article links to the reports it is based on. Those pages are not under my control.</p>
 <h2>Copyright</h2>
-<p>The text and design of Boardread are mine unless marked otherwise. Photos and footage carry their author and licence beneath them. Market data shows its source: ECB, U.S. Treasury, U.S. EIA, World Bank. Crypto prices: <a href="{markets.CMC_HOME}" rel="noopener">{markets.CMC_CREDIT}</a>.</p>
+<p>The text and design of BoardRead are mine unless marked otherwise. Photos and footage carry their author and licence beneath them. Market data shows its source: ECB, U.S. Treasury, U.S. EIA, World Bank. Crypto prices: <a href="{markets.CMC_HOME}" rel="noopener">{markets.CMC_CREDIT}</a>.</p>
 </div>"""
 
 
@@ -1458,36 +1458,36 @@ def privacy_page():
 <h2>What this site does not do</h2>
 <p>No analytics. No advertising. No tracking pixel, no embeds, no social buttons that load anything (the share buttons are plain links and send nothing until you click one). The site sets no cookies and has no cookie banner. Fonts, photos and scripts all come from boardread.news itself. Opening a page does not send your address to Google or anyone else, and every request a page makes goes to boardread.news. I checked this by loading the front page, an article, the games, search and the numbers page and listing every request.</p>
 <h2>Hosting</h2>
-<p>Boardread is served by GitHub Pages, run by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. GitHub documents that <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages" rel="noopener">when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes</a>. I never see those logs. The reason is having a website that stays up and is safe from abuse (Art. 6 (1)(f) GDPR). GitHub is in the United States and is certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR); see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. Subscribing to the RSS feeds is an ordinary request and is logged the same way.</p>
+<p>BoardRead is served by GitHub Pages, run by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. GitHub documents that <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages" rel="noopener">when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes</a>. I never see those logs. The reason is having a website that stays up and is safe from abuse (Art. 6 (1)(f) GDPR). GitHub is in the United States and is certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR); see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. Subscribing to the RSS feeds is an ordinary request and is logged the same way.</p>
 <h2>What your browser remembers</h2>
-<p>Boardread writes a few small items to your browser's local storage. None of it is a cookie, none of it is ever sent anywhere, and I cannot read it. Clear your site data and it is gone.</p>
+<p>BoardRead writes a few small items to your browser's local storage. None of it is a cookie, none of it is ever sent anywhere, and I cannot read it. Clear your site data and it is gone.</p>
 <ul>
 <li><b>br:theme</b>: "light" or "dark", after you press the theme button.</li>
-<li><b>Only if you install Boardread as an app</b> (Add to Home Screen, Install): a cache with the site's own styles, scripts, fonts and icons and the last front page you opened, so the app opens without a network. In a browser tab nothing is cached. Uninstall the app or clear the site data to remove it.</li>
+<li><b>Only if you install BoardRead as an app</b> (Add to Home Screen, Install): a cache with the site's own styles, scripts, fonts and icons and the last front page you opened, so the app opens without a network. In a browser tab nothing is cached. Uninstall the app or clear the site data to remove it.</li>
 
 <li><b>tickerflip:v1, topfloor:v1, ftf:v1</b>: your results and streak in each daily game.</li>
 <li><b>br:play</b>: which of the day's games you finished and your score in each, by date, so the Play page, the front page and each game's end screen can show "Done", your day streak and the game to play next. Written when you finish a game; the last 60 days you played are kept, older ones are removed. Stored on the basis of § 25 (2) no. 2 TDDDG: it is strictly necessary for the game function you asked for.</li>
 <li><b>tickerflip:misses, topfloor:misses</b>: your last wrong guesses (up to 200), so the game can say which ones you got wrong before.</li>
 <li><b>tickerflip:sound, topfloor:sound, ftf:sound, boardread:hc</b>: sound on or off, and high-contrast colours in the games, after you set them (an older <b>tickerflip:hc</b> is still read).</li>
 </ul>
-<p>Sharing a game result copies text with your score and a link ending <b>?utm_source=share</b> to your clipboard. Links Boardread posts on social media can end in <b>utm_source=&lt;platform&gt;</b>. Nothing on this site reads those labels.</p>
+<p>Sharing a game result copies text with your score and a link ending <b>?utm_source=share</b> to your clipboard. Links BoardRead posts on social media can end in <b>utm_source=&lt;platform&gt;</b>. Nothing on this site reads those labels.</p>
 <p>The Telegram links on articles, the front page and the About page are separate Telegram invite links, one per place. Inside Telegram, the channel's admins can see how many people joined through each link and which accounts they were, as Telegram shows for any channel. The site and the program that runs it read and store none of this.</p>
 <h2>Contact</h2>
 <p>If you email me, I get your email address and what you write. It stays in my mailbox while the conversation lasts and as long afterwards as the law requires (Art. 6 (1)(b) and (f) GDPR). If you open an issue on the project's GitHub page, your GitHub name and text are public on GitHub, which handles them under its own privacy statement.</p>
 <h2>Social accounts and the SOURCE message</h2>
-<p>Boardread posts on Instagram, Threads, Facebook, Bluesky, Telegram and YouTube. Each platform is the controller of its own data about you, under its own privacy policy: Meta (Instagram, Threads, Facebook), Bluesky, Telegram and Google (YouTube). On Threads, Facebook, Bluesky, Telegram and YouTube Boardread only publishes and counts totals (likes, replies, views, subscribers). It does not read or store your comments, replies or names there.</p>
+<p>BoardRead posts on Instagram, Threads, Facebook, Bluesky, Telegram and YouTube. Each platform is the controller of its own data about you, under its own privacy policy: Meta (Instagram, Threads, Facebook), Bluesky, Telegram and Google (YouTube). On Threads, Facebook, Bluesky, Telegram and YouTube BoardRead only publishes and counts totals (likes, replies, views, subscribers). It does not read or store your comments, replies or names there.</p>
 <p>Instagram is different. Some posts say "Comment SOURCE and we'll DM the links". A program that runs every five minutes reads the comments under posts from the last seven days through Meta's API. Because the data comes from Meta and not from you, this is the information that Art. 14 GDPR requires:</p>
 <ul>
 <li><b>What is processed:</b> each comment's text, its author's Instagram username, its ID and its time.</li>
 <li><b>If your comment contains the word SOURCE:</b> the program sends you one direct message with the article's headline, its link and the link to this page, and posts one short public reply in the thread saying the links went to your DMs. It sends one message per comment.</li>
 <li><b>Any other comment</b> may get a short public reply written by an AI model. To write it, the comment text (up to 600 characters) and the post's caption are sent to Anthropic, PBC through its API. The reply is checked by code before it is posted. Spam, hostile and off-topic comments get no reply, and at most 20 such replies are posted a day.</li>
 <li><b>Purpose and legal basis:</b> answering a reader's comment, and for SOURCE, sending what was asked for. The basis is Art. 6 (1)(f) GDPR: it is my interest in answering readers, and it is what a person who comments SOURCE is asking for.</li>
-<li><b>What Boardread keeps:</b> your username and your comment text are used while the program runs and are not saved. What is saved is a mark for each comment it has answered, so that it never answers one comment twice: a keyed hash of the comment ID, with the date, in a file in the project's public GitHub repository. A mark is deleted after 14 days. Before 27 November 2026 that file held the plain comment IDs, and earlier versions of it remain in the repository's history. The public run log shows only the first eight characters of the mark. The comment, the public reply and the DM stay on Instagram until you or Meta delete them.</li>
+<li><b>What BoardRead keeps:</b> your username and your comment text are used while the program runs and are not saved. What is saved is a mark for each comment it has answered, so that it never answers one comment twice: a keyed hash of the comment ID, with the date, in a file in the project's public GitHub repository. A mark is deleted after 14 days. Before 27 November 2026 that file held the plain comment IDs, and earlier versions of it remain in the repository's history. The public run log shows only the first eight characters of the mark. The comment, the public reply and the DM stay on Instagram until you or Meta delete them.</li>
 <li><b>Recipients:</b> Meta Platforms Ireland, which runs Instagram and the API; GitHub, which stores the mark and runs the program; Anthropic, for the comments described above and nothing else.</li>
 <li><b>Nothing is decided about you automatically</b> in a way that affects you legally, and there is no profiling.</li>
 </ul>
 <h2>Your right to object</h2>
-<p>You can object at any time to this processing of your comment (Art. 21 GDPR). Delete your comment, or write to <a href="mailto:{E(o["email"])}">{E(o["email"])}</a>, and Boardread will not process it further. To have a message removed that is already in your inbox, delete it in Instagram. Boardread cannot delete a DM from your account.</p>
+<p>You can object at any time to this processing of your comment (Art. 21 GDPR). Delete your comment, or write to <a href="mailto:{E(o["email"])}">{E(o["email"])}</a>, and BoardRead will not process it further. To have a message removed that is already in your inbox, delete it in Instagram. BoardRead cannot delete a DM from your account.</p>
 <h2>Other parties</h2>
 <ul>
 <li><b>GitHub:</b> hosting, the project repository and the automation that builds the site (above).</li>
@@ -1742,12 +1742,12 @@ def build(out=desk.HERE / "_site"):
     days = {}
     for p in shown:
         days.setdefault(day_of(p["published"]), []).append(p)
-    put(out, "/archive/", page("Archive · boardread.", pagehead("Archive", "Every day of Boardread, newest first.") + '<div class="prose days">'
+    put(out, "/archive/", page("Archive · boardread.", pagehead("Archive", "Every day of BoardRead, newest first.") + '<div class="prose days">'
         + "".join(f'<a href="{BASE}/archive/{d}/">{day_label(d)}<span>{len(ps)} {"article" if len(ps) == 1 else "articles"}</span></a>' for d, ps in days.items())
-        + "</div>", "Every day of Boardread.", "/archive/"))
+        + "</div>", "Every day of BoardRead.", "/archive/"))
     sm.append((SITE + "/archive/", iso(shown[0]["published"]) if shown else None))
     for d, ps in days.items():
-        paged(out, f"/archive/{d}/", ps, day_label(d), f"Boardread articles of {day_label(d)}.", pagehead(day_label(d), f"{len(ps)} articles, newest first."), "", "", sm, days=False)
+        paged(out, f"/archive/{d}/", ps, day_label(d), f"BoardRead articles of {day_label(d)}.", pagehead(day_label(d), f"{len(ps)} articles, newest first."), "", "", sm, days=False)
     # weeks: one page per ISO week (the newsletter's issues), and /week/ for the last seven days
     weeks = {}
     for p in news:
@@ -1777,14 +1777,14 @@ def build(out=desk.HERE / "_site"):
         + (f'<div class="prose" style="max-width:50rem"><h2>Most covered this week</h2><p>Companies ranked by how many articles named them in the last seven days.</p>{mc}</div>' if mc else "")
         + (f'<div class="prose"><h2>Past weeks</h2><ul>{past}</ul></div>' if past else ""), wdesc, "/week/", active="week"))
     sm.append((SITE + "/week/", iso(shown[0]["published"]) if shown else None))
-    put(out, "/search/", page("Search · boardread.", search_page(), "Search every Boardread article.", "/search/", active="search", noindex=True))  # one page for every ?q=: not a page to index
+    put(out, "/search/", page("Search · boardread.", search_page(), "Search every BoardRead article.", "/search/", active="search", noindex=True))  # one page for every ?q=: not a page to index
     (out / "search.json").write_text(search_index(shown))
-    for key, title, fn, d in (("about", "About", about_page, "What Boardread is and how the desk works."),
-                              ("standards", "Editorial standards and corrections", standards_page, "What a Boardread article promises and how corrections work."),
+    for key, title, fn, d in (("about", "About", about_page, "What BoardRead is and how the desk works."),
+                              ("standards", "Editorial standards and corrections", standards_page, "What a BoardRead article promises and how corrections work."),
                               ("contact", "Contact", contact_page, "Corrections, tips and questions."),
-                              ("follow", "Follow Boardread", follow_page, "Every channel Boardread is on, and what each one sends."),
+                              ("follow", "Follow BoardRead", follow_page, "Every channel BoardRead is on, and what each one sends."),
                               ("impressum", "Impressum", impressum_page, "Legal notice for boardread.news."),
-                              ("privacy", "Privacy", privacy_page, "What Boardread collects, what your browser stores and what happens to a SOURCE comment.")):
+                              ("privacy", "Privacy", privacy_page, "What BoardRead collects, what your browser stores and what happens to a SOURCE comment.")):
         about_ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": title, "url": f"{SITE}/{key}/", "inLanguage": "en",
                     "about": seo.organization(SITE, NAME, accounts())} if key == "about" else None
         put(out, f"/{key}/", page(f"{title} · boardread.", fn(), d, f"/{key}/", ld=about_ld))
@@ -1851,9 +1851,9 @@ def redirects(out, old_base="/news"):
         d = out / (old_base.strip("/") + path).strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(
-            f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Boardread has moved</title>'
+            f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>BoardRead has moved</title>'
             f'<meta name="robots" content="noindex"><link rel="canonical" href="{E(new)}">'
-            f'<meta http-equiv="refresh" content="0; url={E(new)}"></head><body><p>Boardread has moved to '
+            f'<meta http-equiv="refresh" content="0; url={E(new)}"></head><body><p>BoardRead has moved to '
             f'<a href="{E(new)}">{E(new)}</a>.</p></body></html>')
     print(f"redirects: {len(paths)} stubs -> {out}")
     return out

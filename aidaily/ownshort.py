@@ -9,7 +9,7 @@ is drawn here from data the desk already holds, and adds no claim the story page
   history   the story is about a market series the desk keeps (Brent, the 10-year yield, the yen ...): the last 90
             readings of that series as one line, its low and high, the publisher named (markets.json, as the
             number-of-the-day Short already does).
-  timeline  post["coverage"], the first time each newsroom ran the story in the feeds Boardread reads, oldest first:
+  timeline  post["coverage"], the first time each newsroom ran the story in the feeds BoardRead reads, oldest first:
             "who reported it, and when". Needs two newsrooms.
   added     post["by_source"], the one fact each newsroom alone gave (growth.by_source), two newsrooms at least.
 
