@@ -985,6 +985,11 @@ class Formats(Tmp):
         self.assertEqual({Path(m).parent.name for m in made}, set(seen))
         return {k[11:]: v for k, v in seen.items()}
 
+    def run_bigger(self, when):
+        """The "Which is bigger?" builder alone: with no pair, the Saturday slot asks Guess the company instead."""
+        with mock.patch.object(desk, "_s_quiz", return_value=[]):
+            return self.run_at(when, "bigger")
+
     def pub(self, n, head, when, hours_ago=1, logo=False, photo=False, **kw):
         pid = f"2026-11-2x-{n}"
         kw.setdefault("score", 10)
@@ -1481,9 +1486,9 @@ class Formats(Tmp):
         self.pub("a", "ElevenLabs in talks to raise at a $33B valuation", w, 3, figure="$33B", company="ElevenLabs", logo=True, score=9)
         self.pub("b", "Fed holds rates at 5.25%", w, 3, figure="5.25%", score=9)
         self.pub("x", "OpenAI limits hit 40% faster", w, 3, figure="40%", company="OpenAI", score=9)
-        self.assertEqual(self.run_at(w, "bigger"), {})  # one valuation, a percentage and a headline with no kind
+        self.assertEqual(self.run_bigger(w), {})  # one valuation, a percentage and a headline with no kind
         self.pub("c", "Mistral valued at $12B after new round", w, 4, figure="$12B", company="Mistral", score=8)
-        out = self.run_at(w, "bigger")
+        out = self.run_bigger(w)
         self.assertEqual(sorted(out), ["bigger", "bigger-a"])
         q = out["bigger"]
         for text in ("ElevenLabs", "Mistral"):
@@ -1501,7 +1506,7 @@ class Formats(Tmp):
         w = _at(5, 11)
         self.pub("a", "Anthropic closes $4B funding round", w, 3, figure="$4B", company="Anthropic")
         self.pub("b", "Mistral raises $1B", w, 3, figure="$1B", company="Mistral")
-        out = self.run_at(w, "bigger")
+        out = self.run_bigger(w)
         for co in ("Anthropic", "Mistral"):  # the name, then the kind under it
             self.assertRegex(out["bigger"], rf">{co}</span></div><div[^>]*>funding round<")
         self.assertNotIn("$4B", out["bigger"])
@@ -1513,21 +1518,21 @@ class Formats(Tmp):
         self.pub("c", "Klarna revenue hits $3B", w, 3, figure="$3B", company="Klarna")
         self.pub("d", "Spotify valued at EUR 80B", w, 3, figure="€80B", company="Spotify")
         self.pub("e", "Stripe valuation up 40%", w, 3, figure="40%", company="Stripe")
-        self.assertEqual(self.run_at(w, "bigger"), {})
+        self.assertEqual(self.run_bigger(w), {})
 
     def test_bigger_never_compares_a_company_with_itself_or_close_figures(self):
         w = _at(5, 11)
         self.pub("a", "ElevenLabs valued at $33B", w, 3, figure="$33B", company="ElevenLabs")
         self.pub("b", "ElevenLabs valuation reaches $40B", w, 3, figure="$40B", company="elevenlabs")
         self.pub("c", "Mistral valued at $35B", w, 3, figure="$35B", company="Mistral")
-        self.assertEqual(self.run_at(w, "bigger"), {})
+        self.assertEqual(self.run_bigger(w), {})
 
     def test_bigger_needs_a_figure_that_parses_and_a_company(self):
         w = _at(5, 11)
         self.pub("a", "ElevenLabs valued at $33B", w, 3, figure="$33B", company="ElevenLabs")
         self.pub("b", "Mistral valuation is high", w, 3, figure="high", company="Mistral")
         self.pub("c", "Unknown valued at $5B", w, 3, figure="$5B")
-        self.assertEqual(self.run_at(w, "bigger"), {})
+        self.assertEqual(self.run_bigger(w), {})
 
     def test_number_uses_money_percent_and_quantities_with_their_unit(self):
         w = _at(3, 8)
@@ -1702,6 +1707,38 @@ class Formats(Tmp):
                 self.pub(f"x{i}", f"More Saturday news {i}", w, 1, score=9)
             self.write_post("2026-11-28-whois-sofar", kind="story", status="published", story="story.jpg", urls=[])
             self.assertEqual(self.run_at(_at(5, 11, 30), "bigger"), {})  # two So far today already: no third
+
+    def test_saturday_asks_guess_the_company_when_no_two_figures_compare(self):
+        """pick_bigger has found no pair since the slot began (no "bigger" story in the queue from 26 Nov to 1 Dec), so
+        Saturday's quiz hour fell to "So far today" every week."""
+        w = _at(5, 11, 20)
+        self.pub("a", "ElevenLabs in talks to raise at a $33B valuation", w, 5, company="ElevenLabs", figure="$33B", score=9)
+        for i, co in enumerate(["Nvidia", "Norse Atlantic", "Altria"]):
+            self.pub(f"o{i}", f"{co} makes news today", w, 20 + i, company=co, score=1)
+        with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
+            out = self.run_at(w, "bigger")
+        self.assertEqual(sorted(out), ["quiz", "quiz-a"])
+
+    def test_a_so_far_today_fallback_is_built_once_and_never_rewritten(self):
+        """1 Dec 2026: the quiz slot built nothing for five daily runs in its grace window, and each run rewrote
+        quiz-sofar as a new queued story: Instagram took four "So far today" frames in two hours, the Page three, and
+        every rewrite erased the record of the send before it."""
+        w = _at(5, 11, 20)  # Saturday, the "bigger" hour: no two companies to compare
+        for i in range(9):
+            self.pub(f"s{i}", f"Saturday story {i}", w, 1 + i % 3, score=12 - i)
+        with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
+            self.assertEqual(list(self.run_at(w, "bigger")), ["bigger-sofar"])
+            path = desk.QUEUE / "2026-11-28-bigger-sofar" / "post.json"
+            sent = {**json.loads(path.read_text()), "status": "published", "media_id": "ig1", "fb_story": {"id": "fb1"}}
+            path.write_text(json.dumps(sent))
+            self.assertEqual(self.run_at(_at(5, 11, 55), "bigger"), {})  # the next daily run, still inside the grace
+            self.assertEqual(json.loads(path.read_text()), sent)
+        # nothing overwrites a story that exists, whatever calls it
+        before = path.read_text()
+        with mock.patch.object(desk.R, "shoot"), mock.patch.object(desk.R, "jpeg"), mock.patch.object(Path, "unlink"), \
+             mock.patch.object(desk, "_gate", return_value=[]):
+            desk._queue_story("2026-11-28-bigger-sofar", "<p>x</p>", "So far today")
+        self.assertEqual(path.read_text(), before)
 
     def test_top_of_the_week_only_when_instagram_gave_no_counts(self):
         w = _at(6, 15, 50)  # Sunday, after Most saved's hour

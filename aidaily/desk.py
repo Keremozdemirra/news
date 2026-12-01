@@ -1246,6 +1246,11 @@ def _web_photo_post(p):
 
 
 def _queue_story(pid, html, title, delay=0, **extra):
+    if (QUEUE / pid / "post.json").exists():
+        # a story file is also the record of its send: rewritten as "queued", it went out again and the first send's ids
+        # were lost (1 Dec 2026: quiz-sofar rebuilt by five daily runs, four Instagram and three Page sends)
+        print(f"{pid}: already in the queue, left as it is")
+        return QUEUE / pid / "post.json"
     img = MEDIA / pid
     img.mkdir(parents=True, exist_ok=True)
     png = img / "story.png"
@@ -2057,7 +2062,9 @@ STORY_SLOTS = {
     "number": (ALL, lambda d, s, l: _number(d, s, l)),
     # quizzes: one a day, each on its own days. "Complete the headline" is out of the rotation: its decoy verbs can
     # fit the headline too ("clears" for "corrects"), and a quiz with two right answers is an error.
-    "bigger": ((5,), lambda d, s, l: _s_bigger(d, l)),
+    # Saturday's "Which is bigger?" needs two same-kind money figures in a week, which the news rarely gives (no pair from
+    # 26 Nov to 1 Dec 2026): without one the hour asks "Guess the company" instead of falling to "So far today"
+    "bigger": ((5,), lambda d, s, l: _s_bigger(d, l) or _s_quiz(d, l)),
     "whois": ((0, 3), lambda d, s, l: _s_whois(d, l)),
     "quiz": ((1, 4), lambda d, s, l: _s_quiz(d, l)),
     "fill": ((2,), lambda d, s, l: _s_fill(d, l)),
@@ -2112,7 +2119,8 @@ def scheduled_stories():
     day, made = t.strftime("%Y-%m-%d"), []
 
     def today(slot):
-        return (QUEUE / f"{day}-{slot}" / "post.json").exists()
+        # the slot's own story or the "so far today" it fell back to: either one is the slot's story for the day
+        return any((QUEUE / f"{day}-{slot}{tail}" / "post.json").exists() for tail in ("", "-sofar"))
 
     for slot, (weekdays, build) in STORY_SLOTS.items():
         at = CONFIG["story_hours"].get(slot)
@@ -3137,7 +3145,12 @@ def evening_digest(factories=None):
 def telegram_quiz_text(q):
     """(question, options, answer index, explanation) for a Telegram quiz poll from a pick_bigger question. The
     options name the two companies and the kind of figure, never the figures; the explanation gives both, so a
-    wrong answer teaches something (Telegram allows 200 characters)."""
+    wrong answer teaches something (Telegram allows 200 characters). A pick_company or pick_fill question goes as its
+    blanked headline, the full headline as the explanation."""
+    if q.get("type") != "bigger":
+        head_ = _head(q["posts"][0])
+        return (f"{q['title']}: {q['question']}"[:300], [o[:100] for o in q["options"]], q["answer"],
+                f"{q['options'][q['answer']]}. {head_}"[:200])
     (first, mf), (second, ms) = q["first"], q["second"]
     figs = f"{mf[0]}: {first['figure'].strip()}. {ms[0]}: {second['figure'].strip()}."
     return "Which is bigger?", list(q["options"]), q["answer"], f"{figs} From stories on {SITE_DOMAIN()}."[:200]
@@ -3148,8 +3161,14 @@ def telegram_quiz_reveal_text(q):
     the /play/ link. Sent hours after the poll, so the answer is never visible while people are voting."""
     import html as html_
     from . import games_post, platforms
-    (first, mf), (second, ms) = q["first"], q["second"]
     right = q["options"][q["answer"]]
+    play = f'Play today\'s games: <a href="{html_.escape(games_post.link("telegram"), quote=True)}">{html_.escape(games_post.link("telegram"))}</a>'
+    if q.get("type") != "bigger":
+        p = q["posts"][0]
+        return "\n".join([f"<b>Answer: {html_.escape(right)}</b>",
+                          f'{html_.escape(_head(p))} (<a href="{html_.escape(platforms.story_page(p, "telegram"), quote=True)}">source</a>)',
+                          "", play])
+    (first, mf), (second, ms) = q["first"], q["second"]
     rows = [f'{html_.escape(m[0])}: {html_.escape(p["figure"].strip())} (<a href="{html_.escape(platforms.story_page(p, "telegram"), quote=True)}">'
             f'source</a>)' for p, m in ((first, mf), (second, ms))]
     return "\n".join([f"<b>Answer: {html_.escape(right)}</b>", *rows, "",
@@ -3176,16 +3195,27 @@ def telegram_quiz(factories=None):
     state = _load(STATE / "tgquiz.json", {})
     if now().hour < int(CONFIG["growth"].get("telegram_quiz_hour", TG_QUIZ_HOUR)) or state.get("date") == today or platform_cooldown("telegram"):
         return
-    q = pick_bigger(today, _published(24 * 7))
-    if not q:
-        return
-    pair = sorted(p["id"] for p in q["posts"])
+    # "Which is bigger?" first; it found no pair from 30 Nov to 1 Dec 2026 and the poll never went out, so "Guess the
+    # company" and "Fill the number" follow (both text: "Who is this?" needs the portrait, which a poll cannot show)
     cut = (now() - timedelta(days=TG_QUIZ_MEMORY_DAYS)).strftime("%Y-%m-%d")
-    if any(h.get("pair") == pair and h.get("date", "") >= cut for h in state.get("history", [])):
+    asked = [h.get("pair") for h in state.get("history", []) if h.get("date", "") >= cut]
+    q, pair, tried = None, None, []
+    for kind, pick in (("bigger", lambda: pick_bigger(today, _published(24 * 7))),
+                       ("company", lambda: pick_company(today, _published(48), _published(24 * 7))),
+                       ("fill", lambda: pick_fill(today, _published(48)))):
+        got = pick()
+        ids = sorted(p["id"] for p in got["posts"]) if got else None
+        tried.append(f"{kind}: {'none' if not got else 'asked in the last ' + str(TG_QUIZ_MEMORY_DAYS) + ' days'}")
+        if got and ids not in asked:
+            q, pair = got, ids
+            break
+    if not q:
+        print(f"telegram quiz not sent: no question ({'; '.join(tried)})")
         return
     try:
         client = (factories or platforms.CLIENTS)["telegram"]()
     except platforms.Missing:
+        print("telegram quiz not sent: TG_BOT_TOKEN or TG_CHANNEL is not set")
         return
     history = [h for h in state.get("history", []) if h.get("date", "") >= cut]
     text = telegram_quiz_text(q)

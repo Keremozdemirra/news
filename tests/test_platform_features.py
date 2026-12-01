@@ -128,6 +128,30 @@ class DailyQuiz(Env):
             desk.telegram_quiz(self.factories)
         self.assertFalse((desk.STATE / "tgquiz.json").exists())
 
+    def test_with_no_bigger_pair_the_company_quiz_goes_instead_and_no_question_is_said(self):
+        """30 Nov-1 Dec 2026: pick_bigger found no pair in 48 posts (no post had a money figure of one kind), so the poll,
+        switched on since 30 Nov, never went out and no run said why."""
+        p = post(id="c", headlines=["Nvidia halts chip shipments to China"], company="Nvidia", figure="20%")
+        company = {"type": "company", "title": "Guess the company", "question": "___ halts chip shipments to China",
+                   "options": ["AMD", "Nvidia", "Intel", "Qualcomm"], "answer": 1, "posts": [p]}
+        import io
+        from contextlib import redirect_stdout
+        with mock.patch.object(desk, "pick_bigger", lambda d, w: None), mock.patch.object(desk, "pick_company", lambda d, r, w: None), \
+             mock.patch.object(desk, "pick_fill", lambda d, r: None), redirect_stdout(io.StringIO()) as out:
+            desk.telegram_quiz(self.factories)
+        self.assertIn("telegram quiz not sent: no question", out.getvalue())
+        self.assertEqual(self.sent, [])
+        with mock.patch.object(desk, "pick_bigger", lambda d, w: None), mock.patch.object(desk, "pick_company", lambda d, r, w: company):
+            desk.telegram_quiz(self.factories)
+        question_, opts, ans, why = self.sent[0]
+        self.assertEqual(question_, "Guess the company: ___ halts chip shipments to China")
+        self.assertEqual((opts, ans), (["AMD", "Nvidia", "Intel", "Qualcomm"], 1))
+        self.assertLessEqual(len(why), 200)
+        with self.reveal_at(19):
+            desk.telegram_quiz_reveal(self.factories)
+        self.assertIn("Answer: Nvidia", self.replies[0][1])
+        self.assertIn("/s/c/", self.replies[0][1])
+
     def test_a_failed_send_is_not_retried(self):
         class Bad:
             def quiz(self_, *a):
