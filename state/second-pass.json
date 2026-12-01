@@ -191,6 +191,18 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T00:58:52+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T00:59:34+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -345,6 +357,22 @@
    "text": "Florence court orders Netflix to pay more than €400,000 over a David joke",
    "why": "Neither dek nor report states the court's €400,000 payment order.",
    "at": "2026-11-30T22:39:38+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10954784",
+   "headline": "US trade body orders import limits on some Samsung Galaxy S25 phones",
+   "claim": "H",
+   "text": "US trade body orders import limits on some Samsung Galaxy S25 phones",
+   "why": "source ties Galaxy S25 only to a possible export ban",
+   "at": "2026-12-01T00:58:52+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
+   "headline": "Amazon plans to sell Trainium AI chips directly to outside data centers",
+   "claim": "S1",
+   "text": "Amazon's Trainium4 chip joins efforts by AMD, Microsoft and other companies to dethrone Nvidia or at least dent its dominance.",
+   "why": "source says companies are hoping; copy drops the hedge",
+   "at": "2026-12-01T00:58:52+00:00"
   }
  ]
 }
