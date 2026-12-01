@@ -155,6 +155,20 @@ class Threads(unittest.TestCase):
         self.assertNotIn("instagram", json.loads(self.desk_json.read_text())["token_expiry"])
         self.assertIn("has no expiry", out.getvalue())
 
+    def test_a_hand_written_one_line_block_is_updated_in_place_and_a_missing_one_is_an_error(self):
+        import re as _re
+        self.desk_json.write_text(_re.sub(r'"token_expiry": \{[^}]*\}', '"token_expiry": {"facebook": "2027-03-01", "threads": "2027-01-25"}',
+                                          self.before, count=1))
+        tokens.set_expiry("threads", "2027-03-20", self.desk_json)
+        text = self.desk_json.read_text()
+        self.assertEqual(text.count('"token_expiry"'), 1)
+        self.assertEqual(json.loads(text)["token_expiry"], {"facebook": "2027-03-01", "threads": "2027-03-20"})
+        bare = _re.sub(r'\n  "token_expiry": \{[^}]*\},', "", self.before, count=1).replace('"send_company_line"', '"send_line_x"')
+        self.desk_json.write_text(bare)
+        with self.assertRaises(tokens.TokenError):
+            tokens.set_expiry("threads", "2027-03-20", self.desk_json)
+        self.assertEqual(self.desk_json.read_text(), bare)
+
     def test_instagram_unreadable_is_a_warning_without_the_token(self):
         class Bad:
             def token_expiry(self):

@@ -95,7 +95,8 @@ def set_expiry(name, day, path=None):
     """Write token_expiry.<name> in desk.json, changing only that block (day None removes the entry)."""
     path = path or desk.HERE / "desk.json"
     text = path.read_text()
-    m = re.search(r'(?m)^  "token_expiry": (\{.*?\n  \})', text, re.S)
+    # the block as written by hand too: on one line, or with its entries in any order (no nested braces in it)
+    m = re.search(r'(?m)^  "token_expiry": (\{[^{}]*\})', text)
     cur = json.loads(m.group(1)) if m else {}
     if day:
         cur[name] = day
@@ -106,6 +107,9 @@ def set_expiry(name, day, path=None):
         text = text[:m.start(1)] + block + text[m.end(1):]
     else:
         text = text.replace('\n  "send_company_line"', f'\n  "token_expiry": {block},\n  "send_company_line"', 1)
+    # a date that did not land is a warning that never comes: say so, and leave the file as it was
+    if json.loads(text).get("token_expiry") != cur:
+        raise TokenError(f"token_expiry.{name} could not be written to {path.name}: its block was not found")
     path.write_text(text)
     desk.CONFIG["token_expiry"] = cur
 
@@ -131,7 +135,11 @@ def threads(t=None, opener=urllib.request.urlopen, runner=subprocess.run, path=N
         print(f"::error::token-refresh: threads not refreshed: {scrub(e, token, pat)}", file=sys.stderr)
         return 1
     day = f"{(t + timedelta(seconds=secs)).date():%Y-%m-%d}"
-    set_expiry("threads", day, path)
+    try:
+        set_expiry("threads", day, path)
+    except TokenError as e:  # the new token is stored; only its date is missing, and the run says so in red
+        print(f"::error::token-refresh: threads token stored, but {e}; put \"threads\": \"{day}\" there by hand", file=sys.stderr)
+        return 1
     print(f"token-refresh: threads token refreshed and stored; expires {day}")
     return 0
 
@@ -162,11 +170,14 @@ def instagram(client=None, path=None):
         return 1
     exp, data = got.get("expires"), got.get("data_access")
     note = f"; data access until {data:%Y-%m-%d}" if data else ""
+    try:
+        set_expiry("instagram", None if exp is None else f"{exp:%Y-%m-%d}", path)
+    except TokenError as e:
+        print(f"::warning::token-refresh: instagram expiry read ({f'{exp:%Y-%m-%d}' if exp else 'none'}) but not recorded: {e}")
+        return 1
     if exp is None:
-        set_expiry("instagram", None, path)
         print(f"token-refresh: instagram token has no expiry (debug_token expires_at 0, a system-user token); nothing to refresh{note}")
     else:
-        set_expiry("instagram", f"{exp:%Y-%m-%d}", path)
         print(f"token-refresh: instagram token expires {exp:%Y-%m-%d}; the docs give no refresh for it, so the date is "
               f"recorded in desk.json and the health check warns 14 days ahead{note}")
     return 0
