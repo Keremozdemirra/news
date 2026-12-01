@@ -128,8 +128,10 @@ class Caption(unittest.TestCase):
         s.update(company="Anthropic", linkedin_post="Anthropic released an agent.\nIt writes code.\n\nSource: Outlet 1",
                  outlets=["Outlet 1", "HN Front Page", "CNBC Technology"])
         text = desk.caption(m, s)
-        # the dek leads, then the report (which never repeats it)
-        self.assertTrue(text.startswith("Anthropic releases coding agent\n\nIt does thing 1. Anthropic released an agent."))
+        # the headline, then the two sentences that add the most to it: the slides carry the rest (content audit 2026-12-01)
+        self.assertTrue(text.startswith("Anthropic releases coding agent\n\n"))
+        self.assertNotIn("Anthropic released an agent.", text)  # the sentence that restates the headline stays on the slides
+        self.assertEqual(len(desk.added_facts(s, m["headline"])), 2)
         self.assertIn("Reported by Outlet 1; CNBC.", text)
         self.assertNotIn("Source: Outlet 1\n", text)
         self.assertNotRegex(text, r"(?i)written by ai|ai[- ]generated")
@@ -2363,7 +2365,7 @@ class Hashtags(Tmp):
     def test_specific_tags_no_catch_all_and_never_the_same_set_twice(self):
         m = {"headline": "Musinsa third-quarter profit jumps 67%", "id": "b"}
         s = {"topic": "Business", "company": "Musinsa"}
-        self.assertEqual(desk.hashtags(m, s), ["#business", "#musinsa", "#earnings"])
+        self.assertEqual(desk.hashtags(m, s), ["#musinsa", "#earnings"])
         self.assertNotIn("#news", desk.hashtags({"headline": "Asian stocks rise", "id": "c"}, {"topic": "Markets"}))
         self.write_post("a", caption="Head\n\n#markets", tier="instagram")
         got = desk.hashtags({"headline": "Asian stocks rise", "id": "c"}, {"topic": "Markets"})

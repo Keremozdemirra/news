@@ -236,6 +236,29 @@ def _face(uri):
     return bool(found) and found[2] >= 0.3 and found[1] < 0.45
 
 
+def _tight_unnamed(story, a):
+    """A portrait whose face fills the frame (a third of the photo's width or more) for a headline that does not name the
+    person: the reader sees a stranger's face as the story."""
+    from urllib.parse import unquote, urlparse
+    person = (story.get("person") or "").strip()
+    head_ = _fold(story.get("headline") or story.get("title") or "").lower()
+    if person and _fold(person.split()[-1]).lower() in head_:
+        return False
+    path = unquote(urlparse(a.get("photo", "")).path) if a.get("photo", "").startswith("file:") else ""
+    if not (path and Path(path).exists()):
+        return False
+    found = focus.detect_face(path)
+    if found:
+        return found[2] >= 0.33
+    # the head finder misses half the portraits: skin over a quarter of the whole frame is a face that fills it
+    dims = focus.jpeg_size(path)
+    raw = focus._decode(path, 48, 48) if dims else None
+    if raw is None:
+        return False
+    mask = focus.skin_mask(raw, 48, 48)
+    return sum(map(sum, mask)) / (48 * 48) >= 0.25
+
+
 def photo_fit(story):
     """"high" when the card's photo is of the story: the person, the company's own premises, the named place, or a
     vetted scene the article's own subject or place matched (its scene rule, or a place or subject the text names).
@@ -251,6 +274,10 @@ def photo_fit(story):
     if kind == "company" and not story.get("person") and _face(a.get("photo", "")):
         # a company's photo with a face in it shows someone the story does not name (a model on the Musinsa card,
         # 2026-11-27); the company's premises or its own products are what the company photo is for
+        return "low"
+    if kind == "person" and _tight_unnamed(story, a):
+        # a face that fills the card for a story that is not about that person: Estonia's border closure under the prime
+        # minister's eyes and mouth (content audit 2026-12-01). The cover is type, or the leader's photo, instead.
         return "low"
     if kind in ("person", "company", "place"):
         return "high"
@@ -498,75 +525,201 @@ def _headline_fill(title, height, color, top=150, lines=None):
             f'letter-spacing:-0.015em;color:{color}">{T.t(title)}</h1>')
 
 
-def number_card(story, brand=T.BRAND):
-    """The figure huge, then the headline. Under a strip of the photo when the photo fits the story; set alone on
-    paper, with the dek, when it does not."""
+# ---- the dark cover system -------------------------------------------------------------------------------------
+# Grid study 2026-12-01 (the Rundown AI, The Next Web): dark and photo-led, a face with a round logo badge, a small
+# spaced kicker in one accent colour, a white sentence-case headline in medium-bold sans, a tiny brand mark. The same
+# system carries the photo-free cover, so one tile in the grid is recognisably ours. At most one word is ever lit.
+
+PHOTO_H = 770  # the photo's share of the 4:5 card, about 57%
+BG = T.COVER_BG
+
+
+def _mark():
+    """The tiny brand mark, top left: the wordmark with its full stop in the accent."""
+    return (f'<div data-text style="position:absolute;left:{FEED_SAFE}px;top:{FEED_SAFE_Y}px;font-size:32px;font-weight:800;'
+            f'letter-spacing:{T.TRACK};color:{T.WHITE}">{T.e(T.BRAND["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>')
+
+
+def _kicker(story):
+    """The category as a small spaced uppercase line in the accent, after a short accent bar."""
+    topic = story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News")
+    return (f'<div data-text style="display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:0.2em;'
+            f'text-transform:uppercase;color:{T.ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{T.ACCENT}"></span>'
+            f'{T.e(topic)}</div>')
+
+
+def compact_credit(shots):
+    """The credit in the one line the cover has room for. Every licence part stays: the archive wording as it is, the
+    author, the licence, Wikimedia Commons and "Edited"; only the "Photo:" label and "via" go."""
+    parts = []
+    for label, s in shots:
+        c = entities.clean_credit(s["credit"]).removeprefix("Photo: ")
+        c = re.sub(r",?\s+via Wikimedia Commons", ", Wikimedia Commons", c)
+        parts.append(f"{label}: {c}" if label else c)
+    head_ = "Archive photos, not from this event." if len(parts) > 1 else entities.archive_label("", "")
+    return entities.edited(f"{head_} " + "; ".join(parts))
+
+
+def _dk_foot(story, shots):
+    """Who reported it and when, the domain, and the photo credit in a line of its own (22 px, the gate's floor)."""
+    meta = T._meta_card(story).partition(" · ")[2]
+    credit = (f'<div data-credit style="margin-top:12px;font-size:22px;line-height:1.3;letter-spacing:-0.01em;color:#8E8E8E">'
+              f'{T.e(compact_credit(shots))}</div>') if shots else ""
+    return (f'<div style="margin-top:auto;padding-top:30px"><div data-text style="display:flex;justify-content:space-between;align-items:baseline;'
+            f'font-size:24px;color:#B8B8B8"><span>{T.e(meta)}</span><span>{T.e(T.domain())}</span></div>{credit}</div>')
+
+
+def _badge(story, a, size=132, shown=""):
+    """The subject company's round logo badge from the story's own licensed logo chips (templates.card_logos): a white
+    circle, or a pill for a long wordmark. Empty when the story has none."""
+    pairs = T.card_logos(story, a, shown)[:2]
+    out = []
+    for uri, _ in pairs:
+        aspect = T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri)
+        pad = round(size * 0.2)
+        box = size - 2 * pad
+        w, h = T.logo_size(aspect, box)
+        wide = aspect > 1.35
+        width = min(round(w + 2 * pad), 400) if wide else size
+        out.append(f'<div data-badge style="box-sizing:border-box;width:{width}px;height:{size}px;border-radius:{size // 2}px;background:#fff;'
+                   f'display:flex;align-items:center;justify-content:center;border:6px solid {BG};flex:none;margin-right:-6px">'
+                   f'<img src="{uri}" style="width:{min(w, width - 2 * pad)}px;height:{h}px;object-fit:contain;display:block"></div>')
+    return "".join(out)
+
+
+def _headline_sans(title, size_max, lines=4, floor=52):
+    """The cover headline: white, sentence case, Franklin 700, grown in the browser to the largest size that fits its
+    column in at most `lines` lines (FIT)."""
+    size = fill_size(title, W - 2 * FEED_SAFE, size_max * 1.06 * lines, lh=1.06, em=0.52, top=size_max, floor=floor)
+    return (f'<h1 data-text data-fill data-max="{size_max}" data-lines="{lines}" style="margin:0;text-wrap:balance;font-weight:700;'
+            f'font-size:{size}px;line-height:1.06;letter-spacing:-0.02em;color:{T.WHITE}">{T.t(title)}</h1>')
+
+
+def empty_top(uri):
+    """The share of the photo's height, from the top, that is empty: a flat band (sky, a blank wall) with hardly any detail.
+    Measured on a 36 x 45 grey decode, each row empty when its pixels barely differ (the Morgan Stanley card, 2026-11-30,
+    was a third empty blue sky). 0 when the photo cannot be read."""
+    from urllib.parse import unquote, urlparse
+    path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
+    if not path:
+        return 0.0
+    import subprocess
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=36:45", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                             capture_output=True, timeout=60, check=True).stdout
+    except (OSError, subprocess.SubprocessError):
+        return 0.0
+    if len(raw) < 36 * 45:
+        return 0.0
+    rows = 0
+    for y in range(45):
+        row = raw[y * 36:(y + 1) * 36]
+        if max(row) - min(row) < 28:
+            rows += 1
+        else:
+            break
+    return rows / 45
+
+
+def _below_the_sky(uri, aspect, pos):
+    """The object-position that moves the crop window down past an empty top band, when the photo is taller than the box (a
+    wide photo has no vertical room to give). The band is left a sliver, so the photo does not start on a hard edge."""
+    if aspect >= W / PHOTO_H:
+        return pos
+    empty = empty_top(uri)
+    if empty < 0.15:
+        return pos
+    scaled_h = W / aspect
+    room = scaled_h - PHOTO_H
+    if room <= 0:
+        return pos
+    x = pos.split()[0] if pos.split() else "50%"
+    return f"{x} {min(100, round(100 * max(empty - 0.04, 0) * scaled_h / room))}%"
+
+
+def photo_box(story, a):
+    """(height, position) of the photo on the cover. A wide photo of a company's premises or a place (its sign, its
+    lettering) is shown whole, uncropped, in a box of its own aspect: the sign is never cut mid-word (the Verizon,
+    Nvidia and Amazon cards, 2026-11-30 and 12-01). Any other photo fills the box, centred on its focal point."""
+    aspect = _aspect_of(a.get("photo", ""))
+    if a.get("kind") in ("company", "place") and aspect >= 1.2:
+        return max(560, min(PHOTO_H, round(W / aspect))), "center"
+    pos = T._pos(a["photo"], W, PHOTO_H, {"person": story.get("person"), "photo_file": story.get("photo_file")})
+    if a.get("kind") != "person":
+        pos = _below_the_sky(a["photo"], aspect, pos)
+    return PHOTO_H, pos
+
+
+def _dark_page(body):
+    return _page(body, BG, T.WHITE)
+
+
+def cover_card(story, brand=T.BRAND, band=None):
+    """The photo cover: the photo across the top, fading into ink; the logo badge on the photo's lower edge; the kicker,
+    the cover headline and the credit under it."""
     a = T.assets(story)
-    title = story.get("headline") or story["title"]
+    title = T.cover_title(story)
+    ph, pos = photo_box(story, a)
+    if band:
+        ph = min(ph, band)
+    shown = a.get("file", "") if a.get("kind") == "company" else ""
+    badge = _badge(story, a, shown=shown)
+    credit = [("", {"credit": a["credit"]})] if a.get("credit") else []
+    top = max(ph + 24, 780)
+    body = (f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph}px;overflow:hidden">'
+            f'<img src="{a["photo"]}" style="display:block;width:{W}px;height:{ph}px;object-fit:cover;object-position:{pos}"></div>'
+            f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph + 2}px;'
+            f'background:linear-gradient(180deg,rgba(13,13,13,.55) 0%,rgba(13,13,13,0) 16%,rgba(13,13,13,0) 52%,{BG} 100%)"></div>'
+            + _mark()
+            + (f'<div style="position:absolute;left:{FEED_SAFE}px;top:{ph - 96}px;display:flex">{badge}</div>' if badge else "")
+            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top}px;bottom:{FEED_SAFE_Y}px;'
+            f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
+            f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, credit)}</div>')
+    return _dark_page(body)
+
+
+def text_cover(story, brand=T.BRAND, figure=""):
+    """The photo-free cover in the same system: ink, the brand mark, the licensed logo badge large (or the figure set huge)
+    as the visual, the kicker, the headline grown to fill what is left and the dek under it."""
+    a = T.assets(story)
+    title = T.cover_title(story)
+    badge = _badge(story, a, size=260) if not figure else ""
+    dek = _dek_html(story, "#BDBDBD", 40)
+    visual = ""
+    if figure:
+        size = min(300 if len(figure) <= 4 else 250 if len(figure) == 5 else 200, int((W - 2 * FEED_SAFE) / (0.66 * max(len(figure), 1))))
+        visual = (f'<div data-text class="num" style="margin-top:10px;font-size:{size}px;font-weight:800;line-height:0.86;'
+                  f'letter-spacing:-0.04em;color:{T.WHITE}">{T.e(figure)}</div>')
+    elif badge:
+        visual = f'<div style="display:flex;margin-top:6px">{badge}</div>'
+    # with no visual the headline takes the room itself: larger, and up to six lines
+    big, lines = (96, 4) if visual else (150, 6)
+    body = (_mark() + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{FEED_SAFE_Y + 78}px;bottom:{FEED_SAFE_Y}px;'
+            f'display:flex;flex-direction:column">{visual}<div style="flex:1;min-height:24px"></div>{_kicker(story)}'
+            f'<div style="height:22px"></div>{_headline_sans(title, big, lines=lines, floor=60)}{dek}'
+            f'<div style="flex:1;min-height:24px"></div>{_dk_foot(story, [])}</div>')
+    return _dark_page(body)
+
+
+def number_card(story, brand=T.BRAND):
+    """The figure huge, then the headline: the photo cover with the figure over the foot of the photo when the photo fits
+    the story, the photo-free cover with the figure as its visual when it does not."""
     fig = _figure(story)
-    show = photo_fit(story) == "high"
-    size = 320 if len(fig) <= 4 else 270 if len(fig) == 5 else 220 if len(fig) <= 7 else 170
-    wide = int((W - 2 * FEED_SAFE) / (0.66 * max(len(fig), 1)))  # Franklin 800 figures run about 0.66 em: never past the margin
-    if show:
-        size = min(size, wide)
-        strip = 540
-        top = (f'<div style="position:absolute;left:0;top:0">{_img(a["photo"], W, strip, {"person": story.get("person"), "photo_file": story.get("photo_file")})}</div>')
-        room = H - strip - 40 - FEED_SAFE - 30 - 34 - size * 0.82 - 40 - 110
-        body = (top + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{strip + 40}px;bottom:{FEED_SAFE}px;'
-                f'display:flex;flex-direction:column">{_meta(story, False)}'
-                f'<div data-text class="num" style="margin-top:34px;font-size:{size}px;font-weight:800;line-height:0.82;'
-                f'letter-spacing:-0.04em">{T.e(fig)}</div><div style="flex:1;min-height:30px"></div>'
-                f'{_headline_fill(title, room, T.BLACK, top=100)}<div style="height:40px"></div>'
-                f'{_foot(brand, False, [("", {"credit": a["credit"]})] if a.get("credit") else [])}</div>')
-        return _page(body, T.WHITE, T.BLACK)
-    size = min(int(size * 1.25), wide)
-    dek = _dek_html(story, T.GREY, 36)
-    room = H - 2 * FEED_SAFE - 30 - 60 - size * 0.82 - 60 - 70 - (190 if dek else 0)
-    body = (f'<div data-col style="position:absolute;inset:{FEED_SAFE}px;display:flex;flex-direction:column">{_meta(story, False)}'
-            f'<div data-text class="num" style="margin-top:60px;font-size:{size}px;font-weight:800;line-height:0.82;'
-            f'letter-spacing:-0.045em">{T.e(fig)}</div><div style="flex:1;min-height:48px"></div>'
-            f'<div style="border-top:3px solid {T.BLACK};padding-top:36px">{_headline_fill(title, room, T.BLACK, top=150)}{dek}</div>'
-            f'<div style="flex:1"></div>{_foot(brand, False, [])}</div>')
-    return _page(body, T.WHITE, T.BLACK)
+    if photo_fit(story) == "high":
+        return cover_card(story, brand, band=560)
+    return text_cover(story, brand, figure=fig)
 
 
 def type_card(story, brand=T.BRAND):
-    """Type-led. With a photo that fits the story: the photo across the top half, the headline filling the rest.
-    Without one: pure type on paper, the headline sized to fill the card, the dek under it."""
-    a = T.assets(story)
-    title = story.get("headline") or story["title"]
+    """Type-led, in the dark system: with a photo that fits the story, the photo cover; without one, the photo-free cover."""
     if photo_fit(story) == "high":
-        band = 600
-        room = H - band - 44 - 30 - 30 - FEED_SAFE - 110
-        body = (f'<div style="position:absolute;left:0;top:0">{_img(a["photo"], W, band, {"person": story.get("person"), "photo_file": story.get("photo_file")})}</div>'
-                f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{band + 44}px;bottom:{FEED_SAFE}px;'
-                f'display:flex;flex-direction:column">{_meta(story, False)}<div style="height:30px"></div>'
-                f'{_headline_fill(title, room, T.BLACK, top=124)}<div style="flex:1;min-height:30px"></div>'
-                f'{_foot(brand, False, [("", {"credit": a["credit"]})] if a.get("credit") else [])}</div>')
-        return _page(body, T.WHITE, T.BLACK)
-    dek = _dek_html(story, T.GREY, 40)
-    room = H - 2 * FEED_SAFE - 30 - 70 - 90 - (210 if dek else 0)
-    body = (f'<div data-col style="position:absolute;inset:{FEED_SAFE}px;display:flex;flex-direction:column">{_meta(story, False)}'
-            f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0">'
-            f'{_headline_fill(title, room, T.BLACK, top=170)}{dek}</div>{_foot(brand, False, [])}</div>')
-    return _page(body, T.WHITE, T.BLACK)
+        return cover_card(story, brand)
+    return text_cover(story, brand)
 
 
 def brief_card(story, brand=T.BRAND):
-    """Ink, no photo: the topic as a large kicker, the headline under a rule, the dek. For a story with no photo that
-    fits it, so the photo-free cards still alternate (type, brief, number)."""
-    title = story.get("headline") or story["title"]
-    topic = story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News")
-    dek = _dek_html(story, "#BDBDBD", 40)
-    room = H - 2 * FEED_SAFE - 150 - 40 - 90 - (210 if dek else 0)
-    meta = T._meta_card(story).partition(" · ")[2]
-    body = (f'<div data-col style="position:absolute;inset:{FEED_SAFE}px;display:flex;flex-direction:column">'
-            f'<div data-text style="font-size:112px;font-weight:800;letter-spacing:-0.04em;line-height:0.9">{T.e(topic)}.</div>'
-            f'<div data-text class="num" style="margin-top:22px;font-size:26px;color:#D6D6D6">{T._breaking(story, True)}{T.e(meta)}</div>'
-            f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;border-top:3px solid {T.WHITE};'
-            f'margin-top:40px;padding:44px 0">{_headline_fill(title, room, T.WHITE, top=150)}{dek}</div>'
-            f'{_foot(brand, True, [])}</div>')
-    return _page(body, T.BLACK, T.WHITE)
+    """The other photo-free cover: the same dark system, the dek set under the headline."""
+    return text_cover(story, brand)
 
 
 def html(story, name, brand=T.BRAND):
@@ -582,7 +735,9 @@ def html(story, name, brand=T.BRAND):
     if name == "brief":
         return brief_card(story, brand)
     a = T.assets(story)
-    return T.card(story, brand, place=quiet_side(a["photo"], a.get("kind") == "person") if a.get("photo") else "bottom")
+    if a.get("photo"):
+        return cover_card(story, brand)
+    return T.card(story, brand, place="bottom")
 
 
 def credits(story, name):

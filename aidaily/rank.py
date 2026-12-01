@@ -207,6 +207,17 @@ def cluster(items):
     return stories
 
 
+# The account's pitch is business, markets and AI; the window of 29 Nov to 1 Dec put 60% of Instagram on politics and world
+# (content audit 2026-12-01). Applied only to the order in which stories take Instagram's slots, never to the stored score
+# the bars (min_score, breaking_score, social_min_score) read.
+IG_TOPIC_WEIGHT = {"Markets": 1.15, "Business": 1.15, "AI": 1.15, "Tech": 1.15}
+
+
+def ig_priority(score, topic):
+    """The score a story ranks by when Instagram's slots are handed out."""
+    return (score or 0) * IG_TOPIC_WEIGHT.get(topic or "", 1.0)
+
+
 PRIMARY_BONUS = 1.5  # a story the institution itself published outranks one only newsrooms report
 
 

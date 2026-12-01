@@ -411,22 +411,29 @@ def last_post_tags(exclude=""):
 
 
 def hashtags(m, s):
-    """One to three specific tags: the section, then the company or person the story is about, then a subject the
-    headline names. No catch-all tag (#news sat on every caption: a template tell that reaches no one, copy audit
-    2026-11-27), and never the same set as the post before (a second form of the section tag stands in)."""
+    """One or two tags that name the story: the company, the person and the other organisations the headline names, then
+    the subject the headline names, and the section only when the story names nothing else (content audit 2026-12-01:
+    #worldnews and #politics under every story reach no one). No catch-all tag, and never the same set as the post before
+    (a second form of the section tag stands in)."""
     topic = s.get("topic") or ""
     section = CONFIG["topic_tags"].get(topic, "")
     head = (m.get("headline") or s.get("headline") or s.get("title") or "").lower()
     company = _tag(s.get("company"))
     if company and grave(head) and not R.T.in_headline((s.get("company") or "").strip(), head):
         company = ""
-    entity = company or _tag(s.get("person"))
+    names = [company, _tag(s.get("person"))] + [_tag(o) for o in (s.get("orgs") or []) if R.T.in_headline(o.strip(), head)]
+    entities = [t for t in dict.fromkeys(names) if t][:2]
     subject = subject_tag(head)
-    tags = [t for t in dict.fromkeys([section, entity, subject]) if t][:3]
+    tags = list(entities)
+    if len(tags) < 2 and subject and subject not in tags:
+        tags.append(subject)
+    if not tags and section:
+        tags = [section]
+    tags = tags[:2]
     # only for a real post (it has an id): a caption built outside the queue has no previous post to differ from
     if m.get("id") and TOPIC_ALT.get(topic) and set(tags) == last_post_tags(m["id"]):
-        tags = [TOPIC_ALT[topic]] + [t for t in tags if t != section]
-    return tags[:3]
+        tags = [TOPIC_ALT[topic]] + [t for t in tags if t != section][:1]
+    return tags[:2]
 
 
 def body(s):
@@ -484,6 +491,58 @@ def detail_text(m, s, web, ctas):
     return "\n".join(x for x in ((s.get("dek") or "").strip(), capped) if x)
 
 
+NOT_PLACES = frozenset(w.lower() for w in (list(copy.CALENDAR) + ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday",
+                       "Sunday", "Congress", "Parliament", "Senate", "House", "Court", "Federal", "The", "Its", "His", "Her", "Their",
+                       "This", "That", "These", "Those", "Washington", "Reuters", "Bloomberg", "Europe", "Asia", "Africa"]))
+PLACE = re.compile(r"\b(?:in|at|near|from) ((?:[A-Z][a-z\u00c0-\u024f-]+)(?: (?:[A-Z][a-z\u00c0-\u024f-]+)){0,2})(?![\w'\u2019])(?=[,.;]| [a-z]|$)")
+
+
+def place_of(s):
+    """A place the checked copy itself names ("a federal court in San Jose"), or "". Taken only from the dek and report, never
+    from outside them; a company, person or organisation the story names is not a place."""
+    text = " ".join([s.get("dek") or "", body(s)])
+    names = {x.lower() for x in [s.get("company") or "", s.get("person") or ""] + list(s.get("orgs") or []) if x}
+    for m in PLACE.finditer(text):
+        cand = m.group(1).strip(".")
+        words = cand.split()
+        if (cand.lower() in names or any(w.lower() in NOT_PLACES for w in words) or any(cand.lower() in n for n in names)
+                or any(w.lower() in {n.split()[0] for n in names if n} for w in words[:1])):
+            continue
+        return cand
+    return ""
+
+
+def detail_info(s):
+    """The date and place line of slide 2: the day the story ran and the place the report names. "" with no date."""
+    try:
+        day = datetime.fromisoformat(s["published"]).strftime("%A %-d %B %Y")
+    except (KeyError, TypeError, ValueError):
+        return ""
+    where = place_of(s)
+    return day + (f" · {where}" if where else "")
+
+
+def detail_figure_line(s, extras_named):
+    """The sentence that states the key figure, for slide 2's figure row, or "": only when the number slide is not in the
+    carousel (it would say the same) and a sentence of the text states the figure."""
+    if "number" in extras_named:
+        return ""
+    return R.T.number_line(s)
+
+
+def detail_needed(m, s, web, ctas):
+    """False when slide 2 would only say the cover again and the carousel has other slides to carry the post: the headline's
+    words, with no figure line and no fact beyond it. The web tier keeps its two slides."""
+    if web or not extra_slides(m, s, web, ctas):
+        return True
+    head_ = R.T.cover_title(s)
+    named = [n for n, _ in extra_slides(m, s, web, ctas)]
+    if detail_figure_line(s, named):
+        return True
+    text = detail_text(m, s, web, ctas)
+    return any(not copy.repeats(x, head_, share=0.7) for x in copy.sentences(text.replace("\n", " ")) if x.strip())
+
+
 def extra_slides(m, s, web, ctas):
     """[(name, html)] of the slides after the detail slide, with growth.carousel_extended on: "number" when the post
     has a figure the headline or dek states (the figure, the sentence that holds it, its source), then "sources" (every
@@ -509,8 +568,9 @@ def alt_texts(post):
     head_ = (post.get("headlines") or [""])[0]
     detail = " ".join(x for x in (head_.rstrip(". ") + ".", post.get("dek", "")) if x.strip(". "))
     extra = {"number.jpg": f"{post.get('figure', '')}: {head_}", "sources.jpg": "Reported by " + "; ".join(post.get("sources") or [])}
-    texts = [head_, detail] + [extra.get(c, head_) for c in post.get("cards", [])[2:]]
-    return [x[:1000] for x in texts[:len(post.get("cards", []))]] or None
+    named = {"card.jpg": head_, "detail.jpg": detail, **extra}
+    texts = [named.get(c, head_) for c in post.get("cards", [])]
+    return [x[:1000] for x in texts] or None
 
 
 def source_cta_count(hours=24):
@@ -534,22 +594,20 @@ COMPANY_TOPICS = ("AI", "Tech", "Business", "Markets", "Economy")
 
 
 def send_line(m, s):
-    """The closing line. With send_prompt on, one of the approved lines in desk.json that names a kind of colleague
-    close to the topic; the pick is a hash of the headline, so a rerun of the same story gives the same line
-    and different stories rotate through the set. Under a headline about deaths or violence there is no closing ask:
-    "Send this to a colleague who tracks global risk" under "Floods kill at least 34" reads as promotion of a tragedy."""
+    """The closing line. The writer's own reason to send (share_for, checked in copy.share_problems: "if you hold Nvidia or
+    sell to China") when the story has one; else, with send_prompt on, an approved line in desk.json that names a kind of
+    colleague close to the topic (a hash of the headline picks it, so a rerun gives the same line). The old "covers
+    {company}" line is gone: "covers Hyundai" and "covers Vox" read as a template filled in (content audit 2026-12-01).
+    Under a headline about deaths or violence there is no closing ask: "Send this to a colleague who tracks global risk"
+    under "Floods kill at least 34" reads as promotion of a tragedy."""
     if grave(m.get("headline")):
         return ""
+    reason = (s.get("share_for") or "").strip().rstrip(".")
+    if reason and not copy.share_problems(s, reason):
+        return f"Send this on {reason}."
     if not growth("send_prompt"):
         return CONFIG["send_line"]
     topic = s.get("topic") or ""
-    # a named company makes the ask concrete ("covers Nvidia"); only one the headline itself names, and only in a
-    # business section: "covers England" and "covers Saudi-led coalition" read as a template filled in (craft review
-    # 2026-11-30). A trailing full stop of the name ("Co.") would double the line's own.
-    co = (s.get("company") or "").strip().rstrip(".")
-    if (co and topic in COMPANY_TOPICS and CONFIG.get("send_company_line")
-            and R.T.in_headline(co, (m.get("headline") or "").lower())):
-        return CONFIG["send_company_line"].format(company=co)
     rows = [r["line"] for r in CONFIG.get("send_prompts", []) if topic in r.get("topics", [])]
     # a section with no line of its own gets the plain closing line, never another section's ("follows markets" under
     # a ski race)
@@ -626,9 +684,32 @@ def with_ai_line(text, limit=2200):
     return f"{body}\n\n{line}" if body else line
 
 
+def _novelty(sentence, known):
+    """How much a sentence adds to what the headline already says: its numbers, names and content words that `known` lacks."""
+    mine = copy._stems(sentence)
+    new_words = len(mine - copy._stems(known)) / max(len(mine), 1)
+    new_numbers = len(copy._numbers(sentence) - copy._numbers(known))
+    names = {w.lower() for w in re.findall(r"(?<!^)(?<![.!?]\s)\b[A-Z][a-z]{2,}", sentence)} - {w.lower() for w in re.findall(r"\b[A-Z][a-z]{2,}", known)}
+    when = 1 if re.search(r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|Jan\w*|Feb\w*|Mar\w*|Apr\w*|May|June?|July?|Aug\w*|Sep\w*|Oct\w*|Nov\w*|Dec\w*)\b", sentence) else 0
+    quote = 1 if re.search(r"[\"\u201c]", sentence) else 0
+    return new_words + 1.2 * min(new_numbers, 2) + 0.4 * min(len(names), 2) + 0.5 * when + 0.5 * quote
+
+
+def added_facts(s, headline, limit=2):
+    """The caption's lead: the one or two report sentences that add the most to the headline (a figure, a date, a name, a
+    quote), in the order the report gives them. The slides carry the rest; the caption does not paste them again."""
+    sents = [x for x in copy.sentences(report(s).replace("\n", " ")) if x.strip()]
+    if len(sents) <= limit:
+        return sents
+    best = sorted(range(len(sents)), key=lambda i: (-_novelty(sents[i], headline), i))[:limit]
+    return [sents[i] for i in sorted(best)]
+
+
 def caption(m, s, cta=True):
+    """Headline first (a statement hook), then the story's names, then the one or two most useful facts the headline lacks,
+    then who published it, the ask, one or two tags and the AI line last. The whole report is on the slides and the site."""
     src = outlets(m, s)
-    lead = report(s).replace("\n", " ")
+    lead = " ".join(added_facts(s, m["headline"]))
     head_lines = [m["headline"], ""]
     if growth("keyword_caption"):
         kw = keyword_line(m["headline"], lead, s)
@@ -648,7 +729,7 @@ def caption(m, s, cta=True):
 
     def build(lead_):
         return re.sub(r"\n{3,}", "\n\n", "\n".join(head_lines + [lead_] + mid[1:] + foot))
-    # Instagram's 2,200 characters (the AI line included): the report's last sentences give way first, so the
+    # Instagram's 2,200 characters (the AI line included): the lead's last sentence gives way first, so the
     # attribution and the tags are never the part cut off
     room = 2200 - (len(ai_line()) + 2 if ai_line() else 0)
     sents = copy.sentences(lead)
@@ -939,7 +1020,13 @@ LICENSED = ("S&P", "Dow", "Nasdaq", "DAX", "FTSE", "Nikkei", "Euro Stoxx", "Bitc
 # 2026-11-30: five posts on one Spanish election in 14 hours). Two stories are one event when they are in the same
 # section and share a named entity, a country counting under its adjective too ("Spanish" is Spain). Entities that
 # recur in unrelated news every day (Trump, China, the EU) are shared only in pairs.
-EVENT_CAP = 2
+EVENT_CAP = 1  # one social post per event per 24 hours (content audit 2026-12-01: three Spain posts in 19 hours), but see OFFICIAL_STEP
+# a later official step of the same event is new news: the election result after the turnout, the ruling after the hearing
+OFFICIAL_STEP = re.compile(r"\b(?:results?|wins? (?:the )?(?:election|vote|seats?|majority|presidency|runoff|race)|won (?:the )?(?:election|vote|"
+                           r"seats?|majority|presidency|runoff|race)|concedes?|conceded|(?:is |was )?elected|re-?elect\w*|approves?|"
+                           r"approved|passes|passed|rules?|ruled|ruling|signs?|signed|decides?|decided|confirms?|confirmed|appoints?|"
+                           r"appointed|sentenced|convicted|acquitted)\b", re.I)
+PREDICTION = re.compile(r"\b(?:likely|poll|polls|survey|expected|could|may|might|set to|ahead of|forecast|projected|tipped)\b", re.I)
 DEMONYMS = {"spanish": "spain", "swiss": "switzerland", "israeli": "israel", "iranian": "iran", "russian": "russia",
             "chinese": "china", "japanese": "japan", "indian": "india", "french": "france", "german": "germany",
             "british": "britain", "ukrainian": "ukraine", "korean": "korea", "turkish": "turkey", "dutch": "netherlands",
@@ -992,7 +1079,7 @@ def event_crowded(m, s, cap=None):
     if not mine[1]:
         return False
     cut = (now() - timedelta(hours=24)).isoformat()
-    n = 0
+    n, earlier_step = 0, False
     for p, _ in posts():
         if p.get("kind") or p.get("event_capped") or not p.get("headlines") or (p.get("created") or "") < cut:
             continue
@@ -1001,7 +1088,13 @@ def event_crowded(m, s, cap=None):
         if not carried:
             continue
         theirs = (p.get("topic") or "", event_entities({"headline": p["headlines"][0]}, p))
-        n += same_event(mine, theirs)
+        if same_event(mine, theirs):
+            n += 1
+            earlier_step = earlier_step or bool(OFFICIAL_STEP.search(p["headlines"][0]) and not PREDICTION.search(p["headlines"][0]))
+    # a later official step is a new post, once: it counts against the cap only when an earlier post was a step too
+    mine_h = m.get("headline") or s.get("headline") or ""
+    if n and OFFICIAL_STEP.search(mine_h) and not PREDICTION.search(mine_h) and not earlier_step:
+        return False
     return n >= cap
 
 
@@ -2562,7 +2655,8 @@ def _gate(page, png, s, lay, prev, fmt="feed"):
     from . import gate
     try:
         a = s.get("_assets") or {} if s else {}
-        face = (gate.face_box(a["photo"], 1080, 1350, 0, {"person": s.get("person"), "photo_file": s.get("photo_file")})
+        from . import feedlayouts as FL
+        face = (gate.face_box(a["photo"], 1080, FL.photo_box(s, a)[0], 0, {"person": s.get("person"), "photo_file": s.get("photo_file")})
                 if lay == "photo" and a.get("kind") == "person" and a.get("photo") else None)
         return gate.check(page, fmt, png, s, lay, prev, face)
     except Exception as e:  # noqa: BLE001
@@ -2781,7 +2875,7 @@ def queue(day_dir, batch=None, render=True):
     stories = [s for rows in final.values() for s in rows]
     picked = pick(manifest, stories, _load(STATE / "weights.json", {}))[:CONFIG["max_per_run"]]
     # importance decides who gets Instagram's room, not the order the cards were rendered in
-    ranked = sorted(picked, key=lambda r: -_row_score(r))
+    ranked = sorted(picked, key=lambda r: -rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")))
     # Kerem, 2026-11-29: no post without a picture or a video on the visual platforms. A story whose photo is a
     # stand-in gets one more licensed search for its subject; with no photo or footage it goes to the web tier
     # (site, Threads, Bluesky) unless it is clearly important (visual_exempt_score), which keeps its type card
@@ -2831,19 +2925,27 @@ def queue(day_dir, batch=None, render=True):
             prev[tier] = layout
             png = img / "detail.png"
             note_label, note, note_src = detail_note(s)
-            detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=note, label=note_label, source=note_src,
-                                     end=not extra_slides(m, s, web, ctas))
-            R.shoot(detail_page, png, 1080, 1350)
-            gaps = _gate(detail_page, png, None, "", "")
-            if any(x.startswith("empty band") for x in gaps):
-                # a short report leaves the slide half white: it is set again, grown until the slide is full
-                detail_page = R.T.detail(s, detail_text(m, s, web, ctas), outlets(m, s), so_what=note, label=note_label, source=note_src,
-                                         end=not extra_slides(m, s, web, ctas), fill=True)
+            has_detail = detail_needed(m, s, web, ctas)
+            if has_detail:
+                names_ = [n for n, _ in extra_slides(m, s, web, ctas)]
+                fig_line = detail_figure_line(s, names_)
+                text_ = detail_text(m, s, web, ctas)
+                if fig_line:  # the sentence the figure row sets is not read again in the report
+                    text_ = re.sub(r"\s{2,}", " ", text_.replace(fig_line, "")).strip()
+                extra = {"info": detail_info(s), "figure_line": fig_line}
+                detail_page = R.T.detail(s, text_, outlets(m, s), so_what=note, label=note_label, source=note_src,
+                                         end=not extra_slides(m, s, web, ctas), **extra)
                 R.shoot(detail_page, png, 1080, 1350)
                 gaps = _gate(detail_page, png, None, "", "")
-            s["_gate"] = (s.get("_gate") or []) + [f"detail slide: {x}" for x in gaps]
-            R.jpeg(png)
-            png.unlink()
+                if any(x.startswith("empty band") for x in gaps):
+                    # a short report leaves the slide half white: it is set again, grown until the slide is full
+                    detail_page = R.T.detail(s, text_, outlets(m, s), so_what=note, label=note_label, source=note_src,
+                                             end=not extra_slides(m, s, web, ctas), fill=True, **extra)
+                    R.shoot(detail_page, png, 1080, 1350)
+                    gaps = _gate(detail_page, png, None, "", "")
+                s["_gate"] = (s.get("_gate") or []) + [f"detail slide: {x}" for x in gaps]
+                R.jpeg(png)
+                png.unlink()
             for name, html in extra_slides(m, s, web, ctas):
                 R.shoot(html, img / f"{name}.png", 1080, 1350)
                 s["_gate"] = (s.get("_gate") or []) + [f"{name} slide: {x}" for x in _gate(html, None, None, "", "")]
@@ -2893,10 +2995,12 @@ def queue(day_dir, batch=None, render=True):
                 "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [], "gate_version": gate_version(),
                 "tier": "web" if web else "instagram",
                 **({"visual": m["_visual"]} if m.get("_visual") else {}),
-                "cards": ["card.jpg", "detail.jpg"] + [f"{n}.jpg" for n, _ in extra_slides(m, s, web, ctas)],
+                "cards": ["card.jpg"] + (["detail.jpg"] if not render or detail_needed(m, s, web, ctas) else [])
+                         + [f"{n}.jpg" for n, _ in extra_slides(m, s, web, ctas)],
                 "caption": caption(m, s, cta=(cta := wants_source_cta(m, web, ctas))),
                 "source_cta": cta,
                 "urls": [m["url"]], "links": s.get("links", []), "headlines": [m["headline"]],
+                **({"cover": s["cover"]} if s.get("cover") else {}), **({"share_for": s["share_for"]} if s.get("share_for") else {}),
                 "categories": [m["category"]], "topic": s.get("topic", ""), "photo_file": m.get("photo_file", ""),
                 "photo_kind": m.get("photo_kind", ""), "photo_alt": m.get("photo_alt", ""),
                 "score": m.get("score", 0), "figure": s.get("figure", ""), "company": s.get("company", ""),
@@ -4335,6 +4439,60 @@ def fill_feed_slot(dry=False, strict_subject=True):
     return post["id"]
 
 
+REAUDIT_HOURS = 12
+REAUDIT_MAX = 3
+
+
+def reaudit_held(t=None, dry=False):
+    """Held cards recover on their own when a fix to the gates makes their reasons obsolete (1 Dec 2026: a rule that held
+    52 cards for "no photo" was fixed at 22:52 and the fresh stories among them still sat held until someone moved them).
+    A held post younger than REAUDIT_HOURS is audited again under the code as it is now; when nothing holds it any more it
+    is queued again, stamped with the current gate_version. Left alone: a post of another kind (a game, a story, data), one
+    that has a media id or a published stamp (it already went out), one older than the window, one still failing
+    (including a stored visual-gate result, which only a new render can change), one whose story another post already
+    carries (a duplicate), and one past REAUDIT_MAX tries. An Instagram post whose event is already crowded goes to the web
+    tier, as the queue would have put it. Returns the ids requeued."""
+    t = t or now()
+    cut = t - timedelta(hours=REAUDIT_HOURS)
+    rows = posts()
+    live = {u for p, _ in rows if p.get("status") in ("queued", "published", "web") for u in p.get("urls") or []}
+    done = []
+    for p, path in rows:
+        if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published"):
+            continue
+        born = _stamp(p.get("created", ""))
+        if not born or born < cut or p.get("reaudits", 0) >= REAUDIT_MAX:
+            continue
+        if any(u in live for u in p.get("urls") or []):
+            continue
+        try:
+            problems = audit(p)
+        except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
+            print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
+            continue
+        p["reaudits"] = p.get("reaudits", 0) + 1
+        if problems:
+            p["held"] = problems
+            if not dry:
+                _save(path, p)
+            continue
+        tier = p.get("tier") or "instagram"
+        if tier == "instagram" and event_crowded({"headline": p["headlines"][0]}, p):
+            tier = "web"
+        p.update(tier=tier, gate_version=gate_version(), reaudited=t.isoformat(timespec="seconds"))
+        p.pop("held", None)
+        if tier == "web":
+            p.update(status="web", published=t.isoformat(timespec="seconds"))
+        else:
+            p.update(status="queued", publish_after=t.isoformat(timespec="seconds"))
+        if not dry:
+            _save(path, p)
+        live.update(p.get("urls") or [])
+        done.append(p["id"])
+        print(f"{p['id']}: held reasons no longer apply, {p['status']} again: {p['headlines'][0][:60]}")
+    return done
+
+
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
     Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down."""
@@ -4347,6 +4505,10 @@ def publish(client=None, dry=False):
         except Exception as e:  # noqa: BLE001  a failed recovery never stops the publish step
             print(f"recovery crashed: {str(e)[:200]}")
     if not dry:
+        try:
+            reaudit_held()
+        except Exception as e:  # noqa: BLE001  a failed re-audit never stops the publish step
+            print(f"re-audit crashed: {str(e)[:200]}")
         try:
             fill_feed_slot()
         except Exception as e:  # noqa: BLE001  a failed pick never stops the publish step

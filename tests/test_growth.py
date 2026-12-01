@@ -418,9 +418,10 @@ if __name__ == "__main__":
 
 
 class CompanySendLine(unittest.TestCase):
-    def test_company_named_in_headline_gets_its_own_line(self):
+    def test_a_named_company_no_longer_makes_a_covers_line(self):
+        """"Send this to a colleague who covers Hyundai" read as a template filled in (content audit 2026-12-01)."""
         with mock.patch.dict(desk.CONFIG["growth"], {"send_prompt": True}):
             line = desk.send_line({"headline": "Nvidia halts chip shipments"}, {"company": "Nvidia", "topic": "Tech"})
-            self.assertEqual(line, "Send this to a colleague who covers Nvidia.")
+            self.assertEqual(line, "Send this to a colleague who follows tech.")
             line = desk.send_line({"headline": "Chip shipments halted"}, {"company": "Nvidia", "topic": "Tech"})
             self.assertEqual(line, "Send this to a colleague who follows tech.")

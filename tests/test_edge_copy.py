@@ -126,7 +126,7 @@ class Truncation(unittest.TestCase):
             cap = desk.caption({"headline": "Oil prices fall", "source": "Reuters"}, {"topic": "Markets", "linkedin_post": long})
         self.assertLessEqual(len(cap), 2200)
         self.assertIn("Reported by Reuters.", cap)
-        self.assertIn("#markets", cap)
+        self.assertIn("#oil", cap)
 
 
 class Punctuation(unittest.TestCase):

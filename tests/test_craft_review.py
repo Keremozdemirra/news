@@ -48,7 +48,7 @@ class SendAsk(unittest.TestCase):
             line = desk.send_line({"headline": "Maharashtra State Electricity Distribution Co. files for IPO"},
                                   {"topic": "Business", "company": "Maharashtra State Electricity Distribution Co."})
         self.assertNotIn("..", line)
-        self.assertTrue(line.endswith("Co."))
+        self.assertNotIn("covers", line)  # the company line is gone (content audit 2026-12-01)
 
     def test_the_audit_holds_a_foreign_ask_on_a_new_post(self):
         for ask in ("Send this to a colleague who follows markets.", "Send this to a colleague who covers England."):
@@ -273,7 +273,8 @@ class EventCap(unittest.TestCase):
         t = (desk.now() - timedelta(hours=hours)).isoformat()
         return dict({"headlines": [headline], "dek": dek, "status": status, "topic": topic, "created": t, "score": 9.5}, **kw)
 
-    def test_a_third_post_on_one_election_stays_on_the_site(self):
+    def test_a_second_post_on_one_election_stays_on_the_site(self):
+        """One social post per event per 24 hours (content audit 2026-12-01: three Spain posts in 19 hours)."""
         rows = [self.row("Spanish voters head to the polls to renew both chambers of Parliament"),
                 self.row("Spain's election turnout reaches a record 67.7% at 6 p.m. local time", "Pedro Sánchez faces a verdict.")]
         m = {"headline": "Spain election survey shows PP and Vox likely to win a majority"}
@@ -281,6 +282,8 @@ class EventCap(unittest.TestCase):
         with self.posts(rows):
             self.assertTrue(desk.event_crowded(m, s))
         with self.posts(rows[:1]):
+            self.assertTrue(desk.event_crowded(m, s))
+        with self.posts([]):
             self.assertFalse(desk.event_crowded(m, s))
 
     def test_an_unrelated_story_or_another_section_is_not_the_same_event(self):

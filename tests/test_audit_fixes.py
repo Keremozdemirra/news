@@ -172,21 +172,27 @@ PHOTOS = os.path.join(os.path.dirname(__file__), "fixtures", "photos")
 class TextOverFaceOrSign(unittest.TestCase):
     """Audit fault 9: 1359-1 set the headline over Michal's chin (the face detector found no head), 1216-1 over a sign."""
 
-    M = {"text": [{"t": "Estonia closes its", "x1": 72, "y1": 770, "x2": 780, "y2": 1110, "fs": 88}]}
+    # the dark cover sets its type under the photo (feedlayouts.PHOTO_H, 770 px): type is judged only where it reaches into the photo
+    M = {"text": [{"t": "Estonia closes its", "x1": 72, "y1": 800, "x2": 780, "y2": 1140, "fs": 88}]}
+    OVER = {"text": [{"t": "Estonia closes its", "x1": 72, "y1": 420, "x2": 780, "y2": 760, "fs": 88}]}
 
     def story(self, name, kind="person", file_="X (cropped).jpg"):
         return {"person": "X", "photo_file": file_, "_assets": {"photo": "file://" + os.path.join(PHOTOS, name),
                                                                  "kind": kind, "file": file_}}
 
     def test_headline_over_a_tight_portrait_fails(self):
-        self.assertTrue(gate.photo_text_problems(self.M, self.story("tight-portrait.jpg"), "photo"))
+        self.assertTrue(gate.photo_text_problems(self.OVER, self.story("tight-portrait.jpg"), "photo"))
+        # on the cover the headline is under the photo, on ink: nothing of it covers the face
+        self.assertEqual(gate.photo_text_problems(self.M, self.story("tight-portrait.jpg"), "photo"), [])
 
     def test_headline_under_a_clear_face_passes(self):
         self.assertEqual(gate.photo_text_problems(self.M, self.story("portrait-clear.jpg"), "photo"), [])
+        self.assertEqual(gate.photo_text_problems({"text": [{"t": "x", "x1": 72, "y1": 900, "x2": 780, "y2": 1100, "fs": 88}]},
+                                                  self.story("portrait-clear.jpg"), "photo"), [])
 
     def test_headline_over_a_sign_fails(self):
         st = self.story("portrait-clear.jpg", kind="company", file_="Nvidia sign.jpg")
-        self.assertTrue(any("lettering" in p for p in gate.photo_text_problems(self.M, st, "photo")))
+        self.assertTrue(any("lettering" in p for p in gate.photo_text_problems(self.OVER, st, "photo")))
 
     def test_split_layout_text_sits_off_the_photo(self):
         self.assertEqual(gate.photo_text_problems(self.M, self.story("tight-portrait.jpg"), "split"), [])

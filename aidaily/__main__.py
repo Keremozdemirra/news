@@ -97,6 +97,10 @@ def _chosen(slots):
 
 def prepare(args):
     """Fetch and rank, then write copy-request.md for the Claude session that writes the copy."""
+    try:
+        desk.reaudit_held()
+    except Exception as e:  # noqa: BLE001  a recovery step never stops the news run
+        print(f"re-audit failed: {e}")
     out = run(args)
     digest = json.loads((out / "digest.json").read_text())
     chosen = _chosen(digest["slots"])

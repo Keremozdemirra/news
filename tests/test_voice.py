@@ -149,7 +149,7 @@ class FixedCopy(unittest.TestCase):
 
     def test_caption_lines_are_short_and_plain(self):
         for line in (desk.CONFIG["send_line"], desk.CONFIG["source_line"], *desk.CONFIG["source_replies"],
-                     desk.CONFIG["send_company_line"], *(r["line"] for r in desk.CONFIG["send_prompts"])):
+                     *(r["line"] for r in desk.CONFIG["send_prompts"])):
             self.assertLess(len(line), 60, line)
             self.assertEqual(copy.tells(line.replace("?", ".")), [], line)
         self.assertEqual(desk.CONFIG["source_keyword"], "SOURCE")

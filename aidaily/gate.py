@@ -243,14 +243,17 @@ def photo_text_problems(m, story, layout):
     a = (story or {}).get("_assets") or {}
     if layout != "photo" or not a.get("photo"):
         return []
-    big = [t for t in m["text"] if t.get("fs", 0) >= 60]
+    from . import feedlayouts as FL
+    ph = FL.photo_box(story, a)[0]
+    # the cover sets its type under the photo, on ink; only large type that reaches into the photo's box can cover a face
+    big = [t for t in m["text"] if t.get("fs", 0) >= 60 and t["y1"] < ph]
     if not big:
         return []
     box = (min(t["x1"] for t in big), min(t["y1"] for t in big), max(t["x2"] for t in big), max(t["y2"] for t in big))
     out = []
     if a.get("kind") == "person":
         about = {"person": story.get("person"), "photo_file": story.get("photo_file") or a.get("file", "")}
-        share = skin_under(a["photo"], box, 1080, 1350, 0, about)
+        share = skin_under(a["photo"], box, 1080, ph, 0, about)
         if share > SKIN_UNDER_TEXT:
             out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
     if LETTERING.search(a.get("file", "") or ""):
@@ -259,7 +262,7 @@ def photo_text_problems(m, story, layout):
 
 
 # bumped when the visual gate learns a new rule; a card drawn under an older gate is not offered again on its own
-GATE_VERSION = 2
+GATE_VERSION = 3
 
 
 def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None):
@@ -291,7 +294,7 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None)
         problems += photo_text_problems(m, story, layout)
     if face:
         for t in m["text"]:
-            if _hit((t["x1"], t["y1"], t["x2"], t["y2"]), face):
+            if t.get("fs", 0) >= 40 and _hit((t["x1"], t["y1"], t["x2"], t["y2"]), face):
                 problems.append(f"text over the face: {t['t']!r}")
                 break
     return problems

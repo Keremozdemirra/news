@@ -163,7 +163,7 @@ class Threads(unittest.TestCase):
         text = self.desk_json.read_text()
         self.assertEqual(text.count('"token_expiry"'), 1)
         self.assertEqual(json.loads(text)["token_expiry"], {"facebook": "2027-03-01", "threads": "2027-03-20"})
-        bare = _re.sub(r'\n  "token_expiry": \{[^}]*\},', "", self.before, count=1).replace('"send_company_line"', '"send_line_x"')
+        bare = _re.sub(r'\n  "token_expiry": \{[^}]*\},', "", self.before, count=1).replace('"weekly_reminders"', '"weekly_reminders_x"')
         self.desk_json.write_text(bare)
         with self.assertRaises(tokens.TokenError):
             tokens.set_expiry("threads", "2027-03-20", self.desk_json)

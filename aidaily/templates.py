@@ -19,10 +19,21 @@ FONTS = "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;70
 BRAND = {"name": "boardread.", "handle": "@boardread"}
 # brand v2 (brand/v2/BRAND.md, 2026-11-26): ink, paper, grey and hairline; black and white only, flat surfaces
 WHITE, BLACK, GREY, GREY_DARK, LINE = "#FFFFFF", "#121212", "#5A5A5A", "#C9C9C9", "#E2E2E2"
+# One accent for the whole cover system: the kicker, the brand mark's full stop and the short bar before the kicker. Brand v2
+# is black and white; the grid study (2026-12-01) found every account that is recognisable from one tile carries one
+# colour, and this is ours. A warm signal amber: apexround is green, technology is blue. It is never set behind text.
+ACCENT = "#FFC24B"
+COVER_BG = "#0D0D0D"
 TRACK = "-0.03em"  # Franklin 800 headlines and the wordmark, as the site and the brand sheet set them
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",
          "statement": "Statement", "markets": "Markets", "business": "Business", "news": "News"}
 FIGURE = re.compile(r"(?:(?<![A-Za-z])(?:[A-Z]{1,2})?[$€£]\s?\d[\d,.]*\s?(?:[BMK]\b|billion|million|trillion|bn)?|\b\d[\d,.]*\s?(?:%|percent))", re.I)
+
+
+def cover_title(story):
+    """What the cover sets: the writer's 6-to-9 word cover headline when it passed its checks, else the full headline.
+    Everywhere else (site, slide 2, alt text, Bluesky) the full headline stays."""
+    return story.get("cover") or story.get("headline") or story.get("title") or ""
 
 
 def e(s):
@@ -523,7 +534,8 @@ def _hook(story, title):
             f'line-height:1.28;color:{GREY}">{t(dek)}</div>')
 
 
-def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True, fill=False, source=""):
+def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True, fill=False, source="", info="",
+           figure_line=""):
     """Second slide of a single-story post: the checked report text and who reported it.
     A labelled note sits under the report when there is one: what BoardRead added (contribution.py: "From the filing",
     "BoardRead check", "Earlier on BoardRead"), with its source in small type, or the checked "what it means" line.
@@ -535,12 +547,37 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
     from . import feedlayouts as FL
     a = assets(story)
     title = story.get("headline") or story["title"]
-    paras = "".join(f'<p style="margin:0 0 28px">{t(p)}</p>' for p in (body or story.get("dek", "")).split("\n") if p.strip())
-    n = len(body or "")
+    lines = [p for p in (body or story.get("dek", "")).split("\n") if p.strip()]
+    if info or figure_line:  # the new slide 2: one short line per sentence, four at most
+        from . import copy
+        lines = [x for p in lines for x in copy.sentences(p) if x.strip()][:4]
+    paras = "".join(f'<p style="margin:0 0 28px">{t(p)}</p>' for p in lines)
+    n = sum(len(x) for x in lines) if info or figure_line else len(body or "")
     # a short report set at body size left a third of the slide empty (post QA 2026-11-27): it steps up instead
     size = 68 if n < 220 else 60 if n < 300 else 52 if n < 380 else 44 if n < 520 else 38
     if fill:
         size = 120
+    # slide 2 adds to the cover instead of repeating it (content audit 2026-12-01): no second headline; a small "What was
+    # reported" label, the date and place, the key figure with its source, then the report in short lines
+    figure = ""
+    fig = (short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)) if figure_line else ""
+    if figure_line and fig:
+        size = max(size - 10, 34)
+        figure = (f'<div style="margin-top:36px;padding-top:28px;border-top:1px solid {LINE};display:flex;align-items:baseline;gap:32px">'
+                  f'<div class="num" style="font-size:{min(150, int(430 / (0.62 * max(len(fig), 1))))}px;font-weight:800;line-height:0.9;'
+                  f'letter-spacing:-0.04em;flex:none">{e(fig)}</div><div><div style="font-size:30px;line-height:1.3;font-weight:500">{t(figure_line)}</div>'
+                  f'<div style="margin-top:10px;font-size:22px;color:{GREY}">Source: {e(desk_reported(outlets, story))}</div></div></div>')
+    new_path = bool(info or figure_line)
+    # the cover sets the short cover headline: the full one stands here once, so a slide Instagram shows on its own still
+    # names the story. With no cover headline the cover already set it, and a second copy only repeats it
+    full = story.get("headline") or story.get("title") or ""
+    headline_h2 = ""
+    if not new_path or (story.get("cover") and story["cover"] != full):
+        headline_h2 = (f'<h2 style="margin:{56 if not new_path else 40}px 0 0;font-size:{52 if not new_path else 42}px;font-weight:800;'
+                       f'line-height:1.08;letter-spacing:{TRACK}">{t(title)}</h2>')
+    label_div = (f'<div data-text style="margin-top:{40 if headline_h2 else 48}px;font-size:22px;font-weight:700;letter-spacing:0.2em;'
+                 f'text-transform:uppercase;color:{BLACK}">What was reported</div>') if new_path else ""
+    where = (f'<div style="margin-top:18px;font-size:26px;font-weight:500;color:{GREY}">{e(info)}</div>' if info else "")
     meaning = ""
     if so_what:
         size = max(size - 6, 34)  # the extra block needs the room
@@ -554,12 +591,17 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
     return head() + f"""
 <div data-col style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
 <div style="display:flex;align-items:center;gap:24px;min-height:68px;padding-bottom:20px;border-bottom:2px solid {BLACK}">{_detail_logo(story)}<span style="font-size:24px;color:{GREY}">{_meta_html(_meta(story), BLACK)}</span></div>
-<h2 style="margin:56px 0 0;font-size:52px;font-weight:800;line-height:1.08;letter-spacing:{TRACK}">{t(title)}</h2>
-<div data-fill data-max="{size}" style="margin-top:40px;font-size:{size}px;font-weight:500;line-height:1.32;letter-spacing:-0.3px">{paras}</div>{meaning}
+{headline_h2}{label_div}{where}
+<div data-fill data-max="{size}" style="margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;line-height:1.32;letter-spacing:-0.3px">{paras}</div>{figure}{meaning}
 <div style="flex:1"></div>
 <div style="padding-top:24px;border-top:1px solid {LINE};font-size:24px;color:{GREY};line-height:1.4">Reported by {e(src)}</div>
 {_end_cta(brand) if end else _wordmark_row(brand)}
 </div>{FL.FIT}</body></html>"""
+
+
+def desk_reported(outlets, story):
+    from . import desk
+    return desk.reported_by(outlets) if outlets else story.get("source", "")
 
 
 def _wordmark_row(brand):

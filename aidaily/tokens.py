@@ -106,7 +106,7 @@ def set_expiry(name, day, path=None):
     if m:
         text = text[:m.start(1)] + block + text[m.end(1):]
     else:
-        text = text.replace('\n  "send_company_line"', f'\n  "token_expiry": {block},\n  "send_company_line"', 1)
+        text = text.replace('\n  "weekly_reminders"', f'\n  "token_expiry": {block},\n  "weekly_reminders"', 1)
     # a date that did not land is a warning that never comes: say so, and leave the file as it was
     if json.loads(text).get("token_expiry") != cur:
         raise TokenError(f"token_expiry.{name} could not be written to {path.name}: its block was not found")

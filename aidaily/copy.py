@@ -58,7 +58,7 @@ PROMPT = """{audience}
 For each story below, return one JSON object. Use ONLY facts present in that story's title and summary and in
 the reports from other newsrooms listed under it ("also reported").
 Never add a number, name or claim that is not in them. Report; do not interpret. No sentence about what the
-news means, why it matters, what to watch, or what it signals: the reader decides that. No closing line
+news means, why it matters, what to watch, or what it signals: the reader decides that{so_what_exception}. No closing line
 that sounds quotable. American English. No em or en dashes. No hype words. No "not X but Y" constructions.
 Write your own headline; never reuse a source headline.
 Voice: short, plain, confident. Say each fact once, with the plainest verb the source supports: "says", "cuts",
@@ -68,7 +68,9 @@ No drama nouns ("salvo", "lifeline", "blow", "fallout", "bombshell"). One hedge 
 one the source makes. No question, no exclamation mark, no sentence of fragments. The dek and the report never say
 the headline again in other words: every sentence adds a fact the ones before it lack. No filler links ("also",
 "additionally", "separately", "meanwhile") and no sentence that only points back ("The move ...", "The decision
-...", "It ..."). Name the actor each time, not "the company" or "the chip giant". Under 25 words a sentence.
+...", "It ..."). Name the actor each time, not "the company" or "the chip giant". A person is introduced on first mention in the dek
+and in the report with the full name and the role the source gives ("Estonian Prime Minister Kristen Michal"); the report
+never leans on a name only the headline introduced, and a surname alone comes only after the full name. Under 25 words a sentence.
 The page lists its sources, so no sentence opens with a newsroom's name ("Bloomberg reports that ...") for a fact
 several newsrooms give, and a report names a newsroom at most once, only for a claim that newsroom alone makes or that
 the source hedges ("Reuters reported the revival, citing people familiar with the matter"). A hedged claim ("in talks",
@@ -109,6 +111,10 @@ Fields:
   Taiwan's Legislative Yuan, China's National People's Congress; "Senate" only where the chamber is called that
   (the United States, Australia, Canada, France, Italy, Spain, the Philippines, Argentina, Brazil, Mexico) and
   "Congress" only for the United States and Latin America. This holds in the dek and the report too
+- cover: the headline cut to the card's size, 6 to 9 words and at most 55 characters: the same actor, the same action
+  and the same key figure, nothing the headline does not say. Keep every qualifier and hedge the headline has ("at least",
+  "more than", "says", "accuses"); never drop a word that changes the claim to fit. Plain words, present tense, no question,
+  no quote marks, no "+". "" when the headline already fits in 55 characters
 - dek: one sentence, max 140 characters, the most useful extra fact (not a restatement of the headline); it
   sums up the story the headline names, so it never leads with a company or person the headline leaves out.
   The headline's key figure or result (the number, the winner and score, the decision, the cause) is stated again
@@ -151,6 +157,9 @@ Fields:
   about the source article itself ("named in the report's headline"). Each sentence complete and grammatical,
   never a source phrase pasted into another sentence. If the sources hold no fact beyond the headline and dek,
   write only the Source line. End with the line "Source: <outlet>"
+- share_for: who this story matters to and why, the end of the sentence "Send this on ...": at most 10 words, one plain
+  phrase that opens with "if you", built only from the story ("if you hold Nvidia or sell to China"), no number, no
+  advice, no "colleague", no question. "" when the story names no group that is affected
 - fits_category: false if the story does not match its slot, e.g. a profile or retrospective in a funding
   slot, an opinion piece in a breaking slot; true otherwise{extra_fields}
 
@@ -834,6 +843,96 @@ def verify(story, copy):
     return problems
 
 
+# The cover headline (Top Carousels, 393 news carousels: first slides of 6 to 10 words beat 16 to 25): the headline cut to
+# the card. It carries the headline's claim and nothing more, and is held to the headline's own checks; a cover that fails
+# any of them is dropped and the card sets the full headline. It never costs the story.
+COVER_MAX_CHARS = 55
+COVER_WORDS = (4, 10)  # the prompt asks for 6 to 9; the check allows a word either side
+
+
+def _qualifiers(text):
+    """{(number, qualifier)} for each number a text qualifies: "at least 481", "more than 400m", "up to 12%"."""
+    out = set()
+    for m in re.finditer(r"\b(more than|over|up to|at least|about|around|nearly|almost|under|less than|roughly|as many as|"
+                         r"close to)\s+[$\u20ac\u00a3\u00a5]?(\d[\d,.]*)", text or "", re.I):
+        q = {"over": "more than", "less than": "under"}.get(m.group(1).lower(), m.group(1).lower())
+        out.add((m.group(2).replace(",", "").rstrip("."), q))
+    return out
+
+
+HEDGE_WORDS = re.compile(r"\b(?:says?|said|accus\w*|alleg\w*|claims?|plans?|could|may|might|in talks|reportedly|denies|"
+                         r"sues?|charged)\b", re.I)
+
+
+def cover_problems(story, c, cover):
+    """Why a cover headline may not be used, as a list; empty means it may. The headline's checks run on it (numbers in
+    the source, scale and period, tells, allegations, labels, copied source headlines), and then three more: size, no
+    number or name the headline lacks, and no qualifier or hedge of the headline's lost."""
+    if not isinstance(cover, str) or not cover.strip():
+        return ["empty"]
+    cover = cover.strip()
+    head_ = c.get("headline", "")
+    out = []
+    n_words = len(cover.split())
+    if len(cover) > COVER_MAX_CHARS:
+        out.append(f"{len(cover)} characters, the limit is {COVER_MAX_CHARS}")
+    if not COVER_WORDS[0] <= n_words <= COVER_WORDS[1]:
+        out.append(f"{n_words} words")
+    out += [f"as the headline: {x}" for x in verify(story, {**c, "headline": cover, "figure": ""})
+            if not x.startswith(("dek:", "linkedin_post:", "x_post:"))]
+    # no figure the headline and dek lack, and none dropped to a bare number: every number's qualifier survives
+    extra = _numbers(cover) - _numbers(head_ + " " + (c.get("dek") or ""))
+    if extra:
+        out.append(f"numbers the headline does not have {sorted(extra)}")
+    lost = [f"{n} loses {q!r}" for n, q in _qualifiers(head_) if n in _numbers(cover) and (n, q) not in _qualifiers(cover)]
+    out += lost
+    if HEDGE_WORDS.search(head_) and not HEDGE_WORDS.search(cover):
+        out.append("drops the headline's attribution or hedge")
+    # a name the headline, dek and sources do not carry
+    low = _fold(source_text(story) + " " + head_ + " " + (c.get("dek") or "")).lower()
+    for w in re.findall(r"(?<!^)(?<![.!?]\s)\b[A-Z][A-Za-z0-9&'\u2019-]+", cover):
+        if re.sub(r"['\u2019]s$", "", _fold(w).lower()) not in low:
+            out.append(f"name not in the story: {w}")
+            break
+    if re.search(r"[\"\u201c\u201d]", cover):
+        out.append("quote marks")
+    return out
+
+
+SHARE_WORDS = 10
+
+
+def share_problems(story, text):
+    """Why a "who should send this" line may not be used; empty means it may. Built only from the story: no number, every
+    name from the source, no advice, no question, no template filler."""
+    from . import desk
+    if not isinstance(text, str) or not text.strip():
+        return ["empty"]
+    text = text.strip()
+    out = []
+    if len(text.split()) > SHARE_WORDS or len(text.split()) < 3:
+        out.append(f"{len(text.split())} words")
+    if "?" in text or "\n" in text or re.search(r"[.!]\s+\S", text):
+        out.append("not one plain phrase")
+    if not re.match(r"if (?:you|your)\b", text, re.I):
+        out.append('does not open with "if you"')
+    if _numbers(text):
+        out.append("a number")
+    if re.search(r"\bcolleague|\bcovers?\b|\bsend\b|\bshare\b", text, re.I):
+        out.append("template wording")
+    src = _fold(source_text(story)).lower()
+    for w in re.findall(r"(?<!^)(?<![.!?]\s)\b[A-Z][A-Za-z0-9&'\u2019-]+", text):
+        if re.sub(r"['\u2019]s$", "", _fold(w).lower()) not in src:
+            out.append(f"name not in source: {w}")
+            break
+    for rx, why in ((desk.SLOP, "stock phrase"), (ADVICE, "advice or speculation"), (NOT_BUT, "not X but Y"), (HYPE, "hype")):
+        m = rx.search(text)
+        if m:
+            out.append(f"{why}: {m.group(0)!r}")
+    out += tells(text)
+    return out
+
+
 def check_so_what(story, copy, text):
     """Problems with the "what it means" sentence; empty means it may be shown. A bad sentence costs only
     itself: the story keeps its checked copy and the line is simply absent."""
@@ -933,7 +1032,9 @@ def prompt(block, lane="news", recent=()):
     sport = lane == "sport"
     tail = ("\n\nRECENT (already posted, for same_event only):\n" + "\n".join(f"R{i}: {h}" for i, h in enumerate(recent, 1))
             if recent else "")
-    return PROMPT.format(stories=block, recent=tail, extra_fields=(SO_WHAT_FIELD if switch("so_what") or switch("so_what_for_shorts") else "") + (BY_SOURCE_FIELD if switch("by_source") else "")
+    exception = (" (the one exception is the so_what field under Fields, which asks for exactly this, in one sentence)"
+                 if switch("so_what") or switch("so_what_for_shorts") else "")
+    return PROMPT.format(stories=block, recent=tail, so_what_exception=exception, extra_fields=(SO_WHAT_FIELD if switch("so_what") or switch("so_what_for_shorts") else "") + (BY_SOURCE_FIELD if switch("by_source") else "")
                          + (CONTEXT_FIELD if switch("enrich") and "\nprimary facts:" in block else ""),
                          audience=SPORT_AUDIENCE if sport else AUDIENCE, relevant=SPORT_RELEVANT if sport else RELEVANT,
                          topic_rule=SPORT_TOPIC_RULE if sport else TOPIC_RULE,
@@ -993,6 +1094,8 @@ Answer each claim "yes" or "no":
 - S1, S2 ... (report sentences): "yes" only when the SOURCES state the sentence's facts: the same numbers, names,
   periods and direction, any hedge the source makes ("plans to", "could", "people familiar") kept, nothing added.
   A sentence about a different event than the headline's is "no".
+- C (the cover headline, when there is one): "no" when it says anything the H headline does not, drops a qualifier or hedge
+  the headline has ("at least", "more than", "says", "accuses"), or changes who acted on whom.
 - W (the "what it means" line, when there is one): "yes" only when the SOURCES state every number and name in it and
   the consequence it states follows directly from them, with nothing added and no prediction.
 When you answer "no", give the reason in at most 12 words.
@@ -1006,10 +1109,10 @@ def check_block(stories):
     out, keys = [], {}
     for i, s in enumerate(stories):
         report = sentences(body_of(s.get("linkedin_post")))
-        keys[i] = ["H"] + [f"S{n}" for n in range(1, len(report) + 1)] + (["W"] if s.get("so_what") else [])
+        keys[i] = ["H"] + [f"S{n}" for n in range(1, len(report) + 1)] + (["C"] if s.get("cover") else []) + (["W"] if s.get("so_what") else [])
         also = "".join(f"\n- {r['outlet']}: {r['title']}. {r.get('summary', '')[:SUMMARY_CAP]}" for r in s.get("reports") or [])
         out.append(f"id: {i}\nSOURCES:\n- {s.get('source', '')}: {s.get('title', '')}. {s.get('summary', '')[:SUMMARY_CAP]}{also}\n"
-                   f"CLAIMS:\nH: {s.get('headline', '')}\nDEK: {s.get('dek', '')}\nREPORT: {' '.join(report)}"
+                   f"CLAIMS:\nH: {s.get('headline', '')}" + (f"\nC: {s['cover']}" if s.get("cover") else "") + f"\nDEK: {s.get('dek', '')}\nREPORT: {' '.join(report)}"
                    + "".join(f"\nS{n}: {x}" for n, x in enumerate(report, 1))
                    + (f"\nW: {s['so_what']}" if s.get("so_what") else ""))
     return "\n\n".join(out), keys
@@ -1044,7 +1147,12 @@ def second_pass(stories, ask=None, model=None):
                 log.append({"url": s.get("url", ""), "headline": s.get("headline", ""), "claim": "W", "text": s["so_what"],
                             "why": str((row.get("why") if isinstance(row.get("why"), dict) else {}).get("W", ""))[:120], "verdict": "line dropped"})
                 s["so_what"] = ""
-        noes = [k for k in keys[i] if k != "W" and str(row.get(k, "")).strip().lower().startswith("no")]
+        # the cover is an extra too: a "no" costs the cover only, the card then sets the full headline
+        if "C" in keys[i] and str(row.get("C", "")).strip().lower().startswith("no"):
+            log.append({"url": s.get("url", ""), "headline": s.get("headline", ""), "claim": "C", "text": s["cover"],
+                        "why": str((row.get("why") if isinstance(row.get("why"), dict) else {}).get("C", ""))[:120], "verdict": "cover dropped"})
+            s["cover"] = ""
+        noes = [k for k in keys[i] if k not in ("W", "C") and str(row.get(k, "")).strip().lower().startswith("no")]
         if not noes:
             s["second_pass"] = "yes"
             continue
@@ -1909,7 +2017,8 @@ def check_by_source(story, rows):
 def fall_back(s):
     """The story as its source worded it: no checked copy, so the desk will not post it."""
     s.update(headline=s["title"][:MAX_HEADLINE], dek="", x_post=s["title"],
-             linkedin_post=f"{s['title']}\n\nSource: {s['source']}", copy_status="fallback", by_source=[], context=[])
+             linkedin_post=f"{s['title']}\n\nSource: {s['source']}", copy_status="fallback", by_source=[], context=[],
+             cover="", share_for="")
 
 
 def apply(stories, reply_rows):
@@ -1992,6 +2101,11 @@ def apply(stories, reply_rows):
             # no cap here: the site article keeps every checked sentence; the Instagram slide caps its own text
             # (desk.detail_text, cap_report)
             # an unchecked sentence is never shown: any problem leaves the field empty and the story as it was
+            # the cover headline and the "who should send this" line: each is checked alone and costs only itself
+            cv = (c.get("cover") or "").strip()
+            s["cover"] = cv if cv and cv != s["headline"] and not cover_problems(s, {**c, "headline": s["headline"], "dek": s.get("dek", "")}, cv) else ""
+            sf = (c.get("share_for") or "").strip().rstrip(".")
+            s["share_for"] = sf[:1].lower() + sf[1:] if sf and not share_problems(s, sf[:1].lower() + sf[1:]) else ""
             s["so_what"] = ""
             if (switch("so_what") or switch("so_what_for_shorts")) and s.get("lane") != "sport":
                 sw = (c.get("so_what") or "").strip()
