@@ -80,7 +80,9 @@ class Env(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
+        # PAUSED too: the owner pausing the live desk (a PAUSED file in the repository) must not turn these tests red
         self.patches = [mock.patch.object(desk, "QUEUE", root / "queue"), mock.patch.object(desk, "STATE", root / "state"),
+                        mock.patch.object(desk, "PAUSED", root / "PAUSED"),
                         mock.patch.dict(os.environ, {**SECRETS, "DESK_MEDIA_BASE": "https://raw.example/r/media"}),
                         mock.patch.dict(desk.CONFIG, {"platforms": {n: True for n in platforms.NAMES},
                                                       "mirror_delay_minutes": {}, "slot_jitter_minutes": 0}),
