@@ -23,28 +23,30 @@ the switch stays off until the output clears the bar in brand/research (see the 
 Standard library only, plus the desk's own modules, Chrome and ffmpeg.
 """
 import base64
+import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
 import tempfile
-from concurrent.futures import ThreadPoolExecutor
+import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import audio
+from . import briefmotion as BM
 from . import cardvideo as CV
 from . import desk
 from . import ownshort
 from . import render as R
-from . import reelcard as RC
 from . import shorts
 from . import spoken as SP
 from . import templates as T
 from . import video as V
 from . import voice as VO
 
-W, H, FPS = 1080, 1920, 30
+W, H = 1080, 1920
 VOICE_ID = "CpGtoGY8SdJ5zkY4HAjX"  # Voice Library: Global Artist - Newsreader, picked by the owner 2026-12-01
 MODEL = "eleven_v4"
 SETTINGS = {"stability": 0.6, "similarity_boost": 0.8}  # the audition's settings (voice-samples README)
@@ -54,7 +56,8 @@ PLAN_CAP = 0.85  # the brief never takes the month's characters past this share 
 SECONDS_MIN, SECONDS_MAX = 55.0, 95.0
 LEAD, GAP, TAIL = 0.15, 0.55, 1.0  # silence before a voice, after it, and after the closing line
 WEEKDAYS = (0, 1, 2, 3, 4)
-MARGIN_X = 72
+MARGIN_X = BM.MARGIN_X
+CAP_Y, CAP_H, FPS = BM.CAP_Y, BM.CAP_H, BM.FPS
 INK, DIM, BG = "#f4f4f2", "rgba(244,244,242,.5)", "#0a0a0a"
 ORDINALS = {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth",
             10: "tenth", 11: "eleventh", 12: "twelfth", 13: "thirteenth", 14: "fourteenth", 15: "fifteenth", 16: "sixteenth",
@@ -179,8 +182,22 @@ def words_of(alignment):
     return out
 
 
+def _cached(text, voice, model):
+    """The folder named by BOARDREAD_TTS_CACHE (a local preview setting, never set in CI) keeps each stretch of speech and its
+    timings under a hash of text, voice, model and settings, so a re-render of an unchanged script costs no characters."""
+    d = os.environ.get("BOARDREAD_TTS_CACHE")
+    if not d:
+        return None
+    h = hashlib.sha1(json.dumps([VO.spoken(text), voice, model, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
+    return Path(d) / f"{h}.mp3", Path(d) / f"{h}.json"
+
+
 def speak(text, out_mp3, key, voice=VOICE_ID, model=MODEL, post=VO._post):
     """(path, words) for one stretch of speech. Raises VoiceError with the status and the API's error code only."""
+    hit = _cached(text, voice, model)
+    if hit and hit[0].exists() and hit[1].exists():
+        shutil.copy(hit[0], out_mp3)
+        return Path(out_mp3), [tuple(w) for w in json.loads(hit[1].read_text())]
     body = json.dumps({"text": VO.spoken(text), "model_id": model, "voice_settings": SETTINGS}).encode()
     code, raw = post(VO.TIMED.format(voice=voice), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
     try:
@@ -191,12 +208,17 @@ def speak(text, out_mp3, key, voice=VOICE_ID, model=MODEL, post=VO._post):
         d = got.get("detail")
         raise VO.VoiceError(f"text-to-speech refused ({code}): {d.get('status') if isinstance(d, dict) else str(d)[:80]}")
     Path(out_mp3).write_bytes(base64.b64decode(got["audio_base64"]))
-    return Path(out_mp3), words_of(got.get("alignment") or got.get("normalized_alignment") or {})
+    words = words_of(got.get("alignment") or got.get("normalized_alignment") or {})
+    if hit:
+        hit[0].parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(out_mp3, hit[0])
+        hit[1].write_text(json.dumps(words))
+    return Path(out_mp3), words
 
 
 # ---- captions ---------------------------------------------------------------------------------------------------
 
-MAX_CHUNK_WORDS, MAX_CHUNK_CHARS, MAX_LINE_CHARS = 7, 36, 22
+MAX_CHUNK_WORDS, MAX_CHUNK_CHARS, MAX_LINE_CHARS = 9, 54, 28
 
 
 def merge_domain(words):
@@ -215,7 +237,7 @@ def merge_domain(words):
 
 
 def chunks(words):
-    """Caption chunks: a sentence end always closes one, a comma closes one of three words or more, and one never passes
+    """Caption chunks: a sentence end always closes one, a comma closes one of four words or more, and one never passes
     MAX_CHUNK_WORDS words or MAX_CHUNK_CHARS characters (two lines of MAX_LINE_CHARS). [[(word, start, end)]]."""
     out, cur = [], []
     for w in merge_domain(words):
@@ -224,7 +246,7 @@ def chunks(words):
             cur = []
         cur.append(w)
         end = w[0][-1:]
-        if end in ".!?" or (end in ",;:" and len(cur) >= 3):
+        if end in ".!?" or (end in ",;:" and len(cur) >= 4):
             out.append(cur)
             cur = []
     if cur:
@@ -243,8 +265,8 @@ def lines_of(chunk):
 
 
 def caption_html(chunk, active):
-    """The caption band (1080 x CAP_H, transparent): the words spoken so far in white, the word being said on a white
-    pill, the rest dimmed."""
+    """The caption band (1080 x CAP_H, transparent): plain white lines, regular weight, no box. The words not yet spoken
+    are a step dimmer and the one being said is full white, which is all the word sync shows."""
     rows, k = [], 0
     for line in lines_of(chunk):
         spans = []
@@ -254,90 +276,21 @@ def caption_html(chunk, active):
             k += 1
         rows.append(f'<div class="l">{" ".join(spans)}</div>')
     css = (f".cap{{position:absolute;left:{MARGIN_X - 12}px;width:{W - 2 * MARGIN_X + 24 - 90}px;bottom:0;text-align:center}}"
-           ".l{font-size:70px;font-weight:800;letter-spacing:-0.02em;line-height:1.3;white-space:nowrap}"
-           ".w{display:inline-block;padding:0 14px;border-radius:16px;text-shadow:0 3px 20px rgba(0,0,0,.85)}"
-           f".past{{color:{INK}}}.next{{color:{DIM}}}.on{{color:{BG};background:{INK};text-shadow:none}}")
+           ".l{font-size:56px;font-weight:600;letter-spacing:-0.01em;line-height:1.28;white-space:nowrap}"
+           ".w{text-shadow:0 2px 14px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.5)}"
+           f".past{{color:rgba(244,244,242,.92)}}.next{{color:rgba(244,244,242,.58)}}.on{{color:#fff}}")
     return V.head_css() + f"<style>{css}</style><div class=cap>{''.join(rows)}</div></body></html>"
 
 
-CAP_Y, CAP_H = 1190, 300  # the band the captions sit in; the bottom edge, y 1490, stays above the Shorts player's own title
-
-
-# ---- the layers ---------------------------------------------------------------------------------------------------
-
-def _fit_px(text):
-    n = len(text)
-    return 76 if n <= 44 else 68 if n <= 70 else 60 if n <= 100 else 52
-
-
-def chrome_html(topic, i, n, credit):
-    """Scrims, the wordmark, the progress rail, the topic and the photo credit: what stays for the whole scene."""
-    rail = "".join(f'<div class=a style="left:{MARGIN_X + k * 272}px;top:150px;width:260px;height:6px;border-radius:3px;'
-                   f'background:{INK if k < i else "rgba(244,244,242,.28)"}"></div>' for k in range(n))
-    return (V.head_css()
-            + f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to bottom,rgba(10,10,10,.9) 0,'
-              f'rgba(10,10,10,.72) 21%,rgba(10,10,10,0) 38%,rgba(10,10,10,0) 52%,rgba(10,10,10,.82) 70%,rgba(10,10,10,.94) 100%)"></div>'
-            + f'<div class=a style="left:{MARGIN_X}px;top:62px;font-size:50px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-            + rail
-            + f'<div class=a style="left:{MARGIN_X}px;top:176px;font-size:27px;font-weight:600;letter-spacing:.14em;'
-              f'text-transform:uppercase;color:#cfcfca">{i} of {n} &middot; {T.e(topic)}</div>'
-            + (f'<div class=a style="left:{MARGIN_X}px;top:1500px;width:{W - 2 * MARGIN_X - 90}px;font-size:25px;font-weight:500;'
-               f'color:#b8b8b2;line-height:1.3">{T.e(credit)}</div>' if credit else "")
-            + "</body></html>")
-
-
-def head_html(headline):
-    return (V.head_css() + f'<div class=a style="left:{MARGIN_X}px;top:244px;width:{W - 2 * MARGIN_X - 40}px;font-size:{_fit_px(headline)}px;'
-            f'font-weight:800;letter-spacing:-0.035em;line-height:1.06;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.6)">'
-            f'{T.e(headline)}</div></body></html>')
-
-
-def panel_html(el):
-    # the photo dims behind the insert, so the panel never reads as a box laid over a face
-    return RC._wrap(f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{H}px;background:rgba(10,10,10,.68)"></div>'
-                    f'<div style="position:absolute;left:160px;top:700px;width:{RC.RIGHT - RC.LEFT}px">{ownshort.html_of(el)}</div>')
-
-
-def sting_html():
-    return (V.head_css() + f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:rgba(10,10,10,.5)"></div>'
-            f'<div class=a style="left:0;top:820px;width:{W}px;text-align:center;font-size:170px;font-weight:800;letter-spacing:-0.045em">'
-            'boardread.</div></body></html>')
-
-
-def end_html(items, day):
-    rows = "".join(f'<div style="margin-top:34px"><div style="font-size:40px;font-weight:700;line-height:1.12">{T.e(h)}</div>'
-                   f'<div style="font-size:27px;font-weight:500;color:#9c9c97;margin-top:8px">{T.e(o)}</div></div>' for h, o in items)
-    return (V.head_css() + f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{BG}"></div>'
-            f'<div class=a style="left:{MARGIN_X}px;top:62px;font-size:50px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-            f'<div class=a style="left:{MARGIN_X}px;top:176px;font-size:27px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;'
-            f'color:#cfcfca">The brief &middot; {T.e(f"{day:%-d %B %Y}")}</div>'
-            f'<div class=a style="left:{MARGIN_X}px;top:300px;width:{W - 2 * MARGIN_X - 40}px">{rows}</div>'
-            f'<div class=a style="left:{MARGIN_X}px;top:1000px;font-size:64px;font-weight:800;letter-spacing:-0.03em">{T.e(desk.brand_domain())}</div>'
-            '</body></html>')
-
-
-def shoot(html_text, png, w=W, h=H):
-    CV.shoot_layer(html_text, png, w, h)
-    return png
-
-
-# ---- rendering ------------------------------------------------------------------------------------------------------
-
-ENC_TMP = ["-c:v", "libx264", "-preset", "fast", "-crf", "14", "-pix_fmt", "yuv420p", "-an"]
-
-
-def caption_stream(tmp, name, chunks_, seconds):
-    """A concat-demuxer list that shows each word's caption for as long as it is the word being said. Returns (list file,
-    count of PNGs). Gaps show a clear frame."""
-    d = Path(tmp) / name
-    d.mkdir()
-    blank = shoot("<!doctype html><html><body style='background:transparent'></body></html>", d / "blank.png", W, CAP_H)
-    jobs = []
-    for ci, chunk in enumerate(chunks_):
-        for wi in range(len(chunk)):
-            jobs.append((d / f"c{ci}w{wi}.png", chunk, wi))
-    with ThreadPoolExecutor(6) as ex:
-        list(ex.map(lambda j: CV.shoot_layer(caption_html(j[1], j[2]), j[0], W, CAP_H), jobs))
+def caption_stream(tmp, words, total):
+    """A concat-demuxer list over the whole brief that shows each word's caption for as long as it is the word being said.
+    Gaps show a clear frame. Returns (list file, count of PNGs)."""
+    chunks_ = chunks(words)
+    d = Path(tmp) / "captions"
+    d.mkdir(exist_ok=True)
+    blank = BM.shoot("<!doctype html><html><body style='background:transparent'></body></html>", d / "blank.png", W, CAP_H)
+    jobs = [(d / f"c{ci}w{wi}.png", chunk, wi) for ci, chunk in enumerate(chunks_) for wi in range(len(chunk))]
+    BM.pmap(lambda j: CV.shoot_layer(caption_html(j[1], j[2]), j[0], W, CAP_H), jobs)
     lines, t = [], 0.0
     for ci, chunk in enumerate(chunks_):
         for wi, (_, a, b) in enumerate(chunk):
@@ -347,70 +300,46 @@ def caption_stream(tmp, name, chunks_, seconds):
                 lines += [f"file '{blank}'", f"duration {a - t:.3f}"]
             lines += [f"file '{d / f'c{ci}w{wi}.png'}'", f"duration {end - max(a, t):.3f}"]
             t = end
-    lines += [f"file '{blank}'", "duration 0.5", f"file '{blank}'"]
+    lines += [f"file '{blank}'", f"duration {max(total - t, 0.5):.3f}", f"file '{blank}'"]
     lst = d / "list.txt"
     lst.write_text("\n".join(lines))
     return lst, len(jobs)
 
 
-def scene(tmp, name, photo, focus_xy, seconds, layers, words, kind="story"):
-    """One scene as a silent MP4. layers: dict of PNG paths (chrome, head, panel, sting) and times."""
+# ---- rendering ------------------------------------------------------------------------------------------------------
+
+FINAL_ENC = ["-c:v", "libx264", "-profile:v", "high", "-preset", "fast", "-crf", "19", "-maxrate", "8M", "-bufsize", "16M",
+             "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-flags", "+cgop", "-pix_fmt", "yuv420p",
+             "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+             "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-use_editlist", "0"]
+
+
+def assemble(tmp, beats, captions, audio_wav, total, out_mp4):
+    """The beats in order as one stream, the caption band over it, the voice under it: the only pass that encodes for delivery."""
     tmp = Path(tmp)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-    chain, n = [], 0
-    if kind == "story":
-        cmd += ["-loop", "1", "-framerate", str(FPS), "-t", f"{seconds:.3f}", "-i", str(photo)]
-        chain.append(CV.camera(*CV.probe_size(photo), H, *focus_xy, seconds).replace("[bg]", "[v0]"))
-    else:
-        cmd += ["-f", "lavfi", "-t", f"{seconds:.3f}", "-i", f"color=c={BG}:s={W}x{H}:r={FPS}"]
-        chain.append("[0:v]format=rgba[v0]")
-    last = "v0"
-
-    def add(png, fade_in=None, fade_out=None, y="0", enable=None):
-        nonlocal n, last
-        n += 1
-        cmd.extend(["-loop", "1", "-framerate", str(FPS), "-t", f"{seconds:.3f}", "-i", str(png)])
-        f = "format=rgba"
-        if fade_in:
-            f += f",fade=t=in:st={fade_in[0]:.2f}:d={fade_in[1]}:alpha=1"
-        if fade_out:
-            f += f",fade=t=out:st={fade_out[0]:.2f}:d={fade_out[1]}:alpha=1"
-        chain.append(f"[{n}:v]{f}[l{n}];[{last}][l{n}]overlay=x=0:y='{y}':format=auto:eval=frame"
-                     + (f":enable='{enable}'" if enable else "") + f"[v{n}]")
-        last = f"v{n}"
-    if layers.get("chrome"):
-        add(layers["chrome"])
-    if layers.get("head"):
-        first = layers.get("first")
-        add(layers["head"], None if first else (0.05, 0.4), None, y="0" if first else f"28*pow(1-min(max((t-0.05)/0.4,0),1),3)")
-    if layers.get("panel"):
-        a, b = layers["panel_at"]
-        add(layers["panel"], (a, 0.4), (b - 0.3, 0.3), y=f"24*pow(1-min(max((t-{a:.2f})/0.4,0),1),3)")
-    if layers.get("sting"):
-        add(layers["sting"], (0.12, 0.18), (0.78, 0.2))
-    if layers.get("end"):
-        add(layers["end"])
-    if words:
-        lst, _ = caption_stream(tmp, f"{name}-cap", chunks(words), seconds)
-        n += 1
-        cmd.extend(["-f", "concat", "-safe", "0", "-i", str(lst)])
-        chain.append(f"[{n}:v]fps={FPS},format=rgba[cp];[{last}][cp]overlay=x=0:y={CAP_Y}:format=auto:eval=frame:shortest=0[v{n}]")
-        last = f"v{n}"
-    chain.append(f"[{last}]scale=out_color_matrix=bt709:out_range=tv:flags=lanczos,format=yuv420p,trim=duration={seconds:.3f}[v]")
-    out = tmp / f"{name}.mp4"
-    cmd += ["-filter_complex", ";".join(chain), "-map", "[v]", "-t", f"{seconds:.3f}", "-r", str(FPS)] + ENC_TMP + [str(out)]
-    subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=900)
-    return out
+    lst = tmp / "beats.txt"
+    lst.write_text("\n".join(f"file '{b}'" for b in beats))
+    chain = (f"[0:v]fps={FPS},setsar=1[b];[1:v]fps={FPS},format=rgba[c];"
+             f"[b][c]overlay=x=0:y={CAP_Y}:format=auto:eval=frame:shortest=0,trim=duration={total:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "concat", "-safe", "0",
+                    "-i", str(captions), "-i", str(audio_wav), "-filter_complex", chain, "-map", "[v]", "-map", "2:a", "-t", f"{total:.3f}",
+                    "-r", str(FPS)] + FINAL_ENC + [str(out_mp4)], check=True, capture_output=True, text=True, timeout=900)
+    return out_mp4
 
 
-def panel_window(seconds):
-    """When the chart or timeline is on screen: a few seconds in, for 5.5 s, only in a scene long enough to carry it."""
-    return (6.0, 11.5) if seconds >= 15.5 else None
+def bed_track(tmp, seconds, cues):
+    """The audio bed under the voice: silence, or the file named by growth.voiced_bed looped, faded and set well under
+    the voice (growth.voiced_bed_db, default -20 dB), for the whole brief. Off by default; the file is the owner's to supply
+    and licence (a CC0 or royalty-free track with its licence recorded), nothing is downloaded."""
+    path = cfg("voiced_bed", "")
+    if not path or not Path(path).is_file():
+        return audio.silence(Path(tmp) / "bed.wav", seconds)
+    return audio.bed(Path(tmp) / "bed.wav", path, seconds, float(cfg("voiced_bed_db", -20.0)))
 
 
 def prepare(tmp, post, i, fetch=True):
-    """The story's photo, fetched with its licence read again, and where the camera looks. Raises PostRefused when the photo
-    cannot carry a video of this story; nothing has been spoken yet, so a refusal costs no characters."""
+    """The story's photos, fetched with their licences read again, and where the camera looks in each. Raises PostRefused
+    when the main photo cannot carry a video of this story; nothing has been spoken yet, so a refusal costs no characters."""
     tmp = Path(tmp)
     photo, credit = shorts.source_photo(post, tmp / f"photo{i}.jpg", fetch)
     if not V.photo_ok({"credit": credit}):
@@ -422,29 +351,22 @@ def prepare(tmp, post, i, fetch=True):
     if not CV.photo_fits(story):
         raise shorts.PostRefused("photo does not show what the story is about")
     from . import entities as E
+    shown = lambda c: E.clean_credit(c) + (". Edited" if re.search(r"\bCC BY\b", c) else "")  # noqa: E731
     fx, fy = CV.reel_focus(story)[:2]
-    return {"photo": photo, "credit": credit, "focus": (fx, fy),
-            "shown_credit": E.clean_credit(credit) + (". Edited" if re.search(r"\bCC BY\b", credit) else "")}
+    found = [(photo, shown(credit), (fx, fy))]
+    if fetch:
+        for path, cr, _name in BM.extra_photos(post, tmp):
+            try:
+                st = shorts.story_from(post, path, cr)
+                found.append((path, cr, tuple(CV.reel_focus(st)[:2])))
+            except Exception:  # noqa: BLE001  focus not readable: this extra is skipped
+                continue
+    return {"photo": photo, "credit": credit, "focus": (fx, fy), "shown_credit": shown(credit), "found": found}
 
 
-def build_story(tmp, post, prep, i, n, words, seconds, first=False):
-    """(scene mp4, element kind) for one story: the photo moving behind the headline, the chart or timeline where the
-    story has one, the captions."""
-    tmp = Path(tmp)
-    layers = {"first": first, "chrome": shoot(chrome_html(post.get("topic") or "News", i, n, prep["shown_credit"]), tmp / f"chrome{i}.png"),
-              "head": shoot(head_html(post["headlines"][0]), tmp / f"head{i}.png")}
-    el = ownshort.element(post)
-    win = panel_window(seconds)
-    if el and win:
-        layers["panel"], layers["panel_at"] = shoot(panel_html(el), tmp / f"panel{i}.png"), win
-    if first:
-        layers["sting"] = shoot(sting_html(), tmp / "sting.png")
-    return scene(tmp, f"s{i}", prep["photo"], prep["focus"], seconds, layers, words), (el["kind"] if el and win else None)
-
-
-def build_end(tmp, items, day, words, seconds):
-    tmp = Path(tmp)
-    return scene(tmp, "end", None, None, seconds, {"end": shoot(end_html(items, day), tmp / "end.png")}, words, kind="end")
+def hook_score(post, prep):
+    """How well a story opens the brief: a figure in its headline, a chart of its own, a photo of a person or a place."""
+    return (2 if BM.stat_of(post["headlines"][0]) else 0) + (1 if ownshort.element(post) else 0) + (post.get("score") or 0) / 100
 
 
 def build(posts, out_mp4, key, day=None, fetch=True, ask=None, speak_fn=speak, scripts=None, info=None, budget_check=None):
@@ -457,6 +379,7 @@ def build(posts, out_mp4, key, day=None, fetch=True, ask=None, speak_fn=speak, s
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     info = info if info is not None else {}
+    clock = {"start": time.time()}
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         told = []  # (post, prep, script)
@@ -468,13 +391,14 @@ def build(posts, out_mp4, key, day=None, fetch=True, ask=None, speak_fn=speak, s
             except shorts.PostRefused as e:
                 print(f"voiced: {p['id']} left out: {e}")
                 continue
-            text, problems = (scripts or {}).get(p["id"]) or SP.write(p, ask=ask)
+            text, problems = (scripts or {}).get(p["id"]) or SP.write(p, ask=ask, variant=len(told))
             if problems:
                 print(f"voiced: {p['id']} left out, script failed: {'; '.join(problems)[:200]}")
                 continue
             told.append((p, prep, text))
         if len(told) < 2:
             raise shorts.PostRefused(f"only {len(told)} story with a photo that fits and a script that passes the gate")
+        told.sort(key=lambda x: hook_score(x[0], x[1]), reverse=True)  # the strongest opening first
         closing = closer(day)
         n = len(told)
         need = characters([t_ for _, _, t_ in told]) + len(closing)
@@ -488,32 +412,69 @@ def build(posts, out_mp4, key, day=None, fetch=True, ask=None, speak_fn=speak, s
             voices.append((mp3, ws, VO.duration(mp3)))
         cmp3, cws = speak_fn(closing, tmp / "vend.mp3", key)
         csecs = VO.duration(cmp3)
-        clips, cues, t, scenes_info = [], [], 0.0, []
+        clock["voice"] = time.time()
+        beats, cues, all_words, t, scenes_info = [], [], [], 0.0, []
         for k, ((p, prep, text), (mp3, ws, secs)) in enumerate(zip(told, voices), start=1):
             dur = LEAD + secs + GAP
-            clip, el = build_story(tmp, p, prep, k, n, [(w, a + LEAD, b + LEAD) for w, a, b in ws], dur, first=(k == 1))
-            clips.append(clip)
+            local = [(w, a + LEAD, b + LEAD) for w, a, b in ws]
+            photos = []
+            for j, (path, credit, focus_xy) in enumerate(prep["found"]):
+                try:
+                    photos.append(BM.photo_assets(tmp, f"p{k}-{j}", path, credit, focus_xy))
+                except Exception as e:  # noqa: BLE001  an extra that will not decode is dropped; the main photo must work
+                    if j == 0:
+                        raise
+                    print(f"voiced: extra photo {j} of {p['id']} dropped: {str(e)[:80]}")
+            clip = clip_for(tmp, p, k) if fetch else None
+            el = ownshort.element(p)
+            made = BM.scene_beats(tmp, k, n, p, p.get("topic") or "News", photos, el, local, t, dur, clip=clip, first=(k == 1))
+            beats += [m[0] for m in made]
             cues.append((t + LEAD, mp3))
+            all_words += [(w, a + t, b + t) for w, a, b in local]
             scenes_info.append({"id": p["id"], "headline": p["headlines"][0], "start": round(t, 2), "seconds": round(dur, 2),
-                                "words": len(text.split()), "chars": len(text), "credit": prep["credit"], "element": el,
+                                "words": len(text.split()), "chars": len(text), "credit": prep["credit"],
+                                "pictures": [m[3] for m in made], "cuts": [round(m[1], 2) for m in made],
+                                "element": next((m[3] for m in made if m[3] in ("compare", "history", "stat", "timeline", "added")), None),
                                 "sources": p.get("sources") or [], "script": text})
             t += dur
         end_items = [(p["headlines"][0], shorts.outlets_line(p)) for p, _, _ in told]
         dur = LEAD + csecs + TAIL
-        clips.append(build_end(tmp, end_items, day, [(w, a + LEAD, b + LEAD) for w, a, b in cws], dur))
+        beats.append(BM.anim_beat(tmp, "end", lambda tt: BM.end_frame(end_items, f"{day:%-d %B %Y}", tt), BM.frames_of(t + dur) / FPS - BM.frames_of(t) / FPS,
+                                  2.0, full=True))
         cues.append((t + LEAD, cmp3))
+        all_words += [(w, a + t + LEAD, b + t + LEAD) for w, a, b in cws]
         total = t + dur
         if not SECONDS_MIN <= total <= SECONDS_MAX:
             raise ValueError(f"brief would run {total:.1f} s, outside {SECONDS_MIN:.0f} to {SECONDS_MAX:.0f}")
-        lst = tmp / "scenes.txt"
-        lst.write_text("\n".join(f"file '{c}'" for c in clips))
-        bed = VO.mix(audio.silence(tmp / "bed.wav", total), cues, tmp / "voice.wav", total)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(bed),
-                        "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}", "-r", str(FPS)] + CV.ENCODE + [str(out_mp4)],
-                       check=True, capture_output=True, text=True, timeout=900)
+        clock["beats"] = time.time()
+        caps, _ = caption_stream(tmp, all_words, total)
+        clock["captions"] = time.time()
+        bed = VO.mix(bed_track(tmp, total, cues), cues, tmp / "voice.wav", total)
+        assemble(tmp, beats, caps, bed, total, out_mp4)
+        clock["end"] = time.time()
         info.update(day=f"{day:%Y-%m-%d}", seconds=round(total, 2), scenes=scenes_info, closer=closing,
-                    chars=need, voice=VOICE_ID, model=MODEL)
+                    chars=need, voice=VOICE_ID, model=MODEL,
+                    timing={"voice_and_pictures_fetch": round(clock["voice"] - clock["start"], 1),
+                            "beats": round(clock["beats"] - clock["voice"], 1),
+                            "captions": round(clock["captions"] - clock["beats"], 1),
+                            "final_encode": round(clock["end"] - clock["captions"], 1),
+                            "total": round(clock["end"] - clock["start"], 1)})
     return out_mp4
+
+
+def clip_for(tmp, post, k):
+    """The vetted archive clip for the story, fetched, or None: broll.pick on the headline, the licence read again, no
+    footage of people, and the on-screen label the library requires. Any failure means no clip, never a failed brief."""
+    try:
+        from . import broll
+        clip = broll.pick(post["headlines"][0], seed=post["id"], min_seconds=4)
+        if not clip or not broll.still_ok(clip)[0]:
+            return None
+        path = broll.fetch(clip, Path(tmp) / f"clip{k}.mp4", 6)
+        return {"path": path, "credit": broll.credit(clip), "wh": BM.window_height(*CV.probe_size(path))}
+    except Exception as e:  # noqa: BLE001
+        print(f"voiced: no archive clip for {post['id']}: {str(e)[:80]}")
+        return None
 
 
 # ---- the checks on the file -------------------------------------------------------------------------------------------
@@ -569,7 +530,7 @@ def metadata(info, day, posts):
 
 # ---- local preview ------------------------------------------------------------------------------------------------------
 
-def preview(ids, out_dir, floor=0.0, fetch=True):
+def preview(ids, out_dir, floor=0.0, fetch=True, scripts_from=None, day=None):
     """Render a brief from queue ids into out_dir (mp4, info.json, metadata.json). Never uploads. Reads the key from the
     environment or the Mac keychain (voice.api_key); the key goes nowhere else."""
     key = VO.api_key()
@@ -580,8 +541,11 @@ def preview(ids, out_dir, floor=0.0, fetch=True):
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     info = {}
-    day = desk.now()
-    mp4 = build(posts, out_dir / "brief.mp4", key, day=day, fetch=fetch, info=info)
+    day = day or desk.now()
+    scripts = None
+    if scripts_from:  # an earlier preview's scripts, so a re-render of the picture costs no new text and no new voice
+        scripts = {s["id"]: (s["script"], []) for s in json.loads(Path(scripts_from).read_text())["scenes"]}
+    mp4 = build(posts, out_dir / "brief.mp4", key, day=day, fetch=fetch, info=info, scripts=scripts)
     info["problems"] = audit(mp4)
     (out_dir / "info.json").write_text(json.dumps(info, indent=1))
     (out_dir / "metadata.json").write_text(json.dumps(metadata(info, day, posts), indent=1))

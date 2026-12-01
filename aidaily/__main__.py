@@ -228,6 +228,8 @@ def main(argv=None):
     vb.add_argument("ids", nargs="*", help="preview: queue ids, best first (default: the picked stories)")
     vb.add_argument("--out", default="voiced-brief", help="preview: the folder for brief.mp4, info.json and metadata.json")
     vb.add_argument("--floor", type=float, default=None, help="score floor (default: social_min_score)")
+    vb.add_argument("--scripts", default=None, help="preview: an earlier info.json whose scripts are reused (no new text to write)")
+    vb.add_argument("--day", default=None, help="preview: the brief's date, YYYY-MM-DD (default: today)")
     sub.add_parser("insights", help="weekly numbers from every connected platform, weights and learned timing")
     so = sub.add_parser("seo", help="audit a built site directory for Google News, Discover and Search")
     so.add_argument("dir", nargs="?", default="_site")
@@ -407,7 +409,9 @@ def main(argv=None):
                 print(p["id"], p.get("score"), p["headlines"][0][:80])
             return 0 if picked else 1
         ids = args.ids or [p["id"] for p in voicedbrief.pick(posts, voicedbrief.STORIES + 2, floor=args.floor)]
-        mp4, info = voicedbrief.preview(ids, args.out)
+        from datetime import datetime as _dt
+        day = _dt.strptime(args.day, "%Y-%m-%d").replace(tzinfo=_desk.now().tzinfo) if args.day else None
+        mp4, info = voicedbrief.preview(ids, args.out, scripts_from=args.scripts, day=day)
         print(mp4, f"{info['seconds']} s, {info['chars']} characters", "problems: " + "; ".join(info["problems"]) if info["problems"] else "audit clean")
         return 1 if info["problems"] else 0
     if args.cmd == "shorts":

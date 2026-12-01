@@ -60,3 +60,14 @@ def track(out_wav, seconds, source=None):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(source), "-vn", "-af", af, "-ac", "2",
                     "-c:a", "pcm_s16le", str(out_wav)], check=True, capture_output=True, timeout=120)
     return Path(out_wav)
+
+
+def bed(out_wav, source, seconds, db=-20.0):
+    """A music bed from `source` (a file the owner supplies, with its licence recorded): looped to `seconds`, levelled to
+    -16 LUFS, then set `db` under that, 1 s fades. The voice is levelled to the same -16 and mixed over it (voice.mix), so
+    at -20 the bed sits about 20 LU under the speech."""
+    af = (f"aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3:LRA=7,volume={db}dB,"
+          f"afade=t=in:st=0:d=1,afade=t=out:st={max(0.0, seconds - 1.5):.2f}:d=1.5,atrim=duration={seconds:.2f}")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(source), "-vn", "-t", f"{seconds:.2f}",
+                    "-af", af, "-c:a", "pcm_s16le", str(out_wav)], check=True, capture_output=True, timeout=180)
+    return Path(out_wav)

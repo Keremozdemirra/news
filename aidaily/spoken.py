@@ -292,12 +292,31 @@ def conversions(text, m=None):
     return "\n".join(dict.fromkeys(out))
 
 
-def write(post, ask=None, tries=3):
-    """(script, problems). The model writes, the gate checks; up to two retries with the gate's findings. problems empty: voice it."""
+# The voiced brief tells three stories a day and must not read as one template three times (YouTube's inauthentic-content
+# policy asks for variation and for editorial work that is visible): each story is given a different way in, chosen by its
+# place in the brief, and each beat says why the thing matters in the published copy's own facts.
+STRUCTURES = [
+    "Open on the single most surprising number or fact in PUBLISHED. Then say who is involved, then what happens next or what is "
+    "still open, if PUBLISHED says.",
+    "Open on who did it and what they did, in one plain sentence. Then the detail that makes it unusual, then what it costs or "
+    "changes for the people or companies named.",
+    "Open on the problem or the dispute in one short sentence. Then each side's position in its own sentence, then the one "
+    "concrete fact that shows what is at stake.",
+]
+WHY = ("Each sentence must either add a fact or say why the previous fact matters to someone named in PUBLISHED. Say why it "
+       "matters only through facts PUBLISHED states (an amount, a count, a deadline, a consequence it names); if PUBLISHED does "
+       "not say why it matters, say nothing about significance.")
+
+
+def write(post, ask=None, tries=3, variant=None):
+    """(script, problems). The model writes, the gate checks; up to two retries with the gate's findings. problems empty: voice it.
+    variant: the story's place in the brief; it picks the structure the script follows and asks for the why-it-matters facts."""
     if ask is None:
         from .copy import ask_text as ask
     prompt = PROMPT.format(headline=post["headlines"][0], dek=post.get("dek", ""), body=post.get("body", "") or "",
                            sources=", ".join(post.get("sources") or []), conversions=conversions(published_text(post)) or "none")
+    if variant is not None:
+        prompt = prompt.replace("Return JSON only:", f"Structure for this one: {STRUCTURES[variant % len(STRUCTURES)]}\n{WHY}\n\nReturn JSON only:", 1)
     script, problems = "", ["not written"]
     for _ in range(tries):
         raw = ask(prompt)
