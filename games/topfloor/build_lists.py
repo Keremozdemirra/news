@@ -166,6 +166,14 @@ def members(pid, qid):
     return out
 
 
+def one_country(by):
+    """The country of an item from {0: its own countries, 1: of origin, 2: of its head office}: the first kind it has,
+    and among several of that kind the one its head office is in. Johnson & Johnson carries the United States and the
+    United Kingdom; the smaller id won, and it was missing from the American pharmaceutical companies (1 Dec 2026)."""
+    first = by[min(by)]
+    return min(first & by.get(2, set()) or first)
+
+
 def countries_of(ids):
     """id -> (ISO code, English name) of the country it is in, comes from, or has its head office in."""
     lands = {b["c"]["value"].rsplit("/", 1)[1]: (b["cc"]["value"], b["n"]["value"]) for b in sparql(
@@ -173,15 +181,14 @@ def countries_of(ids):
     out = {}
     for i in range(0, len(ids), 300):
         vals = " ".join("wd:" + q for q in ids[i:i + 300])
-        best = {}
+        found = {}
         # one question per property, own country first: the three in one union time out
         for k, path in enumerate(("wdt:P17", "wdt:P495", "wdt:P159/wdt:P17")):
             for b in sparql(f"SELECT ?x ?c WHERE {{ VALUES ?x {{ {vals} }} ?x {path} ?c }}"):
                 c = b["c"]["value"].rsplit("/", 1)[1]
                 if c in lands:
-                    q = b["x"]["value"].rsplit("/", 1)[1]
-                    best[q] = min(best.get(q, (9, "")), (k, c))
-        out.update({q: lands[c] for q, (_, c) in best.items()})
+                    found.setdefault(b["x"]["value"].rsplit("/", 1)[1], {}).setdefault(k, set()).add(c)
+        out.update({q: lands[one_country(by)] for q, by in found.items()})
         print(f"  countries {min(i + 300, len(ids))}/{len(ids)}", flush=True)
         time.sleep(0.3)
     return out

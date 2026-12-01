@@ -21,7 +21,7 @@
   "airport": {"noexample": ["Dong Hoi Airport", "Tan Son Nhat International Airport", "Da Nang International Airport", "Cam Ranh International Airport", "Cà Mau Airport"], "names": [["Berlin Tegel Airport", "Tegel", "Flughafen Tegel", "TXL"]]},
   "newspaper": {"drop": ["BBC", "Voice of America", "Norwegian Broadcasting Corporation"], "noexample": ["Şalom", "Charlie Hebdo"]},
   "film-studio": {"drop": ["Pornhub", "XVideos", "xHamster", "Brazzers"], "noexample": ["CNN", "Grupo Televisa", "American Broadcasting Company"]},
-  "book-publisher": {"noexample": ["DC Comics", "Square Enix"], "names": [["Random House", "Penguin Random House"], ["Can Yayınları", "Can Yayinlari"]], "drop": ["National Library of Sweden"]},
+  "book-publisher": {"noexample": ["DC Comics", "Square Enix"], "names": [["Random House", "Penguin Random House"], ["Can Yayınları", "Can Yayinlari"]], "drop": ["National Library of Sweden"], "add": ["Q2108217"], "alias": {"Q2108217": ["Macmillan"]}},
   "insurer": {"names": [["Lloyd's of London", "Lloyd's", "Lloyds of London"], ["Anadolu Sigorta"], ["Aviva"]], "noexample": ["HSBC", "Berkshire Hathaway"]},
   "hotel": {"names": [["Steigenberger Hotels", "Steigenberger"]], "noexample": ["Hard Rock Cafe", "Thomas Cook Group"]},
   "fashion": {"names": [["Chanel"], ["Dior", "Christian Dior"], ["Balenciaga"], ["Mavi", "Mavi Jeans"]]},

@@ -136,6 +136,19 @@ class TopfloorAnswers(unittest.TestCase):
         for a, b in [("KÖFTECİ YUSUF", "kofteci yusuf"), ("KÖFTECI YUSUF", "köfteci yusuf"), ("IŞIK", "ışık"), ("İŞ BANKASI", "is bankasi"), ("ÇAĞDAŞ", "cagdas"), ("ŞOK", "sok"), ("ÜLKER", "ulker")]:
             self.assertEqual(names.norm(a), names.norm(b), (a, b))
 
+    def test_a_firm_with_two_countries_belongs_to_the_one_its_head_office_is_in(self):
+        """Cold play, 1 Dec 2026: Johnson & Johnson was refused as a pharmaceutical company from the United States
+        (Wikidata gives it the US and the UK, and the smaller id won); Macmillan was no book publisher at all."""
+        from build_lists import one_country
+        self.assertEqual(one_country({0: {"Q30", "Q145"}, 2: {"Q30"}}), "Q30")
+        self.assertEqual(one_country({0: {"Q145"}, 2: {"Q30"}}), "Q145", "its own country comes before its head office's")
+        self.assertEqual(one_country({1: {"Q183"}, 2: {"Q30"}}), "Q183")
+        self.assertEqual(one_country({0: {"Q30", "Q145"}}), "Q145", "nothing to choose by: the same one every build")
+        import build_data
+        pharma = build_data.load_list("pharma")
+        self.assertIsNotNone(names.find(build_data.cut(pharma, "US"), "pharma", "Johnson & Johnson"))
+        self.assertIsNotNone(names.find(entries("book-publisher"), "book-publisher", "Macmillan"))
+
     def test_every_prompt_has_a_list_and_it_is_not_thin(self):
         from build_lists import POOL
         for pid, _, _ in POOL:
