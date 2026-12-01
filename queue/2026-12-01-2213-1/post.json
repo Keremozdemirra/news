@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-01-2213-1",
+ "batch": "2026-12-01-2213",
+ "n": 1,
+ "created": "2026-12-01T22:13:58+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Orange County board votes 3-2 to drop John Wayne's name from airport\n\nThe board of supervisors voted 3-2 on Tuesday, citing racist and bigoted comments by the late actor. The vote came weeks after the county's board of supervisors rejected Wayne's nomination for the Orange County Hall of Fame. Wayne made the comments in a 1971 Playboy magazine interview, Variety reported. Wayne was a former resident of Newport Beach.\n\nReported by The Guardian; Variety.\n\nSend this to a colleague who follows policy.\n\n#politics #johnwayne\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county"
+ ],
+ "links": [
+  "https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
+  "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county"
+ ],
+ "headlines": [
+  "Orange County board votes 3-2 to drop John Wayne's name from airport"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.123,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "John Wayne",
+ "person_role": "American actor, Western film star",
+ "image_query": "John Wayne Airport",
+ "orgs": [
+  "Orange County Hall of Fame"
+ ],
+ "venue": "John Wayne Airport",
+ "logo_names": [],
+ "dek": "The board of supervisors voted 3-2 on Tuesday, citing racist and bigoted comments by the late actor.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The vote came weeks after the county's board of supervisors rejected Wayne's nomination for the Orange County Hall of Fame. Wayne made the comments in a 1971 Playboy magazine interview, Variety reported. Wayne was a former resident of Newport Beach.",
+ "supported": "442476d22bd0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-01T21:29:42+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-01T21:54:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county",
+  "https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a fall the dek and report do not state"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-01-2213-2",
+ "batch": "2026-12-01-2213",
+ "n": 2,
+ "created": "2026-12-01T22:14:00+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cerebras stock rises 17% after Nvidia partnership\n\nCerebras (NASDAQ: CBRS) · Markets\n\nCerebras shares gained 17% but remain well below their IPO price. The partnership covers AI inference. It combines hardware from both companies through Nvidia's Dynamo software system.\n\nFrom the filing: Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by MarketWatch; CNBC.\n\nSend this to a colleague who covers Cerebras.\n\n#markets #cerebras\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+  "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+ ],
+ "headlines": [
+  "Cerebras stock rises 17% after Nvidia partnership"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.394,
+ "figure": "17%",
+ "company": "Cerebras",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "CBRS"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Cerebras wafer scale engine",
+ "orgs": [
+  "Cerebras",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Cerebras"
+ ],
+ "dek": "Cerebras shares gained 17% but remain well below their IPO price.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The partnership covers AI inference. It combines hardware from both companies through Nvidia's Dynamo software system.",
+ "supported": "bf496c373de7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "MarketWatch",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-01T21:06:25+00:00"
+  ],
+  [
+   "MarketWatch",
+   "2026-12-01T21:44:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "17%",
+    "quote": "Cerebras stock soars 17% on Nvidia AI inference partnership.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+  "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Cerebras",
+   "file": "Cerebras logo.svg",
+   "licence": "Public domain",
+   "creator": "Cerebras Systems",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cerebras_logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "caption states numbers the article does not: ['10', '26', '46.74', '96.22', '2026']"
+ ]
+}

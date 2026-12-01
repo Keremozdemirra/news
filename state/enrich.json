@@ -649,6 +649,97 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-01T22:12:26+00:00",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county",
+   "urls": [
+    "https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
+    "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-01T22:12:26+00:00",
+   "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+   "urls": [
+    "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+    "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T22:12:26+00:00",
+   "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+   "urls": [
+    "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Lumentum Holdings reported revenue of $3.01 billion for the year ended Jun 27, 2026, in its 10-K filed Aug 17, 2026, against $1.65 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/0001628280-26-057358-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001633978 10-K filed 2026-08-17: 2025-06-29 to 2026-06-27 val 3014000000; year earlier 2024-06-30 to 2025-06-28 val 1645000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001633978/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-06-27"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T22:12:26+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Okta reported revenue of $805.0 million for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $728.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000069/0001660134-26-000069-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001660134 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 805000000; year earlier 2025-05-01 to 2025-07-31 val 728000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001660134/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-07-31"
+    },
+    {
+     "text": "Okta reported net income of $116.0 million for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $67.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000069/0001660134-26-000069-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001660134 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 116000000; year earlier 2025-05-01 to 2025-07-31 val 67000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001660134/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-31"
+    }
+   ]
   }
  ]
 }

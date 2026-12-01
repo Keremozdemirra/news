@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-01-markets-b",
+ "kind": "story",
+ "created": "2026-12-01T22:12:26+00:00",
+ "publish_after": "2026-12-01T22:13:26+00:00",
+ "status": "held",
+ "story": "story.jpg",
+ "urls": [],
+ "headlines": [
+  "Markets close: rates"
+ ],
+ "after": "2026-12-01-markets",
+ "held": [
+  "visual gate: empty band 27% of the canvas deep"
+ ]
+}

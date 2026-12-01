@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-01-2213-3",
+ "batch": "2026-12-01-2213",
+ "n": 3,
+ "created": "2026-12-01T22:14:02+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Okta shares fall as fourth-quarter outlook misses expectations\n\nOkta posted a strong third quarter, with growing demand from companies protecting themselves against AI-enabled threats.\n\nFrom the filing: Okta reported revenue of $805.0 million for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $728.0 million a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by Bloomberg.\n\nSend this to a colleague who covers Okta.\n\n#markets #okta\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats"
+ ],
+ "headlines": [
+  "Okta shares fall as fourth-quarter outlook misses expectations"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.12,
+ "figure": "",
+ "company": "Okta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Okta"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Okta posted a strong third quarter, with growing demand from companies protecting themselves against AI-enabled threats.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "b8b432b9f9de",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-01T21:05:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Okta reported revenue of $805.0 million for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $728.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000069/0001660134-26-000069-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001660134 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 805000000; year earlier 2025-05-01 to 2025-07-31 val 728000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-31"
+  },
+  {
+   "text": "Okta reported net income of $116.0 million for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $67.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000069/0001660134-26-000069-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001660134 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 116000000; year earlier 2025-05-01 to 2025-07-31 val 67000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-31"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Okta reported revenue of $805.0 million for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $728.0 million a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000069/0001660134-26-000069-index.htm"
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause 'as fourth-quarter outlook misses expectations' is not in the dek or report",
+  "headline claims a fall the dek and report do not state",
+  "caption states numbers the article does not: ['10', '27', '31', '728.0', '805.0', '2026']"
+ ]
+}
