@@ -611,6 +611,12 @@
    "checked": 5,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T22:32:25+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1063,6 +1069,22 @@
    "text": "South Africa's central bank speeds up release of rand assets",
    "why": "Source says bank only plans to speed up; headline asserts it.",
    "at": "2026-12-01T20:39:19+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
+   "headline": "Hizbollah supporters block Beirut streets over cabinet ruling on truck case",
+   "claim": "S1",
+   "text": "Lebanon's government is attempting to disarm the militant group Hizbollah.",
+   "why": "source gives 'attempts to disarm', not that the government is doing it.",
+   "at": "2026-12-01T22:32:25+00:00"
+  },
+  {
+   "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+   "headline": "Marvell shares drop as the pending Lumentum deal weighs on results",
+   "claim": "H",
+   "text": "Marvell shares drop as the pending Lumentum deal weighs on results",
+   "why": "source says earnings upbeat; deal clouds the stock, not results.",
+   "at": "2026-12-01T22:32:25+00:00"
   }
  ]
 }

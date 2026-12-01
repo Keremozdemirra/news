@@ -740,6 +740,23 @@
      "period": "2026-07-31"
     }
    ]
+  },
+  {
+   "at": "2026-12-01T22:31:15+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "The order finds a willful violation of Exchange Act Rule 906(c).",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+     "evidence": "The SEC\u2019s order finds that Morgan Stanley willfully violated Exchange Act Rule 906(c). Without admitting the SEC\u2019s findings, Morgan Stanley consented to a cease-and-desist order and a censure.",
+     "kind": "release"
+    }
+   ]
   }
  ]
 }

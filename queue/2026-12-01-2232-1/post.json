@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-01-2232-1",
+ "batch": "2026-12-01-2232",
+ "n": 1,
+ "created": "2026-12-01T22:32:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Morgan Stanley Headquarters (48105951892).jpg",
+   "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh from New York, NY, USA",
+    "licence": "CC BY 2.0",
+    "file": "Morgan Stanley Headquarters (48105951892).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Headquarters_%2848105951892%29.jpg",
+    "title": "Morgan Stanley Headquarters (48105951892)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Morgan Stanley units settle SEC charges\n\nMorgan Stanley (NYSE: MS) · Business\n\nThe SEC says three registered security-based swap dealers in the bank's group settled the charges. The SEC's settled charges name Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC and Morgan Stanley Europe SE.\n\nReported by US SEC.\n\nSend this to a colleague who covers Morgan Stanley.\n\n#business #morganstanley\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+ ],
+ "headlines": [
+  "Morgan Stanley units settle SEC charges"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Morgan Stanley Headquarters (48105951892).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.76,
+ "figure": "",
+ "company": "Morgan Stanley",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "MS"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Morgan Stanley",
+  "SEC"
+ ],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [
+  "Morgan Stanley"
+ ],
+ "dek": "The SEC says three registered security-based swap dealers in the bank's group settled the charges.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The SEC's settled charges name Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC and Morgan Stanley Europe SE.",
+ "supported": "e34000acf3e6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-01T21:00:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+ ],
+ "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Morgan Stanley Headquarters (48105951892).jpg",
+ "logo_meta": [
+  {
+   "name": "Morgan Stanley",
+   "file": "Morgan Stanley Logo 2024.png",
+   "licence": "Public domain",
+   "creator": "Morgan Stanley",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Logo_2024.png",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Ajay Suresh from New York, NY, USA",
+  "licence": "CC BY 2.0",
+  "file": "Morgan Stanley Headquarters (48105951892).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Headquarters_%2848105951892%29.jpg",
+  "title": "Morgan Stanley Headquarters (48105951892)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T22:32:50+00:00",
+ "story": ""
+}
