@@ -13,8 +13,9 @@
   "none": 31
  },
  "2026-12-01": {
-  "none": 2,
+  "none": 3,
   "scene": 2,
-  "photo+": 2
+  "photo+": 2,
+  "photo": 1
  }
 }

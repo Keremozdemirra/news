@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-01-0244-2",
+ "batch": "2026-12-01-0244",
+ "n": 2,
+ "created": "2026-12-01T02:44:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Song Tao 2019 (cropped).jpg",
+   "credit": "Photo: Karl Norman Alonoz for the Presidential Communications Operations Office, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Karl Norman Alonoz for the Presidential Communications Operations Office",
+    "licence": "Public domain",
+    "file": "Song Tao 2019 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Song_Tao_2019_%28cropped%29.jpg",
+    "title": "Song Tao 2019 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Song Tao hosts Taiwan's Kuomintang delegation in Beijing after election loss\n\nKMT vice-chairman Chang Jung-kung headed the delegation. Song Tao heads China's Taiwan Affairs Office. China repeated its call for reunification. The Kuomintang traditionally favors close ties with Beijing.\n\nReported by The Japan Times; The Straits Times.\n\nSend this to a colleague who follows policy.\n\n#politics #kuomintang #elections\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+  "https://www.straitstimes.com/asia/east-asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification"
+ ],
+ "headlines": [
+  "Song Tao hosts Taiwan's Kuomintang delegation in Beijing after election loss"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Song Tao 2019 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.137,
+ "figure": "",
+ "company": "Kuomintang",
+ "ticker": null,
+ "person": "Song Tao",
+ "person_role": "Chinese official, head of Taiwan Affairs Office",
+ "image_query": "",
+ "orgs": [
+  "Kuomintang",
+  "Taiwan Affairs Office",
+  "Democratic Progressive Party"
+ ],
+ "venue": "Taiwan Affairs Office",
+ "logo_names": [],
+ "dek": "KMT vice-chairman Chang Jung-kung headed the delegation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Song Tao heads China's Taiwan Affairs Office. China repeated its call for reunification. The Kuomintang traditionally favors close ties with Beijing.",
+ "supported": "0897198b3293",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-11-30T23:52:36+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-01T02:29:00+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+  "https://www.straitstimes.com/asia/east-asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification"
+ ],
+ "credit": "Photo: Karl Norman Alonoz for the Presidential Communications Operations Office, Public domain, via Wikimedia Commons",
+ "credit_file": "Song Tao 2019 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Karl Norman Alonoz for the Presidential Communications Operations Office",
+  "licence": "Public domain",
+  "file": "Song Tao 2019 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Song_Tao_2019_%28cropped%29.jpg",
+  "title": "Song Tao 2019 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause 'after election loss' is not in the dek or report"
+ ]
+}
