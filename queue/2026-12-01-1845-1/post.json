@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-01-1845-1",
+ "batch": "2026-12-01-1845",
+ "n": 1,
+ "created": "2026-12-01T18:45:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US job openings rise in October to the highest in more than two years\n\nOpenings in October reached their highest level since 2024, Bloomberg reported.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate has been 3.75% to 4.00% since Sep 17, 2026, up from 3.50% to 3.75%. Source: Federal Reserve Board via FRED.\n\nReported by The Globe and Mail; Bloomberg.\n\nSend this to a colleague who tracks the economy.\n\n#economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
+  "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/"
+ ],
+ "headlines": [
+  "US job openings rise in October to the highest in more than two years"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.065,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "help wanted sign",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Openings in October reached their highest level since 2024, Bloomberg reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "fdc25e2364f8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-01T15:02:16+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-01T18:03:48+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate has been 3.75% to 4.00% since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-01 3.75; DFEDTARU 2026-12-01 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in October 2026, against 3.75% in September 2026. FRED FEDFUNDS: 2026-09-01 3.75; 2026-10-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-01"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in October 2026, against 3.75% in September 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-01 3.75; DFEDTARU 2026-12-01 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in October 2026, against 3.75% in September 2026. FRED FEDFUNDS: 2026-09-01 3.75; 2026-10-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-10-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate has been 3.75% to 4.00% since Sep 17, 2026, up from 3.50% to 3.75%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/",
+  "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo",
+  "caption states numbers the article does not: ['3.50', '3.75', '4.00', '17', '2026']"
+ ]
+}

@@ -551,6 +551,12 @@
    "checked": 7,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T18:45:14+00:00",
+   "checked": 9,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -961,6 +967,23 @@
    "text": "Google DeepMind announced CellGemma on Tuesday, and SiliconANGLE describes the model as lightweight.",
    "why": "Sources say 'announced today'; no weekday given",
    "at": "2026-12-01T17:29:17+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/",
+   "headline": "US job openings rise in October to the highest in more than two years",
+   "claim": "W",
+   "text": "US job seekers see more openings and fewer layoffs.",
+   "why": "Sources say openings rose and layoffs fell; nothing about job seekers.",
+   "verdict": "line dropped",
+   "at": "2026-12-01T18:45:14+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+   "headline": "India's Lok Sabha passes Modi government's bills to expand parliament",
+   "claim": "H",
+   "text": "India's Lok Sabha passes Modi government's bills to expand parliament",
+   "why": "Sources never name India or the Lok Sabha; say 'lower House'.",
+   "at": "2026-12-01T18:45:14+00:00"
   }
  ]
 }

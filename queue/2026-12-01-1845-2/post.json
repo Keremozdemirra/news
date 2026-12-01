@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-01-1845-2",
+ "batch": "2026-12-01-1845",
+ "n": 2,
+ "created": "2026-12-01T18:45:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Amazon Hyderabad Campus Telangana India.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Amazon Hyderabad Campus Telangana India.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus_Telangana_India.jpg",
+    "title": "Amazon Hyderabad Campus Telangana India",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Amazon plans to raise $13 billion in convertible notes sale\n\nAmazon (NASDAQ: AMZN) · Business\n\nInitial buyers have an option to take up to $2 billion more, which would bring the total to $15 billion. Amazon announced the plan on Tuesday. Amazon plans to sell the senior notes in a private offering.\n\nReported by The Information; CNA.\n\nSend this to a colleague who covers Amazon.\n\n#business #amazon\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/amazon-aims-raise-13-billion-through-convertible-bonds-sale-6596446",
+  "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale"
+ ],
+ "headlines": [
+  "Amazon plans to raise $13 billion in convertible notes sale"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Amazon Hyderabad Campus Telangana India.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.645,
+ "figure": "$13B",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Amazon Spheres",
+ "orgs": [
+  "Amazon"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Amazon"
+ ],
+ "dek": "Initial buyers have an option to take up to $2 billion more, which would bring the total to $15 billion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Amazon announced the plan on Tuesday. Amazon plans to sell the senior notes in a private offering.",
+ "supported": "7f0e3d2bc946",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Information",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-01T14:00:51+00:00"
+  ],
+  [
+   "The Information",
+   "2026-12-01T18:33:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "$13 billion",
+    "quote": "Amazon Plans $13 Billion Convertible Debt Sale.",
+    "outlet": "The Information",
+    "url": "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 44,
+    "s": "$2 billion",
+    "quote": "… to buy up to an additional $2 billion of debt, which would …",
+    "outlet": "The Information",
+    "url": "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 92,
+    "s": "$15 billion",
+    "quote": "… which would bring the total deal size to $15 billion.",
+    "outlet": "The Information",
+    "url": "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale",
+  "https://www.channelnewsasia.com/business/amazon-aims-raise-13-billion-through-convertible-bonds-sale-6596446"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Amazon Hyderabad Campus Telangana India.jpg",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Amazon Hyderabad Campus Telangana India.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Amazon_Hyderabad_Campus_Telangana_India.jpg",
+  "title": "Amazon Hyderabad Campus Telangana India",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 13 is not in the dek or report"
+ ]
+}
