@@ -197,7 +197,14 @@ class Pacing(Tmp):
         self.assertEqual(got["instagram"]["before"], {"n": 1, "median": 400})
         self.assertEqual(got["instagram"]["after"], {"n": 1, "median": 900})
         self.assertEqual(got["bluesky"]["after"]["median"], 4)
-        self.assertEqual(json.loads(Path(__file__).resolve().parent.parent.joinpath("state", "pace.json").read_text())["pacing_start"], start)
+        # the day is kept in state/pace.json through a block and a ramp step (both rewrite the file); read here from a
+        # temporary state, since the live file is the desk's to change
+        desk._save(desk.STATE / "pace.json", {"cap": 10, "since": "2026-11-29T00:00:00+00:00", "last_block": "", "pacing_start": start})
+        with mock.patch("sys.stdout"):
+            desk.note_block('{"code": 4}')
+            with mock.patch.object(insights, "learned_value", return_value=False):
+                desk.ramp()
+        self.assertEqual(json.loads((desk.STATE / "pace.json").read_text())["pacing_start"], start)
 
     def test_the_digest_skips_off_lane_stories_but_carries_what_telegram_already_sent(self):
         """The digest is a roundup of the day. E086 left out every story Telegram had carried, and with Telegram mirroring

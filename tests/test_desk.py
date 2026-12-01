@@ -2258,11 +2258,24 @@ class Hardening(Tmp):
         self.assertNotIn("IG_TOKEN", seen["env"])
 
     def test_the_committed_cooldown_blocks_until_the_known_time(self):
-        real = json.loads((Path(__file__).resolve().parent.parent / "state" / "cooldown.json").read_text())
-        real = real.get("was", real)  # recover.py clears an expired cooldown and keeps the old record under "was"
-        # set for 16:15; Kerem ended it early on 2026-11-27, so it may end sooner but never later
-        self.assertLessEqual(real["until"], "2026-11-27T16:15:00+00:00")
-        self.assertEqual(real["error"], "manual: Instagram action block 2026-11-26")
+        """The 26 Nov 2026 action block as it was committed. Read from a temporary state: the live state/cooldown.json is
+        rewritten by the next block or cleared by recover.py, and a test pinned to it went red twice on 1 Dec."""
+        from datetime import datetime, timezone
+        from aidaily import recover
+        record = {"until": "2026-11-27T16:15:00+00:00", "set": "2026-11-26T16:15:00+00:00",
+                  "error": "manual: Instagram action block 2026-11-26"}
+        desk._save(desk.STATE / "cooldown.json", record)
+        before, after = datetime(2026, 11, 27, 16, 14, tzinfo=timezone.utc), datetime(2026, 11, 27, 16, 15, tzinfo=timezone.utc)
+        with mock.patch.object(desk, "now", return_value=before):
+            self.assertEqual(desk.cooldown_until(), datetime(2026, 11, 27, 16, 15, tzinfo=timezone.utc))
+        with mock.patch.object(desk, "now", return_value=after):
+            self.assertIsNone(desk.cooldown_until())
+        with mock.patch("sys.stdout"):
+            recover.stale_cooldown("instagram", after, path=desk.STATE / "recoveries.json")
+        cleared = json.loads((desk.STATE / "cooldown.json").read_text())
+        self.assertEqual(cleared["was"], record)  # the old record is kept under "was", and blocks nothing
+        with mock.patch.object(desk, "now", return_value=before):
+            self.assertIsNone(desk.cooldown_until())
 
 
 class SourceCtaAndReminders(unittest.TestCase):
