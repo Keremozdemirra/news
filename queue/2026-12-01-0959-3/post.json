@@ -98,5 +98,16 @@
  "issue": 54,
  "attempted": "2026-12-01T12:20:14+00:00",
  "media_id": "17937982590145588",
- "permalink": "https://www.instagram.com/p/DgZ9zy3D1Hp/"
+ "permalink": "https://www.instagram.com/p/DgZ9zy3D1Hp/",
+ "platforms": {
+  "threads": {
+   "id": "18018520694990149",
+   "url": "https://www.threads.com/@boardread/post/DgarlfdGdhG",
+   "at": "2026-12-01T19:01:43+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18156959083550341"
+   }
+  }
+ }
 }
