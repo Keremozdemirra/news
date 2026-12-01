@@ -18,6 +18,7 @@ The health issue names the secret ("Threads rejects its credential ... Store a n
 | `BSKY_APP_PASSWORD` | Bluesky, Settings, App passwords: delete the old one, create a new one. |
 | `TG_BOT_TOKEN` | @BotFather, `/revoke`, then `/token` for the same bot. |
 | `CLAUDE_CODE_OAUTH_TOKEN` | `claude setup-token` on your machine. |
+| `SECRETS_PAT` | Lets `token-refresh.yml` store the refreshed `THREADS_TOKEN` and its new date in `desk.json` every Monday. GitHub, Settings, Developer settings, Fine-grained tokens: this repository only, permission Secrets read and write, nothing else. Without it the weekly run logs one line and the Threads token has to be renewed by hand as above. |
 
 If a token may have leaked (seen in a log, a file, a commit): revoke it at the platform first, store the new one, and only then clean up where it appeared.
 

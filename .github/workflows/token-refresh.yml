@@ -1,0 +1,41 @@
+name: token-refresh
+# Weekly: renews THREADS_TOKEN (a 60-day token, refreshable once 24 hours old) and stores the new value back as the
+# secret, then records its new end in desk.json token_expiry; reads the Instagram token's end from Meta and records it
+# (a system-user token with no end is left out). aidaily/tokens.py holds the docs read and why Instagram is not refreshed.
+# The tick starts it on Mondays (GitHub does not fire this repo's cron schedules; the schedule below is a spare).
+# SECRETS_PAT: fine-grained, this repository only, Secrets read/write; it reaches only the step that writes the secret.
+# Without it the run logs one line and stays green.
+on:
+  schedule:
+    - cron: "23 7 * * 1"
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: token-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    permissions:
+      contents: write   # the commit of the new dates in desk.json
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Instagram token end
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 -m aidaily tokens instagram
+      - name: Refresh the Threads token
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+        run: python3 -m aidaily tokens threads
+      - name: Commit
+        if: always()
+        run: |
+          git add desk.json
+          scripts/commit.sh "desk: token dates $(date -u +%F-%H%M)"

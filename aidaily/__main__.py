@@ -243,6 +243,8 @@ def main(argv=None):
     sd.add_argument("--id", action="append", help="only this post (repeatable)")
     sd.add_argument("--force", action="store_true", help="redo posts that already have a record")
     sd.add_argument("--cards", metavar="DIR", help="write each share card (diff.jpg) into DIR/<post id>/")
+    tk = sub.add_parser("tokens", help="token-refresh.yml: refresh THREADS_TOKEN into its secret, or record the Instagram token's end")
+    tk.add_argument("which", choices=["threads", "instagram"])
     sub.add_parser("corrections-push", help="carry new corrections to Bluesky, Threads, Telegram and Instagram (desk.json propagate_corrections)")
     co = sub.add_parser("corrections", help="the approval gate for correction replies: list the drafts, approve or reject one")
     co.add_argument("action", choices=["list", "approve", "reject"])
@@ -513,6 +515,9 @@ def main(argv=None):
         print(f"corrections: {args.id} for {d['post']} {verb} by {args.by}"
               + ("; recorded, but only a draft whose text is the fixed template is ever sent" if verb == "approved" else "; it will not be sent"))
         return 0
+    if args.cmd == "tokens":
+        from . import tokens
+        return tokens.threads() if args.which == "threads" else tokens.instagram()
     if args.cmd == "corrections-push":
         from . import corrections_push
         corrections_push.run()  # a refusal is stored on the post and retried by the next run; it never turns the run red
