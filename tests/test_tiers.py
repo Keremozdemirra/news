@@ -211,9 +211,9 @@ class Social(Tmp):
         with mock.patch.dict(desk.CONFIG, {"facebook_floor_hour": 24, "facebook_daily_min": 2, "platform_slots_utc": {}}):
             self.run_social()
         self.assertNotIn("facebook", [n for n, _ in self.sent])
-        # the bar is min(facebook_min_score, social_min_score) while under the minimum: 8.0 is under it
+        # the bar is min(facebook_min_score, facebook_floor_score) while under the minimum: 8.0 is under 9.0
         with mock.patch.dict(desk.CONFIG, {"facebook_floor_hour": 0, "facebook_daily_min": 2, "facebook_min_score": 12,
-                                           "social_min_score": 9.0, "platform_slots_utc": {}}):
+                                           "facebook_floor_score": 9.0, "platform_slots_utc": {}}):
             self.sent.clear()
             self.web("low", 8.0, layout="photo")
             for pid in ("a",):  # leave only the low story open to the Page
