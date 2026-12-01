@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-01-2011-3",
+ "batch": "2026-12-01-2011",
+ "n": 3,
+ "created": "2026-12-01T20:12:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Channel 4 pulls Huw Edwards documentary hours before broadcast\n\nChief executive Priya Dogra says she paused the broadcast after levels of concern from victims' groups. Dogra issued her statement only hours before the documentary was due to premiere. She named survivors, campaigners, the victims' commissioner and the wider audience as sources of representations during the day. Dogra said: \"I have decided to pause tonight's broadcast.\"\n\nReported by The Guardian; Variety.\n\nSend this to a colleague who covers Channel 4.\n\n#business #channel4\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/huw-edwards-doc-pulled-by-channel-4-hours-before-broadcast-1236962239/",
+  "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
+  "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news"
+ ],
+ "headlines": [
+  "Channel 4 pulls Huw Edwards documentary hours before broadcast"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.006,
+ "figure": "",
+ "company": "Channel 4",
+ "ticker": null,
+ "person": "Priya Dogra",
+ "person_role": "British media executive, Channel 4 chief executive",
+ "image_query": "Channel 4 headquarters",
+ "orgs": [
+  "Channel 4",
+  "BBC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Chief executive Priya Dogra says she paused the broadcast after levels of concern from victims' groups.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Dogra issued her statement only hours before the documentary was due to premiere. She named survivors, campaigners, the victims' commissioner and the wider audience as sources of representations during the day. Dogra said: \"I have decided to pause tonight's broadcast.\"",
+ "supported": "d76e1d56305f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-01T18:05:12+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-01T19:02:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
+  "https://variety.com/2026/tv/news/huw-edwards-doc-pulled-by-channel-4-hours-before-broadcast-1236962239/",
+  "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 4 is not in the dek or report",
+  "no photo"
+ ]
+}

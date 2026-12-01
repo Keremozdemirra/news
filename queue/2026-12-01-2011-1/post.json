@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-01-2011-1",
+ "batch": "2026-12-01-2011",
+ "n": 1,
+ "created": "2026-12-01T20:12:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "FAA Administrator Bryan Bedford.jpg",
+   "credit": "Photo: Federal Aviation Administration, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Federal Aviation Administration",
+    "licence": "Public domain",
+    "file": "FAA Administrator Bryan Bedford.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg",
+    "title": "FAA Administrator Bryan Bedford",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "FAA chief says bad router installation caused Nov. 13 nationwide ground stop\n\nBryan Bedford\n\nL3Harris Technologies, which maintains the system, said Monday that an incompatibility between two router types overwhelmed the network. Bryan Bedford, the FAA administrator, told Congress a new router was installed badly at a remote site in El Dorado, Arkansas. The router sat on a fiber optic line, and the device set off a cascading flood of messages across the FAA network. The rare ground stop delayed or canceled thousands of US flights.\n\nReported by CNBC; The New York Times; The Guardian.\n\nSend this to a colleague who follows tech.\n\n#tech #l3harristechnologies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+  "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+  "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa"
+ ],
+ "headlines": [
+  "FAA chief says bad router installation caused Nov. 13 nationwide ground stop"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "FAA Administrator Bryan Bedford.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 9.967,
+ "figure": "",
+ "company": "L3Harris Technologies",
+ "ticker": null,
+ "person": "Bryan Bedford",
+ "person_role": "American aviation executive, Federal Aviation Administration administrator",
+ "image_query": "air traffic control tower",
+ "orgs": [
+  "Federal Aviation Administration",
+  "L3Harris Technologies"
+ ],
+ "venue": "Federal Aviation Administration",
+ "logo_names": [],
+ "dek": "L3Harris Technologies, which maintains the system, said Monday that an incompatibility between two router types overwhelmed the network.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bryan Bedford, the FAA administrator, told Congress a new router was installed badly at a remote site in El Dorado, Arkansas. The router sat on a fiber optic line, and the device set off a cascading flood of messages across the FAA network. The rare ground stop delayed or canceled thousands of US flights.",
+ "supported": "7a7a7b65e96c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The New York Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-01T11:14:09+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-01T18:36:16+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T19:55:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+  "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+  "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa"
+ ],
+ "credit": "Photo: Federal Aviation Administration, Public domain, via Wikimedia Commons",
+ "credit_file": "FAA Administrator Bryan Bedford.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Federal Aviation Administration",
+  "licence": "Public domain",
+  "file": "FAA Administrator Bryan Bedford.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg",
+  "title": "FAA Administrator Bryan Bedford",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "FAA chief says bad router installation caused Nov. 13 nationwide ground stop",
+  "photo_file": "FAA Administrator Bryan Bedford.jpg",
+  "credit": "Photo: Federal Aviation Administration, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "held",
+ "publish_after": "2026-12-01T20:16:49+00:00",
+ "story": "",
+ "held": [
+  "headline number 13 is not in the dek or report"
+ ]
+}

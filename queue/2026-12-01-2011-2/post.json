@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-01-2011-2",
+ "batch": "2026-12-01-2011",
+ "n": 2,
+ "created": "2026-12-01T20:12:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Supreme Court justices divide over Alaska's seizure of a pilot's plane\n\nThe dispute turns on the Excessive Fines Clause, which prohibits unduly harsh financial penalties. Alaska seeks to seize the airplane of a pilot convicted of trying to transport a passenger's beer into a tiny village where alcohol is banned.\n\nReported by Al Jazeera; Bloomberg.\n\nSend this to a colleague who follows policy.\n\n#politics #alaska\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-01/supreme-court-divided-on-seizure-of-plane-in-alaska-beer-clash"
+ ],
+ "headlines": [
+  "Supreme Court justices divide over Alaska's seizure of a pilot's plane"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.554,
+ "figure": "",
+ "company": "Alaska",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "bush plane Alaska",
+ "orgs": [
+  "US Supreme Court",
+  "Alaska"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "The dispute turns on the Excessive Fines Clause, which prohibits unduly harsh financial penalties.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Alaska seeks to seize the airplane of a pilot convicted of trying to transport a passenger's beer into a tiny village where alcohol is banned.",
+ "supported": "eb03de4da8aa",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-01T17:19:45+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-01T19:25:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/1/us-supreme-court-split-over-alaskas-seizure-of-plane-for-smuggled-beers?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-01/supreme-court-divided-on-seizure-of-plane-in-alaska-beer-clash"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
