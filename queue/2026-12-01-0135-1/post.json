@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-01-0135-1",
+ "batch": "2026-12-01-0135",
+ "n": 1,
+ "created": "2026-12-01T01:35:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Staeubli Robots line.jpg",
+   "credit": "Photo: Clemenspool, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Clemenspool",
+    "licence": "CC0",
+    "file": "Staeubli Robots line.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Staeubli_Robots_line.jpg",
+    "title": "Staeubli Robots line",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Xpeng CEO expects robot profit to top car profit in three to five years\n\nXpeng (NYSE: XPEV) · Business\n\nHe Xiaopeng says the humanoid robot technology has yet to be commercialized at scale. China's domestic car market is contracting. Chinese automakers face growing scrutiny abroad.\n\nReported by The Straits Times; Bloomberg.\n\nSend this to a colleague who covers Xpeng.\n\n#business #xpeng #earnings\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/xpeng-says-robots-could-overtake-cars-in-profits-by-decade-s-end",
+  "https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end"
+ ],
+ "headlines": [
+  "Xpeng CEO expects robot profit to top car profit in three to five years"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "Staeubli Robots line.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Electric car charging points in a car park",
+ "score": 8.083,
+ "figure": "",
+ "company": "Xpeng",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "XPEV"
+ },
+ "person": "",
+ "person_role": "Chinese entrepreneur, Xpeng chief executive",
+ "image_query": "Xpeng P7",
+ "orgs": [
+  "Xpeng"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Xpeng"
+ ],
+ "dek": "He Xiaopeng says the humanoid robot technology has yet to be commercialized at scale.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China's domestic car market is contracting. Chinese automakers face growing scrutiny abroad.",
+ "supported": "30d4680b2110",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-11-30T23:00:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T01:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end",
+  "https://www.bloomberg.com/news/articles/2026-11-30/xpeng-says-robots-could-overtake-cars-in-profits-by-decade-s-end"
+ ],
+ "credit": "Photo: Clemenspool, CC0, via Wikimedia Commons",
+ "credit_file": "Staeubli Robots line.jpg",
+ "logo_meta": [
+  {
+   "name": "Xpeng",
+   "file": "XPeng logo.svg",
+   "licence": "Public domain",
+   "creator": "XPeng Motor",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:XPeng_logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Clemenspool",
+  "licence": "CC0",
+  "file": "Staeubli Robots line.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Staeubli_Robots_line.jpg",
+  "title": "Staeubli Robots line",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T01:35:23+00:00",
+ "story": ""
+}
