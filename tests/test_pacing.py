@@ -247,6 +247,25 @@ class SlotFill(Pacing):
             self.assertEqual((got["tier"], got["status"]), ("instagram", "queued"))
             self.assertEqual(desk.fill_feed_slot(), "")  # the slot is held by the queued post
 
+    def test_a_place_photo_fills_a_slot_only_when_the_headline_names_that_place(self):
+        """At 07:05 on 29 Nov, 30 Nov and 1 Dec no site story had a photo of its own person or company, so the first slot
+        stayed empty. Owner's rule (quality over volume): a place photo may fill it when the headline names the place the
+        photo shows; a generic scene never does. Real cases from the queue: the Bank of Japan story with a Bank of Japan
+        building passes; the Reserve Bank of Australia story with a Melbourne skyline and the FDIC story whose headline
+        says only "US regulators" do not."""
+        base = desk.now().replace(hour=7, minute=5, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
+            self.web("rba", "Reserve Bank of Australia official says operational risk is rising", score=9.5, photo_kind="place",
+                     venue="Reserve Bank of Australia", photo_file="AUS Melbourne, Central Business District, Skyline 001.jpg")
+            self.web("fdic", "US regulators seize United Fidelity Bank in largest failure in two years", score=9.4,
+                     photo_kind="place", venue="Federal Deposit Insurance Corporation",
+                     photo_file="Federal Deposit Insurance Corporation Headquarters (53844538271).jpg")
+            self.web("scene", "Xpeng expects robot profit to top cars", score=9.9, photo_kind="scene", photo_file="Staeubli Robots line.jpg")
+            self.assertEqual(desk.fill_feed_slot(), "")
+            self.web("boj", "Bank of Japan chief sees strong chance of December rate hike", score=8.2, photo_kind="place",
+                     venue="Bank of Japan", photo_file="Bank of Japan Kobe Branch.jpg")
+            self.assertEqual(desk.fill_feed_slot(), "boj")
+
     def test_no_fill_before_the_first_slot(self):
         base = desk.now().replace(hour=5, minute=0, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):

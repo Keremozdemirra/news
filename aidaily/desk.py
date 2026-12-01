@@ -3924,6 +3924,22 @@ def telegram_invites(factories=None):
 
 
 SLOT_FILL_HOURS = 8
+PLACE_STOP = frozenset("the of and for de la le du des der die das".split())
+
+
+def _place_named(p):
+    """A place photo that shows the place the headline names: its venue is in the headline and every word of the venue
+    is in the photo's file name. Owner's rule (1 Dec 2026, quality over volume): this may fill an Instagram slot, a generic
+    scene never does. The Bank of Japan story with "Bank of Japan Kobe Branch.jpg" passes; the Reserve Bank of Australia
+    story with a Melbourne skyline does not."""
+    if p.get("photo_kind") != "place" or not p.get("venue"):
+        return False
+
+    def flat(text):
+        return " ".join(re.findall(r"[a-z0-9]+", unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()))
+    venue, head_, file_ = flat(p["venue"]), flat((p.get("headlines") or [""])[0]), set(flat(p.get("photo_file") or "").split())
+    words = [w for w in venue.split() if w not in PLACE_STOP]
+    return bool(words) and f" {venue} " in f" {head_} " and all(w in file_ for w in words)
 
 
 def fill_feed_slot(dry=False, strict_subject=True):
@@ -3945,7 +3961,8 @@ def fill_feed_slot(dry=False, strict_subject=True):
             and social_allowed(p) and (p.get("score") or 0) >= CONFIG["min_score"] and not repeated_on(p)
             # only a photo of the story's own subject: a stock scene (a steel mill under a Samsung phone story) is fine
             # on the site, not as one of Instagram's six
-            and (p.get("photo_kind") in ("person", "company") if strict_subject else bool(p.get("photo_kind") and p.get("photo_file")))
+            and ((p.get("photo_kind") in ("person", "company") or _place_named(p)) if strict_subject
+                 else bool(p.get("photo_kind") and p.get("photo_file")))
             and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])]
     if not strict_subject:
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
