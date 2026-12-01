@@ -294,11 +294,11 @@
     "newsletter": true,
     "fixer": true,
     "require_contribution": false,
-  "format_ranking": false,
+  "format_ranking": true,
   "format_quote": false,
-  "format_numbers": false,
-  "format_explainer": false,
-  "format_guide": false
+  "format_numbers": true,
+  "format_explainer": true,
+  "format_guide": true
   },
   "send_prompts": [
     {
