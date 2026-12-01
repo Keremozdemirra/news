@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-01-1622-1",
+ "batch": "2026-12-01-1622",
+ "n": 1,
+ "created": "2026-12-01T16:22:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "England play Ukraine in Spain in Women's World Cup playoff first leg\n\nEngland beat Ukraine twice in their qualifying group, 9-1 on aggregate; the first leg kicks off in Murcia at 5pm GMT. Ukraine are the nominal hosts for the first leg. The two-legged playoff decides England's place at next summer's World Cup in Brazil.\n\nReported by The Guardian; Sky Sports.\n\nSend this to a colleague who follows sport.\n\n#sport #england\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live"
+ ],
+ "links": [
+  "https://www.skysports.com/football/ukraine-women-vs-england-women/live/578866",
+  "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live"
+ ],
+ "headlines": [
+  "England play Ukraine in Spain in Women's World Cup playoff first leg"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.633,
+ "figure": "",
+ "company": "England",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "England beat Ukraine twice in their qualifying group, 9-1 on aggregate; the first leg kicks off in Murcia at 5pm GMT.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ukraine are the nominal hosts for the first leg. The two-legged playoff decides England's place at next summer's World Cup in Brazil.",
+ "supported": "460ecdb53b45",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-01T15:30:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-01T16:03:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live",
+  "https://www.skysports.com/football/ukraine-women-vs-england-women/live/578866"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

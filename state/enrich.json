@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T15:56:15+00:00",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376195/police-remove-suspected-card-skimming-device-mini-camera-hsbc-atm",
-   "facts": 0
-  },
-  {
    "at": "2026-11-29T20:35:57+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
    "facts": 2
@@ -409,6 +404,50 @@
    "at": "2026-12-01T15:41:57+00:00",
    "url": "https://www.channelnewsasia.com/asia/india-expand-parliament-lower-house-approve-bill-modi-6596401",
    "facts": 0
+  },
+  {
+   "at": "2026-12-01T16:16:58+00:00",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "urls": [
+    "https://www.businessinsider.com/jensen-huang-congress-testimony-alice-huang-chinese-spy-nvidia-chips-2026-12",
+    "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+    "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
+    "https://www.techmeme.com/261201/p21#a261201p21",
+    "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-01T16:16:58+00:00",
+   "url": "https://www.channelnewsasia.com/asia/india-expand-parliament-lower-house-approve-bill-modi-6596401",
+   "urls": [
+    "https://www.channelnewsasia.com/asia/india-expand-parliament-lower-house-approve-bill-modi-6596401",
+    "https://www.straitstimes.com/asia/indian-home-minister-says-government-will-not-influence-redrawing-of-constituencies"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
