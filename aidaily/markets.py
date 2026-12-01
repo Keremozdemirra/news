@@ -524,8 +524,9 @@ def change_html(key, ch, pct):
     if ch is None:
         return ""
     nd = SERIES[key][2]
+    ch = round(ch, nd)  # a move too small to show is no move: never "▲ 0.00", up in words and level in figures
     cls = "up" if ch > 0 else "down" if ch < 0 else "flat"
-    pcs = "" if SERIES[key][1] == "%" or pct is None else f" ({abs(pct):.2f}%)"
+    pcs = "" if SERIES[key][1] == "%" or pct is None or not ch else f" ({abs(pct):.2f}%)"
     word = "up" if ch > 0 else "down" if ch < 0 else "unchanged"
     return f'<span class="chg {cls}"><span aria-hidden="true">{sign_arrow(ch)}</span><span class="sr">{word} </span>{abs(ch):.{nd}f}{pcs}</span>'
 

@@ -1973,7 +1973,9 @@ def _market_rows(m, keys, today, every=False, max_days=10):
             continue
         name, v, d, ch, pct, _ = st
         nd = markets.SERIES[k][2]
-        move = "unchanged" if not ch else f"{markets.sign_arrow(ch)} {abs(ch):.{nd}f}" + ("" if markets.SERIES[k][1] == "%" or pct is None else f" ({abs(pct):.{2 if abs(pct) < 0.1 else 1}f}%)")
+        # a move that rounds to nothing at the series' own decimals is "unchanged", not "▼ 0.00 (0.00%)"
+        pc = "" if markets.SERIES[k][1] == "%" or pct is None else (" (<0.01%)" if abs(pct) < 0.005 else f" ({abs(pct):.{2 if abs(pct) < 0.1 else 1}f}%)")
+        move = "unchanged" if not ch or round(ch, nd) == 0 else f"{markets.sign_arrow(ch)} {abs(ch):.{nd}f}" + pc
         rows.append((name, markets.fmt(k, v), move, "" if d == today.isoformat() and not every else date.fromisoformat(d).strftime("%-d %b")))
         used.append(k)
     return rows, used

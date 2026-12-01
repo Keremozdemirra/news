@@ -294,3 +294,20 @@ class SecondPassReadsDirection(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MovesTooSmallToShow(unittest.TestCase):
+    """A move that rounds to nothing at the series' decimals read "▼ 0.00 (0.00%)" in the close and "▲ 0.00" on the site."""
+
+    def test_close_and_site_say_unchanged(self):
+        from datetime import date
+        from aidaily import markets
+        m = {"series": {"ust10": [["2026-11-27", 4.931], ["2026-11-30", 4.929]], "usdjpy": [["2026-11-27", 159.501], ["2026-11-30", 159.5049]],
+                        "brent": [["2026-11-27", 91.0], ["2026-11-30", 91.6]]}}
+        rows, keys = desk._market_rows(m, ["ust10", "usdjpy", "brent"], date(2026, 11, 30))
+        moves = dict(zip(keys, (r[2] for r in rows)))
+        self.assertEqual((moves["ust10"], moves["usdjpy"]), ("unchanged", "unchanged"))
+        self.assertTrue(moves["brent"].startswith("▲ 0.60"))
+        html = markets.change_html("ust10", -0.002, None)
+        self.assertIn('class="chg flat"', html)
+        self.assertIn("unchanged", html)
