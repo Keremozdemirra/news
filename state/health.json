@@ -1,7 +1,15 @@
 {
- "since": {},
+ "since": {
+  "wf-site": "2026-12-01T20:50:28+00:00",
+  "wf-webcheck": "2026-12-01T20:50:28+00:00",
+  "silent-instagram": "2026-12-01T20:50:28+00:00"
+ },
  "issue": null,
  "reported": [],
  "clear_since": null,
- "active": {}
+ "active": {
+  "wf-site": "The site workflow failed 2 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46741186936)).",
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46737935560)).",
+  "silent-instagram": "Instagram has sent nothing for 3 hours (last at 01 Dec 17:30 UTC)."
+ }
 }
