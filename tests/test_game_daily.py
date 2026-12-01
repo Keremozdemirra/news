@@ -133,7 +133,7 @@ class Daily(unittest.TestCase):
 
     def test_no_answer_is_shown_before_the_question_is_over(self):
         js = (ROOT / "games/topfloor/js/topfloor.js").read_text()
-        shown = [ln for ln in js.splitlines() if "p.easy" in ln or "rareLine(p)" in ln]
+        shown = [ln for ln in js.splitlines() if ("p.easy" in ln or "rareLine(p)" in ln) and not ln.startswith("function ")]
         self.assertEqual(len(shown), 3, "the familiar answers once, the rare example twice")
         for ln in shown:
             self.assertRegex(ln, r'\$\("r-(rare|extra)"\)|sub\.append', "only on the result of a finished question and in the review")
