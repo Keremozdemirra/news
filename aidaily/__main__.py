@@ -210,7 +210,7 @@ def main(argv=None):
     so.add_argument("dir", nargs="?", default="_site")
     gp = sub.add_parser("games-post", help="the daily games post for Threads, Bluesky, Telegram and Facebook (switch growth.games_post); --send posts it once a day")
     gp.add_argument("--send", action="store_true")
-    nl = sub.add_parser("newsletter", help="the daily Boardread email through Buttondown (switch growth.newsletter); --send sends it once a day")
+    nl = sub.add_parser("newsletter", help="the daily BoardRead email through Buttondown (switch growth.newsletter); --send sends it once a day")
     nl.add_argument("--send", action="store_true")
     tp = sub.add_parser("telegram-pin", help="print the Telegram pinned post; --send posts it silently and pins it")
     tp.add_argument("--send", action="store_true")

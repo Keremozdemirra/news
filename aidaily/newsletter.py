@@ -1,4 +1,4 @@
-"""The daily Boardread email, sent through Buttondown (newsletter "boardread") once per UTC weekday.
+"""The daily BoardRead email, sent through Buttondown (newsletter "boardread") once per UTC weekday.
 
 The stories are the day's brief: sitepages.brief_rows over the articles the site shows (quarantine and withdrawals
 applied, sport left out), the same selection and order as boardread.news/brief/<day>/. Nothing here ranks anything.
