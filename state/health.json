@@ -1,6 +1,5 @@
 {
  "since": {
-  "wf-ci": "2026-12-01T22:15:24+00:00",
   "quality-drift": "2026-12-01T21:00:57+00:00"
  },
  "issue": 60,
@@ -9,7 +8,6 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46759982716)). The desk keeps running that code.",
   "quality-drift": "Writer quality drift on 2026-12-01: fact mismatch holds 9% (7 of 79 posts) against 2% over the previous 7 days (5 of 289). Writers that day: {'claude-sonnet-5-5': 79}"
  }
 }
