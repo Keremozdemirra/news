@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-01-0628-2",
+ "batch": "2026-12-01-0628",
+ "n": 2,
+ "created": "2026-12-01T06:28:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Police focus Post Office Horizon inquiry on 15 suspects\n\nClayman says the team is determined to secure successful prosecutions. More than 900 sub-postmasters were wrongly prosecuted because of incorrect information from the Horizon computer system.\n\nReported by BBC; The Guardian.\n\nSend this to a colleague who follows policy.\n\n#politics #postoffice\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects"
+ ],
+ "headlines": [
+  "Police focus Post Office Horizon inquiry on 15 suspects"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.882,
+ "figure": "15",
+ "company": "Post Office",
+ "ticker": null,
+ "person": "",
+ "person_role": "British police commander, leads Operation Olympos",
+ "image_query": "Post Office branch",
+ "orgs": [
+  "Post Office",
+  "Crown Prosecution Service"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Clayman says the team is determined to secure successful prosecutions.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "More than 900 sub-postmasters were wrongly prosecuted because of incorrect information from the Horizon computer system.",
+ "supported": "3f4c8b4d4d82",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T22:00:05+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-01T04:37:10+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Post Holdings reported revenue of $8.12 billion for the year ended Sep 30, 2026, in its 10-K filed Nov 19, 2026, against $8.16 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/0001530950-26-000101-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0001530950 10-K filed 2026-11-19: 2025-10-01 to 2026-09-30 val 8120000000; year earlier 2024-10-01 to 2025-09-30 val 8158100000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Post Holdings reported net income of $316.6 million for the year ended Sep 30, 2026, in its 10-K filed Nov 19, 2026, against $334.6 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/0001530950-26-000101-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001530950 10-K filed 2026-11-19: 2025-10-01 to 2026-09-30 val 316600000; year earlier 2024-10-01 to 2025-09-30 val 334600000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "15",
+    "quote": "Post Office Horizon scandal investigation focused on 15 suspects, police say.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 10,
+    "s": "900",
+    "quote": "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information …",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 15 is not in the dek or report",
+  "no photo"
+ ]
+}

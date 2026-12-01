@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-01-0628-1",
+ "batch": "2026-12-01-0628",
+ "n": 1,
+ "created": "2026-12-01T06:28:28+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The view from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+   "credit": "Photo: ianpudsey, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "ianpudsey",
+    "licence": "CC BY 3.0",
+    "file": "The view from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_view_from_the_43rd_floor_of_the_Four_Points_by_Sheraton_Hotel_-_panoramio.jpg",
+    "title": "The view from the 43rd floor of the Four Points by Sheraton Hotel - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dangote refinery begins trading on Nigerian Exchange after Africa's largest IPO\n\nDangote Petroleum Refinery and Petrochemicals FZE lists on the floor of the Nigerian Exchange Limited this week. Capital market analysts expect the listing to improve market depth and drive liquidity.\n\nReported by Bloomberg; AllAfrica.\n\nSend this to a colleague who covers Dangote Petroleum Refinery and Petrochemicals FZE.\n\n#markets #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-to-begin-trading-in-nigeria-video"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202611300205.html",
+  "https://allafrica.com/stories/202612010001.html",
+  "https://allafrica.com/stories/202612010028.html",
+  "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-to-begin-trading-in-nigeria-video"
+ ],
+ "headlines": [
+  "Dangote refinery begins trading on Nigerian Exchange after Africa's largest IPO"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "The view from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "An oil refinery with smoking stacks",
+ "score": 9.157,
+ "figure": "",
+ "company": "Dangote Petroleum Refinery and Petrochemicals FZE",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil refinery",
+ "orgs": [
+  "Dangote Petroleum Refinery and Petrochemicals FZE",
+  "Nigerian Exchange Limited"
+ ],
+ "venue": "Nigerian Exchange Group",
+ "logo_names": [],
+ "dek": "Dangote Petroleum Refinery and Petrochemicals FZE lists on the floor of the Nigerian Exchange Limited this week.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Capital market analysts expect the listing to improve market depth and drive liquidity.",
+ "supported": "4fc29343d627",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-11-30T11:02:43+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-01T06:21:19+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-to-begin-trading-in-nigeria-video",
+  "https://allafrica.com/stories/202611300205.html",
+  "https://allafrica.com/stories/202612010001.html",
+  "https://allafrica.com/stories/202612010028.html"
+ ],
+ "credit": "Photo: ianpudsey, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "The view from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ianpudsey",
+  "licence": "CC BY 3.0",
+  "file": "The view from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_view_from_the_43rd_floor_of_the_Four_Points_by_Sheraton_Hotel_-_panoramio.jpg",
+  "title": "The view from the 43rd floor of the Four Points by Sheraton Hotel - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause \"after Africa's largest IPO\" is not in the dek or report",
+  "headline claims a record the dek and report do not state"
+ ]
+}

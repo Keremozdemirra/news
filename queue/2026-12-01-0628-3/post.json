@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-01-0628-3",
+ "batch": "2026-12-01-0628",
+ "n": 3,
+ "created": "2026-12-01T06:28:37+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chinese local government financing vehicle offers higher yield on bond sale\n\nThe rare step follows an initial attempt that fell through at the last minute days earlier. The municipal financing arm is offering the higher yield to lure investors.\n\nReported by Bloomberg.\n\nSend this to a colleague who follows markets.\n\n#markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through"
+ ],
+ "headlines": [
+  "Chinese local government financing vehicle offers higher yield on bond sale"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.244,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "city skyline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The rare step follows an initial attempt that fell through at the last minute days earlier.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The municipal financing arm is offering the higher yield to lure investors.",
+ "supported": "133f9f826341",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-01T04:49:52+00:00"
+  ]
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
