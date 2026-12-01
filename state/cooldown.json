@@ -1,6 +1,9 @@
 {
- "until": "2026-11-27T13:39:01+00:00",
- "set": "2026-11-26T16:15:00+00:00",
- "error": "manual: Instagram action block 2026-11-26",
- "ended_early": "Kerem asked to start now (2026-11-27, about 3 h before the 24 h mark)"
+ "cleared": "2026-12-01T17:10:20+00:00",
+ "was": {
+  "until": "2026-11-27T13:39:01+00:00",
+  "set": "2026-11-26T16:15:00+00:00",
+  "error": "manual: Instagram action block 2026-11-26",
+  "ended_early": "Kerem asked to start now (2026-11-27, about 3 h before the 24 h mark)"
+ }
 }

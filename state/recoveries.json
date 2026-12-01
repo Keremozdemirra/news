@@ -1,0 +1,14 @@
+[
+ {
+  "time": "2026-12-01T17:10:20+00:00",
+  "alarm": "silent-instagram",
+  "action": "clear the expired cooldown",
+  "result": "cleared (was until 2026-11-27T13:39:01+00:00)"
+ },
+ {
+  "time": "2026-12-01T17:10:20+00:00",
+  "alarm": "silent-instagram",
+  "action": "fill_feed_slot without the subject-photo rule",
+  "result": "no candidate passed the photo, licence and audit gates"
+ }
+]

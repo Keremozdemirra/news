@@ -1,9 +1,13 @@
 {
- "since": {},
- "issue": 56,
- "reported": [
-  "token-instagram"
- ],
- "clear_since": "2026-12-01T16:40:31+00:00",
- "active": {}
+ "since": {
+  "wf-webcheck": "2026-12-01T17:10:34+00:00",
+  "silent-instagram": "2026-12-01T17:10:34+00:00"
+ },
+ "issue": null,
+ "reported": [],
+ "clear_since": null,
+ "active": {
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46699181286)).",
+  "silent-instagram": "Instagram has sent nothing for 3 hours (last at 01 Dec 14:01 UTC)."
+ }
 }
