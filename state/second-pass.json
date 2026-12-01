@@ -545,6 +545,12 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T18:04:32+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
