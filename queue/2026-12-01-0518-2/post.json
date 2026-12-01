@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-01-0518-2",
+ "batch": "2026-12-01-0518",
+ "n": 2,
+ "created": "2026-12-01T05:18:16+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+   "credit": "Photo: ianpudsey, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "ianpudsey",
+    "licence": "CC BY 3.0",
+    "file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:View_north_from_the_43rd_floor_of_the_Four_Points_by_Sheraton_Hotel_-_panoramio.jpg",
+    "title": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Macau casino shares fall as China sets cross-border gambling rules\n\nGalaxy Entertainment Group · Markets\n\nGalaxy Entertainment fell 0.6% to HK$33.34 and Wynn Macau fell 1.1% to HK$4 by 11 a.m. Tuesday in Hong Kong. MGM China declined 1% to HK$10.50 by 11 a.m. on the Hong Kong exchange. The State Council published the regulations on Monday, and investors worry tighter scrutiny of mainland gamblers could weigh on the world's largest gaming market.\n\nReported by South China Morning Post.\n\nSend this to a colleague who follows markets.\n\n#markets #galaxyentertainmentgroup\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets"
+ ],
+ "links": [
+  "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets"
+ ],
+ "headlines": [
+  "Macau casino shares fall as China sets cross-border gambling rules"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "NYSE facade",
+ "score": 8.151,
+ "figure": "",
+ "company": "Galaxy Entertainment Group",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Macau casino",
+ "orgs": [
+  "Galaxy Entertainment Group",
+  "Wynn Macau",
+  "MGM China"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Galaxy Entertainment fell 0.6% to HK$33.34 and Wynn Macau fell 1.1% to HK$4 by 11 a.m. Tuesday in Hong Kong.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "MGM China declined 1% to HK$10.50 by 11 a.m. on the Hong Kong exchange. The State Council published the regulations on Monday, and investors worry tighter scrutiny of mainland gamblers could weigh on the world's largest gaming market.",
+ "supported": "5276eaf8d345",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-01T04:21:08+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 26,
+    "s": "0.6%",
+    "quote": "… Galaxy Entertainment Group dropped 0.6 per cent to HK$33.34 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 37,
+    "s": "33.34",
+    "quote": "… Galaxy Entertainment Group dropped 0.6 per cent to HK$33.34 …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 63,
+    "s": "1.1%",
+    "quote": "On the Hong Kong exchange as of 11am …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 79,
+    "s": "11",
+    "quote": "On the Hong Kong exchange as of 11am …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 19,
+    "s": "1%",
+    "quote": "On the Hong Kong exchange as of 11am …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 28,
+    "s": "10.50",
+    "quote": "… cent to HK$4 and MGM China declined 1 per cent to HK$10.50.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 37,
+    "s": "11",
+    "quote": "On the Hong Kong exchange as of 11am …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets"
+ ],
+ "credit": "Photo: ianpudsey, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ianpudsey",
+  "licence": "CC BY 3.0",
+  "file": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:View_north_from_the_43rd_floor_of_the_Four_Points_by_Sheraton_Hotel_-_panoramio.jpg",
+  "title": "View north from the 43rd floor of the Four Points by Sheraton Hotel - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause 'as China sets cross-border gambling rules' is not in the dek or report"
+ ]
+}

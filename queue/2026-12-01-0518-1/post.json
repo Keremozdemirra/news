@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-01-0518-1",
+ "batch": "2026-12-01-0518",
+ "n": 1,
+ "created": "2026-12-01T05:18:12+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
+   "credit": "Photo: Ranch9613, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ranch9613",
+    "licence": "CC0",
+    "file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fiber_Optic_cable_inside_a_box_at_McKinney%2C_TX.jpg",
+    "title": "Fiber Optic cable inside a box at McKinney, TX",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China to require export licenses for advanced humanoid robots\n\nExporters of the country's most advanced humanoid robots and related technology will need licenses to sell abroad. China plans to apply the controls to its most powerful robots and the technology behind them. China has taken other measures to keep its technology from going overseas.\n\nReported by The Straits Times; Bloomberg; CNBC.\n\nSend this to a colleague who tracks the economy.\n\n#economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/china-curbs-humanoid-robot-exports-over-security-concerns"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
+  "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+  "https://www.straitstimes.com/asia/east-asia/china-curbs-humanoid-robot-exports-over-security-concerns"
+ ],
+ "headlines": [
+  "China to require export licenses for advanced humanoid robots"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
+ "photo_kind": "place",
+ "photo_alt": "Cell Tower in Stykkishólmur",
+ "score": 8.775,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "humanoid robot",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Exporters of the country's most advanced humanoid robots and related technology will need licenses to sell abroad.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China plans to apply the controls to its most powerful robots and the technology behind them. China has taken other measures to keep its technology from going overseas.",
+ "supported": "6e9ed274f860",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-11-30T13:06:25+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T02:56:04+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T03:52:00+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/china-curbs-humanoid-robot-exports-over-security-concerns",
+  "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
+  "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+ ],
+ "credit": "Photo: Ranch9613, CC0, via Wikimedia Commons",
+ "credit_file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ranch9613",
+  "licence": "CC0",
+  "file": "Fiber Optic cable inside a box at McKinney, TX.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Fiber_Optic_cable_inside_a_box_at_McKinney%2C_TX.jpg",
+  "title": "Fiber Optic cable inside a box at McKinney, TX",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T05:18:12+00:00",
+ "story": ""
+}
