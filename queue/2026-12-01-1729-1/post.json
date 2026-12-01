@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-01-1729-1",
+ "batch": "2026-12-01-1729",
+ "n": 1,
+ "created": "2026-12-01T17:29:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EFC proposes payments to clubs that develop Champions League players\n\nEuropean Football Clubs · Sport\n\nEarly proposals would use part of Uefa competition proceeds to reimburse clubs that bring through players who reach the top level. European Football Clubs put the proposals to its board in Milan on Tuesday, and a detailed plan is expected to follow.\n\nReported by The Guardian.\n\nSend this to a colleague who follows sport.\n\n#sport #europeanfootballclubs\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars"
+ ],
+ "headlines": [
+  "EFC proposes payments to clubs that develop Champions League players"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.386,
+ "figure": "",
+ "company": "European Football Clubs",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Early proposals would use part of Uefa competition proceeds to reimburse clubs that bring through players who reach the top level.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "European Football Clubs put the proposals to its board in Milan on Tuesday, and a detailed plan is expected to follow.",
+ "supported": "90bcd2efd2df",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-01T16:44:54+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
