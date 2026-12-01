@@ -142,7 +142,10 @@ def snapshot(runs=None):
         }
     cd = desk._load(desk.STATE / "cooldown.json", {})
     until = desk.cooldown_until()
-    due = [p for p in allp if p.get("status") == "queued" and desk._stamp(p.get("publish_after", "")) and desk._stamp(p["publish_after"]) <= t]
+    # a Page-only story (the games frame) stays queued until it expires: Instagram never takes it, so it is never due there
+    # (1 Dec 2026: it raised "due for 2h" every day, issue #55)
+    due = [p for p in allp if p.get("status") == "queued" and p.get("only") != "facebook"
+           and desk._stamp(p.get("publish_after", "")) and desk._stamp(p["publish_after"]) <= t]
     replies = desk._load(desk.STATE / "replies.json", {})
     snap = {
         "generated": iso(t),

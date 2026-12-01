@@ -330,6 +330,16 @@ class Health(Tmp):
         self.assertEqual(len(gh.comments), 1)
         self.assertIn("due", gh.comments[0])
 
+    def test_a_story_only_the_page_takes_is_never_due_for_instagram(self):
+        """1 Dec 2026: the games story (only=facebook) waited its 3 hours queued, as it does every day, and counted as a post
+        Instagram had not published: "1 post(s) due for 2h", issue #55 opened at 13:01 and closed at 14:10."""
+        old = (desk.now() - timedelta(hours=2, minutes=30)).isoformat()
+        self.post("2026-12-01-games", kind="story", only="facebook", status="queued", publish_after=old, created=old,
+                  fb_story={"id": "f1", "at": old})
+        snap = status.snapshot()
+        self.assertEqual((snap["queue"]["due"], snap["queue"]["oldest_due"]), (0, None))
+        self.assertNotIn("stuck", [k for k, _ in status.problems(snap)])
+
     def test_cooldown_and_pause_are_not_problems(self):
         desk._save(desk.STATE / "cooldown.json", {"until": (desk.now() + timedelta(hours=5)).isoformat(), "error": "x"})
         self.post("q", status="queued", publish_after=(desk.now() - timedelta(hours=5)).isoformat())
