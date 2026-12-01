@@ -983,6 +983,9 @@ Answer each claim "yes" or "no":
 - H (the headline): "no" when the SOURCES do not support the headline, or the DEK or REPORT contradicts it, or neither
   of them states the headline's main claim (who did what, and the result or figure it turns on). A detail of the
   headline the dek and report leave out (a weekday, a duration, an adjective) is still "yes" when the sources state it.
+  Read the headline's direction word by word: who acted on whom, which side a decision, ruling, call or complaint went
+  against, who won and who lost. "Decisions against Arsenal" when the sources say the decisions went against Man City
+  in the Arsenal match is "no", though every word is in the sources.
 - S1, S2 ... (report sentences): "yes" only when the SOURCES state the sentence's facts: the same numbers, names,
   periods and direction, any hedge the source makes ("plans to", "could", "people familiar") kept, nothing added.
   A sentence about a different event than the headline's is "no".
@@ -1887,6 +1890,11 @@ def apply(stories, reply_rows):
             # early drop_gaps never saw ("the scale of the walkovers as ." went live on 2026-11-28). A holed sentence
             # goes; a holed headline holds the story.
             drop_gaps(s)
+            # a cut attribution leaves its clause's first word lowercase ("…Aboud. the attacks…", audit 2026-12-01)
+            from .postcheck import capitalise_starts
+            for f in ("dek", "linkedin_post"):
+                if s.get(f):
+                    s[f] = capitalise_starts(s[f])
             if holed(s["headline"]):
                 rejected.append((s["title"], [f"headline has a hole: {s['headline']!r}"]))
                 fall_back(s)

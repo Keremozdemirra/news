@@ -246,11 +246,21 @@ def _commons_info(filename, width=None):
 
 # Commons authors sometimes write the label into the author field ("Foto: Nebojša Tejić/STA"), which made the card
 # read "Photo: Foto: ...". The label is ours to add once.
-CREDIT_LABEL = re.compile(r"^\s*(?:photo(?:graph)?|foto(?:grafie|grafia|graf)?|bild)(?:\s+by)?\s*[:：]\s*", re.I)
+CREDIT_LABEL = re.compile(r"^\s*(?:photo(?:graph(?:er)?)?|foto(?:grafie|grafia|grafo|grafin|graf)?|bild|author|auteur|autor)"
+                          r"(?:\s+by)?\s*[:：]\s*", re.I)
+# Commons' multilingual author template leaves its language name in front ("Français : Fonds monétaire international
+# (identité du photographe non mentionnée)", audit 2026-12-01): the label goes, and the note in that language after it
+LANG_LABEL = re.compile(r"^\s*(?:English|Français|Francais|Deutsch|Español|Espanol|Italiano|Nederlands|Português|Portugues|"
+                        r"Polski|Svenska|Dansk|Norsk|Suomi|Čeština|Türkçe|Русский|Українська|日本語|中文|한국어)\s*[:：]\s*")
 
 
 def strip_label(author):
-    while CREDIT_LABEL.match(author or ""):
+    while CREDIT_LABEL.match(author or "") or LANG_LABEL.match(author or ""):
+        if LANG_LABEL.match(author):
+            author = LANG_LABEL.sub("", author, count=1)
+            # the parenthesis after a language label is a note in that language, not part of the name
+            author = re.sub(r"^([^(,]+?)\s*\([^)]*\)", r"\1", author, count=1)
+            continue
         author = CREDIT_LABEL.sub("", author, count=1)
     return (author or "").strip()
 
@@ -264,6 +274,15 @@ def clean_credit(credit):
     rest = strip_label(m.group(2))
     rest = re.sub(r"^https?://(?:www\.)?([^/\s,]+)[^\s,]*,?", r"\1,", rest)
     return f"{m.group(1)}: {rest}"
+
+
+def edited(credit):
+    """The credit with "Edited" after a CC BY licence: every card, story frame and carousel crops the photo and sets
+    type over it, and CC BY 4.0 3(a)(1)(B) asks that a change be said. Other licences are returned as they are."""
+    c = (credit or "").rstrip()
+    if not re.search(r"\bCC BY\b", c) or re.search(r"\bEdited\.?$", c):
+        return credit or ""
+    return c.rstrip(".") + ". Edited"
 
 
 def archive_label(kind, topic=""):

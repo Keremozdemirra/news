@@ -352,6 +352,8 @@ def _credits(shots, dark):
     # as on every card: Commons holds no picture of today's event, so the reader is told the photos are archive ones
     text = ("Archive photos, not from this event. Photos: " if len(parts) > 1 else
             entities.archive_label("", "") + " Photo: ") + "; ".join(parts)
+    # each CC BY photo is cropped under the type, so the line says so (audit 2026-12-01: no feed layout ever did)
+    text = entities.edited(text)
     grey = T.GREY_DARK if dark else T.GREY
     return f'<div data-credit style="margin-top:10px;font-size:22px;line-height:1.3;color:{grey}">{T.e(text)}</div>'
 

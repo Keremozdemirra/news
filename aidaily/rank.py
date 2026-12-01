@@ -68,6 +68,11 @@ STOP = set("a an the of to in on for and or with by at from as is are was be its
 # verbs every launch headline shares; two stories agreeing on these alone are two stories
 GENERIC = set("launches launch releases release raises raised announces unveils ships model models "
               "startup company new first world".split())
+# dates, seasons and shopping words name a day, not an event: a MarketWatch piece on stocks' Thanksgiving week and
+# two Verge "best Cyber Monday deals" lists shared "best cyber monday" and became one story (audit 2026-12-01)
+GENERIC |= set("best deals deal sale sales since today yesterday week weekend holiday holidays gift gifts ideas "
+               "cyber black friday thanksgiving christmas monday tuesday wednesday thursday friday saturday sunday "
+               "january february march april june july august september october november december".split())
 PUBLISHER_SUFFIX = re.compile(r"\s+[-|]\s+[^-|]{2,60}$")
 
 
@@ -190,7 +195,7 @@ def cluster(items):
         home = None
         for s in stories:
             # joining needs the cluster's first item too, so one bridging title cannot chain two events together
-            if it["_url"] in s["urls"] or (similar(it["_tok"], s["items"][0]["_tok"], weight=weight) or
+            if it["_url"] in s["urls"] or (similar(it["_tok"], s["items"][0]["_tok"], weight=weight) and
                                            sum(similar(it["_tok"], o["_tok"], weight=weight) for o in s["items"]) * 3 >= len(s["items"])):
                 home = s
                 break

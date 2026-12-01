@@ -176,6 +176,64 @@ def face_box(photo_uri, box_w, box_h, top=0, about=None):
     return (cx - r, cy - r * 1.3, cx + r, cy + r * 1.3)
 
 
+SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that means a face or neck sits under it
+# a photo whose subject is lettering: a sign, a plaque, a billboard. Type over it reads as one jumble (1216-1: the
+# headline over "2800 & 2806 Scott Blvd", audit 2026-12-01)
+LETTERING = re.compile(r"\b(signs?|signage|plaques?|billboards?|banners?|nameplates?|marquees?|placards?|lettering)\b", re.I)
+
+
+def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
+    """The share of skin-toned pixels of the photo under a canvas box (x1, y1, x2, y2), the photo drawn at (0, top) as
+    box_w x box_h with object-fit cover and the templates' crop. 0 when the photo cannot be read. The face detector
+    finds no head in half the portraits (Kristen Michal's chin under the headline passed, audit 2026-12-01); skin under
+    the type is what a reader sees there, found or not."""
+    from urllib.parse import unquote, urlparse
+    path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
+    dims = focus.jpeg_size(path) if path and Path(path).exists() else None
+    if not dims:
+        return 0.0
+    iw, ih = dims
+    w = 96
+    h = max(8, round(w * ih / iw))
+    raw = focus._decode(path, w, h)
+    if raw is None:
+        return 0.0
+    mask = focus.skin_mask(raw, w, h)
+    scale = max(box_w / iw, box_h / ih)
+    dw, dh = iw * scale, ih * scale
+    px, py = (float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
+    ox, oy = (box_w - dw) * px, top + (box_h - dh) * py
+    x1, y1, x2, y2 = box
+    n = k = 0
+    for y in range(int(y1), int(y2), 8):
+        for x in range(int(x1), int(x2), 8):
+            u, v = (x - ox) / dw, (y - oy) / dh
+            if 0 <= u < 1 and 0 <= v < 1:
+                n += 1
+                k += mask[int(v * h)][int(u * w)]
+    return k / n if n else 0.0
+
+
+def photo_text_problems(m, story, layout):
+    """Type over a face or over lettering on a full-bleed photo card."""
+    a = (story or {}).get("_assets") or {}
+    if layout != "photo" or not a.get("photo"):
+        return []
+    big = [t for t in m["text"] if t.get("fs", 0) >= 60]
+    if not big:
+        return []
+    box = (min(t["x1"] for t in big), min(t["y1"] for t in big), max(t["x2"] for t in big), max(t["y2"] for t in big))
+    out = []
+    if a.get("kind") == "person":
+        about = {"person": story.get("person"), "photo_file": story.get("photo_file") or a.get("file", "")}
+        share = skin_under(a["photo"], box, 1080, 1350, 0, about)
+        if share > SKIN_UNDER_TEXT:
+            out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
+    if LETTERING.search(a.get("file", "") or ""):
+        out.append(f"text over lettering: the photo is a sign ({a.get('file')!r})")
+    return out
+
+
 def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None):
     """Every problem with one rendered asset. png: its screenshot (for dead space); story: the story it shows (photo
     and logo rules); face: the face box on the canvas, when a photo of a person is drawn under text."""
@@ -199,6 +257,8 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None)
         for n in a.get("logo_names") or []:
             if not T.in_headline(n, head_):
                 problems.append(f"logo of {n}, whom the headline does not name")
+    if story is not None:
+        problems += photo_text_problems(m, story, layout)
     if face:
         for t in m["text"]:
             if _hit((t["x1"], t["y1"], t["x2"], t["y2"]), face):

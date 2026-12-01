@@ -55,11 +55,13 @@ class Picker(unittest.TestCase):
                 "sport": [], "rules": [], "topics": {}, "retired": []}), (None, "", "", ""))
 
     def test_switch_on_fills_in_when_no_scene_fits(self):
+        # a beat is a reason to look, never to print (audit 2026-12-01): only a photo of what the headline names fills in
+        empty = {"sport": [], "rules": [], "topics": {}, "retired": []}
         with mock.patch.object(photopool, "enabled", return_value=True), mock.patch.object(photopool, "load", return_value=FAKE):
-            p, credit, file_, alt = scenes.photo("Oil refinery outage lifts crude, LNG", "Economy", set(), fetch=True, data={
-                "sport": [], "rules": [], "topics": {}, "retired": []})
-        self.assertIn(file_, ("Refinery A.jpg", "Refinery B.jpg"))
-        self.assertRegex(credit, r"^Photo: \w\. Author, (CC BY 4\.0|CC0), via Wikimedia Commons$")
+            self.assertEqual(scenes.photo("Oil refinery outage lifts crude, LNG", "Economy", set(), fetch=True, data=empty)[2], "")
+            p, credit, file_, alt = scenes.photo("Acme refinery outage lifts crude, LNG", "Business", set(), fetch=True, data=empty)
+        self.assertEqual(file_, "Acme HQ.jpg")
+        self.assertRegex(credit, r"^Photo: \w\. Author, (CC BY 4\.0|CC0|Public domain), via Wikimedia Commons$")
 
     def test_batch_and_recent_files_are_skipped(self):
         now = datetime.now(timezone.utc).isoformat()

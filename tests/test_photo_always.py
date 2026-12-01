@@ -241,32 +241,33 @@ class Always(unittest.TestCase):
     def story(self, headline, topic, person, company):
         return {"headline": headline, "title": headline, "topic": topic, "person": person, "company": company}
 
-    def test_no_story_is_left_without_a_photo(self):
+    def test_a_story_naming_nothing_a_photo_shows_gets_no_stand_in(self):
+        # owner, 1 Dec 2026: no post without a relevant visual. A keyword scene (a refinery for "crude", a bank for
+        # "West Bank") is no longer a reason; the story is a type card and stays on the site (photofit.py)
         for headline, topic, person, company in WEB_HEADLINES:
             with self.subTest(headline=headline):
                 a = templates.assets(self.story(headline, topic, person, company))
-                if topic == "Business" and not a["photo"]:
-                    continue  # E009: no generic company filler any more; the story is a type card on the site
-                self.assertTrue(a["photo"], "no photo")
-                self.assertEqual(a["kind"], "scene")
-                self.assertTrue(a["file"] and a["alt"] and a["credit"].startswith("Photo: "))  # a matched scene, or the reviewed pool (E045)
-                self.assertRegex(a["credit"], r"CC BY|CC0|[Pp]ublic domain")
-                self.assertEqual(templates.layout(self.story(headline, topic, person, company) | {"_assets": a}), "photo")
+                if a["photo"]:
+                    from aidaily import photofit
+                    self.assertTrue(photofit.depicts(a["file"], headline, [company]), a["file"])
 
-    def test_a_scene_is_not_repeated_until_its_list_is_used_up(self):
+    def test_a_scene_of_the_named_place_is_used_and_rotates(self):
+        data = {"sport": [], "retired": [], "topics": {}, "rules": [{"id": "port", "match": r"\b(port|harbour)\b", "files": [
+            {"file": f"Rotterdam harbour view {i}.jpg", "alt": "A harbour"} for i in range(4)]}]}
         seen = []
         for i in range(4):
-            a = templates.assets(self.story(f"Brent crude falls {i}", "Markets", "", ""))
-            seen.append(a["file"])
+            ph, credit, f, alt = scenes.photo(f"Rotterdam harbour halts loading {i}", "Business", set(seen), data=data)
+            seen.append(f)
         self.assertEqual(len(set(seen)), 4)
-        self.assertTrue(all(len(self.tmp.name) and f for f in seen))
+        self.assertTrue(all(f.startswith("Rotterdam harbour") for f in seen))
 
     def test_when_the_list_runs_out_the_longest_unused_file_comes_back(self):
-        items = next(r["files"] for r in scenes.load()["rules"] if r["id"] == "energy")
-        templates.USED.update(i["file"] for i in items)
-        templates.LAST.update({i["file"]: f"2026-11-{10 + n:02d}T00:00:00" for n, i in enumerate(items)})
-        a = templates.assets(self.story("Oil prices climb", "Markets", "", ""))
-        self.assertEqual(a["file"], items[0]["file"])
+        data = {"sport": [], "retired": [], "topics": {}, "rules": [{"id": "port", "match": r"\b(port|harbour)\b", "files": [
+            {"file": f"Rotterdam harbour view {i}.jpg", "alt": "A harbour"} for i in range(3)]}]}
+        items = data["rules"][0]["files"]
+        last = {i["file"]: f"2026-11-{10 + n:02d}T00:00:00" for n, i in enumerate(items)}
+        got = scenes.photo("Rotterdam harbour halts loading", "Business", set(last), last, data=data)
+        self.assertEqual(got[2], items[0]["file"])
 
     def test_without_network_there_is_no_photo_to_find(self):
         a = templates.assets(self.story("Oil prices climb", "Markets", "", ""), fetch=False)

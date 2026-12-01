@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from . import relevance, scenes
+from . import photofit, relevance, scenes
 
 HERE = Path(__file__).resolve().parent
 DIR = HERE / "photopool"
@@ -63,7 +63,7 @@ def fits(item, title, text, data=None):
     return beat_of(title, text, data) == item["beat"]
 
 
-def pick(headline, topic, used, last=None, batch=(), title=None, data=None):
+def pick(headline, topic, used, last=None, batch=(), title=None, data=None, known=()):
     """(path, credit, file, alt) of a pool photo that fits, or four empty strings. Same rotation as scenes.photo:
     never one already in this run's batch or on a post in the last 48 h; least recently used first."""
     none = (None, "", "", "")
@@ -73,7 +73,9 @@ def pick(headline, topic, used, last=None, batch=(), title=None, data=None):
     title = headline if title is None else title
     items = [i for i in data["photos"] if (DIR / i["path"]).exists() and fits(i, title, headline, data)
              and not (relevance.enabled() and relevance.problem(i["file"], headline, "scene", topic, alt=i.get("alt", ""),
-                                                                headline=title))]
+                                                                headline=title))
+             # a beat is a reason to look, never a reason to print: the photo itself must show a name the story holds
+             and photofit.depicts(i["file"], headline, known)]
     # the company's own premises before a beat's general view
     for group in ([i for i in items if i.get("kind") == "hq"], [i for i in items if i.get("kind") != "hq"]):
         for item in scenes.order(group, used, last, seed=headline):

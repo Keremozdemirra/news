@@ -647,6 +647,23 @@ def generic_photo(p):
     return p.get("photo_kind") == "scene" and topic(p) != "Sport"
 
 
+def shows_photo(p):
+    """The article shows its stored photo: never under a type, brief or number card (the card had no photo, so the
+    stand-in the desk kept was judged unfit for it), and a non-portrait only when its Commons title shows something
+    the headline or dek names (photofit). Audit 2026-12-01: a UN Geneva flag alley under Kim's China visit, an office
+    block under a rocket start-up, a bank facade under West Bank church arson."""
+    # the card's own visual says whether it carried the photo; a type card with a photo band ("visual": "photo") did
+    if p.get("visual") == "none" or (p.get("layout") in desk.PHOTOLESS_LAYOUTS and not p.get("visual")):
+        return False
+    if p.get("photo_kind") == "person" or not p.get("photo_file"):
+        return True
+    from . import entities, photofit
+    if p.get("person") and entities.phrase_in(p["person"], p["photo_file"]):
+        return True  # a portrait of the story's person, recorded before photo_kind existed
+    known = [p.get("company") or "", p.get("venue") or ""] + list(p.get("orgs") or [])
+    return bool(photofit.depicts(p["photo_file"], (p.get("headlines") or [""])[0] + ". " + (p.get("dek") or ""), known))
+
+
 def pic(p, thumb=False, eager=False, ratio="3/2", alt=""):
     """The photo in a box of the given shape (3:2 unless a page asks for another). The wrapper holds the shape, the image
     fills it, so the page does not shift as photos arrive."""
@@ -1682,7 +1699,7 @@ def build(out=desk.HERE / "_site"):
         print(f"site: held back {h['id']}: {', '.join(h['reasons'])}")
     for p in passed:
         photo = desk.MEDIA / p["id"] / "photo.jpg"
-        if photo.exists():
+        if photo.exists() and shows_photo(p):
             resized(photo, out / "img" / f"{p['id']}.jpg", 960)
             resized(photo, out / "img" / f"{p['id']}-t.jpg", 480)  # not thumb.jpg: that one is a crop of the Instagram card, text included
             big, small = out / "img" / f"{p['id']}.jpg", out / "img" / f"{p['id']}-t.jpg"

@@ -61,7 +61,7 @@ class Pickers(unittest.TestCase):
                             "alt": "A refinery", "photo_meta": {"creator": "A", "licence": "CC0", "file_page": "x", "title": "t"}}]}
         with mock.patch("pathlib.Path.exists", return_value=True), mock.patch.object(relevance, "enabled", return_value=True):
             self.assertEqual(photopool.pick("Nigeria refinery lifts crude oil output", "Economy", set(), data=pool)[2], "")
-            self.assertEqual(photopool.pick("Russia refinery fire lifts crude oil", "Economy", set(), data=pool)[2],
+            self.assertEqual(photopool.pick("Moscow refinery fire lifts crude oil in Russia", "Economy", set(), data=pool)[2],
                              "Moscow Oil Refinery, 2012 05.jpg")
 
 

@@ -10,7 +10,7 @@ import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import entities, relevance
+from . import entities, photofit, relevance
 
 DATA = Path(__file__).with_name("scenes.json")
 MIN_WIDTH = 1400  # a card is 1080 wide
@@ -153,7 +153,8 @@ def _recent(last, f):
         return False
 
 
-def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, title=None, batch=(), _again=False):
+def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, title=None, batch=(), _again=False,
+          known=()):
     """(path, credit, file, alt) of the scene photo to use, or four empty strings when nothing could be fetched.
     A file already in `batch` (this run's cards) is never used twice: the next list is tried instead. The voting
     machine ran on six posts of one batch and the New Jersey stadium on four."""
@@ -174,6 +175,11 @@ def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, 
             # story waits for the next list, or goes without a scene and is held to the web tier
             if _recent(last, f):
                 continue
+            # the photo must show something the story names, read off its own Commons title (photofit): a keyword rule
+            # alone put a bank facade over West Bank church arson and a shopping cart over a mattress maker (audit
+            # 2026-12-01). A story with no such photo goes without one and stays on the site as a type card.
+            if not photofit.depicts(f, headline, known):
+                continue
             try:
                 info = entities._commons_info(f, width=MIN_WIDTH)
                 ok, credit = entities.photo_ok(info)
@@ -193,7 +199,7 @@ def photo(headline, topic, used, last=None, fetch=True, data=None, sport=False, 
     # answers nothing rather than repeat a picture inside the run
     from . import photopool
     if not sport and photopool.enabled():
-        return photopool.pick(headline, topic, used, last, batch, title=title)
+        return photopool.pick(headline, topic, used, last, batch, title=title, known=known)
     # a batch that has used every fitting file leaves the story without a scene: it goes to the site as a type card
     # rather than repeat a picture inside the run (craft review 2026-11-30, with scenes._recent)
     return None, "", "", ""

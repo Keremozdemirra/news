@@ -13,7 +13,7 @@ import html
 import re
 from datetime import datetime, timezone
 
-from . import entities, photometa, relevance, scenes
+from . import entities, photofit, photometa, relevance, scenes
 
 FONTS = "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800&display=swap"
 BRAND = {"name": "boardread.", "handle": "@boardread"}
@@ -107,18 +107,25 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     # a sport story's person is checked too: "Thomas Frank" found an American author for a Palace manager's first win
     role = story.get("person_role", "") or ("football soccer basketball tennis cricket golf racing driver boxer athlete "
                                              "player manager coach sportsperson" if sport else "")
+    # what a photo may show: the names in the headline and dek, and the story's own company, venue and organisations
+    named = title + ". " + (story.get("dek") or story.get("summary") or "")
+    known = [co or "", story.get("venue") or ""] + list(story.get("orgs") or [])
     for tag, subject in [("person", (story.get("person", ""), True, role)),
                          ("company", (story.get("image_query", "") if sport else own_co, False)),
                          ("place", (venue, False, None, "venue"))]:
         rejected = set()
         for _ in range(4):
             ph, credit, file_ = entities.fresh_photo([subject], USED | rejected, fetch=fetch, allow=allow, teams=sport)
-            if not file_ or not relevance.enabled():
+            if not file_:
                 break
             # the photo must be of the story's country, sport and subject (relevance.py); else the next one, then the
             # next list, then the pool, then none
             why = relevance.problem(file_, title + " " + story.get("summary", ""), tag, story.get("topic", ""),
-                                    cats=relevance.categories(file_), headline=title)
+                                    cats=relevance.categories(file_), headline=title) if relevance.enabled() else ""
+            # a company's or venue's photo must show it by name: the headline or dek names what the Commons title
+            # shows (photofit; audit 2026-12-01: an Orlando stadium for the Browns, a Melbourne skyline for the RBA)
+            if not why and tag != "person" and not photofit.depicts(file_, named, known):
+                why = "photo shows nothing the headline or dek names"
             if not why:
                 break
             rejected.add(file_)
@@ -127,9 +134,8 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
             kind = tag
             break
     if not file_ and fetch:
-        text = title + " " + story.get("summary", "")
-        ph, credit, file_, alt = scenes.photo(text, story.get("topic", ""), USED, LAST, fetch=fetch, sport=sport,
-                                              title=title, batch=BATCH)
+        ph, credit, file_, alt = scenes.photo(named, story.get("topic", ""), USED, LAST, fetch=fetch, sport=sport,
+                                              title=title, batch=BATCH, known=known)
         kind = "scene" if file_ else ""
     if file_:
         USED.add(file_)
@@ -364,8 +370,8 @@ def _foot(story, brand, dark=False, edited=True):
     # the card says it too, not only the site: no photo the desk finds is of this event
     if credit.startswith("Photo:"):
         credit = f'{entities.archive_label(assets(story).get("kind", ""), story.get("topic", ""))} {credit}'
-    if edited and credit and re.search(r"\bCC BY\b", credit) and not credit.endswith("Edited"):
-        credit += ". Edited"  # CC BY 4.0 3(a)(1)(B): say the material was modified; a crop with text over it is one, still or moving
+    if edited:
+        credit = entities.edited(credit)  # CC BY 4.0 3(a)(1)(B): a crop with text over it is a modification, still or moving
     # archive footage says so where it can be read on a phone; a photo credit stays small
     # 22 px is the least a credit may be on a 1080 px card and still be read on a phone (visual gate, gate.py)
     size = 22
@@ -399,8 +405,7 @@ def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
         # a company photo that shows the company's own sign ("A modern Verizon retail store") carries the brand
         # already: a chip of the same logo over it says it twice (Verizon, 2026-11-30)
         shown = a.get("file", "") if a.get("kind") == "company" else ""
-        chips = "".join(logo_chip(u) for u, n in zip(a.get("logos", []), a.get("logo_names", []) or [""] * len(a.get("logos", [])))
-                        if not (shown and n and entities.phrase_in(n, shown)))
+        chips = "".join(logo_chip(u) for u, n in card_logos(story, a, shown))
         tall = height > 1350
         # tall: clear of the bands Instagram Reels and YouTube Shorts draw over (no official numbers for organic
         # posts; third-party estimates put the right-hand action column at 96-192 px and the caption bar at 300+ px)
@@ -440,6 +445,22 @@ def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
 <div style="flex:1"></div>
 <h1 style="margin:0;font-size:{_size(title, 104, 92, 78)}px;font-weight:800;line-height:1.0;letter-spacing:{TRACK}">{t(title)}</h1>
 {_hook(story, title)}<div style="margin-top:64px">{_foot(story, brand)}</div></div></body></html>"""
+
+
+def card_logos(story, a, shown=""):
+    """(logo uri, name) pairs the photo card carries: the headline's subject first, and never another organisation's
+    logo without it. Audit 2026-12-01: an Amazon photo dropped Amazon's own chip as already shown and left Microsoft's
+    alone on Amazon's story, which reads as Microsoft's news."""
+    pairs = list(zip(a.get("logos", []), a.get("logo_names", []) or [""] * len(a.get("logos", []))))
+    if not pairs:
+        return []
+    subject = (story.get("company") or pairs[0][1] or "").lower()
+    pairs.sort(key=lambda x: (x[1] or "").lower() != subject)
+    if (pairs[0][1] or "").lower() != subject and subject:
+        return []  # the subject has no logo of its own: a bystander's alone would read as the subject
+    if shown and pairs[0][1] and entities.phrase_in(pairs[0][1], shown):
+        return []  # the photo shows the subject's own sign; a chip of only the others would mislead
+    return [x for x in pairs if not (shown and x[1] and entities.phrase_in(x[1], shown))]
 
 
 def _top_text(story, title, brand, chips):
@@ -713,7 +734,8 @@ def _scale(text, steps):
 
 def _credit(text, size=28):
     """A photo credit is part of the licence, so it is always set, in the same place in the bottom block."""
-    text = entities.clean_credit(text)
+    # a story frame crops the photo too (audit 2026-12-01: whois, last12 and number frames left "Edited" out)
+    text = entities.edited(entities.clean_credit(text))
     return f'<div data-credit style="margin-top:28px;font-size:{size}px;line-height:1.3;color:{MUTE}">{e(text)}</div>' if text else ""
 
 

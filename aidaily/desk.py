@@ -150,6 +150,12 @@ def social_allowed(item):
         return False
     if item.get("layout") in PHOTOLESS_LAYOUTS:
         return False
+    # a post whose words a copy editor would send back stays on the site (postcheck.py, audit 2026-12-01); a story
+    # format has its own frames and no report
+    if not item.get("kind") and "body" in item and (item.get("headlines") or item.get("headline")):
+        from . import postcheck
+        if postcheck.reasons(item):
+            return False
     if item.get("topic") not in NO_SOCIAL_TOPICS:
         return True
     bar = CONFIG.get("sport_social_min_score")
@@ -251,7 +257,12 @@ def pick(manifest, stories, weights):
 FEED_SUFFIX = re.compile(r"\s+(AI|Tech|Technology|Companies|Business|Main|Top Stories|Top News|News|World|US Politics|Politics|Economy|Economics|Markets|Finance|Venture|Asia)$")
 
 
-ALIASES = {"FT": "Financial Times", "WSJ": "The Wall Street Journal", "NYT": "The New York Times"}
+ALIASES = {"FT": "Financial Times", "WSJ": "The Wall Street Journal", "NYT": "The New York Times",
+           # a feed's name without the article is the same newsroom ("New York Times; The New York Times", 2239-2)
+           "New York Times": "The New York Times", "Wall Street Journal": "The Wall Street Journal",
+           "Guardian": "The Guardian", "Verge": "The Verge", "Economist": "The Economist", "Atlantic": "The Atlantic",
+           "Japan Times": "The Japan Times", "Straits Times": "The Straits Times", "Information": "The Information",
+           "Korea Herald": "The Korea Herald", "Globe and Mail": "The Globe and Mail", "Hindu": "The Hindu"}
 
 
 def outlet(name):
@@ -1862,7 +1873,12 @@ def _market_source(keys, short=False):
     return "Source: " + ", ".join(pubs) + "." + note
 
 
-def _market_rows(m, keys, today, every=False):
+# the close shows the day's prints: an EIA spot price six days old under "Markets close, 30 Nov" read as that day's
+# close (audit 2026-12-01). A print older than this is left out of the close; pages with their own date cells keep it.
+CLOSE_MAX_DAYS = 4
+
+
+def _market_rows(m, keys, today, every=False, max_days=10):
     """(name, value, move, date) per fresh series: the move against the previous print, the date only when the print
     is not today's (EIA spot prices lag by days, a Treasury print can trail by one), or on every row with `every`
     (a feed post outlives its day). A stale series is left out."""
@@ -1870,7 +1886,7 @@ def _market_rows(m, keys, today, every=False):
     rows, used = [], []
     for k in keys:
         st = markets.stat(m, k)
-        if not st or st[3] is None or (today - date.fromisoformat(st[2])).days > 10:
+        if not st or st[3] is None or (today - date.fromisoformat(st[2])).days > max_days:
             continue
         name, v, d, ch, pct, _ = st
         nd = markets.SERIES[k][2]
@@ -1880,11 +1896,11 @@ def _market_rows(m, keys, today, every=False):
     return rows, used
 
 
-def _close_rows(m, today, every=False):
+def _close_rows(m, today, every=False, max_days=10):
     """(fx rows, fx keys, rates-and-energy rows, keys) of the close. The ECB deposit rate leads the second group as a
     standing row; its date cell reads "since 16 Sep", the day the rate took effect."""
-    fx, fx_keys = _market_rows(m, FX_KEYS, today, every)
-    re_rows, re_keys = _market_rows(m, RATES_ENERGY_KEYS, today, every)
+    fx, fx_keys = _market_rows(m, FX_KEYS, today, every, max_days)
+    re_rows, re_keys = _market_rows(m, RATES_ENERGY_KEYS, today, every, max_days)
     dfr = (m or {}).get("dfr") or {}
     if dfr.get("value") is not None and dfr.get("since"):
         since = date.fromisoformat(dfr["since"])
@@ -1905,16 +1921,21 @@ def _s_markets(day, label):
     fix = markets.stat(m, "eurusd")
     if not fix or fix[2] != today.isoformat():  # no ECB fix today (weekend, TARGET holiday, not in yet): no close to show
         return []
-    fx, fx_keys, re_rows, re_keys = _close_rows(m, today)
-    if len(fx) < 4 or len(re_rows) < 4:
+    fx, fx_keys, re_rows, re_keys = _close_rows(m, today, max_days=CLOSE_MAX_DAYS)
+    if len(fx) < 4:
         return []
-    if re_keys[0] == "dfr":  # the story has no date cell: "unchanged since 16 Sep" goes in the move line
+    if re_keys and re_keys[0] == "dfr":  # the story has no date cell: "unchanged since 16 Sep" goes in the move line
         n, v, c, d = re_rows[0]
         re_rows[0] = (n, v, f"{c} {d}", "")
-    first = _queue_story(f"{day}-markets", R.T.story_markets("Currencies.", fx, label, _market_source(fx_keys, short=True), more=True),
+    energy = any(markets.SERIES[k][3] == "eia" for k in re_keys if k in markets.SERIES)
+    more = len(re_rows) >= 3
+    first = _queue_story(f"{day}-markets", R.T.story_markets("Currencies.", fx, label, _market_source(fx_keys, short=True), more=more),
                          "Markets close: currencies")
-    second = _queue_story(f"{day}-markets-b", R.T.story_markets("Rates and energy.", re_rows, label, _market_source(re_keys, short=True)),
-                          "Markets close: rates and energy", delay=1, after=f"{day}-markets")
+    if not more:  # no second frame: the first does not promise one
+        return [first]
+    title, what = ("Rates and energy.", "rates and energy") if energy else ("Rates.", "rates")
+    second = _queue_story(f"{day}-markets-b", R.T.story_markets(title, re_rows, label, _market_source(re_keys, short=True)),
+                          f"Markets close: {what}", delay=1, after=f"{day}-markets")
     return [first, second]
 
 

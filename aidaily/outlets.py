@@ -27,10 +27,13 @@ def newsrooms(p):
     """Distinct outlet names of a story, aggregators dropped unless nothing else remains. Order is the post's own."""
     seen, out = set(), []
     for n in p.get("sources") or []:
-        k = (n or "").strip().lower()
+        # "New York Times" and "The New York Times" are one newsroom (2239-2 listed both, audit 2026-12-01)
+        name = (n or "").strip()
+        name = desk.ALIASES.get(name, name)
+        k = re.sub(r"^the ", "", name.lower())
         if k and k not in seen:
             seen.add(k)
-            out.append(n.strip())
+            out.append(name)
     real = [n for n in out if not is_aggregator(n)]
     return real or out
 

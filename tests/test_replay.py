@@ -108,7 +108,9 @@ def log_of(n_agree=3, differ=False, primary=None):
 
 
 def post(**kw):
-    p = {"id": "a", "headlines": [HEAD], "dek": "Clariant will pay $4.7 billion in cash for Ashland, the companies said.", "body": "",
+    # a dek that adds to the headline and a report under it: a post without them stays on the site (postcheck.py)
+    p = {"id": "a", "headlines": [HEAD], "dek": "The deal creates a specialty chemicals group, the companies said.",
+         "body": "Clariant will pay in cash.",
          "sources": ["Reuters", "Bloomberg", "CNBC"], "topic": "Business", "photo_file": "Roe.jpg", "credit": CREDIT,
          "crosscheck": log_of()}
     p.update(kw)
@@ -207,7 +209,7 @@ class Choice(Tmp):
         self.put("two", headlines=["Clariant agrees to buy Ashland for a $4.7 billion price"], crosscheck=dict(log_of(3), agree=3))
         self.put("four", headlines=["Targa agrees to buy Kinetik for $13.3 billion in cash and stock"],
                  crosscheck=dict(log_of(4), claim="Targa agrees to buy Kinetik for $13.3 billion in cash and stock", figure="$13.3 billion"),
-                 dek="Targa agrees to buy Kinetik for $13.3 billion in cash and stock.")
+                 dek="The deal values the pipeline operator at a premium of 20%.")
         self.assertEqual(RP.plan({})["post"]["id"], "four")
 
     def test_one_a_day_and_never_a_story_already_told(self):
