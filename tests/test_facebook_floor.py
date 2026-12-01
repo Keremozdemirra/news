@@ -9,7 +9,7 @@ class FacebookFloor(unittest.TestCase):
     def setUp(self):
         self.cfg = mock.patch.dict(desk.CONFIG, {"facebook_min_score": 12, "social_min_score": 8.8,
                                                  "facebook_daily_min": 2, "facebook_floor_hour": 10,
-                                                 "facebook_daily_max": 4})
+                                                 "facebook_daily_max": 4, "facebook_floor_score": 7.0})
         self.cfg.start()
         self.addCleanup(self.cfg.stop)
 
@@ -20,8 +20,8 @@ class FacebookFloor(unittest.TestCase):
     def test_quiet_page_takes_social_grade_posts_after_floor_hour(self):
         a, b = self.at(11, 0)
         with a, b:
-            self.assertEqual(desk.facebook_min_score_now(), 8.8)
-            self.assertEqual(platforms.facebook_skip({"score": 9.5}), "")
+            self.assertEqual(desk.facebook_min_score_now(), 7.0)
+            self.assertEqual(platforms.facebook_skip({"score": 8.3}), "")  # 1 Dec: an Instagram-grade story
 
     def test_morning_and_busy_days_keep_the_high_bar(self):
         for hour, sent in ((8, 0), (11, 2)):
@@ -30,10 +30,10 @@ class FacebookFloor(unittest.TestCase):
                 self.assertEqual(desk.facebook_min_score_now(), 12)
                 self.assertEqual(platforms.facebook_skip({"score": 9.5}), "below facebook_min_score")
 
-    def test_below_social_grade_never_goes(self):
+    def test_below_the_floor_never_goes(self):
         a, b = self.at(15, 0)
         with a, b:
-            self.assertEqual(platforms.facebook_skip({"score": 7}), "below facebook_min_score")
+            self.assertEqual(platforms.facebook_skip({"score": 6.5}), "below facebook_min_score")
 
 
     def test_posts_sent_late_yesterday_do_not_keep_the_bar_up_today(self):
@@ -43,7 +43,7 @@ class FacebookFloor(unittest.TestCase):
         with mock.patch.object(desk, "now", return_value=datetime(2026, 11, 28, 16, 0, tzinfo=timezone.utc)), \
                 mock.patch.object(desk, "posts", return_value=rows):
             self.assertEqual(desk.platform_sent_last_24h("facebook"), 2)  # the daily cap still counts them
-            self.assertEqual(desk.facebook_min_score_now(), 8.8)
+            self.assertEqual(desk.facebook_min_score_now(), 7.0)
 
 
 if __name__ == "__main__":

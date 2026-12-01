@@ -2918,7 +2918,9 @@ def facebook_min_score_now():
     if (now().hour >= CONFIG.get("facebook_floor_hour", 10)
             and platform_sent_last_24h("facebook", since=now().replace(hour=0, minute=0, second=0, microsecond=0))
             < CONFIG.get("facebook_daily_min", 0)):
-        return min(CONFIG["facebook_min_score"], CONFIG["social_min_score"])
+        # facebook_floor_score (7.0, the Instagram feed bar): on 1 Dec the day's photo stories scored 8.0-8.5, under the
+        # 8.8 social bar, so the Page sent nothing for 15 hours while Instagram posted the same stories
+        return min(CONFIG["facebook_min_score"], CONFIG.get("facebook_floor_score", CONFIG["social_min_score"]))
     return CONFIG["facebook_min_score"]
 
 
