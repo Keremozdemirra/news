@@ -747,6 +747,13 @@ def business_lane(args, out, digest, picked):
     args.date = out.name
     finish(args)
     desk.queue(out)
+    # the weekly formats (aidaily/formats/schedule.py): rankings, quote and numbers cards, explainers, guides; each behind
+    # its own growth switch, after the news is queued so the news always has its places first
+    try:
+        from .formats import schedule
+        schedule.run()
+    except Exception as e:  # noqa: BLE001  a format never stops the desk
+        print(f"formats step failed: {e}")
 
 
 if __name__ == "__main__":

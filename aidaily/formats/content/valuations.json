@@ -1,0 +1,28 @@
+{
+  "_note": "Latest priced round per company, from the company's own announcement or a named newsroom. 'reported' is true when the figure comes from a press report that the company has not confirmed. Dates are the dates of the source. Read 2026-12-01. Euro figures are not converted. Add a row only with a source row that carries publisher, https url and date.",
+  "key": "private-ai-valuations",
+  "title": "The most valuable private AI companies, by their latest priced round",
+  "read": "2026-12-01",
+  "rows": [
+    {"name": "OpenAI", "value_num": 1250, "value_text": "$1.25T", "note": "first $11B of a new round", "reported": true,
+     "source": {"publisher": "Reuters", "title": "OpenAI gets $11 billion funding at $1.25 trillion valuation, source says", "date": "2026-11-06",
+                "url": "https://money.usnews.com/investing/news/articles/2026-11-06/openai-secures-11-billion-funding-at-1-25-trillion-valuation-bloomberg-news-reports"}},
+    {"name": "Databricks", "value_num": 190, "value_text": "$190B", "note": "$5B round, led by Coatue", "reported": false,
+     "source": {"publisher": "Databricks", "title": "Databricks grows >80% YoY, surpasses $7B revenue run-rate", "date": "2026-08-13",
+                "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"}},
+    {"name": "Cognition", "value_num": 48, "value_text": "$48B", "note": "$2B Series E", "reported": false,
+     "source": {"publisher": "Cognition", "title": "Do it all with Devin: Announcing our Series E", "date": "2026-09-08",
+                "url": "https://cognition.com/blog/series-e"}},
+    {"name": "Sierra", "value_num": 30, "value_text": "$30B", "note": "$1.75B Series F", "reported": false,
+     "source": {"publisher": "Sierra", "title": "Building the digital front door (Series F)", "date": "2026-11-23",
+                "url": "https://sierra.ai/blog/series-f-30b"}},
+    {"name": "Mistral AI", "value_num": 22.5, "value_text": "€21B+", "note": "€3B Series D, in euros", "reported": false,
+     "source": {"publisher": "TechCrunch", "title": "Mistral raises €3B as sovereign AI becomes big business", "date": "2026-09-08",
+                "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"}}
+  ],
+  "excluded": [
+    {"name": "Anthropic", "why": "listed on Nasdaq in November, so no longer private",
+     "source": {"publisher": "PitchBook", "title": "Anthropic's $81.3B haul makes it the largest tech IPO ever", "date": "2026-11-19",
+                "url": "https://pitchbook.com/news/articles/anthropics-81-3b-haul-makes-it-the-largest-tech-ipo-ever"}}
+  ]
+}

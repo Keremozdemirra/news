@@ -293,7 +293,12 @@
     "last_time_short": false,
     "newsletter": true,
     "fixer": true,
-    "require_contribution": false
+    "require_contribution": false,
+  "format_ranking": false,
+  "format_quote": false,
+  "format_numbers": false,
+  "format_explainer": false,
+  "format_guide": false
   },
   "send_prompts": [
     {

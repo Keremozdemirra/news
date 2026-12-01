@@ -1,0 +1,289 @@
+{
+ "_note": "Weekly evergreen explainers and guides. Every slide carries evidence: a quote that must occur in the cited source's text (lesson.verify fetches the source at build time; a source that cannot be read falls back to 'verified' only when that stamp is at most 45 days old). Any number on a slide must occur in that slide's evidence. Slide text is plain language, no advice, no forecast. Written 2026-12-01.",
+ "lessons": [
+  {
+   "id": "mortgage-rate-pass-through",
+   "kind": "explainer",
+   "title": "How an ECB rate decision reaches your mortgage",
+   "lede": "From the ECB's meeting room to your monthly payment, in four steps.",
+   "verified": "2026-12-01",
+   "sources": {
+    "tm": {
+     "publisher": "European Central Bank",
+     "title": "Transmission mechanism of monetary policy",
+     "date": "2026-12-01",
+     "date_kind": "page read",
+     "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html"
+    },
+    "blog": {
+     "publisher": "European Central Bank",
+     "title": "Monetary policy transmission: from mortgage rates to consumption",
+     "date": "2025-05-28",
+     "date_kind": "published",
+     "url": "https://www.ecb.europa.eu/press/blog/date/2025/html/ecb.blog20250528~bd3c3b750a.en.html"
+    }
+   },
+   "slides": [
+    {
+     "heading": "The ECB sets the rate banks pay to borrow.",
+     "body": "The central bank lends money to banks and charges interest on it. When it changes that rate, short-term market rates move straight away.",
+     "evidence": [
+      {
+       "source": "tm",
+       "quote": "The central bank provides funds to the banking system and charges interest."
+      },
+      {
+       "source": "tm",
+       "quote": "The change in the official interest rates affects directly money-market interest rates"
+      }
+     ]
+    },
+    {
+     "heading": "Banks then reset what they charge you.",
+     "body": "Lending and deposit rates are set by the banks, so they follow indirectly, not automatically.",
+     "evidence": [
+      {
+       "source": "tm",
+       "quote": "indirectly, lending and deposit rates, which are set by banks to their customers."
+      }
+     ]
+    },
+    {
+     "heading": "Variable-rate mortgages feel it first.",
+     "body": "About a quarter of euro-area mortgages are variable-rate. For those households, the ECB says, the rises and the later cuts were felt quickly.",
+     "evidence": [
+      {
+       "source": "blog",
+       "quote": "About a quarter of mortgages in the euro area are pure ARMs. For the households holding those mortgages the effects of monetary tightening – and subsequent easing – were felt quickly."
+      }
+     ]
+    },
+    {
+     "heading": "Fixed-rate mortgages move slowly.",
+     "body": "Many contracts fix the rate for long periods or for the whole contract, so the average rate households pay changes only gradually.",
+     "evidence": [
+      {
+       "source": "blog",
+       "quote": "Mortgage contracts often have interest rates fixed for long periods, or even for the entire duration of the contract. This implies that the average rate paid by households evolves only gradually with changing policy rates."
+      }
+     ]
+    },
+    {
+     "heading": "The timing is not predictable.",
+     "body": "The ECB describes the whole process as having long, variable and uncertain time lags. How much of a decision reaches one mortgage depends on its type and its reset date.",
+     "evidence": [
+      {
+       "source": "tm",
+       "quote": "The transmission mechanism is characterised by long, variable and uncertain time lags."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valuation-meaning",
+   "kind": "explainer",
+   "title": "What a funding round's valuation actually means",
+   "lede": "The number in every startup headline, explained in four steps.",
+   "verified": "2026-12-01",
+   "sources": {
+    "wp": {
+     "publisher": "Wikipedia",
+     "title": "Post-money valuation",
+     "date": "2026-12-01",
+     "date_kind": "page read",
+     "url": "https://en.wikipedia.org/wiki/Post-money_valuation"
+    }
+   },
+   "slides": [
+    {
+     "heading": "Post-money is what the company is worth after the money goes in.",
+     "body": "It is the value before the round (pre-money) plus the new equity the investors put in.",
+     "evidence": [
+      {
+       "source": "wp",
+       "quote": "This value is equal to the sum of the pre-money valuation and the amount of new equity."
+      }
+     ]
+    },
+    {
+     "heading": "A worked example.",
+     "body": "A company worth $100 million before the round takes $25 million. It is then worth $125 million, and the investor owns 20% of it.",
+     "evidence": [
+      {
+       "source": "wp",
+       "quote": "If a company is worth $100 million (pre-money) and an investor makes an investment of $25 million, the new, post-money valuation of the company will be $125 million. The investor will now own 20% of the company."
+      }
+     ]
+    },
+    {
+     "heading": "It is not a market price.",
+     "body": "A round sets a price for new shares at one moment between one company and its investors. Nobody can trade the company daily at that price.",
+     "evidence": [
+      {
+       "source": "wp",
+       "quote": "Importantly, a company's post-money valuation is not equal to its market value."
+      }
+     ]
+    },
+    {
+     "heading": "Why the shares are not all equal.",
+     "body": "Investors' preferred shares usually carry extra rights, which the simple formula ignores. So the headline number rounds the whole company up to the investors' price.",
+     "evidence": [
+      {
+       "source": "wp",
+       "quote": "It assumes that preferred stock has the same value as common stock, which is usually not true as preferred stock often has liquidation preference, participation, and other features"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read-a-10k",
+   "kind": "guide",
+   "title": "How to read a 10-K: where to look first",
+   "lede": "A U.S. company's annual report is long. The SEC's own order of reading, in four stops.",
+   "verified": "2026-12-01",
+   "sources": {
+    "sec": {
+     "publisher": "U.S. Securities and Exchange Commission (Investor.gov)",
+     "title": "How to Read a 10-K/10-Q",
+     "date": "2021-01-25",
+     "date_kind": "published",
+     "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read"
+    }
+   },
+   "slides": [
+    {
+     "heading": "Start with Item 1, the business.",
+     "body": "It describes what the company sells, where it operates and who it competes with.",
+     "evidence": [
+      {
+       "source": "sec",
+       "quote": "Item 1 \"Business\" requires a description of the company's business"
+      },
+      {
+       "source": "sec",
+       "quote": "This is a good place to start to understand how the company operates."
+      }
+     ]
+    },
+    {
+     "heading": "Then Item 1A, the risk factors.",
+     "body": "Companies generally list their most significant risks in order of importance. Some apply to the whole economy, some only to the company.",
+     "evidence": [
+      {
+       "source": "sec",
+       "quote": "Item 1A \"Risk Factors\" includes information about the most significant risks"
+      },
+      {
+       "source": "sec",
+       "quote": "Companies generally list the risk factors in order of their importance."
+      }
+     ]
+    },
+    {
+     "heading": "Read Item 7, where management explains the year.",
+     "body": "The management discussion lets managers tell the story in their own words: results, trends, and material changes against the prior period.",
+     "evidence": [
+      {
+       "source": "sec",
+       "quote": "Item 7 \"Management's Discussion and Analysis of Financial Condition and Results of Operations\""
+      },
+      {
+       "source": "sec",
+       "quote": "This section, known as the MD&A for short, allows company management to tell its story in its own words."
+      }
+     ]
+    },
+    {
+     "heading": "Check Item 8, the audited statements.",
+     "body": "The income statement, balance sheet, cash flow statement and notes sit here, and an independent accountant audits them. Non-GAAP numbers, if shown, must be reconciled to GAAP.",
+     "evidence": [
+      {
+       "source": "sec",
+       "quote": "Item 8 \"Financial Statements and Supplementary Data\" requires the company's audited financial statements."
+      },
+      {
+       "source": "sec",
+       "quote": "This includes the company's income statement (which is sometimes called the statement of earnings or the statement of operations), balance sheets, statement of cash flows and statement of stockholders' equity."
+      },
+      {
+       "source": "sec",
+       "quote": "An independent accountant audits the company's financial statements."
+      },
+      {
+       "source": "sec",
+       "quote": "they must also show how they differ from the most comparable corresponding GAAP financial measure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecb-three-rates",
+   "kind": "guide",
+   "title": "How to read an ECB rate decision: the three key rates",
+   "lede": "The ECB sets three rates. Only one is the one to watch.",
+   "verified": "2026-12-01",
+   "sources": {
+    "ecb": {
+     "publisher": "European Central Bank",
+     "title": "Official interest rates",
+     "date": "2026-12-01",
+     "date_kind": "page read",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    "bde": {
+     "publisher": "Banco de España",
+     "title": "Which ECB interest rate affects my loan or mortgage?",
+     "date": "2023-10-25",
+     "date_kind": "published",
+     "url": "https://www.bde.es/wbe/en/noticias-eventos/blog/cual-es-el-tipo-de-interes-del-bce-relevante-para-mi-credito-o-hipoteca-.html"
+    }
+   },
+   "slides": [
+    {
+     "heading": "Three rates, set at every decision.",
+     "body": "The deposit facility rate, the main refinancing rate and the marginal lending rate. Together they say what banks earn or pay when they deal with the ECB.",
+     "evidence": [
+      {
+       "source": "bde",
+       "quote": "The three short-term interest rates detailed in Table 1 specify how much banks will have to pay to borrow from, or how much they will earn by depositing their money with, the ECB."
+      }
+     ]
+    },
+    {
+     "heading": "Today: 2.50, 2.65 and 2.90 per cent.",
+     "body": "Deposit facility 2.50, main refinancing 2.65 and marginal lending 2.90, in force since 16 September 2026.",
+     "evidence": [
+      {
+       "source": "ecb",
+       "quote": "2026 16 Sep. 2.50 2.65 - 2.90"
+      }
+     ]
+    },
+    {
+     "heading": "The ECB steers through the deposit rate.",
+     "body": "Since March 2024 the Governing Council has used the deposit facility rate to set its policy stance.",
+     "evidence": [
+      {
+       "source": "ecb",
+       "quote": "The Governing Council decided in March 2024 to continue to steer the monetary policy stance through this rate."
+      }
+     ]
+    },
+    {
+     "heading": "It is the one that interbank rates follow.",
+     "body": "The Banco de España notes that interbank rates have followed the deposit rate most closely in recent years, and those rates pass through to loans and mortgages.",
+     "evidence": [
+      {
+       "source": "bde",
+       "quote": "In recent years the ECB interest rate that interbank rates have followed most closely is the deposit facility rate"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
