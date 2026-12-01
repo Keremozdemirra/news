@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-01-2059-1",
+ "batch": "2026-12-01-2059",
+ "n": 1,
+ "created": "2026-12-01T20:59:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bloomfield Road July 2024.jpg",
+   "credit": "Photo: Seasider53, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Seasider53",
+    "licence": "CC BY 4.0",
+    "file": "Bloomfield Road July 2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bloomfield_Road_July_2024.jpg",
+    "title": "Bloomfield Road July 2024",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Blackpool name Binnion head coach after he leaves Manchester United\n\nTravis Binnion · Sport\n\nBinnion, 40, takes charge at Blackpool as head coach, replacing Ian Evatt. Evatt was sacked last month. Binnion has coached at Sheffield United's academy.\n\nReported by Sky Sports; BBC Sport.\n\nSend this to a colleague who follows sport.\n\n#sport #blackpool\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
+ ],
+ "headlines": [
+  "Blackpool name Binnion head coach after he leaves Manchester United"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Bloomfield Road July 2024.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 7.765,
+ "figure": "",
+ "company": "Blackpool",
+ "ticker": null,
+ "person": "Travis Binnion",
+ "person_role": "English football coach, former Manchester United coach",
+ "image_query": "Bloomfield Road",
+ "orgs": [],
+ "venue": "Bloomfield Road",
+ "logo_names": [],
+ "dek": "Binnion, 40, takes charge at Blackpool as head coach, replacing Ian Evatt.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Evatt was sacked last month. Binnion has coached at Sheffield United's academy.",
+ "supported": "9118e0225cef",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-01T18:08:58+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-01T18:20:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 9,
+    "s": "40",
+    "quote": "The 40-year-old …",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+  "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Seasider53, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Bloomfield Road July 2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Seasider53",
+  "licence": "CC BY 4.0",
+  "file": "Bloomfield Road July 2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bloomfield_Road_July_2024.jpg",
+  "title": "Bloomfield Road July 2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline cause 'after he leaves Manchester United' is not in the dek or report"
+ ]
+}

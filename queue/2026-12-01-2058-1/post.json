@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-01-2058-1",
+ "batch": "2026-12-01-2058",
+ "n": 1,
+ "created": "2026-12-01T20:58:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senator says Lutnick refuses to testify at Senate Banking hearing\n\nNvidia · Politics\n\nCommerce Secretary Howard Lutnick declines to appear at the planned Dec. 10 hearing, the senator said Tuesday. The hearing was planned to cover Nvidia and export controls. Lawmakers wanted to question Lutnick about chip sales to China.\n\nEarlier on BoardRead: BoardRead's 3rd report on Nvidia in seven days. On 30 Nov: Congress returns for a week of Nvidia hearings and a Senate leader vote.\n\nReported by Bloomberg; The New York Times.\n\nSend this to a colleague who follows policy.\n\n#politics #nvidia #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls",
+  "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
+ ],
+ "headlines": [
+  "Senator says Lutnick refuses to testify at Senate Banking hearing"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.627,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Howard Lutnick",
+ "person_role": "American businessman, US Secretary of Commerce",
+ "image_query": "Nvidia GPU chip",
+ "orgs": [
+  "Senate Banking Committee",
+  "Nvidia"
+ ],
+ "venue": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+ "logo_names": [],
+ "dek": "Commerce Secretary Howard Lutnick declines to appear at the planned Dec. 10 hearing, the senator said Tuesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The hearing was planned to cover Nvidia and export controls. Lawmakers wanted to question Lutnick about chip sales to China.",
+ "supported": "4790089d6329",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-01T20:36:13+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-01T20:40:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-1214-2/",
+  "ref": "2026-11-30-1214-2",
+  "text": "BoardRead's 3rd report on Nvidia in seven days. On 30 Nov: Congress returns for a week of Nvidia hearings and a Senate leader vote."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls",
+  "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a rejection the dek and report do not state",
+  "no photo",
+  "caption states numbers the article does not: ['3', '30']"
+ ]
+}
