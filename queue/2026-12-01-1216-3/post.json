@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-01-1216-3",
+ "batch": "2026-12-01-1216",
+ "n": 3,
+ "created": "2026-12-01T12:16:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "France blocks 54 Russian media websites sanctioned by the EU\n\nThe media regulator ordered 54 sanctioned Russian sites delisted and blocked, and halted the broadcast of six Russian TV channels. France's media regulator ordered Meta, Telegram and X to block accounts of Russian media subject to European sanctions. France's media regulator gave the orders in a statement on Tuesday.\n\nReported by Le Monde in English.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/france/article/2026/12/01/france-orders-meta-telegram-x-to-block-russian-media-accounts-subject-to-european-sanctions_6792733_7.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/france/article/2026/12/01/france-orders-meta-telegram-x-to-block-russian-media-accounts-subject-to-european-sanctions_6792733_7.html"
+ ],
+ "headlines": [
+  "France blocks 54 Russian media websites sanctioned by the EU"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.407,
+ "figure": "54",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "satellite dish",
+ "orgs": [
+  "Meta",
+  "Telegram",
+  "X"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The media regulator ordered 54 sanctioned Russian sites delisted and blocked, and halted the broadcast of six Russian TV channels.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "France's media regulator ordered Meta, Telegram and X to block accounts of Russian media subject to European sanctions. France's media regulator gave the orders in a statement on Tuesday.",
+ "supported": "cd027d3f99df",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-01T11:37:49+00:00"
+  ]
+ ],
+ "context": [],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 14,
+    "s": "54",
+    "quote": "… ordered the delisting and blocking of 54 official Russian media websites sanctioned …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/france/article/2026/12/01/france-orders-meta-telegram-x-to-block-russian-media-accounts-subject-to-european-sanctions_6792733_7.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "54",
+    "quote": "… ordered the delisting and blocking of 54 official Russian media websites sanctioned …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/france/article/2026/12/01/france-orders-meta-telegram-x-to-block-russian-media-accounts-subject-to-european-sanctions_6792733_7.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/france/article/2026/12/01/france-orders-meta-telegram-x-to-block-russian-media-accounts-subject-to-european-sanctions_6792733_7.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}

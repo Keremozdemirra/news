@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-01-1216-2",
+ "batch": "2026-12-01-1216",
+ "n": 2,
+ "created": "2026-12-01T12:16:26+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Valve Lobby 2016.jpg",
+   "credit": "Photo: Tim Eulitz, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tim Eulitz",
+    "licence": "CC BY 4.0",
+    "file": "Valve Lobby 2016.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+    "title": "Valve Lobby 2016",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Valve cancels the February 2027 Steam Next Fest to make improvements\n\nValve says its review process cannot keep up with a substantial recent rise in the number of games on Steam. Next Fest promotes indie games that might otherwise get buried. IGN said the last edition was filled with AI slop. the cancellation disrupts indie developers' plans and leaves them scrambling.\n\nReported by Ars Technica; IGN; Polygon.\n\nSend this to a colleague who covers Valve.\n\n#business #valve\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+ ],
+ "links": [
+  "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
+  "https://www.polygon.com/valve-cancels-steam-next-fest/"
+ ],
+ "headlines": [
+  "Valve cancels the February 2027 Steam Next Fest to make improvements"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Valve Lobby 2016.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.808,
+ "figure": "",
+ "company": "Valve",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Steam Deck",
+ "orgs": [
+  "Valve",
+  "Steam"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Valve",
+  "Steam"
+ ],
+ "dek": "Valve says its review process cannot keep up with a substantial recent rise in the number of games on Steam.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Next Fest promotes indie games that might otherwise get buried. IGN said the last edition was filled with AI slop. the cancellation disrupts indie developers' plans and leaves them scrambling.",
+ "supported": "c40df952ee71",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Ars Technica",
+  "IGN",
+  "Polygon"
+ ],
+ "coverage": [
+  [
+   "Ars Technica",
+   "2026-11-30T22:19:21+00:00"
+  ],
+  [
+   "IGN",
+   "2026-11-30T22:22:53+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-01T11:00:28+00:00"
+  ]
+ ],
+ "consequence": "Indie developers lose a scheduled February 2027 showcase for their games on Steam.",
+ "context": [],
+ "source_urls": [
+  "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
+  "https://www.polygon.com/valve-cancels-steam-next-fest/"
+ ],
+ "credit": "Photo: Tim Eulitz, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Valve Lobby 2016.jpg",
+ "logo_meta": [
+  {
+   "name": "Valve",
+   "file": "Valve logo.svg",
+   "licence": "Public domain",
+   "creator": "Valve Corporation",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Valve_logo.svg",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "Steam",
+   "file": "Steam 2016 logo black.svg",
+   "licence": "Public domain",
+   "creator": "DemonDays64, modification of Valve Corporation file",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steam_2016_logo_black.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Tim Eulitz",
+  "licence": "CC BY 4.0",
+  "file": "Valve Lobby 2016.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Valve_Lobby_2016.jpg",
+  "title": "Valve Lobby 2016",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 2027 is not in the dek or report",
+  "photo 'Valve Lobby 2016.jpg' shows something of Valve's, not its premises"
+ ]
+}

@@ -431,6 +431,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T12:15:54+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T12:16:44+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -737,6 +749,14 @@
    "text": "The characters joke about the size of David's penis.",
    "why": "source says 'allegedly' crude joke; copy states it as fact",
    "at": "2026-12-01T10:34:03+00:00"
+  },
+  {
+   "url": "https://businessday.ng/africa/article/dangote-refinery-shares-gain-31-in-nairobi-trading-debut/",
+   "headline": "Dangote refinery depositary receipts gain 31% in Nairobi debut",
+   "claim": "S1",
+   "text": "Shares in Dangote Petroleum Refinery and Petrochemicals began trading on the Nigerian Exchange on Tuesday.",
+   "why": "Describes Nigerian Exchange share debut, not the Nairobi GDR debut",
+   "at": "2026-12-01T12:15:54+00:00"
   }
  ]
 }
