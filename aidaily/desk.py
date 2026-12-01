@@ -1974,7 +1974,7 @@ def _s_markets(day, label):
     return [first, second]
 
 
-def _chart_pick(m, span=66):
+def _chart_pick(m, span=66, max_age=10):
     """(score, key, points, first, last, pct) of the series that moved most over its last ~3 months (66 prints), or
     None. A yield's move counts 20 to 1 against a price's percent: 0.25 points of yield ranks with a 5% price move."""
     from . import markets
@@ -1982,7 +1982,7 @@ def _chart_pick(m, span=66):
     for k in CHART_KEYS:
         pts = ((m or {}).get("series") or {}).get(k) or []
         pts = pts[-span:]
-        if len(pts) < 40 or (now().date() - date.fromisoformat(pts[-1][0])).days > 10:
+        if len(pts) < 40 or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age:
             continue
         a, b = pts[0][1], pts[-1][1]
         pct = (b - a) / a * 100 if a else 0
@@ -2057,8 +2057,9 @@ def data_carousel():
     fix = markets.stat(m, "eurusd")
     if not fix or fix[2] != today.isoformat():
         return skip(f"no ECB fix for today yet (latest {fix[2] if fix else 'none'})")
-    fx, fx_keys, re_rows, re_keys = _close_rows(m, today, every=True)
-    best = _chart_pick(m)
+    fx, fx_keys, re_rows, re_keys = _close_rows(m, today, every=True, max_days=CLOSE_MAX_DAYS)
+    # the carousel's chart is as fresh as its close (CLOSE_MAX_DAYS): on 1 Dec it charted natural gas to 24 Nov
+    best = _chart_pick(m, max_age=CLOSE_MAX_DAYS)
     if len(fx) < 4 or len(re_rows) < 4 or not best:
         return skip(f"too few prints ({len(fx)} currencies, {len(re_rows)} rates and energy, chart {'found' if best else 'none'})")
     last = _last_slot()

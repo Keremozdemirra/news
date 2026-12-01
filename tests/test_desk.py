@@ -2317,3 +2317,15 @@ class Hashtags(Tmp):
     def test_queued_captions_lose_the_catch_all_tag(self):
         self.assertEqual(desk.drop_news_tag("Read the news.\n\n#politics #news"), "Read the news.\n\n#politics")
         self.assertEqual(desk.drop_news_tag("x\n\n#news"), "x")
+
+
+class CarouselFreshness(unittest.TestCase):
+    def test_the_chart_never_draws_a_series_older_than_the_close_allows(self):
+        from datetime import date, datetime, timedelta, timezone
+        k = next(iter(desk.CHART_KEYS))
+        today = date(2026, 12, 1)
+        stale = [((today - timedelta(days=7 + 66 - i)).isoformat(), 2.7 + i / 100) for i in range(66)]  # ends 24 Nov
+        with mock.patch.object(desk, "now", return_value=datetime(2026, 12, 1, 17, tzinfo=timezone.utc)):
+            self.assertIsNone(desk._chart_pick({"series": {k: stale}}, max_age=desk.CLOSE_MAX_DAYS))
+            fresh = [((today - timedelta(days=66 - i)).isoformat(), 2.7 + i / 100) for i in range(66)]
+            self.assertEqual(desk._chart_pick({"series": {k: fresh}}, max_age=desk.CLOSE_MAX_DAYS)[1], k)
