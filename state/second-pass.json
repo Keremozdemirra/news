@@ -347,6 +347,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T08:12:46+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T08:13:44+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -637,6 +649,14 @@
    "text": "Democrats want to repeal tariffs that hurt households.",
    "why": "Source says Democrats weigh repeal; copy says they want it.",
    "at": "2026-12-01T07:04:43+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/dec/01/scottish-and-welsh-clubs-miss-out-in-premiership-womens-rugby-expansion",
+   "headline": "Premiership Women's Rugby will add a 10th English club",
+   "claim": "S2",
+   "text": "PWR will still explore a British and Irish league.",
+   "why": "Source says unions, not PWR, want to explore league",
+   "at": "2026-12-01T08:13:44+00:00"
   }
  ]
 }

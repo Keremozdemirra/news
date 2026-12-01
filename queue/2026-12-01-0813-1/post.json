@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-01-0813-1",
+ "batch": "2026-12-01-0813",
+ "n": 1,
+ "created": "2026-12-01T08:14:00+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bangladesh bat first against South Africa in first ODI\n\nBangladesh pick three quick bowlers, and South Africa bring Lungi Ngidi back into their XI. Bangladesh chose to bat in the opening one-day international in KuGompo City. Left-armers Mustafizur Rahman and Shoriful Islam are among the Bangladesh quicks.\n\nReported by ESPNcricinfo; BBC Sport.\n\nSend this to a colleague who follows sport.\n\n#sport #bangladesh\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cricinfo.com/ci/content/story/1564887.html?ex_cid=OTC-RSS"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/scorecard/e-237002?at_medium=RSS&at_campaign=rss",
+  "https://www.cricinfo.com/ci/content/story/1564887.html?ex_cid=OTC-RSS"
+ ],
+ "headlines": [
+  "Bangladesh bat first against South Africa in first ODI"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.143,
+ "figure": "",
+ "company": "Bangladesh",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bangladesh pick three quick bowlers, and South Africa bring Lungi Ngidi back into their XI.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bangladesh chose to bat in the opening one-day international in KuGompo City. Left-armers Mustafizur Rahman and Shoriful Islam are among the Bangladesh quicks.",
+ "supported": "8fcbf4ce0964",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPNcricinfo",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-01T00:00:00+00:00"
+  ],
+  [
+   "ESPNcricinfo",
+   "2026-12-01T08:01:46+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.cricinfo.com/ci/content/story/1564887.html?ex_cid=OTC-RSS",
+  "https://www.bbc.co.uk/sport/cricket/scorecard/e-237002?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a first the dek and report do not state",
+  "no photo"
+ ]
+}
