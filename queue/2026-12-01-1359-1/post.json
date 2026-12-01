@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-01-1359-1",
+ "batch": "2026-12-01-1359",
+ "n": 1,
+ "created": "2026-12-01T13:59:52+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kristen Michal in 2024 (cropped).jpg",
+   "credit": "Photo: FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "FinnishGovernment",
+    "licence": "CC BY 2.0",
+    "file": "Kristen Michal in 2024 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kristen_Michal_in_2024_%28cropped%29.jpg",
+    "title": "Kristen Michal in 2024 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Estonia closes its Friendship Bridge border crossing with Russia\n\nKristen Michal · World\n\nTallinn blames Moscow for a series of hostile acts that led to the closure of the bridge. Michal suggests other countries could follow Estonia's lead. Estonia, a NATO member, has closed its road border with Russia.\n\nReported by Bloomberg; Al Jazeera; CNBC.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #estonia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+  "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video",
+  "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+ ],
+ "headlines": [
+  "Estonia closes its Friendship Bridge border crossing with Russia"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Kristen Michal in 2024 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "score": 8.936,
+ "figure": "",
+ "company": "Estonia",
+ "ticker": null,
+ "person": "Kristen Michal",
+ "person_role": "Estonian prime minister",
+ "image_query": "Friendship Bridge Narva",
+ "orgs": [
+  "Estonia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Tallinn blames Moscow for a series of hostile acts that led to the closure of the bridge.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Michal suggests other countries could follow Estonia's lead. Estonia, a NATO member, has closed its road border with Russia.",
+ "supported": "37ca109f45d5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Al Jazeera",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-01T10:03:04+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T11:08:58+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-01T13:32:54+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video",
+  "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+ ],
+ "credit": "Photo: FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Kristen Michal in 2024 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "FinnishGovernment",
+  "licence": "CC BY 2.0",
+  "file": "Kristen Michal in 2024 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kristen_Michal_in_2024_%28cropped%29.jpg",
+  "title": "Kristen Michal in 2024 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-01T13:59:52+00:00",
+ "story": ""
+}
