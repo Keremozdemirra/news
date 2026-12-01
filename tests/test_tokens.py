@@ -68,7 +68,12 @@ class Threads(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp)
         self.desk_json = self.tmp / "desk.json"
-        shutil.copy(ROOT / "desk.json", self.desk_json)
+        # a fixed token_expiry block: the live desk.json changes every time token-refresh runs on main
+        import re as _re
+        self.desk_json.write_text(_re.sub(r'"token_expiry": \{[^}]*\}',
+                                          '"token_expiry": {\n    "threads": "2027-01-25",\n    "facebook": "2027-03-01"\n  }',
+                                          (ROOT / "desk.json").read_text(), count=1))
+        self.before = self.desk_json.read_text()
         cfg = {**desk.CONFIG, "token_expiry": {"threads": "2027-01-25", "facebook": "2027-01-25"}}
         env = {"THREADS_TOKEN": OLD, "SECRETS_PAT": PAT, "GITHUB_REPOSITORY": "owner/news"}
         for p in (mock.patch.object(desk, "CONFIG", cfg), mock.patch.dict(os.environ, env), mock.patch.object(redact, "_DERIVED", set())):
@@ -93,7 +98,7 @@ class Threads(unittest.TestCase):
         self.assertIn(f'"threads": "{want}"', self.desk_json.read_text())
         self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"], {"threads": want, "facebook": "2027-03-01"})
         # only the token_expiry block changed
-        before, after = (ROOT / "desk.json").read_text().splitlines(), self.desk_json.read_text().splitlines()
+        before, after = self.before.splitlines(), self.desk_json.read_text().splitlines()
         self.assertEqual([i for i, (a, b) in enumerate(zip(before, after)) if a != b], [before.index('    "threads": "2027-01-25",')])
         self.assertIn("refreshed and stored", out)
 
@@ -125,7 +130,7 @@ class Threads(unittest.TestCase):
         self.assertEqual(out.strip().count("\n"), 0)
         self.assertIn("SECRETS_PAT is not set", out)
         self.assertEqual((opener.seen, runner.calls), ([], []))
-        self.assertEqual(self.desk_json.read_text(), (ROOT / "desk.json").read_text())
+        self.assertEqual(self.desk_json.read_text(), self.before)
 
     def test_a_token_too_young_or_expired_is_not_sent_to_meta(self):
         opener = answer()
