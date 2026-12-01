@@ -221,6 +221,9 @@ def _headline_figure(story):
 def head():
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><link href="{FONTS}" rel="stylesheet">'
             "<style>body{margin:0}*{box-sizing:border-box}h1,h2{text-wrap:balance}"
+            # a word wider than its column (a German compound, a 13-digit figure) breaks rather than running off the
+            # frame; text the browser sizes to fit (data-fill, data-fit) is left alone, since its fit steps down first
+            "body{overflow-wrap:break-word}[data-fill],[data-fit]{overflow-wrap:normal}"
             ".num{font-variant-numeric:tabular-nums}.kick{font-weight:700}</style></head><body>")
 
 
@@ -426,6 +429,10 @@ def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
     if kind == "figure":
         # one way to set a big figure: "C$8.5 billion" from the copy step reads "C$8.5B", like every other card
         fig = short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)
+        # its size is capped by the card's width too, by its longest unbroken run ("1hr 59min 30sec" wraps at its spaces):
+        # Franklin 800 figures run about 0.62 em, and a 13-digit figure set at 205 px ran off the right edge
+        run = max((len(w) for w in fig.split()), default=1)
+        fig_px = min(300 if len(fig) <= 4 else 250 if len(fig) == 5 else 205, int(936 / (0.62 * run)))
         # "Backed by" says an investor put money in: only on a funding round, never on a buyout or a loan
         funding = re.search(r"\b(raises?|raised|funding|round|valuation|valued)\b", title, re.I)
         backer = (f'<div style="margin-top:26px;display:flex;align-items:center;gap:14px;font-size:26px;color:{GREY}"><span>Backed by</span>'
@@ -434,7 +441,7 @@ def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
 <div style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
 <div style="font-size:24px;color:{GREY}">{_breaking(story)}{_meta_html(_meta_card(story), BLACK)}</div>
 <div style="margin-top:88px">{_logo_block(*_own_logo(story), 62)}</div>
-<div class="num" style="margin-top:52px;font-size:{300 if len(fig) <= 4 else 250 if len(fig) == 5 else 205}px;font-weight:800;line-height:0.82;letter-spacing:-12px">{e(fig)}</div>
+<div class="num" style="margin-top:52px;font-size:{fig_px}px;font-weight:800;line-height:0.82;letter-spacing:{-12 if fig_px >= 205 else round(-12 * fig_px / 205)}px">{e(fig)}</div>
 <div style="flex:1"></div>
 <h1 style="margin:0;font-size:{_size(title, 76, 70, 60)}px;font-weight:800;line-height:1.04;letter-spacing:{TRACK}">{t(title)}</h1>
 {backer}<div style="margin-top:64px">{_foot(story, brand)}</div></div></body></html>"""
@@ -710,11 +717,24 @@ def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align
         bg = (f'<img data-bleed src="{photo}" style="position:absolute;left:0;top:0;width:1080px;height:{depth}px;object-fit:cover;object-position:{pos}">'
               f'<div style="position:absolute;left:0;top:0;width:1080px;height:{depth + 2}px;background:linear-gradient(180deg,'
               f'rgba(18,18,18,.72) 0px,rgba(18,18,18,.35) 300px,rgba(18,18,18,0) 460px,rgba(18,18,18,0) {depth - 420}px,rgba(18,18,18,.85) {depth - 150}px,{STORY_BG} {depth}px)"></div>')
+    if not fit:
+        # a column set at fixed sizes grows upward from the foot row; with a long name and three long headlines it ran
+        # past the top into Instagram's band (a company file without a logo, the week in numbers). It is scaled down
+        # as one block until it fits, so every size keeps its ratio to the others.
+        body = (f'<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:{align}">'
+                f'{body}{CENTRE_PAD if align == "center" else ""}</div>')
     return head() + f"""
 <div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:'Libre Franklin',sans-serif;overflow:hidden">
 {bg}{_kicker(kicker, label, bool(photo))}
 <div {"data-col " if fit else ""}style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP + 90}px;bottom:{SAFE_BOTTOM}px;display:flex;flex-direction:column;justify-content:{"flex-start" if fit else align}">
-{body}{"<div style='flex:1'></div>" if align == "center" else ""}{_foot_row(cta)}</div></div>{_fit_script() if fit else ""}</body></html>"""
+{body}{CENTRE_PAD if align == "center" and fit else ""}{_foot_row(cta)}</div></div>{_fit_script() if fit else SHRINK}</body></html>"""
+
+
+CENTRE_PAD = "<div style='flex:1'></div>"
+SHRINK = """<script>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{document.querySelectorAll('[data-shrink]').forEach(b=>{
+const kids=[...b.children].filter(k=>k.getBoundingClientRect().height>0);if(!kids.length)return;
+const need=()=>kids[kids.length-1].getBoundingClientRect().bottom-kids[0].getBoundingClientRect().top;
+let z=1;while(z>0.5&&need()>b.getBoundingClientRect().height+1){z-=0.02;b.style.zoom=z}})})</script>"""
 
 
 def _fit_script():
@@ -758,6 +778,10 @@ def story_frame(card_uri, kicker="New post"):
     return _frame(body, kicker, "", "Comment SOURCE for the links")
 
 
+# Headlines and names on a story frame go through t() as on the cards: the frames set "Senegal's" with a straight
+# apostrophe at 100 px (edge-case renders 2026-12-01).
+# Story grids use minmax(0,1fr), not 1fr: a 1fr column grows to its longest word, and "Bundesverfassungsgericht" pushed
+# the list off the right edge of the frame instead of breaking.
 def _rows(items, size, gap, num_size=None, fit=False):
     """Numbered rows: big numeral, headline beside it. No rules: the numerals and the space carry the rhythm.
     fit: sized in em inside one block the browser grows until the frame is full (feedlayouts.FIT), so a list of
@@ -765,14 +789,14 @@ def _rows(items, size, gap, num_size=None, fit=False):
     num_size = num_size or size
     if fit:
         k = lambda px: f"{px / size:.3f}em"  # noqa: E731
-        rows = "".join(f'<div style="display:grid;grid-template-columns:{k(int(num_size * 1.25))} 1fr;gap:{k(12)};margin-top:{k(gap) if i > 1 else 0};align-items:baseline">'
+        rows = "".join(f'<div style="display:grid;grid-template-columns:{k(int(num_size * 1.25))} minmax(0,1fr);gap:{k(12)};margin-top:{k(gap) if i > 1 else 0};align-items:baseline">'
                        f'<span style="font-size:{k(num_size)};font-weight:800;color:{MUTE};letter-spacing:-0.03em">{i}</span>'
-                       f'<span style="font-size:1em;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{e(h)}</span></div>'
+                       f'<span style="font-size:1em;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{t(h)}</span></div>'
                        for i, h in items)
         return f'<div data-fill data-max="{int(size * 1.6)}" style="font-size:{size}px">{rows}</div>'
-    return "".join(f'<div style="display:grid;grid-template-columns:{int(num_size * 1.25)}px 1fr;gap:12px;margin-top:{gap if i > 1 else 0}px;align-items:baseline">'
+    return "".join(f'<div style="display:grid;grid-template-columns:{int(num_size * 1.25)}px minmax(0,1fr);gap:12px;margin-top:{gap if i > 1 else 0}px;align-items:baseline">'
                    f'<span style="font-size:{num_size}px;font-weight:800;color:{MUTE};letter-spacing:-0.03em">{i}</span>'
-                   f'<span style="font-size:{size}px;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{e(h)}</span></div>'
+                   f'<span style="font-size:{size}px;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{t(h)}</span></div>'
                    for i, h in items)
 
 
@@ -785,9 +809,9 @@ def story_list(title, headlines, label, foot=CTA_ARTICLES, lead_photo="", lead_c
         lead, rest = headlines[0], list(enumerate(headlines[1:], 2))
         size = 38 if n >= 5 else 42
         body = (_h(title, 64, color=DIM, lh=1, track=-0.03)
-                + f'<div style="margin-top:28px;display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:baseline">'
+                + f'<div style="margin-top:28px;display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:baseline">'
                 f'<span style="font-size:70px;font-weight:800;letter-spacing:-0.03em">1</span>'
-                + _h(e(lead), _scale(lead, ((50, 76), (75, 68), (999, 60)))) + '</div>'
+                + _h(t(lead), _scale(lead, ((50, 76), (75, 68), (999, 60)))) + '</div>'
                 + _credit(lead_credit)
                 + f'<div style="margin-top:52px">{_rows(rest, size, 30, 46)}</div>')
         return _frame(body, kicker, label, foot, lead_photo, depth=900)
@@ -805,13 +829,19 @@ def story_number(figure, headline, label, unit="", qualifier="", photo="", credi
     unit_html = _h(e(unit), 110, top=8, lh=1) if unit else ""
     # without a photo the frame is all type: the figure and the headline grow into the space the photo held
     head = _scale(headline, ((50, 64), (75, 58), (999, 52))) if photo else _scale(headline, ((50, 112), (75, 100), (999, 88)))
+    # Franklin 800 figures run near 0.75 em: at 0.62 "$300M" ran off the frame and the gate held it (2026-11-28); the
+    # photo frame had no cap at all, and "$1,234,567,890" ran off it at 220 px (there it is capped by the longest run
+    # without a space, since "2.5 billion won" wraps)
+    if photo:
+        # lower-case letters run narrower than figures, about 0.6 em ("billion" fits at 220 px)
+        run = max((sum(0.6 if c.islower() else 0.75 for c in w) for w in figure.split()), default=0.75)
+        size = min(size, int(936 / run))
     if not photo:
-        # Franklin 800 figures run near 0.75 em: at 0.62 "$300M" ran off the frame and the gate held it (2026-11-28)
         size = min(int(size * 1.3), int(936 / (0.75 * max(len(figure), 1))))
         if size < 300:  # a long figure set smaller leaves room: the headline takes it
             head = _scale(headline, ((50, 132), (75, 118), (999, 104)))
     body = (pre + _h(e(figure), size, top=8 if qualifier else 0, lh=0.84, track=-0.055) + unit_html
-            + _h(e(headline), head, top=56 if photo else 72, lh=1.06) + _credit(credit))
+            + _h(t(headline), head, top=56 if photo else 72, lh=1.06) + _credit(credit))
     return _frame(body if photo else f'<div style="flex:1"></div>{body}', "The number", label, CTA_ARTICLE, photo, depth=900,
                   align="flex-end" if photo else "center")
 
@@ -826,9 +856,9 @@ def story_company(logo_uri, name, rows, label, photo="", credit=""):
     photo when it has one). rows are (date, headline)."""
     items = "".join(f'<div style="margin-top:{44 if i else 0}px">'
                     f'<div style="font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:{MUTE}">{e(d)}</div>'
-                    f'<div style="margin-top:10px;font-size:{_scale(h, ((55, 54), (80, 48), (999, 44)))}px;font-weight:800;line-height:1.08;letter-spacing:-0.025em">{e(h)}</div></div>'
+                    f'<div style="margin-top:10px;font-size:{_scale(h, ((55, 54), (80, 48), (999, 44)))}px;font-weight:800;line-height:1.08;letter-spacing:-0.025em">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
-    top = _logo_chip(logo_uri) or _h(e(name), 120, lh=0.95)
+    top = _logo_chip(logo_uri) or _h(t(name), 120, lh=0.95)
     body = (f'{"" if photo else _story_head("Company<br>file.")}<div style="flex:1;min-height:40px"></div>{top}'
             f'<div style="margin-top:64px">{items}</div>{_credit(credit)}')
     return _frame(body, "Company file", label, CTA_ARTICLES, photo, depth=860)
@@ -836,8 +866,8 @@ def story_company(logo_uri, name, rows, label, photo="", credit=""):
 
 def story_person(photo_uri, name, headline, credit, label):
     """In the news: the person of the day in a licensed portrait, full frame, with the headline that put them there."""
-    body = (_h(e(name), _scale(name, ((14, 150), (20, 124), (999, 104))), lh=0.9, track=-0.045)
-            + _h(e(headline), _scale(headline, ((55, 60), (80, 54), (999, 48))), color=DIM, top=36, weight=700, lh=1.12, track=-0.02)
+    body = (_h(t(name), _scale(name, ((14, 150), (20, 124), (999, 104))), lh=0.9, track=-0.045)
+            + _h(t(headline), _scale(headline, ((55, 60), (80, 54), (999, 48))), color=DIM, top=36, weight=700, lh=1.12, track=-0.02)
             + _credit(credit))
     return _frame(body, "In the news", label, CTA_ARTICLE, photo_uri, portrait=True, depth=1180)
 
@@ -848,7 +878,7 @@ def _options(options, size=56, cols=1):
                     f'<span style="font-size:{size - 8}px;font-weight:800;color:{MUTE}">{"ABCD"[i]}</span>'
                     f'<span data-t style="font-size:{size}px;font-weight:800;letter-spacing:-0.025em;line-height:1.04">{e(o)}</span></div>'
                     for i, o in enumerate(options))
-    return f'<div style="display:grid;grid-template-columns:repeat({cols},1fr);gap:20px">{tiles}</div>'
+    return f'<div style="display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));gap:20px">{tiles}</div>'
 
 
 BLANK = f'<span style="display:inline-block;min-width:220px;border-bottom:12px solid {INK}">&nbsp;</span>'
@@ -1035,7 +1065,7 @@ def story_numbers(rows, label):
         items += (f'<div style="margin-top:{gap if i else 0}px"><div style="font-size:{fig}px;font-weight:800;letter-spacing:-0.045em;line-height:.92">'
                   + (f'<span style="font-size:{fig * 4 // 10}px;letter-spacing:-0.02em;color:{DIM}">{e(q)} </span>' if q else "")
                   + e(f) + (f'<span style="font-size:{fig // 2}px;letter-spacing:-0.03em"> {e(u)}</span>' if u else "") + '</div>'
-                  f'<div style="margin-top:8px;font-size:{txt}px;font-weight:700;line-height:1.16;color:{DIM}">{e(h)}</div></div>')
+                  f'<div style="margin-top:8px;font-size:{txt}px;font-weight:700;line-height:1.16;color:{DIM}">{t(h)}</div></div>')
     body = f'{_story_head("The week<br>in numbers.", 120)}<div style="flex:1;min-height:40px"></div>{items}'
     return _frame(body, "Week in numbers", label, CTA_ARTICLES)
 
@@ -1075,7 +1105,7 @@ def story_markets(title, rows, label, source, more=False):
     previous print, set with an arrow, never colour; the date is shown only when the print is not today's."""
     # the rows fill the frame: at 50 px with 24 px between, a fifth of the frame stood empty under the title (gate.py)
     gap = 64 if len(rows) <= 5 else 40
-    items = "".join(f'<div style="display:grid;grid-template-columns:1fr auto;column-gap:32px;align-items:center;margin-top:{gap if i else 0}px">'
+    items = "".join(f'<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;align-items:center;margin-top:{gap if i else 0}px">'
                     f'<div><div style="font-size:58px;font-weight:800;letter-spacing:-0.025em;line-height:1.05">{e(n)}</div>'
                     + (f'<div style="margin-top:4px;font-size:34px;font-weight:600;color:{MUTE}">{e(d)}</div>' if d else "")
                     + f'</div><div style="text-align:right;white-space:nowrap"><div style="font-size:72px;font-weight:800;letter-spacing:-0.04em;line-height:1">{e(v)}</div>'

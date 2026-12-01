@@ -334,10 +334,19 @@ def quiet_side(uri, person=False):
 
 # ---- rendering -------------------------------------------------------------------------------------------------
 
+# The site's Newsreader file is a Latin-1 subset: it has no ć, č, š, ğ, ł or ő. Chrome drew "Đoković" from it as a c
+# with a loose accent after it (it holds the combining acute, so the letter was decomposed). The local face is limited to
+# the characters it holds; the rest of a name comes from Google's full Newsreader, which Franklin is loaded from already.
+NEWSREADER_RANGE = ("U+0000-00FF,U+0131,U+0152-0153,U+02BC,U+02C6,U+02DA,U+02DC,U+2013-2014,U+2018-201A,U+201C-201E,"
+                    "U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215")
+NEWSREADER_FULL = "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&display=swap"
+
+
 def _head():
     font = (FONT_DIR / "Newsreader-var.woff2").resolve().as_uri()
-    return T.head().replace("<style>", "<style>@font-face{font-family:'Newsreader';font-weight:400 700;"
-                            f"src:url('{font}') format('woff2')}}", 1)
+    return T.head().replace("<style>", f'<link href="{NEWSREADER_FULL}" rel="stylesheet">'
+                            "<style>@font-face{font-family:'Newsreader';font-weight:400 700;"
+                            f"src:url('{font}') format('woff2');unicode-range:{NEWSREADER_RANGE}}}", 1)
 
 
 SERIF = "'Newsreader','Source Serif 4',Georgia,serif"
@@ -386,11 +395,19 @@ def _img(uri, w, h, about=None, extra=""):
 # The headline grows until its column is full, measured in the browser on the real font: the size estimate in
 # fill_size is only the starting point (it left a fifth of some cards empty). A column that would overflow steps back,
 # and so does a headline whose longest word would run past the margin ("Johannesburg" did, caught by gate.py).
+# A word too long for the column even at the floor (a German compound, a 13-digit figure) breaks inside itself instead,
+# at a size that splits it over two lines at most: it shrank the whole headline to 40 px and still ran off the card.
+# The floor never exceeds data-max (a 38 px report was set at 39).
 FIT = """<script>document.fonts.ready.then(()=>{document.querySelectorAll('[data-fill]').forEach(h=>{
 const col=h.closest('[data-col]');if(!col)return;const most=+(h.dataset.lines||99);
 const lines=()=>Math.round(h.getBoundingClientRect().height/parseFloat(getComputedStyle(h).lineHeight));
 const fits=()=>col.scrollHeight<=col.clientHeight+1&&h.scrollWidth<=h.clientWidth+1&&(!h.dataset.lines||lines()<=most);
-let lo=40,hi=+h.dataset.max;while(hi-lo>1){const m=(lo+hi)>>1;h.style.fontSize=m+'px';fits()?lo=m:hi=m}
+const search=()=>{let lo=Math.min(40,+h.dataset.max),hi=+h.dataset.max;while(hi-lo>1){const m=(lo+hi)>>1;h.style.fontSize=m+'px';fits()?lo=m:hi=m}return lo};
+let lo=search();h.style.fontSize=lo+'px';
+if(!fits()){const w=h.textContent.split(/\\s+/).reduce((a,b)=>b.length>a.length?b:a,''),s=document.createElement('span');
+s.textContent=w;s.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-size:100px';h.appendChild(s);
+const per=s.getBoundingClientRect().width/100;s.remove();h.style.overflowWrap='anywhere';
+h.dataset.max=Math.max(40,Math.min(+h.dataset.max,Math.floor(2*h.clientWidth/per)));lo=search()}
 h.style.fontSize=Math.floor(lo*0.985)+'px'});document.body.setAttribute('data-fitted','1')})</script>"""
 
 
@@ -474,7 +491,10 @@ def _headline_fill(title, height, color, top=150, lines=None):
     size does not break a short headline into ragged stubs ("Reported / by 3 / newsrooms")."""
     size = fill_size(title, W - 2 * FEED_SAFE, height, top=top)
     cap = f' data-lines="{lines}"' if lines else ""
-    return (f'<h1 data-text data-fill data-max="{top}"{cap} style="margin:0;text-wrap:balance;font-family:{SERIF};font-weight:600;font-size:{size}px;line-height:1.06;'
+    # an accent on a capital rises above the tight line: the caron of "Šefčovič" touched the meta line 30 px above it
+    # (2026-11-30-1609-1); such a headline gets room for it
+    lift = "padding-top:0.14em;" if any(c.isupper() and unicodedata.decomposition(c) for c in title) else ""
+    return (f'<h1 data-text data-fill data-max="{top}"{cap} style="margin:0;{lift}text-wrap:balance;font-family:{SERIF};font-weight:600;font-size:{size}px;line-height:1.06;'
             f'letter-spacing:-0.015em;color:{color}">{T.t(title)}</h1>')
 
 

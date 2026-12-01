@@ -23,7 +23,10 @@ FIT = """<script>
 document.fonts.ready.then(function(){document.querySelectorAll('[data-fit]').forEach(function(el){
   var max=+el.dataset.max,min=+el.dataset.min,lines=+el.dataset.lines,lh=parseFloat(el.dataset.lh);
   for(var s=max;s>=min;s-=4){el.style.fontSize=s+'px';var h=el.getBoundingClientRect().height;
-    if(Math.round(h/(s*lh))<=lines&&el.scrollWidth<=el.clientWidth+1)break;}});
+    if(Math.round(h/(s*lh))<=lines&&el.scrollWidth<=el.clientWidth+1)break;}
+  // a word wider than the frame even at the floor ("Bundesverfassungsgericht", a 13-digit figure) breaks inside itself
+  // rather than running into the Reels button column
+  if(el.scrollWidth>el.clientWidth+1)el.style.overflowWrap='anywhere';});
  // a photo starts below the text block, so no word ever sits on it
  document.querySelectorAll('[data-below]').forEach(function(img){var t=document.querySelector('[data-text]');
   if(t){var y=Math.ceil(t.getBoundingClientRect().bottom)+36;img.style.top=y+'px';img.style.height=(1920-y)+'px';}});

@@ -1070,6 +1070,9 @@ def never_use():
     return _NEVER
 
 
+PANORAMA = 2.4  # width over height past which a photo cannot fill a 4:5 card or a 9:16 frame sharply
+
+
 def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False):
     """(path, credit, file) for the first reusable photo, across the subjects in order, that is not in `used`.
 
@@ -1140,8 +1143,10 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             year = re.search(r"\b(1[89]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))
             if year and int(year.group(1)) < 2008:
                 continue
-            # a small or thin image looks broken across a full card
-            if not ok or (info.get("width") or 0) < 900 or (info.get("height") or 0) < 600:
+            # a small or thin image looks broken across a full card; so does a panorama, whose 1600 px download is a
+            # strip a few hundred pixels tall, blown up five times to fill a 4:5 card (edge-case renders 2026-12-01)
+            w_, h_ = info.get("width") or 0, info.get("height") or 0
+            if not ok or w_ < 900 or h_ < 600 or w_ > PANORAMA * h_:
                 continue
             # a person the headline does not name, in a photo of a company or a place: kept back as a last resort for
             # this subject, used only when it was taken at the subject's own event (its name is in the title) and the

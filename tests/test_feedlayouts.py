@@ -185,5 +185,53 @@ class SafeArea(unittest.TestCase):
                             self.assertLessEqual(y2, 1350 - FL.FEED_SAFE_Y + 1)
 
 
+
+class EdgeCases(unittest.TestCase):
+    """Edge-case renders of 2026-12-01: a name the serif subset lacks, a word wider than the column, a 13-digit figure."""
+
+    def test_the_serif_subset_never_draws_a_letter_it_lacks(self):
+        """"Đoković" came out as a c with a loose accent after it: the local Newsreader is Latin-1 only, holds the
+        combining acute, and Chrome decomposed the letter. Its face is limited to what it holds; the rest comes from
+        the full family."""
+        head_ = FL._head()
+        self.assertIn(FL.NEWSREADER_FULL, head_)
+        self.assertIn(f"unicode-range:{FL.NEWSREADER_RANGE}", head_)
+        ranges = []
+        for part in FL.NEWSREADER_RANGE.split(","):
+            a, _, b = part.removeprefix("U+").partition("-")
+            ranges.append((int(a, 16), int(b or a, 16)))
+        for ch in "ćčšžđĐşŞğİłŁőű\u0301\u030c":
+            with self.subTest(ch=ch):
+                self.assertFalse(any(a <= ord(ch) <= b for a, b in ranges))
+        for ch in "aZéüøñ’—€":
+            self.assertTrue(any(a <= ord(ch) <= b for a, b in ranges), ch)
+
+    def test_an_accented_capital_gets_room_above_the_headline(self):
+        """The caron of "Šefčovič" touched the meta line above it (2026-11-30-1609-1)."""
+        self.assertIn("padding-top:0.14em", FL._headline_fill("Šefčovič says EU trade ministers met", 400, T.BLACK))
+        self.assertIn("padding-top:0.14em", FL._headline_fill("Élysée confirms the visit", 400, T.BLACK))
+        self.assertNotIn("padding-top", FL._headline_fill("Fed holds rates as Đoković wins", 400, T.BLACK))
+
+    @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
+    def test_a_word_wider_than_the_column_stays_on_the_card(self):
+        from aidaily import gate
+        word = "Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz"
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(T, "domain", return_value="boardread.news"):
+            src = Path(tmp) / "p.jpg"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=s=1600x1200", "-frames:v", "1",
+                            str(src)], check=True)
+            s = story(f"{word} repealed in Mecklenburg-Vorpommern", src.as_uri(), "person", person="Someone",
+                      body=f"The law, the {word}, goes.")
+            pages = {name: FL.html(s, name) for name in ("type", "brief", "photo")}
+            pages["detail"] = T.detail(s, s["body"], ["Reuters"])
+            s["figure"] = "$1,234,567,890,123"
+            s["_assets"]["photo"] = ""
+            pages["figure"] = T.card(s)
+            for name, page in pages.items():
+                with self.subTest(layout=name):
+                    off = [p for p in gate.check(page, "feed") if "off the canvas" in p or "clipped" in p]
+                    self.assertEqual(off, [])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -46,9 +46,11 @@ while(walk.nextNode()){const n=walk.currentNode;if(!n.textContent.trim())continu
  if(el.scrollWidth>el.clientWidth+2&&s.overflow!=='visible'||el.scrollHeight>el.clientHeight+2&&s.overflow==='hidden')
    out.clipped.push(el.textContent.trim().slice(0,40));}
 out.text.forEach((t,i)=>{t.nest=els.map((e,j)=>j!==i&&(e.contains(els[i])||els[i].contains(e))?j:-1).filter(j=>j>=0)});
+// a block scaled down with CSS zoom (templates.SHRINK) keeps its computed sizes; what the reader sees is that times the zoom
+const zoom=el=>{const h=parseFloat(getComputedStyle(el).height);return h>0?Math.round(100*el.getBoundingClientRect().height/h)/100:1};
 document.querySelectorAll('[data-chip]').forEach(c=>{const s=getComputedStyle(c);const b=c.getBoundingClientRect();
- out.chips.push({x1:b.left,y1:b.top,x2:b.right,y2:b.bottom,h:b.height,p:[s.paddingTop,s.paddingRight,s.paddingBottom,s.paddingLeft],r:s.borderTopLeftRadius});});
-document.querySelectorAll('[data-credit]').forEach(c=>{out.credits.push(parseFloat(getComputedStyle(c).fontSize))});
+ out.chips.push({x1:b.left,y1:b.top,x2:b.right,y2:b.bottom,h:c.offsetHeight||b.height,p:[s.paddingTop,s.paddingRight,s.paddingBottom,s.paddingLeft],r:s.borderTopLeftRadius});});
+document.querySelectorAll('[data-credit]').forEach(c=>{out.credits.push(parseFloat(getComputedStyle(c).fontSize)*zoom(c))});
 document.body.setAttribute('data-gate',JSON.stringify(out));},400))</script></body>"""
 
 
@@ -155,6 +157,28 @@ def dead_space(png, fmt):
     return best / h  # as a share of the whole canvas
 
 
+def blank_chips(png, chips):
+    """The logo chips that show nothing: a white or very light logo on the white chip (a reversed wordmark from
+    Commons) leaves an empty white box. Each chip is decoded small in grey; a chip whose darkest and lightest pixels
+    hardly differ carries no visible mark."""
+    out = []
+    for c in chips:
+        # inside the rounded corners, where the photo behind the chip shows
+        k = (c["y2"] - c["y1"]) * T.CHIP_RADIUS
+        x1, y1, w, h = round(c["x1"] + k), round(c["y1"] + k), round(c["x2"] - c["x1"] - 2 * k), round(c["y2"] - c["y1"] - 2 * k)
+        if w < 8 or h < 8:
+            continue
+        try:
+            raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(png), "-vf",
+                                  f"crop={w}:{h}:{x1}:{y1},scale=48:16:flags=area",
+                                  "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True, timeout=60, check=True).stdout
+        except (OSError, subprocess.SubprocessError):
+            continue
+        if raw and max(raw) - min(raw) < 40:
+            out.append(c)
+    return out
+
+
 def face_box(photo_uri, box_w, box_h, top=0, about=None):
     """(x1, y1, x2, y2) on the canvas of the face in a photo drawn at (0, top) as box_w x box_h with object-fit cover
     and the crop the templates use, or None."""
@@ -243,6 +267,8 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None)
         d = dead_space(png, fmt)
         if d > DEAD:
             problems.append(f"empty band {d:.0%} of the canvas deep")
+        for _ in blank_chips(png, m["chips"]):
+            problems.append("a logo chip shows no logo: a light logo on its white chip")
     if layout and prev and layout == prev:
         problems.append(f"same layout as the previous post ({layout})")
     if story is not None:
