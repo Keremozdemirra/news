@@ -20,7 +20,7 @@
   }
  ],
  "gate": [],
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo+",
  "cards": [
   "card.jpg",
@@ -122,8 +122,8 @@
   "title": "Nvidia sign",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-01T12:16:23+00:00",
+ "status": "published",
+ "published": "2026-12-01T14:01:29+00:00",
  "story": "",
  "platforms": {
   "facebook": {
@@ -132,5 +132,10 @@
    "at": "2026-12-01T12:53:56+00:00",
    "format": "photo"
   }
- }
+ },
+ "publish_after": "2026-12-01T14:01:07+00:00",
+ "slot_fill": true,
+ "attempted": "2026-12-01T14:01:08+00:00",
+ "media_id": "17954489358055827",
+ "permalink": "https://www.instagram.com/p/DgaJWzwkkV_/"
 }
