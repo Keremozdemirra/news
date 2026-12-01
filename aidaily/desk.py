@@ -4600,7 +4600,10 @@ def platform_token_reminders(today=None):
     today = today or now().date()
     due = []
     for name, day in (CONFIG.get("token_expiry") or {}).items():
-        left = (datetime.fromisoformat(day).date() - today).days
+        try:
+            left = (datetime.fromisoformat(day).date() - today).days
+        except ValueError:
+            continue  # "unknown" (tokens.instagram): the health check names it daily
         if left <= 10:
             due.append((name, day, left))
             if github.enabled():

@@ -237,6 +237,11 @@ def token_dates(today=None):
     today = today or desk.now().date()
     out = []
     for name, day in (desk.CONFIG.get("token_expiry") or {}).items():
+        if day == "unknown":  # tokens.instagram: Meta would not say (the token cannot inspect itself)
+            out.append((f"token-{name}", f"The {name} token's end is unknown: Meta's debug_token needs an app token for it. "
+                        "Store IG_APP_ID and IG_APP_SECRET as secrets (token-refresh.yml then records the date), or put the "
+                        f"date in desk.json token_expiry.{name} by hand."))
+            continue
         try:
             left = (desk.datetime.fromisoformat(day).date() - today).days
         except ValueError:

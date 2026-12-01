@@ -138,13 +138,27 @@ def threads(t=None, opener=urllib.request.urlopen, runner=subprocess.run, path=N
 
 def instagram(client=None, path=None):
     """Record the Instagram token's end as Meta reports it (debug_token). Returns 0, or 1 when it cannot be read."""
+    app_id, app_secret = os.environ.get("IG_APP_ID", "").strip(), os.environ.get("IG_APP_SECRET", "").strip()
+    secrets_ = (os.environ.get("IG_TOKEN", ""), app_secret)
     try:
         if client is None:
             from .instagram import Client
             client = Client()
-        got = client.token_expiry()
+        try:
+            got = client.token_expiry()
+        except Exception as e:  # noqa: BLE001
+            # the Unified-login token cannot inspect itself (ping, 1 Dec 2026): an app token can
+            if not re.search(r"app access token", str(e), re.I):
+                raise
+            if not (app_id and app_secret):
+                set_expiry("instagram", "unknown", path)
+                print("::warning::token-refresh: instagram expiry unknown: Meta's debug_token needs an app token for this "
+                      "token. Store IG_APP_ID and IG_APP_SECRET (the app's id and secret) as secrets and the date is read here")
+                return 1
+            redact.register(app_secret)
+            got = client.token_expiry(app_token=f"{app_id}|{app_secret}")
     except Exception as e:  # noqa: BLE001
-        print(f"::warning::token-refresh: instagram expiry not read: {scrub(e, os.environ.get('IG_TOKEN', ''))[:200]}")
+        print(f"::warning::token-refresh: instagram expiry not read: {scrub(e, *secrets_)[:200]}")
         return 1
     exp, data = got.get("expires"), got.get("data_access")
     note = f"; data access until {data:%Y-%m-%d}" if data else ""

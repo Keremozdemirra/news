@@ -91,7 +91,7 @@ class Threads(unittest.TestCase):
         self.assertEqual((kw["input"], kw["env"]["GH_TOKEN"]), (NEW, PAT))
         want = f"{(T + timedelta(seconds=5184000)).date()}"
         self.assertIn(f'"threads": "{want}"', self.desk_json.read_text())
-        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"], {"threads": want, "facebook": "2027-01-25"})
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"], {"threads": want, "facebook": "2027-03-01"})
         # only the token_expiry block changed
         before, after = (ROOT / "desk.json").read_text().splitlines(), self.desk_json.read_text().splitlines()
         self.assertEqual([i for i, (a, b) in enumerate(zip(before, after)) if a != b], [before.index('    "threads": "2027-01-25",')])
@@ -157,6 +157,39 @@ class Threads(unittest.TestCase):
         with mock.patch.dict(os.environ, {"IG_TOKEN": OLD}), redirect_stdout(io.StringIO()) as out:
             self.assertEqual(tokens.instagram(Bad(), self.desk_json), 1)
         self.assertNotIn(OLD, out.getvalue())
+
+    def test_instagram_needing_an_app_token_uses_one_or_records_the_end_as_unknown(self):
+        """1 Dec 2026 13:43 (ping): "(#100) You must provide an app access token, or a user access token that is an owner
+        or developer of the app". The token cannot read its own end, so nothing was recorded and nothing could warn."""
+        seen = []
+
+        class IG:
+            def token_expiry(self, app_token=None):
+                seen.append(app_token)
+                if not app_token:
+                    raise RuntimeError('GET debug_token: HTTP 400: {"error":{"message":"(#100) You must provide an app access '
+                                       'token, or a user access token that is an owner or developer of the app"}}')
+                return {"expires": datetime(2027, 1, 30, tzinfo=timezone.utc), "data_access": None}
+        with mock.patch.dict(os.environ, {"IG_APP_ID": "", "IG_APP_SECRET": ""}), redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(tokens.instagram(IG(), self.desk_json), 1)
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "unknown")
+        self.assertIn("IG_APP_ID", out.getvalue())
+        with mock.patch.dict(os.environ, {"IG_APP_ID": "123", "IG_APP_SECRET": "app-secret-value"}), redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(tokens.instagram(IG(), self.desk_json), 0)
+        self.assertEqual(seen[-1], "123|app-secret-value")
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "2027-01-30")
+        self.assertNotIn("app-secret-value", out.getvalue())
+
+    def test_an_unknown_end_is_named_with_what_to_do(self):
+        from aidaily import liveness
+        with mock.patch.dict(desk.CONFIG, {"token_expiry": {"instagram": "unknown"}}):
+            got = dict(liveness.token_dates(T.date()))
+        self.assertIn("IG_APP_SECRET", got["token-instagram"])
+        self.assertNotIn("not a date", got["token-instagram"])
+
+    def test_the_facebook_date_is_metas_data_access_end(self):
+        """ping 1 Dec 2026 13:43: "facebook token: never expires; data access until 2027-03-01"."""
+        self.assertEqual(json.loads((ROOT / "desk.json").read_text())["token_expiry"]["facebook"], "2027-03-01")
 
 
 class Workflow(unittest.TestCase):

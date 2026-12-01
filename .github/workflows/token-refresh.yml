@@ -28,6 +28,9 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          # the token cannot inspect itself; the app's own token can (empty until the owner stores them)
+          IG_APP_ID: ${{ secrets.IG_APP_ID }}
+          IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
         run: python3 -m aidaily tokens instagram
       - name: Refresh the Threads token
         env:
