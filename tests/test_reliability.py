@@ -272,6 +272,15 @@ class FakeGH:
 
 
 class Health(Tmp):
+    def setUp(self):
+        super().setUp()
+        # these tests are about the issue's life cycle; the weekday 18:30 newsletter alarm (real clock, no state in the
+        # temp desk) would otherwise keep the issue open after 18:30 UTC
+        from aidaily import liveness
+        p = mock.patch.object(liveness, "newsletter_missed", return_value=[])
+        p.start()
+        self.addCleanup(p.stop)
+
     def at(self, minutes):
         return mock.patch.object(status, "now", lambda: desk.now() + timedelta(minutes=minutes))
 
