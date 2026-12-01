@@ -395,6 +395,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T10:34:03+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T10:34:51+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -693,6 +705,14 @@
    "text": "PWR will still explore a British and Irish league.",
    "why": "Source says unions, not PWR, want to explore league",
    "at": "2026-12-01T08:13:44+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+   "headline": "Florence court orders Netflix to pay more than €400,000 over David joke",
+   "claim": "S4",
+   "text": "The characters joke about the size of David's penis.",
+   "why": "source says 'allegedly' crude joke; copy states it as fact",
+   "at": "2026-12-01T10:34:03+00:00"
   }
  ]
 }

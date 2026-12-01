@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-01-1035-2",
+ "batch": "2026-12-01-1035",
+ "n": 2,
+ "created": "2026-12-01T10:35:11+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Knicks reportedly will not visit Trump's White House\n\nNew York Knicks · Sport\n\nThe Knicks have not confirmed a visit, and no NBA champion has gone to the White House during Donald Trump's presidential terms. The Athletic reported Monday that the Knicks will skip the White House when they play the Wizards in Washington on December 18. Owner Dolan, an ally of Trump, reportedly wants to accept the invitation.\n\nReported by BBC Sport; The Guardian.\n\nSend this to a colleague who follows sport.\n\n#sport #newyorkknicks\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/basketball/articles/ckedq6e6y96do?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/basketball/articles/ckedq6e6y96do?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite"
+ ],
+ "headlines": [
+  "Knicks reportedly will not visit Trump's White House"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 7.907,
+ "figure": "",
+ "company": "New York Knicks",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Madison Square Garden",
+ "orgs": [],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "The Knicks have not confirmed a visit, and no NBA champion has gone to the White House during Donald Trump's presidential terms.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Athletic reported Monday that the Knicks will skip the White House when they play the Wizards in Washington on December 18. Owner Dolan, an ally of Trump, reportedly wants to accept the invitation.",
+ "supported": "b2c353436bbf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T20:11:05+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-01T08:52:51+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/basketball/articles/ckedq6e6y96do?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo"
+ ]
+}
