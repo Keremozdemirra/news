@@ -105,6 +105,17 @@ LANDSCAPE = re.compile(r"\b(pico|mount(?:ain)?|peak|volcano|lake|beach|valley|na
                        r"footpath|public right of way|signpost|cathedral|church|chapel|statue|monastery)\b", re.I)
 
 
+# a ground is named for itself ("Portman Road aerial", "Petco Park Stadium"); a team's story is shown at its ground
+VENUE = re.compile(r"\b(?:stadium|stadion|arena|park|ground|grounds|field|road|lane|coliseum|colosseum|dome|garden|gardens|circuit|"
+                   r"speedway|raceway|oval|pitch|bowl|ballpark|velodrome|centre|center)\b", re.I)
+_GENERIC_GROUND = re.compile(r"\b(?:stadium|arena)\b", re.I)
+
+
+def is_venue(file_):
+    """True for a Commons file named after a stadium, arena, park or ground."""
+    return bool(VENUE.search(re.sub(r"\.\w+$", "", file_ or "")))
+
+
 def enabled():
     """desk.json growth.photo_relevance; read on each call so a test or a config edit takes effect at once."""
     try:
@@ -152,15 +163,18 @@ def problem(file_, story_text, kind="", topic="", alt="", cats="", headline=""):
     if kind != "person" and have and want and not (have & want):
         return f"photo {file_!r} names {sorted(have)}, which the story does not"
     s_sport = story_sport(headline or story_text) or story_sport(story_text)
-    p_sport = sports(f"{shown} {cats}")
+    # "stadium" alone puts a baseball park or an NFL ground under football: only a named sport counts
+    p_sport = sports(_GENERIC_GROUND.sub(" ", f"{shown} {cats}"))
     if (topic == "Sport" or s_sport) and p_sport and s_sport and s_sport not in p_sport:
         return f"photo {file_!r} shows {sorted(p_sport)}, not {s_sport}"
     # a company or club name found by search must itself show the sport; a venue is resolved by its Wikidata class and
     # only has to be no other sport's ground
-    if kind == "company" and s_sport and s_sport not in p_sport:
+    if kind == "company" and s_sport and s_sport not in p_sport and not is_venue(title):
         return f"photo {file_!r} does not show {s_sport}"
-    if kind in ("company", "place") and PERSON_TITLE.match(title):
+    if kind in ("company", "place") and PERSON_TITLE.match(title) and not is_venue(title):
         return f"photo {file_!r} is of a person the story does not name"
-    if kind in ("company", "place") and LANDSCAPE.search(shown) and not LANDSCAPE.search(story_text or ""):
+    # the company's own headquarters, offices or plant is its premises wherever it stands ("Fountain Valley", Hyundai)
+    premises = kind == "company" and bool(entities.PREMISES.search(shown))
+    if kind in ("company", "place") and LANDSCAPE.search(shown) and not LANDSCAPE.search(story_text or "") and not premises:
         return f"photo {file_!r} is a landscape, sign or monument, not the subject"
     return ""

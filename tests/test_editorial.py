@@ -585,7 +585,7 @@ class Audit(unittest.TestCase):
             "credit belongs to": self.post(credit_file="Other.jpg"),
             "not its premises": self.post(photo_file="Nvidia SLI GTX280.jpg", credit_file="Nvidia SLI GTX280.jpg"),
             "does not name the company": self.post(photo_file="Graphics Processing Unit.JPG", credit_file="Graphics Processing Unit.JPG"),
-            "skipped topic": self.post(body="The strike killed two workers."),
+            "skipped topic": self.post(dek="The strike killed two workers."),
             "not a news format": self.post(headlines=["What will Nvidia's halt mean for Asia?"]),
             "em or en dash": self.post(body="The pause — four countries."),
             "calls the news a": self.post(caption="Nvidia halts chip shipments to Southeast Asia\n\nFollow for every story.\n\n#tech #news"),

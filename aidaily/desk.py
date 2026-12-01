@@ -132,6 +132,28 @@ SKIP = re.compile(rf"\b({CONFIG['skip_topics']})\b", re.I)
 # listicles, explainers and opinion are not news, even when the ranker likes them
 FORMAT = re.compile(rf"\b({CONFIG['skip_formats']})\b", re.I)
 
+# "injured" in a dek is a death-and-violence story only when people are hurt: "replacements for injured players" (the ECB's
+# county cricket rule, 2026-12-01) is not. The headline is judged by the whole list.
+SKIP_SOFT = frozenset({"injured", "wounded", "bodies"})
+_HURT_PEOPLE = re.compile(r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|dozens|hundreds|scores|several|many|at least|"
+                          r"people|civilians|children|soldiers|residents|workers|passengers|protesters|police|officers|"
+                          r"fans|victims|casualties)\b", re.I)
+
+
+def skip_topic(headline, dek=""):
+    """The word that makes a story one the brand does not post (death and violence, desk.json skip_topics), or "". Only the
+    headline and the dek are read: the source's own title and the body carry other stories' casualties (a Russian attack
+    that damaged the UK ambassador's residence in Kyiv, 7 variants dropped on 2026-12-01)."""
+    m = SKIP.search(headline or "")
+    if m:
+        return m.group(0)
+    dek = dek or ""
+    for m in SKIP.finditer(dek):
+        if m.group(0).lower() in SKIP_SOFT and not _HURT_PEOPLE.search(dek[max(0, m.start() - 45):m.end() + 25]):
+            continue
+        return m.group(0)
+    return ""
+
 
 # Sport is a website section. The social channels stay business news, except for a sport item big enough to beat it:
 # one at or above desk.json sport_social_min_score (unset or null: never). Every social path (tiers, queue, cross-posts,
@@ -232,16 +254,20 @@ def pick(manifest, stories, weights):
     for i, m in enumerate(manifest):
         s = by_url.get(m["url"], {})
         mine = {"url": m["url"], "links": s.get("links", []), "headline": m["headline"]}
-        text = " ".join([m["headline"], s.get("dek", ""), s.get("title", "")])
         # an article is a headline, a dek and a report of facts beyond both. When the sources hold too little for
         # that, the story is not posted: a page of headline and dek only was a quarter of the site on 2026-11-27
-        why = (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else copy.thin(s)
-               or ("skip topic" if SKIP.search(text) else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
+        # a story that ranks 9 or more, or that three newsrooms carry, is kept as a brief on its dek: dropping it lost the
+        # day's biggest stories (Huang on Capitol Hill, 7 newsrooms; 2026-12-01 audit); only a story with no dek is dropped
+        thin = copy.thin(s) if s.get("copy_status") == "ok" else ""
+        if thin and strong(s) and (s.get("dek") or "").strip():
+            thin = ""
+        why = (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
+               or ("skip topic" if skip_topic(m["headline"], s.get("dek", "")) else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
                or ("repeat" if any(same_story(mine, r) for r in recent + taken) else "")
                or risk_hold_of(m["headline"], s))
         if why:
             dropped.append((why, m["headline"]))
-            if why == "no dek" or why.startswith("report too thin"):
+            if (why == "no dek" or why.startswith("report too thin")) and not strong(s):
                 thin_rows.append((m["url"], len(_newsrooms(s))))
             continue
         taken.append(mine)
@@ -1187,14 +1213,18 @@ def audit(post):
         problems.append(f"photo {pf!r} may show another sense of {post['company']!r}")
     owners = [n for n in [post.get("company")] + list(post.get("logo_names") or []) if n]
     scene = post.get("photo_kind") == "scene"  # a vetted stand-in for the sport, shown as such; it names no subject
-    if pf and not scene and all(E.foreign_brand(pf, head_ + " " + n, own=n) for n in owners or [""]):
+    # a team's story is shown at its ground, and a ground names itself ("Emirates Stadium" on an Arsenal story); the team
+    # check above still holds a photo of another team's. Site-only and nothing at stake (audit 2026-12-01: 5 of 6 false)
+    from . import relevance
+    venue = post.get("topic") == "Sport" and post.get("photo_kind") in ("company", "place") and relevance.is_venue(pf)
+    if pf and not scene and not venue and all(E.foreign_brand(pf, head_ + " " + n, own=n) for n in owners or [""]):
         other = E.foreign_brand(pf, head_ + " " + (owners[0] if owners else ""), own=owners[0] if owners else "")
         problems.append(f"photo file names {other}, which the story does not name")
     # every article carries a dek and a report of facts beyond it; a story pulled from a feed with one line of
     # summary used to reach the site as a headline and a dek (26 of 91 articles on 2026-11-27)
     why = copy.thin({"headline": head_, "dek": post.get("dek", ""), "linkedin_post": post.get("body", ""),
                      "context": post.get("context") if growth("enrich") else []})
-    if why:
+    if why and not (post.get("dek") and strong_post(post)):  # a strong story's brief (pick) stays; "short" keeps it off search
         problems.append(why)
     # the writer checks this with the sources in hand and marks the text it checked; a post whose text was edited
     # since is checked on the page's own words
@@ -1279,18 +1309,16 @@ def audit(post):
     if pf and post.get("credit_file") and post["credit_file"] != pf:
         problems.append(f"credit belongs to {post['credit_file']!r}, the card shows {pf!r}")
     # a company photo shows the company's own premises, sign or (for an airline or planemaker) its own aircraft
-    if pf and post.get("photo_kind") == "company" and not post.get("person"):
+    if pf and post.get("photo_kind") == "company" and not post.get("person") and not venue:
         subject = next((n for n in owners if R.T.entities.phrase_in(n, pf)), "")
         if not subject:
             problems.append(f"photo {pf!r} does not name the company the story is about")
         elif not (E.PREMISES.search(pf.replace(subject, " ")) or (E.AIR_COMPANY.search(subject) and E.AIRCRAFT.search(pf))):
             problems.append(f"photo {pf!r} shows something of {subject}'s, not its premises")
     texts = (head_, post.get("dek", ""), post.get("body", ""))
-    for t in texts:
-        m = SKIP.search(t or "")
-        if m:
-            problems.append(f"skipped topic {m.group(0)!r}")
-            break
+    word = skip_topic(head_, post.get("dek", ""))
+    if word:
+        problems.append(f"skipped topic {word!r}")
     for t in texts:
         m = rank.SOFT.search(t or "") or FORMAT.search(t or "")
         if m and t is head_:
@@ -2392,8 +2420,37 @@ def select(stories, lane="news"):
                 and not any(same_story(me, r) for r in recent + out)):
             out.append(s)
     rested = _thin_rested()
-    out = [s for s in out if not (s["url"] in rested and len(_newsrooms(s)) <= rested[s["url"]])]
+    out = [s for s in out if strong(s) or not (s["url"] in rested and len(_newsrooms(s)) <= rested[s["url"]])]
     return sorted(out, key=lambda s: -(s["score"] + (RICH_BONUS if rich(s) else 0)))[:limit]
+
+
+STRONG_SCORE, STRONG_NEWSROOMS = 9.0, 3  # a story this big is never dropped for a thin report (pick), never held for one (audit)
+REWRITE_MAX = 8  # stories sent back to the writer in one run
+
+
+def strong(s):
+    """A story that ranks STRONG_SCORE or more, or that STRONG_NEWSROOMS newsrooms carry."""
+    return (s.get("score") or 0) >= STRONG_SCORE or len(_newsrooms(s)) >= STRONG_NEWSROOMS
+
+
+def strong_post(post):
+    return (post.get("score") or 0) >= STRONG_SCORE or len(set(post.get("sources") or []) - set(CONFIG["not_sources"])) >= STRONG_NEWSROOMS
+
+
+def rewrite_thin(chosen, ask=None):
+    """One more writer call for the strong stories whose first draft is too thin (copy.rewrite_thin), best first. A failed
+    call changes nothing: pick() still keeps a strong story that has a dek."""
+    todo = sorted((s for s in chosen if s.get("copy_status") == "ok" and strong(s) and copy.thin(s)),
+                  key=lambda s: -(s.get("score") or 0))[:REWRITE_MAX]
+    if not todo:
+        return []
+    try:
+        fixed = copy.rewrite_thin(todo, ask=ask)
+    except Exception as e:  # noqa: BLE001  the rewrite is an extra: the run goes on without it
+        print(f"rewrite: skipped: {str(e)[:160]}")
+        return []
+    print(f"rewrite: {len(fixed)} of {len(todo)} thin strong stories rewritten")
+    return fixed
 
 
 RICH_BONUS = 1.0  # a story with more to write from goes ahead of a thin one at a similar score

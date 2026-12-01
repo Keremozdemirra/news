@@ -145,6 +145,7 @@ def finish(args):
     reply = out / "copy.json"
     if reply.exists():
         rejected = copy.apply(chosen, json.loads(reply.read_text()))
+        desk.rewrite_thin(chosen)  # strong stories with too thin a report get one more writer call, before the second pass reads them
         if copy.switch("second_pass"):
             rejected += second_pass(chosen)
         note = f"copy: {len(chosen) - len(rejected)} written, {len(rejected)} fell back to source headline"

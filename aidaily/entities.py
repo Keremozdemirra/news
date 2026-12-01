@@ -632,7 +632,8 @@ FACE = re.compile(r"cropped|crop\b|portrait|official|headshot", re.I)
 # What a company photo may show: the company's own premises or its own sign. A file that only carries the name
 # shows whatever the uploader liked: an Nvidia graphics card from 2008 on a credit-rating story, a FIFA
 # merchandise truck on a FIFA data-breach story, a "biggest fan" on a Rockstar union vote.
-PREMISES = re.compile(r"\b(headquarters?|hq|head ?office|offices?|campus|building|tower|plant|factory|works|"
+PREMISES = re.compile(r"\b(headquarters?|hq|head ?office|offices?|campus|building|tower|plant|factory|works|lobby|reception|atrium|"
+                      r"showroom|interior|"
                       r"refinery|store|shop|flagship|branch|sign|signage|entrance|exterior|facade|fa\u00e7ade|depot|"
                       r"terminal|warehouse|fulfil+ment cent(?:er|re)|data cent(?:er|re))\b", re.I)
 # an airline's or a planemaker's news is about its aircraft, and a photo of its own jet names the company
@@ -780,6 +781,9 @@ def foreign_brand(text, allow, own=""):
         if not re.search(r"\b" + re.escape(word) + r"\b", allowed):
             return m.group(1)
     for m in BRANDS.finditer(text):
+        # Italian "dell'Accademia" is a preposition, not Dell (a Netflix story held for a Florence academy's photo)
+        if re.match(r"['\u2019][a-z]", text[m.end():m.end() + 2]) and not text[m.end():m.end() + 2].lower().endswith("s"):
+            continue
         if not re.search(r"\b" + re.escape(m.group(1).lower()) + r"\b", allowed):
             return m.group(1)
     return ""

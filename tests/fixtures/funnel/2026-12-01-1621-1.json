@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-01-1621-1",
+ "batch": "2026-12-01-1621",
+ "n": 1,
+ "created": "2026-12-01T16:21:49+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy\n\nThe Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her. Huang gave an opening statement Tuesday ahead of closed-door questioning by the leaders of the House Foreign Affairs and China Select committees. Huang told lawmakers he does not believe he gave her sensitive information. Huang apologized for his extramarital affairs. His appearance is one of a series of congressional interviews this week.\n\nFrom the filing: Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by CNBC; The Globe and Mail; Financial Times; Business Insider and 6 more.\n\nSend this to a colleague who follows this sector.\n\n#business #nvidia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+ ],
+ "links": [
+  "https://www.businessinsider.com/jensen-huang-congress-testimony-alice-huang-chinese-spy-nvidia-chips-2026-12",
+  "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+  "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
+  "https://www.techmeme.com/261201/p21#a261201p21",
+  "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/",
+  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+  "https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill",
+  "https://www.livemint.com/companies/people/nvidia-ceo-jensen-huang-denies-china-chip-sales-violations-says-us-never-warned-him-about-alice-huang-11796134865097.html",
+  "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+  "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f"
+ ],
+ "headlines": [
+  "Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 10.02,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO and co-founder",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "China Select Committee"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "The Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Huang gave an opening statement Tuesday ahead of closed-door questioning by the leaders of the House Foreign Affairs and China Select committees. Huang told lawmakers he does not believe he gave her sensitive information. Huang apologized for his extramarital affairs. His appearance is one of a series of congressional interviews this week.",
+ "supported": "49a0969ecde8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Globe and Mail",
+  "Financial Times",
+  "Business Insider",
+  "Engadget",
+  "Axios",
+  "Mint",
+  "TechCrunch",
+  "The Wall Street Journal",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-01T11:35:21+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-01T13:53:26+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-01T14:36:27+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-01T14:42:08+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T15:20:51+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "The same filing shows net income of $59.69 billion for that quarter, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm"
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+  "https://www.businessinsider.com/jensen-huang-congress-testimony-alice-huang-chinese-spy-nvidia-chips-2026-12",
+  "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
+  "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/",
+  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo",
+  "caption states numbers the article does not: ['10', '26', '46.74', '96.22', '2026']"
+ ]
+}

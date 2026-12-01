@@ -543,7 +543,11 @@ def label_gaps(story, c):
     return gaps
 
 
-_NOT_CLAIMS = re.compile(r"\([A-Z]{2,6}:\s?\w+\)|#\w+|@\w+|https?://\S+")
+# the lines the desk adds itself: their numbers come from a primary source or from BoardRead's own archive, and
+# contribution.py and enrich.py check them there (the Huang post, 2026-12-01, was held for its own "From the filing" line)
+OWN_LINE = re.compile(r"\s*(?:Reported by|Source:|From the filing:|Official figure:|From the release:|BoardRead check|"
+                      r"Earlier on BoardRead:|Why it matters:|BoardRead['\u2019]s \d+(?:st|nd|rd|th) report)")
+_NOT_CLAIMS = re.compile(r"\((?:[A-Z][A-Za-z]{1,5} ?){1,3}:\s?[\w.-]+\)|#\w+|@\w+|https?://\S+")
 
 
 def surface_gap(post):
@@ -554,7 +558,7 @@ def surface_gap(post):
                              + list(post.get("sources") or [])))
     out = {}
     for field in ("caption", "figure", "so_what"):
-        lines = [l for l in str(post.get(field) or "").splitlines() if not re.match(r"\s*(?:Reported by|Source:|Earlier on BoardRead:)", l)]
+        lines = [l for l in str(post.get(field) or "").splitlines() if not OWN_LINE.match(l)]
         extra = _numbers(_NOT_CLAIMS.sub(" ", "\n".join(lines))) - base
         if extra:
             out[field] = sorted(extra, key=float)
@@ -1072,10 +1076,39 @@ RISK_CLASSES = (
 )
 
 
+# a decision is taken by a bank. Traders and investors who price or expect one are a market story, and a story about
+# bond yields or a rate hike somebody else makes is no decision of the bank's (2026-12-01: "Bond traders position for three
+# more Fed rate hikes" was held as a central-bank decision)
+BANK_ACTOR = re.compile(r"\b(?:central bank|the Fed|Federal Reserve|Fed\b|ECB|European Central Bank|Bank of (?:England|Japan|Canada|"
+                        r"Korea|France|Italy|Israel|Mexico|China|Russia|Thailand|Jamaica|Ghana)|BoE|BoJ|BoC|RBA|RBI|PBoC|SNB|"
+                        r"Riksbank|Norges Bank|Reserve Bank|Banxico|Bundesbank|Banco Central|Powell|Lagarde|Bailey|Ueda|Macklem|"
+                        r"Warsh|monetary policy committee|MPC|rate-setters?|policymakers?|governor)\b", re.I)
+MARKET_VIEW = re.compile(r"\b(?:traders?|investors?|analysts?|economists?|strategists?|bond (?:market|investors)|markets?|futures)\b"
+                         r"[^.;]*\b(?:position\w*|pric(?:e|es|ed|ing)|bet\w*|expect\w*|wager\w*|brac\w+|anticipat\w*|see|sees|"
+                         r"forecast\w*|predict\w*|reckon\w*|call|calls|fear\w*|eye|eyes|look|looks)\b"
+                         r"|\b(?:pricing|bets|expectations|odds)\s+(?:of|for|on)\b", re.I)
+
+
+def _bank_decision(rx, text):
+    """True when a central-bank pattern match is a bank's own decision: a bank (or its head) acts, and the sentence is
+    not a market's view of what a bank will do."""
+    m = re.search(rx, text, re.I)
+    if not m:
+        return False
+    sentence_start = max(text.rfind(c, 0, m.start()) for c in (". ", "; ", "? ", "! ")) + 1
+    before = text[sentence_start:m.start()]
+    if MARKET_VIEW.search(before):
+        return False
+    return bool(BANK_ACTOR.search(text))
+
+
 def risk_class(headline, dek=""):
     """The first risk class the headline or dek falls in, or ""."""
     text = f"{headline or ''} {dek or ''}"
-    return next((name for name, rx in RISK_CLASSES if re.search(rx, text, re.I)), "")
+    for name, rx in RISK_CLASSES:
+        if re.search(rx, text, re.I) and (name != "central-bank decision" or _bank_decision(rx, text)):
+            return name
+    return ""
 
 
 def risk_hold(headline, dek, newsrooms, primary, second_pass):
@@ -1724,6 +1757,60 @@ def thin(s):
             return ""
         return f"report too thin ({n} sentences, {words} words beyond the dek)"
     return ""
+
+
+# A story several newsrooms carry, or one that ranks 9 or more, is not dropped for a thin report: the writer is asked once
+# more, with the newsrooms' own titles and summaries, for a dek and one or two facts (desk.rewrite_thin). Everything the
+# rewrite returns goes through apply() again on a scratch copy, so a number or name outside the sources still fails it.
+BRIEF_PROMPT = """You rewrite the dek and report of news stories whose first draft had too little to stand on. Each story lists
+the lead newsroom's title and summary, and what other newsrooms reported. Those texts are the only facts allowed.
+For each story return:
+- dek: one sentence, max 140 characters, a fact the headline does not state (who, how much, when, where, what was
+  said, what happens next, as the sources state it)
+- report: one or two sentences, each a fact that is in neither the headline nor the dek, taken from what the
+  newsrooms add to each other
+The headline is fixed. Say each fact in your own words: never copy a run of seven words or more from a source, no quote,
+no number or name that no source holds, no opinion, no background of your own, no "reportedly". The first sentence names
+its subject: never open with "It", "This" or "They". When the sources hold no fact beyond the headline, return "" for
+both. Return a JSON array only: [{{"id": 0, "dek": "...", "report": "..."}}]
+
+{stories}"""
+
+
+def brief_block(stories):
+    out = []
+    for i, s in enumerate(stories):
+        out.append(block([s]).replace("id: 0", f"id: {i}", 1) + f"\nheadline (fixed): {s.get('headline', '')}")
+    return "\n\n".join(out)
+
+
+def rewrite_thin(stories, ask=None):
+    """Asks the writer once for a dek and report of the stories given (copy_status "ok", too thin) and keeps what passes
+    apply() again. Returns the urls that now have a dek and a report. A failed call or an empty answer changes nothing."""
+    import copy as _copy
+    if not stories:
+        return []
+    rows = (ask or ask_claude)(BRIEF_PROMPT.format(stories=brief_block(stories)))
+    by_id = {int(r["id"]) if str(r.get("id", "")).isdigit() else r.get("id"): r for r in rows if isinstance(r, dict)}
+    fixed = []
+    for i, s in enumerate(stories):
+        r = by_id.get(i) or {}
+        dek, rep = (r.get("dek") or "").strip(), (r.get("report") or "").strip()
+        if not dek and not rep:
+            continue
+        trial = _copy.deepcopy(s)
+        row = {k: s.get(k, "") for k in ("headline", "company", "company_domain", "backer", "person", "person_role", "figure",
+                                           "x_post", "image_query", "topic", "venue")}
+        row.update(id=0, dek=dek or s.get("dek", ""), orgs=list(s.get("orgs") or []), _model=s.get("copy_model", ""),
+                   linkedin_post=(rep + "\n\n" if rep else "") + f"Source: {s.get('source', '')}")
+        apply([trial], [row])
+        if trial.get("copy_status") != "ok" or trial.get("headline") != s.get("headline") or not (trial.get("dek") or "").strip():
+            continue
+        # a dek alone is a brief (desk.pick keeps it); the report is whatever passed
+        for k in ("dek", "linkedin_post", "supported", "copied_cut"):
+            s[k] = trial.get(k, s.get(k))
+        fixed.append(s["url"])
+    return fixed
 
 
 # a name that is also an ordinary word or a surname is not read as a company without the model saying so

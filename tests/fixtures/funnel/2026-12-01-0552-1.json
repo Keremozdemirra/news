@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-01-0552-1",
+ "batch": "2026-12-01-0552",
+ "n": 1,
+ "created": "2026-12-01T05:52:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Hyundai Motor America Headquarters Fountain Valley California 2022.jpg",
+   "credit": "Photo: DigitalIceAge, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "DigitalIceAge",
+    "licence": "CC BY 4.0",
+    "file": "Hyundai Motor America Headquarters Fountain Valley California 2022.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_America_Headquarters_Fountain_Valley_California_2022.jpg",
+    "title": "Hyundai Motor America Headquarters Fountain Valley California 2022",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hyundai Motor names finance chief Lee Seung-jo co-CEO\n\nHyundai Motor (LSE: HYUD) · Business\n\nLee, the executive vice president and chief financial officer, takes the post a day after Executive Vice President Choi Young-il resigned. Hyundai's regulatory filings with the Financial Supervisory Service show Lee was appointed on Monday. Lee keeps his role as head of finance.\n\nReported by The Korea Herald.\n\nSend this to a colleague who covers Hyundai Motor.\n\n#business #hyundaimotor\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10955439"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10955439"
+ ],
+ "headlines": [
+  "Hyundai Motor names finance chief Lee Seung-jo co-CEO"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Hyundai Motor America Headquarters Fountain Valley California 2022.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "Hyundai Motor",
+ "ticker": {
+  "exchange": "LSE",
+  "symbol": "HYUD"
+ },
+ "person": "Lee Seung-jo",
+ "person_role": "South Korean executive, Hyundai Motor chief financial officer",
+ "image_query": "Hyundai Motor Company building",
+ "orgs": [
+  "Hyundai",
+  "Hyundai Motor",
+  "Financial Supervisory Service"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Hyundai Motor",
+  "Hyundai"
+ ],
+ "dek": "Lee, the executive vice president and chief financial officer, takes the post a day after Executive Vice President Choi Young-il resigned.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Hyundai's regulatory filings with the Financial Supervisory Service show Lee was appointed on Monday. Lee keeps his role as head of finance.",
+ "supported": "9aa362bcfe84",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-01T14:43:21+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.koreaherald.com/article/10955439"
+ ],
+ "credit": "Photo: DigitalIceAge, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Hyundai Motor America Headquarters Fountain Valley California 2022.jpg",
+ "logo_meta": [
+  {
+   "name": "Hyundai Motor",
+   "file": "Hyundai Motor Company logo.svg",
+   "licence": "Public domain",
+   "creator": "Hyundai Motor Company",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "Hyundai",
+   "file": "Hyundai logo (english).svg",
+   "licence": "Public domain",
+   "creator": "Hyundai Group",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_logo_%28english%29.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "DigitalIceAge",
+  "licence": "CC BY 4.0",
+  "file": "Hyundai Motor America Headquarters Fountain Valley California 2022.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_America_Headquarters_Fountain_Valley_California_2022.jpg",
+  "title": "Hyundai Motor America Headquarters Fountain Valley California 2022",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Hyundai Motor America Headquarters Fountain Valley California 2022.jpg' is a landscape, sign or monument, not the subject"
+ ]
+}

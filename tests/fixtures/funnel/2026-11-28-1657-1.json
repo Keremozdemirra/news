@@ -1,0 +1,87 @@
+{
+ "id": "2026-11-28-1657-1",
+ "batch": "2026-11-28-1657",
+ "n": 1,
+ "created": "2026-11-28T16:57:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Portman Road aerial.jpg",
+   "credit": "Photo: John Fielding from Norwich, UK, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "John Fielding from Norwich, UK",
+    "licence": "CC BY 2.0",
+    "file": "Portman Road aerial.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Portman_Road_aerial.jpg",
+    "title": "Portman Road aerial",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Aston Villa make one change for Premier League game at Ipswich Town\n\nAston Villa lost 1-0 at Galatasaray in midweek. Aston the Christmas Bear was left out of the Villa squad and stays at home.\n\nReported by The Guardian; Sky Sports.\n\nSend this to a colleague who covers Aston Villa.\n\n#astonvilla\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live"
+ ],
+ "links": [
+  "https://www.skysports.com/football/ipswich-town-vs-aston-villa/live/559559",
+  "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live"
+ ],
+ "headlines": [
+  "Aston Villa make one change for Premier League game at Ipswich Town"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Portman Road aerial.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 9.631,
+ "figure": "",
+ "company": "Aston Villa",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Portman Road",
+ "orgs": [],
+ "venue": "Portman Road",
+ "logo_names": [],
+ "dek": "Aston Villa lost 1-0 at Galatasaray in midweek.",
+ "body": "Aston the Christmas Bear was left out of the Villa squad and stays at home.",
+ "supported": "a039496cd627",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "context": [],
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
+  "https://www.skysports.com/football/ipswich-town-vs-aston-villa/live/559559"
+ ],
+ "credit": "Photo: John Fielding from Norwich, UK, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Portman Road aerial.jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Portman Road aerial.jpg' does not name the company the story is about"
+ ],
+ "photo_meta": {
+  "creator": "John Fielding from Norwich, UK",
+  "licence": "CC BY 2.0",
+  "file": "Portman Road aerial.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Portman_Road_aerial.jpg",
+  "title": "Portman Road aerial",
+  "source": "wikimedia-commons"
+ }
+}

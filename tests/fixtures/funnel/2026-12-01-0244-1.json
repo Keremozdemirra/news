@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-01-0244-1",
+ "batch": "2026-12-01-0244",
+ "n": 1,
+ "created": "2026-12-01T02:44:30+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ezaki Glico replaces Osaka's Running Man sign with an LED version\n\nEzaki Glico (TSE Tokyo: 2206) · Business\n\nThe seventh-generation sign is due in 2027 and keeps the runner's raised arms seen on earlier versions. Ezaki Glico decided on the replacement because parts for the old sign are hard to procure. The new sign uses LED lighting.\n\nReported by The Japan Times; CNA; The Straits Times.\n\nSend this to a colleague who covers Ezaki Glico.\n\n#business #ezakiglico\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/01/companies/glico-sign-osaka-running-man/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/japan-osaka-glico-man-6591691",
+  "https://www.channelnewsasia.com/east-asia/osaka-iconic-glico-man-billboard-things-know-6592106",
+  "https://www.japantimes.co.jp/business/2026/12/01/companies/glico-sign-osaka-running-man/",
+  "https://www.straitstimes.com/asia/east-asia/osakas-iconic-glico-running-man-sign-goes-dark-prior-to-replacement"
+ ],
+ "headlines": [
+  "Ezaki Glico replaces Osaka's Running Man sign with an LED version"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 9.41,
+ "figure": "",
+ "company": "Ezaki Glico",
+ "ticker": {
+  "exchange": "TSE Tokyo",
+  "symbol": "2206"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Glico Running Man sign",
+ "orgs": [
+  "Ezaki Glico"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Ezaki Glico"
+ ],
+ "dek": "The seventh-generation sign is due in 2027 and keeps the runner's raised arms seen on earlier versions.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ezaki Glico decided on the replacement because parts for the old sign are hard to procure. The new sign uses LED lighting.",
+ "supported": "706e75b11a48",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-11-30T04:35:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T01:45:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-01T02:08:00+00:00"
+  ]
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/01/companies/glico-sign-osaka-running-man/",
+  "https://www.channelnewsasia.com/east-asia/japan-osaka-glico-man-6591691",
+  "https://www.channelnewsasia.com/east-asia/osaka-iconic-glico-man-billboard-things-know-6592106",
+  "https://www.straitstimes.com/asia/east-asia/osakas-iconic-glico-running-man-sign-goes-dark-prior-to-replacement"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Ezaki Glico",
+   "file": "Glico logo.svg",
+   "licence": "Public domain",
+   "creator": "Groink",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glico_logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "no photo",
+  "caption states numbers the article does not: ['2206']"
+ ]
+}

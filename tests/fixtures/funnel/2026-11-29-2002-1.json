@@ -1,0 +1,94 @@
+{
+ "id": "2026-11-29-2002-1",
+ "batch": "2026-11-29-2002",
+ "n": 1,
+ "created": "2026-11-29T20:02:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arsenal draw 2-2 with Man City after VAR denies City late penalty\n\nTimber earned Arsenal the draw at the Emirates Stadium, where the Premier League leaders hosted City. Arsenal equalized from a corner late in the game. Enzo Maresca and his City players argued that Gabriel Magalhães put an elbow into the back of Gianluigi Donnarumma's neck.\n\nReported by The Telegraph; Sky Sports; The Guardian.\n\nSend this to a colleague who covers Arsenal.\n\n#arsenal\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.telegraph.co.uk/football/2026/11/29/arsenal-vs-man-city-live-score-latest-premier-league-update/"
+ ],
+ "links": [
+  "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+  "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
+  "https://www.telegraph.co.uk/football/2026/11/29/arsenal-vs-man-city-live-score-latest-premier-league-update/",
+  "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report"
+ ],
+ "headlines": [
+  "Arsenal draw 2-2 with Man City after VAR denies City late penalty"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Emirates Stadium 3.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "score": 8.941,
+ "figure": "2-2",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "Timber earned Arsenal the draw at the Emirates Stadium, where the Premier League leaders hosted City.",
+ "body": "Arsenal equalized from a corner late in the game. Enzo Maresca and his City players argued that Gabriel Magalhães put an elbow into the back of Gianluigi Donnarumma's neck.",
+ "supported": "62ad51795afc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Telegraph",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "context": [],
+ "source_urls": [
+  "https://www.telegraph.co.uk/football/2026/11/29/arsenal-vs-man-city-live-score-latest-premier-league-update/",
+  "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+  "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
+  "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report"
+ ],
+ "credit": "Photo: Photo2023, CC0, via Wikimedia Commons",
+ "credit_file": "Emirates Stadium 3.jpg",
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo file names Emirates, which the story does not name",
+  "photo 'Emirates Stadium 3.jpg' does not name the company the story is about"
+ ],
+ "photo_meta": {
+  "creator": "Photo2023",
+  "licence": "CC0",
+  "file": "Emirates Stadium 3.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_3.jpg",
+  "title": "Emirates Stadium 3",
+  "source": "wikimedia-commons"
+ },
+ "source_diffs": {
+  "v": 1,
+  "status": "none",
+  "sources": [
+   {
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report"
+   }
+  ],
+  "differences": []
+ }
+}

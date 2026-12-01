@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-01-1111-1",
+ "batch": "2026-12-01-1111",
+ "n": 1,
+ "created": "2026-12-01T11:11:56+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01.JPG",
+   "credit": "Photo: Sailko, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Sailko",
+    "licence": "CC BY 3.0",
+    "file": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Accademia_di_Firenze%2C_veduta_sul_cortile_del_museo_dell%27accademia_01.JPG",
+    "title": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Florence court orders Netflix to pay more than €400,000 over David joke\n\n6 Underground is a 2019 action thriller by Michael Bay starring Ryan Reynolds. A digitized car chase through central Florence takes the actors through the Galleria d'Accademia. The actors stop by the 17-foot marble sculpture and joke about the size of David's penis.\n\nReported by The Guardian; Variety.\n\nSend this to a colleague who covers Netflix.\n\n#business #netflix\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke"
+ ],
+ "links": [
+  "https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/",
+  "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke"
+ ],
+ "headlines": [
+  "Florence court orders Netflix to pay more than €400,000 over David joke"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01.JPG",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 9.496,
+ "figure": "",
+ "company": "Netflix",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Michelangelo's David",
+ "orgs": [
+  "Netflix"
+ ],
+ "venue": "Galleria dell'Accademia",
+ "logo_names": [
+  "Netflix"
+ ],
+ "dek": "6 Underground is a 2019 action thriller by Michael Bay starring Ryan Reynolds.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A digitized car chase through central Florence takes the actors through the Galleria d'Accademia. The actors stop by the 17-foot marble sculpture and joke about the size of David's penis.",
+ "supported": "35e829f5e150",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-11-30T19:45:38+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-01T10:02:05+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Netflix reported revenue of $12.87 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $11.51 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 12874176000; year earlier 2025-07-01 to 2025-09-30 val 11510307000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Netflix reported net income of $3.66 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 21, 2026, against $2.55 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001065280 10-Q filed 2026-10-21: 2026-07-01 to 2026-09-30 val 3663927000; year earlier 2025-07-01 to 2025-09-30 val 2546916000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 47,
+    "s": "€400,000",
+    "quote": "Court orders streamer to pay over €400,000 for comment in Michael Bay …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 121,
+    "s": "17",
+    "quote": "… make a brief stop by the 17ft marble sculpture and joke about …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Florence court orders Netflix to pay more than €400,000 over David joke",
+  "figure": "€400,000",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+    "span": "Court orders streamer to pay over €400,000 for comment in Michael Bay",
+    "figure": "€400,000",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/",
+    "span": "Netflix has been ordered by a Florence court to pay more than",
+    "figure": "€400,000",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+  "https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/"
+ ],
+ "credit": "Photo: Sailko, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01.JPG",
+ "logo_meta": [
+  {
+   "name": "Netflix",
+   "file": "Netflix 2015 logo.svg",
+   "licence": "Public domain",
+   "creator": "TM/®Netflix Inc.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg",
+   "retrieved": "2026-12-01"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Sailko",
+  "licence": "CC BY 3.0",
+  "file": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Accademia_di_Firenze%2C_veduta_sul_cortile_del_museo_dell%27accademia_01.JPG",
+  "title": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline number 400000 is not in the dek or report",
+  "photo file names dell, which the story does not name"
+ ]
+}

@@ -724,8 +724,10 @@ class Select(Tmp):
 
     def test_a_story_dropped_as_thin_rests_until_another_newsroom_reports_it(self):
         desk._note_thin([("Acme cuts jobs at plant", 1)])
-        self.assertEqual(desk.select([self.st2("Acme cuts jobs at plant", 9.0)]), [])
-        self.assertEqual(len(desk.select([self.st2("Acme cuts jobs at plant", 9.0, outlets=("TechCrunch", "BBC"))])), 1)
+        self.assertEqual(desk.select([self.st2("Acme cuts jobs at plant", 8.2)]), [])
+        self.assertEqual(len(desk.select([self.st2("Acme cuts jobs at plant", 8.2, outlets=("TechCrunch", "BBC"))])), 1)
+        # a strong story (score 9 or more, or three newsrooms) never rests (2026-12-01 funnel audit)
+        self.assertEqual(len(desk.select([self.st2("Acme cuts jobs at plant", 9.0)])), 1)
 
 
 class VisualRule(unittest.TestCase):
