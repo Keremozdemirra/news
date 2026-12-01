@@ -207,8 +207,12 @@ class Threads(unittest.TestCase):
         self.assertNotIn("not a date", got["token-instagram"])
 
     def test_the_facebook_date_is_metas_data_access_end(self):
-        """ping 1 Dec 2026 13:43: "facebook token: never expires; data access until 2027-03-01"."""
-        self.assertEqual(json.loads((ROOT / "desk.json").read_text())["token_expiry"]["facebook"], "2027-03-01")
+        """ping 1 Dec 2026 13:43: "facebook token: never expires; data access until 2027-03-01". The live desk.json is read
+        for its shape only: the owner moves the date when Meta renews data access, and a pinned value would turn the suite
+        red that day."""
+        day = json.loads((ROOT / "desk.json").read_text())["token_expiry"]["facebook"]
+        self.assertRegex(day, r"^\d{4}-\d{2}-\d{2}$")
+        datetime.fromisoformat(day)
 
 
 class Workflow(unittest.TestCase):
