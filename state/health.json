@@ -1,6 +1,5 @@
 {
  "since": {
-  "silent-telegram": "2026-12-01T21:40:29+00:00",
   "quality-drift": "2026-12-01T21:00:57+00:00"
  },
  "issue": 60,
@@ -9,7 +8,6 @@
  ],
  "clear_since": null,
  "active": {
-  "silent-telegram": "Telegram has sent nothing for 5 hours (last at 01 Dec 17:00 UTC).",
   "quality-drift": "Writer quality drift on 2026-12-01: fact mismatch holds 7% (5 of 75 posts) against 2% over the previous 7 days (5 of 289). Writers that day: {'claude-sonnet-5-5': 75}"
  }
 }

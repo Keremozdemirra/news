@@ -110,5 +110,16 @@
  "issue": 59,
  "attempted": "2026-12-01T21:00:17+00:00",
  "media_id": "17932348788186085",
- "permalink": "https://www.instagram.com/p/Dga5U1ljXIi/"
+ "permalink": "https://www.instagram.com/p/Dga5U1ljXIi/",
+ "platforms": {
+  "threads": {
+   "id": "18110747894630296",
+   "url": "https://www.threads.com/@boardread/post/DgbALLwAQ_y",
+   "at": "2026-12-01T22:01:16+00:00",
+   "format": "text",
+   "reply": {
+    "id": "18055741295818614"
+   }
+  }
+ }
 }
