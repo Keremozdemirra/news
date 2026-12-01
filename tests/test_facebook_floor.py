@@ -30,6 +30,11 @@ class FacebookFloor(unittest.TestCase):
                 self.assertEqual(desk.facebook_min_score_now(), 12)
                 self.assertEqual(platforms.facebook_skip({"score": 9.5}), "below facebook_min_score")
 
+    def test_web_floor_for_the_page_follows_its_own_bar(self):
+        a, b = self.at(11, 0)
+        with a, b:
+            self.assertEqual(desk.social_floor("facebook"), 7.0)
+
     def test_below_the_floor_never_goes(self):
         a, b = self.at(15, 0)
         with a, b:

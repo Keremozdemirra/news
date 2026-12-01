@@ -18,7 +18,9 @@ STORY_GRACE_MINUTES = 45    # a planned story slot is missed when this long past
 SHORT_BY_HOUR = 14          # a Short is due by now when growth.shorts is on
 # longest quiet stretch inside the day window before an alarm; measured on 2026-11-26/27: Instagram's and Threads'
 # widest gap was 1.5 h, Telegram's 3 h, Bluesky's 2.2 h; Facebook sends two to four a day from 10:00
-SILENCE_HOURS = {"instagram": 3, "threads": 3, "bluesky": 3, "telegram": 3.5, "facebook": 8}
+# Since 30 Nov Threads, Bluesky and Telegram post on fixed UTC slots up to 4 hours apart (desk.json platform_slots_utc),
+# so their limit is the widest gap plus half an hour (1 Dec: Bluesky 08:00 -> 12:00 by design alarmed at 11:00)
+SILENCE_HOURS = {"instagram": 3, "threads": 4.5, "bluesky": 4.5, "telegram": 4.5, "facebook": 8}
 DUP_HOURS = 48
 EXPIRY_WARN_DAYS = 14
 FEED_KINDS = (None, "", "news", "data")

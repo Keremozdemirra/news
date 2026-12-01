@@ -3455,6 +3455,10 @@ def social_floor(name):
     """The lowest score a web-tier story may have to fill this platform's slot (desk.json platform_min_score, else
     social_min_score). Slots and the best-first order keep the count and the quality; the floor only keeps out what
     is not worth a post at all."""
+    if name == "facebook":
+        # the Page's own bar, lower while it is under its daily minimum (1 Dec: the 8.8 default here kept it silent
+        # 15 hours after facebook_min_score_now had already dropped to 7.0)
+        return facebook_min_score_now()
     return (CONFIG.get("platform_min_score") or {}).get(name, CONFIG["social_min_score"])
 
 
