@@ -576,6 +576,12 @@ class EntityQA(unittest.TestCase):
         got = site.people(rows)
         self.assertEqual([p["id"] for p in got["donald-trump"][1]], ["a", "c"])
 
+    def test_capital_letters_with_their_own_replacement_and_names_in_another_script(self):
+        self.assertEqual(site.co_slug("Ørsted"), "orsted")  # was "rsted": only the small ø had a replacement
+        self.assertEqual(site.co_slug("ÆON Group"), "aeon-group")
+        rows = [fake(i, "Peskov speaks", person="Дмитрий Песков") for i in "ab"]
+        self.assertEqual(site.people(rows), {})  # no letters for an address: no /p// page
+
     def test_accents_are_transliterated_and_the_old_address_points_on(self):
         self.assertEqual(site.co_slug("Pedro Sánchez"), "pedro-sanchez")
         self.assertEqual(site.co_slug("Nestlé"), "nestle")

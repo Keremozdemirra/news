@@ -1195,7 +1195,9 @@ def infer_companies(rows):
 def co_slug(name):
     """The address part for a name, letters transliterated first: "Pedro Sánchez" is pedro-sanchez, not pedro-s-nchez."""
     import unicodedata
-    plain = unicodedata.normalize("NFKD", name.replace("ß", "ss").replace("ø", "o").replace("æ", "ae").replace("đ", "d").replace("ł", "l"))
+    # lower case first: "Ørsted" was "rsted", since only the small ø had a replacement
+    low = name.lower()
+    plain = unicodedata.normalize("NFKD", low.replace("ß", "ss").replace("ø", "o").replace("æ", "ae").replace("đ", "d").replace("ł", "l"))
     return re.sub(r"[^a-z0-9]+", "-", plain.encode("ascii", "ignore").decode().lower()).strip("-")
 
 
@@ -1233,7 +1235,8 @@ def people(rows, minimum=2, exclude=()):
     names = {}
     for p in rows:
         n = (p.get("person") or "").strip()
-        if len(n.split()) >= 2 and co_slug(n) not in exclude:  # a full name: one word matches too much
+        # a full name (one word matches too much) with an address: a name in another script has no letters to make one
+        if len(n.split()) >= 2 and co_slug(n) and co_slug(n) not in exclude:
             names.setdefault(co_slug(n), n)
     out = {}
     for slug, name in names.items():

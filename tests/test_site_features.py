@@ -601,3 +601,35 @@ class Play(Features):
                  and "__pycache__" not in f.parts]
         r = subprocess.run(["git", "check-ignore", *files], capture_output=True, text=True, cwd=play.GAMES_DIR)
         self.assertEqual(r.stdout.strip(), "", "ignored by .gitignore, so they would be missing on the deployed site")
+
+
+class Contrast(unittest.TestCase):
+    """Every colour on the site is a token of site.css; the text tokens must read at WCAG AA (4.5:1) on the page and on
+    the wash, in the light theme, the dark theme the button sets and the dark theme the device asks for."""
+
+    @staticmethod
+    def ratio(a, b):
+        def lum(h):
+            h = h.lstrip("#")
+            h = "".join(c * 2 for c in h) if len(h) == 3 else h
+            c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+            c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+            return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+        hi, lo = sorted((lum(a), lum(b)), reverse=True)
+        return (hi + 0.05) / (lo + 0.05)
+
+    def test_text_tokens_read_in_both_themes(self):
+        import re
+        css = (site.ASSETS / "site.css").read_text()
+        themes = [dict(re.findall(r"--([a-z]+):(#[0-9a-fA-F]{3,6})", b))
+                  for b in re.findall(r":root(?:\[data-theme=dark\]|:not\(\[data-theme\]\))?\{([^}]*)\}", css)]
+        themes = [t for t in themes if "paper" in t]
+        self.assertEqual(len(themes), 3)
+        self.assertEqual(themes[1], themes[2], "the button's dark theme and the device's dark theme differ")
+        for t in themes:
+            for name in ("ink", "soft", "faint", "accent", "up", "down"):
+                for ground in ("paper", "wash"):
+                    self.assertGreaterEqual(self.ratio(t[name], t[ground]), 4.5, f"--{name} on --{ground} ({t['paper']} theme)")
+        for f in site.ASSETS.glob("*.css"):  # a literal colour would not follow the theme
+            body = re.sub(r":root[^{]*\{[^}]*\}", "", f.read_text())
+            self.assertNotRegex(body, r"(?<![\w-])(color|background(-color)?):\s*#[0-9a-fA-F]{3,6}", f.name)
