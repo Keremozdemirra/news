@@ -82,6 +82,9 @@ jobs:
       - name: Tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg bubblewrap socat
+          # Ubuntu 24.04's AppArmor blocks the user namespace bubblewrap needs ("setting up uid map: Permission denied",
+          # dry run 46672902610); this throwaway VM lifts that so the agent's commands run inside the sandbox
+          sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0
           python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt -r requirements-test.txt
           npm install -g --silent @anthropic-ai/claude-code@2.1.319
       # The only secret in this workflow outside GITHUB_TOKEN. The subprocess scrub keeps it out of the Bash commands
