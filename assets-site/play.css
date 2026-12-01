@@ -12,5 +12,5 @@ a.game:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
 .playline{margin:var(--s3,24px) 0 0;font:500 15px/1.4 var(--f);color:var(--soft)}
 .playline a{color:var(--ink);font-weight:600;text-underline-offset:3px;display:inline-block;padding:13px 0;margin:-13px 0}
 .playmore{margin:0 0 var(--s5,48px);font:500 15px/1.4 var(--f)}
-.playmore a{color:var(--ink);text-underline-offset:3px;display:inline-block;padding:13px 0}
+.playmore a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:13px 0}
 .playdays a,.playfoot a{display:inline-block;padding:13px 0}

@@ -344,6 +344,8 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
 .timeline .meta{display:block}
 @media (min-width:721px){.timeline>li{row-gap:6px}.timeline>li>span{grid-column:2}}
 .timeline a:hover .h-m{text-decoration:underline;text-underline-offset:4px}
+/* the headline in a corrections entry is a link: underlined, and 44 px tall to tap */
+.timeline.corrlog a{text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:8px 0}
 @media (max-width:720px){.timeline>li{grid-template-columns:minmax(0,1fr);gap:4px}.past{columns:1}}
 
 /* most covered */

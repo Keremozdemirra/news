@@ -264,10 +264,11 @@ def pages(shown, base):
     """[(path, title, body, description, indexed, lastmod)] for every shown article that has changed."""
     if not enabled():
         return []
+    from .site import tab_title
     out = []
     for p in shown:
         v = versions(p["id"])
         if len(v) > 1:
-            out.append((f"/s/{p['id']}/history/", "Changes to this article · BoardRead", history_page(p, base, v),
+            out.append((f"/s/{p['id']}/history/", tab_title("Changes to " + (p.get("headlines") or ["this article"])[0]), history_page(p, base, v),
                         "Every change to this article, word by word, with the reason.", False, v[-1]["at"]))
     return out

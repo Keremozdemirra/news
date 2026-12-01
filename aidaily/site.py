@@ -210,7 +210,7 @@ def corrections_page(rows, titles=None):
     items = "".join(f'<li><time datetime="{iso(c["time"])}">{when(c["time"])}</time> {name(c)} '
                     f'<span>{E(correction_text(c))}</span></li>' for c in flat)
     return pagehead("Corrections", "Every fix and withdrawal, newest first.") + (
-        f'<div class="prose"><p>{count_line(rows)}</p>{trust.corrections_note(BASE)}<ol class="timeline">{items}</ol></div>' if items
+        f'<div class="prose"><p>{count_line(rows)}</p>{trust.corrections_note(BASE)}<ol class="timeline corrlog">{items}</ol></div>' if items
         else '<div class="prose"><p>No corrections yet.</p></div>')
 
 
@@ -859,6 +859,14 @@ def join_prompt(place="site-article"):
             f'<a class="joinbtn" href="{E(tg)}" rel="me noopener">Join on Telegram</a>{also}</aside>')
 
 
+def tab_title(headline, suffix=" · BoardRead", limit=70):
+    """The <title> of an article: the headline, cut at a word to fit `limit` with the site name (search results cut longer ones); og:title keeps it whole."""
+    if len(headline) + len(suffix) <= limit:
+        return headline + suffix
+    room = limit - len(suffix) - 1
+    return headline[:room].rsplit(" ", 1)[0].rstrip(" ,;:-\u2013\u2014") + "\u2026" + suffix
+
+
 def row_time(p):
     """The time in a list row: "3 h ago" (the script works it out) for the last 24 hours, else the clock time, because the day heading above says the day."""
     if desk.now() - dt(p["published"]) < timedelta(hours=24):
@@ -1394,7 +1402,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
         {"@type": "ListItem", "position": 3, "name": clip(p["headlines"][0], 110)}]}
     # no dek: the first sentence of the report, then the headline, so no page goes out without a description
     desc = (p.get("dek") or "").strip() or next((x for x in (p.get("body") or "").split("\n") if x.strip()), "") or p["headlines"][0]
-    return page(f'{p["headlines"][0]} · BoardRead', body, desc, f"/s/{p['id']}/", image, "article",
+    return page(tab_title(p["headlines"][0]), body, desc, f"/s/{p['id']}/", image, "article",
                 [article_ld(p, image), crumbs], p["headlines"][0], active=topic(p).lower(), noindex=not indexable(p), ads=True,
                 **(prov.assets() if prov else {}))
 
@@ -1695,7 +1703,7 @@ def paged(out, path, rows, title, desc, head, active, aside="", sitemap=None, fe
         chunk = rows[(n - 1) * PER:n * PER]
         put(out, here, page(title + (f" · page {n}" if n > 1 else "") + " · BoardRead",
                             head + listing(chunk, path, n, total, aside if n == 1 else "", own, days),
-                            desc, here, active=active, rel=rel, feed=feed, ld=collection_ld(title, desc, here, chunk), reader=True, noindex=thin))
+                            desc if n == 1 else f"{desc} Page {n} of {total}.", here, active=active, rel=rel, feed=feed, ld=collection_ld(title, desc, here, chunk), reader=True, noindex=thin))
         if sitemap is not None and rows and not thin:
             sitemap.append((SITE + here, iso(max(p["published"] for p in rows))))
 
@@ -1885,7 +1893,7 @@ def build(out=desk.HERE / "_site"):
     for wk in sorted(weeks, reverse=True):
         top = sorted(weeks[wk], key=shared, reverse=True)[:10]
         put(out, f"/week/{wk}/", page(f"Top 10 · {wk} · BoardRead", top_list(top, "Top 10", f"Week {wk[-2:]}, {wk[:4]}. Ranked by shares and saves, then news value.", "week"),
-                                      wdesc, f"/week/{wk}/", active="week"))
+                                      f"The top ten stories of week {wk[-2:]}, {wk[:4]}.", f"/week/{wk}/", active="week"))
         sm.append((f"{SITE}/week/{wk}/", iso(max(p["published"] for p in weeks[wk]))))
         if wk != this_week:  # an unfinished week is not an issue yet
             issues.append((wk, top))
