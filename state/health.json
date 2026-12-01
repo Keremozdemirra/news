@@ -1,7 +1,7 @@
 {
  "since": {
   "wf-webcheck": "2026-12-01T03:10:24+00:00",
-  "silent-stories": "2026-12-01T09:01:41+00:00"
+  "silent-instagram": "2026-12-01T09:31:16+00:00"
  },
  "issue": 52,
  "reported": [
@@ -10,6 +10,6 @@
  "clear_since": null,
  "active": {
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46565269695)).",
-  "silent-stories": "No story went out for 10 hours (last 30 Nov 23:20 UTC)."
+  "silent-instagram": "Instagram has sent nothing for 13 hours (last at 30 Nov 10:32 UTC)."
  }
 }
