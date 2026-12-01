@@ -23,6 +23,14 @@ def jobs(text):
 
 
 class Policy(unittest.TestCase):
+    def test_no_plain_run_line_holds_a_colon_space(self):
+        # 1 Dec 2026: 'run: scripts/commit.sh "desk: feeds ..."' is invalid YAML; GitHub rejected feeds and benchmark
+        for f in FLOWS:
+            for n, line in enumerate(f.read_text().split("\n"), 1):
+                m = re.match(r"^\s+(?:- )?(?:run|if|name): (?![\'\"|>])(.*)$", line)
+                if m:
+                    self.assertNotRegex(m.group(1).split(" #")[0], r":(\s|$)", f"{f.name}:{n}")
+
     def test_no_workflow_grants_anything_by_default(self):
         for f in FLOWS:
             self.assertRegex(f.read_text(), r"(?m)^permissions: \{\}", f.name)
