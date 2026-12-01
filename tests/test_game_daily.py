@@ -720,6 +720,16 @@ class OnlyArticlesWithAPage(unittest.TestCase):
         self.assertIn("here-1", text)
         self.assertNotIn("Boardread", text)
 
+    def test_a_sport_article_has_a_page_too(self):
+        news, sport = {"id": "n-1", "headlines": ["News"], "published": "2026-12-01T08:00:00+00:00"}, {"id": "s-1", "headlines": ["Sport"], "published": "2026-12-01T09:00:00+00:00"}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(play, "copy_games", return_value=[]), mock.patch.object(play, "hub_card"), \
+                mock.patch.object(play, "build_archive"), mock.patch.object(play, "keep_days", return_value={}), mock.patch.object(play.S, "put"), \
+                mock.patch.object(play.S, "page"), mock.patch.object(play, "hub_body"), mock.patch.object(play, "catch_up_body"):
+            (Path(tmp) / "play").mkdir()
+            play.build(Path(tmp), [news], [], pages=[sport, news])
+        self.assertEqual((play.SHOWN["ids"], play.SHOWN["heads"]), ({"n-1", "s-1"}, {"News", "Sport"}))
+        self.assertIn("play.build(out, shown, sm, pages=everything)", (ROOT / "aidaily/sitepages.py").read_text())
+
     def test_the_name_is_BoardRead_everywhere_a_game_writes_it(self):
         for slug in play.WINDOW:
             page = (ROOT / "games" / slug / "index.html").read_text()

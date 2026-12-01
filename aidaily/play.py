@@ -629,11 +629,14 @@ def hub_card(out):
     return f"{S.BASE}/og/play-{day}.jpg" if dest.exists() else None
 
 
-def build(out, shown, sm):
-    """Called by sitepages.build once 'play' is in SHIPPED."""
+def build(out, shown, sm, pages=None):
+    """Called by sitepages.build once 'play' is in SHIPPED. shown is the news the site lists; pages is every article with
+    a page, sport included (the first build with the rule got the news alone, took a sport article for one without a
+    page and dealt Tickerflip's word of 1 Dec 2026 again at 14:49 UTC)."""
+    pages = shown if pages is None else pages
     latest = S.iso(shown[0]["published"]) if shown else None
     SHOWN.clear()
-    SHOWN.update(ids={p["id"] for p in shown}, heads={h for p in shown for h in ([p["headlines"]] if isinstance(p.get("headlines"), str) else p.get("headlines") or [])})
+    SHOWN.update(ids={p["id"] for p in pages}, heads={h for p in pages for h in ([p["headlines"]] if isinstance(p.get("headlines"), str) else p.get("headlines") or [])})
     games = copy_games(out)
     card = hub_card(out)  # dated, so a share preview fetches the new day's card
     S.put(out, "/play/", S.page("Play · BoardRead", hub_body(), "Daily puzzles from BoardRead.", "/play/", image=card,

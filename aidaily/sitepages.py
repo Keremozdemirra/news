@@ -376,7 +376,7 @@ def build(out, shown, sm, cos, everything=None, ppl=None):
                                      "The day’s top stories.", "/brief/", active="brief"))
     build_views(out, shown, sm, m, days)
     if "play" in S.SHIPPED:
-        play.build(out, shown, sm)
+        play.build(out, shown, sm, pages=everything)
     if desk.growth("revisions"):  # /revisions/ and one page per series (aidaily/revisions.py); the page is an extra, never a failed build
         try:
             from . import revisions
