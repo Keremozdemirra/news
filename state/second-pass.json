@@ -299,6 +299,18 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T05:52:40+00:00",
+   "checked": 5,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-01T05:53:22+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -549,6 +561,38 @@
    "text": "Bank of Japan reports sources of November current account balance changes",
    "why": "Dek and report are empty; no copy states the headline's claim.",
    "at": "2026-12-01T04:09:01+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+   "headline": "Police focus Post Office Horizon inquiry on 15 suspects",
+   "claim": "H",
+   "text": "Police focus Post Office Horizon inquiry on 15 suspects",
+   "why": "Neither dek nor report mentions the 15 suspects.",
+   "at": "2026-12-01T05:52:40+00:00"
+  },
+  {
+   "url": "https://businessday.ng/pro/article/inec-mock-election-puts-six-week-repair-window-under-pressure/",
+   "headline": "Nigeria's INEC mock election has BVAS malfunctions and late officials",
+   "claim": "H",
+   "text": "Nigeria's INEC mock election has BVAS malfunctions and late officials",
+   "why": "Neither dek nor report states the headline's main claim.",
+   "at": "2026-12-01T05:52:40+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/stablecoin-probe-ed-raids-4-bengaluru-premises-aspora-s-alleged-rs-4-000-cr-remittances-dodo-payments-under-scanner-11796101569264.html",
+   "headline": "India's ED raids four Bengaluru premises in Aspora stablecoin probe",
+   "claim": "H",
+   "text": "India's ED raids four Bengaluru premises in Aspora stablecoin probe",
+   "why": "Neither dek nor report states the raids.",
+   "at": "2026-12-01T05:52:40+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
+   "headline": "Chinese municipal financing arm offers higher yield on bond sale",
+   "claim": "H",
+   "text": "Chinese municipal financing arm offers higher yield on bond sale",
+   "why": "Neither dek nor report states the higher yield offer.",
+   "at": "2026-12-01T05:52:40+00:00"
   }
  ]
 }
