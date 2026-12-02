@@ -38,7 +38,7 @@
   "https://www.techmeme.com/261201/p64#a261201p64"
  ],
  "headlines": [
-  "Former Nvidia CEO Jensen Huang says under oath AI chips were diverted to China"
+  "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China"
  ],
  "share_for": "if you hold Nvidia or sell to China",
  "categories": [
@@ -54,17 +54,17 @@
  "company": "Nvidia",
  "ticker": null,
  "person": "Jensen Huang",
- "person_role": "Taiwanese-American co-founder and former CEO of Nvidia",
+ "person_role": "Taiwanese-American co-founder and CEO of Nvidia",
  "image_query": "Nvidia headquarters Santa Clara",
  "orgs": [
   "Nvidia"
  ],
  "venue": "United States House of Representatives",
  "logo_names": [],
- "dek": "House lawmakers say they were unsatisfied with former Nvidia CEO Jensen Huang's answers after more than 11 hours under oath.",
+ "dek": "House lawmakers say they were unsatisfied with Nvidia CEO Jensen Huang's answers after more than 11 hours under oath.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
- "body": "Former Nvidia CEO Jensen Huang reversed years of denials that any breach of US trade curbs had occurred, Bloomberg reported. Huang did not invoke the Fifth Amendment.",
+ "body": "Nvidia CEO Jensen Huang reversed years of denials that any breach of US trade curbs had occurred, Bloomberg reported. Huang did not invoke the Fifth Amendment.",
  "supported": "e01daf7484b8",
  "by_source": [],
  "so_what": "",

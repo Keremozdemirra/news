@@ -44,7 +44,7 @@
  "company": "Nvidia",
  "ticker": null,
  "person": "Jensen Huang",
- "person_role": "Taiwanese-American co-founder and former CEO of Nvidia",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO and co-founder",
  "image_query": "Nvidia headquarters",
  "orgs": [
   "Nvidia",
@@ -52,7 +52,7 @@
  ],
  "venue": "United States Capitol",
  "logo_names": [],
- "dek": "The former Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her.",
+ "dek": "The Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
  "body": "Huang gave an opening statement Tuesday ahead of closed-door questioning by the leaders of the House Foreign Affairs and China Select committees. Huang told lawmakers he does not believe he gave her sensitive information. Huang apologized for his extramarital affairs. His appearance is one of a series of congressional interviews this week.",

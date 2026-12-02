@@ -18,11 +18,11 @@ class LeaderMap(unittest.TestCase):
         self.assertEqual(leaders.for_story({"headline": "OpenAI is on pace to burn $45 billion", "company": "OpenAI"})[0], "Sam Altman")
 
     def test_someone_else_with_the_leaders_surname_shows_nobody(self):
-        """2 Dec 2026: Sam Altman's photo went out over "firms tied to Alice Altman"."""
-        f = lambda h: leaders.for_story({"headline": h, "company": "OpenAI"})[0]
-        self.assertEqual(f("Filings show nearly 400 OpenAI AI servers at firms tied to Alice Altman"), "")
-        for h in ("OpenAI's Altman warns on China", "OpenAI CEO Altman warns", "OpenAI CEO Sam Altman says", "OpenAI raises guidance"):
-            self.assertEqual(f(h), "Sam Altman", h)
+        """2 Dec 2026: Jensen Huang's photo went out over "firms tied to Alice Huang"."""
+        f = lambda h: leaders.for_story({"headline": h, "company": "Nvidia"})[0]
+        self.assertEqual(f("Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang"), "")
+        for h in ("Nvidia's Huang warns on China", "Nvidia CEO Huang warns", "Nvidia CEO Jensen Huang says", "Nvidia raises guidance"):
+            self.assertEqual(f(h), "Jensen Huang", h)
 
     def test_two_companies_in_one_headline_show_nobody(self):
         self.assertEqual(leaders.for_story({"headline": "OpenAI and Anthropic race to sign Pentagon deals", "company": "OpenAI"}), ("", ""))
@@ -164,17 +164,17 @@ if __name__ == "__main__":
 
 
 class Namesake(unittest.TestCase):
-    """2 Dec 2026: Sam Altman's face went out on Instagram over "firms tied to Alice Altman"."""
+    """2 Dec 2026: Jensen Huang's face went out on Instagram over "firms tied to Alice Huang"."""
     def test_another_person_with_the_surname_is_named(self):
         from aidaily import entities as E
-        self.assertEqual(E.namesake("Sam", "Altman", "OpenAI AI servers at firms tied to Alice Altman"), "Alice Altman")
+        self.assertEqual(E.namesake("Jensen", "Huang", "Nvidia AI servers at firms tied to Alice Huang"), "Alice Huang")
         self.assertEqual(E.namesake("Donald", "Trump", "Eric Trump launches a fund"), "Eric Trump")
-        self.assertFalse(E.person_named("Sam Altman Stanford 2026.jpg", "Servers at firms tied to Alice Altman"))
+        self.assertFalse(E.person_named("Jensen Huang Stanford 2026.jpg", "Servers at firms tied to Alice Huang"))
 
     def test_the_same_person_is_not_a_namesake(self):
         from aidaily import entities as E
-        for first, last, text in [("Sam", "Altman", "OpenAI's Altman warns. CEO Altman said"),
-                                  ("Sam", "Altman", "OpenAI CEO Sam Altman and his sister Alice Altman"),
+        for first, last, text in [("Jensen", "Huang", "Nvidia's Huang warns. CEO Huang said"),
+                                  ("Jensen", "Huang", "Nvidia CEO Jensen Huang and his sister Alice Huang"),
                                   ("Elon", "Musk", "Tesla Musk pay package"),
                                   ("Chris", "Hollen", "Senator Van Hollen says"),
                                   ("Raffaele", "Fitto", "Vice-President Fitto said"),
