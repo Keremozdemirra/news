@@ -190,6 +190,12 @@
    "at": "2026-12-02T21:00:31+00:00",
    "format": "image",
    "alt": "Florence court orders Netflix to pay more than €400,000 over David joke"
+  },
+  "telegram": {
+   "id": "99",
+   "url": "https://t.me/boardread/99",
+   "at": "2026-12-02T22:02:35+00:00",
+   "format": "photo"
   }
  }
 }
