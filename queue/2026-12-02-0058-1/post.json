@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-02-0058-1",
+ "batch": "2026-12-02-0058",
+ "n": 1,
+ "created": "2026-12-02T00:58:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "MLB says it will lock out players when the CBA expires\n\nThe work stoppage is expected to keep baseball dark for months. The stoppage is the 10th in league history, CBS Sports said.\n\nReported by ESPN; CBS Sports.\n\nSend this on if you follow baseball or work in the league.\n\n#mlb\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+ ],
+ "links": [
+  "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/",
+  "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+ ],
+ "headlines": [
+  "MLB says it will lock out players when the CBA expires"
+ ],
+ "share_for": "if you follow baseball or work in the league",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.137,
+ "figure": "",
+ "company": "MLB",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The work stoppage is expected to keep baseball dark for months.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Owners are pushing for a salary cap. The stoppage is the 10th in league history, CBS Sports said.",
+ "supported": "a10d01a833ac",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-02T00:16:55+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-02T00:40:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap",
+  "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T00:58:33+00:00",
+ "story": ""
+}

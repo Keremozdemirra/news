@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-02-0058-2",
+ "batch": "2026-12-02-0058",
+ "n": 2,
+ "created": "2026-12-02T00:58:06+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia's growth slows to 1.9% in the third quarter\n\nOutput grew 1.9% in the third quarter, the weakest in more than a year and below estimates, after rapid rate increases by Australia's Reserve Bank. Australia's Reserve Bank has raised interest rates rapidly to contain inflation.\n\nReported by CNBC; Bloomberg.\n\nSend this on if you invest in Australia or follow its interest rates.\n\n#economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/australia-s-economic-growth-misses-estimates-after-rba-hikes",
+  "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
+ ],
+ "headlines": [
+  "Australia's growth slows to 1.9% in the third quarter"
+ ],
+ "share_for": "if you invest in Australia or follow its interest rates",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.458,
+ "figure": "1.9%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Reserve Bank of Australia building",
+ "orgs": [],
+ "venue": "Reserve Bank of Australia",
+ "logo_names": [],
+ "dek": "Output grew 1.9% in the third quarter, the weakest in more than a year and below estimates, after rapid rate increases by Australia's Reserve Bank.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Australia's Reserve Bank has raised interest rates rapidly to contain inflation. Bloomberg said the data show activity slowing in response to those increases.",
+ "supported": "7fb7dbf98cdf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T00:31:19+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-02T00:47:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 28,
+    "s": "1.9%",
+    "quote": "… to more than 1-year low at 1.9% in third quarter, missing estimates.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 12,
+    "s": "1.9%",
+    "quote": "… to more than 1-year low at 1.9% in third quarter, missing estimates.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+  "https://www.bloomberg.com/news/articles/2026-12-02/australia-s-economic-growth-misses-estimates-after-rba-hikes"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T00:58:06+00:00",
+ "story": ""
+}

@@ -647,6 +647,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T00:57:13+00:00",
+   "checked": 9,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T00:58:27+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1123,6 +1135,15 @@
    "text": "Prosecutors have not presented evidence against many of the defendants.",
    "why": "Source says evidence was not presented; copy makes prosecutors the actor",
    "at": "2026-12-01T23:02:47+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-dip-wall-street-s-ai-rebound-continues-oil-prices-jump-20261202-p61iza.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "ASX rises as energy stocks rally",
+   "claim": "C",
+   "text": "ASX rises as energy stocks rally on Santos raid",
+   "why": "adds Santos raid as a cause; H omits it",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T00:57:13+00:00"
   }
  ]
 }

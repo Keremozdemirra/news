@@ -3,17 +3,9 @@
   "at": "2026-12-01T02:44:25+00:00",
   "n": 2
  },
- "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss": {
-  "at": "2026-12-01T00:25:52+00:00",
-  "n": 7
- },
  "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main": {
   "at": "2026-12-01T06:28:23+00:00",
   "n": 3
- },
- "https://www.bangkokpost.com/business/general/3364069/regulator-okays-dual-fuel-tariff-structure": {
-  "at": "2026-12-01T00:25:52+00:00",
-  "n": 1
  },
  "https://www.bloomberg.com/news/articles/2026-12-01/white-house-appoints-brenner-as-acting-fda-commissioner": {
   "at": "2026-12-01T00:59:09+00:00",
@@ -428,7 +420,7 @@
   "n": 2
  },
  "https://www.smh.com.au/business/markets/asx-set-to-dip-wall-street-s-ai-rebound-continues-oil-prices-jump-20261202-p61iza.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
-  "at": "2026-12-01T18:45:32+00:00",
+  "at": "2026-12-02T00:57:56+00:00",
   "n": 1
  },
  "https://www.channelnewsasia.com/business/uk-says-ai-trial-found-more-1300-security-flaws-in-government-systems-6597096": {
@@ -557,6 +549,14 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-01/latest-oil-market-news-and-analysis-for-dec-2": {
   "at": "2026-12-02T00:19:44+00:00",
+  "n": 1
+ },
+ "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/kim-jong-un-china-ties-priority/": {
+  "at": "2026-12-02T00:57:56+00:00",
+  "n": 2
+ },
+ "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm": {
+  "at": "2026-12-02T00:57:56+00:00",
   "n": 1
  }
 }
