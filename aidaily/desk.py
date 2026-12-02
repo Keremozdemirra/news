@@ -1332,6 +1332,17 @@ def post_headline_claims(post, head_=None, more=""):
     return headline_claims(head_, post.get("dek"), f'{post.get("body") or ""} {more}'.strip(), numbers_grounded=grounded)
 
 
+class PhotoProblem(str):
+    """A problem with the card's photo (its subject, licence, credit or repeat) as against its words or numbers. A post
+    held only for these keeps its story: the photo is dropped and the card is drawn as a typographic cover
+    (drop_photo; owner, 2026-12-01: a bad photo changes the layout, never the publish decision)."""
+
+
+def photo_only(problems):
+    """True when the list is not empty and every problem in it is one of the photo's."""
+    return bool(problems) and all(isinstance(x, PhotoProblem) for x in problems)
+
+
 def audit(post):
     """Fixed checks a post must pass before it is queued and again before it is published. Any problem holds it."""
     if post.get("kind") == "data":
@@ -1340,6 +1351,9 @@ def audit(post):
         return ([] if "Source: " in cap else ["no source line"]) + [f"{w} is licensed data" for w in LICENSED
                                                                      if re.search(rf"\b{re.escape(w)}\b", cap)]
     problems = [f"visual gate: {x}" for x in post.get("gate") or []]
+
+    def photo_problem(msg):
+        problems.append(PhotoProblem(msg))
     head_ = post["headlines"][0]
     # a sentence with a hole in it: a word or quote taken out leaves "describe the walkovers as ." (live on Instagram,
     # 2026-11-28-0736-1). Any text a slide prints is checked for punctuation that follows a space or another stop.
@@ -1386,39 +1400,45 @@ def audit(post):
     if tk and not (post.get("company") and R.T.in_headline(post["company"], head_.lower())):
         problems.append(f"ticker {tk.get('symbol')} for {post.get('company')!r}, which the headline does not name")
     E, pf = R.T.entities, post.get("photo_file", "")
+    # the institution or ground the photo is of (the post's own venue, every word of it in the file name) is named by the
+    # story: its place name on the file is where it sits ("Tokyo Stock Exchange", "International Criminal Court")
+    own_venue = post.get("venue") or ""
+    if not (pf and post.get("photo_kind") in ("place", "company") and own_venue and entities_words(own_venue) <= entities_words(pf)):
+        own_venue = ""
     # E009: no photo twice inside 48 hours on a social post (the gate fails above 0); the queue drops a repeat first
     if social_allowed(post) and post.get("tier") == "instagram" and repeated_on(post):
-        problems.append(f"photo already ran on {repeated_on(post)} inside {REPEAT_HOURS} hours")
+        photo_problem(f"photo already ran on {repeated_on(post)} inside {REPEAT_HOURS} hours")
     # a ground names itself ("Acrisure Stadium" on a Steelers story); sport has the team check instead
     if pf and post.get("photo_kind") != "scene" and not post.get("person") and post.get("topic") != "Sport":
-        other = E.foreign_names(pf, head_ + " " + (post.get("company") or ""))
+        other = E.foreign_names(pf, head_ + " " + (post.get("company") or "") + " " + own_venue)
         if other:
-            problems.append(f"photo file names {other}, which the story does not name")
+            photo_problem(f"photo file names {other}, which the story does not name")
     if "BY-SA" in post.get("credit", ""):
-        problems.append("ShareAlike photo: a card with text over it would bind the card to that licence")
+        photo_problem("ShareAlike photo: a card with text over it would bind the card to that licence")
     if pf and E.AI_MADE.search(pf):
-        problems.append(f"photo {pf!r} is AI-made")
+        photo_problem(f"photo {pf!r} is AI-made")
     # a missing photo changes the card's layout (a typographic cover), never the publish decision (owner, 2026-12-01)
     # a leader's photo stands for the company only when the headline names that company and no one else (leaders.py)
     ld = post.get("leader")
     if pf and ld and (post.get("person") or not R.T.in_headline(ld.get("company", ""), head_.lower())
                       or leaders.for_story({"headline": head_, "company": post.get("company", "")})[0] != ld.get("name")):
-        problems.append(f"photo of {ld.get('name')} as the face of {ld.get('company')}, which the headline does not name alone")
-    if pf and post.get("photo_kind") == "person" and not post.get("person") and not ld:
-        problems.append(f"photo {pf!r} is of a person the story does not name")
+        photo_problem(f"photo of {ld.get('name')} as the face of {ld.get('company')}, which the headline does not name alone")
+    if pf and post.get("photo_kind") == "person" and not post.get("person") and not ld \
+            and not E.person_named(pf, " ".join([head_, post.get("dek", ""), post.get("body", "")])):
+        photo_problem(f"photo {pf!r} is of a person the story does not name")
     # a photo of the company's own name must show the company, not the bird, fruit or river that shares the word
     if pf and post.get("company") and not post.get("person") and post.get("photo_kind", "company") in ("company", "") \
             and not E.company_context(pf, post["company"]):
-        problems.append(f"photo {pf!r} may show another sense of {post['company']!r}")
+        photo_problem(f"photo {pf!r} may show another sense of {post['company']!r}")
     owners = [n for n in [post.get("company")] + list(post.get("logo_names") or []) if n]
     scene = post.get("photo_kind") == "scene"  # a vetted stand-in for the sport, shown as such; it names no subject
     # a team's story is shown at its ground, and a ground names itself ("Emirates Stadium" on an Arsenal story); the team
     # check above still holds a photo of another team's. Site-only and nothing at stake (audit 2026-12-01: 5 of 6 false)
     from . import relevance
     venue = post.get("topic") == "Sport" and post.get("photo_kind") in ("company", "place") and relevance.is_venue(pf)
-    if pf and not scene and not venue and all(E.foreign_brand(pf, head_ + " " + n, own=n) for n in owners or [""]):
-        other = E.foreign_brand(pf, head_ + " " + (owners[0] if owners else ""), own=owners[0] if owners else "")
-        problems.append(f"photo file names {other}, which the story does not name")
+    if pf and not scene and not venue and all(E.foreign_brand(pf, head_ + " " + n + " " + own_venue, own=n) for n in owners or [""]):
+        other = E.foreign_brand(pf, head_ + " " + (owners[0] if owners else "") + " " + own_venue, own=owners[0] if owners else "")
+        photo_problem(f"photo file names {other}, which the story does not name")
     # every article carries a dek and a report of facts beyond it; a story pulled from a feed with one line of
     # summary used to reach the site as a headline and a dek (26 of 91 articles on 2026-11-27)
     why = copy.thin({"headline": head_, "dek": post.get("dek", ""), "linkedin_post": post.get("body", ""),
@@ -1457,24 +1477,25 @@ def audit(post):
         problems.append(f"report opens leaning on a sentence that is not there: {copy.sentences(post['body'])[0]!r}")
     if pf and not scene and (E.NOT_PHOTO.search(pf) or E.NATURE.search(pf) or E.ART.search(pf) or E.EVENT.search(pf)
                              or (not post.get("person") and E.CROWD.search(pf))):
-        problems.append(f"photo {pf!r} is not a news photo of the subject")
+        photo_problem(f"photo {pf!r} is not a news photo of the subject")
     if pf and post.get("person") and post["person"].split()[-1].lower() not in (
             head_ + " " + post.get("dek", "") + " " + post.get("body", "")).lower():
-        problems.append(f"photo of {post['person']}, who the text does not name")
+        photo_problem(f"photo of {post['person']}, who the text does not name")
     if post.get("topic") == "Sport" and pf and E.foreign_team(pf, head_ + " " + post.get("body", "") + " " + post.get("dek", "")):
-        problems.append(f"photo file names {E.foreign_team(pf, head_ + ' ' + post.get('body', ''))}, a team the article does not name")
+        photo_problem(f"photo file names {E.foreign_team(pf, head_ + ' ' + post.get('body', ''))}, a team the article does not name")
     if post.get("photo_file") and not post.get("credit"):
-        problems.append("photo without a credit line")
+        photo_problem("photo without a credit line")
     # a photo must be of the story's country, sport and subject (relevance.py; QA 2026-11-30)
     if pf and post.get("photo_kind") != "person" and growth("photo_relevance"):
         from . import relevance
         why = relevance.problem(pf, " ".join([head_, post.get("dek", ""), post.get("body", "")]), post.get("photo_kind", ""),
-                                post.get("topic", ""), alt=post.get("photo_alt", ""), headline=head_)
+                                post.get("topic", ""), alt=post.get("photo_alt", ""), headline=head_,
+                                venue=post.get("venue") or "")
         if why:
-            problems.append(why)
+            photo_problem(why)
     # E027/E028: where each picture came from is stored with the post and must be the credit that is drawn
     if growth("photo_meta"):
-        problems += photometa.check_post(post)
+        problems += [PhotoProblem(x) for x in photometa.check_post(post)]
     if growth("logo_gate"):
         problems += photometa.logo_problems(post)
     # the credit line must be the card photo's own: a second lookup once paired one photo with another's credit
@@ -1487,33 +1508,33 @@ def audit(post):
         item = next((i for i in items if i["file"] == pf), None)
         text = " ".join([head_, post.get("dek", ""), post.get("body", "")])
         if pf in data.get("retired", []):
-            problems.append(f"scene {pf!r} was taken off the vetted list")
+            photo_problem(f"scene {pf!r} was taken off the vetted list")
         elif item is not None and not scenes.fits(item, text):
-            problems.append(f"scene {pf!r} does not fit the article (place or subject)")
+            photo_problem(f"scene {pf!r} does not fit the article (place or subject)")
         elif item is not None and item.get("sport") and scenes.sport_of(text, data) != item["sport"]:
-            problems.append(f"scene {pf!r} shows {item['sport']}, not this article's sport")
+            photo_problem(f"scene {pf!r} shows {item['sport']}, not this article's sport")
     # a two-photo card (feedlayouts: split, place) credits and clears each photo it shows, not only the post's own
     for ph in post.get("photos") or []:
         if not ph.get("file"):
             continue
         if not ph.get("credit"):
-            problems.append(f"card photo {ph['file']!r} without a credit line")
+            photo_problem(f"card photo {ph['file']!r} without a credit line")
         elif "BY-SA" in ph["credit"]:
-            problems.append(f"card photo {ph['file']!r} is ShareAlike")
+            photo_problem(f"card photo {ph['file']!r} is ShareAlike")
         if E.AI_MADE.search(ph["file"]):
-            problems.append(f"card photo {ph['file']!r} is AI-made")
+            photo_problem(f"card photo {ph['file']!r} is AI-made")
         if ph.get("name") and ph["name"] != "Place" and post.get("layout") in ("split", "place") and not re.search(
                 re.escape(ph["name"].split()[-1].rstrip("y")), unicodedata.normalize("NFKD", head_).encode("ascii", "ignore").decode(), re.I):
-            problems.append(f"card shows {ph['name']}, whom the headline does not name")
+            photo_problem(f"card shows {ph['name']}, whom the headline does not name")
     if pf and post.get("credit_file") and post["credit_file"] != pf:
-        problems.append(f"credit belongs to {post['credit_file']!r}, the card shows {pf!r}")
+        photo_problem(f"credit belongs to {post['credit_file']!r}, the card shows {pf!r}")
     # a company photo shows the company's own premises, sign or (for an airline or planemaker) its own aircraft
     if pf and post.get("photo_kind") == "company" and not post.get("person") and not venue:
         subject = next((n for n in owners if R.T.entities.phrase_in(n, pf)), "")
         if not subject:
-            problems.append(f"photo {pf!r} does not name the company the story is about")
+            photo_problem(f"photo {pf!r} does not name the company the story is about")
         elif not (E.PREMISES.search(pf.replace(subject, " ")) or (E.AIR_COMPANY.search(subject) and E.AIRCRAFT.search(pf))):
-            problems.append(f"photo {pf!r} shows something of {subject}'s, not its premises")
+            photo_problem(f"photo {pf!r} shows something of {subject}'s, not its premises")
     texts = (head_, post.get("dek", ""), post.get("body", ""))
     word = skip_topic(head_, post.get("dek", ""))
     if word:
@@ -1560,6 +1581,61 @@ def audit(post):
     if bool(post.get("source_cta")) != any(x in cap for x in (CONFIG["source_line"], *CONFIG.get("source_line_legacy", []))):
         problems.append("SOURCE ask and its flag disagree")
     return problems
+
+
+# what the post keeps about its photo; emptied together, or the record and the card disagree
+PHOTO_FIELDS = ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file")
+
+
+def without_photo(post, path, problems, images=True, dry=False):
+    """The problems that remain once the photo is let go. A strong story is never held for its photo (owner, 2026-12-01):
+    when every problem is the photo's (PhotoProblem), the post is audited again as a typographic cover, and only what that
+    audit still finds holds it. On a pass the post is changed in place (photo, credit, leader, split photos and a video made
+    from the photo are gone, layout "type", logo badge kept), its card images are drawn again (restyle.redraw) and
+    "photo_dropped" records what went and why. Returns [] then, else `problems` unchanged.
+    Left alone: a post whose cards are sent or being sent, one whose typographic audit still fails (the photo stays for the
+    next audit, in case a gate fix clears the rest), and, with `images`, one whose cards cannot be drawn here: the publish
+    job has no media checkout or Chrome, so the daily job's re-audit (reaudit_held) draws it. `dry` changes nothing."""
+    if not photo_only(problems) or post.get("media_id") or post.get("permalink") or post.get("attempted"):
+        return problems
+    trial = json.loads(json.dumps(post))
+    for k in PHOTO_FIELDS:
+        trial[k] = ""
+    trial.update(photos=[], layout="type", visual="none")
+    for k in ("leader", "photo_meta", "video", "ig_stills", "video_error", "video_shape_tried"):
+        trial.pop(k, None)
+    if audit(trial):
+        return problems
+    img = MEDIA / post["id"]
+    drawn = (img / "card.jpg").exists()
+    if images and not drawn:
+        return problems
+    if dry:
+        return []
+    if drawn:
+        from . import restyle
+        try:
+            ok, why = restyle.redraw(trial, path)
+            if not ok and "logos are not in the cache" in why:
+                # the badge is optional: a typographic cover without it is still the card
+                trial.update(logo_names=[], logo_meta=[])
+                ok, why = restyle.redraw(trial, path)
+        except Exception as e:  # noqa: BLE001  a failed redraw keeps the old card and the hold
+            ok, why = False, f"{type(e).__name__}: {str(e)[:120]}"
+        if not ok or audit(trial):
+            return problems + [f"photo could not be dropped: its card was not redrawn ({why or 'audit'})"]
+        trial["render_version"] = R.T.RENDER_VERSION
+        (img / "photo.jpg").unlink(missing_ok=True)  # the site shows the clean photo beside the card
+    trial["photo_dropped"] = {"file": post.get("photo_file", ""), "kind": post.get("photo_kind", ""),
+                              "why": [str(x) for x in problems], "at": now().isoformat(timespec="seconds")}
+    post.clear()
+    post.update(trial)
+    print(f"{post['id']}: photo dropped, typographic cover: {'; '.join(trial['photo_dropped']['why'])[:200]}")
+    return []
+
+
+def entities_words(text):
+    return set(re.findall(r"[a-z0-9]+", unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower())) - PLACE_STOP
 
 
 def story_frame(img, kicker="New post"):
@@ -2627,9 +2703,22 @@ STRONG_SCORE, STRONG_NEWSROOMS = 9.0, 3  # a story this big is never dropped for
 REWRITE_MAX = 8  # stories sent back to the writer in one run
 
 
+def _real_newsrooms(s):
+    """The story's newsrooms as the post will list them (outlets()): "TechCrunch AI" and "TechCrunch Main" are one newsroom.
+    strong() counted feed sections, so a two-newsroom story with a one-line summary passed pick() as strong, was queued
+    with an empty report and held by audit() (strong_post counts the posted names): 2026-12-01-2339-3, 2026-12-02-0420-1."""
+    seen = set()
+    for o in s.get("outlets") or []:
+        o = outlet(o)
+        if o and o not in CONFIG["not_sources"]:
+            fam = OUTLET_FAMILY.match(o)
+            seen.add(fam.group(1).lower() if fam else o.lower())
+    return seen
+
+
 def strong(s):
     """A story that ranks STRONG_SCORE or more, or that STRONG_NEWSROOMS newsrooms carry."""
-    return (s.get("score") or 0) >= STRONG_SCORE or len(_newsrooms(s)) >= STRONG_NEWSROOMS
+    return (s.get("score") or 0) >= STRONG_SCORE or len(_real_newsrooms(s)) >= STRONG_NEWSROOMS
 
 
 def strong_post(post):
@@ -3172,7 +3261,7 @@ def queue(day_dir, batch=None, render=True):
         else:
             post.update(status="queued", publish_after=slot.isoformat(timespec="seconds"),
                         story="story.jpg" if render and CONFIG.get("stories") else "")
-        problems = audit(post)
+        problems = without_photo(post, out / "post.json", audit(post), images=render)
         if problems:
             post.update(status="held", held=problems)
             post.pop("published", None)  # held means nothing reached any channel
@@ -4598,12 +4687,18 @@ def reaudit_held(t=None, dry=False):
         if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published"):
             continue
         born = _stamp(p.get("created", ""))
-        if not born or born < cut or p.get("reaudits", 0) >= REAUDIT_MAX:
+        if not born or born < cut:
+            continue
+        # a card held under an older gate gets its tries back once: the code that held it has changed since, so its
+        # three failed audits say nothing about the code as it is (2026-12-02: five cards sat at 3 of 3 through a fix)
+        if p.get("reaudit_gate", p.get("gate_version", 0)) < gate_version():
+            p.update(reaudits=0, reaudit_gate=gate_version())
+        if p.get("reaudits", 0) >= REAUDIT_MAX:
             continue
         if any(u in live for u in p.get("urls") or []):
             continue
         try:
-            problems = audit(p)
+            problems = without_photo(p, path, audit(p), dry=dry)
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
             continue
@@ -4926,12 +5021,14 @@ def _publish(client, dry):
             continue
         if check_video(post):
             _save(path, post)
-        problems = audit(post)
+        problems = without_photo(post, path, audit(post), dry=dry)
         if problems:
             post.update(status="held", held=problems)
             _save(path, post)
             print(f"{post['id']}: held: {'; '.join(problems)}")
             continue
+        if post.get("photo_dropped") and not dry:
+            _save(path, post)  # the cards were drawn again without the photo: keep the record that says so
         if published_last_24h() >= daily_cap():
             print("daily post cap reached; waiting")
             return 0

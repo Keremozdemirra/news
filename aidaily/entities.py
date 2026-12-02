@@ -764,6 +764,26 @@ def is_human(name):
         return True
 
 
+# words of a portrait's file name that are not part of the name
+_PORTRAIT_WORDS = {"official", "portrait", "photo", "photograph", "image", "crop", "cropped", "president", "presidential",
+                   "minister", "prime", "senator", "secretary", "governor", "chairman", "chair", "ceo", "file"}
+
+
+def person_named(file_, text):
+    """True when the person a portrait's file name gives ("Donald Trump official portrait.jpg") is named anywhere in `text`
+    (headline, dek or report): by surname or by any name word of four letters or more. The audit held a story that named
+    Trump in its headline for 'a person the story does not name' (2026-12-01-2303-1)."""
+    stem = re.sub(r"\.\w+$", "", file_ or "")
+    run = []
+    for raw in re.findall(r"[^\W\d_][\w'\u2019.-]*|[,;:(\[]|\d+", stem):
+        if re.match(r"[A-Z\u00C0-\u00DE]", raw) and raw.lower() not in _PORTRAIT_WORDS:
+            run.append(raw)
+        elif run:
+            break
+    low = (text or "").lower()
+    return any(len(w) >= 4 and re.search(r"(?<![a-z])" + re.escape(w.lower().rstrip(".")) + r"(?![a-z])", low) for w in run)
+
+
 def foreign_brand(text, allow, own=""):
     """The first brand or place named in `text` that `allow` (headline and subject) does not name, or ''.
 
@@ -776,9 +796,11 @@ def foreign_brand(text, allow, own=""):
     # maker as context; only a photo of something else must not name another place or brand
     if own and _words(own) and _words(own) <= _words(text):
         return ""
+    from . import relevance  # imported here: relevance imports this module
     for m in PLACES.finditer(text):
         word = m.group(1).lower()
-        if not re.search(r"\b" + re.escape(word) + r"\b", allowed):
+        # a city inside a country the story names is the same place: Tokyo on a story about Japan (2026-12-02-0420-1)
+        if not re.search(r"\b" + re.escape(word) + r"\b", allowed) and not (relevance.countries(word) & relevance.countries(allow)):
             return m.group(1)
     for m in BRANDS.finditer(text):
         # Italian "dell'Accademia" is a preposition, not Dell (a Netflix story held for a Florence academy's photo)
