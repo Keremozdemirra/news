@@ -713,6 +713,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T05:29:38+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T05:29:56+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1287,6 +1299,14 @@
    "why": "Drops 'first leg' from headline; implies playoff decided.",
    "verdict": "cover dropped",
    "at": "2026-12-02T04:55:32+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/features/2026-12-02/kyrgyzstan-s-economy-reaps-rewards-as-russia-sanctions-spur-growth",
+   "headline": "Kyrgyzstan's economy grows as Russia sanctions boost its trade role",
+   "claim": "H",
+   "text": "Kyrgyzstan's economy grows as Russia sanctions boost its trade role",
+   "why": "sources do not say sanctions boost its trade role",
+   "at": "2026-12-02T05:29:38+00:00"
   }
  ]
 }
