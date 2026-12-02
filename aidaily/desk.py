@@ -3029,10 +3029,13 @@ def with_lane(caption_text, name):
 PHOTOLESS_LAYOUTS = ("type", "brief", "number")
 
 
+V3_RENDER = 4   # templates.RENDER_VERSION of post design v3: from here a record lists the photos its cover shows
+
+
 def card_photo_less(post):
     """True when the post's cover shows no picture. A v3 record lists the photos its cover shows (any layout may carry
     one); an older record is told by its layout (type, brief or number)."""
-    if int(post.get("render_version") or 1) >= 3 and post.get("layout"):
+    if int(post.get("render_version") or 1) >= V3_RENDER and post.get("layout"):
         return not post.get("photos")
     return post.get("layout") in PHOTOLESS_LAYOUTS
 
@@ -3268,10 +3271,6 @@ def queue(day_dir, batch=None, render=True):
             R.jpeg(day_dir / "pack" / m["file"]).replace(img / "card.jpg")
             tier = "web" if web else "instagram"
             layout, photos = _card(img, m, s, prev[tier])
-            if not web and layout not in IG_COVER_LAYOUTS:
-                # the story keeps its place on the site; the Instagram slot it would have taken goes back
-                print(f"{out.name}: {layout} cover, no photo on it: the site only until the new card design ({m['headline'][:60]})")
-                web, tier, slot = True, "web", slot_before
             prev[tier] = layout
             if not web and not photos and m.get("_visual") != "footage":
                 # the gate's fallback drew the cover without its photo: the post keeps its page and leaves the social queue
@@ -4789,12 +4788,6 @@ def gate_version():
     return gate.GATE_VERSION
 
 
-# Until the new card design ships, Instagram's feed takes only a cover that shows a photo. The owner on 2 Dec 2026, of the
-# type cover with two logo badges (2026-12-02-0900-1): "a very bad post". The story stays on the site and the other
-# channels; this line goes when the design/v3 covers are live.
-IG_COVER_LAYOUTS = ("photo", "split")
-
-
 def fill_feed_slot(dry=False, strict_subject=True):
     """An open Instagram slot takes the best photo story already on the site. A slot used to wait for the next batch to
     bring a fresh photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32
@@ -4820,7 +4813,6 @@ def fill_feed_slot(dry=False, strict_subject=True):
             and ((p.get("photo_kind") in ("person", "company") or _place_named(p)) if strict_subject
                  else bool(p.get("photo_kind") and p.get("photo_file")))
             and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
-            and p.get("layout", "photo") in IG_COVER_LAYOUTS
             # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
             # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
             and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION]

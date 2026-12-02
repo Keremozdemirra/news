@@ -62,10 +62,10 @@ class Anywhere(Env):
         self.assertFalse(desk.social_allowed(post(layout="brief")))
         self.assertTrue(desk.social_allowed(post(layout="photo")))
         # a v3 record lists the photos its cover shows, whatever the layout
-        self.assertFalse(desk.social_allowed(post(layout="photo", render_version=3, photos=[])))
-        self.assertTrue(desk.social_allowed(post(layout="type", render_version=3, photos=self.PHOTOS)))
-        self.assertTrue(desk.card_photo_less(post(layout="photo", render_version=3, photos=[])))
-        self.assertFalse(desk.card_photo_less(post(layout="type", render_version=3, photos=self.PHOTOS)))
+        self.assertFalse(desk.social_allowed(post(layout="photo", render_version=desk.V3_RENDER, photos=[])))
+        self.assertTrue(desk.social_allowed(post(layout="type", render_version=desk.V3_RENDER, photos=self.PHOTOS)))
+        self.assertTrue(desk.card_photo_less(post(layout="photo", render_version=desk.V3_RENDER, photos=[])))
+        self.assertFalse(desk.card_photo_less(post(layout="type", render_version=desk.V3_RENDER, photos=self.PHOTOS)))
 
     def test_footage_is_a_visual_and_a_story_before_its_card_is_not_affected(self):
         self.assertTrue(desk.social_allowed(post(layout="type", video={"footage": "clip.mp4"})))
