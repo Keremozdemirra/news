@@ -16,7 +16,7 @@ jobs:
       actions: read   # the health step reads the run list
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 15   # the desk group is held for the whole run; it takes 1 to 3 minutes
     steps:
       # main as it is when the job starts, not the commit the run was queued on: a run that waited behind another
       # read the state from before that run's sends and posted the evening digest a second time (2026-11-27)

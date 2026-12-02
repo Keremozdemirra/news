@@ -3,8 +3,8 @@ name: sourcewatch
 # (a number the article states, or correction wording). Flags reach the health issue through status.py (source-changed).
 # Reads public pages only; no platform secret is in this job.
 on:
-  schedule:
-    - cron: "17 2 * * *"
+  # No cron: scripts/tick_step.py starts this once per period (a cron that fires hours late would be a second run: weekly ran 8 times on
+  # 30 Nov 2026, one of them from its own cron at 18:20). It used to be `cron: "17 2 * * *"`.
   workflow_dispatch:
 permissions: {}
 concurrency:
@@ -14,7 +14,7 @@ jobs:
   sourcewatch:
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 10   # the desk group is held for the whole run; it takes about 4 minutes
     permissions:
       contents: write
     steps:

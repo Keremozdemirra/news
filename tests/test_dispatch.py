@@ -14,12 +14,13 @@ def flow(name):
 
 class Dispatch(unittest.TestCase):
     def test_the_tick_starts_the_weekday_newsletter_once_after_its_hour(self):
-        tick = flow("tick.yml")
-        block = tick[tick.index("newsletter.yml") - 900:tick.index("newsletter.yml") + 1100]
-        self.assertIn('date -u +%u)" -le 5', block)  # Monday to Friday
+        # the rules live in scripts/tick_step.py since 2 Dec 2026 (tests/test_tick_step.py runs them pass by pass)
+        src = (FLOWS.parent.parent / "scripts" / "tick_step.py").read_text()
+        block = src[src.index("weekdays from 17:30 UTC"):src.index("07:00-21:59 UTC")]
+        self.assertIn("dow <= 5", block)  # Monday to Friday
         self.assertRegex(block, r"1730")  # from 17:30 UTC
-        self.assertIn("gh run list --workflow newsletter.yml", block)  # once: a run since 17:25 today counts
-        self.assertIn("gh workflow run newsletter.yml --ref main", block)
+        self.assertIn("17:25:00Z", block)  # once: a run since 17:25 today counts
+        self.assertIn('self.start("newsletter")', block)
 
     def test_the_newsletter_waits_in_its_own_queue(self):
         """In the desk group a newer desk run replaces a pending one, and the tick queues a desk run every five minutes."""

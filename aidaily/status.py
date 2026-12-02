@@ -24,9 +24,16 @@ from pathlib import Path
 
 from . import desk, drift, github, liveness, sourcewatch
 
-WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "ci", "webcheck", "audit")
-DESK_WORKFLOWS = ("daily", "publish", "engage", "weekly", "site", "crosspost")
+# feeds, benchmark, corrections and sourcewatch joined on 2 Dec 2026: invalid workflow YAML kept feeds and benchmark red at 0 s on
+# 137 pushes (30 Nov 15:02 to 1 Dec 09:07) and no alarm named it; a refused correction reply also ends its run red
+WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "feeds", "benchmark", "corrections", "sourcewatch", "ci", "webcheck", "audit")
+DESK_WORKFLOWS = ("daily", "publish", "engage", "weekly", "site", "crosspost", "feeds", "benchmark", "corrections", "sourcewatch")
 TRUNK_ONLY = ("ci",)
+# jobs the tick starts, with no push trigger of their own: a push-event run of one is GitHub rejecting the file (invalid YAML) and
+# says nothing about the job. The 137 red push runs of 30 Nov to 1 Dec would otherwise have raised wf-benchmark until the next
+# Monday run, 5 days after the file was repaired
+TICK_STARTED = ("feeds", "benchmark", "corrections", "sourcewatch")
+STALE_RUN_HOURS = 48
 HOLD_MINUTES = 20
 CLEAR_MINUTES = 30
 ISSUE_TITLE = "Desk health: needs attention"
@@ -195,7 +202,7 @@ def fetch_runs(per=30):
             print(f"runs of {name}: {str(e)[:120]}")
             continue
         out[name] = [{"status": r.get("status"), "conclusion": r.get("conclusion"), "created": r.get("created_at"),
-                      "url": r.get("html_url", "")} for r in got.get("workflow_runs", [])]
+                      "event": r.get("event"), "url": r.get("html_url", "")} for r in got.get("workflow_runs", [])]
     return out
 
 
@@ -203,6 +210,8 @@ def workflows(runs):
     t = now()
     rows = {}
     for name, rs in (runs or {}).items():
+        if name in TICK_STARTED:
+            rs = [r for r in rs if r.get("event") != "push"]
         done = [r for r in rs if r["status"] == "completed"]
         ok = next((r for r in done if r["conclusion"] == "success"), None)
         streak = 0
@@ -259,6 +268,9 @@ def problems(snap, live_site=None):
                     + ", ".join(f"{e['post']} ({e['summary']})" for e in failed[:5]) + "."))
     for name, w in snap["workflows"].items():
         # two in a row: a workflow runs every five or ten minutes, so two reds in a row is already ten minutes of nothing
+        # a run older than two days is history for the jobs the tick starts (benchmark runs once a week)
+        if name in TICK_STARTED and (desk._stamp(w.get("last_run") or "") or t) <= t - timedelta(hours=STALE_RUN_HOURS):
+            continue
         if name in DESK_WORKFLOWS and (w["failure_streak"] >= 2 or w["failures_6h"] >= 4):
             out.append((f"wf-{name}", f"The {name} workflow failed {max(w['failure_streak'], w['failures_6h'])} times "
                         f"recently ([latest run]({w['last_url']}))."))

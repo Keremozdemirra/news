@@ -1,8 +1,8 @@
 name: benchmark
 # Monday after the weekly file: peer follower counts and Bluesky post medians from public pages, into state/benchmark.json and the Monday file. Read-only, no secrets.
 on:
-  schedule:
-    - cron: "30 7 * * 1"
+  # No cron: scripts/tick_step.py starts this once per period (a cron that fires hours late would be a second run: weekly ran 8 times on
+  # 30 Nov 2026, one of them from its own cron at 18:20). It used to be `cron: "30 7 * * 1"`.
   workflow_dispatch:
 permissions: {}  # none by default; each job states what it needs
 concurrency:

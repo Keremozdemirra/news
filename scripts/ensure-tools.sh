@@ -38,16 +38,29 @@ apt_install() {
   local apt=(sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get)
   local opts=(-y -qq "${NET[@]}" -o Dir::Cache::Archives="$ARCHIVES" -o APT::Sandbox::User=root "${flags[@]}")
   # first try without `update`: the runner image ships package lists, and cached .debs need no network at all
-  timeout 150 "${apt[@]}" install "${opts[@]}" "${pkgs[@]}" && return 0
+  # 90 + 45 + 90 s at most: a healthy install takes 15 to 30 s, and every second here is a second the `desk` group is held
+  timeout 90 "${apt[@]}" install "${opts[@]}" "${pkgs[@]}" && return 0
   echo "::warning::apt install without update failed; updating the lists once and retrying"
-  timeout 150 "${apt[@]}" update -qq "${NET[@]}" || return 1
-  timeout 150 "${apt[@]}" install "${opts[@]}" "${pkgs[@]}"
+  timeout 45 "${apt[@]}" update -qq "${NET[@]}" || return 1
+  timeout 90 "${apt[@]}" install "${opts[@]}" "${pkgs[@]}"
+}
+
+# 2 Dec 2026 (daily run 46830434489): the cache never saved, so every run paid for the install again (345 s at worst; 28 min
+# on 1 Dec). The cache action tars ~/apt-archives as the runner user, but apt runs through sudo and leaves `lock` and
+# `partial/` owned by root: "tar: ../../../apt-archives/lock: Cannot open: Permission denied", "Failed to save". Hand the
+# directory to the runner, and keep out what is not a finished .deb.
+release_archives() {
+  [ -d "$ARCHIVES" ] || return 0
+  sudo rm -f "$ARCHIVES/lock" 2>/dev/null || true
+  sudo rm -rf "$ARCHIVES/partial" 2>/dev/null || true
+  sudo chown -R "$(id -u):$(id -g)" "$ARCHIVES" 2>/dev/null || true
+  mkdir -p "$ARCHIVES/partial"
 }
 
 npm_install() {
   local n
   for n in 1 2; do   # one retry; ~/.npm is cached by the workflow
-    timeout 180 npm install -g --silent --prefer-offline @anthropic-ai/claude-code@2.1.319 && return 0
+    timeout 120 npm install -g --silent --prefer-offline @anthropic-ai/claude-code@2.1.319 && return 0
     echo "::warning::npm install attempt $n failed"
   done
   return 1
@@ -58,8 +71,8 @@ static_ffmpeg() {
   if ! { [ -x "$STATIC/ffmpeg" ] && [ -x "$STATIC/ffprobe" ] && [ "$(cat "$STATIC/.sha256" 2>/dev/null)" = "$FF_SHA256" ]; }; then
     local tmp n
     tmp=$(mktemp -d) || return 1
-    for n in 1 2; do   # one retry, 90 s each: apt may already have spent 300 s of the step's 480
-      curl -fsSL --connect-timeout 20 --max-time 90 -o "$tmp/ff.tar.xz" "$FF_URL" && break
+    for n in 1 2; do   # one retry, 60 s each (the file is 80 MB; GitHub serves it in seconds when it is up)
+      curl -fsSL --connect-timeout 20 --max-time 60 -o "$tmp/ff.tar.xz" "$FF_URL" && break
       echo "::warning::static ffmpeg download attempt $n failed"
       [ "$n" = 2 ] && { rm -rf "$tmp"; return 1; }
     done
@@ -91,5 +104,6 @@ if [ ${#pkgs[@]} -gt 0 ]; then
     fi
   fi
 fi
+release_archives
 if [ "$npm_wanted" = 1 ]; then npm_install || { echo "::error::claude CLI did not install"; rc=1; }; fi
 exit $rc

@@ -223,7 +223,7 @@ class Workflow(unittest.TestCase):
         self.assertEqual(len(with_pat), 1)
         self.assertIn("aidaily tokens threads", with_pat[0])
         self.assertIn("workflow_dispatch:", text)
-        self.assertIn("token-refresh.yml", (ROOT / ".github" / "workflows" / "tick.yml").read_text())
+        self.assertIn("token-refresh", (ROOT / "scripts" / "tick_step.py").read_text())  # the tick's rules moved from tick.yml (2 Dec 2026)
 
 
 if __name__ == "__main__":

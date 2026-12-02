@@ -436,7 +436,7 @@ class Workflow(unittest.TestCase):
         self.assertIn("python3 -m aidaily newsletter --send", step)
 
     def test_the_tick_starts_it_again_at_1830_so_a_pending_email_is_settled(self):
-        y = (Path(desk.HERE) / ".github" / "workflows" / "tick.yml").read_text()
+        y = (Path(desk.HERE) / "scripts" / "tick_step.py").read_text()  # the tick's rules moved here from tick.yml (2 Dec 2026)
         self.assertIn("1730", y)
         self.assertIn("1830", y)
 

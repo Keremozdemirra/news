@@ -1,5 +1,9 @@
 name: delete
 # Run by hand: deletes the named posts or stories from Instagram and marks them deleted, so the pages drop them.
+# Instagram's API removes stories and the media it lets this app delete; for a feed post it often answers "(#10) Insufficient
+# permissions" or "Unsupported delete request" (runs 45845617470, 45908902083, 46839456984; the wrong-face post of 2 Dec 2026).
+# The run then ends red on purpose and prints "delete it in the app, then mark it deleted": the post stays on Instagram until
+# a person removes it in the app.
 on:
   workflow_dispatch:
     inputs:

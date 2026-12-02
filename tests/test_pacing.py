@@ -92,6 +92,19 @@ class Pacing(Tmp):
         with mock.patch.object(desk, "now", return_value=today.replace(hour=20, minute=5)):
             self.assertEqual(desk.feed_room(), 0)
 
+    def test_a_post_after_the_days_last_slot_is_not_let_through_when_that_slot_is_taken(self):
+        """1 Dec 2026: 2026-12-01-2011-1 went out at 23:42 after 2026-12-01-1359-1 had taken the 20:00 slot at 21:00:39."""
+        day = datetime(2026, 12, 1, 0, 0, tzinfo=timezone.utc)
+        for n, hm in enumerate(["10:11", "12:20", "14:01", "21:00"]):
+            h, m = map(int, hm.split(":"))
+            self.write_post(f"l{n}", status="published", tier="instagram", published=day.replace(hour=h, minute=m).isoformat())
+        with mock.patch.object(desk, "now", return_value=day.replace(hour=23, minute=42)):
+            self.assertEqual(desk.feed_room(), 0)
+            self.assertEqual(desk.feed_room(news=True), 0)
+        with mock.patch.object(desk, "now", return_value=day.replace(hour=20, minute=30)):
+            self.write_post("q", status="queued", tier="instagram", published="")
+            self.assertEqual(desk.feed_room(), 0)
+
     def test_no_burst_of_feed_posts(self):
         # a queue run every few minutes through the day: only one post per slot, six in all, however many stories wait
         day = desk.now().replace(hour=0, minute=0, second=0, microsecond=0)
