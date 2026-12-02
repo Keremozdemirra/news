@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-02-0645-1",
+ "batch": "2026-12-02-0645",
+ "n": 1,
+ "created": "2026-12-02T06:46:03+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysian ringgit falls to a one-year low against the dollar\n\nConcern over potentially higher US tariffs weighs on the Malaysian currency. Bloomberg links the decline to scrutiny over chip sales.\n\nReported by The Straits Times; Bloomberg.\n\nSend this on if you hold Malaysian assets or trade Asian currencies.\n\n#markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/malaysian-ringgit-drops-to-one-year-low-on-fears-of-higher-us-tariffs-and-stock-outflows"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/myr-usd-malaysian-ringgit-drops-to-one-year-low-on-chip-curbs-outflows",
+  "https://www.straitstimes.com/business/malaysian-ringgit-drops-to-one-year-low-on-fears-of-higher-us-tariffs-and-stock-outflows"
+ ],
+ "headlines": [
+  "Malaysian ringgit falls to a one-year low against the dollar"
+ ],
+ "share_for": "if you hold Malaysian assets or trade Asian currencies",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.298,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Malaysian ringgit banknotes",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Concern over potentially higher US tariffs weighs on the Malaysian currency.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bloomberg links the decline to scrutiny over chip sales. Outflows from Malaysian equities contribute to the drop.",
+ "supported": "26857f083ed5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T02:16:49+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T05:38:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/business/malaysian-ringgit-drops-to-one-year-low-on-fears-of-higher-us-tariffs-and-stock-outflows",
+  "https://www.bloomberg.com/news/articles/2026-12-02/myr-usd-malaysian-ringgit-drops-to-one-year-low-on-chip-curbs-outflows"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T06:46:03+00:00",
+ "story": ""
+}

@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-02-0645-2",
+ "batch": "2026-12-02-0645",
+ "n": 2,
+ "created": "2026-12-02T06:46:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kim tells Xi ties with China are his top strategic task\n\nNorth Korean leader Kim Jong Un, on his first state visit to Beijing, calls developing ties with China his primary strategic task. Kim is the first North Korean leader to make a state visit to China since Kim Il Sung's 1982 trip.\n\nEarlier on BoardRead: On 30 Nov: Kim Jong Un accepts Xi Jinping's invitation to visit China.\n\nReported by Al Jazeera; South China Morning Post; CNBC; The New York Times and 2 more.\n\nSend this on if you track North Korea or China diplomacy.\n\n#kimjongun\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+  "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+  "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china",
+  "https://www.straitstimes.com/asia/takeaways-from-north-korean-leader-kims-first-state-visit-in-china"
+ ],
+ "headlines": [
+  "Kim tells Xi ties with China are his top strategic task"
+ ],
+ "share_for": "if you track North Korea or China diplomacy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.563,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kim Jong Un",
+ "person_role": "North Korean leader, Workers' Party general secretary",
+ "image_query": "Great Hall People",
+ "orgs": [
+  "CCTV"
+ ],
+ "venue": "Great Hall of the People",
+ "logo_names": [],
+ "dek": "North Korean leader Kim Jong Un, on his first state visit to Beijing, calls developing ties with China his primary strategic task.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kim is the first North Korean leader to make a state visit to China since Kim Il Sung's 1982 trip.",
+ "supported": "a7cf3dd48cfb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "South China Morning Post",
+  "CNBC",
+  "The New York Times",
+  "BBC",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-01T12:51:44+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T14:10:44+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-01T17:05:33+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-02T05:04:02+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T06:17:56+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-02T06:22:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-0402-1/",
+  "ref": "2026-11-30-0402-1",
+  "text": "On 30 Nov: Kim Jong Un accepts Xi Jinping's invitation to visit China."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+  "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+  "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T06:46:06+00:00",
+ "story": ""
+}
