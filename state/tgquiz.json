@@ -1,8 +1,8 @@
 {
- "date": "2026-12-01",
- "attempted": "2026-12-01T15:30:21+00:00",
+ "date": "2026-12-02",
+ "attempted": "2026-12-02T13:21:44+00:00",
  "pair": [
-  "2026-12-01-1251-2"
+  "2026-12-02-1313-3"
  ],
  "history": [
   {
@@ -10,22 +10,16 @@
    "pair": [
     "2026-12-01-1251-2"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "pair": [
+    "2026-12-02-1313-3"
+   ]
   }
  ],
- "reveal": "<b>Answer: Ford</b>\nFord to end car production in Germany, cutting 2,300 jobs (<a href=\"https://boardread.news/s/2026-12-01-1251-2/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
- "id": "80",
- "url": "https://t.me/boardread/80",
- "at": "2026-12-01T15:30:21+00:00",
- "reveal_attempted": "2026-12-01T19:01:45+00:00",
- "votes": {
-  "total": 0,
-  "options": [
-   0,
-   0,
-   0,
-   0
-  ]
- },
- "revealed": "83",
- "revealed_at": "2026-12-01T19:01:46+00:00"
+ "reveal": "<b>Answer: Apple</b>\nUK Supreme Court overturns order for Apple to pay Optis $502M (<a href=\"https://boardread.news/s/2026-12-02-1313-3/\">source</a>)\n\nPlay today's games: <a href=\"https://boardread.news/play/\">https://boardread.news/play/</a>",
+ "id": "91",
+ "url": "https://t.me/boardread/91",
+ "at": "2026-12-02T13:21:45+00:00"
 }
