@@ -250,6 +250,8 @@ def gate(script, facts, published, extra=""):
     if not facts:
         problems.append("no facts quoted")
     for f in facts:
+        # the model sometimes quotes a PUBLISHED line with its label ("Headline: ..."); the label is ours, not the claim
+        f = re.sub(r"(?i)^\s*(?:headline|summary|more|reported by)\s*:\s*", "", f)
         if _norm(f) not in pub:
             problems.append(f"fact not quoted from the published copy: {f[:60]}")
     return problems

@@ -16,6 +16,11 @@ class Gate(unittest.TestCase):
     def test_a_plain_spoken_script_passes(self):
         self.assertEqual(spoken.gate(GOOD, FACTS, PUB), [])
 
+    def test_a_fact_quoted_with_its_published_label_still_counts(self):
+        labelled = ["Summary: The country has now posted two consecutive quarters of negative growth."]
+        self.assertEqual(spoken.gate(GOOD, labelled, PUB), [])
+        self.assertTrue(any("not quoted" in p for p in spoken.gate(GOOD, ["Summary: France grew fast."], PUB)))
+
     def test_stock_phrasing_questions_and_dashes_fail(self):
         for bad, why in (("In a significant development, " + GOOD, "banned"), (GOOD + " What does this mean?", "question"),
                          (GOOD.replace("recession,", "recession — again,"), "dash"),
