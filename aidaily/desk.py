@@ -67,6 +67,69 @@ def _save(p, data):
     p.write_text(redact.scrub(text, patterns=False))
 
 
+STEP_FAILURES = "step-failures.json"
+STEP_KEEP = 40            # distinct step names kept in the record: the publish path has about 25
+STEP_ALARM_HOURS = 48     # an unresolved failure stays an alarm this long without the step running again
+
+
+def record_failure(name, exc):
+    """Leaves a record of a swallowed failure: state/step-failures.json, one entry per step name (time, error class,
+    message, traceback tail, how many runs in a row), read by liveness.step_failures(), which raises the alarm.
+    2 Dec 2026: 18 publish steps printed str(e)[:200] and went on, so a failed slot fill or recovery was visible only
+    in a run log nobody opens. This itself never raises: a record that cannot be written must not stop a publish."""
+    try:
+        import traceback
+        t = now().isoformat(timespec="seconds")
+        path = STATE / STEP_FAILURES
+        try:
+            got = _load(path, {})
+            steps = got.get("steps") if isinstance(got, dict) and isinstance(got.get("steps"), dict) else {}
+        except (OSError, ValueError):
+            steps = {}
+        old = steps.get(name) or {}
+        # a failure that was cleared by a later success starts a new streak
+        open_streak = old and (old.get("ok_at") or "") < (old.get("at") or "")
+        tb = "".join(traceback.format_exception(type(exc), exc, exc.__traceback__))
+        steps[name] = {"first_at": old["first_at"] if open_streak else t, "at": t,
+                       "count": min((old.get("count") or 0) + 1, 999) if open_streak else 1,
+                       "error_class": type(exc).__name__, "message": redact.scrub(str(exc))[:300],
+                       "trace": redact.scrub(tb)[-800:]}  # token-shaped patterns too: _save only scrubs known values
+        for k in sorted(steps, key=lambda k: steps[k].get("at") or "")[:max(0, len(steps) - STEP_KEEP)]:
+            del steps[k]
+        _save(path, {"steps": steps})
+    except Exception as e:  # noqa: BLE001  see the docstring
+        print(f"step failure not recorded ({name}): {str(e)[:120]}")
+
+
+def _step_ok(name):
+    """A step that ran clean closes its open failure, so the alarm clears itself. Writes only when one is open."""
+    try:
+        path = STATE / STEP_FAILURES
+        if not path.exists():
+            return
+        got = _load(path, {})
+        rec = (got.get("steps") or {}).get(name) if isinstance(got, dict) else None
+        if rec and (rec.get("ok_at") or "") < (rec.get("at") or ""):
+            rec["ok_at"] = now().isoformat(timespec="seconds")
+            _save(path, got)
+    except Exception as e:  # noqa: BLE001  a bookkeeping failure never stops the step's caller
+        print(f"step ok not recorded ({name}): {str(e)[:120]}")
+
+
+def step(name, fn, *args, **kwargs):
+    """Runs one publish-path step so that its failure never stops the run and is never silent: the exception is
+    printed with the step's name, recorded (record_failure) and named by the health check (liveness.step_failures).
+    Returns the step's result, or None when it raised. KeyboardInterrupt and SystemExit still pass through."""
+    try:
+        out = fn(*args, **kwargs)
+    except Exception as e:  # noqa: BLE001  the one place a step's failure is swallowed
+        print(f"STEP FAILED {name}: {type(e).__name__}: {str(e)[:200]}")
+        record_failure(name, e)
+        return None
+    _step_ok(name)
+    return out
+
+
 def withdrawn_ids():
     """Article ids that corrections.json marks withdrawn. A missing or broken file is none, never a failed run."""
     try:
@@ -4354,8 +4417,10 @@ def _cross_post(post, path):
         return
     try:
         cross_post(post, path)
+        _step_ok("cross-post")
     except Exception as e:  # noqa: BLE001
         print(f"{post.get('id')}: cross-post failed: {str(e)[:200]}")
+        record_failure("cross-post", e)
 
 
 # The channels without tight limits: web-tier posts go here and nowhere else. Facebook and Telegram stay with
@@ -5104,8 +5169,10 @@ def reaudit_held(t=None, dry=False):
         try:
             before = audit(p)
             problems = without_photo(p, path, before, dry=dry)
+            _step_ok("re-audit post")
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
+            record_failure("re-audit post", e)
             continue
         if problems and _redraw_pending(p, before):
             continue
@@ -5159,94 +5226,51 @@ def reaudit_held(t=None, dry=False):
 
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
-    Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down."""
+    Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down.
+    Every side step runs through step(): a failure never stops the publish, and leaves a record the health check names."""
     # self-healing first (recover.py): only in the publish workflow, since it reads the live site; the unit suite
     # runs publish() too
     if not dry and os.environ.get("DESK_PUBLISH") == "1":
-        try:
+        def _recover():
             from . import recover
             recover.run()
-        except Exception as e:  # noqa: BLE001  a failed recovery never stops the publish step
-            print(f"recovery crashed: {str(e)[:200]}")
+        step("recovery", _recover)  # a failed recovery never stops the publish step
     if not dry:
-        try:
-            reaudit_held()
-        except Exception as e:  # noqa: BLE001  a failed re-audit never stops the publish step
-            print(f"re-audit crashed: {str(e)[:200]}")
-        try:
-            fill_feed_slot()
-        except Exception as e:  # noqa: BLE001  a failed pick never stops the publish step
-            print(f"slot fill crashed: {str(e)[:200]}")
-        try:
+        step("re-audit", reaudit_held)  # a failed re-audit never stops the publish step
+        step("slot fill", fill_feed_slot)  # a failed pick never stops the publish step
+
+        def _restyle():
             from . import restyle
             restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
-        except Exception as e:  # noqa: BLE001  a failed redraw keeps the old images and never stops the publish step
-            print(f"restyle crashed: {str(e)[:200]}")
+        step("restyle", _restyle)  # a failed redraw keeps the old images and never stops the publish step
     sent = _publish(client, dry)
     if dry and not paused():
         lead_report()
     if not dry and not paused():
-        try:
+        def _europe():
             from . import europe
             europe.decide()
-        except Exception as e:  # noqa: BLE001  the Europe pick never reaches publishing
-            print(f"europe pick crashed: {str(e)[:200]}")
+        step("europe pick", _europe)  # the Europe pick never reaches publishing
         from . import platforms as platforms_
         before = {n: _last_sent(n) for n in platforms_.NAMES}
         if lead_active(client):
-            try:
-                lead_social()
-            except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-                print(f"lead posts crashed: {str(e)[:200]}")
-        try:
-            mirror_social()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"mirror posts crashed: {str(e)[:200]}")
-        try:
-            bluesky_bot_label()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"bluesky label crashed: {str(e)[:200]}")
-        try:
-            telegram_invites()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"telegram invites crashed: {str(e)[:200]}")
-        try:
-            daily_metrics()
-        except Exception as e:  # noqa: BLE001  a counting failure never touches publishing
-            print(f"daily metrics crashed: {str(e)[:200]}")
-        try:
+            step("lead posts", lead_social)  # never reaches the Instagram flow
+        step("mirror posts", mirror_social)  # never reaches the Instagram flow
+        step("bluesky label", bluesky_bot_label)
+        step("telegram invites", telegram_invites)
+        step("daily metrics", daily_metrics)  # a counting failure never touches publishing
+
+        def _checkpoints():
             from . import insights
             insights.checkpoints()
-        except Exception as e:  # noqa: BLE001  a counting failure never touches publishing
-            print(f"checkpoints crashed: {str(e)[:200]}")
-        try:
-            fb_stories()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"facebook stories crashed: {str(e)[:200]}")
-        try:
-            web_social()
-        except Exception as e:  # noqa: BLE001  a web-tier problem never reaches the Instagram flow
-            print(f"web posts crashed: {str(e)[:200]}")
-        try:
-            nothing_sent_report(platforms_.NAMES, before)
-        except Exception as e:  # noqa: BLE001  a report never touches publishing
-            print(f"nothing-sent report crashed: {str(e)[:200]}")
-        try:
-            retry_unchecked()
-        except Exception as e:  # noqa: BLE001
-            print(f"cross-post retries crashed: {str(e)[:200]}")
-        try:
-            evening_digest()
-        except Exception as e:  # noqa: BLE001
-            print(f"evening digest crashed: {str(e)[:200]}")
-        try:
-            telegram_quiz_reveal()
-        except Exception as e:  # noqa: BLE001
-            print(f"telegram quiz answer crashed: {str(e)[:200]}")
-        try:
-            telegram_quiz()
-        except Exception as e:  # noqa: BLE001
-            print(f"telegram quiz crashed: {str(e)[:200]}")
+        step("checkpoints", _checkpoints)  # a counting failure never touches publishing
+        step("facebook stories", fb_stories)
+        step("web posts", web_social)  # a web-tier problem never reaches the Instagram flow
+        step("nothing-sent report", nothing_sent_report, platforms_.NAMES, before)  # a report never touches publishing
+        step("cross-post retries", retry_unchecked)
+        step("evening digest", evening_digest)
+        step("telegram quiz answer", telegram_quiz_reveal)
+        step("telegram quiz", telegram_quiz)
     return sent
 
 
@@ -5384,9 +5408,11 @@ def _publish(client, dry):
             client = Client()
         try:
             live = client.recent_media()
+            _step_ok("instagram account read")
         except Exception as e:  # noqa: BLE001
             note_block(e)
             print(f"could not read the account's recent posts, so nothing is published now: {str(e)[:200]}")
+            record_failure("instagram account read", e)
             return 0
         for post, path in due:
             if post.get("kind") == "story":

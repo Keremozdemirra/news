@@ -10,6 +10,9 @@ Read-only and deterministic; network only when ctx.live is set.
 1c: no post reached a platform with an empty body or dek, and the send path asks the site's content gate first.
 4a: every page a platform post points to is one the site publishes (the local gate), and, live, answers 200 with og tags.
 5b: every hold reason names the check that failed, and a post held for its page was never drawn.
+
+And of WP7b (no silent failure in the publish path): 6e.
+6e: no publish-path handler only prints a crash; step() records a failure and the health check names it.
 """
 import json
 import re
@@ -278,4 +281,46 @@ def check_5f(ctx):
                   f"{len(feed)} Instagram feed posts in the history, {len(under)} under the floor in the last {WINDOW_HOURS} h, none with a better story waiting")
 
 
-CHECKS = {"1c": check_1c, "4a": check_4a, "5b": check_5b, "4f": check_4f, "5a": check_5a, "5c": check_5c, "5e": check_5e, "5f": check_5f}
+def check_6e(ctx):
+    """Static: no print-only 'crashed: ' handler in desk.py, publish() runs its side steps through desk.step, and the
+    health check reads the record. Dynamic: a step that raises, run against a scratch state dir, leaves a record and an
+    alarm, and the record is closed by a later clean run. Over time, the live state file must hold no open failure."""
+    import tempfile
+    from unittest import mock
+    desk, _site = _desk(ctx.root)
+    from aidaily import liveness  # noqa: PLC0415
+    src = (Path(ctx.root) / "aidaily" / "desk.py").read_text()
+    crashed = len(re.findall(r"crashed: ", src))
+    body = src[src.index("def publish(client=None, dry=False):"):src.index("def fb_stories_on")]
+    bare = re.findall(r"^\s+except Exception[^\n]*\n\s+print\(", body, re.M)
+    steps = len(re.findall(r"\bstep\(\"", body))
+    problems = []
+    if crashed:
+        problems.append(f"{crashed} print-only 'crashed: ' handler(s) in desk.py")
+    if bare:
+        problems.append(f"{len(bare)} except+print handler(s) left in publish()")
+    if steps < 15:
+        problems.append(f"only {steps} step() calls in publish()")
+    with tempfile.TemporaryDirectory() as tmp:
+        t = ctx.now
+        with mock.patch.object(desk, "STATE", Path(tmp)), mock.patch.object(desk, "now", lambda: t), mock.patch("builtins.print"):
+            def boom():
+                raise RuntimeError("injected")
+            desk.step("injected step", boom)
+            alarm = [k for k, _ in liveness.problems(t, [])]
+            desk.step("injected step", lambda: None)
+            cleared = "step-injected-step" not in [k for k, _ in liveness.problems(t, [])]
+    if "step-injected-step" not in alarm:
+        problems.append("an injected failure raised no alarm")
+    if not cleared:
+        problems.append("an injected failure was not closed by a later clean run")
+    live = liveness.step_failures(ctx.now)
+    if live:
+        problems.append("open step failure(s) in state/step-failures.json: " + ", ".join(k for k, _ in live))
+    if problems:
+        return False, "; ".join(problems)
+    return True, (f"no 'crashed: ' handler in desk.py, {steps} publish() steps run through desk.step, an injected failure "
+                  f"leaves a record and an alarm and a clean run closes it, no open step failure in state")
+
+
+CHECKS = {"6e": check_6e, "1c": check_1c, "4a": check_4a, "5b": check_5b, "4f": check_4f, "5a": check_5a, "5c": check_5c, "5e": check_5e, "5f": check_5f}

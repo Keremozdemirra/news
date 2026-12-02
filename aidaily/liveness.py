@@ -411,9 +411,32 @@ def strong_held(rows, t):
              + (f"; and {len(out) - 3} more" if len(out) > 3 else "") + ".")]
 
 
+def step_failures(t):
+    """A publish-path step that raised and has not run clean since (desk.step / desk.record_failure write
+    state/step-failures.json). One alarm per step, named, so a failed slot fill or recovery is no longer only a line in a
+    run log (2 Dec 2026, 18 handlers printed and went on). It lapses STEP_ALARM_HOURS after the last failure."""
+    try:
+        got = desk._load(desk.STATE / desk.STEP_FAILURES, {})
+    except (OSError, ValueError):
+        return []
+    steps = got.get("steps") if isinstance(got, dict) else None
+    out = []
+    for name, rec in sorted((steps or {}).items()):
+        if not isinstance(rec, dict):
+            continue
+        at = _t(rec.get("at"))
+        if not at or (rec.get("ok_at") or "") >= (rec.get("at") or "") or t - at > timedelta(hours=desk.STEP_ALARM_HOURS):
+            continue
+        n = rec.get("count") or 1
+        out.append((f"step-{re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')}",
+                    f"The step '{name}' failed in {n} run{'s' if n != 1 else ''} in a row, last at {at:%Y-%m-%d %H:%M} UTC: "
+                    f"{rec.get('error_class') or 'error'}: {(rec.get('message') or '')[:160]}. Trace: state/step-failures.json."))
+    return out
+
+
 def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
     return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date())
-            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})))
+            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t))
