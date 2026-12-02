@@ -72,6 +72,12 @@ STEP_KEEP = 40            # distinct step names kept in the record: the publish 
 STEP_ALARM_HOURS = 48     # an unresolved failure stays an alarm this long without the step running again
 
 
+def _open(rec):
+    """A record is open until a success is stamped strictly after its failure: on a tie the failure wins, so an
+    earlier or same-instant success can never close it."""
+    return bool(rec) and (rec.get("ok_at") or "") <= (rec.get("at") or "")
+
+
 def record_failure(name, exc):
     """Leaves a record of a swallowed failure: state/step-failures.json, one entry per step name (time, error class,
     message, traceback tail, how many runs in a row), read by liveness.step_failures(), which raises the alarm.
@@ -79,7 +85,7 @@ def record_failure(name, exc):
     in a run log nobody opens. This itself never raises: a record that cannot be written must not stop a publish."""
     try:
         import traceback
-        t = now().isoformat(timespec="seconds")
+        t = now().isoformat(timespec="microseconds")
         path = STATE / STEP_FAILURES
         try:
             got = _load(path, {})
@@ -88,13 +94,14 @@ def record_failure(name, exc):
             steps = {}
         old = steps.get(name) or {}
         # a failure that was cleared by a later success starts a new streak
-        open_streak = old and (old.get("ok_at") or "") < (old.get("at") or "")
+        open_streak = _open(old)
         tb = "".join(traceback.format_exception(type(exc), exc, exc.__traceback__))
         steps[name] = {"first_at": old["first_at"] if open_streak else t, "at": t,
                        "count": min((old.get("count") or 0) + 1, 999) if open_streak else 1,
                        "error_class": type(exc).__name__, "message": redact.scrub(str(exc))[:300],
                        "trace": redact.scrub(tb)[-800:]}  # token-shaped patterns too: _save only scrubs known values
-        for k in sorted(steps, key=lambda k: steps[k].get("at") or "")[:max(0, len(steps) - STEP_KEEP)]:
+        # per-item names (one per post) can pile up: closed records go first, so an open alarm is never evicted by them
+        for k in sorted(steps, key=lambda k: (_open(steps[k]), steps[k].get("at") or ""))[:max(0, len(steps) - STEP_KEEP)]:
             del steps[k]
         _save(path, {"steps": steps})
     except Exception as e:  # noqa: BLE001  see the docstring
@@ -109,8 +116,8 @@ def _step_ok(name):
             return
         got = _load(path, {})
         rec = (got.get("steps") or {}).get(name) if isinstance(got, dict) else None
-        if rec and (rec.get("ok_at") or "") < (rec.get("at") or ""):
-            rec["ok_at"] = now().isoformat(timespec="seconds")
+        if _open(rec):
+            rec["ok_at"] = now().isoformat(timespec="microseconds")
             _save(path, got)
     except Exception as e:  # noqa: BLE001  a bookkeeping failure never stops the step's caller
         print(f"step ok not recorded ({name}): {str(e)[:120]}")
@@ -4417,10 +4424,11 @@ def _cross_post(post, path):
         return
     try:
         cross_post(post, path)
-        _step_ok("cross-post")
+        _step_ok(f"cross-post {post.get('id')}")
     except Exception as e:  # noqa: BLE001
         print(f"{post.get('id')}: cross-post failed: {str(e)[:200]}")
-        record_failure("cross-post", e)
+        # keyed by post: one name for all posts let a later post's success close an earlier post's failure
+        record_failure(f"cross-post {post.get('id')}", e)
 
 
 # The channels without tight limits: web-tier posts go here and nowhere else. Facebook and Telegram stay with
@@ -5169,10 +5177,10 @@ def reaudit_held(t=None, dry=False):
         try:
             before = audit(p)
             problems = without_photo(p, path, before, dry=dry)
-            _step_ok("re-audit post")
+            _step_ok(f"re-audit post {p.get('id')}")
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
-            record_failure("re-audit post", e)
+            record_failure(f"re-audit post {p.get('id')}", e)  # per post: see _cross_post
             continue
         if problems and _redraw_pending(p, before):
             continue

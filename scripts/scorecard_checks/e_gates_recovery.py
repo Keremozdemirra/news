@@ -303,7 +303,8 @@ def check_6e(ctx):
         problems.append(f"only {steps} step() calls in publish()")
     with tempfile.TemporaryDirectory() as tmp:
         t = ctx.now
-        with mock.patch.object(desk, "STATE", Path(tmp)), mock.patch.object(desk, "now", lambda: t), mock.patch("builtins.print"):
+        tick = iter(t + timedelta(seconds=i) for i in range(1000))  # the clock moves: a same-instant success never closes a failure
+        with mock.patch.object(desk, "STATE", Path(tmp)), mock.patch.object(desk, "now", lambda: next(tick)), mock.patch("builtins.print"):
             def boom():
                 raise RuntimeError("injected")
             desk.step("injected step", boom)
@@ -314,7 +315,8 @@ def check_6e(ctx):
         problems.append("an injected failure raised no alarm")
     if not cleared:
         problems.append("an injected failure was not closed by a later clean run")
-    live = liveness.step_failures(ctx.now)
+    with mock.patch.object(desk, "STATE", Path(ctx.root) / "state"):
+        live = liveness.step_failures(ctx.now)
     if live:
         problems.append("open step failure(s) in state/step-failures.json: " + ", ".join(k for k, _ in live))
     if problems:

@@ -425,7 +425,7 @@ def step_failures(t):
         if not isinstance(rec, dict):
             continue
         at = _t(rec.get("at"))
-        if not at or (rec.get("ok_at") or "") >= (rec.get("at") or "") or t - at > timedelta(hours=desk.STEP_ALARM_HOURS):
+        if not at or not desk._open(rec) or t - at > timedelta(hours=desk.STEP_ALARM_HOURS):
             continue
         n = rec.get("count") or 1
         out.append((f"step-{re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')}",

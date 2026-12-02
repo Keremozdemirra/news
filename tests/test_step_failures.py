@@ -105,6 +105,58 @@ class Step(Base):
             desk.step("x", stop)
 
 
+class PerItem(Base):
+    """Review of 2 Dec 2026: one step name for every post let a later post's success close an earlier post's failure."""
+    def test_a_later_post_succeeding_does_not_close_an_earlier_posts_failure(self):
+        def fake(post, path):
+            if post["id"] == "0825-1":
+                raise Boom("not readable")
+        for run in range(3):
+            at = T + timedelta(minutes=10 * run)
+            with mock.patch.object(desk, "now", lambda at=at: at), mock.patch.object(desk, "cross_post", fake), \
+                    mock.patch.dict(desk.CONFIG, {"mirror_delay_minutes": 0}), mock.patch("builtins.print"):
+                desk._cross_post({"id": "0825-1"}, "p")
+                desk._cross_post({"id": "0825-2"}, "q")
+            got = liveness.step_failures(at + timedelta(minutes=1))
+            self.assertEqual([k for k, _ in got], ["step-cross-post-0825-1"])
+            self.assertEqual(json.loads((desk.STATE / desk.STEP_FAILURES).read_text())["steps"]["cross-post 0825-1"]["count"], run + 1)
+
+    def test_that_post_recovering_closes_only_its_own_alarm(self):
+        with mock.patch("builtins.print"):
+            desk.record_failure("cross-post 0825-1", Boom("a"))
+            desk.record_failure("cross-post 0825-2", Boom("b"))
+            with mock.patch.object(desk, "now", lambda: T + timedelta(minutes=10)), \
+                    mock.patch.object(desk, "cross_post", lambda *a: None), mock.patch.dict(desk.CONFIG, {"mirror_delay_minutes": 0}):
+                desk._cross_post({"id": "0825-2"}, "q")
+        self.assertEqual([k for k, _ in liveness.step_failures(T + timedelta(minutes=11))], ["step-cross-post-0825-1"])
+
+    def test_a_success_in_the_same_instant_does_not_close_a_failure(self):
+        with mock.patch("builtins.print"):
+            desk.record_failure("x", Boom("a"))
+            path = desk.STATE / desk.STEP_FAILURES
+            d = json.loads(path.read_text())
+            d["steps"]["x"]["ok_at"] = d["steps"]["x"]["at"]
+            path.write_text(json.dumps(d))
+        self.assertEqual(len(liveness.step_failures(T)), 1)
+
+    def test_old_second_resolution_records_still_compare(self):
+        path = desk.STATE / desk.STEP_FAILURES
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"steps": {"x": {"at": "2026-12-02T10:00:00+00:00", "ok_at": "2026-12-02T10:00:00.250000+00:00",
+                                                    "count": 1, "error_class": "Boom", "message": "m"}}}))
+        self.assertEqual(liveness.step_failures(T), [])
+
+    def test_open_alarms_are_not_evicted_by_closed_per_item_records(self):
+        with mock.patch("builtins.print"):
+            desk.record_failure("re-audit post keep", Boom("a"))
+            for i in range(desk.STEP_KEEP + 5):
+                with mock.patch.object(desk, "now", lambda i=i: T + timedelta(minutes=i + 1)):
+                    desk.record_failure(f"re-audit post {i}", Boom("a"))
+                with mock.patch.object(desk, "now", lambda i=i: T + timedelta(minutes=i + 1, seconds=30)):
+                    desk._step_ok(f"re-audit post {i}")
+        self.assertIn("re-audit post keep", json.loads((desk.STATE / desk.STEP_FAILURES).read_text())["steps"])
+
+
 class PublishPath(Base):
     def test_every_publish_side_step_failing_is_recorded_and_publish_still_returns(self):
         names = ["reaudit_held", "fill_feed_slot", "mirror_social", "bluesky_bot_label", "telegram_invites", "daily_metrics",
