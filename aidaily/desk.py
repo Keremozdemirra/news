@@ -382,10 +382,26 @@ def subject_tag(headline):
     return next((t for rx, t in SUBJECT_TAGS if re.search(rf"(?<![\w-])(?:{rx})(?![\w-])", low)), "")
 
 
-def _tag(name):
-    # accents fold first: "Pedro Sánchez" is #pedrosanchez, not the broken #pedrosnchez (craft review 2026-11-30)
-    t = re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower())
-    return f"#{t}" if 2 < len(t) < 25 else ""
+TAG_MAX = 16  # a longer tag is unreadable in lowercase and reaches no one (audit 2026-12-02: #l3harristechnologies)
+# the legal ending of a company's name, which no one says: "L3Harris Technologies" is #l3harris, "Toyota Motor Corporation" #toyota
+TAG_SUFFIX = re.compile(r"(?:[\s,]+(?:technologies|technology|tech|corporation|corp|incorporated|inc|company|co|holdings?|group|"
+                        r"limited|ltd|plc|llc|ag|se|sa|nv|spa|gmbh|ab|asa|oyj|international|industries|enterprises|"
+                        r"systems|electronics|motor|motors|bancorp|financial|worldwide|global|the))+\.?$", re.I)
+
+
+def _tag(name, person=False):
+    """One hashtag for a name, lowercase letters and digits, at most TAG_MAX characters, or "". Accents fold first:
+    "Pedro Sánchez" is #pedrosanchez, not the broken #pedrosnchez (craft review 2026-11-30). A company loses its legal
+    ending; a person with a long name is tagged by surname ("Chuck Schumer" #schumer)."""
+    raw = re.sub(r"^the\s+", "", (name or "").strip(), flags=re.I)
+    fold = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower())  # noqa: E731
+    if not person:
+        short = TAG_SUFFIX.sub("", raw)
+        raw = short if fold(short) else raw
+    t = fold(raw)
+    if person and len(t) > 11 and len(raw.split()) > 1 and len(fold(raw.split()[-1])) >= 4:
+        t = fold(raw.split()[-1])
+    return f"#{t}" if 2 < len(t) <= TAG_MAX else ""
 
 
 def drop_news_tag(caption):
@@ -421,7 +437,7 @@ def hashtags(m, s):
     company = _tag(s.get("company"))
     if company and grave(head) and not R.T.in_headline((s.get("company") or "").strip(), head):
         company = ""
-    names = [company, _tag(s.get("person"))] + [_tag(o) for o in (s.get("orgs") or []) if R.T.in_headline(o.strip(), head)]
+    names = [company, _tag(s.get("person"), person=True)] + [_tag(o) for o in (s.get("orgs") or []) if R.T.in_headline(o.strip(), head)]
     entities = [t for t in dict.fromkeys(names) if t][:2]
     subject = subject_tag(head)
     tags = list(entities)
@@ -2614,6 +2630,8 @@ def _card(img, m, s, prev):
         if m.get("photo"):  # the photo the pack's card drew, as the post record and the site use it
             a.update(photo=m["photo"], credit=m.get("credit", a.get("credit", "")), file=m.get("photo_file", a.get("file", "")),
                      kind=m.get("photo_kind", a.get("kind", "")))
+            if a.get("alt") and not photometa.alt_belongs(a["alt"], a["file"]):
+                a["alt"] = ""
         lay = FL.choose(s, prev)
         png = img / "card.png"
         page = FL.html(s, lay)
@@ -2808,9 +2826,11 @@ def ensure_visual(m, s, fetch=True):
         if found:
             s.pop("_no_photo", None)
             path, credit, file_, kind = found
-            m.update(photo=Path(path).resolve().as_uri(), photo_file=file_, credit=credit, photo_kind=kind)
+            # the earlier pick's description goes with the earlier photo (audit 2026-12-02: a bulk carrier's alt under a steel mill)
+            m.update(photo=Path(path).resolve().as_uri(), photo_file=file_, credit=credit, photo_kind=kind,
+                     photo_alt="", photo_alt_file=file_)
             a = s.setdefault("_assets", {})
-            a.update(photo=m["photo"], file=file_, credit=credit, kind=kind)
+            a.update(photo=m["photo"], file=file_, credit=credit, kind=kind, alt="")
             return "photo+"
     # last before type alone: a vetted scene the article's own subject or place matched (feedlayouts.photo_fit
     # "high"), which the card shows; a scene picked only by topic is not shown and does not count
@@ -3002,7 +3022,11 @@ def queue(day_dir, batch=None, render=True):
                 "urls": [m["url"]], "links": s.get("links", []), "headlines": [m["headline"]],
                 **({"cover": s["cover"]} if s.get("cover") else {}), **({"share_for": s["share_for"]} if s.get("share_for") else {}),
                 "categories": [m["category"]], "topic": s.get("topic", ""), "photo_file": m.get("photo_file", ""),
-                "photo_kind": m.get("photo_kind", ""), "photo_alt": m.get("photo_alt", ""),
+                "photo_kind": m.get("photo_kind", ""),
+                # the description is kept only for the file it was written for; the file it belongs to is stored with it
+                "photo_alt": photometa.own_alt({"photo_alt": m.get("photo_alt", ""), "photo_file": m.get("photo_file", ""),
+                                                "photo_alt_file": m.get("photo_alt_file", "")}),
+                "photo_alt_file": m.get("photo_file", ""),
                 "score": m.get("score", 0), "figure": s.get("figure", ""), "company": s.get("company", ""),
                 "ticker": s.get("_assets", {}).get("ticker"),
                 "person": s.get("person", ""),
@@ -3374,6 +3398,26 @@ def topic_allowed(post, name):
     return not lane or (post.get("topic") or "") in lane
 
 
+def lane_fallback(post, name):
+    """A Politics or World story may fill a lane platform's slot when nothing in its lane can (desk.json
+    platform_topic_fallback: topics, platforms, min_score). The pinned Telegram and Bluesky text promises policy and world;
+    the lanes alone never delivered them (audit 2026-12-02: Schumer, 10.1, four newsrooms, stayed off both). In-lane stories
+    always go first: this applies only while none of them is fresh, above the platform's floor and not yet sent there."""
+    cfg = CONFIG.get("platform_topic_fallback") or {}
+    if (name not in (cfg.get("platforms") or []) or (post.get("topic") or "") not in (cfg.get("topics") or [])
+            or (post.get("score") or 0) < cfg.get("min_score", 9.0)):
+        return False
+    lane = (CONFIG.get("platform_topics") or {}).get(name) or []
+    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    floor = (CONFIG.get("platform_min_score") or {}).get(name, 0)
+    for p, _ in posts():
+        if (p.get("topic") in lane and p.get("status") in ("web", "queued", "published") and p.get("kind") not in NO_CROSSPOST
+                and p.get("headlines") and (p.get("score") or 0) >= floor and not _slot_done(p, name) and social_allowed(p)
+                and (_stamp(p.get("published") or p.get("created") or "") or cut) > cut):
+            return False
+    return True
+
+
 def bluesky_link_cards_full():
     """Bluesky took its link-card posts for the rolling 24 hours (desk.json bluesky_link_cards_daily_max, E085):
     the next post goes as an image with the address in its text."""
@@ -3391,7 +3435,7 @@ def platform_skip(post, name):
     """Why this post stays off this platform for now, or "": its lane, its cap or slot, the same story within a day,
     and on Bluesky a post that could only go as a link card once the link cards are used up."""
     from . import platforms
-    if not topic_allowed(post, name):
+    if not topic_allowed(post, name) and not lane_fallback(post, name):
         return f"{post.get('topic') or 'no topic'} is outside {name}'s lane"
     from . import europe
     held = europe.hold(post, name)

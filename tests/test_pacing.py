@@ -252,7 +252,7 @@ class NothingSent(Pacing):
         base = desk.now().replace(hour=13, minute=20, second=0, microsecond=0)
         at = (base - timedelta(hours=1)).isoformat(timespec="seconds")
         old = (base - timedelta(hours=20)).isoformat(timespec="seconds")
-        with mock.patch.object(desk, "now", return_value=base):
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.dict(desk.CONFIG, {"platform_topic_fallback": {}}):
             for i, topic in enumerate(["Politics", "World"]):
                 self.p(f"o{i}", f"Off lane story {i} about place {i}", topic=topic, status="web", tier="web", score=9, published=at)
             self.p("low", "Copper edges higher", topic="Markets", status="web", tier="web", score=7.5, published=at)

@@ -94,7 +94,8 @@ class Mix(Tmp):
         self.sent("v", "bluesky", "video", 10)
         self.assertTrue(desk.platform_wants_video("bluesky"))  # 1 in 5
 
-    def test_threads_text_only_after_a_photo(self):
+    def test_threads_carries_the_card_even_after_a_photo(self):
+        """2026-12-02: the text-only post after every photo post was the half that reached no one."""
         self.sent("a", "threads", "photo", 30)
         seen = []
 
@@ -106,8 +107,8 @@ class Mix(Tmp):
         with mock.patch.dict(os.environ, SECRETS):
             got = platforms.Threads(opener=Fake({"/v1.0/": out}), sleep=lambda s: None).post_stills(ppost())
         first = urllib.parse.parse_qs(seen[0].data.decode())
-        self.assertEqual((first["media_type"], got["format"]), (["TEXT"], "text"))
-        self.assertNotIn("image_url", first)
+        self.assertEqual((first["media_type"], got["format"]), (["IMAGE"], "photo"))
+        self.assertIn("image_url", first)
 
     def test_facebook_photo_post_after_a_link_post(self):
         self.sent("a", "facebook", "link", 30)

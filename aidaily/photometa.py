@@ -96,6 +96,82 @@ def check_post(post):
     return out
 
 
+# --- alt text ------------------------------------------------------------------------------------------------------
+
+_ALTS = {}
+
+
+def _known_alts():
+    """{Commons file: {alt, ...}} of every hand-written description the desk holds (scenes.json, the offline photo pool)."""
+    if _ALTS:
+        return _ALTS
+    out = {}
+
+    def walk(x):
+        if isinstance(x, dict):
+            if x.get("file") and x.get("alt"):
+                out.setdefault(x["file"], set()).add(x["alt"])
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    for path in (Path(__file__).with_name("scenes.json"), Path(__file__).with_name("photopool") / "manifest.json"):
+        try:
+            walk(json.loads(path.read_text()))
+        except (OSError, ValueError):
+            pass
+    _ALTS.update(out)
+    return _ALTS
+
+
+def alt_belongs(alt, filename):
+    """The alt text was written for this Commons file: a scene's own description (scenes.json, photo pool) or an archive
+    photo of a leader whose name the file carries. A description picked for an earlier photo is not (audit 2026-12-02:
+    "A bulk carrier at a grain terminal" under a steel mill, "Electric car charging points" under Ford's headquarters)."""
+    if not alt or not filename:
+        return False
+    if alt in _known_alts().get(filename, ()):
+        return True
+    m = re.match(r"Archive photo of (.+?), chief executive of ", alt)
+    return bool(m and m.group(1).split()[-1].lower() in filename.lower())
+
+
+def own_alt(post):
+    """The stored photo_alt when it describes the photo now on the post, else "". A post written since 2026-12-02 says which
+    file its alt was written for (photo_alt_file); an older one is checked against the descriptions the desk holds."""
+    alt, file_ = (post.get("photo_alt") or "").strip(), post.get("photo_file") or ""
+    if not alt or not file_:
+        return ""
+    if post.get("photo_alt_file"):
+        return alt if post["photo_alt_file"] == file_ else ""
+    return alt if alt_belongs(alt, file_) else ""
+
+
+def photo_description(post):
+    """What the photo on the card shows, for a screen reader: its own description when one belongs to it, a portrait line
+    for a named person whose surname the file carries, else the file's title behind an "Archive photo" label. "" with no photo."""
+    if not post.get("photo_file"):
+        return ""
+    if a := own_alt(post):
+        return a
+    person = (post.get("person") or "").strip()
+    if person and person.split()[-1].lower() in post["photo_file"].lower():
+        return f"Archive portrait of {person}"
+    t = Path(post["photo_file"]).stem.replace("_", " ")
+    t = re.sub(r"\([^)]*\)", " ", t)
+    t = re.sub(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{5,}\b|\b\d{8}\b|\b(19|20)\d{2}\b", " ", t)
+    t = re.sub(r"\s+", " ", t).strip(" -,.")
+    return f"Archive photo: {t}" if t else ""
+
+
+def alt_problems(post):
+    """A stored alt that describes another photo than the one on the post."""
+    if post.get("photo_alt") and post.get("photo_file") and not own_alt(post):
+        return [f"photo_alt {post['photo_alt']!r} was written for another photo than {post['photo_file']!r}"]
+    return []
+
+
 # --- logos -------------------------------------------------------------------------------------------------------
 
 LOGO_SOURCES = ("public-domain", "press-kit")

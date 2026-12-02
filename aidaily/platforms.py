@@ -105,11 +105,21 @@ def _with_ticker(post, text, limit, measure=len):
     tk, co = post.get("ticker"), (post.get("company") or "").strip()
     if not tk or not co:
         return text
-    m = re.search(r"(?<!\w)" + re.escape(co) + r"(?!\w)", text, re.I)
-    if not m or text[m.end():m.end() + 2] == " (":
+    label = entities.ticker_text(tk)
+    if not label or label in text:  # already carried, however it was written
         return text
-    longer = f"{text[:m.end()]} ({entities.ticker_text(tk)}){text[m.end():]}"
-    return longer if measure(longer) <= limit else text
+    for m in re.finditer(r"(?<!\w)" + re.escape(co) + r"(?!\w)", text, re.I):
+        after = text[m.end():]
+        # not before a possessive ("Morgan Stanley (NYSE: MS)'s Wilson", audit 2026-12-02): the next mention takes it, or none
+        if after.startswith(("'s", "\u2019s", "\u2019 ", "' ")) or re.match(r"[\u2019']\s", after) or after.startswith(" ("):
+            continue
+        # nor inside a quotation: the ticker is BoardRead's, never the speaker's
+        before = text[:m.start()]
+        if before.count('"') % 2 or before.count("\u201c") > before.count("\u201d"):
+            continue
+        longer = f"{text[:m.end()]} ({label}){after}"
+        return longer if measure(longer) <= limit else text
+    return text
 
 
 def story_page(post, channel=None):
@@ -201,17 +211,55 @@ def threads_question(post):
     return (desk.CONFIG.get("threads_questions") or {}).get(post.get("topic") or "", "")
 
 
+def _first_word(sentence):
+    return re.sub(r"\W+", "", (sentence or "").split(" ", 1)[0]).casefold()
+
+
+def _distinct_openers(head, sentences):
+    """The sentences that do not open with the word an earlier line opens with: "Burnham tells Parliament ... Burnham says
+    ... Burnham warns ..." is one line said three times (audit 2026-12-02). A word like "The" or "A" is no repeat."""
+    seen = {_first_word(head)}
+    out = []
+    for s in sentences:
+        w = _first_word(s)
+        if w in seen and w not in CONTENT_STOP and len(w) > 3:
+            continue
+        seen.add(w)
+        out.append(s)
+    return out
+
+
+def full_name_first(post, text):
+    """The text with the story's person written in full at the first mention that names only the surname: "Michal suggests
+    other countries could follow" gives the reader no first name or role (audit 2026-12-02). Nothing changes when the full
+    name is already there, the person has one name, or the surname never stands alone."""
+    person = " ".join((post.get("person") or "").split())
+    if len(person.split()) < 2 or person.casefold() in text.casefold():
+        return text
+    last = person.split()[-1]
+    # a surname that is also a company or organisation the story names ("Ford" for Doug Ford and Ford Motor) is the company
+    others = " ".join([post.get("company") or "", *(post.get("orgs") or [])]).casefold()
+    if re.search(r"(?<!\w)" + re.escape(last.casefold()) + r"(?!\w)", others):
+        return text
+    m = re.search(r"(?<![\w'\u2019-])" + re.escape(last) + r"(?!\w)", text)
+    if not m:
+        return text
+    return f"{text[:m.start()]}{person}{text[m.end():]}"
+
+
 def threads_text(post):
-    """Headline, what BoardRead added (contribution.py, "BoardRead check: ..."), a short why-it-matters, then the AI line
-    when it is on. No link: Threads shows links poorly in the main post, so the story page goes in a reply. 500
-    characters, emoji counted by UTF-8 bytes; the topic goes in topic_tag, not as a hashtag in the text."""
+    """One hook, then at most one more line: the headline, what BoardRead added (contribution.py, "BoardRead check: ...")
+    or else one sentence of the story that does not open like the headline, then the AI line when it is on. The card goes
+    with it as the image. No link: Threads shows links poorly in the main post, so the story page goes in a reply. 500
+    characters, emoji counted by UTF-8 bytes; the topic goes in topic_tag, not as a hashtag in the text.
+    The surname alone is written in full at its first mention (full_name_first)."""
     from . import contribution
     head, tail, ask = _head(post), desk.ai_line(), threads_question(post)
     added = contribution.line(post)
-    sentences = why_it_matters(post) or [x for x in _sentences(post.get("dek"))[:1] if _standalone(x)]
-    sentences = [x for x in sentences if not added or x not in added]
+    sentences = why_it_matters(post, 2) or [x for x in _sentences(post.get("dek"))[:1] if _standalone(x)]
+    sentences = _distinct_openers(head, [x for x in sentences if not added or x not in added])[:1 if added else 2]
     while sentences or added:  # the newsrooms' sentences give way first, then BoardRead's line, before any word is cut
-        text = "\n\n".join(x for x in (head, added, " ".join(sentences), ask, tail) if x)
+        text = full_name_first(post, "\n\n".join(x for x in (head, added, " ".join(sentences), ask, tail) if x))
         if _utf8(text) <= 500:
             return _with_ticker(post, text, 500, _utf8)
         if sentences:
@@ -242,10 +290,34 @@ def threads_tag(post):
     return re.sub(r"[.&]", "", tag)[:50]
 
 
+# what a story must be about for a finance feed's tag to fit it (audit 2026-12-02: #Investing on a layoff story, a patent
+# ruling and an airline stake; #Markets on a China investment advisory). Tested on the headline and the dek.
+FEED_TAG_NEEDS = {
+    "Investing": re.compile(r"\b(?:stocks?|shares?|equit(?:y|ies)|investors?|earnings|dividends?|buybacks?|IPOs?|valuation|"
+                            r"market (?:value|cap)|profits?|revenues?|bonds?|funds?|ETFs?|short sellers?|rall(?:y|ies)|sell-?off)\b", re.I),
+    "Markets": re.compile(r"\b(?:markets?|stocks?|shares?|indices|index|S&P|Nasdaq|Dow|FTSE|DAX|Nikkei|Sensex|yields?|bonds?|"
+                          r"currenc(?:y|ies)|dollar|euro|yen|sterling|oil|crude|Brent|gold|commodit\w+|rates?|inflation|"
+                          r"traders?|investors?|sell-?off|rall(?:y|ies))\b", re.I),
+}
+
+
 def bluesky_tag(post):
     """At most one tag, and only one a finance feed follows (desk.json bluesky_feed_tags: #Markets, #Investing; E082,
-    2026-11-30): a topic without one gets no tag, never #Politics or #WorldNews."""
-    return re.sub(r"[^A-Za-z0-9_]", "", (desk.CONFIG.get("bluesky_feed_tags") or {}).get(post.get("topic") or "") or "")
+    2026-11-30): a topic without one gets no tag, never #Politics or #WorldNews. The topic's tag goes on only when the
+    headline or dek is about what the tag's feed carries (FEED_TAG_NEEDS); else the tag is the company's common name when
+    the headline names it (desk._tag), else none: a wrong tag reaches the wrong readers."""
+    tag = re.sub(r"[^A-Za-z0-9_]", "", (desk.CONFIG.get("bluesky_feed_tags") or {}).get(post.get("topic") or "") or "")
+    if not tag:
+        return ""
+    seen = f"{_head(post)} {post.get('dek') or ''}"
+    need = FEED_TAG_NEEDS.get(tag)
+    if not need or need.search(seen) or (tag == "Markets" and post.get("topic") == "Markets"):
+        return tag
+    co = (post.get("company") or "").strip()
+    from . import copy
+    if co and re.search(r"(?<!\w)" + re.escape(co) + r"(?!\w)", _head(post), re.I) and not copy.GOVERNMENT.search(co):
+        return desk._tag(co).lstrip("#")
+    return ""
 
 
 def cashtag(post):
@@ -285,15 +357,24 @@ def bluesky_text(post):
     alone. 300 graphemes; len() counts code points, never fewer. Alt text: app.bsky.embed.external has no alt
     field, so the card's title and description are the text alternative."""
     from . import contribution
-    dek = post.get("dek") or ""
-    # what BoardRead added comes first: its label says whose line it is, so it need not name the subject
+    claim = bluesky_claim(post)
+    # what BoardRead added: its label says whose line it is, so it need not name the subject. Under the cover's claim it is
+    # the second line; with no claim of its own it stands alone, the card's title being the headline
     added = contribution.line(post)
-    if added and len(added) <= 280:
+    if added and claim != _head(post) and len(claim) + 2 + len(added) <= 280:
+        return _plus_tag(f"{claim}\n\n{added}", bluesky_tag(post), cash=cashtag(post))
+    if added and len(added) <= 280 and claim == _head(post):
         return _plus_tag(added, bluesky_tag(post), cash=cashtag(post))
-    extra = [x for x in why_it_matters(post) if not _same_line(x, dek) and not _same_line(x, _head(post))][:1]
-    # E055: a sentence that does not name the subject ("The company said...") reads as orphaned in a feed
-    text = extra[0] if extra and len(extra[0]) <= 280 and names_subject(post, extra[0]) else _head(post)[:300]
-    return _plus_tag(text, bluesky_tag(post), cash=cashtag(post))
+    # never a sentence from the middle of the article: "Apple filed the amended lawsuit on Monday in federal court in San
+    # Jose." led a post because it was the next fact (audit 2026-12-02). The claim the cover prints, else the headline.
+    return _plus_tag(claim[:300], bluesky_tag(post), cash=cashtag(post))
+
+
+def bluesky_claim(post):
+    """The line the cover prints (post["cover"]: the story's claim in the cover's own words), else the headline. The link
+    card under the post carries the headline and the dek, so the claim is the one thing the text adds."""
+    cover = " ".join((post.get("cover") or "").split())
+    return cover if cover and cover.casefold() != _head(post).casefold() else _head(post)
 
 
 def subjects(post):
@@ -320,7 +401,8 @@ def bluesky_video_text(post):
     url = story_page(post, "bluesky")
     tail = f"Sources: {url}"
     dek = post.get("dek") or ""
-    extra = (why_it_matters(post) or [x for x in _sentences(dek) if _standalone(x)])[:1]
+    # the dek's first sentence, never one from the middle of the article; the headline stays whole
+    extra = [x for x in _sentences(dek) if _standalone(x) and not _same_line(x, _head(post))][:1]
     text = _fit(_head(post), " ".join(extra), tail, 300)
     if not text.endswith(tail):
         text = _fit(_head(post), "", tail, 300)
@@ -461,6 +543,14 @@ def log_link_experiment(post, fb_id):
         desk._save(path, rows[-200:])
     except (OSError, ValueError, KeyError):
         pass
+
+
+def _image_alt(post):
+    """Alt text for the card image: its headline, then what the photo on it shows when the post knows (photometa), never a
+    description written for an earlier photo."""
+    from . import photometa
+    seen = photometa.photo_description(post)
+    return f"{_head(post)}. {seen}"[:1000] if seen else _head(post)
 
 
 def _images(post):
@@ -614,10 +704,9 @@ class Threads(Client):
     def post_stills(self, post):
         uid = self.env["THREADS_USER_ID"]
         # text first, one image only: the card. No is_made_with_ai label: it marks the media as AI-made, and the
-        # photos are real. After a photo post comes a text-only one, Threads' native format, so the profile is not
-        # a wall of identical cards.
-        text_only = (desk.platform_formats("threads") or ["text"])[-1] == "photo"
-        text_only = text_only or desk.photo_less_text(post)  # no type-only card images (Kerem, 2026-11-29)
+        # photos are real. Every post carries its card (audit 2026-12-02: the alternating text-only post, 2 of 5 a
+        # day, was the half that reached no one; Threads shows an image beside the text).
+        text_only = desk.photo_less_text(post)
         params = ({"media_type": "TEXT", "text": threads_text(post)} if text_only else
                   {"media_type": "IMAGE", "image_url": _images(post)[0], "text": threads_text(post)})
         if threads_tag(post):
@@ -1014,7 +1103,7 @@ class Bluesky(Client):
         record = {"$type": "app.bsky.feed.post", "text": text, "facets": facets, "langs": ["en"],
                   "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
                   "embed": {"$type": "app.bsky.embed.images", "images": [
-                      {"image": blob, "alt": post.get("photo_alt") or _head(post), "aspectRatio": ratio}]}}
+                      {"image": blob, "alt": _image_alt(post), "aspectRatio": ratio}]}}
         got = self.xrpc("com.atproto.repo.createRecord",
                         {"repo": did, "collection": "app.bsky.feed.post", "record": record}, jwt)
         rkey = got["uri"].rsplit("/", 1)[-1]

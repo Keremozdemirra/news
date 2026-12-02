@@ -208,12 +208,13 @@ class Text(Env):
         self.assertNotIn("keremozdemir", t)
         self.assertNotIn("http", platforms.bluesky_text(post())[0])
 
-    def test_bluesky_text_says_neither_headline_nor_dek_and_carries_one_tag(self):
-        t, facets = platforms.bluesky_text(post())
-        extra, tag = t.split("\n\n")
-        self.assertNotIn("Denny's reshares Nvidia origin story", t)  # the card's title says it
+    def test_bluesky_text_is_the_claim_and_never_the_dek_or_a_body_sentence_and_carries_one_tag(self):
+        p = post(headlines=["Denny's shares rise after Jensen Huang's return"])
+        t, facets = platforms.bluesky_text(p)
+        claim, tag = t.split("\n\n")
+        self.assertEqual(claim, "Denny's shares rise after Jensen Huang's return")  # no cover of its own: the headline
         self.assertNotIn("reinstalled a plaque", t)  # the card's description already says it
-        self.assertTrue(extra.startswith("Denny's used Jensen Huang's return"))
+        self.assertNotIn("Denny's used Jensen Huang's return", t)  # a sentence from the middle of the article (audit 2026-12-02)
         self.assertEqual(tag, "#Investing")  # a finance feed's tag, never the bare topic (E082)
         self.assertEqual(len(facets), 1)
         idx = facets[0]["index"]
@@ -233,11 +234,12 @@ class Text(Env):
             self.assertEqual(tags, {"$MS": "$MS", "Markets": "#Markets"})
         self.assertEqual(platforms.cashtag(post(ticker={"exchange": "NYSE", "symbol": "BRK.B"})), "")
 
-    def test_bluesky_text_uses_the_headline_when_the_next_fact_does_not_name_the_subject(self):
-        """E055: "The company said it would..." under a link card names no one."""
+    def test_bluesky_text_leads_with_the_claim_whatever_the_body_says(self):
+        """E055: "The company said it would..." under a link card names no one; since 2026-12-02 no body sentence leads."""
         p = post(company="Denny's", body="The company said it would add a plaque at every booth. Shares rose 2%.")
         self.assertTrue(platforms.bluesky_text(p)[0].startswith("Denny's reshares Nvidia origin story"))
-        self.assertTrue(platforms.bluesky_text(post(company="Denny's"))[0].startswith("Denny's used Jensen Huang's return"))
+        self.assertTrue(platforms.bluesky_text(post(company="Denny's"))[0].startswith("Denny's reshares Nvidia origin story"))
+        self.assertTrue(platforms.bluesky_text(post(cover="Denny's takes credit for Nvidia"))[0].startswith("Denny's takes credit for Nvidia"))
         self.assertTrue(platforms.names_subject(post(), "Anything at all.") or platforms.subjects(post()))
 
     def test_bluesky_text_falls_back_to_the_headline(self):
@@ -430,13 +432,14 @@ class Clients(Env):
 
     def test_bluesky_posts_an_external_link_card_with_the_card_image_as_thumb(self):
         fake = self.bsky_fake(b"j" * 1000)
-        got = platforms.Bluesky(opener=fake).post(post())
+        p = post(headlines=["Denny's shares rise after Jensen Huang's return"])
+        got = platforms.Bluesky(opener=fake).post(p)
         self.assertEqual(got["url"], "https://bsky.app/profile/me.bsky.social/post/3kabc")
         rec = self.bsky_record(fake)
         self.assertEqual(rec["embed"]["$type"], "app.bsky.embed.external")
         ext = rec["embed"]["external"]
         self.assertEqual((ext["uri"], ext["title"], ext["description"]),
-                         ("https://boardread.news/s/2026-11-26-1446-1/", post()["headlines"][0], post()["dek"]))
+                         ("https://boardread.news/s/2026-11-26-1446-1/", p["headlines"][0], p["dek"]))
         self.assertEqual(ext["thumb"]["mimeType"], "image/jpeg")
         self.assertEqual([f["features"][0]["$type"] for f in rec["facets"]], ["app.bsky.richtext.facet#tag"])  # the card carries the URL
         self.assertLessEqual(len(rec["text"]), 300)

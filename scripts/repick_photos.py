@@ -86,7 +86,7 @@ def repick(pid, dry=False, keep=False, logos_only=False):
         new = dict(post, logo_names=names, logo_meta=story["_assets"]["logo_meta"])
         problems = photometa.logo_problems(new)
     else:
-        new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "",
+        new = dict(post, photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt=alt or "", photo_alt_file=file_,
                    photo_meta=photometa.build(file_, credit) if file_ else {}, logo_names=names, logo_meta=story["_assets"]["logo_meta"])  # the old photo's alt never describes the new one
         # only what the photo decides: an old post's other notes (a caption from before the SOURCE flag) are not this fix's
         # "no photo" is the point of dropping a wrong one

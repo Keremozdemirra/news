@@ -163,6 +163,7 @@
     "bluesky": ["Business", "Markets", "Economy", "AI", "Tech"],
     "telegram": ["Business", "Markets", "Economy", "AI", "Tech"]
   },
+  "platform_topic_fallback": {"topics": ["Politics", "World"], "platforms": ["bluesky", "telegram"], "min_score": 9.0},
   "bluesky_link_cards_daily_max": 2,
   "platform_min_score": {
     "bluesky": 8.0,

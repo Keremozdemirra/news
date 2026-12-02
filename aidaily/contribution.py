@@ -63,11 +63,23 @@ def _sentence(text):
 FILER = re.compile(r"^((?:[A-Z][\w&.-]*\s?)+?)(?:'s|’s)?\s+(?:reported|said|filed|shows|disclosed|net|revenue|had)\b")
 
 
+# a story a company's filing can add to: its results, its numbers, the filing itself, a deal or a share move. A hearing, a
+# lawsuit or a profile of the chief executive is not one: the Huang hearings post carried Nvidia's quarterly revenue
+# (audit 2026-12-02)
+FILING_STORY = re.compile(
+    r"\b(?:results?|earnings|revenues?|sales|profits?|loss(?:es)?|income|margins?|quarter(?:ly)?|annual|fiscal|guidance|forecasts?|"
+    r"outlook|cash flow|dividends?|buybacks?|impairment|writedown|write-down|restat\w+|filings?|filed|10-?[KQ]|8-?K|SEC|"
+    r"beats?|misses?|shares|stock|stocks|valuation|debt|bonds?|raises?|acquires?|acquisition|merger|takeover|buys?|stake)\b")
+
+
 def filer_named(row, post):
     """A filing row is about the company the story names: the filer's name stands whole in the headline or dek, or is
-    the story's company. enrich once matched "Post Office" to Post Holdings' 10-K (2026-12-01-0628-2)."""
+    the story's company, and the story is one a filing can add to (FILING_STORY). enrich once matched "Post Office" to
+    Post Holdings' 10-K (2026-12-01-0628-2)."""
     if row.get("kind") != "filing":
         return True
+    if not FILING_STORY.search(f"{_head(post)} {post.get('dek') or post.get('summary') or ''}"):
+        return False
     m = FILER.match((row.get("text") or "").strip())
     if not m:
         return False
@@ -312,6 +324,9 @@ def line(post, with_source=True):
     """"Label: sentence" for a caption or a text post, or ""."""
     c = of(post)
     if not c:
+        return ""
+    # a filing figure stored before filer_named asked what the story is about (a hearing under quarterly revenue): not printed
+    if c.get("label") == LABELS["filing"] and _head(post) and not FILING_STORY.search(f"{_head(post)} {post.get('dek') or ''}"):
         return ""
     text = c["text"].strip()
     src = c.get("source") or ""

@@ -1016,20 +1016,11 @@ def share_card(p, photo, dest):
 
 
 def photo_alt(p):
-    """Alt text from the Commons file name, without the camera numbers, dates and "(cropped)" tags that mean nothing read aloud.
-    A scene carries its own: its file name names a place the story may not be about."""
-    if p.get("photo_alt"):
-        return p["photo_alt"]
-    # a portrait is described by who it shows, never by its file name ("Kathy Hochul, November 2017"); any other photo
-    # says it is an archive picture of what its title names, so the alt never passes it off as this event
-    person = (p.get("person") or "").strip()
-    if person and person.split()[-1].lower() in (p.get("photo_file") or "").lower():
-        return f"Archive portrait of {person}"
-    t = Path(p.get("photo_file") or "").stem.replace("_", " ")
-    t = re.sub(r"\([^)]*\)", " ", t)
-    t = re.sub(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{5,}\b|\b\d{8}\b|\b(19|20)\d{2}\b", " ", t)
-    t = re.sub(r"\s+", " ", t).strip(" -,.")
-    return f"Archive photo: {t}" if t else ""
+    """Alt text for the photo on the page: its own description when one belongs to this file, else a portrait line or the
+    Commons file name without the camera numbers, dates and "(cropped)" tags that mean nothing read aloud. A stored
+    description written for an earlier photo is never used (photometa.own_alt)."""
+    from . import photometa
+    return photometa.photo_description(p)
 
 
 def credit_line(p):

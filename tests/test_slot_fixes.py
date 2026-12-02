@@ -203,7 +203,7 @@ class NothingSentOnALiveClock(Base):
         self.write_post("w1", headlines=["Copper edges higher"], urls=["u1"], topic="World", status="web", tier="web",
                         score=9, published=(base - timedelta(hours=1)).isoformat(timespec="seconds"))
         ticks = iter(base + timedelta(milliseconds=i) for i in range(10_000))
-        with mock.patch.object(desk, "now", side_effect=lambda: next(ticks)), mock.patch.dict(desk.CONFIG, {"platforms": {"telegram": True}}), \
+        with mock.patch.object(desk, "now", side_effect=lambda: next(ticks)), mock.patch.dict(desk.CONFIG, {"platforms": {"telegram": True}, "platform_topic_fallback": {}}), \
                 redirect_stdout(io.StringIO()) as out:
             got = desk.nothing_sent_report(["telegram"], before={"telegram": None})
         self.assertIn("telegram: slot open, nothing sent", out.getvalue())

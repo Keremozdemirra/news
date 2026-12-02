@@ -31,7 +31,7 @@ def post(**kw):
 
 class Primary(unittest.TestCase):
     def test_filing_row_counts(self):
-        c = K.primary(post(context=[FILING]))
+        c = K.primary(post(context=[FILING], headlines=["Nvidia revenue jumps on data-centre demand"]))
         self.assertEqual((c["type"], c["label"]), ("primary", "From the filing"))
         self.assertTrue(c["url"].startswith("https://www.sec.gov/"))
 
@@ -129,7 +129,7 @@ class Order(unittest.TestCase):
         self.assertEqual(postcheck.contribution(post(figure="$96bn", contribution=None)), "")
 
     def test_stored_value_wins_and_a_broken_one_is_none(self):
-        self.assertEqual(postcheck.contribution(post(contribution=K.primary(post(context=[FILING])))), "primary source")
+        self.assertEqual(postcheck.contribution(post(contribution=K.primary(post(context=[FILING], headlines=["Nvidia revenue jumps on data-centre demand"])))), "primary source")
         self.assertEqual(postcheck.contribution(post(contribution={"type": "data", "label": "x", "text": "y"})), "")
 
 
@@ -142,7 +142,7 @@ class Shown(unittest.TestCase):
                                                              "against 4.91% a month earlier. Source: US Treasury.")
 
     def test_primary_line_names_its_source(self):
-        self.assertTrue(K.line({"contribution": K.primary(post(context=[FILING]))}).endswith(
+        self.assertTrue(K.line({"contribution": K.primary(post(context=[FILING], headlines=["Nvidia revenue jumps on data-centre demand"]))}).endswith(
             "Source: U.S. Securities and Exchange Commission (EDGAR)."))
 
     def test_threads_and_bluesky(self):
@@ -173,7 +173,7 @@ class Gate(unittest.TestCase):
     def test_on_keeps_a_post_without_one_on_the_site(self):
         with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG["growth"], "require_contribution": True}}):
             self.assertFalse(desk.social_allowed(self.p(contribution=None)))
-            self.assertTrue(desk.social_allowed(self.p(contribution=K.primary(post(context=[FILING])))))
+            self.assertTrue(desk.social_allowed(self.p(contribution=K.primary(post(context=[FILING], headlines=["Nvidia revenue jumps on data-centre demand"])))))
             # a story format is BoardRead's own work
             self.assertTrue(desk.social_allowed({"kind": "quiz", "topic": "Business"}))
 
