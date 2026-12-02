@@ -2408,6 +2408,20 @@ def _market_rows(m, keys, today, every=False, max_days=10):
     return rows, used
 
 
+def _close_asof(m, keys):
+    """{series key: ISO date of the print each close row shows}: kept in the record so the dating of every row can be audited
+    (scorecard 3d). The ECB deposit rate's date is the day it took effect."""
+    from . import markets
+    out = {}
+    for k in keys:
+        st = None if k == "dfr" else markets.stat(m, k)
+        if k == "dfr":
+            out[k] = ((m or {}).get("dfr") or {}).get("since")
+        elif st:
+            out[k] = st[2]
+    return out
+
+
 def _close_rows(m, today, every=False, max_days=10):
     """(fx rows, fx keys, rates-and-energy rows, keys) of the close. The ECB deposit rate leads the second group as a
     standing row; its date cell reads "since 16 Sep", the day the rate took effect."""
@@ -2470,6 +2484,47 @@ def chart_history(days=90):
     return out
 
 
+CHART_REPEAT_DAYS = 7  # a series is not charted again inside this many days unless its last point has moved
+_CHART_LAST = re.compile(r"to (?P<value>\S+) \u00b7 (?P<date>\d{1,2} \w{3} \d{4})\.?$")
+
+
+def chart_last_points(m, days=CHART_REPEAT_DAYS):
+    """{series key: (date, value)} of the last point of every chart posted (carousel or Sunday story) in the past `days`.
+    Audit 2026-12-02: the 1 Dec carousel charted natural gas to $3.30 on 24 Nov, the same last point as the Sunday story of 29 Nov
+    and the 27 Nov carousel: three posts of one picture. A post records its own last point (chart_last); older posts are read
+    back from their alt text ("to $3.30 · 24 Nov 2026"), and a Sunday chart story, which kept no figures, from the series
+    itself: its last print dated on or before the day it was posted."""
+    from . import markets
+    cut = (now() - timedelta(days=days)).isoformat()
+    by_name = {markets.SERIES[k][0]: k for k in CHART_KEYS}
+    out = {}
+    for p, _ in posts():
+        if not str(p.get("id", "")).endswith(("-data", "-chart")) or p.get("status") == "held":
+            continue
+        at = p.get("published") or p.get("created") or ""
+        if not at or at <= cut:
+            continue
+        k, last = p.get("series"), p.get("chart_last")
+        if last:
+            got = (last["date"], last["value"])
+        else:
+            alt = (p.get("alts") or [""])[0]
+            hit = _CHART_LAST.search(alt.rstrip(". ") + ".")
+            if hit and k in markets.SERIES:
+                try:
+                    got = (datetime.strptime(hit["date"], "%d %b %Y").date().isoformat(), None)
+                except ValueError:
+                    continue
+            else:  # a Sunday chart story: no figures kept; the series' own print as of the day it ran
+                prior = [q for q in (((m or {}).get("series") or {}).get(k) or []) if q[0] <= at[:10]]
+                if not prior:
+                    continue
+                got = (prior[-1][0], prior[-1][1])
+        if k in by_name.values() and (k not in out or at > out[k][2]):
+            out[k] = (got[0], got[1], at)
+    return {k: (d, v) for k, (d, v, _) in out.items()}
+
+
 def _chart_pick(m, span=66, max_age=10):
     """(score, key, points, first, last, pct) of the chart to draw, or None. Every day a different series (Kerem,
     1 Dec 2026, after natural gas ran on 27 Nov and 1 Dec): the fresh series charted longest ago goes first, one never
@@ -2477,10 +2532,15 @@ def _chart_pick(m, span=66, max_age=10):
     against a price's percent: 0.25 points of yield ranks with a 5% price move."""
     from . import markets
     last = chart_history()
+    shown = chart_last_points(m)
     best, best_key = None, None
     for k in CHART_KEYS:
         pts = ((m or {}).get("series") or {}).get(k) or []
         if not pts or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age or not markets.is_fresh(k, pts[-1][0], now().date()):
+            continue
+        # the same picture inside a week is a repeat, whatever the series' turn: a last point already charted (same print date,
+        # and the same value when the earlier post kept it) waits for a new print
+        if k in shown and shown[k][0] == pts[-1][0] and shown[k][1] in (None, pts[-1][1]):
             continue
         # three months by date, not by count: a weekly series (US gasoline) has 66 prints in over a year, and the card
         # says "3 months"
@@ -2518,7 +2578,7 @@ def _s_chart(day, label):
     _, k, pts, a, b, pct = best
     name, move, first, last = _chart_text(k, pts, a, b, pct)
     return [_queue_story(f"{day}-chart", R.T.story_chart(name, pts, first, last, move, "3 months", label, _market_source([k])),
-                         f"Chart: {name}", series=k)]
+                         f"Chart: {name}", series=k, chart_last={"date": pts[-1][0], "value": pts[-1][1]})]
 
 
 # The data carousel: the close and the chart on the grid, where they outlive the 24-hour stories. One a weekday at
@@ -2605,7 +2665,8 @@ def data_carousel():
     post = {"id": pid, "kind": "data", "batch": pid, "n": 1, "created": t.isoformat(timespec="seconds"),
             "tier": "instagram", "status": "queued", "publish_after": when.isoformat(timespec="seconds"), "render_version": R.T.RENDER_VERSION,
             "cards": ["chart.jpg", "close.jpg"], "caption": "\n".join(lines), "urls": [], "headlines": [head_],
-            "topic": "Markets", "series": k, "story": "",
+            "topic": "Markets", "series": k, "story": "", "chart_last": {"date": pts[-1][0], "value": pts[-1][1]},
+            "asof": _close_asof(m, keys),
             "alts": [f"Line chart of {name} over three months: {move}, from {first} to {last_}.",
                      f"{head_}: " + "; ".join(f"{n} {v}, {c}" for _, rows in groups for n, v, c, _ in rows) + "."]}
     if held:  # no safer layout for a table of official prints: the carousel is held, and the day goes without it

@@ -1,4 +1,4 @@
-"""Scorecard checks B: photos, faces and licensing (criteria 2a-2f and 3e).
+"""Scorecard checks B: photos, faces and licensing (criteria 2a-2f and 3e), card edge margins (3a) and Markets-close dating (3d).
 
 CHECKS = {criterion id: fn(ctx) -> (met, evidence)}. ctx has posts (list of post dicts), root (the repository), live (network reads
 allowed only when True) and now (aware UTC). Read-only and deterministic; offline they measure what the records and the code can
@@ -9,6 +9,7 @@ import re
 import subprocess
 import sys
 import tempfile
+from datetime import datetime, timedelta
 from pathlib import Path
 
 LIVE_STATUSES = ("published", "web")
@@ -236,4 +237,138 @@ def check_3e(ctx):
                 f"(no photo.jpg on origin/media: {_ids(unmeasured, 4)}); a rendered-card face-box test of every live card needs Chrome")
 
 
-CHECKS = {"2a": check_2a, "2b": check_2b, "2c": check_2c, "2d": check_2d, "2e": check_2e, "2f": check_2f, "3e": check_3e}
+def _git_blob(root, ref):
+    r = subprocess.run(["git", "-C", str(root), "show", ref], capture_output=True)
+    return r.stdout if r.returncode == 0 and r.stdout else None
+
+
+def _recent(ctx, days):
+    cut = (ctx.now - timedelta(days=days)).isoformat()
+    return [p for p in ctx.posts if p.get("status") == "published" and (p.get("published") or p.get("created") or "") > cut]
+
+
+def check_3a(ctx):
+    """No ink within 72 px of the sides or the bottom on any slide, story or reel cover published in the last 7 days (a photo
+    running to the edge excepted): a pixel scan of the live JPGs on origin/media. With --live the layouts the desk draws today
+    are also rendered and scanned (tests/margin_pages.py), which says whether the code still makes the defect."""
+    root = str(ctx.root)
+    if root not in sys.path:
+        sys.path.insert(0, root)
+    from aidaily import gate
+    posts = sorted(_recent(ctx, 7), key=lambda q: q.get("published") or "", reverse=True)  # the newest first in the evidence
+    jobs = []
+    for p in posts:
+        files = [(c, "feed") for c in p.get("cards") or []]
+        if (p.get("video") or {}).get("cover"):
+            files.append((p["video"]["cover"], "story"))
+        if p.get("story"):
+            files.append((p["story"], "story"))
+        jobs += [(p["id"], name, fmt) for name, fmt in files]
+    with tempfile.TemporaryDirectory() as tmp:
+        def one(job):
+            pid, name, fmt = job
+            data = _git_blob(ctx.root, f"origin/media:{pid}/{name}")
+            if data is None:
+                return None
+            f = Path(tmp) / f"{pid}-{name}"
+            f.write_bytes(data)
+            got = gate.edge_ink(f, fmt)
+            return f"{pid}/{name} ({got[0].split(': ')[1][:48]})" if got else ""
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(6) as ex:
+            results = list(ex.map(one, jobs))
+    seen = sum(r is not None for r in results)
+    missing = len(results) - seen
+    bad = [r for r in results if r]
+    code = ""
+    if ctx.live:
+        sys.path.insert(0, str(ctx.root / "tests"))
+        import margin_pages
+        from concurrent.futures import ThreadPoolExecutor
+        from aidaily import render
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = margin_pages.pages(tmp, quick=True)
+
+            def one(item):
+                label, html, fmt = item
+                f = Path(tmp) / f"{abs(hash(label))}.png"
+                w, h = gate.size(fmt)
+                render.shoot(html, f, w, h)
+                return label, gate.edge_ink(f, fmt)
+            with ThreadPoolExecutor(4) as ex:
+                broken = [label for label, got in ex.map(one, pages) if got]
+        code = f"; today's layouts: {len(pages)} rendered, {len(broken)} with ink in the margins {_ids(broken, 4)}"
+        bad += [f"layout {b}" for b in broken]
+    elif not posts:
+        return False, "no post published in the last 7 days to measure"
+    ok = not bad and seen > 0
+    return ok, (f"{seen} live images of {len(posts)} posts published in 7 days scanned ({missing} not on origin/media), {len(bad)} with ink "
+                f"within 72 px of an edge: {_ids(bad, 5)}{code or '; a render of today\'s layouts needs --live (tests/test_margins.py does it in CI)'}")
+
+
+_ROW = re.compile(r"^(?P<name>[^:]+): (?P<value>[^,(]+?)(?: \((?P<date>\d{1,2} [A-Z][a-z]{2})\))?, (?P<move>.+)$")
+_HEAD = re.compile(r"^Markets close, (?P<day>\d{1,2} [A-Z][a-z]{2} \d{4})")
+
+
+def _day(text, year):
+    return datetime.strptime(f"{text} {year}", "%d %b %Y").date()
+
+
+def check_3d(ctx):
+    """Every Markets-close row of the last 7 days is dated within one business day of the heading or labelled with its true
+    date (and no older than the close allows), and no series is charted again with an unchanged last point inside 7 days."""
+    root = str(ctx.root)
+    if root not in sys.path:
+        sys.path.insert(0, root)
+    from aidaily import desk, markets
+    data = [p for p in ctx.posts if p.get("status") in ("published", "queued") and str(p.get("id", "")).endswith(("-data", "-chart"))]
+    window = [p for p in data if (p.get("published") or p.get("created") or "") > (ctx.now - timedelta(days=7)).isoformat()]
+    stale, unlabelled, rows = [], [], 0
+    for p in window:
+        head = _HEAD.match((p.get("caption") or "").split("\n")[0])
+        if not head:
+            continue
+        today = datetime.strptime(head["day"], "%d %b %Y").date()
+        for line in (p.get("caption") or "").split("\n"):
+            m = _ROW.match(line)
+            if not m or m["name"] in ("Source", "Chart") or "since" in m["move"] or m["move"].lstrip().startswith(("today", "set")):
+                continue  # not a data row, or the ECB deposit rate's standing row
+            rows += 1
+            if not m["date"]:
+                unlabelled.append(f"{p['id']} {m['name']}")
+                continue
+            d = _day(m["date"], today.year)
+            d = d.replace(year=d.year - 1) if d > today else d
+            if (today - d).days > desk.CLOSE_MAX_DAYS and markets.business_days_old(d, today) > 1:
+                stale.append(f"{p['id']} {m['name']} {m['date']} under {today:%-d %b}")
+    # the same last point charted twice within 7 days: compare each chart with the ones before it
+    charts = []
+    for p in sorted(data, key=lambda q: q.get("published") or q.get("created") or ""):
+        k = p.get("series")
+        if k not in markets.SERIES:
+            continue
+        last = p.get("chart_last")
+        if last:
+            point = (last["date"], last["value"])
+        elif p.get("alts"):
+            hit = re.search(r"to (\S+) \u00b7 (\d{1,2} \w{3} \d{4})\.?$", p["alts"][0])
+            point = (datetime.strptime(hit[2], "%d %b %Y").date().isoformat(), None) if hit else None
+        else:
+            prior = [q for q in markets.load(live=False).get("series", {}).get(k, []) if q[0] <= (p.get("published") or p.get("created") or "")[:10]]
+            point = (prior[-1][0], prior[-1][1]) if prior else None
+        charts.append((p, k, point, (p.get("published") or p.get("created") or "")))
+    repeats = []
+    for i, (p, k, point, at) in enumerate(charts):
+        for q, k2, point2, at2 in charts[:i]:
+            if (k == k2 and point and point2 and point[0] == point2[0] and point2[1] in (None, point[1])
+                    and datetime.fromisoformat(at) - datetime.fromisoformat(at2) < timedelta(days=7)
+                    and datetime.fromisoformat(at) > ctx.now - timedelta(days=7)):
+                repeats.append(f"{p['id']} repeats {q['id']} ({markets.SERIES[k][0]}, last point {point[0]})")
+    ok = not stale and not unlabelled and not repeats and bool(window)
+    note = "" if window else "; no data post in the last 7 days to measure (the weekday carousel is the evidence)"
+    return ok, (f"{len(window)} data posts in 7 days, {rows} close rows: {len(stale)} older than the close allows {_ids(stale, 4)}, "
+                f"{len(unlabelled)} without a date {_ids(unlabelled, 3)}; {len(repeats)} chart repeats {_ids(repeats, 3)}{note}; "
+                f"the guard itself (desk._chart_pick, CLOSE_MAX_DAYS={desk.CLOSE_MAX_DAYS}) is covered by tests/test_chart_repeat.py")
+
+
+CHECKS = {"3a": check_3a, "3d": check_3d, "2a": check_2a, "2b": check_2b, "2c": check_2c, "2d": check_2d, "2e": check_2e, "2f": check_2f, "3e": check_3e}
