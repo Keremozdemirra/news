@@ -99,6 +99,41 @@ class Cause(unittest.TestCase):
         self.assertEqual(A.cause_problems({"title": "", "summary": "", "reports": []}, FAA_COPY), [])
 
 
+class HedgeClause(unittest.TestCase):
+    """The hedge-drop rule judges the clause a headline restates, not the whole source sentence (reviewer, 2026-12-02)."""
+
+    def test_a_headline_that_restates_the_unhedged_clause_drops_nothing(self):
+        story = {"title": "Fed holds rates, says inflation may ease", "source": "Reuters", "summary": "", "reports": []}
+        self.assertEqual(A.cause_problems(story, {"headline": "Fed holds rates", "dek": "", "linkedin_post": ""}), [])
+        self.assertEqual(A.cause_problems(story, {"headline": "Fed holds interest rates steady", "dek": "", "linkedin_post": ""}), [])
+
+    def test_a_headline_that_states_the_hedged_clause_as_fact_is_held(self):
+        story = {"title": "Fed holds rates, says inflation may ease", "source": "Reuters", "summary": "", "reports": []}
+        plan = {"title": "Feijoo is set to lead a new government in Spain after the vote", "source": "El Pais", "summary": "", "reports": []}
+        self.assertTrue(A.cause_problems(plan, {"headline": "Feijoo leads new government in Spain", "dek": "", "linkedin_post": ""}))
+        self.assertEqual(A.cause_problems(plan, {"headline": "Feijoo set to lead new government in Spain", "dek": "", "linkedin_post": ""}), [])
+
+    def test_a_hedge_about_another_matter_does_not_soften_a_stated_cause(self):
+        story = {"title": "Router failure caused the ground stop, but more tests may follow", "source": "CNBC", "summary": "", "reports": []}
+        self.assertEqual(A.cause_problems(story, {"headline": "Router failure caused the ground stop", "dek": "", "linkedin_post": ""}), [])
+
+    def test_every_golden_story_passes_with_its_own_title_and_first_sentence(self):
+        import json
+        from pathlib import Path
+        held = []
+        for f in sorted((Path(__file__).parent / "fixtures" / "golden").glob("*.json")):
+            d = json.loads(f.read_text())
+            story = d.get("story", d)
+            title, summ = story.get("title", ""), story.get("summary", "")
+            if not title:
+                continue
+            copy_ = {"headline": title, "dek": (A._sentences(summ) or [""])[0], "linkedin_post": ""}
+            got = A.cause_problems(story, copy_)
+            if got:
+                held.append((f.name, got[0][:100]))
+        self.assertEqual(held, [])
+
+
 class Poll(unittest.TestCase):
     def test_a_scenario_result_without_scenario_pollster_or_dates_is_held(self):
         got = A.poll_problems(LISNARD, LISNARD_COPY)
@@ -147,6 +182,24 @@ class Event(unittest.TestCase):
             {"outlet": "B", "title": "Musk confirms merger", "summary": "Shares rose."},
             {"outlet": "C", "title": "Merger details", "summary": "Terms were not disclosed."}]}
         self.assertEqual(A.event_problems(story, {"headline": "Tesla and SpaceX agree an all-stock merger", "dek": "", "linkedin_post": ""}), [])
+
+    def test_a_court_dismissal_and_a_layoff_are_no_departure(self):
+        # reviewer cases 2026-12-02: routine news with many honest phrasings must not be held for a "resignation"
+        court = {"title": "Judge dismisses Trump suit against New York Times", "source": "Reuters", "summary": "", "reports": [
+            {"outlet": "AP", "title": "Federal judge dismissed Trump's lawsuit", "summary": ""},
+            {"outlet": "CNN", "title": "Trump's $15 billion suit dismissed", "summary": ""}]}
+        self.assertEqual(A.lead_events(court), [])
+        self.assertEqual(A.event_problems(court, {"headline": "Federal judge throws out Trump's $15 billion lawsuit against Times",
+                                                  "dek": "", "linkedin_post": ""}), [])
+        layoff = {"title": "Tesla fires 5% of staff as sales slump", "source": "Reuters", "summary": "", "reports": []}
+        self.assertEqual(A.event_problems(layoff, {"headline": "Tesla cuts 5% of workforce as sales slump", "dek": "", "linkedin_post": ""}), [])
+
+    def test_a_person_fired_from_an_office_is_an_event_and_any_synonym_states_it(self):
+        fired = {"title": "Board fires Acme chief executive Jane Doe", "source": "Reuters", "summary": "", "reports": []}
+        self.assertEqual(A.lead_events(fired), ["resignation"])
+        for head in ("Acme ousts chief executive Jane Doe", "Acme replaces CEO Jane Doe", "Jane Doe out as Acme chief"):
+            self.assertEqual(A.event_problems(fired, {"headline": head, "dek": "", "linkedin_post": ""}), [], head)
+        self.assertTrue(A.event_problems(fired, {"headline": "Acme reports quarterly results", "dek": "", "linkedin_post": ""}))
 
     def test_a_tribute_headline_with_no_event_anywhere_is_held(self):
         story = {"title": "Leaders honour a retired chairman", "source": "AP", "summary": "", "reports": []}
@@ -219,6 +272,17 @@ class Sources(unittest.TestCase):
         self.assertEqual(len(got), 1)
         self.assertIn("jensen-huang", got[0])
 
+    def test_the_audit_does_not_hold_one_paraphrased_page_but_the_pair_of_roundups(self):
+        # reviewer cases 2026-12-02: on-topic pages whose address shares no word with the headline
+        for head, url in (("Nasdaq edges higher at the open as chip and crypto stocks lead",
+                           "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-5b1f"),
+                          ("Anthropic ships ML-KEM post-quantum encryption in Claude",
+                           "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-heres-what-it-means-for-bitcoin")):
+            post = {"headlines": [head], "dek": "", "body": "", "source_urls": [url]}
+            self.assertEqual(A.post_problems(post), [], head)
+        pair = {"headlines": [self.HEAD], "dek": "", "body": "", "source_urls": self.THANKSGIVING["links"]}
+        self.assertEqual(len(A.post_problems(pair)), 2)
+
     def test_a_stored_post_credits_the_verge_roundups_is_flagged_and_an_opaque_address_is_not(self):
         post = {"headlines": [self.HEAD], "dek": "The S&P 500 plunged on Cyber Monday in 2008, the last time stocks had a Thanksgiving week this strong.",
                 "body": "", "source_urls": self.THANKSGIVING["links"] + ["https://www.ft.com/content/ad1c11e7-11c2-4f8b-a738-16e5da53d1c5?syn-25a6b1a6=1"]}
@@ -273,10 +337,13 @@ class Fragments(unittest.TestCase):
 class Audit(unittest.TestCase):
     BASE = {"headlines": ["Warren Buffett dies at 96; business leaders pay tribute"], "topic": "Business", "body": "Buffett led Berkshire for decades.",
             "dek": "Bill Gates and Tim Cook remember his generosity.", "created": "2026-12-02T12:00:00+00:00", "caption": "x\n\n#business",
-            "links": ["https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170"]}
+            "links": ["https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170",
+                      "https://www.cnbc.com/2026/12/01/tesla-recalls-vehicles-over-seat-belt-software-fault.html"]}
 
     def test_the_audit_holds_a_new_post_for_each_and_leaves_an_older_one(self):
         new = dict(self.BASE)
+        one = dict(self.BASE, links=self.BASE["links"][:1])
+        self.assertFalse(any("shares nothing with the headline" in p for p in desk.audit(one)))  # one page is the writer-side gate's job
         self.assertTrue(any("shares nothing with the headline" in p for p in desk.audit(new)))
         old = dict(self.BASE, created="2026-12-02T08:25:47+00:00")
         self.assertFalse(any("shares nothing with the headline" in p for p in desk.audit(old)))

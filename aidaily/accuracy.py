@@ -105,6 +105,24 @@ def _content(sentence):
     return C._stems(sentence, short=True) - drop
 
 
+_CLAUSE = re.compile(r",|;|:|\s+[-\u2013\u2014]\s+|\s+(?:says?|said|after|as|while|but|although|though|amid|following)\s+", re.I)
+
+
+_BIG_CLAUSE = re.compile(r";|\s+[-\u2013\u2014]\s+|\s+(?:but|while|although|though|whereas)\s+", re.I)
+
+
+def _soft(sentence):
+    """The source sentence gives a cause only as a suspicion: one of its main clauses holds both a cause marker and a hedge. A
+    hedge about another matter in the same sentence ("... caused the stop, but more tests may follow") does not soften it."""
+    return any(CAUSE_MARK.search(c) and _hedged(c) for c in _BIG_CLAUSE.split(sentence))
+
+
+def _clauses(sentence):
+    """(clause, hedged) pieces of a source sentence. The hedge in "Fed holds rates, says inflation may ease" belongs to the
+    second piece: a headline that restates only the first has dropped nothing (reviewer note, 2026-12-02)."""
+    return [(c.strip(), _hedged(c)) for c in _CLAUSE.split(sentence or "") if c and c.strip()]
+
+
 def _matches(sentence, sources, need):
     mine = _content(sentence)
     return [(o, s) for o, s in sources if len(mine & _content(s)) >= need]
@@ -121,17 +139,18 @@ def cause_problems(story, copy):
             continue
         if CAUSE_VERB.search(sent):
             near = _matches(sent, sources, MIN_SHARED)
-            firm = [s for _, s in near if CAUSE_MARK.search(s) and not _hedged(s)]
+            firm = [s for _, s in near if CAUSE_MARK.search(s) and not _soft(s)]
             # one source sentence that gives the cause only as a suspicion outweighs a headline that states it flatly
-            soft = [s for _, s in near if CAUSE_MARK.search(s) and _hedged(s)]
+            soft = [s for _, s in near if _soft(s)]
             if soft or not firm:
                 why = (f"the source hedges it ({soft[0][:90]!r})" if soft else "no source sentence states that cause")
                 out.append(f"{field}: states a cause the sources do not state as fact: {why}: {sent[:80]!r}")
                 seen.add(sent)
                 continue
-        # the rest of the copy: a claim the source makes only as a suspicion or a plan, written as plain fact
-        near = _matches(sent, sources, HEDGE_SHARED)
-        if near and all(_hedged(s) for _, s in near) and sent not in seen:
+        # the rest of the copy: a claim the source makes only as a suspicion or a plan, written as plain fact. Judged clause
+        # by clause: the copy has dropped a hedge only when the clause it restates is the hedged one
+        near = [(o, c, h) for o, s in sources for c, h in _clauses(s) if len(_content(sent) & _content(c)) >= HEDGE_SHARED]
+        if near and all(h for _, _, h in near) and sent not in seen:
             out.append(f"{field}: drops the source's hedge ({near[0][1][:90]!r}): {sent[:80]!r}")
     return out
 
@@ -198,15 +217,23 @@ def poll_problems(story, copy):
 
 # family: (what a source says, what the copy may say). The source side is strict: a lead fact. The copy side is loose: any
 # honest way of saying it.
+OFFICE = (r"(?:CEO|chief executive|chief|chair(?:man|woman|person)?|president|prime minister|premier|minister|secretary|"
+          r"director|governor|chancellor|coach|manager|head|leader|boss|commissioner|governor|general|editor|principal)")
 EVENTS = {
     "death": (r"\b(?:died|dies|dead|death|deaths|passed away|passes away|obituary|funeral|in memoriam|has died|dies at)\b",
               r"\b(?:died|dies|dead|death|deaths|passed away|passes away|obituary|funeral|killed|kills)\b"),
     "arrest": (r"\b(?:arrest(?:s|ed)?|detain(?:s|ed)|taken into custody|indict(?:s|ed|ment)|jailed)\b",
                r"\b(?:arrest\w*|detain\w*|custody|indict\w*|charge[sd]?|jail\w*|held|seiz\w+|remand\w*)\b"),
-    "resignation": (r"\b(?:resign(?:s|ed|ation|ing)?|steps? down|stepped down|stepping down|steps? aside|quits?|ousted|sacked|"
-                    r"dismissed|fired|removed as|to leave office|to step down)\b",
-                    r"\b(?:resign\w*|steps? (?:down|aside)|stepped (?:down|aside)|stepping (?:down|aside)|quits?|ousts?|ousted|sacks?|"
-                    r"sacked|dismiss\w*|fires?|fired|removes?|removed|exits?|leaves?|leaving|departs?|departure|out as|replaced?)\b"),
+    # a departure of a person from an office. Not a court "dismissing" a suit, not a company "firing" 5% of its staff: those are
+    # routine news with a hundred honest phrasings (reviewer note, 2026-12-02)
+    "resignation": (r"\b(?:resign(?:s|ed|ation|ing)?|steps? down|stepped down|stepping down|steps? aside|stepped aside|quits?|"
+                    r"to leave office|to step down|"
+                    rf"(?:ousted|sacked|dismissed|fired|removed|ousts|sacks|dismisses|fires|removes)\s+(?:as\s+)?(?:\w+['’]?s?\s+){{0,3}}?{OFFICE}|"
+                    rf"{OFFICE}\s+(?:is\s+|was\s+|has been\s+)?(?:ousted|sacked|dismissed|fired|removed))\b",
+                    r"\b(?:resign\w*|steps? (?:down|aside)|stepped (?:down|aside)|stepping (?:down|aside)|quits?|quit|ousts?|ousted|"
+                    r"sacks?|sacked|dismiss\w*|fires?|fired|removes?|removed|exits?|leaves?|leaving|left|departs?|departure|out as|"
+                    r"replaced?|replaces?|retire\w*|to go|goes|vacat\w+|ends? (?:his|her|their) tenure|toppl\w+|throws? out|"
+                    r"thrown out|ejects?|ousting)\b"),
 }
 _EVENT_SRC = {k: re.compile(v[0], re.I) for k, v in EVENTS.items()}
 _EVENT_COPY = {k: re.compile(v[1], re.I) for k, v in EVENTS.items()}
@@ -431,6 +458,7 @@ def writer_problems(story, copy):
     return cause_problems(story, copy) + poll_problems(story, copy) + event_problems(story, copy)
 
 
+AUDIT_UNRELATED_MIN = 2   # unrelated credited pages before the audit holds a stored post
 EVENT_SLUG_MIN = 2   # source addresses that name the event before a stored post is held for leaving it out
 
 
@@ -450,4 +478,9 @@ def event_post_problems(post):
 
 def post_problems(post):
     """What desk.audit asks of a stored post for these checks."""
-    return event_post_problems(post) + source_problems(post) + fragment_problems(post)
+    # a stored post keeps only its sources' address words, which a paraphrasing newsroom can fail to share with the headline
+    # ("stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress" under "Nasdaq edges higher ... chip stocks").
+    # One such page is the writer-side gate's job (copy.apply uncredits it with the full text at hand); the audit holds a post
+    # only when two pages at once are off, the Verge roundup pair of 2026-11-30-1244-1
+    srcs = source_problems(post)
+    return event_post_problems(post) + (srcs if len(srcs) >= AUDIT_UNRELATED_MIN else []) + fragment_problems(post)
