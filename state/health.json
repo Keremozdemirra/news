@@ -15,8 +15,8 @@
  "active": {
   "silent-instagram": "Instagram has sent nothing for 9 hours (last at 01 Dec 23:42 UTC).",
   "missed-instagram-slot": "Instagram feed slots 07:00, 10:00, 12:00, 14:00 UTC passed with no feed post.",
-  "silent-ig-stories": "No story went out on Instagram for 3 hours (last 02 Dec 13:42 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 3 hours (last 02 Dec 13:42 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 4 hours (last 02 Dec 13:42 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 4 hours (last 02 Dec 13:42 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 2 Dec 12:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data."
  }
 }
