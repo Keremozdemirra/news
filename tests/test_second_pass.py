@@ -42,15 +42,48 @@ class SecondPass(unittest.TestCase):
         self.assertIn("- Bloomberg: Clariant buys Ashland.", seen["prompt"])
         self.assertEqual((s["copy_status"], s["second_pass"]), ("ok", "yes"))
 
-    def test_one_no_holds_the_story_and_is_logged(self):
+    def test_an_unsupported_report_line_is_dropped_and_logged_not_held(self):
         ask, _ = checker([{"id": 0, "H": "yes", "S1": "yes", "S2": "no", "why": {"S2": "no closing date in sources"}}])
         s = story()
         rejected, log = copy.second_pass([s], ask)
-        self.assertEqual(s["copy_status"], "fallback")
-        self.assertEqual(s["second_pass"], "no")
-        self.assertEqual(rejected, [(s["title"], ["second pass: S2 not supported (no closing date in sources)"])])
+        self.assertEqual((rejected, s["copy_status"], s["second_pass"]), ([], "ok", "yes"))
+        self.assertEqual(s["linkedin_post"], "Clariant agreed the deal on Monday.\n\nSource: Reuters")
+        self.assertEqual(s["supported"], copy.fingerprint(s["headline"], s["dek"], s["linkedin_post"]))
         self.assertEqual(log, [{"url": "https://x/1", "headline": "Clariant agrees to buy Ashland for $4.7 billion", "claim": "S2",
-                                "text": "The companies expect it to close next year.", "why": "no closing date in sources"}])
+                                "text": "The companies expect it to close next year.", "why": "no closing date in sources",
+                                "verdict": "line dropped"}])
+
+    def test_a_wrong_headline_still_holds_the_story_whatever_the_lines(self):
+        ask, _ = checker([{"id": 0, "H": "no", "S1": "no", "S2": "yes", "why": {"H": "sources say $4.2 billion", "S1": "x"}}])
+        s = story()
+        rejected, log = copy.second_pass([s], ask)
+        self.assertEqual((s["copy_status"], s["second_pass"]), ("fallback", "no"))
+        self.assertEqual([r["claim"] for r in log], ["H", "S1"])
+
+    def test_a_headline_the_dek_does_not_carry_gets_one_new_dek_and_stays(self):
+        asked = []
+
+        def ask(prompt, model=None):
+            asked.append(prompt)
+            if prompt.startswith("You check"):
+                return [{"id": 0, "H": "carry", "S1": "yes", "S2": "yes"}]
+            return [{"id": 0, "dek": "Ashland shareholders get cash under the $4.7 billion deal, the companies said."}]
+        s = story(headline="Clariant to buy Ashland in a $4.7 billion cash deal", dek="Both companies commented on Monday.",
+                  linkedin_post="Clariant agreed the deal on Monday.\n\nSource: Reuters")
+        rejected, log = copy.second_pass([s], ask)
+        self.assertEqual((rejected, s["copy_status"], s["second_pass"]), ([], "ok", "yes"))
+        self.assertIn("$4.7 billion", s["dek"])
+        self.assertEqual(len(asked), 2)  # the check and one dek call, never a loop
+        self.assertEqual(log[0]["verdict"], "dek rewritten")
+        self.assertEqual(s["supported"], copy.fingerprint(s["headline"], s["dek"], s["linkedin_post"]))
+
+    def test_a_dek_call_that_gives_nothing_holds_the_story_as_before(self):
+        def ask(prompt, model=None):
+            return [{"id": 0, "H": "carry"}] if prompt.startswith("You check") else [{"id": 0, "dek": ""}]
+        s = story(headline="Clariant to buy Ashland in a $4.7 billion cash deal", dek="Both companies commented on Monday.")
+        rejected, _ = copy.second_pass([s], ask)
+        self.assertEqual((s["copy_status"], s["second_pass"]), ("fallback", "no"))
+        self.assertIn("claim not carried", rejected[0][1][0])
 
     def test_a_headline_the_copy_does_not_carry_is_a_no(self):
         ask, _ = checker([{"id": 0, "H": "No", "S1": "yes", "S2": "yes", "why": {"H": "price not in dek or report"}}])

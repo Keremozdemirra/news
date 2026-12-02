@@ -193,8 +193,15 @@ class ReAudit(Tmp):
         self.assertNotIn("held", p)
         self.assertTrue(p["publish_after"])
 
-    def test_an_old_card_stays_held(self):
+    def test_a_card_older_than_the_publish_age_is_released_to_the_site_only(self):
+        # 2 Dec 2026: 72 held records passed the audit and sat out the 12-hour window; social keeps its own age gate
         path = self.held("a", hours=13)
+        self.assertEqual(self.run_it(), ["a"])
+        p = self.load(path)
+        self.assertEqual((p["status"], p["tier"]), ("web", "web"))
+
+    def test_a_card_older_than_the_window_stays_held(self):
+        path = self.held("a", hours=desk.REAUDIT_HOURS + 1)
         self.assertEqual(self.run_it(), [])
         self.assertEqual(self.load(path)["status"], "held")
 

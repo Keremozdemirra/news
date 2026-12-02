@@ -180,7 +180,9 @@ def obituary(headline, dek="", newsrooms=0, person=""):
     if _PERSON_NAME.search(headline or "") and (_OBIT_AGE.search(text) or _OBIT_WORDS.search(text)):
         return True
     last = (person or "").split()[-1] if (person or "").strip() else ""
-    if _CIRCUMSTANCE.search(headline or ""):
+    # "after the death of" says whom the story mourns, not how they died ("Michael Caine in images, after the death of the
+    # two-time Oscar-winning actor", 2 Dec 2026); "dies after a fall" still reads as a circumstance
+    if _CIRCUMSTANCE.search(re.sub(r"\b(?:after|following)\s+the\s+death\s+of\b", " ", headline or "", flags=re.I)):
         return False
     return newsrooms >= OBIT_NEWSROOMS and len(last) >= 3 and bool(re.search(rf"(?<!\w){re.escape(last)}(?!\w)", headline or ""))
 
@@ -305,6 +307,24 @@ def same_story(a, b):
     return bool(sa and sb) and len(sa & sb) / min(len(sa), len(sb)) >= 0.5
 
 
+def drop_reason(headline, s, repeat=False, risk=True):
+    """Why pick() leaves a written story out, or "": copy that did not pass, a report too thin, a topic or format the brand does
+    not post, a repeat, a risk class that lacks its second newsroom. The writer's cluster survivor is chosen with it (copy.apply),
+    before the second pass has run, so it asks with risk=False."""
+    # an article is a headline, a dek and a report of facts beyond both. When the sources hold too little for
+    # that, the story is not posted: a page of headline and dek only was a quarter of the site on 2026-11-27
+    # a story that ranks 9 or more, or that three newsrooms carry, is kept as a brief on its dek: dropping it lost the
+    # day's biggest stories (Huang on Capitol Hill, 7 newsrooms; 2026-12-01 audit); only a story with no dek is dropped
+    thin = copy.thin(s) if s.get("copy_status") == "ok" else ""
+    if thin and strong(s) and (s.get("dek") or "").strip():
+        thin = ""
+    return (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
+            or ("skip topic" if skip_topic(headline, s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "") else "")
+            or ("format" if FORMAT.search(s.get("title", "") + " " + headline) else "")
+            or ("repeat" if repeat else "")
+            or (risk_hold_of(headline, s) if risk else ""))
+
+
 def pick(manifest, stories, weights):
     """Cards in rank order, minus repeats and topics the brand does not post about; a learned weight can
     lift a category a few places, never to the top on its own."""
@@ -316,22 +336,12 @@ def pick(manifest, stories, weights):
     for i, m in enumerate(manifest):
         s = by_url.get(m["url"], {})
         mine = {"url": m["url"], "links": s.get("links", []), "headline": m["headline"]}
-        # an article is a headline, a dek and a report of facts beyond both. When the sources hold too little for
-        # that, the story is not posted: a page of headline and dek only was a quarter of the site on 2026-11-27
-        # a story that ranks 9 or more, or that three newsrooms carry, is kept as a brief on its dek: dropping it lost the
-        # day's biggest stories (Huang on Capitol Hill, 7 newsrooms; 2026-12-01 audit); only a story with no dek is dropped
-        thin = copy.thin(s) if s.get("copy_status") == "ok" else ""
-        if thin and strong(s) and (s.get("dek") or "").strip():
-            thin = ""
         # the announcement of a death is not a repeat of the tributes that ran first: on 2 Dec 2026 the tributes to Warren
         # Buffett were posted with the death reports among their links, and every later "dies at 96" story was dropped as
         # a repeat without a line in the log. It still repeats an earlier post that announced the death itself.
         announces = death_step(m["headline"], s.get("dek", ""))
         repeat = any(same_story(mine, r) and not (announces and not death_step(r.get("headline") or "")) for r in recent + taken)
-        why = (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
-               or ("skip topic" if skip_topic(m["headline"], s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "") else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
-               or ("repeat" if repeat else "")
-               or risk_hold_of(m["headline"], s))
+        why = drop_reason(m["headline"], s, repeat)
         if why:
             dropped.append((why, m["headline"]))
             big_rows.append((why, m["headline"], dict(s, url=m["url"])))
@@ -1252,8 +1262,11 @@ HEAD_OUTCOME = {
     "a fall": r"\b(?:falls?|fell|drops?(?=" + DROP_FALL + r")|plunges?|tumbles?|slumps?|slides?|sinks?|sank|declines?|slips?|dips?|crash(?:es)?|shrinks?)\b",
     "a win": r"\b(?:(?<!to )wins?|(?<![\d.] )(?<!billion )(?<!million )(?<!trillion )won|beats?|clinch(?:es)?|triumphs?)\b",
     "a defeat": r"\b(?:loses?|lost|beaten|crash(?:es)? out|knocked out)\b",
-    "a record": r"\b(?:records?|all-time|highest|lowest|biggest|largest)\b",
-    "a first": r"(?<!New Zealand )(?<!bat )(?<!bowl )(?<!field )(?<!batting )(?<!bowling )\bfirst\b(?!\s+(?:ODI|Test|T20I?|leg|round|day|half|innings|quarter|session|set|minister|lady|deputy|vice)\b)",
+    # "lowest since late July" and "highest in a decade" name a level against a past date, not a record (the yen, 2026-12-02)
+    "a record": r"\b(?:records?|all-time|(?:highest|lowest|biggest|largest)(?!\s+(?:since|in\s+(?:\d+|an?|one|two|three|four|five|six|"
+                r"seven|eight|nine|ten|several|many|the\s+(?:past|last))\b)))\b",
+    "a first": r"(?<!New Zealand )(?<!America )(?<!Britain )(?<!Canada )(?<!Poland )(?<!bat )(?<!bowl )(?<!field )(?<!batting )(?<!bowling )\bfirst\b(?!\s+(?:ODI|Test|T20I?|leg|round|day|half|innings|quarter|session|set|minister|lady|deputy|vice|"
+               r"Solar|Republic|Brands|Citizens|Horizon|Quantum|Abu|Bank|Eagle|Hawaiian|Interstate|American|National|Financial|Majestic)\b)",
     "an approval": r"\b(?:approves|approved|clears|cleared|(?:passes|passed)(?!\s+(?:[A-ZÀ-Þ][\w.'’-]*\s?)+\s+(?:in|on)\s+(?:a |an |the )?(?:\w+\s){0,3}(?:poll|survey|ranking|standings|index|list))|ratif(?:y|ies)|green-?lights?)\b",
     "a rejection": r"\b(?:rejects|(?<!be )rejected|blocks|blocked|vetoes|vetoed|refuses|refused|denies|denied|strikes down|struck down|bans|banned)\b",
     "a resignation": r"\b(?:resigns?|quits?|steps? down|ousted|fired|sacked)\b",
@@ -1359,11 +1372,19 @@ def _numbers_in_words(text):
     return {WORD_NUMBERS[w] for w in re.findall(r"[a-z]+", (text or "").lower()) if w in WORD_NUMBERS}
 
 
-def headline_claims(head_, dek, body, numbers_grounded=False):
+# what a clean second pass does not settle for the audit: a death and a legal status stay checked against the text
+ALWAYS_CHECKED = ("a death", "a bankruptcy")
+
+
+def headline_claims(head_, dek, body, numbers_grounded=False, checked=False):
     """Claims of the headline that the dek and report do not carry, as short reasons; [] when every one is carried.
     numbers_grounded: the writer already checked every number of this very text against the source (copy.verify, the
     `supported` fingerprint). A number the source states but the report left out (drop_repeats cuts the sentence that
-    restates the headline) is then no invented figure, and is not held for it."""
+    restates the headline) is then no invented figure, and is not held for it.
+    checked: the second pass also read this text against the sources and said yes to the headline, which includes that the
+    dek and report carry its claim. The cause and outcome words are then not matched against the dek and report strings again
+    (16 of 35 number, cause and claim holds were false on 2 Dec 2026: the sources state the cause or the result in words the
+    patterns do not know); a death and a legal status are always matched."""
     text = f"{dek or ''} {body or ''}"
     low, out = text.lower(), []
     numbers = _numbers_of(text) | _numbers_in_words(text)
@@ -1375,11 +1396,13 @@ def headline_claims(head_, dek, body, numbers_grounded=False):
     if numbers_grounded:  # a gap the source fills is no error; another figure of the same kind in its place is
         out += figure_conflicts(plain, text)
     have = _claim_stems(text, short=True)
-    for m in CAUSE.finditer(head_):
+    for m in ([] if checked else CAUSE.finditer(head_)):
         clause = _claim_stems(m.group(1))
         if len(clause) >= 2 and len(clause & have) * 2 < len(clause):
             out.append(f"headline cause {m.group(0).strip()!r} is not in the dek or report")
     for kind, pat in HEAD_OUTCOME.items():
+        if checked and kind not in ALWAYS_CHECKED:
+            continue
         if re.search(pat, head_, re.I) and not re.search(OUTCOMES[kind], low):
             out.append(f"headline claims {kind} the dek and report do not state")
     return out
@@ -1401,7 +1424,8 @@ def post_headline_claims(post, head_=None, more=""):
     head_ = own if head_ is None else head_
     grounded = (head_ == own and bool(post.get("supported"))
                 and post["supported"] == copy.fingerprint(own, post.get("dek", ""), post.get("body", "")))
-    return headline_claims(head_, post.get("dek"), f'{post.get("body") or ""} {more}'.strip(), numbers_grounded=grounded)
+    return headline_claims(head_, post.get("dek"), f'{post.get("body") or ""} {more}'.strip(), numbers_grounded=grounded,
+                           checked=grounded and post.get("second_pass") == "yes" and copy.switch("second_pass"))
 
 
 class PhotoProblem(str):
@@ -2765,7 +2789,7 @@ def select(stories, lane="news"):
     cut = now() - timedelta(hours=CONFIG["max_age_hours"])
     recent = [{"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i], "created": p.get("created")}
               for p in _recent_posts(CONFIG["repeat_window_days"]) for i, u in enumerate(p.get("urls", []))]
-    out = []
+    out, screened = [], []
     for s in stories:
         try:
             fresh = datetime.fromisoformat(s["published"]) > cut
@@ -2773,14 +2797,66 @@ def select(stories, lane="news"):
             fresh = False
         newsroom = set(s.get("outlets", [])) - set(CONFIG["not_sources"]) or s.get("primary")
         me = {"url": s["url"], "links": s.get("links", []), "headline": s["title"]}
-        if (s.get("score", 0) >= bar and fresh and newsroom
-                and not SKIP.search(s["title"]) and not FORMAT.search(s["title"]) and not rank.SOFT.search(s["title"])
-                and not (sport and (SPORT_SKIP.search(s["title"]) or len(s["title"].split()) < 4))
-                and not any(same_story(me, r) for r in recent + out)):
+        if not (s.get("score", 0) >= bar and fresh and newsroom):
+            continue
+        # the title screen ran silently: on 2 Dec 2026 it took Warren Buffett's death (five headlines), Michael Caine and
+        # the Huang interview takeaways out of the day's top stories before the writer saw them. Every story that clears
+        # the bar and is removed here is now named, with its reason, in the run log
+        why = _title_screen(s, sport)
+        if why:
+            screened.append((why, s["title"], s))
+            continue
+        if not any(same_story(me, r) for r in recent + out):
             out.append(s)
+    if screened:
+        for why, title, _ in screened:
+            print(f"select: dropped ({why}): {title[:80]}")
+        # a big story the screen removes is named by the same alarm as one pick() drops; sport has no such story
+        if not sport:
+            _note_big_drops([(f"select: {why}", title, s) for why, title, s in screened])
     rested = _thin_rested()
     out = [s for s in out if strong(s) or not (s["url"] in rested and len(_newsrooms(s)) <= rested[s["url"]])]
+    # the writer already turned these down (not relevant, a repeat, the same event as another story) in the last
+    # REJECTED_REST_HOURS and nothing new has been reported since: it is not asked again every hour
+    turned_down = _rejected_rested()
+    held_back = [s for s in out if s["url"] in turned_down and len(_newsrooms(s)) <= turned_down[s["url"]]]
+    if held_back:
+        out = [s for s in out if s not in held_back]
+        print(f"select: {len(held_back)} stories the writer turned down in the last {REJECTED_REST_HOURS} hours, not asked again")
     return sorted(out, key=lambda s: -(s["score"] + (RICH_BONUS if rich(s) else 0)))[:limit]
+
+
+def _title_screen(s, sport=False):
+    """Why a story's source title keeps it from the writer, or "". A named person's natural death is news (obituary(), the
+    exemption pick() has), and "interview with" is a format only where the title is one (desk.json skip_formats)."""
+    title = s["title"]
+    m = SKIP.search(title)
+    if m and not obituary(title, s.get("dek", ""), len(_real_newsrooms(s)), s.get("person") or _named_in(title)):
+        return f"skip topic {m.group(0)!r}"
+    m = FORMAT.search(title)
+    if m:
+        return f"format {m.group(0)!r}"
+    m = rank.SOFT.search(title)
+    if m:
+        return f"soft format {m.group(0)!r}"
+    if sport and (SPORT_SKIP.search(title) or len(title.split()) < 4):
+        return "sport filler"
+    return ""
+
+
+def _named_in(title):
+    """The first person's name a title carries ("Warren Buffett", "Michael Caine"), or "": the writer has not named the person
+    yet at the title screen, and obituary() reads the surname off it."""
+    from .entities import PLACES
+    for m in _PERSON_NAME.finditer(title or ""):
+        # a place or an institution is not a person: "Israel Hezbollah deaths" must not read as an obituary
+        if not PLACES.search(m.group(0)) and not _NOT_A_PERSON.search(m.group(0)):
+            return m.group(0)
+    return ""
+
+
+_NOT_A_PERSON = re.compile(r"\b(?:Bank|Army|Forces?|Police|Ministry|Group|Corp|Inc|Ltd|Party|Union|Council|Court|Congress|Senate|"
+                           r"Hezbollah|Hamas|Taliban|Nato|Gaza|Strip|Coast|Guard|Force|Times|Post|News|Street|Exchange)\b")
 
 
 STRONG_SCORE, STRONG_NEWSROOMS = 9.0, 3  # a story this big is never dropped for a thin report (pick), never held for one (audit)
@@ -2861,6 +2937,33 @@ def _note_thin(rows):
     for u, n in rows:
         got[u] = {"at": now().isoformat(timespec="seconds"), "n": n}
     _save(STATE / "thin.json", got)
+
+
+REJECTED_REST_HOURS = 6
+# what the writer's own checks turn down for good reasons of editing, not for a slip of its wording: a story that is not for
+# the audience or the slot, one that repeats a recent headline, and the same event as another story of the run
+_REJECTED_FOR = re.compile(r"not relevant|does not fit its slot|repeats recent headline|same event as story", re.I)
+
+
+def _rejected_rested():
+    """{url: newsrooms when turned down} of stories the writer turned down in the last REJECTED_REST_HOURS (state/rejected.json).
+    "Canadian Foreign Affairs Minister Anita Anand says hackers" went to the writer 14 times in a day, a repeat each time."""
+    cut = (now() - timedelta(hours=REJECTED_REST_HOURS)).isoformat()
+    return {u: r["n"] for u, r in _load(STATE / "rejected.json", {}).items() if r.get("at", "") > cut}
+
+
+def note_rejected(stories, rejected):
+    """Remember the stories the writer turned down for an editorial reason (apply()'s `rejected`: (title, problems) pairs), for
+    select(). Kept 24 hours; a story whose wording failed a check is not remembered, the next call may get it right."""
+    why = {t: ", ".join(p) for t, p in rejected if any(_REJECTED_FOR.search(x) for x in p)}
+    rows = [(s["url"], why[s["title"]], len(_newsrooms(s))) for s in stories if s.get("title") in why and s.get("url")]
+    if not rows:
+        return
+    cut = (now() - timedelta(hours=24)).isoformat()
+    got = {u: r for u, r in _load(STATE / "rejected.json", {}).items() if r.get("at", "") > cut}
+    for u, w, n in rows:
+        got[u] = {"at": now().isoformat(timespec="seconds"), "n": n, "why": w[:120]}
+    _save(STATE / "rejected.json", got)
 
 
 BIG_NEWSROOMS, BIG_SCORE = 4, 10.0  # a story this widely carried, or ranked this high, is never dropped without an alarm
@@ -3160,6 +3263,13 @@ def _note_visual(kinds):
     print("visual: " + ", ".join(f"{v} {k}" for k, v in sorted(row.items())) + " today")
 
 
+def _free_number(batch, n):
+    """The first number from `n` on that no queue record of this batch carries."""
+    while (QUEUE / f"{batch}-{n}" / "post.json").exists():
+        n += 1
+    return n
+
+
 def queue(day_dir, batch=None, render=True):
     """One post per story: the story's card, then a detail slide. There is no daily quota: every story
     that clears the website bar is queued, in two tiers. The most important stories take Instagram's
@@ -3224,6 +3334,10 @@ def queue(day_dir, batch=None, render=True):
             else:
                 slot = when
         n += 1
+        # the sport lane queues in the same minute as the news lane and counted from 1 again: three news posts (the Powell
+        # story, 2026-12-02-0058-1 among them) were overwritten by sport records of the same id and left no trace. A record
+        # that exists is never written over: the number moves on to the next free one.
+        n = _free_number(batch, n)
         out = QUEUE / f"{batch}-{n}"
         out.mkdir(parents=True, exist_ok=True)
         if render:
@@ -4739,7 +4853,8 @@ def _place_named(p):
 
 # bumped when audit() changes what it holds: a card held under an older audit gets its re-audit tries back once
 # 5: accuracy.post_problems (2026-12-02)
-AUDIT_VERSION = 5
+# 6: the audit reads the second pass's yes for the headline's cause and outcome words, and "lowest since" is no record (2026-12-02)
+AUDIT_VERSION = 6
 
 
 def gate_version():
@@ -4800,7 +4915,9 @@ def fill_feed_slot(dry=False, strict_subject=True):
     return post["id"]
 
 
-REAUDIT_HOURS = 12
+# 72 hours: 72 held records (33 of them strong) passed the audit on 2 Dec 2026 and sat out because the window was 12 hours. One
+# older than max_publish_age_hours is released to the website only: Instagram and the other channels keep their age gates.
+REAUDIT_HOURS = 72
 REAUDIT_MAX = 3
 
 
@@ -4844,7 +4961,7 @@ def reaudit_held(t=None, dry=False):
                 _save(path, p)
             continue
         tier = p.get("tier") or "instagram"
-        if tier == "instagram" and event_crowded({"headline": p["headlines"][0]}, p):
+        if tier == "instagram" and (born < t - timedelta(hours=CONFIG["max_publish_age_hours"]) or event_crowded({"headline": p["headlines"][0]}, p)):
             tier = "web"
         p.update(tier=tier, gate_version=gate_version(), reaudited=t.isoformat(timespec="seconds"))
         p.pop("held", None)
