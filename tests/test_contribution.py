@@ -1,6 +1,8 @@
 """BoardRead's own contribution (owner's rule, 1 Dec 2026): each kind, the second pass on "why it matters", the text it
 puts on the slide, caption, Threads and Bluesky, and the social gate behind growth.require_contribution."""
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from aidaily import contribution as K, desk, platforms, postcheck
@@ -147,7 +149,11 @@ class Shown(unittest.TestCase):
 
     def test_threads_and_bluesky(self):
         p = post(contribution=self.c(), headlines=["Treasury yields end November mixed"], topic="Markets")
-        with mock.patch.object(desk, "ai_line", return_value=""), mock.patch.object(platforms, "threads_question", return_value=""):
+        # the Threads text claims the day's reply line in state/threads-reply-line.json: into a scratch state, not the repository's
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        with mock.patch.object(desk, "STATE", Path(tmp.name)), mock.patch.object(desk, "ai_line", return_value=""), \
+                mock.patch.object(platforms, "threads_question", return_value=""):
             self.assertIn("BoardRead check: The 10-year", platforms.threads_text(p))
         self.assertTrue(platforms.bluesky_text(p)[0].startswith("BoardRead check: The 10-year"))
 

@@ -167,6 +167,14 @@ class Caption(unittest.TestCase):
 class PlatformTexts(unittest.TestCase):
     P = dict(company="Nvidia", ticker={"exchange": "NASDAQ", "symbol": "NVDA"})
 
+    def setUp(self):
+        # threads_text claims the day's reply line in state/threads-reply-line.json: a scratch state, never the repository's
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        p = mock.patch.object(desk, "STATE", Path(tmp.name))
+        p.start()
+        self.addCleanup(p.stop)
+
     def test_ticker_follows_the_first_mention(self):
         t = platforms.threads_text(platform_post(**self.P))
         self.assertTrue(t.startswith("Denny's reshares Nvidia (NASDAQ: NVDA) origin story"))
