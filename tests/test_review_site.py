@@ -47,8 +47,11 @@ class Ranking(unittest.TestCase):
         self.assertLess(html.index('class="newspanel"'), html.index('<aside class="frail latest"'))  # beside it, not above
         self.assertTrue(html.startswith('<div class="frontgrid">'))
         rail = re.search(r'<aside class="frail latest".*?</aside>', html, re.S).group(0)
-        self.assertEqual(len(re.findall(r'<li><a href="[^"]*/s/', rail)), 8)  # the stylesheet shows the ones that fit
-        self.assertEqual(rail.count("data-age"), 8)
+        # the stories the panel does not list (20 less its 14), never a repeat of one it does (audit 2026-12-02); the stylesheet shows the ones that fit
+        self.assertEqual(len(re.findall(r'<li><a href="[^"]*/s/', rail)), 6)
+        self.assertEqual(rail.count("data-age"), 6)
+        panel = html[:html.index('<aside class="frail latest"')]
+        self.assertEqual(set(re.findall(r"/s/([^/\"]+)/", panel)) & set(re.findall(r"/s/([^/\"]+)/", rail)), set())
         self.assertNotIn("Most important", rail)  # the panel is already in importance order
         self.assertNotIn("<img", rail)
         self.assertTrue(rail.endswith('All latest news</a></p></aside>'))
@@ -480,8 +483,8 @@ class Built(Features):
     def test_follow_page_lists_every_channel_with_a_reason_and_is_linked(self):
         h = self.read("follow/index.html")
         rows = re.findall(r'<li><a href="[^"]+"[^>]*><span class="who">.*?</a></li>', h)
-        names = [a["name"] for a in site.accounts()] + ["RSS", "Weekly"]
-        self.assertEqual(len(rows), len(names) + bool(desk.CONFIG.get("newsletter_url")))
+        names = [a["name"] for a in site.accounts()] + ["RSS", "Weekly", "Email"]  # Email: the newsletter address, or the page's own signup form
+        self.assertEqual(len(rows), len(names))
         for n in names:
             self.assertIn(f"<b>{n}</b>", h)
         for n in site.FOLLOW_WHY:

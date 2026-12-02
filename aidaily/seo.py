@@ -12,8 +12,11 @@ Errors (things that break eligibility or point Google at the wrong address):
   - no /llms.txt, or one without an H1 or over 40 lines
   - an og:image or NewsArticle image file under the site root narrower than 1200 px (Discover's minimum), or under 300,000 pixels
   - a sitemap <lastmod> that is not ISO 8601 or lies in the future; a news-sitemap entry missing name, language, date or title
+  - sitemap.xml, news-sitemap.xml or feed.xml that is not well-formed XML
+  - more than one email signup form on a page (the front page, /about/ and every article carried two until 2026-12-02)
 Warnings: images without width and height (layout shift), pages over 200 KB of HTML, news-sitemap entries older
-than two days, robots.txt not naming every sitemap.
+than two days, robots.txt not naming every sitemap, a news sitemap more than 6 hours behind the newest story in the feed
+while three or more stories came out since, a later page of a list whose lastmod is its first page's.
 
 Sources read 2026-11-26: developers.google.com/search/docs/appearance/structured-data/article,
 .../crawling-indexing/sitemaps/news-sitemap, .../appearance/google-discover.
@@ -22,6 +25,8 @@ import json
 import re
 import struct
 import sys
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -40,6 +45,10 @@ LOC = re.compile(r"<loc>([^<]+)</loc>")
 NEWS_DATE = re.compile(r"<news:publication_date>([^<]+)</news:publication_date>")
 TZ = re.compile(r"(Z|[+-]\d\d:?\d\d)$")
 MAX_HTML = 200_000
+SIGNUP = re.compile(r'<form\b[^>]*action="[^"]*buttondown[^"]*"')
+PUB_DATE = re.compile(r"<pubDate>([^<]+)</pubDate>")
+PAGE_N = re.compile(r"^(.*/)page/\d+/$")
+NEWS_BEHIND = timedelta(hours=6)  # scorecard 8b: the news sitemap's newest item against the newest story in the feed
 
 
 def organization(site_url, name="BoardRead", accounts=()):
@@ -131,6 +140,35 @@ def _target(root, base, url):
     return p / "index.html" if url.endswith("/") else p
 
 
+def _news_behind(root, news_text, now):
+    """Warnings: the news sitemap's newest item is NEWS_BEHIND or more older than the newest story in feed.xml, while at least three
+    stories came out after it (2026-12-02: 8 h 48 min behind, the fresh stories were noindex). Warn, not error: which stories reach
+    search is the indexable() policy, and a quiet morning is no fault."""
+    feed = root / "feed.xml"
+    if not feed.exists():
+        return []
+    stories = []
+    for d in PUB_DATE.findall(feed.read_text(errors="replace")):
+        try:
+            stories.append(parsedate_to_datetime(d))
+        except (TypeError, ValueError):
+            continue
+    if not stories:
+        return []
+    dates = []
+    for d in NEWS_DATE.findall(news_text):
+        try:
+            dates.append(datetime.fromisoformat(d.replace("Z", "+00:00")))
+        except ValueError:
+            continue
+    newest = max(dates, default=None)
+    newer = [s for s in stories if newest is None or s > newest]
+    if len(newer) >= 3 and max(stories) - (newest or now - timedelta(days=2)) >= NEWS_BEHIND:
+        return [("warn", "/news-sitemap.xml", f"{len(newer)} stories are newer than its newest item "
+                 f"({newest.isoformat() if newest else 'it is empty'}); the newest story is {max(stories).isoformat()}")]
+    return []
+
+
 def audit(root, site_url, now=None):
     root, site_url = Path(root), site_url.rstrip("/")
     base = "/" + site_url.split("/", 3)[3] if site_url.count("/") >= 3 else ""
@@ -146,6 +184,8 @@ def audit(root, site_url, now=None):
             continue
         if NOINDEX.search(text):
             noindexed.add(site_url + rel)
+        if len(SIGNUP.findall(text)) > 1:
+            out.append(("error", rel, f"{len(SIGNUP.findall(text))} email signup forms on one page"))
         canon = CANON.search(text)
         if not canon:
             out.append(("error", rel, "no canonical link"))
@@ -186,6 +226,10 @@ def audit(root, site_url, now=None):
         text = f.read_text(errors="replace")
         if OLD in text:
             out.append(("error", "/" + name, f"mentions the old address {OLD}"))
+        try:
+            ET.fromstring(f.read_bytes())
+        except ET.ParseError as e:
+            out.append(("error", "/" + name, f"not well-formed XML: {e}"))
         if name == "feed.xml":
             continue
         locs = LOC.findall(text)
@@ -203,7 +247,14 @@ def audit(root, site_url, now=None):
             except ValueError:
                 out.append(("error", "/" + name, f"lastmod not ISO 8601: {m}"))
                 break
+        if name == "sitemap.xml":
+            first = dict(zip(locs, re.findall(r"<url><loc>[^<]+</loc>(?:<lastmod>([^<]*)</lastmod>)?", text)))
+            for u, m in first.items():
+                base = PAGE_N.match(u)
+                if base and m and first.get(base.group(1)) == m:
+                    out.append(("warn", "/" + name, f"{u} has the lastmod of its first page: {m}"))
         if name == "news-sitemap.xml":
+            out.extend(_news_behind(root, text, now))
             for blk in NEWS_BLOCK.findall(text):
                 for tag in ("news:name", "news:language", "news:publication_date", "news:title"):
                     if not re.search(f"<{tag}>[^<]+</{tag}>", blk):
