@@ -342,7 +342,7 @@ FIXTURE_CORRECTIONS = {"2026-12-01-1100-1": [{"id": "c1", "time": "2026-12-01T16
 def desk_env(work):
     """The desk pointed at work/: queue, state, media, corrections and desk.json all from the fixtures. Nothing in the
     live tree is read (checked by running it beside a copy of the repo with its queue/ and state/ emptied)."""
-    from aidaily import desk, photometa, site, templates
+    from aidaily import copy as copy_mod, desk, photometa, photopool, redline, relevance, site, templates
     for d in ("queue", "state", "media"):
         (work / d).mkdir(exist_ok=True)
     cfg = json.loads((FIX / "desk.json").read_text())
@@ -366,6 +366,11 @@ def desk_env(work):
         for name, val in (("QUEUE", work / "queue"), ("STATE", work / "state"), ("PAUSED", work / "PAUSED"), ("HERE", work), ("MEDIA", work / "media")):
             st.enter_context(mock.patch.object(desk, name, val))
         st.enter_context(mock.patch.object(photometa, "DESK", work / "desk.json"))  # photometa.py:16 reads desk.json by its own path
+        # Four more modules read desk.json (growth switches, labels) through a HERE of their own, not desk.HERE: left alone,
+        # the baseline would follow the checkout's live feature flags (review 2026-12-02). photopool and relevance keep
+        # HERE = the aidaily directory and read HERE.parent, so their stand-in is work/aidaily.
+        for mod, val in ((copy_mod, work), (redline, work), (photopool, work / "aidaily"), (relevance, work / "aidaily")):
+            st.enter_context(mock.patch.object(mod, "HERE", val))
         st.enter_context(mock.patch.object(templates, "NOW", FROZEN))
         st.enter_context(mock.patch("aidaily.voice.api_key", return_value=""))
         yield
@@ -425,6 +430,16 @@ def build_site(work, out, real):
     return buf.getvalue()
 
 
+def build_site_ads(work, out):
+    """The ad pages (growth.adsense on, a slot for each place). with_ads writes a random CSP nonce into the policy and on
+    every script tag: it is the one source of randomness in the build, so it is fixed here instead of left out, which keeps
+    ADSENSE_CLIENT, the ad units, the ad CSP and the privacy page's ad wording under the baseline (review 2026-12-02)."""
+    from aidaily import desk, site
+    cfg = {"growth": dict(desk.CONFIG.get("growth", {}), adsense=True), "adsense_slots": {"article": "1111111111", "front": "2222222222"}}
+    with mock.patch.dict(desk.CONFIG, cfg), mock.patch.object(site.secrets, "token_urlsafe", lambda n=32: "fixednonce"):
+        return build_site(work, out, real=False)
+
+
 def site_files(out, work):
     """({relative path: sha256} of the text files, {relative path: sha256} of the images, [names of every file])."""
     text, imgs, names = {}, {}, []
@@ -467,6 +482,11 @@ def compute(want_pixels, t, keep=None):
             text, _imgs, names = site_files(out, work)
             result["portable"].update({f"site/{k}": v for k, v in text.items()})
             result["portable"]["site/_files.txt"] = sha("\n".join(names))
+            ads_out = work / "_site_ads"
+            build_site_ads(work, ads_out)
+            ads_text, _i, ads_names = site_files(ads_out, work)
+            result["portable"].update({f"site-ads/{k}": v for k, v in ads_text.items() if text.get(k) != v})  # only the pages the ads change
+            result["portable"]["site-ads/_files.txt"] = sha("\n".join(ads_names))
             if want_pixels:
                 shots = Path(keep) if keep else work / "png"
                 shots.mkdir(parents=True, exist_ok=True)

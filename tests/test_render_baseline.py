@@ -155,6 +155,21 @@ class Isolation(unittest.TestCase):
         self.assertEqual(os.getcwd(), cwd)
         self.assertEqual((desk.QUEUE, desk.STATE, desk.HERE, desk.MEDIA, photometa.DESK, templates.NOW, datetime.datetime, time.time), paths)
 
+    def test_every_desk_json_reader_follows_the_fixture_not_the_checkout(self):
+        """Review 2026-12-02: copy, photopool and relevance read desk.json (growth switches, labels) through a HERE of
+        their own, so the baseline would have followed the checkout's live flags. Inside desk_env they read the work dir."""
+        import tempfile
+        rb = load()
+        from aidaily import copy as copy_mod, photometa, photopool, relevance
+        with tempfile.TemporaryDirectory() as t, rb.desk_env(Path(t)):
+            (Path(t) / "desk.json").write_text(json.dumps({"growth": {"photo_pool": True, "photo_relevance": True, "so_what": True}}))
+            self.assertTrue(photopool.enabled())
+            self.assertTrue(relevance.enabled())
+            self.assertTrue(copy_mod.switch("so_what"))
+            self.assertTrue(photometa.DESK.is_relative_to(Path(t)))
+            (Path(t) / "desk.json").write_text(json.dumps({"growth": {}}))
+            self.assertFalse(photopool.enabled() or relevance.enabled() or copy_mod.switch("so_what"))
+
 
 if __name__ == "__main__":
     unittest.main()

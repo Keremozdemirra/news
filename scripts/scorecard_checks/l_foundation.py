@@ -193,9 +193,12 @@ def scaffold(ctx):
 def account_id_guard(ctx):
     """12e: publishing aborts when the account id the platform returns is not the one configured for the brand."""
     root = Path(ctx.root)
-    guard = r"account[ _-]?(id)?[ _-]?mismatch|AccountMismatch|BrandMismatch|wrong[ _-]account|expected[ _-]account|does not match the configured"
+    # A comment or a variable named like the guard must not count (review 2026-12-02): the code side needs a class or a raise
+    # that names the mismatch, the test side a test function named for it.
+    guard = r"^\s*(class\s+\w*(Account|Brand)\w*Mismatch\w*|class\s+WrongAccount\w*|raise\s+.*(Account\w*Mismatch|Brand\w*Mismatch|WrongAccount|account id does not match))"
+    test_guard = r"^\s*def\s+test\w*((account|brand)_\w*mismatch|mismatch\w*_(account|brand)|wrong_(account|id))"
     code = _count_lines(root, [f for f in _tracked(root, ("aidaily",)) if f.endswith(".py")], guard)
-    tests = _count_lines(root, [f for f in _tracked(root, ("tests",)) if f.endswith(".py")], guard)
+    tests = _count_lines(root, [f for f in _tracked(root, ("tests",)) if f.endswith(".py")], test_guard)
     live_calls = _count_lines(root, [f for f in _tracked(root, ("aidaily",)) if f.endswith(".py")], r"fields[\"']?:\s*[\"']id,username[\"']|/me\b")
     if code and tests:
         return True, f"guard in {_top(code)}; tested in {_top(tests)}"

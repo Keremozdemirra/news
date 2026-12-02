@@ -163,8 +163,15 @@ class SyntheticTrees(unittest.TestCase):
         met, ev = L.CHECKS["12e"](ctx(self.root))
         self.assertFalse(met)
         self.assertIn("no unit test publishes with a wrong id", ev)
-        write(self.root, "tests/test_ids.py", "from aidaily.platforms import AccountMismatch\n")
+        write(self.root, "tests/test_ids.py", "from aidaily.platforms import AccountMismatch\n# wrong account\n")
+        self.assertFalse(L.CHECKS["12e"](ctx(self.root))[0])  # an import and a comment are not a test
+        write(self.root, "tests/test_ids.py", "def test_publish_with_wrong_account_id_aborts(): pass\n")
         self.assertTrue(L.CHECKS["12e"](ctx(self.root))[0])
+
+    def test_12e_ignores_a_comment_that_only_mentions_the_guard(self):
+        write(self.root, "aidaily/platforms.py", "# TODO: abort on account mismatch\n")
+        write(self.root, "tests/test_ids.py", "def test_wrong_account(): pass\n")
+        self.assertFalse(L.CHECKS["12e"](ctx(self.root))[0])
 
     def test_12f_met_with_the_check_a_template_version_and_a_test(self):
         write(self.root, "scripts/brand_check.py", 'REVIEWED = brand["legal"]["reviewed_on"]\n')
