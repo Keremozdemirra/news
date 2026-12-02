@@ -416,3 +416,33 @@ class InHealth(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+class FeedSlots(Base):
+    """2 Dec 2026: the 07:00 Instagram slot stayed empty and no alarm could fire before 11:00."""
+    def setUp(self):
+        super().setUp()
+        self.post(published=datetime(2026, 12, 1, 20, 5, tzinfo=timezone.utc).isoformat(), tier="instagram")
+
+    def test_an_empty_feed_slot_is_named_after_its_grace(self):
+        t = datetime(2026, 12, 2, 8, 20, tzinfo=timezone.utc)
+        self.assertEqual(self.keys(liveness.missed_feed_slots, t), ["missed-instagram-slot"])
+        self.assertEqual(self.keys(liveness.missed_feed_slots, t.replace(hour=8, minute=10)), [])  # still in its grace
+        self.post(published=t.replace(hour=7, minute=40).isoformat(), tier="instagram")
+        self.assertEqual(self.keys(liveness.missed_feed_slots, t), [])
+
+    def test_stories_and_yesterday_do_not_fill_a_slot(self):
+        t = datetime(2026, 12, 2, 11, 20, tzinfo=timezone.utc)
+        self.post(published=t.replace(hour=7, minute=5).isoformat(), kind="story")
+        self.post(published=(t - timedelta(days=1)).replace(hour=23, minute=42).isoformat(), tier="instagram")
+        msgs = liveness.missed_feed_slots([p for p, _ in desk.posts()], t)
+        self.assertEqual(msgs[0][1], "Instagram feed slots 07:00, 10:00 UTC passed with no feed post.")
+
+    def test_quiet_when_paused_cooling_or_the_day_is_full(self):
+        t = datetime(2026, 12, 2, 8, 20, tzinfo=timezone.utc)
+        with mock.patch.object(desk, "cooldown_until", return_value=t + timedelta(hours=1)):
+            self.assertEqual(self.keys(liveness.missed_feed_slots, t), [])
+        with mock.patch.dict(desk.CONFIG, {"instagram_feed_daily_max": 0}):
+            self.assertEqual(self.keys(liveness.missed_feed_slots, t), [])
+        with mock.patch.dict(desk.CONFIG, {"platform_slots_utc": {}}):
+            self.assertEqual(self.keys(liveness.missed_feed_slots, t), [])
+        self.assertEqual(self.keys(liveness.missed_feed_slots, t + timedelta(days=8)), [])  # a week without: off, not missed

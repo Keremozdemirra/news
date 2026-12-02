@@ -28,6 +28,10 @@ FACEBOOK_DUE_HOURS = 4
 NEWSLETTER_PENDING_MIN = 60  # a created email not read back as sent after this long is named
 NEWSLETTER_BY = (18, 30)    # newsletter.yml sends at 17:30 on weekdays; a weekday without it is named from here
 DUP_HOURS = 48
+# an Instagram feed slot (platform_slots_utc) is missed when this long past its hour with no feed post: slot jitter is 10
+# minutes and daily runs come about 35 minutes apart. The gap limit could not see it: on 2 Dec the 07:00 slot stayed
+# empty and the day window, which opens at 08:00, would have named it only at 11:00
+FEED_SLOT_GRACE_MINUTES = 75
 EXPIRY_WARN_DAYS = 14
 FEED_KINDS = (None, "", "news", "data")
 
@@ -292,9 +296,38 @@ def withdrawn_live(rows, shorts=None):
     return out
 
 
+def missed_feed_slots(rows, t):
+    """[(key, message)] when one of today's Instagram feed slots passed its grace with no feed post in it. Not named while
+    the desk is paused or cooling down, or once the day's instagram_feed_daily_max is used."""
+    hours = sorted((desk.CONFIG.get("platform_slots_utc") or {}).get("instagram") or [])
+    if not hours or desk.paused() or desk.cooldown_until():
+        return []
+    day = t.replace(hour=0, minute=0, second=0, microsecond=0)
+    feed = [at for p in rows if p.get("kind") in (None, "", "data") and p.get("status") == "published"
+            and p.get("media_id", True) for at in [desk._stamp(p.get("published", ""))] if at]
+    # no feed post for a week: Instagram is off or dead, which the credential and error alarms own (as silent_platforms)
+    if not any(at > t - timedelta(days=7) for at in feed):
+        return []
+    sent = [at for at in feed if at >= day]
+    if len(sent) >= desk.CONFIG.get("instagram_feed_daily_max", 99):
+        return []
+    missed = []
+    for i, h in enumerate(hours):
+        start = day + timedelta(hours=h)
+        if t < start + timedelta(minutes=FEED_SLOT_GRACE_MINUTES):
+            break
+        end = day + timedelta(hours=hours[i + 1]) if i + 1 < len(hours) else day + timedelta(days=1)
+        if not any(start <= at < end for at in sent):
+            missed.append(f"{h:02d}:00")
+    if not missed:
+        return []
+    return [("missed-instagram-slot", f"Instagram feed slot{'s' if len(missed) > 1 else ''} {', '.join(missed)} UTC "
+             f"passed with no feed post.")]
+
+
 def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + duplicates(rows, t) + token_dates(t.date())
+    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + duplicates(rows, t) + token_dates(t.date())
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})))
