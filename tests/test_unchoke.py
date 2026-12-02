@@ -137,7 +137,8 @@ class HeldPostsRecover(Tmp):
             return desk.reaudit_held()
 
     def test_a_post_held_for_two_days_is_released_to_the_site_not_to_instagram(self):
-        old, fresh = self.held("old", 48), self.held("fresh", 2)
+        # two different stories: the re-audit keeps only one post per story (wp/desk, same coverage)
+        old, fresh = self.held("old", 48, headlines=["Port of Rotterdam reopens after strike"]), self.held("fresh", 2)
         self.assertCountEqual(self.run_it(), ["old", "fresh"])
         o, f = json.loads(old.read_text()), json.loads(fresh.read_text())
         self.assertEqual((o["status"], o["tier"]), ("web", "web"))
