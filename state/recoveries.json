@@ -88,5 +88,11 @@
   "alarm": "silent-instagram",
   "action": "fill_feed_slot without the subject-photo rule",
   "result": "no candidate passed the photo, licence and audit gates"
+ },
+ {
+  "time": "2026-12-02T20:50:16+00:00",
+  "alarm": "silent-instagram",
+  "action": "fill_feed_slot without the subject-photo rule",
+  "result": "queued 2026-12-02-1939-4"
  }
 ]

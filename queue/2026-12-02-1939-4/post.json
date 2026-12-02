@@ -36,7 +36,7 @@
  "gate_version": 4,
  "audit_version": 9,
  "render_version": 4,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -122,7 +122,38 @@
   "title": "Capitol and Blossoms (3378311493)",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-02T19:39:37+00:00",
- "story": ""
+ "status": "published",
+ "published": "2026-12-02T20:50:44+00:00",
+ "story": "",
+ "publish_after": "2026-12-02T20:50:17+00:00",
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-02T20:50:19+00:00",
+  "files": {
+   "Capitol and Blossoms (3378311493).jpg": {
+    "file": "Capitol and Blossoms (3378311493).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Paulo O from Halifax, Canada",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Paulo O from Halifax, Canada, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "597047040ad262eb58ae1c8b72e42c886216dfe9",
+    "checked_at": "2026-12-02T20:50:19+00:00"
+   },
+   "Donald Trump (29273256122) - Cropped.jpg": {
+    "file": "Donald Trump (29273256122) - Cropped.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+    "sha1": "a6c12102cfeb0209a0c83de02e804b5ddc4188e5",
+    "checked_at": "2026-12-02T20:50:19+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-02T20:50:19+00:00",
+ "media_id": "18122355481952628",
+ "permalink": "https://www.instagram.com/p/Dgdc-3Xk2YY/"
 }
