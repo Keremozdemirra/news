@@ -1,0 +1,17 @@
+{
+ "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html": {
+  "at": "2026-12-02T18:29:03+00:00",
+  "n": 5,
+  "why": "repeats recent headline R40"
+ },
+ "https://www.theguardian.com/media/2026/dec/02/channel-4-huw-edwards-documentary-political-pressure": {
+  "at": "2026-12-02T18:29:03+00:00",
+  "n": 3,
+  "why": "repeats recent headline R73"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live": {
+  "at": "2026-12-02T18:30:39+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['15', '30', '7', '8'], x_post: numbers not in source ['15', '30', '7', '8'], does not fit it"
+ }
+}

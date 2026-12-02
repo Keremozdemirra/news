@@ -3,29 +3,9 @@
   "at": "2026-12-01T20:11:46+00:00",
   "n": 2
  },
- "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1": {
-  "at": "2026-12-01T18:05:02+00:00",
-  "n": 5
- },
  "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html": {
   "at": "2026-12-02T06:45:57+00:00",
   "n": 2
- },
- "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
-  "at": "2026-12-01T18:05:02+00:00",
-  "n": 4
- },
- "https://www.bloomberg.com/news/videos/2026-12-01/ed-ludlow-nvidia": {
-  "at": "2026-12-01T18:05:02+00:00",
-  "n": 3
- },
- "https://www.channelnewsasia.com/business/anthropic-shakes-post-ipo-slump-surpass-debut-opening-price-6597056": {
-  "at": "2026-12-01T18:05:02+00:00",
-  "n": 1
- },
- "https://www.techmeme.com/261201/p35#a261201p35": {
-  "at": "2026-12-01T18:05:02+00:00",
-  "n": 1
  },
  "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html": {
   "at": "2026-12-01T18:45:32+00:00",
@@ -388,7 +368,7 @@
   "n": 2
  },
  "https://www.espn.com/soccer/story/_/id/50657484/brazil-women-world-cup-sells-450k-tickets-early-hours": {
-  "at": "2026-12-02T11:56:32+00:00",
+  "at": "2026-12-02T18:30:39+00:00",
   "n": 1
  },
  "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html": {
@@ -573,6 +553,18 @@
  },
  "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981": {
   "at": "2026-12-02T17:52:04+00:00",
+  "n": 1
+ },
+ "https://www.politico.com/news/2026/12/02/jack-smith-trump-investigations-memoir-01188693": {
+  "at": "2026-12-02T18:29:03+00:00",
+  "n": 2
+ },
+ "https://businessday.ng/politics/article/inec-removes-1-6m-invalid-voter-records-as-2027-elections-approach/": {
+  "at": "2026-12-02T18:29:03+00:00",
+  "n": 1
+ },
+ "https://businessday.ng/politics/article/reps-approve-additional-n150bn-for-inec-in-2026-budget/": {
+  "at": "2026-12-02T18:29:03+00:00",
   "n": 1
  }
 }

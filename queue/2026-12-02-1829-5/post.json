@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-02-1829-5",
+ "batch": "2026-12-02-1829",
+ "n": 5,
+ "created": "2026-12-02T18:29:24+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Apple Park Wellness Center.jpg",
+   "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nicolapps",
+    "licence": "CC BY 4.0",
+    "file": "Apple Park Wellness Center.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Wellness_Center.jpg",
+    "title": "Apple Park Wellness Center",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Apple's iPhone Duo outsells Samsung foldables by 37% in third week\n\nApple · Business\n\nApple's first foldable iPhone outsold Samsung's two flagship foldables by 37% in week three, Counterpoint Research says. Samsung Electronics has a seven-year head start in foldables, and the growing market is creating demand for its display business.\n\nReported by The Korea Herald; ZDNet.\n\nSend this on if you sell foldable phones or supply displays.\n\n#apple #samsung #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10956715"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10956715",
+  "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/"
+ ],
+ "headlines": [
+  "Apple's iPhone Duo outsells Samsung foldables by 37% in third week"
+ ],
+ "share_for": "if you sell foldable phones or supply displays",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Apple Park Wellness Center.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Apple Park Wellness Center.jpg",
+ "score": 8.046,
+ "figure": "37%",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Galaxy Z Fold",
+ "orgs": [
+  "Apple",
+  "Samsung Electronics",
+  "Counterpoint Research"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Apple's first foldable iPhone outsold Samsung's two flagship foldables by 37% in week three, Counterpoint Research says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Samsung Electronics has a seven-year head start in foldables, and the growing market is creating demand for its display business.",
+ "supported": "bb75aa6b1feb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "ZDNet"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-02T13:47:59+00:00"
+  ],
+  [
+   "ZDNet",
+   "2026-12-02T17:35:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "37%",
+    "quote": "… Electronics' two flagship foldable smartphones by 37 percent in its third week …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10956715",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 74,
+    "s": "37%",
+    "quote": "… Electronics' two flagship foldable smartphones by 37 percent in its third week …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10956715",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10956715",
+  "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/"
+ ],
+ "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Apple Park Wellness Center.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nicolapps",
+  "licence": "CC BY 4.0",
+  "file": "Apple Park Wellness Center.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Apple_Park_Wellness_Center.jpg",
+  "title": "Apple Park Wellness Center",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T18:29:24+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

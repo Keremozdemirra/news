@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-02-1829-1",
+ "batch": "2026-12-02-1829",
+ "n": 1,
+ "created": "2026-12-02T18:29:13+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Clay Institute unsure who gets $1 million for AI-aided Riemann proof\n\nAnthropic · AI\n\nThe institute is reviewing whether the solution qualifies, with Anthropic's Claude executing the ideas of mathematician Levent Alpöge. The Clay Mathematics Institute's $1 million prize rules predate AI and do not cover a case like this.\n\nReported by The Decoder; BBC.\n\nSend this on if you build or fund AI research.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/"
+ ],
+ "links": [
+  "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+  "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Clay Institute unsure who gets $1 million for AI-aided Riemann proof"
+ ],
+ "cover": "Clay Institute unsure who gets $1M for Riemann proof",
+ "share_for": "if you build or fund AI research",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.138,
+ "figure": "$1M",
+ "company": "Anthropic",
+ "ticker": null,
+ "person": "",
+ "person_role": "mathematician, number theory, Riemann hypothesis proof",
+ "image_query": "Riemann zeta function",
+ "orgs": [
+  "Clay Mathematics Institute",
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The institute is reviewing whether the solution qualifies, with Anthropic's Claude executing the ideas of mathematician Levent Alpöge.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Clay Mathematics Institute's $1 million prize rules predate AI and do not cover a case like this. Claude was heavily involved in the proof. The Riemann hypothesis is one of the oldest problems in mathematics.",
+ "supported": "98dd98a11de3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Decoder",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-02T07:15:18+00:00"
+  ],
+  [
+   "The Decoder",
+   "2026-12-02T18:09:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "$1 million",
+    "quote": "… Clay Mathematics Institute unsure who gets $1 million for the Riemann proof.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 33,
+    "s": "$1 million",
+    "quote": "… Clay Mathematics Institute unsure who gets $1 million for the Riemann proof.",
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Clay Institute unsure who gets $1 million for AI-aided Riemann proof",
+  "figure": "$1 million",
+  "rows": [
+   {
+    "outlet": "The Decoder",
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+    "span": "Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+    "figure": "$1 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+    "span": "Institute unsure AI-assisted mathematician can claim $1m prize.",
+    "figure": "$1 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+  "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T18:29:13+00:00",
+ "story": ""
+}

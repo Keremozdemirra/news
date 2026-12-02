@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-02-1829-2",
+ "batch": "2026-12-02-1829",
+ "n": 2,
+ "created": "2026-12-02T18:29:16+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dan Clancy says he is leaving as Twitch CEO after four years\n\nTwitch, Dan Clancy · Business\n\nTwitch CEO Dan Clancy, who has led Amazon.com Inc.'s streaming service for nearly four years, stays until a successor is named. The post does not name a successor.\n\nReported by Bloomberg; The Verge; Kotaku.\n\nSend this on if you stream on Twitch or advertise there.\n\n#twitch #danclancy #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo",
+  "https://www.techmeme.com/261202/p32#a261202p32",
+  "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
+ ],
+ "headlines": [
+  "Dan Clancy says he is leaving as Twitch CEO after four years"
+ ],
+ "cover": "Twitch's Dan Clancy says he is leaving as CEO",
+ "share_for": "if you stream on Twitch or advertise there",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.938,
+ "figure": "",
+ "company": "Twitch",
+ "ticker": null,
+ "person": "Dan Clancy",
+ "person_role": "American executive, Twitch chief executive",
+ "image_query": "video game streaming",
+ "orgs": [
+  "Twitch",
+  "Amazon.com Inc."
+ ],
+ "venue": "",
+ "logo_names": [
+  "Twitch"
+ ],
+ "dek": "Twitch CEO Dan Clancy, who has led Amazon.com Inc.'s streaming service for nearly four years, stays until a successor is named.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Twitch CEO Dan Clancy announced the decision in a blog post. The post does not name a successor. Clancy will support the new CEO during the transition.",
+ "supported": "b06ae2757bba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Verge",
+  "Kotaku"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-02T17:47:21+00:00"
+  ],
+  [
+   "Kotaku",
+   "2026-12-02T17:55:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-02T17:58:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo",
+  "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Twitch",
+   "file": "Twitch logo 2019.svg",
+   "licence": "Public domain",
+   "creator": "Twitch Interactive",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Twitch_logo_2019.svg",
+   "retrieved": "2026-12-02"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-02T18:29:16+00:00",
+ "story": ""
+}
