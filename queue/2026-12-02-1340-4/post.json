@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-02-1340-4",
+ "batch": "2026-12-02-1340",
+ "n": 4,
+ "created": "2026-12-02T13:40:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US warns businesses of heightened risks from new Chinese rules\n\nThe warning covers the risks of investing in China.\n\nReported by CNBC; The Wall Street Journal.\n\nSend this on if you do business or invest in China.\n\n#economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+  "https://www.wsj.com/finance/investing/u-s-businesses-warned-about-heightened-risks-of-china-investments-c40eb469?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "US warns businesses of heightened risks from new Chinese rules"
+ ],
+ "cover": "US warns of heightened risks from new Chinese rules",
+ "share_for": "if you do business or invest in China",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.093,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The warning covers the risks of investing in China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c457225a0292",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-12-02T11:41:00+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-02T13:08:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+  "https://www.wsj.com/finance/investing/u-s-businesses-warned-about-heightened-risks-of-china-investments-c40eb469?mod=rss_markets_main"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T13:40:57+00:00",
+ "story": ""
+}

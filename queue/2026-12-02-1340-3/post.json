@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-02-1340-3",
+ "batch": "2026-12-02-1340",
+ "n": 3,
+ "created": "2026-12-02T13:40:52+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Real GDP rises in 2,131 US counties and falls in 947 in 2025\n\nReal GDP rose in 2,131 counties, fell in 947 and was unchanged in 37 in 2025, the Bureau of Economic Analysis said. Personal income in current dollars rose in 3,087 counties and fell in 28 in 2025, led by a 49.5 percent rise in Cochran County, TX.\n\nReported by US Bureau of Economic Analysis.\n\nSend this to a colleague who tracks the economy.\n\n#gdp\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+ ],
+ "links": [
+  "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+ ],
+ "headlines": [
+  "Real GDP rises in 2,131 US counties and falls in 947 in 2025"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.483,
+ "figure": "2,131",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "Bureau of Economic Analysis",
+ "logo_names": [],
+ "dek": "Real GDP rose in 2,131 counties, fell in 947 and was unchanged in 37 in 2025, the Bureau of Economic Analysis said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Personal income in current dollars rose in 3,087 counties and fell in 28 in 2025, led by a 49.5 percent rise in Cochran County, TX.",
+ "supported": "1492cbc03a2d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US Bureau of Economic Analysis"
+ ],
+ "coverage": [
+  [
+   "US Bureau of Economic Analysis",
+   "2026-12-02T13:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "2,131",
+    "quote": "… gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "947",
+    "quote": "… decreased in 947 counties …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 17,
+    "s": "2,131",
+    "quote": "… gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 41,
+    "s": "947",
+    "quote": "… decreased in 947 counties …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 66,
+    "s": "37",
+    "quote": "… and was unchanged in 37 counties in 2025.",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 43,
+    "s": "3,087",
+    "quote": "… income, in current dollars, increased in 3,087 counties, and decreased in 28 …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 70,
+    "s": "28",
+    "quote": "… and decreased in 28 counties in 2025.",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 91,
+    "s": "49.5 percent",
+    "quote": "County-level changes ranged from a 49.5 percent increase in Cochran County …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T13:40:52+00:00",
+ "story": ""
+}

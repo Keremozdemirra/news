@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-02-1340-1",
+ "batch": "2026-12-02-1340",
+ "n": 1,
+ "created": "2026-12-02T13:40:44+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Azim Premji puts $1.5 billion into Premji Invest's fifth fund\n\nIndia's ninth-richest person, Azim Premji, routes the money through his endowment into the venture firm. Premji Invest, a venture capital firm, will use the $1.5 billion to back artificial intelligence and hardware companies.\n\nReported by Bloomberg.\n\nSend this on if you run or fund AI and hardware startups.\n\n#premjiinvest #azimpremji\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUY0OVl1M0Vwa0lqUlZLalQ2ejItZXc3S0JCLTZNM0tNRHF1dEpZcjBDUnQ0YTNZaV90aUlHYjdha3o2M0dXTklVcHlhRXlJeW9tLXRHcjc4QlktTEJ6Sjc4Xzh6R2Rqa0xobEs0NlNXOVZoLXFYOVFZN0dKS2ZjNjlJQzJtRkhuQjhoazEtYkF6WWMtaWQwd1RSZllqdlFxdkl0YVFBb2gtWHBvUGxFelBGQ0NEU0dDZ3BRdDZXcw?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware"
+ ],
+ "headlines": [
+  "Azim Premji puts $1.5 billion into Premji Invest's fifth fund"
+ ],
+ "share_for": "if you run or fund AI and hardware startups",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.549,
+ "figure": "$1.5B",
+ "company": "Premji Invest",
+ "ticker": null,
+ "person": "Azim Premji",
+ "person_role": "Indian billionaire, Wipro founder chairman",
+ "image_query": "",
+ "orgs": [
+  "Premji Invest"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "India's ninth-richest person, Azim Premji, routes the money through his endowment into the venture firm.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Premji Invest, a venture capital firm, will use the $1.5 billion to back artificial intelligence and hardware companies.",
+ "supported": "cbd5b109322f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T12:00:09+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-02T12:51:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 17,
+    "s": "$1.5 billion",
+    "quote": "Billionaire Premji Pumps $1.5 Billion into Venture Firm to Back AI, Hardware.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 52,
+    "s": "$1.5 billion",
+    "quote": "Billionaire Premji Pumps $1.5 Billion into Venture Firm to Back AI, Hardware.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T13:40:44+00:00",
+ "story": ""
+}

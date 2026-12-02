@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-02-1340-2",
+ "batch": "2026-12-02-1340",
+ "n": 2,
+ "created": "2026-12-02T13:40:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spotify launches Wrapped 2026 with nine new features and Audio Twin\n\nWrapped arrived on schedule to recap the music listeners played in 2026. The Verge says Spotify has leaned into AI with Wrapped and made it a competition.\n\nReported by Engadget; The Verge.\n\nSend this on if you use Spotify.\n\n#spotify\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/"
+ ],
+ "links": [
+  "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+  "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
+ ],
+ "headlines": [
+  "Spotify launches Wrapped 2026 with nine new features and Audio Twin"
+ ],
+ "cover": "Spotify launches Wrapped 2026 with nine new features",
+ "share_for": "if you use Spotify",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.371,
+ "figure": "",
+ "company": "Spotify",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Spotify"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Spotify"
+ ],
+ "dek": "Spotify's new Audio Twin feature reveals a twin that shares a listener's musical tastes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Spotify refreshes a number of classic Wrapped features alongside the nine new ones for 2026. Wrapped arrived on schedule to recap the music listeners played in 2026. The Verge says Spotify has leaned into AI with Wrapped and made it a competition.",
+ "supported": "9a9edc8cedfc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-02T06:36:05+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-02T13:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+  "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Spotify",
+   "file": "Spotify logo with text.svg",
+   "licence": "Public domain",
+   "creator": "Spotify",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spotify_logo_with_text.svg",
+   "retrieved": "2026-12-02"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-02T13:40:47+00:00",
+ "story": ""
+}

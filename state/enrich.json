@@ -1194,6 +1194,30 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-02T13:36:40+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Cohesion policy plans \u20ac24 billion for sustainable urban development in the 2021-2027 period, and the European Urban Initiative has a \u20ac395 million budget for that period.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+     "evidence": "In the current programming period (2021-2027), \u20ac24 billion is planned for sustainable urban development. A further \u20ac3.3 billion was redirected to affordable and sustainable housing in the 2025 cohesion policy mid-term review , while the European Urban Initiative, with a budget of \u20ac395 million in 2021-2027, is supporting cities with knowledge and capacity building, as well as innovative actions to solve common challenges.",
+     "kind": "release"
+    },
+    {
+     "text": "Cities and their urban areas hold about 75% of the EU population, according to the Commission.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+     "evidence": "They are home to around 75% of the EU population and are engines of innovation, growth and opportunity.",
+     "kind": "release"
+    }
+   ]
   }
  ]
 }
