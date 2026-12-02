@@ -1,10 +1,12 @@
 """Audit 2026-12-02, work package 6: recovery of held posts and the choice of what goes where. Real cases from the queue as fixtures:
 the Huang posts (event cap, subject cap), the Tesla/SpaceX, Nidal Hasan and Netflix holds (recovery), the Instagram posts under 8.8
 (the floor). Nothing here starts Chrome."""
+import importlib.util
 import json
 import unittest
 from datetime import timedelta
 from pathlib import Path
+from types import SimpleNamespace
 from unittest import mock
 
 from aidaily import desk, liveness
@@ -180,6 +182,8 @@ class Recovery(Fixtures):
 
     def test_the_window_is_the_one_in_desk_json(self):
         self.assertEqual((desk.reaudit_hours(), REAL["reaudit_hours"]), (36, 36))
+        self.assertEqual((desk.reaudit_hours({"score": 9.6}), desk.reaudit_hours({"score": 8.0, "sources": ["A", "B", "C"]}),
+                          desk.reaudit_hours({"score": 8.0}), REAL["reaudit_strong_hours"]), (48, 48, 36, 48))
 
     def test_the_hasan_ruling_held_for_no_photo_is_released_to_the_site_only(self):
         # 2026-12-01-0209-1, score 11.9: held for a rule the owner withdrew, 20 h old when the fix landed, found 34 h old
@@ -205,9 +209,21 @@ class Recovery(Fixtures):
         self.assertNotIn("released_late", p)
 
     def test_a_post_over_the_window_stays_held(self):
-        path = self.held("old", "Tesla and SpaceX agree an all-stock merger, the WSJ says", hours=37)
+        path = self.held("old", "Nvidia names a chief compliance officer", hours=37, score=8.6)
         self.assertEqual(self.run_it(), [])
         self.assertEqual(self.load(path)["status"], "held")
+
+    def test_a_strong_story_is_looked_at_for_48_hours(self):
+        """Tesla and SpaceX, 10.5: the fix that drops its NYSE-flag photo landed when it was 38 h old."""
+        head = "Tesla and SpaceX agree an all-stock merger, the WSJ says"
+        path = self.held("tesla", head, hours=40, score=10.5, company="Tesla", person="")
+        self.assertEqual(self.run_it(), ["tesla"])
+        self.assertEqual(self.load(path)["status"], "web")
+        path = self.held("older", head, hours=49, score=10.5, urls=["o"])
+        self.assertEqual(self.run_it(), [])
+        self.assertEqual(self.load(path)["status"], "held")
+        three = self.held("three", head, hours=40, score=8.0, urls=["t"], sources=["Reuters", "Bloomberg", "CNBC"])   # three newsrooms count
+        self.assertEqual(self.run_it(), ["three"])
 
     def test_a_card_that_still_fails_stays_held_and_counts_a_try(self):
         path = self.held("a", "Nvidia names a chief compliance officer", hours=30)
@@ -390,6 +406,76 @@ class Floor(Fixtures):
         self.web("b", "Story b about its company", 9.7)
         with mock.patch.object(desk, "cooldown_until", return_value=None), mock.patch.object(desk, "feed_room", return_value=1):
             self.assertEqual(desk.fill_feed_slot(), "b")
+
+
+class Checks(Fixtures):
+    """The scorecard checks 4f, 5a, 5c, 5e and 5f (scripts/scorecard_checks/e_gates_recovery.py) on the cases they were written for."""
+
+    @classmethod
+    def setUpClass(cls):
+        root = Path(__file__).resolve().parent.parent
+        spec = importlib.util.spec_from_file_location("e_gates_recovery", root / "scripts" / "scorecard_checks" / "e_gates_recovery.py")
+        cls.mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.mod)
+        cls.root = root
+
+    def setUp(self):
+        super().setUp()
+        cfg = mock.patch.dict(desk.CONFIG, {"subject_daily_max": REAL["subject_daily_max"], "instagram_min_score": 8.8, "breaking_score": 14})
+        cfg.start()
+        self.addCleanup(cfg.stop)
+
+    def run_check(self, name):
+        ctx = SimpleNamespace(posts=[p for p, _ in desk.posts()], root=self.root, live=False, now=desk.now())
+        return self.mod.CHECKS[name](ctx)
+
+    def test_4f_names_the_third_threads_post_on_nvidia_and_passes_without_it(self):
+        self.post("0007", *PREVIEW_1, status="published", hours=21, sent={"threads": 21})
+        self.post("1830", *ROLES, hours=3, sent={"threads": 3})
+        met, why = self.run_check("4f")
+        self.assertTrue(met, why)
+        self.post("1214", *HEARINGS, hours=10, sent={"threads": 1})
+        met, why = self.run_check("4f")
+        self.assertFalse(met)
+        self.assertIn("threads: nvidia x3", why)
+
+    def test_5e_names_the_two_instagram_posts_on_the_huang_hearings_under_two_labels(self):
+        self.post("1216", *PREVIEW_2, status="published", hours=20)
+        self.assertTrue(self.run_check("5e")[0])
+        self.post("0318", *SERVERS, status="published", hours=2)
+        met, why = self.run_check("5e")
+        self.assertFalse(met)
+        self.assertIn("1216 + 0318", why)
+
+    def test_5f_names_a_post_under_the_floor_with_a_better_story_waiting(self):
+        self.post("low", "Story low about its company", "Business", status="published", hours=1, score=8.3, company="Co low", person="")
+        self.assertTrue(self.run_check("5f")[0])   # nothing above the floor was waiting
+        self.post("kim", "Kim Jong Un accepts Xi invitation", "Politics", status="web", hours=3, score=10.9, company="", person="Kim Jong Un",
+                  published=ago(hours=3))
+        met, why = self.run_check("5f")
+        self.assertFalse(met)
+        self.assertIn("low (8.30, 1 waiting)", why)
+
+    def test_5a_counts_a_held_post_that_passes_the_audit_after_a_day_and_not_one_held_on_purpose(self):
+        head = "Kansas judge delays Nidal Hasan's execution by firing squad"
+        self.post("hasan", head, "Politics", status="held", hours=30, score=11.9, held=["no photo"], dek="A judge in Kansas set the date back.",
+                  body="The judge in Kansas City delayed the execution.", company="", person="Nidal Hasan")
+        with mock.patch.object(desk, "audit", lambda p: []):
+            met, why = self.run_check("5a")
+            self.assertFalse(met)
+            self.assertIn("hasan (30 h, 11.9)", why)
+            self.post("nfx", "Florence court orders Netflix to pay more than €400,000 over David joke", "Business", status="held", hours=30, score=9.5,
+                      held=["x"], dek="6 Underground is a 2019 action thriller.", body="The film stars Ryan Reynolds.", urls=["n"])
+            met, why = self.run_check("5a")
+            self.assertIn("1 of 2 held posts", why)   # the Netflix card is not counted among the stranded
+            self.assertNotIn("nfx", why)
+
+    def test_5c_names_a_strong_held_story_and_5c_needs_the_drop_record(self):
+        self.post("tesla", "Tesla and SpaceX agree an all-stock merger, the WSJ says", "Business", status="held", hours=5, score=10.5, held=["photo"],
+                  company="Tesla", person="")
+        met, why = self.run_check("5c")
+        self.assertFalse(met)
+        self.assertIn("tesla", why)
 
 
 if __name__ == "__main__":

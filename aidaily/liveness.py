@@ -375,13 +375,13 @@ HELD_STRONG_MINUTES = 70  # two daily runs (they start at :06 and :36)
 
 
 def strong_held(rows, t):
-    """[(key, message)] for a story at STRONG_SCORE or more (9) that has stayed held for more than two runs with no post on the
+    """[(key, message)] for a strong story (desk.strong_post: a score of 9 or more, or three newsrooms) that has stayed held for more than two runs with no post on the
     same story out. A story this big is the site's lead: the Tesla/SpaceX merger (10.5), the Nidal Hasan execution ruling (11.9) and
     the Tata Sons listing plan (9.6) sat held for 30 to 40 hours on 2 Dec 2026 and nothing said so. The hold's own reasons are in
     the message, so the person reading it knows whether a gate or a text is at fault."""
     cut, since = (t - timedelta(minutes=HELD_STRONG_MINUTES)).isoformat(), (t - timedelta(hours=48)).isoformat()
     out = [p for p in rows if p.get("status") == "held" and not p.get("kind") and p.get("headlines")
-           and (p.get("score") or 0) >= desk.STRONG_SCORE and since < (p.get("created") or "") < cut]
+           and desk.strong_post(p) and since < (p.get("created") or "") < cut]
     live = [p for p in rows if p.get("status") in ("queued", "published", "web") and not p.get("kind") and p.get("headlines")]
 
     def carried(p):

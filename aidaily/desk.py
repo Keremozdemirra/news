@@ -1221,11 +1221,12 @@ def _sent_at(p):
     return max((x for x in stamps if x), default=None)
 
 
-def event_crowded(m, s, cap=None):
+def event_crowded(m, s, cap=None, rows=None):
     """True when the story's event already has `cap` social posts in the last 24 hours: queued for Instagram, or actually sent
     to a platform (Instagram, or a web-tier post that any platform took). A web post above social_min_score that nothing has
     sent yet is no social post: counting it by score kept stories off Instagram for posts that never went anywhere, while a
-    Threads or Telegram send of the same event (floor 8.0, under that bar) did not count (audit 2026-12-02, G6)."""
+    Threads or Telegram send of the same event (floor 8.0, under that bar) did not count (audit 2026-12-02, G6).
+    rows: the posts to read, as posts() gives them, for a caller that asks about many stories."""
     cap = EVENT_CAP if cap is None else cap
     mine = (s.get("topic") or m.get("topic") or "", event_entities(m, s))
     if not mine[1]:
@@ -1237,7 +1238,7 @@ def event_crowded(m, s, cap=None):
         # an official step, or the announcement of a death itself ("Warren Buffett dies at 96"): on 2 Dec 2026 the tributes
         # ran first, and the cap would have kept the announcement off every social channel
         return bool((OFFICIAL_STEP.search(headline) and not PREDICTION.search(headline)) or death_step(headline, dek))
-    for p, _ in posts():
+    for p, _ in rows if rows is not None else posts():
         if p.get("kind") or p.get("event_capped") or not p.get("headlines") or p.get("status") not in ("published", "queued", "web"):
             continue
         if s.get("id") and p.get("id") == s["id"]:  # a post is not its own earlier post (the re-audit and the slot fill ask about posts)
@@ -3917,7 +3918,7 @@ def subject_sent_to(post, name):
     return ""
 
 
-def subject_over_cap(post, name, hours=24):
+def subject_over_cap(post, name, hours=24, rows=None):
     """The ids of the posts that already use this platform's daily allowance for the post's company or person, or [] while it
     has room (desk.json subject_daily_max: no subject more than twice a day on a platform; Threads took Huang three times in
     21 hours on 30 Nov, 2026-11-30-0007-1, 1830-1 and 1214-2). A story at breaking_score is the news itself and goes past the cap.
@@ -3928,7 +3929,7 @@ def subject_over_cap(post, name, hours=24):
         return []
     cut = now() - timedelta(hours=hours)
     took = []
-    for q, _ in posts():
+    for q, _ in rows if rows is not None else posts():
         if q.get("id") == post.get("id") or q.get("kind") or q.get("status") in ("deleted", "held", "failed", "vetoed", "expired"):
             continue
         slot = (q.get("platforms") or {}).get(name) or {}
@@ -4936,7 +4937,8 @@ def feed_fill_candidates(strict_subject=True, rows=None):
     strict_subject=False (recover.py) takes any card that has a photo."""
     cut = now() - timedelta(hours=SLOT_FILL_HOURS)
     out = []
-    for p, path in rows if rows is not None else posts():
+    rows = posts() if rows is None else rows
+    for p, path in rows:
         if not (p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
                 and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
                 and social_allowed(p) and (p.get("score") or 0) >= ig_floor() and not repeated_on(p)
@@ -4951,7 +4953,7 @@ def feed_fill_candidates(strict_subject=True, rows=None):
                 # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
                 and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION):
             continue
-        if event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram"):
+        if event_crowded({"headline": p["headlines"][0]}, p, rows=rows) or subject_over_cap(p, "instagram", rows=rows):
             continue
         out.append((p, path))
     return out
@@ -4991,8 +4993,12 @@ REAUDIT_HOURS = 36  # when desk.json has no reaudit_hours: the site tier's recov
 REAUDIT_MAX = 3
 
 
-def reaudit_hours():
-    return CONFIG.get("reaudit_hours", REAUDIT_HOURS)
+def reaudit_hours(post=None):
+    """How long a held post is looked at again: reaudit_hours, and reaudit_strong_hours for a strong story (strong_post), which is news
+    for longer and has an alarm: the Tesla/SpaceX merger (10.5) was held for a photo, the fix that drops such a photo landed when it
+    was 38 hours old, and the 36-hour window had closed by 2 hours."""
+    hours = CONFIG.get("reaudit_hours", REAUDIT_HOURS)
+    return max(hours, CONFIG.get("reaudit_strong_hours", hours)) if post and strong_post(post) else hours
 
 
 def _redraw_pending(post, problems):
@@ -5004,7 +5010,7 @@ def _redraw_pending(post, problems):
 def reaudit_held(t=None, dry=False):
     """Held cards recover on their own when a fix to the gates makes their reasons obsolete (1 Dec 2026: a rule that held
     52 cards for "no photo" was fixed at 22:52 and the fresh stories among them still sat held until someone moved them).
-    A held post younger than reaudit_hours (36: the site's story life is 24, and the window was 12, so 52 of 75 held posts that
+    A held post younger than reaudit_hours (36, a strong story 48: the site's story life is 24, and the window was 12, so 52 of 75 held posts that
     passed the audit by 2 Dec sat there for good, among them the Tesla/SpaceX merger, 10.5, and the Nidal Hasan execution
     ruling, 11.9) is audited again under the code as it is now; when nothing holds it any more it
     is queued again, stamped with the current gate_version. Left alone: a post of another kind (a game, a story, data), one
@@ -5016,7 +5022,6 @@ def reaudit_held(t=None, dry=False):
     runs this every five minutes, and three of those used up Gold Fields' tries in 15 minutes) waits for one that can.
     Returns the ids requeued."""
     t = t or now()
-    cut = t - timedelta(hours=reaudit_hours())
     fresh = t - timedelta(hours=CONFIG["max_publish_age_hours"])
     rows = posts()
     live = {u for p, _ in rows if p.get("status") in ("queued", "published", "web") for u in p.get("urls") or []}
@@ -5026,7 +5031,7 @@ def reaudit_held(t=None, dry=False):
                 or p.get("unrendered"):  # nothing was drawn for it: the post needs a new story, not a new verdict
             continue
         born = _stamp(p.get("created", ""))
-        if not born or born < cut:
+        if not born or born < t - timedelta(hours=reaudit_hours(p)):
             continue
         # a card held under an older gate gets its tries back once: the code that held it has changed since, so its
         # three failed audits say nothing about the code as it is (2026-12-02: five cards sat at 3 of 3 through a fix)

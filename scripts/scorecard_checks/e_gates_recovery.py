@@ -1,4 +1,11 @@
-"""Scorecard checks of WP2 (send-time gate parity): 1c, 4a, 5b. Read-only and deterministic; network only when ctx.live is set.
+"""Scorecard checks of WP2 (send-time gate parity): 1c, 4a, 5b, and of WP6 (recovery and selection): 4f, 5a, 5c, 5e, 5f.
+Read-only and deterministic; network only when ctx.live is set.
+
+4f: no company or person more than twice on one platform in 24 hours outside a breaking override.
+5a: no held post scoring 8.5 or more, older than 24 hours, passes the current audit.
+5c: no strong story (score 9+ or three newsrooms) stays held, or dropped by the pick, with nothing on it out.
+5e: no two Instagram feed posts in 24 hours share a distinctive entity, whatever section each was filed under.
+5f: Instagram's applied score floor is the configured one, and no post went out under it while a story above it waited.
 
 1c: no post reached a platform with an empty body or dek, and the send path asks the site's content gate first.
 4a: every page a platform post points to is one the site publishes (the local gate), and, live, answers 200 with og tags.
@@ -121,4 +128,150 @@ def check_5b(ctx):
     return True, f"no held post carries a topic reason for a non-topic cause; the audit names {named[:2]} for an empty report"
 
 
-CHECKS = {"1c": check_1c, "4a": check_4a, "5b": check_5b}
+PLATFORMS = ("instagram", "threads", "bluesky", "telegram", "facebook")
+WINDOW_HOURS = 72  # the measuring window of the history checks: what the desk did in the last three days
+
+
+def _live(p):
+    return not p.get("kind") and p.get("headlines") and p.get("status") != "deleted"
+
+
+def _send_times(desk, p, name):
+    """When this platform took the post: Instagram's published stamp for a feed post, else the platform slot's own stamp (a send
+    with an id, or one attempted that may have gone out)."""
+    if name == "instagram":
+        t = desk._stamp(p.get("published") or "") if p.get("tier") == "instagram" and p.get("status") == "published" else None
+        return [t] if t else []
+    slot = (p.get("platforms") or {}).get(name) or {}
+    t = desk._stamp(slot.get("at") or slot.get("attempted") or "") if (slot.get("id") or slot.get("attempted")) else None
+    return [t] if t else []
+
+
+def check_4f(ctx):
+    desk, _ = _desk(ctx.root)
+    cfg = desk.CONFIG.get("subject_daily_max") or {}
+    missing = [n for n in PLATFORMS if not cfg.get(n) or cfg[n] > 2]
+    if missing:
+        return False, f"desk.json subject_daily_max does not cap {', '.join(missing)} at 2 or fewer"
+    since, breaking = ctx.now - timedelta(hours=WINDOW_HOURS), desk.CONFIG.get("breaking_score", 14)
+    bad = []
+    for name in PLATFORMS:
+        sends = []
+        for p in ctx.posts:
+            if _live(p) and (p.get("score") or 0) < breaking:
+                for t in _send_times(desk, p, name):
+                    sends.append((t, p))
+        for t, p in sends:
+            if t < since:
+                continue
+            for subject in {n.lower() for n in (p.get("company"), p.get("person")) if n}:
+                same = [q["id"] for u, q in sends if t - timedelta(hours=24) < u <= t
+                        and subject in {n.lower() for n in (q.get("company"), q.get("person")) if n}]
+                if len(same) > 2:
+                    bad.append(f"{name}: {subject} x{len(same)} by {t:%d %b %H:%M} ({', '.join(sorted(same))})")
+    if bad:
+        return False, f"{len(bad)} send(s) in the last {WINDOW_HOURS} h made a third post on one subject in 24 h: {'; '.join(bad[:3])}"
+    return True, f"no company or person has more than two sends on any of {', '.join(PLATFORMS)} in 24 h over the last {WINDOW_HOURS} h; the cap is {cfg}"
+
+
+def _page_guard_hold(desk, p):
+    """A hold the re-audit keeps on purpose: the headline's figure is not on the page (reaudit_held lets a card out on the page's words)."""
+    return any(x.startswith("headline number") for x in desk.headline_claims(p["headlines"][0], p.get("dek"), p.get("body")))
+
+
+def check_5a(ctx):
+    desk, site = _desk(ctx.root)
+    old = ctx.now - timedelta(hours=24)
+    stranded, guarded, errors = [], [], 0
+    held = [p for p in ctx.posts if p.get("status") == "held" and _live(p) and (p.get("score") or 0) >= 8.5
+            and (desk._stamp(p.get("created") or "") or ctx.now) < old]
+    for p in held:
+        try:
+            if desk.audit(p) or desk.site_holds(p):
+                continue
+            (guarded if _page_guard_hold(desk, p) else stranded).append(p)
+        except Exception:  # noqa: BLE001  a record the audit cannot read is no pass
+            errors += 1
+    if stranded:
+        ages = ", ".join(f"{p['id']} ({(ctx.now - desk._stamp(p['created'])).total_seconds() / 3600:.0f} h, {p['score']:.1f})" for p in sorted(stranded, key=lambda p: -p["score"])[:4])
+        return False, (f"{len(stranded)} of {len(held)} held posts at 8.5 or more and over 24 h old pass the current audit: {ages}; "
+                       f"{len(guarded)} more are held on purpose (a headline figure the page lacks); reaudit_held's window is {desk.reaudit_hours()} h")
+    return True, f"none of {len(held)} held posts at 8.5 or more and over 24 h old passes the audit ({len(guarded)} held on purpose for a headline figure the page lacks, {errors} unreadable)"
+
+
+def check_5c(ctx):
+    desk, _ = _desk(ctx.root)
+    from aidaily import liveness  # noqa: PLC0415
+    rows = [p for p in ctx.posts]
+    held = liveness.strong_held(rows, ctx.now)
+    state = Path(ctx.root) / "state" / "big-drops.json"
+    dropped = liveness.big_story_dropped(rows, ctx.now)
+    strong = [p for p in rows if _live(p) and not p.get("status") == "held" and desk.strong_post(p)]
+    if held or dropped:
+        return False, "; ".join(m for _, m in held + dropped)[:400]
+    if not state.exists():
+        return False, (f"no strong story is held ({len(strong)} are out); not proven: the stories the pick dropped (state/big-drops.json is missing here, "
+                       "the daily 'pick:' logs hold the rest)")
+    return True, (f"no strong story (score 9+ or three newsrooms) is held for more than two runs and none the pick dropped is missing; "
+                  f"{len(strong)} strong posts are out. The dropped-story record keeps four newsrooms or score 10 only")
+
+
+def check_5e(ctx):
+    desk, _ = _desk(ctx.root)
+    since = ctx.now - timedelta(hours=WINDOW_HOURS)
+    feed = sorted(((desk._stamp(p["published"]), p) for p in ctx.posts if _live(p) and p.get("tier") == "instagram" and p.get("status") == "published"
+                   and desk._stamp(p.get("published") or "")), key=lambda r: r[0])
+    pairs = []
+    for i, (t, p) in enumerate(feed):
+        if t < since:
+            continue
+        mine = (p.get("topic") or "", desk.event_entities({"headline": p["headlines"][0]}, p))
+        for u, q in feed[:i]:
+            if t - u > timedelta(hours=24):
+                continue
+            theirs = (q.get("topic") or "", desk.event_entities({"headline": q["headlines"][0]}, q))
+            head = p["headlines"][0]
+            step = (desk.OFFICIAL_STEP.search(head) and not desk.PREDICTION.search(head)) or (desk.obituary(head, p.get("dek") or "") and desk._DEATH_IN_HEAD.search(head))
+            if desk.same_event(mine, theirs) and not step:
+                pairs.append(f"{q['id']} + {p['id']} ({', '.join(sorted((mine[1] & theirs[1]) - desk.MEGA_ENTITIES)[:3])})")
+    if pairs:
+        return False, f"{len(pairs)} pair(s) of Instagram feed posts within 24 h on one event in the last {WINDOW_HOURS} h: {'; '.join(pairs[:3])}"
+    return True, f"no two of the {len(feed)} Instagram feed posts in the last {WINDOW_HOURS} h share an event entity within 24 h (section labels ignored across sections)"
+
+
+def check_5f(ctx):
+    import inspect  # noqa: PLC0415
+    desk, _ = _desk(ctx.root)
+    configured = desk.CONFIG.get("instagram_min_score")
+    if configured is None or desk.ig_floor() != configured:
+        return False, f"desk.json has no instagram_min_score, or the applied floor {desk.ig_floor()} is another number"
+    # the code that hands out a slot reads the one floor: the queue through slot_room_urls, the fill, the publish step
+    src = {f.__name__: inspect.getsource(f) for f in (desk.queue, desk.slot_room_urls, desk.feed_fill_candidates, desk._publish)}
+    loose = [n for n in ("slot_room_urls", "feed_fill_candidates", "_publish") if "ig_floor()" not in src[n]]
+    loose += [n for n, text in src.items() if 'CONFIG["min_score"]' in text]
+    if "slot_room_urls(" not in src["queue"]:
+        loose.append("queue")
+    if loose:
+        return False, f"{', '.join(loose)} does not apply ig_floor()"
+    since = ctx.now - timedelta(hours=WINDOW_HOURS)
+    feed = [(desk._stamp(p["published"]), p) for p in ctx.posts if _live(p) and p.get("tier") == "instagram" and p.get("status") == "published"
+            and desk._stamp(p.get("published") or "")]
+    under = []
+    for t, p in feed:
+        if t < since or (p.get("score") or 0) >= configured:
+            continue
+        waiting = [q for q in ctx.posts if _live(q) and q["id"] != p["id"] and (q.get("score") or 0) >= configured and q.get("topic") != "Sport"
+                   and t - timedelta(hours=12) <= (desk._stamp(q.get("created") or "") or t + timedelta(days=1)) <= t
+                   and not (q.get("tier") == "instagram" and q.get("status") in ("published", "queued")) and desk.social_allowed(q)
+                   and q.get("status") in ("web", "published")]
+        under.append((p, len(waiting)))
+    bad = [(p, n) for p, n in under if n]
+    if bad:
+        named = ", ".join("%s (%.2f, %d waiting)" % (p["id"], p["score"], n) for p, n in bad[:3])
+        return False, (f"{len(bad)} Instagram post(s) in the last {WINDOW_HOURS} h went out under the floor {configured} while a social-allowed story above it "
+                       f"waited: {named}")
+    return True, (f"the applied floor is the configured {configured} (queue, slot fill and publish step read it); "
+                  f"{len(feed)} Instagram feed posts in the history, {len(under)} under the floor in the last {WINDOW_HOURS} h, none with a better story waiting")
+
+
+CHECKS = {"1c": check_1c, "4a": check_4a, "5b": check_5b, "4f": check_4f, "5a": check_5a, "5c": check_5c, "5e": check_5e, "5f": check_5f}
