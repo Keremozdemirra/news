@@ -73,6 +73,25 @@ class Pacing(Tmp):
         with mock.patch.object(desk, "now", return_value=base.replace(hour=5)):
             self.assertEqual(desk.feed_room(), 0)  # before the day's first slot
 
+    def test_yesterdays_late_posts_do_not_close_this_mornings_slots(self):
+        """2 Dec 2026: six feed posts in the rolling 24 hours (one at 23:42, off its slot) shut the 07:00 slot until 10:11."""
+        today = datetime(2026, 12, 2, 7, 5, tzinfo=timezone.utc)
+        for n, hm in enumerate(["10:11", "12:20", "14:01", "17:30", "21:00", "23:42"]):
+            h, m = map(int, hm.split(":"))
+            self.write_post(f"y{n}", status="published", tier="instagram",
+                            published=(today - timedelta(days=1)).replace(hour=h, minute=m).isoformat())
+        with mock.patch.object(desk, "now", return_value=today):
+            self.assertEqual(desk.feed_room(news=True), 1)
+            self.write_post("t7", status="published", tier="instagram", published=today.isoformat())
+            self.assertEqual(desk.feed_room(news=True), 0)  # the 07:00 slot has its post
+        with mock.patch.object(desk, "now", return_value=today.replace(hour=10, minute=1)):
+            self.assertEqual(desk.feed_room(news=True), 1)
+        # the day's ceiling still holds: six posted today, the evening slot stays shut
+        for n, h in enumerate([10, 12, 14, 17, 18]):
+            self.write_post(f"d{n}", status="published", tier="instagram", published=today.replace(hour=h, minute=3).isoformat())
+        with mock.patch.object(desk, "now", return_value=today.replace(hour=20, minute=5)):
+            self.assertEqual(desk.feed_room(), 0)
+
     def test_no_burst_of_feed_posts(self):
         # a queue run every few minutes through the day: only one post per slot, six in all, however many stories wait
         day = desk.now().replace(hour=0, minute=0, second=0, microsecond=0)

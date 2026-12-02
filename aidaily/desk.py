@@ -3250,16 +3250,18 @@ def feed_room(news=False):
     (desk.json platform_slots_utc "instagram", 30 Nov) it is 1 when the current slot has taken nothing and 0 otherwise:
     one feed post per slot, so six a day cannot go out in a morning burst. Queued feed posts hold the slot until they are
     published. `news` leaves out the slot held for the data carousel. Without slots, instagram_feed_daily_max less
-    those published in the last 24 hours and those queued; with them it is also the ceiling for the rolling 24 hours."""
-    cut = now() - timedelta(hours=24)
-    feed = _feed_posts()
-    rolling = sum(1 for p in feed if p.get("status") == "published" and (_stamp(p.get("published", "")) or cut) > cut)
-    rolling += sum(1 for p in feed if p.get("status") == "queued")
-    left = max(0, CONFIG.get("instagram_feed_daily_max", 99) - rolling)
+    those published in the last 24 hours and those queued. With slots the ceiling counts the UTC day instead: one post per
+    slot already stops a burst, and a rolling 24 hours let one late post (1 Dec 23:42) and the day's 10:11 post shut the
+    next morning's 07:00 and 10:00 slots (2 Dec). Meta's own limit is api_daily_limit, checked in daily_cap()."""
+    t = now()
     hours = sorted((CONFIG.get("platform_slots_utc") or {}).get("instagram") or [])
+    cut = t.replace(hour=0, minute=0, second=0, microsecond=0) if hours else t - timedelta(hours=24)
+    feed = _feed_posts()
+    used = sum(1 for p in feed if p.get("status") == "published" and (_stamp(p.get("published", "")) or cut) >= cut)
+    used += sum(1 for p in feed if p.get("status") == "queued")
+    left = max(0, CONFIG.get("instagram_feed_daily_max", 99) - used)
     if not hours:
         return left
-    t = now()
     began = [h for h in hours if h <= t.hour]
     if not began or (news and _carousel_slot_held(hours, t) == began[-1]):
         return 0
