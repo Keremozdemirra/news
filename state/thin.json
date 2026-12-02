@@ -3,18 +3,6 @@
   "at": "2026-12-01T20:11:46+00:00",
   "n": 2
  },
- "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-01T16:56:00+00:00",
-  "n": 2
- },
- "https://www.bloomberg.com/news/articles/2026-12-01/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan": {
-  "at": "2026-12-01T16:56:00+00:00",
-  "n": 1
- },
- "https://businessday.ng/news/article/niger-state-raises-n70bn-bond-at-24-interest-to-fund-infrastructure-projects/": {
-  "at": "2026-12-01T16:56:00+00:00",
-  "n": 1
- },
  "https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss": {
   "at": "2026-12-01T17:29:24+00:00",
   "n": 7
@@ -220,7 +208,7 @@
   "n": 1
  },
  "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/": {
-  "at": "2026-12-02T10:46:39+00:00",
+  "at": "2026-12-02T17:02:07+00:00",
   "n": 1
  },
  "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video": {
@@ -537,6 +525,26 @@
  },
  "https://www.channelnewsasia.com/business/scary-pace-ai-needs-more-intelligent-oversight-less-self-policing-says-kraft-heinz-ceo-6599781": {
   "at": "2026-12-02T16:25:01+00:00",
+  "n": 1
+ },
+ "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html": {
+  "at": "2026-12-02T17:02:07+00:00",
+  "n": 3
+ },
+ "https://www.channelnewsasia.com/business/nigeria-lawmakers-launch-probe-chinese-retailers-over-threat-local-trade-jobs-6599906": {
+  "at": "2026-12-02T17:02:07+00:00",
+  "n": 1
+ },
+ "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html": {
+  "at": "2026-12-02T17:02:07+00:00",
+  "n": 1
+ },
+ "https://businessday.ng/companies/article/dangote-refinery-q3-export-earnings-rise-104-to-n7-8trn-on-increased-output/": {
+  "at": "2026-12-02T17:02:07+00:00",
+  "n": 1
+ },
+ "https://www.techmeme.com/261202/p19#a261202p19": {
+  "at": "2026-12-02T17:02:07+00:00",
   "n": 1
  }
 }

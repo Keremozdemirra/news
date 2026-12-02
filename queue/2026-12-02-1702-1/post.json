@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-02-1702-1",
+ "batch": "2026-12-02-1702",
+ "n": 1,
+ "created": "2026-12-02T17:02:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Google Head Office Kondapur Hyderabad.jpg",
+   "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Kavali Chandrakanth KCK",
+    "licence": "CC0",
+    "file": "Google Head Office Kondapur Hyderabad.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+    "title": "Google Head Office Kondapur Hyderabad",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 5,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google plans to invest $17 billion in a Georgia data center campus\n\nAlphabet's Google plans to put the money into a new campus that expands its footprint in the state. Technology companies are putting billions of dollars into infrastructure to support artificial intelligence.\n\nReported by Bloomberg; CNA.\n\nSend this to a colleague who follows this sector.\n\n#google\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
+  "https://www.channelnewsasia.com/business/google-invest-17-billion-in-new-georgia-data-center-campus-6599841"
+ ],
+ "headlines": [
+  "Google plans to invest $17 billion in a Georgia data center campus"
+ ],
+ "cover": "Google plans $17 billion Georgia data center campus",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "score": 8.627,
+ "figure": "$17B",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Google",
+  "Alphabet Inc."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Alphabet's Google plans to put the money into a new campus that expands its footprint in the state.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Technology companies are putting billions of dollars into infrastructure to support artificial intelligence.",
+ "supported": "0ae933166f53",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-02T16:07:35+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-02T16:40:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "$17 billion",
+    "quote": "Google Investing $17 Billion in New Georgia Data Center Campus.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
+  "https://www.channelnewsasia.com/business/google-invest-17-billion-in-new-georgia-data-center-campus-6599841"
+ ],
+ "credit": "Photo: Kavali Chandrakanth KCK, CC0, via Wikimedia Commons",
+ "credit_file": "Google Head Office Kondapur Hyderabad.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Kavali Chandrakanth KCK",
+  "licence": "CC0",
+  "file": "Google Head Office Kondapur Hyderabad.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Head_Office_Kondapur_Hyderabad.jpg",
+  "title": "Google Head Office Kondapur Hyderabad",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T17:02:12+00:00",
+ "story": ""
+}
