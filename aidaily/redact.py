@@ -13,10 +13,24 @@ message into "<secret>ssage". Short values are identifiers, not credentials.
 import os
 import re
 import urllib.parse
+from pathlib import Path
 
+# The floor: names scrubbed even when no workflow file can be read. The full list is derived (secret_names()): a hand list
+# missed ELEVENLABS_API_KEY, BUTTONDOWN_API_KEY and the YT_* credentials until 2026-12-02, though every workflow declared them.
 SECRET_ENV = ("IG_TOKEN", "THREADS_TOKEN", "FB_PAGE_TOKEN", "BSKY_APP_PASSWORD", "TG_BOT_TOKEN",
               "CLAUDE_CODE_OAUTH_TOKEN", "GITHUB_TOKEN", "GH_TOKEN", "EIA_API_KEY", "SECRETS_PAT")
 MIN_LEN = 12
+WORKFLOWS = Path(__file__).resolve().parent.parent / ".github" / "workflows"
+
+# a name that holds a credential, wherever it was declared
+CREDENTIAL_NAME = re.compile(r"(^|_)(TOKEN|SECRET|PASSWORD|PASSWD|PAT|PASSPHRASE|CREDENTIALS?|API_?KEY|PRIVATE_?KEY|ACCESS_?KEY)(_|$)|_KEY$")
+# declared as secrets but public identifiers or handles: replacing them would damage committed records (a Page id sits in
+# every Facebook post URL); the ones shorter than MIN_LEN are ignored anyway
+IDENTIFIER_NAME = re.compile(r"(_ID|_HANDLE|_CHANNEL)$")
+# an environment variable named like a credential that holds something else (ACTIONS_ID_TOKEN_REQUEST_URL)
+NOT_CREDENTIAL = re.compile(r"(_URL|_URI|_PATH|_FILE|_DIR|_NAME|_ID|_HANDLE|_CHANNEL)$")
+_SECRET_REF = re.compile(r"\bsecrets\.([A-Za-z_][A-Za-z0-9_]*)")
+_ENV_LINE = re.compile(r"^\s*([A-Za-z_][A-Za-z0-9_]*):\s*.*\$\{\{[^}]*\bsecrets\.")
 
 PATTERNS = (
     # Meta tokens: EAA... (Facebook/Instagram), IGAA/IGQV... (Instagram login), THAA/THQV... (Threads)
@@ -43,9 +57,46 @@ def register(value):
         _DERIVED.add(value)
 
 
-def values(environ=None):
+def declared(workflows=None):
+    """{names} every workflow declares as a secret: the secret behind each `secrets.NAME` reference and the environment
+    variable each one is handed to (the two can differ). Read from the files, so a secret added to a workflow is scrubbed
+    from that commit on. Comment lines are skipped."""
+    names = set()
+    for f in sorted(Path(workflows or WORKFLOWS).glob("*.yml")):
+        try:
+            text = f.read_text()
+        except OSError:
+            continue
+        for line in text.splitlines():
+            line = re.sub(r"(^|\s)#.*$", "", line)
+            names.update(_SECRET_REF.findall(line))
+            m = _ENV_LINE.match(line)
+            if m:
+                names.add(m.group(1))
+    return names
+
+
+_DECLARED = None
+
+
+def secret_names(environ=None, workflows=None):
+    """The environment variable names whose values are scrubbed: the floor, every declared secret that holds a credential
+    (not an identifier), and any variable in the environment named like a credential."""
+    global _DECLARED
+    if workflows is not None:
+        found = declared(workflows)
+    else:
+        if _DECLARED is None:
+            _DECLARED = declared()
+        found = _DECLARED
     environ = os.environ if environ is None else environ
-    got = {environ.get(k, "").strip() for k in SECRET_ENV} | _DERIVED
+    names = set(SECRET_ENV) | {n for n in found if not IDENTIFIER_NAME.search(n)}
+    return names | {n for n in environ if CREDENTIAL_NAME.search(n) and not NOT_CREDENTIAL.search(n)}
+
+
+def values(environ=None, workflows=None):
+    environ = os.environ if environ is None else environ
+    got = {environ.get(k, "").strip() for k in secret_names(environ, workflows)} | _DERIVED
     return sorted((v for v in got if len(v) >= MIN_LEN), key=len, reverse=True)
 
 
