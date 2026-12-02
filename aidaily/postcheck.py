@@ -15,7 +15,8 @@ from . import copy as C
 
 # a word before a full stop that does not end a sentence: "Apple Inc. said", "Sen. Warren"
 ABBR = {"inc", "corp", "co", "ltd", "llc", "plc", "jr", "sr", "st", "no", "vs", "etc", "approx", "gov", "sen", "rep",
-        "mr", "mrs", "ms", "dr", "prof", "gen", "lt", "col", "capt", "sgt", "dept", "univ", "est", "fig"}
+        "mr", "mrs", "ms", "dr", "prof", "gen", "lt", "col", "capt", "sgt", "dept", "univ", "est", "fig",
+        "bros"}  # "Warner Bros. before Netflix" (2026-11-30-2015-2) is not a lowercase start
 LOWER_START = re.compile(r"\b([A-Za-z][A-Za-z'’-]*)([.!?])[\"”’)]?\s+([a-z])")
 
 

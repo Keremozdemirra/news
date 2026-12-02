@@ -261,7 +261,7 @@ class RetryAfterAGateFix(Tmp):
             return desk.reaudit_held()
 
     def test_an_audit_change_bumps_the_audit_version_not_the_visual_gate(self):
-        self.assertEqual((desk.gate_version(), desk.AUDIT_VERSION), (3, 4))
+        self.assertEqual((desk.gate_version(), desk.AUDIT_VERSION), (3, 5))
 
     def test_a_card_held_under_an_older_gate_gets_its_tries_back_once(self):
         path = self.held("a")
