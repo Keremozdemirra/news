@@ -161,3 +161,22 @@ class Audit(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Namesake(unittest.TestCase):
+    """2 Dec 2026: Jensen Huang's face went out on Instagram over "firms tied to Alice Huang"."""
+    def test_another_person_with_the_surname_is_named(self):
+        from aidaily import entities as E
+        self.assertEqual(E.namesake("Jensen", "Huang", "Nvidia AI servers at firms tied to Alice Huang"), "Alice Huang")
+        self.assertEqual(E.namesake("Donald", "Trump", "Eric Trump launches a fund"), "Eric Trump")
+        self.assertFalse(E.person_named("Jensen Huang Stanford 2026.jpg", "Servers at firms tied to Alice Huang"))
+
+    def test_the_same_person_is_not_a_namesake(self):
+        from aidaily import entities as E
+        for first, last, text in [("Jensen", "Huang", "Nvidia's Huang warns. CEO Huang said"),
+                                  ("Jensen", "Huang", "Nvidia CEO Jensen Huang and his sister Alice Huang"),
+                                  ("Elon", "Musk", "Tesla Musk pay package"),
+                                  ("Chris", "Hollen", "Senator Van Hollen says"),
+                                  ("Raffaele", "Fitto", "Vice-President Fitto said"),
+                                  ("Donald", "Trump", "Officials brief Trump in Washington. Trump's aides")]:
+            self.assertEqual(E.namesake(first, last, text, name_words=["Chris", "Van", "Hollen"] if last == "Hollen" else ()), "", text)

@@ -1423,6 +1423,14 @@ def audit(post):
     if pf and ld and (post.get("person") or not R.T.in_headline(ld.get("company", ""), head_.lower())
                       or leaders.for_story({"headline": head_, "company": post.get("company", "")})[0] != ld.get("name")):
         photo_problem(f"photo of {ld.get('name')} as the face of {ld.get('company')}, which the headline does not name alone")
+    # any photo of a named person: the story must not give that surname to someone else (2 Dec 2026, Jensen Huang's
+    # face over "firms tied to Alice Huang" went out on Instagram)
+    face = (ld or {}).get("name") or (post.get("person") if post.get("photo_kind") == "person" else "")
+    if pf and face and len(face.split()) >= 2:
+        other = E.namesake(face.split()[0], face.split()[-1], ". ".join([head_, post.get("dek", ""), post.get("body", "")]),
+                           name_words=face.split())
+        if other:
+            photo_problem(f"photo of {face}, but the story names {other}")
     if pf and post.get("photo_kind") == "person" and not post.get("person") and not ld \
             and not E.person_named(pf, " ".join([head_, post.get("dek", ""), post.get("body", "")])):
         photo_problem(f"photo {pf!r} is of a person the story does not name")

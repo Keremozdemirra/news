@@ -781,7 +781,39 @@ def person_named(file_, text):
         elif run:
             break
     low = (text or "").lower()
+    # a surname match is not enough when the text gives that surname to someone else ("Alice Huang" under a photo of
+    # Jensen Huang, 2 Dec 2026): the face is read as the other person's
+    # any later word of the run may be the surname ("Jensen Huang Stanford 2026"): each is checked
+    if len(run) >= 2 and any(namesake(run[0], w, text, name_words=run) for w in run[1:] if len(w) >= 3):
+        return False
     return any(len(w) >= 4 and re.search(r"(?<![a-z])" + re.escape(w.lower().rstrip(".")) + r"(?![a-z])", low) for w in run)
+
+
+_NAME_TITLES = {"ceo", "chief", "president", "chairman", "chairwoman", "chair", "founder", "boss", "executive", "mr", "ms",
+                "mrs", "dr", "sir", "dame", "billionaire", "cfo", "coo", "cto", "senator", "sen", "rep", "governor", "gov",
+                "minister", "premier", "judge", "justice", "general", "gen", "king", "queen", "prince", "princess", "pope"}
+
+
+def namesake(first, last, text, name_words=()):
+    """The other person's name ("Alice Huang") when `text` puts a different given name before the surname `last` and
+    never names `first last` itself, else ''. A possessive, a title or a company before the surname ("Nvidia's Huang",
+    "CEO Huang") points at the same person."""
+    text = text or ""
+    if re.search(rf"\b{re.escape(first)}\s+(?:[A-Z]\.\s+)?{re.escape(last)}\b", text):
+        return ""
+    for m in re.finditer(rf"\b([A-Z][a-z][\w'’-]*)\s+{re.escape(last)}\b", text):
+        word = m.group(1)
+        if (word == first or re.search(r"['’]s?$", word) or word.split("-")[-1].lower() in _NAME_TITLES
+                or BRANDS.fullmatch(word) or PLACES.fullmatch(word.lower())
+                # part of the person's own name ("Chris Van Hollen": the run before "Hollen" is "Van")
+                or word.lower() in {w.lower() for w in name_words}):
+            continue
+        # a company or place before the surname reads as context ("Nvidia Huang", "Taiwan's Huang"): only a word that
+        # looks like a given name counts, i.e. one the text never uses as a name on its own elsewhere
+        if re.search(rf"\b{re.escape(word)}\b(?!\s+{re.escape(last)})", text):
+            continue
+        return f"{word} {last}"
+    return ""
 
 
 def foreign_brand(text, allow, own=""):
