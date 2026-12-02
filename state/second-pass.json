@@ -935,6 +935,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:34:46+00:00",
+   "checked": 8,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:37:11+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2119,6 +2131,24 @@
    "why": "drops 'third-quarter' period and N7.8trn figure",
    "verdict": "cover dropped",
    "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
+   "headline": "US Senate unanimously passes bill to force release of more Epstein files",
+   "claim": "C",
+   "text": "Senate unanimously votes to release more Epstein files",
+   "why": "Cover says Senate releases files; bill forces DOJ to release",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:34:46+00:00"
+  },
+  {
+   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+   "headline": "Many deepfake nude apps stay available in Europe despite ban",
+   "claim": "C",
+   "text": "Many deepfake nude apps remain available despite ban",
+   "why": "Drops 'in Europe', broadening the scope of the ban",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:34:46+00:00"
   }
  ]
 }
