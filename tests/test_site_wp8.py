@@ -103,8 +103,17 @@ class Bodies(unittest.TestCase):
     def test_house_estonia_and_a_party_are_not_companies(self):
         for name in ("House", "Estonia", "People's Party", "Senate", "White House", "Bank of Japan", "European Central Bank", "Labour Party"):
             self.assertFalse(site.company_like(name), name)
-        for name in ("Nvidia", "Tata Sons", "Party City", "Union Pacific", "Western Union", "Iceland Foods", "Georgia-Pacific", "Meta"):
+        for name in ("Nvidia", "Tata Sons", "Party City", "Union Pacific", "Western Union", "Iceland Foods", "Georgia-Pacific", "Meta",
+                     "Bank of America", "Bank of Montreal", "Bank of Ireland", "Bank of New York Mellon", "Congress Group",
+                     "Assembly Biosciences"):
             self.assertTrue(site.company_like(name), name)
+        # "america" is a generic word of its own (half the news carries it), so "Bank of America" alone gives no related-news key
+        for name in ("Bank of Montreal", "Bank of Ireland"):
+            self.assertNotEqual(site._entity_key(name), "", name)
+
+    def test_named_central_banks_are_not_companies(self):
+        for name in ("Bank of England", "Bank of Canada", "Bank of Korea", "the Bank of Japan"):
+            self.assertFalse(site.company_like(name), name)
 
     def test_a_country_with_a_ticker_or_logo_is_the_company(self):
         self.assertTrue(site.company_like("Iceland", [{"logo_names": ["Iceland"]}]))

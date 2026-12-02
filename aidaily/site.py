@@ -1346,10 +1346,11 @@ def mentions(name, p):
 # The writer's company tag also holds what a story is about when it is no company: a legislature, a country, a party, a central bank.
 # They are subjects, not companies: /week/ ranked "House" and "Estonia" under "Companies ranked by how many articles named them"
 # and each had a /c/ page (2026-12-02). A country that carries a ticker or a logo on one of its stories is still taken as the company
-# ("Iceland" the grocer); the rest never is.
+# ("Iceland" the grocer); the rest never is. Central banks are listed by name: "Bank of America" and "Bank of Montreal" are companies.
 BODIES = re.compile(r"^(?:the )?(?:house|senate|congress|parliament|white house|kremlin|pentagon|government|cabinet|commons|lords|"
                     r"supreme court|bundestag|knesset|duma|nato|opec|imf|wto|who|ecb|federal reserve|(?:european )?central bank|"
-                    r"bank of \w+|european (?:union|commission|parliament))$|\b(?:party|coalition|parliament|senate|congress|ministry|"
+                    r"bank of (?:japan|england|canada|korea|china|france|italy|spain|israel|russia|india|mexico|brazil|"
+                    r"thailand|indonesia|international settlements|the philippines)|european (?:union|commission|parliament))$|\b(?:party|coalition|parliament|senate|congress|ministry|"
                     r"government|assembly|legislature)$", re.I)
 
 

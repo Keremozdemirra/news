@@ -103,7 +103,7 @@ def _indexing(t):
     from . import site
     try:
         return site.indexing(site.published(), t)
-    except (KeyError, ValueError, TypeError):  # a post without the fields a page needs: the status must still be written
+    except (KeyError, ValueError, TypeError, AttributeError):  # a post without the fields a page needs: the status must still be written
         return None
 
 
