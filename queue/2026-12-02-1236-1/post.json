@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-02-1236-1",
+ "batch": "2026-12-02-1236",
+ "n": 1,
+ "created": "2026-12-02T12:36:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Trocadero pic1.jpg",
+   "credit": "Photo: AlfvanBeem, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "AlfvanBeem",
+    "licence": "CC0",
+    "file": "Trocadero pic1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Trocadero_pic1.jpg",
+    "title": "Trocadero pic1",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Britain says it will sanction a Russian rival to Starlink\n\nSpaceX · World\n\nEd Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrives at a meeting of Nato foreign secretaries. The target is a satellite system described as Russia's answer to Starlink.\n\nReported by BBC.\n\nSend this on if you follow Ukraine support or Russia sanctions.\n\n#spacex\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Britain says it will sanction a Russian rival to Starlink"
+ ],
+ "cover": "Britain says it will sanction Russian Starlink rival",
+ "share_for": "if you follow Ukraine support or Russia sanctions",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "Trocadero pic1.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Trocadero pic1.jpg",
+ "score": 8.311,
+ "figure": "",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "British Labour politician, UK minister",
+ "image_query": "Starlink satellites",
+ "orgs": [
+  "SpaceX",
+  "Nato"
+ ],
+ "venue": "NATO",
+ "logo_names": [],
+ "dek": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrives at a meeting of Nato foreign secretaries.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The target is a satellite system described as Russia's answer to Starlink.",
+ "supported": "6f2d9106592d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-02T11:20:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: AlfvanBeem, CC0, via Wikimedia Commons",
+ "credit_file": "Trocadero pic1.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "AlfvanBeem",
+  "licence": "CC0",
+  "file": "Trocadero pic1.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Trocadero_pic1.jpg",
+  "title": "Trocadero pic1",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T12:36:47+00:00",
+ "story": ""
+}

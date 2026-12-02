@@ -827,6 +827,18 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T12:35:17+00:00",
+   "checked": 9,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T12:37:18+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1795,6 +1807,41 @@
    "text": "VinFast's quarterly revenue hits a record",
    "why": "dek and report are empty; record revenue unstated",
    "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+   "headline": "Oil gains about 1%",
+   "claim": "C",
+   "text": "Oil gains about 1% after Hormuz shipping attacks",
+   "why": "adds 'after Hormuz shipping attacks', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T12:35:17+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261202/p7#a261202p7",
+   "headline": "UK Supreme Court overturns order for Apple to pay Optis $502 million",
+   "claim": "S2",
+   "text": "The UK Supreme Court decided the case on Wednesday.",
+   "why": "sources tie Wednesday to Apple's overturning, not the court",
+   "at": "2026-12-02T12:35:17+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
+   "headline": "US Supreme Court hears challenges to semiautomatic weapon bans",
+   "claim": "C",
+   "text": "US Supreme Court hears semiautomatic weapon ban cases",
+   "why": "drops 'challenges to', changing what the cases are",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T12:35:17+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/vinfast-posts-record-quarterly-revenue-ev-deliveries-double-6599216",
+   "headline": "VinFast's quarterly revenue hits a record",
+   "claim": "C",
+   "text": "VinFast revenue hits record as EV deliveries double",
+   "why": "adds 'as EV deliveries double', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T12:35:17+00:00"
   }
  ]
 }
