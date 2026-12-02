@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-02-1939-2",
+ "batch": "2026-12-02-1939",
+ "n": 2,
+ "created": "2026-12-02T19:39:16+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SEC issues proxy voting guidance for investment advisers\n\nThe Commission's supplementary guidance falls under the Investment Advisers Act of 1940 and covers advisers' proxy voting duties.\n\nReported by US SEC.\nFull article and sources: boardread.news/s/2026-12-02-1939-2\n\nSend this to a colleague who follows markets.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+ ],
+ "headlines": [
+  "SEC issues proxy voting guidance for investment advisers"
+ ],
+ "cover": "SEC issues proxy voting guidance for advisers",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "score": 9.796,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Securities and Exchange Commission headquarters",
+ "orgs": [
+  "Securities and Exchange Commission"
+ ],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [],
+ "dek": "The Commission's supplementary guidance falls under the Investment Advisers Act of 1940 and covers advisers' proxy voting duties.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "03d3d8a432e4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-02T18:15:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 4.0",
+  "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Securities_and_Exchange_Commission_%28SEC%29_%2855266859043%29.jpg",
+  "title": "United States Securities and Exchange Commission (SEC) (55266859043)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

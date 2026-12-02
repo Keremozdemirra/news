@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-02-1939-3",
+ "batch": "2026-12-02-1939",
+ "n": 3,
+ "created": "2026-12-02T19:39:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Ford World Headquarters from sidewalk, against sun.jpg",
+   "credit": "Photo: 42-BRT, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "42-BRT",
+    "licence": "CC BY 4.0",
+    "file": "Ford World Headquarters from sidewalk, against sun.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ford_World_Headquarters_from_sidewalk%2C_against_sun.jpg",
+    "title": "Ford World Headquarters from sidewalk, against sun",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1279 of 1350)",
+  "detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1310 of 1350)",
+  "detail slide: ink within 72 px of the bottom edge: 1276 px at x 815 to 1006, y 1285 to 1303",
+  "detail slide: ink in the margin: 135 of 19612 margin pixels are not the ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ford to close Cologne plant by mid-2028, losing 2,300 jobs\n\nFord · Business\n\nClosing the Niehl plant ends nearly 100 years of Ford car production in Germany, with the loss of 2,300 jobs. Ford announced the closure on Tuesday, with production ending by June 2028.\n\nEarlier on BoardRead: On 1 Dec: Ford to end car production in Germany, cutting 2,300 jobs.\n\nReported by DW; The Guardian; BBC; CNBC.\nFull article and sources: boardread.news/s/2026-12-02-1939-3\n\nSend this on if you work in Germany's auto industry or supply Ford.\n\n#ford #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+  "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
+  "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+ ],
+ "headlines": [
+  "Ford to close Cologne plant by mid-2028, losing 2,300 jobs"
+ ],
+ "share_for": "if you work in Germany's auto industry or supply Ford",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Ford World Headquarters from sidewalk, against sun.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Ford World Headquarters from sidewalk, against sun.jpg",
+ "score": 9.541,
+ "figure": "2,300",
+ "company": "Ford",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Ford Cologne plant",
+ "orgs": [
+  "Ford"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Closing the Niehl plant ends nearly 100 years of Ford car production in Germany, with the loss of 2,300 jobs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ford announced the closure on Tuesday, with production ending by June 2028. The Cologne Niehl plant produces two electric vehicles for Ford and used to build the Fiesta. Ford will take charges of up to $2.2 billion, CNBC reported.",
+ "supported": "f1cbe0044fc6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "DW",
+  "The Guardian",
+  "BBC",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-01T12:52:57+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-01T13:54:09+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-01T15:07:46+00:00"
+  ],
+  [
+   "DW",
+   "2026-12-02T15:17:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-1251-2/",
+  "ref": "2026-12-01-1251-2",
+  "text": "On 1 Dec: Ford to end car production in Germany, cutting 2,300 jobs."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "2,300",
+    "quote": "… shut Cologne plant with loss of 2,300 jobs amid Chinese competition and …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 36,
+    "s": "100",
+    "quote": "US automaker Ford built cars in Cologne for nearly 100 years.",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 98,
+    "s": "2,300",
+    "quote": "… shut Cologne plant with loss of 2,300 jobs amid Chinese competition and …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 202,
+    "s": "$2.2 billion",
+    "quote": "… take up to $2.2 billion in charges.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
+  "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+  "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+ ],
+ "credit": "Photo: 42-BRT, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Ford World Headquarters from sidewalk, against sun.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "42-BRT",
+  "licence": "CC BY 4.0",
+  "file": "Ford World Headquarters from sidewalk, against sun.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ford_World_Headquarters_from_sidewalk%2C_against_sun.jpg",
+  "title": "Ford World Headquarters from sidewalk, against sun",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1279 of 1350)",
+  "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1310 of 1350)",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 1276 px at x 815 to 1006, y 1285 to 1303",
+  "visual gate: detail slide: ink in the margin: 135 of 19612 margin pixels are not the ground"
+ ]
+}

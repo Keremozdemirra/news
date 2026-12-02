@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-02-1939-5",
+ "batch": "2026-12-02-1939",
+ "n": 5,
+ "created": "2026-12-02T19:39:37+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU regulators say AI firms will likely face financial supervision\n\nEU regulators say AI companies will likely come under the bloc's financial supervision.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-02-1939-5\n\nSend this on if you run or fund an AI company.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQS16OExKbktTWmg0N0x5TWdpQTN1OERvQ1A4bjljbHlzM3VuTGJwaTBveXVMdWN1UlFZeE5KX0piLXA1RXA5R2I2c3o3WnhJT2FRMWRtN1pYb0FtNzV4LVY3XzZuUlNXVDg4dTF2clJiNmw3SUZkcGZqVVlScFBEZzNYZ3ItN1dkVmNHRHV3ZXoycERsLXJuLUJhVjhIcnhZRkZENzNPZ3ZPZw?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF?oc=5",
+  "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981"
+ ],
+ "headlines": [
+  "EU regulators say AI firms will likely face financial supervision"
+ ],
+ "share_for": "if you run or fund an AI company",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.21,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Berlaymont building",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "EU regulators say AI companies will likely come under the bloc's financial supervision.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "5488a6266a5b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-02T17:10:56+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-02T17:24:29+00:00"
+  ],
+  [
+   "WTVB",
+   "2026-12-02T17:41:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
