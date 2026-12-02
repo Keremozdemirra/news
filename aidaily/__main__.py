@@ -296,8 +296,10 @@ def main(argv=None):
     pb2 = sub.add_parser("provenance-backfill", help="trace the figures of the last DAYS days of articles (switch growth.provenance)")
     pb2.add_argument("--days", type=int, default=7)
     pb2.add_argument("--dry", action="store_true", help="count only, write nothing")
-    dl = sub.add_parser("delete", help="delete posts or stories by queue id, and mark them deleted")
+    dl = sub.add_parser("delete", help="take posts down from Instagram by queue id: stories through the API, feed posts marked for the owner to delete in the app")
     dl.add_argument("ids", nargs="+")
+    dl.add_argument("--confirmed", action="store_true",
+                    help="the owner deleted these feed posts in the app: check each permalink logged out and mark the record deleted")
     args = p.parse_args(argv)
     # the Action logs are public: nothing this run prints may carry a secret, whatever printed it
     from . import redact
@@ -308,7 +310,7 @@ def main(argv=None):
         server.serve(args.port)
         return 0
     if args.cmd == "delete":
-        from . import desk
+        from . import desk, withdraw
         from .instagram import Client
         c = Client()
         failed = 0
@@ -319,19 +321,19 @@ def main(argv=None):
                 failed += 1
                 continue
             post = desk._load(path, {})
-            mid = post.get("media_id")
-            # one refused id (Meta answers code 10 for posts the app may not delete) must not stop the others
+            # one refused id must not stop the others; a feed post is never sent a DELETE (Meta refuses it): it is marked
+            # and the owner gets the alarm below with the permalink and the step
             try:
-                ok = c.delete(mid) if mid else False
-                if post.get("story_id"):
-                    c.delete(post["story_id"])
+                state, lines = withdraw.instagram_takedown(post, c, confirmed=args.confirmed)
             except Exception as e:  # noqa: BLE001
-                ok = False
-                print(f"{pid}: Instagram refused the delete: {str(e)[:200]}; delete it in the app, then mark it deleted")
-            post.update(status="deleted" if ok else post.get("status"), deleted=desk.now().isoformat(timespec="seconds") if ok else None)
+                state, lines = "failed", [f"{pid}: takedown failed: {str(e)[:200]}"]
             desk._save(path, post)
-            print(f"{pid}: {'deleted' if ok else 'not deleted'}")
-            failed += not ok
+            for line in lines:
+                print(line)
+            if state != "done":
+                failed += 1
+                # a GitHub annotation on a failed run: the run's e-mail and the Actions page carry the permalink and the step
+                print(f"::error title=Instagram takedown needed for {pid}::{lines[-1] if lines else 'see the log'}")
         return 1 if failed else 0
     if args.cmd == "crosspost":
         from . import desk

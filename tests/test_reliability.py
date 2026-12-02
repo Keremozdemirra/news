@@ -421,24 +421,50 @@ class Health(Tmp):
 
 
 class DeleteCommand(Tmp):
-    def test_a_refused_delete_does_not_stop_the_others(self):
-        self.post("a", media_id="m1")
-        self.post("b", media_id="m2")
+    def run_delete(self, client, *ids):
+        out = io.StringIO()
+        with mock.patch("aidaily.instagram.Client", client), mock.patch.object(sys, "stdout", out), mock.patch.object(sys, "stderr", io.StringIO()):
+            rc = cli.main(["delete", *ids])
+        return rc, out.getvalue()
+
+    def test_a_feed_post_is_never_sent_a_delete_and_the_others_still_run(self):
+        # run 46839456984 (2026-12-02): Meta refuses DELETE on feed media; the desk marks the post and raises the alarm instead
+        self.post("a", media_id="m1", permalink="https://www.instagram.com/p/AAA/")
+        self.post("b", media_id="m2", kind="story")
+        self.post("c", media_id="m3", kind="story")
+        calls = []
 
         class C:
             def __init__(self, *a, **k):
                 pass
 
-            def delete(self, mid):
-                if mid == "m1":
+            def delete(self, mid, story):
+                calls.append((mid, story))
+                if mid == "m2":
                     raise RuntimeError("HTTP 400 code 10")
                 return True
-        with mock.patch("aidaily.instagram.Client", C), mock.patch.object(sys, "stdout", io.StringIO()), \
-                mock.patch.object(sys, "stderr", io.StringIO()):
-            rc = cli.main(["delete", "a", "b"])
+        rc, out = self.run_delete(C, "a", "b", "c")
         self.assertEqual(rc, 1)
-        self.assertEqual(json.loads((desk.QUEUE / "b" / "post.json").read_text())["status"], "deleted")
-        self.assertEqual(json.loads((desk.QUEUE / "a" / "post.json").read_text())["status"], "published")
+        self.assertEqual(calls, [("m2", True), ("m3", True)])  # nothing was asked for the feed post
+        read = lambda i: json.loads((desk.QUEUE / i / "post.json").read_text())  # noqa: E731
+        self.assertEqual((read("a")["status"], read("a")["takedown"]["state"]), ("published", "manual"))
+        self.assertEqual((read("b")["status"], read("b")["takedown"]["state"]), ("published", "manual"))
+        self.assertEqual(read("c")["status"], "deleted")
+        self.assertIn("::error title=Instagram takedown needed for a::", out)
+        self.assertIn("https://www.instagram.com/p/AAA/", out)
+
+    def test_confirmed_marks_a_feed_post_deleted_with_the_permalink_status(self):
+        self.post("a", media_id="m1", permalink="https://www.instagram.com/p/AAA/")
+
+        class C:
+            def __init__(self, *a, **k):
+                pass
+        with mock.patch("aidaily.withdraw.permalink_status", return_value=404):
+            out = io.StringIO()
+            with mock.patch("aidaily.instagram.Client", C), mock.patch.object(sys, "stdout", out), mock.patch.object(sys, "stderr", io.StringIO()):
+                rc = cli.main(["delete", "--confirmed", "a"])
+        saved = json.loads((desk.QUEUE / "a" / "post.json").read_text())
+        self.assertEqual((rc, saved["status"], saved["takedown"]["verdict"]), (0, "deleted", "gone"))
 
 
 if __name__ == "__main__":

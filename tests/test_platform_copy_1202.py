@@ -63,7 +63,9 @@ class AltFollowsThePhoto(unittest.TestCase):
 
     def test_bluesky_image_alt_is_the_headline_and_what_the_photo_shows(self):
         alt = platforms._image_alt(FORD)
-        self.assertTrue(alt.startswith("Ford to end car production in Germany, cutting 2,300 jobs. Archive photo: Ford World Headquarters"))
+        # since WP5 (audit 2026-12-02, PC-04) a file-title fallback is never alt text on a platform: no description written
+        # for this photo exists, so the alt is the headline alone
+        self.assertEqual(alt, "Ford to end car production in Germany, cutting 2,300 jobs")
         self.assertEqual(platforms._image_alt(post(headlines=["Headline"])), "Headline")
 
     def test_a_new_photo_drops_the_old_description_in_ensure_visual(self):

@@ -202,16 +202,19 @@ class WithdrawRun(Tmp):
 
             def call(self, method, params):
                 calls.append((method, params))
+                return True
 
         class TH:
             def call(self, method, path, params):
                 raise platforms.PlatformError("threads DELETE: HTTP 403")
-        rows = withdraw.run("w", delete=True, factories={"telegram": TG, "threads": TH})
+        with mock.patch.object(withdraw, "permalink_status", return_value=404):  # no network: a logged-out read of a deleted post
+            rows = withdraw.run("w", delete=True, factories={"telegram": TG, "threads": TH})
         out = {r[0]: r[3] for r in rows}
-        self.assertEqual(out["telegram"], "deleted")
+        self.assertTrue(out["telegram"].startswith("deleted (confirmed gone"))
         self.assertEqual(calls, [("deleteMessage", {"chat_id": "@boardread", "message_id": 38})])
         self.assertTrue(out["threads"].startswith("NOT deleted"))
-        self.assertIn("left to the owner", out["instagram"])
+        # a feed post cannot be deleted through the API: the row names the manual step and the run counts it as not deleted
+        self.assertTrue(out["instagram"].startswith("NOT deleted: Open https://instagram.com/p/x"))
         saved = desk._load(desk.QUEUE / "w" / "post.json", {})
         self.assertIn("removed", saved["platforms"]["telegram"])
         self.assertEqual([c[0] for c in withdraw.copies(saved)], ["threads"])  # a removed copy is never tried again

@@ -590,11 +590,19 @@ def log_link_experiment(post, fb_id):
         pass
 
 
+def image_shows_photo(post):
+    """True when the image a platform gets (the article's share card, else the first card) carries the stored photo. The share
+    card is drawn with the photo only when site.shows_photo says so, and a type, brief or number card has none. Bluesky
+    3n3mtsbpa622q (2026-12-01) described "A bulk carrier at a grain terminal" under a black type-only card."""
+    from . import site
+    return bool(post.get("photo_file")) and site.shows_photo(post)
+
+
 def _image_alt(post):
-    """Alt text for the card image: its headline, then what the photo on it shows when the post knows (photometa), never a
-    description written for an earlier photo."""
+    """Alt text for the image that is uploaded: its headline, then what the photo shows only when that image carries the
+    photo and the description is English and written for it (photometa.platform_description), never a file name."""
     from . import photometa
-    seen = photometa.photo_description(post)
+    seen = photometa.platform_description(post) if image_shows_photo(post) else ""
     return f"{_head(post)}. {seen}"[:1000] if seen else _head(post)
 
 
@@ -796,6 +804,19 @@ class Threads(Client):
                     got["reply_error"] += " | plain: " + self._scrub(str(e2))[:200]
         return got
 
+    def own_sources_reply(self, media_id):
+        """The Sources reply this account already has under its post, as {"id": ...}, or None (GET /{media-id}/replies, needs
+        threads_read_replies). A refused or unclear reply may have been published (Meta's "Fatal" -1), so a late retry looks
+        before it sends: two Sources lines under one post would be a visible error. Raises PlatformError when the
+        replies cannot be read; the caller then does not send."""
+        me = self.call("GET", self.env["THREADS_USER_ID"], {"fields": "username"}).get("username", "")
+        got = self.call("GET", f"{media_id}/replies", {"fields": "id,text,username", "reverse": "true"})
+        for r in got.get("data", []):
+            # "Sources" covers the linked line "Sources: <url>" and the plain "Sources are named and linked on <domain>" one
+            if r.get("username") == me and (r.get("text") or "").startswith("Sources"):
+                return {"id": r["id"]}
+        return None
+
     def reply(self, to_id, text):
         """A reply is a TEXT container with reply_to_id, published like any post (needs threads_manage_replies)."""
         uid = self.env["THREADS_USER_ID"]
@@ -860,6 +881,15 @@ class Facebook(Client):
     def call(self, path, params):
         return self.form("POST", f"{self.host}/{self.version}/{path}", {**params, "access_token": self.page_token()},
                          f"facebook POST {path.split('/')[-1]}")
+
+    def comment(self, post_id, text):
+        """A comment from the Page under one of its own posts: POST /{post-id}/comments with message and the Page token
+        (developers.facebook.com/docs/graph-api/reference/object/comments/; the Page token needs pages_manage_engagement).
+        Used for the correction line (corrections_push). Returns {"id": comment id}."""
+        got = self.call(f"{post_id}/comments", {"message": text})
+        if not got.get("id"):
+            raise PlatformError(f"facebook: the comment was not confirmed: {str(got)[:200]}")
+        return {"id": str(got["id"])}
 
     def check(self):
         """Reads the Page and posts nothing."""
@@ -1137,22 +1167,25 @@ class Bluesky(Client):
         """The image as the post, the story address as a link facet in the text (E085, 2026-11-30: at most
         bluesky_link_cards_daily_max link cards a day). The article's 1200x630 share image, else the first card;
         alt text is the photo's own. desk keeps a post with no photo off Bluesky once the link cards are used up."""
+        og = True
         try:
             data, ratio = self.fetch(f"{desk.CONFIG['site_url']}/og/{post['id']}.jpg"), {"width": 1200, "height": 630}
         except PlatformError:
-            data, ratio = self.fetch(_images(post)[0]), {"width": 1080, "height": 1350}
+            data, ratio, og = self.fetch(_images(post)[0]), {"width": 1080, "height": 1350}, False
         if len(data) > self.MAX_BYTES:
             raise PlatformError("bluesky image over the blob limit")
         blob = self.xrpc("com.atproto.repo.uploadBlob", None, jwt, raw=data, mime="image/jpeg")["blob"]
+        # the alt rule judges the share card; the first card is another image, so its alt is the headline alone
+        alt = _image_alt(post) if og else _head(post)  # stored on the slot: a Bluesky alt cannot be edited, so the record is the only proof of what it says
         text, facets = bluesky_video_text(post)
         record = {"$type": "app.bsky.feed.post", "text": text, "facets": facets, "langs": ["en"],
                   "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
                   "embed": {"$type": "app.bsky.embed.images", "images": [
-                      {"image": blob, "alt": _image_alt(post), "aspectRatio": ratio}]}}
+                      {"image": blob, "alt": alt, "aspectRatio": ratio}]}}
         got = self.xrpc("com.atproto.repo.createRecord",
                         {"repo": did, "collection": "app.bsky.feed.post", "record": record}, jwt)
         rkey = got["uri"].rsplit("/", 1)[-1]
-        return {"id": got["uri"], "url": f"https://bsky.app/profile/{self.env['BSKY_HANDLE']}/post/{rkey}", "format": "image"}
+        return {"id": got["uri"], "url": f"https://bsky.app/profile/{self.env['BSKY_HANDLE']}/post/{rkey}", "format": "image", "alt": alt}
 
 
 def preview_arm(post):
@@ -1397,3 +1430,99 @@ class Telegram(Client):
 
 
 CLIENTS = {"threads": Threads, "facebook": Facebook, "bluesky": Bluesky, "telegram": Telegram}
+
+
+# The Sources reply of a Threads post is sent right after the post and its outcome stored beside it (Threads._published).
+# A reply that failed there used to stay failed for ever: 2026-11-30-0843-2, 2026-11-27-2331-1 and 2026-11-28-2021-1 have no
+# Sources line under them. complete_threads_replies is the later run that finishes them.
+REPLY_MAX_TRIES = 5
+REPLY_GAP_MINUTES = 30  # between tries on one post: a platform that refused is not asked again at once
+REPLY_PER_RUN = 3       # a run never sends more than this many replies, so a backlog cannot trip Threads' rate limits
+
+
+def threads_reply_due(post, now):
+    """The Threads slot of a post that still owes its Sources reply and may be tried now, else None. Owed: the post is on
+    Threads and there is no reply: it failed, or none was ever recorded (a post found live by the duplicate check). Never owed: the post or its Threads copy was withdrawn,
+    the copy is gone, five tries are used, or the last try was less than REPLY_GAP_MINUTES ago."""
+    slot = (post.get("platforms") or {}).get("threads") or {}
+    if not slot.get("id") or slot.get("reply") or slot.get("removed") or slot.get("reply_gave_up"):
+        return None
+    # published, queued and web only: a post the desk has since held (2026-11-26-1613-1, "dek is about another company") gets no new line
+    if post.get("status") not in ("published", "queued", "web") or post.get("withdrawn"):
+        return None
+    sent = desk._stamp(slot.get("at", ""))
+    if not (slot.get("reply_error") or slot.get("reply_tries")) and sent and now - sent < timedelta(minutes=15):
+        return None  # a post just sent: its own send is still writing the reply outcome
+    if slot.get("reply_tries", 0) >= REPLY_MAX_TRIES:
+        return None
+    last = desk._stamp(slot.get("reply_at", ""))
+    if last and now - last < timedelta(minutes=REPLY_GAP_MINUTES):
+        return None
+    return slot
+
+
+def threads_reply_open(post):
+    """True when a Threads post has no Sources reply and none is on its way: the scorecard's and the status's question."""
+    slot = (post.get("platforms") or {}).get("threads") or {}
+    return bool(slot.get("id") and not slot.get("reply") and not slot.get("removed")
+                and post.get("status") in ("published", "queued", "web") and not post.get("withdrawn"))
+
+
+def _page_live(url):
+    """HTTP 200 for the story page, logged out. A page the site holds back answers 404: a reply must not link to it."""
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "boardread-desk"})
+        with urllib.request.urlopen(req, timeout=20, context=CTX) as r:
+            return r.status == 200
+    except (urllib.error.URLError, OSError):
+        return False
+
+
+def complete_threads_replies(client=None, now=None, page_live=None, limit=REPLY_PER_RUN):
+    """Sends the Sources reply that a Threads post is missing. Returns [(post id, outcome)] and saves each post at once.
+    The reply is the fixed linked line when the story page is live, else the plain line with no address (the same text the
+    first send falls back to). Before sending it looks for a Sources reply already under the post and records that one."""
+    now = now or desk.now()
+    page_live = page_live or _page_live
+    out = []
+    for post, path in desk.posts():
+        if len(out) >= limit:
+            break
+        slot = threads_reply_due(post, now)
+        if slot is None:
+            continue
+        try:
+            client = client or CLIENTS["threads"]()
+        except Missing:
+            return out  # not connected: nothing to complete, nothing to record
+        slot["reply_tries"] = slot.get("reply_tries", 0) + 1
+        slot["reply_at"] = now.isoformat(timespec="seconds")
+        try:
+            found = client.own_sources_reply(slot["id"])
+            if found:
+                slot["reply"] = {**found, "found": True}
+                outcome = "already there"
+            else:
+                linked = page_live(story_page(post, "threads"))
+                slot["reply"] = client.reply(slot["id"], threads_reply_text(post) if linked else threads_plain_reply_text(post))
+                if not linked:
+                    slot["reply_plain"] = True
+                outcome = "sent" if linked else "sent plain (story page not live)"
+            slot.pop("reply_gave_up", None)
+        except Exception as e:  # noqa: BLE001  one post's refusal never stops the others
+            msg = client._scrub(str(e))[:300] if hasattr(client, "_scrub") else str(e)[:300]
+            slot["reply_error"] = msg
+            # the post itself is gone from Threads (deleted by hand): no reply can ever land
+            if re.search(r"4279009|media cannot be found|does not exist", msg) and "threads_publish" not in msg:
+                slot["reply_gave_up"] = "the Threads post no longer exists"
+            elif BLOCKED.search(msg):
+                slot["reply_tries"] -= 1  # a rate limit is not a failed try; the gap still applies
+                out.append((post["id"], f"rate limited: {msg[:80]}"))
+                desk._save(path, post)
+                break
+            outcome = f"failed: {msg[:100]}"
+        desk._save(path, post)
+        out.append((post["id"], outcome))
+    for r in out:
+        print("threads replies: " + " | ".join(r))
+    return out

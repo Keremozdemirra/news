@@ -9,6 +9,7 @@ a public-domain source or a press-kit entry stored, and never on a story the des
 """
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 from . import entities
@@ -163,6 +164,24 @@ def photo_description(post):
     t = re.sub(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{5,}\b|\b\d{8}\b|\b(19|20)\d{2}\b", " ", t)
     t = re.sub(r"\s+", " ", t).strip(" -,.")
     return f"Archive photo: {t}" if t else ""
+
+
+def platform_description(post):
+    """What the photo shows, for the alt text of a platform image: only a description written in English for this very
+    photo (own_alt) or the portrait line for the story's named person. Never the file-title fallback of photo_description:
+    on 2 Dec 2026 28 of 81 recent posts would have gone out as "Archive photo: <Commons file name>", five of them in
+    Russian or Slovene (Bluesky 3n3mtsbpa622q). "" with no photo or when nothing trustworthy is known."""
+    if not post.get("photo_file"):
+        return ""
+    got = own_alt(post)
+    if not got:
+        person = (post.get("person") or "").strip()
+        if person and person.split()[-1].lower() in post["photo_file"].lower():
+            got = f"Archive portrait of {person}"
+    # Latin script only: a description in another script is a pasted foreign title, not English
+    if any(ch.isalpha() and not unicodedata.name(ch, "").startswith("LATIN") for ch in got):
+        return ""
+    return got
 
 
 def alt_problems(post):
