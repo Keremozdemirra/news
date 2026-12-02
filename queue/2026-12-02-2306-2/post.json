@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-02-2306-2",
+ "batch": "2026-12-02-2306",
+ "n": 2,
+ "created": "2026-12-02T23:07:04+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NSA urges faster shift to post-quantum encryption for national security systems\n\nNSA · Tech\n\nThe National Security Agency asked agencies and their suppliers on Wednesday to speed up post-quantum cryptography upgrades. The National Security Agency says adversaries already collect encrypted data to decrypt later.\n\nReported by CNBC; Nextgov/FCW.\nFull article and sources: boardread.news/s/2026-12-02-2306-2\n\nSend this on if you supply national security systems to federal agencies.\n\n#nsa #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+  "https://www.techmeme.com/261202/p34#a261202p34"
+ ],
+ "headlines": [
+  "NSA urges faster shift to post-quantum encryption for national security systems"
+ ],
+ "share_for": "if you supply national security systems to federal agencies",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.423,
+ "figure": "",
+ "company": "NSA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "National Security Agency headquarters",
+ "orgs": [
+  "NSA"
+ ],
+ "venue": "National Security Agency",
+ "logo_names": [],
+ "dek": "The National Security Agency asked agencies and their suppliers on Wednesday to speed up post-quantum cryptography upgrades.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The National Security Agency says adversaries already collect encrypted data to decrypt later. Frontier AI research is prompting new questions about long-term encryption security.",
+ "supported": "67d55a717d4d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Nextgov/FCW"
+ ],
+ "coverage": [
+  [
+   "Nextgov/FCW",
+   "2026-12-02T19:10:02+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-02T21:28:43+00:00"
+  ]
+ ],
+ "consequence": "Federal agencies and national security suppliers face pressure to replace their current encryption sooner.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T23:07:04+00:00",
+ "story": ""
+}

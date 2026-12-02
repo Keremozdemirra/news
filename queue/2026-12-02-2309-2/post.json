@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-02-2309-2",
+ "batch": "2026-12-02-2309",
+ "n": 2,
+ "created": "2026-12-02T23:09:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "MetLife Stadium 2022.jpg",
+   "credit": "Photo: Thecoolone1223, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Thecoolone1223",
+    "licence": "CC BY 4.0",
+    "file": "MetLife Stadium 2022.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MetLife_Stadium_2022.jpg",
+    "title": "MetLife Stadium 2022",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Giants claim Von Miller off waivers from Cowboys\n\nVon Miller · Sport\n\nThe Giants, who lead the NFC East, claimed pass rusher Von Miller on Wednesday, a day after the Cowboys waived him. CBS Sports calls Miller a future Hall of Famer who bolsters the Giants' pass rush.\n\nReported by CBS Sports; ESPN.\nFull article and sources: boardread.news/s/2026-12-02-2309-2\n\nSend this on if you follow the Giants or the NFC East race.\n\n#vonmiller #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nfl/news/giants-claim-von-miller-off-waivers/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/giants-claim-von-miller-off-waivers/",
+  "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
+ ],
+ "headlines": [
+  "Giants claim Von Miller off waivers from Cowboys"
+ ],
+ "share_for": "if you follow the Giants or the NFC East race",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "MetLife Stadium 2022.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "MetLife Stadium 2022.jpg",
+ "score": 8.136,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Von Miller",
+ "person_role": "American NFL pass rusher, linebacker",
+ "image_query": "MetLife Stadium",
+ "orgs": [],
+ "venue": "MetLife Stadium",
+ "logo_names": [],
+ "dek": "The Giants, who lead the NFC East, claimed pass rusher Von Miller on Wednesday, a day after the Cowboys waived him.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CBS Sports calls Miller a future Hall of Famer who bolsters the Giants' pass rush.",
+ "supported": "113ef7e326d1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-02T22:33:40+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-02T22:49:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/nfl/news/giants-claim-von-miller-off-waivers/",
+  "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
+ ],
+ "credit": "Photo: Thecoolone1223, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "MetLife Stadium 2022.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Thecoolone1223",
+  "licence": "CC BY 4.0",
+  "file": "MetLife Stadium 2022.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:MetLife_Stadium_2022.jpg",
+  "title": "MetLife Stadium 2022",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T23:09:37+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

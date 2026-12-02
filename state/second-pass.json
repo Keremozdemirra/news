@@ -1055,6 +1055,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T23:06:06+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T23:08:15+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2702,6 +2714,76 @@
    "text": "Bloomberg says US jobs report will show solid hiring despite discontent",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-02T22:29:22+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+   "headline": "Apple stores are short of iPhone Duo replacement screens, sources say",
+   "claim": "C",
+   "text": "Apple stores short of iPhone Duo screens, sources say",
+   "why": "Drops 'replacement' qualifier, broadening the shortage claim.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T23:06:06+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+   "headline": "Apple stores are short of iPhone Duo replacement screens, sources say",
+   "claim": "S1",
+   "text": "Apple's iPhone Duo launch has not always gone smoothly, and the parts shortage is the latest hiccup.",
+   "why": "Source hedges shortage as 'reported'; copy states it flatly.",
+   "verdict": "line dropped",
+   "at": "2026-12-02T23:06:06+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+   "headline": "NSA urges faster shift to post-quantum encryption for national security systems",
+   "claim": "C",
+   "text": "NSA urges faster post-quantum encryption shift",
+   "why": "Drops 'for national security systems' scope qualifier.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T23:06:06+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/characterai-sell-app-and-ongoing-business-247-million-cash-6600481",
+   "headline": "Character.ai plans to sell its app and business for $24.7 million cash",
+   "claim": "C",
+   "text": "Character.ai plans to sell app and business for $24.7M",
+   "why": "Drops 'cash' qualifier from the $24.7 million price.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T23:06:06+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
+   "headline": "Consumer spending and AI investment help fuel US hiring",
+   "claim": "H",
+   "text": "Consumer spending and AI investment help fuel US hiring",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T23:06:06+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
+   "headline": "Manchester City beat Leeds 2-0 to end winless Premier League run",
+   "claim": "C",
+   "text": "Man City beat Leeds 2-0 to end winless run",
+   "why": "drops 'Premier League' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T23:08:15+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/watch/video/13619361/aston-villa-2-1-everton-premier-league-highlights",
+   "headline": "Brian Madjo's first-touch goal gives Aston Villa comeback win over Everton",
+   "claim": "C",
+   "text": "Madjo's first-touch goal gives Villa win over Everton",
+   "why": "drops 'comeback' qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T23:08:15+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/watch/video/13619361/aston-villa-2-1-everton-premier-league-highlights",
+   "headline": "Brian Madjo's first-touch goal gives Aston Villa comeback win over Everton",
+   "claim": "H",
+   "text": "Brian Madjo's first-touch goal gives Aston Villa comeback win over Everton",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T23:08:15+00:00"
   }
  ]
 }

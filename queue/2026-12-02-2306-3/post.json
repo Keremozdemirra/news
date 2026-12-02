@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-02-2306-3",
+ "batch": "2026-12-02-2306",
+ "n": 3,
+ "created": "2026-12-02T23:07:08+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UAE withdraws from Quad group seeking Sudan ceasefire\n\nQuad · World\n\nThe United Arab Emirates said on Wednesday it is exiting the Quad, the group of nations that has worked to end the Sudan conflict. Bloomberg reports the exit could complicate Washington's effort to end Sudan's civil war, now three and a half years old.\n\nReported by Africanews; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-02-2306-3\n\nSend this on if you follow Sudan's war or US peace diplomacy.\n\n#quad #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall/",
+  "https://www.bloomberg.com/news/articles/2026-12-02/uae-pulls-out-of-sudan-peace-group-over-difference-in-approach"
+ ],
+ "headlines": [
+  "UAE withdraws from Quad group seeking Sudan ceasefire"
+ ],
+ "share_for": "if you follow Sudan's war or US peace diplomacy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.407,
+ "figure": "",
+ "company": "Quad",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Khartoum",
+ "orgs": [
+  "Quad"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The United Arab Emirates said on Wednesday it is exiting the Quad, the group of nations that has worked to end the Sudan conflict.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Talks over a peaceful resolution in Sudan have stalled. Bloomberg reports the exit could complicate Washington's effort to end Sudan's civil war, now three and a half years old.",
+ "supported": "5264c886974c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T09:43:05+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-02T17:44:27+00:00"
+  ]
+ ],
+ "consequence": "The US-led effort to broker a Sudan ceasefire loses one of its member countries.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall/",
+  "https://www.bloomberg.com/news/articles/2026-12-02/uae-pulls-out-of-sudan-peace-group-over-difference-in-approach"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T23:07:08+00:00",
+ "story": ""
+}
