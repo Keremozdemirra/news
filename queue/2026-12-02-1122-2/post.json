@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-02-1122-2",
+ "batch": "2026-12-02-1122",
+ "n": 2,
+ "created": "2026-12-02T11:22:41+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CPPE projects Nigeria's growth at 5.0% to 5.5% in fourth quarter\n\nThe Centre for the Promotion of Private Enterprise says festive spending and trade activity will drive the expected fourth-quarter expansion. The organisation cautioned that the coming 2027 general elections could threaten economic stability and investor confidence.\n\nReported by BusinessDay Nigeria; AllAfrica.\n\nSend this on if you invest in or sell to Nigeria.\n\n#cppe\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/news/article/nigerias-gdp-growth-to-hit-5-5-in-q4-on-festive-spending-trade-activities-cppe/"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612020081.html",
+  "https://businessday.ng/news/article/nigerias-gdp-growth-to-hit-5-5-in-q4-on-festive-spending-trade-activities-cppe/"
+ ],
+ "headlines": [
+  "CPPE projects Nigeria's growth at 5.0% to 5.5% in fourth quarter"
+ ],
+ "share_for": "if you invest in or sell to Nigeria",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.357,
+ "figure": "",
+ "company": "CPPE",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Lagos skyline",
+ "orgs": [
+  "CPPE"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Centre for the Promotion of Private Enterprise says festive spending and trade activity will drive the expected fourth-quarter expansion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The organisation cautioned that the coming 2027 general elections could threaten economic stability and investor confidence.",
+ "supported": "a48d88e97fe3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-02T07:06:06+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-02T10:34:57+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "5.0%",
+    "quote": "… growth is expected to grow between 5.0 percent and 5.5 percent in …",
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/news/article/nigerias-gdp-growth-to-hit-5-5-in-q4-on-festive-spending-trade-activities-cppe/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 42,
+    "s": "5.5%",
+    "quote": "Nigeria’s GDP growth to hit 5.5% in Q4 on festive spending …",
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/news/article/nigerias-gdp-growth-to-hit-5-5-in-q4-on-festive-spending-trade-activities-cppe/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "CPPE projects Nigeria's growth at 5.0% to 5.5% in fourth quarter",
+  "figure": "5.0%",
+  "rows": [
+   {
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/news/article/nigerias-gdp-growth-to-hit-5-5-in-q4-on-festive-spending-trade-activities-cppe/",
+    "span": "Nigeria’s economic growth is expected to grow between 5.0 percent and 5.5",
+    "figure": "5.0%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612020081.html",
+    "span": "CPPE Projects Q4 GDP Growth At 5.5 Percent",
+    "figure": "5.5 Percent",
+    "verdict": "differ"
+   }
+  ],
+  "primary": null,
+  "verdict": "differ",
+  "agree": 1,
+  "differ": 1
+ },
+ "short": true,
+ "source_urls": [
+  "https://businessday.ng/news/article/nigerias-gdp-growth-to-hit-5-5-in-q4-on-festive-spending-trade-activities-cppe/",
+  "https://allafrica.com/stories/202612020081.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T11:22:41+00:00",
+ "story": ""
+}

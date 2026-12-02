@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-02-1122-3",
+ "batch": "2026-12-02-1122",
+ "n": 3,
+ "created": "2026-12-02T11:22:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+   "credit": "Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Shlomo Spitzer (שלמה שפיצר)",
+    "licence": "CC BY 2.5",
+    "file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Knesset_Building_Jerusalem_Avney_Moreshet_421dc30c.jpg",
+    "title": "Knesset Building Jerusalem Avney Moreshet 421dc30c",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel's President Herzog gives Eisenkot first chance to form government\n\nIsraeli President Isaac Herzog judges Gadi Eisenkot has the best shot at a coalition that wins a Knesset confidence vote. Opposition leader Gadi Eisenkot, a former military chief, leads a party and allies that did not win the most seats in the Oct. 27 general election.\n\nReported by Bloomberg; The New York Times.\n\nSend this on if you follow Israeli politics.\n\n#eisenkot\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/who-will-be-israel-s-next-prime-minister-eisenkot-netanyahu-and-what-s-next"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/who-will-be-israel-s-next-prime-minister-eisenkot-netanyahu-and-what-s-next",
+  "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+ ],
+ "headlines": [
+  "Israel's President Herzog gives Eisenkot first chance to form government"
+ ],
+ "cover": "Herzog gives Eisenkot first chance to form government",
+ "share_for": "if you follow Israeli politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+ "score": 8.117,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli politician, former military chief, opposition leader",
+ "image_query": "Knesset building",
+ "orgs": [
+  "Knesset"
+ ],
+ "venue": "Knesset",
+ "logo_names": [],
+ "dek": "Israeli President Isaac Herzog judges Gadi Eisenkot has the best shot at a coalition that wins a Knesset confidence vote.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Opposition leader Gadi Eisenkot, a former military chief, leads a party and allies that did not win the most seats in the Oct. 27 general election.",
+ "supported": "04411b179d8b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-02T05:11:23+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-02T10:56:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/who-will-be-israel-s-next-prime-minister-eisenkot-netanyahu-and-what-s-next",
+  "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+ ],
+ "credit": "Photo: Shlomo Spitzer (שלמה שפיצר), CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Shlomo Spitzer (שלמה שפיצר)",
+  "licence": "CC BY 2.5",
+  "file": "Knesset Building Jerusalem Avney Moreshet 421dc30c.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Knesset_Building_Jerusalem_Avney_Moreshet_421dc30c.jpg",
+  "title": "Knesset Building Jerusalem Avney Moreshet 421dc30c",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims a first the dek and report do not state"
+ ]
+}

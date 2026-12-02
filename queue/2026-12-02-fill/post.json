@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-02-fill",
+ "kind": "story",
+ "created": "2026-12-02T11:16:55+00:00",
+ "publish_after": "2026-12-02T11:16:55+00:00",
+ "status": "held",
+ "story": "story.jpg",
+ "render_version": 2,
+ "urls": [],
+ "headlines": [
+  "Fill the number"
+ ],
+ "refs": [
+  "2026-12-01-1251-2"
+ ],
+ "held": [
+  "visual gate: empty band 24% of the canvas deep"
+ ]
+}

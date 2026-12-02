@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-02-1122-1",
+ "batch": "2026-12-02-1122",
+ "n": 1,
+ "created": "2026-12-02T11:22:38+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+   "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Trougnouf (Benoit Brummer)",
+    "licence": "CC BY 4.0",
+    "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg",
+    "title": "Berlaymont building (DSCF7542-DSCF7548)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Commission sets aside €93 million for Yemen aid in 2027\n\nThe conflict has displaced more than 250,000 people since September 2026. The United Nations World Food Programme is stepping up food aid in Yemen as conditions worsen.\n\nReported by European Commission; Africanews.\n\nSend this on if you work in humanitarian aid or fund relief.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+  "http://www.africanews.com/2026/12/01/un-agency-steps-up-food-aid-in-yemen-as-humanitarian-situation-deteriorates/"
+ ],
+ "headlines": [
+  "European Commission sets aside €93 million for Yemen aid in 2027"
+ ],
+ "cover": "Commission sets aside €93 million for Yemen aid",
+ "share_for": "if you work in humanitarian aid or fund relief",
+ "categories": [
+  "policy"
+ ],
+ "topic": "World",
+ "photo_file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+ "score": 9.98,
+ "figure": "€93 million",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Sanaa",
+ "orgs": [
+  "European Commission",
+  "World Food Programme"
+ ],
+ "venue": "Berlaymont building",
+ "logo_names": [],
+ "dek": "The Commission's humanitarian partners will deliver the aid.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The conflict has displaced more than 250,000 people since September 2026. The United Nations World Food Programme is stepping up food aid in Yemen as conditions worsen.",
+ "supported": "9bb16d98a9b1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission",
+  "Africanews"
+ ],
+ "coverage": [
+  [
+   "Africanews",
+   "2026-12-01T11:15:21+00:00"
+  ],
+  [
+   "European Commission",
+   "2026-12-02T10:05:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "€93 million",
+    "quote": "EU allocates €93 million in humanitarian aid for Yemen in 2027.",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 37,
+    "s": "250,000",
+    "quote": "The ongoing conflict has displaced more than 250,000 since September 2026.",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2664",
+  "http://www.africanews.com/2026/12/01/un-agency-steps-up-food-aid-in-yemen-as-humanitarian-situation-deteriorates/"
+ ],
+ "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Trougnouf (Benoit Brummer)",
+  "licence": "CC BY 4.0",
+  "file": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg",
+  "title": "Berlaymont building (DSCF7542-DSCF7548)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T11:22:38+00:00",
+ "story": ""
+}
