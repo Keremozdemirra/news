@@ -29,6 +29,10 @@ def _named(headline):
     return [k for k in LEADERS if re.search(rf"\b{re.escape(k)}\b", low)]
 
 
+TITLES = {"ceo", "chief", "president", "chairman", "chairwoman", "chair", "founder", "boss", "executive", "mr", "ms", "mrs",
+          "dr", "sir", "dame", "billionaire", "cfo", "coo", "cto"}
+
+
 def for_story(story):
     """(person, role) of the leader who may stand for the story's company, or ("", "")."""
     from . import photometa
@@ -40,6 +44,15 @@ def for_story(story):
     if len(named) != 1 or (company and company not in LEADERS and company != named[0]):
         return "", ""
     person, role, _ = LEADERS[named[0]]
+    # someone else with the leader's surname in the headline: the leader's face would be read as theirs (2 Dec 2026,
+    # Jensen Huang's photo over "firms tied to Alice Huang")
+    first, last = person.split()[0], person.split()[-1]
+    for m in re.finditer(rf"\b([A-Z][\w'’-]+)\s+{re.escape(last)}\b", title):
+        word = m.group(1)
+        # "Nvidia's Huang", "CEO Huang", "Nvidia Huang" all point at the leader; only a given name names someone else
+        if word == first or re.search(r"['’]s?$", word) or word.lower() in TITLES or word.lower() == named[0]:
+            continue
+        return "", ""
     return person, role
 
 

@@ -17,6 +17,13 @@ class LeaderMap(unittest.TestCase):
         self.assertEqual(leaders.for_story(ANTH)[0], "Dario Amodei")
         self.assertEqual(leaders.for_story({"headline": "OpenAI is on pace to burn $45 billion", "company": "OpenAI"})[0], "Sam Altman")
 
+    def test_someone_else_with_the_leaders_surname_shows_nobody(self):
+        """2 Dec 2026: Jensen Huang's photo went out over "firms tied to Alice Huang"."""
+        f = lambda h: leaders.for_story({"headline": h, "company": "Nvidia"})[0]
+        self.assertEqual(f("Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang"), "")
+        for h in ("Nvidia's Huang warns on China", "Nvidia CEO Huang warns", "Nvidia CEO Jensen Huang says", "Nvidia raises guidance"):
+            self.assertEqual(f(h), "Jensen Huang", h)
+
     def test_two_companies_in_one_headline_show_nobody(self):
         self.assertEqual(leaders.for_story({"headline": "OpenAI and Anthropic race to sign Pentagon deals", "company": "OpenAI"}), ("", ""))
 
