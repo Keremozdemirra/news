@@ -195,6 +195,23 @@ class FreshPhoto(unittest.TestCase):
         too_old = {"Thaksin Shinawatra 1995.jpg": info(year="1995")}
         self.assertEqual(self.run_for(too_old, ("Thaksin Shinawatra", True, "prime minister"))[2], "")
 
+    def test_an_upright_portrait_a_little_small_stands_in_only_when_nothing_larger_passes(self):
+        """2 Dec 2026: Warren Buffett's one public-domain portrait is 818 x 1090; his obituary would have gone out with a
+        Berkshire Hathaway "for sale" sign."""
+        small = {"Warren Buffett at the 2015 Summit (cropped).jpg": info(lic="Public domain", year="2015-04-17", w=818, h=1090)}
+        who = ("Warren Buffett", True, "investor")
+        self.assertEqual(self.run_for(small, who)[2], "Warren Buffett at the 2015 Summit (cropped).jpg")
+        # a full-size photo wins over it, whatever the order
+        both = {**small, "Warren Buffett 2019.jpg": info(w=2400, h=3000)}
+        self.assertEqual(self.run_for(both, who)[2], "Warren Buffett 2019.jpg")
+        # too small, lying on its side, or not a person: no stand-in
+        for meta in (info(w=600, h=800), info(w=880, h=700), info(lic="CC BY-SA 4.0", w=818, h=1090)):
+            self.assertEqual(self.run_for({"Warren Buffett tiny.jpg": meta}, who)[2], "")
+        self.assertEqual(self.run_for({"Omaha Tower.jpg": info(w=818, h=1090)}, ("Omaha Tower", False))[2], "")
+        # a recent small portrait is preferred to a full-size one from before 2008
+        aged = {"Warren Buffett 2005.jpg": info(year="2005", w=2400, h=3000), **small}
+        self.assertEqual(self.run_for(aged, who)[2], "Warren Buffett at the 2015 Summit (cropped).jpg")
+
     def test_a_place_whose_title_says_it_is_a_scan_is_skipped_whatever_its_metadata_says(self):
         files = {"Capitol 1860s (8167281998).jpg": info(year=""), "Capitol Building (50233232923).jpg": info()}
         self.assertEqual(self.run_for(files, ("United States Capitol", False, None, "venue"))[2], "Capitol Building (50233232923).jpg")

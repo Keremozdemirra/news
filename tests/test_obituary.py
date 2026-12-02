@@ -113,5 +113,30 @@ class EventStep(Tmp):
         self.assertTrue(crowded("Investor Warren Buffett dies at age 96"))                   # it is out already
 
 
+class NotARepeat(Tmp):
+    """The tributes ran first with the death reports among their links, so every later "dies at 96" story was a repeat."""
+    TRIBUTES = dict(headlines=["Business leaders pay tribute to Warren Buffett"], topic="Business", status="published",
+                    urls=["https://mint.example/tributes"], links=["https://mint.example/tributes", "https://bbc.example/dead-at-96"])
+
+    def picked(self, headline, dek="", links=("https://bbc.example/dead-at-96",)):
+        s = {"url": links[0], "links": list(links), "copy_status": "ok", "dek": dek or "Berkshire Hathaway confirmed it on Tuesday.",
+             "linkedin_post": "Berkshire Hathaway confirmed it on Tuesday. He led the company for six decades and was 96.",
+             "score": 11, "outlets": ["A", "B", "C"], "title": headline}
+        m = {"url": links[0], "headline": headline, "category": "news"}
+        with mock.patch.object(desk, "risk_hold_of", lambda h, s: ""), mock.patch.object(desk.copy, "thin", lambda s: ""):
+            return [m["headline"] for m, _ in desk.pick([m], [s], {})]
+
+    def test_the_death_announcement_is_not_a_repeat_of_the_tributes(self):
+        self.write_post("t", **self.TRIBUTES)
+        self.assertEqual(self.picked("Warren Buffett dies at 96, Berkshire Hathaway says"), ["Warren Buffett dies at 96, Berkshire Hathaway says"])
+
+    def test_more_tributes_and_a_second_announcement_are_repeats(self):
+        self.write_post("t", **self.TRIBUTES)
+        self.assertEqual(self.picked("Bill Gates calls Warren Buffett a cherished friend"), [])
+        self.write_post("d", headlines=["Warren Buffett dies at 96, Berkshire Hathaway says"], topic="Business", status="published",
+                        urls=["https://x.example/death"], links=["https://x.example/death"])
+        self.assertEqual(self.picked("Investor Warren Buffett dies at age 96"), [])
+
+
 if __name__ == "__main__":
     unittest.main()

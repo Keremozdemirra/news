@@ -1316,6 +1316,7 @@ def _filed_under(raw_cats, cat):
 
 
 PANORAMA = 2.4  # width over height past which a photo cannot fill a 4:5 card or a 9:16 frame sharply
+SMALL_PORTRAIT = (720, 900)  # the least an upright portrait may measure to stand in when no full-size photo of the person passes
 
 
 def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False):
@@ -1333,7 +1334,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
         place = len(subject) > 3 and subject[3] in ("venue", "venue-exact")
         if not text:
             continue
-        deferred, aged, passed = None, None, []
+        deferred, aged, small, passed = None, None, None, []
         try:
             # the premises rule is for a company's photos; a place named in the headline (strict) and a sport ground
             # (teams) have their own checks
@@ -1414,6 +1415,12 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # strip a few hundred pixels tall, blown up five times to fill a 4:5 card (edge-case renders 2026-12-01)
             w_, h_ = info.get("width") or 0, info.get("height") or 0
             if not ok or w_ < 900 or h_ < 600 or w_ > PANORAMA * h_:
+                # a recent upright portrait a little under the card's width still fills its frame cleanly: kept as a
+                # last resort for the person (2 Dec 2026: Warren Buffett's one public-domain portrait is 818 px wide, and
+                # his obituary would have carried a Berkshire Hathaway "for sale" sign)
+                if (ok and is_person and not old_photo and small is None
+                        and w_ >= SMALL_PORTRAIT[0] and h_ >= SMALL_PORTRAIT[1] and h_ >= w_):
+                    small = (info, credit, f)
                 continue
             # a person the headline does not name, in a photo of a company or a place: kept back as a last resort for
             # this subject, used only when it was taken at the subject's own event (its name is in the title) and the
@@ -1435,6 +1442,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             return _strongest(passed)
         if deferred:
             return _fetched(*deferred)
+        if small:
+            return _fetched(*small)
         if aged:
             return _fetched(*aged)
     return None, "", ""

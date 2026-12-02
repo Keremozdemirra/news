@@ -171,6 +171,12 @@ def obituary(headline, dek=""):
     return bool(_PERSON_NAME.search(headline or "")) and bool(_OBIT_AGE.search(text) or _OBIT_WORDS.search(text))
 
 
+def death_step(headline, dek=""):
+    """True for the announcement of a named person's natural death itself ("Warren Buffett dies at 96"), as against the
+    tributes and the follow-ups: the event's own step, which runs once whatever ran before it (pick, event_crowded)."""
+    return bool(obituary(headline, dek) and _DEATH_IN_HEAD.search(headline or ""))
+
+
 def solemn(post):
     """True for a post about a death (an obituary, the tributes, or a headline with a death word): it is news, and it is
     never the material of a quiz question (Who is this?, Fill the number, Guess the company, Complete the headline)."""
@@ -303,9 +309,14 @@ def pick(manifest, stories, weights):
         thin = copy.thin(s) if s.get("copy_status") == "ok" else ""
         if thin and strong(s) and (s.get("dek") or "").strip():
             thin = ""
+        # the announcement of a death is not a repeat of the tributes that ran first: on 2 Dec 2026 the tributes to Warren
+        # Buffett were posted with the death reports among their links, and every later "dies at 96" story was dropped as
+        # a repeat without a line in the log. It still repeats an earlier post that announced the death itself.
+        announces = death_step(m["headline"], s.get("dek", ""))
+        repeat = any(same_story(mine, r) and not (announces and not death_step(r.get("headline") or "")) for r in recent + taken)
         why = (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
                or ("skip topic" if skip_topic(m["headline"], s.get("dek", "")) else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
-               or ("repeat" if any(same_story(mine, r) for r in recent + taken) else "")
+               or ("repeat" if repeat else "")
                or risk_hold_of(m["headline"], s))
         if why:
             dropped.append((why, m["headline"]))
@@ -1145,8 +1156,7 @@ def event_crowded(m, s, cap=None):
     def step(headline, dek=""):
         # an official step, or the announcement of a death itself ("Warren Buffett dies at 96"): on 2 Dec 2026 the tributes
         # ran first, and the cap would have kept the announcement off every social channel
-        return bool((OFFICIAL_STEP.search(headline) and not PREDICTION.search(headline))
-                    or (obituary(headline, dek) and _DEATH_IN_HEAD.search(headline)))
+        return bool((OFFICIAL_STEP.search(headline) and not PREDICTION.search(headline)) or death_step(headline, dek))
     for p, _ in posts():
         if p.get("kind") or p.get("event_capped") or not p.get("headlines") or (p.get("created") or "") < cut:
             continue
