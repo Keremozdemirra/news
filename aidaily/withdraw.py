@@ -110,6 +110,10 @@ def instagram_takedown(post, client, confirmed=False, now=None, status=None):
     now = (now or desk.now()).isoformat(timespec="seconds")
     lines, kind = [], post.get("kind")
     mid = post.get("media_id")
+    # a rerun on a post that is already down must not turn it back into a request or raise the alarm again (a "done" record is
+    # never overwritten); only --confirmed runs on, to refresh the logged-out verdict
+    if not confirmed and ((post.get("takedown") or {}).get("state") == "done" or post.get("status") == "deleted"):
+        return "done", [f"{post['id']}: already taken down"]
     # a story that rides with a feed post (story_id) is a story: the API path is tried for it whatever the post is
     if post.get("story_id") and not (post.get("takedown") or {}).get("story_removed"):
         try:

@@ -122,6 +122,29 @@ class FakeThreads:
         return t
 
 
+class BlueskyAltFallback(unittest.TestCase):
+    def test_first_card_fallback_gets_the_headline_alone(self):
+        # the og card fails to load: the uploaded 1080x1350 card is another image than the alt rule judged
+        b = P.Bluesky.__new__(P.Bluesky)
+        b.env = {"BSKY_HANDLE": "h"}
+        urls = []
+
+        def fetch(url):
+            urls.append(url)
+            if "/og/" in url:
+                raise P.PlatformError("HTTP 404")
+            return b"x"
+        b.fetch = fetch
+        recs = []
+        b.xrpc = lambda name, body, jwt=None, raw=None, mime=None: (
+            {"blob": {}} if name.endswith("uploadBlob") else recs.append(body) or {"uri": "at://d/c/rk"})
+        shown = dict(RED, photo_kind="person", photo_alt_file=RED["photo_file"], cards=["c.jpg"])
+        self.assertTrue(P.image_shows_photo(shown))
+        got = b.post_image(shown, "jwt", "did")
+        self.assertEqual(got["alt"], RED["headlines"][0])
+        self.assertEqual(recs[0]["record"]["embed"]["images"][0]["alt"], RED["headlines"][0])
+
+
 class ThreadsSourcesReply(unittest.TestCase):
     def setUp(self):
         d = Path(tempfile.mkdtemp())
@@ -217,6 +240,27 @@ class ThreadsSourcesReply(unittest.TestCase):
         self.assertTrue(P.threads_reply_open(found))
         self.assertFalse(P.threads_reply_open(threads_post(reply={"id": "r"})))
 
+    def test_a_held_post_gets_no_new_line(self):
+        # 2026-11-26-1613-1 is held ("dek is about another company (Anthropic)") and on Threads
+        held = dict(threads_post("2026-11-26-1613-1"), status="held")
+        self.assertIsNone(P.threads_reply_due(held, NOW))
+        self.assertFalse(P.threads_reply_open(held))
+        for st in ("published", "queued", "web"):
+            self.assertIsNotNone(P.threads_reply_due(dict(threads_post(), status=st), NOW))
+
+    def test_the_plain_line_without_names_counts_as_an_existing_reply(self):
+        c = P.Threads.__new__(P.Threads)
+        c.env = {"THREADS_USER_ID": "u"}
+        plain = "Sources are named and linked on boardread.news"
+        c.call = lambda m, path, params=None: ({"username": "me"} if path == "u" else
+                                               {"data": [{"id": "r9", "text": plain, "username": "me"}]})
+        self.assertEqual(c.own_sources_reply("m1"), {"id": "r9"})
+
+    def test_an_unrelated_404_does_not_give_the_post_up(self):
+        self.put(threads_post())
+        self.run_(FakeThreads(fail="threads GET replies: HTTP 404: not found (route)"))
+        self.assertNotIn("reply_gave_up", self.slot())
+
     def test_per_run_limit(self):
         for pid in ("2026-11-30-0843-2", "2026-11-27-2331-1", "2026-11-28-2021-1"):
             self.put(threads_post(pid))
@@ -278,11 +322,28 @@ class InstagramTakedown(unittest.TestCase):
         c = IGClient()
         state, _ = withdraw.instagram_takedown(story, c, now=NOW)
         self.assertEqual((state, c.deleted, story["status"]), ("done", [("179", True)], "deleted"))
-        story2 = dict(story, status="published")
+        fresh = {"id": story["id"], "kind": "story", "status": "published", "media_id": "179"}  # the first call marked `story` done
+        story2 = dict(fresh)
         state, lines = withdraw.instagram_takedown(story2, IGClient(fail="HTTP 400"), now=NOW)
         self.assertEqual((state, story2["status"], story2["takedown"]["state"]), ("manual", "published", "manual"))
-        state, _ = withdraw.instagram_takedown(dict(story, status="published"), IGClient(ok=False), now=NOW)
+        state, _ = withdraw.instagram_takedown(dict(fresh), IGClient(ok=False), now=NOW)
         self.assertEqual(state, "manual")
+
+    def test_rerun_after_done_stays_done_and_raises_no_alarm(self):
+        # a confirmed feed post, a post taken down through the API, a story already deleted: none goes back to "manual"
+        p = dict(JENSEN)
+        withdraw.instagram_takedown(p, IGClient(), confirmed=True, now=NOW, status=lambda u: 404)
+        before = json.dumps(p, sort_keys=True)
+        c = IGClient(fail="HTTP 400")
+        state, lines = withdraw.instagram_takedown(p, c, now=NOW + timedelta(hours=1))
+        self.assertEqual((state, c.deleted, json.dumps(p, sort_keys=True)), ("done", [], before))
+        story = {"id": "2026-11-26-1446-1s", "kind": "story", "status": "published", "media_id": "179"}
+        withdraw.instagram_takedown(story, IGClient(), now=NOW)
+        state, _ = withdraw.instagram_takedown(story, IGClient(fail="HTTP 400"), now=NOW)
+        self.assertEqual((state, story["takedown"]["state"]), ("done", "done"))
+        # --confirmed on a done post still refreshes the verdict
+        withdraw.instagram_takedown(p, IGClient(), confirmed=True, now=NOW, status=lambda u: 200)
+        self.assertEqual(p["takedown"]["verdict"], "unconfirmed")
 
     def test_story_riding_a_feed_post_is_deleted_through_the_api_once(self):
         p, c = dict(JENSEN, story_id="1811"), IGClient()

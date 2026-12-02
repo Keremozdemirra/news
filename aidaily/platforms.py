@@ -812,7 +812,8 @@ class Threads(Client):
         me = self.call("GET", self.env["THREADS_USER_ID"], {"fields": "username"}).get("username", "")
         got = self.call("GET", f"{media_id}/replies", {"fields": "id,text,username", "reverse": "true"})
         for r in got.get("data", []):
-            if r.get("username") == me and (r.get("text") or "").startswith("Sources:"):
+            # "Sources" covers the linked line "Sources: <url>" and the plain "Sources are named and linked on <domain>" one
+            if r.get("username") == me and (r.get("text") or "").startswith("Sources"):
                 return {"id": r["id"]}
         return None
 
@@ -1166,14 +1167,16 @@ class Bluesky(Client):
         """The image as the post, the story address as a link facet in the text (E085, 2026-11-30: at most
         bluesky_link_cards_daily_max link cards a day). The article's 1200x630 share image, else the first card;
         alt text is the photo's own. desk keeps a post with no photo off Bluesky once the link cards are used up."""
+        og = True
         try:
             data, ratio = self.fetch(f"{desk.CONFIG['site_url']}/og/{post['id']}.jpg"), {"width": 1200, "height": 630}
         except PlatformError:
-            data, ratio = self.fetch(_images(post)[0]), {"width": 1080, "height": 1350}
+            data, ratio, og = self.fetch(_images(post)[0]), {"width": 1080, "height": 1350}, False
         if len(data) > self.MAX_BYTES:
             raise PlatformError("bluesky image over the blob limit")
         blob = self.xrpc("com.atproto.repo.uploadBlob", None, jwt, raw=data, mime="image/jpeg")["blob"]
-        alt = _image_alt(post)  # stored on the slot: a Bluesky alt cannot be edited, so the record is the only proof of what it says
+        # the alt rule judges the share card; the first card is another image, so its alt is the headline alone
+        alt = _image_alt(post) if og else _head(post)  # stored on the slot: a Bluesky alt cannot be edited, so the record is the only proof of what it says
         text, facets = bluesky_video_text(post)
         record = {"$type": "app.bsky.feed.post", "text": text, "facets": facets, "langs": ["en"],
                   "createdAt": datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z"),
@@ -1444,7 +1447,8 @@ def threads_reply_due(post, now):
     slot = (post.get("platforms") or {}).get("threads") or {}
     if not slot.get("id") or slot.get("reply") or slot.get("removed") or slot.get("reply_gave_up"):
         return None
-    if post.get("status") == "deleted" or post.get("withdrawn"):
+    # published, queued and web only: a post the desk has since held (2026-11-26-1613-1, "dek is about another company") gets no new line
+    if post.get("status") not in ("published", "queued", "web") or post.get("withdrawn"):
         return None
     sent = desk._stamp(slot.get("at", ""))
     if not (slot.get("reply_error") or slot.get("reply_tries")) and sent and now - sent < timedelta(minutes=15):
@@ -1460,8 +1464,8 @@ def threads_reply_due(post, now):
 def threads_reply_open(post):
     """True when a Threads post has no Sources reply and none is on its way: the scorecard's and the status's question."""
     slot = (post.get("platforms") or {}).get("threads") or {}
-    return bool(slot.get("id") and not slot.get("reply") and not slot.get("removed") and post.get("status") != "deleted"
-                and not post.get("withdrawn"))
+    return bool(slot.get("id") and not slot.get("reply") and not slot.get("removed")
+                and post.get("status") in ("published", "queued", "web") and not post.get("withdrawn"))
 
 
 def _page_live(url):
@@ -1509,7 +1513,7 @@ def complete_threads_replies(client=None, now=None, page_live=None, limit=REPLY_
             msg = client._scrub(str(e))[:300] if hasattr(client, "_scrub") else str(e)[:300]
             slot["reply_error"] = msg
             # the post itself is gone from Threads (deleted by hand): no reply can ever land
-            if re.search(r"HTTP 404|does not exist|4279009", msg) and "threads_publish" not in msg:
+            if re.search(r"4279009|media cannot be found|does not exist", msg) and "threads_publish" not in msg:
                 slot["reply_gave_up"] = "the Threads post no longer exists"
             elif BLOCKED.search(msg):
                 slot["reply_tries"] -= 1  # a rate limit is not a failed try; the gap still applies
