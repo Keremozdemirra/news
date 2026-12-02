@@ -665,6 +665,12 @@
    "checked": 5,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T01:59:05+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1150,6 +1156,24 @@
    "why": "adds Santos raid as a cause; H omits it",
    "verdict": "cover dropped",
    "at": "2026-12-02T00:57:13+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10956263",
+   "headline": "South Korea agrees to invest 103.6 trillion won in railways by 2035",
+   "claim": "C",
+   "text": "South Korea to invest 103.6 trillion won in railways",
+   "why": "drops 'by 2035' and agreement framing; reads as settled investment",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T01:59:05+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/openai-eyes-sb-energy-data-center-jalapeno-ai-chips-information-reports-6597836",
+   "headline": "OpenAI is in talks to put its Jalapeño chips in an SB Energy data center",
+   "claim": "C",
+   "text": "OpenAI in talks to place Jalapeño chips with SB Energy",
+   "why": "'place... with SB Energy' drops data center; implies partnership, not sourced",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T01:59:05+00:00"
   }
  ]
 }

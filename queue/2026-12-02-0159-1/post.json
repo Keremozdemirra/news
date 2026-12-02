@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-02-0159-1",
+ "batch": "2026-12-02-0159",
+ "n": 1,
+ "created": "2026-12-02T01:59:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI is in talks to put its Jalapeño chips in an SB Energy data center\n\nOpenAI is in talks to place about 300 megawatts of its custom Jalapeño chips in a data center leased from SB Energy. The Information reported the talks, citing people familiar with the conversations.\n\nReported by CNA; The Information.\n\nSend this on if you invest in SoftBank or OpenAI.\n\n#openai #sbenergy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/openai-eyes-sb-energy-data-center-jalapeno-ai-chips-information-reports-6597836"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/openai-eyes-sb-energy-data-center-jalapeno-ai-chips-information-reports-6597836",
+  "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center"
+ ],
+ "headlines": [
+  "OpenAI is in talks to put its Jalapeño chips in an SB Energy data center"
+ ],
+ "share_for": "if you invest in SoftBank or OpenAI",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "“Sam Altman” by Village Global (Cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "Archive photo of Sam Altman, chief executive of OpenAI",
+ "photo_alt_file": "“Sam Altman” by Village Global (Cropped).jpg",
+ "score": 8.042,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "leader": {
+  "name": "Sam Altman",
+  "company": "OpenAI"
+ },
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "SB Energy",
+  "SoftBank"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI is in talks to place about 300 megawatts of its custom Jalapeño chips in a data center leased from SB Energy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Information reported the talks, citing people familiar with the conversations. SoftBank, a major OpenAI investor, owns most of SB Energy.",
+ "supported": "59079098fdbe",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Information"
+ ],
+ "coverage": [
+  [
+   "The Information",
+   "2026-12-02T00:53:03+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-02T01:08:55+00:00"
+  ]
+ ],
+ "consequence": "Lenders to SB Energy are being approached for billions of dollars of data center financing.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "300",
+    "quote": "… with SB Energy about putting some 300 megawatts of the AI company’s …",
+    "outlet": "The Information",
+    "url": "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/openai-eyes-sb-energy-data-center-jalapeno-ai-chips-information-reports-6597836",
+  "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center"
+ ],
+ "credit": "Photo: Village Global, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "“Sam Altman” by Village Global (Cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Village Global",
+  "licence": "CC BY 2.0",
+  "file": "“Sam Altman” by Village Global (Cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global_%28Cropped%29.jpg",
+  "title": "“Sam Altman” by Village Global (Cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T01:59:26+00:00",
+ "story": ""
+}
