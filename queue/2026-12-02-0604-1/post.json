@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02-0604-1",
+ "batch": "2026-12-02-0604",
+ "n": 1,
+ "created": "2026-12-02T06:04:54+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Colorado State fires coach Jim Mora for cause over staff conduct\n\nColorado State fired coach Jim Mora for cause over his treatment of staff and interference with player medical care, which he denies. Colorado State said coach Jim Mora showed a pattern of \"intimidating, demeaning and unprofessional conduct\" at employees, coaches and medical personnel.\n\nReported by ESPN; CBS Sports.\n\nSend this on if you follow Colorado State athletics.\n\n#coloradostate #jimmora\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50657883/colorado-state-notifies-jim-mora-fired-cause"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-football/news/jim-mora-fired-colorado-state-football-coach/",
+  "https://www.espn.com/college-football/story/_/id/50657883/colorado-state-notifies-jim-mora-fired-cause"
+ ],
+ "headlines": [
+  "Colorado State fires coach Jim Mora for cause over staff conduct"
+ ],
+ "cover": "Colorado State fires coach Jim Mora for cause",
+ "share_for": "if you follow Colorado State athletics",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.157,
+ "figure": "",
+ "company": "Colorado State",
+ "ticker": null,
+ "person": "Jim Mora",
+ "person_role": "American football coach, Colorado State Rams head coach",
+ "image_query": "Canvas Stadium",
+ "orgs": [],
+ "venue": "Canvas Stadium",
+ "logo_names": [],
+ "dek": "Colorado State fired coach Jim Mora for cause over his treatment of staff and interference with player medical care, which he denies.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Colorado State said coach Jim Mora showed a pattern of \"intimidating, demeaning and unprofessional conduct\" at employees, coaches and medical personnel.",
+ "supported": "96cfb819d629",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-02T02:50:58+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-02T05:57:26+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50657883/colorado-state-notifies-jim-mora-fired-cause",
+  "https://www.cbssports.com/college-football/news/jim-mora-fired-colorado-state-football-coach/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T06:04:54+00:00",
+ "story": ""
+}
