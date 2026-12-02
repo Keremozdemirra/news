@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-02-1447-1",
+ "batch": "2026-12-02-1447",
+ "n": 1,
+ "created": "2026-12-02T14:47:36+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Brabourne Stadium.jpg",
+   "credit": "Photo: Herry Lawford, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Herry Lawford",
+    "licence": "CC BY 2.0",
+    "file": "Brabourne Stadium.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Brabourne_Stadium.jpg",
+    "title": "Brabourne Stadium",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "India open Women's Champions Trophy against England on February 14\n\nICC Women's Champions Trophy · Sport\n\nThe league stage ends February 26, and the top two teams advance to the February 28 final at Brabourne Stadium. England and India play in Mumbai on February 14 in one of two opening-day fixtures.\n\nReported by ESPNcricinfo; Sky Sports.\n\nSend this on if you follow England or India women's cricket.\n\n#sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cricinfo.com/ci/content/story/1565486.html?ex_cid=OTC-RSS"
+ ],
+ "links": [
+  "https://www.cricinfo.com/ci/content/story/1565486.html?ex_cid=OTC-RSS",
+  "https://www.skysports.com/cricket/news/12040/13619139/england-to-open-inaugural-icc-womens-champions-trophy-against-hosts-india-in-mumbai-on-february-14"
+ ],
+ "headlines": [
+  "India open Women's Champions Trophy against England on February 14"
+ ],
+ "share_for": "if you follow England or India women's cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Brabourne Stadium.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Brabourne Stadium.jpg",
+ "score": 8.141,
+ "figure": "",
+ "company": "ICC Women's Champions Trophy",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Brabourne Stadium",
+ "orgs": [],
+ "venue": "Brabourne Stadium",
+ "logo_names": [],
+ "dek": "The league stage ends February 26, and the top two teams advance to the February 28 final at Brabourne Stadium.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "England and India play in Mumbai on February 14 in one of two opening-day fixtures. The ICC Women's Champions Trophy is held for the first time, with India as hosts.",
+ "supported": "9d47ab5ac58f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPNcricinfo",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-02T14:15:00+00:00"
+  ],
+  [
+   "ESPNcricinfo",
+   "2026-12-02T14:31:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cricinfo.com/ci/content/story/1565486.html?ex_cid=OTC-RSS",
+  "https://www.skysports.com/cricket/news/12040/13619139/england-to-open-inaugural-icc-womens-champions-trophy-against-hosts-india-in-mumbai-on-february-14"
+ ],
+ "credit": "Photo: Herry Lawford, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Brabourne Stadium.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Herry Lawford",
+  "licence": "CC BY 2.0",
+  "file": "Brabourne Stadium.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Brabourne_Stadium.jpg",
+  "title": "Brabourne Stadium",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T14:47:36+00:00",
+ "story": ""
+}

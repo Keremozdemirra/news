@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-02-1446-3",
+ "batch": "2026-12-02-1446",
+ "n": 3,
+ "created": "2026-12-02T14:46:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's drug ministry plans AI-assisted drug review from 2027\n\nDrug Minister Oh Yu-kyoung said Wednesday the ministry built an AI assistant to evaluate and approve drugs. Drug Minister Oh Yu-kyoung presented the tool at a press luncheon in Osong, a central city about 110 kilometers south of Seoul.\n\nReported by The Korea Herald.\n\nSend this on if you sell drugs in South Korea.\n\n#ohyukyoung\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10957134"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10957134"
+ ],
+ "headlines": [
+  "South Korea's drug ministry plans AI-assisted drug review from 2027"
+ ],
+ "cover": "South Korea plans AI-assisted drug review from 2027",
+ "share_for": "if you sell drugs in South Korea",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Oh Yu-kyoung",
+ "person_role": "South Korean Minister of Food and Drug Safety",
+ "image_query": "",
+ "orgs": [
+  "South Korea's drug ministry"
+ ],
+ "venue": "Ministry of Food and Drug Safety",
+ "logo_names": [],
+ "dek": "Drug Minister Oh Yu-kyoung said Wednesday the ministry built an AI assistant to evaluate and approve drugs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Drug Minister Oh Yu-kyoung presented the tool at a press luncheon in Osong, a central city about 110 kilometers south of Seoul.",
+ "supported": "a00464fea26b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-02T17:10:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 97,
+    "s": "110",
+    "quote": "… some 110 kilometers south of Seoul.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10957134",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10957134"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T14:46:45+00:00",
+ "story": ""
+}
