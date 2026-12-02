@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-02-1155-1",
+ "batch": "2026-12-02-1155",
+ "n": 1,
+ "created": "2026-12-02T11:55:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Analysts see hurdles for India's delimitation Bill\n\nOutdated census data, political influence and doubts over a larger legislature's effectiveness are among the open questions, CNA reports.\n\nReported by CNA; BBC.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/india-delimitation-bill-lok-sabha-expanded-parliament-analysts-6599116"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+  "https://www.channelnewsasia.com/asia/india-delimitation-bill-lok-sabha-expanded-parliament-analysts-6599116"
+ ],
+ "headlines": [
+  "Analysts see hurdles for India's delimitation Bill"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.103,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Parliament of India",
+ "orgs": [],
+ "venue": "Parliament of India",
+ "logo_names": [],
+ "dek": "Outdated census data, political influence and doubts over a larger legislature's effectiveness are among the open questions, CNA reports.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "70db9a6b9a59",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-02T01:15:13+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-02T11:26:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/india-delimitation-bill-lok-sabha-expanded-parliament-analysts-6599116",
+  "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T11:55:39+00:00",
+ "story": ""
+}

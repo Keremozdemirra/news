@@ -1,8 +1,4 @@
 {
- "https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1": {
-  "at": "2026-12-01T11:47:10+00:00",
-  "n": 2
- },
  "https://www.techmeme.com/261201/p17#a261201p17": {
   "at": "2026-12-01T12:16:15+00:00",
   "n": 1
@@ -517,6 +513,18 @@
  },
  "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-02T11:23:34+00:00",
+  "n": 1
+ },
+ "https://www.wsj.com/finance/banking/scotiabank-quarterly-earnings-rise-with-fall-in-credit-loss-provision-65ebbedb?mod=rss_markets_main": {
+  "at": "2026-12-02T11:55:35+00:00",
+  "n": 2
+ },
+ "https://www.skysports.com/football/news/12040/13619108/leny-yoro-red-card-key-match-incidents-panel-supports-referee-sam-barrotts-decision-to-send-yoro-off-at-liverpool-despite-fa-overturning-red-card": {
+  "at": "2026-12-02T11:56:32+00:00",
+  "n": 2
+ },
+ "https://www.espn.com/soccer/story/_/id/50657484/brazil-women-world-cup-sells-450k-tickets-early-hours": {
+  "at": "2026-12-02T11:56:32+00:00",
   "n": 1
  }
 }

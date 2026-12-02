@@ -815,6 +815,18 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T11:55:13+00:00",
+   "checked": 10,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T11:56:27+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1700,6 +1712,89 @@
    "text": "Scotiabank's fourth-quarter profit rises on higher interest income",
    "why": "Neither dek nor report states the profit rise.",
    "at": "2026-12-02T11:21:08+00:00"
+  },
+  {
+   "url": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f",
+   "headline": "Dangote refinery says it raised $2 billion in Africa's biggest IPO",
+   "claim": "W",
+   "text": "Investors seeking Dangote shares outside Nigeria have no overseas listing available, since none is currently planned.",
+   "why": "sources say no plans, not that no listing is available",
+   "verdict": "line dropped",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f",
+   "headline": "Dangote refinery says it raised $2 billion in Africa's biggest IPO",
+   "claim": "H",
+   "text": "Dangote refinery says it raised $2 billion in Africa's biggest IPO",
+   "why": "dek and report never state the $2 billion raise",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+   "headline": "Oil gains about 1%",
+   "claim": "C",
+   "text": "Oil gains about 1% on Hormuz shipping attacks",
+   "why": "adds on Hormuz shipping attacks cause, absent from H",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+   "headline": "Oil gains about 1%",
+   "claim": "H",
+   "text": "Oil gains about 1%",
+   "why": "dek and report never state the 1% gain",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
+   "headline": "US Supreme Court hears challenge to bans on semiautomatic weapons",
+   "claim": "H",
+   "text": "US Supreme Court hears challenge to bans on semiautomatic weapons",
+   "why": "dek and report are empty; hearing never stated there",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://businessday.ng/energy/article/nerc-warns-against-businesses-exodus-from-national-grid/",
+   "headline": "Nigeria's NERC warns businesses are leaving the national grid",
+   "claim": "H",
+   "text": "Nigeria's NERC warns businesses are leaving the national grid",
+   "why": "dek and report never say NERC warned",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "headline": "Lagarde gives speech on financial literacy in Europe",
+   "claim": "H",
+   "text": "Lagarde gives speech on financial literacy in Europe",
+   "why": "source is a bare title; never says speech",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+   "headline": "Britain to sanction Russia's rival to Starlink satellite network",
+   "claim": "H",
+   "text": "Britain to sanction Russia's rival to Starlink satellite network",
+   "why": "dek and report never mention the sanction",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/vinfast-posts-record-quarterly-revenue-ev-deliveries-double-6599216",
+   "headline": "VinFast's quarterly revenue hits a record",
+   "claim": "C",
+   "text": "VinFast revenue hits record as EV deliveries double",
+   "why": "adds EV deliveries double and drops quarterly, not in H",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T11:55:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/vinfast-posts-record-quarterly-revenue-ev-deliveries-double-6599216",
+   "headline": "VinFast's quarterly revenue hits a record",
+   "claim": "H",
+   "text": "VinFast's quarterly revenue hits a record",
+   "why": "dek and report are empty; record revenue unstated",
+   "at": "2026-12-02T11:55:13+00:00"
   }
  ]
 }

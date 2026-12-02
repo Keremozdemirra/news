@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-02-1155-2",
+ "batch": "2026-12-02-1155",
+ "n": 2,
+ "created": "2026-12-02T11:55:41+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China's military says East China Sea air patrols respond to Japan\n\nThe People's Liberation Army says the patrols answered what it called provocative acts by Japan. The People's Liberation Army's Eastern Theater Command said in a Wednesday statement that its combat readiness patrols took place in recent days.\n\nReported by The Straits Times; Bloomberg.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/chinas-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/china-holds-air-patrols-in-east-china-sea-in-response-to-japan",
+  "https://www.straitstimes.com/asia/east-asia/chinas-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea"
+ ],
+ "headlines": [
+  "China's military says East China Sea air patrols respond to Japan"
+ ],
+ "cover": "China says East China Sea patrols respond to Japan",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.106,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "military aircraft",
+ "orgs": [
+  "Eastern Theater Command"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The People's Liberation Army says the patrols answered what it called provocative acts by Japan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The People's Liberation Army's Eastern Theater Command said in a Wednesday statement that its combat readiness patrols took place in recent days.",
+ "supported": "69c423fb1332",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T11:19:10+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T11:27:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/chinas-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea",
+  "https://www.bloomberg.com/news/articles/2026-12-02/china-holds-air-patrols-in-east-china-sea-in-response-to-japan"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T11:55:41+00:00",
+ "story": ""
+}
