@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-02-2120-1",
+ "batch": "2026-12-02-2120",
+ "n": 1,
+ "created": "2026-12-02T21:20:09+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 010 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate Democrats press Nvidia over how it reports Singapore revenue\n\nNvidia · Business\n\nHigh-ranking senators want details on changes Nvidia made to how it discloses revenue from Singapore-based entities. Nvidia, one of the world's most profitable companies, is the subject of a growing list of probes.\n\nEarlier on BoardRead: BoardRead's 22nd report on Nvidia in seven days. On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-02-2120-1\n\nSend this on if you hold Nvidia shares or follow chip regulation.\n\n#nvidia #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-revenue-disclosures-probed-by-key-senate-democrats"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-revenue-disclosures-probed-by-key-senate-democrats"
+ ],
+ "headlines": [
+  "Senate Democrats press Nvidia over how it reports Singapore revenue"
+ ],
+ "cover": "Senate Democrats press Nvidia on Singapore revenue",
+ "share_for": "if you hold Nvidia shares or follow chip regulation",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "Archive photo of Jensen Huang, chief executive of Nvidia",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+ "score": 8.472,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "leader": {
+  "name": "Jensen Huang",
+  "company": "Nvidia"
+ },
+ "person_role": "",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "High-ranking senators want details on changes Nvidia made to how it discloses revenue from Singapore-based entities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia, one of the world's most profitable companies, is the subject of a growing list of probes.",
+ "supported": "80ed7a891e7b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T21:05:52+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nvidia reported revenue of $96.22 billion for the quarter ended July 26, 2026, compared with $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "Net income for the same quarter was $59.69 billion, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-2339-1/",
+  "ref": "2026-12-01-2339-1",
+  "text": "BoardRead's 22nd report on Nvidia in seven days. On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-revenue-disclosures-probed-by-key-senate-democrats"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 010 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 010 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T21:20:09+00:00",
+ "story": ""
+}

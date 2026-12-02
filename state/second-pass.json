@@ -1019,6 +1019,18 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T21:19:06+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T21:21:00+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2520,6 +2532,65 @@
    "text": "49ers must beat Giants and get help elsewhere to clinch a playoff berth",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-02T20:43:57+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+   "headline": "Ford recalls Escape and Bronco Sport SUVs",
+   "claim": "C",
+   "text": "Ford recalls Escape, Bronco Sport over carbon monoxide",
+   "why": "Adds carbon monoxide cause absent from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T21:19:06+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
+   "headline": "US jobs report is expected to show solid hiring despite discontent",
+   "claim": "C",
+   "text": "US jobs report expected to show solid hiring",
+   "why": "Drops 'despite discontent' qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T21:19:06+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+   "headline": "Ford recalls Escape and Bronco Sport SUVs",
+   "claim": "H",
+   "text": "Ford recalls Escape and Bronco Sport SUVs",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T21:19:06+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+   "headline": "NSA urges faster shift to post-quantum cryptography",
+   "claim": "H",
+   "text": "NSA urges faster shift to post-quantum cryptography",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T21:19:06+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
+   "headline": "US jobs report is expected to show solid hiring despite discontent",
+   "claim": "H",
+   "text": "US jobs report is expected to show solid hiring despite discontent",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T21:19:06+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
+   "headline": "49ers need a win",
+   "claim": "C",
+   "text": "49ers need win and help to clinch playoff berth",
+   "why": "Adds 'help', which headline 'need a win' omits",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T21:21:00+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
+   "headline": "49ers need a win",
+   "claim": "H",
+   "text": "49ers need a win",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T21:21:00+00:00"
   }
  ]
 }

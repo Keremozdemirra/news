@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-02-2120-2",
+ "batch": "2026-12-02-2120",
+ "n": 2,
+ "created": "2026-12-02T21:20:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kalshi bars New York users under 21 from sports betting\n\nKalshi · Politics\n\nNew York's attorney general won a court order that stops people aged 18 to 20 from betting on sports there. New York is the first state to win a concession from Kalshi to limit sports betting for people aged 18 to 20, the New York Times reported.\n\nReported by Engadget; The New York Times.\nFull article and sources: boardread.news/s/2026-12-02-2120-2\n\nSend this on if you bet on sports through prediction markets.\n\n#kalshi #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/"
+ ],
+ "links": [
+  "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+  "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html"
+ ],
+ "headlines": [
+  "Kalshi bars New York users under 21 from sports betting"
+ ],
+ "share_for": "if you bet on sports through prediction markets",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.569,
+ "figure": "",
+ "company": "Kalshi",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Supreme Court building",
+ "orgs": [
+  "Kalshi"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Kalshi"
+ ],
+ "dek": "New York's attorney general won a court order that stops people aged 18 to 20 from betting on sports there.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "New York is the first state to win a concession from Kalshi to limit sports betting for people aged 18 to 20, the New York Times reported. The legal battle between the state and Kalshi is escalating.",
+ "supported": "32eef2a1efba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-02T19:16:33+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-02T20:38:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 33,
+    "s": "21",
+    "quote": "New York wins court order blocking Kalshi for users under 21.",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "18",
+    "quote": "… limit sports betting for those aged 18 to 20 amid an escalating …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 75,
+    "s": "20",
+    "quote": "… betting for those aged 18 to 20 amid an escalating legal battle.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 100,
+    "s": "18",
+    "quote": "… limit sports betting for those aged 18 to 20 amid an escalating …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 106,
+    "s": "20",
+    "quote": "… betting for those aged 18 to 20 amid an escalating legal battle.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+  "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Kalshi",
+   "file": "Kalshi logo.jpg",
+   "licence": "Public domain",
+   "creator": "Kalshi",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kalshi_logo.jpg",
+   "retrieved": "2026-12-02"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-02T21:20:15+00:00",
+ "story": ""
+}
