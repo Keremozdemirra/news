@@ -432,6 +432,16 @@ class TypeNeverCoversAFace(unittest.TestCase):
             with mock.patch.object(gate, "face_share", return_value=share):
                 self.assertEqual(gate.photo_text_problems({"text": []}, self.story("portrait-clear.jpg", "person"), "photo"), [])
 
+    def test_a_skin_coloured_place_is_not_a_head_filling_the_frame(self):
+        # the detector is a skin mask: Zurich airport gates (2026-11-26-1446-10) read 1.13, an Egyptian textile (1830-3) 1.16
+        for kind in ("company", "place", "scene"):
+            with mock.patch.object(gate, "face_share", return_value=1.13):
+                self.assertEqual(gate.photo_text_problems({"text": []}, self.story("portrait-clear.jpg", kind), "photo"), [], kind)
+        led = self.story("portrait-clear.jpg", "company")
+        led["_leader"] = {"name": "Jensen Huang", "company": "Nvidia"}
+        with mock.patch.object(gate, "face_share", return_value=0.95):
+            self.assertTrue(any("fills the frame" in p for p in gate.photo_text_problems({"text": []}, led, "photo")))
+
     def test_the_face_box_uses_the_position_the_card_drew(self):
         a = gate._where("file:///x.jpg", 1080, 770, None, "center")
         self.assertEqual(a, (0.5, 0.5))

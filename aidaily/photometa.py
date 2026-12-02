@@ -377,11 +377,7 @@ CRITICAL = re.compile(
     r"\b(sues?|sued|suing|lawsuits?|class action|indict\w*|convicted|sentenced|"
     r"fraud\w*|scam\w*|embezzl\w*|bribe\w*|money laundering|insider trading|"
     r"lay(?:s|ing)? off|laid off|layoffs?|job cuts?|cuts? \d[\d,]* jobs|redundanc\w+|"
-    r"dies?|died|death|deaths|killed|fatal\w*|bankrupt\w*|insolven\w*|"
-    # trouble the logo rule missed (audit 2026-12-02: a leader's face stood beside "OpenAI faces FTC probe"; the same
-    # words are as bad beside a company's mark)
-    r"probes?|probed|investigat\w+|breach\w*|hack(?:s|ed|ers?|ing)?|cyber-?attack\w*|ransomware|arrest\w*|recalls?|recalled|"
-    r"fined|fines?|scandal\w*|penalt\w+|outages?)\b", re.I)
+    r"dies?|died|death|deaths|killed|fatal\w*|bankrupt\w*|insolven\w*)\b", re.I)
 
 
 def critical(text):
@@ -392,20 +388,26 @@ def critical(text):
 # What a face must never stand beside: everything CRITICAL holds, entities.NEGATIVE (probe, breach, fine, arrest, recall,
 # scandal, plunge, ban ...) and the verbs a headline uses for trouble. "OpenAI faces FTC probe" returned Sam Altman's
 # portrait (audit 2026-12-02): a face beside bad news reads as an accusation of the person. The logo rule keeps the
-# narrower CRITICAL (the audit holds a queued post on it); templates.assets and leaders use this one, which only ever
-# takes a face or a badge off a card that is drawn from now on.
+# narrower CRITICAL (the audit holds a queued post on it, so widening it would hold strong stories already queued, and
+# "fine-tuned", "fine margins", "Microsoft Recall" would strip honest logos); templates.assets and leaders use this one,
+# which only ever takes a face off a card that is drawn from now on.
 FACE_NEGATIVE = re.compile(
     r"\b(faces?|facing|cyber-?attacks?|ransomware|leaks?|leaked|burn(?:s|ing)?|fires?|fired|firing|ousted|resigns?|steps? down|"
     r"suspend\w*|sanction\w*|antitrust|shut(?:s|ting)? down|shutdowns?|halts?|halted|raid\w*|warrants?|subpoena\w*|"
     r"charges?|indict\w*|plea|guilty|accus\w+|allegations?|alleged|blame\w*|crisis|cuts?|slash\w*|writes? off|write-?offs?|"
     r"downgrad\w+|default\w*|sink|sinks|sank|slides?|slid|falls?|fell|drops?|dropped|hit by|knocks?|knocked|"
-    r"threat\w*|warns? of|dispute|clash\w*|backlash|controvers\w+|apolog\w+|withdraws?|withdrawn|pulls?|cancel\w*|"
+    r"probes?|probed|investigat\w+|breach\w*|hack(?:s|ed|ers?|ing)?|arrest\w*|recalls?|recalled|fined|(?:fines?|penalt\w+) of|"
+    r"penalt\w+|outages?|threat\w*|warns? of|dispute|clash\w*|backlash|controvers\w+|apolog\w+|withdraws?|withdrawn|pulls?|cancel\w*|"
     r"delays?|delayed|blocks?|blocked|rejects?|rejected|loses?|lost|fails?|failed|failure|flaw|vulnerab\w+|exploit\w*)\b", re.I)
+
+
+FINE_ADJ = re.compile(r"\bfines?(?=[- ](?:tun\w*|margins?|print|detail\w*|dining|art|tooth|grain\w*)\b)", re.I)
 
 
 def negative(text):
     """The word that makes a headline bad news for the people and companies in it, or "". Faces and badges are kept off it."""
-    t = text or ""
+    # "fine" is trouble only as a penalty: "fine-tuned model", "fine margins" are not
+    t = FINE_ADJ.sub("", text or "")
     m = CRITICAL.search(t) or entities.NEGATIVE.search(t) or FACE_NEGATIVE.search(t)
     return m.group(0) if m else ""
 

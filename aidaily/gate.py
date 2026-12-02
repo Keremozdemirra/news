@@ -292,7 +292,9 @@ def photo_text_problems(m, story, layout):
                 out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
         if LETTERING.search(a.get("file", "") or "") and big:
             out.append(f"text over lettering: the photo is a sign ({a.get('file')!r})")
-    if face_share(a["photo"], 1080, ph, about, pos) > FACE_FILLS:
+    # only where a face is the subject: the detector is a skin mask, so a beige hall or a textile reads as a head
+    # filling the frame (2026-11-26-1446-10 airport gates 1.13, 1830-3 textile 1.16)
+    if (a.get("kind") == "person" or story.get("_leader")) and face_share(a["photo"], 1080, ph, about, pos) > FACE_FILLS:
         out.append("the face fills the frame: a crop of eyes and nose is not a photo of the person")
     return out
 
