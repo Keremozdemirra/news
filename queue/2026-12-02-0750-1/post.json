@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-02-0750-1",
+ "batch": "2026-12-02-0750",
+ "n": 1,
+ "created": "2026-12-02T07:50:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "instagram",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "number.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Gold Fields raises the cash part of its bid for Northern Star Resources\n\nThe revised offer values the Australian miner at $25.23 billion, after Gold Fields reviewed its terms.\n\nReported by The Wall Street Journal; Bloomberg.\n\nSend this on if you hold Northern Star or Gold Fields shares.\n\n#goldfields\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star",
+  "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f"
+ ],
+ "headlines": [
+  "Gold Fields raises the cash part of its bid for Northern Star Resources"
+ ],
+ "cover": "Gold Fields raises cash part of Northern Star bid",
+ "share_for": "if you hold Northern Star or Gold Fields shares",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.587,
+ "figure": "$25.23B",
+ "company": "Gold Fields",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gold mine",
+ "orgs": [
+  "Gold Fields",
+  "Northern Star Resources"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The revised offer values the Australian miner at $25.23 billion, after Gold Fields reviewed its terms.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "98f1afa9367f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T06:36:32+00:00"
+  ],
+  [
+   "The Wall Street Journal",
+   "2026-12-02T07:16:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 49,
+    "s": "$25.23 billion",
+    "quote": "… valuing the Australian miner at $25.23 billion.",
+    "outlet": "The Wall Street Journal",
+    "url": "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f",
+  "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "publish_after": "2026-12-02T07:59:37+00:00",
+ "story": "",
+ "held": [
+  "Business is a website-only topic and may not enter a social queue"
+ ]
+}

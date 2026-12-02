@@ -749,6 +749,12 @@
    "checked": 8,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T07:50:19+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1366,6 +1372,42 @@
    "why": "drops 'for orbit'; partnership is no longer limited to orbit",
    "verdict": "cover dropped",
    "at": "2026-12-02T07:15:23+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/cambodia-vows-help-for-citizens-forced-to-fight-in-ukraine",
+   "headline": "Cambodia says it will help citizens forced to fight in Ukraine",
+   "claim": "C",
+   "text": "Cambodia says it will help citizens forced to fight",
+   "why": "Drops 'in Ukraine', so the war location is unspecified.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T07:50:19+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video",
+   "headline": "Wealthy Asian families set up in the UAE despite Middle East tensions",
+   "claim": "C",
+   "text": "Wealthy Asian families set up in UAE despite tensions",
+   "why": "Drops 'Middle East', leaving tensions unspecified.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T07:50:19+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/",
+   "headline": "Japan lets police remotely access devices of criminal groups under a new law",
+   "claim": "C",
+   "text": "Japan law lets police remotely access crime ring phones",
+   "why": "Says 'phones' where headline says 'devices'; narrows scope.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T07:50:19+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
+   "headline": "Iraq and Kurdistan governments agree on three of four disputed issues",
+   "claim": "C",
+   "text": "Iraq and Kurdistan agree on three of four issues",
+   "why": "Drops 'disputed', leaving the four issues unspecified.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T07:50:19+00:00"
   }
  ]
 }

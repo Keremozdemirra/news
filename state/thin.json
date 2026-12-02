@@ -1,24 +1,4 @@
 {
- "https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election": {
-  "at": "2026-12-01T07:38:41+00:00",
-  "n": 2
- },
- "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main": {
-  "at": "2026-12-01T07:38:41+00:00",
-  "n": 2
- },
- "https://www.bloomberg.com/news/videos/2026-12-01/horizons-middle-east-africa-12-1-2026-video": {
-  "at": "2026-12-01T07:38:41+00:00",
-  "n": 2
- },
- "https://www.thenationalnews.com/business/markets/2026/12/01/tata-group-shares-surge-as-parent-tata-sons-board-pushes-ahead-with-ipo-plans/": {
-  "at": "2026-12-01T07:38:41+00:00",
-  "n": 1
- },
- "https://www.bbc.co.uk/sport/american-football/articles/c6n907xq1x44o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-01T07:39:15+00:00",
-  "n": 1
- },
  "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1": {
   "at": "2026-12-01T08:13:07+00:00",
   "n": 2
@@ -526,5 +506,25 @@
  "http://www.africanews.com/2026/12/02/nigerias-dangote-shares-jump-around-30-per-cent-after-historic-ipo/": {
   "at": "2026-12-02T07:16:13+00:00",
   "n": 1
+ },
+ "https://www.straitstimes.com/asia/se-asia/cambodia-vows-help-for-citizens-forced-to-fight-in-ukraine": {
+  "at": "2026-12-02T07:50:36+00:00",
+  "n": 2
+ },
+ "https://www.bloomberg.com/news/newsletters/2026-12-02/sterling-under-pressure-against-strong-us-dollar": {
+  "at": "2026-12-02T07:50:36+00:00",
+  "n": 2
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video": {
+  "at": "2026-12-02T07:50:36+00:00",
+  "n": 2
+ },
+ "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/": {
+  "at": "2026-12-02T07:50:36+00:00",
+  "n": 2
+ },
+ "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss": {
+  "at": "2026-12-02T07:50:36+00:00",
+  "n": 2
  }
 }
