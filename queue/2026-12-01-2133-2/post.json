@@ -95,5 +95,10 @@
  "story": "",
  "reaudits": 1,
  "reaudited": "2026-12-01T23:40:51+00:00",
- "published": "2026-12-01T23:40:51+00:00"
+ "published": "2026-12-01T23:40:51+00:00",
+ "withdrawn": {
+  "at": "2026-12-02T09:24:00+00:00",
+  "why": "site holds the page (headline claim check); no social send with a dead Sources link",
+  "by": "desk audit 2026-12-02 (PC-01)"
+ }
 }
