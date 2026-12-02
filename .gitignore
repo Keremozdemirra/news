@@ -1,6 +1,8 @@
 __pycache__/
 *.db
 out/
+# WP14: article text read for the writer stays here and never enters the public repo (tested with git check-ignore)
+out/fulltext/
 data/
 assets/
 *.key
