@@ -150,7 +150,7 @@
   "story_grace_hours": 3,
   "story_max_age_hours": 3,
   "breaking_score": 14,
-  "facebook_min_score": 12,
+  "facebook_min_score": 10,
   "facebook_daily_max": 4,
   "platform_daily_max": {
     "bluesky": 5,
@@ -160,9 +160,9 @@
   "instagram_feed_daily_max": 6,
   "platform_slots_utc": {
     "instagram": [7, 10, 12, 14, 17, 20],
-    "telegram": [7, 10, 13, 15, 17, 21],
-    "bluesky": [8, 12, 15, 18, 21],
-    "threads": [9, 13, 16, 19, 22]
+    "telegram": [7, 9, 10, 12, 13, 15, 17, 19, 21, 22],
+    "bluesky": [8, 10, 12, 14, 15, 18, 20, 21],
+    "threads": [9, 11, 13, 14, 16, 19, 20, 22]
   },
   "platform_topics": {
     "bluesky": ["Business", "Markets", "Economy", "AI", "Tech"],
