@@ -230,6 +230,9 @@ def cover_photo(post, story=None, fetch=True, avoid=()):
     chances = [("person", (post.get("person", ""), True, post.get("person_role") or None), None),
                ("company", (co if co and T.in_headline(co, head_.lower()) else "", False), None),
                ("place", (post.get("venue", ""), False, None, "venue"), None)]
+    iq = (post.get("image_query") or "").strip()
+    if iq and not sport and iq.lower() != (post.get("venue") or "").lower():
+        chances.append(("place", (iq, False, None, "venue-exact"), None))  # as the card's lookup does (templates.pick_photo)
     if not sport:  # every other entity the story names, then the company's leader (leaders.py)
         from . import leaders
         try:

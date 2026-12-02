@@ -12,6 +12,8 @@ import html
 import json
 import unicodedata
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -63,10 +65,18 @@ def creator(artist):
 
 
 def _get(url, raw=False):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=15, context=CTX) as r:
-        body = r.read()
-    return body if raw else json.loads(body)
+    # Wikimedia answers a burst with 429 ("Your bot is making too many requests") and the lookups above catch any error
+    # as "no photo": a rate limit looked like a subject with nothing on Commons. Wait and ask again before giving up.
+    for wait in (3, 8, 20, None):
+        req = urllib.request.Request(url, headers=UA)
+        try:
+            with urllib.request.urlopen(req, timeout=15, context=CTX) as r:
+                body = r.read()
+            return body if raw else json.loads(body)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or wait is None:
+                raise
+            time.sleep(wait)
 
 
 def _slug(name):
@@ -593,7 +603,11 @@ NOT_PHOTO = re.compile(r"logo|icon|wordmark|map|flag(?!ship)|diagram|chart|scree
                        # a made-up picture is not a news photo: "AI generated image of Loab" reached a Character.AI story
                        r"ai.generated|midjourney|dall.e|stable diffusion|\bflux\b|\bimagen\b|firefly|ai art|render|rendering|concept art|mockup|"
                        # a building site is not the building: the ECB tower under construction ran on a 2026 post
-                       r"under construction|construction site|groundbreaking|topping.out", re.I)
+                       r"under construction|construction site|groundbreaking|topping.out|construction of|during construction|"
+                       r"being built|demolition", re.I)
+# a year before 2008 in a title is an archive scan of a place ("Capitol 1860s", "Berlaymont building 1974"); a person
+# is still recognisable across the years (OLD_PORTRAIT_FROM), a street is not
+OLD_TITLE = re.compile(r"(?<![\d-])(?:1\d{3}|200[0-7])s?(?!\d)")
 # a photo of a topic must not put a person on a story they are not in: a search for "press conference"
 # once returned the President of the United States for a story about state attorneys general
 PEOPLE = re.compile(r"\b(president|minister|senator|governor|secretary|ceo|chairman|mayor|king|queen|prince|pope|"
@@ -699,10 +713,18 @@ BRANDS = re.compile(r"\b(amd|radeon|ati|intel|nvidia|geforce|qualcomm|snapdragon
                     r"morgan stanley|citi|hsbc|barclays|ubs|deutsche bank|visa|mastercard|paypal)\b", re.I)
 
 
+def _flat(text):
+    """Letters and digits only, one space between, accents folded: "Kim Jong-un" and "Kim Jong Un" are one name, and so
+    are "Hernández" and "Hernandez". Commons titles hyphenate and transliterate however the uploader liked."""
+    return " ".join(re.findall(r"[a-z0-9]+", _fold(text).lower()))
+
+
 def phrase_in(name, text):
-    """The whole name, as a phrase, in a file name or title ("Rockstar Games", not "rockstar" in another word)."""
-    name = (name or "").strip()
-    return bool(name) and re.search(r"(?<![a-z0-9])" + re.escape(name) + r"(?![a-z0-9])", text or "", re.I) is not None
+    """The whole name, as a phrase, in a file name or title ("Rockstar Games", not "rockstar" in another word).
+    Hyphens, dots and accents do not count: the search for "Kim Jong Un" found 50 files and every one of the 11 of them
+    that name him as "Kim Jong-un" was thrown out for not carrying the phrase."""
+    n = _flat(name)
+    return bool(n) and re.search(r"(?<![a-z0-9])" + re.escape(n) + r"(?![a-z0-9])", _flat(text)) is not None
 
 
 # capitalised words that open or sit inside a headline without naming anything
@@ -909,33 +931,98 @@ def _claim_ids(claims, prop):
     return [c["mainsnak"]["datavalue"]["value"]["id"] for c in claims.get(prop, []) if "datavalue" in c.get("mainsnak", {})]
 
 
-def venue_entity(name):
+# what makes an entity a place a photo can show when its class is not in VENUE_TYPES: a building, a structure or an
+# organisation by any chain of "subclass of" ("capitol building", "building of public administration", "senate"): the
+# fixed list missed the Berlaymont, the Capitol, the Senate and the Great Hall of the People
+VENUE_ROOTS = frozenset({"Q41176", "Q811979", "Q43229"})  # building, structure, organisation
+# ...except a business, a party, a band: their photos are products, rallies and concerts, not premises
+BUILDING_ROOTS = frozenset({"Q41176", "Q811979"})
+# ...and not a city, a region or a country: a place with a population is a skyline, not a building (the head office of
+# the NHS's guidance body is "in London", and London's category gave a sculpture)
+NOT_VENUE_ROOTS = frozenset({"Q4830453", "Q783794", "Q6881511", "Q7278", "Q215380", "Q2088357",
+                             "Q486972", "Q56061"})
+CROWD_PLACE = re.compile(r"\b(bazaar|market|souk|square|street|road|beach|festival|station|mall|plaza|promenade)\b", re.I)
+VENUE_NOISE = {"building", "buildings", "headquarters", "hq", "complex", "premises", "offices", "office"}
+_PARENTS = {}
+
+
+def _ancestors(qids, depth=5):
+    """The classes `qids` are a subclass of, through P279, to `depth` steps (cached: classes are looked up once)."""
+    seen, front = set(qids), list(qids)
+    for _ in range(depth):
+        need = [q for q in front if q not in _PARENTS]
+        for i in range(0, len(need), 50):
+            ents = _get("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims"
+                        f"&ids={'|'.join(need[i:i + 50])}")["entities"]
+            for q in need[i:i + 50]:
+                _PARENTS[q] = _claim_ids(ents.get(q, {}).get("claims", {}), "P279")
+        front = [p for q in front for p in _PARENTS.get(q, []) if p not in seen]
+        seen.update(front)
+        if not front:
+            break
+    return seen
+
+
+def _is_venue(claims, roots=VENUE_ROOTS):
+    """True when the entity is one place or institution: its class is a venue type, or descends from one of `roots`
+    (a building, a structure, an organisation that is no business); it is not itself a class ("hospital", "data
+    center") and has a picture or a Commons category."""
+    types = set(_claim_ids(claims, "P31"))
+    if "P279" in claims or "P1082" in claims or not (claims.get("P18") or claims.get("P373")):
+        return False
+    if types & VENUE_TYPES and roots is VENUE_ROOTS:
+        return True
+    if not types:
+        return False
+    up = _ancestors(types)
+    return bool(up & roots) and not up & NOT_VENUE_ROOTS
+
+
+def venue_entity(name, exact=False):
     """(label, claims) of the institution, building or ground a story names, or (None, {}): the first of seven search
-    hits whose label carries the name and whose class is a venue type; a club gives its home ground (P115)."""
-    q = urllib.parse.quote(name)
-    hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=7&search={q}")["search"]
-    ids = [h["id"] for h in hits]
-    if not ids:
-        return None, {}
-    ents = _get("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en"
-                f"&ids={'|'.join(ids)}")["entities"]
-    want = _stems5(name)
-    for qid in ids:
-        e = ents.get(qid, {})
-        label = (e.get("labels", {}).get("en") or {}).get("value", "")
-        # "Indian Parliament" is "Parliament of India": words compared by their first five letters
-        if not want or not want <= _stems5(label):
+    hits whose label carries the name and which is a place or institution (see _is_venue); a club gives its home
+    ground (P115). `exact`: the name is a picture query the writer made up, not a name the story prints: the label
+    must be that name and nothing more, and the search tries it shorter ("Parliament House Port Moresby" is
+    "Parliament House", which Wikidata describes as in Port Moresby)."""
+    words = re.findall(r"[A-Za-z0-9\u00c0-\u024f'.&-]+", name)
+    core = [w for w in words if w.lower() not in VENUE_NOISE] or words
+    queries = list(dict.fromkeys([name, " ".join(core)] + ([" ".join(core[:k]) for k in range(len(core) - 1, 1, -1)] if exact else [])))
+    # "Berlaymont building" is the Berlaymont: the word for what kind of thing it is does not have to be in the label
+    want = _stems5(" ".join(core)) or _stems5(name)
+    for query in queries:
+        q = urllib.parse.quote(query)
+        hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=7&search={q}")["search"]
+        ids = [h["id"] for h in hits]
+        if not ids:
             continue
-        claims = e.get("claims", {})
-        types = set(_claim_ids(claims, "P31"))
-        if types & CLUB_TYPES:
-            home = _claim_ids(claims, "P115")[:1]
-            if home:
-                h = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{home[0]}.json")["entities"][home[0]]
-                return (h.get("labels", {}).get("en") or {}).get("value", ""), h.get("claims", {})
-            return None, {}
-        if types & VENUE_TYPES:
-            return label, claims
+        said = {h["id"]: h.get("description", "") for h in hits}
+        ents = _get("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en"
+                    f"&ids={'|'.join(ids)}")["entities"]
+        for qid in ids:
+            e = ents.get(qid, {})
+            label = (e.get("labels", {}).get("en") or {}).get("value", "")
+            core_label = _stems5(" ".join(w for w in label.split() if w.lower() not in VENUE_NOISE)) or _stems5(label)
+            # "Indian Parliament" is "Parliament of India": words compared by their first five letters
+            if not want or not want <= core_label | (_stems5(said[qid]) if exact else set()):
+                continue
+            # a query the writer made up ("hospital building", "golf course") must name the entity and nothing else: it
+            # found a metro station called "Golf Course" and an Institute of Neurosurgery's hospital
+            if exact and not core_label - PLACE_GENERIC <= want | PLACE_GENERIC:
+                continue
+            # a bazaar, a square, a beach is photographed full of people, and nothing in a file's metadata says so: a
+            # picture query never resolves to one (Tehran's Grand Bazaar on a story about the rial's record low)
+            if exact and CROWD_PLACE.search(label):
+                continue
+            claims = e.get("claims", {})
+            types = set(_claim_ids(claims, "P31"))
+            if types & CLUB_TYPES:
+                home = _claim_ids(claims, "P115")[:1]
+                if home:
+                    h = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{home[0]}.json")["entities"][home[0]]
+                    return (h.get("labels", {}).get("en") or {}).get("value", ""), h.get("claims", {})
+                return None, {}
+            if _is_venue(claims):
+                return label, claims
     return None, {}
 
 
@@ -943,20 +1030,64 @@ def _stems5(text):
     return {w[:5] for w in _words(text) if w not in ("of", "the")}
 
 
+# words that name a country but not which building: "United States Capitol" is told apart by "Capitol"
+PLACE_GENERIC = {"unite", "state", "natio", "repub", "kingd", "feder"}
+# subcategories of a venue that hold views of the building itself
+VIEW_CAT = re.compile(r"^(?:exterior|facade|fa\u00e7ade|aerial|views?|buildings?)\b", re.I)
+
+
 def venue_files(claims, label=""):
-    """The venue's Wikidata image, then the files of its Commons category that carry its name (a category of the Bank
-    of Japan also holds other Japanese banks), minus people, events and graphics."""
+    """The venue's Wikidata image, then the files of its Commons category (and of its exterior views) that carry its name
+    (a category of the Bank of Japan also holds other Japanese banks), minus people, events and graphics."""
     own = [c["mainsnak"]["datavalue"]["value"] for c in claims.get("P18", []) if "datavalue" in c.get("mainsnak", {})]
     files = list(own)
     cat = [c["mainsnak"]["datavalue"]["value"] for c in claims.get("P373", []) if "datavalue" in c.get("mainsnak", {})]
     if cat:
-        t = urllib.parse.quote("Category:" + cat[0])
-        got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=categorymembers&cmtype=file"
-                   f"&cmlimit=50&cmtitle={t}")["query"]["categorymembers"]
+        got, subs = _category(cat[0])
+        for c in [c for c in subs if VIEW_CAT.search(c)][:3]:
+            got += _category(c)[0]
         name = _stems5(label)
-        files += [m["title"][5:] for m in got if phrase_in(label, m["title"]) or len(name & _stems5(m["title"])) >= max(2, len(name))]
-    return [f for f in dict.fromkeys(files) if not (STRICT_NOT.search(f) or PEOPLE.search(f) or CROWD.search(f) or EVENT.search(f)
-                                                     or PEOPLE_ART.search(f))]
+        # a building is filed as "Capitol Building (123).jpg" under "United States Capitol": the country in its label does
+        # not have to be in every title, the words that tell it from other buildings do. Not for an institution: a
+        # category of the Supreme Court also holds its Historical Society's building.
+        distinct = (name - PLACE_GENERIC) or name
+        loose = len(distinct) < len(name) and _is_venue(claims, roots=BUILDING_ROOTS)
+        files += [t for t in got if phrase_in(label, t) or len(name & _stems5(t)) >= max(2, len(name))
+                  or (loose and distinct <= _stems5(t))]
+    # the venue's own name is not what the rules look for: "Great Hall of the People" holds the word "people" and lost every photo
+    bare = {f: re.sub(r"(?<![A-Za-z0-9])" + r"[\W_]+".join(map(re.escape, re.findall(r"[A-Za-z0-9]+", label))) + r"(?![A-Za-z0-9])", " ", f, flags=re.I)
+            if label else f for f in dict.fromkeys(files)}
+    return [f for f, b in bare.items() if not (STRICT_NOT.search(b) or PEOPLE.search(b) or CROWD.search(b) or EVENT.search(b)
+                                                or PEOPLE_ART.search(b))]
+
+
+# a person's own Commons category (P373) by (subject, role): fresh_photo reads it to tell a file filed under the person
+# from a namesake's. Files kept on the title alone (the name and a date, no "portrait") are checked against who they depict.
+PERSON_CATS = {}
+RELAXED = set()
+FILE_NOISE = re.compile(r"^(?:crop(?:ped)?|edit(?:ed)?|retouched|rotated|version|v?\d+|dsc\w*|img\w*|p\d+|jpe?g|"
+                        r"jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|"
+                        r"oct(?:ober)?|nov(?:ember)?|dec(?:ember)?|[a-z]?\d+[a-z]?)$", re.I)
+
+
+def _bare(filename, names):
+    """The title is the person's name and nothing but dates, numbers and edit marks: "Kim Jong-un (2023-09-13) 01.jpg"."""
+    t = " " + _flat(re.sub(r"\.\w{2,4}$", "", filename)) + " "
+    for n in sorted((_flat(x) for x in names), key=len, reverse=True):
+        t = t.replace(" " + n + " ", " ")
+    return not any(not FILE_NOISE.match(w) for w in t.split())
+
+
+def _category(cat):
+    """([file titles], [subcategory names]) directly in a Commons category; both empty when it cannot be read."""
+    t = urllib.parse.quote("Category:" + cat)
+    try:
+        got = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=categorymembers"
+                   f"&cmtitle={t}&cmtype=file%7Csubcat&cmlimit=100")["query"]["categorymembers"]
+    except Exception:  # noqa: BLE001  one subcategory that will not load costs its files, not the person
+        return [], []
+    return ([m["title"][5:] for m in got if m["title"].startswith("File:")],
+            [m["title"][9:] for m in got if m["title"].startswith("Category:")])
 
 
 def candidates(subject, person=False, company=False, role=None, venue=False):
@@ -965,40 +1096,80 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
     With `role`, the person is the Wikidata entity whose description matches it (see person_entity)."""
     files = []
     if venue:
-        label, claims = venue_entity(subject)
+        label, claims = venue_entity(subject, exact=venue == "exact")
         files = venue_files(claims, label) if claims else []
+        if claims and not _is_venue(claims, roots=BUILDING_ROOTS):
+            # an institution is photographed as the building it sits in: the Senate's headquarters is the Capitol, the
+            # Supreme Court's its courthouse (its own image is a chamber, a seal, a seat chart)
+            seats = 0
+            # P159 only: P276 ("located in") of the Supreme Court is the Old Senate Chamber it sat in until 1935
+            for qid in dict.fromkeys(_claim_ids(claims, "P159")):
+                if seats >= 2:
+                    break
+                ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")["entities"][qid]
+                if _is_venue(ent.get("claims", {}), roots=BUILDING_ROOTS):
+                    seats += 1
+                    files += venue_files(ent["claims"], (ent.get("labels", {}).get("en") or {}).get("value", ""))
     elif person:
-        _, claims = _entity(subject) if role is None else person_entity(subject, role)
+        label, claims = _entity(subject) if role is None else person_entity(subject, role)
         if role is not None and not claims:
             return []
-        files += [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]
+        # the name as the person's Wikidata label spells it ("Kim Jong-un") beside the one the story used ("Kim Jong Un")
+        forms = [subject] + ([label] if label and _flat(label) != _flat(subject) else [])
+        lead = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]
         cats = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P373", []) if "datavalue" in x["mainsnak"]]
-        for cat in cats[:1]:
-            t = urllib.parse.quote("Category:" + cat)
-            got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=categorymembers"
-                       f"&cmtitle={t}&cmtype=file&cmlimit=50")["query"]["categorymembers"]
-            # a photo of the person with someone else puts that someone on the story
-            files += [m["title"][5:] for m in got]
-        category = set(files)
+        portraits, main, years = [], [], []
+        if cats:
+            PERSON_CATS[(subject.lower(), role)] = cats[0]
+            # the category itself is mostly signatures, audio and documents; the portraits and the newest years sit in
+            # its subcategories ("Portraits of Kim Jong-un", "Kim Jong-un in 2025"), which the 50 files of the top
+            # level never reached (Kim Jong Un: one candidate, an agency's)
+            top_files, top_cats = _category(cats[0])
+            main = top_files
+            for c in top_cats:
+                if re.match(r"(?:official )?portrait(?:s| photographs?)\b", c, re.I) and len(portraits) < 100:
+                    portraits += _category(c)[0]
+            by_year = next((c for c in top_cats if re.search(r"\bby year$", c, re.I)), "")
+            if by_year:
+                newest = sorted((c for c in _category(by_year)[1] if re.search(r"\b(19|20)\d\d$", c)),
+                                key=lambda c: c[-4:], reverse=True)
+                for c in newest[:2]:
+                    years += _category(c)[0]
+        category = set(portraits + main + years)
         # many people have a handful of files in their category and many more elsewhere; a title that
         # carries the full name and nobody else's is a photo of them
-        q = urllib.parse.quote(f'"{subject}" filetype:bitmap')
-        got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
-                   f"&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]
-        need = _words(subject)
-        searched = [m["title"][5:] for m in got]
-        files += searched
+        searched = []
+        for form in dict.fromkeys(_flat(x) for x in forms):
+            q = urllib.parse.quote(f'"{form}" filetype:bitmap')
+            got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
+                       f"&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]
+            searched += [m["title"][5:] for m in got]
         # the title must name the person, and nobody else from a list of the people news photos pair them with
-        own = re.compile(r"\b(" + "|".join(map(re.escape, need)) + r")\b", re.I)
-        lead = files[:len([x for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]])]
-        # beyond the Wikidata image, only files whose names say they are a picture of the person: a crop,
-        # a portrait, an official photo. A Commons category also holds protest signs, cartoons and posters
-        # about a politician, and one of those once landed on a tariff story.
-        # a file found by search must carry the name in its order: "Frank Thomas 1997" is a baseball player, not
-        # the football manager Thomas Frank; the person's own category is trusted as it is
-        files = lead + [f for f in files[len(lead):] if need <= _words(f) and FACE.search(f)
-                        and (f in category or phrase_in(_fold(subject), _fold(f)))
-                        and not GROUP.search(own.sub("", f)) and not PEOPLE_ART.search(f)]
+        words = set().union(*(_words(x) for x in forms))
+        own = re.compile(r"\b(" + "|".join(map(re.escape, words)) + r")\b", re.I)
+
+        def named(f):
+            # a search hit carries the whole name in order ("Frank Thomas 1997" is a baseball player, not the manager
+            # Thomas Frank); a file of the person's own category needs every word of it, short ones too: "Kim Jong Il"
+            # shares "Kim" and "Jong" with Kim Jong Un
+            if f in category:
+                return any(set(_flat(x).split()) <= set(_flat(f).split()) for x in forms)
+            return any(phrase_in(x, f) for x in forms)
+
+        def keep(f):
+            # beyond the Wikidata image, only files whose names say they are a picture of the person: a crop, a portrait,
+            # an official photo, or the name and nothing but dates and numbers ("Kim Jong-un (2023-09-13).jpg"). A Commons
+            # category also holds protest signs, cartoons and posters about a politician, and one of those once landed
+            # on a tariff story.
+            if not named(f) or GROUP.search(own.sub("", f)) or PEOPLE_ART.search(f):
+                return False
+            if FACE.search(f):
+                return True
+            if _bare(f, forms):
+                RELAXED.add(f)
+                return True
+            return False
+        files = lead + [f for f in dict.fromkeys(portraits + main + years + searched) if f not in lead and keep(f)]
         SEARCHED.update(f for f in searched if f not in category)
     else:
         if company:
@@ -1128,6 +1299,22 @@ def never_use():
     return _NEVER
 
 
+OLD_PORTRAIT_FROM = 2000  # a person's photo older than 2008 is the last resort; older than this, even a face has changed too much
+
+
+def _filed_under(raw_cats, cat):
+    """True when one of the file's Commons categories is the person's own category, or one of its standard children
+    ("Kim Jong-un in 2019", "Portraits of Kim Jong-un"): a namesake's files sit under the namesake's category."""
+    c = _flat(cat)
+    if not c:
+        return False
+    for x in (raw_cats or "").split("|"):
+        f = _flat(x)
+        if f == c or f.startswith(c + " in ") or f in (f"portraits of {c}", f"portrait photographs of {c}", f"official portraits of {c}"):
+            return True
+    return False
+
+
 PANORAMA = 2.4  # width over height past which a photo cannot fill a 4:5 card or a 9:16 frame sharply
 
 
@@ -1143,24 +1330,31 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
     for subject in subjects:
         text, is_person = subject[0], subject[1]
         role = subject[2] if len(subject) > 2 else None
-        place = len(subject) > 3 and subject[3] == "venue"
+        place = len(subject) > 3 and subject[3] in ("venue", "venue-exact")
         if not text:
             continue
-        deferred, passed = None, []
+        deferred, aged, passed = None, None, []
         try:
             # the premises rule is for a company's photos; a place named in the headline (strict) and a sport ground
             # (teams) have their own checks
-            names = candidates(text, is_person, company=not (is_person or strict or teams or place), role=role, venue=place)
+            names = candidates(text, is_person, company=not (is_person or strict or teams or place), role=role,
+                              venue=("exact" if subject[3] == "venue-exact" else True) if place else False)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             continue
-        for f in names[:30]:
+        looked = 0
+        for f in names:
             if f in used or f in never_use():
                 continue
+            # the cap is on Commons lookups, not on the list: the first 30 titles of a person with a dozen portraits
+            # already on recent posts were all "used", and the 31st, a fresh one, was never asked about
+            if looked >= 30:
+                break
             # strict (a place or organisation named in the headline): the title leads with the name, shows no people
             # doing things, and no longer gets the benefit of the doubt for naming other places or brands
             if strict and (not re.match(r"^[\W\d_]*" + re.escape(text.strip()), f, re.I) or STRICT_NOT.search(f)
                            or PEOPLE.search(f) or CROWD.search(f) or PEOPLE_ART.search(f)):
                 continue
+            looked += 1
             try:
                 info = _commons_info(f, width=1600)
             except Exception:  # noqa: BLE001
@@ -1183,9 +1377,19 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # Financial Field" through; the categories and description say what the picture shows
             if not is_person and EVENT.search(f"{desc} {cats}"):
                 continue
-            # a file found by name alone may show a namesake: its description or categories must carry the role
+            # a file found by name alone may show a namesake: it is filed under the person's own category (a namesake's
+            # has another), or its description or categories carry the role. The role words alone threw out the
+            # person's own photos whose captions say "Chairman" where Wikidata says "leader".
             if is_person and role is not None and f in SEARCHED:
-                if not _role_words(role) & _role_words(desc + " " + cats):
+                if not _filed_under(raw_cats, PERSON_CATS.get((text.lower(), role))) \
+                        and not _role_words(role) & _role_words(desc + " " + cats):
+                    continue
+            # a file kept on its name and a date alone must not show anyone else: Commons lists who a photo depicts
+            if is_person and f in RELAXED:
+                # a snapshot ("John Wayne (1963).jpg", the actor in a bus window under an airline's logo) is not a portrait:
+                # Commons must say the person is shown, and nobody else, and the title must not date it as a scan
+                humans = [h for h in _depicted_humans(f) if h and _flat(h).split()]
+                if not humans or any(_flat(h).split()[-1] not in _flat(text).split() for h in humans) or OLD_TITLE.search(f):
                     continue
             if teams:
                 if foreign_team(f"{f} {desc} {cats}", allow + " " + text):
@@ -1199,7 +1403,12 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # an archive scan from 1920 is free to use and wrong for today's news
             when = (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")
             year = re.search(r"\b(1[89]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))
-            if year and int(year.group(1)) < 2008:
+            if not is_person and OLD_TITLE.search(re.sub(r"\(\d{6,}\)", "", f)):
+                continue
+            old_photo = bool(year) and int(year.group(1)) < 2008
+            # ...but a person is recognisable across the years and a street is not: when nothing newer passes, a portrait
+            # of this very person from 2000 on stands in (Thaksin Shinawatra: every file on Commons was 2006 or earlier)
+            if old_photo and not (is_person and int(year.group(1)) >= OLD_PORTRAIT_FROM):
                 continue
             # a small or thin image looks broken across a full card; so does a panorama, whose 1600 px download is a
             # strip a few hundred pixels tall, blown up five times to fill a 4:5 card (edge-case renders 2026-12-01)
@@ -1213,6 +1422,10 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 if deferred is None and phrase_in(text, f) and not NEGATIVE.search(allow):
                     deferred = (info, credit, f)
                 continue
+            if old_photo:
+                if aged is None:
+                    aged = (info, credit, f)
+                continue
             # relevance first: the subject's candidates come best first, so only the first few that pass every
             # check are compared, and the strongest of them goes on the card (focus.visual_score)
             passed.append((info, credit, f))
@@ -1222,6 +1435,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             return _strongest(passed)
         if deferred:
             return _fetched(*deferred)
+        if aged:
+            return _fetched(*aged)
     return None, "", ""
 
 

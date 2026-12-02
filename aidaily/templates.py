@@ -11,7 +11,7 @@ nothing else. Three layouts, picked by what the story has:
 """
 import html
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from . import entities, photofit, photometa, relevance, scenes
 
@@ -130,16 +130,61 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     chances = [(tag, subject, None) for tag, subject in [("person", (story.get("person", ""), True, role)),
                                                           ("company", (story.get("image_query", "") if sport else own_co, False)),
                                                           ("place", (venue, False, None, "venue"))]]
+    # the picture the writer asked for names a place often enough ("Berlaymont building", "Parliament House Port
+    # Moresby"): resolved on Wikidata like the venue, by exact name, so "golf course" finds nothing
+    iq = (story.get("image_query") or "").strip()
+    if iq and not sport and iq.lower() != (venue or "").lower():
+        chances.append(("place", (iq, False, None, "venue-exact"), None))
     if not sport:
         try:
             chances += leaders.more_subjects(story, head_, co)
         except Exception:  # noqa: BLE001  a lookup of the extra subjects never costs the card its own
             pass
     story.pop("_leader", None)
+    # first a photo no recent post carries; when no subject has one, the named subject's photo that last ran more than
+    # two days ago (the desk's own repeat gate is 48 h, desk.REPEAT_HOURS) before any generic scene: Chuck Schumer has
+    # four official portraits on Commons, all on posts of the last 45 days, and his story ran with no photo at all
+    for fresh_only in (True, False):
+        if not fresh_only and (file_ or not fetch or not (reusable := _reusable())):
+            break
+        ph, credit, file_, kind, alt = _look(story, chances, USED if fresh_only else USED - reusable, allow, sport, title,
+                                             named, known, role, fetch)
+        if file_:
+            break
+    if not file_ and fetch:
+        ph, credit, file_, alt = scenes.photo(named, story.get("topic", ""), USED, LAST, fetch=fetch, sport=sport,
+                                              title=title, batch=BATCH, known=known)
+        kind = "scene" if file_ else ""
+    if file_:
+        USED.add(file_)
+        BATCH.add(file_)
+        LAST[file_] = _now().isoformat(timespec="seconds")
+    return ph, credit, file_, kind, alt
+
+
+REPEAT_AFTER_HOURS = 50  # a named subject's photo may come back once this long has passed; the audit's gate is 48 (desk.REPEAT_HOURS)
+NOW = None  # a replay sets the day it replays
+
+
+def _now():
+    return NOW or datetime.now(timezone.utc)
+
+
+def _reusable():
+    """Files on recent posts whose last use is more than REPEAT_AFTER_HOURS ago, and not in this batch."""
+    cut = (_now() - timedelta(hours=REPEAT_AFTER_HOURS)).isoformat(timespec="seconds")
+    return {f for f in USED if LAST.get(f) and LAST[f] < cut and f not in BATCH}
+
+
+def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
+    """(path, credit, file, kind, alt) of the first subject in `chances` with a photo not in `used` that passes the
+    relevance and fit checks, else (None, "", "", "", "")."""
+    from . import leaders
+    ph, credit, file_, kind, alt = None, "", "", "", ""
     for tag, subject, leader in chances:
         rejected = set()
         for _ in range(4):
-            ph, credit, file_ = entities.fresh_photo([subject], USED | rejected, fetch=fetch, allow=allow, teams=sport)
+            ph, credit, file_ = entities.fresh_photo([subject], used | rejected, fetch=fetch, allow=allow, teams=sport)
             if not file_:
                 break
             # the photo must be of the story's country, sport and subject (relevance.py); else the next one, then the
@@ -159,16 +204,8 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
             if leader:
                 story["_leader"] = {"name": leader[0], "company": leader[1]}
                 alt = leaders.alt_text(*leader)
-            break
-    if not file_ and fetch:
-        ph, credit, file_, alt = scenes.photo(named, story.get("topic", ""), USED, LAST, fetch=fetch, sport=sport,
-                                              title=title, batch=BATCH, known=known)
-        kind = "scene" if file_ else ""
-    if file_:
-        USED.add(file_)
-        BATCH.add(file_)
-        LAST[file_] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    return ph, credit, file_, kind, alt
+            return ph, credit, file_, kind, alt
+    return None, "", "", "", ""
 
 
 def logo_hash(uri):
