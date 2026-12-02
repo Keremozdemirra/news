@@ -37,7 +37,7 @@ GROUPS = {
     },
     "finance leaders": {
         "f": ["Jane Fraser", "Abigail Johnson", "Ana Botín", "Cathie Wood", "Kristalina Georgieva"],
-        "m": ["Jamie Dimon", "David Solomon", "Larry Fink", "Ted Pick", "Brian Moynihan", "Warren Buffett", "Ken Griffin"],
+        "m": ["Jamie Dimon", "David Solomon", "Larry Fink", "Ted Pick", "Brian Moynihan", "Ken Griffin"],
     },
     "industry chiefs": {
         "f": ["Mary Barra", "Julie Sweet", "Emma Walmsley", "Belén Garijo"],
