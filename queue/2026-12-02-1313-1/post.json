@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-02-1313-1",
+ "batch": "2026-12-02-1313",
+ "n": 1,
+ "created": "2026-12-02T13:13:16+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Montreal branch in Chinatown, Toronto.jpg",
+   "credit": "Photo: Al12si, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Al12si",
+    "licence": "CC0",
+    "file": "Bank of Montreal branch in Chinatown, Toronto.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Montreal_branch_in_Chinatown%2C_Toronto.jpg",
+    "title": "Bank of Montreal branch in Chinatown, Toronto",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Montreal raises dividend as quarterly profit rises 10%\n\nThe lender maintained a strong balance sheet and posted another quarter of rising earnings. Canadian and U.S. banking helped results, while capital markets earnings were flat.\n\nReported by The Wall Street Journal; The Globe and Mail.\n\nSend this on if you own Bank of Montreal shares.\n\n#bankofmontreal #earnings\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main"
+ ],
+ "links": [
+  "https://www.theglobeandmail.com/business/article-bmo-fourth-quarter-results-earnings-december-2026/",
+  "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "Bank of Montreal raises dividend as quarterly profit rises 10%"
+ ],
+ "share_for": "if you own Bank of Montreal shares",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Bank of Montreal branch in Chinatown, Toronto.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Montreal branch in Chinatown, Toronto.jpg",
+ "score": 9.329,
+ "figure": "10%",
+ "company": "Bank of Montreal",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of Montreal branch",
+ "orgs": [
+  "Bank of Montreal"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Bank of Montreal"
+ ],
+ "dek": "Bank of Montreal raised its dividend for the second time in a year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The lender maintained a strong balance sheet and posted another quarter of rising earnings. Canadian and U.S. banking helped results, while capital markets earnings were flat.",
+ "supported": "5ed211d71dc3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "The Globe and Mail",
+   "2026-12-02T11:57:42+00:00"
+  ],
+  [
+   "The Wall Street Journal",
+   "2026-12-02T12:14:00+00:00"
+  ]
+ ],
+ "consequence": "Bank of Montreal shareholders receive a higher dividend payment.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 59,
+    "s": "10%",
+    "quote": "Fourth-quarter profit rose 10% from a year ago …",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/business/article-bmo-fourth-quarter-results-earnings-december-2026/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main",
+  "https://www.theglobeandmail.com/business/article-bmo-fourth-quarter-results-earnings-december-2026/"
+ ],
+ "credit": "Photo: Al12si, CC0, via Wikimedia Commons",
+ "credit_file": "Bank of Montreal branch in Chinatown, Toronto.jpg",
+ "logo_meta": [
+  {
+   "name": "Bank of Montreal",
+   "file": "BMO Logo.svg",
+   "licence": "Public domain",
+   "creator": "Bank of Montreal",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BMO_Logo.svg",
+   "retrieved": "2026-12-02"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Al12si",
+  "licence": "CC0",
+  "file": "Bank of Montreal branch in Chinatown, Toronto.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Montreal_branch_in_Chinatown%2C_Toronto.jpg",
+  "title": "Bank of Montreal branch in Chinatown, Toronto",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T13:13:16+00:00",
+ "story": ""
+}

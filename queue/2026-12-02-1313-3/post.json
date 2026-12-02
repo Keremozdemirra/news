@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-02-1313-3",
+ "batch": "2026-12-02-1313",
+ "n": 3,
+ "created": "2026-12-02T13:13:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Middlesex Guildhall 16 May 2011.jpg",
+   "credit": "Photo: User:Hogweard, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "User:Hogweard",
+    "licence": "Public domain",
+    "file": "Middlesex Guildhall 16 May 2011.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Middlesex_Guildhall_16_May_2011.jpg",
+    "title": "Middlesex Guildhall 16 May 2011",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK Supreme Court overturns order for Apple to pay Optis $502M\n\nThe court on Wednesday overturned an order that Apple pay $502 million plus interest to patent owner Optis for a 4G license. The overturned ruling set a lump sum for a license running from 2013 to 2027.\n\nReported by Reuters; CNA.\n\nSend this on if you pay or collect patent license fees.\n\n#apple #optis\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261202/p7#a261202p7"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/apple-wins-uk-court-ruling-overturning-502-million-patent-licence-award-optis-6599096",
+  "https://www.techmeme.com/261202/p7#a261202p7"
+ ],
+ "headlines": [
+  "UK Supreme Court overturns order for Apple to pay Optis $502M"
+ ],
+ "cover": "UK Supreme Court overturns Apple's $502M Optis payment",
+ "share_for": "if you pay or collect patent license fees",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Middlesex Guildhall 16 May 2011.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Middlesex Guildhall 16 May 2011.jpg",
+ "score": 9.304,
+ "figure": "$502M",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone",
+ "orgs": [
+  "Apple",
+  "Optis",
+  "UK Supreme Court"
+ ],
+ "venue": "Supreme Court of the United Kingdom",
+ "logo_names": [],
+ "dek": "The court on Wednesday overturned an order that Apple pay $502 million plus interest to patent owner Optis for a 4G license.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The overturned ruling set a lump sum for a license running from 2013 to 2027.",
+ "supported": "ca010d21aaba",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-02T10:13:11+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-02T10:45:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 56,
+    "s": "$502M",
+    "quote": "… Apple to pay Texas-based Optis a $502M lump sum for a 4G …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261202/p7#a261202p7",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 58,
+    "s": "$502 million",
+    "quote": "… Apple to pay Texas-based Optis a $502M lump sum for a 4G …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261202/p7#a261202p7",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/apple-wins-uk-court-ruling-overturning-502-million-patent-licence-award-optis-6599096"
+ ],
+ "credit": "Photo: User:Hogweard, Public domain, via Wikimedia Commons",
+ "credit_file": "Middlesex Guildhall 16 May 2011.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "User:Hogweard",
+  "licence": "Public domain",
+  "file": "Middlesex Guildhall 16 May 2011.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Middlesex_Guildhall_16_May_2011.jpg",
+  "title": "Middlesex Guildhall 16 May 2011",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T13:13:21+00:00",
+ "story": ""
+}

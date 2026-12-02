@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-02-1313-4",
+ "batch": "2026-12-02-1313",
+ "n": 4,
+ "created": "2026-12-02T13:13:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "European Commission Sofia Bulgaria 1.jpg",
+   "credit": "Photo: Apostelgreek2, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Apostelgreek2",
+    "licence": "CC0",
+    "file": "European Commission Sofia Bulgaria 1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:European_Commission_Sofia_Bulgaria_1.jpg",
+    "title": "European Commission Sofia Bulgaria 1",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Commission scraps winter gas storage targets\n\nThe European Commission says falling gas demand and greater LNG import capacity make domestic storage targets outdated. The European Commission removes the rules as part of an overhaul of energy security policy.\n\nReported by Politico Europe.\n\nSend this on if you trade EU gas or operate storage.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "links": [
+  "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "European Commission scraps winter gas storage targets"
+ ],
+ "share_for": "if you trade EU gas or operate storage",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "European Commission Sofia Bulgaria 1.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "European Commission Sofia Bulgaria 1.jpg",
+ "score": 8.131,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gas storage facility",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission says falling gas demand and greater LNG import capacity make domestic storage targets outdated.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The European Commission removes the rules as part of an overhaul of energy security policy.",
+ "supported": "214bb5068801",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "Politico Europe",
+   "2026-12-02T10:44:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "Photo: Apostelgreek2, CC0, via Wikimedia Commons",
+ "credit_file": "European Commission Sofia Bulgaria 1.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Apostelgreek2",
+  "licence": "CC0",
+  "file": "European Commission Sofia Bulgaria 1.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:European_Commission_Sofia_Bulgaria_1.jpg",
+  "title": "European Commission Sofia Bulgaria 1",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo file names Bulgaria, which the story does not name",
+  "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 36% of the canvas deep)"
+ ]
+}

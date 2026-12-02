@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-02-1313-2",
+ "batch": "2026-12-02-1313",
+ "n": 2,
+ "created": "2026-12-02T13:13:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Motional launches driverless robotaxi rides on Uber in Las Vegas\n\nHyundai's majority-owned autonomous driving company has taken out human supervisors, which helps it close the gap with Waymo. Motional's service runs through Uber, with Hyundai Motor Group holding the majority of the company.\n\nReported by The New York Times; TechCrunch; Bloomberg.\n\nSend this on if you ride or compete with robotaxis in Las Vegas.\n\n#motional #uber\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "https://www.bloomberg.com/news/articles/2026-12-02/uber-hyundai-backed-motional-remove-safety-drivers-from-las-vegas-robotaxis",
+  "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html"
+ ],
+ "headlines": [
+  "Motional launches driverless robotaxi rides on Uber in Las Vegas"
+ ],
+ "cover": "Motional launches driverless Uber rides in Las Vegas",
+ "share_for": "if you ride or compete with robotaxis in Las Vegas",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.984,
+ "figure": "",
+ "company": "Motional",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Motional Ioniq 5",
+ "orgs": [
+  "Motional",
+  "Uber",
+  "Hyundai Motor Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Hyundai's majority-owned autonomous driving company has taken out human supervisors, which helps it close the gap with Waymo.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Las Vegas will now have three autonomous ride services, which are practical in a city without severe winters. Motional's service runs through Uber, with Hyundai Motor Group holding the majority of the company.",
+ "supported": "76a61f9328d7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "TechCrunch",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-02T13:00:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-02T13:00:01+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-02T13:00:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "https://www.bloomberg.com/news/articles/2026-12-02/uber-hyundai-backed-motional-remove-safety-drivers-from-las-vegas-robotaxis"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T13:13:18+00:00",
+ "story": ""
+}
