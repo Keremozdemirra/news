@@ -4,7 +4,8 @@ name: fixer
 # agent cannot change (aidaily/fixer.py, frozen by its own filter), from a checkout the agent never touched:
 #   detect   no model: the problems now and the watched workflows' failed runs; exits here when there is nothing
 #   agent    the model, read-only token not even on disk, no platform secret, no web tools; its output is a patch
-#   gate     a fresh checkout: the diff filter, then the suite with the patch applied; no secret at all
+#   gate     a fresh checkout: the diff filter (paths, frozen modules, added lines that read the environment or reach out,
+#            the legal text in site.py, the numeric desk.json keys), then the suite with the patch applied; no secret at all
 #   push     the filter and the daily cap again, then the commit to main; runs no code from the patch
 #   ci       ci.yml on the pushed SHA
 #   settle   a red ci reverts the commit; the issue "Fixer: needs a human"; one line in state/fixer.json
