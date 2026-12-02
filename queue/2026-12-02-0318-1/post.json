@@ -138,7 +138,7 @@
   "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "published",
+ "status": "deleted",
  "published": "2026-12-02T07:51:30+00:00",
  "story": "",
  "publish_after": "2026-12-02T07:51:10+00:00",
@@ -146,5 +146,6 @@
  "attempted": "2026-12-02T07:51:11+00:00",
  "media_id": "18146294338720135",
  "permalink": "https://www.instagram.com/p/DgcDz8gkTTK/",
- "deleted": null
+ "deleted": "2026-12-02T08:40:00+00:00",
+ "deleted_why": "leader photo of Jensen Huang over a headline naming Alice Huang; removed from Instagram, owner approved"
 }
