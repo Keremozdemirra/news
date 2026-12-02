@@ -182,5 +182,14 @@
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3pnriqrr42m",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3pnriqrr42m",
+   "at": "2026-12-02T21:00:31+00:00",
+   "format": "image",
+   "alt": "Florence court orders Netflix to pay more than €400,000 over David joke"
+  }
+ }
 }
