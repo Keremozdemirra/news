@@ -194,10 +194,11 @@ class EdgeCases(unittest.TestCase):
         combining acute, and Chrome decomposed the letter. Its face is limited to what it holds; the rest comes from
         the full family."""
         head_ = FL._head()
-        self.assertIn(FL.NEWSREADER_FULL, head_)
-        self.assertIn(f"unicode-range:{FL.NEWSREADER_RANGE}", head_)
+        self.assertIn(T.FONTS, head_)                       # the full families, Newsreader among them
+        self.assertIn("family=Newsreader", T.FONTS)
+        self.assertIn(f"unicode-range:{T.NEWSREADER_RANGE}", head_)
         ranges = []
-        for part in FL.NEWSREADER_RANGE.split(","):
+        for part in T.NEWSREADER_RANGE.split(","):
             a, _, b = part.removeprefix("U+").partition("-")
             ranges.append((int(a, 16), int(b or a, 16)))
         for ch in "ćčšžđĐşŞğİłŁőű\u0301\u030c":
@@ -206,11 +207,13 @@ class EdgeCases(unittest.TestCase):
         for ch in "aZéüøñ’—€":
             self.assertTrue(any(a <= ord(ch) <= b for a, b in ranges), ch)
 
-    def test_an_accented_capital_gets_room_above_the_headline(self):
-        """The caron of "Šefčovič" touched the meta line above it (2026-11-30-1609-1)."""
-        self.assertIn("padding-top:0.14em", FL._headline_fill("Šefčovič says EU trade ministers met", 400, T.BLACK))
-        self.assertIn("padding-top:0.14em", FL._headline_fill("Élysée confirms the visit", 400, T.BLACK))
-        self.assertNotIn("padding-top", FL._headline_fill("Fed holds rates as Đoković wins", 400, T.BLACK))
+    def test_the_headline_sits_in_a_column_below_the_line_so_a_caron_has_room(self):
+        """The caron of "Šefčovič" touched the meta line above it (2026-11-30-1609-1). v3 hangs the headline under the line in a
+        column of its own at line-height 1.07; the rendered check is in test_design_v3 (gate on "Šefčovič")."""
+        html = FL.html(story("Šefčovič says EU trade ministers met", "file:///x.jpg", "company"), "photo")
+        self.assertIn("Šefčovič says EU trade ministers met", html)
+        self.assertIn('class="rule"', html)
+        self.assertIn("data-fill", html)
 
     @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
     def test_a_word_wider_than_the_column_stays_on_the_card(self):

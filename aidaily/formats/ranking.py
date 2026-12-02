@@ -106,7 +106,7 @@ def cover(ds, rows, label):
     inner = (f'<div>{ST.kicker(ds["kicker"], label)}{ST.headline(ds["title"], size=84, margin=30)}</div>'
              + f'<div style="padding-top:34px;border-top:2px solid {ST.RULE}">'
                f'<div style="font-size:30px;color:{ST.MUTED};font-weight:500">{T.t("Number one" if ds.get("lead") != "move" else "Biggest move")}</div>'
-               f'<div style="display:flex;align-items:baseline;gap:28px;margin-top:6px"><span class="num" style="font-size:170px;font-weight:800;line-height:1;'
+               f'<div style="display:flex;align-items:baseline;gap:28px;margin-top:6px"><span class="num serif" style="font-size:170px;font-weight:600;line-height:1;'
                f'letter-spacing:-0.04em;color:{ST.ACCENT}">{T.t(hero)}</span>'
                f'<span style="font-size:48px;font-weight:700">{T.t(first["name"])}</span></div>'
              + ST.small(f"{len(rows)} entries, each with its source and date. Swipe.", 32, margin=34) + "</div>")
@@ -128,7 +128,7 @@ def listing(ds, rows, label):
                  f'<span class="num" style="font-size:40px;font-weight:700;color:{ST.MUTED}">{i}</span>'
                  f'<div><div style="font-size:44px;font-weight:700;letter-spacing:-0.02em;line-height:1.1">{T.t(r["name"])}</div>'
                  f'<div style="margin-top:6px;font-size:26px;line-height:1.3;color:{ST.MUTED}">{T.t(r["note"])}{flag}</div></div>'
-                 f'<span class="num" style="font-size:58px;font-weight:800;letter-spacing:-0.03em;color:{tone}">{T.t(figure)}</span></div>')
+                 f'<span class="num serif" style="font-size:58px;font-weight:600;letter-spacing:-0.03em;color:{tone}">{T.t(figure)}</span></div>')
     head_ = "Latest priced round" if reported else "Change over 30 days"
     inner = (ST.kicker(ds["kicker"], label) + f'<div style="margin-top:22px;font-size:40px;font-weight:700;color:{ST.TEXT}">{T.t(head_)}</div>'
              f'<div style="margin-top:14px;border-top:2px solid {ST.RULE};flex:1;display:flex;flex-direction:column">{body}</div>')

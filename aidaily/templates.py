@@ -1,34 +1,35 @@
-"""Card templates. The owner approved this system on 2026-09-28.
+"""Card templates: the slides, the story frames and the data cards of post design v3 (owner, 2 Dec 2026).
 
-One family (Libre Franklin), white or near-black ground, no accent colour:
-colour comes from the company's logo and the person's photo. A card shows a
-logo, the key figure when there is one, the headline and the source, and
-nothing else. Three layouts, picked by what the story has:
-
-- photo: a person the story is about, with a reusable Commons photo
-- figure: a number in the headline (a round, a price, a percentage)
-- headline: everything else
+One system for every image the desk draws: black, white and greys. Colour comes from the photos, the footage and the
+company logos; green and red only mark a market move, beside an arrow. Headlines are set in Newsreader, labels, credits
+and tables in Libre Franklin. The feed covers and the lockup that carries their headline are in cards.py; this module
+holds the tokens both share, the story's assets (its photo and logos) and every page that is not a cover.
 """
+import functools
 import html
 import re
+import subprocess
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 from . import entities, photofit, photometa, relevance, scenes
 
-FONTS = "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800&display=swap"
+FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&"
+         "family=Newsreader:opsz,wght@6..72,400..700&display=swap")
 BRAND = {"name": "boardread.", "handle": "@boardread"}
-# brand v2 (brand/v2/BRAND.md, 2026-11-26): ink, paper, grey and hairline; black and white only, flat surfaces
-WHITE, BLACK, GREY, GREY_DARK, LINE = "#FFFFFF", "#121212", "#5A5A5A", "#C9C9C9", "#E2E2E2"
-# The kicker, the brand mark's full stop and the short bar before the kicker. It was a warm amber (#FFC24B) from 1 Dec; the
-# owner on 2 Dec 2026: no yellow and no accent colour at all, "the colours of the visuals and of the company logos are
-# enough". Neutral until the design/v3 system replaces these covers; colour comes from photos, video and logos only.
-ACCENT = "#D6D6D6"
-COVER_BG = "#0D0D0D"
-DK_MUTED, DK_LINE = "#B8B8B8", "#2A2A2A"  # secondary text and hairlines on COVER_BG (carousel slides, video cards)
+# The tokens. Ink, paper and the flat grey field every card stands on; one grey for secondary text (4.9:1 on the field,
+# 6.9:1 on paper) and one hairline. No accent: colour is the photo's, the footage's and the logo's (owner, 2 Dec 2026).
+WHITE, BLACK, GREY, LINE = "#FFFFFF", "#121212", "#5A5A5A", "#B4B4B4"
+FIELD = "#DCDCDC"                              # the flat ground of every card: covers, slides and frames
+SOFT_ON_INK, LINE_ON_INK = "#BDBDBD", "#3A3A3A"  # secondary text and hairlines on ink (a solemn card, a video end frame)
+SERIF = "'Newsreader',Georgia,serif"           # every headline, claim and figure
+SANS = "'Libre Franklin',Arial,sans-serif"     # labels, credits, tables, the wordmark
 # Stamped on every post when its images are drawn. Bump it when the covers or slides change look: restyle.run draws the
-# images of a queued, unsent post again when its stamp is older (no stamp: render 1, the white system).
-RENDER_VERSION = 3
-TRACK = "-0.03em"  # Franklin 800 headlines and the wordmark, as the site and the brand sheet set them
+# images of a queued, unsent post again when its stamp is older (no stamp: render 1, the white system; 2: the dark covers
+# with the amber accent, 1 Dec 2026; 3: the same covers with the accent made neutral, 2 Dec 2026; 4: post design v3).
+RENDER_VERSION = 4
+TRACK = "-0.03em"  # the wordmark's tracking, as the site sets it
+HEAD_TRACK = "-0.012em"  # Newsreader headlines
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",
          "statement": "Statement", "markets": "Markets", "business": "Business", "news": "News"}
 FIGURE = re.compile(r"(?:(?<![A-Za-z])(?:[A-Z]{1,2})?[$€£]\s?\d[\d,.]*\s?(?:[BMK]\b|billion|million|trillion|bn)?|\b\d[\d,.]*\s?(?:%|percent))", re.I)
@@ -294,13 +295,28 @@ def _headline_figure(story):
     return fig if fig and copy.figure_ok(fig, title) and copy.figure_ok(fig, story.get("dek", "")) else ""
 
 
+# The site's Newsreader file is a Latin-1 subset: it has no ć, č, š, ğ, ł or ő. Chrome drew "Đoković" from it as a c with a
+# loose accent after it (it holds the combining acute, so the letter was decomposed). The local face is limited to the
+# characters it holds; the rest of a name comes from Google's full Newsreader, which Franklin is loaded from already.
+NEWSREADER_RANGE = ("U+0000-00FF,U+0131,U+0152-0153,U+02BC,U+02C6,U+02DA,U+02DC,U+2013-2014,U+2018-201A,U+201C-201E,"
+                    "U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215")
+
+
 def head():
+    from pathlib import Path
+    font = (Path(__file__).resolve().parent.parent / "assets-site" / "fonts" / "Newsreader-var.woff2").resolve().as_uri()
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><link href="{FONTS}" rel="stylesheet">'
-            "<style>body{margin:0}*{box-sizing:border-box}h1,h2{text-wrap:balance}"
+            "<style>@font-face{font-family:'Newsreader';font-weight:400 700;"
+            f"src:url('{font}') format('woff2');unicode-range:{NEWSREADER_RANGE}}}"
+            "body{margin:0}*{box-sizing:border-box}h1,h2{text-wrap:balance}"
             # a word wider than its column (a German compound, a 13-digit figure) breaks rather than running off the
             # frame; text the browser sizes to fit (data-fill, data-fit) is left alone, since its fit steps down first
             "body{overflow-wrap:break-word}[data-fill],[data-fit]{overflow-wrap:normal}"
-            ".num{font-variant-numeric:tabular-nums}.kick{font-weight:700}</style></head><body>")
+            f".num{{font-variant-numeric:tabular-nums lining-nums}}.kick{{font-weight:700}}.serif{{font-family:{SERIF}}}"
+            f".tab{{display:inline-block;height:52px;padding:0 22px;background:{BLACK};color:{WHITE};font:800 28px/52px {SANS};"
+            f"letter-spacing:{TRACK};white-space:nowrap}}"
+            # the tab on a 9:16 frame
+            ".tab.tall{height:64px;padding:0 26px;font-size:34px;line-height:64px}</style></head><body>")
 
 
 TOPICS = {"AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "Culture", "Sport"}
@@ -317,46 +333,19 @@ def domain():
     return desk.brand_domain()
 
 
-def _breaking(story, dark=False):
-    """A label before the meta line of a card whose story scores at the desk's breaking bar, the way Bloomberg,
-    CNBC and the FT flag one on Instagram. Ink on a white chip over a photo, white on ink on paper."""
+def breaking(story):
+    """True for a story at the desk's breaking bar: its cover and its Reel say so."""
     from . import desk
-    if (story.get("score") or 0) < desk.CONFIG.get("breaking_score", 99):
+    return (story.get("score") or 0) >= desk.CONFIG.get("breaking_score", 99)
+
+
+def _breaking(story, dark=False):
+    """The Breaking label of a story that scores at the desk's breaking bar, the way Bloomberg, CNBC and the FT flag one on
+    Instagram: a second tab beside the wordmark's, paper beside ink (ink on a solemn card)."""
+    if not breaking(story):
         return ""
-    fg, bg = (BLACK, WHITE) if dark else (WHITE, BLACK)
-    return (f'<span data-breaking style="display:inline-block;margin-right:16px;padding:5px 14px 4px;background:{bg};color:{fg};'
-            f'font-weight:800;letter-spacing:2px;text-transform:uppercase">Breaking</span>')
-
-
-def _meta_card(story):
-    """The topic and date line of a card, with how many newsrooms carried it (the footer's right side is the domain)."""
-    return f"{_meta(story)} · {_sourceline(story)}"
-
-
-def _meta_html(text, ink):
-    """The meta line as the site sets it: the kicker (the topic, before the first " · ") in Franklin 700 ink, the
-    rest in 500 secondary, figures tabular."""
-    kick, _, rest = text.partition(" · ")
-    rest = f'<span style="font-weight:500"> · {e(rest)}</span>' if rest else ""
-    return f'<span class="num"><span class="kick" style="color:{ink}">{e(kick)}</span>{rest}</span>'
-
-
-def _sourceline(story):
-    if story.get("primary"):
-        return f"Announced by {re.sub(r' [Bb]log$', '', story['primary'])}"
-    from . import desk  # resolved at call time: desk imports render, which imports this module
-    names = desk.outlets(story, story)
-    n = len(names)
-    return f"Reported by {n} newsrooms" if n > 1 else f"Source: {names[0] if names else desk.outlet(story['source'])}"
-
-
-def _logo_tile(uri, size):
-    return (f'<div style="width:{size}px;height:{size}px;overflow:hidden;outline:1px solid {LINE};'
-            f'background:#fff;display:flex;align-items:center;justify-content:center">'
-            f'<img src="{uri}" style="width:100%;height:100%;object-fit:contain"></div>')
-
-
-_POS = {}
+    fg, bg = (WHITE, BLACK) if dark else (BLACK, WHITE)
+    return (f'<span data-breaking class="tab" style="background:{bg};color:{fg};letter-spacing:-0.01em">Breaking</span>')
 
 
 def _pos(uri, w, h, about=None):
@@ -386,17 +375,36 @@ def _aspect(uri):
         return 4.0
 
 
-# One logo chip everywhere (feed cards, the video card, stories): white, square like every brand v2 surface, the same
-# padding on all four sides as a share of its height, the logo centred in the box left inside. Logos are sized
-# optically, to about the same inked area: a square symbol takes the box's full height, a long wordmark less. Kerem,
-# 2026-11-27: a wordmark sat 44 px tall in a 96 px chip beside a symbol 76 px tall, so the white around them differed.
-CHIP_H, CHIP_PAD, CHIP_AREA, CHIP_RADIUS = 96, 0.22, 2.6, 0.18  # radius: Kerem prefers the rounded chip of 26 Nov to the square one (2026-11-27)  # area: a logo covers about CHIP_AREA squares of the box height
+# Logos are placed on the field with no box around them (owner, 2 Dec 2026: the white chips and oval badges of the earlier
+# systems read as buttons). They are sized optically, to about the same inked area: a square symbol takes the box's full
+# height, a long wordmark less. Kerem, 2026-11-27: a wordmark sat 44 px tall beside a symbol 76 px tall.
+LOGO_AREA = 2.6  # a logo covers about this many squares of its box's height
+
+
+@functools.lru_cache(maxsize=256)
+def logo_on_field(uri):
+    """False for a logo file that brings its own pale ground (a JPEG, or a PNG that is opaque and near white in at least
+    three of its four corners): set on the grey field it shows as a white box round the mark, which is the boxed chip the system dropped.
+    A logo is never recoloured or cut out here, so such a file is left off the card. Vector logos and files with a clear
+    or coloured ground pass. A file that cannot be read passes: the gate's own logo check still sees the render."""
+    path = urllib.parse.unquote(urllib.parse.urlparse(uri).path) if (uri or "").startswith("file:") else ""
+    if not path or path.lower().endswith(".svg"):
+        return True
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=8:8:flags=neighbor,format=rgba",
+                              "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, timeout=30).stdout
+    except (OSError, subprocess.SubprocessError):
+        return True
+    if len(raw) != 8 * 8 * 4:
+        return True
+    corners = [raw[i * 4:i * 4 + 4] for i in (0, 7, 56, 63)]
+    return sum(c[3] > 250 and min(c[:3]) > 235 for c in corners) < 3   # three of four: a mark may touch one corner
 
 
 def logo_size(aspect, box):
     """(width, height) of a logo of this width/height ratio in a box `box` px tall."""
     aspect = max(aspect, 0.2)
-    h = min(box, round((CHIP_AREA * box * box / aspect) ** 0.5))
+    h = min(box, round((LOGO_AREA * box * box / aspect) ** 0.5))
     w = round(h * aspect)
     if w > box * 5:  # a very long wordmark is capped by width
         w, h = box * 5, round(box * 5 / aspect)
@@ -419,30 +427,6 @@ def _raster_aspect(uri):
     return size[0] / size[1] if size else 1.0
 
 
-def logo_chip(uri, h=CHIP_H):
-    """The logo chip, `h` px tall. Same padding on every side; width follows the logo."""
-    pad = round(h * CHIP_PAD)
-    box = h - 2 * pad
-    aspect = _aspect(uri) if uri.endswith(".svg") else _raster_aspect(uri)
-    w, lh = logo_size(aspect, box)
-    return (f'<div data-chip style="box-sizing:border-box;height:{h}px;padding:{pad}px;border-radius:{round(h * CHIP_RADIUS)}px;background:#fff;display:inline-flex;'
-            f'align-self:flex-start;align-items:center;justify-content:center;flex:none">'
-            f'<img src="{uri}" style="width:{w}px;height:{lh}px;object-fit:contain;display:block"></div>')
-
-
-def _logo_block(uri, name, h=60, invert=False):
-    """A vector logo sits as a wordmark; a raster site icon gets a tile."""
-    if not uri:
-        return f'<div style="font-size:40px;font-weight:800">{e(name)}</div>' if name else ""
-    if uri.endswith(".svg"):
-        inv = "filter:invert(1);" if invert else ""
-        # a symbol-only logo (Meta's loop) at wordmark height reads as a speck; give it twice the height
-        if _aspect(uri) < 1.6:
-            h *= 2
-        return f'<img src="{uri}" style="height:{h}px;max-width:560px;object-fit:contain;object-position:left;{inv}display:block">'
-    return _logo_tile(uri, int(h * 2.4))
-
-
 def credit_line(story, edited=True):
     """The photo credit as every card sets it: the archive label first (no photo the desk finds is of this event) and
     "Edited" after a CC BY licence (CC BY 4.0 3(a)(1)(B): a crop with text over it is a modification, still or moving)."""
@@ -450,18 +434,6 @@ def credit_line(story, edited=True):
     if credit.startswith("Photo:"):
         credit = f'{entities.archive_label(assets(story).get("kind", ""), story.get("topic", ""))} {credit}'
     return entities.edited(credit) if edited else credit
-
-
-def _foot(story, brand, dark=False, edited=True):
-    grey = GREY_DARK if dark else GREY
-    credit = credit_line(story, edited)
-    # archive footage says so where it can be read on a phone; a photo credit stays small
-    # 22 px is the least a credit may be on a 1080 px card and still be read on a phone (visual gate, gate.py)
-    size = 22
-    c = f'<div data-credit style="margin-top:10px;font-size:{size}px;line-height:1.3;color:{grey}">{e(credit)}</div>' if credit and layout(story) == "photo" else ""
-    return (f'<div><div style="display:flex;justify-content:space-between;align-items:baseline;font-size:24px">'
-            f'<span style="font-size:34px;font-weight:800;letter-spacing:{TRACK}">{e(brand["name"])}</span>'
-            f'<span style="color:{grey}">{e(domain())}</span></div>{c}</div>')
 
 
 def _size(text, big, mid, small):
@@ -473,98 +445,14 @@ REEL_SAFE_RIGHT, REEL_SAFE_BOTTOM = 180, 420  # px on 1080x1920; tests/test_safe
 
 
 def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
-    """4:5 card for every platform.
+    """The story's cover (cards.cover, post design v3): the lockup over its picture.
 
-    motion: the photo layout without its photo, on a transparent ground, for cardvideo.py to lay over the moving
-    photo; its parts carry class names so the video can bring them in one by one. height 1920 is the same card as a
-    9:16 Reel, with the text kept clear of the bands Instagram draws its own buttons and caption over.
-    place "top" sets the headline in the top of a 4:5 photo card, for a photo whose subject or detail is low
-    (feedlayouts.quiet_side picks it)."""
-    a = assets(story)
-    title = story.get("headline") or story["title"]
-    kind = layout(story)
-    if kind == "photo" and (motion or height > 1350):
-        return _motion_card(story, brand, motion, height)
-    if kind == "photo":
-        # the photo fills the card; logos of every organisation in the story sit on white chips over it
-        # a company photo that shows the company's own sign ("A modern Verizon retail store") carries the brand
-        # already: a chip of the same logo over it says it twice (Verizon, 2026-11-30)
-        shown = a.get("file", "") if a.get("kind") == "company" else ""
-        chips = "".join(logo_chip(u) for u, n in card_logos(story, a, shown))
-        tall = height > 1350
-        # tall: clear of the bands Instagram Reels and YouTube Shorts draw over (no official numbers for organic
-        # posts; third-party estimates put the right-hand action column at 96-192 px and the caption bar at 300+ px)
-        top, side, bottom = (240, REEL_SAFE_RIGHT, REEL_SAFE_BOTTOM) if tall else (64, 72, 64)
-        grad = ("rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 34%,rgba(0,0,0,.84) 58%,rgba(0,0,0,.94) 100%" if tall else
-                "rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 38%,rgba(0,0,0,.82) 66%,rgba(0,0,0,.94) 100%")
-        photo = "" if motion else (f'<img src="{a["photo"]}" style="position:absolute;inset:0;width:1080px;height:{height}px;object-fit:cover;'
-                                   f'object-position:{_pos(a["photo"], 1080, height, {"person": story.get("person"), "photo_file": story.get("photo_file")})}">')
-        return head().replace("<body>", "<body style=\"background:transparent\">" if motion else "<body>") + f"""
-<div style="position:relative;width:1080px;height:{height}px;background:{'transparent' if motion else BLACK};color:{WHITE};font-family:'Libre Franklin',sans-serif;overflow:hidden">
-{photo}
-{_top_text(story, title, brand, chips) if place == "top" and not tall and not motion else f'''<div class="c-grad" style="position:absolute;inset:0;background:linear-gradient(180deg,{grad})"></div>
-<div class="c-chips" style="position:absolute;left:64px;right:64px;top:{top}px;display:flex;gap:18px;flex-wrap:wrap">{chips}</div>
-<div style="position:absolute;left:72px;right:{side}px;bottom:{bottom}px;display:flex;flex-direction:column">
-<span class="c-meta" style="font-size:26px;color:#D6D6D6">{_breaking(story, True)}{_meta_html(_meta_card(story), WHITE)}</span>
-<h1 class="c-head" style="margin:{22 if tall else 28}px 0 {56 if tall else 60}px;font-size:{_size(title, 88, 78, 66) if tall else _size(title, 98, 86, 72)}px;font-weight:800;line-height:1.02;letter-spacing:{TRACK}">{t(title)}</h1>
-<div class="c-foot">{_foot(story, brand, dark=True)}</div></div>'''}</div></body></html>"""
-    if kind == "figure":
-        # one way to set a big figure: "C$8.5 billion" from the copy step reads "C$8.5B", like every other card
-        fig = short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)
-        # its size is capped by the card's width too, by its longest unbroken run ("1hr 59min 30sec" wraps at its spaces):
-        # Franklin 800 figures run about 0.62 em, and a 13-digit figure set at 205 px ran off the right edge
-        run = max((len(w) for w in fig.split()), default=1)
-        fig_px = min(300 if len(fig) <= 4 else 250 if len(fig) == 5 else 205, int(936 / (0.62 * run)))
-        # "Backed by" says an investor put money in: only on a funding round, never on a buyout or a loan
-        funding = re.search(r"\b(raises?|raised|funding|round|valuation|valued)\b", title, re.I)
-        backer = (f'<div style="margin-top:26px;display:flex;align-items:center;gap:14px;font-size:26px;color:{GREY}"><span>Backed by</span>'
-                  f'{_logo_block(a["backer"], story.get("backer", ""), 30)}</div>') if story.get("backer") and funding else ""
-        return head() + f"""
-<div style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
-<div style="font-size:24px;color:{GREY}">{_breaking(story)}{_meta_html(_meta_card(story), BLACK)}</div>
-<div style="margin-top:88px">{_logo_block(*_own_logo(story), 62)}</div>
-<div class="num" style="margin-top:52px;font-size:{fig_px}px;font-weight:800;line-height:0.82;letter-spacing:{-12 if fig_px >= 205 else round(-12 * fig_px / 205)}px">{e(fig)}</div>
-<div style="flex:1"></div>
-<h1 style="margin:0;font-size:{_size(title, 76, 70, 60)}px;font-weight:800;line-height:1.04;letter-spacing:{TRACK}">{t(title)}</h1>
-{backer}<div style="margin-top:64px">{_foot(story, brand)}</div></div></body></html>"""
-    return head() + f"""
-<div style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
-<div style="font-size:24px;color:{GREY}">{_breaking(story)}{_meta_html(_meta_card(story), BLACK)}</div>
-<div style="margin-top:88px">{_logo_block(*_own_logo(story), 62)}</div>
-<div style="flex:1"></div>
-<h1 style="margin:0;font-size:{_size(title, 104, 92, 78)}px;font-weight:800;line-height:1.0;letter-spacing:{TRACK}">{t(title)}</h1>
-{_hook(story, title)}<div style="margin-top:64px">{_foot(story, brand)}</div></div></body></html>"""
-
-
-def _motion_card(story, brand, motion, height):
-    """The photo card of the videos and the 9:16 stills, in the dark system of the feed cover: the photo full-bleed under a
-    fade into ink, the brand mark top left, the round logo badge, the accent kicker, the white sentence-case headline and
-    the foot with the credit. Every part carries the class the video layers by (cardvideo.layer_html). The text keeps clear
-    of the bands Instagram Reels and YouTube Shorts draw over (no official numbers for organic posts; third-party estimates
-    put the right-hand action column at 96-192 px and the caption bar at 300+ px)."""
+    motion: the lockup alone on a transparent ground, for cardvideo.py to lay over the moving picture; its parts carry
+    class names so the video can bring them in one by one. height 1920 is the same cover as a 9:16 Reel, the lockup kept
+    inside the band the Reels player leaves free."""
+    from . import cards
     from . import feedlayouts as FL
-    a = assets(story)
-    title = cover_title(story)
-    tall = height > 1350
-    top, side, bottom = (240, REEL_SAFE_RIGHT, REEL_SAFE_BOTTOM) if tall else (FL.FEED_SAFE_Y, FL.FEED_SAFE, FL.FEED_SAFE_Y)
-    pos = _pos(a["photo"], 1080, height, {"person": story.get("person"), "photo_file": story.get("photo_file")})
-    photo = "" if motion else (f'<img src="{a["photo"]}" style="position:absolute;inset:0;width:1080px;height:{height}px;object-fit:cover;object-position:{pos}">')
-    grad = ("rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 36%,rgba(13,13,13,.88) 62%,#0D0D0D 100%")
-    badge = FL._badge(story, a, size=128 if tall else 132)
-    topic = story.get("topic") if story.get("topic") in TOPICS else LABEL.get(story.get("category"), "News")
-    meta = _meta_card(story).partition(" · ")[2]
-    credit = credit_line(story)
-    size = _size(title, 84, 74, 64) if tall else _size(title, 96, 84, 70)
-    return head().replace("<body>", "<body style=\"background:transparent\">" if motion else "<body>") + f"""
-<div style="position:relative;width:1080px;height:{height}px;background:{'transparent' if motion else COVER_BG};color:{WHITE};font-family:'Libre Franklin',sans-serif;overflow:hidden">
-{photo}
-<div class="c-grad" style="position:absolute;inset:0;background:linear-gradient(180deg,{grad})"></div>
-<div data-text class="c-chips" style="position:absolute;left:72px;top:{top}px;font-size:32px;font-weight:800;letter-spacing:{TRACK};text-shadow:0 1px 14px rgba(0,0,0,.5)">{e(brand["name"].rstrip("."))}<span style="color:{ACCENT}">.</span></div>
-<div style="position:absolute;left:72px;right:{side}px;bottom:{bottom}px;display:flex;flex-direction:column">
-<div class="c-chips" style="display:flex;margin-bottom:26px">{badge}</div>
-<div data-text class="c-meta" style="display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:{ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{ACCENT}"></span>{e(topic)}</div>
-<h1 class="c-head" style="margin:22px 0 {44 if tall else 40}px;font-size:{size}px;font-weight:700;line-height:1.06;letter-spacing:-0.02em">{t(title)}</h1>
-<div class="c-foot"><div data-text class="num" style="display:flex;justify-content:space-between;align-items:baseline;font-size:24px;color:{DK_MUTED}"><span>{e(meta)}</span><span>{e(domain())}</span></div>{f'<div data-credit style="margin-top:12px;font-size:22px;line-height:1.3;letter-spacing:-0.01em;color:#8E8E8E">{e(credit)}</div>' if credit else ""}</div></div></div></body></html>"""
+    return cards.cover(story, "number" if FL._figure(story) else "photo", height, motion)
 
 
 def card_logos(story, a, shown=""):
@@ -591,30 +479,14 @@ def card_logos(story, a, shown=""):
     return out
 
 
-def _top_text(story, title, brand, chips):
-    """The 4:5 photo card turned over: meta and headline on a scrim at the top, the logos and the footer at the foot."""
-    grad = "rgba(0,0,0,.94) 0%,rgba(0,0,0,.84) 30%,rgba(0,0,0,0) 56%,rgba(0,0,0,0) 66%,rgba(0,0,0,.88) 90%,rgba(0,0,0,.94) 100%"
-    return f"""<div class="c-grad" style="position:absolute;inset:0;background:linear-gradient(180deg,{grad})"></div>
-<div data-text style="position:absolute;left:72px;right:72px;top:72px;display:flex;flex-direction:column">
-<span class="c-meta" style="font-size:26px;color:#D6D6D6">{_breaking(story, True)}{_meta_html(_meta_card(story), WHITE)}</span>
-<h1 class="c-head" style="margin:28px 0 0;font-size:{_size(title, 98, 86, 72)}px;font-weight:800;line-height:1.02;letter-spacing:{TRACK}">{t(title)}</h1></div>
-<div data-text style="position:absolute;left:72px;right:72px;bottom:64px;display:flex;flex-direction:column;gap:28px">
-<div class="c-chips" style="display:flex;gap:18px;flex-wrap:wrap">{chips}</div>
-<div class="c-foot">{_foot(story, brand, dark=True)}</div></div>"""
-
-
 def hook_shown(story):
-    """True when a text-only card carries its dek. Only a dek that adds two content words to the headline, short enough
-    for three lines, and only when the report has more to say: the detail slide then prints the report alone, so no
-    sentence is read twice across the two slides."""
-    if story.get("_card_dek"):  # a feed layout (feedlayouts.py) set the dek on the card
-        return True
-    return layout(story) == "headline" and dek_adds(story)
+    """False: a v3 cover carries the headline and nothing under it, so the detail slide always prints the report from its
+    first sentence. (The white type cards of November set the dek on the card and skipped it on slide two.)"""
+    return False
 
 
 def dek_adds(story):
-    """The dek may stand under the headline on a card: it adds two content words, fits three lines, and the report
-    has more to say on the detail slide."""
+    """The dek adds to the headline: two content words the headline lacks, at most 150 characters, and a report behind it."""
     from . import copy, desk
     title = story.get("headline") or story.get("title") or ""
     dek = (story.get("dek") or "").strip()
@@ -622,34 +494,22 @@ def dek_adds(story):
             and len(copy._stems(dek) - copy._stems(title, short=True)) >= 2)
 
 
-def _hook(story, title):
-    """The dek under a text-only headline: the second fact, set where the card was empty paper. Only a dek that adds
-    to the headline, and short enough to stay a line or three."""
-    if not hook_shown(story):
-        return ""
-    dek = story["dek"].strip()
-    return (f'<div style="margin-top:36px;padding-top:28px;border-top:2px solid {BLACK};font-size:38px;font-weight:500;'
-            f'line-height:1.28;color:{GREY}">{t(dek)}</div>')
-
-
 def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means", end=True, fill=False, source="", info="",
            figure_line=""):
-    """Second slide of a single-story post: the checked report text and who reported it.
+    """Second slide of a single-story post, on paper: the checked report in Newsreader and who reported it.
     A labelled note sits under the report when there is one: what BoardRead added (contribution.py: "From the filing",
     "BoardRead check", "Earlier on BoardRead"), with its source in small type, or the checked "what it means" line.
-    end: the carousel's last slide, which carries the follow and site ask; otherwise the wordmark row. The report
+    end: the carousel's last slide, which carries the follow and site line; otherwise the site alone. The report
     text shrinks in the browser if it would push the foot off the slide (a long report did, 2026-11-28, and the
     gate held the post). fill: the report grows until the slide is full, for a report so short that even its largest
     stepped size leaves an empty band (gate.DEAD): a two-sentence report left two fifths of the slide white (craft
     review 2026-11-30)."""
-    from . import feedlayouts as FL
-    a = assets(story)
     title = story.get("headline") or story["title"]
     lines = [p for p in (body or story.get("dek", "")).split("\n") if p.strip()]
-    if info or figure_line:  # the new slide 2: one short line per sentence, four at most
+    if info or figure_line:  # one short line per sentence, four at most
         from . import copy
         lines = [x for p in lines for x in copy.sentences(p) if x.strip()][:4]
-    paras = "".join(f'<p style="margin:0 0 28px">{t(p)}</p>' for p in lines)
+    paras = "".join(f'<p style="margin:0 0 0.45em">{t(p)}</p>' for p in lines)
     n = sum(len(x) for x in lines) if info or figure_line else len(body or "")
     # a short report set at body size left a third of the slide empty (post QA 2026-11-27): it steps up instead
     size = 68 if n < 220 else 60 if n < 300 else 52 if n < 380 else 44 if n < 520 else 38
@@ -661,40 +521,42 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
     fig = (short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)) if figure_line else ""
     if figure_line and fig:
         size = max(size - 10, 34)
-        figure = (f'<div style="margin-top:36px;padding-top:28px;border-top:1px solid {DK_LINE};display:flex;align-items:baseline;gap:32px">'
-                  f'<div class="num" style="font-size:{min(150, int(430 / (0.62 * max(len(fig), 1))))}px;font-weight:800;line-height:0.9;'
-                  f'letter-spacing:-0.04em;flex:none">{e(fig)}</div><div><div style="font-size:30px;line-height:1.3;font-weight:500">{t(figure_line)}</div>'
-                  f'<div style="margin-top:10px;font-size:22px;color:{DK_MUTED}">Source: {e(desk_reported(outlets, story))}</div></div></div>')
+        figure = (f'<div style="margin-top:28px;padding-top:28px;border-top:1px solid {LINE};display:flex;align-items:baseline;gap:32px">'
+                  f'<div class="num serif" style="font-size:{min(160, int(430 / (0.56 * max(len(fig), 1))))}px;font-weight:600;line-height:0.9;'
+                  f'letter-spacing:-0.02em;flex:none">{e(fig)}</div><div><div style="font-size:30px;line-height:1.3;font-weight:500">{t(figure_line)}</div>'
+                  f'<div style="margin-top:10px;font-size:22px;color:{GREY}">Source: {e(desk_reported(outlets, story))}</div></div></div>')
     new_path = bool(info or figure_line)
     # the cover sets the short cover headline: the full one stands here once, so a slide Instagram shows on its own still
     # names the story. With no cover headline the cover already set it, and a second copy only repeats it
     full = story.get("headline") or story.get("title") or ""
     headline_h2 = ""
     if not new_path or (story.get("cover") and story["cover"] != full):
-        headline_h2 = (f'<h2 style="margin:{56 if not new_path else 40}px 0 0;font-size:{52 if not new_path else 42}px;font-weight:800;'
-                       f'line-height:1.08;letter-spacing:{TRACK}">{t(title)}</h2>')
-    label_div = (f'<div data-text style="margin-top:{40 if headline_h2 else 48}px;font-size:22px;font-weight:700;letter-spacing:0.2em;'
-                 f'text-transform:uppercase;color:{WHITE}">What was reported</div>') if new_path else ""
-    where = (f'<div style="margin-top:18px;font-size:26px;font-weight:500;color:{DK_MUTED}">{e(info)}</div>' if info else "")
+        headline_h2 = (f'<h2 class="serif" style="margin:{52 if not new_path else 40}px 0 0;font-size:{56 if not new_path else 46}px;font-weight:600;'
+                       f'line-height:1.1;letter-spacing:{HEAD_TRACK}">{t(title)}</h2>')
+    label_div = (f'<div data-text style="margin-top:{40 if headline_h2 else 48}px;font-size:24px;font-weight:700">What was reported</div>'
+                 if new_path else "")
+    where = (f'<div style="margin-top:8px;font-size:24px;font-weight:500;color:{GREY}">{e(info)}</div>' if info else "")
     meaning = ""
     if so_what:
         size = max(size - 6, 34)  # the extra block needs the room
         # the note never outgrows the report it stands under: a filled slide (size 120) once set it at 110 px
-        meaning = (f'<div style="margin-top:8px;padding-top:36px;padding-bottom:28px;border-top:1px solid {DK_LINE}">'
-                   f'<div style="font-size:22px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:{DK_MUTED}">{e(label)}</div>'
-                   f'<div style="margin-top:16px;font-size:{min(max(size - 4, 34), 48)}px;font-weight:700;line-height:1.28;letter-spacing:-0.3px">{t(so_what)}</div>'
-                   + (f'<div style="margin-top:14px;font-size:22px;color:{DK_MUTED}">Source: {e(source)}</div>' if source else "") + '</div>')
+        meaning = (f'<div style="margin-top:8px;padding-top:32px;padding-bottom:24px;border-top:1px solid {LINE}">'
+                   f'<div style="font-size:24px;font-weight:700;color:{GREY}">{e(label)}</div>'
+                   f'<div class="serif" style="margin-top:14px;font-size:{min(max(size - 4, 34), 48)}px;font-weight:600;line-height:1.24;letter-spacing:{HEAD_TRACK}">{t(so_what)}</div>'
+                   + (f'<div style="margin-top:14px;font-size:22px;color:{GREY}">Source: {e(source)}</div>' if source else "") + '</div>')
     from . import desk
     src = desk.reported_by(outlets) if outlets else story.get("source", "")
-    return head() + f"""
-<div data-col style="width:1080px;height:1350px;padding:64px 72px;background:{COVER_BG};color:{WHITE};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
-{dk_head(topic_label(story), day(story), _detail_logo(story))}
-{headline_h2}{label_div}{where}
-<div data-fill data-max="{size}" style="margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;line-height:1.32;letter-spacing:-0.3px">{paras}</div>{figure}{meaning}
-<div style="flex:1"></div>
-<div style="padding-top:24px;border-top:1px solid {DK_LINE};font-size:24px;color:{DK_MUTED};line-height:1.4">Reported by {e(src)}</div>
-{_end_cta(brand) if end else _wordmark_row(brand)}
-</div>{FL.FIT}</body></html>"""
+    inner = (f'{headline_h2}{label_div}{where}'
+             f'<div data-fill data-max="{size}" class="serif" style="margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;'
+             f'line-height:1.26;letter-spacing:-0.006em">{paras}</div>{figure}{meaning}<div style="flex:1"></div>'
+             f'{rule()}<div style="padding-top:24px;font-size:24px;color:{GREY};line-height:1.4">Reported by {e(src)}</div>')
+    return _page(topic_label(story), day(story), inner, brand, end, _detail_logo(story))
+
+
+def rule(side=72, top=0):
+    """The line: one ink rule across the whole width of a card, as on every cover. `side` is the padding of the column
+    it sits in, which it reaches across to the card's edges."""
+    return f'<div data-bleed style="margin:{top}px -{side}px 0;height:3px;background:{BLACK};flex:none"></div>'
 
 
 def desk_reported(outlets, story):
@@ -703,19 +565,18 @@ def desk_reported(outlets, story):
 
 
 def _wordmark_row(brand):
-    """The foot of a dark slide that is not the last: the site, right. The brand mark is at the top of every slide."""
-    return (f'<div style="margin-top:28px;display:flex;justify-content:flex-end;align-items:baseline;font-size:24px">'
-            f'<span style="color:{DK_MUTED}">{e(domain())}</span></div>')
+    """The foot of a slide that is not the last: the site, right. The wordmark is in the tab at the top of every slide."""
+    return (f'<div style="margin-top:26px;display:flex;justify-content:flex-end;align-items:baseline;font-size:24px">'
+            f'<span style="color:{GREY}">{e(domain())}</span></div>')
 
 
 def _end_cta(brand):
-    """The foot of a carousel's last slide: what to do next, in plain words. Follow for the next story, and where the
-    whole story and its sources are. It replaced the wordmark and the bare domain, which asked for nothing."""
-    return (f'<div style="margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:24px">'
-            f'<div style="background:{WHITE};color:{BLACK};padding:16px 26px;font-size:32px;font-weight:800;letter-spacing:-0.01em">'
-            f'Follow {e(brand["handle"])}</div>'
-            f'<div style="text-align:right;font-size:26px;line-height:1.25;color:{WHITE}"><span style="font-weight:700">Full story and sources</span>'
-            f'<br><span style="color:{DK_MUTED}">{e(domain())}</span></div></div>')
+    """The foot of a carousel's last slide: what to do next, in plain words set as text. Follow for the next one, and where
+    the whole article and its sources are. (It was a white button until 2 Dec 2026: a button in an image cannot be pressed.)"""
+    return (f'<div style="margin-top:26px;display:flex;justify-content:space-between;align-items:baseline;gap:24px">'
+            f'<div style="font-size:34px;font-weight:800;letter-spacing:-0.02em">Follow {e(brand["handle"])}</div>'
+            f'<div style="text-align:right;font-size:26px;line-height:1.25"><span style="font-weight:700">Full story and sources</span>'
+            f'<br><span style="color:{GREY}">{e(domain())}</span></div></div>')
 
 
 # Instagram draws its slide counter ("2/2") in the top right of a carousel slide: nothing of ours goes in a square
@@ -728,39 +589,48 @@ def topic_label(story):
 
 
 def _detail_logo(story):
-    """The story's own logo on the detail slide: the shared chip, on the left before the section line, sized so the
-    logo stands about as tall as the meta line's capitals. Nothing when the logo is not certainly the company's."""
+    """The story's own logo on the detail slide: placed on the field at the end of the head row, clear of the counter,
+    at its optical size and with no box around it. Nothing when the logo is not certainly the company's."""
     uri = _own_logo(story)[0]
-    if not uri:
+    if not uri or not logo_on_field(uri):
         return ""
-    # no border: a white chip on white paper is the logo alone (Kerem, 2026-11-30). At 52 px a wordmark was a speck;
-    # at 68 it stands about twice the meta line's x-height, readable on a phone
-    # the chip's own padding would indent the logo from the margin the text starts at: it is pulled back by it
-    return logo_chip(uri, 68)
+    w, h = logo_size(_aspect(uri) if uri.endswith(".svg") else _raster_aspect(uri), 44)
+    return f'<img data-logo src="{uri}" style="display:block;width:{w}px;height:{h}px">'
 
 
 def dk_head(label, meta="", chip=""):
-    """The top of a dark slide, the cover's own pieces: the brand mark with its accent full stop, then the accent kicker with
-    a short bar before it and the date after it. Nothing sits in the top-right 120 px square (Instagram's slide counter)."""
-    return (f'<div data-text style="font-size:32px;font-weight:800;letter-spacing:{TRACK};color:{WHITE}">{e(BRAND["name"].rstrip("."))}'
-            f'<span style="color:{ACCENT}">.</span></div>'
-            f'<div style="margin-top:30px;display:flex;align-items:center;gap:20px">{chip}'
-            f'<div data-text class="kick" style="display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:0.2em;'
-            f'text-transform:uppercase;color:{ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{ACCENT}"></span>{e(label)}'
-            f'<span class="num" style="letter-spacing:0.02em;text-transform:none;font-weight:500;color:{DK_MUTED}">{e(meta)}</span></div></div>')
+    """The top of a slide: the tab with the wordmark, as on every cover, then the section in ink and the date in grey on
+    one line. Nothing sits in the top-right 120 px square (Instagram's slide counter)."""
+    return (f'<div style="display:flex;align-items:center;gap:22px;min-height:68px">'
+            f'<span class="tab" data-text>{e(BRAND["name"])}</span>'
+            f'<span data-text class="kick" style="font-size:26px;letter-spacing:-0.005em">{e(label)}</span>'
+            + (f'<span data-text class="num" style="font-size:26px;font-weight:500;color:{GREY}">{e(meta)}</span>' if meta else "")
+            + (f'<span style="margin-left:auto;margin-right:{IG_COUNTER - 72 + 8}px;display:flex">{chip}</span>' if chip else "")
+            + '</div>')
 
 
-def _slide(story, kicker, inner, brand=BRAND, end=False):
-    """A paper slide of the extended carousel: kicker row on the 2px section rule, the content column (which may grow
-    its headline to fill, feedlayouts.FIT), and the foot: the wordmark, or on the last slide the follow and site ask."""
+def _page(label, meta, inner, brand=BRAND, end=False, chip=""):
+    """A 1080x1350 slide on paper: the head row, the content column (which may grow a headline to fill, feedlayouts.FIT)
+    and the foot: the site, or on the last slide the follow and site line."""
     from . import feedlayouts as FL
     foot = _end_cta(brand) if end else _wordmark_row(brand)
-    return head().replace("<body>", f'<body style="background:{COVER_BG}">') + f"""
-<div data-col style="width:1080px;height:1350px;padding:64px 72px;background:{COVER_BG};color:{WHITE};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
-{dk_head(kicker, day(story))}
+    return head().replace("<body>", f'<body style="background:{FIELD}">') + f"""
+<div data-col style="width:1080px;height:1350px;padding:64px 72px;background:{FIELD};color:{BLACK};font-family:{SANS};display:flex;flex-direction:column;overflow:hidden">
+{dk_head(label, meta, chip)}
 {inner}
 {foot}
 </div>{FL.FIT}</body></html>"""
+
+
+def _slide(story, kicker, inner, brand=BRAND, end=False):
+    """A slide of the extended carousel: its label, the story's date, the content."""
+    return _page(kicker, day(story), inner, brand, end)
+
+
+def _fill(text, size_max, lines=4):
+    """A Newsreader headline grown in the browser to the largest size that fits its column in at most `lines` lines."""
+    return (f'<h1 data-text data-fill data-max="{size_max}" data-lines="{lines}" class="serif" style="margin:0;font-weight:600;'
+            f'font-size:{size_max}px;line-height:1.06;letter-spacing:{HEAD_TRACK}">{t(text)}</h1>')
 
 
 def number_line(story):
@@ -788,64 +658,68 @@ def number_slide(story, brand=BRAND):
     states it grown to fill the space below (no empty band, gate.py), and who reported it. None when the post has no
     figure its own text states (a figure the reader cannot find is not set large)."""
     from . import desk
-    from . import feedlayouts as FL
     line = number_line(story)
     if not line:
         return None
     fig = short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)
     names = desk.outlets(story, story)
     src = f"Source: {desk.reported_by(names)}" if names else ""
-    size = min(360, int(936 / (0.72 * max(len(fig), 1))))  # a "$935M" set at 0.64 em a glyph broke its M onto a second line
-    inner = (f'<div class="num" style="margin-top:64px;font-size:{size}px;font-weight:800;line-height:0.86;letter-spacing:-0.045em;white-space:nowrap">{e(fig)}</div>'
-             f'<div style="flex:1;min-height:40px"></div>'
-             f'<div style="border-top:3px solid {WHITE};padding-top:40px">{FL._headline_sans(line, 112, lines=4, floor=60)}</div>'
-             f'<div style="margin-top:36px;font-size:28px;color:{DK_MUTED}">{e(src)}</div><div style="flex:1;min-height:40px"></div>')
+    size = min(380, int(936 / (0.6 * max(len(fig), 1))))  # Newsreader 600 figures run about 0.55 em a glyph
+    inner = (f'<div class="num serif" style="margin-top:56px;font-size:{size}px;font-weight:600;line-height:0.9;letter-spacing:-0.03em;white-space:nowrap">{e(fig)}</div>'
+             f'<div style="flex:1;min-height:36px"></div>'
+             f'{rule()}<div style="padding-top:34px">{_fill(line, 112, lines=4)}</div>'
+             f'<div style="margin-top:32px;font-size:28px;color:{GREY}">{e(src)}</div><div style="flex:1;min-height:36px"></div>')
     return _slide(story, "The number", inner, brand)
 
 
 def sources_slide(story, outlets, cta=False, brand=BRAND):
-    """Every newsroom that reported it, in the order they ran it, and where the links are. The list is spread over the
-    slide's height (rows of 40 px left half of it empty, gate.py); the foot asks for the follow and names the site."""
-    from . import feedlayouts as FL
+    """Every newsroom that reported it, in the order they ran it, and where the links are. The list starts small and is
+    grown in the browser until the slide is full (it is fitted after the heading, which must find room first); the foot
+    asks for the follow and names the site."""
     names = list(outlets) or [story.get("source", "")]
     shown = names[:8]
     n = len(shown)
-    fs = 84 if n <= 2 else 70 if n <= 3 else 56 if n <= 5 else 46
-    rows = "".join(f'<li style="display:flex;gap:32px;align-items:baseline;border-bottom:1px solid {DK_LINE};padding:8px 0">'
-                   f'<span class="num" style="color:{DK_MUTED};flex:none;white-space:nowrap;min-width:{fs}px;font-size:{fs * 0.6:.0f}px">{i:02d}</span><span>{e(nm)}</span></li>'
-                   for i, nm in enumerate(shown, 1))
-    more = f'<div style="margin-top:20px;font-size:30px;color:{DK_MUTED}">and {len(names) - 8} more</div>' if len(names) > 8 else ""
+    # the names are set as large as the slide allows (feedlayouts.FIT grows the list until the column is full): two
+    # names at a fixed size left a sixth of the slide empty once the heading lost its count
+    fs = 150 if n <= 2 else 124 if n <= 3 else 96 if n <= 5 else 72
+    rows = "".join(f'<li style="border-bottom:1px solid {LINE};padding:0.12em 0 0.15em">{e(nm)}</li>' for nm in shown)
+    more = f'<div style="margin-top:18px;font-size:30px;color:{GREY}">and {len(names) - 8} more</div>' if len(names) > 8 else ""
     # the foot already says where the full story and its sources are; the slide adds only the comment ask
     ask = ("Comment SOURCE and we'll DM the links." if cta else
            "The link to their report is on our article." if len(names) == 1 else "")
-    head_ = f"Reported by {len(names)} newsrooms" if len(names) > 1 else f"Reported by {names[0]}"
+    # the names are the point; the slide prints no count of them (owner, 2 Dec 2026: no "Reported by N newsrooms" on a card)
+    head_ = "Reported by" if len(names) > 1 else f"Reported by {names[0]}"
     # one newsroom is named in the heading; a list of one would say it twice
-    listed = (f'<ol style="list-style:none;margin:44px 0 0;padding:0;font-size:{fs}px;font-weight:700;line-height:1.15;'
-              f'border-top:1px solid {DK_LINE};flex:1;display:flex;flex-direction:column;justify-content:space-evenly">'
-              f'{rows}</ol>{more}') if len(names) > 1 else ""
+    # the list takes the room that is left and spreads its rows over it, so what the fit cannot fill is shared between
+    # the rows; it cannot shrink below its rows, which is how the fit knows a size is too large
+    listed = (f'<ol class="serif" data-fill data-max="{fs}" style="list-style:none;margin:36px 0 0;padding:0;font-size:40px;font-weight:600;'
+              f'line-height:1.12;letter-spacing:{HEAD_TRACK};border-top:1px solid {LINE};flex:1;display:flex;flex-direction:column;'
+              f'justify-content:space-evenly">{rows}</ol>{more}') if len(names) > 1 else ""
     # one newsroom: its name is the slide, centred in the space a list would take
-    # two lines at most for "Reported by 3 newsrooms", three for one newsroom's name, which is set a step smaller
-    top = (f'<div style="margin-top:56px">{FL._headline_sans(head_, 150, lines=2, floor=80)}</div>' if len(names) > 1 else
-           f'<div style="flex:1"></div>{FL._headline_sans(head_, 170, lines=3, floor=80)}'
-           f'<div style="margin-top:36px;font-size:48px;font-weight:500;line-height:1.2;color:{DK_MUTED}">One newsroom has reported this so far.</div>'
-           + (f'<div style="margin-top:64px;padding-top:44px;border-top:3px solid {WHITE};font-size:76px;font-weight:700;'
-              f'line-height:1.12;letter-spacing:-0.02em">{e(ask)}</div>' if ask else "")
-           + '<div style="flex:1"></div>')
-    bottom = f'<div style="margin-top:40px;font-size:40px;font-weight:600;line-height:1.25">{e(ask)}</div>' if ask and len(names) > 1 else ""
+    # one line for "Reported by" over the list, three for one newsroom's name, which is set a step smaller
+    # one newsroom: its name is the slide, set as large as four lines allow; the room that is left is shared above and
+    # below the ask, so no band of the slide is empty (a block centred between two spacers left a sixth empty twice)
+    top = (f'<div style="margin-top:52px">{_fill(head_, 140, lines=1)}</div>' if len(names) > 1 else
+           f'<div style="margin-top:52px">{_fill(head_, 230, lines=4)}</div>'
+           f'<div style="margin-top:32px;font-size:44px;font-weight:500;line-height:1.2;color:{GREY}">One newsroom has reported this so far.</div>'
+           f'<div style="flex:1;min-height:20px"></div>'
+           + (f'{rule()}<div class="serif" style="padding-top:38px;font-size:72px;font-weight:600;'
+              f'line-height:1.12;letter-spacing:{HEAD_TRACK}">{e(ask)}</div><div style="flex:1;min-height:0"></div>' if ask else ""))
+    bottom = (f'{rule(top=30)}<div class="serif" style="padding-top:26px;font-size:50px;font-weight:600;line-height:1.16;letter-spacing:{HEAD_TRACK}">{e(ask)}</div>'
+              if ask and len(names) > 1 else "")
     inner = f'{top}{listed}{bottom}'
     return _slide(story, "Sources", inner, brand, end=True)
 
 
-# Instagram stories, 1080x1920. Brand v2 (brand/v2/BRAND.md): ink #121212 and paper only, Libre Franklin 800 headlines
-# tracked -0.03em, photos full-bleed and full colour with their credit. Instagram draws its profile row and progress
-# bar over the top ~250 px and the reply bar over the bottom ~250 px, so everything a reader must see sits between
-# them. The profile row already says "boardread", so the top carries only the format and the date; the wordmark
-# anchors the bottom block with the call to action, the way a newspaper puts its flag on the fold.
+# Instagram stories, 1080x1920, in post design v3: paper, ink type, Newsreader for every heading; a photo runs edge to edge
+# across the top with a hard lower edge, in its own colours. Instagram draws its profile row and progress bar over the top
+# ~250 px and the reply bar over the bottom ~250 px, so everything a reader must see sits between them. The tab with the
+# wordmark opens every frame, as on the covers, with the format's name beside it and the date at the right.
 # The Graph API publishes no sticker on a story (link, poll, quiz: "not supported", IG User Media reference,
 # updated 2026-09-28), so every call to action is set in the image: a quiz points to the next story, the rest to
 # the article behind the link in the profile.
-STORY_BG = "#121212"
-INK, DIM, MUTE, RULE = "#ffffff", "#e2e2e2", "#8f8f8f", "#5a5a5a"
+STORY_BG = FIELD
+INK, DIM, MUTE, RULE = BLACK, "#3A3A3A", GREY, LINE
 SAFE_TOP, SAFE_BOTTOM, SIDE = 250, 250, 72
 CTA_ARTICLE, CTA_ARTICLES, CTA_ANSWER = "Full article: link in bio", "Full articles: link in bio", "Answer in the next story"
 
@@ -859,36 +733,33 @@ def _story_pos(uri, w, h, portrait=True):
 
 
 def _kicker(kicker, label, on_photo=False, dk=False):
-    if dk:  # the cover system's kicker: the accent bar and accent caps, the date in the muted grey
-        return (f'<div style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP}px;display:flex;justify-content:space-between;'
-                f'align-items:center;font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase">'
-                f'<span style="display:flex;align-items:center;gap:20px;color:{ACCENT}"><span style="display:inline-block;width:52px;height:7px;background:{ACCENT}"></span>{e(kicker)}</span>'
-                f'<span style="color:{DK_MUTED}">{e(label)}</span></div>')
-    shade = "text-shadow:0 2px 18px rgba(0,0,0,.45);" if on_photo else ""
-    return (f'<div style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP}px;display:flex;justify-content:space-between;'
-            f'align-items:baseline;font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase;{shade}">'
-            f'<span>{e(kicker)}</span><span style="color:{DIM if on_photo else MUTE}">{e(label)}</span></div>')
+    """The top row of a frame: the tab with the wordmark, the format's name beside it, the date at the right. Over a photo
+    the name and the date stand on tabs of the field's colour, so no word of the row ever sits on the picture itself."""
+    big = "height:64px;line-height:64px;font-size:34px;padding:0 24px;"
+    side = f"background:{FIELD};" if on_photo else "background:transparent;"
+    date = (f'<span class="tab num" style="{big}{side}color:{BLACK};font-weight:600;letter-spacing:0{"" if on_photo else ";padding-right:0"}">{e(label)}</span>'
+            if label else "")
+    return (f'<div data-text style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP}px;display:flex;justify-content:space-between;'
+            f'align-items:center"><span style="display:flex"><span class="tab" style="{big}">{e(BRAND["name"])}</span>'
+            f'<span class="tab" style="{big}{side}color:{BLACK};letter-spacing:-0.01em;font-weight:700">{e(kicker)}</span></span>{date}</div>')
 
 
 def _foot_row(cta, dk=False):
-    """The bottom of every story: the wordmark and what to do next, on one baseline."""
-    mark = f'boardread<span style="color:{ACCENT}">.</span>' if dk else "boardread."
-    return (f'<div style="margin-top:56px;display:flex;justify-content:space-between;align-items:baseline">'
-            f'<span style="font-size:58px;font-weight:800;letter-spacing:-0.03em">{mark}</span>'
-            f'<span style="font-size:34px;font-weight:700;color:{DIM}">{e(cta)}</span></div>')
+    """The bottom of every story: the line, and under it what to do next, in plain words."""
+    return (f'<div style="margin-top:48px">{rule(SIDE)}<div style="padding-top:26px;font-size:36px;font-weight:700;'
+            f'letter-spacing:-0.01em">{e(cta)}</div></div>')
 
 
 def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align="flex-end", fit=False, dk=False):
-    """The 9:16 canvas. A photo runs edge to edge from the top of the frame, `depth` px deep, and fades into the ink
-    ground, so the type below never sits on a face; it is cropped on its focal point. body is the bottom-anchored
-    column; it grows upward from the foot row."""
+    """The 9:16 canvas. A photo runs edge to edge from the top of the frame, `depth` px deep, with a hard lower edge, so the
+    type below never sits on it; it is cropped on its focal point. body is the bottom-anchored column; it grows upward
+    from the foot row."""
     bg = ""
-    ground = COVER_BG if dk else STORY_BG
     if photo:
         pos = _story_pos(photo, 1080, depth, portrait)
-        bg = (f'<img data-bleed src="{photo}" style="position:absolute;left:0;top:0;width:1080px;height:{depth}px;object-fit:cover;object-position:{pos}">'
-              f'<div style="position:absolute;left:0;top:0;width:1080px;height:{depth + 2}px;background:linear-gradient(180deg,'
-              f'rgba(18,18,18,.72) 0px,rgba(18,18,18,.35) 300px,rgba(18,18,18,0) 460px,rgba(18,18,18,0) {depth - 420}px,rgba(18,18,18,.85) {depth - 150}px,{STORY_BG} {depth}px)"></div>')
+        bg = (f'<img data-bleed data-photo data-kind="{"person" if portrait else "scene"}" src="{photo}" style="position:absolute;left:0;top:0;'
+              f'width:1080px;height:{depth}px;object-fit:cover;object-position:{pos}">')
+    top = (depth + 44 if photo else SAFE_TOP + 108)
     if not fit:
         # a column set at fixed sizes grows upward from the foot row; with a long name and three long headlines it ran
         # past the top into Instagram's band (a company file without a logo, the week in numbers). It is scaled down
@@ -896,17 +767,21 @@ def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align
         body = (f'<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:{align}">'
                 f'{body}{CENTRE_PAD if align == "center" else ""}</div>')
     return head() + f"""
-<div style="position:relative;width:1080px;height:1920px;background:{ground};color:{INK};font-family:'Libre Franklin',sans-serif;overflow:hidden">
+<div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:{SANS};overflow:hidden">
 {bg}{_kicker(kicker, label, bool(photo), dk)}
-<div {"data-col " if fit else ""}style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP + 90}px;bottom:{SAFE_BOTTOM}px;display:flex;flex-direction:column;justify-content:{"flex-start" if fit else align}">
+<div {"data-col " if fit else ""}style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{top}px;bottom:{SAFE_BOTTOM}px;display:flex;flex-direction:column;justify-content:{"flex-start" if fit else align}">
 {body}{CENTRE_PAD if align == "center" and fit else ""}{_foot_row(cta, dk)}</div></div>{_fit_script() if fit else SHRINK}</body></html>"""
 
 
 CENTRE_PAD = "<div style='flex:1'></div>"
+# A photo credit inside the block is set back up as the block shrinks, so it never lands under the 22 px the licence line
+# needs on a phone (a list frame with a long word shrank its 28 px credit to 18; found 2 Dec 2026).
 SHRINK = """<script>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{document.querySelectorAll('[data-shrink]').forEach(b=>{
 const kids=[...b.children].filter(k=>k.getBoundingClientRect().height>0);if(!kids.length)return;
 const need=()=>kids[kids.length-1].getBoundingClientRect().bottom-kids[0].getBoundingClientRect().top;
-let z=1;while(z>0.5&&need()>b.getBoundingClientRect().height+1){z-=0.02;b.style.zoom=z}})})</script>"""
+const cr=[...b.querySelectorAll('[data-credit]')].map(c=>[c,parseFloat(getComputedStyle(c).fontSize)]);
+let z=1;while(z>0.5&&need()>b.getBoundingClientRect().height+1){z-=0.02;b.style.zoom=z;
+cr.forEach(([c,px])=>{c.style.fontSize=Math.max(px,22.5/z)+'px'})}})})</script>"""
 
 
 def _fit_script():
@@ -914,8 +789,10 @@ def _fit_script():
     return FL.FIT
 
 
-def _h(text_html, size, color=INK, top=0, weight=800, lh=0.98, track=-0.035):
-    return (f'<div style="margin-top:{top}px;font-size:{size}px;font-weight:{weight};line-height:{lh};letter-spacing:{track}em;'
+def _h(text_html, size, color=INK, top=0, weight=600, lh=1.04, track=-0.014):
+    """A heading of a story frame, in Newsreader. The sizes the frames pass were set for a heavy sans; the serif runs
+    narrower, so the same numbers fit with room."""
+    return (f'<div class="serif" style="margin-top:{top}px;font-size:{size}px;font-weight:{weight};line-height:{max(lh, 1.0)};letter-spacing:{track}em;'
             f'color:{color};text-wrap:balance">{text_html}</div>')
 
 
@@ -936,7 +813,7 @@ def _credit(text, size=28):
 
 def _story_head(text, size=150, top=0):
     """The big line a typographic story opens with. Markup is passed, so a <br> can place the break."""
-    return _h(text, size, top=top, lh=0.9, track=-0.04)
+    return _h(text, size, top=top, lh=1.0, track=-0.02)
 
 
 def _story_foot(text):
@@ -946,7 +823,7 @@ def _story_foot(text):
 def story_frame(card_uri, kicker="New post"):
     """The post's card on the story canvas: there is something new on the feed."""
     body = (f'<div style="flex:1;display:flex;align-items:center;justify-content:center">'
-            f'<img src="{card_uri}" style="width:936px;height:1170px;object-fit:cover;border-radius:10px"></div>')
+            f'<img src="{card_uri}" style="width:880px;height:1100px;object-fit:cover"></div>')
     return _frame(body, kicker, "", "Comment SOURCE for the links")
 
 
@@ -963,12 +840,12 @@ def _rows(items, size, gap, num_size=None, fit=False):
         k = lambda px: f"{px / size:.3f}em"  # noqa: E731
         rows = "".join(f'<div style="display:grid;grid-template-columns:{k(int(num_size * 1.25))} minmax(0,1fr);gap:{k(12)};margin-top:{k(gap) if i > 1 else 0};align-items:baseline">'
                        f'<span style="font-size:{k(num_size)};font-weight:800;color:{MUTE};letter-spacing:-0.03em">{i}</span>'
-                       f'<span style="font-size:1em;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{t(h)}</span></div>'
+                       f'<span class="serif" style="font-size:1em;font-weight:600;line-height:1.1;letter-spacing:{HEAD_TRACK};text-wrap:pretty">{t(h)}</span></div>'
                        for i, h in items)
         return f'<div data-fill data-max="{int(size * 1.6)}" style="font-size:{size}px">{rows}</div>'
     return "".join(f'<div style="display:grid;grid-template-columns:{int(num_size * 1.25)}px minmax(0,1fr);gap:12px;margin-top:{gap if i > 1 else 0}px;align-items:baseline">'
                    f'<span style="font-size:{num_size}px;font-weight:800;color:{MUTE};letter-spacing:-0.03em">{i}</span>'
-                   f'<span style="font-size:{size}px;font-weight:800;line-height:1.08;letter-spacing:-0.025em;text-wrap:pretty">{t(h)}</span></div>'
+                   f'<span class="serif" style="font-size:{size}px;font-weight:600;line-height:1.1;letter-spacing:{HEAD_TRACK};text-wrap:pretty">{t(h)}</span></div>'
                    for i, h in items)
 
 
@@ -980,7 +857,7 @@ def story_list(title, headlines, label, foot=CTA_ARTICLES, lead_photo="", lead_c
     if lead_photo and n >= 3:
         lead, rest = headlines[0], list(enumerate(headlines[1:], 2))
         size = 38 if n >= 5 else 42
-        body = (_h(title, 64, color=DIM, lh=1, track=-0.03)
+        body = (_h(title, 64, color=DIM, lh=1.02)
                 + f'<div style="margin-top:28px;display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:baseline">'
                 f'<span style="font-size:70px;font-weight:800;letter-spacing:-0.03em">1</span>'
                 + _h(t(lead), _scale(lead, ((50, 76), (75, 68), (999, 60)))) + '</div>'
@@ -1019,18 +896,21 @@ def story_number(figure, headline, label, unit="", qualifier="", photo="", credi
 
 
 def _logo_chip(uri, h=110, pad=None):
-    """A story's logo chip: the one chip spec (logo_chip) at the story's size."""
-    return logo_chip(uri, round(h / (1 - 2 * CHIP_PAD))) if uri else ""
+    """A story's logo: placed on the field at its optical size, `h` px tall at most, with no box around it."""
+    if not uri or not logo_on_field(uri):
+        return ""
+    w, lh = logo_size(_aspect(uri) if uri.endswith(".svg") else _raster_aspect(uri), h)
+    return f'<img data-logo src="{uri}" style="display:block;flex:none;width:{w}px;height:{lh}px">'
 
 
 def story_company(logo_uri, name, rows, label, photo="", credit=""):
     """Company file: the company's last headlines, newest first, each with its date, under its logo (on its own
     photo when it has one). rows are (date, headline)."""
     items = "".join(f'<div style="margin-top:{44 if i else 0}px">'
-                    f'<div style="font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:{MUTE}">{e(d)}</div>'
-                    f'<div style="margin-top:10px;font-size:{_scale(h, ((55, 54), (80, 48), (999, 44)))}px;font-weight:800;line-height:1.08;letter-spacing:-0.025em">{t(h)}</div></div>'
+                    f'<div class="num" style="font-size:34px;font-weight:700;color:{MUTE}">{e(d)}</div>'
+                    f'<div class="serif" style="margin-top:10px;font-size:{_scale(h, ((55, 56), (80, 50), (999, 46)))}px;font-weight:600;line-height:1.1;letter-spacing:{HEAD_TRACK}">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
-    top = _logo_chip(logo_uri) or _h(t(name), 120, lh=0.95)
+    top = _logo_chip(logo_uri) or _h(t(name), 120, lh=1.0)
     body = (f'{"" if photo else _story_head("Company<br>file.")}<div style="flex:1;min-height:40px"></div>{top}'
             f'<div style="margin-top:64px">{items}</div>{_credit(credit)}')
     return _frame(body, "Company file", label, CTA_ARTICLES, photo, depth=860)
@@ -1038,17 +918,17 @@ def story_company(logo_uri, name, rows, label, photo="", credit=""):
 
 def story_person(photo_uri, name, headline, credit, label):
     """In the news: the person of the day in a licensed portrait, full frame, with the headline that put them there."""
-    body = (_h(t(name), _scale(name, ((14, 150), (20, 124), (999, 104))), lh=0.9, track=-0.045)
-            + _h(t(headline), _scale(headline, ((55, 60), (80, 54), (999, 48))), color=DIM, top=36, weight=700, lh=1.12, track=-0.02)
+    body = (_h(t(name), _scale(name, ((14, 150), (20, 124), (999, 104))), lh=1.0, track=-0.02)
+            + _h(t(headline), _scale(headline, ((55, 60), (80, 54), (999, 48))), color=DIM, top=32, weight=500, lh=1.14, track=-0.008)
             + _credit(credit))
     return _frame(body, "In the news", label, CTA_ARTICLE, photo_uri, portrait=True, depth=1180)
 
 
 def _options(options, size=56, cols=1):
     """Lettered options. data-opt marks each one so the answer story and the tests can read them back."""
-    tiles = "".join(f'<div data-opt="{"ABCD"[i]}" style="display:flex;gap:28px;align-items:baseline;padding:30px 36px;border:3px solid {RULE};border-radius:18px">'
+    tiles = "".join(f'<div data-opt="{"ABCD"[i]}" style="display:flex;gap:28px;align-items:baseline;padding:30px 36px;border:2px solid {INK}">'
                     f'<span style="font-size:{size - 8}px;font-weight:800;color:{MUTE}">{"ABCD"[i]}</span>'
-                    f'<span data-t style="font-size:{size}px;font-weight:800;letter-spacing:-0.025em;line-height:1.04">{e(o)}</span></div>'
+                    f'<span data-t class="serif" style="font-size:{size}px;font-weight:600;letter-spacing:{HEAD_TRACK};line-height:1.06">{e(o)}</span></div>'
                     for i, o in enumerate(options))
     return f'<div style="display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));gap:20px">{tiles}</div>'
 
@@ -1061,14 +941,14 @@ def _marked(headline, mark):
     m = re.search(rf"(?<![\w.,$€£]){re.escape(mark)}(?!\w)", headline, re.I) if mark else None
     if not m:
         return e(headline)
-    return (f'{e(headline[:m.start()])}<span style="background:{INK};color:{STORY_BG};padding:0 10px;border-radius:8px;'
+    return (f'{e(headline[:m.start()])}<span style="background:{INK};color:{STORY_BG};padding:0 10px;'
             f'box-decoration-break:clone;-webkit-box-decoration-break:clone">{e(m.group(0))}</span>{e(headline[m.end():])}')
 
 
 # Quiz pairs. The answer is the very next story, so swiping from the question must look like one option lighting up
 # in place: both frames come from _qa with the same slots. Every block sits at a fixed position, the options have a
 # fixed height and one font size for the pair, so neither a longer title nor the filled-in headline can move them.
-QA_TITLE_TOP, QA_TITLE_H = 330, 280          # two lines at 140 px
+QA_TITLE_TOP, QA_TITLE_H = 346, 280          # the highest a title may start (under the tab row); two lines at 136 px
 QA_PROMPT_GAP, QA_OPT_GAP, QA_FOOT_TOP = 40, 18, 1558
 QA_CELL_H = {"bigger": 350, "photo": 104, "text": 116}
 
@@ -1090,63 +970,63 @@ def _qa_slots(options, kind, photo):
 
 def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo="", credit="", chip="",
         right=None, figs=(), subs=(), kinds=(), cta=CTA_ANSWER, text_px=None):
-    """One frame of a quiz pair. right=None is the question; an index is the answer with that option lit."""
+    """One frame of a quiz pair. right=None is the question; an index is the answer with that option lit (ink, as the
+    other rows go grey)."""
     cols, cell_h, opt_top = _qa_slots(options, kind, photo)
     cell_w = (936 - (cols - 1) * 20) // cols
     px = text_px or _fit_px(options, cell_w - 64 - 90, 92 if kind == "bigger" else 58 if cols == 1 else 56)
     cells = ""
     for i, o in enumerate(options):
         on = right == i
-        look = (f"background:{INK};color:{STORY_BG};border-color:{INK}" if on else
-                f"color:{MUTE if right is not None else INK}")
+        look = (f"background:{INK};color:{STORY_BG}" if on else f"color:{MUTE if right is not None else INK}")
         x, y = (i % cols) * (cell_w + 20), (i // cols) * (cell_h + QA_OPT_GAP)
-        fig = (f'<span style="position:absolute;right:32px;top:30px;font-size:72px;font-weight:800;letter-spacing:-0.03em">{e(figs[i])}</span>'
+        fig = (f'<span class="num serif" style="position:absolute;right:32px;top:30px;font-size:72px;font-weight:600;letter-spacing:-0.02em">{e(figs[i])}</span>'
                if right is not None and i < len(figs) and figs[i] else "")
-        sub_c = "#3a3a3a" if on else MUTE
+        sub_c = SOFT_ON_INK if on else MUTE
         # the headline under a figure only when it fits its one line: cut short with an ellipsis it was clipped text,
         # which the visual gate holds (gate.py)
         sub = (f'<div style="position:absolute;left:32px;right:32px;bottom:26px;font-size:34px;font-weight:600;line-height:1.2;color:{sub_c};'
                f'white-space:nowrap">{e(subs[i])}</div>' if right is not None and i < len(subs) and subs[i]
                and len(subs[i]) * 34 * 0.5 <= cell_w - 64 else "")
-        kind_l = (f'<div style="margin-top:12px;font-size:44px;font-weight:700;color:{sub_c if on else DIM}">{e(kinds[i])}</div>'
+        kind_l = (f'<div style="margin-top:12px;font-size:44px;font-weight:600;color:{sub_c if on else DIM}">{e(kinds[i])}</div>'
                   if i < len(kinds) and kinds[i] else "")
         if kind == "bigger":
             inner = (f'<div style="font-size:64px;font-weight:800;line-height:1;color:{STORY_BG if on else MUTE}">{"AB"[i]}</div>'
-                     f'<div style="margin-top:22px;white-space:nowrap"><span data-t style="font-size:{px}px;font-weight:800;line-height:1;letter-spacing:-0.035em">{e(o)}</span></div>'
+                     f'<div style="margin-top:22px;white-space:nowrap"><span data-t class="serif" style="font-size:{px}px;font-weight:600;line-height:1;letter-spacing:-0.02em">{e(o)}</span></div>'
                      f'{kind_l}{fig}{sub}')
             pad = "28px 32px"
         else:
-            inner = (f'<span style="font-size:{px - 6}px;font-weight:800;width:62px;flex:none;color:{STORY_BG if on else MUTE}">{"ABCD"[i]}</span>'
-                     f'<span data-t style="font-size:{px}px;font-weight:800;letter-spacing:-0.025em;white-space:nowrap">{e(o)}</span>')
+            inner = (f'<span style="font-size:{max(px - 6, 34)}px;font-weight:800;width:62px;flex:none;color:{STORY_BG if on else MUTE}">{"ABCD"[i]}</span>'
+                     f'<span data-t class="serif" style="font-size:{px}px;font-weight:600;letter-spacing:{HEAD_TRACK};white-space:nowrap">{e(o)}</span>')
             pad = "0 32px"
         flex = "" if kind == "bigger" else "display:flex;align-items:center;gap:20px;"
         cells += (f'<div data-opt="{"ABCD"[i]}"{" data-on" if on else ""} data-box style="position:absolute;left:{x}px;top:{y}px;width:{cell_w}px;'
-                  f'height:{cell_h}px;{flex}padding:{pad};border:3px solid {RULE};border-radius:18px;{look}">{inner}</div>')
+                  f'height:{cell_h}px;{flex}padding:{pad};border:2px solid {INK if right is None or on else RULE};{look}">{inner}</div>')
+    # beside a portrait the title takes one line and the prompt slot holds two lines and the credit; the portrait ends
+    # above the title with a hard edge, so no word of the quiz sits on it
+    title_h = 116 if photo else QA_TITLE_H
+    # the prompt's slot is the room between the title and the options (two lines and the credit beside a portrait)
+    slot = 196 if photo else max(round(prompt_size * 1.16), opt_top - 44 - QA_PROMPT_GAP - title_h - QA_TITLE_TOP)
+    title_top = opt_top - 44 - slot - QA_PROMPT_GAP - title_h
     bg = ""
     if photo:
-        depth = opt_top - 150
+        depth = title_top - 40
         pos = _story_pos(photo, 1080, depth, True)
-        bg = (f'<img data-bleed src="{photo}" style="position:absolute;left:0;top:0;width:1080px;height:{depth}px;object-fit:cover;object-position:{pos}">'
-              f'<div style="position:absolute;left:0;top:0;width:1080px;height:{depth + 2}px;background:linear-gradient(180deg,'
-              f'rgba(18,18,18,.72) 0px,rgba(18,18,18,.35) 300px,rgba(18,18,18,0) 460px,rgba(18,18,18,0) {depth - 520}px,'
-              f'rgba(18,18,18,.9) {depth - 160}px,{STORY_BG} {depth}px)"></div>')
-    # with a portrait the title and the prompt sit low, over the fade, so the face keeps the top of the frame
-    # one line of title and a short prompt slot (two lines and the credit) beside a portrait
-    title_h = 140 if photo else QA_TITLE_H
-    title_top = opt_top - 44 - 210 - QA_PROMPT_GAP - title_h if photo else QA_TITLE_TOP
+        bg = (f'<img data-bleed data-photo data-kind="person" src="{photo}" style="position:absolute;left:0;top:0;width:1080px;height:{depth}px;'
+              f'object-fit:cover;object-position:{pos}">')
     title_html = (f'<div data-slot="title" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{title_top}px;height:{title_h}px;'
                   f'display:flex;align-items:flex-end;justify-content:space-between;gap:24px">'
-                  f'<div style="font-size:{132 if photo else 140}px;font-weight:800;line-height:.9;letter-spacing:-0.045em">{title}</div>{chip}</div>')
+                  f'<div class="serif" style="font-size:{108 if photo else 136}px;font-weight:600;line-height:1;letter-spacing:-0.02em">{title}</div>{chip}</div>')
     p_top = title_top + title_h + QA_PROMPT_GAP
     prompt_html = (f'<div data-slot="prompt" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{p_top}px;height:{opt_top - 44 - p_top}px;'
                    f'display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden">'
-                   f'<div style="font-size:{prompt_size}px;font-weight:800;line-height:1.14;letter-spacing:-0.025em;color:{INK if right is None else DIM};'
+                   f'<div class="serif" style="font-size:{prompt_size}px;font-weight:600;line-height:1.16;letter-spacing:{HEAD_TRACK};color:{INK if right is None else DIM};'
                    f'text-wrap:balance">{prompt}</div>{_credit(credit)}</div>')
     return head() + f"""
-<div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:'Libre Franklin',sans-serif;overflow:hidden">
+<div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:{SANS};overflow:hidden">
 {bg}{_kicker("Quiz", label, bool(photo))}{title_html}{prompt_html}
 <div data-slot="options" style="position:absolute;left:{SIDE}px;top:{opt_top}px;width:936px">{cells}</div>
-<div data-slot="foot" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{QA_FOOT_TOP}px">{_foot_row(cta).replace('margin-top:56px;', '')}</div>
+<div data-slot="foot" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{QA_FOOT_TOP}px">{_foot_row(cta).replace('margin-top:48px', 'margin-top:0')}</div>
 </div></body></html>"""
 
 
@@ -1154,8 +1034,12 @@ def quiz_pair(title, options, right, label, *, hint="", headline="", mark="", ki
               logo_uri="", figs=(), subs=(), kinds=()):
     """(question, answer) for one quiz, from one set of slots. hint is the question's headline with ___ for the gap;
     headline and mark are the answer's full headline and the value picked out in it."""
-    size = (44 if photo else _scale(max(hint, headline, key=len), ((50, 72), (75, 64), (999, 56)))) if (hint or headline) else 60
-    cols, cell_h, _ = _qa_slots(options, kind, photo)
+    cols, cell_h, opt_top = _qa_slots(options, kind, photo)
+    # the prompt is set as large as the room between the title and the options holds (the longer of the question's and
+    # the answer's sentence, so both frames match): at a fixed 56 to 72 px a short quiz left a fifth of the frame empty
+    from . import feedlayouts as FL
+    room = opt_top - 44 - QA_PROMPT_GAP - QA_TITLE_H - QA_TITLE_TOP
+    size = (44 if photo else FL.fill_size(max(hint, headline, key=len), 936, room, lh=1.16, top=104, floor=52)) if (hint or headline) else 60
     px = _fit_px(options, (936 - (cols - 1) * 20) // cols - 64 - 90, 92 if kind == "bigger" else 58 if cols == 1 else 56)
     common = dict(prompt_size=size, kind=kind, photo=photo, figs=figs, subs=subs, kinds=kinds, text_px=px)
     q = _qa(options, label, title=title, prompt=e(hint).replace("___", BLANK), credit=q_credit, **common)
@@ -1163,7 +1047,7 @@ def quiz_pair(title, options, right, label, *, hint="", headline="", mark="", ki
     title_a = f'<span style="white-space:nowrap">Answer {"ABCD"[right]}</span>'
     if kind == "bigger" and len(figs) == 2 and len(options) == 2:
         # made to be shared: the result as a sentence in the title slot, the options lit in place as on every answer
-        title_a = f'<span data-result style="font-size:0.62em;line-height:1.04;letter-spacing:-0.02em;display:block">{bigger_result(options, right, figs, kinds)}</span>'
+        title_a = f'<span data-result style="font-size:0.62em;line-height:1.06;letter-spacing:-0.01em;display:block">{bigger_result(options, right, figs, kinds)}</span>'
     a = _qa(options, label, title=title_a, prompt=_marked(headline, mark),
             credit=a_credit, chip=chip, right=right, cta=CTA_ARTICLE, **common)
     return q, a
@@ -1234,10 +1118,10 @@ def story_numbers(rows, label):
     items = ""
     for i, (f, h, *extra) in enumerate(rows):
         u, q = (list(extra) + ["", ""])[:2]
-        items += (f'<div style="margin-top:{gap if i else 0}px"><div style="font-size:{fig}px;font-weight:800;letter-spacing:-0.045em;line-height:.92">'
+        items += (f'<div style="margin-top:{gap if i else 0}px"><div class="num serif" style="font-size:{fig}px;font-weight:600;letter-spacing:-0.02em;line-height:1">'
                   + (f'<span style="font-size:{fig * 4 // 10}px;letter-spacing:-0.02em;color:{DIM}">{e(q)} </span>' if q else "")
                   + e(f) + (f'<span style="font-size:{fig // 2}px;letter-spacing:-0.03em"> {e(u)}</span>' if u else "") + '</div>'
-                  f'<div style="margin-top:8px;font-size:{txt}px;font-weight:700;line-height:1.16;color:{DIM}">{t(h)}</div></div>')
+                  f'<div style="margin-top:8px;font-size:{txt}px;font-weight:600;line-height:1.2;color:{DIM}">{t(h)}</div></div>')
     body = f'{_story_head("The week<br>in numbers.", 120)}<div style="flex:1;min-height:40px"></div>{items}'
     return _frame(body, "Week in numbers", label, CTA_ARTICLES)
 
@@ -1249,7 +1133,7 @@ def story_today(logo_uris, label):
     n = len(logo_uris)
     cols = 2 if n <= 4 else 3
     side = (936 - 24 * (cols - 1)) // cols
-    tiles = "".join(f'<div style="width:{side}px;height:{side}px;background:#fff;'
+    tiles = "".join(f'<div style="width:{side}px;height:{side}px;background:#fff;border:2px solid {RULE};'
                     f'display:flex;align-items:center;justify-content:center"><img src="{u}" style="max-width:72%;max-height:56%;object-fit:contain"></div>'
                     for u in logo_uris)
     body = (f'{_story_head("In the news<br>today.", 140)}<div style="flex:1;min-height:40px"></div>'
@@ -1257,138 +1141,125 @@ def story_today(logo_uris, label):
     return _frame(body, "Today", label, CTA_ARTICLES)
 
 
-# Market moves are the one place green and red appear (brand rule): the site's dark-theme --up/--down/--soft
-# (assets-site/site.css), each above 7:1 on the #121212 story ground. The arrow or the word carries the direction too.
-UP, DOWN, FLAT = "#4cc38a", "#ff8a80", "#a0a0a0"
+# Market moves are the one place green and red appear (brand rule): the site's light-theme --up/--down/--soft
+# (assets-site/site.css), each above 4.5:1 on paper. The arrow or the word carries the direction too.
+UP, DOWN, FLAT = "#0b6e3a", "#b42318", GREY
+PAPER_UP, PAPER_DOWN, PAPER_FLAT = UP, DOWN, FLAT  # every card stands on paper since post design v3
 
 
-# The same on the white feed slides: the site's light-theme --up/--down/--soft, each above 4.5:1 on white.
-PAPER_UP, PAPER_DOWN, PAPER_FLAT = "#0b6e3a", "#b42318", GREY
-
-
-def _move_color(move, paper=False):  # paper: the white slides that remain (lasttime); the data carousel is dark now
+def _move_color(move, paper=True):
     m = (move or "").lstrip()
-    up, down, flat = (PAPER_UP, PAPER_DOWN, PAPER_FLAT) if paper else (UP, DOWN, FLAT)
-    return up if m.startswith(("▲", "Up")) else down if m.startswith(("▼", "Down")) else flat
+    return UP if m.startswith(("▲", "Up")) else DOWN if m.startswith(("▼", "Down")) else FLAT
 
 
 def story_markets(title, rows, label, source, more=False):
     """Markets close: official prints only, one row each. A row is (name, value, move, date); the move is against the
-    previous print, set with an arrow, never colour; the date is shown only when the print is not today's."""
+    previous print, set with an arrow; the date is shown only when the print is not today's."""
     # the rows fill the frame: at 50 px with 24 px between, a fifth of the frame stood empty under the title (gate.py)
-    gap = 64 if len(rows) <= 5 else 40
-    items = "".join(f'<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;align-items:center;margin-top:{gap if i else 0}px">'
-                    f'<div><div style="font-size:58px;font-weight:800;letter-spacing:-0.025em;line-height:1.05">{e(n)}</div>'
-                    + (f'<div style="margin-top:4px;font-size:34px;font-weight:600;color:{DK_MUTED}">{e(d)}</div>' if d else "")
-                    + f'</div><div style="text-align:right;white-space:nowrap"><div style="font-size:72px;font-weight:800;letter-spacing:-0.04em;line-height:1">{e(v)}</div>'
-                    f'<div data-move style="margin-top:6px;font-size:38px;font-weight:700;color:{_move_color(c)}">{e(c)}</div></div></div>'
+    gap = 56 if len(rows) <= 5 else 34
+    items = "".join(f'<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;align-items:center;'
+                    f'padding-top:{gap // 2}px;margin-top:{gap // 2 if i else 0}px;border-top:{"2px solid " + INK if not i else "1px solid " + RULE}">'
+                    f'<div><div style="font-size:54px;font-weight:700;letter-spacing:-0.02em;line-height:1.05">{e(n)}</div>'
+                    + (f'<div class="num" style="margin-top:4px;font-size:32px;font-weight:500;color:{MUTE}">{e(d)}</div>' if d else "")
+                    + f'</div><div style="text-align:right;white-space:nowrap"><div class="num" style="font-size:70px;font-weight:800;letter-spacing:-0.03em;line-height:1">{e(v)}</div>'
+                    f'<div class="num" data-move style="margin-top:6px;font-size:36px;font-weight:700;color:{_move_color(c)}">{e(c)}</div></div></div>'
                     for i, (n, v, c, d) in enumerate(rows))
-    body = (f'{_story_head(e(title), 104)}<div style="flex:1;min-height:40px"></div>{items}'
-            f'<div data-credit style="margin-top:40px;font-size:28px;line-height:1.3;color:{DK_MUTED}">{e(source)}</div>')
-    return _frame(body, "Markets close", label, "Rates and energy next" if more else "Every rate: link in bio", dk=True)
+    body = (f'{_story_head(e(title), 112)}<div style="flex:1;min-height:40px"></div>{items}'
+            f'<div data-credit style="margin-top:36px;font-size:28px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
+    return _frame(body, "Markets close", label, "Rates and energy next" if more else "Every rate: link in bio")
 
 
-def _chart_svg(pts, w=936, h=560, ink=INK, rule=RULE, halo=None):
-    """A bare line chart: the series as one line, a hairline at its first value, the last value marked. halo is the
-    ground colour, drawn as a ring round the last point so the dot stands off the line on a dark slide."""
+def _chart_svg(pts, w=936, h=560, ink=INK, rule=MUTE, halo=WHITE):
+    """A bare line chart: the series as one ink line, a dashed line at its first value, the last value marked. halo is the
+    ground colour, drawn as a ring round the last point so the dot stands off the line."""
     vals = [v for _, v in pts]
     lo, hi = min(vals), max(vals)
     pad = (hi - lo) * 0.08 or 1
     lo, hi = lo - pad, hi + pad
-    xy = [(round(i * w / (len(pts) - 1), 1), round(h - (v - lo) / (hi - lo) * h, 1)) for i, (_, v) in enumerate(pts)]
+    # the last value's dot (13 px and its 6 px ring) is drawn inside the width: at the edge it hung 19 px into the margin
+    pw = w - 19
+    xy = [(round(i * pw / (len(pts) - 1), 1), round(h - (v - lo) / (hi - lo) * h, 1)) for i, (_, v) in enumerate(pts)]
     line = " ".join(f"{x},{y}" for x, y in xy)
     y0 = xy[0][1]
-    return (f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" style="display:block;overflow:visible">'
-            f'<line x1="0" y1="{y0}" x2="{w}" y2="{y0}" stroke="{rule}" stroke-width="3" stroke-dasharray="10 10"/>'
-            f'<polyline points="{line}" fill="none" stroke="{ink}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>'
-            f'<circle cx="{xy[-1][0]}" cy="{xy[-1][1]}" r="14" fill="{ink}"' + (f' stroke="{halo}" stroke-width="6"' if halo else "") + '/></svg>')
+    return (f'<svg data-chart width="{w}" height="{h}" viewBox="0 0 {w} {h}" style="display:block;overflow:visible">'
+            f'<line x1="0" y1="{y0}" x2="{w}" y2="{y0}" stroke="{rule}" stroke-width="2" stroke-dasharray="4 10"/>'
+            f'<polyline points="{line}" fill="none" stroke="{ink}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<circle cx="{xy[-1][0]}" cy="{xy[-1][1]}" r="13" fill="{ink}"' + (f' stroke="{halo}" stroke-width="6"' if halo else "") + '/></svg>')
 
 
 def story_chart(name, pts, first, last, move, span, label, source):
     """One series over its last months, from the official prints: the name, the move in words a reader can check
     against the line, the first and last values with their dates under the ends of the line."""
-    body = (f'{_h(e(name), 120, lh=0.92, track=-0.04)}'
-            f'{_h(e(move), 64, color=_move_color(move), top=24, lh=1.05, track=-0.03)}'
-            f'<div style="flex:1;min-height:40px"></div>{_chart_svg(pts, h=820, ink=ACCENT, rule=RULE, halo=COVER_BG)}'
-            f'<div style="margin-top:28px;display:flex;justify-content:space-between;font-size:34px;font-weight:700;color:{DK_MUTED}">'
+    body = (f'{_h(e(name), 124, lh=1.0, track=-0.02)}'
+            f'<div data-move style="margin-top:20px;font-size:54px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:{_move_color(move)}">{e(move)}</div>'
+            f'<div style="flex:1;min-height:40px"></div>{_chart_svg(pts, h=800)}'
+            f'<div class="num" style="margin-top:28px;display:flex;justify-content:space-between;font-size:34px;font-weight:700;color:{MUTE}">'
             f'<span>{e(first)}</span><span style="color:{INK}">{e(last)}</span></div>'
-            f'<div data-credit style="margin-top:28px;font-size:28px;line-height:1.3;color:{DK_MUTED}">{e(source)}</div>')
-    return _frame(body, f"Chart · {span}", label, "More numbers: link in bio", dk=True)
+            f'<div data-credit style="margin-top:28px;font-size:28px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
+    return _frame(body, f"Chart · {span}", label, "More numbers: link in bio")
 
 
 def _paper(kicker, inner, brand=BRAND):
-    """A white 1080x1350 feed slide: kicker row on the 2px rule, the content, the footer. The last Last-time slides use
-    it; the data carousel moved to _data_slide."""
-    return head() + f"""
-<div style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
-<div style="min-height:68px;padding-bottom:20px;border-bottom:2px solid {BLACK};font-size:24px;color:{GREY};display:flex;align-items:center">{_meta_html(kicker, BLACK)}</div>
-{inner}
-<div style="flex:1"></div>
-<div style="margin-top:28px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px">
-<span style="font-size:34px;font-weight:800;letter-spacing:{TRACK}">{e(brand['name'])}</span><span style="color:{GREY}">{e(domain())}</span></div>
-</div></body></html>"""
+    """A 1080x1350 slide on paper for the Last-time cards: `kicker` is "Label · the rest", set as the head row."""
+    label, _, meta = kicker.partition(" · ")
+    return _page(label, meta, f'{inner}<div style="flex:1"></div>', brand)
 
 
 def _data_slide(label, meta, inner, brand=BRAND):
-    """A dark 1080x1350 slide of the data carousel, in the cover system: the brand mark and the accent kicker on top
-    (dk_head), the content, the site at the foot. Nothing in the top-right square Instagram's counter covers."""
-    return head().replace("<body>", f'<body style="background:{COVER_BG}">') + f"""
-<div data-col style="width:1080px;height:1350px;padding:64px 72px;background:{COVER_BG};color:{WHITE};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
-{dk_head(label, meta)}
-{inner}
-<div style="flex:1"></div>
-{_wordmark_row(brand)}
-</div></body></html>"""
+    """A slide of the data carousel: the head row, the content, the site at the foot. Nothing in the top-right square
+    Instagram's counter covers."""
+    return _page(label, meta, f'{inner}<div style="flex:1"></div>', brand)
 
 
 def feed_chart(name, pts, first, last, move, span, label, source):
-    """First slide of the data carousel: the series that moved most over the span, as on the Chart story: the line in the
-    accent on the dark ground, the first and last values with their dates under its ends."""
-    inner = (f'<h2 style="margin:48px 0 0;font-size:96px;font-weight:800;line-height:0.95;letter-spacing:-0.04em">{e(name)}</h2>'
-             f'<div data-move style="margin-top:20px;font-size:44px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:{_move_color(move)}">{e(move)}</div>'
-             f'<div style="margin-top:72px">{_chart_svg(pts, 936, 600, ink=ACCENT, rule=RULE, halo=COVER_BG)}</div>'
-             f'<div class="num" style="margin-top:28px;display:flex;justify-content:space-between;font-size:32px;font-weight:700;color:{DK_MUTED}">'
-             f'<span>{e(first)}</span><span style="color:{WHITE}">{e(last)}</span></div>'
-             f'<div data-credit style="margin-top:28px;font-size:26px;line-height:1.35;color:{DK_MUTED}">{e(source)}</div>')
+    """First slide of the data carousel: the series that moved most over the span, as on the Chart story: the line in ink
+    on paper, the first and last values with their dates under its ends."""
+    inner = (f'<h2 class="serif" style="margin:44px 0 0;font-size:104px;font-weight:600;line-height:1;letter-spacing:-0.02em">{e(name)}</h2>'
+             f'<div data-move style="margin-top:16px;font-size:44px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:{_move_color(move)}">{e(move)}</div>'
+             f'<div style="margin-top:56px">{_chart_svg(pts, 936, 650)}</div>'
+             f'<div class="num" style="margin-top:28px;display:flex;justify-content:space-between;font-size:32px;font-weight:700;color:{GREY}">'
+             f'<span>{e(first)}</span><span style="color:{BLACK}">{e(last)}</span></div>'
+             f'<div data-credit style="margin-top:28px;font-size:26px;line-height:1.35;color:{GREY}">{e(source)}</div>')
     return _data_slide(f"Chart \u00b7 {span}", label, inner)
 
 
 def feed_close(groups, label, source):
     """Second slide: the close as a table, every row with its own print date. groups is [(heading, rows)], a row
-    (name, value, move, date); moves in green, red or grey on the dark ground, the arrow carrying the direction too."""
+    (name, value, move, date); moves in green, red or grey, the arrow carrying the direction too."""
     def row(n, v, c, d):
-        return (f'<div style="display:grid;grid-template-columns:1fr 150px 260px 156px;column-gap:16px;white-space:nowrap;align-items:baseline;'
-                f'padding:13px 0 12px;border-bottom:1px solid {DK_LINE}">'
+        return (f'<div style="flex:1;max-height:86px;display:grid;grid-template-columns:1fr 150px 260px 156px;column-gap:16px;white-space:nowrap;align-items:center;'
+                f'padding:11px 0 10px;border-bottom:1px solid {LINE}">'
                 f'<span style="font-size:32px;font-weight:700;letter-spacing:-0.01em">{e(n)}</span>'
                 f'<span class="num" style="text-align:right;font-size:34px;font-weight:800;letter-spacing:-0.02em">{e(v)}</span>'
                 f'<span class="num" data-move style="text-align:right;font-size:27px;font-weight:700;color:{_move_color(c)}">{e(c)}</span>'
-                f'<span class="num" data-date style="text-align:right;font-size:26px;font-weight:500;color:{DK_MUTED}">{e(d)}</span></div>')
-    blocks = "".join(f'<div style="margin-top:{36 if i else 28}px;padding-bottom:8px;border-bottom:2px solid {WHITE};font-size:26px;'
-                     f'font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:{DK_MUTED}">{e(h)}</div>' + "".join(row(*r) for r in rows)
+                f'<span class="num" data-date style="text-align:right;font-size:26px;font-weight:500;color:{GREY}">{e(d)}</span></div>')
+    blocks = "".join(f'<div style="margin-top:{34 if i else 26}px;padding-bottom:8px;border-bottom:2px solid {BLACK};font-size:26px;'
+                     f'font-weight:700;color:{GREY}">{e(h)}</div>' + "".join(row(*r) for r in rows)
                      for i, (h, rows) in enumerate(groups))
-    inner = (f'<h2 style="margin:40px 0 0;font-size:72px;font-weight:800;line-height:1;letter-spacing:-0.035em">Markets close.</h2>'
-             f'{blocks}<div data-credit style="margin-top:24px;font-size:26px;line-height:1.35;color:{DK_MUTED}">{e(source)}</div>')
-    return _data_slide("Markets close", label, inner)
+    inner = (f'<h2 class="serif" style="margin:36px 0 0;font-size:80px;font-weight:600;line-height:1;letter-spacing:-0.02em">Markets close.</h2>'
+             f'<div style="flex:1;display:flex;flex-direction:column">{blocks}</div>'
+             f'<div data-credit style="margin-top:24px;font-size:26px;line-height:1.35;color:{GREY}">{e(source)}</div>')
+    return _page("Markets close", label, inner)
 
 
 def story_follow(handle, line, label):
     # centred and set larger: anchored at the foot, the frame was more than half empty (post QA 2026-11-27)
-    body = ('<div style="flex:1"></div>' + _h(e(handle), 168, lh=0.9, track=-0.05)
-            + _h(e(line), 116, color=DIM, top=72, lh=1.02, track=-0.035)
-            + _h("Business, markets, tech and world news from named newsrooms, every day.", 76, color=MUTE, top=88,
-                 weight=700, lh=1.12, track=-0.02))
+    body = ('<div style="flex:1"></div>' + _h(e(handle), 168, lh=1.0, track=-0.02)
+            + _h(e(line), 112, color=DIM, top=64, weight=500, lh=1.04, track=-0.016)
+            + f'<div style="margin-top:80px;font-size:54px;font-weight:500;line-height:1.24;color:{MUTE}">'
+              'Business, markets, tech and world news from named newsrooms, every day.</div>')
     return _frame(body, "Follow", label, "Tap the name above to follow", align="center")
 
 
 def story_games(rows, label, link):
     """Today's games: each game's name and puzzle number, then where to play. No hint of any answer."""
-    items = "".join(f'<div style="display:flex;justify-content:space-between;align-items:baseline;padding:52px 0;'
-                    f'border-top:2px solid {RULE}"><span style="font-size:88px;font-weight:800;letter-spacing:-0.03em">{e(n)}</span>'
-                    f'<span class="num" style="font-size:60px;color:{DIM}">{e(no)}</span></div>' for n, no in rows)
+    items = "".join(f'<div style="display:flex;justify-content:space-between;align-items:baseline;padding:48px 0;'
+                    f'border-top:{"2px solid " + INK if not i else "1px solid " + RULE}"><span class="serif" style="font-size:92px;font-weight:600;letter-spacing:-0.02em">{e(n)}</span>'
+                    f'<span class="num" style="font-size:56px;font-weight:600;color:{MUTE}">{e(no)}</span></div>' for i, (n, no) in enumerate(rows))
     # the title under the kicker and the rows grown to fill the frame (gate.py measured a sixth of it empty)
-    body = (_h("Today&rsquo;s<br>games.", 160, lh=0.92, track=-0.045)
+    body = (_h("Today&rsquo;s<br>games.", 164, lh=1.0, track=-0.02)
             + f'<div style="flex:1;min-height:56px"></div><div>{items}</div>'
-            + _h(e(link), 64, color=DIM, top=56, weight=500, track=-0.01))
+            + f'<div style="margin-top:48px;font-size:60px;font-weight:600;letter-spacing:-0.01em;color:{DIM}">{e(link)}</div>')
     return _frame(body, "Play", label, "New puzzles every day", align="space-between")
 
 
@@ -1401,25 +1272,18 @@ pro_card = feed_card  # LinkedIn takes the same card
 
 def daily_cover(day_label, headlines, brand=BRAND):
     """First slide of the Instagram carousel: the date, the count, and the stories in swipe order."""
-    items = "".join(f'<li style="margin-top:22px"><span style="color:{GREY}">{i:02d}</span>&nbsp;&nbsp;{t(h)}</li>'
-                    for i, h in enumerate(headlines, 1))
-    return head() + f"""
-<div style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
-<div style="font-size:24px;font-weight:500;color:{GREY}">{e(day_label)}</div>
-<h1 style="margin:88px 0 0;font-size:128px;font-weight:800;line-height:0.95;letter-spacing:-3px">Today: {len(headlines)} stories</h1>
-<div style="flex:1"></div>
-<ol style="list-style:none;margin:0;padding:0;font-size:{30 if len(headlines) <= 5 else 27}px;font-weight:500;line-height:1.25">{items}</ol>
-<div style="margin-top:64px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px">
-<span style="font-size:34px;font-weight:800;letter-spacing:{TRACK}">{e(brand['name'])}</span><span style="color:{GREY}">Swipe through the news</span></div>
-</div></body></html>"""
+    items = "".join(f'<li style="padding:14px 0;border-top:1px solid {LINE}">{t(h)}</li>' for h in headlines)
+    inner = (f'<h1 class="serif" style="margin:72px 0 0;font-size:132px;font-weight:600;line-height:1;letter-spacing:-0.02em">Today: {len(headlines)} stories</h1>'
+             f'<div style="flex:1"></div>'
+             f'<ol class="serif" style="list-style:none;margin:0;padding:0;font-size:{34 if len(headlines) <= 5 else 30}px;font-weight:500;line-height:1.22">{items}</ol>')
+    return _page("Today", day_label, inner, brand)
 
 
 def carousel(stories, week_label, brand=BRAND):
     """LinkedIn document post: a cover, then one card per story, printed to PDF."""
-    cover = f"""<section style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column;page-break-after:always">
-<div style="font-size:24px;font-weight:500;color:{GREY}">{e(week_label)}</div><div style="flex:1"></div>
-<h1 style="margin:0;font-size:120px;font-weight:800;line-height:0.95;letter-spacing:-3px">Top {len(stories)} this week</h1>
-<div style="margin-top:64px;font-size:34px;font-weight:800">{e(brand['name'])}</div></section>"""
+    cover = f"""<section style="width:1080px;height:1350px;padding:64px 72px;background:{WHITE};color:{BLACK};font-family:{SANS};display:flex;flex-direction:column;page-break-after:always">
+<div><span class="tab">{e(brand['name'])}</span></div><div style="margin-top:28px;font-size:26px;font-weight:500;color:{GREY}">{e(week_label)}</div><div style="flex:1"></div>
+<h1 class="serif" style="margin:0;font-size:124px;font-weight:600;line-height:1;letter-spacing:-0.02em">Top {len(stories)} this week</h1></section>"""
     pages = [cover]
     for s in stories:
         inner = card(s, brand).split("<body>", 1)[1].rsplit("</body>", 1)[0]
@@ -1427,41 +1291,40 @@ def carousel(stories, week_label, brand=BRAND):
     return head().replace("</style>", "@page{size:1080px 1350px;margin:0}</style>") + "".join(pages) + "</body></html>"
 
 
-# The daily recap reel: 1080x1920 frames on the story canvas (near-black ground, light type, Libre Franklin),
-# the same dark the stories use. The opening frame is the wordmark and the date, nothing that announces the video.
+# The daily recap reel: 1080x1920 frames on paper, in the system of the slides. The opening frame is the tab with the
+# wordmark and the date, nothing that announces the video.
 
 def _reel_shell(inner):
-    return head().replace("<body>", f'<body style="background:{COVER_BG}">') + (f'<div style="width:1080px;height:1920px;background:{COVER_BG};color:{WHITE};'
-                     f"font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column\">{inner}</div></body></html>")
+    return head().replace("<body>", f'<body style="background:{WHITE}">') + (f'<div style="width:1080px;height:1920px;background:{WHITE};color:{BLACK};'
+                     f"font-family:{SANS};display:flex;flex-direction:column\">{inner}</div></body></html>")
 
 
 def reel_cover(date_label, brand=BRAND):
     """date_label is the day, "26 Nov"."""
     return _reel_shell(
-        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 72px">'
-        f'<div style="font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1">{e(brand["name"].rstrip("."))}<span style="color:{ACCENT}">.</span></div>'
-        f'<div style="margin-top:36px;display:flex;align-items:center;gap:24px;font-size:48px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;'
-        f'color:{ACCENT}"><span style="display:inline-block;width:80px;height:10px;background:{ACCENT}"></span>{e(date_label)}</div></div>')
+        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 120px">'
+        f'<span class="tab" style="height:104px;padding:0 44px;font-size:56px;line-height:104px">{e(brand["name"])}</span>'
+        f'<div class="serif num" style="margin-top:40px;font-size:150px;font-weight:600;letter-spacing:-0.02em;line-height:1">{e(date_label)}</div></div>')
 
 
 def reel_card(n, total, headline, topic, card_uri=""):
-    """One story: the card at full width, centred, under a kicker big enough to read on a phone. Without the card
+    """One story: the card at full width, centred, under a line big enough to read on a phone. Without the card
     image the headline is set large instead."""
-    kicker = (f'<div style="padding:150px 72px 0;display:flex;justify-content:space-between;align-items:baseline;'
-              f'font-size:46px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:{ACCENT}">'
-              f'<span class="num">{n:02d} / {total:02d}</span><span>{e(topic)}</span></div>')
+    kicker = (f'<div style="padding:260px 120px 0;display:flex;justify-content:space-between;align-items:baseline;'
+              f'font-size:44px;font-weight:700"><span class="num">{n:02d} / {total:02d}</span><span style="color:{GREY}">{e(topic)}</span></div>')
     if card_uri:
         mid = (f'<div style="flex:1;display:flex;align-items:center"><img src="{card_uri}" '
                f'style="width:1080px;height:1350px;display:block"></div>')
     else:
-        mid = (f'<div style="flex:1;display:flex;align-items:center;padding:0 72px"><h1 style="margin:0;'
-               f'font-size:{_size(headline, 104, 92, 78)}px;font-weight:700;line-height:1.06;letter-spacing:-0.02em">{t(headline)}</h1></div>')
+        mid = (f'<div style="flex:1;display:flex;align-items:center;padding:0 120px"><h1 class="serif" style="margin:0;'
+               f'font-size:{_size(headline, 104, 92, 78)}px;font-weight:600;line-height:1.08;letter-spacing:{HEAD_TRACK}">{t(headline)}</h1></div>')
     return _reel_shell(kicker + mid + '<div style="height:150px"></div>')
 
 
 def reel_end(url=None, line="Sources for every story"):
     url = url or domain()
     return _reel_shell(
-        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 72px">'
-        f'<div style="font-size:92px;font-weight:800;letter-spacing:-3px;line-height:1.05">{e(url)}</div>'
-        f'<div style="margin-top:36px;font-size:64px;font-weight:600;color:{DK_MUTED};letter-spacing:-1.5px">{e(line)}</div></div>')
+        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 120px">'
+        f'<span class="tab">{e(BRAND["name"])}</span>'
+        f'<div class="serif" style="margin-top:36px;font-size:96px;font-weight:600;letter-spacing:-0.02em;line-height:1.05">{e(url)}</div>'
+        f'<div style="margin-top:32px;font-size:56px;font-weight:500;color:{GREY};letter-spacing:-0.01em">{e(line)}</div></div>')

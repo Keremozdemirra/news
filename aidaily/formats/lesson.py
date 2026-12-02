@@ -99,9 +99,9 @@ def step(l, i):
     ev = sl["evidence"][-1]["quote"]
     ev = ev if len(ev) <= 330 else ev[:327].rsplit(" ", 1)[0] + "\u2026"
     inner = (f'<div>{ST.kicker(KICKER[l["kind"]], f"{i} of {n}")}{ST.headline(sl["heading"], size=76, margin=30)}'
-             f'<div style="margin-top:34px;font-size:42px;line-height:1.38;font-weight:500;color:{ST.TEXT}">{T.t(sl["body"])}</div></div>' + ST.ghost(str(i)) +
-             f'<div><div style="padding:26px 30px;background:{ST.INK_2};border-left:4px solid {ST.ACCENT}">'
-             f'<div style="font-size:22px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:{ST.ACCENT}">{"From the source table, one row" if sl["evidence"][-1].get("table") else "What the source says"}</div>'
+             f'<div class="serif" style="margin-top:34px;font-size:44px;line-height:1.34;font-weight:500;color:{ST.TEXT}">{T.t(sl["body"])}</div></div>' + ST.ghost(str(i)) +
+             f'<div><div style="padding:26px 30px;background:{ST.INK_2}">'
+             f'<div style="font-size:24px;font-weight:700;color:{ST.TEXT}">{"From the source table, one row" if sl["evidence"][-1].get("table") else "What the source says"}</div>'
              f'<div style="margin-top:12px;font-size:30px;line-height:1.4;color:{ST.MUTED}">\u201c{T.t(ev)}\u201d</div></div>'
              f'{ST.credit("Source: " + src, margin=22)}</div>')
     return ST.shell(inner, foot="Evergreen", spread=True)
@@ -109,14 +109,16 @@ def step(l, i):
 
 def sources(l, today):
     rows = "".join(
-        f'<div style="padding:20px 0;border-bottom:1px solid {ST.RULE}"><div style="font-size:36px;font-weight:700">{T.t(s["publisher"])}</div>'
+        f'<div style="padding:20px 0;border-bottom:1px solid {ST.RULE}"><div class="serif" style="font-size:44px;font-weight:600;letter-spacing:{T.HEAD_TRACK}">{T.t(s["publisher"])}</div>'
         f'<div style="margin-top:6px;font-size:30px;color:{ST.MUTED};line-height:1.3">{T.t(s["title"])}, {T.t(s.get("date_kind", "published"))} {T.t(_day(s["date"]))}</div>'
         f'<div data-credit style="margin-top:6px;font-size:24px;color:{ST.MUTED}">{T.t(S.short_url(s["url"], 62))}</div></div>'
         for s in l["sources"].values())
     checks = "".join(f'<div style="display:flex;gap:16px;padding:9px 0;font-size:28px;line-height:1.3"><span style="color:{ST.ACCENT};font-weight:700">\u2713</span>'
                      f'<span>{T.t(sl["heading"])}</span></div>' for sl in l["slides"])
-    inner = (f'<div>{ST.kicker("Sources", _day(today.isoformat()))}<div style="margin-top:20px;border-top:2px solid {ST.RULE}">{rows}</div></div>' + ST.ghost("\u2713") +
-             f'<div><div style="font-size:22px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:{ST.ACCENT}">Checked on {T.t(_day(today.isoformat()))}</div>'
+    # the source rows take the room that is left and spread over it (the slide has no headline to grow)
+    inner = (f'{ST.kicker("Sources", _day(today.isoformat()))}<div style="margin-top:20px;border-top:2px solid {ST.RULE};flex:1;min-height:0;display:flex;'
+             f'flex-direction:column;justify-content:space-evenly">{rows}</div>' +
+             f'<div><div style="font-size:24px;font-weight:700;color:{ST.TEXT}">Checked on {T.t(_day(today.isoformat()))}</div>'
              f'<div style="margin-top:10px">{checks}</div>'
              + ST.small("Plain-language summary written by AI. Each statement above was found in the text of the sources. "
                         "It explains how things work; it is not advice or a forecast.", 26, margin=14) + "</div>")

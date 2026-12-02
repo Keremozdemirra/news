@@ -1006,31 +1006,32 @@ LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
 
 
 def card_html(p, photo=None):
-    """The share card as a page, in the dark cover system of the social covers (templates.COVER_BG and ACCENT, Franklin 800
-    headline, the wordmark with its accent full stop, the topic in the accent after a short bar), so a link shared anywhere
-    matches the covers; the article photo on the right when it has one. It sets the cover headline when the story has one.
-    The fonts are read from the files, as this page is rendered from disk."""
+    """The share card as a page in post design v3 (templates.py): the grey field, the wordmark on its black tab, one ink line
+    across the card with the article photo in a hard-edged window standing on it, the cover headline in Newsreader beside
+    the photo, the site under the line. Without a photo the headline takes the full width. The fonts are read from the
+    files, as this page is rendered from disk."""
     from . import templates as T
-    head, n = T.cover_title({"cover": p.get("cover"), "headline": p["headlines"][0]}), coverage(p)
-    size = 76 if len(head) <= 50 else 66 if len(head) <= 75 else 56 if len(head) <= 100 else 46
-    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{ASSETS / 'fonts' / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    head = T.cover_title({"cover": p.get("cover"), "headline": p["headlines"][0]})
+    ph_w = 440 if photo else 0
+    size = 84 if len(head) <= 40 else 72 if len(head) <= 60 else 62 if len(head) <= 85 else 52 if len(head) <= 110 else 44
+    if not photo:   # the headline has the whole width: set it larger, so the card is not half empty
+        size = round(size * 1.3)
+    fonts = ASSETS / "fonts"
+    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    face += (f"@font-face{{font-family:'Newsreader';font-weight:400 700;src:url('file://{fonts / 'Newsreader-var.woff2'}') format('woff2');"
+             f"unicode-range:{T.NEWSREADER_RANGE}}}")
     m = PHOTOS.get(p.get("id"), {})
-    pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, m.get("dim") or focus.jpeg_size(photo) or (960, 640), 420 / OG_H) if photo else ""
-    img = (f'<div class="ph"><img src="file://{photo}" style="object-position:{pos}"></div>' if photo
-           else "")
+    pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, m.get("dim") or focus.jpeg_size(photo) or (960, 640), ph_w / 400) if photo else ""
+    img = (f'<div class="ph"><img src="file://{photo}" style="object-position:{pos}"></div>' if photo else "")
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{width:{OG_W}px;height:{OG_H}px;background:{T.COVER_BG};color:{T.WHITE};font-family:'Libre Franklin',Arial,sans-serif;display:flex;overflow:hidden}}
-.t{{flex:1;padding:52px 56px 48px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}}
-.w{{font-weight:800;font-size:38px;letter-spacing:{T.TRACK}}}.w i{{font-style:normal;color:{T.ACCENT}}}
-.k{{display:flex;align-items:center;gap:16px;font-weight:700;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:{T.ACCENT};margin-top:38px}}
-.k:before{{content:"";width:44px;height:6px;background:{T.ACCENT}}}
-h1{{font-weight:800;font-size:{size}px;line-height:1.06;letter-spacing:{T.TRACK};margin-top:22px}}
-.b{{display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:600;border-top:2px solid {T.DK_LINE};padding-top:22px}}
-.c{{white-space:nowrap;font-size:24px;color:{T.DK_MUTED}}}
-.u{{color:{T.WHITE};font-weight:800;letter-spacing:-.02em}}
-.ph{{width:420px;flex:none;position:relative}}.ph img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}</style>
-<body><div class="t"><div><div class="w">boardread<i>.</i></div><div class="k">{E(topic(p))}</div><h1>{E(head)}</h1></div>
-<div class="b"><span class="c">{n} newsroom{"" if n == 1 else "s"}</span><span class="u">boardread.news</span></div></div>{img}</body>"""
+*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{OG_W}px;height:{OG_H}px;background:{T.FIELD};color:{T.BLACK};overflow:hidden}}
+.tab{{position:absolute;left:56px;top:40px;height:44px;padding:0 18px;background:{T.BLACK};color:{T.WHITE};font:800 24px/44px {T.SANS};letter-spacing:{T.TRACK}}}
+h1{{position:absolute;left:56px;top:118px;width:{OG_W - 112 - (ph_w + 40 if photo else 0)}px;height:392px;display:flex;align-items:flex-end;
+font:600 {size}px/1.07 {T.SERIF};letter-spacing:{T.HEAD_TRACK};text-wrap:balance}}
+.ln{{position:absolute;left:0;right:0;top:536px;height:3px;background:{T.BLACK}}}
+.u{{position:absolute;left:56px;top:560px;font:600 24px/1 {T.SANS};color:{T.GREY}}}
+.ph{{position:absolute;right:56px;top:40px;width:{ph_w}px;height:496px}}.ph img{{width:100%;height:100%;object-fit:cover;display:block}}</style>
+<body><div class="tab">boardread.</div><h1><span>{T.t(head)}</span></h1>{img}<div class="ln"></div><div class="u">boardread.news</div></body>"""
 
 
 def share_card(p, photo, dest):

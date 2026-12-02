@@ -265,19 +265,20 @@ class AdsTxt(unittest.TestCase):
 
 
 class ShareCardDark(unittest.TestCase):
-    """The link-preview image was white (audit 2026-12-02); it now uses the social covers' ground, accent and cover headline."""
+    """The link-preview image uses the social covers' field, tab and cover headline (post design v3)."""
     P = {"id": "x-1", "headlines": ["Full headline that runs long, with every qualifier the article carries"], "cover": "Short cover headline", "topic": "World",
          "sources": ["Reuters", "BBC"]}
 
     def test_dark_ground_accent_and_the_cover_headline(self):
         from aidaily import templates
         h = site.card_html(self.P)
-        self.assertIn(f"background:{templates.COVER_BG}", h)
-        self.assertIn(templates.ACCENT, h)
+        self.assertIn(f"background:{templates.FIELD}", h)   # the v3 field, with the wordmark on its tab
+        self.assertIn('class="tab"', h)
+        self.assertNotIn("gradient", h)
         self.assertNotIn("background:#fff", h)
         self.assertIn("Short cover headline", h)
         self.assertNotIn("every qualifier", h)
-        self.assertIn("2 newsrooms", h)
+        self.assertNotIn("newsrooms", h)                      # v3: the card face carries no count of newsrooms
 
     def test_a_story_without_a_cover_headline_sets_its_headline(self):
         h = site.card_html({k: v for k, v in self.P.items() if k != "cover"})

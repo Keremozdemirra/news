@@ -4,7 +4,7 @@ import unittest
 
 from unittest import mock
 
-from aidaily import desk, entities, outlets, rank, feedlayouts, gate, photofit, photopool, postcheck, scenes, site
+from aidaily import desk, entities, focus, outlets, rank, feedlayouts, gate, photofit, photopool, postcheck, scenes, site
 from aidaily import templates as T
 
 
@@ -33,11 +33,11 @@ class EditedOnEveryCrop(unittest.TestCase):
     BY = "Photo: Jim Linwood, CC BY 2.0, via Wikimedia Commons"
 
     def test_feed_layout_credit_says_edited(self):
-        html = feedlayouts._credits([("", {"credit": self.BY})], False)
-        self.assertIn("via Wikimedia Commons. Edited", html)
+        line = feedlayouts.compact_credit([("", {"credit": self.BY})])
+        self.assertIn("Wikimedia Commons. Edited", line)
 
     def test_two_photo_credit_says_edited_once(self):
-        html = feedlayouts._credits([("Place", {"credit": self.BY}), ("Sundar Pichai", {"credit": self.BY})], True)
+        html = feedlayouts.compact_credit([("Place", {"credit": self.BY}), ("Sundar Pichai", {"credit": self.BY})])
         self.assertEqual(html.count("Edited"), 1)
 
     def test_story_frame_credit_says_edited(self):
@@ -46,7 +46,7 @@ class EditedOnEveryCrop(unittest.TestCase):
     def test_public_domain_and_cc0_stay_as_they_are(self):
         for c in ("Photo: X, CC0, via Wikimedia Commons", "Photo: X, Public domain, via Wikimedia Commons"):
             self.assertNotIn("Edited", T._credit(c))
-            self.assertNotIn("Edited", feedlayouts._credits([("", {"credit": c})], False))
+            self.assertNotIn("Edited", feedlayouts.compact_credit([("", {"credit": c})]))
 
     def test_never_twice(self):
         self.assertEqual(entities.edited(self.BY + ". Edited"), self.BY + ". Edited")
@@ -170,32 +170,38 @@ PHOTOS = os.path.join(os.path.dirname(__file__), "fixtures", "photos")
 
 
 class TextOverFaceOrSign(unittest.TestCase):
-    """Audit fault 9: 1359-1 set the headline over Michal's chin (the face detector found no head), 1216-1 over a sign."""
+    """Audit fault 9: 1359-1 set the headline over Michal's chin (the face detector found no head), 1216-1 over a sign.
+    Post design v3 keeps type off the picture on every layout: gate.face_problems judges every text box and plate against
+    where each photo is drawn (the page reports it). The rendered cases are in test_gate.Faces."""
 
-    # the dark cover sets its type under the photo (feedlayouts.PHOTO_H, 770 px): type is judged only where it reaches into the photo
-    M = {"text": [{"t": "Estonia closes its", "x1": 72, "y1": 800, "x2": 780, "y2": 1140, "fs": 88}]}
-    OVER = {"text": [{"t": "Estonia closes its", "x1": 72, "y1": 420, "x2": 780, "y2": 760, "fs": 88}]}
+    # the photo window runs 144 to 840 on a v3 cover (cards.TOP to cards.LINE_Y); the headline hangs under the line
+    UNDER = [{"t": "Estonia closes its", "x1": 72, "y1": 869, "x2": 780, "y2": 1140, "fs": 88}]
+    OVER = [{"t": "Estonia closes its", "x1": 72, "y1": 420, "x2": 780, "y2": 760, "fs": 88}]
 
-    def story(self, name, kind="person", file_="X (cropped).jpg"):
-        return {"person": "X", "photo_file": file_, "_assets": {"photo": "file://" + os.path.join(PHOTOS, name),
-                                                                 "kind": kind, "file": file_}}
+    def m(self, name, text, kind="person", lettering=False):
+        src = "file://" + os.path.join(PHOTOS, name)
+        w, h = focus.jpeg_size(os.path.join(PHOTOS, name))
+        drawn = [72, 144, 936, round(936 * h / w)]
+        window = {"x1": 72, "y1": 144, "x2": 1008, "y2": 840, "kind": kind, "lettering": lettering, "cutout": False, "face": None,
+                  "src": src, "drawn": drawn}
+        return {"text": text, "photos": [window], "plates": []}
 
     def test_headline_over_a_tight_portrait_fails(self):
-        self.assertTrue(gate.photo_text_problems(self.OVER, self.story("tight-portrait.jpg"), "photo"))
-        # on the cover the headline is under the photo, on ink: nothing of it covers the face
-        self.assertEqual(gate.photo_text_problems(self.M, self.story("tight-portrait.jpg"), "photo"), [])
+        self.assertTrue(gate.face_problems(self.m("tight-portrait.jpg", self.OVER)))
+        # the headline hangs under the line: nothing of it covers the face
+        self.assertEqual(gate.face_problems(self.m("tight-portrait.jpg", self.UNDER)), [])
 
     def test_headline_under_a_clear_face_passes(self):
-        self.assertEqual(gate.photo_text_problems(self.M, self.story("portrait-clear.jpg"), "photo"), [])
-        self.assertEqual(gate.photo_text_problems({"text": [{"t": "x", "x1": 72, "y1": 900, "x2": 780, "y2": 1100, "fs": 88}]},
-                                                  self.story("portrait-clear.jpg"), "photo"), [])
+        self.assertEqual(gate.face_problems(self.m("portrait-clear.jpg", self.UNDER)), [])
 
     def test_headline_over_a_sign_fails(self):
-        st = self.story("portrait-clear.jpg", kind="company", file_="Nvidia sign.jpg")
-        self.assertTrue(any("lettering" in p for p in gate.photo_text_problems(self.OVER, st, "photo")))
+        m = self.m("portrait-clear.jpg", self.OVER, kind="company", lettering=True)
+        self.assertTrue(any("lettering" in p for p in gate.face_problems(m)))
 
-    def test_split_layout_text_sits_off_the_photo(self):
-        self.assertEqual(gate.photo_text_problems(self.M, self.story("tight-portrait.jpg"), "split"), [])
+    def test_a_plate_over_the_face_fails_and_any_layout_is_judged(self):
+        m = self.m("tight-portrait.jpg", [])
+        m["plates"] = [{"x1": 72, "y1": 300, "x2": 900, "y2": 700}]
+        self.assertTrue(any("face" in p for p in gate.face_problems(m)))
 
 
 class CopyGate(unittest.TestCase):

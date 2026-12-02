@@ -226,37 +226,38 @@ def _aspect_of(uri):
 
 
 def _face(uri):
-    """A portrait-like face: a large head (a third of the width or more) in the upper half. The skin-tone finder
-    also fires on warm facades and on shoppers far off (Google's Hyderabad office, a Target store), which sit lower
-    or smaller; on the 7 company photos of 26-27 Nov this split the model from every building. A miss only costs
-    the photo: the card falls back to type."""
+    """A portrait-like face: a large head (a third of the width or more) in the upper half, most of it skin. The
+    skin-tone finder also fires on warm facades and on shoppers far off (Google's Hyderabad office, a Target store),
+    which sit lower or smaller; on the 7 company photos of 26-27 Nov this split the model from every building. It also
+    put a head 59 percent of the frame wide on Tencent's towers at dusk (2 Dec), and since a post with no picture now
+    stays off every social feed, that cost the post: so the head's own box must be skin. Measured on the photos of
+    19 posts (28 Nov to 2 Dec): the five real faces 0.60 to 0.68 skin inside the box, the eight false finds 0.11 to
+    0.54, the towers 0.34."""
     from urllib.parse import unquote, urlparse
     path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
     found = focus.detect_face(path) if path and Path(path).exists() else None
-    return bool(found) and found[2] >= 0.3 and found[1] < 0.45
+    if not (found and found[2] >= 0.3 and found[1] < 0.45):
+        return False
+    return _box_skin(path, found) >= FACE_SKIN
 
 
-def _tight_unnamed(story, a):
-    """A portrait whose face fills the frame (a third of the photo's width or more) for a headline that does not name the
-    person: the reader sees a stranger's face as the story."""
-    from urllib.parse import unquote, urlparse
-    person = (story.get("person") or "").strip()
-    head_ = _fold(story.get("headline") or story.get("title") or "").lower()
-    if person and _fold(person.split()[-1]).lower() in head_:
-        return False
-    path = unquote(urlparse(a.get("photo", "")).path) if a.get("photo", "").startswith("file:") else ""
-    if not (path and Path(path).exists()):
-        return False
-    found = focus.detect_face(path)
-    if found:
-        return found[2] >= 0.33
-    # the head finder misses half the portraits: skin over a quarter of the whole frame is a face that fills it
+FACE_SKIN = 0.55
+
+
+def _box_skin(path, found, n=64):
+    """The share of skin-toned pixels inside the head box the finder returned (centre x, centre y, width, as shares of
+    the photo), on an n x n decode. 1.0 when the photo cannot be read: the caller then keeps the finder's answer."""
     dims = focus.jpeg_size(path)
-    raw = focus._decode(path, 48, 48) if dims else None
+    raw = focus._decode(path, n, n) if dims else None
     if raw is None:
-        return False
-    mask = focus.skin_mask(raw, 48, 48)
-    return sum(map(sum, mask)) / (48 * 48) >= 0.25
+        return 1.0
+    mask = focus.skin_mask(raw, n, n)
+    cx, cy, w = found
+    hw, hh = w / 2, min(0.5, w * dims[0] * 1.25 / dims[1] / 2)   # a head is about a quarter taller than wide
+    x0, x1 = max(0, int((cx - hw) * n)), min(n, int((cx + hw) * n) + 1)
+    y0, y1 = max(0, int((cy - hh) * n)), min(n, int((cy + hh) * n) + 1)
+    cells = [mask[y][x] for y in range(y0, y1) for x in range(x0, x1)]
+    return sum(cells) / len(cells) if cells else 1.0
 
 
 def photo_fit(story):
@@ -275,10 +276,9 @@ def photo_fit(story):
         # a company's photo with a face in it shows someone the story does not name (a model on the Musinsa card,
         # 2026-11-27); the company's premises or its own products are what the company photo is for
         return "low"
-    if kind == "person" and _tight_unnamed(story, a):
-        # a face that fills the card for a story that is not about that person: Estonia's border closure under the prime
-        # minister's eyes and mouth (content audit 2026-12-01). The cover is type, or the leader's photo, instead.
-        return "low"
+    # a face the headline does not name was held back while covers set type across it (Estonia's border closure under the
+    # prime minister's eyes and mouth, content audit 2026-12-01). Post design v3 keeps type off every face and prints the
+    # person's name with the credit (cards.lockup), so the portrait is shown; the gate holds a face the card does not name
     if kind in ("person", "company", "place"):
         return "high"
     title = story.get("headline") or story.get("title") or (story.get("headlines") or [""])[0]
@@ -331,92 +331,9 @@ def choose(story, prev="", fetch=True):
     return next((o for o in options if o != prev), options[0])
 
 
-def quiet_side(uri, person=False):
-    """"top" when the upper part of the photo, as the 4:5 card crops it, is calmer than the lower part and holds no
-    face; else "bottom". Detail is measured as the mean step between neighbouring pixels of a 36 x 45 grey decode."""
-    from urllib.parse import unquote, urlparse
-    path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
-    if not path:
-        return "bottom"
-    import subprocess
-    try:
-        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf",
-                              "scale=36:45:force_original_aspect_ratio=increase,crop=36:45", "-f", "rawvideo",
-                              "-pix_fmt", "gray", "-"], capture_output=True, timeout=60, check=True).stdout
-    except (OSError, subprocess.SubprocessError):
-        return "bottom"
-    if len(raw) < 36 * 45:
-        return "bottom"
-
-    def busy(r0, r1):
-        steps = [abs(raw[y * 36 + x] - raw[y * 36 + x + 1]) + abs(raw[y * 36 + x] - raw[(y + 1) * 36 + x])
-                 for y in range(r0, r1) for x in range(35)]
-        return sum(steps) / len(steps)
-    # the skin-tone finder is only trusted on a photo of a person: a face low in the frame wants the text on top
-    face = focus.detect_face(path) if person else None
-    if face:
-        return "top" if face[1] > 0.58 else "bottom"
-    return "top" if busy(1, 18) < 0.75 * busy(27, 44) else "bottom"
-
-
-# ---- rendering -------------------------------------------------------------------------------------------------
-
-# The site's Newsreader file is a Latin-1 subset: it has no ć, č, š, ğ, ł or ő. Chrome drew "Đoković" from it as a c
-# with a loose accent after it (it holds the combining acute, so the letter was decomposed). The local face is limited to
-# the characters it holds; the rest of a name comes from Google's full Newsreader, which Franklin is loaded from already.
-NEWSREADER_RANGE = ("U+0000-00FF,U+0131,U+0152-0153,U+02BC,U+02C6,U+02DA,U+02DC,U+2013-2014,U+2018-201A,U+201C-201E,"
-                    "U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215")
-NEWSREADER_FULL = "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&display=swap"
-
-
 def _head():
-    font = (FONT_DIR / "Newsreader-var.woff2").resolve().as_uri()
-    return T.head().replace("<style>", f'<link href="{NEWSREADER_FULL}" rel="stylesheet">'
-                            "<style>@font-face{font-family:'Newsreader';font-weight:400 700;"
-                            f"src:url('{font}') format('woff2');unicode-range:{NEWSREADER_RANGE}}}", 1)
-
-
-SERIF = "'Newsreader','Source Serif 4',Georgia,serif"
-
-
-def _credits(shots, dark):
-    """One line naming every photo's author and licence: both photos on a two-photo card."""
-    parts = []
-    for label, s in shots:
-        c = entities.clean_credit(s["credit"]).removeprefix("Photo: ")
-        parts.append(f"{label}: {c}" if label else c)
-    # as on every card: Commons holds no picture of today's event, so the reader is told the photos are archive ones
-    text = ("Archive photos, not from this event. Photos: " if len(parts) > 1 else
-            entities.archive_label("", "") + " Photo: ") + "; ".join(parts)
-    # each CC BY photo is cropped under the type, so the line says so (audit 2026-12-01: no feed layout ever did)
-    text = entities.edited(text)
-    grey = T.GREY_DARK if dark else T.GREY
-    return f'<div data-credit style="margin-top:10px;font-size:22px;line-height:1.3;color:{grey}">{T.e(text)}</div>'
-
-
-def _foot(brand, dark, shots):
-    grey = T.GREY_DARK if dark else T.GREY
-    return (f'<div><div style="display:flex;justify-content:space-between;align-items:baseline;font-size:24px">'
-            f'<span style="font-size:34px;font-weight:800;letter-spacing:{T.TRACK}">{T.e(brand["name"])}</span>'
-            f'<span style="color:{grey}">{T.e(T.domain())}</span></div>{_credits(shots, dark) if shots else ""}</div>')
-
-
-def _meta(story, dark):
-    ink = T.WHITE if dark else T.BLACK
-    grey = "#D6D6D6" if dark else T.GREY
-    return (f'<div data-text style="font-size:24px;color:{grey}">{T._breaking(story, dark)}'
-            f'{T._meta_html(T._meta_card(story), ink)}</div>')
-
-
-def _serif(title, sizes, color):
-    big, mid, small = sizes
-    return (f'<h1 data-text style="margin:0;font-family:{SERIF};font-weight:600;font-size:{T._size(title, big, mid, small)}px;'
-            f'line-height:1.06;letter-spacing:-0.015em;color:{color}">{T.t(title)}</h1>')
-
-
-def _img(uri, w, h, about=None, extra=""):
-    return (f'<img src="{uri}" style="display:block;width:{w}px;height:{h}px;object-fit:cover;'
-            f'object-position:{T._pos(uri, w, h, about)};{extra}">')
+    """The page head: both families are loaded by templates.head since post design v3."""
+    return T.head()
 
 
 # The headline grows until its column is full, measured in the browser on the real font: the size estimate in
@@ -436,57 +353,6 @@ s.textContent=w;s.style.cssText='position:absolute;visibility:hidden;white-space
 const per=s.getBoundingClientRect().width/100;s.remove();h.style.overflowWrap='anywhere';
 h.dataset.max=Math.max(40,Math.min(+h.dataset.max,Math.floor(2*h.clientWidth/per)));lo=search()}
 h.style.fontSize=Math.floor(lo*0.985)+'px'});document.body.setAttribute('data-fitted','1')})</script>"""
-
-
-def _page(body, bg, fg):
-    return _head() + (f'<div style="position:relative;width:{W}px;height:{H}px;overflow:hidden;background:{bg};color:{fg};'
-                      f"font-family:'Libre Franklin',sans-serif\">{body}</div>{FIT}</body></html>")
-
-
-def place_card(story, brand=T.BRAND):
-    """The scene full width on top, a round portrait on a white ring over its lower edge, then the kicker and the headline,
-    in the dark system of the photo cover."""
-    x = extras(story)
-    title = T.cover_title(story)
-    who = people_named(story)[0][0]
-    top = 760
-    body = (f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{top}px;overflow:hidden">{_img(x["scene"]["uri"], W, top, {"person": ""})}</div>'
-            f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{top + 2}px;'
-            f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 56%,{BG} 100%)"></div>'
-            + _mark()
-            + f'<div data-portrait style="position:absolute;right:{FEED_SAFE}px;top:{top - 196}px;width:260px;height:260px;'
-            f'border-radius:50%;overflow:hidden;border:6px solid {T.WHITE};background:{BG}">{_img(x["portrait"]["uri"], 248, 248, None)}</div>'
-            f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top + 30}px;bottom:{FEED_SAFE_Y}px;'
-            f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
-            f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, [("Place", x["scene"]), (who, x["portrait"])])}</div>')
-    return _dark_page(body)
-
-
-def split_card(story, brand=T.BRAND):
-    """Two parties side by side with a thin ink rule between them, each named on a label, then the kicker and the headline,
-    in the dark system of the photo cover."""
-    (n1, s1), (n2, s2) = extras(story)["pair"]
-    title = T.cover_title(story)
-    ph = 760
-    is_person = bool(people_named(story))
-
-    def half(name, shot, left):
-        about = None if is_person else {"person": ""}
-        art = (f'<div style="position:absolute;left:{left}px;top:0;width:537px;height:{ph}px;overflow:hidden">'
-               f'{_img(shot["uri"], 537, ph, about)}</div>')
-        label = (f'<div data-text style="position:absolute;left:{left + (FEED_SAFE if left == 0 else 30)}px;top:{ph - 82}px;padding:10px 18px 9px;'
-                 f'background:{T.WHITE};color:{T.BLACK};font-size:26px;font-weight:700;border-radius:10px">{T.e(name)}</div>')
-        return art, label
-    (a1, l1), (a2, l2) = half(n1, s1, 0), half(n2, s2, 543)
-    body = (a1 + a2
-            + f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph + 2}px;'
-            f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 62%,{BG} 100%)"></div>'
-            + f'<div style="position:absolute;left:537px;top:0;width:6px;height:{ph}px;background:{BG}"></div>'
-            + l1 + l2 + _mark()
-            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{ph + 30}px;bottom:{FEED_SAFE_Y}px;'
-            f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
-            f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, [(n1, s1), (n2, s2)])}</div>')
-    return _dark_page(body)
 
 
 def _wrap_lines(text, size, width, em):
@@ -510,52 +376,9 @@ def fill_size(text, width, height, lh=1.06, em=0.47, top=150, floor=56):
     return floor
 
 
-def _dek_html(story, color, size=38):
-    if not T.dek_adds(story):
-        return ""
-    story["_card_dek"] = True  # the detail slide then leaves the dek out (templates.hook_shown)
-    return (f'<div data-text style="margin-top:36px;font-size:{size}px;font-weight:500;line-height:1.3;color:{color};'
-            f'max-width:880px">{T.t(story["dek"].strip())}</div>')
-
-
-def _headline_fill(title, height, color, top=150, lines=None):
-    """A headline grown in the browser to fill its column (FIT); `lines` caps how many lines it may take, so a large
-    size does not break a short headline into ragged stubs ("Reported / by 3 / newsrooms")."""
-    size = fill_size(title, W - 2 * FEED_SAFE, height, top=top)
-    cap = f' data-lines="{lines}"' if lines else ""
-    # an accent on a capital rises above the tight line: the caron of "Šefčovič" touched the meta line 30 px above it
-    # (2026-11-30-1609-1); such a headline gets room for it
-    lift = "padding-top:0.14em;" if any(c.isupper() and unicodedata.decomposition(c) for c in title) else ""
-    return (f'<h1 data-text data-fill data-max="{top}"{cap} style="margin:0;{lift}text-wrap:balance;font-family:{SERIF};font-weight:600;font-size:{size}px;line-height:1.06;'
-            f'letter-spacing:-0.015em;color:{color}">{T.t(title)}</h1>')
-
-
-# ---- the dark cover system -------------------------------------------------------------------------------------
-# Grid study 2026-12-01 (the Rundown AI, The Next Web): dark and photo-led, a face with a round logo badge, a small
-# spaced kicker in one accent colour, a white sentence-case headline in medium-bold sans, a tiny brand mark. The same
-# system carries the photo-free cover, so one tile in the grid is recognisably ours. At most one word is ever lit.
-
-PHOTO_H = 770  # the photo's share of the 4:5 card, about 57%
-BG = T.COVER_BG
-
-
-def _mark():
-    """The tiny brand mark, top left: the wordmark with its full stop in the accent."""
-    return (f'<div data-text style="position:absolute;left:{FEED_SAFE}px;top:{FEED_SAFE_Y}px;font-size:32px;font-weight:800;text-shadow:0 1px 14px rgba(0,0,0,.5);'
-            f'letter-spacing:{T.TRACK};color:{T.WHITE}">{T.e(T.BRAND["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>')
-
-
-def _kicker(story):
-    """The category as a small spaced uppercase line in the accent, after a short accent bar."""
-    topic = story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News")
-    return (f'<div data-text style="display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:0.2em;'
-            f'text-transform:uppercase;color:{T.ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{T.ACCENT}"></span>'
-            f'{T.e(topic)}</div>')
-
-
 def compact_credit(shots):
-    """The credit in the one line the cover has room for. Every licence part stays: the archive wording as it is, the
-    author, the licence, Wikimedia Commons and "Edited"; only the "Photo:" label and "via" go."""
+    """The credit of a cover in one line. Every licence part stays: the archive wording as it is, the author, the
+    licence, Wikimedia Commons and "Edited"; only the "Photo:" label and "via" go."""
     parts = []
     for label, s in shots:
         c = entities.clean_credit(s["credit"]).removeprefix("Photo: ")
@@ -565,210 +388,22 @@ def compact_credit(shots):
     return entities.edited(f"{head_} " + "; ".join(parts))
 
 
-def _dk_foot(story, shots):
-    """Who reported it and when, the domain, and the photo credit in a line of its own (22 px, the gate's floor)."""
-    meta = T._meta_card(story).partition(" · ")[2]
-    credit = (f'<div data-credit style="margin-top:12px;font-size:22px;line-height:1.3;letter-spacing:-0.01em;color:#8E8E8E">'
-              f'{T.e(compact_credit(shots))}</div>') if shots else ""
-    return (f'<div style="margin-top:auto;padding-top:30px"><div data-text style="display:flex;justify-content:space-between;align-items:baseline;'
-            f'font-size:24px;color:#B8B8B8"><span>{T.e(meta)}</span><span>{T.e(T.domain())}</span></div>{credit}</div>')
-
-
-def _badge(story, a, size=132, shown=""):
-    """The subject company's round logo badge from the story's own licensed logo chips (templates.card_logos): a white
-    circle, or a pill for a long wordmark. Empty when the story has none."""
-    pairs, seen = [], set()
-    for uri, name in T.card_logos(story, a, shown):
-        # one badge per company: "Hyundai Motor" and "Hyundai", or two files of "Samsung", would read as two companies
-        key = (name or uri).lower().split()[0]
-        h = T.logo_hash(uri)
-        if key not in seen and h not in seen:
-            seen.update((key, h))
-            pairs.append((uri, name))
-    pairs = pairs[:2]
-    out = []
-    for uri, _ in pairs:
-        aspect = T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri)
-        pad = round(size * 0.2)
-        box = size - 2 * pad
-        w, h = T.logo_size(aspect, box)
-        wide = aspect > 1.35
-        width = min(round(w + 2 * pad), 400) if wide else size
-        out.append(f'<div data-badge style="box-sizing:border-box;width:{width}px;height:{size}px;border-radius:{size // 2}px;background:#fff;'
-                   f'display:flex;align-items:center;justify-content:center;border:6px solid {BG};flex:none;margin-right:-6px">'
-                   f'<img src="{uri}" style="width:{min(w, width - 2 * pad)}px;height:{h}px;object-fit:contain;display:block"></div>')
-    return "".join(out)
-
-
-def _headline_sans(title, size_max, lines=4, floor=52):
-    """The cover headline: white, sentence case, Franklin 700, grown in the browser to the largest size that fits its
-    column in at most `lines` lines (FIT)."""
-    size = fill_size(title, W - 2 * FEED_SAFE, size_max * 1.06 * lines, lh=1.06, em=0.52, top=size_max, floor=floor)
-    return (f'<h1 data-text data-fill data-max="{size_max}" data-lines="{lines}" style="margin:0;text-wrap:balance;font-weight:700;'
-            f'font-size:{size}px;line-height:1.06;letter-spacing:-0.02em;color:{T.WHITE}">{T.t(title)}</h1>')
-
-
-def empty_top(uri):
-    """The share of the photo's height, from the top, that is empty: a flat band (sky, a blank wall) with hardly any detail.
-    Measured on a 36 x 45 grey decode, each row empty when its pixels barely differ (the Morgan Stanley card, 2026-11-30,
-    was a third empty blue sky). 0 when the photo cannot be read."""
-    from urllib.parse import unquote, urlparse
-    path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
-    if not path:
-        return 0.0
-    import subprocess
-    try:
-        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=36:45", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
-                             capture_output=True, timeout=60, check=True).stdout
-    except (OSError, subprocess.SubprocessError):
-        return 0.0
-    if len(raw) < 36 * 45:
-        return 0.0
-    rows = 0
-    for y in range(45):
-        row = raw[y * 36:(y + 1) * 36]
-        if max(row) - min(row) < 28:
-            rows += 1
-        else:
-            break
-    return rows / 45
-
-
-def _below_the_sky(uri, aspect, pos):
-    """The object-position that moves the crop window down past an empty top band, when the photo is taller than the box (a
-    wide photo has no vertical room to give). The band is left a sliver, so the photo does not start on a hard edge."""
-    if aspect >= W / PHOTO_H:
-        return pos
-    empty = empty_top(uri)
-    if empty < 0.15:
-        return pos
-    scaled_h = W / aspect
-    room = scaled_h - PHOTO_H
-    if room <= 0:
-        return pos
-    x = pos.split()[0] if pos.split() else "50%"
-    return f"{x} {min(100, round(100 * max(empty - 0.04, 0) * scaled_h / room))}%"
-
-
-def photo_box(story, a):
-    """(height, position) of the photo on the cover. A wide photo of a company's premises or a place (its sign, its
-    lettering) is shown whole, uncropped, in a box of its own aspect: the sign is never cut mid-word (the Verizon,
-    Nvidia and Amazon cards, 2026-11-30 and 12-01). Any other photo fills the box, centred on its focal point."""
-    aspect = _aspect_of(a.get("photo", ""))
-    if a.get("kind") in ("company", "place") and aspect >= 1.2:
-        return max(560, min(PHOTO_H, round(W / aspect))), "center"
-    pos = T._pos(a["photo"], W, PHOTO_H, {"person": story.get("person"), "photo_file": story.get("photo_file")})
-    if a.get("kind") != "person":
-        pos = _below_the_sky(a["photo"], aspect, pos)
-    return PHOTO_H, pos
-
-
-def _dark_page(body):
-    return _page(body, BG, T.WHITE)
-
-
-def cover_card(story, brand=T.BRAND, band=None):
-    """The photo cover: the photo across the top, fading into ink; the logo badge on the photo's lower edge; the kicker,
-    the cover headline and the credit under it."""
-    a = T.assets(story)
-    title = T.cover_title(story)
-    ph, pos = photo_box(story, a)
-    if band:
-        ph = min(ph, band)
-    # the badge stays on a photo of the company's own premises too: on a cover it is the round "who" mark, and the old rule
-    # (a sign in the photo already says it) left the Amazon and Morgan Stanley covers without one; card_logos still
-    # drops a bystander's logo and any organisation the subject is not
-    badge = _badge(story, a)
-    credit = [("", {"credit": a["credit"]})] if a.get("credit") else []
-    # the badge sits on the photo's lower edge, in the fade into ink, so the text column starts just under the photo; a photo
-    # shown whole and short (a wide building) hands its spare height to a larger headline instead of leaving a band
-    top = ph + 30
-    big, lines = (92, 4) if ph >= 700 else (92 + (700 - ph) // 6, 5)
-    if len(title) < 50:
-        big = max(big, 112)  # a short headline takes the room a long one would
-    body = (f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph}px;overflow:hidden">'
-            f'<img src="{a["photo"]}" style="display:block;width:{W}px;height:{ph}px;object-fit:cover;object-position:{pos}"></div>'
-            f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph + 2}px;'
-            f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 52%,{BG} 100%)"></div>'
-            + _mark()
-            + (f'<div style="position:absolute;left:{FEED_SAFE - 6}px;top:{ph - 142}px;display:flex">{badge}</div>' if badge else "")
-            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top}px;bottom:{FEED_SAFE_Y}px;'
-            f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
-            f'{_headline_sans(title, big, lines=lines)}{_dk_foot(story, credit)}</div>')
-    return _dark_page(body)
-
-
-def text_cover(story, brand=T.BRAND, figure=""):
-    """The photo-free cover in the same system: ink, the brand mark, the licensed logo badge large (or the figure set huge)
-    as the visual, the kicker, the headline grown to fill what is left and the dek under it."""
-    a = T.assets(story)
-    title = T.cover_title(story)
-    badge = _badge(story, a, size=260) if not figure else ""
-    dek = _dek_html(story, "#BDBDBD", 40)
-    visual = ""
-    if figure:
-        size = min(380 if len(figure) <= 3 else 340 if len(figure) == 4 else 290 if len(figure) == 5 else 230, int((W - 2 * FEED_SAFE) / (0.68 * max(len(figure), 1))))
-        visual = (f'<div data-text class="num" style="margin-top:10px;font-size:{size}px;font-weight:800;line-height:0.86;'
-                  f'letter-spacing:-0.04em;color:{T.WHITE}">{T.e(figure)}</div>')
-    elif badge:
-        visual = f'<div style="display:flex;margin-top:6px">{badge}</div>'
-    # with no visual the headline takes the room itself: larger, and up to six lines
-    big, lines = (108 if figure else 96, 4) if visual else (150, 6)
-    body = (_mark() + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{FEED_SAFE_Y + 78}px;bottom:{FEED_SAFE_Y}px;'
-            f'display:flex;flex-direction:column">{visual}<div style="flex:1;min-height:24px"></div>{_kicker(story)}'
-            f'<div style="height:22px"></div>{_headline_sans(title, big, lines=lines, floor=60)}{dek}'
-            f'<div style="flex:1;min-height:24px"></div>{_dk_foot(story, [])}</div>')
-    return _dark_page(body)
-
-
-def number_card(story, brand=T.BRAND):
-    """The figure huge, then the headline: the photo cover with the figure over the foot of the photo when the photo fits
-    the story, the photo-free cover with the figure as its visual when it does not."""
-    fig = _figure(story)
-    if photo_fit(story) == "high":
-        return cover_card(story, brand, band=560)
-    return text_cover(story, brand, figure=fig)
-
-
-def type_card(story, brand=T.BRAND):
-    """Type-led, in the dark system: with a photo that fits the story, the photo cover; without one, the photo-free cover."""
-    if photo_fit(story) == "high":
-        return cover_card(story, brand)
-    return text_cover(story, brand)
-
-
-def brief_card(story, brand=T.BRAND):
-    """The other photo-free cover: the same dark system, the dek set under the headline."""
-    return text_cover(story, brand)
-
-
 def html(story, name, brand=T.BRAND):
-    """The card in the named layout."""
-    if name == "split":
-        return split_card(story, brand)
-    if name == "place":
-        return place_card(story, brand)
-    if name == "number":
-        return number_card(story, brand)
-    if name == "type":
-        return type_card(story, brand)
-    if name == "brief":
-        return brief_card(story, brand)
-    a = T.assets(story)
-    if a.get("photo"):
-        return cover_card(story, brand)
-    return T.card(story, brand, place="bottom")
+    """The cover in the named layout."""
+    from . import cards
+    return cards.cover(story, name)
 
 
 def credits(story, name):
     """[{"file", "credit"}] of every photo the card in this layout shows, for the post record and the audit."""
+    from . import cards
     a = T.assets(story)
     x = story.get("_extras") or {}
-    if name == "split":
+    if name == "split" and len(x.get("pair") or []) == 2:
         return [{"file": s["file"], "credit": s["credit"], "name": n} for n, s in x["pair"]]
-    if name == "place":
+    if name == "place" and x.get("portrait") and x.get("scene"):
         return [{"file": x["scene"]["file"], "credit": x["scene"]["credit"], "name": "Place"},
                 {"file": x["portrait"]["file"], "credit": x["portrait"]["credit"], "name": people_named(story)[0][0]}]
-    if name == "brief" or (name in ("type", "number") and photo_fit(story) != "high"):
-        return []  # a photo-free card: the photo that did not fit the story is not on it
+    if cards.visual(story, name) != "photo":
+        return []  # a card without a picture: the photo that did not fit the story is not on it
     return [{"file": a["file"], "credit": a["credit"], "name": ""}] if a.get("file") else []

@@ -69,7 +69,7 @@ class Licence(unittest.TestCase):
         self.assertIn('href="https://commons.wikimedia.org/wiki/File:Macy%27s_store.jpg"', h)
         story = {"headline": "Macy's postpones parade", "_assets": {"credit": p["credit"], "kind": "company", "photo": "file:///tmp/x.jpg",
                                                                       "file": "x", "logos": [], "logo_names": []}}
-        self.assertIn("Archive photo, not from this event.", T._foot(story, T.BRAND))
+        self.assertIn("Archive photo, not from this event.", T.credit_line(story))
 
 
 class GasScene(unittest.TestCase):

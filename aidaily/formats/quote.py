@@ -65,11 +65,13 @@ def _day(d):
 
 def card(c):
     inner = (f'<div>{ST.kicker("Quote", _day(c["date"]))}'
-             f'<div style="margin-top:30px;font-size:200px;line-height:0.62;height:100px;font-weight:800;color:{ST.ACCENT}">\u201c</div></div>'
-             f'<div style="flex:1;display:flex;align-items:center"><div style="font-size:{_size(c["quote"])}px;font-weight:600;line-height:1.16;'
-             f'letter-spacing:-0.02em">{T.t(c["quote"])}</div></div>'
+             f'<div class="serif" style="margin-top:30px;font-size:220px;line-height:0.62;height:100px;font-weight:600;color:{ST.TEXT}">\u201c</div></div>'
+             # the quote grows in the browser until the slide is full (to one and a half times its starting size at most):
+             # centred at a fixed size, a short quote left a sixth of the slide empty
+             f'<div class="serif" data-text data-fill data-max="{round(_size(c["quote"]) * 1.5)}" style="margin-top:36px;font-size:{_size(c["quote"])}px;'
+             f'font-weight:600;line-height:1.14;letter-spacing:-0.012em">{T.t(c["quote"])}</div>{ST.MID}'
              f'<div><div style="padding-top:30px;border-top:2px solid {ST.RULE}">'
-             f'<div style="font-size:48px;font-weight:700;letter-spacing:-0.02em">{T.t(c["person"])}</div>'
+             f'<div class="serif" style="font-size:52px;font-weight:600;letter-spacing:-0.012em">{T.t(c["person"])}</div>'
              f'<div style="margin-top:6px;font-size:34px;color:{ST.MUTED};font-weight:500">{T.t(c["role"])}</div></div>'
              + ST.credit(f'Source: {c["publisher"]}, {_day(c["date"])}', margin=24) + "</div>")
     return ST.shell(inner, foot="Word for word from the source", spread=True)
@@ -80,7 +82,7 @@ def context(c):
     shown = para[:520] + ("\u2026" if len(para) > 520 else "")
     inner = (f'<div>{ST.kicker("In context", _day(c["date"]))}{ST.headline(c["headline"], size=64, margin=22)}</div>'
              f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center">'
-             f'<div style="padding:30px 0 30px 32px;border-left:4px solid {ST.ACCENT};font-size:{54 if len(shown) < 260 else 46}px;line-height:1.36;color:{ST.TEXT}">{T.t(shown)}</div>'
+             f'<div class="serif" style="padding:30px 0;border-top:1px solid {ST.RULE};border-bottom:1px solid {ST.RULE};font-size:{54 if len(shown) < 260 else 46}px;font-weight:500;line-height:1.34;color:{ST.TEXT}">{T.t(shown)}</div>'
              + ST.small("The paragraph above is the source's own text, unchanged.", 28, margin=22) + "</div>"
              + f'<div>{ST.credit(f"{c['publisher']}, {_day(c['date'])}: {S.short_url(c['url'], 60)}", margin=0)}</div>')
     return ST.shell(inner, foot="Read the full story at the source", spread=True)

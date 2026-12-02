@@ -362,15 +362,16 @@ def teaser(slug, dest):
         from . import templates as T
         W, M = TEASER, 96
         rgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))  # noqa: E731
-        # the dark system the covers use (templates.COVER_BG, ACCENT, DK_MUTED, DK_LINE): white ink, grey secondary, amber for the mark
-        BG, INK, SOFT, RULE, ACC = rgb(T.COVER_BG), (255, 255, 255), rgb(T.DK_MUTED), rgb(T.DK_LINE), rgb(T.ACCENT)
+        # post design v3 (templates.py): the field, ink, one grey for secondary text, the hairline. The share font is the one
+        # Franklin file Pillow has, so the title is set in it where the web cards use Newsreader.
+        BG, INK, SOFT, RULE, EMPTY, ON_INK = rgb(T.FIELD), rgb(T.BLACK), rgb(T.GREY), rgb(T.LINE), rgb(T.GREY), (255, 255, 255)
         im = Image.new("RGB", (W, W), BG)
         d = ImageDraw.Draw(im)
         font = lambda size: ImageFont.truetype(str(SHARE_FONT), size)
 
-        def caps(text, x, y, size=24, fill=SOFT, track=3.0):
+        def caps(text, x, y, size=24, fill=SOFT, track=0.0):
             f = font(size)
-            for ch in text.upper():
+            for ch in text:
                 d.text((x, y), ch, font=f, fill=fill)
                 x += f.getlength(ch) + track
             return x
@@ -391,10 +392,12 @@ def teaser(slug, dest):
             return y
         FOOT = W - 190          # the footer rule; nothing above it may reach it (Topfloor's ladder once ran through the line under it)
         title = next(t for s_, t, _, _ in GAMES if s_ == slug)
-        caps(f"No. {puzzle['no']} · {when:%a} {when.day} {when:%b %Y}", M, M)
-        d.text((M, M + 44), title, font=font(92), fill=INK)
-        d.line([(M, M + 176), (W - M, M + 176)], fill=INK, width=4)
-        top = M + 236
+        d.rectangle([M, M, M + 218, M + 52], fill=INK)                  # the wordmark's tab
+        d.text((M + 20, M + 8), "boardread.", font=font(30), fill=ON_INK)
+        caps(f"No. {puzzle['no']} · {when:%a} {when.day} {when:%b %Y}", M + 246, M + 12)
+        d.text((M, M + 88), title, font=font(92), fill=INK)
+        d.line([(M, M + 216), (W - M, M + 216)], fill=INK, width=4)
+        top = M + 276
         if slug == "tickerflip":
             n, rows, gap = int(puzzle["len"]), int(puzzle.get("tries", 6)), 14
             cell = min((W - 2 * M - gap * (n - 1)) // n, (W - top - 250 - gap * (rows - 1)) // rows)
@@ -402,7 +405,7 @@ def teaser(slug, dest):
             for r in range(rows):
                 for c in range(n):
                     x, y = x0 + c * (cell + gap), top + r * (cell + gap)
-                    d.rectangle([x, y, x + cell, y + cell], outline=RULE, width=3)
+                    d.rectangle([x, y, x + cell, y + cell], outline=EMPTY, width=3)
         elif slug == "face-the-figure":
             r = puzzle["rounds"][0]
             a, b = r["a"], r["b"]
@@ -458,7 +461,7 @@ def teaser(slug, dest):
             y = qy + 120 + 40
             for k, name in enumerate(tiers if pitch else []):
                 wide = (W - 2 * M) * (len(tiers) - k) // len(tiers)
-                d.line([(M, y + 32), (M + wide, y + 32)], fill=ACC if k == 0 else RULE, width=3)
+                d.line([(M, y + 32), (M + wide, y + 32)], fill=INK if k == 0 else RULE, width=3)
                 caps(name, M, y, size=22, fill=INK if k == 0 else SOFT)
                 y += pitch
         else:
@@ -585,10 +588,10 @@ def dated_share(slug, dest):
         im = Image.open(card).convert("RGB")
         if im.size != (1200, 630):
             return False
-        font, draw, x = ImageFont.truetype(str(SHARE_FONT), 20), ImageDraw.Draw(im), 72.0
-        for ch in f"No. {puzzle['no']} · {when:%a} {when.day} {when:%b %Y}".upper():      # set letter by letter: tracked caps, as on the card
-            draw.text((x, 504), ch, font=font, fill=tuple(int(T.DK_MUTED[i:i + 2], 16) for i in (1, 3, 5)))
-            x += font.getlength(ch) + 2.4
+        font = ImageFont.truetype(str(SHARE_FONT), 24)
+        # under the card's ink line, in the card's grey, plain case: the system has no tracked capitals
+        ImageDraw.Draw(im).text((72, 502), f"No. {puzzle['no']} · {when:%a} {when.day} {when:%b %Y}", font=font,
+                                fill=tuple(int(T.GREY[i:i + 2], 16) for i in (1, 3, 5)))
         im.save(card, "JPEG", quality=90, optimize=True)
     except Exception as e:  # noqa: BLE001  a share image without a date is still a share image
         print(f"play: {slug} share image left undated ({type(e).__name__})")
@@ -622,42 +625,48 @@ def hub_body():
 
 
 def game_share_html(slug):
-    """The game's link-preview card (1200x630) in the cover system: dark ground, the accent mark, the name and its line on
-    the left, one picture of the game on the right. The puzzle's number and date are drawn on it later (dated_share) at
-    72,504, so the left column stays clear of that line. Never a word, figure or answer."""
+    """The game's link-preview card (1200x630) in post design v3: the grey field, the wordmark's tab, the name and its line on
+    the left, one picture of the game on the right standing on the ink line. The puzzle's number and date are drawn under the
+    line later (dated_share) at 72,504, so the left column stays clear of that line. Never a word, figure or answer."""
     from . import templates as T
-    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{S.ASSETS / 'fonts' / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    fonts = S.ASSETS / "fonts"
+    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    face += (f"@font-face{{font-family:'Newsreader';font-weight:400 700;src:url('file://{fonts / 'Newsreader-var.woff2'}') format('woff2');"
+             f"unicode-range:{T.NEWSREADER_RANGE}}}")
     title, blurb = next((t, b) for s_, t, b, _ in GAMES if s_ == slug)
-    tile = {"g": "#3a9a64", "a": T.ACCENT, "x": "#3a3a3a", "r": "#d4584c"}
+    # the game's own states (tickerflip.css): right green, wrong red, and for the two in between ink and a mid grey; the
+    # amber "near" tile has no place in a system without an accent, so "a" is the grey that stays apart from ink and field
+    tile = {"g": "#2f7d4c", "a": "#8f8f8f", "x": T.BLACK, "r": "#b3372c"}
     if slug == "tickerflip":
         grid = ["xaxxg", "gxagx", "ggggg"]
-        art = '<div class="rule"></div><div class="art" style="left:752px;top:196px;display:grid;grid-template-columns:repeat(5,72px);gap:10px">' + "".join(
+        art = '<div class="art" style="left:728px;top:244px;display:grid;grid-template-columns:repeat(5,72px);gap:10px">' + "".join(
             f'<i style="height:72px;background:{tile[c]}"></i>' for row in grid for c in row) + "</div>"
     elif slug == "face-the-figure":
-        art = (f'<div class="rule"></div><div class="art" style="left:752px;top:196px"><div style="font-size:190px;font-weight:800;letter-spacing:-.05em;line-height:1">7'
-               f'<span style="font-size:64px;color:{T.DK_MUTED};letter-spacing:-.02em">/8</span></div>'
+        art = (f'<div class="art" style="left:728px;top:200px"><div class="serif" style="font-size:190px;font-weight:600;letter-spacing:-.03em;line-height:1">7'
+               f'<span style="font-size:64px;color:{T.GREY};letter-spacing:-.02em">/8</span></div>'
                f'<div style="display:flex;gap:8px;margin-top:40px">' + "".join(
                    f'<i style="width:44px;height:44px;background:{tile["r" if i == 2 else "g"]}"></i>' for i in range(8)) + "</div></div>")
     else:
-        # the lift's tower in line: floors of windows up to the helipad, cropped by the card's foot as the game's own is
+        # the lift's tower in line: floors of windows up to the helipad, cut off by the ink line as the game's own is by its foot
         wins = "".join(f'<rect x="{x}" y="{y}" width="20" height="20"/>' for y in range(374, 640, 26) for x in (68, 96, 134, 162))
-        art = (f'<svg class="art" style="left:820px;top:0;overflow:visible" width="240" height="630" viewBox="0 0 240 630" fill="none" stroke="#fff" stroke-width="2">'
+        art = (f'<svg class="art" style="left:790px;top:0;overflow:hidden" width="270" height="480" viewBox="-10 0 270 480" fill="none" '
+               f'stroke="{T.BLACK}" stroke-width="2">'
                f'<line x1="168" y1="160" x2="168" y2="288"/><line x1="160" y1="178" x2="176" y2="178"/><line x1="160" y1="198" x2="176" y2="198"/>'
                f'<circle cx="86" cy="262" r="15"/><path d="M80 252v20M92 252v20M80 262h12" stroke-width="2"/>'
                f'<line x1="56" y1="288" x2="176" y2="288" stroke-width="4"/><path d="M78 288l10 24h60l10-24"/><rect x="90" y="312" width="68" height="24"/>'
                f'<rect x="76" y="336" width="96" height="24"/><rect x="58" y="360" width="132" height="280"/><line x1="124" y1="360" x2="124" y2="640"/>'
                f'<g stroke-width="1.5">{wins}</g>'
-               f'<text x="0" y="388" fill="#fff" stroke="none" font-size="22" font-weight="800" font-family="Libre Franklin">100</text>'
-               f'<text x="-6" y="270" fill="{T.DK_MUTED}" stroke="none" font-size="20" font-family="Libre Franklin">Helipad</text></svg>')
+               f'<text x="0" y="388" fill="{T.BLACK}" stroke="none" font-size="22" font-weight="800" font-family="Libre Franklin">100</text>'
+               f'<text x="-6" y="270" fill="{T.GREY}" stroke="none" font-size="20" font-family="Libre Franklin">Helipad</text></svg>')
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{S.OG_W}px;height:{S.OG_H}px;background:{T.COVER_BG};color:#fff;font-family:'Libre Franklin',Arial,sans-serif;overflow:hidden}}
-.k{{position:absolute;left:72px;top:60px;display:flex;align-items:center;gap:16px;font-size:22px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{T.ACCENT}}}
-.k b{{display:inline-block;width:44px;height:6px;background:{T.ACCENT}}}
-h1{{position:absolute;left:72px;top:104px;width:600px;font-weight:800;font-size:{104 if len(title) < 12 else 96}px;line-height:.98;letter-spacing:-.04em}}
-.l{{position:absolute;left:72px;top:{330 if slug == "face-the-figure" else 262}px;width:540px;font-size:36px;font-weight:600;line-height:1.22;color:{T.DK_MUTED};letter-spacing:-.01em}}
-.u{{position:absolute;left:72px;top:540px;font-size:24px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}}
-.u span{{color:{T.ACCENT}}}.rule{{position:absolute;left:688px;top:64px;width:2px;height:502px;background:{T.DK_LINE}}}.art{{position:absolute}}</style>
-<body><div class="k"><b></b>Daily game</div><h1>{S.E(title)}</h1><p class="l">{T.t(blurb)}</p>{art}<div class="u">boardread<span>.</span>news/play</div></body>"""
+*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{S.OG_W}px;height:{S.OG_H}px;background:{T.FIELD};color:{T.BLACK};font-family:{T.SANS};overflow:hidden}}
+.tab{{position:absolute;left:72px;top:60px;height:44px;padding:0 18px;background:{T.BLACK};color:{T.WHITE};font:800 24px/44px {T.SANS};letter-spacing:{T.TRACK}}}
+.serif{{font-family:{T.SERIF}}}
+h1{{position:absolute;left:72px;top:136px;width:600px;font:600 {104 if len(title) < 12 else 96}px/1 {T.SERIF};letter-spacing:{T.HEAD_TRACK}}}
+.l{{position:absolute;left:72px;top:{352 if slug == "face-the-figure" else 272}px;width:540px;font:500 34px/1.25 {T.SERIF};color:{T.GREY};letter-spacing:{T.HEAD_TRACK}}}
+.ln{{position:absolute;left:0;right:0;top:480px;height:3px;background:{T.BLACK}}}
+.u{{position:absolute;left:72px;top:548px;font:600 24px/1 {T.SANS};color:{T.GREY}}}.art{{position:absolute}}</style>
+<body><div class="tab">boardread.</div><h1>{S.E(title)}</h1><p class="l">{T.t(blurb)}</p>{art}<div class="ln"></div><div class="u">boardread.news/play</div></body>"""
 
 
 def game_share(slug, dest):
@@ -677,16 +686,22 @@ def game_share(slug, dest):
 
 def hub_card_html(day, nos):
     """The /play/ link preview (E113): the three games with today's puzzle numbers, never a word, figure or answer."""
-    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{S.ASSETS / 'fonts' / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
     from . import templates as T
+    fonts = S.ASSETS / "fonts"
+    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    face += (f"@font-face{{font-family:'Newsreader';font-weight:400 700;src:url('file://{fonts / 'Newsreader-var.woff2'}') format('woff2');"
+             f"unicode-range:{T.NEWSREADER_RANGE}}}")
     rows = "".join(f'<div class="g"><span class="n">{S.E(t)}</span><span class="no">No. {nos[slug]}</span></div>'
                    for slug, t, _, _ in GAMES if slug in nos)
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{width:{S.OG_W}px;height:{S.OG_H}px;background:{T.COVER_BG};color:#fff;font-family:'Libre Franklin',Arial,sans-serif;padding:52px 64px 48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
-.w{{font-weight:800;font-size:38px;letter-spacing:-.055em}}h1{{font-weight:800;font-size:72px;letter-spacing:-.035em;margin-top:18px}}.d{{font-weight:600;font-size:26px;color:{T.DK_MUTED};margin-top:6px}}
-.g{{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid {T.DK_LINE};padding:16px 0 4px;font-size:40px;font-weight:800;letter-spacing:-.02em}}.no{{font-size:28px;font-weight:600;color:{T.DK_MUTED}}}
-.u{{font-size:26px;font-weight:800;text-align:right}}</style>
-<body><div><div class="w">boardread<span style="color:{T.ACCENT}">.</span></div><h1>Today's games</h1><div class="d">{day:%A} {day.day} {day:%B %Y}</div></div><div>{rows}</div><div class="u">boardread.news/play</div></body>"""
+*{{box-sizing:border-box;margin:0}}body{{width:{S.OG_W}px;height:{S.OG_H}px;background:{T.FIELD};color:{T.BLACK};font-family:{T.SANS};padding:60px 72px 48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
+.tab{{display:inline-block;height:44px;padding:0 18px;background:{T.BLACK};color:{T.WHITE};font:800 24px/44px {T.SANS};letter-spacing:{T.TRACK}}}
+h1{{font:600 80px/1 {T.SERIF};letter-spacing:{T.HEAD_TRACK};margin-top:28px}}.d{{font-weight:600;font-size:26px;color:{T.GREY};margin-top:12px}}
+.top{{margin-bottom:-12px}}.rows{{margin:0 -72px;padding:0 72px;border-top:3px solid {T.BLACK}}}
+.g{{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid {T.LINE};padding:14px 0 10px;font:600 40px/1.1 {T.SERIF};letter-spacing:{T.HEAD_TRACK}}}
+.g:last-child{{border-bottom:0}}.no{{font:600 28px/1 {T.SANS};color:{T.GREY}}}
+.u{{font:600 24px/1 {T.SANS};color:{T.GREY};margin-top:10px}}</style>
+<body><div class="top"><div class="tab">boardread.</div><h1>{T.t("Today's games")}</h1><div class="d">{day:%A} {day.day} {day:%B %Y}</div></div><div class="rows">{rows}</div><div class="u">boardread.news/play</div></body>"""
 
 
 def hub_card(out):

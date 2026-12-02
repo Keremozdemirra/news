@@ -85,7 +85,7 @@ def _clause_html(c, f):
 
 
 def cover(d):
-    row = "".join(f'<span class="num" style="font-size:{72 if len(x["figure"]) < 9 else 54}px;font-weight:800;letter-spacing:-0.03em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</span>'
+    row = "".join(f'<span class="num serif" style="font-size:{72 if len(x["figure"]) < 9 else 54}px;font-weight:600;letter-spacing:-0.03em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</span>'
                   for i, x in enumerate(d["figures"]))
     inner = (f'<div>{ST.kicker("By the numbers", _day(d["date"]))}{ST.headline(d["headline"], size=80, margin=30)}'
              f'{ST.small("Three figures from the reporting, each as the source prints it.", 36, margin=34)}</div>' + ST.ghost("3") +
@@ -96,7 +96,7 @@ def cover(d):
 def figures(d):
     rows = "".join(
         f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid {ST.RULE}">'
-        f'<div class="num" style="font-size:112px;font-weight:800;line-height:1;letter-spacing:-0.04em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</div>'
+        f'<div class="num serif" style="font-size:112px;font-weight:600;line-height:1;letter-spacing:-0.04em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</div>'
         f'<div style="margin-top:14px;font-size:34px;line-height:1.35;color:{ST.MUTED}">{_clause_html(x["clause"], x["figure"])}</div></div>'
         for i, x in enumerate(d["figures"]))
     inner = (ST.kicker("By the numbers", _day(d["date"])) + f'<div style="margin-top:14px;border-top:2px solid {ST.RULE};flex:1;display:flex;flex-direction:column">{rows}</div>')

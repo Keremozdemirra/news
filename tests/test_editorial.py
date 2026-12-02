@@ -422,12 +422,12 @@ class FigureCard(unittest.TestCase):
         self.assertEqual(T.key_figure("Alberta raises surplus to C$8.5 billion"), "C$8.5B")
         self.assertEqual(T.key_figure("Startup raises $36M"), "$36M")
 
-    def test_backed_by_only_on_a_funding_round(self):
-        buyout = self.story(headline="Banks line up €550 million of debt for KKR's Logoplaste buyout", figure="€550M",
-                            backer="KKR")
-        self.assertNotIn("Backed by", T.card(buyout))
+    def test_a_cover_never_prints_who_backed_a_round(self):
+        # v3 prints nothing but the headline, the figure and the credit on a cover: the "Backed by" line is gone for every story
+        buyout = self.story(headline="Banks line up €550 million of debt for KKR's Logoplaste buyout", figure="€550M", backer="KKR")
         round_ = self.story(headline="Mistral raises €550M in a funding round", figure="€550M", backer="Nvidia")
-        self.assertIn("Backed by", T.card(round_))
+        for st in (buyout, round_):
+            self.assertNotIn("Backed by", T.card(st))
 
 
 class PostDesign(unittest.TestCase):
@@ -440,23 +440,30 @@ class PostDesign(unittest.TestCase):
         s.update(kw)
         return s
 
-    def test_cards_and_slides_are_flat_and_carry_the_domain(self):
+    def test_cards_and_slides_are_flat_and_carry_the_tab(self):
         s = self.story()
-        pages = [T.card(s), T.detail(s, "Talks are at an early stage.", ["FT"]), T.sources_slide(s, ["FT", "CNA"]),
-                 T.number_slide(self.story(headline="UK net migration falls sharply", figure="77,000",
-                                           dek="Net migration fell to 77,000 in the year to June."))]
-        for html in pages:
-            self.assertNotIn("border-radius", html)
-            self.assertNotIn("box-shadow", html)
-            self.assertIn(">boardread.news</span></div>", html)
-            self.assertIn('class="kick"', html)
+        slides = [T.detail(s, "Talks are at an early stage.", ["FT"]), T.sources_slide(s, ["FT", "CNA"]),
+                  T.number_slide(self.story(headline="UK net migration falls sharply", figure="77,000",
+                                            dek="Net migration fell to 77,000 in the year to June."))]
+        for html in [T.card(s)] + slides:
+            for never in ("border-radius", "box-shadow", "gradient"):
+                self.assertNotIn(never, html)
+            self.assertIn('class="tab"', html)
+            self.assertIn(T.FIELD, html)
+        for html in slides:  # a cover prints no domain; the slides say where the article is
+            self.assertIn("boardread.news", html)
 
-    def test_text_card_carries_the_dek_as_its_hook_unless_it_repeats(self):
+    def test_text_card_carries_the_dek_below_the_line(self):
         with_report = dict(linkedin_post="Talks are at an early stage.\n\nSource: FT")
-        self.assertIn("latest to restructure", T.card(self.story(**with_report)))
-        self.assertNotIn("SAP explores 10,000", T.card(self.story(dek="SAP explores 10,000 job cuts, it says.", **with_report)))
-        # no report beyond the dek: the dek goes on the detail slide, not on the card too
-        self.assertNotIn("latest to restructure", T.card(self.story()))
+        html = T.card(self.story(**with_report))
+        self.assertIn("latest to restructure", html)
+        self.assertLess(html.index('class="rule"'), html.index("latest to restructure"))   # the dek hangs from the line
+
+    # Regression (found 2 Dec 2026, fixed the same day): cards.cover for a story without a picture sets the dek under the line even when it only
+    # repeats the headline ("SAP explores 10,000 job cuts, it says." under "SAP explores at least 10,000 job cuts"). The
+    # 1 Dec rule was: the dek shows as the hook unless it repeats the headline.
+    def test_a_dek_that_repeats_the_headline_is_not_set_again(self):
+        self.assertNotIn("SAP explores 10,000", T.card(self.story(dek="SAP explores 10,000 job cuts, it says.")))
 
     def test_number_slide_needs_a_figure_the_text_states(self):
         self.assertIsNone(T.number_slide(self.story()))
@@ -486,7 +493,10 @@ class PostDesign(unittest.TestCase):
 
     def test_sources_slide_lists_every_newsroom_and_asks_only_when_told(self):
         html = T.sources_slide(self.story(), ["FT", "Bloomberg", "CNA"])
-        self.assertIn("Reported by 3 newsrooms", html)
+        self.assertIn("Reported by", html)          # the heading; no count of newsrooms on a slide any more
+        self.assertNotRegex(html, r"\d+ newsrooms")
+        for name in ("FT", "Bloomberg", "CNA"):
+            self.assertIn(f">{name}<", html)
         self.assertIn("Full story and sources", html)  # the foot says where; the slide does not repeat it
         self.assertNotIn("Every link is on the article", html)
         self.assertIn("Comment SOURCE", T.sources_slide(self.story(), ["FT"], cta=True))
@@ -541,10 +551,15 @@ class Newsrooms(unittest.TestCase):
              "timeline": [["x", ""]] * 9}
         names = desk.outlets(s, s)
         self.assertNotIn("Techmeme", names)
-        self.assertIn(f"Reported by {len(names)} newsrooms", T._sourceline(s))
+        slide = T.sources_slide(s, names)
+        self.assertIn("Reported by", slide)                  # the slide lists every name; it prints no count
+        self.assertNotRegex(slide, r"\d+ newsrooms")
+        for name in names:
+            self.assertIn(name, slide)
+        self.assertNotIn("newsrooms", T.card(s))                # v3: the cover face carries no count
         self.assertEqual(desk.reported_by(names), "TechCrunch; Engadget; Financial Times; The Decoder and 2 more")
         one = {"source": "CNBC Top News", "newsrooms": ["CNBC"]}
-        self.assertEqual(T._sourceline(one), "Source: CNBC")
+        self.assertNotIn("Reported by 1 newsroom", T.sources_slide(one, desk.outlets(one, one)))
 
 
 class Caption(unittest.TestCase):

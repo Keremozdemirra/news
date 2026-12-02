@@ -1,6 +1,7 @@
 """Cover hooks and covers (samples until Kerem approves): true, plain, from the headline's own words; faithful when
 read alone; covers inside the Reels safe area with no empty band."""
 import shutil
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -63,10 +64,12 @@ class Covers(unittest.TestCase):
         from aidaily import gate as G
         s = {"headline": "Nvidia creates three compliance roles ahead of Huang's congressional hearings", "topic": "Business",
              "company": "Nvidia"}
-        html = CO.cover(s, "Banned countries face tighter Nvidia checks on its most advanced AI chips", "", kind="reel",
-                        credit=CO.credit_line("Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons"), key="Nvidia",
-                        series="The story")
         with tempfile.TemporaryDirectory() as tmp:
+            photo = Path(tmp) / "p.jpg"  # a cover without a photo is never shipped (covers.cover) and leaves the picture zone empty
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=s=1600x1200", "-frames:v", "1", str(photo)], check=True)
+            html = CO.cover(s, "Banned countries face tighter Nvidia checks on its most advanced AI chips", "", photo.as_uri(), kind="reel",
+                            credit=CO.credit_line("Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons"), key="Nvidia",
+                            series="The story")
             png = Path(tmp) / "c.png"
             render.shoot(html, png, 1080, 1920)
             self.assertEqual(G.check(html, "reel", png=png), [])

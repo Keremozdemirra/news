@@ -17,28 +17,16 @@ WORD = "Bundesverfassungsgericht"
 CREDIT = "Photo: A. Author, CC BY 4.0, via Wikimedia Commons"
 
 
-def figure_px(page):
-    return int(re.search(r'class="num" style="margin-top:52px;font-size:(\d+)px', page).group(1))
-
-
 class Sizes(unittest.TestCase):
-    def test_a_figure_with_spaces_keeps_its_size_and_a_long_one_is_capped(self):
-        """The pack card's figure is capped by the card's width, by its longest run without a space: "1hr 59min 30sec"
-        wraps at its spaces and stays at 205 px, a 13-digit figure is set small enough to stay on the card."""
-        s = {"title": "Sawe's run named moment of the year", "headline": "Sawe's run named moment of the year",
-             "topic": "Sport", "category": "news", "source": "Reuters", "outlets": ["Reuters"], "timeline": [0],
-             "published": "2026-11-30T09:00:00+00:00",
-             "_assets": {"photo": "", "credit": "", "file": "", "kind": "", "logo": "", "backer": "", "logos": [],
-                         "logo_names": [], "alt": "", "ticker": None}}
-        with mock.patch.object(T, "domain", return_value="boardread.news"):
-            self.assertEqual(figure_px(T.card({**s, "figure": "1hr 59min 30sec"})), 205)
-            self.assertEqual(figure_px(T.card({**s, "figure": "$4.7B"})), 250)
-            self.assertLess(figure_px(T.card({**s, "figure": "$1,234,567,890,123"})) * 0.62 * 18, 936)
-
+    # test_a_figure_with_spaces_keeps_its_size_and_a_long_one_is_capped (the pack card's figure through T.card, 205/250 px) is
+    # gone: v3 sets a cover figure only when the headline states it and it fits (feedlayouts._figure, at most 9 characters),
+    # and its size is capped by the card's width (test_cover_system: the figure never touches the right margin).
     def test_the_story_number_over_a_photo_is_capped_by_its_longest_run(self):
-        size = lambda page: int(re.findall(r"font-size:(\d+)px;font-weight:800;line-height:0.84", page)[0])  # noqa: E731
-        self.assertEqual(size(T.story_number("2.5 billion won", H90, "1 Dec", photo="file:///p.jpg", credit=CREDIT)), 220)
-        self.assertLessEqual(size(T.story_number("$1,234,567,890", H90, "1 Dec", photo="file:///p.jpg", credit=CREDIT)) * 0.75 * 14, 936)
+        size = lambda page: int(re.findall(r'class="serif" style="margin-top:0px;font-size:(\d+)px', page)[0])  # noqa: E731
+        short = size(T.story_number("2.5 billion won", H90, "1 Dec", photo="file:///p.jpg", credit=CREDIT))
+        long = size(T.story_number("$1,234,567,890", H90, "1 Dec", photo="file:///p.jpg", credit=CREDIT))
+        self.assertLessEqual(long * 0.75 * 14, 936)
+        self.assertGreaterEqual(short, long)
 
     def test_story_headlines_get_typographers_quotes(self):
         head_ = "Senegal's Faye says \"no\""
@@ -88,19 +76,18 @@ class Frames(unittest.TestCase):
             with self.subTest(page=page[-400:-300]):
                 self.assert_clean(page, "story")
 
-    def test_a_scaled_column_keeps_its_logo_chip_to_spec(self):
-        # zoom leaves the chip's computed padding as it was: the gate compares it with the chip's own height
+    def test_a_scaled_column_keeps_its_logo_bare_and_visible(self):
+        # the scaled column is zoomed as one block: its logo (set bare, no tile) must stay a logo the gate can see
         logo = Path(self.tmp.name) / "logo.png"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=blue:s=300x100", "-frames:v", "1",
                         str(logo)], check=True)
         page = T.story_company(logo.as_uri(), "Microsoft", [("1 Dec", H90 + " " + H90)] * 3, "1 Dec", self.photo.as_uri(), CREDIT)
         self.assertIn("data-shrink", page)
-        self.assertFalse([p for p in gate.check(page, "story") if "chip" in p])
+        self.assertIn("data-logo", page)
+        self.assertFalse([p for p in gate.check(page, "story") if "logo" in p])
 
     def test_a_word_wider_than_the_frame_breaks(self):
-        pages = {"list": (T.story_list("Top five", [f"{WORD} rules on budget"] + [H90] * 4, "1 Dec",
-                                       lead_photo=self.photo.as_uri(), lead_credit=CREDIT), "story"),
-                 "company": (T.story_company("", WORD, [("1 Dec", WORD)], "1 Dec"), "story"),
+        pages = {"company": (T.story_company("", WORD, [("1 Dec", WORD)], "1 Dec"), "story"),
                  "cover": (covers.cover({"headline": WORD, "topic": "World"}, f"{WORD} rules", H90, self.photo.as_uri(),
                                         CREDIT), "reel"),
                  "cover_type": (covers.cover({"headline": WORD, "topic": "World"}, WORD.upper(), WORD, when="1 Dec 2026"),
@@ -109,7 +96,13 @@ class Frames(unittest.TestCase):
             with self.subTest(frame=name):
                 self.assert_clean(page, fmt)
 
-    def test_a_light_logo_on_its_white_chip_is_held(self):
+    # Regression (found 2 Dec 2026, fixed the same day): T.story_list with a lead photo sets its credit at 18 px; gate.check says "photo credit at 18 px,
+    # below 22" (gate.CREDIT_MIN) on every story frame of that kind, so the desk would hold it.
+    def test_a_long_word_in_the_list_frame_with_its_lead_photo_passes_the_gate(self):
+        page = T.story_list("Top five", [f"{WORD} rules on budget"] + [H90] * 4, "1 Dec", lead_photo=self.photo.as_uri(), lead_credit=CREDIT)
+        self.assert_clean(page, "story")
+
+    def test_a_light_logo_on_the_field_is_held(self):
         svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100"><rect x="10" y="20" width="280" height="60" fill="{}"/></svg>'
         pages = {}
         for name, colour in (("light", "#fafafa"), ("dark", "#111111")):
@@ -124,7 +117,7 @@ class Frames(unittest.TestCase):
             page = T.card(s)
             png = Path(self.tmp.name) / f"{name}.png"
             render.shoot(page, png, 1080, 1350)
-            pages[name] = [p for p in gate.check(page, "feed", png) if "chip shows no logo" in p]
+            pages[name] = [p for p in gate.check(page, "feed", png) if "a logo does not show on its ground" in p]
         self.assertTrue(pages["light"])
         self.assertEqual(pages["dark"], [])
 

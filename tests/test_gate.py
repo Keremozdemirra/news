@@ -21,7 +21,9 @@ FILLED = ''.join(f'<div style="position:absolute;left:72px;top:{72 + i * 100}px;
 
 
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
-class Gate(unittest.TestCase):
+class GateCase(unittest.TestCase):
+    """The temp dir and the shot helper; the subclasses below add their own tests (a subclass of a test class would run its
+    parent's tests again)."""
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
@@ -33,6 +35,9 @@ class Gate(unittest.TestCase):
         render.shoot(html, png, w, h)
         return png
 
+
+@unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
+class Gate(GateCase):
     def test_a_good_card_passes(self):
         html = page(FILLED)
         self.assertEqual(gate.check(html, "feed", self.shot(html)), [])
@@ -49,18 +54,17 @@ class Gate(unittest.TestCase):
         self.assertTrue(any("off the canvas" in p for p in problems))
         self.assertTrue(any("overlaps" in p for p in problems))
 
-    def test_a_squeezed_or_rounded_logo_chip(self):
-        """The square tile with a wordmark squeezed in, and a chip off the spec, both fail; the shared chip passes."""
-        with tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False) as f:
-            f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 72"><rect width="270" height="72"/></svg>')
-        uri = Path(f.name).as_uri()
-        bad = page(FILLED + f'<div data-chip style="position:absolute;left:72px;top:1240px;height:80px;padding:4px 30px;'
-                            f'border-radius:12px;background:#eee"><img src="{uri}" style="height:20px"></div>')
-        problems = gate.check(bad, "feed")
-        self.assertTrue(any("padding" in p for p in problems))
-        self.assertTrue(any("corner radius" in p for p in problems))
-        good = page(FILLED + f'<div style="position:absolute;left:600px;top:1240px">{T.logo_chip(uri)}</div>')
-        self.assertFalse([p for p in gate.check(good, "feed") if "chip" in p])
+    def test_a_logo_that_does_not_show_on_its_ground(self):
+        """v3 sets a logo bare on the field (no tile): a white mark from Commons leaves a hole there, a dark one shows."""
+        def svg(fill):
+            f = tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False, dir=self.dir)
+            f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 72"><rect x="60" y="10" width="150" height="52" fill="{fill}"/></svg>')
+            f.close()
+            return Path(f.name).as_uri()
+        for fill, shows in (("#e8e8e8", False), ("#121212", True)):
+            html = page(FILLED + f'<div style="position:absolute;left:72px;top:1248px">{T._logo_chip(svg(fill), 110)}</div>', bg=T.FIELD)
+            problems = gate.check(html, "feed", self.shot(html))
+            self.assertEqual("a logo does not show on its ground" not in problems, shows, (fill, problems))
 
     def test_a_small_credit(self):
         html = page(FILLED + '<div data-credit style="position:absolute;left:72px;top:1300px;font-size:16px">Photo: A, CC0</div>')
@@ -91,6 +95,82 @@ class Gate(unittest.TestCase):
         self.assertTrue(any("face" in p for p in gate.check(html, "feed", face=(60, 60, 600, 600))))
 
 
+def _jpeg(path, w, h, colour=""):
+    """A JPEG of a given size, for a photo the gate reads from disk."""
+    # a test pattern: a flat colour would read as an empty band
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"testsrc2=size={w}x{h}", "-frames:v", "1", str(path)],
+                   check=True, capture_output=True, timeout=60)
+    return Path(path).resolve().as_uri()
+
+
+PLATE = ('<div data-plate style="position:absolute;left:72px;right:144px;{at};background:#fff;padding:36px 44px">'
+         '<h1 style="margin:0;font:600 64px/1.08 Georgia,serif;color:#121212">{head}</h1>'
+         '<div data-credit style="margin-top:16px;font-size:22px;color:#5a5a5a">{credit}</div></div>')
+
+
+@unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
+class Faces(GateCase):
+    """Type and plates against faces, skin and lettering on any layout (audit 2026-12-02, IGC-03 and IGC-07)."""
+
+    def card(self, at, head="Bedford links a router to the ground stop", attrs='data-kind="person" data-face="0.5,0.25,0.4"', credit="Photo: FAA, Public domain"):
+        uri = _jpeg(self.dir / "p.jpg", 800, 1000)
+        return page(f'<img data-photo {attrs} src="{uri}" style="position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;object-position:50% 20%">'
+                    + PLATE.format(at=at, head=head, credit=credit))
+
+    def test_a_plate_below_the_face_passes_and_one_on_it_fails(self):
+        good = self.card("bottom:64px")
+        self.assertEqual(gate.check(good, "feed", self.shot(good), story={"person": "Bryan Bedford"}, require_visual=True), [])
+        bad = self.card("top:240px")
+        self.assertTrue(any("over the face" in p for p in gate.check(bad, "feed")))
+
+    def test_the_face_box_follows_the_crop(self):
+        """The same plate is clear of a face high in the photo and on a face the crop moved down under it."""
+        low = self.card("bottom:64px", attrs='data-kind="person" data-face="0.5,0.86,0.4"')
+        self.assertTrue(any("over the face" in p for p in gate.check(low, "feed")))
+
+    def test_a_face_the_card_does_not_name(self):
+        html = self.card("bottom:64px", head="FAA chief links a router to the ground stop")
+        self.assertIn("a face the card does not name: Bryan Bedford", gate.check(html, "feed", story={"person": "Bryan Bedford"}))
+        self.assertEqual([p for p in gate.check(html, "feed", story={"person": ""}) if "name" in p], [])
+
+    def test_a_plate_over_a_sign(self):
+        html = self.card("bottom:64px", attrs='data-kind="company" data-lettering')
+        self.assertTrue(any("over lettering" in p for p in gate.check(html, "feed")))
+
+    def test_a_photo_needs_its_credit(self):
+        self.assertIn("a photo without its credit", gate.check(self.card("bottom:64px", credit=""), "feed"))
+
+
+@unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
+class Margins(GateCase):
+    def test_a_figure_past_the_margin(self):
+        """"$400M" ended 11 px from the right edge of a published card (2026-11-29-0906-1): the box and the ink both tell."""
+        html = page('<div style="position:absolute;left:72px;top:100px;font:800 290px/1 \'Libre Franklin\';white-space:nowrap">$400M</div>' + FILLED[300:])
+        problems = gate.check(html, "feed", self.shot(html))
+        self.assertTrue(any("outside the safe margin" in p for p in problems), problems)
+        self.assertTrue(any("ink in the margin" in p for p in problems), problems)
+
+    def test_a_full_bleed_band_and_a_photo_are_not_ink(self):
+        uri = _jpeg(self.dir / "p.jpg", 1080, 600, "0x35506B")
+        html = page(f'<img data-photo src="{uri}" style="position:absolute;left:0;top:0;width:1080px;height:600px;object-fit:cover">'
+                    '<div data-bleed style="position:absolute;left:0;top:600px;width:1080px;height:60px;background:#121212"></div>'
+                    '<div style="position:absolute;left:72px;top:700px;font-size:60px">The headline of the card</div>'
+                    '<div style="position:absolute;left:72px;top:900px;font-size:60px">A second line of it</div>'
+                    '<div data-credit style="position:absolute;left:72px;top:1100px;font-size:22px">Photo: A. Person, CC0</div>')
+        self.assertEqual([p for p in gate.check(html, "feed", self.shot(html)) if "margin" in p], [])
+
+    def test_low_contrast_and_a_missing_font(self):
+        html = page(FILLED + '<div style="position:absolute;left:72px;top:1250px;font:500 30px \'No Such Face\',sans-serif;color:#b0b0b0">A grey line</div>')
+        problems = gate.check(html, "feed", self.shot(html))
+        self.assertTrue(any(p.startswith("low contrast") and "A grey line" in p for p in problems), problems)
+        self.assertIn("font not loaded: No Such Face", problems)
+
+    def test_a_cover_that_must_carry_a_visual(self):
+        html = page(FILLED)
+        self.assertIn("a cover without a visual", gate.check(html, "feed", require_visual=True))
+        self.assertNotIn("a cover without a visual", gate.check(html, "feed"))
+
+
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
 class ExtraSlides(unittest.TestCase):
     """The number and sources slides pass the gate before carousel_extended may be switched on: each left a third to
@@ -108,12 +188,21 @@ class ExtraSlides(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(T, "domain", return_value="boardread.news"):
             for name, html in (("number", T.number_slide(self.story())),
                                ("sources-3", T.sources_slide(self.story(), ["Financial Times", "Bloomberg", "Mint"])),
-                               ("sources-1", T.sources_slide(self.story(), ["Fortune"])),
                                ("sources-8", T.sources_slide(self.story(), [f"Newsroom {i}" for i in range(1, 11)], cta=True))):
                 png = Path(tmp) / f"{name}.png"
                 render.shoot(html, png, 1080, 1350)
                 with self.subTest(slide=name):
                     self.assertEqual(gate.check(html, "feed", png), [])
+
+
+    # Regression (found 2 Dec 2026, fixed the same day): T.sources_slide(story, ["Fortune"]) (one newsroom) leaves an empty band of 16 percent of the
+    # canvas, over gate.DEAD (15 percent), so the gate would hold a post carrying it.
+    def test_a_sources_slide_with_one_newsroom_passes(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(T, "domain", return_value="boardread.news"):
+            html = T.sources_slide(self.story(), ["Fortune"])
+            png = Path(tmp) / "s1.png"
+            render.shoot(html, png, 1080, 1350)
+            self.assertEqual(gate.check(html, "feed", png), [])
 
 
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")

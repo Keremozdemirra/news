@@ -1,4 +1,4 @@
-"""Logos: only the company's own, and one chip spec around every logo."""
+"""Logos: only the company's own, and set bare (no tile, no padding, no corner) at one optical size."""
 import json
 import re
 import shutil
@@ -80,12 +80,12 @@ class SignAlready(unittest.TestCase):
                  "_assets": {"photo": "file:///x.jpg", "logo": uri, "logos": [uri], "logo_names": ["Verizon"], "credit": "Photo: A, CC0",
                              "file": "A modern Verizon retail store in Burlington.jpg", "kind": "company", "alt": "", "ticker": None}}
         with mock.patch.object(T, "domain", return_value="boardread.news"):
-            self.assertNotIn("data-chip", T.card(story))
+            self.assertNotIn("data-logo", T.card(story))
             story["_assets"]["file"] = "Office building in Burlington.jpg"
-            self.assertIn("data-chip", T.card(story))
+            self.assertIn("data-logo", T.card(story))
 
 
-class Chip(unittest.TestCase):
+class Logo(unittest.TestCase):
     def logos(self, tmp):
         wide = Path(tmp) / "wide.svg"
         wide.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 72"><rect width="270" height="72"/></svg>')
@@ -93,28 +93,29 @@ class Chip(unittest.TestCase):
         square.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 98"><rect width="80" height="98"/></svg>')
         return wide.as_uri(), square.as_uri()
 
-    def test_every_chip_has_one_height_and_one_padding(self):
+    def test_a_logo_is_set_bare_at_an_optical_size(self):
         with tempfile.TemporaryDirectory() as tmp:
-            a, b = (T.logo_chip(u) for u in self.logos(tmp))
-        for chip in (a, b):
-            self.assertIn(f"height:{T.CHIP_H}px", chip)
-            self.assertIn(f"padding:{round(T.CHIP_H * T.CHIP_PAD)}px;", chip)
-            self.assertIn(f"border-radius:{round(T.CHIP_H * T.CHIP_RADIUS)}px;", chip)  # one rounded spec on every chip
+            a, b = (T._logo_chip(u, 110) for u in self.logos(tmp))
+        for logo in (a, b):
+            self.assertIn("data-logo", logo)
+            for boxed in ("padding", "border-radius", "background", "data-chip"):
+                self.assertNotIn(boxed, logo)  # v3: the logo stands on the field with no tile
         # optical size: the square symbol is as tall as the box; the long wordmark is shorter, never wider than 5 boxes
-        box = T.CHIP_H - 2 * round(T.CHIP_H * T.CHIP_PAD)
+        box = 110
         self.assertEqual(T.logo_size(80 / 98, box)[1], box)
         w, h = T.logo_size(270 / 72, box)
         self.assertLess(h, box)
         self.assertLessEqual(w, box * 5)
+        self.assertEqual(T._logo_chip("", 110), "")
 
     @unittest.skipUnless(HAVE_CHROME, "needs Chrome")
-    def test_rendered_chips_match(self):
+    def test_rendered_logos_have_no_tile(self):
         with tempfile.TemporaryDirectory() as tmp:
             uris = self.logos(tmp)
-            page = T.head() + ('<div style="display:flex;gap:18px">' + "".join(T.logo_chip(u) for u in uris) + "</div>"
+            page = T.head() + ('<div style="display:flex;gap:18px">' + "".join(T._logo_chip(u, 110) for u in uris) + "</div>"
                                + """<script>window.addEventListener('load',()=>{document.body.setAttribute('data-r',JSON.stringify(
-[...document.querySelectorAll('[data-chip]')].map(c=>{const s=getComputedStyle(c);const b=c.getBoundingClientRect();
-return [b.height,s.paddingTop,s.paddingLeft,s.paddingBottom,s.paddingRight,s.borderRadius]})))})</script></body></html>""")
+[...document.querySelectorAll('[data-logo]')].map(c=>{const s=getComputedStyle(c);const b=c.getBoundingClientRect();
+return [Math.round(b.height),s.backgroundColor,s.paddingTop,s.borderRadius]})))})</script></body></html>""")
             f = Path(tmp) / "c.html"
             f.write_text(page)
             with tempfile.TemporaryDirectory() as profile:
@@ -123,8 +124,9 @@ return [b.height,s.paddingTop,s.paddingLeft,s.paddingBottom,s.paddingRight,s.bor
                                      timeout=60).stdout
         rows = json.loads(re.search(r'data-r="([^"]+)"', dom).group(1).replace("&quot;", '"'))
         self.assertEqual(len(rows), 2)
-        self.assertEqual(rows[0], rows[1])  # same height, the same padding on all sides, the same (square) corners
-        self.assertEqual(len(set(rows[0][1:5])), 1)
+        for h, bg, pad, rad in rows:
+            self.assertLessEqual(h, 110)
+            self.assertEqual((bg, pad, rad), ("rgba(0, 0, 0, 0)", "0px", "0px"))  # no tile, no padding, square corners
 
 
 if __name__ == "__main__":

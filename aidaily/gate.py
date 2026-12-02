@@ -6,12 +6,20 @@ desk, so the rules are checked on the rendered page itself:
 
 - text: every text box inside the canvas, none clipped by its own box, no two text blocks overlapping
 - platform zones: nothing of ours in the space the app draws over (zones() per format)
-- logo chips: the one chip spec (templates.logo_chip): its height, the same padding on all sides, one corner radius
+- logos: every logo shows on its ground (a white wordmark on the light field is an empty space) and stays out of the
+  app's zones
 - credit: 22 px or more on a 1080 px canvas
-- faces: no text over the face of the person in the photo (focus.detect_face, mapped through the crop)
 - dead space: no empty band across the canvas deeper than DEAD of its height (measured on the screenshot)
 - photo: shown only when it is of the story (feedlayouts.photo_fit "high")
 - variety: not the layout the platform's previous post had
+- margins: on a feed card every text box inside the safe margins, and no ink in the margin ring outside photos and
+  marked full-bleed parts (measured on the screenshot: a figure once ran to 11 px from the edge)
+- faces and lettering, on every layout: no text and no plate over the face of a photo (the template marks each photo
+  with data-photo and, when known, data-face), over the skin of a person's photo, or over a photo of a sign
+- contrast: every text box against the pixels around it, WCAG AA (4.5:1, 3:1 for large type)
+- credit: a card that shows a photo carries its credit
+- fonts: the card's families were loaded (a failed font request sets the card in a fallback face without a word)
+- visual: a cover that must carry a visual has one (data-photo, data-cutout, data-chart or data-art)
 
 check() returns a list of problems, [] when the asset passes. The queue (desk._card) renders a failing card again in
 the safest layout (pure type: no photo, no logo); if that fails too the post is held with the problems in its record.
@@ -28,29 +36,66 @@ from . import templates as T
 
 DEAD = 0.15
 CREDIT_MIN = 22
+FEED_SAFE_X, FEED_SAFE_Y = 72, 64  # the feed card's margins (feedlayouts.FEED_SAFE, FEED_SAFE_Y): the grid crops about 34 px a side
+# WCAG AA on the phone: a 1080 px card is shown about 390 px wide, so "large text" (24 px, or 18.7 px bold) is 66 px on
+# the canvas, 52 px bold; everything smaller needs 4.5:1
+AA, AA_LARGE, LARGE_PX, LARGE_BOLD_PX = 4.5, 3.0, 66, 52
 
 MEASURE = """<script>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(()=>{
-const out={text:[],chips:[],credits:[],clipped:[]};
+const out={text:[],chips:[],credits:[],clipped:[],photos:[],plates:[],bleeds:[],fonts:[],visuals:0,credit_text:[]};
+const rect=el=>{const b=el.getBoundingClientRect();return {x1:b.left,y1:b.top,x2:b.right,y2:b.bottom}};
 // a text box is its glyph area: tight leading (a figure at line-height .82) leaves the font's content area
 // hanging past the line box, where nothing is drawn, so that overhang is taken off before any check
-const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const cv=document.createElement('canvas').getContext('2d');
 const seen=new Set();const els=[];
 while(walk.nextNode()){const n=walk.currentNode;if(!n.textContent.trim())continue;const el=n.parentElement;
  if(!el||seen.has(el)||el.closest('script,style'))continue;seen.add(el);const s=getComputedStyle(el);
  if(s.visibility==='hidden'||s.display==='none'||+s.opacity===0)continue;
  const r=document.createRange();r.selectNodeContents(el);const b=r.getBoundingClientRect();
  if(b.width<1||b.height<1)continue;
- const fs=parseFloat(s.fontSize),lh=s.lineHeight==='normal'?fs*1.2:parseFloat(s.lineHeight),pad=Math.max(0,(fs*1.15-lh)/2);
+ const fs=parseFloat(s.fontSize),lh=s.lineHeight==='normal'?fs*1.2:parseFloat(s.lineHeight);
+ // the font's own content area (a serif's runs past 1.3 em): what of it hangs past a tight line box holds no ink
+ cv.font=s.fontStyle+' '+s.fontWeight+' '+fs+'px '+s.fontFamily;const mt=cv.measureText('Hg');
+ const area=(mt.fontBoundingBoxAscent+mt.fontBoundingBoxDescent)||fs*1.15,pad=Math.max(0,(area-lh)/2);
  out.text.push({t:el.textContent.trim().slice(0,40),x1:b.left,y1:b.top+pad,x2:b.right,y2:b.bottom-pad,fs:fs,
-   block:(el.closest('h1,h2,p,[data-text],[data-credit],span,div')||el).tagName});els.push(el);
+   block:(el.closest('h1,h2,p,[data-text],[data-credit],span,div')||el).tagName,color:s.color,weight:+s.fontWeight||400,
+   family:(s.fontFamily.split(',')[0]||'').replace(/["']/g,'').trim(),free:!!el.closest('[data-bleed]'),
+   plate:[...document.querySelectorAll('[data-plate]')].findIndex(p=>p.contains(el))});els.push(el);
  if(el.scrollWidth>el.clientWidth+2&&s.overflow!=='visible'||el.scrollHeight>el.clientHeight+2&&s.overflow==='hidden')
    out.clipped.push(el.textContent.trim().slice(0,40));}
-out.text.forEach((t,i)=>{t.nest=els.map((e,j)=>j!==i&&(e.contains(els[i])||els[i].contains(e))?j:-1).filter(j=>j>=0)});
+out.text.forEach((t,i)=>{t.nest=els.map((e,j)=>j!==i&&(e.contains(els[i])||els[i].contains(e))?j:-1).filter(j=>j>=0);
+ t.inner=els.some((e,j)=>j!==i&&e.contains(els[i]))});
 // a block scaled down with CSS zoom (templates.SHRINK) keeps its computed sizes; what the reader sees is that times the zoom
 const zoom=el=>{const h=parseFloat(getComputedStyle(el).height);return h>0?Math.round(100*el.getBoundingClientRect().height/h)/100:1};
-document.querySelectorAll('[data-chip]').forEach(c=>{const s=getComputedStyle(c);const b=c.getBoundingClientRect();
- out.chips.push({x1:b.left,y1:b.top,x2:b.right,y2:b.bottom,h:c.offsetHeight||b.height,p:[s.paddingTop,s.paddingRight,s.paddingBottom,s.paddingLeft],r:s.borderTopLeftRadius});});
-document.querySelectorAll('[data-credit]').forEach(c=>{out.credits.push(parseFloat(getComputedStyle(c).fontSize)*zoom(c))});
+document.querySelectorAll('[data-credit]').forEach(c=>{out.credits.push(parseFloat(getComputedStyle(c).fontSize)*zoom(c));out.credit_text.push(c.textContent.trim())});
+// every photo as the reader sees it: its visible window (clipped by its overflow-hidden ancestors), where the whole
+// photo is drawn (object-fit and object-position worked out), and the face box when the template knows it
+document.querySelectorAll('img[data-photo],img[data-cutout]').forEach(im=>{const r=im.getBoundingClientRect();if(r.width<2||r.height<2)return;
+ let x1=r.left,y1=r.top,x2=r.right,y2=r.bottom;
+ for(let p=im.parentElement;p&&p!==document.body;p=p.parentElement){if(getComputedStyle(p).overflow!=='visible'){const b=p.getBoundingClientRect();
+  x1=Math.max(x1,b.left);y1=Math.max(y1,b.top);x2=Math.min(x2,b.right);y2=Math.min(y2,b.bottom)}}
+ const o={x1:x1,y1:y1,x2:x2,y2:y2,kind:im.dataset.kind||'',lettering:im.hasAttribute('data-lettering'),cutout:im.hasAttribute('data-cutout'),
+  src:im.currentSrc||im.src,face:null,drawn:[r.left,r.top,r.width,r.height]};
+ const nw=im.naturalWidth,nh=im.naturalHeight,s=getComputedStyle(im);
+ if(nw&&nh){let dw=r.width,dh=r.height,ox=0,oy=0;
+  if(s.objectFit==='cover'||s.objectFit==='contain'){const k=(s.objectFit==='cover'?Math.max:Math.min)(r.width/nw,r.height/nh);dw=nw*k;dh=nh*k;
+   const pos=s.objectPosition.split(' '),at=(v,room)=>v.endsWith('%')?room*parseFloat(v)/100:parseFloat(v);
+   ox=at(pos[0],r.width-dw);oy=at(pos[1]||'50%',r.height-dh)}
+  o.drawn=[r.left+ox,r.top+oy,dw,dh];
+  if(im.dataset.face){const f=im.dataset.face.split(',').map(Number),rad=f[2]*dw/2,cx=r.left+ox+f[0]*dw,cy=r.top+oy+f[1]*dh;
+   o.face=[Math.max(x1,cx-rad),Math.max(y1,cy-rad*1.3),Math.min(x2,cx+rad),Math.min(y2,cy+rad*1.3)]}}
+ out.photos.push(o)});
+out.all=document.body.innerText;
+document.querySelectorAll('[data-plate]').forEach(p=>out.plates.push(rect(p)));
+out.logos=[...document.querySelectorAll('img[data-logo]')].map(rect);
+document.querySelectorAll('[data-bleed]').forEach(p=>out.bleeds.push(rect(p)));
+out.visuals=document.querySelectorAll('[data-photo],[data-cutout],[data-chart],[data-art]').length;
+// a family that did not load is set in the fallback: its probe is then as wide as the fallback's own, in both fallbacks
+const generic=['serif','sans-serif','monospace','system-ui','cursive','fantasy'];
+[...new Set(out.text.map(t=>t.family))].filter(f=>f&&!generic.includes(f.toLowerCase())).forEach(f=>{const sp=document.createElement('span');
+ sp.textContent='BESbswy 0123 mmmllii';sp.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-size:100px';document.body.appendChild(sp);
+ const w=fam=>{sp.style.fontFamily=fam;return sp.getBoundingClientRect().width};
+ if(w('monospace')===w("'"+f+"',monospace")&&w('serif')===w("'"+f+"',serif"))out.fonts.push(f);sp.remove()});
 document.body.setAttribute('data-gate',JSON.stringify(out));},400))</script></body>"""
 
 
@@ -118,19 +163,181 @@ def layout_problems(m, fmt):
                 continue
             if _hit((a["x1"] + 2, a["y1"] + 2, a["x2"] - 2, a["y2"] - 2), (b["x1"] + 2, b["y1"] + 2, b["x2"] - 2, b["y2"] - 2)):
                 out.append(f"text overlaps: {a['t']!r} and {b['t']!r}")
-    for c in m["chips"]:
-        pads = {round(float(p.rstrip("px"))) for p in c["p"]}
-        if len(pads) != 1 or abs(next(iter(pads)) - round(c["h"] * T.CHIP_PAD)) > 1:
-            out.append(f"logo chip padding {sorted(pads)} is not the chip spec")
-        if abs(round(float(str(c["r"]).rstrip("px") or 0)) - round(c["h"] * T.CHIP_RADIUS)) > 1:
-            out.append(f"logo chip corner radius {c['r']} is not the chip spec")
+    for c in m.get("logos") or []:
         for z in zones(fmt):
             if _hit((c["x1"], c["y1"], c["x2"], c["y2"]), z):
-                out.append(f"logo chip in the app's zone {z}")
+                out.append(f"logo in the app's zone {z}")
     for fs in m["credits"]:
         if fs < CREDIT_MIN:
             out.append(f"photo credit at {fs:.0f} px, below {CREDIT_MIN}")
+    if fmt == "feed":
+        for t in texts:
+            if t.get("free"):  # inside a part marked full-bleed (data-bleed)
+                continue
+            if (t["x1"] < FEED_SAFE_X - 1 or t["x2"] > w - FEED_SAFE_X + 1 or t["y1"] < FEED_SAFE_Y - 1
+                    or t["y2"] > h - FEED_SAFE_Y + 1):
+                out.append(f"text outside the safe margin: {t['t']!r}")
+    for f in m.get("fonts") or []:
+        out.append(f"font not loaded: {f}")
+    if m.get("photos") and not any(m.get("credit_text") or []):
+        out.append("a photo without its credit")
+    return out + face_problems(m)
+
+
+def _regions(m):
+    """What may not lie on a face: every plate, and every text box of 18 px or more that is not inside one."""
+    out = [(p["x1"], p["y1"], p["x2"], p["y2"], "a plate") for p in m.get("plates") or []]
+    return out + [(t["x1"], t["y1"], t["x2"], t["y2"], repr(t["t"])) for t in m["text"]
+                  if t.get("fs", 0) >= 18 and t.get("plate", -1) < 0]
+
+
+def skin_share(src, drawn, box):
+    """The share of skin-toned pixels of the photo at `src` under the canvas box, the whole photo drawn at
+    `drawn` (x, y, width, height). 0 when the photo cannot be read."""
+    from urllib.parse import unquote, urlparse
+    path = unquote(urlparse(src).path) if src.startswith("file:") else ""
+    dims = focus.jpeg_size(path) if path and Path(path).exists() else None
+    if not dims or drawn[2] <= 0 or drawn[3] <= 0:
+        return 0.0
+    w = 96
+    h = max(8, round(w * dims[1] / dims[0]))
+    raw = focus._decode(path, w, h)
+    if raw is None:
+        return 0.0
+    mask = focus.skin_mask(raw, w, h)
+    n = k = 0
+    for y in range(int(box[1]), int(box[3]), 8):
+        for x in range(int(box[0]), int(box[2]), 8):
+            u, v = (x - drawn[0]) / drawn[2], (y - drawn[1]) / drawn[3]
+            if 0 <= u < 1 and 0 <= v < 1:
+                n += 1
+                k += mask[int(v * h)][int(u * w)]
+    return k / n if n else 0.0
+
+
+def face_problems(m):
+    """Type or a plate over a face, over the skin of a person's photo, or over a photo of lettering, on any layout: the
+    page reports where each photo is drawn and what the reader sees of it (MEASURE)."""
+    out = []
+    for ph in m.get("photos") or []:
+        window = (ph["x1"], ph["y1"], ph["x2"], ph["y2"])
+        if window[2] - window[0] < 8 or window[3] - window[1] < 8:
+            continue
+        for x1, y1, x2, y2, what in _regions(m):
+            box = (max(x1, window[0]), max(y1, window[1]), min(x2, window[2]), min(y2, window[3]))
+            if box[2] - box[0] < 4 or box[3] - box[1] < 4:
+                continue  # this part does not lie on the photo
+            if ph.get("lettering"):
+                out.append(f"type over lettering: {what} on a photo of a sign")
+            face = ph.get("face")
+            if face and face[2] > face[0] and face[3] > face[1]:
+                if _hit((box[0] + 2, box[1] + 2, box[2] - 2, box[3] - 2), tuple(face)):
+                    out.append(f"type over the face: {what}")
+            elif ph.get("kind") == "person" and not ph.get("cutout"):
+                share = skin_share(ph.get("src", ""), ph["drawn"], box)
+                if share > SKIN_UNDER_TEXT:
+                    out.append(f"type over the face: {share:.0%} of the photo under {what} is skin")
+    return sorted(set(out))
+
+
+def _raw(png, w, h):
+    """The screenshot as w x h RGB bytes, or None."""
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(png), "-vf", f"scale={w}:{h}:flags=area", "-f", "rawvideo",
+                              "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=60, check=True).stdout
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return raw if len(raw) >= w * h * 3 else None
+
+
+def _lum(rgb):
+    """WCAG relative luminance of an sRGB colour (0-255 channels)."""
+    def lin(v):
+        v /= 255
+        return v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+    return 0.2126 * lin(rgb[0]) + 0.7152 * lin(rgb[1]) + 0.0722 * lin(rgb[2])
+
+
+def contrast(a, b):
+    la, lb = sorted((_lum(a), _lum(b)), reverse=True)
+    return (la + 0.05) / (lb + 0.05)
+
+
+def _css_rgb(css):
+    got = re.findall(r"[\d.]+", css or "")
+    return tuple(float(x) for x in got[:3]) if len(got) >= 3 else None
+
+
+def contrast_problems(png, m, fmt):
+    """Text whose colour is too close to the pixels around its box: the ring just outside each text box is read from the
+    screenshot, and the text must reach AA against its darker and its lighter quartile. On the field or a plate the ring is
+    one colour; on a photo it is the photo."""
+    w, h = size(fmt)
+    raw = _raw(png, w, h)
+    if raw is None:
+        return []
+    out, seen = [], set()
+    for t in m["text"]:
+        ink = _css_rgb(t.get("color"))
+        # a span inside a line of text has that line's own glyphs around it: only the outermost text box is read
+        if not ink or t.get("fs", 0) < 12 or t["t"] in seen or t.get("inner"):
+            continue
+        x1, y1, x2, y2 = (int(round(v)) for v in (t["x1"], t["y1"], t["x2"], t["y2"]))
+        # the frame 3 to 7 px outside the box: above, below, left and right of it
+        rows = [(y, max(0, x1 - 7), min(w, x2 + 7)) for y in list(range(y1 - 7, y1 - 3)) + list(range(y2 + 3, y2 + 7))]
+        rows += [(y, x, x + 1) for y in range(y1 - 3, y2 + 3) for x in list(range(x1 - 7, x1 - 3)) + list(range(x2 + 3, x2 + 7))]
+        ring = []
+        for y, xa, xb in rows:
+            if 0 <= y < h:
+                for x in range(max(0, xa), min(w, xb)):
+                    i = (y * w + x) * 3
+                    ring.append(_lum(raw[i:i + 3]))
+        if len(ring) < 20:
+            continue
+        ring.sort()
+        lt = _lum(ink)
+        # the quartiles, so the head of a currency sign or an accent that rises out of a tight line box does not count
+        worst = min((max(lt, b) + 0.05) / (min(lt, b) + 0.05) for b in (ring[int(len(ring) * 0.25)], ring[int(len(ring) * 0.75)]))
+        large = t["fs"] >= LARGE_PX or (t["fs"] >= LARGE_BOLD_PX and t.get("weight", 400) >= 700)
+        if worst < (AA_LARGE if large else AA) - 0.05:
+            seen.add(t["t"])
+            out.append(f"low contrast {worst:.1f}:1 at {t['fs']:.0f} px: {t['t']!r}")
     return out
+
+
+def margin_ink(png, m, fmt):
+    """Ink in a feed card's margins: the ring outside the safe area, less the photos and the parts marked full-bleed, must
+    be one flat ground. Read at a quarter of the size; a figure that runs past its column shows up here even when its box
+    was measured inside ("$400M" ended 11 px from the edge, audit 2026-12-02)."""
+    if fmt != "feed":
+        return []
+    W, H = size(fmt)
+    q = 4
+    w, h = W // q, H // q
+    raw = _raw(png, w, h)
+    if raw is None:
+        return []
+    skip = [(int(r["x1"] // q) - 1, int(r["y1"] // q) - 1, int(-(-r["x2"] // q)) + 1, int(-(-r["y2"] // q)) + 1)
+            for r in (m.get("photos") or []) + (m.get("bleeds") or [])]
+    sx, sy = FEED_SAFE_X // q, FEED_SAFE_Y // q
+    ring = []
+    for y in range(h):
+        for x in range(w):
+            if sx <= x < w - sx and sy <= y < h - sy:
+                continue
+            if any(a <= x < c and b <= y < d for a, b, c, d in skip):
+                continue
+            i = (y * w + x) * 3
+            ring.append((raw[i], raw[i + 1], raw[i + 2]))
+    if len(ring) < 200:
+        return []
+    buckets = {}
+    for px in ring:
+        buckets.setdefault((px[0] >> 4, px[1] >> 4, px[2] >> 4), []).append(px)
+    ground = max(buckets.values(), key=len)
+    g = [sum(c[i] for c in ground) / len(ground) for i in range(3)]
+    ink = sum(1 for px in ring if max(abs(px[i] - g[i]) for i in range(3)) > 40)
+    return [f"ink in the margin: {ink} of {len(ring)} margin pixels are not the ground"] if ink > max(10, len(ring) * 0.004) else []
 
 
 def dead_space(png, fmt):
@@ -157,15 +364,13 @@ def dead_space(png, fmt):
     return best / h  # as a share of the whole canvas
 
 
-def blank_chips(png, chips):
-    """The logo chips that show nothing: a white or very light logo on the white chip (a reversed wordmark from
-    Commons) leaves an empty white box. Each chip is decoded small in grey; a chip whose darkest and lightest pixels
-    hardly differ carries no visible mark."""
+def blank_logos(png, logos):
+    """The logos that show nothing: a white or very light mark on the light field (a reversed wordmark from Commons)
+    leaves an empty space. Each logo's box is decoded small in grey; one whose darkest and lightest pixels hardly differ
+    carries no visible mark."""
     out = []
-    for c in chips:
-        # inside the rounded corners, where the photo behind the chip shows
-        k = (c["y2"] - c["y1"]) * T.CHIP_RADIUS
-        x1, y1, w, h = round(c["x1"] + k), round(c["y1"] + k), round(c["x2"] - c["x1"] - 2 * k), round(c["y2"] - c["y1"] - 2 * k)
+    for c in logos:
+        x1, y1, w, h = round(c["x1"]), round(c["y1"]), round(c["x2"] - c["x1"]), round(c["y2"] - c["y1"])
         if w < 8 or h < 8:
             continue
         try:
@@ -179,105 +384,50 @@ def blank_chips(png, chips):
     return out
 
 
-def face_box(photo_uri, box_w, box_h, top=0, about=None):
-    """(x1, y1, x2, y2) on the canvas of the face in a photo drawn at (0, top) as box_w x box_h with object-fit cover
-    and the crop the templates use, or None."""
-    from urllib.parse import unquote, urlparse
-    path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
-    if not path or not Path(path).exists():
-        return None
-    found = focus.detect_face(path)
-    dims = focus.jpeg_size(path)
-    if not found or not dims:
-        return None
-    fx, fy, fw = found
-    iw, ih = dims
-    scale = max(box_w / iw, box_h / ih)
-    dw, dh = iw * scale, ih * scale
-    px, py = (float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
-    ox, oy = (box_w - dw) * px, (box_h - dh) * py
-    cx, cy, r = ox + fx * dw, top + oy + fy * dh, fw * dw / 2
-    return (cx - r, cy - r * 1.3, cx + r, cy + r * 1.3)
-
-
 SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that means a face or neck sits under it
 # a photo whose subject is lettering: a sign, a plaque, a billboard. Type over it reads as one jumble (1216-1: the
 # headline over "2800 & 2806 Scott Blvd", audit 2026-12-01)
 LETTERING = re.compile(r"\b(signs?|signage|plaques?|billboards?|banners?|nameplates?|marquees?|placards?|lettering)\b", re.I)
 
 
-def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
-    """The share of skin-toned pixels of the photo under a canvas box (x1, y1, x2, y2), the photo drawn at (0, top) as
-    box_w x box_h with object-fit cover and the templates' crop. 0 when the photo cannot be read. The face detector
-    finds no head in half the portraits (Kristen Michal's chin under the headline passed, audit 2026-12-01); skin under
-    the type is what a reader sees there, found or not."""
-    from urllib.parse import unquote, urlparse
-    path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
-    dims = focus.jpeg_size(path) if path and Path(path).exists() else None
-    if not dims:
-        return 0.0
-    iw, ih = dims
-    w = 96
-    h = max(8, round(w * ih / iw))
-    raw = focus._decode(path, w, h)
-    if raw is None:
-        return 0.0
-    mask = focus.skin_mask(raw, w, h)
-    scale = max(box_w / iw, box_h / ih)
-    dw, dh = iw * scale, ih * scale
-    px, py = (float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
-    ox, oy = (box_w - dw) * px, top + (box_h - dh) * py
-    x1, y1, x2, y2 = box
-    n = k = 0
-    for y in range(int(y1), int(y2), 8):
-        for x in range(int(x1), int(x2), 8):
-            u, v = (x - ox) / dw, (y - oy) / dh
-            if 0 <= u < 1 and 0 <= v < 1:
-                n += 1
-                k += mask[int(v * h)][int(u * w)]
-    return k / n if n else 0.0
-
-
-def photo_text_problems(m, story, layout):
-    """Type over a face or over lettering on a full-bleed photo card."""
-    a = (story or {}).get("_assets") or {}
-    if layout != "photo" or not a.get("photo"):
-        return []
-    from . import feedlayouts as FL
-    ph = FL.photo_box(story, a)[0]
-    # the cover sets its type under the photo, on ink; only large type that reaches into the photo's box can cover a face
-    big = [t for t in m["text"] if t.get("fs", 0) >= 60 and t["y1"] < ph]
-    if not big:
-        return []
-    box = (min(t["x1"] for t in big), min(t["y1"] for t in big), max(t["x2"] for t in big), max(t["y2"] for t in big))
-    out = []
-    if a.get("kind") == "person":
-        about = {"person": story.get("person"), "photo_file": story.get("photo_file") or a.get("file", "")}
-        share = skin_under(a["photo"], box, 1080, ph, 0, about)
-        if share > SKIN_UNDER_TEXT:
-            out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
-    if LETTERING.search(a.get("file", "") or ""):
-        out.append(f"text over lettering: the photo is a sign ({a.get('file')!r})")
-    return out
-
-
 # bumped when the visual gate learns a new rule; a card drawn under an older gate is not offered again on its own.
 # A change to desk.audit() (the text and photo checks) bumps desk.AUDIT_VERSION instead: 2 Dec, bumping this for an audit
-# fix shut every card already on the site out of fill_feed_slot
-GATE_VERSION = 3
+# fix shut every card already on the site out of fill_feed_slot. 4: post design v3 (margins, contrast, faces on every
+# layout, fonts, credit, the visual a social cover must carry)
+GATE_VERSION = 4
 
 
-def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None):
-    """Every problem with one rendered asset. png: its screenshot (for dead space); story: the story it shows (photo
-    and logo rules); face: the face box on the canvas, when a photo of a person is drawn under text."""
+def named_face_problems(m, story):
+    """A face on the card whose owner the card's own words do not name (owner, 2 Dec 2026: a face is read as the person the
+    headline names). The person is the story's own, or the leader the photo lookup chose."""
+    if not any(p.get("kind") == "person" for p in m.get("photos") or []):
+        return []
+    from . import entities
+    who = ((story.get("_leader") or {}).get("name") or story.get("person") or "").strip()
+    if not who:
+        return []
+    last = re.sub(r"\b(Jr|Sr)\.?$", "", who).split()[-1] if who.split() else ""
+    said = m.get("all") or " ".join(t["t"] for t in m["text"])
+    return [] if last and entities.phrase_in(last, said) else [f"a face the card does not name: {who}"]
+
+
+def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None, require_visual=False):
+    """Every problem with one rendered asset. png: its screenshot (dead space, margins, contrast); story: the story it shows
+    (photo and logo rules); face: the face box on the canvas, when a photo of a person is drawn under text;
+    require_visual: a cover that may not go out as type alone."""
     m = measure(html, fmt)
     problems = layout_problems(m, fmt)
+    if require_visual and not m.get("visuals"):
+        problems.append("a cover without a visual")
     if png is not None:
         d = dead_space(png, fmt)
         if d > DEAD:
             problems.append(f"empty band {d:.0%} of the canvas deep")
-        for _ in blank_chips(png, m["chips"]):
-            problems.append("a logo chip shows no logo: a light logo on its white chip")
+        for _ in blank_logos(png, m.get("logos") or []):
+            problems.append("a logo does not show on its ground")
+        problems += margin_ink(png, m, fmt) + contrast_problems(png, m, fmt)
+    if story is not None:
+        problems += named_face_problems(m, story)
     if layout and prev and layout == prev:
         problems.append(f"same layout as the previous post ({layout})")
     if story is not None:
@@ -292,8 +442,6 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None)
         for n in a.get("logo_names") or []:
             if not T.in_headline(n, head_):
                 problems.append(f"logo of {n}, whom the headline does not name")
-    if story is not None:
-        problems += photo_text_problems(m, story, layout)
     if face:
         for t in m["text"]:
             if t.get("fs", 0) >= 40 and _hit((t["x1"], t["y1"], t["x2"], t["y2"]), face):

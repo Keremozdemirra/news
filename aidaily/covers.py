@@ -1,14 +1,14 @@
 """Cover frames for Reels and Shorts, and the daily "Today" card. Kerem, 2026-11-28: "Ship all, fix type-only", then
-"with images as much as possible": a photo cover whenever a licensed photo of the subject exists, the big-number
-cover next, type alone last (make_cover).
+"with images as much as possible": a photo cover whenever a licensed photo of the subject exists (make_cover).
 
-The dark system of the feed (feedlayouts.py, grid study 2026-12-01): the near-black ground, the brand mark with its accent
-full stop, a small accent kicker, a white sentence-case claim, a round logo badge on the photo when the story's subject has a
-licensed logo, at most one accent word:
-  - a kicker on every cover (the lane, else the topic), so the grid reads as one publication;
-  - a claim of eight words or fewer from the headline (hooks.py), one plain line under it; the full headline is frame 2;
-  - where the photo shows the story's subject (cardvideo.photo_fits), the subject cut out on flat black, its
-    credit kept on the frame.
+Post design v3 (2 Dec 2026), the system of the feed covers (cards.py) on the 9:16 frame: the flat grey field, the tab
+with the wordmark, the photo in a hard-edged window standing on the line, the claim hanging from the line in Newsreader,
+the credit under it. Every word sits inside the band the Reels and Shorts players leave free (x 120 to 880, y 250 to
+1500); the picture may run wider, since the players only draw over its right edge.
+  - the claim is eight words or fewer from the headline (hooks.py), one plain line under it; the full headline is frame 2;
+  - where the photo shows the story's subject (cardvideo.photo_fits) it is cropped on its focal point, its credit on
+    the frame; with a cut-out of the subject (cutout.py, off until a tool runs where the desk publishes) the subject
+    stands on the line instead.
 """
 import re
 import tempfile
@@ -18,7 +18,9 @@ from . import templates as T
 
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880  # the Reels/Shorts safe width (reelcard.py)
-INK, PAPER, GREY = T.COVER_BG, T.WHITE, "#9aa0a8"
+INK, PAPER, GREY = T.BLACK, T.WHITE, T.GREY
+TOP, LINE_Y, BOTTOM = 318, 960, 1500  # the tab's top (inside the 4:5 crop the profile grid makes of a cover), the line, and
+# the lowest a word may stand (the players draw their caption and buttons below it)
 FIT = """<script>
 document.fonts.ready.then(function(){document.querySelectorAll('[data-fit]').forEach(function(el){
   var max=+el.dataset.max,min=+el.dataset.min,lines=+el.dataset.lines,lh=parseFloat(el.dataset.lh);
@@ -27,16 +29,9 @@ document.fonts.ready.then(function(){document.querySelectorAll('[data-fit]').for
   // a word wider than the frame even at the floor ("Bundesverfassungsgericht", a 13-digit figure) breaks inside itself
   // rather than running into the Reels button column
   if(el.scrollWidth>el.clientWidth+1)el.style.overflowWrap='anywhere';});
- // a photo starts below the text block, so no word ever sits on it
- document.querySelectorAll('[data-below]').forEach(function(img){var t=document.querySelector('[data-text]');
-  if(t){var y=Math.ceil(t.getBoundingClientRect().bottom)+36;img.style.top=y+'px';img.style.height=(1920-y)+'px';
-   // the round logo badge sits on the photo's upper edge, left, where a portrait has background
-   document.querySelectorAll('[data-onphoto]').forEach(function(b){b.style.top=(y+28)+'px';});}});
- // a figure fills the box it is given: as tall as the box allows, never wider than the text width
- document.querySelectorAll('[data-fill]').forEach(function(el){var box=el.parentElement;
-  var room=1500-box.getBoundingClientRect().top-parseFloat(getComputedStyle(box).paddingTop),wide=box.clientWidth;
-  for(var s=Math.min(560,Math.floor(room/0.9));s>=60;s-=6){el.style.fontSize=s+'px';
-    var r=el.getBoundingClientRect();if(r.width<=wide&&r.height+s*0.2<=room)break;}});});
+ // the block under the line ends above the band the player draws over: the claim steps down until it does
+ document.querySelectorAll('[data-bottom]').forEach(function(t){var el=t.querySelector('[data-fit]');if(!el)return;
+  var s=parseFloat(el.style.fontSize);while(t.getBoundingClientRect().bottom>+t.dataset.bottom&&s>44){s-=4;el.style.fontSize=s+'px';}});});
 </script>"""
 
 
@@ -55,14 +50,8 @@ def chips(story):
     return labels[:3]
 
 
-def _chip(text, h=54):
-    return (f'<span data-tag style="display:inline-block;height:{h}px;line-height:{h}px;padding:0 {round(h * 0.36)}px;'
-            f'margin:0 14px 14px 0;background:{PAPER};color:{INK};font-size:28px;font-weight:700;letter-spacing:.5px;'
-            f'border-radius:{round(h * T.CHIP_RADIUS) if hasattr(T, "CHIP_RADIUS") else round(h * 0.18)}px">{T.e(text)}</span>')
-
-
 def _head():
-    return T.head().replace("<body>", f'<body style="margin:0;background:{T.COVER_BG}">')
+    return T.head().replace("<body>", f'<body style="margin:0;background:{T.FIELD}">')
 
 
 def key_number(hook, story):
@@ -76,113 +65,81 @@ def key_number(hook, story):
 
 def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0.35), cutout_uri="", when="", key="",
           series=""):
-    """A 1080x1920 cover that fills the frame:
-      - with a photo of the story's subject (cardvideo.photo_fits): the text in the upper half, the photo cropped
-        on its focal point filling the lower half, its credit on the frame;
-      - without one: the type fills it: the hook and the line set larger, "Full story" straight under the line, and
-        below a thin rule the key number set huge when there is one (29 for "29 SEATS UNOPPOSED"), else the topic
-        as a quiet large word.
-    The series mark sits on top of every cover. cutout_uri: the subject cut out instead of the crop (off until a
-    Linux tool is approved; Apple's Vision runs only on a Mac)."""
-    label = series or story.get("topic") or "A BoardRead story"
-    mark = (f'<div style="position:absolute;left:{LEFT}px;top:254px;font-size:34px;font-weight:800;letter-spacing:{T.TRACK};'
-            f'color:{PAPER}">{T.e(T.BRAND["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>')
-    row = (f'<div style="display:flex;align-items:center;gap:16px;margin-bottom:26px;font-size:28px;font-weight:700;letter-spacing:0.2em;'
-           f'text-transform:uppercase;color:{T.ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{T.ACCENT}"></span>'
-           f'{T.e(label)}</div>')
+    """A 1080x1920 cover in the system of the feed covers:
+      - with a photo of the story's subject (cardvideo.photo_fits): the photo in a window standing on the line, cropped
+        on its focal point (cutout_uri: the subject cut out, standing on the line instead), the claim hanging from the
+        line, the plain line and the credit under it;
+      - without one: the key number set large above the line when there is one (29 for "29 SEATS UNOPPOSED"), the claim
+        below it. make_cover never ships this one: frame 0 of a video is a licensed photo.
+    series names a recurring format beside the tab. key: the claim's key word, marked for the video's title, set like
+    every other word (the system has no accent colour)."""
+    said = T.e(hook)
+    if key and key.lower() in hook.lower() and "\n" not in hook:
+        i = hook.lower().index(key.lower())
+        said = T.e(hook[:i]) + f'<span data-key>{T.e(hook[i:i + len(key)])}</span>' + T.e(hook[i + len(key):])
+    mark = (f'<div data-text style="position:absolute;left:{LEFT}px;top:{TOP}px;display:flex"><span class="tab tall">{T.e(T.BRAND["name"])}</span>'
+            + (f'<span class="tab tall" style="background:transparent;color:{INK};font-weight:700;letter-spacing:-0.01em">{T.e(series)}</span>' if series else "")
+            + '</div>')
     pic_mode = bool(photo_uri or cutout_uri)
-    if pic_mode and "\n" in hook:
-        # E124 variant B: the key word set huge, the short claim under it
-        big, rest = hook.split("\n", 1)
-        hook_html = (f'<div data-fit data-max="300" data-min="140" data-lines="1" data-lh="0.92" style="font-size:300px;'
-                     f'font-weight:800;line-height:0.92;letter-spacing:-0.04em">{T.e(big)}</div>'
-                     f'<div data-fit data-max="104" data-min="64" data-lines="3" data-lh="1.05" style="margin-top:20px;'
-                     f'font-size:104px;font-weight:800;line-height:1.05;letter-spacing:-0.02em">{T.e(rest)}</div>')
-    elif pic_mode:
-        # the claim (E067/E070): a full sentence at the top, set large, one word in the accent colour
-        said = T.e(hook)
-        if key and key.lower() in hook.lower():
-            i = hook.lower().index(key.lower())
-            said = (T.e(hook[:i]) + f'<span data-key style="color:{T.ACCENT}">{T.e(hook[i:i + len(key)])}</span>'
-                    + T.e(hook[i + len(key):]))
-        hook_html = (f'<div data-fit data-max="132" data-min="72" data-lines="5" data-lh="1.06" style="font-size:132px;'
-                     f'font-weight:700;line-height:1.06;letter-spacing:-0.02em;text-wrap:balance">{said}</div>')
-    else:
-        hook_html = (f'<div data-fit data-max="330" data-min="110" data-lines="3" data-lh="0.9" style="font-size:330px;'
-                     f'font-weight:800;line-height:0.9;letter-spacing:-0.035em;text-transform:uppercase;text-wrap:balance">'
-                     f'{T.e(hook)}</div>')
-    size = 50 if pic_mode else (76 if len(line) < 70 else 66)
-    line_html = f'<div style="margin-top:30px;font-size:{size}px;font-weight:500;line-height:1.13;color:#e9e9e7">{T.t(line)}</div>'
-    more = (f'<div style="margin-top:22px;font-size:34px;font-weight:500;color:{GREY}">Full story: '
-            f'<span style="color:{PAPER};font-weight:700">{T.e(T.domain())}</span></div>')
-    cred = (f'<div data-credit style="margin-top:14px;font-size:22px;line-height:1.3;color:{GREY}">{T.e(credit)}</div>'
-            if credit else "")
-    pic, art = "", ""
-    badge = ""
-    a_ = story.get("_assets")
-    if pic_mode and a_ and a_.get("logos"):
-        from . import feedlayouts as FL
-        inner = FL._badge(story, a_, size=128)
-        if inner:
-            badge = f'<div data-onphoto style="position:absolute;left:{LEFT - 6}px;top:1200px;display:flex">{inner}</div>'
-    if pic_mode:
-        if cutout_uri:
-            pic = (f'<img src="{cutout_uri}" style="position:absolute;left:0;width:1080px;bottom:0;height:740px;'
-                   f'object-fit:contain;object-position:center bottom">')
-        else:
-            pic = (f'<img data-below src="{photo_uri}" style="position:absolute;left:0;width:1080px;top:1180px;height:740px;'
-                   f'object-fit:cover;object-position:{focus[0] * 100:.0f}% {focus[1] * 100:.0f}%">')
-        body = f'<div>{row}</div>{hook_html}{line_html}{cred}{more}'
-    elif not key_number(hook, story):
-        # type-only, the last resort: the hook and the line fill the frame, centred in the space between the
-        # chips and the date line; the date is the one true extra a type cover can always carry
-        hook_html = hook_html.replace('data-max="330"', 'data-max="360"').replace('data-lines="3"', 'data-lines="4"')
-        line_html = (f'<div style="margin-top:40px;font-size:{88 if len(line) < 70 else 76}px;font-weight:500;'
-                     f'line-height:1.12;color:#e9e9e7">{T.t(line)}</div>')
-        date = (f'<div style="border-top:3px solid {PAPER};padding-top:22px;display:flex;justify-content:space-between;'
-                f'align-items:baseline;font-size:40px;font-weight:700;letter-spacing:.5px"><span>{T.e(when)}</span>'
-                f'<span style="font-weight:500;color:{GREY}">{T.e(T.domain())}</span></div>') if when else ""
-        body = (f'<div>{row}</div><div style="flex:1;min-height:0;display:flex;flex-direction:column;'
-                f'justify-content:center">{hook_html}{line_html}</div>{date or more}')
+    top = TOP + 64 + 14   # under the 64 px tab; reelcard.WIN is this window
+    art = ""
+    if cutout_uri:
+        art = (f'<img data-cutout data-kind="person" src="{cutout_uri}" style="position:absolute;left:{LEFT}px;width:{W - LEFT}px;top:{top}px;'
+               f'height:{LINE_Y - top}px;object-fit:contain;object-position:42% bottom">')
+    elif photo_uri:
+        art = (f'<div style="position:absolute;left:{LEFT}px;top:{top}px;width:{W - LEFT - 72}px;height:{LINE_Y - top}px;overflow:hidden;background:{T.LINE}">'
+               f'<img data-photo src="{photo_uri}" style="display:block;width:100%;height:100%;object-fit:cover;'
+               f'object-position:{focus[0] * 100:.0f}% {focus[1] * 100:.0f}%"></div>')
     else:
         big = key_number(hook, story)
-        word = big or (story.get("topic") or "")
-        tone = PAPER if big else "#2f2f2f"  # the number is content; a topic word is only texture
-        # the rule and the figure take whatever height is left above y 1500; FILL sizes the figure to it
-        art = (f'<div style="margin-top:44px;border-top:3px solid {PAPER};padding-top:20px;flex:1;min-height:0;'
-               f'display:flex;align-items:flex-start"><div data-fill style="font-size:100px;font-weight:800;line-height:0.86;'
-               f'letter-spacing:-0.05em;color:{tone};white-space:nowrap">{T.e(word)}</div></div>') if word else ""
-        body = f'<div>{row}</div>{hook_html}{line_html}{more}{art}'
-    text = (f'<div data-text style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:330px;'
-            f'{"height:1170px;display:flex;flex-direction:column" if not pic_mode else ""}">{body}</div>')
-    return _head() + (f'<div style="position:relative;width:{W}px;height:{H}px;overflow:hidden;color:{PAPER};'
-                      f"font-family:'Libre Franklin',sans-serif\">{pic}{badge}{mark}{text}</div>{FIT}</body></html>")
+        if big:
+            art = (f'<div data-fit data-max="420" data-min="120" data-lines="1" data-lh="1" data-art class="serif num" style="position:absolute;left:{LEFT}px;'
+                   f'width:{RIGHT - LEFT}px;top:{top + 40}px;font-size:420px;font-weight:600;line-height:1;letter-spacing:-0.03em;white-space:nowrap">{T.e(big)}</div>')
+    if "\n" in hook:
+        # E124 variant B: the key word set large, the short claim under it
+        big_word, rest = hook.split("\n", 1)
+        claim = (f'<div data-fit data-max="200" data-min="96" data-lines="1" data-lh="1.0" class="serif" style="font-size:200px;'
+                 f'font-weight:600;line-height:1;letter-spacing:-0.02em">{T.e(big_word)}</div>'
+                 f'<div data-fit data-max="84" data-min="56" data-lines="3" data-lh="1.08" class="serif" style="margin-top:14px;'
+                 f'font-size:84px;font-weight:600;line-height:1.08;letter-spacing:{T.HEAD_TRACK}">{T.e(rest)}</div>')
+    else:
+        claim = (f'<div data-fit data-max="{116 if len(hook) <= 40 else 96}" data-min="56" data-lines="{4 if line else 5}" data-lh="1.07" class="serif" '
+                 f'style="font-size:116px;font-weight:600;line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:balance">{said}</div>')
+    line_html = (f'<div style="margin-top:22px;font-size:{42 if len(line) < 70 else 38}px;font-weight:500;line-height:1.2;color:{T.GREY}">{T.t(line)}</div>'
+                 if line else "")
+    cred = f'<div data-credit style="margin-top:18px;font-size:26px;line-height:1.3;color:{GREY}">{T.e(credit)}</div>' if credit else ""
+    more = (f'<div style="margin-top:14px;font-size:30px;font-weight:500;color:{GREY}">Full story: '
+            f'<span style="color:{INK};font-weight:700">{T.e(T.domain())}</span></div>')
+    date = f'<div class="num" style="margin-top:14px;font-size:30px;font-weight:600;color:{GREY}">{T.e(when)}</div>' if when and not pic_mode else ""
+    text = (f'<div data-text data-bottom="{BOTTOM}" style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{LINE_Y + 30}px">'
+            f'{claim}{line_html}{cred}{date}{more}</div>')
+    return _head() + (f'<div style="position:relative;width:{W}px;height:{H}px;overflow:hidden;background:{T.FIELD};color:{INK};'
+                      f"font-family:{T.SANS}\">{mark}{art}<div data-bleed style=\"position:absolute;left:0;top:{LINE_Y}px;width:{W}px;"
+                      f'height:3px;background:{INK}"></div>{text}</div>{FIT}</body></html>')
 
 
 def today_card(items, day_label, fmt="feed"):
     """The day's four stories as one numbered card: feed 1080x1350 (72 px margins, clear of the slide counter in the
     top right) or story 1080x1920 (250 px top and bottom)."""
-    h, pad_y, pad_x = (1350, 72, 72) if fmt == "feed" else (1920, 250, 120)
+    h, pad_y, pad_x = (1350, 64, 72) if fmt == "feed" else (1920, 250, 120)
     # whole headlines, never cut mid-phrase ("Thailand to ban exports of chemicals used", 2026-11-28): the type steps
     # down with the longest line so all four fit
     longest = max((len(t) for t in items[:4]), default=0)
-    big = 64 if fmt != "feed" else 54
-    size = big if longest <= 60 else big - 10 if longest <= 85 else big - 16
+    big = 62 if fmt != "feed" else 54
+    size = big if longest <= 60 else big - 8 if longest <= 85 else big - 14
     rows = "".join(
-        f'<div style="display:flex;gap:34px;align-items:flex-start;padding:26px 0;border-top:2px solid #2c2c2c">'
-        f'<div style="font-size:{100 if fmt == "feed" else 120}px;font-weight:800;line-height:0.9;min-width:80px">{i}</div>'
-        f'<div style="font-size:{size}px;font-weight:700;line-height:1.12;letter-spacing:-0.01em">{T.t(t)}</div></div>'
+        f'<div style="display:flex;gap:30px;align-items:flex-start;padding:26px 0;border-top:1px solid {T.LINE}">'
+        f'<div class="serif num" style="font-size:{96 if fmt == "feed" else 112}px;font-weight:600;line-height:0.9;min-width:72px">{i}</div>'
+        f'<div class="serif" style="font-size:{size}px;font-weight:600;line-height:1.12;letter-spacing:{T.HEAD_TRACK}">{T.t(t)}</div></div>'
         for i, t in enumerate(items[:4], start=1))
     return _head() + (
-        f'<div style="position:relative;width:1080px;height:{h}px;overflow:hidden;color:{PAPER};padding:{pad_y}px {pad_x}px;'
-        f"box-sizing:border-box;font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column\">"
-        f'<div style="display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;'
-        f'color:{T.ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{T.ACCENT}"></span>A BoardRead story</div>'
-        f'<div style="margin-top:18px;font-size:150px;font-weight:800;line-height:0.9;letter-spacing:-0.04em">Today</div>'
-        f'<div style="margin:14px 0 40px;font-size:40px;font-weight:500;color:{GREY}">{T.e(day_label)}</div>'
-        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly">{rows}</div>'
-        f'<div style="display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #2c2c2c;padding-top:24px">'
-        f'<span style="font-size:44px;font-weight:800;letter-spacing:{T.TRACK}">{T.e(T.BRAND["name"])}</span>'
+        f'<div style="position:relative;width:1080px;height:{h}px;overflow:hidden;background:{T.FIELD};color:{INK};padding:{pad_y}px {pad_x}px;'
+        f"box-sizing:border-box;font-family:{T.SANS};display:flex;flex-direction:column\">"
+        f'<div data-text><span class="tab">{T.e(T.BRAND["name"])}</span></div>'
+        f'<div class="serif" style="margin-top:26px;font-size:150px;font-weight:600;line-height:0.96;letter-spacing:-0.02em">Today</div>'
+        f'<div class="num" style="margin:10px 0 30px;font-size:38px;font-weight:500;color:{GREY}">{T.e(day_label)}</div>'
+        f'{T.rule(pad_x)}<div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly">{rows}</div>'
+        f'<div style="display:flex;justify-content:flex-end;align-items:baseline;border-top:1px solid {T.LINE};padding-top:22px">'
         f'<span style="font-size:30px;color:{GREY}">{T.e(T.domain())}</span></div></div></body></html>')
 
 
