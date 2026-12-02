@@ -104,5 +104,10 @@
  "reaudits": 1,
  "reaudit_gate": 4,
  "reaudited": "2026-12-02T08:00:20+00:00",
- "published": "2026-12-02T08:00:20+00:00"
+ "published": "2026-12-02T08:00:20+00:00",
+ "withdrawn": {
+  "at": "2026-12-02T11:12:00+00:00",
+  "why": "written 1 Dec 23:03 and released from a hold the next morning: too old for a social slot (its card says 1 Dec); the article stays on the site",
+  "by": "desk lead, 2 Dec 2026"
+ }
 }
