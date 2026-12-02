@@ -27,14 +27,15 @@ class Tmp(unittest.TestCase):
                                                      "BSKY_APP_PASSWORD": "abcd-efgh-ijkl-mnop", "TG_BOT_TOKEN": "tg-token-value",
                                                      "TG_CHANNEL": "@chan", "REPLY_STATE_KEY": "test-key"}),
                         mock.patch.dict(desk.CONFIG, {"platforms": {n: True for n in platforms.NAMES}, "token_expiry": {}})]
+        self.addCleanup(self.tmp.cleanup)  # last in, first out, after a subclass's own cleanups (as test_desk.Tmp)
+        self.addCleanup(self._stop_patches)
         for p in self.patches:
             p.start()
         self.root = root
 
-    def tearDown(self):
-        for p in self.patches:
+    def _stop_patches(self):
+        for p in reversed(self.patches):
             p.stop()
-        self.tmp.cleanup()
 
     def post(self, pid="p1", **kw):
         p = {"id": pid, "created": desk.now().isoformat(), "status": "published", "cards": ["card.jpg"], "score": 12,

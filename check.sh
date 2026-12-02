@@ -18,6 +18,18 @@ else
   printf '%s\n' "$out" | tail -30
   bad "suite red"
 fi
+# the same tests once more as CI runs them: three shards, each in one process, where a setting one test leaks reaches
+# the next (main was red for eight pushes on 2 Dec 2026 while the run above stayed green)
+step "tests (CI shards)"
+pids=()
+for i in 0 1 2; do python3 scripts/ci_tests.py "$i" 3 --local > "${TMPDIR:-/tmp}/ci-shard-$i.$$.log" 2>&1 & pids+=($!); done
+i=0
+for p in "${pids[@]}"; do
+  log="${TMPDIR:-/tmp}/ci-shard-$i.$$.log"
+  if wait "$p"; then printf '  shard %s: %s\n' "$i" "$(grep -E '^(OK|Ran )' "$log" | tr '\n' ' ')"
+  else grep -E '^(FAIL|ERROR):|::error::|^FAILED' "$log" | head -12; bad "CI shard $i red"; fi
+  rm -f "$log"; i=$((i + 1))
+done
 [ "${1:-all}" = "tests" ] && exit $fails
 
 step "prose (slopcheck)"

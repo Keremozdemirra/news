@@ -91,13 +91,14 @@ class Env(unittest.TestCase):
                                                       "story_repeat_hours": 0, "instagram_feed_daily_max": 99,
                                                       "bluesky_link_cards_daily_max": None, "platform_min_score": {},
                                                       "subject_repeat_hours": {}})]
+        self.addCleanup(self.tmp.cleanup)  # last in, first out, after a subclass's own cleanups (as test_desk.Tmp)
+        self.addCleanup(self._stop_patches)
         for p in self.patches:
             p.start()
 
-    def tearDown(self):
-        for p in self.patches:
+    def _stop_patches(self):
+        for p in reversed(self.patches):
             p.stop()
-        self.tmp.cleanup()
 
     def stored(self, p):
         path = desk.QUEUE / p["id"] / "post.json"
