@@ -568,22 +568,22 @@ def _motion_card(story, brand, motion, height):
 
 
 def card_logos(story, a, shown=""):
-    """(logo uri, name) pairs the photo card carries: the headline's subject first, and never another organisation's
-    logo without it. Audit 2026-12-01: an Amazon photo dropped Amazon's own chip as already shown and left Microsoft's
-    alone on Amazon's story, which reads as Microsoft's news."""
+    """(logo uri, name) pairs the photo card carries: the story's own company, never another organisation's mark.
+    Audit 2026-12-01: an Amazon photo dropped Amazon's own chip as already shown and left Microsoft's alone on Amazon's
+    story, which reads as Microsoft's news; 2026-11-30-0843-2 ("Amazon announces ... to rival Microsoft") drew Microsoft's
+    badge on the cover and Amazon's on slide 2. A badge is the company's or none: a rival, a backer or an organisation
+    the headline also names is named in type only. No company, no badge."""
     pairs = list(zip(a.get("logos", []), a.get("logo_names", []) or [""] * len(a.get("logos", []))))
-    if not pairs:
+    subject = (story.get("company") or "").lower().strip()
+    if not pairs or not subject:
         return []
-    subject = (story.get("company") or pairs[0][1] or "").lower()
-    pairs.sort(key=lambda x: (x[1] or "").lower() != subject)
-    if (pairs[0][1] or "").lower() != subject and subject:
+    pairs = [x for x in pairs if (x[1] or "").lower().strip() == subject]
+    if not pairs:
         return []  # the subject has no logo of its own: a bystander's alone would read as the subject
     if shown and pairs[0][1] and entities.phrase_in(pairs[0][1], shown):
-        return []  # the photo shows the subject's own sign; a chip of only the others would mislead
+        return []  # the photo shows the subject's own sign; a chip of the others would mislead
     out, seen = [], set()
     for uri, name in pairs:
-        if shown and name and entities.phrase_in(name, shown):
-            continue
         h = logo_hash(uri)  # one chip per image, whatever the companies it stands for are called
         if h not in seen:
             seen.add(h)
