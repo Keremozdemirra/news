@@ -2,8 +2,10 @@
  "since": {
   "silent-instagram": "2026-12-02T14:00:30+00:00"
  },
- "issue": null,
- "reported": [],
+ "issue": 65,
+ "reported": [
+  "silent-instagram"
+ ],
  "clear_since": null,
  "active": {
   "silent-instagram": "Instagram has sent nothing for 6 hours (last at 01 Dec 23:42 UTC); cooling down until 21:30 UTC."
