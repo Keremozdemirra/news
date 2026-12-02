@@ -4,7 +4,7 @@
  "n": 6,
  "created": "2026-11-26T14:46:54+00:00",
  "publish_after": "2026-11-26T15:14:53+00:00",
- "status": "published",
+ "status": "web",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -42,8 +42,6 @@
  "credit": "Photo: MKY661, Public domain, via Wikimedia Commons",
  "story": "",
  "published": "2026-11-26T15:19:48+00:00",
- "media_id": "18123750487965132",
- "permalink": "https://www.instagram.com/p/DgNaVwUnM3H/",
  "platforms": {
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3a5ed6wxx2w",
@@ -108,5 +106,12 @@
    }
   ],
   "differences": []
- }
+ },
+ "ig_removed": {
+  "media_id": "18123750487965132",
+  "permalink": "https://www.instagram.com/p/DgNaVwUnM3H/",
+  "at": "2026-12-02T09:55:00+00:00",
+  "why": "card carried a ShareAlike photo under text (audit 2 Dec 2026, PL-01/PL-02); deleted from Instagram by hand, owner approved"
+ },
+ "tier": "web"
 }

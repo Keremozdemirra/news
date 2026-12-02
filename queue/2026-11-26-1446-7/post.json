@@ -4,7 +4,7 @@
  "n": 7,
  "created": "2026-11-26T14:46:56+00:00",
  "publish_after": "2026-11-26T15:26:35+00:00",
- "status": "published",
+ "status": "web",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -43,8 +43,6 @@
  "issue": 2,
  "story": "story.jpg",
  "published": "2026-11-26T15:32:59+00:00",
- "media_id": "18119490965590843",
- "permalink": "https://www.instagram.com/p/DgNbzJAknIz/",
  "score_before": 10.227,
  "rewritten": {
   "at": "2026-11-27T10:24:03.412363+00:00",
@@ -62,5 +60,12 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:ESP32_SH1106_Power-Meter_01.jpg",
   "title": "ESP32 SH1106 Power-Meter 01",
   "source": "wikimedia-commons"
- }
+ },
+ "ig_removed": {
+  "media_id": "18119490965590843",
+  "permalink": "https://www.instagram.com/p/DgNbzJAknIz/",
+  "at": "2026-12-02T09:55:00+00:00",
+  "why": "card carried a ShareAlike photo under text (audit 2 Dec 2026, PL-01/PL-02); deleted from Instagram by hand, owner approved"
+ },
+ "tier": "web"
 }

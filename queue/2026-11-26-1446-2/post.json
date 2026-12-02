@@ -4,7 +4,7 @@
  "n": 2,
  "created": "2026-11-26T14:46:45+00:00",
  "publish_after": "2026-11-26T15:01:35+00:00",
- "status": "published",
+ "status": "web",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -40,9 +40,6 @@
  "issue": 2,
  "story": "story.jpg",
  "published": "2026-11-26T15:02:21+00:00",
- "media_id": "18044469863684176",
- "permalink": "https://www.instagram.com/p/DgNYWUJlxK9/",
- "story_id": "18158225410520702",
  "platforms": {
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3a5dzgpfg2j",
@@ -93,5 +90,13 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:GPU_blade_with_glycol_cooling_%2854685994424%29.jpg",
   "title": "GPU blade with glycol cooling (54685994424)",
   "source": "wikimedia-commons"
- }
+ },
+ "ig_removed": {
+  "media_id": "18044469863684176",
+  "permalink": "https://www.instagram.com/p/DgNYWUJlxK9/",
+  "at": "2026-12-02T09:55:00+00:00",
+  "why": "card carried a ShareAlike photo under text (audit 2 Dec 2026, PL-01/PL-02); deleted from Instagram by hand, owner approved",
+  "story_id": "18158225410520702"
+ },
+ "tier": "web"
 }

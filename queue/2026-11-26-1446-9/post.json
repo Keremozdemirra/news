@@ -4,7 +4,7 @@
  "n": 9,
  "created": "2026-11-26T14:47:00+00:00",
  "publish_after": "2026-11-26T15:15:36+00:00",
- "status": "published",
+ "status": "web",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -40,8 +40,6 @@
  "story": "",
  "person": "",
  "published": "2026-11-26T15:25:49+00:00",
- "media_id": "17931899484185084",
- "permalink": "https://www.instagram.com/p/DgNbCC8kipv/",
  "platforms": {
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3a5bvr5vk2w",
@@ -87,5 +85,12 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:EURO_Cash_Money_Banknote_%2849643807026%29.jpg",
   "title": "EURO Cash Money Banknote (49643807026)",
   "source": "wikimedia-commons"
- }
+ },
+ "ig_removed": {
+  "media_id": "17931899484185084",
+  "permalink": "https://www.instagram.com/p/DgNbCC8kipv/",
+  "at": "2026-12-02T09:55:00+00:00",
+  "why": "card carried a ShareAlike photo under text (audit 2 Dec 2026, PL-01/PL-02); deleted from Instagram by hand, owner approved"
+ },
+ "tier": "web"
 }
