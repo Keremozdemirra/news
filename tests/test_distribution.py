@@ -170,10 +170,12 @@ class Invites(Tmp):
         acct = [{"name": "Telegram", "url": "https://t.me/boardread"}]
         with mock.patch.object(site, "accounts", return_value=acct):
             self.assertEqual(site.tg_invite("site-front"), "https://t.me/boardread")
-            self.assertIn('href="https://t.me/boardread"', site.join_prompt("site-front"))
+            self.assertIn('href="https://t.me/boardread"', site.page("T", "<p>x</p>", front=True))
             desk._save(desk.STATE / "telegram-invites.json", {"links": {"site-front": "https://t.me/+F", "site-about": "https://t.me/+A",
                                                                        "site-article": "javascript:x"}})
-            self.assertIn('href="https://t.me/+F"', site.join_prompt("site-front"))
+            # the footer's Follow column carries the page's own invite link: the join box under the story no longer lists channels
+            self.assertIn('href="https://t.me/+F"', site.page("T", "<p>x</p>", front=True))
+            self.assertIn('href="https://t.me/boardread"', site.page("T", "<p>x</p>", path="/rankings/"))
             self.assertEqual(site.tg_invite("site-article"), "https://t.me/boardread")  # only a real invite link is used
             self.assertIn('href="https://t.me/+A"', site.about_page())
         with mock.patch.object(site, "accounts", return_value=[]):

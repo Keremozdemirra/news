@@ -491,7 +491,8 @@ class Built(Features):
         for f in ("index.html", "about/index.html", "latest/index.html"):
             self.assertGreaterEqual(self.read(f).count('href="/follow/"'), 3, f)  # menu, footer heading, footer list (+ about)
         art = next(p for p in (self.out / "s").iterdir() if (p / "index.html").exists())
-        self.assertIn('<a href="/follow/">All channels</a>', (art / "index.html").read_text())
+        # the join box under the story is the email form alone since 2 Dec 2026; the footer carries the channels
+        self.assertGreaterEqual((art / "index.html").read_text().count('href="/follow/"'), 3)
 
     def test_explainers_are_built_listed_and_linked_from_numbers(self):
         from aidaily import explainers

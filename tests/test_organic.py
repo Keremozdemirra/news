@@ -94,9 +94,10 @@ class ShortsRules(Tmp):
 
 
 class Surfaces(unittest.TestCase):
-    def test_join_prompt_leads_with_the_email_and_keeps_telegram_second(self):
+    def test_join_prompt_is_the_email_form_alone(self):
+        """2 Dec 2026: the channels sat here and again in the footer's Follow column ("neden 2 kere var")."""
         h = site.join_prompt()
-        self.assertLess(h.index("Daily email"), h.index("t.me/boardread"))
+        self.assertNotIn("t.me", h)
         self.assertIn("Subscribe", h)
         self.assertIn("Weekdays at 17:30 UTC", h)
         self.assertNotIn("Join on Telegram", h)

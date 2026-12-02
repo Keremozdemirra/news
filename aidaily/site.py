@@ -598,7 +598,10 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
     foot_sections = "".join(f'<li><a href="{BASE}{topic_path(t)}">{t}</a></li>' for t in TOPIC_ORDER)
     if desk.growth("europe_lane"):
         foot_sections += f'<li><a href="{BASE}{EUROPE_PATH}">Europe</a></li>'
-    follow_links = "".join(f'<li>{chan(a["name"], a["url"])}</li>' for a in accounts()) + f'<li><a class="chan" href="{BASE}/feed.xml" aria-label="RSS">{mark("rss")}<span class="t">RSS</span></a></li>'
+    # the footer's Telegram link carries this page's named invite (the join line under the article used to, beside a second
+    # copy of every channel: Kerem, 2 Dec 2026, "neden 2 kere var"), so the Invite Links screen still counts joins by place
+    place = "site-front" if front else "site-article" if og_type == "article" else {"/about/": "site-about", "/follow/": "site-follow"}.get(path, "")
+    follow_links = "".join(f'<li>{chan(a["name"], tg_invite(place) if a["name"] == "Telegram" else a["url"])}</li>' for a in accounts()) + f'<li><a class="chan" href="{BASE}/feed.xml" aria-label="RSS">{mark("rss")}<span class="t">RSS</span></a></li>'
     reader = reader or front  # a page that lists stories opens them in the reader layer
     if reader:
         styles, scripts = (*styles, "reader"), (*scripts, "reader")
@@ -644,7 +647,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
 <div><h2><a href="{BASE}/follow/">Follow</a></h2><ul>{follow_links}</ul></div>
 </div>
-<div class="foot-signup">{signup_form("foot")}</div>
+{"" if '<form class="signup"' in body else f'<div class="foot-signup">{signup_form("foot")}</div>'}
 <div class="foot-base"><span>{'' if og_type == "article" else 'Written by AI from named newsrooms. '}<a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a> &middot; <a href="{BASE}/contact/">Report an error</a> &middot; All times UTC.{crypto_credit()} &copy; {now.year} BoardRead.</span></div>
 </footer>{READER if reader else ""}</body></html>"""
     return with_ads(out) if ads and ads_on() else out
@@ -878,16 +881,11 @@ def tg_invite(place):
 
 
 def join_prompt(place="site-article"):
-    """The signup under an article and on the front page: the daily email first, as a plain form (a label, a field, a
-    button and the send time, the same form as the footer's), then the channels as one small line, Telegram first (every
-    post goes to its members). It was Telegram alone, a channel with a handful of readers, while the email sat only in the
-    footer (audit 2026-12-02). `place` names the Telegram invite link and keeps the field id unique on the page."""
-    accts = {a["name"]: a["url"] for a in accounts()}
-    tg = tg_invite(place)
-    links = ([f'<a href="{E(tg)}" rel="me noopener">Telegram</a>'] if tg else []) \
-        + [f'<a href="{E(accts[n])}" rel="me noopener">{E(n)}</a>' for n in ("YouTube", "Bluesky", "Instagram", "Threads") if n in accts]
-    also = '<p class="also">' + ("Also on " + "".join(links) if links else "") + f'<a href="{BASE}/follow/">All channels</a></p>'
-    return f'<aside class="join" aria-label="Daily email">{signup_form(place)}{also}</aside>'
+    """The daily-email signup under an article and on the front page: a plain form (a label, a field, a button and the
+    send time). The page's footer then leaves out its own copy of the form, and the channels stay in the footer's Follow
+    column alone (page()); a line of them here showed every channel twice (Kerem, 2 Dec 2026). `place` keeps the field id
+    unique on the page and names the signup's surface for Buttondown."""
+    return f'<aside class="join" aria-label="Daily email">{signup_form(place)}</aside>'
 
 
 def tab_title(headline, suffix=" · BoardRead", limit=70):

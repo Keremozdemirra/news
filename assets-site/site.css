@@ -118,8 +118,6 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
 .join b{color:var(--ink);font-weight:700}
 .joinbtn{display:inline-block;padding:12px 18px;background:var(--ink);color:var(--paper);font:600 14px var(--f)}
 .joinbtn:hover{opacity:.82}
-.join .also{font-size:13.5px}
-.join .also a{margin-left:10px;text-decoration:underline;text-underline-offset:3px}
 .join .signup{width:100%;max-width:30rem}.join .signup-note{font-size:13px;color:var(--soft)}
 @media print{.join{display:none}}
 
