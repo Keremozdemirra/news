@@ -325,4 +325,77 @@ def check_6e(ctx):
                   f"leaves a record and an alarm and a clean run closes it, no open step failure in state")
 
 
-CHECKS = {"6e": check_6e, "1c": check_1c, "4a": check_4a, "5b": check_5b, "4f": check_4f, "5a": check_5a, "5c": check_5c, "5e": check_5e, "5f": check_5f}
+# the first day a published caption is held to the lint as it stands: captions already live cannot be edited by the API, so
+# they are counted and named but do not decide the criterion
+LINT_FROM = "2026-12-03"
+
+
+def _lint_probe(desk, CL):
+    """The writer's own captions on the audit's cases pass the lint as written: an accented name, a long company name, a
+    tribute to a person, a story that names nothing, a headline with the company in it. (problems per case)"""
+    base = {"id": "", "topic": "Politics", "company": "", "person": "", "orgs": [], "dek": "Polls close later.", "body": "The vote is close.",
+            "ticker": None, "logo_names": [], "sources": ["Reuters"]}
+    cases = [("accent", dict(base, person="Pedro S\u00e1nchez", headlines=["Spain's PM Pedro S\u00e1nchez calls an election"])),
+             ("long company", dict(base, topic="Tech", company="L3Harris Technologies", person="Bryan Bedford",
+                                   headlines=["FAA chief says bad router installation caused ground stop"])),
+             ("tribute", dict(base, topic="Business", company="Berkshire Hathaway", person="Warren Buffett", share_for="if you hold Berkshire Hathaway",
+                              headlines=["Business leaders pay tribute to Warren Buffett"])),
+             ("no names", dict(base, topic="Markets", headlines=["Stocks edge higher as yields ease"]))]
+    bad = []
+    for name, post in cases:
+        s = CL.view(post)
+        m = {"headline": post["headlines"][0], "source": "Reuters", "url": "https://example.com/a"}
+        s["linkedin_post"] = post["body"] + "\n\nSource: Reuters"
+        s["outlets"] = ["Reuters"]
+        try:
+            cap = desk.caption(m, s)
+        except Exception as e:  # noqa: BLE001  a crash is a failed probe, named
+            bad.append(f"{name}: caption() raised {type(e).__name__}")
+            continue
+        post = dict(post, caption=cap, status="queued")
+        left = CL.problems(post)
+        if left:
+            bad.append(f"{name}: {left[0]}")
+    return bad
+
+
+def check_3b(ctx):
+    """3b: one caption lint, run before every send. Measured: (1) the writer's own captions on the audit's cases pass it; (2) every
+    queued caption passes it once repaired (the repair is what publish() applies) and every platform text composed for it
+    passes the payload lint; (3) every caption published since LINT_FROM passes it as published. Captions published before
+    LINT_FROM are counted and named, not decisive: Instagram's API cannot edit a live caption. The criterion cannot be met
+    before something has been published under the lint."""
+    desk, _site = _desk(ctx.root)
+    from aidaily import captionlint as CL, platforms  # noqa: PLC0415
+    gone = _withdrawn(ctx.root)
+    problems = [f"probe: {x}" for x in _lint_probe(desk, CL)]
+    feed = [p for p in ctx.posts if p.get("headlines") and not p.get("kind") and p.get("caption") and p.get("id") not in gone]
+    queued = [p for p in feed if p.get("status") == "queued"]
+    for p in queued:
+        left = CL.problems(p, CL.repair(p)[0])
+        if left:
+            problems.append(f"queued {p['id']}: {left[0]}")
+        try:
+            bad = [f"{n}: {w[0]}" for n in platforms.NAMES if (w := platforms.payload_problems(p, n))]
+        except Exception as e:  # noqa: BLE001
+            bad = [f"payload raised {type(e).__name__}"]
+        if bad:
+            problems.append(f"queued {p['id']} platform text: {bad[0]}")
+    live = [p for p in feed if p.get("status") == "published"]
+    since = [p for p in live if (p.get("published") or p.get("created") or "") >= LINT_FROM]
+    before = [p for p in live if p not in since]
+    legacy = [p["id"] for p in before if CL.problems(p)]
+    for p in since:
+        left = CL.problems(p)
+        if left:
+            problems.append(f"published {p['id']}: {left[0]}")
+    if problems:
+        return False, "; ".join(problems[:6]) + (f" (+{len(problems) - 6} more)" if len(problems) > 6 else "")
+    if not since:
+        return False, (f"the lint, its repair and the writer's cases hold on {len(queued)} queued captions; no caption has been published "
+                       f"since {LINT_FROM} to measure ({len(legacy)} of {len(before)} captions published before it fail, and stay live)")
+    return True, (f"{len(since)} captions published since {LINT_FROM} and {len(queued)} queued pass; the writer's cases pass; "
+                  f"{len(legacy)} of {len(before)} older published captions fail and stay live")
+
+
+CHECKS = {"3b": check_3b, "6e": check_6e, "1c": check_1c, "4a": check_4a, "5b": check_5b, "4f": check_4f, "5a": check_5a, "5c": check_5c, "5e": check_5e, "5f": check_5f}

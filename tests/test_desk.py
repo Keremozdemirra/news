@@ -2379,12 +2379,13 @@ class Hashtags(Tmp):
     def test_specific_tags_no_catch_all_and_never_the_same_set_twice(self):
         m = {"headline": "Musinsa third-quarter profit jumps 67%", "id": "b"}
         s = {"topic": "Business", "company": "Musinsa"}
-        self.assertEqual(desk.hashtags(m, s), ["#musinsa", "#earnings"])
+        # owner, 2 Dec 2026: three to five tags; the section's forms fill up to three when the story names less
+        self.assertEqual(desk.hashtags(m, s), ["#musinsa", "#earnings", "#business"])
         self.assertNotIn("#news", desk.hashtags({"headline": "Asian stocks rise", "id": "c"}, {"topic": "Markets"}))
-        self.write_post("a", caption="Head\n\n#markets", tier="instagram")
+        self.write_post("a", caption="Head\n\n#markets #investing #stockmarket", tier="instagram")
         got = desk.hashtags({"headline": "Asian stocks rise", "id": "c"}, {"topic": "Markets"})
-        self.assertEqual(got, ["#investing"])
-        self.assertLessEqual(len(desk.hashtags(m, dict(s, person="Jane Roe"))), 3)
+        self.assertEqual(got, ["#markets", "#investing", "#stockmarket", "#finance"])
+        self.assertLessEqual(len(desk.hashtags(m, dict(s, person="Jane Roe"))), 5)
 
     def test_caption_order_body_sources_send_tags_then_ai_note(self):
         with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "caption_ai_line": True}}):

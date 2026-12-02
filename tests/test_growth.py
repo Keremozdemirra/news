@@ -165,13 +165,13 @@ class KeywordCaption(unittest.TestCase):
     S = {"topic": "Tech", "company": "Anthropic", "person": "Dario Amodei", "linkedin_post": "The lab shipped an agent.\n\nSource: X",
          "outlets": ["X"]}
 
-    def test_hashtags_specific_and_at_most_three(self):
-        # copy audit 2026-11-27: no catch-all #news; the section plus one entity or subject
+    def test_hashtags_specific_three_to_five(self):
+        # copy audit 2026-11-27: no catch-all #news; owner 2026-12-02: three to five tags, the section's forms fill what the story lacks
         for sw in (True, False):
             with on(keyword_caption=sw):
-                self.assertEqual(desk.hashtags({}, {"topic": "Business"}), ["#business"])
+                self.assertEqual(desk.hashtags({}, {"topic": "Business"}), ["#business", "#companies", "#businessnews"])
                 self.assertEqual(desk.hashtags({}, {}), [])
-                self.assertLessEqual(len(desk.hashtags({}, self.S)), 3)
+                self.assertTrue(3 <= len(desk.hashtags({}, self.S)) <= 5)
                 self.assertNotIn("#news", desk.hashtags({}, self.S))
 
     def test_missing_names_land_in_the_first_125_characters(self):
@@ -182,16 +182,18 @@ class KeywordCaption(unittest.TestCase):
         self.assertIn("Anthropic", text[:125])
         self.assertIn("Dario Amodei", text[:125])
 
-    def test_no_line_when_the_headline_has_the_names(self):
+    def test_the_line_is_written_when_the_headline_has_the_names(self):
         m = {"headline": "Anthropic ships an agent, Dario Amodei says", "source": "X"}
         with on(keyword_caption=True):
             text = desk.caption(m, self.S)
-        self.assertTrue(text.startswith("Anthropic ships an agent, Dario Amodei says\n\nThe lab shipped"))
+        self.assertTrue(text.startswith("Anthropic ships an agent, Dario Amodei says\n\nAnthropic, Dario Amodei · Tech\n\nThe lab shipped"))
 
-    def test_line_never_pushes_a_name_past_125(self):
+    def test_line_is_written_past_125_for_the_first_name_only(self):
+        # owner 2026-12-02: "Name · Topic" is always there; a second name that does not fit the window is dropped, the first stays
         long_head = "H" * 80
-        line = desk.keyword_line(long_head, "lead", {"company": "A Very Long Company Name Incorporated", "topic": "Markets"})
-        self.assertLessEqual(len(long_head) + 2 + len(line), desk.KEY_WINDOW)
+        s = {"company": "A Very Long Company Name Incorporated", "person": "Jane Roe", "topic": "Markets"}
+        self.assertEqual(desk.keyword_line(long_head, "lead", s), "A Very Long Company Name Incorporated · Markets")
+        self.assertEqual(desk.keyword_line("Short", "lead", dict(s, company="Acme")), "Acme, Jane Roe · Markets")
 
     def test_off_is_the_old_caption(self):
         m = {"headline": "Lab ships a coding agent and a model", "source": "X"}

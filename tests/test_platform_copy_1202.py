@@ -260,7 +260,7 @@ class InstagramTags(unittest.TestCase):
         self.assertEqual(desk._tag("Chuck Schumer", person=True), "#schumer")
         self.assertEqual(desk._tag("Donald Trump", person=True), "#donaldtrump")
         self.assertEqual(desk._tag("Pedro Sánchez", person=True), "#sanchez")
-        self.assertEqual(self.tags(person="Chuck Schumer", headline="Senate Democrats re-elect Chuck Schumer as their leader"), ["#schumer"])
+        self.assertEqual(self.tags(person="Chuck Schumer", headline="Senate Democrats re-elect Chuck Schumer as their leader")[0], "#schumer")
 
     def test_hashtags_use_the_short_company_tag(self):
         got = self.tags(company="L3Harris Technologies", orgs=["L3Harris Technologies"], headline="L3Harris wins a $2 billion Army contract")

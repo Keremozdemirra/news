@@ -131,7 +131,8 @@ class Captions(unittest.TestCase):
         with mock.patch.object(desk, "growth", lambda n: n == "caption_ai_line"):
             self.assertEqual(c.splitlines()[-1], desk.ai_line())
         tags = [l for l in c.splitlines() if l.startswith("#")][0].split()
-        self.assertEqual(tags, ["#apple", "#openai"])
+        self.assertEqual(tags[:2], ["#apple", "#openai"])  # the entities first; the section's forms fill up to three (2026-12-02)
+        self.assertTrue(3 <= len(tags) <= 5)
 
     def test_added_facts_keeps_report_order_and_two_sentences(self):
         got = desk.added_facts(self.S, self.S["headline"])
@@ -141,10 +142,12 @@ class Captions(unittest.TestCase):
 
     def test_tags_fall_back_to_the_section_only_when_nothing_is_named(self):
         with mock.patch.object(desk, "last_post_tags", lambda x="": set()):
-            self.assertEqual(desk.hashtags({"headline": "Spain votes"}, {"topic": "Politics", "headline": "Spain votes"}), ["#politics"])
+            self.assertEqual(desk.hashtags({"headline": "Spain votes"}, {"topic": "Politics", "headline": "Spain votes"}), ["#politics", "#government", "#politicalnews"])
             self.assertEqual(desk.hashtags({"headline": "Spain election turnout rises"}, {"topic": "Politics", "headline": "x"}),
-                             ["#elections"])
-            self.assertLessEqual(len(desk.hashtags({"headline": "Apple sues OpenAI over trade secrets"}, dict(self.S))), 2)
+                             ["#elections", "#politics", "#government"])
+            got = desk.hashtags({"headline": "Apple sues OpenAI over trade secrets"}, dict(self.S))
+            self.assertEqual(got[:2], ["#apple", "#openai"])
+            self.assertTrue(3 <= len(got) <= 5)
 
 
 class Mix(unittest.TestCase):

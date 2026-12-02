@@ -161,7 +161,7 @@ class PublishPath(Base):
     def test_every_publish_side_step_failing_is_recorded_and_publish_still_returns(self):
         names = ["reaudit_held", "fill_feed_slot", "mirror_social", "bluesky_bot_label", "telegram_invites", "daily_metrics",
                  "fb_stories", "web_social", "nothing_sent_report", "retry_unchecked", "evening_digest", "telegram_quiz_reveal",
-                 "telegram_quiz", "lead_social"]
+                 "telegram_quiz", "lead_social", "retry_threads_replies"]
         with mock.patch.object(desk, "_publish", return_value=0), mock.patch.object(desk, "lead_active", return_value=True), \
                 mock.patch.object(desk, "paused", return_value=False), mock.patch("builtins.print"), \
                 mock.patch.dict("os.environ", {"DESK_PUBLISH": "0"}):

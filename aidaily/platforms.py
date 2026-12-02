@@ -202,13 +202,29 @@ def why_it_matters(post, count=3):
     return picked
 
 
+def payload_text(post, name):
+    """The main text this platform's client composes for the post (the one the caption lint reads)."""
+    build = {"threads": threads_text, "facebook": facebook_text, "telegram": telegram_caption,
+             "bluesky": lambda p: bluesky_text(p)[0]}.get(name)
+    return build(post) if build else ""
+
+
+def payload_problems(post, name):
+    """The caption lint over the platform's own text: empty means it may go out as composed."""
+    from . import captionlint
+    text = payload_text(post, name)
+    return captionlint.payload_problems(post, name, text) if text else []  # no text of its own: nothing to lint
+
+
 def threads_question(post):
     """One plain question that invites a reply, on every second Threads post (hash of the id, so a rerun repeats
     itself): Meta says replies are almost half of Threads views. One approved line per topic in desk.json
     threads_questions, never a call to like, share or tag, never on a topic without one. Off with growth.threads_question."""
-    if not desk.growth("threads_question") or zlib.crc32(post["id"].encode()) % 2:
-        return ""
-    return (desk.CONFIG.get("threads_questions") or {}).get(post.get("topic") or "", "")
+    if not desk.growth("threads_question") or zlib.crc32(post["id"].encode()) % 2 or desk.solemn(post):
+        return ""  # never under a death or a tribute: a question to the readers is no place there
+    from . import captionlint
+    line = (desk.CONFIG.get("threads_questions") or {}).get(post.get("topic") or "", "")
+    return line if captionlint.question_ok(line) else ""  # "What should the next report on this answer?" went out on 6 posts
 
 
 REPLY_LINE = "If a figure here is wrong or missing, reply with the correct one and we will check it against the source."

@@ -261,12 +261,28 @@ def death_step(headline, dek=""):
     return bool(obituary(headline, dek) and _DEATH_IN_HEAD.search(headline or ""))
 
 
+# a tribute to a person is the news of a death even when no word of it is in the headline or the dek: "Business leaders pay
+# tribute to Warren Buffett" (2026-12-02-0825-1) went out with "Send this on if you hold Berkshire Hathaway". A tribute to
+# someone who is not dead loses its ask too, which costs nothing.
+_TRIBUTE = re.compile(r"\b(?:tributes?|obituar(?:y|ies)|mourn\w*|condolences|in memoriam|pay(?:s|ing)? (?:their )?respects|"
+                      r"remember(?:s|ed|ing)? (?:the )?(?:life|him|her))\b", re.I)
+
+
+def tribute(headline, dek=""):
+    return bool(_TRIBUTE.search(f"{headline or ''}. {dek or ''}"))
+
+
+def no_ask(headline, dek="", newsrooms=0, person=""):
+    """True under a headline about deaths, violence, an obituary or a tribute: no "send this" ask, no "follow for" line."""
+    return bool(GRAVE.search(headline or "")) or obituary(headline, dek, newsrooms, person) or tribute(headline, dek)
+
+
 def solemn(post):
     """True for a post about a death (an obituary, the tributes, or a headline with a death word): it is news, and it is
     never the material of a quiz question (Who is this?, Fill the number, Guess the company, Complete the headline)."""
     head = (post.get("headlines") or [""])[0]
     dek = post.get("dek") if isinstance(post.get("dek"), str) else ""
-    return bool(GRAVE.search(head)) or obituary(head, dek, len(post.get("sources") or []), post.get("person") or "")
+    return bool(GRAVE.search(head)) or obituary(head, dek, len(post.get("sources") or []), post.get("person") or "") or tribute(head, dek)
 
 
 def skip_topic(headline, dek="", newsrooms=0, person=""):
@@ -526,9 +542,19 @@ def growth(name):
 
 
 # the section tag and a second form of it, so two posts in the same section need not carry the same set
-TOPIC_ALT = {"AI": "#artificialintelligence", "Tech": "#technology", "Business": "#companies", "Markets": "#investing",
+TOPIC_ALT = {"AI": "#generativeai", "Tech": "#technology", "Business": "#companies", "Markets": "#investing",
              "Economy": "#macro", "Politics": "#government", "World": "#geopolitics", "Culture": "#culture",
              "Sport": "#sports"}
+# a third form for a story that names nothing else: a caption carries three to five tags (owner, 2 Dec 2026), none over 18
+# characters ("#artificialintelligence" was 23 and is gone from TOPIC_ALT for it)
+TOPIC_THIRD = {"AI": "#tech", "Tech": "#innovation", "Business": "#businessnews", "Markets": "#stockmarket",
+               "Economy": "#economics", "Politics": "#politicalnews", "World": "#globalnews", "Culture": "#media",
+               "Sport": "#sportsnews"}
+# a fourth, used only when the three forms would repeat the post before's set
+TOPIC_MORE = {"AI": "#machinelearning", "Tech": "#technews", "Business": "#corporate", "Markets": "#finance",
+              "Economy": "#globaleconomy", "Politics": "#policy", "World": "#worldaffairs", "Culture": "#popculture",
+              "Sport": "#sportnews"}
+TAGS_MIN, TAGS_MAX = 3, 5
 # a subject the headline names, as a tag people search. Whole words, not prefixes: "bank" tagged a West Bank story
 # #banking, "rent" a computing deal #housing, "acqui" an acquittal #mergers, "trade" a trade-secrets suit #trade, "rate"
 # a jobless rate #interestrates and "vote" a union ballot #elections (edge-case audit 2026-12-01). First match wins.
@@ -564,6 +590,7 @@ def subject_tag(headline):
     return next((t for rx, t in SUBJECT_TAGS if re.search(rf"(?<![\w-])(?:{rx})(?![\w-])", low)), "")
 
 
+TAG_TOTAL_MAX = 18  # "#" included: the owner's bar for a caption tag (2 Dec 2026)
 TAG_MAX = 16  # a longer tag is unreadable in lowercase and reaches no one (audit 2026-12-02: #l3harristechnologies)
 # the legal ending of a company's name, which no one says: "L3Harris Technologies" is #l3harris, "Toyota Motor Corporation" #toyota
 TAG_SUFFIX = re.compile(r"(?:[\s,]+(?:technologies|technology|tech|corporation|corp|incorporated|inc|company|co|holdings?|group|"
@@ -609,10 +636,11 @@ def last_post_tags(exclude=""):
 
 
 def hashtags(m, s):
-    """One or two tags that name the story: the company, the person and the other organisations the headline names, then
-    the subject the headline names, and the section only when the story names nothing else (content audit 2026-12-01:
-    #worldnews and #politics under every story reach no one). No catch-all tag, and never the same set as the post before
-    (a second form of the section tag stands in)."""
+    """Three to five tags that name the story: the company, the person and the other organisations the headline names, then
+    the subject the headline names, and only when that leaves fewer than three the section's tag and its other forms (content
+    audit 2026-12-01: #worldnews and #politics under every story reach no one; owner 2026-12-02: three to five tags, none
+    over 18 characters, four captions went out with one). No catch-all tag, and never the same set as the post before
+    (one more form of the section stands in)."""
     topic = s.get("topic") or ""
     section = CONFIG["topic_tags"].get(topic, "")
     head = (m.get("headline") or s.get("headline") or s.get("title") or "").lower()
@@ -623,15 +651,21 @@ def hashtags(m, s):
     entities = [t for t in dict.fromkeys(names) if t][:2]
     subject = subject_tag(head)
     tags = list(entities)
-    if len(tags) < 2 and subject and subject not in tags:
+    if subject and subject not in tags:
         tags.append(subject)
-    if not tags and section:
-        tags = [section]
-    tags = tags[:2]
+    forms = [t for t in dict.fromkeys((section, TOPIC_ALT.get(topic, ""), TOPIC_THIRD.get(topic, ""), TOPIC_MORE.get(topic, "")))
+             if t and len(t) <= TAG_TOTAL_MAX]
     # only for a real post (it has an id): a caption built outside the queue has no previous post to differ from
-    if m.get("id") and TOPIC_ALT.get(topic) and set(tags) == last_post_tags(m["id"]):
-        tags = [TOPIC_ALT[topic]] + [t for t in tags if t != section][:1]
-    return tags[:2]
+    before = last_post_tags(m["id"]) if m.get("id") else set()
+    pool = [t for t in forms if t not in tags]
+    while pool and len(tags) < TAGS_MIN:
+        tags.append(pool.pop(0))
+    if before and set(tags) == before and pool and len(tags) < TAGS_MAX:
+        tags.append(pool.pop(0))
+    elif before and set(tags) == before and len(tags) > 1:
+        # nothing is left to add: the other form of the section takes the last place
+        tags[-1] = next((t for t in forms if t not in tags), tags[-1])
+    return tags[:TAGS_MAX]
 
 
 def body(s):
@@ -799,7 +833,7 @@ def send_line(m, s):
     Under a headline about deaths or violence there is no closing ask: "Send this to a colleague who tracks global risk"
     under "Floods kill at least 34" reads as promotion of a tragedy."""
     # nor under a death, the tributes included: "Send this on if you hold Berkshire" under an obituary reads as promotion
-    if grave(m.get("headline")) or obituary(m.get("headline"), s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or ""):
+    if no_ask(m.get("headline"), s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or ""):
         return ""
     reason = (s.get("share_for") or "").strip().rstrip(".")
     if reason and not copy.share_problems(s, reason):
@@ -829,35 +863,33 @@ def _named(co, ticker):
 
 
 def keyword_line(headline, lead, s):
-    """A short "Company, Person · Topic" line that puts the story's names into the first 125 characters when
-    the headline and the first sentence do not already. Empty when no name is missing, or none fits: the topic
-    word alone would be filler, and the topic hashtag already carries it. Only names the checked copy holds
-    (company, person, the first org the source names) are used. A listed company reads "Nvidia (NASDAQ: NVDA)"
-    and is written even when the headline names it: the ticker is on no other line of the caption."""
+    """The "Name · Topic" line under the headline: the story's company, person and the first organisation with its logo on
+    the card (two names at most), then the section. Always written when the story has such a name, whether or not the headline
+    already says it (owner, 2 Dec 2026: the subtitle was "Chris Van Hollen · Politics" on one caption, "Andy Burnham" on the
+    next and absent on a third). A listed company reads "Nvidia (NASDAQ: NVDA)": the ticker is on no other line of the caption.
+    Empty only when the story names none of them: the topic word alone would be filler, and the topic hashtag carries it.
+    Names that fit the 125 characters Instagram shows before "more" are preferred, but none is dropped to fit."""
     topic = s.get("topic") or ""
-    opening = f"{headline}\n\n{lead}"[:KEY_WINDOW].lower()
     co = (s.get("company") or "").strip()
     tk = (s.get("_assets") or {}).get("ticker") if co else None
     # an organisation joins only when it is a company with its logo on the card: "EU · World", "Supreme Court ·
     # Politics" and "Republican party" read as filler, not as names someone searches for
     shown = set((s.get("_assets") or {}).get("logo_names") or [])
     orgs = [o for o in list(s.get("orgs") or [])[:1] if o in shown]
-    names = [n for n in dict.fromkeys([co, s.get("person") or ""] + orgs) if n]
+    names = [n for n in dict.fromkeys([co, (s.get("person") or "").strip()] + orgs) if n][:2]
     room = KEY_WINDOW - len(headline) - 2 - len(" · ") - len(topic)  # the line follows the headline and a blank line
     chosen = []
-    for n in (n for n in names if n.lower() not in opening or (tk and n == co)):
+    for n in names:
         label = _named(n, tk) if n == co else n
         cost = len(label) + (2 if chosen else 0)
         if cost > room and label != n:  # the ticker does not fit: the bare name still may
             label, cost = n, len(n) + (2 if chosen else 0)
-            if n.lower() in opening:
-                continue
-        if cost <= room:
+        if cost <= room or not chosen:  # the first name is written even past the window; a second only when it fits
             chosen.append(label)
             room -= cost
     if not chosen:
         return ""
-    return f"{', '.join(chosen)} · {topic}" if topic and topic.lower() not in opening else ", ".join(chosen)
+    return f"{', '.join(chosen)} · {topic}" if topic else ", ".join(chosen)
 
 
 def ai_line():
@@ -1824,6 +1856,10 @@ def audit(post):
     # a caption queued before the line was shortened still carries the old one
     if bool(post.get("source_cta")) != any(x in cap for x in (CONFIG["source_line"], *CONFIG.get("source_line_legacy", []))):
         problems.append("SOURCE ask and its flag disagree")
+    # the caption lint (captionlint.py): publish() writes the repaired caption, so what is held here is what no rule can mend
+    if cap.strip():
+        from . import captionlint
+        problems += [f"caption lint: {x}" for x in captionlint.problems(post, captionlint.repair(post)[0])]
     return problems
 
 
@@ -4330,6 +4366,12 @@ def cross_post(post, path, factories=None, names=None):
         if blocked:
             print(f"{post['id']}: {name} cooldown until {blocked:%Y-%m-%d %H:%M} UTC, skipped")
             continue
+        # the caption lint on what this platform will carry: a text that fails it is not sent as composed (not recorded: the
+        # next run composes it again)
+        why = platforms.payload_problems(post, name)
+        if why:
+            print(f"{post['id']}: {name} not sent, caption lint: {'; '.join(why)}")
+            continue
         try:
             client = (factories or platforms.CLIENTS)[name]()
         except platforms.Missing:
@@ -4410,6 +4452,48 @@ def retry_unchecked(factories=None):
             cross_post(post, path, factories, names=names)
             n += 1
     return n
+
+
+REPLY_RETRY_HOURS, REPLY_RETRY_MAX = 168, 2
+
+
+def retry_threads_replies(factories=None):
+    """A Threads post whose Sources reply was refused (HTTP 4xx: nothing went out) and was never answered gets the plain-text
+    reply again, twice at most, while it is under REPLY_RETRY_HOURS (a week) old. 2026-11-30-0843-2, 11-27-2331-1 and 11-28-2021-1 stayed
+    without the source line the brand promises on every post (audit PC-09): the plain retry of E056 came after their send and
+    nothing went back. A reply that failed with anything but a refusal may have posted, so it is left to a person; the marker
+    goes on disk before the call, as for any send. Returns how many replies were sent."""
+    from . import platforms
+    cut = now() - timedelta(hours=REPLY_RETRY_HOURS)
+    sent = 0
+    for post, path in posts():
+        slot = (post.get("platforms") or {}).get("threads") or {}
+        if not slot.get("id") or slot.get("reply") or not slot.get("reply_error") or slot.get("reply_attempted"):
+            continue
+        if post.get("kind") or not social_allowed(post) or slot.get("reply_retries", 0) >= REPLY_RETRY_MAX:
+            continue
+        if not platforms.refused(slot["reply_error"].split(" | plain:")[0]) or (_stamp(post.get("published", "")) or cut) <= cut:
+            continue
+        try:
+            client = (factories or platforms.CLIENTS)["threads"]()
+        except platforms.Missing:
+            return sent  # not connected: nothing to retry with
+        slot["reply_attempted"] = now().isoformat(timespec="seconds")
+        slot["reply_retries"] = slot.get("reply_retries", 0) + 1
+        _save(path, post)
+        try:
+            slot["reply"] = client.reply(slot["id"], platforms.threads_plain_reply_text(post))
+            slot["reply_plain"] = True
+            slot.pop("reply_error", None)
+            slot.pop("reply_attempted", None)
+            sent += 1
+            print(f"{post['id']}: threads: the Sources reply went out on the retry")
+        except Exception as e:  # noqa: BLE001
+            slot["reply_error"] = f"{slot['reply_error'].split(' | retry:')[0]} | retry: {str(e)[:150]}"
+            if platforms.refused(e):
+                slot.pop("reply_attempted", None)  # nothing went out: the next run may try again, up to the cap
+        _save(path, post)
+    return sent
 
 
 # Instagram-only formats: the other platforms mirror the news carousels, never stories, the daily recap reel or the
@@ -4991,7 +5075,8 @@ def _place_named(p):
 # 5: accuracy.post_problems (2026-12-02)
 # 6 (2026-12-02): a social block names its own check; cards held as a "website-only topic" (0750-1) get their real reason
 # 7 (2026-12-02): the publish job's re-audit used up a post's three tries on a photo hold it could not redraw (reaudit_held counts only verdicts now)
-AUDIT_VERSION = 7
+# 8 (2026-12-02): the caption lint (captionlint.py) holds what no rule can mend
+AUDIT_VERSION = 8
 
 
 def gate_version():
@@ -5276,6 +5361,7 @@ def publish(client=None, dry=False):
         step("web posts", web_social)  # a web-tier problem never reaches the Instagram flow
         step("nothing-sent report", nothing_sent_report, platforms_.NAMES, before)  # a report never touches publishing
         step("cross-post retries", retry_unchecked)
+        step("threads reply retries", retry_threads_replies)
         step("evening digest", evening_digest)
         step("telegram quiz answer", telegram_quiz_reveal)
         step("telegram quiz", telegram_quiz)
@@ -5493,6 +5579,13 @@ def _publish(client, dry):
             continue
         if check_video(post):
             _save(path, post)
+        from . import captionlint
+        mended, fixes = captionlint.repair(post)
+        if fixes and mended != post.get("caption"):
+            print(f"{post['id']}: caption mended before the send: {'; '.join(fixes)}")
+            if not dry:
+                post["caption"] = mended
+                _save(path, post)
         problems = without_photo(post, path, audit(post), dry=dry)
         if problems:
             post.update(status="held", held=problems)
