@@ -42,12 +42,16 @@ class Resp:
 class Opener:
     """The live site answers 200 for every page; Buttondown answers with a created email."""
     def __init__(self, statuses=("sent",)):
-        self.posts, self.gets = [], []
+        self.posts, self.gets, self.reads = [], [], []  # reads: the subscriber-count GETs, kept apart from the email status reads
+        self.counts = {"regular": 12, "unactivated": 3}
         self.statuses = list(statuses)  # what Buttondown answers to each status read, the last one repeating
 
     def __call__(self, req, timeout=None, context=None):
         if req.get_method() == "HEAD":
             return Resp()
+        if req.get_method() == "GET" and "/subscribers" in req.full_url:
+            self.reads.append(req)
+            return Resp(json.dumps({"results": [], "count": self.counts[req.full_url.rsplit("type=", 1)[1]]}).encode())
         if req.get_method() == "GET":
             self.gets.append(req)
             st = self.statuses.pop(0) if len(self.statuses) > 1 else self.statuses[0]
@@ -185,6 +189,72 @@ class RealStories(unittest.TestCase):
         self.assertEqual(len(got), sitepages.BRIEF_N)
 
 
+class Subscribers(Base):
+    """The list size is read once a day by the first run that holds the key (2 Dec 2026: no code read it)."""
+    def next_day(self, op):
+        nxt = datetime(2026, 12, 2, 17, 40, tzinfo=timezone.utc)
+        with redirect_stdout(io.StringIO()):
+            newsletter.run(send=True, day="2026-12-02", opener=op, sleep=lambda s: None, now=nxt)
+
+    def test_the_count_is_read_once_a_day_and_kept_through_the_send(self):
+        op = Opener()
+        self.run_(send=True, opener=op)
+        saved = json.loads(self.state.read_text())
+        self.assertEqual(saved["subscribers"], {DAY: {"subscribers": 12, "pending": 3}})
+        self.assertEqual([r.full_url.rsplit("?", 1)[1] for r in op.reads], ["type=regular", "type=unactivated"])
+        self.assertEqual(op.reads[0].get_header("Authorization"), "Token bd-test-key")
+        self.run_(send=True, opener=op)  # the same day again: no second read
+        self.assertEqual(len(op.reads), 2)
+
+    def test_a_next_day_adds_a_row_and_the_history_keeps_them_all(self):
+        op = Opener()
+        self.run_(send=True, opener=op)
+        op.counts = {"regular": 15, "unactivated": 1}
+        self.next_day(op)
+        saved = json.loads(self.state.read_text())
+        self.assertEqual(saved["subscribers"]["2026-12-01"]["subscribers"], 12)
+        self.assertEqual(saved["subscribers"]["2026-12-02"], {"subscribers": 15, "pending": 1})
+        self.assertEqual(saved["history"][-1]["date"], DAY)
+
+    def test_an_answer_without_a_count_is_an_error_never_zero(self):
+        def opener(req, timeout=None, context=None):
+            return Resp(json.dumps({"results": []}).encode())
+        with self.assertRaises(RuntimeError):
+            newsletter.subscriber_counts("k", opener)
+        with redirect_stdout(io.StringIO()):
+            state = newsletter.record_subscribers({"date": "x"}, "k", DAY, opener)
+        self.assertEqual(state, {"date": "x"})  # left as it was; the next run of the day tries again
+
+    def test_a_failed_read_does_not_stop_the_send_and_hides_the_key(self):
+        op = Opener()
+
+        def opener(req, timeout=None, context=None):
+            if "/subscribers" in req.full_url:
+                raise OSError("down bd-test-key")
+            return op(req, timeout, context)
+        _, out = self.run_(send=True, opener=opener)
+        self.assertEqual(len(op.posts), 1)
+        self.assertNotIn("bd-test-key", out)
+        self.assertNotIn("subscribers", json.loads(self.state.read_text()))
+
+    def test_no_key_no_read_and_a_dry_run_reads_nothing(self):
+        op = Opener()
+        self.run_(opener=op)
+        self.assertEqual(op.reads, [])
+
+    def test_the_run_records_who_started_it_and_the_history_keeps_it(self):
+        op = Opener()
+        env = {"GITHUB_EVENT_NAME": "workflow_dispatch", "GITHUB_TRIGGERING_ACTOR": "github-actions[bot]"}
+        with mock.patch.dict(os.environ, env):
+            self.run_(send=True, opener=op)
+        saved = json.loads(self.state.read_text())
+        self.assertEqual(saved["trigger"], {"event": "workflow_dispatch", "actor": "github-actions[bot]"})
+        self.next_day(op)
+        old = json.loads(self.state.read_text())["history"][-1]
+        self.assertEqual((old["date"], old["trigger"]["actor"]), (DAY, "github-actions[bot]"))
+        self.assertIn("at", old)  # when it was created: the check for an unattended 17:30 send reads it
+
+
 class Send(Base):
     def test_sends_once_and_records_the_day(self):
         op = Opener()
@@ -258,7 +328,8 @@ class Send(Base):
         _, out = self.run_(send=True, opener=opener)
         self.assertEqual(op.posts, [])
         self.assertIn("fewer than 5", out)
-        self.assertFalse(self.state.exists())
+        # no send recorded; the day's subscriber count is the only thing written
+        self.assertEqual(list(json.loads(self.state.read_text())), ["subscribers"])
 
     def test_a_quiet_day_is_recorded_and_a_later_run_still_sends(self):
         self.rows = self.rows[:2]  # Christmas Day, an empty batch: two stories
