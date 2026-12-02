@@ -271,7 +271,7 @@ def _anchors(text):
     """What a headline is about: its numbers (two digits or more, not a bare year) and its names (capitalised words, the
     first included: "Stocks", "Nvidia")."""
     nums = {n for n in C._numbers(text) if len(n.replace(".", "")) >= 2 and n not in {"2026", "2025"}}
-    names = {C._fold(w).lower()[:3] for w in re.findall(r"\b[A-Z][A-Za-z&'’-]{2,}", text or "")}
+    names = {C._fold(w).lower()[:3] for w in re.findall(r"\b[A-ZÀ-ÖØ-Þ][\w&'’-]{2,}", text or "")}
     return nums, names - {w[:3] for w in C.FILLER | GENERIC}
 
 

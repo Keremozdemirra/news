@@ -194,6 +194,20 @@ class Sources(unittest.TestCase):
         self.assertNotIn("The Verge", s["newsrooms"])
         self.assertEqual(s["dropped_sources"], ["The Verge"])
 
+    def test_dropping_twice_changes_nothing_and_a_story_without_reports_has_nothing_to_drop(self):
+        s = dict(self.THANKSGIVING)
+        A.drop_unrelated_sources(s, self.HEAD, "")
+        again = {k: (list(v) if isinstance(v, list) else v) for k, v in s.items()}
+        self.assertEqual(A.drop_unrelated_sources(s, self.HEAD, ""), [])
+        self.assertEqual(s["newsrooms"], again["newsrooms"])
+        self.assertEqual(A.drop_unrelated_sources({"title": "x", "summary": "", "source": "A"}, "Any headline here", ""), [])
+
+    def test_accents_and_a_surname_alone_still_meet(self):
+        story = {"title": "Cannes mayor Lisnard passes Mélenchon in poll", "summary": "", "source": "Politico Europe", "newsrooms": ["Politico Europe", "FT"],
+                 "reports": [{"outlet": "FT", "title": "Melenchon's alliance with the Greens", "summary": "La France Insoumise struck a deal.",
+                              "url": "https://ft/x"}]}
+        self.assertEqual(A.drop_unrelated_sources(story, "Cannes mayor Lisnard passes Mélenchon in new French presidential poll", ""), [])
+
     BUFFETT_LINKS = ["https://fortune.com/2026/12/01/warren-buffett-death-ceo-reactions-bill-gates-tim-cook-satya-nadella/",
                      "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
                      "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls"]
