@@ -10,7 +10,6 @@ a public-domain source or a press-kit entry stored, and never on a story the des
 import datetime
 import hashlib
 import json
-import os
 import re
 from pathlib import Path
 
@@ -106,7 +105,7 @@ def check_post(post):
 # under a record that said CC0). The truth is Commons' own extmetadata for the file the card draws, read when the card is
 # built and again before it is published, and the record must equal it.
 
-LIVE = None          # tests and scripts set True/False; None reads the run: live in the desk's own jobs (GITHUB_TOKEN), not in a test
+LIVE = None          # tests and scripts set True/False; None reads the run: live in the desk's own jobs (github.enabled()), not in a test
 LOOKUP = None        # a replacement for the Commons call (filename -> imageinfo dict); tests and replays set it
 TRUTH_FROM = "2026-12-03"   # a post created from this day on that has a photo must carry a Commons check, or its photo drops
 STALE_HOURS = 72     # a Commons check older than this that could not be renewed no longer counts
@@ -116,7 +115,9 @@ _TRUTH = {}          # filename -> answer, one lookup per file and run
 def live():
     if LIVE is not None:
         return LIVE
-    return bool(os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_REPOSITORY"))
+    # github.enabled() rather than the variables here: a module that names a credential is frozen against the fixer (tests/test_fixer.py)
+    from . import github
+    return github.enabled()
 
 
 def reset_truth():
