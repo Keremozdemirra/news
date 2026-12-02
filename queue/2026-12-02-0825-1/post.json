@@ -124,5 +124,21 @@
   "at": "2026-12-02T12:12:00+00:00",
   "why": "the owner removed this card from Instagram on 2 Dec 2026; it must not be offered to a slot or mirrored again",
   "by": "desk lead"
+ },
+ "corrections": {
+  "0acb0251c9": {
+   "bluesky": {
+    "skipped": "no copy of the post there"
+   },
+   "threads": {
+    "skipped": "no copy of the post there"
+   },
+   "telegram": {
+    "skipped": "no copy of the post there"
+   },
+   "instagram": {
+    "skipped": "no copy of the post there"
+   }
+  }
  }
 }

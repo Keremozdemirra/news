@@ -603,6 +603,28 @@
    "numbers": ""
   }
  ],
+ "2026-11-30-0007-1": [
+  {
+   "at": "2026-11-30T00:21:01+00:00",
+   "sha": "c7fd5f65c7cc9644819159633596e49f779c3c2f",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Nvidia CEO Jensen Huang is due to testify before Congress this week",
+   "dek": "Huang is scheduled to appear before three House committees in closed sessions Tuesday and a Senate committee in public Thursday.",
+   "body": "The House panels meeting Huang on Tuesday include the intelligence and foreign affairs committees. Nvidia holds its Washington, D.C., GTC customer conference from Tuesday through Thursday.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-02T14:11:55+00:00",
+   "sha": "e0c4f6b76bd7ab49d3d35049b6d7d94e4affc2ed",
+   "kind": "correction",
+   "reason": "Correction: Huang resigned as Nvidia's president and chief executive on 12 Nov 2026, and Colette Kress is interim chief executive. The headline and text now say former CEO. Nothing else in the article changes.",
+   "headline": "Former Nvidia CEO Jensen Huang is due to testify before Congress this week",
+   "dek": "Huang is scheduled to appear before three House committees in closed sessions Tuesday and a Senate committee in public Thursday.",
+   "body": "The House panels meeting Huang on Tuesday include the intelligence and foreign affairs committees. Nvidia holds its Washington, D.C., GTC customer conference from Tuesday through Thursday.",
+   "numbers": ""
+  }
+ ],
  "2026-11-30-0657-1": [
   {
    "at": "2026-11-30T06:57:51+00:00",
@@ -644,6 +666,116 @@
    "headline": "Amazon announces AI word processor and spreadsheet apps to rival Microsoft",
    "dek": "The apps are alternatives to Microsoft's Word, Excel and PowerPoint.",
    "body": "Amazon is making another attempt at workplace applications. Microsoft's Azure has gained ground on Amazon Web Services.",
+   "numbers": ""
+  }
+ ],
+ "2026-12-01-1621-1": [
+  {
+   "at": "2026-12-01T23:40:51+00:00",
+   "sha": "9d7fd633eb5ef001e103ce4e9ea688c84bf6079a",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
+   "dek": "The Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her.",
+   "body": "Huang gave an opening statement Tuesday ahead of closed-door questioning by the leaders of the House Foreign Affairs and China Select committees. Huang told lawmakers he does not believe he gave her sensitive information. Huang apologized for his extramarital affairs. His appearance is one of a series of congressional interviews this week.",
+   "numbers": "Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.\nThe same filing shows net income of $59.69 billion for that quarter, against $26.42 billion a year earlier."
+  },
+  {
+   "at": "2026-12-02T14:11:55+00:00",
+   "sha": "e0c4f6b76bd7ab49d3d35049b6d7d94e4affc2ed",
+   "kind": "correction",
+   "reason": "Correction: Huang resigned as Nvidia's president and chief executive on 12 Nov 2026, and Colette Kress is interim chief executive. The headline and text now say former CEO. Nothing else in the article changes.",
+   "headline": "Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
+   "dek": "The former Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her.",
+   "body": "Huang gave an opening statement Tuesday ahead of closed-door questioning by the leaders of the House Foreign Affairs and China Select committees. Huang told lawmakers he does not believe he gave her sensitive information. Huang apologized for his extramarital affairs. His appearance is one of a series of congressional interviews this week.",
+   "numbers": "Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.\nThe same filing shows net income of $59.69 billion for that quarter, against $26.42 billion a year earlier."
+  }
+ ],
+ "2026-12-01-2011-1": [
+  {
+   "at": "2026-12-01T23:42:09+00:00",
+   "sha": "9d7fd633eb5ef001e103ce4e9ea688c84bf6079a",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "FAA chief says bad router installation caused Nov. 13 nationwide ground stop",
+   "dek": "L3Harris Technologies, which maintains the system, said Monday that an incompatibility between two router types overwhelmed the network.",
+   "body": "Bryan Bedford, the FAA administrator, told Congress a new router was installed badly at a remote site in El Dorado, Arkansas. The router sat on a fiber optic line, and the device set off a cascading flood of messages across the FAA network. The rare ground stop delayed or canceled thousands of US flights.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-02T09:31:31+00:00",
+   "sha": "43ee32598a9f1608ce67f4afe3b90945fbeadff0",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: corrections: FAA headline keeps the source's 'suspected'; Buffett tributes lose an unrelated source…",
+   "headline": "FAA chief links bad router installation and faulty cable to Nov. 13 ground stop",
+   "dek": "L3Harris Technologies, which maintains the system, said Monday that an incompatibility between two router types overwhelmed the network.",
+   "body": "Bryan Bedford, the FAA administrator, told Congress that a bad router installation at a remote site in El Dorado, Arkansas, and a faulty fiber optic cable were the suspected root causes of the Nov. 13 ground stop. The router sat on a fiber optic line, and the device set off a cascading flood of messages across the FAA network. The rare ground stop delayed or canceled thousands of US flights.",
+   "numbers": ""
+  }
+ ],
+ "2026-12-02-0058-2": [
+  {
+   "at": "2026-12-02T00:58:06+00:00",
+   "sha": "ecab062257d55f9d207bd1468b6e199acef2cfba",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Australia's growth slows to 1.9% in the third quarter",
+   "dek": "Output grew 1.9% in the third quarter, the weakest in more than a year and below estimates, after rapid rate increases by Australia's Reserve Bank.",
+   "body": "Australia's Reserve Bank has raised interest rates rapidly to contain inflation. Bloomberg said the data show activity slowing in response to those increases.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-02T14:11:55+00:00",
+   "sha": "e0c4f6b76bd7ab49d3d35049b6d7d94e4affc2ed",
+   "kind": "correction",
+   "reason": "Correction: GDP grew 1.9% from a year earlier in the July to September quarter, according to the Australian Bureau of Statistics. The headline and text now say so. Nothing else in the article changes.",
+   "headline": "Australia's annual growth slows to 1.9% in the third quarter",
+   "dek": "Output grew 1.9% from a year earlier in the third quarter, the weakest in more than a year and below estimates, after rapid rate increases by Australia's Reserve Bank.",
+   "body": "Australia's Reserve Bank has raised interest rates rapidly to contain inflation. Bloomberg said the data show activity slowing in response to those increases.",
+   "numbers": ""
+  }
+ ],
+ "2026-12-02-0455-1": [
+  {
+   "at": "2026-12-02T04:55:05+00:00",
+   "sha": "21094c5813f16df3144f26a4755c256b4859b2d9",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
+   "dek": "House lawmakers say they were unsatisfied with Nvidia CEO Jensen Huang's answers after more than 11 hours under oath.",
+   "body": "Nvidia CEO Jensen Huang reversed years of denials that any breach of US trade curbs had occurred, Bloomberg reported. Huang did not invoke the Fifth Amendment.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-02T14:11:55+00:00",
+   "sha": "e0c4f6b76bd7ab49d3d35049b6d7d94e4affc2ed",
+   "kind": "correction",
+   "reason": "Correction: Huang resigned as Nvidia's president and chief executive on 12 Nov 2026, and Colette Kress is interim chief executive. The headline and text now say former CEO. Nothing else in the article changes.",
+   "headline": "Former Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
+   "dek": "House lawmakers say they were unsatisfied with former Nvidia CEO Jensen Huang's answers after more than 11 hours under oath.",
+   "body": "Former Nvidia CEO Jensen Huang reversed years of denials that any breach of US trade curbs had occurred, Bloomberg reported. Huang did not invoke the Fifth Amendment.",
+   "numbers": ""
+  }
+ ],
+ "2026-12-02-0825-1": [
+  {
+   "at": "2026-12-02T08:30:38+00:00",
+   "sha": "2503f12e104c9cc1baa364464efb8bcd60ca6fff",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Business leaders pay tribute to Warren Buffett",
+   "dek": "Bill Gates, Tim Cook, Jamie Dimon and Melinda French Gates remember his investment wisdom, generosity and humility.",
+   "body": "The tributes describe the lasting personal impact he had on people who knew him. The New York Times says business leaders and investors across generations took a homespun model from him.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-02T09:31:31+00:00",
+   "sha": "43ee32598a9f1608ce67f4afe3b90945fbeadff0",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: corrections: FAA headline keeps the source's 'suspected'; Buffett tributes lose an unrelated source…",
+   "headline": "Business leaders pay tribute to Warren Buffett",
+   "dek": "Buffett died on Dec. 1 at 96. Bill Gates, Tim Cook, Jamie Dimon and Melinda French Gates remember his investment wisdom, generosity and humility.",
+   "body": "The tributes describe the lasting personal impact he had on people who knew him. The New York Times says business leaders and investors across generations took a homespun model from him.",
    "numbers": ""
   }
  ]

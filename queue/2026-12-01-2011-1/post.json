@@ -159,5 +159,26 @@
    "at": "2026-12-02T10:00:37+00:00",
    "format": "photo"
   }
+ },
+ "corrections": {
+  "2d65e9b43a": {
+   "bluesky": {
+    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3owxpa4p62l",
+    "at": "2026-12-02T14:12:22+00:00"
+   },
+   "threads": {
+    "id": "18134810227699721",
+    "at": "2026-12-02T14:12:22+00:00"
+   },
+   "telegram": {
+    "id": "92",
+    "mode": "reply",
+    "at": "2026-12-02T14:12:22+00:00"
+   },
+   "instagram": {
+    "id": "18097656923170564",
+    "at": "2026-12-02T14:12:22+00:00"
+   }
+  }
  }
 }
