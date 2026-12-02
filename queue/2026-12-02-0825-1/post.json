@@ -106,5 +106,13 @@
  "attempted": "2026-12-02T08:30:16+00:00",
  "published": "2026-12-02T08:30:38+00:00",
  "media_id": "18136372699773226",
- "permalink": "https://www.instagram.com/p/DgcISl-oPhi/"
+ "permalink": "https://www.instagram.com/p/DgcISl-oPhi/",
+ "platforms": {
+  "telegram": {
+   "id": "89",
+   "url": "https://t.me/boardread/89",
+   "at": "2026-12-02T10:00:39+00:00",
+   "format": "photo"
+  }
+ }
 }
