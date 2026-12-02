@@ -4756,7 +4756,10 @@ def fill_feed_slot(dry=False, strict_subject=True):
             and ((p.get("photo_kind") in ("person", "company") or _place_named(p)) if strict_subject
                  else bool(p.get("photo_kind") and p.get("photo_file")))
             and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
-            and p.get("layout", "photo") in IG_COVER_LAYOUTS]
+            and p.get("layout", "photo") in IG_COVER_LAYOUTS
+            # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
+            # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
+            and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION]
     if not strict_subject:
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:
