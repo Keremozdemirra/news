@@ -5,6 +5,8 @@ squeezed under Instagram's slide counter and cards half empty. A person checking
 desk, so the rules are checked on the rendered page itself:
 
 - text: every text box inside the canvas, none clipped by its own box, no two text blocks overlapping
+- margins: no text box (layout_problems) and no ink (edge_ink, on the screenshot) within EDGE px of the sides or the bottom,
+  except a photo that runs to the edge; 2 Dec 2026: "$400M" ended at x=1069 of 1080 on a live card
 - platform zones: nothing of ours in the space the app draws over (zones() per format)
 - logo chips: the one chip spec (templates.logo_chip): its height, the same padding on all sides, one corner radius
 - credit: 22 px or more on a 1080 px canvas
@@ -28,9 +30,14 @@ from . import templates as T
 
 DEAD = 0.15
 CREDIT_MIN = 22
+EDGE = 72  # nothing of ours within this many px of the sides or the bottom (the 3:4 grid crop, the tag button)
 
 MEASURE = """<script>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(()=>{
-const out={text:[],chips:[],credits:[],clipped:[]};
+const out={text:[],chips:[],credits:[],clipped:[],bleed:[]};
+// a photo that touches an edge is the one thing allowed in the margins: its box is exempt from the ink scan
+const W=innerWidth,H=innerHeight,touch=(b,s)=>Math.max(b.width,b.height)>=300&&Math.min(b.width,b.height)>1&&s.visibility!=='hidden'&&+s.opacity>0&&(b.left<=1||b.right>=W-1||b.bottom>=H-1);
+document.querySelectorAll('img,video').forEach(i=>{const b=i.getBoundingClientRect();if(touch(b,getComputedStyle(i)))out.bleed.push([b.left,b.top,b.right,b.bottom]);});
+document.querySelectorAll('*').forEach(i=>{const s=getComputedStyle(i);if(s.backgroundImage&&s.backgroundImage.includes('url(')){const b=i.getBoundingClientRect();if(touch(b,s))out.bleed.push([b.left,b.top,b.right,b.bottom]);}});
 // a text box is its glyph area: tight leading (a figure at line-height .82) leaves the font's content area
 // hanging past the line box, where nothing is drawn, so that overhang is taken off before any check
 const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
@@ -104,6 +111,8 @@ def layout_problems(m, fmt):
         box = (t["x1"], t["y1"], t["x2"], t["y2"])
         if t["x1"] < -1 or t["y1"] < -1 or t["x2"] > w + 1 or t["y2"] > h + 1:
             out.append(f"text off the canvas: {t['t']!r}")
+        elif t["x1"] < EDGE - 1 or t["x2"] > w - EDGE + 1 or (fmt == "feed" and t["y2"] > h - EDGE + 1):
+            out.append(f"text within {EDGE} px of the edge: {t['t']!r} (x {t['x1']:.0f} to {t['x2']:.0f}, bottom {t['y2']:.0f} of {h})")
         for z in zones(fmt):
             if _hit(box, z):
                 out.append(f"text in the app's zone {z}: {t['t']!r}")
@@ -130,6 +139,74 @@ def layout_problems(m, fmt):
     for fs in m["credits"]:
         if fs < CREDIT_MIN:
             out.append(f"photo credit at {fs:.0f} px, below {CREDIT_MIN}")
+    return out
+
+
+def edge_ink(png, fmt="feed", bleed=None, margin=EDGE, tol=40, least=6):
+    """Problems for ink inside `margin` px of the left or right edge, or bottom of the canvas: any pixel whose luma
+    differs from the page's ground by more than `tol`, text or not (a button, a rule, a logo chip). The ground is the most
+    common value of the strip. `bleed`: [(x1, y1, x2, y2)] boxes of photos that touch an edge, exempt. With `bleed` None
+    (a finished JPG, where the page is not at hand) a band of 40 or more rows in which half the pixels are not the flat ground,
+    or 8 or more rows whose first and last pixels are both ink, is a photo running to the edge and is exempt. A strip with fewer than `least` ink pixels is anti-aliasing, not ink. Never
+    raises: no decoder, no verdict."""
+    w, h = size(fmt)
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(png), "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                             capture_output=True, timeout=60, check=True).stdout
+    except (OSError, subprocess.SubprocessError):
+        return []
+    if len(raw) < w * h:
+        return []
+    boxes = [(x1 - 1, y1 - 1, x2 + 1, y2 + 1) for x1, y1, x2, y2 in (bleed or [])]
+    # a glyph's anti-aliasing may touch the margin line itself: the strips start 2 px inside it
+    edge = margin - 2
+    strips = {"left": (0, edge, 0, h), "right": (w - edge, w, 0, h), "bottom": (0, w, h - edge, h)}
+    marks_of = {}
+    for name, (x1, x2, y1, y2) in strips.items():
+        free, where = [], []  # the strip's pixels outside every exempt box, row by row
+        for y in range(y1, y2):
+            spans = [(x1, x2)]
+            for bx1, by1, bx2, by2 in boxes:
+                if by1 <= y < by2:
+                    spans = [t for a, b in spans for t in ((a, min(b, bx1)), (max(a, bx2), b)) if t[0] < t[1]]
+            for a, b in spans:
+                free.append(raw[y * w + a:y * w + b])
+                where.append((y, a, b))
+        flat = b"".join(free)
+        if not flat:
+            continue
+        ground = max(range(256), key=flat.count)
+        lo, hi = max(0, ground - tol), min(255, ground + tol)
+        is_ink = bytes(0 if lo <= v <= hi else 1 for v in range(256))
+        marks_of[name] = (where, [row.translate(is_ink) for row in free])
+    if bleed is None:
+        # A photo running to the edge, found in the pixels: a run of 40 or more rows in which hardly any pixel is the flat
+        # ground. A photo is noisy and rich in tones everywhere, however dark at its edge; type on a ground is mostly exact
+        # ground; a filled box has one tone; a rule across the slide is a row or two, not a band.
+        ground = max(range(256), key=b"".join(raw[y * w:y * w + edge] + raw[y * w + w - edge:(y + 1) * w] for y in range(h)).count)
+        flat = bytes(1 if abs(v - ground) <= 4 else 0 for v in range(256))
+        busy = [raw[y * w:(y + 1) * w].translate(flat).count(1) < 0.5 * w and len(set(raw[y * w:(y + 1) * w])) >= 24 for y in range(h)]
+        # and a photo's fade into the ground: ink on the very first and the very last pixel of the row, eight rows or more
+        touching = [abs(raw[y * w] - ground) > tol and abs(raw[y * w + w - 1] - ground) > tol for y in range(h)]
+        photo = set()
+        for rows_, least_rows in ((busy, 40), (touching, 8)):
+            run = []
+            for y in range(h + 1):
+                if y < h and rows_[y]:
+                    run.append(y)
+                    continue
+                if len(run) >= least_rows:
+                    photo.update(range(max(0, run[0] - 24), min(h, run[-1] + 13)))  # the scrim over the photo's top and its fade at the foot are nearly ground
+                run = []
+        for name, (where, marks) in marks_of.items():
+            marks_of[name] = (where, [bytes(len(m)) if y in photo else m for (y, a, b), m in zip(where, marks)])
+    out = []
+    for name, (where, marks) in marks_of.items():
+        count = sum(m.count(1) for m in marks)
+        if count >= least:
+            ys = [where[i][0] for i, m in enumerate(marks) if 1 in m]
+            xs = [where[i][1] + k for i, m in enumerate(marks) for k in (m.find(1), m.rfind(1)) if k >= 0]
+            out.append(f"ink within {margin} px of the {name} edge: {count} px at x {min(xs)} to {max(xs)}, y {min(ys)} to {max(ys)}")
     return out
 
 
@@ -179,9 +256,16 @@ def blank_chips(png, chips):
     return out
 
 
-def face_box(photo_uri, box_w, box_h, top=0, about=None):
+def _where(photo_uri, box_w, box_h, about, pos):
+    """The photo's object-position as (x, y) shares: the one the card drew (`pos`, "center" or "40% 20%"), else the templates' crop."""
+    if pos:
+        return tuple(float(v.rstrip("%")) / 100 for v in ("50% 50%" if pos == "center" else pos).split())
+    return tuple(float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
+
+
+def face_box(photo_uri, box_w, box_h, top=0, about=None, pos=None):
     """(x1, y1, x2, y2) on the canvas of the face in a photo drawn at (0, top) as box_w x box_h with object-fit cover
-    and the crop the templates use, or None."""
+    and the crop the templates use (or `pos`, the position the card drew), or None."""
     from urllib.parse import unquote, urlparse
     path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
     if not path or not Path(path).exists():
@@ -194,10 +278,30 @@ def face_box(photo_uri, box_w, box_h, top=0, about=None):
     iw, ih = dims
     scale = max(box_w / iw, box_h / ih)
     dw, dh = iw * scale, ih * scale
-    px, py = (float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
+    px, py = _where(photo_uri, box_w, box_h, about, pos)
     ox, oy = (box_w - dw) * px, (box_h - dh) * py
     cx, cy, r = ox + fx * dw, top + oy + fy * dh, fw * dw / 2
     return (cx - r, cy - r * 1.3, cx + r, cy + r * 1.3)
+
+
+# The detector is a skin mask: a head with ears and neck reads 0.7 to 0.8 of the frame on portraits that show the whole face
+# (Jensen Huang's, viewed on the cards, 2 Dec 2026), so the finding's 60% would refuse most of them. At 0.9 the head fills the
+# frame edge to edge: the case is a torso with the head cut off (2026-12-02-0159-1, a leader's photo whose crop band landed on a
+# jacket and a microphone) or a face cut to eyes and nose.
+FACE_FILLS = 0.9
+
+
+def face_share(photo_uri, box_w, box_h, about=None, pos=None):
+    """The detected head's width as a share of the frame it is drawn in (0 when no head is found)."""
+    from urllib.parse import unquote, urlparse
+    path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
+    if not path or not Path(path).exists():
+        return 0.0
+    found, dims = focus.detect_face(path, widest=1.0), focus.jpeg_size(path)  # 1.0: a head that fills the photo is the case
+    if not found or not dims:
+        return 0.0
+    scale = max(box_w / dims[0], box_h / dims[1])
+    return found[2] * dims[0] * scale / box_w
 
 
 SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that means a face or neck sits under it
@@ -206,7 +310,7 @@ SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that mean
 LETTERING = re.compile(r"\b(signs?|signage|plaques?|billboards?|banners?|nameplates?|marquees?|placards?|lettering)\b", re.I)
 
 
-def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
+def skin_under(photo_uri, box, box_w, box_h, top=0, about=None, pos=None):
     """The share of skin-toned pixels of the photo under a canvas box (x1, y1, x2, y2), the photo drawn at (0, top) as
     box_w x box_h with object-fit cover and the templates' crop. 0 when the photo cannot be read. The face detector
     finds no head in half the portraits (Kristen Michal's chin under the headline passed, audit 2026-12-01); skin under
@@ -225,7 +329,7 @@ def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
     mask = focus.skin_mask(raw, w, h)
     scale = max(box_w / iw, box_h / ih)
     dw, dh = iw * scale, ih * scale
-    px, py = (float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
+    px, py = _where(photo_uri, box_w, box_h, about, pos)
     ox, oy = (box_w - dw) * px, top + (box_h - dh) * py
     x1, y1, x2, y2 = box
     n = k = 0
@@ -239,25 +343,36 @@ def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
 
 
 def photo_text_problems(m, story, layout):
-    """Type over a face or over lettering on a full-bleed photo card."""
+    """Type over a face or over lettering on a full-bleed photo card, and a face cropped to eyes and nose."""
     a = (story or {}).get("_assets") or {}
     if layout != "photo" or not a.get("photo"):
         return []
     from . import feedlayouts as FL
-    ph = FL.photo_box(story, a)[0]
-    # the cover sets its type under the photo, on ink; only large type that reaches into the photo's box can cover a face
-    big = [t for t in m["text"] if t.get("fs", 0) >= 60 and t["y1"] < ph]
-    if not big:
-        return []
-    box = (min(t["x1"] for t in big), min(t["y1"] for t in big), max(t["x2"] for t in big), max(t["y2"] for t in big))
+    ph, pos = FL.photo_box(story, a)
+    about = {"person": story.get("person"), "photo_file": story.get("photo_file") or a.get("file", "")}
     out = []
-    if a.get("kind") == "person":
-        about = {"person": story.get("person"), "photo_file": story.get("photo_file") or a.get("file", "")}
-        share = skin_under(a["photo"], box, 1080, ph, 0, about)
-        if share > SKIN_UNDER_TEXT:
-            out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
-    if LETTERING.search(a.get("file", "") or ""):
-        out.append(f"text over lettering: the photo is a sign ({a.get('file')!r})")
+    # the cover sets its type under the photo, on ink; any text that reaches into the photo's box (the headline, the
+    # kicker; not the 22 px credit) is checked against the face the detector finds, whatever the photo is of: a crowd, a
+    # building's staff or a stand-in shows faces too (audit 2026-12-02: the kicker ran across a chin at y=723)
+    texts = [t for t in m["text"] if t.get("fs", 0) >= 24 and t["y1"] < ph]
+    if texts:
+        face = face_box(a["photo"], 1080, ph, 0, about, pos)
+        for t in texts:
+            if face and _hit((t["x1"], t["y1"], t["x2"], t["y2"]), face):
+                out.append(f"text over the face: {t['t']!r}")
+                break
+        big = [t for t in texts if t.get("fs", 0) >= 60]
+        if big and a.get("kind") == "person":
+            box = (min(t["x1"] for t in big), min(t["y1"] for t in big), max(t["x2"] for t in big), max(t["y2"] for t in big))
+            share = skin_under(a["photo"], box, 1080, ph, 0, about, pos)
+            if share > SKIN_UNDER_TEXT:
+                out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
+        if LETTERING.search(a.get("file", "") or "") and big:
+            out.append(f"text over lettering: the photo is a sign ({a.get('file')!r})")
+    # only where a face is the subject: the detector is a skin mask, so a beige hall or a textile reads as a head
+    # filling the frame (2026-11-26-1446-10 airport gates 1.13, 1830-3 textile 1.16)
+    if (a.get("kind") == "person" or story.get("_leader")) and face_share(a["photo"], 1080, ph, about, pos) > FACE_FILLS:
+        out.append("the face fills the frame: a crop of eyes and nose is not a photo of the person")
     return out
 
 
@@ -273,6 +388,7 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None)
     m = measure(html, fmt)
     problems = layout_problems(m, fmt)
     if png is not None:
+        problems += edge_ink(png, fmt, m.get("bleed") or [])
         d = dead_space(png, fmt)
         if d > DEAD:
             problems.append(f"empty band {d:.0%} of the canvas deep")

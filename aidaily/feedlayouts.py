@@ -18,7 +18,7 @@ off the card, and the card is type, brief or number instead. Kerem, 2026-11-27: 
 court ruling, and half the card empty.
 
 choose() returns the first layout that fits and differs from the previous post's. Every photo on a card is
-credited on it. Text keeps FEED_SAFE px from the sides and FEED_SAFE_Y from top and bottom: the profile grid crops a 4:5
+credited on it. Text keeps FEED_SAFE px from the sides and FEED_SAFE_Y from the top and FEED_SAFE_B from the bottom: the profile grid crops a 4:5
 post to 3:4 (about 34 px a side) and Instagram draws its tag button in the bottom left. The 9:16 numbers are templates.REEL_SAFE_*, shared
 with the Reels (reelcard.py).
 """
@@ -31,7 +31,8 @@ from . import entities, focus, people, scenes
 from . import templates as T
 
 FEED_SAFE = 72  # left and right: the 3:4 grid crop takes about 34 px a side
-FEED_SAFE_Y = 64  # top and bottom: the feed shows a 4:5 post whole; the full-photo card has always sat at 64
+FEED_SAFE_Y = 64  # top: the feed shows a 4:5 post whole; the full-photo card has always sat at 64
+FEED_SAFE_B = 72  # bottom: Instagram's tag button sits low left, and the scorecard rule is 72 on every edge but the top (gate.EDGE)
 W, H = 1080, 1350
 NAMES = ("split", "place", "number", "photo", "type", "brief")
 FONT_DIR = Path(__file__).resolve().parent.parent / "assets-site" / "fonts"
@@ -425,10 +426,17 @@ def _img(uri, w, h, about=None, extra=""):
 # A word too long for the column even at the floor (a German compound, a 13-digit figure) breaks inside itself instead,
 # at a size that splits it over two lines at most: it shrank the whole headline to 40 px and still ran off the card.
 # The floor never exceeds data-max (a 38 px report was set at 39).
-FIT = """<script>document.fonts.ready.then(()=>{document.querySelectorAll('[data-fill]').forEach(h=>{
+# A figure (data-figure, set on one line) steps down until it fits its column: the character-count estimate put "$400M"
+# at 275 px, 943 px wide in a 936 px column, and the M wrapped under the $400 (render of 2 Dec 2026).
+# A column with bottom padding (the detail and sources slides: 72 px) counts only its content box: scrollHeight
+# includes the padding, so the report ran into the bottom margin and the end slide's button ended at y=1339 of 1350
+# (audit 2026-12-02, 0318-1) while "fitting".
+FIT = """<script>document.fonts.ready.then(()=>{document.querySelectorAll('[data-figure]').forEach(f=>{let s=parseFloat(getComputedStyle(f).fontSize);
+while(f.scrollWidth>f.clientWidth+1&&s>80){s-=4;f.style.fontSize=s+'px'}});document.querySelectorAll('[data-fill]').forEach(h=>{
 const col=h.closest('[data-col]');if(!col)return;const most=+(h.dataset.lines||99);
 const lines=()=>Math.round(h.getBoundingClientRect().height/parseFloat(getComputedStyle(h).lineHeight));
-const fits=()=>col.scrollHeight<=col.clientHeight+1&&h.scrollWidth<=h.clientWidth+1&&(!h.dataset.lines||lines()<=most);
+const room=()=>col.getBoundingClientRect().bottom-(parseFloat(getComputedStyle(col).paddingBottom)||0)+1;
+const fits=()=>col.scrollHeight<=col.clientHeight+1&&[...col.children].every(c=>c.getBoundingClientRect().bottom<=room())&&h.scrollWidth<=h.clientWidth+1&&(!h.dataset.lines||lines()<=most);
 const search=()=>{let lo=Math.min(40,+h.dataset.max),hi=+h.dataset.max;while(hi-lo>1){const m=(lo+hi)>>1;h.style.fontSize=m+'px';fits()?lo=m:hi=m}return lo};
 let lo=search();h.style.fontSize=lo+'px';
 if(!fits()){const w=h.textContent.split(/\\s+/).reduce((a,b)=>b.length>a.length?b:a,''),s=document.createElement('span');
@@ -456,7 +464,7 @@ def place_card(story, brand=T.BRAND):
             + _mark()
             + f'<div data-portrait style="position:absolute;right:{FEED_SAFE}px;top:{top - 196}px;width:260px;height:260px;'
             f'border-radius:50%;overflow:hidden;border:6px solid {T.WHITE};background:{BG}">{_img(x["portrait"]["uri"], 248, 248, None)}</div>'
-            f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top + 30}px;bottom:{FEED_SAFE_Y}px;'
+            f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top + 30}px;bottom:{FEED_SAFE_B}px;'
             f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
             f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, [("Place", x["scene"]), (who, x["portrait"])])}</div>')
     return _dark_page(body)
@@ -483,7 +491,7 @@ def split_card(story, brand=T.BRAND):
             f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 62%,{BG} 100%)"></div>'
             + f'<div style="position:absolute;left:537px;top:0;width:6px;height:{ph}px;background:{BG}"></div>'
             + l1 + l2 + _mark()
-            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{ph + 30}px;bottom:{FEED_SAFE_Y}px;'
+            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{ph + 30}px;bottom:{FEED_SAFE_B}px;'
             f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
             f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, [(n1, s1), (n2, s2)])}</div>')
     return _dark_page(body)
@@ -692,7 +700,7 @@ def cover_card(story, brand=T.BRAND, band=None):
             f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 52%,{BG} 100%)"></div>'
             + _mark()
             + (f'<div style="position:absolute;left:{FEED_SAFE - 6}px;top:{ph - 142}px;display:flex">{badge}</div>' if badge else "")
-            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top}px;bottom:{FEED_SAFE_Y}px;'
+            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top}px;bottom:{FEED_SAFE_B}px;'
             f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
             f'{_headline_sans(title, big, lines=lines)}{_dk_foot(story, credit)}</div>')
     return _dark_page(body)
@@ -708,13 +716,13 @@ def text_cover(story, brand=T.BRAND, figure=""):
     visual = ""
     if figure:
         size = min(380 if len(figure) <= 3 else 340 if len(figure) == 4 else 290 if len(figure) == 5 else 230, int((W - 2 * FEED_SAFE) / (0.68 * max(len(figure), 1))))
-        visual = (f'<div data-text class="num" style="margin-top:10px;font-size:{size}px;font-weight:800;line-height:0.86;'
+        visual = (f'<div data-text data-figure class="num" style="margin-top:10px;white-space:nowrap;font-size:{size}px;font-weight:800;line-height:0.86;'
                   f'letter-spacing:-0.04em;color:{T.WHITE}">{T.e(figure)}</div>')
     elif badge:
         visual = f'<div style="display:flex;margin-top:6px">{badge}</div>'
     # with no visual the headline takes the room itself: larger, and up to six lines
     big, lines = (108 if figure else 96, 4) if visual else (150, 6)
-    body = (_mark() + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{FEED_SAFE_Y + 78}px;bottom:{FEED_SAFE_Y}px;'
+    body = (_mark() + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{FEED_SAFE_Y + 78}px;bottom:{FEED_SAFE_B}px;'
             f'display:flex;flex-direction:column">{visual}<div style="flex:1;min-height:24px"></div>{_kicker(story)}'
             f'<div style="height:22px"></div>{_headline_sans(title, big, lines=lines, floor=60)}{dek}'
             f'<div style="flex:1;min-height:24px"></div>{_dk_foot(story, [])}</div>')

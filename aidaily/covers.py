@@ -68,6 +68,11 @@ def _head():
 def key_number(hook, story):
     """The figure the cover can set large: the hook's own number ("29" from "29 SEATS UNOPPOSED"), else the headline's
     figure; "" when there is none."""
+    # the unit stays with the figure: "$400 MILLION" read "$400" (audit 2026-12-02, the 0906-1 cover set a bare $400 under a
+    # $400 million headline)
+    f = T.FIGURE.search(hook)
+    if f:
+        return T.short_figure(f.group(0).strip())
     m = re.search(r"[$€£]?\d[\d.,]*%?", hook)
     if m:
         return m.group(0)

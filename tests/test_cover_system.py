@@ -169,8 +169,9 @@ class LogoDedupe(unittest.TestCase):
                 paths.append((Path(d) / name).as_uri())
             s = story(d, company="Samsung")
             s["_assets"].update(logos=paths, logo_names=["Samsung", "Samsung Electronics", "Maxell"], logo_meta=[{}, {}, {}])
-            self.assertEqual(T.card_logos(s, s["_assets"]), [(paths[0], "Samsung"), (paths[2], "Maxell")])
-            self.assertEqual(FL._badge(s, s["_assets"]).count("data-badge"), 2)
+            # one badge, the story's own company (2e): Maxell is named in type only, whatever the headline says
+            self.assertEqual(T.card_logos(s, s["_assets"]), [(paths[0], "Samsung")])
+            self.assertEqual(FL._badge(s, s["_assets"]).count("data-badge"), 1)
             self.assertEqual(T.logo_hash(paths[0]), T.logo_hash(paths[1]))
             self.assertNotEqual(T.logo_hash(paths[0]), T.logo_hash(paths[2]))
 

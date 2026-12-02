@@ -96,7 +96,9 @@ class SportAndPremisesPhotos(unittest.TestCase):
     def test_an_italian_preposition_is_not_dell(self):
         self.assertEqual(entities.foreign_brand("Accademia di Firenze, veduta sul cortile dell'accademia.jpg", "Florence court orders Netflix"), "")
         self.assertEqual(entities.foreign_brand("Dell's new campus.jpg", "Florence court orders Netflix"), "Dell")
-        self.assertEqual(photo_problems(post("2026-12-01-1111-1")), [])
+        # the point is the brand: the Florence museum under a Florence court story is no longer fine on the whole (the file
+        # names "Firenze", the story "Florence": no whole-word name in common, audit 2026-12-02 2f), but never as Dell
+        self.assertEqual([x for x in photo_problems(post("2026-12-01-1111-1")) if "shows nothing the headline or dek names" not in x], [])
 
     def test_a_wrong_person_still_holds_on_sport(self):
         p = post("2026-11-28-1657-1", photo_file="Thomas frank 2012.jpg", photo_kind="person", person="")

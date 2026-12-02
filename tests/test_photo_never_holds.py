@@ -78,7 +78,10 @@ class FalsePositives(Tmp):
                   photo_file="Artefacts at Tokyo Stock Exchange (13864).jpg", photo_kind="place", credit=BY,
                   venue="Tokyo Stock Exchange")
         self.assertEqual(desk.audit(self.post(**kw)), [])
-        self.assertEqual(desk.audit(self.post(**dict(kw, venue=""))), [])
+        # the country is no longer enough on its own: without the writer's venue the file shares no name with the story
+        # (2f; a Melbourne skyline went out on an RBA story the same way), so the photo drops and the card is type
+        bare = desk.audit(self.post(**dict(kw, venue="")))
+        self.assertTrue(bare and desk.photo_only(bare) and not any("japan" in x.lower() for x in bare), bare)
         held = desk.audit(self.post(**dict(kw, headlines=["Buffett's $6 billion Korea bet returns more than 500% on average"], venue="")))
         self.assertTrue(any("Tokyo" in x for x in held))
 

@@ -1547,14 +1547,14 @@ def audit(post):
     # a leader's photo stands for the company only when the headline names that company and no one else (leaders.py)
     ld = post.get("leader")
     if pf and ld and (post.get("person") or not R.T.in_headline(ld.get("company", ""), head_.lower())
-                      or leaders.for_story({"headline": head_, "company": post.get("company", "")})[0] != ld.get("name")):
+                      or leaders.for_story({"headline": head_, "company": post.get("company", ""), "dek": post.get("dek", "")})[0] != ld.get("name")):
         photo_problem(f"photo of {ld.get('name')} as the face of {ld.get('company')}, which the headline does not name alone")
     # any photo of a named person: the story must not give that surname to someone else (2 Dec 2026, Jensen Huang's
     # face over "firms tied to Alice Huang" went out on Instagram)
     face = (ld or {}).get("name") or (post.get("person") if post.get("photo_kind") == "person" else "")
     if pf and face and len(face.split()) >= 2:
-        other = E.namesake(face.split()[0], face.split()[-1], ". ".join([head_, post.get("dek", ""), post.get("body", "")]),
-                           name_words=face.split())
+        first_, last_, _ = E.split_name(face)  # "Donald Trump Jr." is Trump, not "Jr."
+        other = E.namesake(first_, last_, ". ".join([head_, post.get("dek", ""), post.get("body", "")]), name_words=face.split())
         if other:
             photo_problem(f"photo of {face}, but the story names {other}")
     if pf and post.get("photo_kind") == "person" and not post.get("person") and not ld \
@@ -1612,9 +1612,22 @@ def audit(post):
     if pf and not scene and (E.NOT_PHOTO.search(pf) or E.NATURE.search(pf) or E.ART.search(pf) or E.EVENT.search(pf)
                              or (not post.get("person") and E.CROWD.search(pf))):
         photo_problem(f"photo {pf!r} is not a news photo of the subject")
-    if pf and post.get("person") and post["person"].split()[-1].lower() not in (
-            head_ + " " + post.get("dek", "") + " " + post.get("body", "")).lower():
+    # whole words, never a substring: "un" of Kim Jong Un sits in "under", "ng" of Leo Ng in every "-ing" (2 Dec 2026)
+    if pf and post.get("person") and not E.surname_named(post["person"], head_ + " " + post.get("dek", "") + " " + post.get("body", "")):
         photo_problem(f"photo of {post['person']}, who the text does not name")
+    # a face is shown only for a person the cover headline itself names: a reader sees the face and the headline, not the
+    # report (2026-12-01-1359-1: Kristen Michal's face under "Estonia closes its Friendship Bridge", named only in the body)
+    if pf and post.get("person") and post.get("photo_kind") == "person" and not ld \
+            and not E.surname_named(post["person"], post.get("cover") or head_):
+        photo_problem(f"photo of {post['person']}, whom the cover headline does not name")
+    # the photo must share a whole-word name with the headline or dek (photofit), unless it is a vetted scene or a person's
+    # portrait (checked above): "The bank building facade.jpg" on "West Bank villages", a Melbourne skyline on the RBA, 2 Dec 2026
+    if pf and post.get("photo_kind") in ("company", "place") and not ld and post.get("topic") != "Sport" and not own_venue:
+        from . import photofit
+        known = [post.get("company") or "", post.get("venue") or "", post.get("person") or "", *(post.get("orgs") or []),
+                 *(post.get("logo_names") or [])]
+        if not photofit.depicts(pf, head_ + ". " + (post.get("dek") or ""), known):
+            photo_problem(f"photo {pf!r} shows nothing the headline or dek names")
     if post.get("topic") == "Sport" and pf and E.foreign_team(pf, head_ + " " + post.get("body", "") + " " + post.get("dek", "")):
         photo_problem(f"photo file names {E.foreign_team(pf, head_ + ' ' + post.get('body', ''))}, a team the article does not name")
     if post.get("photo_file") and not post.get("credit"):
@@ -1630,6 +1643,8 @@ def audit(post):
     # E027/E028: where each picture came from is stored with the post and must be the credit that is drawn
     if growth("photo_meta"):
         problems += [PhotoProblem(x) for x in photometa.check_post(post)]
+        # what Commons says now about the files drawn (refresh_truth), not the credit string the record carries
+        problems += [PhotoProblem(x) for x in photometa.truth_problems(post)]
     if growth("logo_gate"):
         problems += photometa.logo_problems(post)
     # the credit line must be the card photo's own: a second lookup once paired one photo with another's credit
@@ -2443,6 +2458,20 @@ def _market_rows(m, keys, today, every=False, max_days=10):
     return rows, used
 
 
+def _close_asof(m, keys):
+    """{series key: ISO date of the print each close row shows}: kept in the record so the dating of every row can be audited
+    (scorecard 3d). The ECB deposit rate's date is the day it took effect."""
+    from . import markets
+    out = {}
+    for k in keys:
+        st = None if k == "dfr" else markets.stat(m, k)
+        if k == "dfr":
+            out[k] = ((m or {}).get("dfr") or {}).get("since")
+        elif st:
+            out[k] = st[2]
+    return out
+
+
 def _close_rows(m, today, every=False, max_days=10):
     """(fx rows, fx keys, rates-and-energy rows, keys) of the close. The ECB deposit rate leads the second group as a
     standing row; its date cell reads "since 16 Sep", the day the rate took effect."""
@@ -2505,6 +2534,47 @@ def chart_history(days=90):
     return out
 
 
+CHART_REPEAT_DAYS = 7  # a series is not charted again inside this many days unless its last point has moved
+_CHART_LAST = re.compile(r"to (?P<value>\S+) \u00b7 (?P<date>\d{1,2} \w{3} \d{4})\.?$")
+
+
+def chart_last_points(m, days=CHART_REPEAT_DAYS):
+    """{series key: (date, value)} of the last point of every chart posted (carousel or Sunday story) in the past `days`.
+    Audit 2026-12-02: the 1 Dec carousel charted natural gas to $3.30 on 24 Nov, the same last point as the Sunday story of 29 Nov
+    and the 27 Nov carousel: three posts of one picture. A post records its own last point (chart_last); older posts are read
+    back from their alt text ("to $3.30 · 24 Nov 2026"), and a Sunday chart story, which kept no figures, from the series
+    itself: its last print dated on or before the day it was posted."""
+    from . import markets
+    cut = (now() - timedelta(days=days)).isoformat()
+    by_name = {markets.SERIES[k][0]: k for k in CHART_KEYS}
+    out = {}
+    for p, _ in posts():
+        if not str(p.get("id", "")).endswith(("-data", "-chart")) or p.get("status") == "held":
+            continue
+        at = p.get("published") or p.get("created") or ""
+        if not at or at <= cut:
+            continue
+        k, last = p.get("series"), p.get("chart_last")
+        if last:
+            got = (last["date"], last["value"])
+        else:
+            alt = (p.get("alts") or [""])[0]
+            hit = _CHART_LAST.search(alt.rstrip(". ") + ".")
+            if hit and k in markets.SERIES:
+                try:
+                    got = (datetime.strptime(hit["date"], "%d %b %Y").date().isoformat(), None)
+                except ValueError:
+                    continue
+            else:  # a Sunday chart story: no figures kept; the series' own print as of the day it ran
+                prior = [q for q in (((m or {}).get("series") or {}).get(k) or []) if q[0] <= at[:10]]
+                if not prior:
+                    continue
+                got = (prior[-1][0], prior[-1][1])
+        if k in by_name.values() and (k not in out or at > out[k][2]):
+            out[k] = (got[0], got[1], at)
+    return {k: (d, v) for k, (d, v, _) in out.items()}
+
+
 def _chart_pick(m, span=66, max_age=10):
     """(score, key, points, first, last, pct) of the chart to draw, or None. Every day a different series (Kerem,
     1 Dec 2026, after natural gas ran on 27 Nov and 1 Dec): the fresh series charted longest ago goes first, one never
@@ -2512,10 +2582,15 @@ def _chart_pick(m, span=66, max_age=10):
     against a price's percent: 0.25 points of yield ranks with a 5% price move."""
     from . import markets
     last = chart_history()
+    shown = chart_last_points(m)
     best, best_key = None, None
     for k in CHART_KEYS:
         pts = ((m or {}).get("series") or {}).get(k) or []
         if not pts or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age or not markets.is_fresh(k, pts[-1][0], now().date()):
+            continue
+        # the same picture inside a week is a repeat, whatever the series' turn: a last point already charted (same print date,
+        # and the same value when the earlier post kept it) waits for a new print
+        if k in shown and shown[k][0] == pts[-1][0] and shown[k][1] in (None, pts[-1][1]):
             continue
         # three months by date, not by count: a weekly series (US gasoline) has 66 prints in over a year, and the card
         # says "3 months"
@@ -2553,7 +2628,7 @@ def _s_chart(day, label):
     _, k, pts, a, b, pct = best
     name, move, first, last = _chart_text(k, pts, a, b, pct)
     return [_queue_story(f"{day}-chart", R.T.story_chart(name, pts, first, last, move, "3 months", label, _market_source([k])),
-                         f"Chart: {name}", series=k)]
+                         f"Chart: {name}", series=k, chart_last={"date": pts[-1][0], "value": pts[-1][1]})]
 
 
 # The data carousel: the close and the chart on the grid, where they outlive the 24-hour stories. One a weekday at
@@ -2640,7 +2715,8 @@ def data_carousel():
     post = {"id": pid, "kind": "data", "batch": pid, "n": 1, "created": t.isoformat(timespec="seconds"),
             "tier": "instagram", "status": "queued", "publish_after": when.isoformat(timespec="seconds"), "render_version": R.T.RENDER_VERSION,
             "cards": ["chart.jpg", "close.jpg"], "caption": "\n".join(lines), "urls": [], "headlines": [head_],
-            "topic": "Markets", "series": k, "story": "",
+            "topic": "Markets", "series": k, "story": "", "chart_last": {"date": pts[-1][0], "value": pts[-1][1]},
+            "asof": _close_asof(m, keys),
             "alts": [f"Line chart of {name} over three months: {move}, from {first} to {last_}.",
                      f"{head_}: " + "; ".join(f"{n} {v}, {c}" for _, rows in groups for n, v, c, _ in rows) + "."]}
     if held:  # no safer layout for a table of official prints: the carousel is held, and the day goes without it
@@ -3484,11 +3560,7 @@ def queue(day_dir, batch=None, render=True):
                 "photo_kind": s.get("_assets", {}).get("kind", ""),
                 "logo_meta": s.get("_assets", {}).get("logo_meta", [])}
         # the file the credit belongs to, and what Commons says about it, kept so the audit can read it back
-        meta = photometa.build(post["credit_file"] or post["photo_file"], post["credit"])
-        if meta:
-            post["photo_meta"] = meta
-        for ph in post.get("photos") or []:
-            ph["meta"] = photometa.build(ph.get("file"), ph.get("credit"))
+        photometa.seal(post, MEDIA / out.name if render else None)
         ctas += bool(cta)
         # newsroom diff (growth.source_diff): where the outlets differ on a figure, exported for the writer and editors
         # and shown on the article; a story with a verified difference also gets its share card. Never fails the post.
@@ -4976,6 +5048,7 @@ def reaudit_held(t=None, dry=False):
         if any(u in live for u in p.get("urls") or []):
             continue
         try:
+            photometa.refresh_truth(p, MEDIA / p["id"])
             problems = without_photo(p, path, audit(p), dry=dry)
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
@@ -5303,6 +5376,7 @@ def _publish(client, dry):
             continue
         if check_video(post):
             _save(path, post)
+        photometa.refresh_truth(post, MEDIA / post["id"])  # Commons again, at the moment of publishing
         problems = without_photo(post, path, audit(post), dry=dry)
         if problems:
             post.update(status="held", held=problems)
