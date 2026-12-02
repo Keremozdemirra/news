@@ -1006,10 +1006,11 @@ LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
 
 
 def card_html(p, photo=None):
-    """The share card as a page in post design v3 (templates.py): the grey field, the wordmark on its black tab, one ink line
+    """The share card as a page in post design v3 (templates.py): white paper, the wordmark on its ink tab, one ink line
     across the card with the article photo in a hard-edged window standing on it, the cover headline in Newsreader beside
     the photo, the site under the line. Without a photo the headline takes the full width. The fonts are read from the
     files, as this page is rendered from disk."""
+    from . import entities
     from . import templates as T
     head = T.cover_title({"cover": p.get("cover"), "headline": p["headlines"][0]})
     ph_w = 440 if photo else 0

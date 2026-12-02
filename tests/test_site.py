@@ -284,6 +284,15 @@ class ShareCardDark(unittest.TestCase):
         h = site.card_html({k: v for k, v in self.P.items() if k != "cover"})
         self.assertIn("every qualifier", h)
 
+    def test_a_preview_with_a_photo_carries_its_credit(self):
+        # the image travels wherever the link is shared, so the licence's credit travels with it (2 Dec 2026). The render
+        # baseline caught this path raising a NameError before any test drew a preview with a photo
+        p = dict(self.P, credit="Photo: Jane Doe, CC BY 4.0, via Wikimedia Commons", photo_file="Jane Doe 2024.jpg", photo_kind="person")
+        h = site.card_html(p, photo="/tmp/no-such-photo.jpg")
+        self.assertRegex(h, r'<div class="c" data-credit>[^<]*Jane Doe, CC BY 4\.0[^<]*</div>')
+        self.assertNotIn("data-credit", site.card_html(p))                                                   # no photo on the card: no credit
+        self.assertNotIn("data-credit", site.card_html(dict(p, credit=""), photo="/tmp/no-such-photo.jpg"))  # nothing to credit
+
 
 class CorrectionLinks(unittest.TestCase):
     def test_a_correction_to_a_story_never_published_has_no_dead_link(self):
