@@ -131,5 +131,22 @@
  },
  "status": "web",
  "published": "2026-12-02T11:22:38+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "id": "18079635998479896",
+   "url": "https://www.threads.com/@boardread/post/DgdC9O9G9TB",
+   "at": "2026-12-02T17:04:20+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17986212165145882"
+   }
+  },
+  "facebook": {
+   "id": "1508957942295455_122103329697564316",
+   "url": "https://www.facebook.com/1508957942295455_122103329697564316",
+   "at": "2026-12-02T17:04:41+00:00",
+   "format": "link"
+  }
+ }
 }
