@@ -409,13 +409,14 @@ class Floor(Fixtures):
             self.web(pid, f"Story {pid} about its company", score)
         self.assertEqual(self.ids(), ["c", "d"])
 
-    def test_a_typographic_story_is_as_good_as_any_and_a_stock_scene_is_not(self):
+    def test_a_type_cover_and_a_stock_scene_are_not_offered(self):
+        # the owner, 2 Dec 2026 (2026-12-02-0900-1): a type cover with two logo badges is "a very bad post"; main allows only
+        # IG_COVER_LAYOUTS on the feed until the new covers ship, so the typographic 11.0 waits and the photo story goes
         self.web("p", "Story p about its company", 9.0)
         self.post("t", "Story t about another firm", status="web", hours=2, score=11.0, published=ago(hours=2), layout="type", photos=[],
                   photo_file="", photo_kind="", gate_version=desk.gate_version(), company="Co t", person="")
         self.web("s", "Story s about a stock scene", 12.0, photo_kind="scene")
-        self.assertEqual(self.ids(), ["p", "t"])
-        self.assertEqual(max(desk.feed_fill_candidates(), key=lambda r: r[0]["score"])[0]["id"], "t")   # the typographic 11.0 before the 9.0
+        self.assertEqual(self.ids(), ["p"])
 
     def test_the_slot_may_take_a_story_up_to_twelve_hours_old(self):
         self.web("a", "Story a about its company", 9.5, hours=11)

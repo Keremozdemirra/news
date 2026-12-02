@@ -198,7 +198,9 @@ class Queue(Tmp):
         self.assertEqual(desk.reaudit_held(), [])
         self.assertEqual(json.loads(path.read_text())["status"], "held")
 
-    def test_a_post_whose_words_fail_only_the_copy_check_goes_to_the_web_tier_with_that_reason(self):
+    def test_a_post_whose_words_fail_only_the_copy_check_is_not_carried_by_instagram_and_names_the_reason(self):
+        # since main's accuracy audit (2 Dec 2026) a body defect such as a lowercase sentence start is held on the site too,
+        # so the post is not published; it must still leave the Instagram tier with the real reason
         m, s = story(1)
         m["score"] = s["score"] = 9.9
         s["topic"] = "Tech"
@@ -206,8 +208,9 @@ class Queue(Tmp):
                               "plan so far, a decision a court blocked once.\n\nSource: Outlet 1")
         (path,) = desk.queue(self.day([(m, s)]), batch="b", render=False)
         got = json.loads(path.read_text())
-        self.assertEqual((got["status"], got["tier"]), ("web", "web"))
+        self.assertEqual((got["status"], got["tier"]), ("held", "web"))
         self.assertTrue(got["web_reason"].startswith("copy check: body: sentence opens in lowercase"), got["web_reason"])
+        self.assertTrue(got["held"][0].startswith("body: lowercase start"), got["held"])
         self.assertNotIn("unrendered", got)
 
     def test_a_clean_story_is_queued_for_instagram_as_before(self):
