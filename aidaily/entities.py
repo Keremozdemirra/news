@@ -37,7 +37,9 @@ AI_MADE = re.compile(r"ai[- ]generated|generated (by|with|using) (an? )?(ai|arti
                      r"\bflux\b|\bimagen\b|firefly|\bai art\b|ai-art|artificial intelligence art|text-to-image", re.I)
 AGENCIES = re.compile(r"getty|shutterstock|reuters|associated press|\bap photo|afp|alamy|bloomberg|epa\b|imago|\bdpa\b|"
                       r"pa media|pa images|xinhua|kyodo|anadolu|nurphoto|wireimage|tass\b|picture-alliance|picture alliance|"
-                      r"keystone|sipa\b|abaca|zuma", re.I)
+                      r"keystone|sipa\b|abaca|zuma|\bupi\b|corbis|\brex features|rex/shutterstock|ullstein|mirrorpix|magnum photos|"
+                      r"newscom|\banp\b|belga|\befe\b|\bansa\b|europa press|yonhap|jiji|scanpix|\baap\b|\bafp\b|"
+                      r"agence france|press association|\bpa wire|cover images|redux|contrasto|sygma|gamma-rapho|polaris images", re.I)
 
 
 def licence_url(lic):
@@ -81,6 +83,17 @@ def _get(url, raw=False):
 
 def _slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def cache_name(filename):
+    """The cache file a Commons file is downloaded to. Two long titles sharing their first 80 letters used to share one
+    file, so the second card would have drawn the first's picture under its own credit; a name that is cut carries a
+    hash of the whole title."""
+    slug = _slug(filename)
+    if len(slug) <= 80:
+        return f"img-{slug}.jpg"
+    import hashlib
+    return f"img-{slug[:70].rstrip('-')}-{hashlib.sha1(filename.encode()).hexdigest()[:8]}.jpg"  # noqa: S324 (a name, not security)
 
 
 def _fold(text):
@@ -250,7 +263,7 @@ def _commons_info(filename, width=None):
     extra = f"&iiurlwidth={width}" if width else ""
     t = urllib.parse.quote("File:" + filename)
     pages = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo"
-                 f"&iiprop=url|size|extmetadata|metadata{extra}&titles={t}")["query"]["pages"]
+                 f"&iiprop=url|size|sha1|extmetadata|metadata{extra}&titles={t}")["query"]["pages"]
     return list(pages.values())[0]["imageinfo"][0]
 
 
@@ -302,22 +315,41 @@ def archive_label(kind, topic=""):
     return "Archive photo, not from this event."
 
 
-def photo_ok(info):
-    """(ok, credit). Reuse needs a free licence and no agency in author, credit or EXIF copyright."""
+def photo_verdict(info):
+    """(ok, credit, why, creator, licence) for one Commons imageinfo: reuse needs a free licence and no agency in author,
+    credit, attribution or EXIF copyright. `why` names the rule that failed (empty when ok); creator and licence are what
+    Commons says now, whether or not the file passes, so a stored credit can be compared with them (photometa.truth)."""
     meta = info.get("extmetadata", {})
-    lic = meta.get("LicenseShortName", {}).get("value", "")
+    lic = meta.get("LicenseShortName", {}).get("value", "").strip()
     artist = strip_label(re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")))
     exif = " ".join(str(m.get("value", "")) for m in (info.get("metadata") or []) if m.get("name") in ("Copyright", "Artist"))
     credit_line = re.sub(r"<[^>]+>", "", meta.get("Credit", {}).get("value", ""))
+    attribution = re.sub(r"<[^>]+>", "", meta.get("Attribution", {}).get("value", ""))
     terms = " ".join(meta.get(k, {}).get("value", "") for k in ("License", "UsageTerms", "LicenseUrl"))
     cats = re.sub(r"<[^>]+>", "", meta.get("Categories", {}).get("value", ""))
-    if (not OK_LICENCES.match(lic.strip()) or US_ONLY.search(terms) or US_ONLY_CAT.search(cats) or re.search(r"\b(SA|NC|ND)\b", lic)
-            or AGENCIES.search(" ".join((artist, exif, credit_line)))):
-        return False, ""
-    said = " ".join(re.sub(r"<[^>]+>", " ", meta.get(k, {}).get("value", "")) for k in ("ImageDescription", "ObjectName", "Categories"))
-    if AI_MADE.search(said):
-        return False, ""
-    return True, f"Photo: {creator(artist) or 'Wikimedia Commons'}, {lic.strip()}, via Wikimedia Commons"
+    who = creator(artist) or "Wikimedia Commons"
+    why = ""
+    if re.search(r"\b(SA|NC|ND)\b", lic) or re.search(r"(?i)by-(sa|nc|nd)\b", lic):
+        why = f"licence {lic!r} is ShareAlike, NonCommercial or NoDerivatives"
+    elif not OK_LICENCES.match(lic):
+        why = f"licence {lic!r} is not CC0, public domain or CC BY"
+    elif US_ONLY.search(terms) or US_ONLY_CAT.search(cats):
+        why = "public domain in the United States only"
+    elif AGENCIES.search(" ".join((artist, exif, credit_line, attribution))):
+        why = "agency photo"
+    else:
+        said = " ".join(re.sub(r"<[^>]+>", " ", meta.get(k, {}).get("value", "")) for k in ("ImageDescription", "ObjectName", "Categories"))
+        if AI_MADE.search(said):
+            why = "made by AI"
+    if why:
+        return False, "", why, who, lic
+    return True, f"Photo: {who}, {lic}, via Wikimedia Commons", "", who, lic
+
+
+def photo_ok(info):
+    """(ok, credit). Reuse needs a free licence and no agency in author, credit or EXIF copyright."""
+    ok, credit, _, _, _ = photo_verdict(info)
+    return ok, credit
 
 
 LOGO_SOURCES_FILE = Path(__file__).resolve().parent / "logo_sources.json"
@@ -816,11 +848,40 @@ _NAME_TITLES = {"ceo", "chief", "president", "chairman", "chairwoman", "chair", 
                 "minister", "premier", "judge", "justice", "general", "gen", "king", "queen", "prince", "princess", "pope"}
 
 
+SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
+_SUFFIX = r"(?:Jr|Sr|JR|SR|II|III|IV)\b\.?"
+# a word after a surname that makes a company, product or place of it, not a given name ("Trump Media", "Trump Tower")
+_SURNAME_NOUNS = {"media", "account", "accounts", "tower", "towers", "organization", "organisation", "foundation", "group",
+                  "university", "hotel", "hotels", "golf", "tariff", "tariffs", "administration", "family", "trust", "card",
+                  "gold", "brothers", "company", "corp", "inc", "industries", "mobile", "kennedy", "airlines", "bank",
+                  "holdings", "capital", "partners", "motors", "labs", "foods", "hospital", "stadium", "school", "hall"}
+_NOT_GIVEN = _NAME_TITLES | {"jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec",
+                             "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "january",
+                             "february", "march", "april", "june", "july", "august", "september", "october", "november",
+                             "december", "said", "says", "will", "has", "had", "was", "is"}
+
+
+def split_name(name):
+    """(first, last, suffix) of a person's name: "Donald Trump Jr." is ("Donald", "Trump", "Jr."), "Kim Jong Un" is
+    ("Kim", "Un", ""). The surname is the last word that is not a generational suffix."""
+    words = (name or "").split()
+    suffix = words.pop() if len(words) > 2 and words[-1].rstrip(".").lower() in SUFFIXES else ""
+    return (words[0] if words else ""), (words[-1] if words else ""), suffix
+
+
 def namesake(first, last, text, name_words=()):
-    """The other person's name ("Alice Huang") when `text` puts a different given name before the surname `last` and
-    never names `first last` itself, else ''. A possessive, a title or a company before the surname ("Nvidia's Huang",
+    """The other person's name ("Alice Huang") when `text` puts a different given name before the surname `last`, puts a
+    given name after it ("Huang Wei", surname first), or names only the Junior or Senior ("Donald Trump Jr."), and never
+    names `first last` itself, else ''. A possessive, a title or a company before the surname ("Nvidia's Huang",
     "CEO Huang") points at the same person."""
     text = text or ""
+    words = {w.lower().rstrip(".") for w in name_words}
+    # a Junior or Senior is another person than the one who shares their name; "Trump Jr. said" is no mention of the father
+    if not words & SUFFIXES:
+        mine = list(re.finditer(rf"\b{re.escape(first)}\s+(?:[A-Z]\.\s+)?{re.escape(last)}\b(?!\s*,?\s+{_SUFFIX})", text))
+        juniors = list(re.finditer(rf"\b(?:{re.escape(first)}\s+(?:[A-Z]\.\s+)?)?{re.escape(last)}\s*,?\s+({_SUFFIX})", text))
+        if juniors and not mine:
+            return f"{first} {last} {juniors[0].group(1).rstrip('.')}."
     if re.search(rf"\b{re.escape(first)}\s+(?:[A-Z]\.\s+)?{re.escape(last)}\b", text):
         return ""
     for m in re.finditer(rf"\b([A-Z][a-z][\w'’-]*)\s+{re.escape(last)}\b", text):
@@ -835,7 +896,36 @@ def namesake(first, last, text, name_words=()):
         if re.search(rf"\b{re.escape(word)}\b(?!\s+{re.escape(last)})", text):
             continue
         return f"{word} {last}"
+    # surname first ("Huang Wei, Nvidia supplier, is arrested", "Huang Xin charged"): a capitalised word straight after the
+    # surname that the text never uses on its own is a given name, and the surname is theirs, not the face's
+    for m in re.finditer(rf"\b{re.escape(last)}\s+([A-Z][a-z][\w'’-]*)\b", text):
+        word = m.group(1)
+        low = word.lower()
+        if (word == first or low in _SURNAME_NOUNS or low in _NOT_GIVEN or low in {w.lower() for w in name_words}
+                or BRANDS.fullmatch(word) or PLACES.fullmatch(low) or re.search(r"['’]s?$", word)
+                or re.search(rf"\b{re.escape(word)}\b(?!.{{0,3}}$)", text.replace(m.group(0), " ", 1))):
+            continue
+        return f"{last} {word}"
     return ""
+
+
+def surname_named(person, text):
+    """True when `text` names the person: the whole name, or the surname as a whole word. A surname of three letters or
+    fewer ("Un", "Ng", "Xi", "Li") counts only capitalised and whole, and a middle name or given name alone never counts:
+    the audit tested "un" inside "under" and "ng" inside every "-ing" (2 Dec 2026, Kim Jong Un, Leo Ng)."""
+    person, text = _fold(person), _fold(text)  # "Sánchez" in a headline is "Sanchez" in a file name, and the other way round
+    first, last, _ = split_name(person)
+    if not last:
+        return False
+    full = r"\s+".join(re.escape(w) for w in person.replace(".", " ").split())
+    if re.search(rf"(?<![\w]){full}(?![\w])", text.replace(".", " "), re.I):
+        return True
+    if len(last) <= 3:
+        # a short surname must be capitalised and whole; a longer name's other words ("Kim" for Kim Jong Un) may stand for it
+        return any(re.search(rf"(?<![\w]){re.escape(w)}(?![\w])", text)
+                   for w in [last] + [x for x in person.split()[:-1] if len(x) >= 3 and len(person.split()) >= 3
+                                      and x.rstrip(".").lower() not in SUFFIXES])
+    return bool(re.search(rf"(?<![\w]){re.escape(last)}(?![\w])", text, re.I))
 
 
 def foreign_brand(text, allow, own=""):
@@ -1470,7 +1560,7 @@ def _strongest(passed):
 
 
 def _fetched(info, credit, f):
-    p = CACHE / f"img-{_slug(f)[:80]}.jpg"
+    p = CACHE / cache_name(f)
     if not p.exists():
         p.write_bytes(_get(info.get("thumburl") or info["url"], raw=True))
     return p, credit, f

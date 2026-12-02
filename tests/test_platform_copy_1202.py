@@ -63,7 +63,9 @@ class AltFollowsThePhoto(unittest.TestCase):
 
     def test_bluesky_image_alt_is_the_headline_and_what_the_photo_shows(self):
         alt = platforms._image_alt(FORD)
-        self.assertTrue(alt.startswith("Ford to end car production in Germany, cutting 2,300 jobs. Archive photo: Ford World Headquarters"))
+        # since WP5 (audit 2026-12-02, PC-04) a file-title fallback is never alt text on a platform: no description written
+        # for this photo exists, so the alt is the headline alone
+        self.assertEqual(alt, "Ford to end car production in Germany, cutting 2,300 jobs")
         self.assertEqual(platforms._image_alt(post(headlines=["Headline"])), "Headline")
 
     def test_a_new_photo_drops_the_old_description_in_ensure_visual(self):
@@ -260,7 +262,7 @@ class InstagramTags(unittest.TestCase):
         self.assertEqual(desk._tag("Chuck Schumer", person=True), "#schumer")
         self.assertEqual(desk._tag("Donald Trump", person=True), "#donaldtrump")
         self.assertEqual(desk._tag("Pedro Sánchez", person=True), "#sanchez")
-        self.assertEqual(self.tags(person="Chuck Schumer", headline="Senate Democrats re-elect Chuck Schumer as their leader"), ["#schumer"])
+        self.assertEqual(self.tags(person="Chuck Schumer", headline="Senate Democrats re-elect Chuck Schumer as their leader")[0], "#schumer")
 
     def test_hashtags_use_the_short_company_tag(self):
         got = self.tags(company="L3Harris Technologies", orgs=["L3Harris Technologies"], headline="L3Harris wins a $2 billion Army contract")

@@ -127,6 +127,12 @@ def second_pass(chosen):
     return rejected
 
 
+def copied_cut_line(chosen):
+    """The run log's line for the strip_copied step: how many sentences that repeat a source it cut, and from how many stories."""
+    cut = [s.get("copied_cut", 0) for s in chosen if s.get("copied_cut")]
+    return f"copy: strip_copied cut {sum(cut)} sentences that repeat a source, in {len(cut)} of {len(chosen)} stories"
+
+
 def rejection_lines(rejected):
     """One line per rejected story with its reasons and the drift class they count under. 192 of 234 rejections on 1 Dec
     2026 were counted as "other" and the CI log said only how many fell back, so nobody could see which check fired."""
@@ -173,6 +179,13 @@ def finish(args):
         print(f"copy models: {', '.join(models)}")
         for line in rejection_lines(rejected):
             print(line)
+        # a funnel step of its own: the cut of sentences that repeat a source was 41 to 45% of attempts a day (state/metrics.json,
+        # 30 Nov to 2 Dec 2026) and appeared in no run log; the cuts plausibly make the reports "too thin" for pick
+        print(copied_cut_line(chosen))
+        try:
+            desk.note_rejected(chosen, rejected)  # select() does not send these to the writer again for a few hours
+        except Exception as e:  # noqa: BLE001  the memory is an extra; the run goes on
+            print(f"rejected stories not remembered: {str(e)[:160]}")
         try:
             drift.record_writer(chosen, rejected)
         except Exception as e:  # noqa: BLE001  the monitor never costs the run its posts
@@ -296,8 +309,10 @@ def main(argv=None):
     pb2 = sub.add_parser("provenance-backfill", help="trace the figures of the last DAYS days of articles (switch growth.provenance)")
     pb2.add_argument("--days", type=int, default=7)
     pb2.add_argument("--dry", action="store_true", help="count only, write nothing")
-    dl = sub.add_parser("delete", help="delete posts or stories by queue id, and mark them deleted")
+    dl = sub.add_parser("delete", help="take posts down from Instagram by queue id: stories through the API, feed posts marked for the owner to delete in the app")
     dl.add_argument("ids", nargs="+")
+    dl.add_argument("--confirmed", action="store_true",
+                    help="the owner deleted these feed posts in the app: check each permalink logged out and mark the record deleted")
     args = p.parse_args(argv)
     # the Action logs are public: nothing this run prints may carry a secret, whatever printed it
     from . import redact
@@ -308,7 +323,7 @@ def main(argv=None):
         server.serve(args.port)
         return 0
     if args.cmd == "delete":
-        from . import desk
+        from . import desk, withdraw
         from .instagram import Client
         c = Client()
         failed = 0
@@ -319,19 +334,19 @@ def main(argv=None):
                 failed += 1
                 continue
             post = desk._load(path, {})
-            mid = post.get("media_id")
-            # one refused id (Meta answers code 10 for posts the app may not delete) must not stop the others
+            # one refused id must not stop the others; a feed post is never sent a DELETE (Meta refuses it): it is marked
+            # and the owner gets the alarm below with the permalink and the step
             try:
-                ok = c.delete(mid) if mid else False
-                if post.get("story_id"):
-                    c.delete(post["story_id"])
+                state, lines = withdraw.instagram_takedown(post, c, confirmed=args.confirmed)
             except Exception as e:  # noqa: BLE001
-                ok = False
-                print(f"{pid}: Instagram refused the delete: {str(e)[:200]}; delete it in the app, then mark it deleted")
-            post.update(status="deleted" if ok else post.get("status"), deleted=desk.now().isoformat(timespec="seconds") if ok else None)
+                state, lines = "failed", [f"{pid}: takedown failed: {str(e)[:200]}"]
             desk._save(path, post)
-            print(f"{pid}: {'deleted' if ok else 'not deleted'}")
-            failed += not ok
+            for line in lines:
+                print(line)
+            if state != "done":
+                failed += 1
+                # a GitHub annotation on a failed run: the run's e-mail and the Actions page carry the permalink and the step
+                print(f"::error title=Instagram takedown needed for {pid}::{lines[-1] if lines else 'see the log'}")
         return 1 if failed else 0
     if args.cmd == "crosspost":
         from . import desk

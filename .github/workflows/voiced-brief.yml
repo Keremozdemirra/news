@@ -35,6 +35,8 @@ jobs:
           IDS: ${{ inputs.ids }}
         run: |
           scripts/ensure-tools.sh ffmpeg claude
+          # the script runs as a child: its PATH change is not ours, so the CLI directory is added here for this step
+          export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
           python3 -m aidaily voiced-brief preview $IDS --out voiced-brief
       - name: Upload
         if: always()

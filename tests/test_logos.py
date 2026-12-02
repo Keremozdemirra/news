@@ -76,7 +76,7 @@ class SignAlready(unittest.TestCase):
             f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50"><rect width="200" height="50" fill="#cd040b"/></svg>')
         uri = Path(f.name).as_uri()
         story = {"title": "Verizon is in talks to buy Fidium", "headline": "Verizon is in talks to buy Fidium", "topic": "Business",
-                 "category": "business", "published": "2026-11-27T18:56:00+00:00", "source": "FT", "outlets": ["FT"], "timeline": [0],
+                 "company": "Verizon", "category": "business", "published": "2026-11-27T18:56:00+00:00", "source": "FT", "outlets": ["FT"], "timeline": [0],
                  "_assets": {"photo": "file:///x.jpg", "logo": uri, "logos": [uri], "logo_names": ["Verizon"], "credit": "Photo: A, CC0",
                              "file": "Verizon store sign in Burlington.jpg", "kind": "company", "alt": "", "ticker": None}}
         with mock.patch.object(T, "domain", return_value="boardread.news"):

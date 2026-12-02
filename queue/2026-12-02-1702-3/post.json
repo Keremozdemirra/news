@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-02-1702-3",
+ "batch": "2026-12-02-1702",
+ "n": 3,
+ "created": "2026-12-02T17:02:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 5,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jeff Dean's Discovery Loop raises $1.2 billion seed round\n\nDiscovery Loop has hired 43 staff and is a PBC. An investor in the company predicts it could be \"the most valuable company in the world\", the Financial Times reported.\n\nReported by Financial Times; Bloomberg.\n\nSend this on if you invest in AI startups.\n\n#discoveryloop #jeffdean\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261202/p24#a261202p24"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says",
+  "https://www.techmeme.com/261202/p24#a261202p24"
+ ],
+ "headlines": [
+  "Jeff Dean's Discovery Loop raises $1.2 billion seed round"
+ ],
+ "share_for": "if you invest in AI startups",
+ "categories": [
+  "funding"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.437,
+ "figure": "$1.2B",
+ "company": "Discovery Loop",
+ "ticker": null,
+ "person": "Jeff Dean",
+ "person_role": "American computer scientist, former Google chief scientist",
+ "image_query": "laboratory",
+ "orgs": [
+  "Discovery Loop",
+  "Radical Ventures",
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Radical Ventures led the round for the new startup of Jeff Dean, former chief scientist at Alphabet's Google.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The startup aims to accelerate scientific progress using AI. Discovery Loop has hired 43 staff and is a PBC. An investor in the company predicts it could be \"the most valuable company in the world\", the Financial Times reported.",
+ "supported": "3f885ea97b57",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T15:24:36+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-02T15:28:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "$1.2 billion",
+    "quote": "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 86,
+    "s": "43",
+    "quote": "… scientific progress using AI and hired 43 staff; the startup is a …",
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261202/p24#a261202p24",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Jeff Dean's Discovery Loop raises $1.2 billion seed round",
+  "figure": "$1.2 billion",
+  "rows": [
+   {
+    "outlet": "Financial Times",
+    "url": "https://www.techmeme.com/261202/p24#a261202p24",
+    "span": "Jeff Dean's Discovery Loop raised a $1.2B seed led by Radical Ventures",
+    "figure": "$1.2 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says",
+    "span": "has raised $1.2 billion in funding — marking one of the largest",
+    "figure": "$1.2 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T17:02:20+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Google Head Office Kondapur Hyderabad Telangana.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Google, which the story does not name"
+  ],
+  "at": "2026-12-02T17:02:23+00:00"
+ }
+}

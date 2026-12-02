@@ -125,10 +125,11 @@
   "title": "Nasdaq Tower May 2026",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline cause 'as chip and crypto stocks lead' is not in the dek or report"
- ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

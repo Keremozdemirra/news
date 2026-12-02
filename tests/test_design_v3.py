@@ -161,8 +161,8 @@ class Contract(unittest.TestCase):
                 self.assertEqual(html.count("data-bleed"), photos)                     # the photos run to the card's edge
                 self.assertEqual(html.count("data-lockup"), 1)
                 self.assertEqual(html.count("data-plate"), 1)
-                lock = re.search(r'<div class="lk" data-lockup style="left:72px;bottom:64px;width:936px">(.*)</div></div></div></body>', html, re.S)
-                self.assertIsNotNone(lock, "the lockup stands at 72 px from the left and 64 px from the bottom, 936 px wide")
+                lock = re.search(r'<div class="lk" data-lockup style="left:72px;bottom:72px;width:936px">(.*)</div></div></div></body>', html, re.S)
+                self.assertIsNotNone(lock, "the lockup stands at 72 px from the left and 72 px from the bottom, 936 px wide")
                 lock = lock.group(1)
                 self.assertRegex(lock, r'^<div class="c-meta" data-text style="display:flex"><span class="tab">')   # the tab row, then the plate
                 # the plate keeps one depth (its top edge is one height across a grid) and may grow for a fourth line
@@ -307,7 +307,7 @@ class Contract(unittest.TestCase):
         person = story("Estonia closes its crossing", FIX["std"], "person", person="Kristen Michal")
         for low, st, top in ((True, scene, True), (False, scene, False), (True, company, False), (True, person, False)):
             with mock.patch.object(cards, "low_subject", return_value=low), self.subTest(low=low, kind=st["_assets"]["kind"]):
-                at = "top:64px" if top else "bottom:64px"
+                at = "top:64px" if top else "bottom:72px"
                 self.assertIn(f'<div class="lk" data-lockup style="left:72px;{at};width:936px">', FL.html(st, "photo"))
         # no logo label when the lockup is at the top: the labels stand at the top left, where it is
         scene["_assets"].update(logos=[FIX["logo_a"]], logo_names=["Nvidia"], logo_meta=[{}], file="Nvidia headquarters.jpg")
@@ -530,7 +530,7 @@ class EdgeCovers(unittest.TestCase):
 
     def test_the_window_family_with_two_logos(self):
         html = self.run_case("two_logos", frame="window")
-        self.assertEqual(html.count("data-logo"), 2)
+        self.assertEqual(html.count("data-logo"), 1)   # main's rule of 2 Dec: one logo, the story's own company
         self.assertIn('class="win"', html)
 
     def test_a_wide_photo_that_fills_the_card_takes_the_plate(self):
@@ -835,7 +835,7 @@ class Details(unittest.TestCase):
         s = story("Reserve Bank of Australia official says operational risk is rising", FIX["std"], "place", _frame="window")
         html = FL.html(s, "photo")
         self.assertIn(f'<div class="rule" data-bleed style="top:{cards.LINE_PIC}px"></div>', html)
-        self.assertEqual(cards.LINE_PIC, 904)
+        self.assertEqual(cards.LINE_PIC, 892)
         self.assertIn(f'<h1 class="c-head" data-text data-fill data-even data-steps="{cards.STEPS}" data-max="64" data-lines="5" '
                       f'style="font-size:96px;max-width:{cards.MEASURE}px">', html)
         self.assertEqual(cards.MEASURE, 852)
@@ -910,22 +910,21 @@ class Details(unittest.TestCase):
             self.assertTrue(T.logo_on_field(tile.as_uri()))     # a logo that is its own coloured tile
             self.assertTrue(T.logo_on_field((Path(tmp) / "mark.svg").as_uri()))
 
-    def test_two_logos_share_a_row_and_a_long_pair_is_scaled_to_the_card(self):
+    def test_a_cover_draws_one_logo_the_storys_own_company(self):
+        # main's rule of 2 Dec 2026 (templates.card_logos): one logo, the story's own company; the other party is named in
+        # type only. (v3 set two parties' logos side by side on one row before the merge.)
         with tempfile.TemporaryDirectory() as tmp:
             def mark(name, w):
                 p = Path(tmp) / f"{name}.svg"
                 p.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 100"><rect width="{w}" height="100" fill="#123"/></svg>')
                 return p.as_uri()
-            for widths in ((300, 280), (620, 560)):
-                a, b = mark("a", widths[0]), mark("b", widths[1])
-                s = story("Acme and Bolt sign a supply deal", company="Acme")
-                s["_assets"].update(logos=[a, b], logo_names=["Acme", "Bolt"])
-                html, height = cards.crown(s, s["_assets"], "", False)
-                self.assertIn("flex-direction:row", html)
-                got = [int(x) for x in re.findall(r'data-logo src="[^"]+" style="width:(\d+)px', html)]
-                self.assertEqual(len(got), 2)
-                self.assertLessEqual(sum(got) + cards.ROW_GAP, cards.W - 2 * cards.MX)
-                self.assertLess(height, 140)
+            a, b = mark("a", 300), mark("b", 280)
+            s = story("Acme and Bolt sign a supply deal", company="Acme")
+            s["_assets"].update(logos=[a, b], logo_names=["Acme", "Bolt"])
+            html, height = cards.crown(s, s["_assets"], "", False)
+            self.assertEqual(re.findall(r'data-logo src="([^"]+)"', html), [a])
+            self.assertNotIn("flex-direction:row", html)
+            self.assertLessEqual(height, 140)
 
     def test_the_sources_slide_prints_names_and_no_count(self):
         s = story("Verizon is in talks to buy Fidium")
@@ -984,7 +983,7 @@ class Details(unittest.TestCase):
                     self.assertIn(">67.7%<", html)
 
 
-STD = (cards.PLATE_STD, cards.PLATE_MAX, cards.STEPS, cards.H - cards.MY - cards.TAB_H - cards.PLATE_STD)   # the standard plate's room
+STD = (cards.PLATE_STD, cards.PLATE_MAX, cards.STEPS, cards.H - cards.MB - cards.TAB_H - cards.PLATE_STD)   # the standard plate's room
 
 
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
@@ -994,7 +993,7 @@ class Steps(unittest.TestCase):
 
     SIZES = (94, 82, 70)          # 96, 84 and 72 px, each set 1.5 percent under its number (feedlayouts.FIT)
     RESERVE = 63                  # 64 px: a headline a few letters too long for three lines at 72
-    TOP = cards.H - cards.MY - cards.PLATE_STD
+    TOP = cards.H - cards.MB - cards.PLATE_STD
 
     def cover(self, key, title, room=None, frame=""):
         s = story(title, FIX["std"])
@@ -1040,7 +1039,7 @@ class Steps(unittest.TestCase):
         self.assertAlmostEqual(plate["y2"] - plate["y1"], cards.PLATE_STD, delta=1)
 
     def test_the_smaller_plate_hugs_its_lines_and_never_passes_its_depth(self):
-        tight = (0, cards.PLATE_TIGHT, cards.TIGHT_STEPS, cards.H - cards.MY - cards.TAB_H - cards.PLATE_TIGHT)
+        tight = (0, cards.PLATE_TIGHT, cards.TIGHT_STEPS, cards.H - cards.MB - cards.TAB_H - cards.PLATE_TIGHT)
         fs, plate, _ = self.cover("tight-short", "Tributes to Warren Buffett", tight)
         self.assertEqual(fs, 82)                                                       # 84 px on the smaller plate
         self.assertLess(plate["y2"] - plate["y1"], cards.PLATE_TIGHT)                  # two lines: it hugs them, shallower than three at 60 px
@@ -1122,7 +1121,7 @@ class PlateRoom(unittest.TestCase):
     TITLE = "Estonia closes its crossing"
     FOUR = "Prime Minister says the government will not withdraw the controversial tax reform"   # four lines at 64 px
     LONG = FOUR + " before the vote in the spring"                                                # more
-    FLOOR = cards.H - cards.MY - cards.TAB_H - cards.CHIN_ROOM    # a plate's depth is this less the chin's height
+    FLOOR = cards.H - cards.MB - cards.TAB_H - cards.CHIN_ROOM    # a plate's depth is this less the chin's height
 
     def finder(self, face, dims=(1000, 1000)):
         return (mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=dims),
@@ -1139,9 +1138,9 @@ class PlateRoom(unittest.TestCase):
 
     def test_the_sizes(self):
         self.assertEqual((cards.STEPS, cards.TIGHT_STEPS), ("96:2,84:2,72:3,64:3", "84:2,72:2,60:3"))
-        self.assertEqual((cards.PLATE_TIGHT, cards.PLATE_STD, cards.PLATE_MAX), (343, 382, 470))
-        self.assertEqual(STD[3], 852)
-        self.assertEqual(cards.LINE_PIC, cards.H - cards.MY - cards.PLATE_STD)   # a paper cover's line is where a plate's top edge is
+        self.assertEqual((cards.PLATE_TIGHT, cards.PLATE_STD, cards.PLATE_MAX), (351, 386, 470))
+        self.assertEqual(STD[3], 840)
+        self.assertEqual(cards.LINE_PIC, cards.H - cards.MB - cards.PLATE_STD)   # a paper cover's line is where a plate's top edge is
 
     def test_a_scene_takes_the_standard_plate_and_no_face_is_looked_for(self):
         scene = dict(self.A, kind="company")
@@ -1155,7 +1154,7 @@ class PlateRoom(unittest.TestCase):
         least, most, steps, clear = cards.plate_room({}, dict(self.A, kind="company"), self.FOUR)
         self.assertEqual((least, most, steps), STD[:3])
         self.assertEqual(clear, STD[3] - 69)                    # the photo is placed for a plate one line deeper
-        deepest = cards.H - cards.MY - cards.TAB_H - cards.PLATE_MAX
+        deepest = cards.H - cards.MB - cards.TAB_H - cards.PLATE_MAX
         self.assertEqual(cards.plate_room({}, dict(self.A, kind="company"), self.LONG)[3], deepest)   # and never for one deeper than PLATE_MAX
 
     def test_a_face_the_finder_misses_takes_the_standard_plate(self):
@@ -1170,7 +1169,7 @@ class PlateRoom(unittest.TestCase):
         self.assertIn(most, (419, 420))                         # never into the head: the browser steps the type down instead
 
     def test_a_head_the_standard_plate_cannot_stay_under_takes_the_smaller_plate(self):
-        tight = (0, cards.PLATE_TIGHT, cards.TIGHT_STEPS, cards.H - cards.MY - cards.TAB_H - cards.PLATE_TIGHT)
+        tight = (0, cards.PLATE_TIGHT, cards.TIGHT_STEPS, cards.H - cards.MB - cards.TAB_H - cards.PLATE_TIGHT)
         self.assertEqual(self.room((0.5, self.cy(360), 0.2)), tight)
         self.assertGreater(tight[3], STD[3])                    # its lockup begins lower: more of the face above it
 

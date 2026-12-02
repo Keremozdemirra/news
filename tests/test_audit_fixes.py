@@ -156,7 +156,7 @@ class SubjectLogo(unittest.TestCase):
     def test_subject_chip_leads(self):
         story = {"company": "Amazon"}
         a = {"logos": ["file:///microsoft.svg", "file:///amazon.svg"], "logo_names": ["Microsoft", "Amazon"]}
-        self.assertEqual([n for _, n in T.card_logos(story, a, "Office.jpg")], ["Amazon", "Microsoft"])
+        self.assertEqual([n for _, n in T.card_logos(story, a, "Office.jpg")], ["Amazon"])  # the subject's own mark only (2e)
 
     def test_no_subject_logo_means_no_logo(self):
         story = {"company": "Amazon"}
@@ -304,10 +304,6 @@ class SecondPassReadsDirection(unittest.TestCase):
         self.assertTrue(rejected)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class MovesTooSmallToShow(unittest.TestCase):
     """A move that rounds to nothing at the series' decimals read "▼ 0.00 (0.00%)" in the close and "▲ 0.00" on the site."""
 
@@ -323,3 +319,7 @@ class MovesTooSmallToShow(unittest.TestCase):
         html = markets.change_html("ust10", -0.002, None)
         self.assertIn('class="chg flat"', html)
         self.assertIn("unchanged", html)
+
+
+if __name__ == "__main__":
+    unittest.main()

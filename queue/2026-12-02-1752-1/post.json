@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-02-1752-1",
+ "batch": "2026-12-02-1752",
+ "n": 1,
+ "created": "2026-12-02T17:52:11+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 5,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Harris Poll finds 44% of Gen Z placed sports bets, 29% invested\n\nSteven Wang · Business\n\nDub commissioned the poll, which asked about the past year: 44% of Gen Z respondents placed a sports bet and 29% invested. Steven Wang, the Gen Z founder and CEO of Dub, says the accessibility of betting apps and \"financial nihilism\" are fueling the gambling trend.\n\nReported by Fortune; CNBC.\n\nSend this to a colleague who follows this sector.\n\n#harrispoll #stevenwang\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://fortune.com/2026/12/02/gen-z-only-generation-more-likely-gamble-than-invest-sports-betting-takes-hold-young-americans/"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/02/gen-z-only-generation-more-likely-gamble-than-invest-sports-betting-takes-hold-young-americans/",
+  "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
+ ],
+ "headlines": [
+  "Harris Poll finds 44% of Gen Z placed sports bets, 29% invested"
+ ],
+ "cover": "Harris Poll: 44% of Gen Z bet on sports",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.305,
+ "figure": "44%",
+ "company": "Harris Poll",
+ "ticker": null,
+ "person": "Steven Wang",
+ "person_role": "American founder and CEO of Dub",
+ "image_query": "mobile phone",
+ "orgs": [
+  "Dub",
+  "Harris Poll",
+  "Fortune"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Dub commissioned the poll, which asked about the past year: 44% of Gen Z respondents placed a sports bet and 29% invested.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Steven Wang, the Gen Z founder and CEO of Dub, says the accessibility of betting apps and \"financial nihilism\" are fueling the gambling trend.",
+ "supported": "b964a169c429",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Fortune",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-01T17:09:44+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-01T17:09:44+00:00"
+  ],
+  [
+   "Fortune",
+   "2026-12-02T16:34:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "44%",
+    "quote": "… Poll commissioned by Dub found that 44% of Gen Z respondents had …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 51,
+    "s": "29%",
+    "quote": "… while just 29% invested.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 60,
+    "s": "44%",
+    "quote": "… Poll commissioned by Dub found that 44% of Gen Z respondents had …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 109,
+    "s": "29%",
+    "quote": "… while just 29% invested.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://fortune.com/2026/12/02/gen-z-only-generation-more-likely-gamble-than-invest-sports-betting-takes-hold-young-americans/",
+  "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T17:52:11+00:00",
+ "story": ""
+}

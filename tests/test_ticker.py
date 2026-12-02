@@ -152,9 +152,9 @@ class Caption(unittest.TestCase):
         s = {"topic": "Tech", "company": "Nvidia", "_assets": {"ticker": self.TK}}
         self.assertNotIn("$", desk.keyword_line("Nvidia halts chip shipments", "lead", s))
 
-    def test_without_a_ticker_nothing_changes(self):
+    def test_without_a_ticker_the_line_is_the_bare_name_and_topic(self):
         s = {"topic": "Tech", "company": "Nvidia"}
-        self.assertEqual(desk.keyword_line("Nvidia halts chip shipments", "lead", s), "")
+        self.assertEqual(desk.keyword_line("Nvidia halts chip shipments", "lead", s), "Nvidia · Tech")
 
     def test_line_stays_inside_125_and_falls_back_to_the_bare_name(self):
         s = {"topic": "Tech", "company": "Nvidia", "_assets": {"ticker": self.TK}}
@@ -166,6 +166,14 @@ class Caption(unittest.TestCase):
 
 class PlatformTexts(unittest.TestCase):
     P = dict(company="Nvidia", ticker={"exchange": "NASDAQ", "symbol": "NVDA"})
+
+    def setUp(self):
+        # threads_text claims the day's reply line in state/threads-reply-line.json: a scratch state, never the repository's
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        p = mock.patch.object(desk, "STATE", Path(tmp.name))
+        p.start()
+        self.addCleanup(p.stop)
 
     def test_ticker_follows_the_first_mention(self):
         t = platforms.threads_text(platform_post(**self.P))

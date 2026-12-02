@@ -309,6 +309,12 @@ def feed_for(out, shown_rows, path, title, link):
 def build_views(out, shown, sm, m, days):
     """The Board, the Feed, the weekly cover, the numbers and Yesterday's paper with its dated editions."""
     if not shown:
+        # a site with no articles yet (a new brand's first build) still has the menu: each of its pages exists, empty, instead of a 404
+        for path, title, active in (("/board/", "The Board", "board"), ("/feed/", "The Feed", "feed"), ("/numbers/", "The numbers", "numbers"),
+                                    ("/paper/", "Yesterday's paper", "paper")):
+            if active in S.SHIPPED:
+                S.put(out, path, S.page(f"{title} · BoardRead", S.pagehead(title) + '<div class="empty">No articles yet.</div>', "", path,
+                                        active=active, noindex=True))
         return
     latest = S.iso(shown[0]["published"])
     pages = (("/board/", "The Board · BoardRead", lambda: V.board(shown, m), "The news as a departures board: newest first, who reported it, the names in the news.", "board"),

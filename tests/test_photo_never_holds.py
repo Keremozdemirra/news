@@ -78,7 +78,10 @@ class FalsePositives(Tmp):
                   photo_file="Artefacts at Tokyo Stock Exchange (13864).jpg", photo_kind="place", credit=BY,
                   venue="Tokyo Stock Exchange")
         self.assertEqual(desk.audit(self.post(**kw)), [])
-        self.assertEqual(desk.audit(self.post(**dict(kw, venue=""))), [])
+        # the country is no longer enough on its own: without the writer's venue the file shares no name with the story
+        # (2f; a Melbourne skyline went out on an RBA story the same way), so the photo drops and the card is type
+        bare = desk.audit(self.post(**dict(kw, venue="")))
+        self.assertTrue(bare and desk.photo_only(bare) and not any("japan" in x.lower() for x in bare), bare)
         held = desk.audit(self.post(**dict(kw, headlines=["Buffett's $6 billion Korea bet returns more than 500% on average"], venue="")))
         self.assertTrue(any("Tokyo" in x for x in held))
 
@@ -280,7 +283,7 @@ class RetryAfterAGateFix(Tmp):
             return desk.reaudit_held()
 
     def test_an_audit_change_bumps_the_audit_version_not_the_visual_gate(self):
-        self.assertEqual((desk.gate_version(), desk.AUDIT_VERSION), (gate.GATE_VERSION, 5))  # an audit change moves the second only
+        self.assertEqual((desk.gate_version(), desk.AUDIT_VERSION), (gate.GATE_VERSION, 9))  # an audit change moves the second only
 
     def test_a_card_held_under_an_older_gate_gets_its_tries_back_once(self):
         path = self.held("a")

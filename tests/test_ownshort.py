@@ -174,11 +174,6 @@ class V3Contract(unittest.TestCase):
                 self.assertNotIn(bad, html)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
-
 class DatedTimeline(unittest.TestCase):
     """2026-11-30: the first newsroom carries its date, and a later day is named ("+12 h 14 min" alone read as today)."""
 
@@ -187,3 +182,7 @@ class DatedTimeline(unittest.TestCase):
         t0 = datetime(2026, 11, 29, 21, 30, tzinfo=timezone.utc)
         got = O.timeline_rows([("A", t0), ("B", t0 + timedelta(minutes=41)), ("C", t0 + timedelta(hours=12, minutes=14))])
         self.assertEqual([c for _, c in got], ["29 Nov, 21:30 UTC", "+41 min", "+12 h 14 min, 30 Nov"])
+
+
+if __name__ == "__main__":
+    unittest.main()

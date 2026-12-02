@@ -128,9 +128,11 @@
   "title": "A hand rests on a laptop keyboard, pressing a key",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline cause 'as AI-driven breaches rise' is not in the dek or report"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

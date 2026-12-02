@@ -176,10 +176,11 @@
   "title": "Accademia di Firenze, veduta sul cortile del museo dell'accademia 01",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline number 400000 is not in the dek or report",
-  "photo file names dell, which the story does not name"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

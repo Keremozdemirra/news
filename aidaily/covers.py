@@ -57,6 +57,11 @@ def _head():
 def key_number(hook, story):
     """The figure the cover can set large: the hook's own number ("29" from "29 SEATS UNOPPOSED"), else the headline's
     figure; "" when there is none."""
+    # the unit stays with the figure: "$400 MILLION" read "$400" (audit 2026-12-02, the 0906-1 cover set a bare $400 under a
+    # $400 million headline)
+    f = T.FIGURE.search(hook)
+    if f:
+        return T.short_figure(f.group(0).strip())
     m = re.search(r"[$€£]?\d[\d.,]*%?", hook)
     if m:
         return m.group(0)
@@ -133,7 +138,7 @@ def today_card(items, day_label, fmt="feed"):
         f'<div class="serif" style="font-size:{size}px;font-weight:600;line-height:1.12;letter-spacing:{T.HEAD_TRACK}">{T.t(t)}</div></div>'
         for i, t in enumerate(items[:4], start=1))
     return _head() + (
-        f'<div style="position:relative;width:1080px;height:{h}px;overflow:hidden;background:{T.FIELD};color:{INK};padding:{pad_y}px {pad_x}px;'
+        f'<div style="position:relative;width:1080px;height:{h}px;overflow:hidden;background:{T.FIELD};color:{INK};padding:{pad_y}px {pad_x}px {max(pad_y, 72)}px;'
         f"box-sizing:border-box;font-family:{T.SANS};display:flex;flex-direction:column\">"
         f'<div data-text><span class="tab">{T.e(T.BRAND["name"])}</span></div>'
         f'<div class="serif" style="margin-top:26px;font-size:150px;font-weight:600;line-height:0.96;letter-spacing:-0.02em">Today</div>'

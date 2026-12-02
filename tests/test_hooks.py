@@ -92,10 +92,6 @@ class Covers(unittest.TestCase):
                 self.assertEqual(G.check(html, fmt, png=png), [], fmt)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class CoverOrder(unittest.TestCase):
     """A photo of the subject first, then the key number, type alone last (Kerem, 2026-11-28)."""
 
@@ -149,3 +145,7 @@ class CoverOrder(unittest.TestCase):
             self.assertEqual(CO.LAST_KIND[0], "photo-headline")
             self.assertIn("Bisleri sample fails India water test", got)
             self.assertIsNone(CO.make_cover({"headlines": ["Bisleri fails"], "dek": "D."}, {"headline": "x"}, "/tmp/x.jpg", ask=ask))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -32,7 +32,8 @@ from . import templates as T
 INK, PAPER, FIELD, SOFT, HAIR = T.BLACK, T.WHITE, T.FIELD, T.GREY, T.LINE
 SERIF, SANS = T.SERIF, T.SANS
 W, H, TALL = 1080, 1350, 1920
-MX, MY = 72, 64                         # the feed card's margins (the profile grid crops about 34 px a side)
+MX, MY = 72, 64                         # the feed card's side and top margins (the profile grid crops about 34 px a side)
+MB = 72                                 # its bottom margin: nothing of ours within gate.EDGE of the bottom (the tag button)
 TAB_H = 52
 LINE_Y, LINE_W = 840, 3                 # the line every picture stands on and every headline hangs from
 TOP = MY + TAB_H + 28                   # where the picture zone begins, under the tab
@@ -229,7 +230,7 @@ def _repeats(dek, title):
     return bool(d) and len(d & words(title)) / len(d) > 0.6
 
 
-def lockup(headline, credit="", name="", dark=False, left=MX, bottom=MY, width=W - 2 * MX, extra=""):
+def lockup(headline, credit="", name="", dark=False, left=MX, bottom=MB, width=W - 2 * MX, extra=""):
     """The video overlay: a black tab with the wordmark on the top-left corner of a white plate, the headline on the
     plate, the credit under a hairline. name: the person in the picture, when the headline does not name them."""
     px, lines = headline_max(headline)
@@ -334,9 +335,10 @@ def _beside(story, a, figure, line=LINE_Y):
     return html + f'<div class="logos c-chips" data-art style="left:{x0}px;bottom:{H - line + 28}px">{inner}</div>'
 
 
-PLATE_STD = 382          # a plate's depth: three lines at 72 px over a two-line credit. No plate on a standard cover is
+PLATE_STD = 386          # a plate's depth: three lines at 72 px over a two-line credit, to the pixel (the fit counts a column's
+# content box, so at 382 the same lines were four pixels into the plate's bottom padding). No plate on a standard cover is
 # shallower, so its top edge is one height on every tile of a grid (the third panel of 2 Dec 2026 counted four in twelve)
-PLATE_TIGHT = 343        # the smaller plate over a close portrait, at its deepest: three lines at 60 px
+PLATE_TIGHT = 351        # the smaller plate over a close portrait, at its deepest: three lines at 60 px
 PLATE_MAX = 470          # a headline that needs a fourth line makes the plate this deep at most: about a third of the card
 STEPS = "96:2,84:2,72:3,64:3"    # the headline's sizes on a plate, each with the lines it may take: the first that fits is set.
 # The last is the reserve of a headline a few letters too long for three lines at 72 px: one size down keeps the plate's depth,
@@ -349,7 +351,7 @@ FULL_BLEED_SCALE = 1.6   # a photo enlarged more than this to fill the card show
 LABEL_H = TAB_H          # a name's or a logo's label is the tab's own height: one label spec on a cover
 CHIN_ROOM = 40           # px between a chin and the tab above the plate: at 12 the tab read as sitting on the jaw
 MEASURE = W - 2 * MX - 84        # the headline's measure on a plate (42 px of padding a side) and on the paper cover beside it
-LINE_PIC = H - MY - PLATE_STD    # the line of a paper cover with a photo: the height of the plate's top edge on the tiles beside it
+LINE_PIC = H - MB - PLATE_STD    # the line of a paper cover with a photo: the height of the plate's top edge on the tiles beside it
 NAME_PX = 60             # a name set beside a narrow portrait: a step under the headline's smallest size
 
 
@@ -403,16 +405,16 @@ def plate_room(story, a, title):
     from . import feedlayouts as FL
     lines = FL._wrap_lines(title, 64, MEASURE * 0.97, 0.47)      # at the smallest of its sizes
     want = min(PLATE_MAX, PLATE_STD + max(0, lines - 3) * 69)
-    clear = H - MY - TAB_H - want
+    clear = H - MB - TAB_H - want
     head = _head(a.get("photo", "")) if a.get("kind") == "person" else None
     if not head:
         return PLATE_STD, PLATE_MAX, STEPS, clear
 
     def room(at):   # how deep a plate may be under the chin once the photo is placed for a lockup that begins at `at`
-        return H - MY - TAB_H - CHIN_ROOM - _fill_pos(a["photo"], "person", story.get("person", ""), at)[3]
+        return H - MB - TAB_H - CHIN_ROOM - _fill_pos(a["photo"], "person", story.get("person", ""), at)[3]
     if head[1] < CLOSE * H and room(clear) >= PLATE_STD:
         return PLATE_STD, int(min(PLATE_MAX, room(clear))), STEPS, clear
-    clear = H - MY - TAB_H - PLATE_TIGHT
+    clear = H - MB - TAB_H - PLATE_TIGHT
     if room(clear) >= PLATE_TIGHT and FL._wrap_lines(title, 60, MEASURE * 0.97, 0.47) <= 3:
         return 0, PLATE_TIGHT, TIGHT_STEPS, clear
     return None
@@ -549,7 +551,7 @@ def plate_cover(story, layout, a, title, dark):
                   + (f'<div class="who c-chips" data-text style="position:static">{T.e(name)}</div>' if name else "")
                   + (f'<div class="who c-chips" data-art style="position:static">{logo}</div>' if logo else "") + '</div>') if name or logo else ""
     cr = f'<div class="cr c-foot" data-credit>{T.e(credit)}</div>' if credit else ""
-    where = f"top:{MY}px" if top else f"bottom:{MY}px"
+    where = f"top:{MY}px" if top else f"bottom:{MB}px"
     # the plate keeps its depth while the headline steps down through its sizes (feedlayouts.FIT); only a headline that
     # fits none of them lets it grow, as far as data-grow. A headline of two lines stands at the plate's foot, on the
     # credit's hairline, with the spare room above it: under it the room read as an empty band (the fourth look, 2 Dec 2026)
@@ -575,7 +577,7 @@ def cover(story, layout="photo", height=H, motion=False):
         credit = T.credit_line(story) if a.get("photo") else ""
         name = _named(story, title) if a.get("kind") == "person" and a.get("photo") else ""
         tall = height > H
-        left, bottom, width = (120, T.REEL_SAFE_BOTTOM, 760) if tall else (MX, MY, W - 2 * MX)
+        left, bottom, width = (120, T.REEL_SAFE_BOTTOM, 760) if tall else (MX, MB, W - 2 * MX)
         # a 9:16 frame is seen smaller: the tab is 64 px and the credit 26 px there (reelcard.CREDIT_PX)
         return page(lockup(title, credit, name, dark, left, bottom, width, T._breaking(story)), height, INK, motion, " tall" if tall else "")
     if pictured and framing(story, layout) == "plate":
@@ -606,7 +608,7 @@ def cover(story, layout="photo", height=H, motion=False):
         mark = mark.replace("</div>", f'<span data-text style="align-self:center;margin-left:18px;font:700 26px/1 {SANS};letter-spacing:-0.005em">{T.e(name)}</span></div>', 1)
     cr = f'<div class="cr c-foot" data-credit>{T.e(credit)}</div>' if credit else ""
     rule = f'<div class="rule" data-bleed style="top:{line}px"></div>'
-    below = f'left:{MX}px;right:{MX}px;top:{line + LINE_W + 26}px;bottom:{MY}px'
+    below = f'left:{MX}px;right:{MX}px;top:{line + LINE_W + 26}px;bottom:{MB}px'
     if pictured:
         px, lines = headline_max(title)
         fit = (f'data-max="{px}" data-lines="{lines}" style="font-size:{px}px"' if low else
@@ -633,7 +635,7 @@ def cover(story, layout="photo", height=H, motion=False):
                     f'data-max="{150 if len(dek) <= 50 else 112 if len(dek) <= 90 else 84}" data-lines="6" '
                     f'style="font-size:60px;font-weight:500;line-height:1.2;letter-spacing:-0.008em">{T.t(dek)}</div></div>')
         else:
-            body = (mark + head_html + f'<div class="col" data-col style="left:{MX}px;right:{MX}px;top:{top}px;bottom:{MY}px">'
+            body = (mark + head_html + f'<div class="col" data-col style="left:{MX}px;right:{MX}px;top:{top}px;bottom:{MB}px">'
                     f'<h1 class="c-head" data-text data-fill data-max="{max(big, 190)}" data-lines="8" style="font-size:{big}px">{T.t(glue(title))}</h1></div>')
     return page(body, height, FIELD, cls=" sol" if dark else "")
 

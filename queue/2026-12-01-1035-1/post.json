@@ -130,13 +130,11 @@
   "title": "Aerial view of Bank of America Stadium in Charlotte",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline number 198 is not in the dek or report",
-  "headline number 20 is not in the dek or report",
-  "headline number 38 is not in the dek or report",
-  "headline cause 'as Hubbard runs for 198 yards' is not in the dek or report",
-  "photo 'Aerial view of Bank of America Stadium in Charlotte.jpg' shows ['football'], not nfl"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

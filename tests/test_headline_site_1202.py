@@ -75,10 +75,15 @@ class Contradiction(unittest.TestCase):
     D = "OpenAI is spending aggressively to keep pace with rivals such as Anthropic."
 
     def test_a_rival_figure_is_held_even_when_the_writer_verified_the_source(self):
-        got = desk.headline_claims(self.H, self.D, "The people familiar say OpenAI is on track to burn $40 billion in cash in 2027.",
+        got = desk.headline_claims(self.H, self.D, "The people familiar say OpenAI is on track to burn $40 billion in cash in 2026.",
                                    numbers_grounded=True)
         self.assertEqual(len(got), 1)
         self.assertIn("45 billion contradicts the 40 billion", got[0])
+
+    def test_a_figure_for_another_year_is_a_gap_not_a_contradiction(self):
+        """2026-12-01-1915-1 was held for this: both newsrooms said $45 billion for 2026, the report gave $40 billion for 2027."""
+        self.assertEqual(desk.headline_claims(self.H, self.D, "The people familiar say OpenAI is on track to burn $40 billion in cash in 2027.",
+                                              numbers_grounded=True), [])
 
     def test_a_figure_the_report_left_out_is_not_a_contradiction(self):
         self.assertEqual(desk.headline_claims(self.H, self.D, "", numbers_grounded=True), [])
@@ -92,7 +97,7 @@ class Contradiction(unittest.TestCase):
 
 class SiteHeadline(unittest.TestCase):
     OPENAI = ("OpenAI is on pace to burn $45 billion in cash in 2026, The Information says", "OpenAI is spending to keep pace.",
-              "The people familiar say OpenAI is on track to burn $40 billion in cash in 2027.")
+              "The people familiar say OpenAI is on track to burn $40 billion in cash in 2026.")
 
     def sealed(self, p):
         p["supported"] = copy.fingerprint(p["headlines"][0], p["dek"], p["body"])
@@ -105,10 +110,10 @@ class SiteHeadline(unittest.TestCase):
         self.assertIn("contradicts", held[0]["reasons"][0])
 
     def test_the_cover_headline_that_the_page_carries_is_shown_instead(self):
-        p = self.sealed(post(*self.OPENAI, cover="OpenAI is on track to burn $40 billion in 2027"))
+        p = self.sealed(post(*self.OPENAI, cover="OpenAI is on track to burn $40 billion in 2026"))
         shown, why = site.supported_headline(p)
         self.assertEqual(why, [])
-        self.assertEqual(shown["headlines"][0], "OpenAI is on track to burn $40 billion in 2027")
+        self.assertEqual(shown["headlines"][0], "OpenAI is on track to burn $40 billion in 2026")
         self.assertEqual(p["headlines"][0], self.OPENAI[0])  # the queue's post is untouched
 
     def test_a_variant_the_page_does_not_carry_does_not_rescue_it(self):

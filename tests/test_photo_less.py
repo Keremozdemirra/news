@@ -186,8 +186,11 @@ class ShortCopy(Env):
                 self.assertEqual(sorted(p.name for p in d.iterdir()), ["frame1.jpg", "frame2.jpg", "frame3.jpg", "short.mp4"])
 
     def test_a_copy_that_fails_returns_nothing(self):
+        import tempfile
         from aidaily import shorts as SH
-        self.assertEqual(SH.keep_copy(Path("/nonexistent.mp4"), "x"), "")
+        # keep_copy makes its folder before it copies: into a scratch media folder, not the repository's media/
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(desk, "MEDIA", Path(tmp) / "media"):
+            self.assertEqual(SH.keep_copy(Path("/nonexistent.mp4"), "x"), "")
 
 
 class PhotoRepeat(Env):

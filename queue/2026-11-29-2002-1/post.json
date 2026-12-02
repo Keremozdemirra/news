@@ -62,12 +62,8 @@
  ],
  "credit": "Photo: Photo2023, CC0, via Wikimedia Commons",
  "credit_file": "Emirates Stadium 3.jpg",
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo file names Emirates, which the story does not name",
-  "photo 'Emirates Stadium 3.jpg' does not name the company the story is about"
- ],
  "photo_meta": {
   "creator": "Photo2023",
   "licence": "CC0",
@@ -90,5 +86,10 @@
    }
   ],
   "differences": []
- }
+ },
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

@@ -205,11 +205,6 @@ class Desk(Tmp):
         self.assertNotIn("layout", rec)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
-
 class V3Contract(unittest.TestCase):
     def test_no_layer_of_any_layout_paints_the_old_dark_look(self):
         for name in RC.LAYOUTS + ("check", "plain"):
@@ -299,3 +294,7 @@ class Gated(unittest.TestCase):
         with self.assertRaises(CV.GateFail):
             CV.gate_pages([(base, 0, None, "base"), (low, 0, 3, "text")])
         CV.gate_pages([(base, 0, None, "base"), (RC.layer(s, "lower", "head"), 0, 3, "text")])  # the real headline passes
+
+
+if __name__ == "__main__":
+    unittest.main()

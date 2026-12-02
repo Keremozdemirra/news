@@ -129,7 +129,12 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     known = [co or "", story.get("venue") or ""] + list(story.get("orgs") or [])
     from . import leaders
     # every other entity the story names, then the company's leader: "no photo" is never a reason to hold (owner, 2026-12-01)
-    chances = [(tag, subject, None) for tag, subject in [("person", (story.get("person", ""), True, role)),
+    # a face goes on the card only for a person the cover headline names: the reader sees the face and the headline, not
+    # the report (2026-12-01-1359-1: Kristen Michal's face under "Estonia closes its Friendship Bridge")
+    face = story.get("person", "")
+    if face and not entities.surname_named(face, cover_title(story)):
+        face = ""
+    chances = [(tag, subject, None) for tag, subject in [("person", (face, True, role)),
                                                           ("company", (story.get("image_query", "") if sport else own_co, False)),
                                                           ("place", (venue, False, None, "venue"))]]
     # the picture the writer asked for names a place often enough ("Berlaymont building", "Parliament House Port
@@ -499,22 +504,22 @@ def card(story, brand=BRAND, motion=False, height=1350, place="bottom"):
 
 
 def card_logos(story, a, shown=""):
-    """(logo uri, name) pairs the photo card carries: the headline's subject first, and never another organisation's
-    logo without it. Audit 2026-12-01: an Amazon photo dropped Amazon's own chip as already shown and left Microsoft's
-    alone on Amazon's story, which reads as Microsoft's news."""
+    """(logo uri, name) pairs the photo card carries: the story's own company, never another organisation's mark.
+    Audit 2026-12-01: an Amazon photo dropped Amazon's own chip as already shown and left Microsoft's alone on Amazon's
+    story, which reads as Microsoft's news; 2026-11-30-0843-2 ("Amazon announces ... to rival Microsoft") drew Microsoft's
+    badge on the cover and Amazon's on slide 2. A badge is the company's or none: a rival, a backer or an organisation
+    the headline also names is named in type only. No company, no badge."""
     pairs = list(zip(a.get("logos", []), a.get("logo_names", []) or [""] * len(a.get("logos", []))))
-    if not pairs:
+    subject = (story.get("company") or "").lower().strip()
+    if not pairs or not subject:
         return []
-    subject = (story.get("company") or pairs[0][1] or "").lower()
-    pairs.sort(key=lambda x: (x[1] or "").lower() != subject)
-    if (pairs[0][1] or "").lower() != subject and subject:
+    pairs = [x for x in pairs if (x[1] or "").lower().strip() == subject]
+    if not pairs:
         return []  # the subject has no logo of its own: a bystander's alone would read as the subject
     if shown and pairs[0][1] and entities.phrase_in(pairs[0][1], shown):
-        return []  # the photo shows the subject's own sign; a chip of only the others would mislead
+        return []  # the photo shows the subject's own sign; a chip of the others would mislead
     out, seen = [], set()
     for uri, name in pairs:
-        if shown and name and entities.phrase_in(name, shown):
-            continue
         h = logo_hash(uri)  # one chip per image, whatever the companies it stands for are called
         if h not in seen:
             seen.add(h)
@@ -663,7 +668,7 @@ def _page(label, meta, inner, brand=BRAND, end=False, chip=""):
     from . import feedlayouts as FL
     foot = _end_cta(brand) if end else _wordmark_row(brand)
     return head().replace("<body>", f'<body style="background:{FIELD}">') + f"""
-<div data-col style="width:1080px;height:1350px;padding:64px 72px;background:{FIELD};color:{BLACK};font-family:{SANS};display:flex;flex-direction:column;overflow:hidden">
+<div data-col style="width:1080px;height:1350px;padding:64px 72px 72px;background:{FIELD};color:{BLACK};font-family:{SANS};display:flex;flex-direction:column;overflow:hidden">
 {dk_head(label, meta, chip)}
 {inner}
 {foot}
@@ -713,7 +718,7 @@ def number_slide(story, brand=BRAND):
     names = desk.outlets(story, story)
     src = f"Source: {desk.reported_by(names)}" if names else ""
     size = min(380, int(936 / (0.6 * max(len(fig), 1))))  # Newsreader 600 figures run about 0.55 em a glyph
-    inner = (f'<div class="num serif" style="margin-top:56px;font-size:{size}px;font-weight:600;line-height:0.9;letter-spacing:-0.03em;white-space:nowrap">{e(fig)}</div>'
+    inner = (f'<div class="num serif" data-figure style="margin-top:56px;font-size:{size}px;font-weight:600;line-height:0.9;letter-spacing:-0.03em;white-space:nowrap">{e(fig)}</div>'
              f'<div style="flex:1;min-height:36px"></div>'
              f'{rule()}<div style="padding-top:34px">{_fill(line, 112, lines=4)}</div>'
              f'<div style="margin-top:32px;font-size:28px;color:{GREY}">{e(src)}</div><div style="flex:1;min-height:36px"></div>')
@@ -941,7 +946,9 @@ def story_number(figure, headline, label, unit="", qualifier="", photo="", credi
         if size < 300:  # a long figure set smaller leaves room: the headline takes it
             head = _scale(headline, ((50, 132), (75, 118), (999, 104)))
     body = (pre + _h(e(figure), size, top=8 if qualifier else 0, lh=0.84, track=-0.055) + unit_html
-            + _h(t(headline), head, top=56 if photo else 72, lh=1.06) + _credit(credit))
+            # 8 px kept free at the right: a word broken at the column's edge left the dots of its last "ü" 5 px past
+            # the margin line (gate.edge_ink on a German compound, 2 Dec 2026)
+            + f'<div style="padding-right:8px">{_h(t(headline), head, top=56 if photo else 72, lh=1.06)}</div>' + _credit(credit))
     return _frame(body if photo else f'<div style="flex:1"></div>{body}', "The number", label, CTA_ARTICLE, photo, depth=900,
                   align="flex-end" if photo else "center")
 
@@ -1227,9 +1234,10 @@ def _chart_svg(pts, w=936, h=560, ink=INK, rule=MUTE, halo=WHITE):
     lo, hi = min(vals), max(vals)
     pad = (hi - lo) * 0.08 or 1
     lo, hi = lo - pad, hi + pad
-    # the last value's dot (13 px and its 6 px ring) is drawn inside the width: at the edge it hung 19 px into the margin
-    pw = w - 19
-    xy = [(round(i * pw / (len(pts) - 1), 1), round(h - (v - lo) / (hi - lo) * h, 1)) for i, (_, v) in enumerate(pts)]
+    # the plot is inset on both sides by the last value's dot and its ring (13 + 6 px), so that neither the dot nor the
+    # line's round cap leaves the chart's box into the slide's margins: the dot ran to x=1018 of 1080 (audit 2026-12-02)
+    inset = 19
+    xy = [(round(inset + i * (w - 2 * inset) / (len(pts) - 1), 1), round(h - (v - lo) / (hi - lo) * h, 1)) for i, (_, v) in enumerate(pts)]
     line = " ".join(f"{x},{y}" for x, y in xy)
     y0 = xy[0][1]
     return (f'<svg data-chart width="{w}" height="{h}" viewBox="0 0 {w} {h}" style="display:block;overflow:visible">'
@@ -1277,9 +1285,12 @@ def feed_chart(name, pts, first, last, move, span, label, source):
 def feed_close(groups, label, source):
     """Second slide: the close as a table, every row with its own print date. groups is [(heading, rows)], a row
     (name, value, move, date); moves in green, red or grey, the arrow carrying the direction too."""
+    # eleven rows (the full close) ran the foot to y=1328 of 1350 on the old slide; with more than nine rows they tighten
+    pad = "11px 0 10px" if sum(len(r) for _, r in groups) <= 9 else "8px 0 7px"
+
     def row(n, v, c, d):
         return (f'<div style="flex:1;max-height:86px;display:grid;grid-template-columns:1fr 150px 260px 156px;column-gap:16px;white-space:nowrap;align-items:center;'
-                f'padding:11px 0 10px;border-bottom:1px solid {LINE}">'
+                f'padding:{pad};border-bottom:1px solid {LINE}">'
                 f'<span style="font-size:32px;font-weight:700;letter-spacing:-0.01em">{e(n)}</span>'
                 f'<span class="num" style="text-align:right;font-size:34px;font-weight:800;letter-spacing:-0.02em">{e(v)}</span>'
                 f'<span class="num" data-move style="text-align:right;font-size:27px;font-weight:700;color:{_move_color(c)}">{e(c)}</span>'
@@ -1332,7 +1343,7 @@ def daily_cover(day_label, headlines, brand=BRAND):
 
 def carousel(stories, week_label, brand=BRAND):
     """LinkedIn document post: a cover, then one card per story, printed to PDF."""
-    cover = f"""<section style="width:1080px;height:1350px;padding:64px 72px;background:{WHITE};color:{BLACK};font-family:{SANS};display:flex;flex-direction:column;page-break-after:always">
+    cover = f"""<section style="width:1080px;height:1350px;padding:64px 72px 72px;background:{WHITE};color:{BLACK};font-family:{SANS};display:flex;flex-direction:column;page-break-after:always">
 <div><span class="tab">{e(brand['name'])}</span></div><div style="margin-top:28px;font-size:26px;font-weight:500;color:{GREY}">{e(week_label)}</div><div style="flex:1"></div>
 <h1 class="serif" style="margin:0;font-size:124px;font-weight:600;line-height:1;letter-spacing:-0.02em">Top {len(stories)} this week</h1></section>"""
     pages = [cover]

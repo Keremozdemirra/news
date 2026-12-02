@@ -57,13 +57,27 @@ release_archives() {
   mkdir -p "$ARCHIVES/partial"
 }
 
+# The CLI comes from tools/claude-cli/package-lock.json through `npm ci`: every package, the platform binary included,
+# is checked against the integrity hash in the lock, and a version or hash that differs fails the install. It replaces
+# `npm install -g @anthropic-ai/claude-code@2.1.319`, which pinned the version and trusted whatever the registry served
+# under it (2 Dec 2026 audit; the CLI runs beside the posting tokens).
+CLI_DIR="$(cd "$(dirname "$0")/.." && pwd)/tools/claude-cli"
 npm_install() {
-  local n
+  local n bin
   for n in 1 2; do   # one retry; ~/.npm is cached by the workflow
-    timeout 120 npm install -g --silent --prefer-offline @anthropic-ai/claude-code@2.1.319 && return 0
-    echo "::warning::npm install attempt $n failed"
+    timeout 180 npm ci --silent --prefer-offline --no-audit --no-fund --prefix "$CLI_DIR" && break
+    echo "::warning::npm ci attempt $n failed"
+    [ "$n" = 2 ] && return 1
   done
-  return 1
+  bin="$CLI_DIR/node_modules/.bin"
+  export PATH="$bin:$PATH"
+  [ -z "${GITHUB_PATH:-}" ] || echo "$bin" >> "$GITHUB_PATH"   # later steps
+  # this step too (2 Dec 2026 review): GITHUB_PATH reaches only LATER steps and a child process cannot change its caller's PATH,
+  # yet publish.yml (Shorts) and voiced-brief.yml run `python3 -m aidaily ...` in the same block, and copy.py calls `claude` by name.
+  # The old `npm install -g` put it on the runner's PATH at once; /usr/local/bin does the same. The two callers also export PATH
+  # themselves, so a runner without passwordless sudo cannot hide this.
+  sudo ln -sf "$bin/claude" /usr/local/bin/claude 2>/dev/null || true
+  command -v claude >/dev/null
 }
 
 # ffmpeg and ffprobe from the pinned static tarball: a cached copy is reused, a download must match FF_SHA256 before anything is unpacked

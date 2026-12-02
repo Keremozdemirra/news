@@ -61,11 +61,8 @@
  ],
  "credit": "Photo: Alexander Kachkaev, CC BY 3.0, via Wikimedia Commons",
  "credit_file": "Old Trafford stadium - panoramio.jpg",
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'Old Trafford stadium - panoramio.jpg' does not name the company the story is about"
- ],
  "photo_meta": {
   "creator": "Alexander Kachkaev",
   "licence": "CC BY 3.0",
@@ -88,5 +85,10 @@
    }
   ],
   "differences": []
- }
+ },
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

@@ -122,5 +122,6 @@
   "photo file names Facebook, which the story does not name",
   "photo 'Facebook Headquarters 1 Hacker Way Menlo Park.jpg' does not name the company the story is about"
  ],
- "reaudits": 2
+ "reaudits": 3,
+ "reaudit_gate": 6
 }

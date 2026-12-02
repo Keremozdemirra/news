@@ -182,7 +182,7 @@ class SafeArea(unittest.TestCase):
                             self.assertGreaterEqual(x1, FL.FEED_SAFE - 1)
                             self.assertLessEqual(x2, 1080 - FL.FEED_SAFE + 1)
                             self.assertGreaterEqual(y1, FL.FEED_SAFE_Y - 1)
-                            self.assertLessEqual(y2, 1350 - FL.FEED_SAFE_Y + 1)
+                            self.assertLessEqual(y2, 1350 - FL.FEED_SAFE_B + 1)
 
 
 

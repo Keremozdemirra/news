@@ -797,7 +797,7 @@
     "file": "Katrin Radio Tower.jpg",
     "alt": "A radio tower on a mountain ridge",
     "generic": true,
-    "needs": "\\b(telecom\\w*|5G|networks?|broadcast\\w*|radio|spectrum|satellites?|mobile|wireless|antennas?|carriers?)\\b"
+    "needs": "\\b(telecom\\w*|5G|(?:mobile|wireless|cellular|phone|telecom\\w*) networks?|broadcast\\w*|radio|spectrum|satellites?|mobile|wireless|antennas?|carriers?)\\b"
    },
    {
     "file": "Datacenter Server Racks (22370909788).jpg",
@@ -813,7 +813,7 @@
     "file": "20250702 Pico del Inglés.jpg",
     "alt": "A cell tower rising out of fog",
     "generic": true,
-    "needs": "\\b(telecom\\w*|5G|networks?|broadcast\\w*|radio|spectrum|satellites?|mobile|wireless|antennas?|carriers?)\\b"
+    "needs": "\\b(telecom\\w*|5G|(?:mobile|wireless|cellular|phone|telecom\\w*) networks?|broadcast\\w*|radio|spectrum|satellites?|mobile|wireless|antennas?|carriers?)\\b"
    }
   ],
   "AI": [

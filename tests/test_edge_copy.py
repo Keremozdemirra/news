@@ -55,7 +55,8 @@ class GraveStories(unittest.TestCase):
     def test_no_brand_tag_the_headline_does_not_name_on_a_death_story(self):
         tags = desk.hashtags({"headline": "Iranian drone attack in Kuwait kills two Italians"},
                              {"topic": "World", "company": "Rheinmetall Italia"})
-        self.assertEqual(tags, ["#worldnews"])
+        self.assertEqual(tags[0], "#worldnews")  # the section's forms fill to three; the company is not among them
+        self.assertNotIn("#rheinmetallitalia", tags)
         # named in the headline, it is the story's subject and stays
         self.assertIn("#boeing", desk.hashtags({"headline": "Boeing jet crash kills 12"}, {"topic": "Business", "company": "Boeing"}))
 

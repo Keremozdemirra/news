@@ -15,7 +15,7 @@ ANTH = {"headline": "Anthropic finds a theoretical way to crack advanced encrypt
 class LeaderMap(unittest.TestCase):
     def test_a_named_company_gets_its_leader(self):
         self.assertEqual(leaders.for_story(ANTH)[0], "Dario Amodei")
-        self.assertEqual(leaders.for_story({"headline": "OpenAI is on pace to burn $45 billion", "company": "OpenAI"})[0], "Sam Altman")
+        self.assertEqual(leaders.for_story({"headline": "OpenAI launches a new reasoning model for developers", "company": "OpenAI"})[0], "Sam Altman")
 
     def test_someone_else_with_the_leaders_surname_shows_nobody(self):
         """2 Dec 2026: Jensen Huang's photo went out over "firms tied to Alice Huang"."""
@@ -159,10 +159,6 @@ class Audit(unittest.TestCase):
         self.assertTrue([x for x in got if "face of" in x])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Namesake(unittest.TestCase):
     """2 Dec 2026: Jensen Huang's face went out on Instagram over "firms tied to Alice Huang"."""
     def test_another_person_with_the_surname_is_named(self):
@@ -180,3 +176,7 @@ class Namesake(unittest.TestCase):
                                   ("Raffaele", "Fitto", "Vice-President Fitto said"),
                                   ("Donald", "Trump", "Officials brief Trump in Washington. Trump's aides")]:
             self.assertEqual(E.namesake(first, last, text, name_words=["Chris", "Van", "Hollen"] if last == "Hollen" else ()), "", text)
+
+
+if __name__ == "__main__":
+    unittest.main()

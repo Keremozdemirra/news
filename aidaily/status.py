@@ -105,6 +105,15 @@ def _quarantined():
     return site.QUARANTINE
 
 
+def _indexing(t):
+    """The indexable share of the last 48 hours of site articles (site.indexing); None when the posts cannot be read as site rows."""
+    from . import site
+    try:
+        return site.indexing(site.published(), t)
+    except (KeyError, ValueError, TypeError, AttributeError):  # a post without the fields a page needs: the status must still be written
+        return None
+
+
 def snapshot(runs=None):
     """Everything the page and the health check read, from queue/ and state/ (and the run list when given)."""
     t, day = now(), now().strftime("%Y-%m-%d")
@@ -176,6 +185,7 @@ def snapshot(runs=None):
         "tokens": dict(desk.CONFIG.get("token_expiry") or {}),
         "workflows": workflows(runs) if runs is not None else {},
         "quarantined": list(_quarantined()),
+        "indexing": _indexing(t),
     }
     return snap
 

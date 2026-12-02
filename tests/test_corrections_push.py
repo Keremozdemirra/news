@@ -14,7 +14,7 @@ POST = {"id": "2026-12-01-0700-1", "status": "published", "headlines": ["Prices 
         "dek": "Consumer prices rose faster than economists expected, the statistics office said on Tuesday.",
         "media_id": "179", "permalink": "https://instagram.com/p/x",
         "platforms": {"bluesky": {"id": "at://did:plc:abc/app.bsky.feed.post/3k1", "url": "u"},
-                      "threads": {"id": "t1"}, "telegram": {"id": "42"}}}
+                      "threads": {"id": "t1"}, "facebook": {"id": "page_77"}, "telegram": {"id": "42"}}}
 FIX = {"id": POST["id"], "time": "2026-12-01T08:30:00+00:00", "wrong": "It said 4.2.", "right": "The rate was 4.4 percent, not 4.2."}
 
 
@@ -58,6 +58,15 @@ class Telegram:
         return {"message_id": 43}
 
 
+class Facebook:
+    def __init__(self):
+        self.sent = []
+
+    def comment(self, post_id, text):
+        self.sent.append((post_id, text))
+        return {"id": "c9"}
+
+
 class IG:
     def __init__(self):
         self.calls = []
@@ -77,7 +86,7 @@ class Push(unittest.TestCase):
         self.cfile.write_text(json.dumps([FIX]))
         self.state = d / "state.json"
         self.state.write_text(json.dumps({"since": "2026-12-01T00:00:00+00:00"}))
-        self.fakes = {"bluesky": Bsky(), "threads": Threads(), "telegram": Telegram(), "instagram": IG()}
+        self.fakes = {"bluesky": Bsky(), "threads": Threads(), "facebook": Facebook(), "telegram": Telegram(), "instagram": IG()}
         self.patches = [mock.patch.object(desk, "QUEUE", d / "queue"), mock.patch.dict(desk.CONFIG, {"propagate_corrections": True})]
         for p in self.patches:
             p.start()
@@ -100,15 +109,16 @@ class Push(unittest.TestCase):
         method, params = self.fakes["telegram"].calls[0]
         self.assertEqual((method, params["text"], params["reply_parameters"]), ("sendMessage", want, {"message_id": 42}))
         self.assertEqual(self.fakes["instagram"].calls[0], ("POST", "179/comments", {"message": want}))
+        self.assertEqual(self.fakes["facebook"].sent, [("page_77", want)])
         # the correction's own wording (free text) reaches no channel
-        sent = json.dumps([rec, self.fakes["threads"].sent, self.fakes["telegram"].calls, self.fakes["instagram"].calls])
+        sent = json.dumps([rec, self.fakes["threads"].sent, self.fakes["facebook"].sent, self.fakes["telegram"].calls, self.fakes["instagram"].calls])
         self.assertNotIn("4.4 percent", sent)
 
     def test_second_run_touches_nothing(self):
         self.go()
         self.assertEqual(self.go(), [])
         self.assertEqual((len(self.fakes["bluesky"].created), len(self.fakes["threads"].sent), len(self.fakes["telegram"].calls),
-                          len(self.fakes["instagram"].calls)), (1, 1, 1, 1))
+                          len(self.fakes["instagram"].calls), len(self.fakes["facebook"].sent)), (1, 1, 1, 1, 1))
         done = json.loads(self.post_path.read_text())["corrections"][cp.key(FIX)]
         self.assertTrue(all(done[c].get("at") for c in cp.CHANNELS))
 

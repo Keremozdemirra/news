@@ -18,7 +18,7 @@ off the card, and the card is type, brief or number instead. Kerem, 2026-11-27: 
 court ruling, and half the card empty.
 
 choose() returns the first layout that fits and differs from the previous post's. Every photo on a card is
-credited on it. Text keeps FEED_SAFE px from the sides and FEED_SAFE_Y from top and bottom: the profile grid crops a 4:5
+credited on it. Text keeps FEED_SAFE px from the sides and FEED_SAFE_Y from the top and FEED_SAFE_B from the bottom: the profile grid crops a 4:5
 post to 3:4 (about 34 px a side) and Instagram draws its tag button in the bottom left. The 9:16 numbers are templates.REEL_SAFE_*, shared
 with the Reels (reelcard.py).
 """
@@ -31,7 +31,8 @@ from . import entities, focus, people, scenes
 from . import templates as T
 
 FEED_SAFE = 72  # left and right: the 3:4 grid crop takes about 34 px a side
-FEED_SAFE_Y = 64  # top and bottom: the feed shows a 4:5 post whole; the full-photo card has always sat at 64
+FEED_SAFE_Y = 64  # top: the feed shows a 4:5 post whole; the full-photo card has always sat at 64
+FEED_SAFE_B = 72  # bottom: Instagram's tag button sits low left, and the scorecard rule is 72 on every edge but the top (gate.EDGE)
 W, H = 1080, 1350
 NAMES = ("split", "place", "number", "photo", "type", "brief")
 FONT_DIR = Path(__file__).resolve().parent.parent / "assets-site" / "fonts"
@@ -348,10 +349,17 @@ def _head():
 # Every size is set a hair under its number (0.985), the slack the search has always left against rounding.
 # A headline with data-even fills its measure line by line (text-wrap: pretty); when that leaves a last line shorter than
 # four tenths of the measure (one word under two full lines), its lines are evened out instead (text-wrap: balance).
-FIT = """<script>document.fonts.ready.then(()=>{document.querySelectorAll('[data-fill]').forEach(h=>{
+# A figure (data-figure, set on one line) steps down until it fits its column: the character-count estimate put "$400M"
+# at 275 px, 943 px wide in a 936 px column, and the M wrapped under the $400 (render of 2 Dec 2026).
+# A column with bottom padding (the detail and sources slides, a cover's plate) counts only its content box: scrollHeight
+# includes the padding, so the report ran into the bottom margin and the end slide's button ended at y=1339 of 1350
+# (audit 2026-12-02, 0318-1) while "fitting". A child laid over the column (the plate's ground) is no content of it.
+FIT = """<script>document.fonts.ready.then(()=>{document.querySelectorAll('[data-figure]').forEach(f=>{let s=parseFloat(getComputedStyle(f).fontSize);
+while(f.scrollWidth>f.clientWidth+1&&s>80){s-=4;f.style.fontSize=s+'px'}});document.querySelectorAll('[data-fill]').forEach(h=>{
 const col=h.closest('[data-col]');if(!col)return;let most=+(h.dataset.lines||99);
 const lines=()=>Math.round(h.getBoundingClientRect().height/parseFloat(getComputedStyle(h).lineHeight));
-const fits=()=>col.scrollHeight<=col.clientHeight+1&&h.scrollWidth<=h.clientWidth+1&&(most>=99||lines()<=most);
+const room=()=>col.getBoundingClientRect().bottom-(parseFloat(getComputedStyle(col).paddingBottom)||0)+1;
+const fits=()=>col.scrollHeight<=col.clientHeight+1&&[...col.children].every(c=>getComputedStyle(c).position==='absolute'||c.getBoundingClientRect().bottom<=room())&&h.scrollWidth<=h.clientWidth+1&&(most>=99||lines()<=most);
 const even=()=>{if(!('even' in h.dataset)||lines()<2)return;const r=document.createRange();r.selectNodeContents(h);
 const rs=[...r.getClientRects()].filter(q=>q.width>0);if(!rs.length)return;const y=Math.max(...rs.map(q=>q.top));
 if(rs.filter(q=>Math.abs(q.top-y)<4).reduce((a,q)=>a+q.width,0)<0.4*h.clientWidth)h.style.textWrap='balance'};

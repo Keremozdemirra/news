@@ -92,7 +92,7 @@ class Tiers(Day):
         self.assertEqual({p["status"] for p in got}, {"web"})
 
     def test_below_instagrams_own_bar_is_web_even_with_room(self):
-        with mock.patch.dict(desk.CONFIG, {"min_score": 9.0}):
+        with mock.patch.dict(desk.CONFIG, {"instagram_min_score": 9.0}):   # the bar is instagram_min_score; min_score no longer reaches the slots
             got = self.queued([9.5, 8.5])
         self.assertEqual({p["score"]: p["tier"] for p in got}, {9.5: "instagram", 8.5: "web"})
 

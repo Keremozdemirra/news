@@ -82,7 +82,10 @@ class Tmp(unittest.TestCase):
                         mock.patch.dict(desk.CONFIG, {"platform_daily_max": {}, "platform_slots_utc": {}, "platform_topics": {},
                                                         "story_repeat_hours": 0, "instagram_feed_daily_max": 99,
                                                         "bluesky_link_cards_daily_max": None,
-                                                        "platform_min_score": {}, "subject_repeat_hours": {}})]
+                                                        "platform_min_score": {}, "subject_repeat_hours": {},
+                                                        # fixtures carry no score and no subject: the floor and the daily subject cap
+                                                        # have their own tests (test_recovery_selection)
+                                                        "instagram_min_score": 0, "subject_daily_max": {}})]
         # stopped last in, first out, and after every cleanup a subclass adds: stopping the two CONFIG patches in start
         # order left the first one applied, and a subclass's own CONFIG patch (stopped after tearDown) put both back, so one
         # CI shard ran its later tests without slots or caps (2 Dec 2026: the slot alarm's tests were red on main for 8 pushes)
@@ -107,6 +110,11 @@ class Tmp(unittest.TestCase):
                         "interface from Monday."}
         post["photo_meta"] = photometa.build(post["photo_file"], post["credit"])
         post.update(kw)
+        # the report of a post the site would publish carries what its headline claims (site_holds, which social_allowed asks):
+        # a fixture whose headline is the point of the test gets it said in the report, unless it passes its own body
+        if "body" not in kw:
+            post["body"] += f" Reported: {post['headlines'][0].rstrip('.')}"  # no full stop: a headline ending in "a" would read as a gap
+        post.setdefault("supported", desk.copy.fingerprint(post["headlines"][0], post.get("dek", ""), post["body"]))
         (d / "post.json").write_text(json.dumps(post))
         return d / "post.json"
 
@@ -568,10 +576,6 @@ class Token(unittest.TestCase):
         self.assertIn("/77/media?", seen["url"])
         self.assertIn("fields=id%2Ccaption%2Ctimestamp%2Cpermalink", seen["url"])
         self.assertIn("limit=25", seen["url"])
-
-
-if __name__ == "__main__":
-    unittest.main()
 
 
 class Engage(Tmp):
@@ -1466,25 +1470,6 @@ class Formats(Tmp):
         self.assertTrue(all(float(x[:-1]) <= 100 for x in desk.distractors("60%")))
         self.assertEqual(desk.distractors("five-year"), [])
         self.assertEqual(desk.distractors("AA-"), [])
-
-    @unittest.skip("complete-the-headline is out of the rotation: its decoys can also fit the headline")
-    def test_complete_the_headline_never_blanks_a_name_or_a_number(self):
-        w = _at(3, 11)  # Thursday
-        self.pub("a", "Nvidia halts chip shipments to 14 countries", w, 3, company="Nvidia", score=9)
-        for i, h in enumerate(["Mistral suspends cloud shipments", "Intel delays factory plan amid weak demand",
-                               "Google cuts costs across divisions", "Amazon limits warehouse hiring", "Meta raises investor payouts"]):
-            self.pub(f"o{i}", h, w, 20 + i, score=1)
-        out = self.run_at(w, "complete")
-        self.assertEqual(sorted(out), ["complete", "complete-a"])
-        letter, value = answer_of(out["complete-a"])
-        self.assertEqual(dict(OPT.findall(out["complete"]))[letter], value)
-        self.assertEqual(value, "halts")
-        q = out["complete"]
-        self.assertIn("Nvidia ", q)
-        self.assertIn("14 countries", q)
-        self.assertNotIn("Nvidia halts", q)
-        for _, o in OPT.findall(q):
-            self.assertTrue(o.islower() and o.isalpha() and len(o) >= 5, o)
 
     def test_blankable_words_are_lowercase_known_words_only(self):
         self.assertEqual(desk._pos("Nvidia"), "")
@@ -2386,12 +2371,13 @@ class Hashtags(Tmp):
     def test_specific_tags_no_catch_all_and_never_the_same_set_twice(self):
         m = {"headline": "Musinsa third-quarter profit jumps 67%", "id": "b"}
         s = {"topic": "Business", "company": "Musinsa"}
-        self.assertEqual(desk.hashtags(m, s), ["#musinsa", "#earnings"])
+        # owner, 2 Dec 2026: three to five tags; the section's forms fill up to three when the story names less
+        self.assertEqual(desk.hashtags(m, s), ["#musinsa", "#earnings", "#business"])
         self.assertNotIn("#news", desk.hashtags({"headline": "Asian stocks rise", "id": "c"}, {"topic": "Markets"}))
-        self.write_post("a", caption="Head\n\n#markets", tier="instagram")
+        self.write_post("a", caption="Head\n\n#markets #investing #stockmarket", tier="instagram")
         got = desk.hashtags({"headline": "Asian stocks rise", "id": "c"}, {"topic": "Markets"})
-        self.assertEqual(got, ["#investing"])
-        self.assertLessEqual(len(desk.hashtags(m, dict(s, person="Jane Roe"))), 3)
+        self.assertEqual(got, ["#markets", "#investing", "#stockmarket", "#finance"])
+        self.assertLessEqual(len(desk.hashtags(m, dict(s, person="Jane Roe"))), 5)
 
     def test_caption_order_body_sources_send_tags_then_ai_note(self):
         with mock.patch.dict(desk.CONFIG, {"growth": {**desk.CONFIG.get("growth", {}), "caption_ai_line": True}}):
@@ -2446,3 +2432,7 @@ class CarouselFreshness(unittest.TestCase):
                                 "caption": f"Chart: {markets.SERIES[k2][0]}, up"}, None)]
             with mock.patch.object(desk, "posts", return_value=older):
                 self.assertEqual(desk._chart_pick({"series": {k1: big, k2: small}})[1], k2)
+
+
+if __name__ == "__main__":
+    unittest.main()

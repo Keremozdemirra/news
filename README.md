@@ -21,6 +21,18 @@ GitHub may start a scheduled run up to half an hour late.
 - A whole run: close its issue.
 - Everything: commit a file named `PAUSED` at the root, or set the repository variable `DESK_PAUSED` to `1`. The repository ships with `PAUSED` in place; deleting it is the go-live step.
 
+## Taking a post down
+
+A wrong post is taken down in two parts. Start with the part the API can do, then the part only the owner can.
+
+1. Stop the next sends: `DESK_PAUSED` to `1`, or `veto` on the run's issue.
+2. Run the `withdraw` workflow with the post id, `delete` off first (lists every copy), then on. It deletes the Threads, Bluesky, Telegram and Facebook copies, and counts one as removed only when the platform confirms the delete and a logged-out read agrees or cannot tell. Each slot in `queue/<id>/post.json` gets `removal_check` (`gone` or `unconfirmed`, with the HTTP status or AppView answer). A copy still readable after its delete stays unremoved and the run fails.
+3. Instagram: Meta refuses DELETE on feed media through the API ("Unsupported delete request", run 46839456984, 2026-12-02), so the desk never sends it for a feed post. Run the `delete` workflow with the id. It fails on purpose, marks the record `takedown.state = "manual"`, and prints a GitHub error annotation with the permalink and the step (the run's failure e-mail carries it). Open the permalink in the Instagram app, three dots, Delete. A story is deleted through the API when Meta allows it, and falls back to the same manual state.
+4. Run `delete` again with `confirmed` on. It reads the permalink logged out, stores the HTTP status in `takedown.permalink_status`, and sets the post `deleted`. HTTP 404 or 410 is proof the post is gone; HTTP 200 is a login wall that cannot tell, and the record says so (`takedown.verdict = "unconfirmed"`). Look at the permalink in a private window once.
+5. YouTube: delete the Short in YouTube Studio.
+
+The target is ten minutes from noticing to gone; steps 2 and 3 are the whole of it.
+
 ## Watching it
 
 - `/status/` on the site (and `/status/status.json`): last run of every workflow, last post and today's count per platform, cooldowns, the queue, and the last day's errors as HTTP status and platform code. The site rebuilds it at least hourly; if the page says it has not been rebuilt for a while, the desk has stopped.

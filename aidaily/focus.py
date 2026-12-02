@@ -118,7 +118,7 @@ def blobs(mask):
     return out
 
 
-def head_from_mask(mask):
+def head_from_mask(mask, widest=0.6):
     """(fx, fy, head width) of the most head-like skin blob as fractions, or None.
 
     Head-like: big enough, solid, and high in the frame (a hand or a neckline scores lower than a face). The face is the
@@ -143,14 +143,15 @@ def head_from_mask(mask):
     for x, y in top:
         widths.setdefault(y, []).append(x)
     head_w = max(max(v) - min(v) + 1 for v in widths.values())
-    if head_w / w > 0.6 or head_w / w < 0.1:  # a backdrop or a crowd, not a head
+    if head_w / w > widest or head_w / w < 0.1:  # a backdrop or a crowd, not a head (`widest` 1.0: a head that fills the frame counts)
         return None
     face_h = min(1.15 * head_w, y1 - y0 + 1)
     return sum(x for x, _ in top) / len(top) / w, (y0 + 0.5 * face_h) / h - 0.03, head_w / w
 
 
-def detect_face(path, size=None):
-    """(fx, fy, head width as a share of the photo's width) of the head in the photo at `path`, or None."""
+def detect_face(path, size=None, widest=0.6):
+    """(fx, fy, head width as a share of the photo's width) of the head in the photo at `path`, or None. A blob wider than
+    `widest` of the photo is taken for a backdrop, so a head cropped to eyes and nose is "no face" unless `widest` is 1.0."""
     size = size or jpeg_size(path)
     if not size:
         return None
@@ -159,7 +160,7 @@ def detect_face(path, size=None):
     raw = _decode(path, w, h)
     if raw is None:
         return None
-    return head_from_mask(skin_mask(raw, w, h))
+    return head_from_mask(skin_mask(raw, w, h), widest)
 
 
 def about_a_face(post):

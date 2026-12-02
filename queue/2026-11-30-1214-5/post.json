@@ -67,8 +67,9 @@
  "status": "held",
  "story": "",
  "held": [
-  "headline number 90 is not in the dek or report",
-  "headline claims a deal the dek and report do not state",
-  "no photo"
- ]
+  "logo 'Affirm' has no stored source",
+  "logo 'UBS' has no stored source"
+ ],
+ "reaudits": 3,
+ "reaudit_gate": 6
 }

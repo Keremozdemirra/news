@@ -425,7 +425,7 @@ class ToolCache(unittest.TestCase):
     def test_every_apt_call_has_its_own_clock_and_the_total_is_bounded(self):
         src = (ROOT / "scripts" / "ensure-tools.sh").read_text()
         self.assertEqual(re.findall(r'timeout (\d+) "\$\{apt\[@\]\}"', src), ["90", "45", "90"])
-        self.assertEqual(re.findall(r"timeout (\d+) npm install", src), ["120"])
+        self.assertEqual(re.findall(r"timeout (\d+) npm ci", src), ["180"])  # npm ci from the lock file (codehealth, 2 Dec 2026)
 
 
 class DeskGroupHold(unittest.TestCase):

@@ -18,8 +18,8 @@ HERE = Path(__file__).resolve().parent.parent
 # the golden set (quality-eval.yml, `python3 -m aidaily quality-eval --model NEW`). The CLI accepts this ID in 2.1.319
 # (checked 2026-11-30: the reply's modelUsage names it); an unknown ID is refused with "unrecognized_model".
 MODEL = "claude-sonnet-5-5"
-# The CLI the workflows install (npm install -g @anthropic-ai/claude-code@...). The two pins are one decision: a test
-# compares this with every workflow, and each writer call logs it beside the model.
+# The CLI the workflows install (tools/claude-cli, npm ci from its lock). The two pins are one decision: a test
+# compares this with that package.json and lock, and each writer call logs it beside the model.
 CLI_VERSION = "2.1.319"
 MAX_HEADLINE = 80
 DASHES = str.maketrans({"—": ",", "–": "-"})
@@ -1135,8 +1135,9 @@ CHECK_MODEL = "claude-haiku-5-5"
 CHECK_PROMPT = """You check news copy against its sources. You did not write it and you owe it nothing.
 For each story you get its SOURCES (the only facts allowed) and numbered CLAIMS from the finished copy.
 Answer each claim "yes" or "no":
-- H (the headline): "no" when the SOURCES do not support the headline, or the DEK or REPORT contradicts it, or neither
-  of them states the headline's main claim (who did what, and the result or figure it turns on). A detail of the
+- H (the headline): "no" when the SOURCES do not support the headline, or the DEK or REPORT contradicts it. "carry" when
+  the SOURCES support the headline and nothing contradicts it, but neither the DEK nor the REPORT states its main claim
+  (who did what, and the result or figure it turns on): the copy is asked for a better dek, the headline stays. A detail of the
   headline the dek and report leave out (a weekday, a duration, an adjective) is still "yes" when the sources state it.
   Read the headline's direction word by word: who acted on whom, which side a decision, ruling, call or complaint went
   against, who won and who lost. "Decisions against Arsenal" when the sources say the decisions went against Man City
@@ -1150,6 +1151,19 @@ Answer each claim "yes" or "no":
   the consequence it states follows directly from them, with nothing added and no prediction.
 When you answer "no", give the reason in at most 12 words.
 Return a JSON array only, one object per story: {{"id": 0, "H": "yes", "S1": "no", "why": {{"S1": "source says 12%, copy 21%"}}}}
+
+{stories}"""
+
+# H "carry" (the headline is true but the dek and report leave its claim out) is asked once of the writer: a dek that states
+# the headline's claim. 48 of the 99 second-pass rejections of 30 Nov to 2 Dec 2026 were H, most of them this kind ("Yen falls to a
+# four-month low" over an empty dek, "Dangote refinery's GDRs rise 27%" over a dek that omits the 27%).
+CARRY_PROMPT = """You write the dek of news stories whose headline is right but whose dek leaves the headline's claim out.
+Each story lists the lead newsroom's title and summary, and what other newsrooms reported. Those texts are the only facts allowed.
+For each story return a dek: one sentence, max 140 characters, that states the headline's main claim (who did what, and the
+result or figure it turns on) and adds a fact the headline does not state when the sources hold one. The headline is fixed.
+Say it in your own words: never copy a run of seven words or more from a source, no quote, no number or name that no source
+holds, no opinion, no "reportedly". When the sources hold nothing to say beyond the headline, return "".
+Return a JSON array only: [{{"id": 0, "dek": "..."}}]
 
 {stories}"""
 
@@ -1185,7 +1199,7 @@ def second_pass(stories, ask=None, model=None):
         for s in todo:
             s["second_pass"] = "unchecked"
         return [], [{"url": "", "headline": "", "claim": "", "text": "", "verdict": "error", "why": str(e)[:200]}]
-    rejected, log = [], []
+    rejected, log, pending = [], [], []
     for i, s in enumerate(todo):
         row = rows.get(i)
         if not row:
@@ -1204,11 +1218,28 @@ def second_pass(stories, ask=None, model=None):
                         "why": str((row.get("why") if isinstance(row.get("why"), dict) else {}).get("C", ""))[:120], "verdict": "cover dropped"})
             s["cover"] = ""
         noes = [k for k in keys[i] if k not in ("W", "C") and str(row.get(k, "")).strip().lower().startswith("no")]
-        if not noes:
-            s["second_pass"] = "yes"
-            continue
+        carry = "H" in keys[i] and str(row.get("H", "")).strip().lower().startswith("carry")
         why = row.get("why") if isinstance(row.get("why"), dict) else {}
         report = sentences(body_of(s.get("linkedin_post")))
+        # an unsupported report line costs the line, not the story (a sentence of the report is an extra to the headline):
+        # only a headline the sources do not support holds it
+        lines = [k for k in noes if re.fullmatch(r"S\d+", k) and int(k[1:]) <= len(report)]
+        if lines and len(lines) == len(noes):
+            kept = [x for n, x in enumerate(report, 1) if f"S{n}" not in lines]
+            if kept or (s.get("dek") or "").strip():
+                for k in lines:
+                    log.append({"url": s.get("url", ""), "headline": s.get("headline", ""), "claim": k, "text": report[int(k[1:]) - 1],
+                                "why": str(why.get(k, ""))[:120], "verdict": "line dropped"})
+                src = [l for l in (s.get("linkedin_post") or "").split("\n") if l.startswith("Source:")]
+                s["linkedin_post"] = (" ".join(kept) + ("\n\n" if kept and src else "") + "\n".join(src)).strip() if kept else "\n".join(src)
+                s["supported"] = fingerprint(s.get("headline", ""), s.get("dek", ""), s.get("linkedin_post", ""))
+                noes = []
+        if not noes and not carry:
+            s["second_pass"] = "yes"
+            continue
+        if not noes and carry:
+            pending.append(s)
+            continue
         problems = [f"second pass: {k} not supported ({str(why.get(k, '')).strip()[:80] or 'no reason given'})" for k in noes]
         for k in noes:
             text = s.get("headline", "") if k == "H" else report[int(k[1:]) - 1]
@@ -1217,7 +1248,55 @@ def second_pass(stories, ask=None, model=None):
         fall_back(s)
         s["second_pass"] = "no"
         rejected.append((s.get("title", ""), problems))
+    if pending:
+        fixed = carry_deks(pending, ask=ask)
+        for s in pending:
+            if s["url"] in fixed:
+                s["second_pass"] = "yes"
+                log.append({"url": s.get("url", ""), "headline": s.get("headline", ""), "claim": "H", "text": s.get("dek", ""),
+                            "why": "dek rewritten to carry the headline's claim", "verdict": "dek rewritten"})
+                continue
+            log.append({"url": s.get("url", ""), "headline": s.get("headline", ""), "claim": "H", "text": s.get("headline", ""),
+                        "why": "claim not carried by the dek or report; the rewrite did not fix it"})
+            fall_back(s)
+            s["second_pass"] = "no"
+            rejected.append((s.get("title", ""), ["second pass: H not supported (claim not carried by the dek or report)"]))
     return rejected, log
+
+
+def carry_deks(stories, ask=None):
+    """Asks the writer once for a dek that states each headline's claim and keeps it when it passes apply() again on a scratch
+    copy and the audit's own headline check (desk.headline_claims). Returns the urls whose dek was replaced. A failed or empty
+    answer changes nothing: the story is held as it was."""
+    import copy as _copy
+    from . import desk  # desk imports this module; resolved at call time
+    try:
+        rows = (ask or ask_claude)(CARRY_PROMPT.format(stories=brief_block(stories)))
+    except Exception:  # noqa: BLE001  the extra call failing leaves the story held, as before
+        return []
+    by_id = {int(r["id"]) if str(r.get("id", "")).isdigit() else r.get("id"): r for r in rows if isinstance(r, dict)}
+    fixed = []
+    for i, s in enumerate(stories):
+        dek = ((by_id.get(i) or {}).get("dek") or "").strip()
+        if not dek:
+            continue
+        trial = _copy.deepcopy(s)
+        row = {k: s.get(k, "") for k in ("headline", "company", "company_domain", "backer", "person", "person_role", "figure",
+                                           "x_post", "image_query", "topic", "venue")}
+        row.update(id=0, dek=dek, orgs=list(s.get("orgs") or []), _model=s.get("copy_model", ""), linkedin_post=s.get("linkedin_post", ""))
+        apply([trial], [row])
+        if trial.get("copy_status") != "ok" or trial.get("headline") != s.get("headline") or not (trial.get("dek") or "").strip():
+            continue
+        # apply() empties a dek it does not like and moves the report's first sentence up in its place: that is not the dek asked for
+        asked, got = _stems(dek), _stems(trial["dek"])
+        if not asked or len(asked & got) / len(asked) < 0.7:
+            continue
+        if desk.headline_claims(trial["headline"], trial["dek"], body_of(trial.get("linkedin_post")), numbers_grounded=True):
+            continue
+        for k in ("dek", "linkedin_post", "supported"):
+            s[k] = trial.get(k, s.get(k))
+        fixed.append(s["url"])
+    return fixed
 
 
 # E023: the stories where an error does the most harm. One needs two newsrooms (an institution's own statement counts as
@@ -2087,7 +2166,7 @@ def apply(stories, reply_rows):
     """Merge the model's rows into the stories; numbers not in the source send a story back to its headline."""
     # the model sometimes quotes the id ("0"); a string id must still match its story
     rows = {int(r["id"]) if str(r.get("id", "")).isdigit() else r.get("id"): r for r in reply_rows}
-    rejected = []
+    rejected, twins = [], []
     for i, s in enumerate(stories):
         c = {k: (v.translate(DASHES) if isinstance(v, str) else v) for k, v in rows.get(i, {}).items()}
         # which model wrote this story: kept on the story and copied to the post's record (desk.queue)
@@ -2101,6 +2180,7 @@ def apply(stories, reply_rows):
                 first[key] = list(dict.fromkeys(list(first.get(key) or []) + list(s.get(key) or [])))
             s["copy_status"] = "duplicate"
             rejected.append((s["title"], [f"same event as story {same}"]))
+            twins.append((int(same), i, rows.get(i, {})))
             continue
         if re.fullmatch(r"R\d+", same):
             s["copy_status"] = "repeat"
@@ -2253,4 +2333,40 @@ def apply(stories, reply_rows):
             # a bare count ("14") set huge says nothing unless the headline right under it says 14 of what
             if s["figure"] and not re.search(r"[$€£¥%]|\d\s?[A-Za-z]", s["figure"]) and not (_numbers(s["figure"]) & _numbers(s["headline"])):
                 s["figure"] = ""
+    _promote_twins(stories, twins, rejected)
     return rejected
+
+
+def _screened(s):
+    """True when pick() would drop this written story (desk.drop_reason, without the risk hold the second pass settles later).
+    A story whose fields the check cannot read counts as not screened: the writer's own choice then stands."""
+    from . import desk  # desk imports this module; resolved at call time
+    try:
+        return bool(desk.drop_reason(s.get("headline") or "", s, risk=False))
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def _promote_twins(stories, twins, rejected):
+    """The writer keeps the earlier story of a same-event pair and drops the later. When pick() would drop the earlier one
+    (skip topic, format, thin) and the later one passes, the later one is posted instead: the Buffett cluster lost every
+    alternate to a survivor pick() then dropped (2 Dec 2026). The twin's copy goes through apply() on a scratch story first,
+    so it passes the same checks; the pair swaps roles and each keeps the other's newsrooms."""
+    import copy as _copy
+    for j, i, row in twins:
+        first, twin = stories[j], stories[i]
+        if first.get("copy_status") != "ok" or not _screened(first) or not row:
+            continue
+        trial = _copy.deepcopy(twin)
+        trial["copy_status"] = ""
+        apply([trial], [{**{k: v for k, v in row.items() if k != "same_event"}, "id": 0}])
+        if trial.get("copy_status") != "ok" or _screened(trial):
+            continue
+        for key in ("newsrooms", "outlets", "links"):
+            trial[key] = list(dict.fromkeys(list(first.get(key) or []) + list(twin.get(key) or [])))
+        twin.clear()
+        twin.update(trial)
+        first["copy_status"] = "duplicate"
+        rejected[:] = [r for r in rejected if r[0] != twin["title"]]
+        rejected.append((first["title"], [f"same event as story {i}"]))
+        print(f"copy: {twin['title'][:60]} posted in place of {first['title'][:60]}, which pick would drop")

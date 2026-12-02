@@ -13,7 +13,7 @@
   "send_line": "Follow for business news.",
   "media_branch": "media",
   "skip_topics": "suicide|self-harm|rape|sexual abuse|child abuse|murder\\w*|killed|shooting(?! stars?)|terror\\w*|overdose|died|dies|death of|(?:\\d+|two|three|four|five|six|seven|eight|nine|ten|dozens|hundreds|scores|thousands|people|children|civilians|migrants|workers|passengers|patients|miners) die|deaths?(?! spiral| cross)|dead(?! heat| cat)|deadly|death toll|fatal\\w*|massacre|stabb\\w*|injured|wounded|bodies|kill (?:at least |up to |more than |nearly |about )?(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|dozens|hundreds|scores|thousands|people|civilians|children|soldiers)|kill(?:s|ing) (?:at least |up to |more than |nearly |about )?(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|dozens|hundreds|scores|thousands|people|civilians|children|soldiers|a|an)",
-  "skip_formats": "pitch decks?|read the|here are|these \\d+|\\d+ (best|top|startups|tools|ways|things)|how to|opinion|podcast|newsletter|quiz|i[’']m a|q&a|interview with|what .{0,30} daily routine|review:",
+  "skip_formats": "pitch decks?|read the|here are|these \\d+|\\d+ (best|top|startups|tools|ways|things)|how to|opinion|podcast|newsletter|quiz|i[’']m a|q&a|(?:^|[:|] )interview with|what .{0,30} daily routine|review:",
   "not_sources": [
     "Google News",
     "Google News AI Search",
@@ -38,6 +38,11 @@
   "min_score": 7.0,
   "site_min_score": 8.0,
   "social_min_score": 8.8,
+  "instagram_min_score": 8.8,
+  "event_cap": 1,
+  "reaudit_hours": 72,
+  "reaudit_strong_hours": 96,
+  "reaudit_release_max": 3,
   "social_spacing_minutes": 20,
   "max_age_hours": 24,
   "max_publish_age_hours": 12,
@@ -172,6 +177,13 @@
   },
   "subject_repeat_hours": {
     "bluesky": 6
+  },
+  "subject_daily_max": {
+    "instagram": 2,
+    "threads": 2,
+    "bluesky": 2,
+    "telegram": 2,
+    "facebook": 2
   },
   "telegram_sign_off": "t.me/boardread",
   "story_repeat_hours": 24,

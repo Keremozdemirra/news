@@ -19,7 +19,8 @@ import re
 # company name as the writer spells it -> (person, role words for the Commons person search, date the pairing was checked)
 LEADERS = {
     "anthropic": ("Dario Amodei", "chief executive CEO Anthropic", "2026-12-01"),
-    "openai": ("Sam Altman", None, "2026-12-01"),
+    # a role string, not None: with none, any Sam Altman on Commons matched (audit 2026-12-02)
+    "openai": ("Sam Altman", "chief executive CEO OpenAI", "2026-12-01"),
     # Huang resigned on 12 Nov 2026 and the board reinstated him as CEO on 23 Nov 2026 (Nvidia 8-K of 23 Nov). A
     # pairing is checked against the company's latest filing, not the first one found.
     "nvidia": ("Jensen Huang", "chief executive CEO Nvidia", "2026-12-02"),
@@ -31,29 +32,26 @@ def _named(headline):
     return [k for k in LEADERS if re.search(rf"\b{re.escape(k)}\b", low)]
 
 
-TITLES = {"ceo", "chief", "president", "chairman", "chairwoman", "chair", "founder", "boss", "executive", "mr", "ms", "mrs",
-          "dr", "sir", "dame", "billionaire", "cfo", "coo", "cto"}
-
-
 def for_story(story):
     """(person, role) of the leader who may stand for the story's company, or ("", "")."""
-    from . import photometa
+    from . import entities, photometa
     title = story.get("headline") or story.get("title") or ""
-    if story.get("person") or photometa.critical(title.lower()):
+    # the headline and, when the story has one, its dek: "firms tied to Alice Huang" may sit in either
+    text = ". ".join(x for x in (title, story.get("dek") or story.get("summary") or "") if x)
+    # bad news (photometa.negative: a lawsuit, a probe, a breach, a fine, an arrest, a recall, layoffs, a death ...) never
+    # carries a face: beside "faces FTC probe" it reads as an accusation of the person
+    if story.get("person") or photometa.negative(text.lower()):
         return "", ""
     named = _named(title)
     company = (story.get("company") or "").lower()
     if len(named) != 1 or (company and company not in LEADERS and company != named[0]):
         return "", ""
     person, role, _ = LEADERS[named[0]]
-    # someone else with the leader's surname in the headline: the leader's face would be read as theirs (2 Dec 2026,
-    # Jensen Huang's photo over "firms tied to Alice Huang")
-    first, last = person.split()[0], person.split()[-1]
-    for m in re.finditer(rf"\b([A-Z][\w'’-]+)\s+{re.escape(last)}\b", title):
-        word = m.group(1)
-        # "Nvidia's Huang", "CEO Huang", "Nvidia Huang" all point at the leader; only a given name names someone else
-        if word == first or re.search(r"['’]s?$", word) or word.lower() in TITLES or word.lower() == named[0]:
-            continue
+    # someone else with the leader's surname in the story, before it ("Alice Huang"), after it ("Huang Wei") or as the
+    # son ("Donald Trump Jr."): the leader's face would be read as theirs (2 Dec 2026, Jensen Huang's photo over "firms
+    # tied to Alice Huang"). "Nvidia's Huang", "CEO Huang" and "Nvidia Huang" point at the leader and pass.
+    first, last, _suffix = entities.split_name(person)
+    if entities.namesake(first, last, text, name_words=person.split() + [named[0]]):
         return "", ""
     return person, role
 

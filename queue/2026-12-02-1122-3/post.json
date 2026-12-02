@@ -102,11 +102,10 @@
   "title": "Knesset Building Jerusalem Avney Moreshet 421dc30c",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline claims a first the dek and report do not state"
- ],
- "reaudits": 3,
- "reaudit_gate": 5
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

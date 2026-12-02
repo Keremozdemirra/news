@@ -102,7 +102,12 @@
    "url": "https://www.threads.com/@boardread/post/DgXEZxrlt28",
    "at": "2026-11-30T09:21:27+00:00",
    "format": "photo",
-   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AAmseoDnF"
+   "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AAmseoDnF",
+   "reply_tries": 1,
+   "reply_at": "2026-12-02T18:00:25+00:00",
+   "reply": {
+    "id": "17957378916300864"
+   }
   },
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3jfrouvcf26",

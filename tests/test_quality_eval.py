@@ -30,7 +30,12 @@ class Pin(unittest.TestCase):
         seen = set()
         for f in (ROOT / ".github" / "workflows").glob("*.yml"):
             seen |= set(re.findall(r"@anthropic-ai/claude-code@([\w.\-]+)", f.read_text()))
-        self.assertEqual(seen, {copy.CLI_VERSION})
+        # the install is tools/claude-cli (npm ci, integrity from the lock); no workflow may install it any other way
+        self.assertEqual(seen, set())
+        pkg = json.loads((ROOT / "tools" / "claude-cli" / "package.json").read_text())
+        self.assertEqual(pkg["dependencies"], {"@anthropic-ai/claude-code": copy.CLI_VERSION})
+        lock = json.loads((ROOT / "tools" / "claude-cli" / "package-lock.json").read_text())["packages"]
+        self.assertEqual(lock["node_modules/@anthropic-ai/claude-code"]["version"], copy.CLI_VERSION)
 
     def test_the_cli_is_started_in_one_place_and_always_with_a_model(self):
         calls = []

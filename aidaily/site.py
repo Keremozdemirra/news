@@ -319,6 +319,44 @@ def indexable(p):
             and not p.get("short") and business_angle(p))
 
 
+def index_blockers(p, min_words=None):
+    """Why an article is not offered to search, in the words of indexable()'s own conditions; empty when it is indexable.
+    min_words: try another own-words bar (the status page counts what each bar would let through)."""
+    out = []
+    if len(outlets.newsrooms(p)) < MIN_SOURCES:
+        out.append("newsrooms")
+    if linked_sources(p) < MIN_SOURCES:
+        out.append("linked sources")
+    if own_words(p) < (MIN_WORDS if min_words is None else min_words):
+        out.append("own words")
+    if p.get("short"):
+        out.append("short")
+    if not business_angle(p):
+        out.append("business angle")
+    return out
+
+
+def indexing(rows, now, hours=48):
+    """What search can see of the last `hours` of articles, for status.json: how many of them indexable, what keeps the others out,
+    and the spread of their own words with the share each bar would let through (the owner's call: MIN_WORDS is a policy, 2026-11-30,
+    and the count of 10 indexable of 301 articles on 2026-12-02 was only visible by running the code)."""
+    recent = [p for p in rows if p.get("published") and now - dt(p["published"]) <= timedelta(hours=hours)]
+    words = sorted(own_words(p) for p in recent)
+    blockers = {}
+    for p in recent:
+        for b in index_blockers(p):
+            blockers[b] = blockers.get(b, 0) + 1
+    n = len(recent)
+    ok = sum(1 for p in recent if not index_blockers(p))
+    edges = [(0, 19), (20, 39), (40, 59), (60, 79), (80, None)]
+    return {"window_hours": hours, "articles": n, "indexable": ok, "share": round(ok / n, 3) if n else None,
+            "all_articles": len(rows), "all_indexable": sum(1 for p in rows if not index_blockers(p)),
+            "min_words": MIN_WORDS, "blocked_by": dict(sorted(blockers.items(), key=lambda kv: -kv[1])),
+            "own_words": {"median": words[n // 2] if n else None, "max": words[-1] if n else None,
+                          "buckets": {f"{a}-{b}" if b is not None else f"{a}+": sum(1 for w in words if w >= a and (b is None or w <= b)) for a, b in edges}},
+            "indexable_at_min_words": {str(m): sum(1 for p in recent if not index_blockers(p, m)) for m in (30, 40, 50, 60, 80)}}
+
+
 def modified(p):
     """The article's last change: its publication time, or the newest correction when there is one (dateModified, sitemap lastmod)."""
     return max([p["published"]] + [c["time"] for c in CORRECTIONS.get(p["id"], [])], key=dt)
@@ -331,7 +369,8 @@ class BuildBlocked(RuntimeError):
 def headline_claims_of(p, head_):
     """What a reader of the article cannot find behind this headline: the social gate's own check (desk.post_headline_claims), so a
     story the desk would hold is not live on the site (the 2026-12-01 OpenAI story said $45 billion in 2026 above a report of $40
-    billion in 2027). The so-what line counts as page text."""
+    billion in the same year; a report's figure for another year is a gap, not a contradiction: desk.figure_conflicts). The
+    so-what line counts as page text."""
     return desk.post_headline_claims(p, head_, p.get("so_what") or "")
 
 
@@ -826,6 +865,8 @@ def sec_head(label, link=None, more="", level=2):
 
 def topic_block(t, rows, used=()):
     """One topic: a featured article and up to three more. An article already shown higher on the page is passed over."""
+    if not rows:
+        return ""
     fresh = [p for p in rows[:12] if p not in used] or rows[:12]
     feat = max(fresh, key=lambda p: (bool(p.get("_hires")), p.get("score", 0)))
     if isinstance(used, list):
@@ -864,8 +905,10 @@ def follow_page():
                    for a in accts)
     rows += row("RSS", f"{BASE}/feed.xml", "Every article except Sport, in any feed reader. No account needed.", me=False)
     rows += row("Weekly", f"{BASE}/weekly.xml", "The week's top ten in one feed item, once a week.", me=False)
-    if nl:
-        rows += row("Email", nl, "The weekly top ten by email.", me=False)
+    # The email is a signup form, and this page carries one (the footer's, field em-foot): with no newsletter_url the row points at
+    # that form instead of leaving the channel out. The line is the form's own ("Weekdays at 17:30 UTC"); the row said "weekly"
+    # while the email goes out every weekday.
+    rows += row("Email", nl or "#em-foot", "The daily email, weekdays at 17:30 UTC.", me=False)
     return (pagehead("Follow BoardRead", "The same stories, on the channel you already use.")
             + f'<ul class="follow-list">{rows}</ul>'
             + f'<p class="follow-more">Sections and companies have their own feeds; see <a href="{BASE}/about/">About</a>.</p>')
@@ -1169,20 +1212,64 @@ def _topic_words(p, headline_only=False):
     return {w.removesuffix("'s") for w in names | plain} - _ATTRIBUTION
 
 
+# Words that name a kind of body or office, not the one in the story. Two stories that share only these are not about the same thing:
+# an Alaska plane seizure listed Quebec's religious symbols ban and a Bombay High Court stay as "related" because all three say
+# "Court" (2026-12-01, /s/2026-12-01-2011-2/). "us" and "uk" are in because half the news carries them.
+_GENERIC = {"court", "courts", "supreme", "high", "appeals", "appeal", "federal", "district", "justice", "justices", "judge", "judges",
+            "house", "senate", "congress", "parliament", "commons", "lords", "government", "cabinet", "ministry", "minister", "ministers",
+            "president", "presidents", "prime", "secretary", "department", "committee", "commission", "council", "agency", "authority",
+            "national", "state", "states", "united", "city", "county", "central", "general", "international", "global", "public",
+            "board", "bank", "banks", "group", "company", "companies", "corp", "inc", "ltd", "plc", "the", "and", "for", "of", "in", "on",
+            "us", "uk", "eu", "un", "usa", "america", "american", "british", "european", "chinese", "indian", "russian", "police", "army",
+            "military", "party", "union", "association", "institute", "office", "bureau", "service", "services"}
+
+
+def _entity_key(name):
+    """A tagged name as the key two stories can share, or "" when every word of it is generic ("US Supreme Court")."""
+    if BODIES.search((name or "").strip()):  # "White House", "Senate": a body of state names no story
+        return ""
+    words = re.findall(r"[a-z0-9&]+", (name or "").lower().replace("’", "'").replace("'s ", " "))
+    return " ".join(words) if any(w not in _GENERIC and w not in _COMMON and len(w) >= 2 for w in words) else ""
+
+
+def entities_of(p):
+    """The named things a story is about, as keys: the tagged company, person and organisations, and the capitalised names in its
+    headline and summary that are not generic. Old posts carry no `orgs`, so the text names are what they have."""
+    keys = {_entity_key(x) for x in [co_of(p), p.get("person") or ""] + list(p.get("orgs") or [])}
+    text = f'{p["headlines"][0]} {p.get("dek", "")}'
+    words = re.findall(r"\b[A-Z][A-Za-z0-9&]{2,}", text)
+    # the first word of a headline is capitalised whatever it is: it is a name only when it is not an ordinary word ("Spain", "Nvidia"
+    # against "Stocks", "Investors")
+    if words and text.startswith(words[0]) and (words[0] in views.STOP_FIRST or views.english(words[0])):
+        words = words[1:]
+    # a three-letter capitalised word is a name only in capitals ("AMD", "SAP"): "Air" joined Air India to the Air Force
+    keys |= {w.lower().removesuffix("'s") for w in words if len(w) >= 4 or w.isupper()} - _GENERIC - _COMMON - _ATTRIBUTION
+    # a country or city alone does not make two stories one: Canada's Supreme Court and a Canadian cyber intrusion share a country
+    return {k for k in keys if k and k not in _COMMON and not desk.R.T.entities.PLACES.fullmatch(k)}
+
+
+def shared_entities(p, o):
+    """The named entities two stories share; empty means the second is not about the first."""
+    return entities_of(p) & entities_of(o)
+
+
 def related(p, rows, n=3, exclude=()):
     """Stories that are about the same thing, closest first: the same company, then the names and words the two share. A story the page
     already links as Older or Newer is not repeated, and a story that shares nothing with this one is not "related": no related
     list is better than the latest items of the section under that heading. Two shared words in the summaries are not enough
-    without one the two headlines share: that is what makes the second story about the first."""
+    without one the two headlines share: that is what makes the second story about the first. And the two must share a named entity
+    (shared_entities): a word like "Court" or "House" is not one."""
     skip = {id(o) for o in exclude} | {id(p)}
     mine, mine_h = _topic_words(p), _topic_words(p, True)
     scored = []
     for o in rows:
         if id(o) in skip:
             continue
-        same_co = bool(co_of(p)) and co_of(o).lower() == co_of(p).lower()
+        same_co = bool(co_of(p)) and co_of(o).lower() == co_of(p).lower() and bool(_entity_key(co_of(p)))
         shared = len(mine & _topic_words(o))
         if not same_co and (shared < 2 or not mine_h & _topic_words(o, True)):
+            continue
+        if not shared_entities(p, o):
             continue
         scored.append((6 * same_co + shared + (0.5 if topic(o) == topic(p) else 0), o["published"], o))
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
@@ -1262,6 +1349,26 @@ def mentions(name, p):
     return bool(re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text))
 
 
+# The writer's company tag also holds what a story is about when it is no company: a legislature, a country, a party, a central bank.
+# They are subjects, not companies: /week/ ranked "House" and "Estonia" under "Companies ranked by how many articles named them"
+# and each had a /c/ page (2026-12-02). A country that carries a ticker or a logo on one of its stories is still taken as the company
+# ("Iceland" the grocer); the rest never is. Central banks are listed by name: "Bank of America" and "Bank of Montreal" are companies.
+BODIES = re.compile(r"^(?:the )?(?:house|senate|congress|parliament|white house|kremlin|pentagon|government|cabinet|commons|lords|"
+                    r"supreme court|bundestag|knesset|duma|nato|opec|imf|wto|who|ecb|federal reserve|(?:european )?central bank|"
+                    r"bank of (?:japan|england|canada|korea|china|france|italy|spain|israel|russia|india|mexico|brazil|"
+                    r"thailand|indonesia|international settlements|the philippines)|european (?:union|commission|parliament))$|\b(?:party|coalition|parliament|senate|congress|ministry|"
+                    r"government|assembly|legislature)$", re.I)
+
+
+def company_like(name, stories=()):
+    """False for a tagged name that is a body of state, a party, a central bank or a country, not a company."""
+    n = (name or "").strip()
+    if BODIES.search(n):
+        return False
+    resolved = any(p.get("ticker") or p.get("logo_names") for p in stories)
+    return resolved or not desk.R.T.entities.PLACES.fullmatch(n)
+
+
 def companies(rows, minimum=2):
     """{slug: (name, [stories newest first])} for companies with at least `minimum` articles: the articles tagged with the
     company, and (E039) the ones whose headline or summary names it. rows is newest first."""
@@ -1271,6 +1378,8 @@ def companies(rows, minimum=2):
         if n and co_slug(n):
             by_slug.setdefault(co_slug(n), []).append(p)
             names.setdefault(co_slug(n), n)
+    for slug in [s for s in names if not company_like(names[s], by_slug[s])]:
+        del by_slug[slug], names[slug]
     for slug, name in names.items():
         if len(name) >= 4 and not views.english(name):  # "Apple" the fruit is not, "Meta" the prefix is not checked here
             tagged = {id(p) for p in by_slug[slug]}
@@ -1771,7 +1880,9 @@ def paged(out, path, rows, title, desc, head, active, aside="", sitemap=None, fe
                             head + listing(chunk, path, n, total, aside if n == 1 else "", own, days),
                             desc if n == 1 else f"{desc} Page {n} of {total}.", here, active=active, rel=rel, feed=feed, ld=collection_ld(title, desc, here, chunk), reader=True, noindex=thin))
         if sitemap is not None and rows and not thin:
-            sitemap.append((SITE + here, iso(max(p["published"] for p in rows))))
+            # the page's own newest article, not the list's: all 35 later pages of /latest/ and the sections carried page 1's date
+            # (2026-12-02), which tells Google every one of them changed with every new story
+            sitemap.append((SITE + here, iso(max(p["published"] for p in chunk))))
 
 
 def window(rows, hours=24):
@@ -1791,13 +1902,15 @@ def most_covered(rows, n=5):
     if not rows:
         return []
     top = dt(rows[0]["published"])
-    tally = {}
+    tally, tagged = {}, {}
     for p in rows:
         if top - dt(p["published"]) <= timedelta(days=7) and co_of(p):
             name, slug = co_of(p), co_slug(co_of(p))
             c = tally.setdefault(slug, [name, 0, 0])
             c[1] += 1
             c[2] += coverage(p)
+            tagged.setdefault(slug, []).append(p)
+    tally = {k: c for k, c in tally.items() if company_like(c[0], tagged[k])}
     return [(c[0], k, c[1]) for k, c in sorted(tally.items(), key=lambda kv: (-kv[1][1], -kv[1][2], kv[1][0]))[:n]]
 
 
@@ -1914,8 +2027,10 @@ def build(out=desk.HERE / "_site"):
         put(out, "/", page(f"BoardRead · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
                            image=card_img, ads=True))
     else:
-        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True, ads=True))
-    sm.append((SITE + "/", iso(shown[0]["published"]) if shown else None))
+        # a site with no news yet (a new brand's first build, a week of sport only) has a front page nobody should land on from
+        # search: noindex, no ad, no sitemap entry
+        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True, noindex=True))
+    sm.append((SITE + "/", iso(shown[0]["published"]) if news else None))
     top5 = lambda rows: ranked(by_score(window(rows))[:5], 5)  # noqa: E731
     aside = lambda rows: (sec_head("Most important", level=2) + top5(rows)) if len(rows) > 3 else ""  # noqa: E731
     paged(out, "/latest/", news, "Latest", desc, pagehead("Latest", "Business, newest first. Sport has its own page.") + updated_line(), "latest", aside(news), sm)  # mixed sections: each row says its own

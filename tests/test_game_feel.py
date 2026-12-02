@@ -124,7 +124,9 @@ class ShareDate(unittest.TestCase):
                if l.strip() and not l.startswith("#") and not l.strip().startswith("--hash=")]
         self.assertEqual(len(req), 1)
         self.assertRegex(req[0], r"^Pillow==\d+\.\d+\.\d+$")
-        self.assertIn("pip install --quiet -r requirements-build.txt", (ROOT / ".github" / "workflows" / "site.yml").read_text())
+        site = (ROOT / ".github" / "workflows" / "site.yml").read_text()
+        self.assertIn("--require-hashes -r requirements-build.txt", site)
+        self.assertNotRegex(site, r"requirements-build\.txt\s*\|\|")  # fail closed: a failed install fails the build
         users = [p.name for p in (ROOT / "aidaily").glob("*.py") if re.search(r"^\s*(from PIL|import PIL)", p.read_text(), re.M)]
         self.assertEqual(sorted(users), ["play.py", "site.py"])  # the second: the photos' WebP copies (webp_set)
         for name in users:

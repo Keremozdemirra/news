@@ -66,6 +66,8 @@
  "status": "held",
  "story": "",
  "held": [
-  "no photo"
- ]
+  "logo 'Microchip Technology' has no stored source"
+ ],
+ "reaudits": 3,
+ "reaudit_gate": 6
 }

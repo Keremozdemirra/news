@@ -44,10 +44,6 @@ class Allegations(unittest.TestCase):
         self.assertTrue(any("states an allegation as fact" in x for x in desk.audit(post)))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class NamedOnly(unittest.TestCase):
     def test_a_sentence_that_names_no_one_is_no_allegation(self):
         self.assertEqual(copy.allegation_problems({"title": "t", "summary": "Police broke up a ring."},
@@ -80,3 +76,7 @@ class Labels(unittest.TestCase):
         import json
         self.assertEqual(json.loads((desk.HERE / "desk.json").read_text())["labels"], {})
         self.assertIn("A party or group gets no label of your own", copy.PROMPT)
+
+
+if __name__ == "__main__":
+    unittest.main()

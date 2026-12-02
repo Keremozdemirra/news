@@ -41,6 +41,32 @@ MEDIA = HERE / "media"
 def now():
     return datetime.now(timezone.utc)
 
+# When the writer is down (the account's model limit is used up, or the CLI fails), no new post arrives and every
+# channel would go silent until it is back. Owner, 2 Dec 2026: the pages must stay active even then. So once the newest
+# post is WRITER_DOWN_HOURS old, the age gates widen to BACKLOG_HOURS and the slots fill from the stock already written
+# and audited, freshest first. Nothing else changes: every gate a post must pass still applies.
+WRITER_DOWN_HOURS = 6
+BACKLOG_HOURS = 96
+
+
+def newest_post_age_hours():
+    """Hours since the newest queue id (YYYY-MM-DD-HHMM-n, UTC), or None with an empty queue."""
+    best = None
+    for d in QUEUE.glob("20??-??-??-????-*"):
+        m = re.match(r"(\d{4})-(\d\d)-(\d\d)-(\d\d)(\d\d)-", d.name)
+        if m:
+            t = datetime(*map(int, m.groups()), tzinfo=timezone.utc)
+            best = t if best is None or t > best else best
+    return None if best is None else (now() - best).total_seconds() / 3600
+
+
+def publish_age_hours():
+    """max_publish_age_hours, or BACKLOG_HOURS while the writer is down (see above)."""
+    age = newest_post_age_hours()
+    base = CONFIG["max_publish_age_hours"]
+    return max(base, BACKLOG_HOURS) if age is not None and age >= WRITER_DOWN_HOURS else base
+
+
 
 def _post_day(post):
     """The day a post's figures must be recent against: its creation time, else now."""
@@ -65,6 +91,76 @@ def _save(p, data):
     p.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(redact.scrub_data(data), indent=1, ensure_ascii=False) + "\n"
     p.write_text(redact.scrub(text, patterns=False))
+
+
+STEP_FAILURES = "step-failures.json"
+STEP_KEEP = 40            # distinct step names kept in the record: the publish path has about 25
+STEP_ALARM_HOURS = 48     # an unresolved failure stays an alarm this long without the step running again
+
+
+def _open(rec):
+    """A record is open until a success is stamped strictly after its failure: on a tie the failure wins, so an
+    earlier or same-instant success can never close it."""
+    return bool(rec) and (rec.get("ok_at") or "") <= (rec.get("at") or "")
+
+
+def record_failure(name, exc):
+    """Leaves a record of a swallowed failure: state/step-failures.json, one entry per step name (time, error class,
+    message, traceback tail, how many runs in a row), read by liveness.step_failures(), which raises the alarm.
+    2 Dec 2026: 18 publish steps printed str(e)[:200] and went on, so a failed slot fill or recovery was visible only
+    in a run log nobody opens. This itself never raises: a record that cannot be written must not stop a publish."""
+    try:
+        import traceback
+        t = now().isoformat(timespec="microseconds")
+        path = STATE / STEP_FAILURES
+        try:
+            got = _load(path, {})
+            steps = got.get("steps") if isinstance(got, dict) and isinstance(got.get("steps"), dict) else {}
+        except (OSError, ValueError):
+            steps = {}
+        old = steps.get(name) or {}
+        # a failure that was cleared by a later success starts a new streak
+        open_streak = _open(old)
+        tb = "".join(traceback.format_exception(type(exc), exc, exc.__traceback__))
+        steps[name] = {"first_at": old["first_at"] if open_streak else t, "at": t,
+                       "count": min((old.get("count") or 0) + 1, 999) if open_streak else 1,
+                       "error_class": type(exc).__name__, "message": redact.scrub(str(exc))[:300],
+                       "trace": redact.scrub(tb)[-800:]}  # token-shaped patterns too: _save only scrubs known values
+        # per-item names (one per post) can pile up: closed records go first, so an open alarm is never evicted by them
+        for k in sorted(steps, key=lambda k: (_open(steps[k]), steps[k].get("at") or ""))[:max(0, len(steps) - STEP_KEEP)]:
+            del steps[k]
+        _save(path, {"steps": steps})
+    except Exception as e:  # noqa: BLE001  see the docstring
+        print(f"step failure not recorded ({name}): {str(e)[:120]}")
+
+
+def _step_ok(name):
+    """A step that ran clean closes its open failure, so the alarm clears itself. Writes only when one is open."""
+    try:
+        path = STATE / STEP_FAILURES
+        if not path.exists():
+            return
+        got = _load(path, {})
+        rec = (got.get("steps") or {}).get(name) if isinstance(got, dict) else None
+        if _open(rec):
+            rec["ok_at"] = now().isoformat(timespec="microseconds")
+            _save(path, got)
+    except Exception as e:  # noqa: BLE001  a bookkeeping failure never stops the step's caller
+        print(f"step ok not recorded ({name}): {str(e)[:120]}")
+
+
+def step(name, fn, *args, **kwargs):
+    """Runs one publish-path step so that its failure never stops the run and is never silent: the exception is
+    printed with the step's name, recorded (record_failure) and named by the health check (liveness.step_failures).
+    Returns the step's result, or None when it raised. KeyboardInterrupt and SystemExit still pass through."""
+    try:
+        out = fn(*args, **kwargs)
+    except Exception as e:  # noqa: BLE001  the one place a step's failure is swallowed
+        print(f"STEP FAILED {name}: {type(e).__name__}: {str(e)[:200]}")
+        record_failure(name, e)
+        return None
+    _step_ok(name)
+    return out
 
 
 def withdrawn_ids():
@@ -180,7 +276,9 @@ def obituary(headline, dek="", newsrooms=0, person=""):
     if _PERSON_NAME.search(headline or "") and (_OBIT_AGE.search(text) or _OBIT_WORDS.search(text)):
         return True
     last = (person or "").split()[-1] if (person or "").strip() else ""
-    if _CIRCUMSTANCE.search(headline or ""):
+    # "after the death of" says whom the story mourns, not how they died ("Michael Caine in images, after the death of the
+    # two-time Oscar-winning actor", 2 Dec 2026); "dies after a fall" still reads as a circumstance
+    if _CIRCUMSTANCE.search(re.sub(r"\b(?:after|following)\s+the\s+death\s+of\b", " ", headline or "", flags=re.I)):
         return False
     return newsrooms >= OBIT_NEWSROOMS and len(last) >= 3 and bool(re.search(rf"(?<!\w){re.escape(last)}(?!\w)", headline or ""))
 
@@ -191,12 +289,28 @@ def death_step(headline, dek=""):
     return bool(obituary(headline, dek) and _DEATH_IN_HEAD.search(headline or ""))
 
 
+# a tribute to a person is the news of a death even when no word of it is in the headline or the dek: "Business leaders pay
+# tribute to Warren Buffett" (2026-12-02-0825-1) went out with "Send this on if you hold Berkshire Hathaway". A tribute to
+# someone who is not dead loses its ask too, which costs nothing.
+_TRIBUTE = re.compile(r"\b(?:tributes?|obituar(?:y|ies)|mourn\w*|condolences|in memoriam|pay(?:s|ing)? (?:their )?respects|"
+                      r"remember(?:s|ed|ing)? (?:the )?(?:life|him|her))\b", re.I)
+
+
+def tribute(headline, dek=""):
+    return bool(_TRIBUTE.search(f"{headline or ''}. {dek or ''}"))
+
+
+def no_ask(headline, dek="", newsrooms=0, person=""):
+    """True under a headline about deaths, violence, an obituary or a tribute: no "send this" ask, no "follow for" line."""
+    return bool(GRAVE.search(headline or "")) or obituary(headline, dek, newsrooms, person) or tribute(headline, dek)
+
+
 def solemn(post):
     """True for a post about a death (an obituary, the tributes, or a headline with a death word): it is news, and it is
     never the material of a quiz question (Who is this?, Fill the number, Guess the company, Complete the headline)."""
     head = (post.get("headlines") or [""])[0]
     dek = post.get("dek") if isinstance(post.get("dek"), str) else ""
-    return bool(GRAVE.search(head)) or obituary(head, dek, len(post.get("sources") or []), post.get("person") or "")
+    return bool(GRAVE.search(head)) or obituary(head, dek, len(post.get("sources") or []), post.get("person") or "") or tribute(head, dek)
 
 
 def skip_topic(headline, dek="", newsrooms=0, person=""):
@@ -223,38 +337,83 @@ def skip_topic(headline, dek="", newsrooms=0, person=""):
 NO_SOCIAL_TOPICS = frozenset({"Sport"})
 
 
-def social_allowed(item):
-    """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, for a
-    post the owner withdrew, for a post whose card shows no photo (Kerem, 2026-11-30: "no posts without visuals,
-    anywhere": such a story stays on the site), and, with growth.require_contribution on, for a post that carries
-    nothing BoardRead added (postcheck.contribution)."""
+def site_holds(post):
+    """Why the site would not publish this post's page, as short reasons; [] when it would. The same two checks the site build
+    runs (site.content_problems, site.supported_headline), asked before any platform is: 2026-11-30-1028-1 went to Instagram,
+    Telegram, Bluesky and Threads with an empty body and its page answered 404 (a Sources link nobody could open), and
+    2026-12-01-1915-1 and 2133-2 were one 09:00 slot from going out the same way. The site's own text is the page's text, so
+    a headline the page replaces with another is no headline a platform may carry either. A post written before the gates
+    (no body key: a story format, a game, a data card) has no page and no verdict."""
+    if post.get("kind") or "body" not in post or not post.get("headlines"):  # a built post only: its page is made from `headlines`
+        return []
+    from . import site
+    why = site.content_problems(post)
+    if not why:
+        shown, why = site.supported_headline(post)
+        if not why and shown.get("headline_shown"):
+            why = [f"headline: the page shows another headline, as this one claims {'; '.join(site.headline_claims_of(post, post['headlines'][0]))}"]
+    if post.get("id") in withdrawn_ids():
+        why = why + ["withdrawn in corrections.json"]
+    return why
+
+
+def social_blocks(item):
+    """The reasons a post or story may not go to any platform, first failing check first, one string each that names the
+    check ("copy check: ...", "site page held back: ...", "withdrawn: ...", "<topic> is a website-only topic ..."). A hold must say
+    what failed: 2026-12-02-0750-1 was held as "Business is a website-only topic" when its report was empty."""
     item = item or {}
     if item.get("event_capped"):  # the event already had its two social posts today (event_crowded)
-        return False
+        yield "event cap: the event already had its social posts today"
+    if item.get("released_late"):  # a held story released after its news was over (reaudit_held): the site carries it, no platform does
+        yield f"released late: the story was over {CONFIG['max_publish_age_hours']} hours old when its hold ended"
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
-        return False
+        yield "withdrawn: taken down by the owner"
     # owner, 2 Dec 2026: no social post without a visual. A feed post whose cover shows no picture stays on the site,
     # unless licensed footage carries it. It is never held for that: the queue files it under the web tier (queue()),
-    # and the site is where it runs. (On 1 Dec a card without a photo went out as a typographic cover; he called the
-    # result "a very bad post" the next morning.)
+    # and the site is where it runs. (This replaces the rule of 1 Dec, "a missing photo changes the layout, never the
+    # publish decision": a card without a photo went out as a typographic cover that day, and he called the result
+    # "a very bad post" the next morning and took the type cards off his grid.)
     if not item.get("kind") and item.get("cards") and card_photo_less(item) and not (item.get("video") or {}).get("footage"):
-        return False
+        yield "no visual: the cover shows no picture"
     # a post whose words a copy editor would send back stays on the site (postcheck.py, audit 2026-12-01); a story
     # format has its own frames and no report
     if not item.get("kind") and "body" in item and (item.get("headlines") or item.get("headline")):
         from . import postcheck
-        if postcheck.reasons(item):
-            return False
+        if why := postcheck.reasons(item):
+            yield "copy check: " + "; ".join(why)
+        # a post whose page the site would hold back is sent nowhere (site_holds)
+        if why := site_holds(item):
+            yield "site page held back: " + "; ".join(why)
     # owner, 2026-12-01: a post carries something BoardRead added (contribution.py) or stays on the site, behind
     # growth.require_contribution; a story format (quiz, game, data card) is BoardRead's own work already
     if growth("require_contribution") and not item.get("kind") and (item.get("headlines") or item.get("headline")):
         from . import postcheck
         if not postcheck.contribution(item):
-            return False
-    if item.get("topic") not in NO_SOCIAL_TOPICS:
-        return True
-    bar = CONFIG.get("sport_social_min_score")
-    return bar is not None and (item.get("score") or 0) >= bar
+            yield "contribution: nothing BoardRead added (growth.require_contribution)"
+    if item.get("topic") in NO_SOCIAL_TOPICS:
+        bar = CONFIG.get("sport_social_min_score")
+        if bar is None or (item.get("score") or 0) < bar:
+            yield f"{item.get('topic')} is a website-only topic and may not enter a social queue"
+
+
+def social_block(item):
+    """The first reason social_blocks gives, or "" when the post may go out."""
+    return next(social_blocks(item), "")
+
+
+def social_allowed(item):
+    """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, for a
+    post the owner withdrew, for a post whose page the site would hold back (site_holds), for a post whose words a copy
+    editor would send back, and, with growth.require_contribution on, for a post that carries nothing BoardRead added
+    (postcheck.contribution), and for a feed post whose cover shows no picture (owner, 2 Dec 2026: no post without a
+    visual; it replaced the rule of 1 Dec that a missing photo changes the layout, not the decision). social_blocks says
+    which."""
+    return not social_block(item)
+
+
+def note_blocked(post, where):
+    """Name in the log a post a send path skipped because social_allowed is False."""
+    print(f"{post.get('id')}: not sent ({where}): {'; '.join(social_blocks(post))}")
 
 
 def _recent_posts(days):
@@ -309,6 +468,24 @@ def same_story(a, b):
     return bool(sa and sb) and len(sa & sb) / min(len(sa), len(sb)) >= 0.5
 
 
+def drop_reason(headline, s, repeat=False, risk=True):
+    """Why pick() leaves a written story out, or "": copy that did not pass, a report too thin, a topic or format the brand does
+    not post, a repeat, a risk class that lacks its second newsroom. The writer's cluster survivor is chosen with it (copy.apply),
+    before the second pass has run, so it asks with risk=False."""
+    # an article is a headline, a dek and a report of facts beyond both. When the sources hold too little for
+    # that, the story is not posted: a page of headline and dek only was a quarter of the site on 2026-11-27
+    # a story that ranks 9 or more, or that three newsrooms carry, is kept as a brief on its dek: dropping it lost the
+    # day's biggest stories (Huang on Capitol Hill, 7 newsrooms; 2026-12-01 audit); only a story with no dek is dropped
+    thin = copy.thin(s) if s.get("copy_status") == "ok" else ""
+    if thin and strong(s) and (s.get("dek") or "").strip():
+        thin = ""
+    return (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
+            or ("skip topic" if skip_topic(headline, s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "") else "")
+            or ("format" if FORMAT.search(s.get("title", "") + " " + headline) else "")
+            or ("repeat" if repeat else "")
+            or (risk_hold_of(headline, s) if risk else ""))
+
+
 def pick(manifest, stories, weights):
     """Cards in rank order, minus repeats and topics the brand does not post about; a learned weight can
     lift a category a few places, never to the top on its own."""
@@ -320,22 +497,12 @@ def pick(manifest, stories, weights):
     for i, m in enumerate(manifest):
         s = by_url.get(m["url"], {})
         mine = {"url": m["url"], "links": s.get("links", []), "headline": m["headline"]}
-        # an article is a headline, a dek and a report of facts beyond both. When the sources hold too little for
-        # that, the story is not posted: a page of headline and dek only was a quarter of the site on 2026-11-27
-        # a story that ranks 9 or more, or that three newsrooms carry, is kept as a brief on its dek: dropping it lost the
-        # day's biggest stories (Huang on Capitol Hill, 7 newsrooms; 2026-12-01 audit); only a story with no dek is dropped
-        thin = copy.thin(s) if s.get("copy_status") == "ok" else ""
-        if thin and strong(s) and (s.get("dek") or "").strip():
-            thin = ""
         # the announcement of a death is not a repeat of the tributes that ran first: on 2 Dec 2026 the tributes to Warren
         # Buffett were posted with the death reports among their links, and every later "dies at 96" story was dropped as
         # a repeat without a line in the log. It still repeats an earlier post that announced the death itself.
         announces = death_step(m["headline"], s.get("dek", ""))
         repeat = any(same_story(mine, r) and not (announces and not death_step(r.get("headline") or "")) for r in recent + taken)
-        why = (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
-               or ("skip topic" if skip_topic(m["headline"], s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "") else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
-               or ("repeat" if repeat else "")
-               or risk_hold_of(m["headline"], s))
+        why = drop_reason(m["headline"], s, repeat)
         if why:
             dropped.append((why, m["headline"]))
             big_rows.append((why, m["headline"], dict(s, url=m["url"])))
@@ -417,9 +584,19 @@ def growth(name):
 
 
 # the section tag and a second form of it, so two posts in the same section need not carry the same set
-TOPIC_ALT = {"AI": "#artificialintelligence", "Tech": "#technology", "Business": "#companies", "Markets": "#investing",
+TOPIC_ALT = {"AI": "#generativeai", "Tech": "#technology", "Business": "#companies", "Markets": "#investing",
              "Economy": "#macro", "Politics": "#government", "World": "#geopolitics", "Culture": "#culture",
              "Sport": "#sports"}
+# a third form for a story that names nothing else: a caption carries three to five tags (owner, 2 Dec 2026), none over 18
+# characters ("#artificialintelligence" was 23 and is gone from TOPIC_ALT for it)
+TOPIC_THIRD = {"AI": "#tech", "Tech": "#innovation", "Business": "#businessnews", "Markets": "#stockmarket",
+               "Economy": "#economics", "Politics": "#politicalnews", "World": "#globalnews", "Culture": "#media",
+               "Sport": "#sportsnews"}
+# a fourth, used only when the three forms would repeat the post before's set
+TOPIC_MORE = {"AI": "#machinelearning", "Tech": "#technews", "Business": "#corporate", "Markets": "#finance",
+              "Economy": "#globaleconomy", "Politics": "#policy", "World": "#worldaffairs", "Culture": "#popculture",
+              "Sport": "#sportnews"}
+TAGS_MIN, TAGS_MAX = 3, 5
 # a subject the headline names, as a tag people search. Whole words, not prefixes: "bank" tagged a West Bank story
 # #banking, "rent" a computing deal #housing, "acqui" an acquittal #mergers, "trade" a trade-secrets suit #trade, "rate"
 # a jobless rate #interestrates and "vote" a union ballot #elections (edge-case audit 2026-12-01). First match wins.
@@ -455,6 +632,7 @@ def subject_tag(headline):
     return next((t for rx, t in SUBJECT_TAGS if re.search(rf"(?<![\w-])(?:{rx})(?![\w-])", low)), "")
 
 
+TAG_TOTAL_MAX = 18  # "#" included: the owner's bar for a caption tag (2 Dec 2026)
 TAG_MAX = 16  # a longer tag is unreadable in lowercase and reaches no one (audit 2026-12-02: #l3harristechnologies)
 # the legal ending of a company's name, which no one says: "L3Harris Technologies" is #l3harris, "Toyota Motor Corporation" #toyota
 TAG_SUFFIX = re.compile(r"(?:[\s,]+(?:technologies|technology|tech|corporation|corp|incorporated|inc|company|co|holdings?|group|"
@@ -462,19 +640,30 @@ TAG_SUFFIX = re.compile(r"(?:[\s,]+(?:technologies|technology|tech|corporation|c
                         r"systems|electronics|motor|motors|bancorp|financial|worldwide|global|the))+\.?$", re.I)
 
 
+# letters NFKD cannot take apart: without this table "Ørsted" folded to "rsted" and "Straße" to "strae" (review 2026-12-02)
+_TRANSLIT = str.maketrans({"ø": "o", "Ø": "O", "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "ł": "l", "Ł": "L", "đ": "d", "Đ": "D",
+                           "ð": "d", "Ð": "D", "þ": "th", "Þ": "TH", "ß": "ss", "ẞ": "SS", "ı": "i", "ħ": "h", "Ħ": "H"})
+
+
+def fold_ascii(text):
+    """Lowercase letters and digits only, accents folded to their base letters ("Sánchez" -> "sanchez", "Ørsted" -> "orsted")."""
+    t = unicodedata.normalize("NFKD", (text or "").translate(_TRANSLIT)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
 def _tag(name, person=False):
     """One hashtag for a name, lowercase letters and digits, at most TAG_MAX characters, or "". Accents fold first:
     "Pedro Sánchez" is #pedrosanchez, not the broken #pedrosnchez (craft review 2026-11-30). A company loses its legal
     ending; a person with a long name is tagged by surname ("Chuck Schumer" #schumer)."""
     raw = re.sub(r"^the\s+", "", (name or "").strip(), flags=re.I)
-    fold = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower())  # noqa: E731
+    fold = fold_ascii
     if not person:
         short = TAG_SUFFIX.sub("", raw)
         raw = short if fold(short) else raw
     t = fold(raw)
     if person and len(t) > 11 and len(raw.split()) > 1 and len(fold(raw.split()[-1])) >= 4:
         t = fold(raw.split()[-1])
-    return f"#{t}" if 2 < len(t) <= TAG_MAX else ""
+    return f"#{t}" if 2 < len(t) <= TAG_MAX and not t.isdigit() else ""  # a number alone is no hashtag on Instagram
 
 
 def drop_news_tag(caption):
@@ -500,10 +689,11 @@ def last_post_tags(exclude=""):
 
 
 def hashtags(m, s):
-    """One or two tags that name the story: the company, the person and the other organisations the headline names, then
-    the subject the headline names, and the section only when the story names nothing else (content audit 2026-12-01:
-    #worldnews and #politics under every story reach no one). No catch-all tag, and never the same set as the post before
-    (a second form of the section tag stands in)."""
+    """Three to five tags that name the story: the company, the person and the other organisations the headline names, then
+    the subject the headline names, and only when that leaves fewer than three the section's tag and its other forms (content
+    audit 2026-12-01: #worldnews and #politics under every story reach no one; owner 2026-12-02: three to five tags, none
+    over 18 characters, four captions went out with one). No catch-all tag, and never the same set as the post before
+    (one more form of the section stands in)."""
     topic = s.get("topic") or ""
     section = CONFIG["topic_tags"].get(topic, "")
     head = (m.get("headline") or s.get("headline") or s.get("title") or "").lower()
@@ -514,15 +704,21 @@ def hashtags(m, s):
     entities = [t for t in dict.fromkeys(names) if t][:2]
     subject = subject_tag(head)
     tags = list(entities)
-    if len(tags) < 2 and subject and subject not in tags:
+    if subject and subject not in tags:
         tags.append(subject)
-    if not tags and section:
-        tags = [section]
-    tags = tags[:2]
+    forms = [t for t in dict.fromkeys((section, TOPIC_ALT.get(topic, ""), TOPIC_THIRD.get(topic, ""), TOPIC_MORE.get(topic, "")))
+             if t and len(t) <= TAG_TOTAL_MAX]
     # only for a real post (it has an id): a caption built outside the queue has no previous post to differ from
-    if m.get("id") and TOPIC_ALT.get(topic) and set(tags) == last_post_tags(m["id"]):
-        tags = [TOPIC_ALT[topic]] + [t for t in tags if t != section][:1]
-    return tags[:2]
+    before = last_post_tags(m["id"]) if m.get("id") else set()
+    pool = [t for t in forms if t not in tags]
+    while pool and len(tags) < TAGS_MIN:
+        tags.append(pool.pop(0))
+    if before and set(tags) == before and pool and len(tags) < TAGS_MAX:
+        tags.append(pool.pop(0))
+    elif before and set(tags) == before and len(tags) > 1:
+        # nothing is left to add: the other form of the section takes the last place
+        tags[-1] = next((t for t in forms if t not in tags), tags[-1])
+    return tags[:TAGS_MAX]
 
 
 def body(s):
@@ -690,7 +886,7 @@ def send_line(m, s):
     Under a headline about deaths or violence there is no closing ask: "Send this to a colleague who tracks global risk"
     under "Floods kill at least 34" reads as promotion of a tragedy."""
     # nor under a death, the tributes included: "Send this on if you hold Berkshire" under an obituary reads as promotion
-    if grave(m.get("headline")) or obituary(m.get("headline"), s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or ""):
+    if no_ask(m.get("headline"), s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or ""):
         return ""
     reason = (s.get("share_for") or "").strip().rstrip(".")
     if reason and not copy.share_problems(s, reason):
@@ -720,35 +916,33 @@ def _named(co, ticker):
 
 
 def keyword_line(headline, lead, s):
-    """A short "Company, Person · Topic" line that puts the story's names into the first 125 characters when
-    the headline and the first sentence do not already. Empty when no name is missing, or none fits: the topic
-    word alone would be filler, and the topic hashtag already carries it. Only names the checked copy holds
-    (company, person, the first org the source names) are used. A listed company reads "Nvidia (NASDAQ: NVDA)"
-    and is written even when the headline names it: the ticker is on no other line of the caption."""
+    """The "Name · Topic" line under the headline: the story's company, person and the first organisation with its logo on
+    the card (two names at most), then the section. Always written when the story has such a name, whether or not the headline
+    already says it (owner, 2 Dec 2026: the subtitle was "Chris Van Hollen · Politics" on one caption, "Andy Burnham" on the
+    next and absent on a third). A listed company reads "Nvidia (NASDAQ: NVDA)": the ticker is on no other line of the caption.
+    Empty only when the story names none of them: the topic word alone would be filler, and the topic hashtag carries it.
+    Names that fit the 125 characters Instagram shows before "more" are preferred, but none is dropped to fit."""
     topic = s.get("topic") or ""
-    opening = f"{headline}\n\n{lead}"[:KEY_WINDOW].lower()
     co = (s.get("company") or "").strip()
     tk = (s.get("_assets") or {}).get("ticker") if co else None
     # an organisation joins only when it is a company with its logo on the card: "EU · World", "Supreme Court ·
     # Politics" and "Republican party" read as filler, not as names someone searches for
     shown = set((s.get("_assets") or {}).get("logo_names") or [])
     orgs = [o for o in list(s.get("orgs") or [])[:1] if o in shown]
-    names = [n for n in dict.fromkeys([co, s.get("person") or ""] + orgs) if n]
+    names = [n for n in dict.fromkeys([co, (s.get("person") or "").strip()] + orgs) if n][:2]
     room = KEY_WINDOW - len(headline) - 2 - len(" · ") - len(topic)  # the line follows the headline and a blank line
     chosen = []
-    for n in (n for n in names if n.lower() not in opening or (tk and n == co)):
+    for n in names:
         label = _named(n, tk) if n == co else n
         cost = len(label) + (2 if chosen else 0)
         if cost > room and label != n:  # the ticker does not fit: the bare name still may
             label, cost = n, len(n) + (2 if chosen else 0)
-            if n.lower() in opening:
-                continue
-        if cost <= room:
+        if cost <= room or not chosen:  # the first name is written even past the window; a second only when it fits
             chosen.append(label)
             room -= cost
     if not chosen:
         return ""
-    return f"{', '.join(chosen)} · {topic}" if topic and topic.lower() not in opening else ", ".join(chosen)
+    return f"{', '.join(chosen)} · {topic}" if topic else ", ".join(chosen)
 
 
 def ai_line():
@@ -1119,7 +1313,7 @@ LICENSED = ("S&P", "Dow", "Nasdaq", "DAX", "FTSE", "Nikkei", "Euro Stoxx", "Bitc
 # 2026-11-30: five posts on one Spanish election in 14 hours). Two stories are one event when they are in the same
 # section and share a named entity, a country counting under its adjective too ("Spanish" is Spain). Entities that
 # recur in unrelated news every day (Trump, China, the EU) are shared only in pairs.
-EVENT_CAP = 1  # one social post per event per 24 hours (content audit 2026-12-01: three Spain posts in 19 hours), but see OFFICIAL_STEP
+EVENT_CAP = CONFIG.get("event_cap", 1)  # one social post per event per 24 hours (content audit 2026-12-01: three Spain posts in 19 hours), but see OFFICIAL_STEP
 # a later official step of the same event is new news: the election result after the turnout, the ruling after the hearing
 OFFICIAL_STEP = re.compile(r"\b(?:results?|wins? (?:the )?(?:election|vote|seats?|majority|presidency|runoff|race)|won (?:the )?(?:election|vote|"
                            r"seats?|majority|presidency|runoff|race)|concedes?|conceded|(?:is |was )?elected|re-?elect\w*|approves?|"
@@ -1145,7 +1339,9 @@ GENERIC_CAPS = frozenset({"the", "prime", "minister", "president", "chief", "ceo
 def event_entities(m, s):
     """The named entities that tie a story to an event: capitalised words of the headline and dek (a sentence's first
     word only when it is a country's adjective), and the story's person, company and organisations."""
-    text = unicodedata.normalize("NFC", " ".join([m.get("headline") or s.get("headline") or "", s.get("dek") or m.get("dek") or ""]))
+    # a full stop between them: the dek's first word is a sentence start, not a name (a dek that opened "Lawmakers plan..." made
+    # "lawmakers" an entity of every story whose dek began so, and across sections that tied unrelated stories into one event)
+    text = unicodedata.normalize("NFC", ". ".join([m.get("headline") or s.get("headline") or "", s.get("dek") or m.get("dek") or ""]))
     out = set()
     for sent in re.split(r"(?<=[.!?])\s+", text):
         for i, raw in enumerate(re.findall(r"[A-Za-z\u00c0-\u024f][\w'\u2019.-]*", sent)):
@@ -1162,34 +1358,57 @@ def event_entities(m, s):
     return out
 
 
+COUNTRIES = frozenset(DEMONYMS.values())
+
+
 def same_event(a, b):
-    """a, b: (topic, entities). Same section, one shared distinctive entity or two shared recurring ones."""
-    if a[0] != b[0]:
-        return False
+    """a, b: (topic, entities). One shared distinctive entity or two shared recurring ones in the same section. Across
+    sections the label says nothing (the model assigns it, and one event gets several): three Instagram posts on Jensen
+    Huang's hearings ran under Politics, Politics and Tech (2026-11-30-0007-1, 2026-12-01-1216-1, 2026-12-02-0318-1). There a
+    shared name must be a person, a company or an institution: a country or a recurring name (Trump, China, the EU) is
+    in half of the day's news under every label (Spain's election and Spain's GDP are two events)."""
     shared = a[1] & b[1]
+    if a[0] != b[0]:
+        return len(shared - MEGA_ENTITIES - COUNTRIES) >= 1
     return len(shared - MEGA_ENTITIES) >= 1 or len(shared & MEGA_ENTITIES) >= 2
 
 
-def event_crowded(m, s, cap=None):
-    """True when the story's event already has `cap` social posts (Instagram, or web at or above the social bar) in the
-    last 24 hours."""
+def _sent_at(p):
+    """When a post last reached a platform, or its Instagram queue time: the newest of its platform sends, `published` for a post
+    Instagram carries, `publish_after` for a queued one, else None (a web post nothing has sent)."""
+    plat = p.get("platforms") or {}
+    stamps = [_stamp(slot.get("at") or "") for slot in plat.values() if isinstance(slot, dict) and slot.get("id")]
+    if p.get("status") == "published":
+        stamps.append(_stamp(p.get("published", "")) or _stamp(p.get("created", "")))
+    elif p.get("status") == "queued":
+        stamps.append(_stamp(p.get("publish_after", "")) or _stamp(p.get("created", "")))
+    return max((x for x in stamps if x), default=None)
+
+
+def event_crowded(m, s, cap=None, rows=None):
+    """True when the story's event already has `cap` social posts in the last 24 hours: queued for Instagram, or actually sent
+    to a platform (Instagram, or a web-tier post that any platform took). A web post above social_min_score that nothing has
+    sent yet is no social post: counting it by score kept stories off Instagram for posts that never went anywhere, while a
+    Threads or Telegram send of the same event (floor 8.0, under that bar) did not count (audit 2026-12-02, G6).
+    rows: the posts to read, as posts() gives them, for a caller that asks about many stories."""
     cap = EVENT_CAP if cap is None else cap
     mine = (s.get("topic") or m.get("topic") or "", event_entities(m, s))
     if not mine[1]:
         return False
-    cut = (now() - timedelta(hours=24)).isoformat()
+    cut = now() - timedelta(hours=24)
     n, earlier_step = 0, False
 
     def step(headline, dek=""):
         # an official step, or the announcement of a death itself ("Warren Buffett dies at 96"): on 2 Dec 2026 the tributes
         # ran first, and the cap would have kept the announcement off every social channel
         return bool((OFFICIAL_STEP.search(headline) and not PREDICTION.search(headline)) or death_step(headline, dek))
-    for p, _ in posts():
-        if p.get("kind") or p.get("event_capped") or not p.get("headlines") or (p.get("created") or "") < cut:
+    for p, _ in rows if rows is not None else posts():
+        if p.get("kind") or p.get("event_capped") or not p.get("headlines") or p.get("status") not in ("published", "queued", "web"):
             continue
-        carried = (p.get("status") in ("published", "queued")
-                   or (p.get("status") == "web" and (p.get("score") or 0) >= CONFIG["social_min_score"]))
-        if not carried:
+        if s.get("id") and p.get("id") == s["id"]:  # a post is not its own earlier post (the re-audit and the slot fill ask about posts)
+            continue
+        out = _sent_at(p)
+        if not out or out < cut:
             continue
         theirs = (p.get("topic") or "", event_entities({"headline": p["headlines"][0]}, p))
         if same_event(mine, theirs):
@@ -1265,8 +1484,11 @@ HEAD_OUTCOME = {
     "a fall": r"\b(?:falls?|fell|drops?(?=" + DROP_FALL + r")|plunges?|tumbles?|slumps?|slides?|sinks?|sank|declines?|slips?|dips?|crash(?:es)?|shrinks?)\b",
     "a win": r"\b(?:(?<!to )wins?|(?<![\d.] )(?<!billion )(?<!million )(?<!trillion )won|beats?|clinch(?:es)?|triumphs?)\b",
     "a defeat": r"\b(?:loses?|lost|beaten|crash(?:es)? out|knocked out)\b",
-    "a record": r"\b(?:records?|all-time|highest|lowest|biggest|largest)\b",
-    "a first": r"(?<!New Zealand )(?<!bat )(?<!bowl )(?<!field )(?<!batting )(?<!bowling )\bfirst\b(?!\s+(?:ODI|Test|T20I?|leg|round|day|half|innings|quarter|session|set|minister|lady|deputy|vice)\b)",
+    # "lowest since late July" and "highest in a decade" name a level against a past date, not a record (the yen, 2026-12-02)
+    "a record": r"\b(?:records?|all-time|(?:highest|lowest|biggest|largest)(?!\s+(?:since|in\s+(?:\d+|an?|one|two|three|four|five|six|"
+                r"seven|eight|nine|ten|several|many|the\s+(?:past|last))\b)))\b",
+    "a first": r"(?<!New Zealand )(?<!America )(?<!Britain )(?<!Canada )(?<!Poland )(?<!bat )(?<!bowl )(?<!field )(?<!batting )(?<!bowling )\bfirst\b(?!\s+(?:ODI|Test|T20I?|leg|round|day|half|innings|quarter|session|set|minister|lady|deputy|vice|"
+               r"Solar|Republic|Brands|Citizens|Horizon|Quantum|Abu|Bank|Eagle|Hawaiian|Interstate|American|National|Financial|Majestic)\b)",
     "an approval": r"\b(?:approves|approved|clears|cleared|(?:passes|passed)(?!\s+(?:[A-ZÀ-Þ][\w.'’-]*\s?)+\s+(?:in|on)\s+(?:a |an |the )?(?:\w+\s){0,3}(?:poll|survey|ranking|standings|index|list))|ratif(?:y|ies)|green-?lights?)\b",
     "a rejection": r"\b(?:rejects|(?<!be )rejected|blocks|blocked|vetoes|vetoed|refuses|refused|denies|denied|strikes down|struck down|bans|banned)\b",
     "a resignation": r"\b(?:resigns?|quits?|steps? down|ousted|fired|sacked)\b",
@@ -1353,12 +1575,34 @@ def _amount(v):
     return f"{v:g}"
 
 
-def figure_conflicts(head_, text):
+def _years_of(text):
+    return set(YEAR.findall(text or ""))
+
+
+def _other_period(head_years, text, amount):
+    """True when every sentence of the text that states this amount names years, none of them a year of the headline: "$40 billion
+    in 2027" is not the figure a headline gives for 2026. A sentence without a year, or one that shares a year with the headline,
+    leaves it a rival (2026-12-01-1915-1: both newsrooms said $45 billion for 2026 and the report said $40 billion for 2027)."""
+    if not head_years:
+        return False
+    found = False
+    for sentence in re.split(r"(?<=[.!?])\s+", text or ""):
+        if any(abs(amount - w) < 1e-6 * max(amount, 1) for kind in _figures(sentence).values() for w in kind):
+            years = _years_of(sentence)
+            if not years or years & head_years:
+                return False
+            found = True
+    return found
+
+
+def figure_conflicts(head_, text, head_raw=None):
     """Reasons for each headline amount absent from the text although the text states other amounts of the same kind, unless
-    the headline's is their sum or difference ("$13 billion" beside "$2 billion more ... $15 billion in total")."""
+    the headline's is their sum or difference ("$13 billion" beside "$2 billion more ... $15 billion in total"), or the text's
+    amounts are all for another year than the headline's (head_raw: the headline with its years, which `head_` has lost)."""
     mine, theirs, out = _figures(head_), _figures(text), []
+    head_years = _years_of(head_raw)
     for kind in mine:
-        have = sorted(theirs[kind])
+        have = sorted(w for w in theirs[kind] if not _other_period(head_years, text, w))
         for v in sorted(mine[kind] - theirs[kind]):
             near = any(abs(v - w) < 1e-6 * max(v, 1) for a in have for b in have for w in (a + b, abs(a - b)))
             same_scale = any(0.7 <= w / v <= 1.43 for w in have if v)  # a rival is within a third ("$45 billion" over "$40 billion"); "$10M" beside "worth $1 billion", or a total beside its parts, is a gap the source fills
@@ -1372,11 +1616,19 @@ def _numbers_in_words(text):
     return {WORD_NUMBERS[w] for w in re.findall(r"[a-z]+", (text or "").lower()) if w in WORD_NUMBERS}
 
 
-def headline_claims(head_, dek, body, numbers_grounded=False):
+# what a clean second pass does not settle for the audit: a death and a legal status stay checked against the text
+ALWAYS_CHECKED = ("a death", "a bankruptcy")
+
+
+def headline_claims(head_, dek, body, numbers_grounded=False, checked=False):
     """Claims of the headline that the dek and report do not carry, as short reasons; [] when every one is carried.
     numbers_grounded: the writer already checked every number of this very text against the source (copy.verify, the
     `supported` fingerprint). A number the source states but the report left out (drop_repeats cuts the sentence that
-    restates the headline) is then no invented figure, and is not held for it."""
+    restates the headline) is then no invented figure, and is not held for it.
+    checked: the second pass also read this text against the sources and said yes to the headline, which includes that the
+    dek and report carry its claim. The cause and outcome words are then not matched against the dek and report strings again
+    (16 of 35 number, cause and claim holds were false on 2 Dec 2026: the sources state the cause or the result in words the
+    patterns do not know); a death and a legal status are always matched."""
     text = f"{dek or ''} {body or ''}"
     low, out = text.lower(), []
     numbers = _numbers_of(text) | _numbers_in_words(text)
@@ -1386,13 +1638,15 @@ def headline_claims(head_, dek, body, numbers_grounded=False):
         for n in sorted(_numbers_of(plain) - numbers):
             out.append(f"headline number {n} is not in the dek or report")
     if numbers_grounded:  # a gap the source fills is no error; another figure of the same kind in its place is
-        out += figure_conflicts(plain, text)
+        out += figure_conflicts(plain, text, head_)
     have = _claim_stems(text, short=True)
-    for m in CAUSE.finditer(head_):
+    for m in ([] if checked else CAUSE.finditer(head_)):
         clause = _claim_stems(m.group(1))
         if len(clause) >= 2 and len(clause & have) * 2 < len(clause):
             out.append(f"headline cause {m.group(0).strip()!r} is not in the dek or report")
     for kind, pat in HEAD_OUTCOME.items():
+        if checked and kind not in ALWAYS_CHECKED:
+            continue
         if re.search(pat, head_, re.I) and not re.search(OUTCOMES[kind], low):
             out.append(f"headline claims {kind} the dek and report do not state")
     return out
@@ -1414,7 +1668,8 @@ def post_headline_claims(post, head_=None, more=""):
     head_ = own if head_ is None else head_
     grounded = (head_ == own and bool(post.get("supported"))
                 and post["supported"] == copy.fingerprint(own, post.get("dek", ""), post.get("body", "")))
-    return headline_claims(head_, post.get("dek"), f'{post.get("body") or ""} {more}'.strip(), numbers_grounded=grounded)
+    return headline_claims(head_, post.get("dek"), f'{post.get("body") or ""} {more}'.strip(), numbers_grounded=grounded,
+                           checked=grounded and post.get("second_pass") == "yes" and copy.switch("second_pass"))
 
 
 class PhotoProblem(str):
@@ -1478,8 +1733,8 @@ def audit(post):
             problems.append(f"{field} has a newsroom announce the news: {said!r}")
     if post.get("topic") not in TOPICS:
         problems.append(f"topic {post.get('topic')!r} is not one of the nine")
-    if not social_allowed(post) and (post.get("tier") != "web" or post.get("status") not in ("web", "held")):
-        problems.append(f"{post.get('topic')} is a website-only topic and may not enter a social queue")
+    if post.get("tier") != "web" or post.get("status") not in ("web", "held"):
+        problems += list(social_blocks(post))  # each reason names the check that failed, not the topic rule for all of them
     if post.get("topic") == "Culture" and not copy.CULTURE.search(head_ + " " + post.get("body", "")):
         problems.append("Culture label on a story with no culture in it")
     for n in post.get("logo_names", []):
@@ -1510,14 +1765,14 @@ def audit(post):
     # a leader's photo stands for the company only when the headline names that company and no one else (leaders.py)
     ld = post.get("leader")
     if pf and ld and (post.get("person") or not R.T.in_headline(ld.get("company", ""), head_.lower())
-                      or leaders.for_story({"headline": head_, "company": post.get("company", "")})[0] != ld.get("name")):
+                      or leaders.for_story({"headline": head_, "company": post.get("company", ""), "dek": post.get("dek", "")})[0] != ld.get("name")):
         photo_problem(f"photo of {ld.get('name')} as the face of {ld.get('company')}, which the headline does not name alone")
     # any photo of a named person: the story must not give that surname to someone else (2 Dec 2026, Jensen Huang's
     # face over "firms tied to Alice Huang" went out on Instagram)
     face = (ld or {}).get("name") or (post.get("person") if post.get("photo_kind") == "person" else "")
     if pf and face and len(face.split()) >= 2:
-        other = E.namesake(face.split()[0], face.split()[-1], ". ".join([head_, post.get("dek", ""), post.get("body", "")]),
-                           name_words=face.split())
+        first_, last_, _ = E.split_name(face)  # "Donald Trump Jr." is Trump, not "Jr."
+        other = E.namesake(first_, last_, ". ".join([head_, post.get("dek", ""), post.get("body", "")]), name_words=face.split())
         if other:
             photo_problem(f"photo of {face}, but the story names {other}")
     if pf and post.get("photo_kind") == "person" and not post.get("person") and not ld \
@@ -1575,9 +1830,22 @@ def audit(post):
     if pf and not scene and (E.NOT_PHOTO.search(pf) or E.NATURE.search(pf) or E.ART.search(pf) or E.EVENT.search(pf)
                              or (not post.get("person") and E.CROWD.search(pf))):
         photo_problem(f"photo {pf!r} is not a news photo of the subject")
-    if pf and post.get("person") and post["person"].split()[-1].lower() not in (
-            head_ + " " + post.get("dek", "") + " " + post.get("body", "")).lower():
+    # whole words, never a substring: "un" of Kim Jong Un sits in "under", "ng" of Leo Ng in every "-ing" (2 Dec 2026)
+    if pf and post.get("person") and not E.surname_named(post["person"], head_ + " " + post.get("dek", "") + " " + post.get("body", "")):
         photo_problem(f"photo of {post['person']}, who the text does not name")
+    # a face is shown only for a person the cover headline itself names: a reader sees the face and the headline, not the
+    # report (2026-12-01-1359-1: Kristen Michal's face under "Estonia closes its Friendship Bridge", named only in the body)
+    if pf and post.get("person") and post.get("photo_kind") == "person" and not ld \
+            and not E.surname_named(post["person"], post.get("cover") or head_):
+        photo_problem(f"photo of {post['person']}, whom the cover headline does not name")
+    # the photo must share a whole-word name with the headline or dek (photofit), unless it is a vetted scene or a person's
+    # portrait (checked above): "The bank building facade.jpg" on "West Bank villages", a Melbourne skyline on the RBA, 2 Dec 2026
+    if pf and post.get("photo_kind") in ("company", "place") and not ld and post.get("topic") != "Sport" and not own_venue:
+        from . import photofit
+        known = [post.get("company") or "", post.get("venue") or "", post.get("person") or "", *(post.get("orgs") or []),
+                 *(post.get("logo_names") or [])]
+        if not photofit.depicts(pf, head_ + ". " + (post.get("dek") or ""), known):
+            photo_problem(f"photo {pf!r} shows nothing the headline or dek names")
     if post.get("topic") == "Sport" and pf and E.foreign_team(pf, head_ + " " + post.get("body", "") + " " + post.get("dek", "")):
         photo_problem(f"photo file names {E.foreign_team(pf, head_ + ' ' + post.get('body', ''))}, a team the article does not name")
     if post.get("photo_file") and not post.get("credit"):
@@ -1593,6 +1861,8 @@ def audit(post):
     # E027/E028: where each picture came from is stored with the post and must be the credit that is drawn
     if growth("photo_meta"):
         problems += [PhotoProblem(x) for x in photometa.check_post(post)]
+        # what Commons says now about the files drawn (refresh_truth), not the credit string the record carries
+        problems += [PhotoProblem(x) for x in photometa.truth_problems(post)]
     if growth("logo_gate"):
         problems += photometa.logo_problems(post)
     # the credit line must be the card photo's own: a second lookup once paired one photo with another's credit
@@ -1677,6 +1947,10 @@ def audit(post):
     # a caption queued before the line was shortened still carries the old one
     if bool(post.get("source_cta")) != any(x in cap for x in (CONFIG["source_line"], *CONFIG.get("source_line_legacy", []))):
         problems.append("SOURCE ask and its flag disagree")
+    # the caption lint (captionlint.py): publish() writes the repaired caption, so what is held here is what no rule can mend
+    if cap.strip():
+        from . import captionlint
+        problems += [f"caption lint: {x}" for x in captionlint.problems(post, captionlint.repair(post)[0])]
     return problems
 
 
@@ -2412,6 +2686,20 @@ def _market_rows(m, keys, today, every=False, max_days=10):
     return rows, used
 
 
+def _close_asof(m, keys):
+    """{series key: ISO date of the print each close row shows}: kept in the record so the dating of every row can be audited
+    (scorecard 3d). The ECB deposit rate's date is the day it took effect."""
+    from . import markets
+    out = {}
+    for k in keys:
+        st = None if k == "dfr" else markets.stat(m, k)
+        if k == "dfr":
+            out[k] = ((m or {}).get("dfr") or {}).get("since")
+        elif st:
+            out[k] = st[2]
+    return out
+
+
 def _close_rows(m, today, every=False, max_days=10):
     """(fx rows, fx keys, rates-and-energy rows, keys) of the close. The ECB deposit rate leads the second group as a
     standing row; its date cell reads "since 16 Sep", the day the rate took effect."""
@@ -2474,6 +2762,47 @@ def chart_history(days=90):
     return out
 
 
+CHART_REPEAT_DAYS = 7  # a series is not charted again inside this many days unless its last point has moved
+_CHART_LAST = re.compile(r"to (?P<value>\S+) \u00b7 (?P<date>\d{1,2} \w{3} \d{4})\.?$")
+
+
+def chart_last_points(m, days=CHART_REPEAT_DAYS):
+    """{series key: (date, value)} of the last point of every chart posted (carousel or Sunday story) in the past `days`.
+    Audit 2026-12-02: the 1 Dec carousel charted natural gas to $3.30 on 24 Nov, the same last point as the Sunday story of 29 Nov
+    and the 27 Nov carousel: three posts of one picture. A post records its own last point (chart_last); older posts are read
+    back from their alt text ("to $3.30 · 24 Nov 2026"), and a Sunday chart story, which kept no figures, from the series
+    itself: its last print dated on or before the day it was posted."""
+    from . import markets
+    cut = (now() - timedelta(days=days)).isoformat()
+    by_name = {markets.SERIES[k][0]: k for k in CHART_KEYS}
+    out = {}
+    for p, _ in posts():
+        if not str(p.get("id", "")).endswith(("-data", "-chart")) or p.get("status") == "held":
+            continue
+        at = p.get("published") or p.get("created") or ""
+        if not at or at <= cut:
+            continue
+        k, last = p.get("series"), p.get("chart_last")
+        if last:
+            got = (last["date"], last["value"])
+        else:
+            alt = (p.get("alts") or [""])[0]
+            hit = _CHART_LAST.search(alt.rstrip(". ") + ".")
+            if hit and k in markets.SERIES:
+                try:
+                    got = (datetime.strptime(hit["date"], "%d %b %Y").date().isoformat(), None)
+                except ValueError:
+                    continue
+            else:  # a Sunday chart story: no figures kept; the series' own print as of the day it ran
+                prior = [q for q in (((m or {}).get("series") or {}).get(k) or []) if q[0] <= at[:10]]
+                if not prior:
+                    continue
+                got = (prior[-1][0], prior[-1][1])
+        if k in by_name.values() and (k not in out or at > out[k][2]):
+            out[k] = (got[0], got[1], at)
+    return {k: (d, v) for k, (d, v, _) in out.items()}
+
+
 def _chart_pick(m, span=66, max_age=10):
     """(score, key, points, first, last, pct) of the chart to draw, or None. Every day a different series (Kerem,
     1 Dec 2026, after natural gas ran on 27 Nov and 1 Dec): the fresh series charted longest ago goes first, one never
@@ -2481,10 +2810,15 @@ def _chart_pick(m, span=66, max_age=10):
     against a price's percent: 0.25 points of yield ranks with a 5% price move."""
     from . import markets
     last = chart_history()
+    shown = chart_last_points(m)
     best, best_key = None, None
     for k in CHART_KEYS:
         pts = ((m or {}).get("series") or {}).get(k) or []
         if not pts or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age or not markets.is_fresh(k, pts[-1][0], now().date()):
+            continue
+        # the same picture inside a week is a repeat, whatever the series' turn: a last point already charted (same print date,
+        # and the same value when the earlier post kept it) waits for a new print
+        if k in shown and shown[k][0] == pts[-1][0] and shown[k][1] in (None, pts[-1][1]):
             continue
         # three months by date, not by count: a weekly series (US gasoline) has 66 prints in over a year, and the card
         # says "3 months"
@@ -2522,7 +2856,7 @@ def _s_chart(day, label):
     _, k, pts, a, b, pct = best
     name, move, first, last = _chart_text(k, pts, a, b, pct)
     return [_queue_story(f"{day}-chart", R.T.story_chart(name, pts, first, last, move, "3 months", label, _market_source([k])),
-                         f"Chart: {name}", series=k)]
+                         f"Chart: {name}", series=k, chart_last={"date": pts[-1][0], "value": pts[-1][1]})]
 
 
 # The data carousel: the close and the chart on the grid, where they outlive the 24-hour stories. One a weekday at
@@ -2609,7 +2943,8 @@ def data_carousel():
     post = {"id": pid, "kind": "data", "batch": pid, "n": 1, "created": t.isoformat(timespec="seconds"),
             "tier": "instagram", "status": "queued", "publish_after": when.isoformat(timespec="seconds"), "render_version": R.T.RENDER_VERSION,
             "cards": ["chart.jpg", "close.jpg"], "caption": "\n".join(lines), "urls": [], "headlines": [head_],
-            "topic": "Markets", "series": k, "story": "",
+            "topic": "Markets", "series": k, "story": "", "chart_last": {"date": pts[-1][0], "value": pts[-1][1]},
+            "asof": _close_asof(m, keys),
             "alts": [f"Line chart of {name} over three months: {move}, from {first} to {last_}.",
                      f"{head_}: " + "; ".join(f"{n} {v}, {c}" for _, rows in groups for n, v, c, _ in rows) + "."]}
     if held:  # no safer layout for a table of official prints: the carousel is held, and the day goes without it
@@ -2784,7 +3119,7 @@ def select(stories, lane="news"):
     cut = now() - timedelta(hours=CONFIG["max_age_hours"])
     recent = [{"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i], "created": p.get("created")}
               for p in _recent_posts(CONFIG["repeat_window_days"]) for i, u in enumerate(p.get("urls", []))]
-    out = []
+    out, screened = [], []
     for s in stories:
         try:
             fresh = datetime.fromisoformat(s["published"]) > cut
@@ -2792,14 +3127,66 @@ def select(stories, lane="news"):
             fresh = False
         newsroom = set(s.get("outlets", [])) - set(CONFIG["not_sources"]) or s.get("primary")
         me = {"url": s["url"], "links": s.get("links", []), "headline": s["title"]}
-        if (s.get("score", 0) >= bar and fresh and newsroom
-                and not SKIP.search(s["title"]) and not FORMAT.search(s["title"]) and not rank.SOFT.search(s["title"])
-                and not (sport and (SPORT_SKIP.search(s["title"]) or len(s["title"].split()) < 4))
-                and not any(same_story(me, r) for r in recent + out)):
+        if not (s.get("score", 0) >= bar and fresh and newsroom):
+            continue
+        # the title screen ran silently: on 2 Dec 2026 it took Warren Buffett's death (five headlines), Michael Caine and
+        # the Huang interview takeaways out of the day's top stories before the writer saw them. Every story that clears
+        # the bar and is removed here is now named, with its reason, in the run log
+        why = _title_screen(s, sport)
+        if why:
+            screened.append((why, s["title"], s))
+            continue
+        if not any(same_story(me, r) for r in recent + out):
             out.append(s)
+    if screened:
+        for why, title, _ in screened:
+            print(f"select: dropped ({why}): {title[:80]}")
+        # a big story the screen removes is named by the same alarm as one pick() drops; sport has no such story
+        if not sport:
+            _note_big_drops([(f"select: {why}", title, s) for why, title, s in screened])
     rested = _thin_rested()
     out = [s for s in out if strong(s) or not (s["url"] in rested and len(_newsrooms(s)) <= rested[s["url"]])]
+    # the writer already turned these down (not relevant, a repeat, the same event as another story) in the last
+    # REJECTED_REST_HOURS and nothing new has been reported since: it is not asked again every hour
+    turned_down = _rejected_rested()
+    held_back = [s for s in out if s["url"] in turned_down and len(_newsrooms(s)) <= turned_down[s["url"]]]
+    if held_back:
+        out = [s for s in out if s not in held_back]
+        print(f"select: {len(held_back)} stories the writer turned down in the last {REJECTED_REST_HOURS} hours, not asked again")
     return sorted(out, key=lambda s: -(s["score"] + (RICH_BONUS if rich(s) else 0)))[:limit]
+
+
+def _title_screen(s, sport=False):
+    """Why a story's source title keeps it from the writer, or "". A named person's natural death is news (obituary(), the
+    exemption pick() has), and "interview with" is a format only where the title is one (desk.json skip_formats)."""
+    title = s["title"]
+    m = SKIP.search(title)
+    if m and not obituary(title, s.get("dek", ""), len(_real_newsrooms(s)), s.get("person") or _named_in(title)):
+        return f"skip topic {m.group(0)!r}"
+    m = FORMAT.search(title)
+    if m:
+        return f"format {m.group(0)!r}"
+    m = rank.SOFT.search(title)
+    if m:
+        return f"soft format {m.group(0)!r}"
+    if sport and (SPORT_SKIP.search(title) or len(title.split()) < 4):
+        return "sport filler"
+    return ""
+
+
+def _named_in(title):
+    """The first person's name a title carries ("Warren Buffett", "Michael Caine"), or "": the writer has not named the person
+    yet at the title screen, and obituary() reads the surname off it."""
+    from .entities import PLACES
+    for m in _PERSON_NAME.finditer(title or ""):
+        # a place or an institution is not a person: "Israel Hezbollah deaths" must not read as an obituary
+        if not PLACES.search(m.group(0)) and not _NOT_A_PERSON.search(m.group(0)):
+            return m.group(0)
+    return ""
+
+
+_NOT_A_PERSON = re.compile(r"\b(?:Bank|Army|Forces?|Police|Ministry|Group|Corp|Inc|Ltd|Party|Union|Council|Court|Congress|Senate|"
+                           r"Hezbollah|Hamas|Taliban|Nato|Gaza|Strip|Coast|Guard|Force|Times|Post|News|Street|Exchange)\b")
 
 
 STRONG_SCORE, STRONG_NEWSROOMS = 9.0, 3  # a story this big is never dropped for a thin report (pick), never held for one (audit)
@@ -2880,6 +3267,33 @@ def _note_thin(rows):
     for u, n in rows:
         got[u] = {"at": now().isoformat(timespec="seconds"), "n": n}
     _save(STATE / "thin.json", got)
+
+
+REJECTED_REST_HOURS = 6
+# what the writer's own checks turn down for good reasons of editing, not for a slip of its wording: a story that is not for
+# the audience or the slot, one that repeats a recent headline, and the same event as another story of the run
+_REJECTED_FOR = re.compile(r"not relevant|does not fit its slot|repeats recent headline|same event as story", re.I)
+
+
+def _rejected_rested():
+    """{url: newsrooms when turned down} of stories the writer turned down in the last REJECTED_REST_HOURS (state/rejected.json).
+    "Canadian Foreign Affairs Minister Anita Anand says hackers" went to the writer 14 times in a day, a repeat each time."""
+    cut = (now() - timedelta(hours=REJECTED_REST_HOURS)).isoformat()
+    return {u: r["n"] for u, r in _load(STATE / "rejected.json", {}).items() if r.get("at", "") > cut}
+
+
+def note_rejected(stories, rejected):
+    """Remember the stories the writer turned down for an editorial reason (apply()'s `rejected`: (title, problems) pairs), for
+    select(). Kept 24 hours; a story whose wording failed a check is not remembered, the next call may get it right."""
+    why = {t: ", ".join(p) for t, p in rejected if any(_REJECTED_FOR.search(x) for x in p)}
+    rows = [(s["url"], why[s["title"]], len(_newsrooms(s))) for s in stories if s.get("title") in why and s.get("url")]
+    if not rows:
+        return
+    cut = (now() - timedelta(hours=24)).isoformat()
+    got = {u: r for u, r in _load(STATE / "rejected.json", {}).items() if r.get("at", "") > cut}
+    for u, w, n in rows:
+        got[u] = {"at": now().isoformat(timespec="seconds"), "n": n, "why": w[:120]}
+    _save(STATE / "rejected.json", got)
 
 
 BIG_NEWSROOMS, BIG_SCORE = 4, 10.0  # a story this widely carried, or ranked this high, is never dropped without an alarm
@@ -3195,6 +3609,23 @@ def _note_visual(kinds):
     print("visual: " + ", ".join(f"{v} {k}" for k, v in sorted(row.items())) + " today")
 
 
+def _free_number(batch, n):
+    """The first number from `n` on that no queue record of this batch carries."""
+    while (QUEUE / f"{batch}-{n}" / "post.json").exists():
+        n += 1
+    return n
+
+
+def slot_room_urls(ranked, ig_room):
+    """The urls of the batch's stories that take Instagram's room: the best ig_room of them at or above ig_floor. The slot goes to the
+    best story there is, not the best of this batch: a story the site already carries and the slot fill would queue
+    (feed_fill_candidates) that outranks every one of them keeps the slot for the next publish run, whose fill takes it. Slots were
+    handed out per batch, so an 8.2 in a fresh batch took a slot while a 10.9 on the site waited (audit 2026-12-02, G7)."""
+    waiting = max((rank.ig_priority(p.get("score"), p.get("topic")) for p, _ in feed_fill_candidates()), default=0)
+    return {m["url"] for m, s in [r for r in ranked if _row_score(r) >= ig_floor()
+                                  and rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")) >= waiting][:ig_room]}
+
+
 def queue(day_dir, batch=None, render=True):
     """One post per story: the story's card, then a detail slide. There is no daily quota: every story
     that clears the website bar is queued, in two tiers. The most important stories take Instagram's
@@ -3226,7 +3657,7 @@ def queue(day_dir, batch=None, render=True):
     _EXEMPT_BATCH.clear()
     for m, s in ranked:
         m["_visual"] = ensure_visual(m, s, fetch=render)
-    room_urls = {m["url"] for m, s in [r for r in ranked if _row_score(r) >= CONFIG["min_score"]][:ig_room]}
+    room_urls = slot_room_urls(ranked, ig_room)
     _note_visual([m["_visual"] for m, _ in ranked])
     batch = batch or now().strftime("%Y-%m-%d-%H%M")
     earliest = now() + timedelta(hours=CONFIG["veto_hours"])
@@ -3241,7 +3672,18 @@ def queue(day_dir, batch=None, render=True):
         # what BoardRead adds to the newsrooms' report: shown on the detail slide, the caption and the text posts, and
         # read by social_allowed (growth.require_contribution). None: nothing that passes its checks
         s["contribution"] = contribution.best(contribution_view(m, s), contribution.markets_data(), earlier)
-        web = m["url"] not in room_urls or not social_allowed(s)
+        # the post as its page and the platforms will carry it. social_allowed reads the report and the site's own checks, and a
+        # story dict has no body: Gold Fields (2026-12-02-0750-1) passed as a story, took an Instagram slot and four drawn
+        # cards, and was held at the audit for a report it never had, under the wrong reason
+        probe = {**s, "headlines": [m["headline"]], "dek": s.get("dek", ""), "body": body(s), "so_what": so_what(s),
+                 "topic": s.get("topic", ""), "supported": s.get("supported") or None, "score": m.get("score", 0),
+                 "created": now().isoformat(timespec="seconds")}
+        site_why = site_holds(probe)  # the page would not be built: nothing is drawn and nothing is sent
+        blocked = social_block(probe)
+        draw = render and not site_why
+        web = m["url"] not in room_urls or bool(blocked)
+        if blocked and m["url"] in room_urls:
+            print(f"{m['headline'][:60]}: web tier, not Instagram: {blocked}")
         if not web and m.get("_visual") in ("none", "exempt"):
             # no photo of the story and no footage: it runs on the site (owner, 2 Dec 2026: no post without a visual)
             print(f"no visual: {m['headline'][:60]} goes to the web tier")
@@ -3251,6 +3693,9 @@ def queue(day_dir, batch=None, render=True):
             print(f"event cap: {m['headline'][:60]} stays on the site (the event has {EVENT_CAP} social posts in 24 hours)")
             web = True
         slot_before = slot   # given back when the cover turns out to show no picture and the post leaves the social queue
+        if not web and (took := subject_over_cap({"company": s.get("company"), "person": s.get("person"), "score": m.get("score", 0)}, "instagram")):
+            print(f"{m['headline'][:60]}: web tier, not Instagram: its subject already has {len(took)} feed posts in 24 hours ({', '.join(took)})")
+            web = True
         if not web:
             # a fixed offset of up to slot_jitter_minutes either way, never closer than spacing_minutes to the last slot
             when = (max(earliest, slot + gap) if slot else earliest) + timedelta(minutes=jitter(f"{batch}-{n + 1}", CONFIG.get("slot_jitter_minutes", 0)))
@@ -3263,9 +3708,13 @@ def queue(day_dir, batch=None, render=True):
             else:
                 slot = when
         n += 1
+        # the sport lane queues in the same minute as the news lane and counted from 1 again: three news posts (the Powell
+        # story, 2026-12-02-0058-1 among them) were overwritten by sport records of the same id and left no trace. A record
+        # that exists is never written over: the number moves on to the next free one.
+        n = _free_number(batch, n)
         out = QUEUE / f"{batch}-{n}"
         out.mkdir(parents=True, exist_ok=True)
-        if render:
+        if draw:
             img = MEDIA / out.name
             img.mkdir(parents=True, exist_ok=True)
             R.jpeg(day_dir / "pack" / m["file"]).replace(img / "card.jpg")
@@ -3333,7 +3782,7 @@ def queue(day_dir, batch=None, render=True):
                     if fmt != "photo" or clip:
                         video = make_video(s, img, out.name, clip=clip, shape=None if fmt == "photo" else fmt)
                         ig_stills = bool(video) and fmt == "photo"
-        if not render:
+        if not draw:
             layout, photos = "", []
         # the cross-check log (crosscheck.py): what each newsroom's own text says about the headline's figure; stored, shown
         # nowhere, read by the verification Short (replay.py)
@@ -3345,11 +3794,11 @@ def queue(day_dir, batch=None, render=True):
             except Exception as e:  # noqa: BLE001  a log failure never costs the post
                 print(f"crosscheck: skipped: {str(e)[:160]}")
         post = {"id": out.name, "batch": batch, "n": n, "created": now().isoformat(timespec="seconds"),
-                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [], "gate_version": gate_version(), "audit_version": AUDIT_VERSION,
+                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if draw else [], "gate_version": gate_version(), "audit_version": AUDIT_VERSION,
                 "render_version": R.T.RENDER_VERSION,
                 "tier": "web" if web else "instagram",
                 **({"visual": m["_visual"]} if m.get("_visual") else {}),
-                "cards": ["card.jpg"] + (["detail.jpg"] if not render or detail_needed(m, s, web, ctas) else [])
+                "cards": ["card.jpg"] + (["detail.jpg"] if not draw or detail_needed(m, s, web, ctas) else [])
                          + [f"{n}.jpg" for n, _ in extra_slides(m, s, web, ctas)],
                 "caption": caption(m, s, cta=(cta := wants_source_cta(m, web, ctas)), pid=out.name),
                 "source_cta": cta,
@@ -3383,11 +3832,7 @@ def queue(day_dir, batch=None, render=True):
                 "photo_kind": s.get("_assets", {}).get("kind", ""),
                 "logo_meta": s.get("_assets", {}).get("logo_meta", [])}
         # the file the credit belongs to, and what Commons says about it, kept so the audit can read it back
-        meta = photometa.build(post["credit_file"] or post["photo_file"], post["credit"])
-        if meta:
-            post["photo_meta"] = meta
-        for ph in post.get("photos") or []:
-            ph["meta"] = photometa.build(ph.get("file"), ph.get("credit"))
+        photometa.seal(post, MEDIA / out.name if render else None)
         ctas += bool(cta)
         # newsroom diff (growth.source_diff): where the outlets differ on a figure, exported for the writer and editors
         # and shown on the article; a story with a verified difference also gets its share card. Never fails the post.
@@ -3395,7 +3840,7 @@ def queue(day_dir, batch=None, render=True):
             from . import diff as newsdiff
             if sd := newsdiff.for_story(m, s):
                 post["source_diffs"] = sd
-                if render and sd["status"] == "differ":
+                if draw and sd["status"] == "differ":
                     try:
                         post["diff_card"] = newsdiff.render_card({**post, "published": now().isoformat(timespec="seconds")}, out)
                     except Exception as e:  # noqa: BLE001
@@ -3414,8 +3859,14 @@ def queue(day_dir, batch=None, render=True):
             post.update(status="web", published=now().isoformat(timespec="seconds"), story="")
         else:
             post.update(status="queued", publish_after=slot.isoformat(timespec="seconds"),
-                        story="story.jpg" if render and CONFIG.get("stories") else "")
-        problems = without_photo(post, out / "post.json", audit(post), images=render)
+                        story="story.jpg" if draw and CONFIG.get("stories") else "")
+        if site_why:
+            problems = [f"site page held back: {w}" for w in site_why]
+            post["unrendered"] = True  # no card, detail slide or footage was drawn: reaudit_held cannot queue it as it is
+        else:
+            problems = without_photo(post, out / "post.json", audit(post), images=draw)
+        if blocked and not site_why:
+            post["web_reason"] = blocked  # why this story is on the web tier although its score earned a slot
         if problems:
             post.update(status="held", held=problems)
             post.pop("published", None)  # held means nothing reached any channel
@@ -3746,7 +4197,7 @@ def lane_fallback(post, name):
             or (post.get("score") or 0) < cfg.get("min_score", 9.0)):
         return False
     lane = (CONFIG.get("platform_topics") or {}).get(name) or []
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     floor = (CONFIG.get("platform_min_score") or {}).get(name, 0)
     for p, _ in posts():
         if (p.get("topic") in lane and p.get("status") in ("web", "queued", "published") and p.get("kind") not in NO_CROSSPOST
@@ -3790,6 +4241,9 @@ def platform_skip(post, name):
     other = subject_sent_to(post, name)
     if other:
         return f"{name} posted about the same subject in the last {CONFIG['subject_repeat_hours'][name]} hours ({other})"
+    others = subject_over_cap(post, name)
+    if others:
+        return f"{name} took {len(others)} posts about the same subject in the last 24 hours ({', '.join(others)})"
     if name == "bluesky" and bluesky_link_cards_full() and photo_less_text(post) and not platforms.video_for(post, name):
         return "bluesky has had its link cards and this post has no image"
     return ""
@@ -3834,6 +4288,54 @@ def subject_sent_to(post, name):
         if stamp and stamp > cut and mine & {n.lower() for n in (q.get("company"), q.get("person")) if n}:
             return q["id"]
     return ""
+
+
+COMPANY_SUFFIX = re.compile(r"[\s,.]+(?:corp(?:oration)?|inc|ltd|llc|plc|co|company|group|holdings?|ag|sa|se|nv|gmbh)\.?$", re.I)
+
+
+def _subject_keys(post):
+    """The names a post's subject goes by, lower-case: a company without its legal suffix ("NVIDIA Corp" is "nvidia"), a person as
+    written; _same_subject ties the bare surname a model sometimes stores ("Huang") to the full name."""
+    keys = set()
+    for n in (post.get("company"), post.get("person")):
+        if n:
+            n = COMPANY_SUFFIX.sub("", n.strip()).lower()
+            keys.add(n)
+    return keys
+
+
+def _same_subject(a, b):
+    """Two key sets name one subject: a shared key, or a one-word key that is the surname of a person the other names. The surname
+    tie runs only between a bare surname and a full person name, so "Alice Huang" and "Jensen Huang" stay two people."""
+    if a & b:
+        return True
+    return any(len(x.split()) == 1 and any(len(y.split()) > 1 and y.split()[-1] == x for y in b) for x in a) \
+        or any(len(x.split()) == 1 and any(len(y.split()) > 1 and y.split()[-1] == x for y in a) for x in b)
+
+
+def subject_over_cap(post, name, hours=24, rows=None):
+    """The ids of the posts that already use this platform's daily allowance for the post's company or person, or [] while it
+    has room (desk.json subject_daily_max: no subject more than twice a day on a platform; Threads took Huang three times in
+    21 hours on 30 Nov, 2026-11-30-0007-1, 1830-1 and 1214-2). A story at breaking_score is the news itself and goes past the cap.
+    Instagram counts its published and queued feed posts. subject_sent_to (Bluesky six hours) is the finer rule inside this one."""
+    cap = (CONFIG.get("subject_daily_max") or {}).get(name)
+    mine = _subject_keys(post)
+    if not cap or not mine or (post.get("score") or 0) >= CONFIG.get("breaking_score", 14):
+        return []
+    cut = now() - timedelta(hours=hours)
+    took = []
+    for q, _ in rows if rows is not None else posts():
+        if q.get("id") == post.get("id") or q.get("kind") or q.get("status") in ("deleted", "held", "failed", "vetoed", "expired"):
+            continue
+        slot = (q.get("platforms") or {}).get(name) or {}
+        if name == "instagram":
+            stamp = _stamp(q.get("published") or "") if q.get("status") == "published" and q.get("media_id", True) \
+                else _stamp(q.get("publish_after") or "") if q.get("status") == "queued" and q.get("tier") == "instagram" else None
+        else:
+            stamp = _stamp(slot.get("at") or slot.get("attempted") or "") if (slot.get("id") or slot.get("attempted")) else None
+        if stamp and stamp > cut and _same_subject(mine, _subject_keys(q)):
+            took.append(q["id"])
+    return took if len(took) >= cap else []
 
 
 def _failed_send(slot):
@@ -4109,6 +4611,7 @@ def cross_post(post, path, factories=None, names=None):
     looks; it is never retried here, which is what keeps a platform from showing the post twice."""
     from . import platforms
     if not social_allowed(post):
+        note_blocked(post, "cross-post")
         return
     for name in names or platforms.NAMES:
         if not CONFIG.get("platforms", {}).get(name):
@@ -4128,6 +4631,15 @@ def cross_post(post, path, factories=None, names=None):
         blocked = platform_cooldown(name)
         if blocked:
             print(f"{post['id']}: {name} cooldown until {blocked:%Y-%m-%d %H:%M} UTC, skipped")
+            continue
+        # the caption lint on what this platform will carry: a text that fails it is not sent as composed (not recorded: the
+        # next run composes it again)
+        try:
+            why = platforms.payload_problems(post, name)
+        except Exception as e:  # noqa: BLE001  # a text builder that raises on an odd record must not take the other platforms down
+            why = [f"the lint could not read the text ({type(e).__name__}: {str(e)[:80]})"]
+        if why:
+            print(f"{post['id']}: {name} not sent, caption lint: {'; '.join(why)}")
             continue
         try:
             client = (factories or platforms.CLIENTS)[name]()
@@ -4196,7 +4708,7 @@ def retry_unchecked(factories=None):
     are offered to those platforms again, a few per run, while they are still fresh. Web-tier posts get the same
     through web_social. Returns how many posts were offered."""
     from . import platforms
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     n = 0
     for post, path in posts():
         if n >= RETRY_PER_RUN:
@@ -4211,6 +4723,48 @@ def retry_unchecked(factories=None):
     return n
 
 
+REPLY_RETRY_HOURS, REPLY_RETRY_MAX = 168, 2
+
+
+def retry_threads_replies(factories=None):
+    """A Threads post whose Sources reply was refused (HTTP 4xx: nothing went out) and was never answered gets the plain-text
+    reply again, twice at most, while it is under REPLY_RETRY_HOURS (a week) old. 2026-11-30-0843-2, 11-27-2331-1 and 11-28-2021-1 stayed
+    without the source line the brand promises on every post (audit PC-09): the plain retry of E056 came after their send and
+    nothing went back. A reply that failed with anything but a refusal may have posted, so it is left to a person; the marker
+    goes on disk before the call, as for any send. Returns how many replies were sent."""
+    from . import platforms
+    cut = now() - timedelta(hours=REPLY_RETRY_HOURS)
+    sent = 0
+    for post, path in posts():
+        slot = (post.get("platforms") or {}).get("threads") or {}
+        if not slot.get("id") or slot.get("reply") or not slot.get("reply_error") or slot.get("reply_attempted"):
+            continue
+        if post.get("kind") or not social_allowed(post) or slot.get("reply_retries", 0) >= REPLY_RETRY_MAX:
+            continue
+        if not platforms.refused(slot["reply_error"].split(" | plain:")[0]) or (_stamp(post.get("published", "")) or cut) <= cut:
+            continue
+        try:
+            client = (factories or platforms.CLIENTS)["threads"]()
+        except platforms.Missing:
+            return sent  # not connected: nothing to retry with
+        slot["reply_attempted"] = now().isoformat(timespec="seconds")
+        slot["reply_retries"] = slot.get("reply_retries", 0) + 1
+        _save(path, post)
+        try:
+            slot["reply"] = client.reply(slot["id"], platforms.threads_plain_reply_text(post))
+            slot["reply_plain"] = True
+            slot.pop("reply_error", None)
+            slot.pop("reply_attempted", None)
+            sent += 1
+            print(f"{post['id']}: threads: the Sources reply went out on the retry")
+        except Exception as e:  # noqa: BLE001
+            slot["reply_error"] = f"{slot['reply_error'].split(' | retry:')[0]} | retry: {str(e)[:150]}"
+            if platforms.refused(e):
+                slot.pop("reply_attempted", None)  # nothing went out: the next run may try again, up to the cap
+        _save(path, post)
+    return sent
+
+
 # Instagram-only formats: the other platforms mirror the news carousels, never stories, the daily recap reel or the
 # data carousel
 NO_CROSSPOST = ("story", "reel", "data")
@@ -4223,8 +4777,11 @@ def _cross_post(post, path):
         return
     try:
         cross_post(post, path)
+        _step_ok(f"cross-post {post.get('id')}")
     except Exception as e:  # noqa: BLE001
         print(f"{post.get('id')}: cross-post failed: {str(e)[:200]}")
+        # keyed by post: one name for all posts let a later post's success close an earlier post's failure
+        record_failure(f"cross-post {post.get('id')}", e)
 
 
 # The channels without tight limits: web-tier posts go here and nowhere else. Facebook and Telegram stay with
@@ -4272,7 +4829,12 @@ def web_social(factories=None):
     if not names:
         return 0
     web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and social_allowed(p)]
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
+    # a fresh story kept off every platform says why in the log (its page held back, its words, its topic), not only that it is missing
+    for p, _ in posts():
+        if (p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and (_stamp(p.get("published", "")) or cut) > cut
+                and not p.get("platforms") and not social_allowed(p)):
+            note_blocked(p, "web posts")
     gap = timedelta(minutes=CONFIG.get("social_spacing_minutes", 0))
     quiet = now().hour in set(insights.learned_value("quiet_hours", []))
     sent = 0
@@ -4314,7 +4876,7 @@ def nothing_sent_report(names, before):
     # a `t` taken before always said "between spacing" on a live clock and the report never printed in CI (a frozen test
     # clock and a local replay hid it)
     t, out = now(), {}
-    fresh = t - timedelta(hours=CONFIG["max_publish_age_hours"])
+    fresh = t - timedelta(hours=publish_age_hours())
     day = t - timedelta(hours=24)
     pool = [p for p, _ in posts() if p.get("status") in ("web", "published") and p.get("kind") not in NO_CROSSPOST
             and social_allowed(p) and (_stamp(p.get("published", "")) or day) > day]
@@ -4327,7 +4889,7 @@ def nothing_sent_report(names, before):
             if _slot_done(p, name):
                 why["already sent there"] += 1
             elif (_stamp(p.get("published", "")) or fresh) <= fresh:
-                why[f"older than {CONFIG['max_publish_age_hours']} hours"] += 1
+                why[f"older than {publish_age_hours()} hours"] += 1
             elif skip := platform_skip(p, name):
                 why[next((label for word, label in SKIP_WORDS if word in skip), skip[:40])] += 1
             elif name == "facebook" and platforms.facebook_skip(p):
@@ -4403,7 +4965,7 @@ def mirror_social(factories=None):
     if not CONFIG.get("mirror_delay_minutes"):
         return 0
     from . import platforms
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     rows = sorted(((p, path) for p, path in posts() if p.get("status") == "published" and p.get("kind") not in NO_CROSSPOST
                    and p.get("tier") != "web" and social_allowed(p) and (_stamp(p.get("published", "")) or cut) > cut),
                   key=lambda r: r[0]["published"])
@@ -4433,7 +4995,7 @@ def mirror_social(factories=None):
 def _lead_candidates():
     """Queued feed posts that are due, fresh, above the social floor, audit-clean, not vetoed and allowed on social:
     best first (highest score, then the newer story)."""
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     rows = []
     for post, path in posts():
         if (post.get("status") != "queued" or post.get("kind") in NO_CROSSPOST or not social_allowed(post)
@@ -4589,7 +5151,7 @@ def expire_stale():
     They drop to the web tier, so the story still reaches the site and Bluesky/Threads. A post with a send
     marker may already be on Instagram, so it is only marked expired and a person looks."""
     expire_stale_stories()
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     for post, path in posts():
         if post.get("status") != "queued" or post.get("kind") == "story":
             continue
@@ -4606,7 +5168,7 @@ def expire_stale():
                 # led the brief dated today (2026-11-27)
                 post.update(status="web", tier="web", published=post["created"], story="", web_at=now().isoformat(timespec="seconds"))
             _save(path, post)
-            print(f"{post['id']}: older than {CONFIG['max_publish_age_hours']}h, {post['status']}")
+            print(f"{post['id']}: older than {publish_age_hours()}h, {post['status']}")
             _close_if_done(post.get("issue"))
 
 
@@ -4759,7 +5321,7 @@ def telegram_invites(factories=None):
 
 
 
-SLOT_FILL_HOURS = 8
+SLOT_FILL_HOURS = 12  # = max_publish_age_hours: a story the slot may still carry (audit G7: a story older than 8 h never filled a slot)
 PLACE_STOP = frozenset("the of and for de la le du des der die das".split())
 
 
@@ -4780,7 +5342,11 @@ def _place_named(p):
 
 # bumped when audit() changes what it holds: a card held under an older audit gets its re-audit tries back once
 # 5: accuracy.post_problems (2026-12-02)
-AUDIT_VERSION = 5
+# 6: the audit reads the second pass's yes for the headline's cause and outcome words, and "lowest since" is no record (2026-12-02)
+# 7 (2026-12-02): a social block names its own check; cards held as a "website-only topic" (0750-1) get their real reason
+# 8 (2026-12-02): the publish job's re-audit used up a post's three tries on a photo hold it could not redraw (reaudit_held counts only verdicts now)
+# 9 (2026-12-02): the caption lint (captionlint.py) holds what no rule can mend
+AUDIT_VERSION = 9
 
 
 def gate_version():
@@ -4788,34 +5354,67 @@ def gate_version():
     return gate.GATE_VERSION
 
 
+def ig_floor():
+    """The lowest score a story may have for an Instagram feed slot (desk.json instagram_min_score, else social_min_score). One
+    number for every path that hands out a slot: the batch queue, the slot fill and the publish step. The queue and the fill
+    used min_score (7.0) beside a documented 8.8, and 11 of the 18 posts Instagram carried from 30 Nov to 2 Dec were under 8.8
+    while 28 stories above it never went to any platform (audit 2026-12-02, G7). Chosen from the desk's own days: best-first
+    over the last 12 hours there was a story at 8.8 or more for every one of the 32 slots from 27 Nov to 2 Dec 10:00; a floor of 9.0
+    left one slot empty."""
+    return CONFIG.get("instagram_min_score", CONFIG["social_min_score"])
+
+
+def _card_photo(p):
+    """The card shows a photo. The full-photo, split and place layouts and a card from before layouts (the pack's full photo) show the
+    post's photo; type, number and brief cards show what `photos` lists, which is nothing when the photo did not fit the story."""
+    if not p.get("layout") or p["layout"] in ("photo", "split", "place"):
+        return bool(p.get("photo_file"))
+    return any(ph.get("file") for ph in p.get("photos") or [])
+
+
+def feed_fill_candidates(strict_subject=True, rows=None):
+    """The site's posts that may take an open Instagram slot, as (post, path): published to the site in the last SLOT_FILL_HOURS,
+    allowed on social, at or above ig_floor, never sent to Instagram, with no repeat photo, no second post on its event or its
+    subject today, drawn under the current visual gate, and either a typographic card or a photo of its own subject (person or
+    company, or the place the headline names). A card with no photo is as good as any (owner, 2026-12-01: a missing photo changes
+    the layout, not the decision): the earlier rule left every typographic story out of the slot, so a strong one waited while a
+    weaker photo story went (audit G7). A stock scene under a Samsung phone story is fine on the site, not as one of Instagram's six.
+    strict_subject=False (recover.py) takes any card that has a photo."""
+    cut = now() - timedelta(hours=SLOT_FILL_HOURS)
+    out = []
+    rows = posts() if rows is None else rows
+    for p, path in rows:
+        if not (p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
+                and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
+                and social_allowed(p) and (p.get("score") or 0) >= ig_floor() and not repeated_on(p)
+                # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
+                # had the headline over the PM's mouth
+                and p.get("gate_version", 0) >= gate_version()
+                and (not _card_photo(p) or p.get("photo_kind") in ("person", "company") or _place_named(p)
+                     if strict_subject else bool(p.get("photo_kind") and p.get("photo_file")))
+                and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
+                # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
+                # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
+                and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION):
+            continue
+        if event_crowded({"headline": p["headlines"][0]}, p, rows=rows) or subject_over_cap(p, "instagram", rows=rows):
+            continue
+        out.append((p, path))
+    return out
+
+
 def fill_feed_slot(dry=False, strict_subject=True):
-    """An open Instagram slot takes the best photo story already on the site. A slot used to wait for the next batch to
-    bring a fresh photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32
-    to midday). The candidate: published to the site in the last SLOT_FILL_HOURS, a photo card, allowed on social, at or
-    above min_score, never sent to Instagram, with no repeat photo and a photo of its own subject (person or company). It is queued now; the publish step's audit still
-    checks it before anything goes out. Returns its id or "".
+    """An open Instagram slot takes the best story already on the site. A slot used to wait for the next batch to bring a fresh
+    photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32 to midday). The
+    candidates are feed_fill_candidates, best score first. It is queued now; the publish step's audit still checks it before
+    anything goes out. Returns its id or "".
     strict_subject=False (recover.py, Instagram silent for its alarm limit): any photo kind will do, a stock scene
     included; the photo itself, social_allowed, the score, the repeat rule and audit() (credit and licence) still hold."""
     if paused() or cooldown_until() or feed_room(news=True) < 1:
         return ""
     if any(p.get("status") == "queued" and p.get("kind") != "story" for p, _ in posts()):
         return ""
-    cut = now() - timedelta(hours=SLOT_FILL_HOURS)
-    rows = [(p, path) for p, path in posts()
-            if p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
-            and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
-            and social_allowed(p) and (p.get("score") or 0) >= CONFIG["min_score"] and not repeated_on(p)
-            # only a photo of the story's own subject: a stock scene (a steel mill under a Samsung phone story) is fine
-            # on the site, not as one of Instagram's six
-            # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
-            # had the headline over the PM's mouth
-            and p.get("gate_version", 0) >= gate_version()
-            and ((p.get("photo_kind") in ("person", "company") or _place_named(p)) if strict_subject
-                 else bool(p.get("photo_kind") and p.get("photo_file")))
-            and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
-            # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
-            # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
-            and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION]
+    rows = feed_fill_candidates(strict_subject)
     if not strict_subject:
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:
@@ -4823,7 +5422,7 @@ def fill_feed_slot(dry=False, strict_subject=True):
     # a story written in the last max_publish_age_hours goes before one released late from a hold, whatever their scores:
     # on 2 Dec 2026 a 13-hour-old story with "1 Dec" on its card stood first in line for the 12:00 slot. The late one
     # still takes the slot when nothing fresh is there (a strong story wrongly held is not lost).
-    fresh_from = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    fresh_from = now() - timedelta(hours=publish_age_hours())
     post, path = max(rows, key=lambda r: ((_stamp(r[0].get("created", "")) or now()) > fresh_from, r[0].get("score") or 0,
                                            r[0].get("published", "")))
     if dry:
@@ -4834,29 +5433,86 @@ def fill_feed_slot(dry=False, strict_subject=True):
     return post["id"]
 
 
-REAUDIT_HOURS = 12
+# when desk.json has no reaudit_hours. 72: 72 held records (33 of them strong) passed the audit on 2 Dec 2026 and sat out
+# because the window was 12 hours; one older than max_publish_age_hours is released to the website only.
+REAUDIT_HOURS = 72
 REAUDIT_MAX = 3
+
+
+def reaudit_hours(post=None):
+    """How long a held post is looked at again: reaudit_hours, and reaudit_strong_hours for a strong story (strong_post), which is news
+    for longer and has an alarm: the Tesla/SpaceX merger (10.5) was held for a photo, the fix that drops such a photo landed when it
+    was 38 hours old, and the 36-hour window had closed by 2 hours."""
+    hours = CONFIG.get("reaudit_hours", REAUDIT_HOURS)
+    return max(hours, CONFIG.get("reaudit_strong_hours", hours)) if post and strong_post(post) else hours
+
+
+def _redraw_pending(post, problems):
+    """The hold is a photo the card still shows, and this job has no drawn card to redraw without it (the publish job has no media
+    checkout or Chrome; the daily job has both). Not a verdict: the next run that can draw decides."""
+    return photo_only(problems) and not (MEDIA / post["id"] / "card.jpg").exists()
+
+
+TIME_WORDS = re.compile(r"\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|today|tonight|this morning|this evening|live)\b", re.I)
+
+
+def time_bound(post):
+    """A story that only means something on its own day: a Sport item (a toss report, a result), a market wrap, or a headline that
+    names a weekday or "today". Released a day later it reads as wrong news (2 Dec 2026: "Bangladesh bat first against South Africa in
+    first ODI", 28 h old, and "Most Asian markets gained Tuesday")."""
+    head = (post.get("headlines") or [""])[0]
+    market_move = post.get("topic") == "Markets" and re.search(r"\b(?:stocks?|shares|equities|markets?|futures)\b", head, re.I) \
+        and re.search(r"\b" + MOVE + r"\b", head, re.I)  # "Asian tech stocks rise as investors return to AI shares" is a wrap the regex above misses
+    return post.get("topic") == "Sport" or _wrap({"headline": head}) or bool(market_move) or bool(TIME_WORDS.search(head))
+
+
+def _story_row(p):
+    """A post as same_story reads it: its links, its first headline and its time."""
+    return {"url": (p.get("urls") or [None])[0], "links": p.get("links") or p.get("urls") or [], "headline": (p.get("headlines") or [""])[0],
+            "created": p.get("created"), "stems": copy._stems((p.get("headlines") or [""])[0] + " . " + (p.get("dek") or ""))}
+
+
+def _same_coverage(a, b):
+    """same_story, or two posts whose headline and dek share four content stems and three tenths of the shorter: the Anthropic
+    post-quantum story ran as four posts under four headlines (2026-11-30-2205-2, 2026-12-01-0705-1, 0849-2) with no shared link, and
+    the headline stems alone (the 0.5 of same_story) find none of them."""
+    if same_story(a, b):
+        return True
+    shared = a["stems"] & b["stems"]
+    return len(shared) >= 4 and len(shared) >= 0.3 * min(len(a["stems"]), len(b["stems"]))
 
 
 def reaudit_held(t=None, dry=False):
     """Held cards recover on their own when a fix to the gates makes their reasons obsolete (1 Dec 2026: a rule that held
     52 cards for "no photo" was fixed at 22:52 and the fresh stories among them still sat held until someone moved them).
-    A held post younger than REAUDIT_HOURS is audited again under the code as it is now; when nothing holds it any more it
+    A held post younger than reaudit_hours (36, a strong story 48: the site's story life is 24, and the window was 12, so 52 of 75 held posts that
+    passed the audit by 2 Dec sat there for good, among them the Tesla/SpaceX merger, 10.5, and the Nidal Hasan execution
+    ruling, 11.9) is audited again under the code as it is now; when nothing holds it any more it
     is queued again, stamped with the current gate_version. Left alone: a post of another kind (a game, a story, data), one
     that has a media id or a published stamp (it already went out), one older than the window, one still failing
     (including a stored visual-gate result, which only a new render can change), one whose story another post already
-    carries (a duplicate), and one past REAUDIT_MAX tries. An Instagram post whose event is already crowded goes to the web
-    tier, as the queue would have put it. Returns the ids requeued."""
+    carries (a duplicate), and one past REAUDIT_MAX tries. Social is only for the news that is still fresh: a post older than
+    max_publish_age_hours when it is released goes to the site alone (released_late), and so does one whose event is already
+    crowded. A try counts only when the audit gave a verdict: a photo hold in a job that cannot redraw the card (the publish job
+    runs this every five minutes, and three of those used up Gold Fields' tries in 15 minutes) waits for one that can.
+    A late release is not shown as new: its `published` stays its created time (the site sorts and dates by it), and a story that
+    only means something on its own day (Sport, a market wrap, a headline naming a weekday or "today") is not released late at all
+    (2 Dec 2026 dry run: a toss report 28 h old and "Most Asian markets gained Tuesday" would have appeared on Wednesday).
+    The passing posts go out best score first, a story that repeats a live post or one released in the same pass stays held, and
+    reaudit_release_max (3) bound one run: the publish job runs this every five minutes, so a backlog drains in an hour
+    without a burst (the same dry run released 31 at once, four of them one Anthropic story).
+    Returns the ids requeued."""
     t = t or now()
-    cut = t - timedelta(hours=REAUDIT_HOURS)
+    fresh = t - timedelta(hours=publish_age_hours())
     rows = posts()
     live = {u for p, _ in rows if p.get("status") in ("queued", "published", "web") for u in p.get("urls") or []}
-    done = []
+    done, ready = [], []
     for p, path in rows:
-        if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published"):
+        if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published") \
+                or p.get("unrendered"):  # nothing was drawn for it: the post needs a new story, not a new verdict
             continue
         born = _stamp(p.get("created", ""))
-        if not born or born < cut:
+        if not born or born < t - timedelta(hours=reaudit_hours(p)):
             continue
         # a card held under an older gate gets its tries back once: the code that held it has changed since, so its
         # three failed audits say nothing about the code as it is (2026-12-02: five cards sat at 3 of 3 through a fix)
@@ -4866,124 +5522,116 @@ def reaudit_held(t=None, dry=False):
             continue
         if any(u in live for u in p.get("urls") or []):
             continue
+        if born < fresh and time_bound(p):
+            continue
         try:
-            problems = without_photo(p, path, audit(p), dry=dry)
+            photometa.refresh_truth(p, MEDIA / p["id"])
+            before = audit(p)
+            problems = without_photo(p, path, before, dry=dry)
+            _step_ok(f"re-audit post {p.get('id')}")
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
+            record_failure(f"re-audit post {p.get('id')}", e)  # per post: see _cross_post
             continue
-        p["reaudits"] = p.get("reaudits", 0) + 1
+        if problems and _redraw_pending(p, before):
+            continue
+        if not problems:
+            # The audit trusts the writer's source check (`supported`) for a headline figure the page does not repeat. A card held
+            # for that figure is let go on the page's own words only: 2026-12-01-1111-1 ("Netflix to pay more than EUR 400,000 over
+            # David joke") passes the audit and its dek is about the film 6 Underground, so no stamp makes it ready for the site.
+            problems = [x for x in headline_claims(p["headlines"][0], p.get("dek"), p.get("body")) if x.startswith("headline number")]
         if problems:
+            p["reaudits"] = p.get("reaudits", 0) + 1
             p["held"] = problems
             if not dry:
                 _save(path, p)
             continue
+        ready.append((p.get("score") or 0, p, path, born))
+    # best first, so the strongest of a cluster is the one that goes out
+    ready.sort(key=lambda r: -r[0])
+    recent = t - timedelta(days=CONFIG["repeat_window_days"])
+    seen = [_story_row(p) for p, _ in rows if p.get("status") in ("queued", "published", "web") and (p.get("headlines") or [""])[0]
+            and (_stamp(p.get("created", "")) or t) > recent]
+    limit = CONFIG.get("reaudit_release_max", 3)
+    for _, p, path, born in ready:
+        if len(done) >= limit:
+            break
+        row = _story_row(p)
+        if any(_same_coverage(row, o) for o in seen):
+            continue  # another post carries this story: it stays held, without using a try
+        p["reaudits"] = p.get("reaudits", 0) + 1
         tier = p.get("tier") or "instagram"
-        if tier == "instagram" and event_crowded({"headline": p["headlines"][0]}, p):
+        late = born < fresh
+        if tier == "instagram" and (late or event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram")
+                                    or (p.get("score") or 0) < ig_floor()):
             tier = "web"
         p.update(tier=tier, gate_version=gate_version(), reaudited=t.isoformat(timespec="seconds"))
+        if late:
+            p["released_late"] = True
         p.pop("held", None)
         if tier == "web":
-            p.update(status="web", published=t.isoformat(timespec="seconds"))
+            # the site dates a page by `published`: a story released past its day keeps the time it was written
+            p.update(status="web", published=(born if born < t - timedelta(hours=24) else t).isoformat(timespec="seconds"))
         else:
             p.update(status="queued", publish_after=t.isoformat(timespec="seconds"))
         if not dry:
             _save(path, p)
         live.update(p.get("urls") or [])
+        seen.append(row)
         done.append(p["id"])
-        print(f"{p['id']}: held reasons no longer apply, {p['status']} again: {p['headlines'][0][:60]}")
+        print(f"{p['id']}: held reasons no longer apply, {p['status']} again{' (site only, released late)' if late else ''}: {p['headlines'][0][:60]}")
     return done
 
 
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
-    Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down."""
+    Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down.
+    Every side step runs through step(): a failure never stops the publish, and leaves a record the health check names."""
     # self-healing first (recover.py): only in the publish workflow, since it reads the live site; the unit suite
     # runs publish() too
     if not dry and os.environ.get("DESK_PUBLISH") == "1":
-        try:
+        def _recover():
             from . import recover
             recover.run()
-        except Exception as e:  # noqa: BLE001  a failed recovery never stops the publish step
-            print(f"recovery crashed: {str(e)[:200]}")
+        step("recovery", _recover)  # a failed recovery never stops the publish step
     if not dry:
-        try:
-            reaudit_held()
-        except Exception as e:  # noqa: BLE001  a failed re-audit never stops the publish step
-            print(f"re-audit crashed: {str(e)[:200]}")
-        try:
-            fill_feed_slot()
-        except Exception as e:  # noqa: BLE001  a failed pick never stops the publish step
-            print(f"slot fill crashed: {str(e)[:200]}")
-        try:
+        step("re-audit", reaudit_held)  # a failed re-audit never stops the publish step
+        step("slot fill", fill_feed_slot)  # a failed pick never stops the publish step
+
+        def _restyle():
             from . import restyle
             restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
-        except Exception as e:  # noqa: BLE001  a failed redraw keeps the old images and never stops the publish step
-            print(f"restyle crashed: {str(e)[:200]}")
+        step("restyle", _restyle)  # a failed redraw keeps the old images and never stops the publish step
     sent = _publish(client, dry)
     if dry and not paused():
         lead_report()
     if not dry and not paused():
-        try:
+        def _europe():
             from . import europe
             europe.decide()
-        except Exception as e:  # noqa: BLE001  the Europe pick never reaches publishing
-            print(f"europe pick crashed: {str(e)[:200]}")
+        step("europe pick", _europe)  # the Europe pick never reaches publishing
         from . import platforms as platforms_
         before = {n: _last_sent(n) for n in platforms_.NAMES}
         if lead_active(client):
-            try:
-                lead_social()
-            except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-                print(f"lead posts crashed: {str(e)[:200]}")
-        try:
-            mirror_social()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"mirror posts crashed: {str(e)[:200]}")
-        try:
-            bluesky_bot_label()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"bluesky label crashed: {str(e)[:200]}")
-        try:
-            telegram_invites()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"telegram invites crashed: {str(e)[:200]}")
-        try:
-            daily_metrics()
-        except Exception as e:  # noqa: BLE001  a counting failure never touches publishing
-            print(f"daily metrics crashed: {str(e)[:200]}")
-        try:
+            step("lead posts", lead_social)  # never reaches the Instagram flow
+        step("mirror posts", mirror_social)  # never reaches the Instagram flow
+        step("bluesky label", bluesky_bot_label)
+        step("telegram invites", telegram_invites)
+        step("daily metrics", daily_metrics)  # a counting failure never touches publishing
+
+        def _checkpoints():
             from . import insights
             insights.checkpoints()
-        except Exception as e:  # noqa: BLE001  a counting failure never touches publishing
-            print(f"checkpoints crashed: {str(e)[:200]}")
-        try:
-            fb_stories()
-        except Exception as e:  # noqa: BLE001  never reaches the Instagram flow
-            print(f"facebook stories crashed: {str(e)[:200]}")
-        try:
-            web_social()
-        except Exception as e:  # noqa: BLE001  a web-tier problem never reaches the Instagram flow
-            print(f"web posts crashed: {str(e)[:200]}")
-        try:
-            nothing_sent_report(platforms_.NAMES, before)
-        except Exception as e:  # noqa: BLE001  a report never touches publishing
-            print(f"nothing-sent report crashed: {str(e)[:200]}")
-        try:
-            retry_unchecked()
-        except Exception as e:  # noqa: BLE001
-            print(f"cross-post retries crashed: {str(e)[:200]}")
-        try:
-            evening_digest()
-        except Exception as e:  # noqa: BLE001
-            print(f"evening digest crashed: {str(e)[:200]}")
-        try:
-            telegram_quiz_reveal()
-        except Exception as e:  # noqa: BLE001
-            print(f"telegram quiz answer crashed: {str(e)[:200]}")
-        try:
-            telegram_quiz()
-        except Exception as e:  # noqa: BLE001
-            print(f"telegram quiz crashed: {str(e)[:200]}")
+        step("checkpoints", _checkpoints)  # a counting failure never touches publishing
+        step("facebook stories", fb_stories)
+        step("web posts", web_social)  # a web-tier problem never reaches the Instagram flow
+        step("nothing-sent report", nothing_sent_report, platforms_.NAMES, before)  # a report never touches publishing
+        step("cross-post retries", retry_unchecked)
+        step("threads reply retries", retry_threads_replies)
+        step("threads replies", platforms_.complete_threads_replies)  # a late Sources reply never stops the digest
+        step("evening digest", evening_digest)
+        step("telegram quiz answer", telegram_quiz_reveal)
+        step("telegram quiz", telegram_quiz)
     return sent
 
 
@@ -5098,9 +5746,15 @@ def _publish(client, dry):
 
     ramp()
 
+    named = set()  # a blocked post is named once per run, not once per look at the queue
+
     def due_posts():
-        return sorted(((p, path) for p, path in posts() if p.get("status") == "queued" and social_allowed(p)
-                       and datetime.fromisoformat(p["publish_after"]) <= now()), key=lambda r: r[0]["publish_after"])
+        rows = [(p, path) for p, path in posts() if p.get("status") == "queued" and datetime.fromisoformat(p["publish_after"]) <= now()]
+        for p, _ in rows:
+            if p["id"] not in named and not social_allowed(p):
+                named.add(p["id"])
+                note_blocked(p, "Instagram")
+        return sorted(((p, path) for p, path in rows if social_allowed(p)), key=lambda r: r[0]["publish_after"])
 
     def rotated():
         return rotate(due_posts())
@@ -5115,9 +5769,11 @@ def _publish(client, dry):
             client = Client()
         try:
             live = client.recent_media()
+            _step_ok("instagram account read")
         except Exception as e:  # noqa: BLE001
             note_block(e)
             print(f"could not read the account's recent posts, so nothing is published now: {str(e)[:200]}")
+            record_failure("instagram account read", e)
             return 0
         for post, path in due:
             if post.get("kind") == "story":
@@ -5190,6 +5846,14 @@ def _publish(client, dry):
             continue
         if check_video(post):
             _save(path, post)
+        photometa.refresh_truth(post, MEDIA / post["id"])  # Commons again, at the moment of publishing
+        from . import captionlint
+        mended, fixes = captionlint.repair(post)
+        if fixes and mended != post.get("caption"):
+            print(f"{post['id']}: caption mended before the send: {'; '.join(fixes)}")
+            if not dry:
+                post["caption"] = mended
+                _save(path, post)
         problems = without_photo(post, path, audit(post), dry=dry)
         if problems:
             post.update(status="held", held=problems)
@@ -5201,6 +5865,15 @@ def _publish(client, dry):
         if post.get("tier") == "web":
             # its photo was dropped just now: without a picture it is the site's, and nothing is sent to a feed
             print(f"{post['id']}: no picture left; it runs on the site")
+            continue
+        if not post.get("kind") and post.get("tier", "instagram") == "instagram" and (post.get("score") or 0) < ig_floor():
+            # the floor holds where the post would go out, whatever queued it (a post queued under the 7.0 bar, or before the floor moved)
+            if not dry:
+                post.update(status="web", tier="web", published=post.get("published") or post["created"], slot_fill=False, story="",
+                            web_at=now().isoformat(timespec="seconds"),
+                            web_reason=f"score {post.get('score')} is under Instagram's floor {ig_floor()}")
+                _save(path, post)
+            print(f"{post['id']}: score {post.get('score')} is under Instagram's floor {ig_floor()}, stays on the site")
             continue
         if published_last_24h() >= daily_cap():
             print("daily post cap reached; waiting")
@@ -5232,6 +5905,14 @@ def _publish(client, dry):
             continue
         # posts queued before today: the catch-all #news goes, the AI line comes last
         post["caption"] = with_ai_line(drop_news_tag(post["caption"]))
+        # the lint runs again on what is actually sent: dropping #news or fitting the AI line under the 2200 limit can take a
+        # caption below three tags (114 real captions, review 2026-12-02), and nothing leaves that fails it
+        late = captionlint.problems(post)
+        if late:
+            post.update(status="held", held=[f"caption lint: {x}" for x in late])
+            _save(path, post)
+            print(f"{post['id']}: held: {'; '.join(post['held'])}")
+            continue
         post["attempted"] = now().isoformat(timespec="seconds")
         _save(path, post)  # on disk before the call: a killed run still leaves the trace for the next check
         try:

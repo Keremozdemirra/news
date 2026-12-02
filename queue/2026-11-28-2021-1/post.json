@@ -112,7 +112,12 @@
    "at": "2026-11-28T21:41:52+00:00",
    "reply_error": "threads POST threads_publish: HTTP 400: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"AZ8hmZCfI",
    "format": "text",
-   "video_error": "threads video: threads container 18132878941699877: ERROR UNKNOWN"
+   "video_error": "threads video: threads container 18132878941699877: ERROR UNKNOWN",
+   "reply_tries": 1,
+   "reply_at": "2026-12-02T17:53:04+00:00",
+   "reply": {
+    "id": "18120665882020872"
+   }
   },
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3fo7ucl7x25",

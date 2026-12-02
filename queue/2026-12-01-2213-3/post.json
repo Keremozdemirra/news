@@ -6,7 +6,7 @@
  "layout": "type",
  "photos": [],
  "gate": [],
- "gate_version": 2,
+ "gate_version": 3,
  "tier": "web",
  "visual": "none",
  "cards": [
@@ -92,12 +92,10 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline cause 'as fourth-quarter outlook misses expectations' is not in the dek or report",
-  "headline claims a fall the dek and report do not state"
- ],
- "reaudits": 3,
- "reaudit_gate": 4
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

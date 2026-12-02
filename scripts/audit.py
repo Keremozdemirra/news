@@ -2,7 +2,7 @@
 
     python3 scripts/audit.py            exit 1 and one line per advisory when a pinned version is affected
 
-The pins: requirements-*.txt (PyPI) and the `npm install -g <pkg>@<version>` lines in the workflows (npm). Standard
+The pins: requirements-*.txt (PyPI), tools/*/package-lock.json and any `npm install -g <pkg>@<version>` line in the workflows (npm). Standard
 library only, so the weekly audit job installs nothing it would itself have to trust.
 """
 import json
@@ -28,6 +28,11 @@ def pins(root=ROOT):
     for f in sorted((root / ".github" / "workflows").glob("*.yml")):
         for m in re.finditer(r"npm install -g [^\n]*?(@?[a-z0-9][\w./-]*)@(\d[\w.-]*)", f.read_text()):
             out.append(("npm", m.group(1), m.group(2)))
+    # the lock, not package.json: it names every package npm ci installs, the platform binaries included
+    for lock in sorted((root / "tools").glob("*/package-lock.json")):
+        for path, meta in json.loads(lock.read_text()).get("packages", {}).items():
+            if path and meta.get("version"):
+                out.append(("npm", path.split("node_modules/")[-1], meta["version"]))
     return sorted(set(out))
 
 

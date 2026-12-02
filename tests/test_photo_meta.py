@@ -119,8 +119,19 @@ class Logos(unittest.TestCase):
             self.assertTrue(any("critical" in x for x in photometa.logo_problems({"headlines": [head], "logo_names": ["Acme"], "logo_meta": [PD]})), head)
 
     def test_an_ordinary_story_is_not_critical(self):
-        for head in ("Acme opens a plant in Ohio", "Acme raises $2B", "Acme and Beta agree a supply deal"):
+        # the logo rule stays narrow: queued breach/outage stories are not held, "fine-tuned" keeps its badge
+        for head in ("Acme opens a plant in Ohio", "Acme raises $2B", "Acme and Beta agree a supply deal",
+                     "Nvidia fine-tuned model beats rivals", "Anthropic launches Claude with fine margins",
+                     "Microsoft Recall returns to Windows", "OpenAI launches investigation tool for researchers",
+                     "Allstate outage ends", "Acme breach disclosed"):
             self.assertEqual(photometa.critical(head), "", head)
+
+    def test_faces_stay_off_the_wider_bad_news_list(self):
+        for head in ("OpenAI faces FTC probe", "Acme breach exposes data", "Acme fined $5M", "Executive arrested at Acme",
+                     "Acme recalls 2M cars", "Allstate outage hits users"):
+            self.assertTrue(photometa.negative(head), head)
+        for head in ("Nvidia fine-tuned model beats rivals", "Anthropic launches Claude with fine margins"):
+            self.assertEqual(photometa.negative(head), "", head)
 
     def test_a_story_with_no_logo_has_nothing_to_check(self):
         self.assertEqual(photometa.logo_problems({"headlines": ["Acme sued"], "logo_names": []}), [])
@@ -245,10 +256,6 @@ class Backfill(unittest.TestCase):
         self.assertEqual(self.b.backfill(p), (False, []))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class CompanyPageLogo(unittest.TestCase):
     """/c/nvidia/ showed Gigabyte's mark: the stored logo is the card's first logo, not the page company's."""
 
@@ -282,3 +289,7 @@ class CompanyPageLogo(unittest.TestCase):
         crit = self.post("b", "Norse Atlantic files for bankruptcy", ["Norse Atlantic"], ["Norse Atlantic"])
         old = self.post("a", "Norse Atlantic adds a route", ["Norse Atlantic"], ["Norse Atlantic"])
         self.assertEqual(self.run_logo([crit, old], "Norse Atlantic"), "")
+
+
+if __name__ == "__main__":
+    unittest.main()
