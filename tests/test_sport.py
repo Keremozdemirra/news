@@ -251,10 +251,10 @@ class SiteBuild(Tmp):
         topics = ["Economy", "Markets", "Business", "Tech", "Politics", "World"]
         for i in range(24):
             self.write_post(f"2026-11-26-10{i:02d}-1", status="published", published=stamp(hours=i // 3), headlines=[f"Central bank holds rates {i}"],
-                            dek="Dek.", body="Body.", sources=["CNBC"], source_urls=["https://www.cnbc.com/x"], topic=topics[i % 6], score=9)
+                            dek=f"Dek {i}.", body="Body.", sources=["CNBC"], source_urls=["https://www.cnbc.com/x"], topic=topics[i % 6], score=9)
         for i in range(sport):
             self.write_post(f"2026-11-26-11{i:02d}-1", status="web", tier="web", published=stamp(hours=i), headlines=[f"Arsenal beat Chelsea {i}-0"],
-                            dek="Arsenal won at home.", body="Arsenal won at home.", sources=["BBC Sport", "The Guardian"],
+                            dek=f"Arsenal won {i}-0 at home.", body="Arsenal won at home.", sources=["BBC Sport", "The Guardian"],
                             source_urls=["https://www.bbc.co.uk/sport/football/1", "https://www.theguardian.com/football/2"], topic="Sport", score=9)
         stub = lambda *a: a[-1].write_bytes(b"jpg") or True  # noqa: E731
         with mock.patch.object(site, "og_image", side_effect=stub), mock.patch.object(site, "share_card", side_effect=stub):

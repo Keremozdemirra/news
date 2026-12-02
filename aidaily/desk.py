@@ -1147,27 +1147,32 @@ def craft_problems(post, head_):
 # carry. Three fixed checks, each a reason string: a number the text never states, a cause clause ("after ...", "amid
 # ...") whose words are mostly absent, an outcome verb (wins, falls, record) with no word of its kind in the text.
 HEAD_FROM = "2026-11-30T11:00:00"
-CAUSE = re.compile(r"\b(?:after|amid|(?<!takes )(?<!take )(?<!took )(?<!taking )over|(?<!over )(?<!serves )(?<!named )(?<!appointed )(?<!acts )(?<!hired )as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
+CAUSE = re.compile(r"\b(?:after|amid|(?<!takes )(?<!take )(?<!took )(?<!taking )over|(?<!over )(?<!serves )(?<!named )(?<!appointed )(?<!acts )(?<!hired )(?<!returns )(?<!return )(?<!returned )(?<!re-elected )(?<!elected )(?<!emerges )(?<!emerged )(?<!remains )(?<!stays )(?<!hailed )(?<!seen )(?<!known )(?<!works )as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
 # outcome words, by kind: a headline word of a kind needs a word of the same kind in the dek or report
 OUTCOMES = {
     "a rise": r"ris|rose|climb|jump|surg|soar|gain|rall|increas|higher|up\b|boost|grow|grew|rebound|spike|leap|lift|high",
     "a fall": r"fall|fell|drop|plung|tumbl|slump|slid|sink|sank|declin|lower|down\b|loss|lose|lost|shed|decreas|shrink|shrank|slip|sag|dip|crash|low",
-    "a win": r"\bwin|\bwon\b|beat|victor|defeat|triumph|clinch|seal|edge|overc[ao]me|thrash|rout|sweep|swept",
+    "a win": r"\bwin|\bwon\b|beat|outperform|outpac|outstrip|surpass|victor|defeat|triumph|clinch|seal|edge|overc[ao]me|thrash|rout|sweep|swept",
     "a defeat": r"\blos[et]|\bloss|beaten|defeat|knock(?:ed)? out|eliminat",
     "a record": r"record|all-time|first time|highest|lowest|biggest|largest|most since|least since|histor(?:ic|ically) (?:low|high|level|weak|strong)",
     "a first": r"\bfirst\b|never before|maiden|debut",
     "an approval": r"approv|clear|pass|back|sign|green-?light|ratif|endorse|vot|authori[sz]|permi|allow|grant",
     "a rejection": r"reject|block|veto|refus|declin(?:e|es|ed|ing) to|den[iy]|vot|strike down|struck down|halt|ban|bar|exclu|defeat|fail|upheld|uphold",
     "a resignation": r"resign|quit|step(?:s|ped)? down|leav|depart|oust|fire|sack|exit",
-    "a deal": r"deal|agree|acqui|buy|bought|purchas|merg|takeover|bid|sell|sold|sale",
+    "a deal": r"deal|agree|acqui|buy|bought|purchas|merg|takeover|bid|sell|sold|sale|stake|commit|pledg|undertak|accept",
     "a settlement": r"settl|agree|resolv|deal",
     "a lawsuit": r"\bsue|\bsued\b|lawsuit|suit\b|court|legal action|claim",
     "a death": r"\bdie|\bdead\b|death|kill|fatal",
     "a total": r"total|in all|combined|altogether|overall|sum|together",
+    "a bankruptcy": r"bankrupt|insolven|chapter 11|chapter 7|administration|liquidat|receivership|wound up|collaps",
 }
+# "drop" is a fall when it is the thing that moves ("Oil drops 3%", "Shares drop as", "Yields drop to 4%"); "drop John Wayne's
+# name", "drops charges", "drop out", "drop a hint" is something done, not a move (audit 2026-12-02 item 9)
+DROP_FALL = (r"\s*(?:$|[,.;:!?%]|[$€£]?\d|(?:to|by|below|sharply|slightly|further|again|more|over|as|after|amid|nearly|almost|about|around|"
+             r"steeply|heavily|hard|fast|for|from|on|in|at|back)\b(?!\s+(?:out|off|the|a|an|his|her|its|their|\w+['’]s)\b))")
 HEAD_OUTCOME = {
     "a rise": r"\b(?:rises?|rose|climbs?|jumps?|surges?|soars?|gains?|rall(?:y|ies)|spikes?|leaps?|rebounds?)\b",
-    "a fall": r"\b(?:falls?|fell|drops?|plunges?|tumbles?|slumps?|slides?|sinks?|sank|declines?|slips?|dips?|crash(?:es)?|shrinks?)\b",
+    "a fall": r"\b(?:falls?|fell|drops?(?=" + DROP_FALL + r")|plunges?|tumbles?|slumps?|slides?|sinks?|sank|declines?|slips?|dips?|crash(?:es)?|shrinks?)\b",
     "a win": r"\b(?:(?<!to )wins?|(?<![\d.] )(?<!billion )(?<!million )(?<!trillion )won|beats?|clinch(?:es)?|triumphs?)\b",
     "a defeat": r"\b(?:loses?|lost|beaten|crash(?:es)? out|knocked out)\b",
     "a record": r"\b(?:records?|all-time|highest|lowest|biggest|largest)\b",
@@ -1175,11 +1180,13 @@ HEAD_OUTCOME = {
     "an approval": r"\b(?:approves|approved|clears|cleared|(?:passes|passed)(?!\s+(?:[A-ZÀ-Þ][\w.'’-]*\s?)+\s+(?:in|on)\s+(?:a |an |the )?(?:\w+\s){0,3}(?:poll|survey|ranking|standings|index|list))|ratif(?:y|ies)|green-?lights?)\b",
     "a rejection": r"\b(?:rejects|(?<!be )rejected|blocks|blocked|vetoes|vetoed|refuses|refused|denies|denied|strikes down|struck down|bans|banned)\b",
     "a resignation": r"\b(?:resigns?|quits?|steps? down|ousted|fired|sacked)\b",
-    "a deal": r"\b(?:buys?|acquires?|to buy|to acquire|agrees? to|sells?|merges?|takes? over(?! as\b))\b",
+    "a deal": r"\b(?:(?<!to )buys?|acquires?|to buy(?!\s+(?:with|from|on|and|rating|stock|shares?)\b|\s*[,;]|\s*$)|to acquire|agrees? to|sells?|merges?|takes? over(?! as\b))\b",
     "a settlement": r"\b(?:settles?|settlement)\b",
     "a lawsuit": r"\b(?:sues?|sued|lawsuit)\b",
     "a death": r"\b(?:dies|died|dead|killed|(?<!to )kills?)\b",
     "a total": r"\b(?:total|in all|combined|altogether)\b",
+    # a company called bankrupt that no report calls bankrupt ("Bankrupt Character.AI", live 2026-12-01): a legal status, never inferred
+    "a bankruptcy": r"\b(?:bankrupt(?:cy)?|insolvent)\b",
 }
 NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
 
@@ -1203,6 +1210,73 @@ WORD_NUMBERS = {w: str(i) for i, w in enumerate("one two three four five six sev
                                                 "fifteen sixteen seventeen eighteen nineteen twenty".split(), 1)}
 
 
+# An abbreviation and its expansion are one word: "AI shares" is carried by "artificial intelligence plays", "Fed" by "Federal
+# Reserve". Applied to the headline and the text alike, case-sensitive, before words are cut to stems.
+ABBREVIATIONS = [(r"\bA\.?I\.?\b", "artificial intelligence"), (r"\bU\.?S\.?(?:A\.?)?(?=\s|$|[,;:'’)])", "united states"),
+                 (r"\bU\.?K\.?(?=\s|$|[,;:'’)])", "united kingdom"), (r"\bEU\b", "european union"), (r"\bUN\b", "united nations"),
+                 (r"\bFed\b", "federal reserve"), (r"\bECB\b", "european central bank"), (r"\bBoE\b", "bank of england"),
+                 (r"\bBoJ\b", "bank of japan"), (r"\bIMF\b", "international monetary fund"), (r"\bGDP\b", "gross domestic product"),
+                 (r"\bIPO\b", "initial public offering"), (r"\bEVs?\b", "electric vehicle"), (r"\bCEO\b", "chief executive"),
+                 (r"\bSEC\b", "securities and exchange commission"), (r"\bFDA\b", "food and drug administration")]
+# stems that name one thing in a headline and another in a report: "return to AI shares" is "the AI rebound", "stocks" are "shares"
+SAME_STEM = [{"retur", "rebou", "recov", "resum", "reviv", "bounc"}, {"shar", "stock", "equit"},
+             {"refus", "decli", "rejec"}, {"beat", "outpe", "outpa", "surpa", "defea"}]  # copy._stem cuts at five letters
+
+
+def _claim_stems(text, short=False):
+    """copy._stems after abbreviations are spelled out, with synonymous stems mapped to one."""
+    for pat, full in ABBREVIATIONS:
+        text = re.sub(pat, full, text or "")
+    out = set()
+    for st in copy._stems(text, short=short):
+        out.add(next((min(g) for g in SAME_STEM if st in g), st))
+    return out
+
+
+# A figure the headline states and the text does not, while the text states another of the same kind ("$45 billion" over a report
+# of "$40 billion"), is a contradiction, not a gap: the source check cannot clear it (live on the site 2026-12-01).
+FIGURE = re.compile(r"(?P<cur>[$€£])?\s?(?P<n>\d+(?:[.,]\d+)*)\s?(?P<u>%|percent\b|per cent\b|trillion|tn\b|billion|bn\b|million|m\b|thousand|k\b)?", re.I)
+FIGURE_SCALE = {"trillion": 1e12, "tn": 1e12, "billion": 1e9, "bn": 1e9, "million": 1e6, "m": 1e6, "thousand": 1e3, "k": 1e3}
+
+
+def _figures(text):
+    """{"pct" or "money": {values}} of the percentages and money amounts of a text; plain counts and years are not figures here."""
+    out = {"pct": set(), "money": set()}
+    for m in FIGURE.finditer(YEAR.sub(" ", text or "")):
+        u = (m.group("u") or "").lower()
+        try:
+            v = float(m.group("n").replace(",", ""))
+        except ValueError:
+            continue
+        if u in ("%", "percent", "per cent"):
+            out["pct"].add(v)
+        elif m.group("cur"):
+            out["money"].add(v * FIGURE_SCALE.get(u, 1))
+    return out
+
+
+def _amount(v):
+    """1.5e10 as "15 billion", for a reason a person reads."""
+    for name, size in (("trillion", 1e12), ("billion", 1e9), ("million", 1e6)):
+        if v >= size:
+            return f"{v / size:g} {name}"
+    return f"{v:g}"
+
+
+def figure_conflicts(head_, text):
+    """Reasons for each headline amount absent from the text although the text states other amounts of the same kind, unless
+    the headline's is their sum or difference ("$13 billion" beside "$2 billion more ... $15 billion in total")."""
+    mine, theirs, out = _figures(head_), _figures(text), []
+    for kind in mine:
+        have = sorted(theirs[kind])
+        for v in sorted(mine[kind] - theirs[kind]):
+            near = any(abs(v - w) < 1e-6 * max(v, 1) for a in have for b in have for w in (a + b, abs(a - b)))
+            same_scale = any(0.7 <= w / v <= 1.43 for w in have if v)  # a rival is within a third ("$45 billion" over "$40 billion"); "$10M" beside "worth $1 billion", or a total beside its parts, is a gap the source fills
+            if have and same_scale and not near:
+                out.append(f"headline figure {_amount(v)} contradicts the {' and '.join(_amount(w) for w in have)} the dek and report state")
+    return out
+
+
 def _numbers_in_words(text):
     """Small numbers a text spells out ("thirteen", "four"), as digits."""
     return {WORD_NUMBERS[w] for w in re.findall(r"[a-z]+", (text or "").lower()) if w in WORD_NUMBERS}
@@ -1221,9 +1295,11 @@ def headline_claims(head_, dek, body, numbers_grounded=False):
     if not numbers_grounded:
         for n in sorted(_numbers_of(plain) - numbers):
             out.append(f"headline number {n} is not in the dek or report")
-    have = copy._stems(text, short=True)
+    if numbers_grounded:  # a gap the source fills is no error; another figure of the same kind in its place is
+        out += figure_conflicts(plain, text)
+    have = _claim_stems(text, short=True)
     for m in CAUSE.finditer(head_):
-        clause = copy._stems(m.group(1))
+        clause = _claim_stems(m.group(1))
         if len(clause) >= 2 and len(clause & have) * 2 < len(clause):
             out.append(f"headline cause {m.group(0).strip()!r} is not in the dek or report")
     for kind, pat in HEAD_OUTCOME.items():
@@ -1239,6 +1315,16 @@ def risk_hold_of(headline, s):
     """copy.risk_hold for a story in the queue step. With the second pass switched off only the two newsrooms count."""
     return copy.risk_hold(headline, s.get("dek", ""), _newsrooms(s), s.get("primary") if s.get("primary_urls") else "",
                           s.get("second_pass") if copy.switch("second_pass") else "yes")
+
+
+def post_headline_claims(post, head_=None, more=""):
+    """headline_claims for a post as the audit and the site both call it: one check, one answer. more: further text a reader sees
+    (the site's so-what line). The writer's source check (`supported`) covers the post's own headline only, not a variant."""
+    own = (post.get("headlines") or [""])[0]
+    head_ = own if head_ is None else head_
+    grounded = (head_ == own and bool(post.get("supported"))
+                and post["supported"] == copy.fingerprint(own, post.get("dek", ""), post.get("body", "")))
+    return headline_claims(head_, post.get("dek"), f'{post.get("body") or ""} {more}'.strip(), numbers_grounded=grounded)
 
 
 def audit(post):
@@ -1263,8 +1349,7 @@ def audit(post):
     if (post.get("created") or "") >= CRAFT_FROM:
         problems += craft_problems(post, head_)
     if (post.get("created") or "") >= HEAD_FROM:
-        problems += headline_claims(head_, post.get("dek"), post.get("body"), numbers_grounded=bool(post.get("supported")) and
-                                    post["supported"] == copy.fingerprint(head_, post.get("dek", ""), post.get("body", "")))
+        problems += post_headline_claims(post, head_)
     # E023: a risk-class post needs two newsrooms and the second pass's yes (posts written from E023_FROM carry it)
     if (post.get("created") or "") >= E023_FROM:
         why = copy.risk_hold(head_, post.get("dek"), post.get("sources"), post.get("primary"),

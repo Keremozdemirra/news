@@ -213,7 +213,7 @@ class SitePages(Tmp):
                                 {"exchange": "Mars", "symbol": "ZZZ"})):
             pid = f"2026-11-26-0{i}00-1"
             company = "Nvidia" if i < 2 else "Marsco"
-            d = dict(status="published", published=(desk.now() - timedelta(hours=i + 1)).isoformat(), headlines=[f"{company} story {i}"], dek="Dek.",
+            d = dict(status="published", published=(desk.now() - timedelta(hours=i + 1)).isoformat(), headlines=[f"{company} story {i}"], dek=f"Dek {i}.",
                      body="First.", sources=["CNBC", "Financial Times"], source_urls=["https://www.cnbc.com/a", "https://www.ft.com/b"],
                      topic="Tech", score=5, company=company, logo_names=[company], ticker=tk)
             self.write_post(pid, **d)

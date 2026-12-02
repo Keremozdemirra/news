@@ -320,12 +320,36 @@ class BuildBlocked(RuntimeError):
     """The site is not rebuilt: the last good one stays up."""
 
 
+def headline_claims_of(p, head_):
+    """What a reader of the article cannot find behind this headline: the social gate's own check (desk.post_headline_claims), so a
+    story the desk would hold is not live on the site (the 2026-12-01 OpenAI story said $45 billion in 2026 above a report of $40
+    billion in 2027). The so-what line counts as page text."""
+    return desk.post_headline_claims(p, head_, p.get("so_what") or "")
+
+
+def supported_headline(p):
+    """(the article to show, reasons it is held). A headline the page does not carry is replaced by the first other headline of the
+    story that it does carry (the cover headline, then any variant); with none, the article is held back like any other failure.
+    Articles from before the gate (desk.HEAD_FROM) are left as they were."""
+    if (p.get("created") or "") < desk.HEAD_FROM:
+        return p, []
+    heads = p.get("headlines") or [""]
+    if not headline_claims_of(p, heads[0]):
+        return p, []
+    for alt in [p.get("cover")] + heads[1:]:
+        if alt and alt.strip() and alt != heads[0] and not headline_claims_of(p, alt):
+            return dict(p, headlines=[alt] + [h for h in heads if h != alt], headline_shown=alt), []
+    return p, [f"headline: {w}" for w in headline_claims_of(p, heads[0])]
+
+
 def quarantine(rows):
     """(articles that may go on the site, the held ones). Only two global rules stop the build: nothing passes at all, or half of
     six or more fail (the writer is broken, and a thin site would read as a quiet day)."""
     ok, held = [], []
     for p in rows:
         why = content_problems(p)
+        if not why:
+            p, why = supported_headline(p)
         (held if why else ok).append(dict(id=p["id"], reasons=why) if why else p)
     if rows and not ok:
         raise BuildBlocked(f"every one of {len(rows)} articles failed the content checks: {held[:3]}")
@@ -1112,27 +1136,34 @@ _COMMON = {"about", "after", "ahead", "amid", "announces", "before", "could", "f
            "week", "weeks", "month", "months", "report", "reports", "reported", "plans", "plan", "new", "says", "said", "also", "since", "under"}
 
 
-def _topic_words(p):
+# The newsrooms a summary credits ("the Associated Press reported") say nothing about the story: two stories that both quote the AP
+# are not related (a Schumer re-election listed an Apple/Siri story, 2026-12-02)
+_ATTRIBUTION = {"associated", "press", "reuters", "bloomberg", "reported", "according", "told", "journal", "street", "times", "post",
+                "guardian", "financial", "news", "newswire", "afp", "cnbc", "politico", "axios", "report", "reports"}
+
+
+def _topic_words(p, headline_only=False):
     """The words a story is about: its capitalised names and its longer plain words, lower-cased, from the headline and summary."""
-    text = f'{p["headlines"][0]} {p.get("dek", "")}'
+    text = p["headlines"][0] if headline_only else f'{p["headlines"][0]} {p.get("dek", "")}'
     names = {w.lower() for w in re.findall(r"\b[A-Z][A-Za-z0-9&]{2,}", text[1:]) if w.lower() not in _COMMON}
     plain = {w for w in re.findall(r"[a-z]{6,}", text.lower()) if w not in _COMMON}
-    return {w.removesuffix("'s") for w in names | plain}
+    return {w.removesuffix("'s") for w in names | plain} - _ATTRIBUTION
 
 
 def related(p, rows, n=3, exclude=()):
     """Stories that are about the same thing, closest first: the same company, then the names and words the two share. A story the page
     already links as Older or Newer is not repeated, and a story that shares nothing with this one is not "related": no related
-    list is better than the latest items of the section under that heading."""
+    list is better than the latest items of the section under that heading. Two shared words in the summaries are not enough
+    without one the two headlines share: that is what makes the second story about the first."""
     skip = {id(o) for o in exclude} | {id(p)}
-    mine = _topic_words(p)
+    mine, mine_h = _topic_words(p), _topic_words(p, True)
     scored = []
     for o in rows:
         if id(o) in skip:
             continue
         same_co = bool(co_of(p)) and co_of(o).lower() == co_of(p).lower()
         shared = len(mine & _topic_words(o))
-        if not same_co and shared < 2:
+        if not same_co and (shared < 2 or not mine_h & _topic_words(o, True)):
             continue
         scored.append((6 * same_co + shared + (0.5 if topic(o) == topic(p) else 0), o["published"], o))
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
