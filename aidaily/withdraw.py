@@ -80,3 +80,39 @@ def run(post_id, delete=False, factories=None):
     for r in rows:
         print(" | ".join(r))
     return rows
+
+
+def correction(post_id, ckey, delete=False, factories=None):
+    """Deletes the correction replies sent under a post (post["corrections"][ckey]). Used when the correction itself was
+    wrong: on 2 Dec 2026 "Huang is Nvidia's former CEO" went out, but Nvidia had reinstated him on 23 Nov."""
+    path = desk.QUEUE / post_id / "post.json"
+    post = desk._load(path, {})
+    done = (post.get("corrections") or {}).get(ckey)
+    if not done:
+        raise SystemExit(f"{post_id}: no correction {ckey}")
+    rows = []
+    for name, slot in done.items():
+        if not slot.get("id") or slot.get("removed"):
+            continue
+        rid = str(slot["id"])
+        if not delete:
+            rows.append((name, rid, "", "would delete"))
+            continue
+        try:
+            if name == "instagram":
+                from . import instagram
+                client = (factories or {}).get(name, instagram.Client)()
+                if not client.delete(rid):
+                    raise P.PlatformError("instagram did not confirm the delete")
+            else:
+                _delete(name, rid, (factories or P.CLIENTS)[name]())
+            slot["removed"] = desk.now().isoformat(timespec="seconds")
+            rows.append((name, rid, "", "deleted"))
+        except Exception as e:  # noqa: BLE001  one platform's refusal never stops the others
+            slot["remove_error"] = str(e)[:300]
+            rows.append((name, rid, "", f"NOT deleted: {str(e)[:200]}"))
+    if delete:
+        desk._save(path, post)
+    for r in rows:
+        print(" | ".join(r))
+    return rows

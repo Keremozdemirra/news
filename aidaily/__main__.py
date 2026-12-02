@@ -220,6 +220,7 @@ def main(argv=None):
     wd = sub.add_parser("withdraw", help="take a post down from the mirrored platforms (owner's request); dry run unless --delete")
     wd.add_argument("post")
     wd.add_argument("--delete", action="store_true")
+    wd.add_argument("--correction", default="", help="delete only the correction replies with this key (corrections-push)")
     sh = sub.add_parser("shorts", help="YouTube Shorts (switch growth.shorts): stage due, run, or render a post locally")
     sh.add_argument("stage", choices=["due", "run", "render"])
     sh.add_argument("post", nargs="?", help="render: the queue id")
@@ -399,7 +400,8 @@ def main(argv=None):
         return 0
     if args.cmd == "withdraw":
         from . import withdraw
-        rows = withdraw.run(args.post, delete=args.delete)
+        rows = (withdraw.correction(args.post, args.correction, delete=args.delete) if args.correction
+                else withdraw.run(args.post, delete=args.delete))
         return 1 if any(r[3].startswith("NOT deleted") and r[0] != "youtube" for r in rows) else 0
     if args.cmd == "voiced-brief":
         from . import desk as _desk, voicedbrief

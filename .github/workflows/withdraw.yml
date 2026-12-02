@@ -8,6 +8,10 @@ on:
       post:
         description: "post id, e.g. 2026-11-27-1848-1"
         required: true
+      correction:
+        description: "only the correction replies with this key (state/corrections-push.json); empty = the post's copies"
+        required: false
+        default: ""
       delete:
         description: "delete (false lists only)"
         type: boolean
@@ -38,10 +42,15 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           POST: ${{ inputs.post }}
+          CORR: ${{ inputs.correction }}
         run: |
           case "$POST" in 20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*) ;; *) echo "bad post id"; exit 1;; esac
-          if [ "${{ inputs.delete }}" = "true" ]; then python3 -m aidaily withdraw "$POST" --delete; else python3 -m aidaily withdraw "$POST"; fi
+          case "$CORR" in "") ;; *[!0-9a-f]*) echo "bad correction key"; exit 1;; esac
+          ARGS="$POST"; [ -n "$CORR" ] && ARGS="$ARGS --correction $CORR"
+          if [ "${{ inputs.delete }}" = "true" ]; then python3 -m aidaily withdraw $ARGS --delete; else python3 -m aidaily withdraw $ARGS; fi
       - name: Record
         if: ${{ inputs.delete && !cancelled() }}
         run: |
