@@ -2,6 +2,7 @@
 import difflib
 import json
 import re
+import shutil
 import tempfile
 import unittest
 from datetime import datetime, timezone
@@ -21,9 +22,24 @@ def patch(path, added=("x = 1",), removed=(), header="@@ -1,1 +1,2 @@", extra=""
     return "\n".join(b for b in body if b) + "\n"
 
 
+DESK_FIXTURE = ROOT / "tests" / "fixtures" / "desk-2026-12-02.json"
+
+
+def setUpModule():
+    """desk.json patches are built and applied against a frozen copy (adsense off, the 2026-12-02 timings), not the live
+    file: the owner may turn a flag on or retune a timing and these tests must not go red for that."""
+    base = Path(tempfile.mkdtemp())
+    (base / "desk.json").write_text(DESK_FIXTURE.read_text())
+    (base / "aidaily").symlink_to(ROOT / "aidaily")
+    p = mock.patch.object(fixer, "ROOT", base)
+    p.start()
+    unittest.addModuleCleanup(p.stop)
+    unittest.addModuleCleanup(shutil.rmtree, base, True)
+
+
 def real(path, edit):
     """A git patch built from the repository's own file, the way the agent's `git diff` would be."""
-    old = (ROOT / path).read_text()
+    old = (DESK_FIXTURE if path == "desk.json" else ROOT / path).read_text()
     new = edit(old)
     assert new != old, "the edit changed nothing"
     d = difflib.unified_diff(old.splitlines(True), new.splitlines(True), f"a/{path}", f"b/{path}", n=3)
@@ -40,7 +56,7 @@ class DiffFilter(unittest.TestCase):
     def test_every_allowed_place(self):
         for p in ("aidaily/copy.py", "tests/fixtures/a.json", "assets-site/site.css"):
             self.assertEqual(fixer.check_patch(patch(p) + TEST), [], p)
-        self.assertEqual(fixer.check_patch(real("desk.json", lambda t: t.replace('"spacing_minutes": ', '"spacing_minutes": 1', 1)) + TEST), [])
+        self.assertEqual(fixer.check_patch(real("desk.json", lambda t: t.replace('"spacing_minutes": 45', '"spacing_minutes": 60', 1)) + TEST), [])
 
     def test_paths_outside_the_allowlist_are_refused(self):
         for p in (".github/workflows/fixer.yml", ".github/fixer-prompt.md", "scripts/commit.sh", "check.sh",
@@ -158,6 +174,10 @@ class Wp9Blast(unittest.TestCase):
             return t.replace("PER = 20 ", "PER = 20  ", 1)
         self.assertEqual(fixer.check_patch(real("aidaily/site.py", edit) + TEST), [])
 
+    def test_a_comment_that_mentions_requests_is_not_dangerous_code(self):
+        self.assertEqual(fixer.check_patch(patch("aidaily/copy.py", added=("# requests that time out are retried",)) + TEST), [])
+        self.assertTrue(fixer.check_patch(patch("aidaily/copy.py", added=("import requests",)) + TEST))
+
     def test_the_legal_text_cannot_be_read_so_the_patch_is_refused(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertTrue(any("cannot be read" in r for r in fixer.check_patch(
@@ -178,6 +198,15 @@ class Wp9Blast(unittest.TestCase):
                                  ('"token_expiry"', '"token_expiry_"', "token_expiry"),
                                  ('"handle": "@boardread"', '"handle": "@other"', "handle")):
             self.refused(real("desk.json", lambda t, o=old, n=new: t.replace(o, n, 1)), needle)
+
+    def test_a_listed_key_moves_at_most_a_factor_of_two_and_never_to_zero(self):
+        # max_age_hours is 24: 99999 would publish stale news, 0 or -5 would publish none
+        def to(n):
+            return lambda t: re.sub(r'("max_age_hours": )\d+', lambda m: m.group(1) + str(n), t, count=1)
+        for n in (99999, 49, 0, -5, 11):
+            self.refused(real("desk.json", to(n)), "factor of two")
+        for n in (48, 12, 30):
+            self.assertEqual(fixer.check_patch(real("desk.json", to(n)) + TEST), [], n)
 
     def test_a_listed_desk_json_key_cannot_be_turned_into_text_or_a_flag(self):
         self.refused(real("desk.json", lambda t: re.sub(r'("max_age_hours": )\d+', r'\1"soon"', t, count=1)), "one number to another")

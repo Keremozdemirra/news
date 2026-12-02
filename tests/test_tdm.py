@@ -169,6 +169,15 @@ class FailClosed(unittest.TestCase):
         state = {"ecb.europa.eu": {"reserved": True, "how": "header", "readable": True}}
         self.assertEqual(tdm.reserved_domains(state), {"ecb.europa.eu"})
 
+    def test_an_unreadable_recheck_keeps_a_declared_reservation_official_or_not(self):
+        t = T0 + timedelta(days=2)
+        for d in ("ecb.europa.eu", "paywall.example"):
+            state = {d: {"reserved": True, "how": "header", "readable": True, "checked": "2026-11-01T00:00:00+00:00"}}
+            tdm.refresh({d}, t, server({}), lambda *_: None, state=state, save=False)
+            self.assertEqual(tdm.reserved_domains(state), {d}, d)
+            self.assertEqual(state[d]["how"], "header")
+            self.assertIs(state[d]["readable"], False)
+
     def test_official_matches_subdomains_but_not_lookalikes(self):
         self.assertTrue(tdm.is_official("statistik.bundesbank.de"))
         self.assertTrue(tdm.is_official("www.federalreserve.gov"))

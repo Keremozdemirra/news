@@ -200,6 +200,10 @@ def desk_reasons(f, root):
             out.append(f"desk.json key {k} is not one a fix may change")
         elif not (_number(old.get(k)) and _number(new.get(k))):
             out.append(f"desk.json key {k} may only change from one number to another")
+        elif not (old[k] > 0 and max(1, old[k] / 2) <= new[k] <= old[k] * 2):
+            # a key limit alone still lets a fix write max_age_hours 99999 (stale news) or 0 (none): one fix moves a timing
+            # at most a factor of two, never to zero or below
+            out.append(f"desk.json key {k} may move at most a factor of two per fix and stay above zero ({old[k]} -> {new[k]})")
     return out
 
 
@@ -229,7 +233,8 @@ def check_patch(text, root=None):
                 out.append(f"touches a protected subject in {first}: {line.strip()[:80]}")
                 break
         if first.startswith("aidaily/") and first.endswith(".py"):
-            bad = next((a for a in f["added"] if DANGEROUS.search(a)), None)
+            # a comment line cannot run; scanning it only turned prose about "requests" into a human handoff
+            bad = next((a for a in f["added"] if not a.lstrip().startswith("#") and DANGEROUS.search(a)), None)
             if bad is not None:
                 out.append(f"adds code that reads the environment or reaches out in {first}: {bad.strip()[:80]}")
         if first.startswith("assets-site/") and not first.endswith(".txt"):

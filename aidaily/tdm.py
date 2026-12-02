@@ -155,12 +155,17 @@ def check(d, get=fetch):
 def record(state, d, how, t, log=print, readable=True):
     """Write one domain's result into `state`; log a domain the first time it is found reserved."""
     was = state.get(d, {})
+    if not how and not readable and was.get("reserved"):
+        # an unreadable re-check proves nothing against a reservation the domain declared: keep it (this also stops an
+        # official source that once declared one from slipping back to open through the allowlist)
+        state[d] = dict(was, readable=False, checked=t.isoformat(timespec="seconds"))
+        log(f"tdm: {d} could not be read this time; it stays treated as reserved")
+        return
     state[d] = {"reserved": bool(how), "how": how, "readable": readable, "checked": t.isoformat(timespec="seconds")}
     if how and not was.get("reserved"):
         log(f"tdm: {d} reserves text and data mining ({how}); its feed items are left out and its pages are not read")
     if not how and was.get("reserved"):
-        log(f"tdm: {d} no longer declares a reservation" if readable
-            else f"tdm: {d} could not be read this time; it stays treated as reserved")
+        log(f"tdm: {d} no longer declares a reservation")
 
 
 def refresh(domains, t=None, get=fetch, log=print, state=None, save=True):

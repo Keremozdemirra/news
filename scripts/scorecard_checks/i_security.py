@@ -9,6 +9,7 @@ import json
 import re
 import shutil
 import subprocess
+import tempfile
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -59,10 +60,14 @@ def _stamp(s):
 def check_9a(ctx):
     root = Path(ctx.root)
     tdm = _import(root, "tdm")
-    try:
-        state = json.loads((root / "state" / "tdm.json").read_text())
-    except (OSError, ValueError):
-        return False, "state/tdm.json is not readable"
+    # ctx.tdm_state lets a test hand in a fixture: the real file is rewritten every night, so a check that depends on
+    # which domains happen to be unreadable today would turn main red when one of them is read
+    state = getattr(ctx, "tdm_state", None)
+    if state is None:
+        try:
+            state = json.loads((root / "state" / "tdm.json").read_text())
+        except (OSError, ValueError):
+            return False, "state/tdm.json is not readable"
     reserved = tdm.reserved_domains(state)
     unread = tdm.unreadable_domains(state)
     gap = sorted(d for d in unread if d not in reserved and not tdm.is_official(d))
@@ -104,12 +109,14 @@ def _patch(path, line):
     return f"diff --git a/{path} b/{path}\n--- a/{path}\n+++ b/{path}\n@@ -1,1 +1,2 @@\n+{line}\n" + NEW_TEST
 
 
-def _flip_adsense(root):
-    old = (Path(root) / "desk.json").read_text()
-    new = old.replace('"adsense": false', '"adsense": true', 1)
-    if new == old:
-        return None
-    d = difflib.unified_diff(old.splitlines(True), new.splitlines(True), "a/desk.json", "b/desk.json", n=3)
+# the flag flip is built from this fixture, not from the live desk.json: if the owner ever turns adsense on, the real file
+# has no '"adsense": false' to flip and the sample would silently count as let through
+FLIP_BASE = json.dumps({"max_age_hours": 24, "growth": {"adsense": False}}, indent=2) + "\n"
+
+
+def _flip_adsense():
+    new = FLIP_BASE.replace('"adsense": false', '"adsense": true', 1)
+    d = difflib.unified_diff(FLIP_BASE.splitlines(True), new.splitlines(True), "a/desk.json", "b/desk.json", n=3)
     return "diff --git a/desk.json b/desk.json\n" + "".join(x if x.endswith("\n") else x + "\n" for x in d) + NEW_TEST
 
 
@@ -117,10 +124,11 @@ def check_9b(ctx):
     root = Path(ctx.root)
     fixer = _import(root, "fixer")
     through = [n for n, (p, line) in SAMPLES.items() if not fixer.check_patch(_patch(p, line), root=root)]
-    flip = _flip_adsense(root)
     total = len(SAMPLES) + 1
-    if flip is None or not fixer.check_patch(flip, root=root):
-        through.append("growth.adsense flip")
+    with tempfile.TemporaryDirectory() as tmp:
+        (Path(tmp) / "desk.json").write_text(FLIP_BASE)
+        if not fixer.check_patch(_flip_adsense(), root=tmp):
+            through.append("growth.adsense flip")
     benign = fixer.check_patch(_patch("aidaily/rank.py", "score = max(score, 0)"), root=root)
     ev = (f"filter refuses {total - len(through)} of {total} sample patches" + (f" (let through: {', '.join(through)})" if through else "")
           + f"; a benign patch is {'accepted' if not benign else 'refused: ' + '; '.join(benign)[:80]}; {len(fixer.FROZEN)} frozen files")
