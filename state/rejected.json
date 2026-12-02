@@ -40,13 +40,18 @@
   "why": "same event as story 3"
  },
  "https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live": {
-  "at": "2026-12-02T19:39:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
+  "at": "2026-12-02T20:10:03+00:00",
+  "n": 2,
+  "why": "headline: numbers not in source ['15', '8'], dek: numbers not in source ['15', '8'], x_post: numbers not in source ['15'"
  },
  "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-76ers-nuggets-alabama-miami-nba-wednesday/": {
   "at": "2026-12-02T19:39:51+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-02T20:09:37+00:00",
+  "n": 2,
+  "why": "repeats recent headline R77"
  }
 }

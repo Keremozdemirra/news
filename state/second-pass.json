@@ -995,6 +995,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T20:09:22+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T20:10:03+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2436,6 +2448,41 @@
    "text": "NSA, CISA, ONCD say AI cryptography findings are no immediate, widespread threat",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-02T19:36:51+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "headline": "Anthropic leak poses theoretical threat to next-generation cryptography",
+   "claim": "C",
+   "text": "Anthropic leak poses theoretical threat to encryption",
+   "why": "drops 'next-generation' qualifier, widens to all encryption",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T20:09:22+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/02/nato-allies-undergo-dramatic-shift-toward-ai-powered-warfare-with-palantir_6793871_4.html",
+   "headline": "NATO runs full-scale defense simulation in Latvia coordinated by Palantir AI",
+   "claim": "C",
+   "text": "NATO runs Palantir AI defense simulation in Latvia",
+   "why": "drops 'full-scale' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T20:09:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
+   "headline": "S&P Global Ratings cuts the credit rating of Mark Walter's biggest insurer",
+   "claim": "C",
+   "text": "S&P cuts rating on Mark Walter's biggest insurer",
+   "why": "drops 'credit' qualifier from 'credit rating'",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T20:09:22+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
+   "headline": "Max Verstappen enters the 24 Hours of Daytona for the first time",
+   "claim": "H",
+   "text": "Max Verstappen enters the 24 Hours of Daytona for the first time",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T20:10:03+00:00"
   }
  ]
 }
