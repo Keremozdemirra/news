@@ -260,8 +260,8 @@ class RetryAfterAGateFix(Tmp):
         with mock.patch.object(desk, "audit", lambda p: list(problems)), mock.patch.object(desk, "event_crowded", lambda m, s, cap=None: False):
             return desk.reaudit_held()
 
-    def test_the_gate_version_is_4(self):
-        self.assertEqual(desk.gate_version(), 4)
+    def test_an_audit_change_bumps_the_audit_version_not_the_visual_gate(self):
+        self.assertEqual((desk.gate_version(), desk.AUDIT_VERSION), (3, 4))
 
     def test_a_card_held_under_an_older_gate_gets_its_tries_back_once(self):
         path = self.held("a")
@@ -270,14 +270,14 @@ class RetryAfterAGateFix(Tmp):
         path = self.held("b", urls=["b"])
         self.assertEqual(self.run_it(["words"]), [])
         p = json.loads(path.read_text())
-        self.assertEqual((p["reaudits"], p["reaudit_gate"]), (1, desk.gate_version()))
+        self.assertEqual((p["reaudits"], p["reaudit_gate"]), (1, desk.AUDIT_VERSION))
         p["reaudits"] = desk.REAUDIT_MAX
         path.write_text(json.dumps(p))
         self.assertEqual(self.run_it(), [])
         self.assertEqual(json.loads(path.read_text())["status"], "held")
 
     def test_a_card_drawn_under_the_current_gate_keeps_its_count(self):
-        path = self.held("a", gate_version=desk.gate_version())
+        path = self.held("a", audit_version=desk.AUDIT_VERSION)
         self.assertEqual(self.run_it(), [])
         self.assertEqual(json.loads(path.read_text())["reaudits"], desk.REAUDIT_MAX)
 

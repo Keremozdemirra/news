@@ -233,7 +233,7 @@ class ReAudit(Tmp):
 
     def test_other_kinds_and_the_retry_limit(self):
         k = self.held("k", kind="story")
-        r = self.held("r", reaudits=desk.REAUDIT_MAX, gate_version=desk.gate_version())  # an older gate gets its tries back (test_photo_never_holds)
+        r = self.held("r", reaudits=desk.REAUDIT_MAX, audit_version=desk.AUDIT_VERSION)  # an older gate gets its tries back (test_photo_never_holds)
         self.assertEqual(self.run_it(), [])
         self.assertEqual((self.load(k)["status"], self.load(r)["status"]), ("held", "held"))
 

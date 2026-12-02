@@ -3191,7 +3191,7 @@ def queue(day_dir, batch=None, render=True):
             except Exception as e:  # noqa: BLE001  a log failure never costs the post
                 print(f"crosscheck: skipped: {str(e)[:160]}")
         post = {"id": out.name, "batch": batch, "n": n, "created": now().isoformat(timespec="seconds"),
-                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [], "gate_version": gate_version(),
+                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [], "gate_version": gate_version(), "audit_version": AUDIT_VERSION,
                 "render_version": R.T.RENDER_VERSION,
                 "tier": "web" if web else "instagram",
                 **({"visual": m["_visual"]} if m.get("_visual") else {}),
@@ -4622,6 +4622,10 @@ def _place_named(p):
     return bool(words) and f" {venue} " in f" {head_} " and all(w in file_ for w in words)
 
 
+# bumped when audit() changes what it holds: a card held under an older audit gets its re-audit tries back once
+AUDIT_VERSION = 4
+
+
 def gate_version():
     from . import gate
     return gate.GATE_VERSION
@@ -4691,8 +4695,8 @@ def reaudit_held(t=None, dry=False):
             continue
         # a card held under an older gate gets its tries back once: the code that held it has changed since, so its
         # three failed audits say nothing about the code as it is (2026-12-02: five cards sat at 3 of 3 through a fix)
-        if p.get("reaudit_gate", p.get("gate_version", 0)) < gate_version():
-            p.update(reaudits=0, reaudit_gate=gate_version())
+        if p.get("reaudit_gate", p.get("audit_version", 0)) < AUDIT_VERSION:
+            p.update(reaudits=0, reaudit_gate=AUDIT_VERSION)
         if p.get("reaudits", 0) >= REAUDIT_MAX:
             continue
         if any(u in live for u in p.get("urls") or []):

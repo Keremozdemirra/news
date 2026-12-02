@@ -261,8 +261,10 @@ def photo_text_problems(m, story, layout):
     return out
 
 
-# bumped when the visual gate learns a new rule; a card drawn under an older gate is not offered again on its own
-GATE_VERSION = 4
+# bumped when the visual gate learns a new rule; a card drawn under an older gate is not offered again on its own.
+# A change to desk.audit() (the text and photo checks) bumps desk.AUDIT_VERSION instead: 2 Dec, bumping this for an audit
+# fix shut every card already on the site out of fill_feed_slot
+GATE_VERSION = 3
 
 
 def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None):
