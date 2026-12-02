@@ -56,11 +56,13 @@ jobs:
           end=$(( $(date +%s) + 335*60 ))
           while [ "$(date +%s)" -lt "$end" ]; do
             fresh || echo "$(date -u +%H:%M) could not fetch tick_step.py; using the copy already here"
-            rc=0; python3 "$step" || rc=$?
-            if [ "$rc" = 70 ] && ! cmp -s "$step" "$good"; then
-              echo "$(date -u +%H:%M) tick_step.py crashed; running the last version that worked"
-              rc=0; python3 "$good" || rc=$?
-            elif [ "$rc" != 70 ]; then
+            # a fetched version that parses but never returns would otherwise stall the clock for the rest of the 335 minutes;
+            # a pass takes seconds, so 240 s is a hang (124 is handled as a crash: the last good copy runs instead)
+            rc=0; timeout 240 python3 "$step" || rc=$?
+            if { [ "$rc" = 70 ] || [ "$rc" = 124 ]; } && ! cmp -s "$step" "$good"; then
+              echo "$(date -u +%H:%M) tick_step.py crashed or hung (code $rc); running the last version that worked"
+              rc=0; timeout 240 python3 "$good" || rc=$?
+            elif [ "$rc" != 70 ] && [ "$rc" != 124 ]; then
               cp "$step" "$good"
             fi
             case "$rc" in

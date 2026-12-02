@@ -337,6 +337,8 @@ class FetchLoop(unittest.TestCase):
         script = lambda p, s: (p.write_text(s), p.chmod(p.stat().st_mode | stat.S_IEXEC))
         # the repository's fetch of the file from main: what FAKE_RAW holds, or a failure
         script(self.dir / "bin" / "gh", '#!/bin/sh\nif [ "$1" = api ]; then [ -f "$FAKE_RAW" ] && cat "$FAKE_RAW" && exit 0; exit 1; fi\nexit 0\n')
+        # macOS has no timeout(1): the shim drops the limit and runs the command, so a stub can exit 124 as a hung pass would
+        script(self.dir / "bin" / "timeout", '#!/bin/sh\nshift\nexec "$@"\n')
         script(self.dir / "bin" / "sleep", "#!/bin/sh\nexec /bin/sleep 1\n")
         if not shutil.which("sha256sum"):
             script(self.dir / "bin" / "sha256sum", '#!/bin/sh\nexec shasum -a 256\n')
@@ -377,7 +379,14 @@ class FetchLoop(unittest.TestCase):
     def test_a_fetched_file_that_crashes_is_replaced_by_the_last_one_that_worked(self):
         out, passes, _ = self.go(self.stub("old"), self.stub("new", rc=70))
         self.assertEqual(passes[:2], ["new", "old"])
-        self.assertIn("crashed; running the last version that worked", out)
+        self.assertIn("running the last version that worked", out)
+
+    def test_a_fetched_file_that_hangs_is_replaced_by_the_last_one_that_worked(self):
+        """Review of 2 Dec 2026: a version that parses but never returns would stall the clock for the rest of the 335 minutes."""
+        out, passes, _ = self.go(self.stub("old"), self.stub("hang", rc=124))
+        self.assertEqual(passes[:2], ["hang", "old"])
+        self.assertIn("crashed or hung (code 124)", out)
+        self.assertIn("timeout 240 python3", self.block())
 
     def test_failed_passes_are_counted_in_a_row_and_a_good_one_resets(self):
         out, passes, env = self.go(self.stub("bad", rc=1))
