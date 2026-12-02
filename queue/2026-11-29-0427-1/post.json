@@ -112,10 +112,10 @@
   ],
   "differences": []
  },
- "reaudits": 1,
+ "reaudits": 2,
  "reaudit_gate": 9,
  "photo_truth": {
-  "at": "2026-12-02T18:40:17+00:00",
+  "at": "2026-12-02T18:50:17+00:00",
   "files": {
    "Den Haag Peace Palace (1).jpg": {
     "file": "Den Haag Peace Palace (1).jpg",
@@ -125,7 +125,7 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: dierk schaefer, CC BY 2.0, via Wikimedia Commons",
     "sha1": "839cf9e05960d80d23652bc827f03dcefccd5d81",
-    "checked_at": "2026-12-02T18:40:17+00:00"
+    "checked_at": "2026-12-02T18:50:17+00:00"
    }
   },
   "drawn_sha256": ""
