@@ -70,7 +70,8 @@ def pages(tmp, quick=False):
                 for name in names:
                     out.append((f"feed {name} case{i}{' photo' if photo else ''}", FL.html(s, name), "feed"))
             s = story(head, fig, land)
-            out.append((f"white card case{i}", T.card(s), "feed"))
+            # post design v3: T.card draws the paper cover here (no photo), where the white figure card stood
+            out.append((f"paper cover case{i}", T.card(s), "feed"))
             out.append((f"detail end case{i}", T.detail(s, s["body"], ["Reuters"], so_what="BoardRead check: the bonds are tax-exempt.",
                                                         label="BoardRead check", source="SEC", info="Baton Rouge, 29 Nov",
                                                         figure_line="The authority said the financing resumes.", end=True), "feed"))

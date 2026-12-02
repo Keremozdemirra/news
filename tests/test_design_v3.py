@@ -804,10 +804,6 @@ class SocialGate(unittest.TestCase):
         self.assertNotIn("require_visual", inspect.getsource(desk._card))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Details(unittest.TestCase):
     """Small rules of the system that need no browser."""
 
@@ -1344,3 +1340,7 @@ class DeskRetriesTheWindow(unittest.TestCase):
         self.assertNotIn("_frame", s)                                # the forced frame is dropped again: the other layouts start clean
         self.assertEqual([x[0] for x in seen], ["photo", "photo", "type"])
         self.assertEqual([x[1] for x in seen[:2]], [None, "window"])
+
+
+if __name__ == "__main__":
+    unittest.main()
