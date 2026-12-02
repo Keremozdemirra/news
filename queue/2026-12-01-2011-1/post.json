@@ -178,6 +178,10 @@
    "instagram": {
     "id": "18097656923170564",
     "at": "2026-12-02T14:12:22+00:00"
+   },
+   "facebook": {
+    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
+    "tries": 0
    }
   }
  }
