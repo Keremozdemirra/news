@@ -13,5 +13,20 @@
   "at": "2026-12-02T18:30:39+00:00",
   "n": 1,
   "why": "dek: numbers not in source ['15', '30', '7', '8'], x_post: numbers not in source ['15', '30', '7', '8'], does not fit it"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672": {
+  "at": "2026-12-02T19:02:14+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['2'], x_post: numbers not in source ['2'], does not fit its slot, not relevant to the audien"
+ },
+ "https://www.espn.com/soccer/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres": {
+  "at": "2026-12-02T19:02:34+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/sport/rugby-union/articles/cqwy0x2pe17no?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-02T19:02:34+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

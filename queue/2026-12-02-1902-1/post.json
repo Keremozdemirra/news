@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-02-1902-1",
+ "batch": "2026-12-02-1902",
+ "n": 1,
+ "created": "2026-12-02T19:02:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Global temperatures pass 2ºC above preindustrial levels in November\n\nCopernicus data show the 2ºC threshold crossed, with November temperatures as high as October ones in the 2000s. Average global temperatures stayed above 2 degrees Celsius over preindustrial levels for nearly two weeks, the New York Times reported.\n\nReported by Le Monde in English; The New York Times; Engadget.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/environment/article/2026/12/02/world-crosses-2-c-warming-threshold-for-first-time-in-november_6793867_114.html"
+ ],
+ "links": [
+  "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
+  "https://www.lemonde.fr/en/environment/article/2026/12/02/world-crosses-2-c-warming-threshold-for-first-time-in-november_6793867_114.html",
+  "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html"
+ ],
+ "headlines": [
+  "Global temperatures pass 2ºC above preindustrial levels in November"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.697,
+ "figure": "2ºC",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Copernicus Sentinel satellite",
+ "orgs": [
+  "Copernicus"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Copernicus data show the 2ºC threshold crossed, with November temperatures as high as October ones in the 2000s.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A very intense El Niño event fueled the heat. Average global temperatures stayed above 2 degrees Celsius over preindustrial levels for nearly two weeks, the New York Times reported. The streak has no modern precedent.",
+ "supported": "813a4e520e10",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "The New York Times",
+  "Engadget"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-02T14:12:41+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-02T16:54:28+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-02T17:01:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/environment/article/2026/12/02/world-crosses-2-c-warming-threshold-for-first-time-in-november_6793867_114.html",
+  "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
+  "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T19:02:18+00:00",
+ "story": ""
+}
