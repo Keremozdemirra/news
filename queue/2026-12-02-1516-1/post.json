@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-02-1516-1",
+ "batch": "2026-12-02-1516",
+ "n": 1,
+ "created": "2026-12-02T15:16:34+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "European Central Bank building, Frankfurt.jpg",
+   "credit": "Photo: acediscovery, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "acediscovery",
+    "licence": "CC BY 4.0",
+    "file": "European Central Bank building, Frankfurt.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_building%2C_Frankfurt.jpg",
+    "title": "European Central Bank building, Frankfurt",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 3,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "ECB's Philip R. Lane compares euro yield curve in 2026 with 2019\n\nPhilip R. Lane's text for the European Central Bank is titled The euro yield curve: 2026 versus 2019.\n\nBoardRead check: The ECB deposit rate has been 2.50% since 16 Sep 2026.\n\nReported by European Central Bank.\n\nSend this to a colleague who follows markets.\n\n#philiprlane\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+ ],
+ "links": [
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+ ],
+ "headlines": [
+  "ECB's Philip R. Lane compares euro yield curve in 2026 with 2019"
+ ],
+ "cover": "Philip R. Lane compares 2026 and 2019 euro yield curves",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "European Central Bank building, Frankfurt.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "European Central Bank building, Frankfurt.jpg",
+ "score": 9.469,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Philip R. Lane",
+ "person_role": "Irish economist, European Central Bank chief economist",
+ "image_query": "Eurotower Frankfurt",
+ "orgs": [],
+ "venue": "European Central Bank",
+ "logo_names": [],
+ "dek": "Philip R. Lane's text for the European Central Bank is titled The euro yield curve: 2026 versus 2019.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "a1a826e2977f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Central Bank"
+ ],
+ "coverage": [
+  [
+   "European Central Bank",
+   "2026-12-02T15:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "source": "ECB",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+  "text": "The ECB deposit rate has been 2.50% since 16 Sep 2026."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+ ],
+ "credit": "Photo: acediscovery, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "European Central Bank building, Frankfurt.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "acediscovery",
+  "licence": "CC BY 4.0",
+  "file": "European Central Bank building, Frankfurt.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_building%2C_Frankfurt.jpg",
+  "title": "European Central Bank building, Frankfurt",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "publish_after": "2026-12-02T15:24:03+00:00",
+ "story": "",
+ "held": [
+  "Markets is a website-only topic and may not enter a social queue",
+  "photo file names Frankfurt, which the story does not name"
+ ]
+}

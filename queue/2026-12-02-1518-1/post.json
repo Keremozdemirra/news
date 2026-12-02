@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-02-1518-1",
+ "batch": "2026-12-02-1518",
+ "n": 1,
+ "created": "2026-12-02T15:18:24+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Warren Sapp at 2010 Pro Bowl - cropped.jpg",
+   "credit": "Photo: Anthony Quintano, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anthony Quintano",
+    "licence": "CC BY 2.0",
+    "file": "Warren Sapp at 2010 Pro Bowl - cropped.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Sapp_at_2010_Pro_Bowl_-_cropped.jpg",
+    "title": "Warren Sapp at 2010 Pro Bowl - cropped",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Warren Sapp is arrested in Florida, accused of battery on an officer\n\nAuthorities say the Hall of Famer grew angry and aggressive while filing a public records request before his Tuesday arrest. Authorities have released bodycam footage of the confrontation that preceded the arrest.\n\nReported by The Guardian; CBS Sports.\n\nSend this to a colleague who follows sport.\n\n#warrensapp\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/02/warren-sapp-arrest-florida-nfl"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/warren-sapp-arrested-video-florida-police/",
+  "https://www.theguardian.com/sport/2026/dec/02/warren-sapp-arrest-florida-nfl"
+ ],
+ "headlines": [
+  "Warren Sapp is arrested in Florida, accused of battery on an officer"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Warren Sapp at 2010 Pro Bowl - cropped.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Warren Sapp at 2010 Pro Bowl - cropped.jpg",
+ "score": 9.558,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Warren Sapp",
+ "person_role": "American former NFL defensive tackle, Pro Football Hall of Famer",
+ "image_query": "Raymond James Stadium",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Authorities say the Hall of Famer grew angry and aggressive while filing a public records request before his Tuesday arrest.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Authorities have released bodycam footage of the confrontation that preceded the arrest.",
+ "supported": "2d8abbc0cf74",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-02T12:44:49+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-02T14:30:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/02/warren-sapp-arrest-florida-nfl",
+  "https://www.cbssports.com/nfl/news/warren-sapp-arrested-video-florida-police/"
+ ],
+ "credit": "Photo: Anthony Quintano, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Warren Sapp at 2010 Pro Bowl - cropped.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anthony Quintano",
+  "licence": "CC BY 2.0",
+  "file": "Warren Sapp at 2010 Pro Bowl - cropped.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Sapp_at_2010_Pro_Bowl_-_cropped.jpg",
+  "title": "Warren Sapp at 2010 Pro Bowl - cropped",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T15:18:24+00:00",
+ "story": ""
+}
