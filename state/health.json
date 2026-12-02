@@ -2,10 +2,12 @@
  "since": {
   "wf-ci": "2026-12-02T08:01:02+00:00"
  },
- "issue": null,
- "reported": [],
+ "issue": 64,
+ "reported": [
+  "wf-ci"
+ ],
  "clear_since": null,
  "active": {
-  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46837492391)). The desk keeps running that code."
+  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46841639556)). The desk keeps running that code."
  }
 }
