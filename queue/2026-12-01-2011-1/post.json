@@ -127,5 +127,14 @@
  "attempted": "2026-12-01T23:40:53+00:00",
  "published": "2026-12-01T23:42:09+00:00",
  "media_id": "18005971847861017",
- "permalink": "https://www.instagram.com/p/DgbLw59GqUk/"
+ "permalink": "https://www.instagram.com/p/DgbLw59GqUk/",
+ "platforms": {
+  "telegram": {
+   "id": "85",
+   "url": "https://t.me/boardread/85",
+   "at": "2026-12-02T07:00:23+00:00",
+   "video": true,
+   "format": "video"
+  }
+ }
 }
