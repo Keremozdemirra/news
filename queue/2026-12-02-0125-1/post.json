@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02-0125-1",
+ "batch": "2026-12-02-0125",
+ "n": 1,
+ "created": "2026-12-02T01:25:53+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China launches national AI education framework for schools\n\nChina's Ministry of Education posted a notice on the framework on its website on Monday. The framework sets specific training goals tailored to three stages, including primary and junior secondary school.\n\nReported by CNA; South China Morning Post.\n\nSend this on if you work in education or AI training in China.\n\n#ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831",
+  "https://www.scmp.com/news/china/science/article/3376430/tech-good-china-launches-nationwide-ai-education-campaign-schools"
+ ],
+ "headlines": [
+  "China launches national AI education framework for schools"
+ ],
+ "cover": "China launches national AI education drive for schools",
+ "share_for": "if you work in education or AI training in China",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.443,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Ministry of Education"
+ ],
+ "venue": "Ministry of Education of the People's Republic of China",
+ "logo_names": [],
+ "dek": "China's Ministry of Education posted a notice on the framework on its website on Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The framework sets specific training goals tailored to three stages, including primary and junior secondary school. China states the aim of fostering innovative minds among schoolchildren.",
+ "supported": "491e1150d654",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-01T12:00:13+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-02T01:12:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/china-launches-ai-education-school-campaign-6597831",
+  "https://www.scmp.com/news/china/science/article/3376430/tech-good-china-launches-nationwide-ai-education-campaign-schools"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T01:25:53+00:00",
+ "story": ""
+}

@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T01:16:17+00:00",
-   "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
-   "facts": 2
-  },
-  {
    "at": "2026-11-30T01:51:31+00:00",
    "url": "https://www.straitstimes.com/business/asia-shares-extend-rally-nvidia-remains-a-risk",
    "facts": 2
@@ -819,6 +814,16 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-02T01:22:15+00:00",
+   "url": "https://www.channelnewsasia.com/business/openai-in-talks-put-its-jalapeno-ai-chips-in-sb-energy-data-center-information-reports-6597836",
+   "urls": [
+    "https://www.channelnewsasia.com/business/openai-in-talks-put-its-jalapeno-ai-chips-in-sb-energy-data-center-information-reports-6597836",
+    "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

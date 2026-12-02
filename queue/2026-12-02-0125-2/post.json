@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-02-0125-2",
+ "batch": "2026-12-02-0125",
+ "n": 2,
+ "created": "2026-12-02T01:25:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russian attack damages British ambassador's residence in Kyiv\n\nAndy Burnham called the strike reckless and said it showed complete disregard for peace. Nato chief Mark Rutte said Russia is faring badly in the war, losing around 50,000 soldiers a month to death or serious injury, while Ukraine holds the frontline and pushes back in some areas.\n\nReported by Financial Times; The Guardian.\n\nSend this on if you follow Russia's war on Ukraine.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1",
+  "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+  "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+ ],
+ "headlines": [
+  "Russian attack damages British ambassador's residence in Kyiv"
+ ],
+ "cover": "Russian attack damages UK ambassador's Kyiv residence",
+ "share_for": "if you follow Russia's war on Ukraine",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.138,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "British Prime Minister, Labour leader",
+ "image_query": "Kyiv",
+ "orgs": [
+  "Nato"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Andy Burnham called the strike reckless and said it showed complete disregard for peace.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nato chief Mark Rutte said Russia is faring badly in the war, losing around 50,000 soldiers a month to death or serious injury, while Ukraine holds the frontline and pushes back in some areas.",
+ "supported": "f5bbcf62502c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-01T12:51:01+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-01T17:46:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 76,
+    "s": "50,000",
+    "quote": "… president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1",
+  "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+  "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T01:25:55+00:00",
+ "story": ""
+}
