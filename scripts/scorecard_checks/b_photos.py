@@ -41,13 +41,18 @@ def _commons(ctx, posts):
     entities, gate, leaders, photofit, photometa = _imports(ctx)
     if not ctx.live:
         return None
+    before = photometa.LIVE
     photometa.LIVE = True
     photometa.reset_truth()
     out = {}
-    for p in posts:
-        for _, f, _, _ in photometa._files(p):
-            if f not in out:
-                out[f] = photometa.truth(f)
+    try:
+        for p in posts:
+            for _, f, _, _ in photometa._files(p):
+                if f not in out:
+                    out[f] = photometa.truth(f)
+    finally:
+        photometa.LIVE = before  # the runner may check other criteria in this process
+        photometa.reset_truth()
     return out
 
 
