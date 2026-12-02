@@ -146,6 +146,15 @@ class SubjectCap(Fixtures):
         self.assertEqual(desk.subject_over_cap(other, "threads"), [])
         self.assertEqual(desk.subject_over_cap({"id": "p", "company": "", "person": "", "score": 9}, "threads"), [])  # no subject, no cap
 
+    def test_naming_variants_are_one_subject_but_two_people_with_one_surname_are_not(self):
+        self.post("a", *PREVIEW_1, hours=3, sent={"threads": 3}, company="NVIDIA Corp", person="")
+        self.post("b", *ROLES, hours=2, sent={"threads": 2}, company="", person="Huang")
+        self.post("e", *HEARINGS, hours=2, sent={"threads": 2}, company="", person="Jensen Huang")
+        both = {"id": "f", "company": "Nvidia Inc.", "person": "Huang", "score": 9}
+        self.assertEqual(sorted(desk.subject_over_cap(both, "threads")), ["a", "b", "e"])
+        self.assertEqual(sorted(desk.subject_over_cap({"id": "d", "company": "", "person": "Jensen Huang", "score": 9}, "threads")), ["b", "e"])
+        self.assertEqual(desk.subject_over_cap({"id": "c", "company": "Nvidia", "person": "", "score": 9}, "threads"), [])    # one send: under the cap
+
     def test_a_platform_without_a_cap_has_none(self):
         third = self.threads_day()
         self.assertEqual(desk.subject_over_cap(third, "facebook"), [])
@@ -196,10 +205,62 @@ class Recovery(Fixtures):
         self.assertIn("released late", desk.social_block(p))
 
     def test_an_instagram_card_released_after_its_news_is_over_goes_to_the_site_only(self):
-        path = self.held("0849", "Asian tech stocks rise as investors return to AI shares", hours=27, tier="instagram", score=10.8, company="", person="")
-        self.assertEqual(self.run_it(), ["0849"])
+        path = self.held("kr", "Kristersson returns as Sweden's prime minister to lead minority government", hours=27, tier="instagram", score=9.15, company="", person="Ulf Kristersson")
+        self.assertEqual(self.run_it(), ["kr"])
         p = self.load(path)
         self.assertEqual((p["status"], p["tier"]), ("web", "web"))
+
+    def test_a_release_past_the_story_life_is_dated_when_it_was_written(self):
+        """The site sorts and dates a page by `published`: a 28 h old story released now must not appear as new."""
+        path = self.held("kr", "Kristersson returns as Sweden's prime minister to lead minority government", hours=28, score=9.15, company="", person="Ulf Kristersson")
+        created = self.load(path)["created"]
+        self.assertEqual(self.run_it(), ["kr"])
+        self.assertEqual(self.load(path)["published"], created)
+        fresh = self.held("fr", "Dutch regulator fines a Rotterdam port operator", hours=10, urls=["f"], company="", person="", dek="The terminal firm must pay within thirty days.")
+        self.assertEqual(self.run_it(), ["fr"])
+        self.assertGreater(self.load(fresh)["published"], self.load(fresh)["created"])
+
+    def test_a_story_that_only_means_something_on_its_own_day_is_not_released_late(self):
+        """The 2 Dec 2026 dry run: a toss report 28 h old, 'Most Asian markets gained Tuesday' and 'Asian tech stocks rise...' on Wednesday."""
+        cases = [("0813", "Bangladesh bat first against South Africa in first ODI", "Sport"),
+                 ("0849", "Asian tech stocks rise as investors return to AI shares", "Markets"),
+                 ("0850", "Most Asian markets gained Tuesday", "Markets"),
+                 ("0851", "Asian markets close higher after Wall Street rally", "Markets"),
+                 ("0852", "Kristersson wins Sweden's confidence vote today", "Politics")]
+        paths = [self.held(i, h, hours=28, topic=t, score=10.0, urls=[i], company="", person="") for i, h, t in cases]
+        self.assertEqual(self.run_it(), [])
+        self.assertEqual([self.load(x)["status"] for x in paths], ["held"] * len(cases))
+        # the same wraps are fine while they are still the news
+        self.held("new", "Asian tech stocks rise as investors return to AI shares", hours=5, topic="Markets", urls=["n"], company="", person="")
+        self.assertEqual(self.run_it(), ["new"])
+
+    def test_one_story_released_once_best_first(self):
+        """Four posts on Anthropic's post-quantum finding, different headlines and links: the best of them goes, the rest stay held."""
+        rows = [("2205-2", "Anthropic plans to announce quantum algorithm that breaks ML-KEM", 8.16,
+                 "ML-KEM, called Kyber, is a widely used post-quantum encryption standard from NIST."),
+                ("0705-1", "Anthropic finds a theoretical way to crack advanced encryption", 9.57,
+                 "Discoveries made by Anthropic's AI could point to future weaknesses in post-quantum encryption standards."),
+                ("0849-2", "Anthropic says Claude found weaknesses in US post-quantum encryption standards", 8.13,
+                 "Anthropic says none of the weaknesses found so far poses an imminent threat to today's communications.")]
+        paths = {i: self.held(i, h, hours=30, topic="AI", score=s, dek=d, urls=[i], company="Anthropic", person="") for i, h, s, d in rows}
+        self.assertEqual(self.run_it(), ["0705-1"])
+        self.assertEqual({i: self.load(x)["status"] for i, x in paths.items()}, {"2205-2": "held", "0705-1": "web", "0849-2": "held"})
+        self.assertEqual(self.run_it(), [])
+        # a different Anthropic story is not a duplicate of them
+        other = self.held("1642-1", "Anthropic delays pretraining of its next AI model until January", hours=30, topic="AI", score=8.8, urls=["o"], company="Anthropic",
+                          person="", dek="Anthropic CEO Dario Amodei says the pretraining delay is at least six weeks.")
+        self.assertEqual(self.run_it(), ["1642-1"])
+
+    def test_a_run_releases_at_most_the_cap_and_the_rest_wait_without_losing_a_try(self):
+        rows = [("Alpha Mining opens a copper smelter in Chile", "Production starts next spring."),
+                ("Beta Foods recalls frozen pizza over listeria fears", "Regulators traced the outbreak to one plant."),
+                ("Gamma Steel signs a hydrogen supply deal with Sweden's utility", "Deliveries begin in 2028."),
+                ("Delta Air orders forty regional jets from Embraer", "Deposits were paid in November."),
+                ("Epsilon Bank settles a money laundering probe in Latvia", "The fine is smaller than analysts feared.")]
+        paths = [self.held(f"s{i}", h, hours=30, urls=[f"s{i}"], score=9 - i * 0.1, company=h.split()[0], person="", dek=dk) for i, (h, dk) in enumerate(rows)]
+        self.assertEqual(self.run_it(), ["s0", "s1", "s2"])
+        self.assertEqual([self.load(x).get("reaudits") for x in paths], [1, 1, 1, 0, 0])
+        self.assertEqual(self.run_it(), ["s3", "s4"])
 
     def test_a_card_released_within_the_social_window_is_not_marked(self):
         path = self.held("a", "Nvidia names a chief compliance officer", hours=5, tier="instagram")
@@ -222,7 +283,7 @@ class Recovery(Fixtures):
         path = self.held("older", head, hours=49, score=10.5, urls=["o"])
         self.assertEqual(self.run_it(), [])
         self.assertEqual(self.load(path)["status"], "held")
-        three = self.held("three", head, hours=40, score=8.0, urls=["t"], sources=["Reuters", "Bloomberg", "CNBC"])   # three newsrooms count
+        three = self.held("three", "Rival bid emerges for a Rotterdam port operator, three newsrooms say", hours=40, score=8.0, urls=["t"], dek="Dutch bidders circle the Rotterdam terminal.", sources=["Reuters", "Bloomberg", "CNBC"])   # three newsrooms count
         self.assertEqual(self.run_it(), ["three"])
 
     def test_a_card_that_still_fails_stays_held_and_counts_a_try(self):

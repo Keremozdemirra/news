@@ -3918,13 +3918,36 @@ def subject_sent_to(post, name):
     return ""
 
 
+COMPANY_SUFFIX = re.compile(r"[\s,.]+(?:corp(?:oration)?|inc|ltd|llc|plc|co|company|group|holdings?|ag|sa|se|nv|gmbh)\.?$", re.I)
+
+
+def _subject_keys(post):
+    """The names a post's subject goes by, lower-case: a company without its legal suffix ("NVIDIA Corp" is "nvidia"), a person as
+    written; _same_subject ties the bare surname a model sometimes stores ("Huang") to the full name."""
+    keys = set()
+    for n in (post.get("company"), post.get("person")):
+        if n:
+            n = COMPANY_SUFFIX.sub("", n.strip()).lower()
+            keys.add(n)
+    return keys
+
+
+def _same_subject(a, b):
+    """Two key sets name one subject: a shared key, or a one-word key that is the surname of a person the other names. The surname
+    tie runs only between a bare surname and a full person name, so "Alice Huang" and "Jensen Huang" stay two people."""
+    if a & b:
+        return True
+    return any(len(x.split()) == 1 and any(len(y.split()) > 1 and y.split()[-1] == x for y in b) for x in a) \
+        or any(len(x.split()) == 1 and any(len(y.split()) > 1 and y.split()[-1] == x for y in a) for x in b)
+
+
 def subject_over_cap(post, name, hours=24, rows=None):
     """The ids of the posts that already use this platform's daily allowance for the post's company or person, or [] while it
     has room (desk.json subject_daily_max: no subject more than twice a day on a platform; Threads took Huang three times in
     21 hours on 30 Nov, 2026-11-30-0007-1, 1830-1 and 1214-2). A story at breaking_score is the news itself and goes past the cap.
     Instagram counts its published and queued feed posts. subject_sent_to (Bluesky six hours) is the finer rule inside this one."""
     cap = (CONFIG.get("subject_daily_max") or {}).get(name)
-    mine = {n.lower() for n in (post.get("company"), post.get("person")) if n}
+    mine = _subject_keys(post)
     if not cap or not mine or (post.get("score") or 0) >= CONFIG.get("breaking_score", 14):
         return []
     cut = now() - timedelta(hours=hours)
@@ -3938,7 +3961,7 @@ def subject_over_cap(post, name, hours=24, rows=None):
                 else _stamp(q.get("publish_after") or "") if q.get("status") == "queued" and q.get("tier") == "instagram" else None
         else:
             stamp = _stamp(slot.get("at") or slot.get("attempted") or "") if (slot.get("id") or slot.get("attempted")) else None
-        if stamp and stamp > cut and mine & {n.lower() for n in (q.get("company"), q.get("person")) if n}:
+        if stamp and stamp > cut and _same_subject(mine, _subject_keys(q)):
             took.append(q["id"])
     return took if len(took) >= cap else []
 
@@ -5007,6 +5030,35 @@ def _redraw_pending(post, problems):
     return photo_only(problems) and not (MEDIA / post["id"] / "card.jpg").exists()
 
 
+TIME_WORDS = re.compile(r"\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|today|tonight|this morning|this evening|live)\b", re.I)
+
+
+def time_bound(post):
+    """A story that only means something on its own day: a Sport item (a toss report, a result), a market wrap, or a headline that
+    names a weekday or "today". Released a day later it reads as wrong news (2 Dec 2026: "Bangladesh bat first against South Africa in
+    first ODI", 28 h old, and "Most Asian markets gained Tuesday")."""
+    head = (post.get("headlines") or [""])[0]
+    market_move = post.get("topic") == "Markets" and re.search(r"\b(?:stocks?|shares|equities|markets?|futures)\b", head, re.I) \
+        and re.search(r"\b" + MOVE + r"\b", head, re.I)  # "Asian tech stocks rise as investors return to AI shares" is a wrap the regex above misses
+    return post.get("topic") == "Sport" or _wrap({"headline": head}) or bool(market_move) or bool(TIME_WORDS.search(head))
+
+
+def _story_row(p):
+    """A post as same_story reads it: its links, its first headline and its time."""
+    return {"url": (p.get("urls") or [None])[0], "links": p.get("links") or p.get("urls") or [], "headline": (p.get("headlines") or [""])[0],
+            "created": p.get("created"), "stems": copy._stems((p.get("headlines") or [""])[0] + " . " + (p.get("dek") or ""))}
+
+
+def _same_coverage(a, b):
+    """same_story, or two posts whose headline and dek share four content stems and three tenths of the shorter: the Anthropic
+    post-quantum story ran as four posts under four headlines (2026-11-30-2205-2, 2026-12-01-0705-1, 0849-2) with no shared link, and
+    the headline stems alone (the 0.5 of same_story) find none of them."""
+    if same_story(a, b):
+        return True
+    shared = a["stems"] & b["stems"]
+    return len(shared) >= 4 and len(shared) >= 0.3 * min(len(a["stems"]), len(b["stems"]))
+
+
 def reaudit_held(t=None, dry=False):
     """Held cards recover on their own when a fix to the gates makes their reasons obsolete (1 Dec 2026: a rule that held
     52 cards for "no photo" was fixed at 22:52 and the fresh stories among them still sat held until someone moved them).
@@ -5020,12 +5072,18 @@ def reaudit_held(t=None, dry=False):
     max_publish_age_hours when it is released goes to the site alone (released_late), and so does one whose event is already
     crowded. A try counts only when the audit gave a verdict: a photo hold in a job that cannot redraw the card (the publish job
     runs this every five minutes, and three of those used up Gold Fields' tries in 15 minutes) waits for one that can.
+    A late release is not shown as new: its `published` stays its created time (the site sorts and dates by it), and a story that
+    only means something on its own day (Sport, a market wrap, a headline naming a weekday or "today") is not released late at all
+    (2 Dec 2026 dry run: a toss report 28 h old and "Most Asian markets gained Tuesday" would have appeared on Wednesday).
+    The passing posts go out best score first, a story that repeats a live post or one released in the same pass stays held, and
+    reaudit_release_max (3) bound one run: the publish job runs this every five minutes, so a backlog drains in an hour
+    without a burst (the same dry run released 31 at once, four of them one Anthropic story).
     Returns the ids requeued."""
     t = t or now()
     fresh = t - timedelta(hours=CONFIG["max_publish_age_hours"])
     rows = posts()
     live = {u for p, _ in rows if p.get("status") in ("queued", "published", "web") for u in p.get("urls") or []}
-    done = []
+    done, ready = [], []
     for p, path in rows:
         if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published") \
                 or p.get("unrendered"):  # nothing was drawn for it: the post needs a new story, not a new verdict
@@ -5041,6 +5099,8 @@ def reaudit_held(t=None, dry=False):
             continue
         if any(u in live for u in p.get("urls") or []):
             continue
+        if born < fresh and time_bound(p):
+            continue
         try:
             before = audit(p)
             problems = without_photo(p, path, before, dry=dry)
@@ -5049,17 +5109,31 @@ def reaudit_held(t=None, dry=False):
             continue
         if problems and _redraw_pending(p, before):
             continue
-        p["reaudits"] = p.get("reaudits", 0) + 1
         if not problems:
             # The audit trusts the writer's source check (`supported`) for a headline figure the page does not repeat. A card held
             # for that figure is let go on the page's own words only: 2026-12-01-1111-1 ("Netflix to pay more than EUR 400,000 over
             # David joke") passes the audit and its dek is about the film 6 Underground, so no stamp makes it ready for the site.
             problems = [x for x in headline_claims(p["headlines"][0], p.get("dek"), p.get("body")) if x.startswith("headline number")]
         if problems:
+            p["reaudits"] = p.get("reaudits", 0) + 1
             p["held"] = problems
             if not dry:
                 _save(path, p)
             continue
+        ready.append((p.get("score") or 0, p, path, born))
+    # best first, so the strongest of a cluster is the one that goes out
+    ready.sort(key=lambda r: -r[0])
+    recent = t - timedelta(days=CONFIG["repeat_window_days"])
+    seen = [_story_row(p) for p, _ in rows if p.get("status") in ("queued", "published", "web") and (p.get("headlines") or [""])[0]
+            and (_stamp(p.get("created", "")) or t) > recent]
+    limit = CONFIG.get("reaudit_release_max", 3)
+    for _, p, path, born in ready:
+        if len(done) >= limit:
+            break
+        row = _story_row(p)
+        if any(_same_coverage(row, o) for o in seen):
+            continue  # another post carries this story: it stays held, without using a try
+        p["reaudits"] = p.get("reaudits", 0) + 1
         tier = p.get("tier") or "instagram"
         late = born < fresh
         if tier == "instagram" and (late or event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram")
@@ -5070,12 +5144,14 @@ def reaudit_held(t=None, dry=False):
             p["released_late"] = True
         p.pop("held", None)
         if tier == "web":
-            p.update(status="web", published=t.isoformat(timespec="seconds"))
+            # the site dates a page by `published`: a story released past its day keeps the time it was written
+            p.update(status="web", published=(born if born < t - timedelta(hours=24) else t).isoformat(timespec="seconds"))
         else:
             p.update(status="queued", publish_after=t.isoformat(timespec="seconds"))
         if not dry:
             _save(path, p)
         live.update(p.get("urls") or [])
+        seen.append(row)
         done.append(p["id"])
         print(f"{p['id']}: held reasons no longer apply, {p['status']} again{' (site only, released late)' if late else ''}: {p['headlines'][0][:60]}")
     return done

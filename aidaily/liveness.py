@@ -296,6 +296,20 @@ def withdrawn_live(rows, shorts=None):
     return out
 
 
+def _story_waited(rows, start):
+    """True when a story at or above the Instagram floor was unsent and allowed on social in the 12 hours before the slot. The floor
+    (instagram_min_score) is hard: a slot with nothing at it is empty by design, not missed."""
+    cut = start - timedelta(hours=desk.CONFIG.get("max_publish_age_hours", 12))
+    floor = desk.ig_floor()
+    for p in rows:
+        if p.get("kind") or (p.get("score") or 0) < floor or p.get("status") not in ("web", "queued", "held") or not p.get("headlines"):
+            continue
+        born = desk._stamp(p.get("created", ""))
+        if born and cut <= born <= start and desk.social_allowed(p):
+            return True
+    return False
+
+
 def missed_feed_slots(rows, t):
     """[(key, message)] when one of today's Instagram feed slots passed its grace with no feed post in it. Not named while
     the desk is paused or cooling down, or once the day's instagram_feed_daily_max is used."""
@@ -317,7 +331,7 @@ def missed_feed_slots(rows, t):
         if t < start + timedelta(minutes=FEED_SLOT_GRACE_MINUTES):
             break
         end = day + timedelta(hours=hours[i + 1]) if i + 1 < len(hours) else day + timedelta(days=1)
-        if not any(start <= at < end for at in sent):
+        if not any(start <= at < end for at in sent) and _story_waited(rows, start):
             missed.append(f"{h:02d}:00")
     if not missed:
         return []

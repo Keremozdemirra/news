@@ -42,6 +42,7 @@
   "event_cap": 1,
   "reaudit_hours": 36,
   "reaudit_strong_hours": 48,
+  "reaudit_release_max": 3,
   "social_spacing_minutes": 20,
   "max_age_hours": 24,
   "max_publish_age_hours": 12,

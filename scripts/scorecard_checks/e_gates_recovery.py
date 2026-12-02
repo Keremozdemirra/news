@@ -185,9 +185,13 @@ def check_5a(ctx):
     stranded, guarded, errors = [], [], 0
     held = [p for p in ctx.posts if p.get("status") == "held" and _live(p) and (p.get("score") or 0) >= 8.5
             and (desk._stamp(p.get("created") or "") or ctx.now) < old]
+    live_rows = [desk._story_row(q) for q in ctx.posts if q.get("status") in ("queued", "published", "web") and q.get("headlines")]
     for p in held:
         try:
             if desk.audit(p) or desk.site_holds(p):
+                continue
+            # reaudit_held does not release these on purpose: a story that only meant something on its own day, and one a live post already covers
+            if desk.time_bound(p) or any(desk._same_coverage(desk._story_row(p), o) for o in live_rows):
                 continue
             (guarded if _page_guard_hold(desk, p) else stranded).append(p)
         except Exception:  # noqa: BLE001  a record the audit cannot read is no pass

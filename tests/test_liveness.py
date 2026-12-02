@@ -456,6 +456,16 @@ class FeedSlots(Base):
     def setUp(self):
         super().setUp()
         self.post(published=datetime(2026, 12, 1, 20, 5, tzinfo=timezone.utc).isoformat(), tier="instagram")
+        # a story at the floor waited unsent through the night: only then is an empty slot a miss
+        self.waiting = self.post("Kristersson returns as Sweden's prime minister", created="2026-12-01T23:00:00+00:00", score=9.5, tier="web")
+
+    def test_a_slot_with_no_story_at_the_floor_is_empty_by_design(self):
+        """instagram_min_score is hard: with nothing at or above it in the 12 hours before the slot, the slot stays empty and no alarm names it."""
+        t = datetime(2026, 12, 2, 8, 20, tzinfo=timezone.utc)
+        self.assertEqual(self.keys(liveness.missed_feed_slots, t), ["missed-instagram-slot"])
+        low = dict(self.waiting, score=8.3)
+        (desk.QUEUE / low["id"] / "post.json").write_text(json.dumps(low))
+        self.assertEqual(self.keys(liveness.missed_feed_slots, t), [])
 
     def test_an_empty_feed_slot_is_named_after_its_grace(self):
         t = datetime(2026, 12, 2, 8, 20, tzinfo=timezone.utc)
