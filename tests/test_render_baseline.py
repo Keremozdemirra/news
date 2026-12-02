@@ -60,6 +60,17 @@ class Check(unittest.TestCase):
         self.assertIn("render_baseline: OK", r.stdout)
 
 
+    def test_settings_a_shell_may_carry_do_not_move_the_pages(self):
+        r = run("--check", "--no-pixels", "--if-same-tools", env={"DESK_CONTACT_URL": "https://other.example", "DESK_MEDIA_REF": "abc", "DESK_SEC_CONTACT": "x"})
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertNotIn("differ", r.stdout)
+
+    def test_a_site_url_override_is_refused_not_baked_in(self):
+        r = run("--check", "--no-pixels", env={"DESK_SITE_URL": "https://other.example"})
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("DESK_SITE_URL is set", r.stdout + r.stderr)
+
+
 class Helpers(unittest.TestCase):
     def setUp(self):
         self.rb = load()

@@ -19,6 +19,10 @@ Fixed inputs, no network, no clock: the posts, photos, markets and desk.json are
 the clock is frozen at FROZEN, and the Google Fonts links of the cards are swapped for the font files in assets-site/fonts
 (the real links answer differently online and offline, and the fallback font differs per machine).
 
+The one thing read from the checkout's own desk.json is what the modules bind at import: site_url and brand_domain (site.SITE,
+BASE, the domain printed on cards). They are the brand's identity, so a change there is a change of output and the baseline
+says so; every other key comes from the fixture. DESK_SITE_URL in the environment is refused for the same reason.
+
 Left out on purpose (hash would never hold still, or the file is not an output of the desk):
   - Chrome's and ffmpeg's own bytes are not compared across environments (see "pixels" above), only within one.
   - state/, queue/, reports/ and the real corrections.json: live data, replaced by the fixtures.
@@ -49,6 +53,8 @@ MANIFEST = FIX / "manifest.json"
 FROZEN = _dt.datetime.fromisoformat(os.environ.get("RENDER_BASELINE_FROZEN", "2026-12-02T12:00:00+00:00"))  # the override is for proving the clock is frozen (tests/test_render_baseline.py)
 TEXT = {".html", ".css", ".js", ".json", ".xml", ".txt", ".svg", ".webmanifest", ".md", ""}
 IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".ico", ".gif"}
+# read at call time and left unset for the run (DESK_SITE_URL is bound when site.py is imported: compute() refuses to run with it set)
+PINNED_OFF = ("DESK_CONTACT_URL", "DESK_SEC_CONTACT", "DESK_MEDIA_REF", "DESK_VIDEO_BASE", "DESK_PUBLISH")
 GOOGLE_FONTS = re.compile(r'<link href="https://fonts\.googleapis\.com/css2\?family=([^"&:]+)[^"]*" rel="stylesheet">')
 CREDIT = "Photo: Test Author, CC BY 4.0, via Wikimedia Commons"
 
@@ -354,6 +360,8 @@ def desk_env(work):
     env = {"DESK_SITE_OFFLINE": "1", "GITHUB_TOKEN": "", "DESK_MEDIA_BASE": "https://raw.example/r/main", "REPLY_STATE_KEY": "baseline"}
     with contextlib.ExitStack() as st:
         st.enter_context(mock.patch.dict(os.environ, env))
+        for name in PINNED_OFF:  # settings a developer's shell or a workflow may carry, each of which changes a URL or a header
+            os.environ.pop(name, None)
         st.enter_context(mock.patch.dict(desk.CONFIG, cfg, clear=True))
         for name, val in (("QUEUE", work / "queue"), ("STATE", work / "state"), ("PAUSED", work / "PAUSED"), ("HERE", work), ("MEDIA", work / "media")):
             st.enter_context(mock.patch.object(desk, name, val))
@@ -443,6 +451,8 @@ def compute(want_pixels, t, keep=None):
     from aidaily import render
     notes = []
     result = {"portable": {}, "pixels": {}}
+    if os.environ.get("DESK_SITE_URL"):  # site.SITE is bound from it at import: every absolute URL would differ from the baseline's
+        raise SystemExit("render_baseline: DESK_SITE_URL is set in this environment; unset it, it changes every absolute URL")
     with tempfile.TemporaryDirectory(prefix="render-baseline-") as tmp, frozen_clock():
         work = Path(tmp).resolve()
         write_fixture_tree(work)
