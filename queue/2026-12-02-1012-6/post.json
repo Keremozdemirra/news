@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-02-1012-6",
+ "batch": "2026-12-02-1012",
+ "n": 6,
+ "created": "2026-12-02T10:14:02+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Liberia's CDC orders its lawmakers to reject $5.7 billion Bea Mountain deal\n\nBea Mountain Mining Corporation · Politics\n\nThe opposition party wants President Joseph Nyuma Boakai to withdraw the infrastructure agreement and renegotiate it. The party says the Bea Mountain agreement could commit Liberia's future revenue to obligations that nobody has checked independently.\n\nReported by AllAfrica.\n\nSend this on if you follow Liberia's mining or infrastructure deals.\n\n#dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612020114.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612020114.html"
+ ],
+ "headlines": [
+  "Liberia's CDC orders its lawmakers to reject $5.7 billion Bea Mountain deal"
+ ],
+ "cover": "Liberia's CDC orders lawmakers to reject $5.7bn deal",
+ "share_for": "if you follow Liberia's mining or infrastructure deals",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.425,
+ "figure": "$5.7 billion",
+ "company": "Bea Mountain Mining Corporation",
+ "ticker": null,
+ "person": "",
+ "person_role": "Liberian president",
+ "image_query": "Monrovia",
+ "orgs": [
+  "Congress for Democratic Change",
+  "Bea Mountain Mining Corporation"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The opposition party wants President Joseph Nyuma Boakai to withdraw the infrastructure agreement and renegotiate it.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The party says the Bea Mountain agreement could commit Liberia's future revenue to obligations that nobody has checked independently.",
+ "supported": "1e55df346066",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-02T09:38:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 45,
+    "s": "$5.7 billion",
+    "quote": "… Orders Its Lawmakers to Vote Down U.S.$5.7 Billion Bea Mountain Deal. [Liberian …",
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612020114.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612020114.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T10:14:02+00:00",
+ "story": ""
+}

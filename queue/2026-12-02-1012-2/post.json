@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-02-1012-2",
+ "batch": "2026-12-02-1012",
+ "n": 2,
+ "created": "2026-12-02T10:12:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cambodia orders inquiry into claims citizens were lured to fight in Ukraine\n\nA viral video of a man pleading for help prompted Cambodian Prime Minister Hun Manet to order a top-level investigation Wednesday. The allegations say Cambodians are lured to Russia with promises of lucrative jobs and then pressed to fight on the front lines.\n\nReported by South China Morning Post; CNA; The Straits Times.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/cambodia-help-citizens-forced-fight-ukraine-russia-war-6598651",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war",
+  "https://www.straitstimes.com/asia/se-asia/cambodia-vows-help-for-citizens-forced-to-fight-in-ukraine"
+ ],
+ "headlines": [
+  "Cambodia orders inquiry into claims citizens were lured to fight in Ukraine"
+ ],
+ "cover": "Cambodia orders inquiry into claims citizens were lured",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.994,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Cambodian prime minister",
+ "image_query": "",
+ "orgs": [
+  "Russian embassy in Cambodia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A viral video of a man pleading for help prompted Cambodian Prime Minister Hun Manet to order a top-level investigation Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The man in the video says he was duped into coming to Russia and is getting rudimentary military training in occupied Ukraine. The allegations say Cambodians are lured to Russia with promises of lucrative jobs and then pressed to fight on the front lines. The Russian embassy in Cambodia says the claims are untrue.",
+ "supported": "a86dc901de66",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-02T06:43:16+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T07:43:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-02T10:03:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war",
+  "https://www.channelnewsasia.com/asia/cambodia-help-citizens-forced-fight-ukraine-russia-war-6598651",
+  "https://www.straitstimes.com/asia/se-asia/cambodia-vows-help-for-citizens-forced-to-fight-in-ukraine"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T10:12:28+00:00",
+ "story": ""
+}

@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-02-1012-4",
+ "batch": "2026-12-02-1012",
+ "n": 4,
+ "created": "2026-12-02T10:12:37+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Александр Лукашенко (13-04-2023) (cropped).jpg",
+   "credit": "Photo: Пресс-служба Раиса Республики Татарстан, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Пресс-служба Раиса Республики Татарстан",
+    "licence": "CC BY 4.0",
+    "file": "Александр Лукашенко (13-04-2023) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9B%D1%83%D0%BA%D0%B0%D1%88%D0%B5%D0%BD%D0%BA%D0%BE_%2813-04-2023%29_%28cropped%29.jpg",
+    "title": "Александр Лукашенко (13-04-2023) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Vietnam, Belarus sign agreements on defense and trade during Lukashenko visit\n\nAlexander Lukashenko · World\n\nThe two governments agreed to expand security cooperation on Wednesday in Hanoi, the Vietnamese government said.\n\nReported by The Straits Times; Bloomberg; Euronews.\n\nSend this to a colleague who tracks global risk.\n\n#lukashenko #trade\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/vietnam-belarus-agree-to-deepen-defence-trade-ties-during-lukashenko-visit"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/pakistan-russia-agree-to-deepen-economic-trade-ties",
+  "https://www.euronews.com/2026/12/02/china-and-asean-deepen-economic-ties-as-upgraded-free-trade-agreement-takes-effect",
+  "https://www.straitstimes.com/asia/vietnam-belarus-agree-to-deepen-defence-trade-ties-during-lukashenko-visit"
+ ],
+ "headlines": [
+  "Vietnam, Belarus sign agreements on defense and trade during Lukashenko visit"
+ ],
+ "cover": "Vietnam, Belarus sign defense and trade agreements",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Александр Лукашенко (13-04-2023) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Александр Лукашенко (13-04-2023) (cropped).jpg",
+ "score": 8.923,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Alexander Lukashenko",
+ "person_role": "Belarusian president",
+ "image_query": "Hanoi",
+ "orgs": [
+  "Vietnamese government"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The two governments agreed to expand security cooperation on Wednesday in Hanoi, the Vietnamese government said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "2a541a28cebb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg",
+  "Euronews"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T06:16:07+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-02T09:32:21+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T09:37:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/vietnam-belarus-agree-to-deepen-defence-trade-ties-during-lukashenko-visit",
+  "https://www.bloomberg.com/news/articles/2026-12-02/pakistan-russia-agree-to-deepen-economic-trade-ties",
+  "https://www.euronews.com/2026/12/02/china-and-asean-deepen-economic-ties-as-upgraded-free-trade-agreement-takes-effect"
+ ],
+ "credit": "Photo: Пресс-служба Раиса Республики Татарстан, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Александр Лукашенко (13-04-2023) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Пресс-служба Раиса Республики Татарстан",
+  "licence": "CC BY 4.0",
+  "file": "Александр Лукашенко (13-04-2023) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9B%D1%83%D0%BA%D0%B0%D1%88%D0%B5%D0%BD%D0%BA%D0%BE_%2813-04-2023%29_%28cropped%29.jpg",
+  "title": "Александр Лукашенко (13-04-2023) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T10:12:37+00:00",
+ "story": ""
+}

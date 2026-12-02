@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-02-1012-1",
+ "batch": "2026-12-02-1012",
+ "n": 1,
+ "created": "2026-12-02T10:12:25+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ESA releases Gaia data on 2.8 billion stars and other objects\n\nThe release, more than 400 terabytes, draws on more than a trillion Gaia observations of the Milky Way and beyond. CNA called the release the most extensive survey of the Milky Way yet.\n\nReported by CNA; The Guardian.\n\nSend this to a colleague who follows tech.\n\n#tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/gaia-telescope-data-offers-most-extensive-survey-yet-milky-way-6598961"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/gaia-telescope-data-offers-most-extensive-survey-yet-milky-way-6598961",
+  "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+ ],
+ "headlines": [
+  "ESA releases Gaia data on 2.8 billion stars and other objects"
+ ],
+ "cover": "ESA releases Gaia data on 2.8 billion stars",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.001,
+ "figure": "2.8bn",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Gaia spacecraft",
+ "orgs": [
+  "European Space Agency"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The release, more than 400 terabytes, draws on more than a trillion Gaia observations of the Milky Way and beyond.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The finds include the nearest black hole to Earth. The data was released on Wednesday, and researchers will study it for decades. CNA called the release the most extensive survey of the Milky Way yet.",
+ "supported": "d0c340be0208",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-02T09:00:26+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-02T09:03:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/gaia-telescope-data-offers-most-extensive-survey-yet-milky-way-6598961",
+  "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T10:12:25+00:00",
+ "story": ""
+}

@@ -1060,6 +1060,16 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-02T10:06:19+00:00",
+   "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
+   "urls": [
+    "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
+    "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

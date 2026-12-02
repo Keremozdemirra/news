@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-02-1012-3",
+ "batch": "2026-12-02-1012",
+ "n": 3,
+ "created": "2026-12-02T10:12:32+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia's king orders Anthony Loke back as transport minister\n\nPrime Minister Anwar Ibrahim said Wednesday the king decreed that senior coalition leader Anthony Loke resume the post he quit. The resignation shook the cabinet of Prime Minister Anwar Ibrahim.\n\nReported by South China Morning Post; The Straits Times; CNA.\n\nSend this to a colleague who follows policy.\n\n#anthonyloke\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/week-asia/politics/article/3376575/malaysias-king-orders-anthony-loke-resume-transport-minister-duties"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/anthony-loke-resign-king-decree-najib-house-arrest-6598696",
+  "https://www.scmp.com/week-asia/politics/article/3376575/malaysias-king-orders-anthony-loke-resume-transport-minister-duties",
+  "https://www.straitstimes.com/asia/malaysias-king-orders-ex-transport-ministers-return-to-cabinet-pm-says",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-king-orders-anthony-loke-to-resume-duties-as-transport-minister-says-pm-anwar"
+ ],
+ "headlines": [
+  "Malaysia's king orders Anthony Loke back as transport minister"
+ ],
+ "cover": "Malaysia's king orders Loke back as transport minister",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.984,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Anthony Loke",
+ "person_role": "Malaysian politician, transport minister",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Anwar Ibrahim said Wednesday the king decreed that senior coalition leader Anthony Loke resume the post he quit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anthony Loke, a senior leader in Malaysia's ruling coalition, resigned from the cabinet in protest at the house arrest of former Prime Minister Najib Razak, which followed a conditional royal pardon. The resignation shook the cabinet of Prime Minister Anwar Ibrahim. Anwar's administration has dealt with political intrigue for much of this year.",
+ "supported": "f0778dd5d49b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-02T06:40:56+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-02T06:59:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-02T10:00:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/week-asia/politics/article/3376575/malaysias-king-orders-anthony-loke-resume-transport-minister-duties",
+  "https://www.channelnewsasia.com/asia/anthony-loke-resign-king-decree-najib-house-arrest-6598696",
+  "https://www.straitstimes.com/asia/malaysias-king-orders-ex-transport-ministers-return-to-cabinet-pm-says",
+  "https://www.straitstimes.com/asia/se-asia/malaysias-king-orders-anthony-loke-to-resume-duties-as-transport-minister-says-pm-anwar"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T10:12:32+00:00",
+ "story": ""
+}

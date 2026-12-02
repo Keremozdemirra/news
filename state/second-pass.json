@@ -785,6 +785,12 @@
    "checked": 12,
    "held": 9,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T10:11:15+00:00",
+   "checked": 16,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1586,6 +1592,22 @@
    "text": "ACCC asks Australia's Federal Court to fine Perfection Fresh $12 million",
    "why": "Dek and report never say ACCC seeks the fine.",
    "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
+   "headline": "Rubio says the risk of Ukraine war spreading to other countries has grown",
+   "claim": "S1",
+   "text": "Neculăescu told reporters he hoped an increased presence \"would act as a deterrent,\" Reuters reported.",
+   "why": "Quote drops 'also'; source has 'would also act as a deterrent'.",
+   "at": "2026-12-02T10:11:15+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/totalenergies-to-acquire-assets-of-insolvent-german-solar-firm",
+   "headline": "TotalEnergies agrees to buy assets of insolvent German solar developer Enerparc",
+   "claim": "S1",
+   "text": "Germany is Europe's biggest power market, where TotalEnergies SE is expanding further.",
+   "why": "Source never says Germany is Europe's biggest power market.",
+   "at": "2026-12-02T10:11:15+00:00"
   }
  ]
 }

@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-02-1012-5",
+ "batch": "2026-12-02-1012",
+ "n": 5,
+ "created": "2026-12-02T10:13:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Aerial photograph of the Pentagon.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "Aerial photograph of the Pentagon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+    "title": "Aerial photograph of the Pentagon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pentagon says China tested a new space weapon in orbit in October\n\nThe United States has tested weapons in space, and it says China is building arms that threaten American national security interests. Beijing, Washington and Moscow are each racing to build spacecraft able to attack other satellites.\n\nReported by The Japan Times; The Straits Times; BBC.\n\nSend this to a colleague who tracks global risk.\n\n#pentagon\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+  "https://www.straitstimes.com/asia/east-asia/china-tested-new-space-weapon-in-orbit-in-october-sources-say"
+ ],
+ "headlines": [
+  "Pentagon says China tested a new space weapon in orbit in October"
+ ],
+ "cover": "Pentagon says China tested a new space weapon",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Aerial photograph of the Pentagon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial photograph of the Pentagon.jpg",
+ "score": 8.687,
+ "figure": "",
+ "company": "Pentagon",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "satellite",
+ "orgs": [
+  "Pentagon"
+ ],
+ "venue": "The Pentagon",
+ "logo_names": [],
+ "dek": "The low-Earth-orbit test involved a kinetic system that could strike a satellite with a missile or a physical projectile.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The United States has tested weapons in space, and it says China is building arms that threaten American national security interests. Beijing, Washington and Moscow are each racing to build spacecraft able to attack other satellites.",
+ "supported": "d4a1226ff413",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-01T16:07:36+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-02T04:17:13+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-02T08:07:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+  "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/east-asia/china-tested-new-space-weapon-in-orbit-in-october-sources-say"
+ ],
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Aerial photograph of the Pentagon.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "Aerial photograph of the Pentagon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+  "title": "Aerial photograph of the Pentagon",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Pentagon says China tested a new space weapon in orbit in October",
+  "photo_file": "Aerial photograph of the Pentagon.jpg",
+  "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 12.4,
+  "footage": {
+   "id": "iss-earth-views",
+   "credit": "Archive footage, not from this event. Video: NASA, public domain, via NASA",
+   "page": "https://images.nasa.gov/details/Earth%20Views%20from%20the%20International%20Space%20Station",
+   "licence": "NASA media, not subject to copyright in the US"
+  },
+  "layout": "middle",
+  "hook_cover": "photo-claim"
+ },
+ "status": "web",
+ "published": "2026-12-02T10:13:59+00:00",
+ "story": ""
+}
