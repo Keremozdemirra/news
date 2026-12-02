@@ -592,7 +592,7 @@ def due(now=None, path=None):
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880
 BG = "#121212"
-GOLD = "#F5B83D"      # the one highlighted phrase on frame 0
+GOLD = "#FFFFFF"      # the one highlighted phrase on frame 0
 GREY_ON_DARK = "#9aa0a8"
 
 
@@ -813,7 +813,7 @@ def build_short(job, out_mp4):
 
 # --- Instagram: the cover and two slides --------------------------------------------------------------------------
 
-PAPER_ACCENT = "#9a5b00"
+PAPER_ACCENT = "#121212"
 
 
 def cover_words(card):
