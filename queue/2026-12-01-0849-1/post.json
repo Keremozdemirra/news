@@ -112,5 +112,14 @@
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3pdph4vol2m",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3pdph4vol2m",
+   "at": "2026-12-02T18:00:25+00:00",
+   "format": "image",
+   "alt": "Asian tech stocks rise as investors return to AI shares"
+  }
+ }
 }
