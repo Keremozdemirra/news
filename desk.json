@@ -234,6 +234,7 @@
   },
   "labels": {},
   "growth": {
+    "fulltext": false,
     "adsense": false,
     "second_pass": true,
     "games_post": true,

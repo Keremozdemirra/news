@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import copy, feeds, rank, tdm
+from . import copy, feeds, fulltext, rank, tdm
 
 HERE = Path(__file__).resolve().parent.parent
 DEFAULT_SOURCES = HERE / "sources.json"
@@ -104,6 +104,7 @@ def prepare(args):
     out = run(args)
     digest = json.loads((out / "digest.json").read_text())
     chosen = _chosen(digest["slots"])
+    fulltext.gather(chosen)  # growth.fulltext: the writer's facts from the public article pages (aidaily/fulltext.py)
     (out / "copy-request.md").write_text(copy.request(chosen))
     (out / "chosen.json").write_text(json.dumps(chosen, indent=1))
     print(f"copy request: {out / 'copy-request.md'} ({len(chosen)} stories); answer into {out / 'copy.json'}")
@@ -661,6 +662,7 @@ def sport_lane(args, out, stories):
     for s in picked:
         s["lane"] = "sport"
     (lane / "digest.json").write_text(json.dumps({"generated": datetime.now(timezone.utc).isoformat(), "slots": {"top": picked}}, indent=1))
+    fulltext.gather(picked)
     (lane / "copy-request.md").write_text(copy.request(picked, lane="sport"))
     (lane / "chosen.json").write_text(json.dumps(picked, indent=1))
     try:
@@ -745,6 +747,7 @@ def business_lane(args, out, digest, picked):
                 lasttime.queue_pending()
         except Exception as e:  # noqa: BLE001
             print(f"lasttime step failed: {e}")
+    fulltext.gather(picked)
     (out / "copy-request.md").write_text(copy.request(picked, desk.recent_headlines()))
     (out / "chosen.json").write_text(json.dumps(picked, indent=1))
     try:

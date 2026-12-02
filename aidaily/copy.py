@@ -1046,7 +1046,22 @@ def prompt(block, lane="news", recent=()):
 def source_text(story):
     """Every word the copy may stand on: the lead's title and summary and the other newsrooms' reports."""
     return " ".join([story.get("title", ""), story.get("summary", "")]
-                    + [f"{r.get('title', '')} {r.get('summary', '')}" for r in story.get("reports") or []])
+                    + [f"{r.get('title', '')} {r.get('summary', '')}" for r in story.get("reports") or []]
+                    + [t for _o, _u, t in article_pages(story)])
+
+
+def article_pages(story):
+    """[(outlet, url, text)] of the article pages the desk read for this story (fulltext.py, growth.fulltext). Facts only:
+    the text is part of source_text(), so the number, claim and copy gates judge the copy against it and the copy gates stop
+    the writer repeating it. Empty when the switch is off or a page was unreadable; never raises."""
+    try:
+        from . import fulltext
+        return fulltext.pages_for(story)
+    except Exception:  # noqa: BLE001  an extra: the feed summaries are always enough to run on
+        return []
+
+
+ARTICLE_RULE = "article text (facts only; say them in your own words, never repeat a run of seven words or a figure it does not hold)"
 
 
 SUMMARY_CAP = 600  # what the feeds keep (feeds.clean); the writer used to see only 500 and 400 of it
@@ -1060,8 +1075,10 @@ def block(stories):
         facts = (s.get("enrich") or {}).get("facts") or [] if switch("enrich") else []
         primary = (f"\nprimary source: {s['primary']} (the institution's own statement; the newsrooms report it)"
                    if s.get("primary") and s.get("primary_urls") else "")
+        pages = article_pages(s)
         out.append(f"id: {i}\noutlet: {s['source']}{primary}\ntitle: {s['title']}\nsummary: {s.get('summary', '')[:SUMMARY_CAP]}"
                    + (f"\nalso reported:{also}" if also else "")
+                   + "".join(f"\n{ARTICLE_RULE}, {o or 'newsroom'}:\n{t}" for o, _u, t in pages)
                    + ("\nprimary facts:" + "".join(f"\n- F{n}: {f['text']} (source: {f['label']})" for n, f in enumerate(facts, 1)) if facts else ""))
     return "\n\n".join(out)
 
@@ -1112,8 +1129,9 @@ def check_block(stories):
         report = sentences(body_of(s.get("linkedin_post")))
         keys[i] = ["H"] + [f"S{n}" for n in range(1, len(report) + 1)] + (["C"] if s.get("cover") else []) + (["W"] if s.get("so_what") else [])
         also = "".join(f"\n- {r['outlet']}: {r['title']}. {r.get('summary', '')[:SUMMARY_CAP]}" for r in s.get("reports") or [])
-        out.append(f"id: {i}\nSOURCES:\n- {s.get('source', '')}: {s.get('title', '')}. {s.get('summary', '')[:SUMMARY_CAP]}{also}\n"
-                   f"CLAIMS:\nH: {s.get('headline', '')}" + (f"\nC: {s['cover']}" if s.get("cover") else "") + f"\nDEK: {s.get('dek', '')}\nREPORT: {' '.join(report)}"
+        out.append(f"id: {i}\nSOURCES:\n- {s.get('source', '')}: {s.get('title', '')}. {s.get('summary', '')[:SUMMARY_CAP]}{also}"
+                   + "".join(f"\n- {o or 'newsroom'}, article text: {t}" for o, _u, t in article_pages(s))
+                   + f"\nCLAIMS:\nH: {s.get('headline', '')}" + (f"\nC: {s['cover']}" if s.get("cover") else "") + f"\nDEK: {s.get('dek', '')}\nREPORT: {' '.join(report)}"
                    + "".join(f"\nS{n}: {x}" for n, x in enumerate(report, 1))
                    + (f"\nW: {s['so_what']}" if s.get("so_what") else ""))
     return "\n\n".join(out), keys
@@ -1455,6 +1473,7 @@ VERBATIM_WORDS = 8     # a run this long, word for word from a source, is copied
                        # measured 2026-11-28 it would hold 55% of the stories that post today, so it waits for the owner's decision
 HEADLINE_EXACT = True  # a headline equal to a source headline, ignoring case, punctuation and small words, is the newsroom's: rejected
 HEADLINE_RUN = 0       # 6 would reject a headline equal to or sharing a 6-word run with a source headline (measured: holds 36% of today's postable stories); 0 is off
+HEADLINE_FULLTEXT_RUN = 7  # a headline sharing this many consecutive words with the article text is copied (2 Dec 2026, WP14: starting value, no model run yet to tune it)
 QUOTE_WORDS = 15       # the longest statement the post may quote, once
 QUOTE = re.compile(r"[\"“]([^\"”]{1,500})[\"”]")
 MAX_REPORT = 600       # dek and report together: what the detail slide can set without shrinking past 38 px
@@ -1501,7 +1520,11 @@ def headline_copied(story, headline):
     mine = _core(headline)
     if HEADLINE_EXACT and mine and any(mine == _core(t) for t in titles):
         return mine
-    return copied_run(headline, " . ".join(titles), HEADLINE_RUN) if HEADLINE_RUN else ""
+    if HEADLINE_RUN and copied_run(headline, " . ".join(titles), HEADLINE_RUN):
+        return copied_run(headline, " . ".join(titles), HEADLINE_RUN)
+    # the fetched article text (fulltext.py): a headline is the newsroom's own wording, whatever page it sits on
+    pages = article_pages(story)
+    return copied_run(headline, " . ".join(t for _o, _u, t in pages), HEADLINE_FULLTEXT_RUN) if pages else ""
 
 
 def strip_copied(story, c):
