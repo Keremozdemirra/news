@@ -5377,8 +5377,11 @@ def _redrawable(p):
     The slot fill may queue it: restyle redraws it, under the current visual gate, before the send, and puts it back on the
     site when the redraw fails, so the old look never goes out. Without this, the 2 Dec 2026 cover change left the slot fill
     with no candidate at all (2 of 49 fresh posts drawn in the new system) and the 20:00 Instagram slot passed empty."""
-    from .restyle import NOT_REDRAWABLE
-    return bool(p.get("photo_file")) and (p.get("layout") or "photo") not in NOT_REDRAWABLE
+    from .restyle import MAX_TRIES, NOT_REDRAWABLE
+    # restyle draws over the post's own card.jpg; a site-only post often has none (2026-12-02-1313-1 went back to the site
+    # for that at 20:30), and one that failed MAX_TRIES times is not taken again
+    return (bool(p.get("photo_file")) and (p.get("layout") or "photo") not in NOT_REDRAWABLE
+            and (MEDIA / p["id"] / "card.jpg").exists() and int(p.get("restyle_tries") or 0) < MAX_TRIES)
 
 
 def feed_fill_candidates(strict_subject=True, rows=None):

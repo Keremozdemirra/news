@@ -34,10 +34,15 @@ class WriterDown(unittest.TestCase):
 class FillRedraw(unittest.TestCase):
     """2 Dec 2026: after the cover change the slot fill had no candidate and the 20:00 Instagram slot passed empty."""
     def test_a_single_photo_card_can_be_redrawn_and_a_pair_cannot(self):
-        self.assertTrue(desk._redrawable({"photo_file": "a.jpg", "layout": "photo"}))
-        self.assertTrue(desk._redrawable({"photo_file": "a.jpg"}))
-        self.assertFalse(desk._redrawable({"photo_file": "a.jpg", "layout": "split"}))
-        self.assertFalse(desk._redrawable({"layout": "photo"}))
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(desk, "MEDIA", Path(d)):
+            (Path(d) / "p").mkdir()
+            (Path(d) / "p" / "card.jpg").write_bytes(b"x")
+            self.assertTrue(desk._redrawable({"id": "p", "photo_file": "a.jpg", "layout": "photo"}))
+            self.assertTrue(desk._redrawable({"id": "p", "photo_file": "a.jpg"}))
+            self.assertFalse(desk._redrawable({"id": "p", "photo_file": "a.jpg", "layout": "split"}))
+            self.assertFalse(desk._redrawable({"id": "p", "layout": "photo"}))
+            self.assertFalse(desk._redrawable({"id": "p", "photo_file": "a.jpg", "restyle_tries": 2}))
+            self.assertFalse(desk._redrawable({"id": "q", "photo_file": "a.jpg"}))  # no card.jpg to draw over
 
     def test_a_failed_redraw_puts_a_filled_post_back_on_the_site(self):
         import json
