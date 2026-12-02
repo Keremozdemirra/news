@@ -1,6 +1,6 @@
 {
  "since": {
-  "wf-ci": "2026-12-02T19:05:05+00:00",
+  "wf-webcheck": "2026-12-02T20:02:06+00:00",
   "missed-instagram-slot": "2026-12-02T17:04:56+00:00",
   "strong-story-held": "2026-12-02T18:40:33+00:00",
   "token-instagram-insights": "2026-12-02T15:20:42+00:00"
@@ -13,9 +13,9 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46948020541)). The desk keeps running that code.",
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46951385294)).",
   "missed-instagram-slot": "Instagram feed slots 07:00, 10:00, 12:00, 14:00 UTC passed with no feed post.",
-  "strong-story-held": "5 strong stories are held and nothing on the story is out: 2026-12-02-0750-1 (9.6) 'Gold Fields raises the cash part of its bid for Northern Star Resource': copy check: no report under the dek; site page held back: empty body; 2026-12-02-1046-2 (9.6) 'Supreme Court hears arguments in two cases on AR-15-style rifle bans': visual gate: detail slide: empty band 28% of the canvas deep; 2026-12-02-1516-1 (9.5) \"ECB's Philip R. Lane compares euro yield curve in 2026 with 2019\": copy check: no report under the dek; site page held back: empty body; photo file names Frankfurt, which the story does not name; and 2 more.",
+  "strong-story-held": "7 strong stories are held and nothing on the story is out: 2026-12-02-1829-4 (9.6) 'UK Parliament bans smart glasses and other recording wearables from De': site page held back: empty body; 2026-12-02-0750-1 (9.6) 'Gold Fields raises the cash part of its bid for Northern Star Resource': copy check: no report under the dek; site page held back: empty body; 2026-12-02-1046-2 (9.6) 'Supreme Court hears arguments in two cases on AR-15-style rifle bans': visual gate: detail slide: empty band 28% of the canvas deep; and 4 more.",
   "token-instagram-insights": "Instagram insights are refused since 2 Dec 17:41 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data."
  }
 }

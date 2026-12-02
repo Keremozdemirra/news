@@ -134,5 +134,23 @@
  "reaudit_gate": 6,
  "gate_version": 3,
  "reaudited": "2026-12-02T17:53:02+00:00",
- "published": "2026-12-02T17:53:02+00:00"
+ "published": "2026-12-02T17:53:02+00:00",
+ "platforms": {
+  "threads": {
+   "id": "18107215736537363",
+   "url": "https://www.threads.com/@boardread/post/DgdXQbziReV",
+   "at": "2026-12-02T20:01:46+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18123114217974844"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3pkijernl24",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3pkijernl24",
+   "at": "2026-12-02T20:01:48+00:00",
+   "format": "image",
+   "alt": "Cybersecurity firms turn away hack victims as AI-driven breaches rise"
+  }
+ }
 }
