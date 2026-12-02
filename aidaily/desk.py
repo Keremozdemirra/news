@@ -41,6 +41,32 @@ MEDIA = HERE / "media"
 def now():
     return datetime.now(timezone.utc)
 
+# When the writer is down (the account's model limit is used up, or the CLI fails), no new post arrives and every
+# channel would go silent until it is back. Owner, 2 Dec 2026: the pages must stay active even then. So once the newest
+# post is WRITER_DOWN_HOURS old, the age gates widen to BACKLOG_HOURS and the slots fill from the stock already written
+# and audited, freshest first. Nothing else changes: every gate a post must pass still applies.
+WRITER_DOWN_HOURS = 6
+BACKLOG_HOURS = 96
+
+
+def newest_post_age_hours():
+    """Hours since the newest queue id (YYYY-MM-DD-HHMM-n, UTC), or None with an empty queue."""
+    best = None
+    for d in QUEUE.glob("20??-??-??-????-*"):
+        m = re.match(r"(\d{4})-(\d\d)-(\d\d)-(\d\d)(\d\d)-", d.name)
+        if m:
+            t = datetime(*map(int, m.groups()), tzinfo=timezone.utc)
+            best = t if best is None or t > best else best
+    return None if best is None else (now() - best).total_seconds() / 3600
+
+
+def publish_age_hours():
+    """max_publish_age_hours, or BACKLOG_HOURS while the writer is down (see above)."""
+    age = newest_post_age_hours()
+    base = CONFIG["max_publish_age_hours"]
+    return max(base, BACKLOG_HOURS) if age is not None and age >= WRITER_DOWN_HOURS else base
+
+
 
 def _post_day(post):
     """The day a post's figures must be recent against: its creation time, else now."""
@@ -3819,7 +3845,7 @@ def lane_fallback(post, name):
             or (post.get("score") or 0) < cfg.get("min_score", 9.0)):
         return False
     lane = (CONFIG.get("platform_topics") or {}).get(name) or []
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     floor = (CONFIG.get("platform_min_score") or {}).get(name, 0)
     for p, _ in posts():
         if (p.get("topic") in lane and p.get("status") in ("web", "queued", "published") and p.get("kind") not in NO_CROSSPOST
@@ -4269,7 +4295,7 @@ def retry_unchecked(factories=None):
     are offered to those platforms again, a few per run, while they are still fresh. Web-tier posts get the same
     through web_social. Returns how many posts were offered."""
     from . import platforms
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     n = 0
     for post, path in posts():
         if n >= RETRY_PER_RUN:
@@ -4345,7 +4371,7 @@ def web_social(factories=None):
     if not names:
         return 0
     web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and social_allowed(p)]
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     gap = timedelta(minutes=CONFIG.get("social_spacing_minutes", 0))
     quiet = now().hour in set(insights.learned_value("quiet_hours", []))
     sent = 0
@@ -4387,7 +4413,7 @@ def nothing_sent_report(names, before):
     # a `t` taken before always said "between spacing" on a live clock and the report never printed in CI (a frozen test
     # clock and a local replay hid it)
     t, out = now(), {}
-    fresh = t - timedelta(hours=CONFIG["max_publish_age_hours"])
+    fresh = t - timedelta(hours=publish_age_hours())
     day = t - timedelta(hours=24)
     pool = [p for p, _ in posts() if p.get("status") in ("web", "published") and p.get("kind") not in NO_CROSSPOST
             and social_allowed(p) and (_stamp(p.get("published", "")) or day) > day]
@@ -4400,7 +4426,7 @@ def nothing_sent_report(names, before):
             if _slot_done(p, name):
                 why["already sent there"] += 1
             elif (_stamp(p.get("published", "")) or fresh) <= fresh:
-                why[f"older than {CONFIG['max_publish_age_hours']} hours"] += 1
+                why[f"older than {publish_age_hours()} hours"] += 1
             elif skip := platform_skip(p, name):
                 why[next((label for word, label in SKIP_WORDS if word in skip), skip[:40])] += 1
             elif name == "facebook" and platforms.facebook_skip(p):
@@ -4476,7 +4502,7 @@ def mirror_social(factories=None):
     if not CONFIG.get("mirror_delay_minutes"):
         return 0
     from . import platforms
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     rows = sorted(((p, path) for p, path in posts() if p.get("status") == "published" and p.get("kind") not in NO_CROSSPOST
                    and p.get("tier") != "web" and social_allowed(p) and (_stamp(p.get("published", "")) or cut) > cut),
                   key=lambda r: r[0]["published"])
@@ -4506,7 +4532,7 @@ def mirror_social(factories=None):
 def _lead_candidates():
     """Queued feed posts that are due, fresh, above the social floor, audit-clean, not vetoed and allowed on social:
     best first (highest score, then the newer story)."""
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     rows = []
     for post, path in posts():
         if (post.get("status") != "queued" or post.get("kind") in NO_CROSSPOST or not social_allowed(post)
@@ -4662,7 +4688,7 @@ def expire_stale():
     They drop to the web tier, so the story still reaches the site and Bluesky/Threads. A post with a send
     marker may already be on Instagram, so it is only marked expired and a person looks."""
     expire_stale_stories()
-    cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    cut = now() - timedelta(hours=publish_age_hours())
     for post, path in posts():
         if post.get("status") != "queued" or post.get("kind") == "story":
             continue
@@ -4679,7 +4705,7 @@ def expire_stale():
                 # led the brief dated today (2026-11-27)
                 post.update(status="web", tier="web", published=post["created"], story="", web_at=now().isoformat(timespec="seconds"))
             _save(path, post)
-            print(f"{post['id']}: older than {CONFIG['max_publish_age_hours']}h, {post['status']}")
+            print(f"{post['id']}: older than {publish_age_hours()}h, {post['status']}")
             _close_if_done(post.get("issue"))
 
 
@@ -4904,7 +4930,7 @@ def fill_feed_slot(dry=False, strict_subject=True):
     # a story written in the last max_publish_age_hours goes before one released late from a hold, whatever their scores:
     # on 2 Dec 2026 a 13-hour-old story with "1 Dec" on its card stood first in line for the 12:00 slot. The late one
     # still takes the slot when nothing fresh is there (a strong story wrongly held is not lost).
-    fresh_from = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    fresh_from = now() - timedelta(hours=publish_age_hours())
     post, path = max(rows, key=lambda r: ((_stamp(r[0].get("created", "")) or now()) > fresh_from, r[0].get("score") or 0,
                                            r[0].get("published", "")))
     if dry:

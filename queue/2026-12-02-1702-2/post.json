@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-02-1702-2",
+ "batch": "2026-12-02-1702",
+ "n": 2,
+ "created": "2026-12-02T17:02:16+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 5,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ora raises $75 million to adapt websites for AI agents\n\nThe $75 million spans the seed round and the Series A, at a post-money valuation of $435 million, TechCrunch reported. Entrepreneurs and investors Andrew Ng and Marc Benioff backed the rounds.\n\nReported by SiliconANGLE; TechCrunch.\n\nSend this on if you run a website or invest in AI startups.\n\n#ora\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+  "https://www.techmeme.com/261202/p18#a261202p18"
+ ],
+ "headlines": [
+  "Ora raises $75 million to adapt websites for AI agents"
+ ],
+ "share_for": "if you run a website or invest in AI startups",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.455,
+ "figure": "$75M",
+ "company": "Ora",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "server rack",
+ "orgs": [
+  "Ora",
+  "Sequoia",
+  "Index Ventures"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The $75 million spans the seed round and the Series A, at a post-money valuation of $435 million, TechCrunch reported.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ora emerged from stealth. Entrepreneurs and investors Andrew Ng and Marc Benioff backed the rounds. Silicon Valley is racing to build more capable AI agents that complete tasks on users' behalf.",
+ "supported": "6960f93a2fab",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-02T13:00:00+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-02T16:50:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 11,
+    "s": "$75 million",
+    "quote": "… artificial intelligence agents, launched today with $75 million in funding across a …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "$75 million",
+    "quote": "… artificial intelligence agents, launched today with $75 million in funding across a …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Ora raises $75 million to adapt websites for AI agents",
+  "figure": "$75 million",
+  "rows": [
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+    "span": "launched today with $75 million in funding across a seed round led",
+    "figure": "$75 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://www.techmeme.com/261202/p18#a261202p18",
+    "span": "emerges from stealth with $75M across seed and Series A at a",
+    "figure": "$75 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
+  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T17:02:16+00:00",
+ "story": ""
+}

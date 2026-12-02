@@ -132,5 +132,19 @@
  },
  "status": "web",
  "published": "2026-12-02T13:13:16+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3palco7ga2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3palco7ga2i",
+   "at": "2026-12-02T17:04:25+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "94",
+   "url": "https://t.me/boardread/94",
+   "at": "2026-12-02T17:04:28+00:00",
+   "format": "photo"
+  }
+ }
 }

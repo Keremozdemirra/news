@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-02-1625-1",
+ "batch": "2026-12-02-1625",
+ "n": 1,
+ "created": "2026-12-02T16:25:05+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+   "credit": "Photo: LPS.1, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "LPS.1",
+    "licence": "CC0",
+    "file": "Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Facebook_Headquarters_1_Hacker_Way_Menlo_Park.jpg",
+    "title": "Facebook Headquarters 1 Hacker Way Menlo Park",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 5,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Meta bars unlabeled realistic AI content from recommendations\n\nMeta is widening its AI labeling requirements on Instagram and Facebook so that they now cover photorealistic images. Meta says AI imagery that could pass for an authentic photo must carry a disclosure.\n\nReported by TechCrunch; The Verge.\n\nSend this on if you post content on Instagram or Facebook.\n\n#meta\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+ ],
+ "headlines": [
+  "Meta bars unlabeled realistic AI content from recommendations"
+ ],
+ "cover": "Meta bars unlabeled realistic AI from recommendations",
+ "share_for": "if you post content on Instagram or Facebook",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+ "score": 9.112,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Instagram smartphone app",
+ "orgs": [
+  "Meta",
+  "Instagram",
+  "Facebook"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Meta"
+ ],
+ "dek": "Meta is widening its AI labeling requirements on Instagram and Facebook so that they now cover photorealistic images.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Meta says AI imagery that could pass for an authentic photo must carry a disclosure.",
+ "supported": "b18244c7bb9f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "The Verge"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-02T15:55:09+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-02T16:00:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+ ],
+ "credit": "Photo: LPS.1, CC0, via Wikimedia Commons",
+ "credit_file": "Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+ "logo_meta": [
+  {
+   "name": "Meta",
+   "file": "Meta Platforms Inc. logo.svg",
+   "licence": "Public domain",
+   "creator": "Meta Platforms",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg",
+   "retrieved": "2026-12-02"
+  }
+ ],
+ "photo_meta": {
+  "creator": "LPS.1",
+  "licence": "CC0",
+  "file": "Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Facebook_Headquarters_1_Hacker_Way_Menlo_Park.jpg",
+  "title": "Facebook Headquarters 1 Hacker Way Menlo Park",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo file names Facebook, which the story does not name",
+  "photo 'Facebook Headquarters 1 Hacker Way Menlo Park.jpg' does not name the company the story is about"
+ ],
+ "reaudits": 3
+}

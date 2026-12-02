@@ -911,6 +911,42 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T16:24:16+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T16:25:11+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:00:19+00:00",
+   "checked": 11,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:02:38+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:34:46+00:00",
+   "checked": 8,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:37:11+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2032,6 +2068,87 @@
    "why": "drops 'first since 2021' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-02T15:50:13+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-jensen-huang-arrives-at-gtc-plans-to-speak-at-event",
+   "headline": "Nvidia CEO Jensen Huang takes the stage at GTC in Washington",
+   "claim": "C",
+   "text": "Nvidia CEO Jensen Huang takes the stage at GTC",
+   "why": "drops 'in Washington' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261202/p24#a261202p24",
+   "headline": "Jeff Dean's Discovery Loop raises $1.2 billion seed round",
+   "claim": "C",
+   "text": "Jeff Dean's Discovery Loop raises $1.2 billion",
+   "why": "drops 'seed round' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
+   "headline": "Analysts say deal-conscious shoppers split retail winners from laggards",
+   "claim": "C",
+   "text": "Analysts say shoppers split retail winners and laggards",
+   "why": "drops 'deal-conscious' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+   "headline": "Parents file a class action suit",
+   "claim": "C",
+   "text": "Parents file class action over Google AI in schools",
+   "why": "adds 'over Google AI in schools', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/nigeria-lawmakers-launch-probe-chinese-retailers-over-threat-local-trade-jobs-6599906",
+   "headline": "Nigerian lawmakers open probe of Chinese retailers over local trade, jobs",
+   "claim": "C",
+   "text": "Nigerian lawmakers probe Chinese retailers over jobs",
+   "why": "drops 'local trade' scope from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html",
+   "headline": "Supreme Court justices may weigh old bans on dangerous weapons in AR-15 case",
+   "claim": "C",
+   "text": "Justices may weigh old bans on dangerous weapons",
+   "why": "drops 'AR-15 case' scope from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/dangote-refinery-q3-export-earnings-rise-104-to-n7-8trn-on-increased-output/",
+   "headline": "Dangote Refinery's third-quarter export earnings rise 104% to N7.8 trillion",
+   "claim": "C",
+   "text": "Dangote Refinery export earnings rise 104%",
+   "why": "drops 'third-quarter' period and N7.8trn figure",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:00:19+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
+   "headline": "US Senate unanimously passes bill to force release of more Epstein files",
+   "claim": "C",
+   "text": "Senate unanimously votes to release more Epstein files",
+   "why": "Cover says Senate releases files; bill forces DOJ to release",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:34:46+00:00"
+  },
+  {
+   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+   "headline": "Many deepfake nude apps stay available in Europe despite ban",
+   "claim": "C",
+   "text": "Many deepfake nude apps remain available despite ban",
+   "why": "Drops 'in Europe', broadening the scope of the ban",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:34:46+00:00"
   }
  ]
 }
