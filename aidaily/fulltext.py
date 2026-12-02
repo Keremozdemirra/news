@@ -9,7 +9,9 @@ the desk may read the publicly readable page of an article, and only under these
      with no record, or one whose reservation could not be read, counts as reserved here, whatever tdm.reserved_domains()
      says. A public-sector source (tdm.is_official, when tdm.py has it) may be read when its status was unreadable.
   2. robots.txt of the host must allow the desk's user agent for the path; a robots.txt that cannot be read (401, 403, 5xx,
-     no answer) forbids. X-Robots-Tag and meta robots values noai, noimageai and tdm-reservation, and the tdm-reservation
+     no answer) forbids. It is read by Robots below, not by urllib.robotparser (which, before Python 3.14, ignores * and $
+     in paths and which the CI runner's 3.12 would use). A group that disallows the path to an AI crawler (AI_AGENTS, which
+     include Anthropic's, since the text goes to Claude) or a Content-Signal of ai-input=no is a reservation: the page is not read. X-Robots-Tag and meta robots values noai, noimageai and tdm-reservation, and the tdm-reservation
      header and meta tag (tdm.from_page), reserve the page: its text is dropped.
   3. One plain GET with the honest feed User-Agent: no cookies, no JavaScript, no login, no spoofed headers. Redirects are
      followed by hand and every hop must itself pass 1 and 2. A timeout, a byte cap, text/html only. A page that shows a
@@ -34,8 +36,7 @@ from datetime import timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 from statistics import median
-from urllib import robotparser
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 
 from . import desk, feeds, tdm
 
@@ -50,6 +51,9 @@ HOST_DELAY = 3.0
 MAX_CRAWL_DELAY = 10.0
 ROBOTS_GAP = 1.0
 DEADLINE = 150.0         # seconds of fetching per run
+READ_SECONDS = 30.0      # wall clock for one page: the socket timeout bounds one wait, not a server that drips bytes
+STALE_DAYS = 21          # a tdm.json record older than this (three RECHECK_DAYS) no longer proves "not reserved"
+RETRY_HOURS = 24         # a URL that failed is not asked again for this long, across runs and the half-hourly workflow
 MAX_REDIRECTS = 3
 CACHE_TTL_H = 48
 KEEP_DAYS = 14
@@ -202,8 +206,9 @@ def _record(d, state):
     return None
 
 
-def eligibility(url, state=None):
-    """("", ) when the publisher's page may be read, else the reason: "reserved", "unknown" (no record or not readable) or "scheme"."""
+def eligibility(url, state=None, now=None):
+    """("", ) when the publisher's page may be read, else the reason: "reserved", "unknown" (no record, not readable or a
+    record too old to trust) or "scheme". A reservation never ages out; a "not reserved" finding does (STALE_DAYS)."""
     if urlsplit(url or "").scheme not in ("http", "https"):
         return "scheme"
     state = tdm.load() if state is None else state
@@ -216,7 +221,10 @@ def eligibility(url, state=None):
         return "" if official else "unknown"
     if rec.get("reserved"):
         return "reserved"
-    if rec.get("readable") is True or official:
+    if official:
+        return ""
+    checked = desk._stamp(rec.get("checked", ""))
+    if rec.get("readable") is True and checked and (now or desk.now()) - checked <= timedelta(days=STALE_DAYS):
         return ""
     return "unknown"
 
@@ -226,18 +234,119 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def http_get(url, timeout=TIMEOUT, limit=MAX_BYTES):
+def _headers(msg):
+    """A header block as {name: value}. A repeated header keeps every value, joined by ", ": servers send one X-Robots-Tag
+    per bot, and dict(msg.items()) kept only the last, so an earlier "noai" was lost (review, 2 Dec 2026)."""
+    out = {}
+    for k, v in (msg.items() if msg is not None else []):
+        out[k] = f"{out[k]}, {v}" if k in out else v
+    return out
+
+
+def http_get(url, timeout=TIMEOUT, limit=MAX_BYTES, total=READ_SECONDS):
     """(status, headers, body bytes, content type) of one GET. No cookies (no processor), no redirects, nothing but the
-    User-Agent and Accept headers. (0, {}, b"", "") when nothing answered."""
+    User-Agent and Accept headers. (0, {}, b"", "") when nothing answered or the body took longer than `total` seconds."""
     req = urllib.request.Request(url, headers={"User-Agent": feeds.UA, "Accept": "text/html,application/xhtml+xml;q=0.9"})
     opener = urllib.request.build_opener(NoRedirect, urllib.request.HTTPSHandler(context=feeds.CTX))
+    end = time.monotonic() + total
     try:
         with opener.open(req, timeout=timeout) as r:
-            return r.status, dict(r.headers.items()), r.read(limit), r.headers.get("Content-Type", "")
+            body = bytearray()
+            while len(body) < limit:
+                chunk = r.read1(min(65536, limit - len(body)))
+                if not chunk:
+                    break
+                body += chunk
+                if time.monotonic() > end:
+                    return 0, {}, b"", ""
+            return r.status, _headers(r.headers), bytes(body), r.headers.get("Content-Type", "")
     except urllib.error.HTTPError as e:
-        return e.code, dict(e.headers.items()) if e.headers else {}, b"", ""
+        return e.code, _headers(e.headers), b"", ""
     except Exception:  # noqa: BLE001
         return 0, {}, b"", ""
+
+
+# AI crawlers whose robots.txt group, when it disallows the path, reserves the page against AI use. Anthropic's come first:
+# the text goes to Claude, so a publisher that told ClaudeBot or anthropic-ai to stay out has said no to this use (review
+# 2 Dec 2026: bbc.co.uk, npr.org, techcrunch.com, theguardian.com and arstechnica.com all do, and were measured readable).
+AI_AGENTS = ("anthropic-ai", "claudebot", "claude-web", "claude-user", "claude-searchbot", "gptbot", "chatgpt-user", "oai-searchbot",
+             "ccbot", "google-extended", "perplexitybot", "bytespider", "cohere-ai")
+
+
+class Robots:
+    """robots.txt as RFC 9309 reads it: the group for the product token (else *), the longest matching rule wins, Allow wins a
+    tie, * and $ work in paths. Written here because urllib.robotparser does not do wildcards before Python 3.14."""
+
+    def __init__(self, lines):
+        self.groups = []   # {"agents": [lowercase tokens], "rules": [(allow, pattern)], "delay": float or None, "signals": {}}
+        cur, open_group = None, False
+        for raw in lines:
+            line = raw.split("#", 1)[0].strip()
+            if ":" not in line:
+                continue
+            field, value = (x.strip() for x in line.split(":", 1))
+            field = field.lower()
+            if field == "user-agent":
+                if cur is None or not open_group:
+                    cur = {"agents": [], "rules": [], "delay": None, "signals": {}}
+                    self.groups.append(cur)
+                cur["agents"].append(value.lower())
+                open_group = True
+                continue
+            if cur is None:
+                continue
+            open_group = False
+            if field in ("allow", "disallow"):
+                if value:
+                    cur["rules"].append((field == "allow", value))
+            elif field == "crawl-delay":
+                try:
+                    cur["delay"] = float(value)
+                except ValueError:
+                    pass
+            elif field == "content-signal":
+                for part in value.split(","):
+                    k, _, v = part.partition("=")
+                    if v.strip():
+                        cur["signals"][k.strip().lower()] = v.strip().lower()
+
+    def _groups(self, agent, star=True):
+        product = agent.split("/")[0].strip().lower()
+        own = [g for g in self.groups if any(a and a != "*" and a in product for a in g["agents"])]
+        return own or ([g for g in self.groups if "*" in g["agents"]] if star else [])
+
+    @staticmethod
+    def _match(pattern, target):
+        end = pattern.endswith("$")
+        rx = ".*".join(re.escape(x) for x in (pattern[:-1] if end else pattern).split("*"))
+        return re.match(rx + (r"\Z" if end else ""), target) is not None
+
+    def can_fetch(self, agent, url, star=True):
+        sp = urlsplit(url)
+        target = unquote((sp.path or "/") + (f"?{sp.query}" if sp.query else ""))
+        best = None   # (length, allow)
+        for g in self._groups(agent, star):
+            for allow, pat in g["rules"]:
+                if self._match(unquote(pat), target) and (best is None or (len(pat), allow) > best):
+                    best = (len(pat), allow)
+        return best is None or best[1]
+
+    def ai_disallowed(self, url):
+        """The AI crawler robots.txt shuts out of this path, or "". Only a group written for that crawler counts (the * group
+        is the desk's own rule); a Content-Signal of ai-input=no in the desk's or the * group counts too."""
+        for name in AI_AGENTS:
+            if any(name in g["agents"] for g in self.groups) and not self.can_fetch(name, url, star=False):
+                return name
+        for g in self._groups(feeds.UA):
+            if g["signals"].get("ai-input") == "no":
+                return "content-signal"
+        return ""
+
+    def crawl_delay(self, agent):
+        for g in self._groups(agent):
+            if g["delay"] is not None:
+                return g["delay"]
+        return None
 
 
 class Session:
@@ -266,25 +375,39 @@ class Session:
             self.wait(s.netloc)
             status, _h, body, _c = self.get(f"{key}/robots.txt", TIMEOUT, 500_000)
             self.last[s.netloc] = self.clock() - (HOST_DELAY - ROBOTS_GAP)  # the page follows robots.txt after ROBOTS_GAP seconds
-            rp = robotparser.RobotFileParser()
             if status == 200:
-                rp.parse(body.decode("utf-8", "replace").splitlines())
-                self.robots[key] = rp
+                self.robots[key] = Robots(body.decode("utf-8", "replace").splitlines())
             elif status in (404, 410):
-                rp.parse([])
-                self.robots[key] = rp
+                self.robots[key] = Robots([])
             else:
                 self.robots[key] = None
         return self.robots[key]
 
-    def allowed(self, url):
+    def verdict(self, url):
+        """"" when robots.txt lets the desk read the path, "robots" when it does not (or cannot be read), "reserved-robots-ai"
+        when it shuts an AI crawler out of the path or signals ai-input=no."""
         rp = self.rules(url)
-        return bool(rp and rp.can_fetch(feeds.UA, url))
+        if rp is None or not rp.can_fetch(feeds.UA, url):
+            return "robots"
+        return "reserved-robots-ai" if rp.ai_disallowed(url) else ""
+
+    def allowed(self, url):
+        return self.verdict(url) == ""
 
     def delay(self, url):
         rp = self.robots.get(f"{urlsplit(url).scheme}://{urlsplit(url).netloc}")
         got = rp.crawl_delay(feeds.UA) if rp else None
         return min(max(float(got), HOST_DELAY), MAX_CRAWL_DELAY) if got else HOST_DELAY
+
+
+def decode(body, ctype):
+    """The page as text in the charset it declares (header, then a meta tag in the first 2 kB), utf-8 when none or unknown."""
+    m = re.search(r"charset=([\w.:-]+)", ctype or "", re.I) or re.search(rb"<meta[^>]+charset=[\"']?([\w.:-]+)", body[:2048], re.I)
+    name = m.group(1) if m and isinstance(m.group(1), str) else (m.group(1).decode("ascii", "ignore") if m else "utf-8")
+    try:
+        return body.decode(name, "replace")
+    except LookupError:
+        return body.decode("utf-8", "replace")
 
 
 def read(url, s):
@@ -306,8 +429,9 @@ def _read(url, s):
             return ("not-eligible-" + why) if hop == url else "redirect-away", ""
         if host in s.blocked:
             return "backoff", ""
-        if not s.allowed(hop):
-            return "robots", ""
+        why = s.verdict(hop)
+        if why:
+            return why, ""
         s.wait(host, s.delay(hop))
         s.fetches += 1
         status, headers, body, ctype = s.get(hop, TIMEOUT, MAX_BYTES)
@@ -327,7 +451,7 @@ def _read(url, s):
         return "redirect-limit", ""
     if "html" not in (ctype or "").lower():
         return "not-html", ""
-    html_text = body.decode("utf-8", "replace")
+    html_text = decode(body, ctype)
     paragraphs, metas = extract(html_text)
     how = ai_reserved(headers, metas)
     if how:
@@ -381,16 +505,17 @@ def urls_of(story):
 
 
 def pages_for(story):
-    """[(outlet, url, text)] read for this story, lead first, within MAX_WORDS_STORY words. Empty when the switch is off."""
+    """[(outlet, url, text)] read for this story, lead first, within MAX_WORDS_STORY words. Empty when the switch is off. A
+    cached text is shown only while its publisher is still eligible: the files outlive the run that made them by CACHE_TTL_H."""
     from . import copy
     if not copy.switch("fulltext"):
         return []
     outlets = {story.get("url", ""): story.get("source", "")}
     outlets.update({r.get("url", ""): r.get("outlet", "") for r in story.get("reports") or []})
-    out, left = [], MAX_WORDS_STORY
+    out, left, state = [], MAX_WORDS_STORY, tdm.load()
     for u in urls_of(story):
         t = cached(u)
-        if not t or left <= 0:
+        if not t or left <= 0 or eligibility(u, state):
             continue
         t = cap_words(t.split("\n"), left)
         left -= len(t.split())
@@ -411,13 +536,26 @@ def gather(stories, session=None, t=None, log=print):
         return {}
     global SESSION
     try:
-        s = session or Session(state=tdm.load())
+        # one Session per process: prepare, the sport lane and the business lane each call gather, and a Session per call
+        # restarted the host delay, the robots cache, the page cap and the deadline (review, 2 Dec 2026)
+        s = session or SESSION or Session(state=tdm.load())
         SESSION = s
         t = t or desk.now()
         rows, counts = [], {}
+        prior = desk._load(path(), {"urls": {}}).get("urls") or {}
         for story in stories:
             for u in urls_of(story):
                 if u in s.results:
+                    continue
+                if cached(u):
+                    s.results[u] = ("cached", "")
+                    counts["cached"] = counts.get("cached", 0) + 1
+                    continue
+                before = prior.get(_key(u)) or {}
+                seen = desk._stamp(before.get("at", ""))
+                if before.get("outcome") not in (None, "ok", "cap") and seen and t - seen < timedelta(hours=RETRY_HOURS):
+                    s.results[u] = ("recent-" + before["outcome"], "")
+                    counts["recent-failure"] = counts.get("recent-failure", 0) + 1
                     continue
                 outcome, text = read(u, s)
                 counts[outcome] = counts.get(outcome, 0) + 1

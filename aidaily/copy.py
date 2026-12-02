@@ -921,6 +921,8 @@ def share_problems(story, text):
         out.append("a number")
     if re.search(r"\bcolleague|\bcovers?\b|\bsend\b|\bshare\b", text, re.I):
         out.append("template wording")
+    if article_copied(text, story):
+        out.append("repeats the article text")
     src = _fold(source_text(story)).lower()
     for w in re.findall(r"(?<!^)(?<![.!?]\s)\b[A-Z][A-Za-z0-9&'\u2019-]+", text):
         if re.sub(r"['\u2019]s$", "", _fold(w).lower()) not in src:
@@ -965,6 +967,8 @@ def check_so_what(story, copy, text):
             problems.append("repeats the headline, dek or a sentence of the story")
         elif len(mine & _stems(" ".join(units))) / len(mine) >= SO_WHAT_UNION:
             problems.append("repeats the story")
+    if article_copied(text, story):
+        problems.append("repeats the article text")
     if not GROUP.search(text):
         problems.append("names no affected group")
     if mine and len(mine & _stems(src_text)) / len(mine) < SO_WHAT_ANCHOR:
@@ -1061,7 +1065,27 @@ def article_pages(story):
         return []
 
 
-ARTICLE_RULE = "article text (facts only; say them in your own words, never repeat a run of seven words or a figure it does not hold)"
+ARTICLE_RULE = "article text (facts only; say them in your own words, never repeat a run of six words or a figure it does not hold)"
+
+
+def article_copied(sentence, story, text=None):
+    """True when the sentence repeats the fetched article text: a FULLTEXT_RUN-word run, or FULLTEXT_DENSE_SHARE of a sentence of
+    FULLTEXT_DENSE_MIN words or more made of 4-word runs taken from it (a copy with every 5th word swapped). Quotations are
+    judged apart, as in copied_run. Never returns the words: a caller's message may reach the public log."""
+    text = " . ".join(t for _o, _u, t in article_pages(story)) if text is None else text
+    if not text or not isinstance(sentence, str):
+        return False
+    if copied_run(sentence, text, FULLTEXT_RUN):
+        return True
+    words, src, k = _words(QUOTE.sub(" ", sentence)), _words(text), FULLTEXT_DENSE_GRAM
+    if len(words) < FULLTEXT_DENSE_MIN:
+        return False
+    grams = {tuple(src[i:i + k]) for i in range(len(src) - k + 1)}
+    covered = set()
+    for i in range(len(words) - k + 1):
+        if tuple(words[i:i + k]) in grams:
+            covered.update(range(i, i + k))
+    return len(covered) >= FULLTEXT_DENSE_SHARE * len(words)
 
 
 SUMMARY_CAP = 600  # what the feeds keep (feeds.clean); the writer used to see only 500 and 400 of it
@@ -1473,7 +1497,12 @@ VERBATIM_WORDS = 8     # a run this long, word for word from a source, is copied
                        # measured 2026-11-28 it would hold 55% of the stories that post today, so it waits for the owner's decision
 HEADLINE_EXACT = True  # a headline equal to a source headline, ignoring case, punctuation and small words, is the newsroom's: rejected
 HEADLINE_RUN = 0       # 6 would reject a headline equal to or sharing a 6-word run with a source headline (measured: holds 36% of today's postable stories); 0 is off
-HEADLINE_FULLTEXT_RUN = 7  # a headline sharing this many consecutive words with the article text is copied (2 Dec 2026, WP14: starting value, no model run yet to tune it)
+FULLTEXT_RUN = 6       # a run this long from the fetched article text is copied wherever it stands (headline, dek, report, so-what, by-source line). 6 is the 2026-11-27 legal answer;
+                       # the feed summaries keep VERBATIM_WORDS because they are not changed here. The writer saw 40 words of source and now sees up to 1,400 (WP14, 2 Dec 2026)
+FULLTEXT_DENSE_GRAM = 4     # a sentence that swaps every 7th word still holds 6-word runs; one that swaps every 5th holds none, but
+FULLTEXT_DENSE_SHARE = 0.5  # at least this share of its words sitting in 4-word runs of the article is the article reworded by a thesaurus
+FULLTEXT_DENSE_MIN = 10     # shorter sentences share common 4-grams by chance
+ARTICLE_MARK = "article text"  # what a rejection says: the words themselves would reach the public CI log (WP14 review)
 QUOTE_WORDS = 15       # the longest statement the post may quote, once
 QUOTE = re.compile(r"[\"“]([^\"”]{1,500})[\"”]")
 MAX_REPORT = 600       # dek and report together: what the detail slide can set without shrinking past 38 px
@@ -1522,9 +1551,9 @@ def headline_copied(story, headline):
         return mine
     if HEADLINE_RUN and copied_run(headline, " . ".join(titles), HEADLINE_RUN):
         return copied_run(headline, " . ".join(titles), HEADLINE_RUN)
-    # the fetched article text (fulltext.py): a headline is the newsroom's own wording, whatever page it sits on
-    pages = article_pages(story)
-    return copied_run(headline, " . ".join(t for _o, _u, t in pages), HEADLINE_FULLTEXT_RUN) if pages else ""
+    # the fetched article text (fulltext.py): a headline is the newsroom's own wording, whatever page it sits on. The marker, not
+    # the run: verify() puts this into a message that the run log prints
+    return ARTICLE_MARK if article_copied(headline, story) else ""
 
 
 def strip_copied(story, c):
@@ -1532,6 +1561,7 @@ def strip_copied(story, c):
     facts. A quote is a quoted statement of four words or more ("underhanded" is a term, not a quote). Returns the
     sentences cut."""
     src = source_text(story)
+    art = " . ".join(t for _o, _u, t in article_pages(story))
     cut, quoted = [], False
     for field in ("dek", "linkedin_post", "x_post"):
         text = c.get(field)
@@ -1546,7 +1576,7 @@ def strip_copied(story, c):
             for sent in sentences(line):
                 quotes = [q for q in QUOTE.findall(sent) if len(q.split()) >= 4]
                 too_long = any(len(q.split()) > QUOTE_WORDS for q in quotes)
-                if too_long or (quotes and quoted and field != "x_post") or copied_run(sent, src):
+                if too_long or (quotes and quoted and field != "x_post") or copied_run(sent, src) or article_copied(sent, story, art):
                     cut.append(sent)
                     continue
                 if quotes and field != "x_post":
@@ -2027,7 +2057,7 @@ def check_by_source(story, rows):
         name, text = own[key]
         others = {n for k, (o, _) in own.items() if k != key for n in outlet_names({"source": o})} - outlet_names({"source": name})
         if (len(sentences(line)) != 1 or len(line.split()) > BY_SOURCE_WORDS or not line.endswith((".", "!", "?"))
-                or _numbers(line) - _numbers(text) or ungrounded(line, f"{text} {name}") or copied_run(line, text)
+                or _numbers(line) - _numbers(text) or ungrounded(line, f"{text} {name}") or copied_run(line, text) or article_copied(line, story)
                 or [q for q in QUOTE.findall(line) if len(q.split()) >= 4] or META.search(line) or OFFTOPIC.search(line)
                 or HYPE.search(line) or NOT_BUT.search(line) or desk.SLOP.search(line) or MALFORMED.search(line)
                 or (others and re.search(r"\b" + _outlet_rx(others) + r"\b", line))
