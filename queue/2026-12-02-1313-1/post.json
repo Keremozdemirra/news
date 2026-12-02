@@ -23,7 +23,7 @@
  "gate_version": 3,
  "audit_version": 4,
  "render_version": 2,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -130,7 +130,7 @@
   "title": "Bank of Montreal branch in Chinatown, Toronto",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-02T13:13:16+00:00",
  "story": "",
  "platforms": {
@@ -146,5 +146,7 @@
    "at": "2026-12-02T17:04:28+00:00",
    "format": "photo"
   }
- }
+ },
+ "publish_after": "2026-12-02T20:10:30+00:00",
+ "slot_fill": true
 }

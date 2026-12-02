@@ -184,7 +184,7 @@
   "visual gate: detail slide: ink in the margin: 135 of 19612 margin pixels are not the ground"
  ],
  "photo_truth": {
-  "at": "2026-12-02T20:00:26+00:00",
+  "at": "2026-12-02T20:10:30+00:00",
   "files": {
    "Ford World Headquarters from sidewalk, against sun.jpg": {
     "file": "Ford World Headquarters from sidewalk, against sun.jpg",
@@ -194,10 +194,10 @@
     "licence": "CC BY 4.0",
     "credit": "Photo: 42-BRT, CC BY 4.0, via Wikimedia Commons",
     "sha1": "3edeb461984330898727b3fd25d17efddf3dd4c0",
-    "checked_at": "2026-12-02T20:00:26+00:00"
+    "checked_at": "2026-12-02T20:10:30+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
