@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-02-0347-1",
+ "batch": "2026-12-02-0347",
+ "n": 1,
+ "created": "2026-12-02T03:47:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's Court of Appeal upholds Thaksin Shinawatra's royal insult acquittal\n\nThe charge concerned comments Thaksin Shinawatra, a billionaire former prime minister, made in a 2015 media interview. Lèse-majesté carries a prison term of up to 15 years.\n\nReported by The Straits Times; South China Morning Post.\n\nSend this on if you follow Thai politics.\n\n#shinawatra\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/thai-court-upholds-acquittal-of-ex-pm-thaksin-shinawatra-in-royal-insult-case"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376508/thai-court-upholds-acquittal-thaksin-shinawatra-royal-insult-case",
+  "https://www.straitstimes.com/asia/thai-court-upholds-acquittal-of-ex-pm-thaksin-shinawatra-in-royal-insult-case"
+ ],
+ "headlines": [
+  "Thailand's Court of Appeal upholds Thaksin Shinawatra's royal insult acquittal"
+ ],
+ "cover": "Thai court upholds Thaksin's royal insult acquittal",
+ "share_for": "if you follow Thai politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.606,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Thaksin Shinawatra",
+ "person_role": "Thai billionaire, former prime minister of Thailand",
+ "image_query": "",
+ "orgs": [
+  "Thailand's Court of Appeal"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Billionaire former prime minister Thaksin Shinawatra stays cleared of a charge of insulting the monarchy, his lawyer says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The charge concerned comments Thaksin Shinawatra, a billionaire former prime minister, made in a 2015 media interview. A criminal court found last year that evidence was insufficient to show the remarks broke Thailand's lèse-majesté law and the computer crimes act. Lèse-majesté carries a prison term of up to 15 years.",
+ "supported": "2340ae279e38",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-02T02:48:30+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T03:17:51+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 310,
+    "s": "15",
+    "quote": "… that comments Thaksin made in a 2015 media interview had violated the …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376508/thai-court-upholds-acquittal-thaksin-shinawatra-royal-insult-case",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/asia/thai-court-upholds-acquittal-of-ex-pm-thaksin-shinawatra-in-royal-insult-case",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376508/thai-court-upholds-acquittal-thaksin-shinawatra-royal-insult-case"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T03:47:15+00:00",
+ "story": ""
+}

@@ -683,6 +683,12 @@
    "checked": 9,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T03:46:48+00:00",
+   "checked": 6,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1204,6 +1210,15 @@
    "why": "drops 'early'; adds AI-enthusiasm cause not in H",
    "verdict": "cover dropped",
    "at": "2026-12-02T03:17:12+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-6597506",
+   "headline": "Parents file suit against Google",
+   "claim": "C",
+   "text": "Parents sue Google over Gemini AI tools in classrooms",
+   "why": "Adds Gemini classroom detail the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T03:46:48+00:00"
   }
  ]
 }
