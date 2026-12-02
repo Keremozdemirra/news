@@ -375,6 +375,31 @@ class InHealth(Base):
                 self.assertEqual(status.problems(self.snap(**{name: self.wf(1), "tick": self.wf(0)})), [], name)
         self.assertEqual({"feeds", "benchmark", "corrections", "sourcewatch"} - set(status.WORKFLOWS), set())
 
+    def test_old_red_runs_of_the_tick_started_jobs_are_history(self):
+        """2 Dec 2026: the invalid-YAML push runs of 1 Dec (feeds, benchmark: 2 red in a row) must not raise an alarm a day later
+        that nothing could clear before benchmark's next Monday run."""
+        for name in ("feeds", "benchmark", "corrections", "sourcewatch"):
+            with mock.patch.object(status, "now", lambda: T):
+                old = self.wf(2, last_run=ago(hours=49), failures_6h=0)
+                self.assertEqual(status.problems(self.snap(**{name: old, "tick": self.wf(0)})), [], name)
+                new = self.wf(2, last_run=ago(hours=47))
+                self.assertEqual([k for k, _ in status.problems(self.snap(**{name: new, "tick": self.wf(0)}))], [f"wf-{name}"], name)
+
+    def test_push_event_runs_of_the_tick_started_jobs_do_not_count(self):
+        run = lambda ev, hours, concl="failure": {"status": "completed", "conclusion": concl, "created": ago(hours=hours),
+                                                 "event": ev, "url": "u"}
+        # the real shape of 1 Dec: two red push runs (GitHub refusing the file) above an old green scheduled one
+        runs = {"benchmark": [run("push", 1), run("push", 2), run("workflow_dispatch", 150, "success")],
+                "daily": [run("push", 1), run("push", 2)],
+                "feeds": [run(None, 1), run(None, 2)]}
+        with mock.patch.object(status, "now", lambda: T):
+            got = status.workflows(runs)
+        self.assertEqual(got["benchmark"]["failure_streak"], 0)
+        self.assertEqual(got["benchmark"]["last_success"], ago(hours=150))
+        self.assertEqual(got["daily"]["failure_streak"], 2)  # the desk's own jobs keep every run
+        self.assertEqual(got["feeds"]["failure_streak"], 2)  # a record without an event field is kept
+        self.assertEqual(status.workflows({"corrections": [run("push", 1)]})["corrections"]["last_run"], None)
+
     def test_a_red_browser_check_is_a_finding_until_a_later_run_is_green(self):
         red = self.wf(1, last_status="failure", last_run=ago(hours=3))
         with mock.patch.object(status, "now", lambda: T):
