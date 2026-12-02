@@ -1,0 +1,442 @@
+{
+ "accounts": [
+  {
+   "name": "Instagram",
+   "url": "https://www.instagram.com/boardread/"
+  },
+  {
+   "name": "Threads",
+   "url": "https://www.threads.com/@boardread"
+  },
+  {
+   "name": "X",
+   "url": ""
+  },
+  {
+   "name": "Bluesky",
+   "url": "https://bsky.app/profile/boardread.news"
+  },
+  {
+   "name": "Telegram",
+   "url": "https://t.me/boardread"
+  },
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/boardread"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/@boardread"
+  }
+ ],
+ "adsense_pub": "pub-5377850198821989",
+ "adsense_slots": {},
+ "api_daily_limit": 45,
+ "bluesky_feed_tags": {
+  "Business": "Investing",
+  "Economy": "Markets",
+  "Markets": "Markets"
+ },
+ "bluesky_link_cards_daily_max": 2,
+ "bluesky_topic_tags": {
+  "AI": "AI",
+  "Business": "Business",
+  "Culture": "Entertainment",
+  "Economy": "Economy",
+  "Markets": "Markets",
+  "Politics": "Politics",
+  "Tech": "Tech",
+  "World": "WorldNews"
+ },
+ "brand_domain": "boardread.news",
+ "breaking_score": 14,
+ "contact_email": "",
+ "daily_posts_max": 12,
+ "daily_posts_ramp_days": 1,
+ "daily_posts_start": 10,
+ "daily_posts_step": 2,
+ "data_carousel_at": "16:30",
+ "europe_hour": 14,
+ "facebook_daily_max": 4,
+ "facebook_daily_min": 2,
+ "facebook_floor_hours": [
+  10,
+  15
+ ],
+ "facebook_floor_score": 7.0,
+ "facebook_min_score": 12,
+ "facebook_stories": true,
+ "facebook_story_daily_max": 12,
+ "growth": {
+  "adsense": false,
+  "alt_text": true,
+  "by_source": false,
+  "caption_ai_line": true,
+  "carousel_extended": true,
+  "crosscheck_log": true,
+  "daily_reel": false,
+  "edit_history": true,
+  "enrich": true,
+  "europe_lane": false,
+  "fixer": true,
+  "format_explainer": true,
+  "format_guide": true,
+  "format_numbers": true,
+  "format_quote": false,
+  "format_ranking": true,
+  "games_post": true,
+  "hook_covers": true,
+  "keyword_caption": true,
+  "last_time": false,
+  "last_time_hour": 3,
+  "last_time_ig": false,
+  "last_time_short": false,
+  "logo_gate": true,
+  "newsletter": true,
+  "newsletter_referral": false,
+  "photo_meta": true,
+  "photo_pool": true,
+  "photo_relevance": true,
+  "promises": false,
+  "provenance": true,
+  "redline": false,
+  "reel_hour": 18,
+  "reel_min": 3,
+  "reel_seconds": 3,
+  "reel_size": 5,
+  "reel_trial": "",
+  "release_cards": true,
+  "replay": false,
+  "require_contribution": false,
+  "revisions": true,
+  "second_pass": true,
+  "send_prompt": true,
+  "shorts": false,
+  "shorts_ai_line": true,
+  "shorts_max_age_hours": 12,
+  "shorts_own_element": true,
+  "shorts_per_day": 4,
+  "shorts_privacy": "public",
+  "shorts_spacing_minutes": 180,
+  "shorts_voice": false,
+  "shorts_voice_id": "",
+  "shorts_voice_model": "eleven_v4",
+  "shorts_voice_per_day": 2,
+  "shorts_windows": [
+   [
+    9,
+    12
+   ],
+   [
+    13,
+    16
+   ],
+   [
+    17,
+    20
+   ],
+   [
+    21,
+    24
+   ]
+  ],
+  "so_what": true,
+  "so_what_for_shorts": true,
+  "source_diff": false,
+  "telegram_quiz": true,
+  "telegram_quiz_hour": 13,
+  "telegram_quiz_reveal_hour": 19,
+  "tg_preview_test": false,
+  "threads_entity_tag": true,
+  "threads_question": false,
+  "threads_reply_line": true,
+  "today_card": true,
+  "trust_page": false,
+  "utm": false,
+  "voiced_video": false
+ },
+ "handle": "@boardread",
+ "hashtags": [
+  "#business"
+ ],
+ "ig_gap_minutes": 20,
+ "instagram_feed_daily_max": 6,
+ "labels": {},
+ "lead_spacing_minutes": {
+  "bluesky": 30,
+  "facebook": 90,
+  "telegram": 30,
+  "threads": 40
+ },
+ "lead_when_ig_blocked": true,
+ "max_age_hours": 24,
+ "max_hours_ahead": 2,
+ "max_per_run": 20,
+ "max_publish_age_hours": 12,
+ "media_branch": "media",
+ "media_keep_days": 3,
+ "min_score": 7.0,
+ "mirror_delay_minutes": {
+  "bluesky": [
+   12,
+   35
+  ],
+  "facebook": [
+   25,
+   60
+  ],
+  "telegram": [
+   2,
+   15
+  ],
+  "threads": [
+   8,
+   25
+  ]
+ },
+ "name": "boardread",
+ "newsletter_url": "",
+ "not_sources": [
+  "Google News",
+  "Google News AI Search",
+  "HN Algolia Search AI",
+  "HN Front Page",
+  "Product Hunt",
+  "Techmeme"
+ ],
+ "platform_daily_max": {
+  "bluesky": 5,
+  "telegram": 6,
+  "threads": 5
+ },
+ "platform_min_score": {
+  "bluesky": 8.0,
+  "telegram": 8.0,
+  "threads": 8.0
+ },
+ "platform_slots_utc": {
+  "bluesky": [
+   8,
+   12,
+   15,
+   18,
+   21
+  ],
+  "instagram": [
+   7,
+   10,
+   12,
+   14,
+   17,
+   20
+  ],
+  "telegram": [
+   7,
+   10,
+   13,
+   15,
+   17,
+   21
+  ],
+  "threads": [
+   9,
+   13,
+   16,
+   19,
+   22
+  ]
+ },
+ "platform_topic_fallback": {
+  "min_score": 9.0,
+  "platforms": [
+   "bluesky",
+   "telegram"
+  ],
+  "topics": [
+   "Politics",
+   "World"
+  ]
+ },
+ "platform_topics": {
+  "bluesky": [
+   "Business",
+   "Markets",
+   "Economy",
+   "AI",
+   "Tech"
+  ],
+  "telegram": [
+   "Business",
+   "Markets",
+   "Economy",
+   "AI",
+   "Tech"
+  ]
+ },
+ "platforms": {
+  "bluesky": true,
+  "facebook": true,
+  "telegram": true,
+  "threads": true
+ },
+ "propagate_corrections": true,
+ "repeat_window_days": 3,
+ "reply_daily_cap": 20,
+ "reply_window_days": 7,
+ "send_line": "Follow for business news.",
+ "send_prompts": [
+  {
+   "line": "Send this to a colleague who follows markets.",
+   "topics": [
+    "Markets"
+   ]
+  },
+  {
+   "line": "Send this to a colleague who tracks the economy.",
+   "topics": [
+    "Economy"
+   ]
+  },
+  {
+   "line": "Send this to a colleague who follows policy.",
+   "topics": [
+    "Politics"
+   ]
+  },
+  {
+   "line": "Send this to a colleague who builds with AI.",
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "line": "Send this to a colleague who follows tech.",
+   "topics": [
+    "Tech"
+   ]
+  },
+  {
+   "line": "Send this to a colleague who tracks global risk.",
+   "topics": [
+    "World"
+   ]
+  },
+  {
+   "line": "Send this to a colleague who follows sport.",
+   "topics": [
+    "Sport"
+   ]
+  },
+  {
+   "line": "Send this to a colleague who follows this sector.",
+   "topics": [
+    "Business",
+    "Culture"
+   ]
+  }
+ ],
+ "site_min_score": 8.0,
+ "site_url": "https://boardread.news",
+ "skip_formats": "pitch decks?|read the|here are|these \\d+|\\d+ (best|top|startups|tools|ways|things)|how to|opinion|podcast|newsletter|quiz|i[\u2019']m a|q&a|interview with|what .{0,30} daily routine|review:",
+ "skip_topics": "suicide|self-harm|rape|sexual abuse|child abuse|murder\\w*|killed|shooting(?! stars?)|terror\\w*|overdose|died|dies|death of|(?:\\d+|two|three|four|five|six|seven|eight|nine|ten|dozens|hundreds|scores|thousands|people|children|civilians|migrants|workers|passengers|patients|miners) die|deaths?(?! spiral| cross)|dead(?! heat| cat)|deadly|death toll|fatal\\w*|massacre|stabb\\w*|injured|wounded|bodies|kill (?:at least |up to |more than |nearly |about )?(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|dozens|hundreds|scores|thousands|people|civilians|children|soldiers)|kill(?:s|ing) (?:at least |up to |more than |nearly |about )?(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|dozens|hundreds|scores|thousands|people|civilians|children|soldiers|a|an)",
+ "slot_jitter_minutes": 10,
+ "so_what_label": "What it means",
+ "social_min_score": 8.8,
+ "social_spacing_minutes": 20,
+ "source_cta_daily": 3,
+ "source_cta_min_score": 12,
+ "source_dm": "Sources for \"{headline}\": {url}\nPrivacy: {privacy}",
+ "source_keyword": "SOURCE",
+ "source_line": "Comment SOURCE and we'll DM the links.",
+ "source_line_legacy": [
+  "Want the sources? Comment SOURCE and we'll send them to your DMs."
+ ],
+ "source_replies": [
+  "Sent. Check your DMs.",
+  "In your DMs.",
+  "Links sent.",
+  "Done. Check your DMs.",
+  "Sent to your DMs.",
+  "Sent. It may be in message requests."
+ ],
+ "spacing_minutes": 45,
+ "sport_daily_max": 12,
+ "sport_min_score": 7.0,
+ "sport_per_run": 4,
+ "sport_social_min_score": 14,
+ "stories": false,
+ "story_concepts": true,
+ "story_fallback": true,
+ "story_grace_hours": 3,
+ "story_hours": {
+  "bigger": "11:00",
+  "board": "13:30",
+  "chart": "15:00",
+  "company": "13:30",
+  "fill": "11:00",
+  "follow": "18:00",
+  "games": "09:30",
+  "last12": "06:15",
+  "markets": "22:00",
+  "number": "08:30",
+  "numbers": "16:00",
+  "person": "13:30",
+  "quiz": "11:00",
+  "saved": "15:00",
+  "shared": "13:30",
+  "today": "16:00",
+  "top5": "19:30",
+  "week": "15:45",
+  "whois": "11:00"
+ },
+ "story_jitter_minutes": 15,
+ "story_max_age_hours": 3,
+ "story_quota_stop": 90,
+ "story_repeat_hours": 24,
+ "story_spacing_minutes": 40,
+ "subject_repeat_hours": {
+  "bluesky": 6
+ },
+ "telegram_sign_off": "t.me/boardread",
+ "threads_questions": {
+  "AI": "Does this change what you build or buy?",
+  "Business": "Does your own company see the same thing?",
+  "Economy": "Are you seeing this in your own numbers?",
+  "Markets": "Does this change how you read the market this week?",
+  "Politics": "What should the next report on this answer?",
+  "Tech": "Does this change what you build or buy?",
+  "World": "What should the next report on this answer?"
+ },
+ "thumb_keep_days": 120,
+ "topic_tags": {
+  "AI": "#ai",
+  "Business": "#business",
+  "Culture": "#entertainment",
+  "Economy": "#economy",
+  "Markets": "#markets",
+  "Politics": "#politics",
+  "Sport": "#sport",
+  "Tech": "#tech",
+  "World": "#worldnews"
+ },
+ "veto_hours": 0,
+ "video": {
+  "footage": true,
+  "footage_pd": true,
+  "format": "alternate",
+  "on": true,
+  "per_day": 5,
+  "platforms": {
+   "bluesky": true,
+   "facebook": true,
+   "telegram": true,
+   "threads": true
+  },
+  "seconds": 8,
+  "trial": "SS_PERFORMANCE",
+  "trial_layouts": [
+   "plain"
+  ],
+  "trial_new_layout_runs": 3
+ }
+}
