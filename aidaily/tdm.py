@@ -16,6 +16,13 @@ article sits under, and the conservative reading is the safe one.
 Each domain is checked at most once every RECHECK_DAYS days by the nightly sourcewatch run, and a page that sourcewatch
 fetches is read for the header and the meta tag on the way. The result, reserved or not, sits in state/tdm.json with how
 it was declared and when; every newly reserved domain is printed to the run's log.
+
+Fail closed (WP9, 2026-12-02): a domain whose reservation could not be read (a 403 to scripts, a timeout: wsj.com,
+economist.com, theinformation.com on 2026-11-30) is treated as reserved until a later check reads it. The desk's own
+policy is "do not reuse text from a source that reserves"; for a domain that refuses the check the desk cannot know, and
+the paywalled publishers are where a reservation is most likely. Official sources are the exception (OFFICIAL): a
+regulator, statistics office, court or central bank publishes for reuse and its 403 to a script says nothing about
+reservation. A domain that was read and is not reserved is unaffected.
 """
 import json
 import re
@@ -28,6 +35,15 @@ from . import desk, feeds
 
 RECHECK_DAYS = 7
 RECHECK_UNREADABLE_DAYS = 1  # a domain that refused the check (most newsrooms answer a script with 403) is tried each night
+# Public-sector and intergovernmental publishers: excused from fail-closed when their reservation cannot be read. A match is
+# the domain itself or any subdomain. Company press rooms are not listed: a company's own newsroom is not a feed here.
+OFFICIAL = frozenset({
+    "sec.gov", "federalreserve.gov", "bls.gov", "bea.gov", "treasury.gov", "census.gov", "supremecourt.gov",
+    "ecb.europa.eu", "ec.europa.eu", "europa.eu", "curia.europa.eu", "eur-lex.europa.eu", "eurostat.ec.europa.eu",
+    "bankofengland.co.uk", "ons.gov.uk", "gov.uk", "supremecourt.uk", "rba.gov.au", "abs.gov.au", "boj.or.jp", "stat.go.jp",
+    "bankofcanada.ca", "statcan.gc.ca", "bundesbank.de", "destatis.de", "bundesgerichtshof.de", "bundesverfassungsgericht.de",
+    "imf.org", "worldbank.org", "oecd.org", "bis.org", "un.org", "wto.org",
+})
 META = re.compile(r"""<meta\b(?=[^>]*\bname=["']tdm-reservation["'])(?=[^>]*\bcontent=["']\s*1\s*["'])[^>]*>""", re.I)
 
 
@@ -46,15 +62,36 @@ def load():
 
 
 def unreadable_domains(state=None):
-    """{domain} whose reservation could not be read on the last check (refused or unreachable)."""
+    """{domain} whose reservation could not be read on the last check (refused or unreachable). Official sources are
+    included here (they are still retried each night); reserved_domains() is where the allowlist applies."""
     state = load() if state is None else state
     return {d for d, r in state.items() if not r.get("reserved") and r.get("readable") is False}
 
 
-def reserved_domains(state=None):
-    """{domain} of every domain on record as reserved."""
+def is_official(d):
+    """True for a domain (or a subdomain of one) on the OFFICIAL allowlist."""
+    parts = (d or "").split(".")
+    return any(".".join(parts[i:]) in OFFICIAL for i in range(len(parts) - 1))
+
+
+def declared_domains(state=None):
+    """{domain} on record as reserved because a page, header or rules file said so."""
     state = load() if state is None else state
     return {d for d, r in state.items() if r.get("reserved")}
+
+
+def reserved_domains(state=None):
+    """{domain} the desk treats as reserved: every declared one, plus (fail closed) every domain whose reservation could
+    not be read, unless it is an official source. A domain with no record yet is not in this set: the nightly sourcewatch
+    run records each feed and linked domain, see unchecked()."""
+    state = load() if state is None else state
+    return declared_domains(state) | {d for d in unreadable_domains(state) if not is_official(d)}
+
+
+def unchecked(domains, state=None):
+    """{domain} among `domains` with no record in state/tdm.json at all: not yet read, so neither known reserved nor known open."""
+    state = load() if state is None else state
+    return {d for d in domains if d and d not in state}
 
 
 def is_reserved(url, domains=None):
@@ -122,7 +159,8 @@ def record(state, d, how, t, log=print, readable=True):
     if how and not was.get("reserved"):
         log(f"tdm: {d} reserves text and data mining ({how}); its feed items are left out and its pages are not read")
     if not how and was.get("reserved"):
-        log(f"tdm: {d} no longer declares a reservation")
+        log(f"tdm: {d} no longer declares a reservation" if readable
+            else f"tdm: {d} could not be read this time; it stays treated as reserved")
 
 
 def refresh(domains, t=None, get=fetch, log=print, state=None, save=True):
@@ -173,5 +211,6 @@ def drop(items, domains=None, log=print):
         else:
             keep.append(it)
     if gone:
-        log("tdm: left out " + ", ".join(f"{n} from {d}" for d, n in sorted(gone.items())) + " (TDM reservation)")
+        log("tdm: left out " + ", ".join(f"{n} from {d}" for d, n in sorted(gone.items()))
+            + " (TDM reservation, or a status that could not be read)")
     return keep

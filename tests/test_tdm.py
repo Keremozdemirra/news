@@ -81,8 +81,11 @@ class Record(unittest.TestCase):
         tdm.refresh({"r.example", "o.example"}, T0 + timedelta(days=3), get, lines.append)
         self.assertEqual(len(get.calls), n)  # nothing rechecked within the week
         tdm.refresh({"r.example"}, T0 + timedelta(days=8), server({}), lines.append)
+        self.assertIn("r.example", tdm.reserved_domains())  # unreadable now: fail closed, never reopened by a failed read
+        self.assertIn("could not be read", lines[-1])
+        ok = server({"https://r.example/.well-known/tdmrep.json": (404, {}, ""), "https://r.example/": (200, {}, "<html>")})
+        tdm.refresh({"r.example"}, T0 + timedelta(days=10), ok, lines.append)
         self.assertNotIn("r.example", tdm.reserved_domains())
-        self.assertIn("no longer", lines[-1])
 
     def test_drop_leaves_out_reserved_items_and_says_how_many(self):
         items = [{"url": "https://www.r.example/1", "title": "a"}, {"url": "https://r.example/2", "title": "b"},
@@ -134,6 +137,93 @@ class Consumers(unittest.TestCase):
                 return "<p>" + "Prices rose by 4.2 percent over the year to October, the office said. " * 5 + "</p>"
         got = diff.gather(["https://r.example/a", "https://o.example/b"], F())
         self.assertEqual([g["url"] for g in got], ["https://o.example/b"])
+
+
+class FailClosed(unittest.TestCase):
+    """2026-12-02: 15 domains whose reservation could not be read (wsj.com, theinformation.com, ...) were treated as open,
+    and 18 live articles credited WSJ or The Information. An unreadable status is now a reservation, except official sources."""
+    REAL = {  # records as they stand in state/tdm.json (2026-11-30 nightly run)
+        "wsj.com": {"reserved": False, "how": "", "readable": False, "checked": "2026-11-30T23:02:02+00:00"},
+        "theinformation.com": {"reserved": False, "how": "", "readable": False, "checked": "2026-11-30T23:02:02+00:00"},
+        "feeds.content.dowjones.io": {"reserved": False, "how": "", "readable": False, "checked": "2026-11-30T23:02:02+00:00"},
+        "ecb.europa.eu": {"reserved": False, "how": "", "readable": False, "checked": "2026-11-30T23:02:02+00:00"},
+        "sec.gov": {"reserved": False, "how": "", "readable": False, "checked": "2026-11-30T23:02:02+00:00"},
+        "cnbc.com": {"reserved": False, "how": "", "readable": True, "checked": "2026-11-30T23:02:02+00:00"},
+        "france24.com": {"reserved": True, "how": "tdmrep.json", "readable": True, "checked": "2026-11-30T23:02:02+00:00"},
+    }
+
+    def test_an_unreadable_publisher_is_reserved_and_an_official_one_is_not(self):
+        got = tdm.reserved_domains(self.REAL)
+        self.assertEqual(got, {"wsj.com", "theinformation.com", "feeds.content.dowjones.io", "france24.com"})
+        self.assertTrue(tdm.is_reserved("https://www.wsj.com/articles/x", got))
+        self.assertTrue(tdm.is_reserved("https://www.theinformation.com/articles/y", got))
+        self.assertFalse(tdm.is_reserved("https://www.ecb.europa.eu/press/pr/x.en.html", got))
+        self.assertFalse(tdm.is_reserved("https://www.sec.gov/news/press-release/1", got))
+        self.assertFalse(tdm.is_reserved("https://www.cnbc.com/2026/12/02/a.html", got))
+
+    def test_declared_and_unreadable_are_kept_apart_for_the_log(self):
+        self.assertEqual(tdm.declared_domains(self.REAL), {"france24.com"})
+        self.assertEqual(tdm.unreadable_domains(self.REAL) - tdm.reserved_domains(self.REAL), {"ecb.europa.eu", "sec.gov"})
+
+    def test_an_official_domain_that_declares_a_reservation_is_still_reserved(self):
+        state = {"ecb.europa.eu": {"reserved": True, "how": "header", "readable": True}}
+        self.assertEqual(tdm.reserved_domains(state), {"ecb.europa.eu"})
+
+    def test_official_matches_subdomains_but_not_lookalikes(self):
+        self.assertTrue(tdm.is_official("statistik.bundesbank.de"))
+        self.assertTrue(tdm.is_official("www.federalreserve.gov"))
+        self.assertTrue(tdm.is_official("ons.gov.uk"))
+        self.assertFalse(tdm.is_official("notsec.gov"))
+        self.assertFalse(tdm.is_official("sec.gov.example.com"))
+        self.assertFalse(tdm.is_official("gov"))
+        self.assertFalse(tdm.is_official(""))
+        self.assertFalse(tdm.is_official(None))
+
+    def test_an_old_record_without_a_readable_field_stays_open(self):
+        # records written before the field existed were all reads; only an explicit readable: false is a refusal
+        state = {"old.example": {"reserved": False, "how": "", "checked": "2026-11-01T00:00:00+00:00"}}
+        self.assertEqual(tdm.reserved_domains(state), set())
+
+    def test_empty_state_reserves_nothing_and_unchecked_names_the_unrecorded(self):
+        self.assertEqual(tdm.reserved_domains({}), set())
+        self.assertEqual(tdm.unchecked({"wsj.com", "barrons.com", ""}, self.REAL), {"barrons.com"})
+
+    def test_a_later_successful_read_reopens_the_domain(self):
+        p = Path(tempfile.mkdtemp()) / "tdm.json"
+        p.write_text(json.dumps(self.REAL))
+        with mock.patch.object(tdm, "path", return_value=p):
+            self.assertIn("wsj.com", tdm.reserved_domains())
+            ok = server({"https://wsj.com/.well-known/tdmrep.json": (404, {}, ""), "https://wsj.com/": (200, {}, "<html>")})
+            tdm.refresh({"wsj.com"}, T0 + timedelta(days=2), ok, lambda *_: None)
+            self.assertNotIn("wsj.com", tdm.reserved_domains())
+            tdm.refresh({"theinformation.com"}, T0 + timedelta(days=2), server({}), lambda *_: None)
+            self.assertIn("theinformation.com", tdm.reserved_domains())  # still refused: stays reserved
+
+    def test_a_refusing_domain_is_retried_the_next_day_not_the_next_week(self):
+        p = Path(tempfile.mkdtemp()) / "tdm.json"
+        p.write_text(json.dumps(self.REAL))
+        with mock.patch.object(tdm, "path", return_value=p):
+            get = server({})
+            tdm.refresh({"wsj.com"}, datetime(2026, 12, 1, 23, 30, tzinfo=timezone.utc), get, lambda *_: None)
+            self.assertTrue(get.calls)
+
+    def test_drop_removes_the_real_wsj_and_information_items_and_keeps_the_rest(self):
+        items = [{"url": "https://www.wsj.com/finance/stocks/a", "title": "Stocks"},
+                 {"url": "https://www.theinformation.com/articles/b", "title": "Startup"},
+                 {"url": "https://www.sec.gov/news/c", "title": "SEC"},
+                 {"url": "https://www.cnbc.com/2026/12/02/d.html", "title": "CNBC"}]
+        lines = []
+        kept = tdm.drop(items, tdm.reserved_domains(self.REAL), lines.append)
+        self.assertEqual([i["title"] for i in kept], ["SEC", "CNBC"])
+        self.assertIn("1 from wsj.com", lines[0])
+
+    def test_every_feed_and_linked_domain_in_the_repository_state_is_open_reserved_or_official(self):
+        """Nothing sits in the old gap: unreadable, not reserved, not official, and still used."""
+        state = json.loads((Path(__file__).resolve().parent.parent / "state" / "tdm.json").read_text())
+        reserved = tdm.reserved_domains(state)
+        for d, r in state.items():
+            if r.get("readable") is False and not r.get("reserved"):
+                self.assertEqual(d in reserved, not tdm.is_official(d), d)
 
 
 if __name__ == "__main__":
