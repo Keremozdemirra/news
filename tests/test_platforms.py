@@ -69,6 +69,9 @@ def post(**kw):
          "photo_file": "Harbour at dusk.jpg", "photo_kind": "scene", "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons"}
     p["photo_meta"] = photometa.build(p["photo_file"], p["credit"])
     p.update(kw)
+    # a swapped headline is carried by the report, as for any post the site publishes (desk.site_holds, which cross_post asks)
+    if "headlines" in kw and "body" not in kw:
+        p["body"] += f" Reported: {p['headlines'][0]}"
     return p
 
 

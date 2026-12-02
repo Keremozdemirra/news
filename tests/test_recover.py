@@ -63,7 +63,8 @@ class Recover(Base):
                 mock.patch.object(desk, "posts", return_value=[(scene, "s"), (nophoto, "n"), (failing, "f")]), \
                 mock.patch.object(desk, "audit", side_effect=lambda p: ["licence"] if p["id"] == "failing" else []), \
                 mock.patch.object(desk, "_save", lambda path, p: saved.append(path)), mock.patch("builtins.print"):
-            self.assertEqual(desk.fill_feed_slot(dry=True), "")  # the strict rule: a scene is not the subject
+            # the strict rule: a scene is not the subject, a card with no photo is a cover (owner, 2026-12-01)
+            self.assertEqual(desk.fill_feed_slot(dry=True), "nophoto")
             self.assertEqual(desk.fill_feed_slot(strict_subject=False), "scene")
         self.assertEqual((scene["status"], scene["tier"], saved), ("queued", "instagram", ["s"]))
 

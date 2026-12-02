@@ -23,7 +23,7 @@ class Pacing(Tmp):
         super().setUp()
         keys = ("platform_daily_max", "platform_slots_utc", "platform_topics", "story_repeat_hours",
                 "instagram_feed_daily_max", "bluesky_link_cards_daily_max", "platform_min_score",
-                "subject_repeat_hours")
+                "subject_repeat_hours", "instagram_min_score", "subject_daily_max")
         real = mock.patch.dict(desk.CONFIG, {k: REAL[k] for k in keys})
         real.start()
         self.addCleanup(real.stop)
@@ -312,6 +312,13 @@ class NothingSent(Pacing):
 class SlotFill(Pacing):
     """1 Dec 2026: an open Instagram slot waited for a fresh batch while photo stories sat on the site."""
 
+    def setUp(self):
+        super().setUp()
+        # these stories score 6.0 to 9.9 around a 7.0 bar; the floor itself is tested in test_recovery_selection
+        floor = mock.patch.dict(desk.CONFIG, {"instagram_min_score": 7.0})
+        floor.start()
+        self.addCleanup(floor.stop)
+
     def web(self, pid, head, hours_ago=2, **kw):
         at = (desk.now() - timedelta(hours=hours_ago)).isoformat(timespec="seconds")
         kw = {"tier": "web", "status": "web", "layout": "photo", "score": 8.0, "published": at, "created": at,
@@ -324,9 +331,9 @@ class SlotFill(Pacing):
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
             self.web("w1", "Samsung phones face US import limits", score=8.5)
             self.web("w2", "Xpeng expects robot profit to top cars", score=8.1)
-            self.web("w3", "A type card story", layout="type", score=9.5, photo_file="", photo_kind="")  # a cover waits for a photo story
-            self.web("w4", "An old photo story", hours_ago=12, score=9.0)           # too old
-            self.web("w5", "A low photo story", score=6.0)                           # under min_score
+            self.web("w3", "A type card story", layout="type", score=7.0, photo_file="", photo_kind="")  # a cover is as good as any, but under the floor
+            self.web("w4", "An old photo story", hours_ago=13, score=9.0)           # too old
+            self.web("w5", "A low photo story", score=6.0)                           # under the floor
             self.web("w6", "A stock scene story", score=9.9, photo_kind="scene")    # not a photo of its subject
             self.assertEqual(desk.fill_feed_slot(), "w1")
             got = json.loads((desk.QUEUE / "w1" / "post.json").read_text())

@@ -16,7 +16,7 @@ WINDOWS = (7, 30)
 
 # One hold reason of a post (queue/<id>/post.json "held") belongs to the first check whose pattern it matches.
 HOLD_CHECKS = (
-    ("E004", "Headline claims a figure, cause or deal the text does not carry", r"^headline (number|cause|claims)"),
+    ("E004", "Headline claims a figure, cause or deal the text does not carry", r"^(?:site page held back: headline: )?headline (number|cause|claims)"),
     ("headline_gap", "Report does not support the headline, or the dek is about another story",
      r"does not support the headline|^dek is about|^dek and half|report does not match|^report sentence is about|leaning on a sentence|source line ran into"),
     ("thin report", "Fewer than the required sentences or words beyond the dek", r"^report too thin|still no dek"),

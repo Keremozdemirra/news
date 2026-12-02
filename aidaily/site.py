@@ -369,7 +369,8 @@ class BuildBlocked(RuntimeError):
 def headline_claims_of(p, head_):
     """What a reader of the article cannot find behind this headline: the social gate's own check (desk.post_headline_claims), so a
     story the desk would hold is not live on the site (the 2026-12-01 OpenAI story said $45 billion in 2026 above a report of $40
-    billion in 2027). The so-what line counts as page text."""
+    billion in the same year; a report's figure for another year is a gap, not a contradiction: desk.figure_conflicts). The
+    so-what line counts as page text."""
     return desk.post_headline_claims(p, head_, p.get("so_what") or "")
 
 
