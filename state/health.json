@@ -9,7 +9,8 @@
  "reported": [
   "missed-instagram-slot",
   "strong-story-held",
-  "token-instagram-insights"
+  "token-instagram-insights",
+  "wf-webcheck"
  ],
  "clear_since": null,
  "active": {
