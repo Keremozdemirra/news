@@ -233,8 +233,12 @@ def social_allowed(item):
         return False
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
         return False
-    # a card without a photo is a typographic cover and goes out like any other: a missing photo changes the layout, never
-    # the publish decision (owner, 2026-12-01; it replaced the 2026-11-30 "no social post without a visual" rule)
+    # owner, 2 Dec 2026: no social post without a visual. A feed post whose cover shows no picture stays on the site,
+    # unless licensed footage carries it. It is never held for that: the queue files it under the web tier (queue()),
+    # and the site is where it runs. (On 1 Dec a card without a photo went out as a typographic cover; he called the
+    # result "a very bad post" the next morning.)
+    if not item.get("kind") and item.get("cards") and card_photo_less(item) and not (item.get("video") or {}).get("footage"):
+        return False
     # a post whose words a copy editor would send back stays on the site (postcheck.py, audit 2026-12-01); a story
     # format has its own frames and no report
     if not item.get("kind") and "body" in item and (item.get("headlines") or item.get("headline")):
@@ -1682,9 +1686,9 @@ PHOTO_FIELDS = ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt"
 
 def without_photo(post, path, problems, images=True, dry=False):
     """The problems that remain once the photo is let go. A strong story is never held for its photo (owner, 2026-12-01):
-    when every problem is the photo's (PhotoProblem), the post is audited again as a typographic cover, and only what that
-    audit still finds holds it. On a pass the post is changed in place (photo, credit, leader, split photos and a video made
-    from the photo are gone, layout "type", logo badge kept), its card images are drawn again (restyle.redraw) and
+    when every problem is the photo's (PhotoProblem), the post is audited again as a typographic cover for the site, and
+    only what that audit still finds holds it. On a pass the post is changed in place (photo, credit, leader, split photos
+    and a video made from the photo are gone, layout "type", tier "web", logos kept), its card images are drawn again (restyle.redraw) and
     "photo_dropped" records what went and why. Returns [] then, else `problems` unchanged.
     Left alone: a post whose cards are sent or being sent, one whose typographic audit still fails (the photo stays for the
     next audit, in case a gate fix clears the rest), and, with `images`, one whose cards cannot be drawn here: the publish
@@ -1694,7 +1698,13 @@ def without_photo(post, path, problems, images=True, dry=False):
     trial = json.loads(json.dumps(post))
     for k in PHOTO_FIELDS:
         trial[k] = ""
-    trial.update(photos=[], layout="type", visual="none")
+    # without its picture the post is the site's (owner, 2 Dec 2026: no social post without a visual). It is filed there
+    # before the trial audit, which would otherwise refuse a cover without a picture in a social queue and hold the
+    # post for its photo after all
+    trial.update(photos=[], layout="type", visual="none", tier="web")
+    if trial.get("status") == "queued":
+        trial.update(status="web", published=now().isoformat(timespec="seconds"), story="")
+        trial.pop("publish_after", None)
     for k in ("leader", "photo_meta", "video", "ig_stills", "video_error", "video_shape_tried"):
         trial.pop(k, None)
     if audit(trial):
@@ -2964,16 +2974,13 @@ def _card(img, m, s, prev):
         return "photo", [{"file": m.get("photo_file", ""), "credit": m.get("credit", ""), "name": ""}]
 
 
-def _gate(page, png, s, lay, prev, fmt="feed"):
+def _gate(page, png, s, lay, prev, fmt="feed", social=False):
     """The visual gate's problems with one rendered asset (gate.py). A gate that cannot measure is a problem too:
-    nothing goes out unchecked."""
+    nothing goes out unchecked. social: also ask for a visual on the cover (the queue routes a cover without one to the
+    site instead of holding it, so the desk itself never passes this; previews and the checks do)."""
     from . import gate
     try:
-        a = s.get("_assets") or {} if s else {}
-        from . import feedlayouts as FL
-        face = (gate.face_box(a["photo"], 1080, FL.photo_box(s, a)[0], 0, {"person": s.get("person"), "photo_file": s.get("photo_file")})
-                if lay == "photo" and a.get("kind") == "person" and a.get("photo") else None)
-        return gate.check(page, fmt, png, s, lay, prev, face)
+        return gate.check(page, fmt, png, s, lay, prev, require_visual=social)
     except Exception as e:  # noqa: BLE001
         return [f"the gate could not measure the page: {str(e)[:120]}"]
 
@@ -3010,7 +3017,10 @@ PHOTOLESS_LAYOUTS = ("type", "brief", "number")
 
 
 def card_photo_less(post):
-    """True when the post's card shows no photo (its layout is type, brief or number)."""
+    """True when the post's cover shows no picture. A v3 record lists the photos its cover shows (any layout may carry
+    one); an older record is told by its layout (type, brief or number)."""
+    if int(post.get("render_version") or 1) >= 3 and post.get("layout"):
+        return not post.get("photos")
     return post.get("layout") in PHOTOLESS_LAYOUTS
 
 
@@ -3216,11 +3226,15 @@ def queue(day_dir, batch=None, render=True):
         # read by social_allowed (growth.require_contribution). None: nothing that passes its checks
         s["contribution"] = contribution.best(contribution_view(m, s), contribution.markets_data(), earlier)
         web = m["url"] not in room_urls or not social_allowed(s)
+        if not web and m.get("_visual") in ("none", "exempt"):
+            # no photo of the story and no footage: it runs on the site (owner, 2 Dec 2026: no post without a visual)
+            print(f"no visual: {m['headline'][:60]} goes to the web tier")
+            web = True
         capped = not web and event_crowded(m, s)
         if capped:
             print(f"event cap: {m['headline'][:60]} stays on the site (the event has {EVENT_CAP} social posts in 24 hours)")
             web = True
-        slot_was = slot
+        slot_before = slot   # given back when the cover turns out to show no picture and the post leaves the social queue
         if not web:
             # a fixed offset of up to slot_jitter_minutes either way, never closer than spacing_minutes to the last slot
             when = (max(earliest, slot + gap) if slot else earliest) + timedelta(minutes=jitter(f"{batch}-{n + 1}", CONFIG.get("slot_jitter_minutes", 0)))
@@ -3244,8 +3258,12 @@ def queue(day_dir, batch=None, render=True):
             if not web and layout not in IG_COVER_LAYOUTS:
                 # the story keeps its place on the site; the Instagram slot it would have taken goes back
                 print(f"{out.name}: {layout} cover, no photo on it: the site only until the new card design ({m['headline'][:60]})")
-                web, tier, slot = True, "web", slot_was
+                web, tier, slot = True, "web", slot_before
             prev[tier] = layout
+            if not web and not photos and m.get("_visual") != "footage":
+                # the gate's fallback drew the cover without its photo: the post keeps its page and leaves the social queue
+                print(f"{out.name}: its cover shows no picture; it goes to the web tier")
+                web, slot = True, slot_before
             png = img / "detail.png"
             note_label, note, note_src = detail_note(s)
             has_detail = detail_needed(m, s, web, ctas)
@@ -3390,6 +3408,8 @@ def queue(day_dir, batch=None, render=True):
             post.update(status="held", held=problems)
             post.pop("published", None)  # held means nothing reached any channel
             print(f"held {out.name}: {'; '.join(problems)}")
+        elif not web and post.get("tier") == "web":   # its photo was dropped: the post left the social queue, and its slot is free again
+            web, slot = True, slot_before
         _save(out / "post.json", post)
         made.append(out / "post.json")
         print(f"web {out.name}: {m['headline'][:60]}" if web
@@ -5173,6 +5193,10 @@ def _publish(client, dry):
             continue
         if post.get("photo_dropped") and not dry:
             _save(path, post)  # the cards were drawn again without the photo: keep the record that says so
+        if post.get("tier") == "web":
+            # its photo was dropped just now: without a picture it is the site's, and nothing is sent to a feed
+            print(f"{post['id']}: no picture left; it runs on the site")
+            continue
         if published_last_24h() >= daily_cap():
             print("daily post cap reached; waiting")
             return 0

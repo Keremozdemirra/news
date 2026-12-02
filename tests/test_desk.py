@@ -1130,11 +1130,11 @@ class Formats(Tmp):
         self.pub("b", "Fed holds rates", w, 3, score=9, photo=True, credit="Photo: B, CC BY-SA 4.0, via Wikimedia Commons")
         self.pub("c", "ECB picks president", w, 4, score=8)
         out = self.run_at(w, "last12")
-        self.assertIn("data-bleed", out["last12"])  # the lead's photo, full width
+        self.assertIn("data-photo", out["last12"])  # the lead's photo, full width (data-bleed now also marks every frame's rules)
         self.assertIn("CC BY 4.0", out["last12"])
         self.assertEqual(json.loads((desk.QUEUE / "2026-11-24-last12" / "post.json").read_text())["photo_of"], "2026-11-2x-a")
         out = self.run_at(_at(1, 19, 40), "top5")
-        self.assertNotIn("data-bleed", out["top5"])  # the same photo does not lead a second story that day
+        self.assertNotIn("data-photo", out["top5"])  # the same photo does not lead a second story that day
         with mock.patch.object(desk, "now", return_value=w):
             self.assertEqual(desk._photo(json.loads((desk.QUEUE / "2026-11-2x-b" / "post.json").read_text())), ("", ""))
 
@@ -1207,7 +1207,7 @@ class Formats(Tmp):
         self.assertEqual(fx.count("23 Nov") + rates.count("23 Nov"), 2)  # the date labels only: today's prints carry none
         for licensed in ("Gold", "S&amp;P", "Bitcoin", "DAX"):  # monthly averages, indices, crypto: none
             self.assertNotIn(licensed, fx + rates)
-        moves = re.findall(r'data-move style="[^"]*color:(#[0-9a-f]+)">([^<]*)<', fx + rates)
+        moves = re.findall(r'data-move style="[^"]*color:(#[0-9A-Fa-f]+)">([^<]*)<', fx + rates)
         self.assertEqual(len(moves), 11)
         for color, text in moves:  # green up, red down, grey unchanged: arrow and number in one coloured span
             self.assertEqual(color, T.UP if text.startswith("▲") else T.DOWN if text.startswith("▼") else T.FLAT, text)
@@ -1259,9 +1259,9 @@ class Formats(Tmp):
         chart, close = seen["chart"][0], seen["close"][0]
         self.assertIn("Brent", chart)
         self.assertIn("Up 31.1% since 16 Sep 2026", chart)
-        self.assertIn(f"color:{T.UP}", chart)  # the dark ground's green; the line itself is the accent
-        self.assertIn(f'stroke="{T.ACCENT}"', chart)
-        self.assertIn(f"background:{T.COVER_BG}", chart)
+        self.assertIn(f"color:{T.UP}", chart)  # green only for the move; the line itself is ink on the field
+        self.assertIn(f'stroke="{T.BLACK}"', chart)
+        self.assertIn(f"background:{T.FIELD}", chart)
         self.assertIn("Source: U.S. Energy Information Administration.", chart)
         dates = re.findall(r'data-date style="[^"]*">([^<]*)<', close)
         self.assertEqual(len(dates), 11)  # five currencies, the deposit rate, two yields, three energy prices

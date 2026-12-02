@@ -5,7 +5,7 @@ import unittest
 from datetime import timedelta
 from unittest import mock
 
-from aidaily import desk, entities, photometa, relevance
+from aidaily import desk, entities, gate, photometa, relevance
 
 from test_desk import Tmp, story
 
@@ -234,6 +234,8 @@ class DropThePhoto(Tmp):
         self.assertEqual((post["photo_file"], post["credit"]), ("", ""))
         self.assertEqual(desk.audit(post), [])
 
+    # the trial record is filed under the web tier before its audit: with tier "instagram" the audit refused the
+    # photo-less cover ("may not enter a social queue") and the post stayed held for its photo (found 2 Dec 2026)
     def test_a_queued_post_is_built_without_its_photo_and_logged(self):
         m, s = story(1)
         m.update(photo_file="Harbour at dusk AI generated.jpg", photo_kind="person")
@@ -245,8 +247,25 @@ class DropThePhoto(Tmp):
         made = desk.queue(d, batch="b", render=False)
         p = self.load(made[0])
         self.assertNotEqual(p["status"], "held", p.get("held"))
-        self.assertEqual((p["photo_file"], p["layout"]), ("", "type"))
+        self.assertEqual((p["photo_file"], p["layout"], p["tier"]), ("", "type", "web"))  # no picture: the site, never social
         self.assertIn("AI-made", p["photo_dropped"]["why"][0])
+
+
+    def test_a_story_with_no_visual_runs_on_the_site_and_is_never_held_for_it(self):
+        """Owner, 2 Dec 2026: no social post without a visual; the story goes to the web tier, status web, not held."""
+        m, s = story(1)
+        m.update(photo_file="", photo_kind="", _visual="none")
+        s.update(topic="Business", _assets={"credit": "", "file": "", "kind": ""})
+        d = self.root / "out"
+        (d / "pack").mkdir(parents=True)
+        (d / "pack" / "manifest.json").write_text(json.dumps([m]))
+        (d / "digest.json").write_text(json.dumps({"final": {"top": [s]}}))
+        with mock.patch("aidaily.desk.visual_of", return_value=""), mock.patch("aidaily.covers.cover_photo", return_value=None), \
+                mock.patch.object(desk, "video_cfg", return_value=False):  # Tmp counts every fixture as pictured
+            made = desk.queue(d, batch="b", render=False)
+        p = self.load(made[0])
+        self.assertEqual((p["tier"], p["status"], p.get("visual")), ("web", "web", "none"), p.get("held"))
+        self.assertNotIn("held", p)
 
 
 class RetryAfterAGateFix(Tmp):
@@ -261,7 +280,7 @@ class RetryAfterAGateFix(Tmp):
             return desk.reaudit_held()
 
     def test_an_audit_change_bumps_the_audit_version_not_the_visual_gate(self):
-        self.assertEqual((desk.gate_version(), desk.AUDIT_VERSION), (3, 5))
+        self.assertEqual((desk.gate_version(), desk.AUDIT_VERSION), (gate.GATE_VERSION, 5))  # an audit change moves the second only
 
     def test_a_card_held_under_an_older_gate_gets_its_tries_back_once(self):
         path = self.held("a")

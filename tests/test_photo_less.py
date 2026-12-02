@@ -1,5 +1,5 @@
-"""Cards without a photo. Kerem, 2026-11-29 sent them to the text platforms as text; since 2026-12-01 (owner: a missing photo
-changes the layout, never the publish decision) they are typographic covers and go out as images."""
+"""Cards without a photo. Kerem, 2026-11-29 sent them to the text platforms as text; on 2026-12-01 they became typographic
+covers sent as images; since 2026-12-02 (owner: no social post without a visual) they run on the site only."""
 import json
 import urllib.parse
 from pathlib import Path
@@ -14,8 +14,7 @@ def bare(**kw):
 
 
 class TextPlatforms(Env):
-    """Owner, 2026-12-01: a card with no photo is a typographic cover, sent as its image like every other card (the text-only
-    path of 2026-11-29 is off). The platforms' photo path is covered by their own tests."""
+    """The text-only path of 2026-11-29 stays off: a card without a picture is not sent as text either (see Anywhere)."""
 
     def test_no_platform_sends_a_cover_as_text(self):
         for p in (bare(), bare(visual="exempt"), post(layout="photo")):
@@ -52,21 +51,38 @@ class Metrics(Env):
 
 
 class Anywhere(Env):
-    """Kerem, 2026-11-30: no social post without a visual on any platform; such a story stays on the site."""
+    """Owner, 2 Dec 2026: no social post without a visual, on any platform. A cover that shows no picture runs on the site
+    (tier web) and is never held for it; licensed footage counts as a visual. (On 1 Dec it went out as a typographic cover.)"""
 
-    def test_a_photo_less_card_is_a_cover_and_goes_to_social(self):
-        self.assertTrue(desk.social_allowed(post(layout="type")))
-        self.assertTrue(desk.social_allowed(post(layout="number")))
+    PHOTOS = [{"file": "A.jpg", "credit": "Photo: A, CC0", "name": ""}]
+
+    def test_a_cover_without_a_picture_is_not_a_social_post(self):
+        self.assertFalse(desk.social_allowed(post(layout="type")))       # an older record, told by its layout
+        self.assertFalse(desk.social_allowed(post(layout="number")))
+        self.assertFalse(desk.social_allowed(post(layout="brief")))
         self.assertTrue(desk.social_allowed(post(layout="photo")))
-        self.assertTrue(desk.social_allowed({"topic": "Business"}))  # a story before its card is drawn
+        # a v3 record lists the photos its cover shows, whatever the layout
+        self.assertFalse(desk.social_allowed(post(layout="photo", render_version=3, photos=[])))
+        self.assertTrue(desk.social_allowed(post(layout="type", render_version=3, photos=self.PHOTOS)))
+        self.assertTrue(desk.card_photo_less(post(layout="photo", render_version=3, photos=[])))
+        self.assertFalse(desk.card_photo_less(post(layout="type", render_version=3, photos=self.PHOTOS)))
 
-    def test_web_social_sends_a_cover_when_no_photo_story_is_ready(self):
+    def test_footage_is_a_visual_and_a_story_before_its_card_is_not_affected(self):
+        self.assertTrue(desk.social_allowed(post(layout="type", video={"footage": "clip.mp4"})))
+        self.assertTrue(desk.social_allowed({"topic": "Business"}))  # a story dict without cards, before its card is drawn
+        # an older record can be released by clearing its layout
+        self.assertTrue(desk.social_allowed({**post(layout="type"), "layout": None}))
+
+    def test_web_social_sends_the_picture_cover_and_never_the_type_one(self):
         at = desk.now().isoformat()
-        self.stored(post(id="w1", status="web", tier="web", layout="type", score=12, published=at, created=at))
+        self.stored(post(id="w1", status="web", tier="web", layout="type", score=14, published=at, created=at))
         sent = []
         with mock.patch.object(desk, "cross_post", side_effect=lambda p, path, f=None, names=None: sent.append(p["id"])):
             desk.web_social()
-        self.assertTrue(sent)
+            self.assertEqual(sent, [])
+            self.stored(post(id="w2", status="web", tier="web", layout="photo", score=12, published=at, created=at))
+            desk.web_social()
+        self.assertEqual(set(sent), {"w2"})
 
 
 class ShortsCadence(Env):
