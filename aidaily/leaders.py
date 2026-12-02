@@ -20,7 +20,9 @@ import re
 LEADERS = {
     "anthropic": ("Dario Amodei", "chief executive CEO Anthropic", "2026-12-01"),
     "openai": ("Sam Altman", None, "2026-12-01"),
-    "nvidia": ("Jensen Huang", "chief executive CEO Nvidia", "2026-12-01"),
+    # Nvidia has no entry: Jensen Huang resigned as president, chief executive and director on 12 Nov 2026 (8-K exhibit
+    # of that date) and Colette Kress is interim CEO. The table said "checked 2026-12-01" and three articles called him
+    # CEO. A pairing is added only from the company's own filing or leadership page, read on the date written here.
 }
 
 

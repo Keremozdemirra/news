@@ -19,15 +19,15 @@ FONTS = "https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;70
 BRAND = {"name": "boardread.", "handle": "@boardread"}
 # brand v2 (brand/v2/BRAND.md, 2026-11-26): ink, paper, grey and hairline; black and white only, flat surfaces
 WHITE, BLACK, GREY, GREY_DARK, LINE = "#FFFFFF", "#121212", "#5A5A5A", "#C9C9C9", "#E2E2E2"
-# One accent for the whole cover system: the kicker, the brand mark's full stop and the short bar before the kicker. Brand v2
-# is black and white; the grid study (2026-12-01) found every account that is recognisable from one tile carries one
-# colour, and this is ours. A warm signal amber: apexround is green, technology is blue. It is never set behind text.
-ACCENT = "#FFC24B"
+# The kicker, the brand mark's full stop and the short bar before the kicker. It was a warm amber (#FFC24B) from 1 Dec; the
+# owner on 2 Dec 2026: no yellow and no accent colour at all, "the colours of the visuals and of the company logos are
+# enough". Neutral until the design/v3 system replaces these covers; colour comes from photos, video and logos only.
+ACCENT = "#D6D6D6"
 COVER_BG = "#0D0D0D"
 DK_MUTED, DK_LINE = "#B8B8B8", "#2A2A2A"  # secondary text and hairlines on COVER_BG (carousel slides, video cards)
 # Stamped on every post when its images are drawn. Bump it when the covers or slides change look: restyle.run draws the
 # images of a queued, unsent post again when its stamp is older (no stamp: render 1, the white system).
-RENDER_VERSION = 2
+RENDER_VERSION = 3
 TRACK = "-0.03em"  # Franklin 800 headlines and the wordmark, as the site and the brand sheet set them
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",
          "statement": "Statement", "markets": "Markets", "business": "Business", "news": "News"}

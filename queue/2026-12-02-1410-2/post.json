@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-02-1410-2",
+ "batch": "2026-12-02-1410",
+ "n": 2,
+ "created": "2026-12-02T14:10:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU Naval Force boards suspected Russian shadow fleet tanker in Arabian Sea\n\nA Spanish military unit boarded the oil tanker, which the EU Naval Force says is suspected of ties to Russia's shadow fleet. The boarding is the first such interdiction by the European Union outside European waters, Bloomberg reported.\n\nReported by BBC; Bloomberg.\n\nSend this on if you ship oil or track Russia sanctions.\n\n#eunavalforce\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-02/eu-forces-boarded-russian-shadow-fleet-oil-tanker-in-arabian-sea"
+ ],
+ "headlines": [
+  "EU Naval Force boards suspected Russian shadow fleet tanker in Arabian Sea"
+ ],
+ "cover": "EU force boards suspected Russian shadow fleet tanker",
+ "share_for": "if you ship oil or track Russia sanctions",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.427,
+ "figure": "",
+ "company": "EU Naval Force",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "oil tanker",
+ "orgs": [
+  "EU Naval Force"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A Spanish military unit boarded the oil tanker, which the EU Naval Force says is suspected of ties to Russia's shadow fleet.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Russia's shadow fleet is a group of ships that evade Western oil sanctions. The boarding is the first such interdiction by the European Union outside European waters, Bloomberg reported.",
+ "supported": "fea9c7c377d0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T09:59:17+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-02T13:50:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-02/eu-forces-boarded-russian-shadow-fleet-oil-tanker-in-arabian-sea"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T14:10:59+00:00",
+ "story": ""
+}

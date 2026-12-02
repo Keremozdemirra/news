@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-02-1446-1",
+ "batch": "2026-12-02-1446",
+ "n": 1,
+ "created": "2026-12-02T14:46:38+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI opens its always-on Dots agent to ChatGPT Plus subscribers\n\nThe always-on agent costs Plus subscribers nothing extra in the US, the UK, the EEA and Switzerland. OpenAI is widening access to claim a larger part of the fast-growing proactive AI assistant market, Bloomberg reported.\n\nReported by The Deep View; Bloomberg; TechCrunch.\n\nSend this on if you pay for ChatGPT Plus.\n\n#openai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261202/p22#a261202p22"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+  "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+  "https://www.techmeme.com/261202/p22#a261202p22"
+ ],
+ "headlines": [
+  "OpenAI opens its always-on Dots agent to ChatGPT Plus subscribers"
+ ],
+ "cover": "OpenAI opens Dots agent to ChatGPT Plus subscribers",
+ "share_for": "if you pay for ChatGPT Plus",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "Sam Altman November 2022.jpg",
+ "photo_kind": "person",
+ "photo_alt": "Archive photo of Sam Altman, chief executive of OpenAI",
+ "photo_alt_file": "Sam Altman November 2022.jpg",
+ "score": 9.286,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "leader": {
+  "name": "Sam Altman",
+  "company": "OpenAI"
+ },
+ "person_role": "",
+ "image_query": "ChatGPT app",
+ "orgs": [
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The always-on agent costs Plus subscribers nothing extra in the US, the UK, the EEA and Switzerland.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI is widening access to claim a larger part of the fast-growing proactive AI assistant market, Bloomberg reported. The ChatGPT mobile app gets a redesign with a tab for Dots.",
+ "supported": "0702b95a0c0a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Deep View",
+  "Bloomberg",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T14:30:17+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-02T14:35:00+00:00"
+  ],
+  [
+   "The Deep View",
+   "2026-12-02T14:36:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+  "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users"
+ ],
+ "credit": "Photo: Village Global, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Sam Altman November 2022.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Village Global",
+  "licence": "CC BY 2.0",
+  "file": "Sam Altman November 2022.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_November_2022.jpg",
+  "title": "Sam Altman November 2022",
+  "source": "wikimedia-commons"
+ },
+ "event_capped": true,
+ "status": "web",
+ "published": "2026-12-02T14:46:38+00:00",
+ "story": ""
+}

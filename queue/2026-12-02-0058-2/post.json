@@ -23,7 +23,7 @@
   "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
  ],
  "headlines": [
-  "Australia's growth slows to 1.9% in the third quarter"
+  "Australia's annual growth slows to 1.9% in the third quarter"
  ],
  "share_for": "if you invest in Australia or follow its interest rates",
  "categories": [
@@ -43,7 +43,7 @@
  "orgs": [],
  "venue": "Reserve Bank of Australia",
  "logo_names": [],
- "dek": "Output grew 1.9% in the third quarter, the weakest in more than a year and below estimates, after rapid rate increases by Australia's Reserve Bank.",
+ "dek": "Output grew 1.9% from a year earlier in the third quarter, the weakest in more than a year and below estimates, after rapid rate increases by Australia's Reserve Bank.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
  "body": "Australia's Reserve Bank has raised interest rates rapidly to contain inflation. Bloomberg said the data show activity slowing in response to those increases.",

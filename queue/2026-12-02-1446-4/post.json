@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-02-1446-4",
+ "batch": "2026-12-02-1446",
+ "n": 4,
+ "created": "2026-12-02T14:46:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Carillonneur (14115208616).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Capitol Carillonneur (14115208616).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
+    "title": "Capitol Carillonneur (14115208616)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia general counsel Tim Teter answers House members' questions\n\nThe House inquiry into Nvidia and CEO Jensen Huang is continuing, with lawmakers looking into a spy scandal.\n\nEarlier on BoardRead: On 2 Dec: Former Nvidia CEO Jensen Huang says under oath AI chips were diverted to China.\n\nReported by CNBC; Bloomberg; The Globe and Mail.\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #timteter\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+  "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+  "https://www.theglobeandmail.com/business/article-nvidia-general-counsel-tim-teter-to-face-questions-from-us-lawmakers/"
+ ],
+ "headlines": [
+  "Nvidia general counsel Tim Teter answers House members' questions"
+ ],
+ "cover": "Nvidia's Tim Teter answers House members' questions",
+ "share_for": "if you hold Nvidia shares",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Capitol Carillonneur (14115208616).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Carillonneur (14115208616).jpg",
+ "score": 8.495,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Tim Teter",
+ "person_role": "American lawyer, Nvidia general counsel",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "The House inquiry into Nvidia and CEO Jensen Huang is continuing, with lawmakers looking into a spy scandal.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "99d3c01ebfaf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg",
+  "The Globe and Mail"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-02T14:39:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-0455-1/",
+  "ref": "2026-12-02-0455-1",
+  "text": "On 2 Dec: Former Nvidia CEO Jensen Huang says under oath AI chips were diverted to China."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+  "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+  "https://www.theglobeandmail.com/business/article-nvidia-general-counsel-tim-teter-to-face-questions-from-us-lawmakers/"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Capitol Carillonneur (14115208616).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Capitol Carillonneur (14115208616).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
+  "title": "Capitol Carillonneur (14115208616)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T14:46:49+00:00",
+ "story": ""
+}

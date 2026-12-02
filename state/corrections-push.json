@@ -1,3 +1,61 @@
 {
- "since": "2026-11-30T15:13:11+00:00"
+ "since": "2026-11-30T15:13:11+00:00",
+ "drafts": {
+  "2d65e9b43a": {
+   "post": "2026-12-01-2011-1",
+   "headline": "FAA chief links bad router installation and faulty cable to Nov. 13 ground stop",
+   "right": "The FAA administrator named a bad router installation and a faulty fiber optic cable as the suspected root causes. The headline and the report now say so. Nothing else in the article changes.",
+   "text": "1ad0608a32c8",
+   "channels": {
+    "bluesky": "Thanks — this has been corrected: https://boardread.news/s/2026-12-01-2011-1/",
+    "threads": "Thanks — this has been corrected: https://boardread.news/s/2026-12-01-2011-1/",
+    "telegram": "Thanks — this has been corrected: https://boardread.news/s/2026-12-01-2011-1/",
+    "instagram": "Thanks — this has been corrected: https://boardread.news/s/2026-12-01-2011-1/"
+   },
+   "created": "2026-12-02T14:12:22+00:00"
+  },
+  "0acb0251c9": {
+   "post": "2026-12-02-0825-1",
+   "headline": "Business leaders pay tribute to Warren Buffett",
+   "right": "That link is removed, and the article now states that Buffett died on Dec. 1 at 96. Nothing else in the article changes.",
+   "text": "19355816ba4d",
+   "channels": {
+    "telegram": "Thanks — this has been corrected: https://boardread.news/s/2026-12-02-0825-1/"
+   },
+   "created": "2026-12-02T14:12:22+00:00"
+  },
+  "5b48e499a1": {
+   "post": "2026-11-30-0007-1",
+   "headline": "Former Nvidia CEO Jensen Huang is due to testify before Congress this week",
+   "right": "Huang resigned as Nvidia's president and chief executive on 12 Nov 2026, and Colette Kress is interim chief executive. The headline and text now say former CEO. Nothing else in the article changes.",
+   "text": "02411e32996f",
+   "channels": {
+    "bluesky": "Thanks — this has been corrected: https://boardread.news/s/2026-11-30-0007-1/",
+    "threads": "Thanks — this has been corrected: https://boardread.news/s/2026-11-30-0007-1/",
+    "telegram": "Thanks — this has been corrected: https://boardread.news/s/2026-11-30-0007-1/",
+    "instagram": "Thanks — this has been corrected: https://boardread.news/s/2026-11-30-0007-1/"
+   },
+   "created": "2026-12-02T14:12:22+00:00"
+  }
+ },
+ "approved": {
+  "2d65e9b43a": {
+   "at": "2026-12-02T14:12:22+00:00",
+   "by": "template",
+   "text": "1ad0608a32c8",
+   "post": "2026-12-01-2011-1"
+  },
+  "0acb0251c9": {
+   "at": "2026-12-02T14:12:22+00:00",
+   "by": "template",
+   "text": "19355816ba4d",
+   "post": "2026-12-02-0825-1"
+  },
+  "5b48e499a1": {
+   "at": "2026-12-02T14:12:22+00:00",
+   "by": "template",
+   "text": "02411e32996f",
+   "post": "2026-11-30-0007-1"
+  }
+ }
 }
