@@ -254,6 +254,7 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 @keyframes flip{from{transform:perspective(260px) rotateX(-88deg);opacity:0}to{transform:none;opacity:1}}
 .hero{display:grid;grid-template-columns:5fr 7fr;gap:var(--s5);padding:var(--s4) 0;border-bottom:1px solid var(--rule);margin-top:var(--s3)}
 .hero .ph img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.hero.nophoto{grid-template-columns:1fr}
 .hero .hg{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s3)}
 .hero .hm{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s2)}.hero .hm .fl{--fs:22px}
 .hero .sec{border:0;margin:0;padding:0;font:700 13px var(--f);color:var(--soft)}
@@ -407,6 +408,7 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 :root{--ph:max(360px,72vh)}@supports(height:1dvh){:root{--ph:max(360px,72dvh)}}
 .newspanel{height:var(--ph)}
 .frontgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:var(--gut);align-items:stretch}
+.frontgrid>:only-child{grid-column:1/-1}
 .frail.latest{margin-top:0}
 .frail{height:0;min-height:100%;overflow:hidden;display:flex;flex-direction:column;padding-top:var(--s2);border-bottom:2px solid var(--ink)}
 .frail .sh{margin-top:0;flex:none}

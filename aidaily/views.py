@@ -159,17 +159,18 @@ def front(shown, cos, m, sport=()):
     inner = (f'<div class="topstories">{lead_html}{tier}{rows}'
              f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></div>')
     # the email signup follows the panel at once, not the puzzles: it was the last thing on the page (audit 2026-12-02)
-    return (f'<div class="frontgrid">{panel(inner)}{rail(shown, exclude={p["id"] for p in top[:3]})}</div>' + S.join_prompt("site-front")
+    return (f'<div class="frontgrid">{panel(inner)}{rail(shown, exclude={p["id"] for p in top})}</div>' + S.join_prompt("site-front")
             + S.ad_slot("front") + puzzles_block("inrow"))
 
 
 def rail(shown, exclude=()):
     """Beside the panel on a desktop: the newest stories with their age, as many rows as fit the panel's height (the stylesheet trims
     the rest), ending with "All latest". The panel is already in importance order, so the rail is only the clock. A phone drops it.
-    exclude: the ids the panel's top already shows (the lead and its tier), so no story appears twice above the fold."""
+    exclude: the ids the panel already lists (all of them, not only the lead and its tier: the panel's rows 4 to 14 sat in the rail again,
+    6 stories twice on the desktop front page, audit 2026-12-02). A rail with nothing left to list is not drawn."""
     latest = sorted((p for p in shown if p["id"] not in exclude), key=lambda p: p["published"], reverse=True)[:8]
     return (f'<aside class="frail latest" aria-label="Latest"><h2 class="sh"><a href="{S.BASE}/latest/">Latest</a></h2>{latest_list(latest)}'
-            f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></aside>' if shown else "")
+            f'<p class="earlier"><a href="{S.BASE}/latest/">All latest news</a></p></aside>' if latest else "")
 
 
 def panel(inner):
@@ -292,7 +293,9 @@ def board(shown, m):
     if top:
         seat_list = "".join((f'<a class="seat full" href="{E(u)}" rel="nofollow noopener" target="_blank"><span class="n">{k:02d}</span><b>{E(o)}</b><span class="go">Original &nearr;</span></a>' if u
                              else f'<div class="seat full"><span class="n">{k:02d}</span><b>{E(o)}</b><span class="go">Reported it</span></div>') for k, (o, u) in enumerate(mix, 1))
-        hero = (f'<section class="hero" aria-label="Top of the board"><div class="ph">{img(top, "4/3", thumb=False)}</div><div class="hg"><div>'
+        # a lead with no photo leaves out the photo column: an empty .ph held half the row blank (/board/, 2026-12-02, audit UX-02)
+        photo = img(top, "4/3", thumb=False)
+        hero = (f'<section class="hero{"" if photo else " nophoto"}" aria-label="Top of the board">{f"<div class=ph>{photo}</div>" if photo else ""}<div class="hg"><div>'
                 f'<div class="hm">{flaps(S.hhmm(top["published"]), go=True)}<span class="sec">{CODE[S.topic(top)]}</span><span class="cap dm">Top of the board</span></div>'
                 f'<h2><a href="{S.href(top)}">{E(top["headlines"][0])}</a></h2><p class="dek">{E(top.get("dek", ""))}</p></div>'
                 f'<div class="seatbox"><div class="seatscale"><span class="cap dm">Reported by {PLURAL(S.coverage(top), "newsroom")}</span></div>{seat_list}</div></div></section>')
