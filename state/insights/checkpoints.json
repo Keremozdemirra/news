@@ -1,7 +1,3 @@
 {
- "posts": {},
- "refused": {
-  "at": "2026-12-02T12:50:22+00:00",
-  "why": "GET 17893493970468656/insights: HTTP 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AilIIckNG54blXuinrHk6te\"}}"
- }
+ "posts": {}
 }
