@@ -1007,6 +1007,18 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T20:42:54+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T20:43:57+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2483,6 +2495,31 @@
    "text": "Max Verstappen enters the 24 Hours of Daytona for the first time",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-02T20:10:03+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-02/it-take-a-globe-to-do-an-ipo-grippi-video",
+   "headline": "Evercore's Kristy Grippi discusses 2026 IPOs and the 2027 pipeline",
+   "claim": "H",
+   "text": "Appearing on \"Bloomberg Deals\" with Dani Burger, the Evercore equity capital markets head weighs in on the industrials sector.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T20:42:54+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/cardinals-could-join-nfl-history-kedon-slovis-arizona-fifth-starting-qb-six-weeks/",
+   "headline": "Kedon Slovis prepares to be Arizona's fifth starting quarterback in six weeks",
+   "claim": "H",
+   "text": "Kedon Slovis prepares to be Arizona's fifth starting quarterback in six weeks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T20:43:57+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
+   "headline": "49ers must beat Giants and get help elsewhere to clinch a playoff berth",
+   "claim": "H",
+   "text": "49ers must beat Giants and get help elsewhere to clinch a playoff berth",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T20:43:57+00:00"
   }
  ]
 }

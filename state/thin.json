@@ -1,46 +1,10 @@
 {
- "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1": {
-  "at": "2026-12-01T20:11:46+00:00",
-  "n": 2
- },
  "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html": {
   "at": "2026-12-02T06:45:57+00:00",
   "n": 2
  },
  "https://www.smh.com.au/business/markets/asx-set-to-dip-wall-street-s-ai-rebound-continues-oil-prices-jump-20261202-p61iza.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
   "at": "2026-12-02T00:57:56+00:00",
-  "n": 1
- },
- "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-01T20:11:46+00:00",
-  "n": 4
- },
- "https://www.wsj.com/world/russian-strikes-in-ukraine-kill-five-damage-major-bridge-0add74f4?mod=rss_worldnews": {
-  "at": "2026-12-01T20:11:46+00:00",
-  "n": 2
- },
- "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-01T20:11:46+00:00",
-  "n": 2
- },
- "https://www.wsj.com/world/europe/authorities-probe-suspicious-package-at-u-k-air-base-after-positive-test-267542e1?mod=rss_worldnews": {
-  "at": "2026-12-01T20:11:46+00:00",
-  "n": 1
- },
- "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton": {
-  "at": "2026-12-01T20:12:58+00:00",
-  "n": 2
- },
- "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=rss_worldnews": {
-  "at": "2026-12-01T20:39:56+00:00",
-  "n": 2
- },
- "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/": {
-  "at": "2026-12-01T20:39:56+00:00",
-  "n": 3
- },
- "https://www.bloomberg.com/news/articles/2026-12-01/senate-democrats-draft-proposal-to-block-iran-war-funding": {
-  "at": "2026-12-01T20:39:56+00:00",
   "n": 1
  },
  "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video": {
@@ -561,6 +525,14 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire": {
   "at": "2026-12-02T20:09:37+00:00",
+  "n": 1
+ },
+ "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas": {
+  "at": "2026-12-02T20:43:19+00:00",
+  "n": 3
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-02/it-take-a-globe-to-do-an-ipo-grippi-video": {
+  "at": "2026-12-02T20:43:19+00:00",
   "n": 1
  }
 }

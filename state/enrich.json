@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T20:12:32+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
-   "facts": 2
-  },
-  {
-   "at": "2026-11-30T20:12:32+00:00",
-   "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
-   "facts": 2
-  },
-  {
    "at": "2026-11-30T20:51:53+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
    "facts": 2
@@ -312,8 +302,7 @@
     "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
     "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-01T22:12:26+00:00",
