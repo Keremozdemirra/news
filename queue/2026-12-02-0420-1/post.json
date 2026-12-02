@@ -133,6 +133,22 @@
  "held": [
   "report too thin (0 sentences, 0 words beyond the dek)"
  ],
- "reaudits": 3,
- "reaudit_gate": 6
+ "reaudits": 1,
+ "reaudit_gate": 9,
+ "photo_truth": {
+  "at": "2026-12-02T18:40:18+00:00",
+  "files": {
+   "Artefacts at Tokyo Stock Exchange (13864).jpg": {
+    "file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Syced",
+    "licence": "CC0",
+    "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+    "sha1": "d516e39831800dea13bf1f508d58691f9783dbbc",
+    "checked_at": "2026-12-02T18:40:18+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ }
 }

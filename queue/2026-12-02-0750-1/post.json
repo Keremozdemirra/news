@@ -102,8 +102,9 @@
  "publish_after": "2026-12-02T07:59:37+00:00",
  "story": "",
  "held": [
-  "Business is a website-only topic and may not enter a social queue"
+  "copy check: no report under the dek",
+  "site page held back: empty body"
  ],
- "reaudits": 3,
- "reaudit_gate": 6
+ "reaudits": 1,
+ "reaudit_gate": 9
 }

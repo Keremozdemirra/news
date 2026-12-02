@@ -70,6 +70,6 @@
   "logo 'Affirm' has no stored source",
   "logo 'UBS' has no stored source"
  ],
- "reaudits": 3,
- "reaudit_gate": 6
+ "reaudits": 1,
+ "reaudit_gate": 9
 }

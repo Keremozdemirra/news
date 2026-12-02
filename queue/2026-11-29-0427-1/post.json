@@ -83,7 +83,7 @@
  "story": "",
  "held": [
   "scene 'Den Haag Peace Palace (1).jpg' does not fit the article (place or subject)",
-  "skipped topic 'killed'"
+  "skipped topic 'kill at least 30'"
  ],
  "photo_meta": {
   "creator": "dierk schaefer",
@@ -111,5 +111,23 @@
    }
   ],
   "differences": []
+ },
+ "reaudits": 1,
+ "reaudit_gate": 9,
+ "photo_truth": {
+  "at": "2026-12-02T18:40:17+00:00",
+  "files": {
+   "Den Haag Peace Palace (1).jpg": {
+    "file": "Den Haag Peace Palace (1).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "dierk schaefer",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: dierk schaefer, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "839cf9e05960d80d23652bc827f03dcefccd5d81",
+    "checked_at": "2026-12-02T18:40:17+00:00"
+   }
+  },
+  "drawn_sha256": ""
  }
 }

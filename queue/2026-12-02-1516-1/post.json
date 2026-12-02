@@ -103,9 +103,26 @@
  "publish_after": "2026-12-02T15:24:03+00:00",
  "story": "",
  "held": [
-  "Markets is a website-only topic and may not enter a social queue",
+  "copy check: no report under the dek",
+  "site page held back: empty body",
   "photo file names Frankfurt, which the story does not name"
  ],
- "reaudits": 3,
- "reaudit_gate": 6
+ "reaudits": 1,
+ "reaudit_gate": 9,
+ "photo_truth": {
+  "at": "2026-12-02T18:40:18+00:00",
+  "files": {
+   "European Central Bank building, Frankfurt.jpg": {
+    "file": "European Central Bank building, Frankfurt.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "acediscovery",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: acediscovery, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "4914bd42b00ef1b065b404651627d0456fe3e1c4",
+    "checked_at": "2026-12-02T18:40:18+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ }
 }
