@@ -211,6 +211,31 @@ def threads_question(post):
     return (desk.CONFIG.get("threads_questions") or {}).get(post.get("topic") or "", "")
 
 
+REPLY_LINE = "If a figure here is wrong or missing, reply with the correct one and we will check it against the source."
+REPLY_LINE_COMPANY = ("If you work at {name} and a figure here is wrong or missing, reply with the correct one and we will "
+                      "check it against the source.")
+
+
+def threads_reply_line(post):
+    """One plain line that invites a reply with something useful (a correction, a missing figure), on at most one Threads
+    post per UTC day: the first post that asks claims the day in state/threads-reply-line.json, and the same post asking
+    again (a rerun) gets it again. No question, no call to like, share or follow. Off with growth.threads_reply_line,
+    which is its own switch and never turns on threads_question."""
+    if not desk.growth("threads_reply_line"):
+        return ""
+    path = desk.STATE / "threads-reply-line.json"
+    day = f"{desk.now():%Y-%m-%d}"
+    got = desk._load(path, {})
+    if got.get("day") == day and got.get("post") != post["id"]:
+        return ""
+    if got.get("day") != day:
+        desk._save(path, {"day": day, "post": post["id"]})
+    name = " ".join((post.get("company") or "").split())
+    if name and name.casefold() in f"{_head(post)} {post.get('dek') or ''}".casefold() and len(name) <= 40:
+        return REPLY_LINE_COMPANY.format(name=name)
+    return REPLY_LINE
+
+
 def _first_word(sentence):
     return re.sub(r"\W+", "", (sentence or "").split(" ", 1)[0]).casefold()
 
@@ -254,18 +279,21 @@ def threads_text(post):
     characters, emoji counted by UTF-8 bytes; the topic goes in topic_tag, not as a hashtag in the text.
     The surname alone is written in full at its first mention (full_name_first)."""
     from . import contribution
-    head, tail, ask = _head(post), desk.ai_line(), threads_question(post)
+    head, tail = _head(post), desk.ai_line()
+    ask = threads_reply_line(post) or threads_question(post)
     added = contribution.line(post)
     sentences = why_it_matters(post, 2) or [x for x in _sentences(post.get("dek"))[:1] if _standalone(x)]
     sentences = _distinct_openers(head, [x for x in sentences if not added or x not in added])[:1 if added else 2]
-    while sentences or added:  # the newsrooms' sentences give way first, then BoardRead's line, before any word is cut
+    while sentences or added or ask:  # the newsrooms' sentences give way first, then BoardRead's line, then the ask, before any word is cut
         text = full_name_first(post, "\n\n".join(x for x in (head, added, " ".join(sentences), ask, tail) if x))
         if _utf8(text) <= 500:
             return _with_ticker(post, text, 500, _utf8)
         if sentences:
             sentences = sentences[:-1]
-        else:
+        elif added:
             added = ""
+        else:
+            ask = ""
     return _with_ticker(post, _fit(head, "", tail, 500, measure=_utf8), 500, _utf8)
 
 
@@ -282,10 +310,27 @@ def threads_plain_reply_text(post):
     return f"{lead} Full story on {desk.brand_domain()}" if names else f"{lead} on {desk.brand_domain()}"
 
 
+def threads_entity_tag(post):
+    """The story's main company or person as the one topic tag, when the name stands in its headline or dek (so the tag
+    names what the post is about, not a section): 2 to 50 characters, letters, digits, spaces, apostrophes and hyphens.
+    "" otherwise, and the section tag is used. Off with growth.threads_entity_tag."""
+    if not desk.growth("threads_entity_tag"):
+        return ""
+    about = f"{_head(post)} {post.get('dek') or ''}".casefold()
+    for name in (post.get("company"), post.get("person")):
+        name = " ".join((name or "").split())
+        if 2 <= len(name) <= 50 and re.fullmatch(r"[\w][\w '\u2019-]*", name) and name.casefold() in about:
+            return name
+    return ""
+
+
 def threads_tag(post):
     """One topic tag (Threads uses a single one): 1-50 characters, no periods or ampersands. desk.json
     threads_topic_tags may name a Threads community tag per topic (it can hold spaces); else the hashtag word."""
     topic = post.get("topic") or ""
+    entity = threads_entity_tag(post)
+    if entity:
+        return entity
     tag = (desk.CONFIG.get("threads_topic_tags") or {}).get(topic) or desk.CONFIG["topic_tags"].get(topic, "").lstrip("#")
     return re.sub(r"[.&]", "", tag)[:50]
 

@@ -8,9 +8,10 @@ publisher page on 2026-11-30.
 import re
 from html import escape as E
 
-from . import markets
+from . import cite, markets
 
 READ = "2026-11-30"
+READ_LONG = "30 Nov 2026"  # the same day, for the citation line
 ECB_REF = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
 ECB_KEY = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
 UST_METHOD = "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology"
@@ -105,7 +106,7 @@ def value_html(key, m):
             f'<p class="meta">{E(markets.dlabel(key, d))}. {E(markets.SRC_OF[markets.SERIES[key][3]])}</p>')
 
 
-def page(slug, m, rows, base=""):
+def page(slug, m, rows, base="", site=""):
     q, key, _, how, (src_name, src_url) = EXPLAINERS[slug]
     what = markets.SERIES[key][4] if key in markets.SERIES else ""
     news = [p for p in rows if about(slug, p)][:6]
@@ -118,6 +119,7 @@ def page(slug, m, rows, base=""):
             f'<p class="src">Source: <a href="{E(src_url)}" rel="noopener">{E(src_name)}</a>, read {READ}. '
             f'All the series: <a href="{base}/numbers/{anchor}">the numbers</a>.</p>'
             + (f"<h2>In the news</h2><ul>{items}</ul>" if items else "")
+            + cite.block(q, f"{site}/explain/{slug}/" if site else "", f"Read {READ_LONG}", src_name)
             + f"<h2>Other explainers</h2><ul>{others}</ul></div>")
 
 

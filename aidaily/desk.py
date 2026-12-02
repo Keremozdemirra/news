@@ -114,9 +114,14 @@ def video_url(post_id, name):
 def story_url(post_id, channel=None):
     """The article page. With growth.utm on, a link posted to a channel carries utm_source=<channel>: one label per
     channel, the same for every reader, never a per-person identifier (brand/growth/MEASUREMENT.md)."""
-    url = f"{CONFIG['site_url']}/s/{post_id}/"
+    return utm_tag(f"{CONFIG['site_url']}/s/{post_id}/", channel)
+
+
+def utm_tag(url, channel=None):
+    """The address with its channel label when growth.utm is on: utm_source=<channel>, utm_medium=email for the newsletter
+    and social for every post. A fixed label per channel, never a per-person value."""
     if channel and growth("utm"):
-        url += f"?utm_source={channel}&utm_medium=social"
+        url += f"?utm_source={channel}&utm_medium={'email' if channel == 'newsletter' else 'social'}"
     return url
 
 

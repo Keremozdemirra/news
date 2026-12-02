@@ -508,3 +508,22 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px),(pointer:coarse){.foot li .kbd-hint{display:none}}  /* shortcuts need a keyboard */
 /* the share row closes the article body: Related follows one step below it, not three (a 90 px empty band on phones) */
 .art .share{margin:var(--s1) 0 0}.art-body+.related{margin-top:var(--s3);padding-top:var(--s3)}  /* the 44 px tap rows carry their own air */
+
+/* the authorship line and what BoardRead added, under the sources (growth plan 2026-12-02) */
+.process,.added{margin:0;padding:0 0 var(--s2);border-bottom:1px solid var(--rule);margin-bottom:var(--s2);font:400 14px/1.5 var(--f);color:var(--soft)}
+.process a,.added a{text-decoration:underline;text-underline-offset:3px}
+.process b,.added b{color:var(--ink);font-weight:600}
+.srcs:has(+ .process),.srcs.prim:has(+ .process),.process:has(+ .added){border-bottom:0;margin-bottom:0;padding-bottom:var(--s1)}
+
+/* rankings pages and the "Cite this" block */
+.rk-list{list-style:none;padding:0;margin:var(--s2) 0}
+.rk{padding-left:1.6em;margin:var(--s2) 0}
+.rk li,.rk-list li{padding:var(--s1) 0;border-bottom:1px solid var(--rule);font:400 17px/1.4 var(--serif)}
+.rk-fig{margin-left:.4em}
+.rk-note,.rk-src{display:block;font:400 14px/1.5 var(--f);color:var(--soft)}
+.rk-src a,.rk-left a{text-decoration:underline;text-underline-offset:3px}
+.rk-list a{text-decoration:underline;text-underline-offset:3px}
+.cite{margin:var(--s3) 0;padding:var(--s2);border:1px solid var(--rule)}
+.cite h2{margin:0 0 var(--s1);font:600 18px/1.2 var(--serif)}
+.cite-text{margin:0;font:400 15px/1.5 var(--f);overflow-wrap:anywhere;user-select:all}
+.cite-text a{text-decoration:underline;text-underline-offset:3px}

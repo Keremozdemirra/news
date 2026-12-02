@@ -49,6 +49,10 @@ SECTIONS = (("Markets", ("Markets", "Economy")), ("Business", ("Business", "Cult
 # guard against sending one day twice.
 API = os.environ.get("BUTTONDOWN_API_HOST", "https://api.buttondown.com") + "/v1/emails"
 MODE = "<!-- buttondown-editor-mode: plaintext -->"
+# Buttondown's referral link (docs.buttondown.com/subscriber-referrals, read 2026-12-02): the signup page with each
+# subscriber's own code through the merge tag {{ subscriber.referral_code }}. The code is filled only once referrals are
+# switched on under Buttondown Settings, General (an owner step); growth.newsletter_referral keeps the line out until then.
+REFERRAL = "https://buttondown.com/boardread/?referral_code={{ subscriber.referral_code }}"
 
 
 def stories(day):
@@ -66,7 +70,7 @@ def _md(text):
 
 
 def link(p):
-    return desk.story_url(p["id"])
+    return desk.story_url(p["id"], "newsletter")
 
 
 def cover(p):
@@ -172,7 +176,9 @@ def body(rows, day, m=None):
                 out += [_md(sentence(p)), ""]
             if sources(p):
                 out.append(f"Sources: {_md(sources(p))}")
-    out += ["", "---", "", f"Today's brief on the site: {desk.CONFIG['site_url']}/brief/{day}/"]
+    out += ["", "---", "", f"Today's brief on the site: {desk.utm_tag(desk.CONFIG['site_url'] + '/brief/' + day + '/', 'newsletter')}"]
+    if desk.growth("newsletter_referral"):
+        out += ["", f"Know someone who would read this? Send them this signup link: {REFERRAL}"]
     if desk.ai_line():
         out += ["", desk.ai_line()]
     return "\n".join(out) + "\n"

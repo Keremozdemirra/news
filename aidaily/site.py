@@ -89,12 +89,20 @@ SIGNUP_URL = "https://buttondown.com/api/emails/embed-subscribe/boardread"
 BUTTONDOWN_PRIVACY = "https://buttondown.com/legal/privacy"
 
 
+def signup_source(where):
+    """Two hidden fields that tell Buttondown which page surface a signup came from: utm_source "site" and utm_medium the
+    surface (foot, about, site-article, ...). Buttondown reads utm_* values in the form body
+    (buttondown.com/changelog/2025-09-27, read 2026-12-02). A fixed label per surface, the same for every reader."""
+    w = re.sub(r"[^a-z0-9-]", "", str(where).lower()) or "page"
+    return f'<input type="hidden" name="utm_source" value="site"><input type="hidden" name="utm_medium" value="{w}">'
+
+
 def signup_form(where):
     """The daily-email signup. A plain form post to Buttondown (no script, no key); `where` keeps the field ids unique per page."""
     return (f'<form class="signup" action="{SIGNUP_URL}" method="post">'
             f'<label for="em-{where}">Daily email</label>'
             f'<div class="signup-row"><input type="email" id="em-{where}" name="email" autocomplete="email" required>'
-            f'<input type="hidden" name="embed" value="1"><button type="submit">Subscribe</button></div>'
+            f'<input type="hidden" name="embed" value="1">{signup_source(where)}<button type="submit">Subscribe</button></div>'
             f'<p class="signup-note">Weekdays at 17:30 UTC. <a href="{BASE}/privacy/#email-signup">Privacy</a></p></form>')
 
 NAME = "BoardRead"
@@ -632,7 +640,7 @@ def page(title, body, desc="", path="/", image=None, og_type="website", ld=None,
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><h2>Sections</h2><ul>{foot_sections}</ul></div>
-<div><h2>BoardRead</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow BoardRead</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li>{trust.footer_link(BASE)}<li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}{f'<li><a href="{E(PREFERRED_URL)}" rel="noopener">Google preferred source</a></li>' if not BASE else ''}<li><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></li></ul></div>
+<div><h2>BoardRead</h2><ul><li><a href="{BASE}/about/">About</a></li><li><a href="{BASE}/follow/">Follow BoardRead</a></li><li><a href="{BASE}/how-it-works/">How it works</a></li><li><a href="{BASE}/rankings/">Rankings</a></li>{f'<li><a href="{BASE}/play/">Play</a></li>' if "play" in SHIPPED else ""}<li><a href="{BASE}/standards/">Standards</a></li><li><a href="{BASE}/corrections/">Corrections ({sum(correction_count())})</a></li>{trust.footer_link(BASE)}<li><a href="{BASE}/contact/">Contact</a></li>{f'<li><a href="{E(nl)}">Newsletter</a></li>' if nl else ''}{f'<li><a href="{E(PREFERRED_URL)}" rel="noopener">Google preferred source</a></li>' if not BASE else ''}<li><button type="button" class="kbd-hint" data-keys hidden>Keyboard shortcuts</button></li></ul></div>
 <div><h2>Legal</h2><ul><li><a href="{BASE}{LEGAL['impressum']}">Impressum</a></li><li><a href="{BASE}{LEGAL['privacy']}">Privacy</a></li></ul></div>
 <div><h2><a href="{BASE}/follow/">Follow</a></h2><ul>{follow_links}</ul></div>
 </div>
@@ -1116,6 +1124,10 @@ def article_ld(p, image):
           "articleSection": topic(p), "inLanguage": "en", "isAccessibleForFree": True,
           "author": {"@type": "Organization", "name": NAME, "url": SITE + "/about/"},
           "publisher": seo.organization(SITE, NAME, accounts())}
+    rooms = outlets.newsrooms(p)
+    if rooms:  # the same facts as the visible line under the sources (process_line)
+        ld["backstory"] = (f"Written by an AI model, not a person, from the reporting of {', '.join(rooms)}. "
+                           "Code checked every number against the source.")
     fixes = [{"@type": "CorrectionComment", "text": correction_text(c), "datePublished": iso(c["time"])} for c in CORRECTIONS.get(p["id"], [])]
     if fixes:
         ld["correction"] = fixes
@@ -1353,6 +1365,31 @@ def how_made(p, counts):
             f'<a href="{report_link(p)}" rel="noopener nofollow">Report an error</a></p></div></details>')
 
 
+def process_line(p):
+    """The visible authorship line under the sources: who wrote the article (an AI model, not a person), from whose
+    reporting, what checked it, and where the standards and the corrections are. It says the same as the JSON-LD author and
+    publisher (BoardRead, the Organization) and as the standards page."""
+    n = len(outlets.newsrooms(p))
+    if not n:
+        return ""
+    return (f'<p class="process"><b>Written by an AI model, not a person,</b> from the reporting of the {"newsroom" if n == 1 else f"{n} newsrooms"} '
+            f'named above. Code checked every number against the source. '
+            f'<a href="{BASE}/about/">About</a> · <a href="{BASE}/standards/">Editorial standards</a> · '
+            f'<a href="{BASE}/corrections/">Corrections</a></p>')
+
+
+def added_line(p):
+    """What BoardRead added to the newsrooms' report, above the fold: the contribution the desk stored on the post (a figure
+    from a primary source, the official series, an earlier BoardRead report, or the checked "why it matters" line), with
+    its named source. Nothing when the post carries none: the line is never made up here."""
+    from . import contribution
+    c = contribution.stored(p)
+    if not c:
+        return ""
+    src = (f' <a href="{E(c["url"])}" rel="noopener" target="_blank">{E(c["source"])}</a>' if c.get("url") and c.get("source") else "")
+    return f'<p class="added"><b>{E(c["label"])}.</b> {E(c["text"].strip())}{src}</p>'
+
+
 def story(p, rows, cos=None, counts=None, ppl=None):
     """One article page. rows is every shown article, newest first; cos is companies(rows), ppl is people(rows)."""
     cos = companies(rows) if cos is None else cos
@@ -1414,7 +1451,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
-<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{notes}{history.badge(p, BASE)}</header>
+<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{process_line(p)}{added_line(p)}{notes}{history.badge(p, BASE)}</header>
 {fig}
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}{diff.box(p)}
 {how_made(p, counts)}
@@ -1948,8 +1985,10 @@ def build(out=desk.HERE / "_site"):
     put(out, "/explain/", page("Explainers · BoardRead", explainers.index(BASE), "The official numbers behind the news: what each one is and who publishes it.", "/explain/"))
     sm.append((SITE + "/explain/", ""))
     for slug, (q, *_rest) in explainers.EXPLAINERS.items():
-        put(out, f"/explain/{slug}/", page(f"{q} · BoardRead", explainers.page(slug, MARKETS, news, BASE), q, f"/explain/{slug}/"))
+        put(out, f"/explain/{slug}/", page(f"{q} · BoardRead", explainers.page(slug, MARKETS, news, BASE, SITE), q, f"/explain/{slug}/"))
         sm.append((f"{SITE}/explain/{slug}/", ""))
+    from . import rankingspage  # the data behind the ranking carousels (formats/ranking.py), one page each
+    rankingspage.build(out, sm, MARKETS)
     put(out, "/corrections/", page("Corrections · BoardRead", corrections_page(CORRECTIONS, {q["id"]: (q.get("headlines") or [""])[0] for q in news}), "Errors fixed and articles withdrawn.", "/corrections/"))
     sm.append((SITE + "/corrections/", iso(max((c["time"] for v in CORRECTIONS.values() for c in v), key=dt)) if CORRECTIONS else (iso(shown[0]["published"]) if shown else None)))
     # F3 edit history and F5 trust record (aidaily/history.py, aidaily/trust.py): static pages, each behind its own growth switch
