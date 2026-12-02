@@ -149,7 +149,8 @@ class Eligibility(unittest.TestCase):
         self.assertEqual(fulltext.eligibility("https://open.example/a", OPEN), "")
         self.assertEqual(fulltext.eligibility("https://www.open.example/a", OPEN), "")
         self.assertEqual(fulltext.eligibility("https://shut.example/a", OPEN), "reserved")
-        self.assertEqual(fulltext.eligibility("https://blind.example/a", OPEN), "unknown")
+        # main's TDM check fails closed (WP9): a publisher whose reservation could not be read counts as reserved
+        self.assertEqual(fulltext.eligibility("https://blind.example/a", OPEN), "reserved")
         self.assertEqual(fulltext.eligibility("https://new.example/a", OPEN), "unknown")
         self.assertEqual(fulltext.eligibility("ftp://open.example/a", OPEN), "scheme")
         self.assertEqual(fulltext.eligibility("", OPEN), "scheme")
@@ -157,7 +158,7 @@ class Eligibility(unittest.TestCase):
     def test_a_subdomain_follows_its_parent_domain_record(self):
         self.assertEqual(fulltext.eligibility("https://news.open.example/a", OPEN), "")
         self.assertEqual(fulltext.eligibility("https://news.shut.example/a", OPEN), "reserved")
-        self.assertEqual(fulltext.eligibility("https://news.blind.example/a", OPEN), "unknown")
+        self.assertEqual(fulltext.eligibility("https://news.blind.example/a", OPEN), "reserved")
 
     def test_an_official_source_may_be_read_when_its_status_could_not_be(self):
         with mock.patch.object(tdm, "is_official", lambda d: d.endswith("blind.example"), create=True):
@@ -173,7 +174,7 @@ class Eligibility(unittest.TestCase):
     def test_no_fetch_at_all_for_an_ineligible_publisher(self):
         s, web, _ = session({}, OPEN)
         for host in ("shut", "blind", "new"):
-            self.assertEqual(fulltext.read(f"https://{host}.example/a", s)[0], "not-eligible-" + ("reserved" if host == "shut" else "unknown"))
+            self.assertEqual(fulltext.read(f"https://{host}.example/a", s)[0], "not-eligible-" + ("unknown" if host == "new" else "reserved"))
         self.assertEqual(web.calls, [])
 
 
