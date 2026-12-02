@@ -127,6 +127,12 @@ def second_pass(chosen):
     return rejected
 
 
+def copied_cut_line(chosen):
+    """The run log's line for the strip_copied step: how many sentences that repeat a source it cut, and from how many stories."""
+    cut = [s.get("copied_cut", 0) for s in chosen if s.get("copied_cut")]
+    return f"copy: strip_copied cut {sum(cut)} sentences that repeat a source, in {len(cut)} of {len(chosen)} stories"
+
+
 def rejection_lines(rejected):
     """One line per rejected story with its reasons and the drift class they count under. 192 of 234 rejections on 1 Dec
     2026 were counted as "other" and the CI log said only how many fell back, so nobody could see which check fired."""
@@ -173,6 +179,13 @@ def finish(args):
         print(f"copy models: {', '.join(models)}")
         for line in rejection_lines(rejected):
             print(line)
+        # a funnel step of its own: the cut of sentences that repeat a source was 41 to 45% of attempts a day (state/metrics.json,
+        # 30 Nov to 2 Dec 2026) and appeared in no run log; the cuts plausibly make the reports "too thin" for pick
+        print(copied_cut_line(chosen))
+        try:
+            desk.note_rejected(chosen, rejected)  # select() does not send these to the writer again for a few hours
+        except Exception as e:  # noqa: BLE001  the memory is an extra; the run goes on
+            print(f"rejected stories not remembered: {str(e)[:160]}")
         try:
             drift.record_writer(chosen, rejected)
         except Exception as e:  # noqa: BLE001  the monitor never costs the run its posts
