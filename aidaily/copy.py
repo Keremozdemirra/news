@@ -18,8 +18,8 @@ HERE = Path(__file__).resolve().parent.parent
 # the golden set (quality-eval.yml, `python3 -m aidaily quality-eval --model NEW`). The CLI accepts this ID in 2.1.319
 # (checked 2026-11-30: the reply's modelUsage names it); an unknown ID is refused with "unrecognized_model".
 MODEL = "claude-sonnet-5-5"
-# The CLI the workflows install (npm install -g @anthropic-ai/claude-code@...). The two pins are one decision: a test
-# compares this with every workflow, and each writer call logs it beside the model.
+# The CLI the workflows install (tools/claude-cli, npm ci from its lock). The two pins are one decision: a test
+# compares this with that package.json and lock, and each writer call logs it beside the model.
 CLI_VERSION = "2.1.319"
 MAX_HEADLINE = 80
 DASHES = str.maketrans({"—": ",", "–": "-"})

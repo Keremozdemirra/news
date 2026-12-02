@@ -22,7 +22,7 @@ jobs:
         with:
           ref: main
       - name: Tools
-        run: npm install -g --silent @anthropic-ai/claude-code@2.1.319
+        run: scripts/ensure-tools.sh claude
       - name: Reply
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

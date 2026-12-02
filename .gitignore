@@ -19,3 +19,6 @@ tests/fixtures/full/
 *.full.json
 state/quality-eval-full.json
 tests/.durations.json
+
+# the claude CLI installed by scripts/ensure-tools.sh (npm ci from the lock)
+tools/claude-cli/node_modules/
