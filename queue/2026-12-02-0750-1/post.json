@@ -105,6 +105,6 @@
   "copy check: no report under the dek",
   "site page held back: empty body"
  ],
- "reaudits": 2,
+ "reaudits": 3,
  "reaudit_gate": 9
 }

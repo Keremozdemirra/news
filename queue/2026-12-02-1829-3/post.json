@@ -134,7 +134,7 @@
   "visual gate: detail slide: ink within 72 px of the bottom edge: 3656 px at x 74 to 657, y 1303 to 1324"
  ],
  "photo_truth": {
-  "at": "2026-12-02T18:50:18+00:00",
+  "at": "2026-12-02T19:03:21+00:00",
   "files": {
    "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg": {
     "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
@@ -144,10 +144,10 @@
     "licence": "CC BY 4.0",
     "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
     "sha1": "a59600085e0592e222df13f9c31b8f5b083c9619",
-    "checked_at": "2026-12-02T18:50:18+00:00"
+    "checked_at": "2026-12-02T19:03:21+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 2
+ "reaudits": 3
 }

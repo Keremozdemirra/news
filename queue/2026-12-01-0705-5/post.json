@@ -173,10 +173,10 @@
  "held": [
   "report opens leaning on a sentence that is not there: 'That left a trade surplus of $48.61 billion in November.'"
  ],
- "reaudits": 2,
+ "reaudits": 3,
  "reaudit_gate": 9,
  "photo_truth": {
-  "at": "2026-12-02T18:50:17+00:00",
+  "at": "2026-12-02T19:03:20+00:00",
   "files": {
    "Caja registradora - Cash Register (17012506459).jpg": {
     "file": "Caja registradora - Cash Register (17012506459).jpg",
@@ -186,7 +186,7 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: Microsiervos, CC BY 2.0, via Wikimedia Commons",
     "sha1": "a0a344366801233104801228b7b096f7400347b3",
-    "checked_at": "2026-12-02T18:50:17+00:00"
+    "checked_at": "2026-12-02T19:03:20+00:00"
    }
   },
   "drawn_sha256": ""
