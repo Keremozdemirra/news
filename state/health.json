@@ -1,5 +1,6 @@
 {
  "since": {
+  "wf-webcheck": "2026-12-02T08:40:32+00:00",
   "wf-ci": "2026-12-02T08:01:02+00:00"
  },
  "issue": 64,
@@ -8,6 +9,7 @@
  ],
  "clear_since": null,
  "active": {
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46841639796)).",
   "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46841639556)). The desk keeps running that code."
  }
 }
