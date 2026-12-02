@@ -11,11 +11,13 @@ may change, whether its change ships and whether it is taken back again lives he
 A problem the desk cannot fix in code (a credential, a token date, an editorial call) never starts the model.
 """
 import argparse
+import ast
 import json
 import os
 import re
 import subprocess
 import sys
+import tempfile
 from datetime import timedelta
 from pathlib import Path
 
@@ -32,13 +34,46 @@ ISSUE_TITLE = "Fixer: needs a human"
 LOG = desk.STATE / "fixer.json"
 ALLOWED_DIRS = ("aidaily/", "tests/", "assets-site/")
 ALLOWED_FILES = ("desk.json",)
-# the guardrails themselves: a fix that loosens its own filter would pass that filter
-FROZEN = ("aidaily/fixer.py", "tests/test_fixer.py", "tests/test_workflow_policy.py", "aidaily/redact.py",
-          "aidaily/github.py")
+# the guardrails themselves: a fix that loosens its own filter would pass that filter. Added 2 Dec 2026 (WP9): every
+# module that names a platform credential or sends with one, since publish, engage, newsletter and token-refresh import
+# aidaily/ and run it with every secret in the environment, so a patch there is code that runs with the keys; the
+# TDM and Standards gates; and the package's own import hook. desk.py, __main__.py and copy.py also name credentials but
+# are the core every fix passes through: they stay editable under DANGEROUS and FORBIDDEN_TEXT (tests/test_fixer.py
+# fails when a new module names a credential and is in neither list).
+FROZEN = ("aidaily/fixer.py", "tests/test_fixer.py", "tests/test_workflow_policy.py", "aidaily/redact.py", "tests/test_redact.py",
+          "aidaily/github.py", "aidaily/__init__.py", "aidaily/tdm.py", "tests/test_tdm.py",
+          "aidaily/platforms.py", "aidaily/instagram.py", "aidaily/newsletter.py", "aidaily/tokens.py", "aidaily/insights.py",
+          "aidaily/markets.py", "aidaily/shorts.py", "aidaily/status.py", "aidaily/voice.py", "aidaily/voicedbrief.py",
+          "aidaily/withdraw.py", "aidaily/corrections_push.py", "aidaily/distribution.py", "aidaily/games_post.py",
+          "aidaily/liveness.py", "aidaily/enrich.py", "aidaily/promises.py")
+GUARDED = ("aidaily/desk.py", "aidaily/__main__.py", "aidaily/copy.py")
 # the legal pages are rendered from aidaily/site.py, so a path rule cannot protect them: any changed line or hunk that
-# names them, the corrections file or a credential is refused
-FORBIDDEN_TEXT = re.compile(r"impressum|privacy|LEGAL\b|corrections\.json|secrets\.|_TOKEN\b|api[_-]?key|password"
-                            r"|\"fixer\"", re.I)
+# names them, the corrections file or a credential is refused, and so is any hunk inside the site.py definitions below
+FORBIDDEN_TEXT = re.compile(r"impressum|privacy|(?-i:\bLEGAL\b|\bOPERATOR\b|TDDDG|GDPR)|datenschutz|consent|adsense|corrections\.json"
+                            r"|secrets\.|_TOKEN\b|_SECRET\b|api[_-]?key|password|credential|\"fixer\"", re.I)
+# site.py: the operator block, the legal and standards pages, the ads consent text and the security headers. Matched by
+# name against the base file's syntax tree, so a hunk inside one is refused whatever its lines say.
+SITE_PROTECTED = ("LEGAL", "OPERATOR", "CONTACT_ISSUES", "SIGNUP_URL", "BUTTONDOWN_PRIVACY", "CSP", "SECURITY_META", "AD_CSP",
+                  "ADSENSE_CLIENT", "ADSENSE_JS", "ads_on", "ad_slot", "with_ads", "signup_source", "signup_form", "contact_lines",
+                  "about_page", "standards_page", "impressum_page", "NOT_DO", "ADS_PRIVACY_DATE", "ADS_NOT_DO", "ADS_SECTION",
+                  "ADS_PARTY", "ADS_OTHERS", "privacy_page", "contact_page")
+# what code in aidaily/ must not gain: reading the environment, starting a process, opening a network path, decoding or
+# evaluating strings, or reaching the workflow's context. Only added lines count (a removal is always fine). A text rule
+# can be walked around by a determined writer; it stops the careless and the injected-prompt case, and the ruleset in the
+# report (a pull request and a green ci before main) is what stops the rest.
+DANGEROUS = re.compile(r"os\.environ|\bgetenv\b|\benviron\b|subprocess|os\.system|os\.exec|os\.spawn|os\.popen|\bPopen\b|\bpty\.spawn"
+                       r"|\bsocket\b|urllib|\brequests\b|http\.client|httpx|aiohttp|urlopen|smtplib|ftplib|paramiko"
+                       r"|base64|b64decode|binascii|codecs\.decode|(?<![.\w])(?:eval|exec|compile)\s*\(|__import__|importlib"
+                       r"|sys\.modules|\bpickle\b|\bmarshal\b|ctypes|(?<![.\w])(?:vars|globals)\s*\(|\bbuiltins\b"
+                       r"|\bGITHUB_|\bACTIONS_|\bRUNNER_|\.github\b|\.ssh\b|/proc/|\.netrc|\.git/config")
+# the site's own scripts and pages are served to every reader: no new network path, no cookie, no script injection
+DANGEROUS_WEB = re.compile(r"\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|EventSource|document\.cookie|localStorage"
+                           r"|\beval\s*\(|new Function|importScripts|\bimport\s*\(|<script|https?://", re.I)
+# desk.json: the keys a fix may retune, numbers only. Everything else in it is identity, a platform switch, an account, a
+# cap, a growth flag, a contact address, an editorial gate or a token date: a person's decision, never growth.* ever.
+DESK_KEYS = ("spacing_minutes", "ig_gap_minutes", "slot_jitter_minutes", "story_jitter_minutes", "story_spacing_minutes",
+             "social_spacing_minutes", "lead_spacing_minutes", "mirror_delay_minutes", "max_hours_ahead", "max_age_hours",
+             "max_publish_age_hours", "story_max_age_hours", "story_grace_hours", "media_keep_days", "thumb_keep_days")
 # problems that need the owner, not code: a credential, a token date, a takedown, a source that changed, model drift,
 # the tick chain, a dependency advisory
 HUMAN_ONLY = re.compile(r"^(auth-|token-|withdrawn-|source-changed$|quality-drift$|clock$|wf-audit$)")
@@ -53,17 +88,25 @@ def now():
 
 # ---- the diff filter ------------------------------------------------------------------------------------------------
 
+ROOT = Path(__file__).resolve().parent.parent
+HUNK = re.compile(r"^@@ -(\d+)(?:,(\d+))? \+\d+(?:,\d+)? @@")
+
+
 def parse_patch(text):
-    """[{"paths": {a, b}, "added": [...], "removed": [...], "headers": [...], "binary": bool, "mode": str}] per file."""
-    files, cur = [], None
+    """[{"paths": {a, b}, "added": [...], "removed": [...], "headers": [...], "binary": bool, "mode": str,
+    "touched": [old-file line numbers a change lands on], "inserts": [old-file line an insertion sits before],
+    "raw": [the file's own lines]}] per file."""
+    files, cur, old_ln = [], None, 0
     for line in text.split("\n"):
         m = re.match(r"^diff --git a/(\S+) b/(\S+)$", line)
         if m:
-            cur = {"paths": {m.group(1), m.group(2)}, "added": [], "removed": [], "headers": [], "binary": False, "mode": ""}
+            cur = {"paths": {m.group(1), m.group(2)}, "added": [], "removed": [], "headers": [], "binary": False, "mode": "",
+                   "touched": [], "inserts": [], "raw": [line]}
             files.append(cur)
             continue
         if cur is None:
             continue
+        cur["raw"].append(line)
         if line.startswith(("GIT binary patch", "Binary files ")):
             cur["binary"] = True
         elif re.match(r"^(new file mode|new mode|old mode|deleted file mode) ", line):
@@ -72,12 +115,21 @@ def parse_patch(text):
             cur["paths"].add(m.group(1))
         elif line.startswith("@@"):
             cur["headers"].append(line)
+            h = HUNK.match(line)
+            old_ln = int(h.group(1)) if h else 0
+            if h and h.group(2) == "0":
+                old_ln += 1  # a hunk with no old lines inserts after line a
         elif line.startswith("+++ ") or line.startswith("--- "):
             continue
         elif line.startswith("+"):
             cur["added"].append(line[1:])
+            cur["inserts"].append(old_ln)
         elif line.startswith("-"):
             cur["removed"].append(line[1:])
+            cur["touched"].append(old_ln)
+            old_ln += 1
+        elif line.startswith(" "):
+            old_ln += 1
     return files
 
 
@@ -87,27 +139,112 @@ def allowed_path(path):
     return path in ALLOWED_FILES or path.startswith(ALLOWED_DIRS)
 
 
-def check_patch(text):
+def site_regions(root):
+    """[(first line, last line)] of every SITE_PROTECTED definition in the base site.py. Raises when it cannot be read."""
+    tree = ast.parse((Path(root) / "aidaily" / "site.py").read_text())
+    out = []
+    for node in tree.body:
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            names = [node.name]
+        elif isinstance(node, ast.Assign):
+            names = [t.id for t in node.targets if isinstance(t, ast.Name)]
+        elif isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name):
+            names = [node.target.id]
+        else:
+            continue
+        if any(n in SITE_PROTECTED for n in names):
+            out.append((min([node.lineno] + [d.lineno for d in getattr(node, "decorator_list", [])]), node.end_lineno))
+    return out
+
+
+def site_reasons(f, root):
+    try:
+        regions = site_regions(root)
+    except (OSError, SyntaxError, ValueError) as e:
+        return [f"aidaily/site.py cannot be read to find its legal text ({str(e)[:60]}): refused"]
+    for n in f["touched"]:
+        if any(a <= n <= b for a, b in regions):
+            return [f"edits the legal or consent text in aidaily/site.py (line {n})"]
+    for n in f["inserts"]:
+        if any(a < n <= b + 1 for a, b in regions):
+            return [f"adds inside the legal or consent text in aidaily/site.py (before line {n})"]
+    return []
+
+
+def _number(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def desk_reasons(f, root):
+    """The reasons a desk.json patch may not ship: it is applied to the base file and the result compared key by key."""
+    base = Path(root) / "desk.json"
+    try:
+        old = json.loads(base.read_text())
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "desk.json").write_text(base.read_text())
+            (Path(d) / "p.patch").write_text("\n".join(f["raw"]).rstrip("\n") + "\n")
+            r = subprocess.run(["git", "apply", "p.patch"], cwd=d, capture_output=True, text=True, timeout=30)
+            if r.returncode != 0:
+                return [f"desk.json patch does not apply to the base file: {r.stderr.strip()[:80]}"]
+            new = json.loads((Path(d) / "desk.json").read_text())
+    except (OSError, ValueError, subprocess.SubprocessError) as e:
+        return [f"desk.json cannot be checked ({str(e)[:60]}): refused"]
+    out = []
+    for k in sorted(set(old) | set(new)):
+        if old.get(k) == new.get(k) and (k in old) == (k in new):
+            continue
+        if k == "growth":
+            keys = sorted(g for g in set(old.get(k) or {}) | set(new.get(k) or {}) if (old.get(k) or {}).get(g) != (new.get(k) or {}).get(g))
+            out.append(f"desk.json growth.{'/'.join(keys) or '*'}: the growth switches are the owner's")
+        elif k not in DESK_KEYS:
+            out.append(f"desk.json key {k} is not one a fix may change")
+        elif not (_number(old.get(k)) and _number(new.get(k))):
+            out.append(f"desk.json key {k} may only change from one number to another")
+        elif not (old[k] > 0 and max(1, old[k] / 2) <= new[k] <= old[k] * 2):
+            # a key limit alone still lets a fix write max_age_hours 99999 (stale news) or 0 (none): one fix moves a timing
+            # at most a factor of two, never to zero or below
+            out.append(f"desk.json key {k} may move at most a factor of two per fix and stay above zero ({old[k]} -> {new[k]})")
+    return out
+
+
+def check_patch(text, root=None):
     """[] when the patch may ship, else the reasons it may not. The rules the prompt states, enforced: paths inside
     the allowlist, at most MAX_LINES changed lines, no binary or symlink, nothing naming the legal pages, corrections
-    or credentials, no test removed, and at least one new test (the regression test)."""
+    or credentials, no test removed, at least one new test (the regression test), and (WP9) no added line in aidaily/
+    that reads the environment or opens a path out, no edit inside the legal text of site.py, and only numeric
+    retuning of a short list of desk.json keys. `root` is the base checkout the patch applies to."""
+    root = ROOT if root is None else Path(root)
     files = parse_patch(text)
     if not files:
         return ["empty patch"]
     out, lines, new_tests = [], 0, 0
     for f in files:
+        first = sorted(f["paths"])[0]
         for p in sorted(f["paths"]):
             if not allowed_path(p):
                 out.append(f"path outside the allowlist: {p}")
         if f["binary"]:
-            out.append(f"binary change: {sorted(f['paths'])[0]}")
+            out.append(f"binary change: {first}")
         if f["mode"] and f["mode"] not in ("100644",):
-            out.append(f"file mode {f['mode']}: {sorted(f['paths'])[0]}")
+            out.append(f"file mode {f['mode']}: {first}")
         lines += len(f["added"]) + len(f["removed"])
         for line in f["added"] + f["removed"] + f["headers"]:
             if FORBIDDEN_TEXT.search(line):
-                out.append(f"touches a protected subject in {sorted(f['paths'])[0]}: {line.strip()[:80]}")
+                out.append(f"touches a protected subject in {first}: {line.strip()[:80]}")
                 break
+        if first.startswith("aidaily/") and first.endswith(".py"):
+            # a comment line cannot run; scanning it only turned prose about "requests" into a human handoff
+            bad = next((a for a in f["added"] if not a.lstrip().startswith("#") and DANGEROUS.search(a)), None)
+            if bad is not None:
+                out.append(f"adds code that reads the environment or reaches out in {first}: {bad.strip()[:80]}")
+        if first.startswith("assets-site/") and not first.endswith(".txt"):
+            bad = next((a for a in f["added"] if DANGEROUS_WEB.search(a)), None)
+            if bad is not None:
+                out.append(f"adds a script, request or storage use to a served file {first}: {bad.strip()[:80]}")
+        if "aidaily/site.py" in f["paths"]:
+            out += site_reasons(f, root)
+        if "desk.json" in f["paths"]:
+            out += desk_reasons(f, root)
         if any(p.startswith("tests/") for p in f["paths"]):
             gone = [r for r in f["removed"] if re.match(r"^\s*def test_", r)]
             if gone:

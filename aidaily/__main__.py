@@ -509,9 +509,12 @@ def main(argv=None):
             sourcewatch.ack(args.ack)
             return 0
         st = tdm.refresh(tdm.source_domains(load_sources(DEFAULT_SOURCES)))
-        print(f"tdm: {len(tdm.reserved_domains(st))} of {len(st)} domains on record reserve text and data mining: "
-              + (", ".join(sorted(tdm.reserved_domains(st))) or "none")
-              + f"; {len(tdm.unreadable_domains(st))} refused the check and are tried again tomorrow")
+        print(f"tdm: {len(tdm.declared_domains(st))} of {len(st)} domains on record reserve text and data mining: "
+              + (", ".join(sorted(tdm.declared_domains(st))) or "none")
+              + f"; {len(tdm.reserved_domains(st)) - len(tdm.declared_domains(st))} more refused the check and are treated as "
+              + "reserved (tried again tomorrow): " + (", ".join(sorted(tdm.reserved_domains(st) - tdm.declared_domains(st))) or "none")
+              + f"; {len(tdm.unreadable_domains(st) - tdm.reserved_domains(st))}"
+              + " official source(s) that refused are still used")
         flags = sourcewatch.run()
         for f in flags:
             print(f"sourcewatch: {f['post']} {f['kind']} at {f['url']}: {f['detail']}")
