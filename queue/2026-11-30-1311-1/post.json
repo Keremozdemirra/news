@@ -112,6 +112,22 @@
   ],
   "differences": []
  },
- "reaudits": 3,
- "reaudit_gate": 6
+ "reaudits": 2,
+ "reaudit_gate": 9,
+ "photo_truth": {
+  "at": "2026-12-02T18:50:17+00:00",
+  "files": {
+   "Berlaymont building in Brussels.jpg": {
+    "file": "Berlaymont building in Brussels.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "almathias",
+    "licence": "CC0",
+    "credit": "Photo: almathias, CC0, via Wikimedia Commons",
+    "sha1": "a541d9c296092c4862fb88409f289d658debcfa4",
+    "checked_at": "2026-12-02T18:50:17+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ }
 }

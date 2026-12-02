@@ -102,6 +102,22 @@
  "held": [
   "report too thin (0 sentences, 0 words beyond the dek)"
  ],
- "reaudits": 3,
- "reaudit_gate": 6
+ "reaudits": 2,
+ "reaudit_gate": 9,
+ "photo_truth": {
+  "at": "2026-12-02T18:50:17+00:00",
+  "files": {
+   "Apple Park Inner.jpg": {
+    "file": "Apple Park Inner.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Nicolapps",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Nicolapps, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "529db17945583399f777086c1783483fda154426",
+    "checked_at": "2026-12-02T18:50:17+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ }
 }

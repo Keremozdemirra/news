@@ -170,7 +170,7 @@ class Pacing(Tmp):
             self.assertEqual(desk.feed_room(news=True), 0)  # Christmas Eve has a fix: the slot waits as on any weekday
 
     def test_telegram_posts_once_per_fixed_slot(self):
-        self.assertEqual(desk.CONFIG["platform_slots_utc"]["telegram"], [7, 10, 13, 15, 17, 21])
+        self.assertEqual(desk.CONFIG["platform_slots_utc"]["telegram"], [7, 9, 10, 12, 13, 15, 17, 19, 21, 22])
         base = desk.now().replace(hour=10, minute=30, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base.replace(hour=5)):
             self.assertFalse(desk.slot_open("telegram"))  # before the 07:00 slot

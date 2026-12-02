@@ -108,6 +108,22 @@
  "held": [
   "visual gate: detail slide: empty band 28% of the canvas deep"
  ],
- "reaudits": 3,
- "reaudit_gate": 6
+ "reaudits": 2,
+ "reaudit_gate": 9,
+ "photo_truth": {
+  "at": "2026-12-02T18:50:18+00:00",
+  "files": {
+   "Flickr - USCapitol - Supreme Court Building.jpg": {
+    "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "sha1": "c20ef2d9905f59f84c13bbb2799b1a698d6c63fe",
+    "checked_at": "2026-12-02T18:50:18+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ }
 }
