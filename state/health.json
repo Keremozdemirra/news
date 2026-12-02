@@ -2,10 +2,12 @@
  "since": {
   "wf-webcheck": "2026-12-02T02:10:30+00:00"
  },
- "issue": null,
- "reported": [],
+ "issue": 62,
+ "reported": [
+  "wf-webcheck"
+ ],
  "clear_since": null,
  "active": {
-  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46791458433))."
+  "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46795177806))."
  }
 }
