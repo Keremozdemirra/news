@@ -168,6 +168,18 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     return ph, credit, file_, kind, alt
 
 
+def logo_hash(uri):
+    """What a logo file is, not what it is called: "Samsung" and "Samsung Electronics" are cached under two names and
+    hold the same image (1 Dec 2026, two identical chips). The uri itself when the file cannot be read."""
+    import hashlib
+    from urllib.parse import unquote, urlparse
+    try:
+        with open(unquote(urlparse(uri).path), "rb") as f:
+            return hashlib.sha1(f.read()).hexdigest()  # noqa: S324 (identity of a file, not security)
+    except (OSError, ValueError):
+        return uri
+
+
 def assets(story, fetch=True):
     """Logos and a photo for a story, resolved once and kept on the story."""
     if "_assets" not in story:
@@ -196,7 +208,7 @@ def assets(story, fetch=True):
             f = lg if n == co else entities.logo(n, fetch=fetch)
             meta = entities.logo_meta(n) if f else None
             # "Samsung" and "Samsung Electronics" share one wordmark: one chip per logo file (1 Dec 2026, two Samsung chips)
-            if f and f.as_uri() in logos:
+            if f and logo_hash(f.as_uri()) in {logo_hash(x) for x in logos}:
                 continue
             if f and meta:  # a logo with no stored source is not drawn
                 logos.append(f.as_uri())
@@ -528,7 +540,15 @@ def card_logos(story, a, shown=""):
         return []  # the subject has no logo of its own: a bystander's alone would read as the subject
     if shown and pairs[0][1] and entities.phrase_in(pairs[0][1], shown):
         return []  # the photo shows the subject's own sign; a chip of only the others would mislead
-    return [x for x in pairs if not (shown and x[1] and entities.phrase_in(x[1], shown))]
+    out, seen = [], set()
+    for uri, name in pairs:
+        if shown and name and entities.phrase_in(name, shown):
+            continue
+        h = logo_hash(uri)  # one chip per image, whatever the companies it stands for are called
+        if h not in seen:
+            seen.add(h)
+            out.append((uri, name))
+    return out
 
 
 def _top_text(story, title, brand, chips):

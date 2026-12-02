@@ -581,8 +581,9 @@ def _badge(story, a, size=132, shown=""):
     for uri, name in T.card_logos(story, a, shown):
         # one badge per company: "Hyundai Motor" and "Hyundai", or two files of "Samsung", would read as two companies
         key = (name or uri).lower().split()[0]
-        if key not in seen:
-            seen.add(key)
+        h = T.logo_hash(uri)
+        if key not in seen and h not in seen:
+            seen.update((key, h))
             pairs.append((uri, name))
     pairs = pairs[:2]
     out = []

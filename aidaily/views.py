@@ -488,7 +488,7 @@ def edition_pages(rows, m, day):
     inner += src
     pages.append(("Names and numbers", inner or f'<div class="sc">Inside</div><p>{PLURAL(len(rows), "article")} from {PLURAL(len({n.lower() for p in rows for n in outlets.newsrooms(p)}), "newsroom")}.</p>'))
     if len(pages) % 2:
-        rate_rows = "".join(f'<div class="rt"><span>{E(r["k"])}</span><b>{E(r["v"])}</b><small>{E(r["date"])} &middot; {E(r["src"])}</small></div>' for r in markets.rows(m)) if m else ""
+        rate_rows = "".join(f'<div class="rt"><span>{E(r["k"])}</span><b>{E(r["v"])}</b><small>{E(r["date"])} &middot; {E(r["src"])}</small></div>' for r in markets.rows(m, fresh=True)) if m else ""
         rates = f'<div class="sc">Rates and currencies</div>{rate_rows}<div class="cv-in">{markets.curve_svg(m, 560, 230, 11)}</div><p class="note">{E(markets.attribution(m))}</p>' if rate_rows else ""
         pages.append(("Rates and notes", rates + '<div class="sc">About this edition</div><p class="note">Written by AI from the sources listed. Every article links its newsrooms; numbers are checked '
                       'against the source text before publishing. All times UTC.</p>'))

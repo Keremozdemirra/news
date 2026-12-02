@@ -157,5 +157,23 @@ class Cover(unittest.TestCase):
         self.assertEqual(gate.check(html, "feed", png, s, "photo", ""), [])
 
 
+class LogoDedupe(unittest.TestCase):
+    """Two names, one image: Samsung and Samsung Electronics were cached as two files (1 Dec 2026, two identical badges)."""
+    def test_identical_files_under_different_names_make_one_chip_and_one_badge(self):
+        with tempfile.TemporaryDirectory() as d:
+            svg = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"><circle cx="20" cy="20" r="18"/></svg>'
+            other = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="20"><rect width="40" height="20"/></svg>'
+            paths = []
+            for name, body in (("samsung.svg", svg), ("samsung-electronics.svg", svg), ("maxell.svg", other)):
+                (Path(d) / name).write_text(body)
+                paths.append((Path(d) / name).as_uri())
+            s = story(d, company="Samsung")
+            s["_assets"].update(logos=paths, logo_names=["Samsung", "Samsung Electronics", "Maxell"], logo_meta=[{}, {}, {}])
+            self.assertEqual(T.card_logos(s, s["_assets"]), [(paths[0], "Samsung"), (paths[2], "Maxell")])
+            self.assertEqual(FL._badge(s, s["_assets"]).count("data-badge"), 2)
+            self.assertEqual(T.logo_hash(paths[0]), T.logo_hash(paths[1]))
+            self.assertNotEqual(T.logo_hash(paths[0]), T.logo_hash(paths[2]))
+
+
 if __name__ == "__main__":
     unittest.main()

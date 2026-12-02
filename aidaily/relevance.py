@@ -111,6 +111,23 @@ VENUE = re.compile(r"\b(?:stadium|stadion|arena|park|ground|grounds|field|road|l
 _GENERIC_GROUND = re.compile(r"\b(?:stadium|arena)\b", re.I)
 
 
+# Heavy industry in a file title or description, in English and in the languages Commons files are named in. A steel
+# converter hall (a Kazakh plant, "Конвертерный цех Qarmet") ran on a Samsung phone-import story, 1 Dec 2026: the story
+# names no industry and none of the photo's words.
+INDUSTRY = re.compile(r"\b(steel|steelworks?|iron ?works?|mills?|smelters?|foundr(?:y|ies)|furnaces?|converters?|blast|mines?|mining|quarr(?:y|ies)|"
+                      r"refiner(?:y|ies)|shipyards?|cement|chemical plants?|power stations?|smokestacks?|heavy industry|ladle|slag|rolling mill)\b|"
+                      r"(?<!\w)(?:цех\w*|завод\w*|комбинат\w*|шахт\w*|металлург\w*|сталь\w*|конвертер\w*|"
+                      r"stahlwerk\w*|hütte\w*|fabrik\w*|acier\w*|usine\w*|siderurg\w*|fábrica\w*|fabbrica\w*|工場|製鉄\w*|钢铁\w*)",
+                      re.I)
+_WORD = re.compile(r"[^\W\d_]{4,}", re.U)
+
+
+def shares_a_word(shown, story_text):
+    """True when the photo's title or description holds a word of four letters or more that the story holds too."""
+    have = {w.lower() for w in _WORD.findall(shown or "")}
+    return bool(have & {w.lower() for w in _WORD.findall(story_text or "")})
+
+
 def is_venue(file_):
     """True for a Commons file named after a stadium, arena, park or ground."""
     return bool(VENUE.search(re.sub(r"\.\w+$", "", file_ or "")))
@@ -173,6 +190,10 @@ def problem(file_, story_text, kind="", topic="", alt="", cats="", headline=""):
         return f"photo {file_!r} does not show {s_sport}"
     if kind in ("company", "place") and PERSON_TITLE.match(title) and not is_venue(title):
         return f"photo {file_!r} is of a person the story does not name"
+    # a plant or mill that shares no word with the story and that the story never hints at is another company's picture;
+    # a company's own premises found by its name (kind "company") are the subject, the rest are not
+    if kind != "company" and INDUSTRY.search(shown) and not INDUSTRY.search(story_text or "") and not shares_a_word(shown, story_text):
+        return f"photo {file_!r} shows heavy industry the story does not mention"
     # the company's own headquarters, offices or plant is its premises wherever it stands ("Fountain Valley", Hyundai)
     premises = kind == "company" and bool(entities.PREMISES.search(shown))
     if kind in ("company", "place") and LANDSCAPE.search(shown) and not LANDSCAPE.search(story_text or "") and not premises:

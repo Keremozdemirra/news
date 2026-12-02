@@ -4,7 +4,7 @@ import os
 import re
 import unittest
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from unittest import mock
 
 os.environ.setdefault("DESK_SITE_OFFLINE", "1")
@@ -201,7 +201,7 @@ class Strip(unittest.TestCase):
         self.assertNotIn('class="sd"', fresh)
 
     def test_items_link_to_their_series_and_the_coins_stay_after_the_third(self):
-        html = markets.strip(self.m, "")
+        html = markets.strip(self.m, "", today=date(2026, 11, 27))  # the fixtures are prints of 24-26 Nov
         self.assertIn('href="/numbers/#brent"', html)
         self.assertIn('href="/numbers/#crypto"', html)
         order = [html.index(x) for x in ("EUR/USD", "Brent", "US 10-year", "BTC", "ETH")]
@@ -303,7 +303,7 @@ class Touch(unittest.TestCase):
         self.assertIn(".mh .bar{position:sticky;top:0", mobile)
 
     def test_the_strip_has_a_pause_button_that_reduced_motion_hides(self):
-        html = markets.strip(data(True))
+        html = markets.strip(data(True), today=date(2026, 11, 27))
         self.assertRegex(html, r'<button type="button" class="mpause" aria-pressed="false"')
         self.assertIn(".mstrip.paused ul{animation-play-state:paused}", self.css)
         self.assertRegex(self.css, r"prefers-reduced-motion:reduce\)\{[^@]*\.mstrip \.mpause\{display:none\}")

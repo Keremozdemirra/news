@@ -51,7 +51,7 @@ def moves(m, today=None):
             continue
         d1, v1 = pts[-1]
         end = date.fromisoformat(d1)
-        if (today - end).days > MAX_AGE_DAYS:
+        if (today - end).days > MAX_AGE_DAYS or not markets.is_fresh(key, end, today):
             continue
         cut = (end - timedelta(days=SPAN_DAYS)).isoformat()
         base = [p for p in pts if p[0] <= cut]

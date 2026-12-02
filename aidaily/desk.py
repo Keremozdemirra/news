@@ -2131,7 +2131,7 @@ def _market_rows(m, keys, today, every=False, max_days=10):
     rows, used = [], []
     for k in keys:
         st = markets.stat(m, k)
-        if not st or st[3] is None or (today - date.fromisoformat(st[2])).days > max_days:
+        if not st or st[3] is None or (today - date.fromisoformat(st[2])).days > max_days or not markets.is_fresh(k, st[2], today):
             continue
         name, v, d, ch, pct, _ = st
         nd = markets.SERIES[k][2]
@@ -2215,7 +2215,7 @@ def _chart_pick(m, span=66, max_age=10):
     best, best_key = None, None
     for k in CHART_KEYS:
         pts = ((m or {}).get("series") or {}).get(k) or []
-        if not pts or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age:
+        if not pts or (now().date() - date.fromisoformat(pts[-1][0])).days > max_age or not markets.is_fresh(k, pts[-1][0], now().date()):
             continue
         # three months by date, not by count: a weekly series (US gasoline) has 66 prints in over a year, and the card
         # says "3 months"

@@ -215,6 +215,68 @@ class Metals(unittest.TestCase):
                 self.assertEqual(markets.load()["series"]["gold"][-1][1], 4105.0)
 
 
+class Freshness(unittest.TestCase):
+    """What may be shown as current (audit 2026-12-02: Brent, WTI and gas of 24 Nov under "Markets close, 1 Dec")."""
+    D = staticmethod(lambda s: __import__("datetime").date.fromisoformat(s))
+
+    def test_the_audit_case_is_stale(self):
+        self.assertFalse(markets.is_fresh("brent", "2026-11-24", self.D("2026-12-01")))
+        self.assertFalse(markets.is_fresh("henryhub", "2026-11-24", self.D("2026-12-02")))
+
+    def test_daily_series_three_business_days(self):
+        # Monday 7 Dec: Friday's print is one business day old, Wednesday's is three (Thu, Fri, Mon), Tuesday's is four
+        self.assertTrue(markets.is_fresh("eurusd", "2026-12-04", self.D("2026-12-07")))
+        self.assertTrue(markets.is_fresh("brent", "2026-12-02", self.D("2026-12-07")))
+        self.assertFalse(markets.is_fresh("brent", "2026-12-01", self.D("2026-12-07")))
+        self.assertTrue(markets.is_fresh("ust10", "2026-12-07", self.D("2026-12-07")))
+
+    def test_weekend_does_not_age_a_print(self):
+        self.assertEqual(markets.business_days_old("2026-12-04", self.D("2026-12-06")), 0)  # Friday print read on a Sunday
+        self.assertTrue(markets.is_fresh("ust2", "2026-12-04", self.D("2026-12-06")))
+
+    def test_holidays_do_not_age_a_print(self):
+        # Thanksgiving 26 Nov 2026 and Christmas 25 Dec are not business days; Good Friday 2027-03-26 and Easter Monday are not either
+        self.assertEqual(markets.business_days_old("2026-11-25", self.D("2026-11-27")), 1)  # Wed print, Thu closed, Fri open
+        self.assertTrue(markets.us_closed(self.D("2026-11-26")))
+        self.assertTrue(markets.us_closed(self.D("2026-12-25")))
+        self.assertTrue(markets.us_closed(self.D("2027-03-26")))
+        self.assertTrue(markets.us_closed(self.D("2027-07-05")))   # 4 July 2027 is a Sunday: observed on the Monday
+        self.assertTrue(markets.us_closed(self.D("2026-07-03")))   # 4 July 2026 is a Saturday: observed on the Friday
+        self.assertFalse(markets.us_closed(self.D("2026-12-24")))
+        self.assertTrue(markets.is_fresh("eurusd", "2027-03-25", self.D("2027-03-30")))  # Thu print, Good Friday, weekend, Easter Monday, Tue
+        self.assertTrue(markets.is_fresh("eurusd", "2027-03-25", self.D("2027-04-01")))
+        self.assertFalse(markets.is_fresh("eurusd", "2027-03-25", self.D("2027-04-02")))
+
+    def test_weekly_series_ten_days_and_monthly_never_now(self):
+        self.assertTrue(markets.is_fresh("gasoline", "2026-11-23", self.D("2026-12-03")))
+        self.assertFalse(markets.is_fresh("gasoline", "2026-11-23", self.D("2026-12-04")))
+        self.assertEqual(markets.cadence("gold"), "monthly")
+        self.assertFalse(markets.is_fresh("gold", "2026-08-01", self.D("2026-12-04")))
+
+    def test_a_reading_dated_in_the_future_is_not_fresh(self):
+        self.assertFalse(markets.is_fresh("eurusd", "2026-12-20", self.D("2026-12-02")))
+
+    def test_the_ticker_and_the_rail_leave_a_stale_series_out_and_date_the_rest(self):
+        m = {"series": {"eurusd": [["2026-11-30", 1.09], ["2026-12-01", 1.10]], "brent": [["2026-11-23", 90.0], ["2026-11-24", 91.8]],
+                        "ust10": [["2026-11-30", 4.90], ["2026-12-01", 4.93]]}}
+        today = self.D("2026-12-02")
+        strip = markets.strip(m, today=today)
+        self.assertIn("EUR/USD", strip)
+        self.assertNotIn("Brent", strip)
+        box = markets.rates_box(m, today=today)
+        self.assertIn("EUR/USD", box)
+        self.assertNotIn("Brent", box)
+        self.assertIn("1 Dec 2026", box)  # each row keeps its own date
+        self.assertNotIn("Energy Information", box)  # and the source line names only what is shown
+        self.assertIn("Brent", markets.cards(m))  # /numbers/ keeps the series with its own as-of date
+        self.assertEqual([r["k"] for r in markets.rows(m, ("brent", "eurusd"), today, fresh=True)], ["EUR/USD"])
+        self.assertEqual(len(markets.rows(m, ("brent", "eurusd"))), 2)
+
+    def test_the_ticker_dates_a_print_older_than_yesterday(self):
+        m = {"series": {"eurusd": [["2026-11-27", 1.09], ["2026-11-30", 1.10]]}}
+        self.assertIn('class="sd">30 Nov', markets.strip(m, today=self.D("2026-12-02")))
+
+
 class TargetCalendar(unittest.TestCase):
     def test_closing_days_and_easter(self):
         from datetime import date

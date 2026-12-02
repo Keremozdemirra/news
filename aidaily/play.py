@@ -359,8 +359,12 @@ def teaser(slug, dest):
         puzzle = json.loads((dest / "assets" / "data" / "today.json").read_text())
         when = dt.date.fromisoformat(puzzle["date"])
         from PIL import Image, ImageDraw, ImageFont
-        W, M, INK, SOFT, RULE = TEASER, 96, (17, 17, 17), (105, 105, 105), (200, 200, 200)
-        im = Image.new("RGB", (W, W), (255, 255, 255))
+        from . import templates as T
+        W, M = TEASER, 96
+        rgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))  # noqa: E731
+        # the dark system the covers use (templates.COVER_BG, ACCENT, DK_MUTED, DK_LINE): white ink, grey secondary, amber for the mark
+        BG, INK, SOFT, RULE, ACC = rgb(T.COVER_BG), (255, 255, 255), rgb(T.DK_MUTED), rgb(T.DK_LINE), rgb(T.ACCENT)
+        im = Image.new("RGB", (W, W), BG)
         d = ImageDraw.Draw(im)
         font = lambda size: ImageFont.truetype(str(SHARE_FONT), size)
 
@@ -385,6 +389,7 @@ def teaser(slug, dest):
             for line in wrap(text, f, width)[:most]:
                 d.text((x, y), line, font=f, fill=fill); y += int(size * gap)
             return y
+        FOOT = W - 190          # the footer rule; nothing above it may reach it (Topfloor's ladder once ran through the line under it)
         title = next(t for s_, t, _, _ in GAMES if s_ == slug)
         caps(f"No. {puzzle['no']} · {when:%a} {when.day} {when:%b %Y}", M, M)
         d.text((M, M + 44), title, font=font(92), fill=INK)
@@ -422,20 +427,44 @@ def teaser(slug, dest):
                     d.text((x, y + 176), figure_text(f_), font=font(72), fill=INK)
         elif slug == "topfloor":
             caps(f"Question 1 of {len(puzzle['prompts'])}", M, top)
-            y = para(puzzle["prompts"][0]["text"], top + 52, 84) + 60
-            d.rectangle([M, y, W - M, y + 120], outline=INK, width=4)
-            # the five floors an answer can reach, the rarest on top, as the game names them
-            tiers = [t["name"] for t in puzzle.get("tiers", [])][::-1]
-            y += 176
-            for k, name in enumerate(tiers[:5]):
+            # the five floors an answer can reach, the rarest on top, as the game names them. The question, the answer box and the
+            # ladder are measured against the room above the footer: the question shrinks, then the ladder's rows, until they fit
+            tiers = [t["name"] for t in puzzle.get("tiers", [])][::-1][:5]
+            room = FOOT - 28
+            text_ = puzzle["prompts"][0]["text"]
+            fit = None
+            for size in (84, 76, 68, 60, 54, 48, 42):
+                lines = wrap(text_, font(size), W - 2 * M)
+                if len(lines) > 3 and size > 42:
+                    continue
+                for pitch in (58, 52, 46, 42):
+                    qy = top + 52 + len(lines) * int(size * 1.14) + 40
+                    end = qy + 120 + 40 + len(tiers) * pitch
+                    if end <= room:
+                        fit = (size, lines, pitch, qy)
+                        break
+                if fit:
+                    break
+            if not fit:  # an absurdly long question: the ladder goes, the question and the box stay
+                size = 42
+                lines = wrap(text_, font(size), W - 2 * M)[:4]
+                fit = (size, lines, 0, top + 52 + len(lines) * int(size * 1.14) + 40)
+            size, lines, pitch, qy = fit
+            y = top + 52
+            for line in lines:
+                d.text((M, y), line, font=font(size), fill=INK)
+                y += int(size * 1.14)
+            d.rectangle([M, qy, W - M, qy + 120], outline=INK, width=4)
+            y = qy + 120 + 40
+            for k, name in enumerate(tiers if pitch else []):
                 wide = (W - 2 * M) * (len(tiers) - k) // len(tiers)
-                d.line([(M, y + 34), (M + wide, y + 34)], fill=RULE if k else INK, width=3)
-                caps(name, M, y, size=22, fill=SOFT if k else INK)
-                y += 58
+                d.line([(M, y + 32), (M + wide, y + 32)], fill=ACC if k == 0 else RULE, width=3)
+                caps(name, M, y, size=22, fill=INK if k == 0 else SOFT)
+                y += pitch
         else:
             return False
-        d.line([(M, W - 190), (W - M, W - 190)], fill=RULE, width=2)
-        para(LINE[slug], W - 164, 30, fill=SOFT, most=2)
+        d.line([(M, FOOT), (W - M, FOOT)], fill=RULE, width=2)
+        para(LINE[slug], FOOT + 26, 30, fill=SOFT, most=2)
         caps(f"boardread.news/play/{slug}", M, W - M - 22, size=24, fill=INK)
         im.save(dest / "assets" / "teaser.jpg", "JPEG", quality=88, optimize=True)
         return True
@@ -594,14 +623,15 @@ def hub_body():
 def hub_card_html(day, nos):
     """The /play/ link preview (E113): the three games with today's puzzle numbers, never a word, figure or answer."""
     face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{S.ASSETS / 'fonts' / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    from . import templates as T
     rows = "".join(f'<div class="g"><span class="n">{S.E(t)}</span><span class="no">No. {nos[slug]}</span></div>'
                    for slug, t, _, _ in GAMES if slug in nos)
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{width:{S.OG_W}px;height:{S.OG_H}px;background:#fff;color:#111;font-family:'Libre Franklin',Arial,sans-serif;padding:52px 64px 48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
-.w{{font-weight:800;font-size:38px;letter-spacing:-.055em}}h1{{font-weight:800;font-size:72px;letter-spacing:-.035em;margin-top:18px}}.d{{font-weight:600;font-size:26px;color:#4d4d50;margin-top:6px}}
-.g{{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #0a0a0a;padding:16px 0 4px;font-size:40px;font-weight:800;letter-spacing:-.02em}}.no{{font-size:28px;font-weight:600;color:#5c5c5c}}
+*{{box-sizing:border-box;margin:0}}body{{width:{S.OG_W}px;height:{S.OG_H}px;background:{T.COVER_BG};color:#fff;font-family:'Libre Franklin',Arial,sans-serif;padding:52px 64px 48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
+.w{{font-weight:800;font-size:38px;letter-spacing:-.055em}}h1{{font-weight:800;font-size:72px;letter-spacing:-.035em;margin-top:18px}}.d{{font-weight:600;font-size:26px;color:{T.DK_MUTED};margin-top:6px}}
+.g{{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid {T.DK_LINE};padding:16px 0 4px;font-size:40px;font-weight:800;letter-spacing:-.02em}}.no{{font-size:28px;font-weight:600;color:{T.DK_MUTED}}}
 .u{{font-size:26px;font-weight:800;text-align:right}}</style>
-<body><div><div class="w">boardread.</div><h1>Today's games</h1><div class="d">{day:%A} {day.day} {day:%B %Y}</div></div><div>{rows}</div><div class="u">boardread.news/play</div></body>"""
+<body><div><div class="w">boardread<span style="color:{T.ACCENT}">.</span></div><h1>Today's games</h1><div class="d">{day:%A} {day.day} {day:%B %Y}</div></div><div>{rows}</div><div class="u">boardread.news/play</div></body>"""
 
 
 def hub_card(out):

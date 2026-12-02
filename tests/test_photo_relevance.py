@@ -65,5 +65,20 @@ class Pickers(unittest.TestCase):
                              "Moscow Oil Refinery, 2012 05.jpg")
 
 
+class Industry(unittest.TestCase):
+    """Samsung/Maxell cover, 1 Dec 2026: a Kazakh steel converter hall on a phone-import story."""
+    STORY = "US trade panel orders import limits on some Samsung phones over Maxell patent"
+
+    def test_a_plant_the_story_never_mentions_is_rejected_in_any_script(self):
+        for f in ("Конвертерный цех Qarmet.jpg", "Stahlwerk Duisburg.jpg", "Steel mill at night.jpg"):
+            for kind in ("place", "scene"):
+                self.assertIn("heavy industry", relevance.problem(f, self.STORY, kind, "Business"), f)
+
+    def test_a_plant_is_fine_when_the_story_is_about_industry_or_names_it(self):
+        self.assertEqual(relevance.problem("Steel mill at night.jpg", "Steel output falls as mills cut shifts", "scene", "Economy"), "")
+        self.assertEqual(relevance.problem("Qarmet steel plant.jpg", "Qarmet raises steel prices", "place", "Business"), "")
+        self.assertEqual(relevance.problem("Samsung semiconductor plant.jpg", self.STORY, "company", "Business"), "")
+
+
 if __name__ == "__main__":
     unittest.main()

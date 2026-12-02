@@ -32,7 +32,8 @@ def pick(m, day, used=()):
     best = None
     for key in markets.IMPORTANCE:
         pts = [p for p in (m or {}).get("series", {}).get(key) or [] if p[0] <= day]
-        if len(pts) < 2 or (key, pts[-1][0]) in used or (date.fromisoformat(day) - date.fromisoformat(pts[-1][0])).days > 4:
+        if len(pts) < 2 or (key, pts[-1][0]) in used or (date.fromisoformat(day) - date.fromisoformat(pts[-1][0])).days > 4 \
+                or not markets.is_fresh(key, pts[-1][0], date.fromisoformat(day)):
             continue
         (d, v), prev = pts[-1], pts[-2][1]
         if not prev:

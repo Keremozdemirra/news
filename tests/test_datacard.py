@@ -46,5 +46,16 @@ class Pick(unittest.TestCase):
         self.assertIn('href="/card/2026-11-27/"', h)
 
 
+class Fresh(unittest.TestCase):
+    def test_a_weekly_lagged_price_is_not_the_number_of_the_day(self):
+        # Brent last printed 24 Nov (EIA lag) and moved most: on 1 Dec it is a week old and is not a card; the euro-dollar is
+        m = {"series": {"eurusd": series(1.10, [0.001, -0.001] * 13 + [0.001, 0.002], start=1)[:28] + [["2026-11-30", 1.103]],
+                        "brent": series(80, [0.5, -0.5] * 12 + [0.5, 9.0], start=1)}}
+        m["series"]["brent"] = [[f"2026-10-{i + 1:02d}" if i < 22 else f"2026-11-{i - 21:02d}", v] for i, (_, v) in enumerate(m["series"]["brent"])]
+        m["series"]["brent"][-1][0] = "2026-11-24"
+        c = D.pick(m, "2026-12-01")
+        self.assertTrue(c is None or c["key"] != "brent")
+
+
 if __name__ == "__main__":
     unittest.main()

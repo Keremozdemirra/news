@@ -520,6 +520,80 @@ def stat(m, key):
     return SERIES[key][0], v, d, ch, (100 * ch / prev) if prev else None, pts
 
 
+# ---------------------------------------------------------------- freshness of a reading shown as "now"
+# A card titled "Markets close" or a ticker reads every number on it as today's. A reading older than its series allows
+# is left out of that framing (audit 2026-12-02: Brent, WTI and gas dated 24 Nov under "Markets close, 1 Dec"); pages that
+# print a series with its own date cell (/numbers/, the explainers) keep it. Daily series: three business days; the weekly
+# gasoline price: ten days; a monthly average is never "now" and is allowed only until the next one is due.
+FRESH_BUSINESS_DAYS = 3
+FRESH_WEEKLY_DAYS = 10
+FRESH_MONTHLY_DAYS = 62
+
+
+def _nth_weekday(year, month, weekday, n):
+    d = date(year, month, 1)
+    d += timedelta(days=(weekday - d.weekday()) % 7 + 7 * (n - 1))
+    return d
+
+
+def _observed(d):
+    """A US holiday on a Saturday is kept on the Friday before, one on a Sunday on the Monday after."""
+    return d - timedelta(days=1) if d.weekday() == 5 else d + timedelta(days=1) if d.weekday() == 6 else d
+
+
+def us_closed(day):
+    """True on a US federal holiday that closes the Treasury's yield curve and the EIA's spot prices, or a Good Friday
+    (the bond market is shut). Fixed dates move to the nearest weekday, as the publishers observe them."""
+    y = day.year
+    fixed = [_observed(date(yy, m, dd)) for yy in (y - 1, y, y + 1) for m, dd in ((1, 1), (6, 19), (7, 4), (11, 11), (12, 25))]
+    movable = [_nth_weekday(y, 1, 0, 3), _nth_weekday(y, 2, 0, 3), _nth_weekday(y, 9, 0, 1), _nth_weekday(y, 10, 0, 2), _nth_weekday(y, 11, 3, 4)]
+    last_may = date(y, 5, 31)
+    movable.append(last_may - timedelta(days=last_may.weekday()))
+    return day in fixed or day in movable or day == _easter(y) - timedelta(days=2)
+
+
+def business_day(day):
+    """A day on which a daily series can print: not a weekend, not a TARGET or US closing day. A day closed in only one
+    of the two calendars is counted as closed, which lengthens the allowance a little and never shortens it."""
+    return not (ecb_closed(day) or us_closed(day))
+
+
+def cadence(key):
+    return "weekly" if key == "gasoline" else "monthly" if SERIES[key][3] == "wb" else "daily"
+
+
+def business_days_old(d, today=None):
+    """Business days that have passed since the reading dated `d`, up to and including `today`."""
+    today = today or datetime.now(timezone.utc).date()
+    d = date.fromisoformat(d) if isinstance(d, str) else d
+    n, x = 0, d + timedelta(days=1)
+    while x <= today:
+        n += business_day(x)
+        x += timedelta(days=1)
+    return n
+
+
+def is_fresh(key, d, today=None):
+    """True when a reading of `key` dated `d` may be shown as current on `today`."""
+    today = today or datetime.now(timezone.utc).date()
+    day = date.fromisoformat(d) if isinstance(d, str) else d
+    if day > today + timedelta(days=1):
+        return False
+    age = (today - day).days
+    kind = cadence(key)
+    if kind == "weekly":
+        return age <= FRESH_WEEKLY_DAYS
+    if kind == "monthly":
+        return age <= FRESH_MONTHLY_DAYS
+    return business_days_old(day, today) <= FRESH_BUSINESS_DAYS
+
+
+def fresh_stat(m, key, today=None):
+    """stat() when its last reading is fresh enough to be shown as current, else None."""
+    s = stat(m, key)
+    return s if s and is_fresh(key, s[2], today) else None
+
+
 def change_html(key, ch, pct):
     if ch is None:
         return ""
@@ -546,11 +620,12 @@ def spark(pts, w=96, h=24, n=30):
             f'<circle cx="{X(len(vals) - 1):.1f}" cy="{Y(vals[-1]):.1f}" r="2.2" fill="currentColor" stroke="none"/></svg>')
 
 
-def rows(m, keys=RAIL):
-    """The rows of a block in order: dicts with k (label), v (value text), unit, chg (markup), date, src, pts, what."""
+def rows(m, keys=RAIL, today=None, fresh=False):
+    """The rows of a block in order: dicts with k (label), v (value text), unit, chg (markup), date, src, pts, what.
+    With `fresh`, a series whose last reading is too old to be current is left out (see is_fresh)."""
     out = []
     for k in keys:
-        s = stat(m, k)
+        s = fresh_stat(m, k, today) if fresh else stat(m, k)
         if s:
             label, v, d, ch, pct, pts = s
             unit = SERIES[k][1]
@@ -579,15 +654,16 @@ def one_line(m):
     return attribution(m, RAIL)
 
 
-def rates_box(m, base="", cls="", compact=False):
-    """The block in the front-page rail: value, change with an arrow and a sparkline per row; one source line under it."""
-    rs = rows(m, RAIL)
+def rates_box(m, base="", cls="", compact=False, today=None):
+    """The block in the front-page rail: value, change with an arrow and a sparkline per row, each with its own date;
+    one source line under it. A series too old to be current is left out."""
+    rs = rows(m, RAIL, today, fresh=True)
     if not rs:
         return ""
     body = "".join(f'<div class="rt"><span class="rl">{E(r["k"])}</span><b>{E(r["v"])}<small>{E(r["unit"])}</small></b><span class="rc">{r["chg"]}</span>'
                    f'<span class="rs">{spark(r["pts"])}</span><small class="rd">{E(r["date"])}</small></div>' for r in rs)
     return (f'<section class="rates {cls}" aria-label="Markets"><div class="sec"><span>Markets</span><a class="dm" href="{base}/numbers/">All data</a></div>'
-            f'<div class="rtgrid">{body}</div><p class="attr">{E(attribution(m, RAIL))}</p></section>')
+            f'<div class="rtgrid">{body}</div><p class="attr">{E(attribution(m, [r["key"] for r in rs]))}</p></section>')
 
 
 # Crypto: CoinMarketCap API, free Basic plan. Commercial User Agreement (pro.coinmarketcap.com/user-agreement-commercial,
@@ -678,7 +754,7 @@ def strip(m, base="", today=None):
     items = []
     today = today or datetime.now(timezone.utc).date()
     for k in STRIP:
-        s = stat(m, k)
+        s = fresh_stat(m, k, today)  # a ticker reads as now: a price past its series' limit is not on it
         if s:
             label, v, d, ch, pct, pts = s
             when = f' <small class="sd">{E(date.fromisoformat(d).strftime("%b"))} avg</small>' if SERIES[k][3] == "wb" else ""

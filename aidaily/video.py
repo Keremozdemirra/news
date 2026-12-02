@@ -86,7 +86,7 @@ def series_for(post, m):
     text = f"{post['headlines'][0]} {post.get('dek', '')}"
     for pat, key, extra in SERIES_RULES:
         if re.search(pat, text, re.I):
-            st = M.stat(m, key)
+            st = M.fresh_stat(m, key)
             if not st:
                 return None
             label, last, date, ch, pct, hist = st

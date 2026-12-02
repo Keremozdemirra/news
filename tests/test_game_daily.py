@@ -783,5 +783,32 @@ class OnlyArticlesWithAPage(unittest.TestCase):
         self.assertGreaterEqual((390 - 4 - 9 * 2) / 10, 36.5, "the visible key at 390 px")
 
 
+class TeaserLayout(unittest.TestCase):
+    """Topfloor teaser, 1 Dec 2026: the ladder ran through the line under it and the card was white."""
+    def draw(self, text, tiers=5):
+        import tempfile
+        from pathlib import Path
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("no Pillow")
+        with tempfile.TemporaryDirectory() as d:
+            dest = Path(d)
+            (dest / "assets" / "data").mkdir(parents=True)
+            (dest / "assets" / "data" / "today.json").write_text(json.dumps({
+                "date": "2026-12-01", "no": 6, "prompts": [{"text": text}] * 7,
+                "tiers": [{"name": n} for n in ("Lobby", "Mezzanine", "Corner office", "Penthouse", "Helipad")[:tiers]]}))
+            self.assertTrue(play.teaser("topfloor", dest))
+            return Image.open(dest / "assets" / "teaser.jpg").convert("L")
+
+    def test_dark_and_nothing_between_the_ladder_and_the_footer_rule(self):
+        for text in ("Name a software company from Canada", "Name a software company from Canada that was founded before the year two thousand "
+                     "and has more than ten thousand employees worldwide and sells to banks", "Name one"):
+            im = self.draw(text)
+            self.assertLess(im.getpixel((5, 5)), 40)
+            band = im.crop((0, play.TEASER - 190 - 22, play.TEASER, play.TEASER - 190 - 3))   # just above the footer rule
+            self.assertLess(max(band.getdata()), 40, text)
+
+
 if __name__ == "__main__":
     unittest.main()
