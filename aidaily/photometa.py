@@ -238,15 +238,18 @@ def truth_problems(post, now=None):
 
 
 def dhash(data):
-    """A 64-bit difference hash of an image's bytes (Pillow, 9x8 grey): two crops and re-encodings of one photo are a few
-    bits apart, two photos are not. None when the bytes are not an image or Pillow is missing."""
-    try:
-        import io
-        from PIL import Image
-        im = Image.open(io.BytesIO(data)).convert("L").resize((9, 8))
-    except Exception:  # noqa: BLE001
+    """A 64-bit difference hash of an image's bytes (9x8 grey, decoded by ffmpeg like focus does; Pillow is the build's
+    alone, see test_game_feel): two crops and re-encodings of one photo are a few bits apart, two photos are not. None when
+    the bytes are not an image or ffmpeg is missing."""
+    import tempfile
+    from . import focus
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "x"
+        f.write_bytes(data)
+        raw = focus._decode(f, 9, 8)
+    if raw is None:
         return None
-    px = list(im.tobytes())
+    px = [0.299 * raw[i] + 0.587 * raw[i + 1] + 0.114 * raw[i + 2] for i in range(0, len(raw), 3)]
     bits = 0
     for y in range(8):
         for x in range(8):
