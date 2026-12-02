@@ -1,19 +1,39 @@
 {
- "date": "2026-12-01",
- "attempted": "2026-12-01T13:40:56+00:00",
- "subject": "Nvidia's Huang is due before House committees in closed-door sessions",
+ "date": "2026-12-02",
+ "attempted": "2026-12-02T17:30:22+00:00",
+ "subject": "Wed 2 Dec: Kim tells Xi ties with China are his top strategic task",
  "posts": [
-  "2026-12-01-1216-1",
-  "2026-12-01-1111-2",
-  "2026-12-01-1324-2",
-  "2026-12-01-1251-2",
-  "2026-12-01-0518-1",
-  "2026-12-01-0959-2",
-  "2026-12-01-0319-2",
-  "2026-12-01-0319-1"
+  "2026-12-02-0645-2",
+  "2026-12-02-1313-3",
+  "2026-12-02-1046-3",
+  "2026-12-02-1340-3",
+  "2026-12-02-1551-2",
+  "2026-12-02-1236-1",
+  "2026-12-02-0825-1",
+  "2026-12-02-1012-3"
  ],
- "id": "em_37886rw39n8s3vr04th307cv9f",
+ "trigger": {
+  "event": "workflow_dispatch",
+  "actor": "github-actions[bot]"
+ },
+ "history": [
+  {
+   "date": "2026-12-01",
+   "id": "em_37886rw39n8s3vr04th307cv9f",
+   "status": "sent",
+   "confirmed": "2026-12-02T01:24:42+00:00",
+   "at": "2026-12-01T13:40:56+00:00",
+   "attempted": "2026-12-01T13:40:56+00:00"
+  }
+ ],
+ "subscribers": {
+  "2026-12-02": {
+   "subscribers": 1,
+   "pending": 0
+  }
+ },
+ "id": "em_14qvaw5r259eet4endcmeeyrn9",
  "status": "sent",
- "at": "2026-12-01T13:40:56+00:00",
- "confirmed": "2026-12-02T01:24:42+00:00"
+ "at": "2026-12-02T17:30:22+00:00",
+ "confirmed": "2026-12-02T17:30:42+00:00"
 }
