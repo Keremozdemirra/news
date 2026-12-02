@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-02-0240-1",
+ "batch": "2026-12-02-0240",
+ "n": 1,
+ "created": "2026-12-02T02:40:43+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bank of Korea Changwon.jpg",
+   "credit": "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "iTurtle",
+    "licence": "CC BY 3.0",
+    "file": "Bank of Korea Changwon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Changwon.jpg",
+    "title": "Bank of Korea Changwon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bank of Korea expects core inflation to hover near 3%\n\nCore inflation is expected to hover around 3% in December on cost-push pressures, the Bank of Korea said on Wednesday. Lee Dong-yeol, head of the Bank of Korea's research department, said November prices rose sharply on core items.\n\nReported by The Korea Herald.\n\nSend this to a colleague who tracks the economy.\n\n#inflation\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10956440"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10956440"
+ ],
+ "headlines": [
+  "Bank of Korea expects core inflation to hover near 3%"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Bank of Korea Changwon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Bank of Korea Changwon.jpg",
+ "score": 8.0,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bank of Korea headquarters",
+ "orgs": [],
+ "venue": "Bank of Korea",
+ "logo_names": [],
+ "dek": "Core inflation is expected to hover around 3% in December on cost-push pressures, the Bank of Korea said on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lee Dong-yeol, head of the Bank of Korea's research department, said November prices rose sharply on core items. Personal services and durable goods led, while petroleum price increases moderated on base effects and agricultural, livestock and fishery prices fell.",
+ "supported": "ae10da32554f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-02T11:05:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 51,
+    "s": "3%",
+    "quote": "BOK expects core inflation to continue rising around 3%.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10956440",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 43,
+    "s": "3%",
+    "quote": "BOK expects core inflation to continue rising around 3%.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10956440",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10956440"
+ ],
+ "credit": "Photo: iTurtle, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Bank of Korea Changwon.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "iTurtle",
+  "licence": "CC BY 3.0",
+  "file": "Bank of Korea Changwon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Changwon.jpg",
+  "title": "Bank of Korea Changwon",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T02:40:43+00:00",
+ "story": ""
+}
