@@ -360,6 +360,7 @@ a.chan:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px),(pointer:coarse){
   .kick,.more,.sec .dm,.sh a,.sportmore a,.foot-base a,.byline a,.art-meta a,.mt a,.meta a,.attr a,.cap a,.pager a,.nm-row li a,.mx th a,.past a,.arch li a,.mlist h3 a,.process a,.added a{display:inline-block;padding:14px 0;margin:-14px 0}
   .mh .word,.mh .word a{display:inline-flex;align-items:center;min-height:44px}
+  .process a,.added a{min-width:44px;text-align:center}
   .gl{list-style:none;margin:0;padding:0}.gl a{display:flex;align-items:center;min-height:44px}
   .kbd-hint{display:none}
 }
