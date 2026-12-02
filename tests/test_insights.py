@@ -78,7 +78,7 @@ class Feedback(unittest.TestCase):
         w = insights.next_weights(table, {"rare": 1.1})
         self.assertEqual(w["markets"], 1.1)   # wanted 1.25, one step of 0.1 from 1.0
         self.assertEqual(w["tech"], 0.9)
-        self.assertEqual(w["rare"], 1.1)      # too few posts: unchanged
+        self.assertNotIn("rare", w)           # too few posts: a weight set on thinner data is dropped, not kept
         w2 = insights.next_weights(table, w)
         self.assertEqual(w2["markets"], 1.2)
         self.assertEqual(insights.next_weights(table, {"markets": 1.2})["markets"], 1.25)  # the ceiling

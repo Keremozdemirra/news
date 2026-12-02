@@ -354,9 +354,26 @@ def big_story_dropped(rows, t):
              + "; ".join(f"{h[:90]} ({why})" for h, why in missed[:3]) + (f"; and {len(missed) - 3} more" if len(missed) > 3 else "") + ".")]
 
 
+def instagram_insights_refused(t):
+    """[(key, message)], one line, while Instagram insights stay refused: state/insights/checkpoints.json keeps "refused"
+    from the first Meta permission answer (#10) until a read succeeds, so the line stands until the token is re-issued.
+    Before this the refusal was 11-40 error lines a day in the tables and no alarm: 0 of 92 posts had an Instagram
+    reach number on 2 Dec 2026 and nobody was told the channel with the most followers was unmeasured. The key starts
+    with "token-" so the fixer (fixer.HUMAN_ONLY) never sends a permission to grant to the model."""
+    got = (desk._load(desk.STATE / "insights" / "checkpoints.json", {}).get("refused") or {})
+    since = desk._stamp(got.get("at", ""))
+    if not got:
+        return []
+    from .instagram import HOST
+    scope = "instagram_manage_insights" if "graph.facebook.com" in HOST else "instagram_business_manage_insights"
+    when = f" since {since:%-d %b %H:%M} UTC" if since else ""
+    return [("token-instagram-insights", f"Instagram insights are refused{when} (a Meta permission error): IG_TOKEN needs {scope} on a professional "
+             "account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.")]
+
+
 def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + duplicates(rows, t) + token_dates(t.date())
+    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date())
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})))

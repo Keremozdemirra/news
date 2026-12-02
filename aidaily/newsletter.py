@@ -48,6 +48,7 @@ SECTIONS = (("Markets", ("Markets", "Economy")), ("Business", ("Business", "Cult
 # sending_requires_confirmation). A slug already in use is refused (slug_invalid), so the dated slug is a second
 # guard against sending one day twice.
 API = os.environ.get("BUTTONDOWN_API_HOST", "https://api.buttondown.com") + "/v1/emails"
+SUBSCRIBERS_API = API.rsplit("/", 1)[0] + "/subscribers"
 MODE = "<!-- buttondown-editor-mode: plaintext -->"
 # Buttondown's referral link (docs.buttondown.com/subscriber-referrals, read 2026-12-02): the signup page with each
 # subscriber's own code through the merge tag {{ subscriber.referral_code }}. The code is filled only once referrals are
@@ -247,12 +248,50 @@ def confirm(key, state, opener=urllib.request.urlopen, tries=1, wait=20, sleep=t
     return state
 
 
+def subscriber_counts(key, opener=urllib.request.urlopen):
+    """{"subscribers": confirmed readers, "pending": signups that have not confirmed yet}: GET /v1/subscribers with the type
+    filter, whose answer carries the total as "count" (docs.buttondown.com/api-subscribers-list, read 2026-12-02; the
+    filter values regular and unactivated are listed there). Raises when the answer has no count: a missing number is
+    never stored as zero."""
+    out = {}
+    for label, kind in (("subscribers", "regular"), ("pending", "unactivated")):
+        got = _call(urllib.request.Request(f"{SUBSCRIBERS_API}?type={kind}", headers={"Authorization": f"Token {key}"}), opener)
+        if not isinstance(got.get("count"), int) or isinstance(got.get("count"), bool):
+            raise RuntimeError(f"buttondown: the {kind} subscribers answer has no count")
+        out[label] = got["count"]
+    return out
+
+
+def record_subscribers(state, key, today, opener=urllib.request.urlopen):
+    """state["subscribers"][today] = the list size, once a day (the first run of the day reads it), 90 days kept. The
+    audience is the leading indicator of the email's revenue and was read nowhere before 2 Dec 2026. A read that fails
+    leaves the state as it was; the next run of the day tries again."""
+    seen = dict(state.get("subscribers") or {})
+    if today in seen:
+        return state
+    try:
+        seen[today] = subscriber_counts(key, opener)
+    except Exception as e:  # noqa: BLE001
+        print(f"newsletter: subscriber count not readable ({str(e).replace(key, '<secret>')[:120]})")
+        return state
+    return {**state, "subscribers": dict(sorted(seen.items())[-90:])}
+
+
+def trigger():
+    """Who started this run, from the Actions environment (names, no secrets): the tick's workflow_dispatch runs as
+    github-actions[bot], a person's as their login, the cron as event "schedule". The scorecard's "unattended send" reads it."""
+    return {"event": os.environ.get("GITHUB_EVENT_NAME", ""),
+            "actor": os.environ.get("GITHUB_TRIGGERING_ACTOR") or os.environ.get("GITHUB_ACTOR", "")}
+
+
 def remember(state, old):
     """The state with the email it replaces kept in a short history, so a day's outcome is not lost the next morning."""
     keep = [h for h in (old.get("history") or [])]
     if old.get("id"):
-        keep.append({k: old.get(k, "") for k in ("date", "id", "status", "confirmed", "error") if old.get(k)})
+        keep.append({k: old.get(k, "") for k in ("date", "id", "status", "confirmed", "error", "at", "attempted", "trigger") if old.get(k)})
     state["history"] = keep[-14:]
+    if old.get("subscribers"):
+        state["subscribers"] = old["subscribers"]
     return state
 
 
@@ -269,6 +308,10 @@ def run(send=False, day=None, opener=urllib.request.urlopen, sleep=time.sleep, n
     if send and not key:
         print("newsletter: BUTTONDOWN_API_KEY is not set, nothing sent")
         return None
+    if send:
+        got = record_subscribers(got, key, f"{now:%Y-%m-%d}", opener)
+        if got.get("subscribers"):
+            desk._save(STATE, got)
     if send and got.get("id") and got.get("status") in PENDING | {""}:
         # an email created earlier whose delivery nobody has read back: settle it first, whatever day it was for
         got = confirm(key, dict(got), opener, tries=1, sleep=sleep)
@@ -303,7 +346,8 @@ def run(send=False, day=None, opener=urllib.request.urlopen, sleep=time.sleep, n
         print(f"Subject: {subj}\n\n{text}")
         print("dry run: nothing sent. With --send it goes to the Buttondown newsletter.")
         return None
-    state = remember({"date": day, "attempted": desk.now().isoformat(timespec="seconds"), "subject": subj, "posts": [p["id"] for p in rows]}, got)
+    state = remember({"date": day, "attempted": desk.now().isoformat(timespec="seconds"), "subject": subj, "posts": [p["id"] for p in rows],
+                       "trigger": trigger()}, got)
     desk._save(STATE, state)
     try:
         sent = post(key, subj, text, f"boardread-{day}", opener)

@@ -192,7 +192,14 @@ class Threads(Source):
         if not slot.get("id"):
             return None
         got = self.get_json(f"{self.host}/{slot['id']}/insights", {"metric": self.METRICS, "access_token": self.token})
-        return _metric_rows(got.get("data")) or None
+        rows = _metric_rows(got.get("data"))
+        if rows and "replies" in rows:
+            # Threads counts the desk's own source reply under the post as a reply: every post read 1 (2026-12-01), so
+            # 34 "replies" on 33 posts were all ours. What is stored is the replies of other people.
+            own = own_replies(post, "threads")
+            rows["replies"] = max(0, (rows["replies"] or 0) - own)
+            rows["own_replies"] = own
+        return rows or None
 
     def followers(self):
         got = self.get_json(f"{self.host}/{self.user}/threads_insights", {"metric": "followers_count", "access_token": self.token})
@@ -271,8 +278,16 @@ class Facebook(Source):
         return out
 
     def followers(self):
+        """followers_count, falling back to fan_count (page likes). A Page that has posted for days and reads 0 on both
+        is a failed read, not an audience of none: the daily table showed Facebook 0 on every day of 27 Nov - 1 Dec
+        while the public page counted people talking about it, so 0 is raised as an error and stored as unknown."""
         self._resolve()
-        return self.get_json(f"{self.base}/{self.page}", {"fields": "followers_count", "access_token": self.token}).get("followers_count")
+        got = self.get_json(f"{self.base}/{self.page}", {"fields": "followers_count,fan_count", "access_token": self.token})
+        n = next((got[k] for k in ("followers_count", "fan_count") if isinstance(got.get(k), int) and got[k] > 0), None)
+        if n is None:
+            raise RuntimeError(f"facebook followers: Meta answered {json.dumps({k: got.get(k) for k in ('followers_count', 'fan_count')})}"
+                               " for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement")
+        return n
 
 
 class Bluesky(Source):
@@ -438,6 +453,23 @@ def value(platform, m):
     return None
 
 
+def own_replies(post, name):
+    """Replies under this post that the desk wrote itself: Threads gets a source reply under every post (platforms.py
+    Threads.publish stores its id under platforms.threads.reply). No other platform gets one."""
+    if name == "threads":
+        return 1 if ((((post.get("platforms") or {}).get("threads") or {}).get("reply")) or {}).get("id") else 0
+    return 0
+
+
+def clean(post, name, m):
+    """The platform numbers without the desk's own replies. Numbers read since 2 Dec 2026 are stored clean and say so
+    ("own_replies" in them); older stored ones still hold our reply inside "replies" and are corrected here, once."""
+    if not m or "own_replies" in m or "replies" not in m:
+        return m
+    n = own_replies(post, name)
+    return {**m, "replies": max(0, (m.get("replies") or 0) - n)} if n else m
+
+
 def visual(p):
     return "photo" if p.get("photo_file") else "text card"
 
@@ -481,7 +513,7 @@ def usable(p, name, m):
         at = desk._stamp(p.get("published", ""))
         if not at or desk.now() - at < timedelta(hours=COUNT_MIN_HOURS):
             return None
-    return value(name, m)
+    return value(name, clean(p, name, m))
 
 
 def lifts(rows):
@@ -544,15 +576,26 @@ def clamp(x, lo, hi):
 
 
 def next_weights(table, previous):
-    """Rank category weights for desk.pick. A category under MIN_N keeps its previous weight; others follow the
-    shrunk lift, inside WEIGHT_RANGE, at most WEIGHT_STEP from last week."""
-    out = dict(previous)
+    """Rank category weights for desk.pick. A category under MIN_N has no weight: one set on thinner data (state/weights.json
+    held statement 0.938 and news 0.967 from five and six posts, written 2026-11-30 under MIN_N=5) is dropped, not kept.
+    The others follow the shrunk lift, inside WEIGHT_RANGE, at most WEIGHT_STEP from last week."""
+    out = {}
     for cat, s in (table.get("category") or {}).items():
         if s["n"] < MIN_N:
             continue
         old = previous.get(cat, 1.0)
         out[cat] = round(clamp(clamp(s["lift"], *WEIGHT_RANGE), old - WEIGHT_STEP, old + WEIGHT_STEP), 3)
     return out
+
+
+def trusted_weights(state=None):
+    """state/weights.json as desk.pick may use it: only categories the newest weekly report counted MIN_N posts or more
+    for, whatever threshold wrote the file. No report, or a report without the table: no weights. The file is rewritten
+    by the next weekly run; until then a weight built on five posts must not steer the ranking."""
+    state = state or desk.STATE
+    reports = sorted((state / "insights").glob("*-W*.json"))
+    table = ((desk._load(reports[-1], {}) if reports else {}).get("all") or {}).get("category") or {}
+    return {c: w for c, w in desk._load(state / "weights.json", {}).items() if (table.get(c) or {}).get("n", 0) >= MIN_N}
 
 
 def next_digest_hour(rows, current):
@@ -667,7 +710,7 @@ def pull(rows, sources):
     """Read every due post on every source; errors are counted per source and never stop the others. Instagram is
     checked against the desk's cooldown before every call, and a block answer goes to desk.note_block and stops
     Instagram for this run, the same rule the publishing flow follows."""
-    errors = {}
+    errors, refused = {}, set()
     for name, src in sources.items():
         todo = [(p, path) for p, path in rows if due(p, name)]
         try:
@@ -684,6 +727,9 @@ def pull(rows, sources):
                 m = src.fetch(p)
             except Exception as e:  # noqa: BLE001
                 errors.setdefault(name, []).append(str(e)[:200])
+                if isinstance(e, InsightsRefused):
+                    refused.add(name)  # one answer for every post: the permission is missing, so one line, not one per post
+                    break
                 if name == "instagram" and desk.note_block(e):
                     break
                 continue
@@ -692,7 +738,7 @@ def pull(rows, sources):
                 if name == "instagram":
                     p["insights"] = {k: v for k, v in m.items()}  # the site's "most shared" reads this
                 desk._save(path, p)
-    return {k: {"count": len(v), "first": v[0]} for k, v in errors.items()}
+    return {k: {"count": len(v), "first": v[0], **({"refused": True} if k in refused else {})} for k, v in errors.items()}
 
 
 def run(factories=None):
@@ -790,13 +836,27 @@ def pace_compare(posts_, start, days=14):
     return out
 
 
+def lift_text(s):
+    """A group's lift for a table: the number once MIN_N posts stand behind it, else "insufficient data"."""
+    return f"{s['lift']:.2f}" if s["n"] >= MIN_N else f"insufficient data (under {MIN_N} posts)"
+
+
 def summary_md(report):
     """The weekly file as a short Markdown block, for the GitHub step summary."""
     lines = [f"### Insights {report['week']}", "",
              f"{report['posts']} posts in the last {report['window_days']} days, {report['measured']} with numbers.", ""]
     if report["followers"]:
         lines += ["| Platform | Followers |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(report["followers"].items())] + [""]
-    lines += ["**Signals**", ""] + ([f"- {x}" for x in report["signals"]] or ["- none yet (too few posts per group)"]) + [""]
+    ig = (report.get("errors") or {}).get("instagram") or {}
+    if ig.get("refused"):
+        lines += ["**Instagram: no data.** Insights are refused: IG_TOKEN needs instagram_manage_insights (graph.facebook.com) or "
+                  "instagram_business_manage_insights (graph.instagram.com) on a professional account. No reach, saves or shares "
+                  "exist for the main channel, so the tables below hold no Instagram numbers.", ""]
+    lines += ["**Signals**", ""] + ([f"- {x}" for x in report["signals"]] or [f"- none yet (fewer than {MIN_N} posts per group)"]) + [""]
+    groups = [(dim, g, s_) for dim, gs in sorted((report.get("all") or {}).items()) if dim != "hour_utc" for g, s_ in gs.items()]
+    if groups:
+        lines += ["**Groups**", "", "| Dimension | Group | Posts | Lift |", "|---|---|---|---|"]
+        lines += [f"| {dim} | {g} | {s_['n']} | {lift_text(s_)} |" for dim, g, s_ in groups] + [""]
     w = report["weights"]
     changed = {k: (w["before"].get(k, 1.0), v) for k, v in w["after"].items() if w["before"].get(k, 1.0) != v}
     lines += ["**Weight changes**", ""] + ([f"- {k}: {a} -> {b}" for k, (a, b) in sorted(changed.items())] or ["- none"]) + [""]
@@ -805,7 +865,7 @@ def summary_md(report):
         lines += ["", f"**Reach per post, two weeks before and after the pacing change of {report['pace']['start']}**", "",
                   "| Platform | Before (n, median) | After (n, median) |", "|---|---|---|"]
         for name, v in report["pace"]["by_platform"].items():
-            cell = lambda x: f"{x['n']}, {x['median']:.0f}" if x["median"] is not None else f"{x['n']}, -"  # noqa: E731
+            cell = lambda x: (f"{x['n']}, insufficient data" if x["n"] < MIN_N else f"{x['n']}, {x['median']:.0f}") if x["median"] is not None else f"{x['n']}, -"  # noqa: E731
             lines.append(f"| {name}{' (engagement)' if name == 'bluesky' else ''} | {cell(v['before'])} | {cell(v['after'])} |")
     if report["missing"]:
         lines += ["", "Not connected: " + ", ".join(sorted(report["missing"]))]
@@ -837,7 +897,7 @@ def day_table(rows, followers, day, shorts_state=None, youtube=None):
                 slot = (p.get("platforms") or {}).get(name) or {}
                 ok = slot.get("id") and not slot.get("removed") and (slot.get("at") or "").startswith(day)
             if ok:
-                sent.append((p.get("metrics") or {}).get(name) or {})
+                sent.append(clean(p, name, (p.get("metrics") or {}).get(name)) or {})
                 # an image post whose card shows no photo: Instagram sends the card as it is; the text platforms send
                 # it as text unless it was the day's exempt top story (desk.photo_less_text)
                 if desk.card_photo_less(p) and (name == "instagram" or not desk.photo_less_text(p)):
@@ -847,11 +907,6 @@ def day_table(rows, followers, day, shorts_state=None, youtube=None):
         for label, keys in (("views", VIEW_KEYS), ("likes", LIKE_KEYS), ("comments", COMMENT_KEYS), ("shares", SHARE_KEYS)):
             vals = [v for v in (_first(m, keys) for m in sent) if v is not None]
             row[label] = sum(vals) if vals else None
-        if name == "threads" and row["comments"]:
-            # each Threads post carries our own "Sources:" reply, which Threads counts as a reply
-            own = sum(1 for p in rows if (((p.get("platforms") or {}).get("threads") or {}).get("reply") or {}).get("id")
-                      and ((p.get("platforms") or {}).get("threads") or {}).get("at", "").startswith(day))
-            row["comments"] = max(0, row["comments"] - own)
         out[name] = row
     st = shorts_state if shorts_state is not None else desk._load(desk.STATE / "shorts.json", {})
     made = [v for v in (st.get("attempted") or {}).values() if (v.get("at") or "").startswith(day) and v.get("video_id")]
@@ -892,13 +947,34 @@ def youtube_stats(factories=None):
     except LookupError:
         return {}, {}
     ids = [v.get("video_id") for v in (desk._load(desk.STATE / "shorts.json", {}).get("attempted") or {}).values()]
-    out, extra = {}, {}
+    out, extra, failed = {}, {}, []
+    # each read alone: a failing videos.list (quota, a deleted video) must not hide the subscriber count, nor the reverse
     try:
         out = src.videos(ids)
+    except Exception as e:  # noqa: BLE001
+        failed.append(str(e)[:200])
+    try:
         extra["followers"] = src.followers()
     except Exception as e:  # noqa: BLE001
-        extra["youtube"] = {"count": 1, "first": str(e)[:200]}
+        failed.append(str(e)[:200])
+    if failed:
+        extra["youtube"] = {"count": len(failed), "first": failed[0]}
     return out, extra
+
+
+def newsletter_subscribers():
+    """({"subscribers": n, "pending": m}, error): the Buttondown list size, read when BUTTONDOWN_API_KEY is in this
+    run's environment (the key sends email, so only the workflows that already hold it read the list; the daily table
+    of the publish workflow records it once that workflow is given the key). ({}, "") without a key: not measured, not
+    an error. The count is the one revenue-side number the desk has; nothing else on the site measures an audience."""
+    key = os.environ.get("BUTTONDOWN_API_KEY", "").strip()
+    if not key:
+        return {}, ""
+    from . import newsletter
+    try:
+        return newsletter.subscriber_counts(key), ""
+    except Exception as e:  # noqa: BLE001
+        return {}, str(e).replace(key, "<secret>")[:200]
 
 
 def daily(factories=None, day=None):
@@ -917,18 +993,22 @@ def daily(factories=None, day=None):
     youtube, yt_err = youtube_stats()
     if "youtube" in yt_err:
         errors["youtube"] = yt_err["youtube"]
-    elif yt_err.get("followers") is not None or youtube:
-        followers["youtube"] = yt_err.get("followers")
+    if yt_err.get("followers") is not None:  # a hidden count or a failed read stays unknown: no key, no zero
+        followers["youtube"] = yt_err["followers"]
     table = day_table([p for p, _ in rows], followers, day, youtube=youtube)
     notes = {}
-    if "instagram" in errors and PERMISSION.search(errors["instagram"]["first"]):
+    ig = errors.get("instagram") or {}
+    if ig and (ig.get("refused") or PERMISSION.search(ig["first"])):
         notes["instagram"] = scope_note(sources.get("instagram"))
+    subscribers, sub_err = newsletter_subscribers()
     path = desk.STATE / "metrics.json"
     data = desk._load(path, {"days": {}})
     data["days"][day] = {"at": desk.now().isoformat(timespec="seconds"), "platforms": table,
                          "photo_repeat_share": desk.photo_repeat_share(day),
                          **({"missing": missing} if missing else {}), **({"errors": errors} if errors else {}),
-                         **({"notes": notes} if notes else {})}
+                         **({"notes": notes} if notes else {}), **({"newsletter": subscribers} if subscribers else {})}
+    if sub_err:
+        data["days"][day].setdefault("errors", {})["newsletter"] = {"count": 1, "first": sub_err}
     data["days"] = dict(sorted(data["days"].items())[-90:])
     data["shorts"] = shorts_views(data.get("shorts") or {}, youtube)
     desk._save(path, data)

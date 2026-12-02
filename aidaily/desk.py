@@ -3161,7 +3161,8 @@ def queue(day_dir, batch=None, render=True):
     # finish keeps the checked copy in digest.json "final"; chosen.json is the pre-copy list
     final = _load(day_dir / "digest.json", {}).get("final", {})
     stories = [s for rows in final.values() for s in rows]
-    picked = pick(manifest, stories, _load(STATE / "weights.json", {}))[:CONFIG["max_per_run"]]
+    from . import insights  # weights count only for categories with enough measured posts behind them (insights.trusted_weights)
+    picked = pick(manifest, stories, insights.trusted_weights())[:CONFIG["max_per_run"]]
     # importance decides who gets Instagram's room, not the order the cards were rendered in
     ranked = sorted(picked, key=lambda r: -rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")))
     # Kerem, 2026-11-29: no post without a picture or a video on the visual platforms. A story whose photo is a
