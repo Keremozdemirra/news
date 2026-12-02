@@ -947,6 +947,18 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:50:55+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T17:52:37+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2149,6 +2161,24 @@
    "why": "Drops 'in Europe', broadening the scope of the ban",
    "verdict": "cover dropped",
    "at": "2026-12-02T17:34:46+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
+   "headline": "Ford says it will end car production in Germany by mid-2028",
+   "claim": "C",
+   "text": "Ford says it will end car production in Germany",
+   "why": "Drops 'by mid-2028' timing qualifier from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:50:55+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981",
+   "headline": "EU regulators say AI companies will likely come under financial oversight",
+   "claim": "C",
+   "text": "EU says AI firms will likely get financial oversight",
+   "why": "Drops 'regulators'; attributes the statement to the EU generally.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T17:50:55+00:00"
   }
  ]
 }
