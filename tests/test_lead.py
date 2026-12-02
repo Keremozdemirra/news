@@ -20,7 +20,9 @@ class Lead(Tmp):
     """While Instagram is blocked, due queued posts go to the other platforms on a per-platform schedule."""
 
     def setUp(self):
-        _floor = mock.patch.dict(desk.CONFIG, {"facebook_daily_min": 0})  # the quiet-day floor has its own tests
+        # the quiet-day floor has its own tests. Facebook's score floor is pinned at the 12 these cases were written for: the
+        # posts scored 10 and 11 stand for "under Facebook's floor", and desk.json lowered the live floor to 10 (b56d7659)
+        _floor = mock.patch.dict(desk.CONFIG, {"facebook_daily_min": 0, "facebook_min_score": 12})
         _floor.start()
         self.addCleanup(_floor.stop)
         super().setUp()
