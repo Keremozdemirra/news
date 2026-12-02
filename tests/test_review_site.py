@@ -567,10 +567,6 @@ class Built(Features):
         self.assertIn("/sport/feed.xml", self.read("about/index.html"))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class EntityQA(unittest.TestCase):
     """QA 2026-11-30: an entity page lists only stories about the entity; accented names get a readable slug and the old one moves."""
 
@@ -599,3 +595,7 @@ class EntityQA(unittest.TestCase):
         self.assertIn('content="noindex"', h)
         self.assertIn('url=/p/pedro-sanchez/"', h)
         self.assertIn('rel="canonical" href="https://boardread.news/p/pedro-sanchez/"', h)
+
+
+if __name__ == "__main__":
+    unittest.main()

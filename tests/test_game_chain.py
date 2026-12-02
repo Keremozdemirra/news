@@ -144,10 +144,6 @@ class Selection(unittest.TestCase):
                 self.assertLessEqual(max(r["a"]["value"], r["b"]["value"]) / min(r["a"]["value"], r["b"]["value"]), d["rules"]["ratio"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Years(unittest.TestCase):
     """27 Nov: Macy's (1858) against NPR (1970) was dealt. A century apart is no more a question than 2,850 times."""
     def test_founding_years_far_apart_are_not_paired(self):
@@ -187,3 +183,7 @@ class Ranks(unittest.TestCase):
         src = (GAME / "js" / "ftf.js").read_text()
         self.assertIn("rankOf(correct, rounds.length)", src)
         self.assertIn('from "./rank.js"', src)
+
+
+if __name__ == "__main__":
+    unittest.main()

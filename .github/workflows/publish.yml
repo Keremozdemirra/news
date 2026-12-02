@@ -85,6 +85,8 @@ jobs:
         run: |
           if python3 -m aidaily shorts due; then
             scripts/ensure-tools.sh ffmpeg claude
+            # the script runs as a child: its PATH change is not ours, so the CLI directory is added here for this step
+            export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             [ -d media ] || scripts/media.sh pull
             python3 -m aidaily shorts run
             # the published Short and its key frames go to the media branch for the post review

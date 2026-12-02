@@ -190,10 +190,6 @@ class Features(Tmp):
         self.assertNotIn("<i class=on>", h)  # coverage is text, not boxes
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Chrome(Features):
     """The masthead, navigation and markets of the broadsheet design, with only the numbers page shipped."""
 
@@ -633,3 +629,7 @@ class Contrast(unittest.TestCase):
         for f in site.ASSETS.glob("*.css"):  # a literal colour would not follow the theme
             body = re.sub(r":root[^{]*\{[^}]*\}", "", f.read_text())
             self.assertNotRegex(body, r"(?<![\w-])(color|background(-color)?):\s*#[0-9a-fA-F]{3,6}", f.name)
+
+
+if __name__ == "__main__":
+    unittest.main()

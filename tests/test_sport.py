@@ -306,10 +306,6 @@ class SiteBuild(Tmp):
             self.assertNotRegex(visible, r"\bstor(y|ies)\b", f)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class OneAsset(Tmp):
     def test_the_record_carries_what_the_card_drew(self):
         # 0016-1: the card drew one photo while the story's assets held another; the record mixed both
@@ -329,3 +325,7 @@ class OneAsset(Tmp):
         # what the photo was picked from stays on the record, so a repick asks the same questions (plan item 8)
         self.assertEqual((post["person_role"], post["venue"], post["image_query"]),
                          ("Danish football manager", "Selhurst Park", "Selhurst Park"))
+
+
+if __name__ == "__main__":
+    unittest.main()

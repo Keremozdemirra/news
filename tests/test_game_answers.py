@@ -247,10 +247,6 @@ class TickerflipWords(unittest.TestCase):
         self.assertNotIn("zzzzz", words)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class TickerflipKeyboard(unittest.TestCase):
     """Kerem, 27 Nov: Enter is not to sit at the bottom left. It is the rightmost key of the bottom row."""
     def test_enter_is_the_last_key_of_the_bottom_row(self):
@@ -260,3 +256,7 @@ class TickerflipKeyboard(unittest.TestCase):
         back, letters, enter = body.index('mkKey("Backspace"'), body.index("for (const ch of letters)"), body.index('mkKey("Enter"')
         self.assertLess(back, letters)
         self.assertLess(letters, enter)
+
+
+if __name__ == "__main__":
+    unittest.main()

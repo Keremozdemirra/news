@@ -5,6 +5,7 @@ import re
 import shutil
 import struct
 import subprocess
+import tempfile
 import unittest
 from datetime import timedelta
 from pathlib import Path
@@ -28,14 +29,13 @@ def blob(w, h, x0, x1, y0, y1):
 
 class Geometry(unittest.TestCase):
     def test_jpeg_size_reads_the_header(self):
-        p = Path(self.id() + ".jpg")
-        try:
+        # in a scratch folder: a file named after the test, written relative to the working directory, landed in the repository
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "header.jpg"
             p.write_bytes(jpeg_header(960, 1280))
             self.assertEqual(focus.jpeg_size(p), (960, 1280))
             p.write_bytes(b"not a jpeg")
             self.assertIsNone(focus.jpeg_size(p))
-        finally:
-            p.unlink(missing_ok=True)
         self.assertIsNone(focus.jpeg_size("/no/such/file.jpg"))
 
     def test_window_is_centred_on_the_focus(self):

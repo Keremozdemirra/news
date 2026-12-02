@@ -281,9 +281,12 @@ class Health(Tmp):
         # these tests are about the issue's life cycle; the weekday 18:30 newsletter alarm (real clock, no state in the
         # temp desk) would otherwise keep the issue open after 18:30 UTC
         from aidaily import liveness
-        p = mock.patch.object(liveness, "newsletter_missed", return_value=[])
-        p.start()
-        self.addCleanup(p.stop)
+        # and the empty-feed-slot alarm: this Tmp keeps the real platform_slots_utc, so after 10:20 UTC (or 23:50) the test
+        # ran into "Instagram feed slots passed with no feed post" and went red at a time of day, not for a change (2 Dec 2026)
+        for name in ("newsletter_missed", "missed_feed_slots"):
+            p = mock.patch.object(liveness, name, return_value=[])
+            p.start()
+            self.addCleanup(p.stop)
 
     def at(self, minutes):
         return mock.patch.object(status, "now", lambda: desk.now() + timedelta(minutes=minutes))
@@ -298,6 +301,20 @@ class Health(Tmp):
         self.post("p2", headlines=["A second story"],
                   platforms={"threads": {"id": "t1", "url": "https://t/1", "at": (desk.now() + timedelta(minutes=1)).isoformat()}})
         self.assertEqual(status.problems(status.snapshot()), [])
+
+    def test_the_lifecycle_does_not_depend_on_the_time_of_day(self):
+        # red on main at 10:20 UTC and again at 23:50 with the real clock: one alarm from the real slots, not this test's
+        from datetime import datetime, timezone
+        for hour, minute in ((3, 10), (7, 30), (10, 30), (18, 45), (23, 50)):
+            t = datetime(2026, 12, 2, hour, minute, tzinfo=timezone.utc)
+            with self.subTest(at=f"{hour:02d}:{minute:02d}"), mock.patch.object(desk, "now", lambda t=t: t), mock.patch.object(status, "now", lambda t=t: t):
+                import shutil
+                shutil.rmtree(desk.QUEUE, ignore_errors=True)  # each time of day starts from an empty desk
+                self.post(f"p{hour}", platforms={"threads": {"attempted": t.isoformat(),
+                                                             "error": 'threads: HTTP 400: {"error":{"message":"Error validating access token","code":190}}'}})
+                self.assertEqual([k for k, _ in status.problems(status.snapshot())], ["auth-threads"])
+                self.post(f"q{hour}", headlines=["A second story"], platforms={"threads": {"id": "t1", "url": "https://t/1", "at": (t + timedelta(minutes=1)).isoformat()}})
+                self.assertEqual(status.problems(status.snapshot()), [])
 
     def test_numbers_in_a_body_are_not_auth_errors(self):
         self.assertNotIn("credential", status.classify('HTTP 500: {"id": "1401", "n": 4012}'))

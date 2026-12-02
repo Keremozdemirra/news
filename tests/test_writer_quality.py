@@ -581,10 +581,6 @@ class BySource(unittest.TestCase):
             self.assertNotIn("by_source", (pathlib.Path(copy.__file__).parent / f).read_text(), f)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class CompanyTag(unittest.TestCase):
     def test_visa_applications_are_not_the_card_company(self):
         s = story("Visa applications from India fall 20%", "Visa applications from India fell 20% this year.")
@@ -733,3 +729,7 @@ class SourcesDisagree(unittest.TestCase):
 
     def test_the_prompt_says_so(self):
         self.assertIn("never pick one: leave\nthe figure out, or give both with who says which", copy.PROMPT)
+
+
+if __name__ == "__main__":
+    unittest.main()

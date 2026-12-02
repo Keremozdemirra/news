@@ -1,0 +1,8 @@
+{
+  "name": "boardread-claude-cli",
+  "private": true,
+  "description": "The claude CLI the workflows run, pinned. scripts/ensure-tools.sh installs it with npm ci, which refuses anything whose integrity differs from package-lock.json.",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "2.1.319"
+  }
+}

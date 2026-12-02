@@ -159,10 +159,6 @@ class FrontLead(unittest.TestCase):
         self.assertEqual(views.front_rank([old, new])[0]["id"], new["id"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class PersonInCompanyPhoto(unittest.TestCase):
     CATS = ("Personality rights warning|Files from external sources with reviewed licenses|Female vocalists from South "
             "Korea in 2025|Stella (South Korean pop singer)")
@@ -332,3 +328,7 @@ def tempfile_cache():
     from pathlib import Path
     with tempfile.TemporaryDirectory() as d, mock.patch.object(entities, "CACHE", Path(d)):
         yield Path(d)
+
+
+if __name__ == "__main__":
+    unittest.main()
