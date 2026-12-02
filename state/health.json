@@ -1,15 +1,9 @@
 {
- "since": {
-  "wf-ci": "2026-12-02T08:01:02+00:00",
-  "quality-drift": "2026-12-02T09:10:41+00:00"
- },
+ "since": {},
  "issue": 64,
  "reported": [
   "wf-ci"
  ],
- "clear_since": null,
- "active": {
-  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/46849828388)). The desk keeps running that code.",
-  "quality-drift": "Writer quality drift the writer prompt or model changed since the last golden-set run: run quality-eval"
- }
+ "clear_since": "2026-12-02T09:40:28+00:00",
+ "active": {}
 }
