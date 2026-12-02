@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-02-0019-1",
+ "batch": "2026-12-02-0019",
+ "n": 1,
+ "created": "2026-12-02T00:19:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "El Salvador starts a mass trial of 564 suspected gang members\n\nThe 564 defendants are suspected members of one of Central America's most powerful gangs. Many of the defendants have been in prison for years without charge.\n\nReported by Al Jazeera; BBC.\n\nSend this to a colleague who tracks global risk.\n\n#worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "El Salvador starts a mass trial of 564 suspected gang members"
+ ],
+ "cover": "El Salvador starts mass trial of 564 gang suspects",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "score": 8.146,
+ "figure": "564",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "prison cells",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The 564 defendants are suspected members of one of Central America's most powerful gangs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Many of the defendants have been in prison for years without charge. No evidence has been presented against them, BBC reports.",
+ "supported": "e726fb3e3426",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-01T21:47:11+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-01T22:32:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 35,
+    "s": "564",
+    "quote": "… Salvador held a mass trial for 564 suspected members of one of …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "564",
+    "quote": "… Salvador held a mass trial for 564 suspected members of one of …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T00:19:46+00:00",
+ "story": ""
+}

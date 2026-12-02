@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-02-0020-1",
+ "batch": "2026-12-02-0020",
+ "n": 1,
+ "created": "2026-12-02T00:20:39+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+   "credit": "Photo: Matt Brown, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Matt Brown",
+    "licence": "CC BY 2.0",
+    "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Arsenal_dressing_room_Emirates_Stadium_2024-04-26.jpg",
+    "title": "Arsenal dressing room Emirates Stadium 2024-04-26",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arteta says Arsenal are owed calls after Gyokeres handball backlash\n\nArsenal manager Mikel Arteta says the club is still owed a lot of decisions in its favor after the Viktor Gyokeres handball incident.\n\nReported by The Guardian; BBC Sport.\n\nSend this on if you follow Arsenal or Premier League refereeing.\n\n#arsenal #mikelarteta\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton"
+ ],
+ "headlines": [
+  "Arteta says Arsenal are owed calls after Gyokeres handball backlash"
+ ],
+ "cover": "Arteta says Arsenal are owed calls after handball",
+ "share_for": "if you follow Arsenal or Premier League refereeing",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "score": 9.387,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "Mikel Arteta",
+ "person_role": "Spanish football manager, Arsenal head coach",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "Arsenal manager Mikel Arteta says the club is still owed a lot of decisions in its favor after the Viktor Gyokeres handball incident.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "0d793dee2120",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-01T16:26:36+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-01T22:30:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
+  "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Matt Brown, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Matt Brown",
+  "licence": "CC BY 2.0",
+  "file": "Arsenal dressing room Emirates Stadium 2024-04-26.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Arsenal_dressing_room_Emirates_Stadium_2024-04-26.jpg",
+  "title": "Arsenal dressing room Emirates Stadium 2024-04-26",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T00:20:39+00:00",
+ "story": ""
+}
