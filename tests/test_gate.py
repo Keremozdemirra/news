@@ -104,7 +104,7 @@ def _jpeg(path, w, h, colour=""):
 
 
 PLATE = ('<div data-plate style="position:absolute;left:72px;right:144px;{at};background:#fff;padding:36px 44px">'
-         '<h1 style="margin:0;font:600 64px/1.08 Georgia,serif;color:#121212">{head}</h1>'
+         '<h1 style="margin:0;font:600 64px/1.08 serif;color:#121212">{head}</h1>'
          '<div data-credit style="margin-top:16px;font-size:22px;color:#5a5a5a">{credit}</div></div>')
 
 
