@@ -26,7 +26,10 @@ class Tmp(unittest.TestCase):
                                                      "FB_PAGE_TOKEN": TOKEN, "FB_PAGE_ID": "111", "BSKY_HANDLE": "desk.bsky.social",
                                                      "BSKY_APP_PASSWORD": "abcd-efgh-ijkl-mnop", "TG_BOT_TOKEN": "tg-token-value",
                                                      "TG_CHANNEL": "@chan", "REPLY_STATE_KEY": "test-key"}),
-                        mock.patch.dict(desk.CONFIG, {"platforms": {n: True for n in platforms.NAMES}, "token_expiry": {}})]
+                        # no Instagram slots here: these tests read the alarm list on the real clock, and the slot alarm
+                        # (liveness.missed_feed_slots, its own tests in test_liveness) fired in them after 10:00 UTC
+                        mock.patch.dict(desk.CONFIG, {"platforms": {n: True for n in platforms.NAMES}, "token_expiry": {},
+                                                      "platform_slots_utc": {}})]
         self.addCleanup(self.tmp.cleanup)  # last in, first out, after a subclass's own cleanups (as test_desk.Tmp)
         self.addCleanup(self._stop_patches)
         for p in self.patches:
