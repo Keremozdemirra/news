@@ -366,6 +366,15 @@ class InHealth(Base):
         with mock.patch.object(status, "now", lambda: T):
             self.assertEqual(status.problems(self.snap(publish=self.wf(1), tick=self.wf(0))), [])
 
+    def test_the_four_jobs_that_had_only_a_cron_are_watched_too(self):
+        """30 Nov 15:02 to 1 Dec 09:07: invalid YAML failed feeds (69 runs) and benchmark (69) at 0 s and nothing named it."""
+        for name in ("feeds", "benchmark", "corrections", "sourcewatch"):
+            with mock.patch.object(status, "now", lambda: T):
+                got = status.problems(self.snap(**{name: self.wf(2), "tick": self.wf(0)}))
+                self.assertEqual([k for k, _ in got], [f"wf-{name}"], name)
+                self.assertEqual(status.problems(self.snap(**{name: self.wf(1), "tick": self.wf(0)})), [], name)
+        self.assertEqual({"feeds", "benchmark", "corrections", "sourcewatch"} - set(status.WORKFLOWS), set())
+
     def test_a_red_browser_check_is_a_finding_until_a_later_run_is_green(self):
         red = self.wf(1, last_status="failure", last_run=ago(hours=3))
         with mock.patch.object(status, "now", lambda: T):

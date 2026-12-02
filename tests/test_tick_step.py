@@ -304,6 +304,13 @@ class TheScriptItself(unittest.TestCase):
         with mock.patch.object(T.Tick, "step", side_effect=RuntimeError("bad rule")), mock.patch("traceback.print_exc"):
             self.assertEqual(T.main(), 70)
 
+    def test_the_unattended_fixer_cannot_edit_the_file_the_clock_fetches_from_main(self):
+        """The tick runs main's copy with a token that may start workflows within five minutes; no model-written patch may reach it."""
+        sys.path.insert(0, str(ROOT))
+        from aidaily import fixer
+        for path in ("scripts/tick_step.py", ".github/workflows/tick.yml", "scripts/ensure-tools.sh"):
+            self.assertFalse(fixer.allowed_path(path), path)
+
     def test_it_uses_only_the_standard_library(self):
         src = (ROOT / "scripts" / "tick_step.py").read_text()
         mods = set(re.findall(r"^(?:import|from) ([a-z_]+)", src, re.M))
@@ -424,16 +431,16 @@ class DeskGroupHold(unittest.TestCase):
                 out[f.stem] = int(m.group(1))
         return out
 
-    def test_every_desk_group_job_has_a_timeout_of_at_most_20_minutes(self):
+    def test_every_desk_group_job_has_a_timeout_of_at_most_15_minutes(self):
         jobs = self.jobs()
         self.assertEqual(set(jobs), {"benchmark", "corrections", "crosspost", "daily", "delete", "engage", "feeds", "publish",
                                      "sourcewatch", "story-now", "weekly", "withdraw"})
         for name, t in jobs.items():
-            self.assertLessEqual(t, 20, name)
+            self.assertLessEqual(t, 15, name)
 
     def test_the_jobs_that_ran_for_over_ten_minutes_are_capped_at_ten_or_fifteen(self):
         jobs = self.jobs()
-        self.assertEqual((jobs["daily"], jobs["sourcewatch"], jobs["weekly"]), (15, 10, 10))
+        self.assertEqual((jobs["daily"], jobs["sourcewatch"], jobs["weekly"], jobs["engage"], jobs["publish"]), (15, 10, 10, 10, 15))
         daily = (FLOWS / "daily.yml").read_text()
         self.assertRegex(daily, r"- name: Tools\n        timeout-minutes: 10\n")
 

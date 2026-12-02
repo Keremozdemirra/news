@@ -24,8 +24,10 @@ from pathlib import Path
 
 from . import desk, drift, github, liveness, sourcewatch
 
-WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "ci", "webcheck", "audit")
-DESK_WORKFLOWS = ("daily", "publish", "engage", "weekly", "site", "crosspost")
+# feeds, benchmark, corrections and sourcewatch joined on 2 Dec 2026: invalid workflow YAML kept feeds and benchmark red at 0 s on
+# 137 pushes (30 Nov 15:02 to 1 Dec 09:07) and no alarm named it; a refused correction reply also ends its run red
+WORKFLOWS = ("tick", "daily", "publish", "engage", "weekly", "site", "crosspost", "feeds", "benchmark", "corrections", "sourcewatch", "ci", "webcheck", "audit")
+DESK_WORKFLOWS = ("daily", "publish", "engage", "weekly", "site", "crosspost", "feeds", "benchmark", "corrections", "sourcewatch")
 TRUNK_ONLY = ("ci",)
 HOLD_MINUTES = 20
 CLEAR_MINUTES = 30
