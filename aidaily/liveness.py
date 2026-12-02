@@ -325,9 +325,38 @@ def missed_feed_slots(rows, t):
              f"passed with no feed post.")]
 
 
+BIG_DROP_HOURS = 6  # a dropped big story is named for this long after its last drop, unless its event is out by then
+
+
+def big_story_dropped(rows, t):
+    """[(key, message)] for the big stories the pick dropped (desk._note_big_drops) whose event no post of ours carries.
+    A post on the same event (published, queued or on the site) clears it: the tributes, or the story under another
+    headline. Section is not compared: the same event is filed under Business by one newsroom and Markets by another."""
+    got = desk._load(desk.STATE / "big-drops.json", {})
+    cut = (t - timedelta(hours=BIG_DROP_HOURS)).isoformat()
+    since = (t - timedelta(hours=36)).isoformat()
+    ours = [desk.event_entities({"headline": p["headlines"][0]}, p) for p in rows
+            if p.get("status") in ("published", "queued", "web") and not p.get("kind") and p.get("headlines")
+            and (p.get("created") or "") > since]
+    missed = []
+    for r in sorted(got.values(), key=lambda r: (-(r.get("newsrooms") or 0), -(r.get("score") or 0))):
+        if r.get("at", "") < cut or not r.get("headline"):
+            continue
+        mine = desk.event_entities({"headline": r["headline"]}, r)
+        if any(len((mine & e) - desk.MEGA_ENTITIES) >= 1 or len(mine & e & desk.MEGA_ENTITIES) >= 2 for e in ours):
+            continue
+        if any(len((mine & desk.event_entities({"headline": h}, {})) - desk.MEGA_ENTITIES) >= 1 for h, _ in missed):
+            continue  # one line per event: thirteen runs dropped thirteen headlines of one death
+        missed.append((r["headline"], f"{r.get('newsrooms') or 0} newsrooms, dropped as: {r.get('why')}"))
+    if not missed:
+        return []
+    return [("big-story-dropped", "Big story dropped and nothing on it is out: "
+             + "; ".join(f"{h[:90]} ({why})" for h, why in missed[:3]) + (f"; and {len(missed) - 3} more" if len(missed) > 3 else "") + ".")]
+
+
 def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + duplicates(rows, t) + token_dates(t.date())
+    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + duplicates(rows, t) + token_dates(t.date())
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})))

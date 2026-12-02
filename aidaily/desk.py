@@ -292,7 +292,7 @@ def pick(manifest, stories, weights):
     recent = [{"url": u, "links": p.get("links", []), "headline": (p.get("headlines") or [""] * (i + 1))[i], "created": p.get("created")}
               for p in _recent_posts(CONFIG["repeat_window_days"])
               for i, u in enumerate(p.get("urls", []))]
-    rows, taken, dropped, thin_rows = [], [], [], []
+    rows, taken, dropped, thin_rows, big_rows = [], [], [], [], []
     for i, m in enumerate(manifest):
         s = by_url.get(m["url"], {})
         mine = {"url": m["url"], "links": s.get("links", []), "headline": m["headline"]}
@@ -309,6 +309,7 @@ def pick(manifest, stories, weights):
                or risk_hold_of(m["headline"], s))
         if why:
             dropped.append((why, m["headline"]))
+            big_rows.append((why, m["headline"], dict(s, url=m["url"])))
             if (why == "no dek" or why.startswith("report too thin")) and not strong(s):
                 thin_rows.append((m["url"], len(_newsrooms(s))))
             continue
@@ -322,6 +323,7 @@ def pick(manifest, stories, weights):
             n[k] = n.get(k, 0) + 1
         print("pick: kept %d, dropped %s" % (len(rows), ", ".join(f"{v} {k}" for k, v in sorted(n.items(), key=lambda x: -x[1]))))
     _note_thin(thin_rows)
+    _note_big_drops(big_rows)
     for why, head_ in dropped:
         if why != "repeat":
             print(f"pick: dropped ({why[:80]}): {head_[:70]}")
@@ -2829,6 +2831,31 @@ def _note_thin(rows):
     for u, n in rows:
         got[u] = {"at": now().isoformat(timespec="seconds"), "n": n}
     _save(STATE / "thin.json", got)
+
+
+BIG_NEWSROOMS, BIG_SCORE = 4, 10.0  # a story this widely carried, or ranked this high, is never dropped without an alarm
+
+
+def _note_big_drops(rows):
+    """Remember each big story pick() dropped, for the alarm (liveness.big_story_dropped): Warren Buffett's death, the lead
+    of every newsroom on 2 Dec 2026, was dropped by 13 runs in eight hours and nothing said so outside the run logs.
+    rows: (why, headline, story). Kept 24 hours in state/big-drops.json."""
+    cut = (now() - timedelta(hours=24)).isoformat()
+    path = STATE / "big-drops.json"
+    got = {u: r for u, r in _load(path, {}).items() if r.get("at", "") > cut}
+    before = dict(got)
+    for why, head_, s in rows:
+        n = len(_real_newsrooms(s))
+        if why == "repeat" or not (n >= BIG_NEWSROOMS or (s.get("score") or 0) >= BIG_SCORE):
+            continue
+        url = s.get("url") or head_
+        first = (got.get(url) or {}).get("first") or now().isoformat(timespec="seconds")
+        got[url] = {"at": now().isoformat(timespec="seconds"), "first": first, "headline": head_, "why": why[:120],
+                    "newsrooms": n, "score": round(s.get("score") or 0, 2), "dek": (s.get("dek") or "")[:300],
+                    "person": s.get("person") or "", "company": s.get("company") or ""}
+        print(f"pick: BIG STORY DROPPED ({why[:60]}; {n} newsrooms, score {got[url]['score']}): {head_[:80]}")
+    if got != before:
+        _save(path, got)
 
 
 def _last_slot():
