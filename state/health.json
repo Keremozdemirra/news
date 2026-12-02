@@ -1,13 +1,9 @@
 {
- "since": {
-  "quality-drift": "2026-12-01T21:00:57+00:00"
- },
+ "since": {},
  "issue": 60,
  "reported": [
   "quality-drift"
  ],
- "clear_since": null,
- "active": {
-  "quality-drift": "Writer quality drift the writer prompt or model changed since the last golden-set run: run quality-eval"
- }
+ "clear_since": "2026-12-02T00:30:28+00:00",
+ "active": {}
 }
