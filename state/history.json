@@ -617,9 +617,19 @@
   {
    "at": "2026-12-02T14:11:55+00:00",
    "sha": "e0c4f6b76bd7ab49d3d35049b6d7d94e4affc2ed",
-   "kind": "correction",
-   "reason": "Correction: Huang resigned as Nvidia's president and chief executive on 12 Nov 2026, and Colette Kress is interim chief executive. The headline and text now say former CEO. Nothing else in the article changes.",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: corrections: Jensen Huang is Nvidia's former CEO; Australia's 1.9% is the annual rate",
    "headline": "Former Nvidia CEO Jensen Huang is due to testify before Congress this week",
+   "dek": "Huang is scheduled to appear before three House committees in closed sessions Tuesday and a Senate committee in public Thursday.",
+   "body": "The House panels meeting Huang on Tuesday include the intelligence and foreign affairs committees. Nvidia holds its Washington, D.C., GTC customer conference from Tuesday through Thursday.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-02T15:31:25+00:00",
+   "sha": "3c2dc878e96942de5f4b4bd36634aeafad16604e",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: Undo the Huang correction: Nvidia reinstated him as CEO on 23 Nov 2026",
+   "headline": "Nvidia CEO Jensen Huang is due to testify before Congress this week",
    "dek": "Huang is scheduled to appear before three House committees in closed sessions Tuesday and a Senate committee in public Thursday.",
    "body": "The House panels meeting Huang on Tuesday include the intelligence and foreign affairs committees. Nvidia holds its Washington, D.C., GTC customer conference from Tuesday through Thursday.",
    "numbers": ""
@@ -683,10 +693,20 @@
   {
    "at": "2026-12-02T14:11:55+00:00",
    "sha": "e0c4f6b76bd7ab49d3d35049b6d7d94e4affc2ed",
-   "kind": "correction",
-   "reason": "Correction: Huang resigned as Nvidia's president and chief executive on 12 Nov 2026, and Colette Kress is interim chief executive. The headline and text now say former CEO. Nothing else in the article changes.",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: corrections: Jensen Huang is Nvidia's former CEO; Australia's 1.9% is the annual rate",
    "headline": "Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
    "dek": "The former Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her.",
+   "body": "Huang gave an opening statement Tuesday ahead of closed-door questioning by the leaders of the House Foreign Affairs and China Select committees. Huang told lawmakers he does not believe he gave her sensitive information. Huang apologized for his extramarital affairs. His appearance is one of a series of congressional interviews this week.",
+   "numbers": "Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.\nThe same filing shows net income of $59.69 billion for that quarter, against $26.42 billion a year earlier."
+  },
+  {
+   "at": "2026-12-02T15:31:25+00:00",
+   "sha": "3c2dc878e96942de5f4b4bd36634aeafad16604e",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: Undo the Huang correction: Nvidia reinstated him as CEO on 23 Nov 2026",
+   "headline": "Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
+   "dek": "The Nvidia CEO said in prepared remarks that the US government never gave him an intelligence briefing about her.",
    "body": "Huang gave an opening statement Tuesday ahead of closed-door questioning by the leaders of the House Foreign Affairs and China Select committees. Huang told lawmakers he does not believe he gave her sensitive information. Huang apologized for his extramarital affairs. His appearance is one of a series of congressional interviews this week.",
    "numbers": "Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, against $46.74 billion a year earlier.\nThe same filing shows net income of $59.69 billion for that quarter, against $26.42 billion a year earlier."
   }
@@ -749,11 +769,21 @@
   {
    "at": "2026-12-02T14:11:55+00:00",
    "sha": "e0c4f6b76bd7ab49d3d35049b6d7d94e4affc2ed",
-   "kind": "correction",
-   "reason": "Correction: Huang resigned as Nvidia's president and chief executive on 12 Nov 2026, and Colette Kress is interim chief executive. The headline and text now say former CEO. Nothing else in the article changes.",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: corrections: Jensen Huang is Nvidia's former CEO; Australia's 1.9% is the annual rate",
    "headline": "Former Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
    "dek": "House lawmakers say they were unsatisfied with former Nvidia CEO Jensen Huang's answers after more than 11 hours under oath.",
    "body": "Former Nvidia CEO Jensen Huang reversed years of denials that any breach of US trade curbs had occurred, Bloomberg reported. Huang did not invoke the Fifth Amendment.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-02T15:31:25+00:00",
+   "sha": "3c2dc878e96942de5f4b4bd36634aeafad16604e",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: Undo the Huang correction: Nvidia reinstated him as CEO on 23 Nov 2026",
+   "headline": "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
+   "dek": "House lawmakers say they were unsatisfied with Nvidia CEO Jensen Huang's answers after more than 11 hours under oath.",
+   "body": "Nvidia CEO Jensen Huang reversed years of denials that any breach of US trade curbs had occurred, Bloomberg reported. Huang did not invoke the Fifth Amendment.",
    "numbers": ""
   }
  ],
