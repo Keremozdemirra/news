@@ -275,6 +275,28 @@ def _pictures(story, a, layout, top, dark, crowned=False):
     return html, T.credit_line(story), name
 
 
+def _beside(story, a, figure):
+    """A portrait with the story's figure or its logos beside it: the photo in a window of its own shape at the left,
+    the figure standing on the line at the right (or the logos, one under the other). Under a figure set across the
+    card a tight portrait had a third of the card's height left and lost its forehead and chin (Spain's turnout,
+    29 Nov 2026). Returns the markup of the picture zone."""
+    room = LINE_Y - TOP
+    pw = max(330, min(480, round(room * _aspect(a["photo"]))))
+    x0 = MX + pw + 40
+    col = W - MX - x0
+    html = window(a["photo"], MX, TOP, pw, room, "person", a.get("file", ""), story.get("person", ""))
+    if figure:
+        px = min(250, int(col / (0.58 * max(len(figure), 1))))
+        return html + (f'<div class="fig num c-chips" data-text data-art style="left:{x0}px;bottom:{H - LINE_Y + 12}px;font-size:{px}px;'
+                       f'line-height:.82">{T.e(figure)}</div>')
+    imgs = _logo_imgs(T.card_logos(story, a), 46000, 110)
+    scale = min(1.0, col / max(w for _, _, w in imgs))
+    if scale < 1.0:
+        imgs = _logo_imgs(T.card_logos(story, a), 46000, 110, scale)
+    inner = "".join(f'<div style="margin-top:{26 if i else 0}px">{img}</div>' for i, (img, _, _) in enumerate(imgs))
+    return html + f'<div class="logos c-chips" data-art style="left:{x0}px;bottom:{H - LINE_Y + 28}px">{inner}</div>'
+
+
 def cover(story, layout="photo", height=H, motion=False):
     """The feed cover in the named layout (feedlayouts.NAMES), or with motion its overlay for a video."""
     from . import feedlayouts as FL
@@ -294,7 +316,12 @@ def cover(story, layout="photo", height=H, motion=False):
     mark = (f'<div class="c-meta" data-text style="position:absolute;left:{MX}px;top:{MY}px;display:flex"><span class="tab">{T.e(T.BRAND["name"])}</span>'
             f'{T._breaking(story, dark)}</div>')
     credit, name, pics = "", "", ""
-    if pictured:
+    from . import cutout
+    if (pictured and head_h and layout in ("photo", "number") and a.get("kind") == "person" and a.get("photo")
+            and _aspect(a["photo"]) < 1.1 and not cutout.available()):
+        # a portrait and a figure or logos: side by side (a cut-out, where a tool makes one, stands under them instead)
+        pics, credit, name, head_html = _beside(story, a, fig), T.credit_line(story), _named(story, title), ""
+    elif pictured:
         pics, credit, name = _pictures(story, a, layout, TOP + (head_h + 30 if head_h else 0), dark, bool(head_h))
     who = f"<b>{T.e(name)}.</b> " if name else ""
     cr = f'<div class="cr c-foot" data-credit>{who}{T.e(credit)}</div>' if credit or name else ""

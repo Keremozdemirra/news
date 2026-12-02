@@ -113,15 +113,17 @@ def sources(l, today):
         f'<div style="margin-top:6px;font-size:30px;color:{ST.MUTED};line-height:1.3">{T.t(s["title"])}, {T.t(s.get("date_kind", "published"))} {T.t(_day(s["date"]))}</div>'
         f'<div data-credit style="margin-top:6px;font-size:24px;color:{ST.MUTED}">{T.t(S.short_url(s["url"], 62))}</div></div>'
         for s in l["sources"].values())
-    checks = "".join(f'<div style="display:flex;gap:16px;padding:9px 0;font-size:28px;line-height:1.3"><span style="color:{ST.ACCENT};font-weight:700">\u2713</span>'
+    checks = "".join(f'<div style="display:flex;gap:16px;padding:9px 0;line-height:1.3"><span style="color:{ST.ACCENT};font-weight:700">\u2713</span>'
                      f'<span>{T.t(sl["heading"])}</span></div>' for sl in l["slides"])
-    # the source rows take the room that is left and spread over it (the slide has no headline to grow)
+    # the slide has no headline to grow: the source rows, the checklist and the note share one column and spread over
+    # it, so with a single source no band of the slide stands empty
+    big = len(l["sources"]) <= 2
     inner = (f'{ST.kicker("Sources", _day(today.isoformat()))}<div style="margin-top:20px;border-top:2px solid {ST.RULE};flex:1;min-height:0;display:flex;'
-             f'flex-direction:column;justify-content:space-evenly">{rows}</div>' +
-             f'<div><div style="font-size:24px;font-weight:700;color:{ST.TEXT}">Checked on {T.t(_day(today.isoformat()))}</div>'
-             f'<div style="margin-top:10px">{checks}</div>'
+             f'flex-direction:column;justify-content:space-evenly">{rows}'
+             f'<div><div style="font-size:{30 if big else 24}px;font-weight:700;color:{ST.TEXT}">Checked on {T.t(_day(today.isoformat()))}</div>'
+             f'<div style="margin-top:10px;font-size:{36 if big else 28}px">{checks}</div></div>'
              + ST.small("Plain-language summary written by AI. Each statement above was found in the text of the sources. "
-                        "It explains how things work; it is not advice or a forecast.", 26, margin=14) + "</div>")
+                        "It explains how things work; it is not advice or a forecast.", 30 if big else 26, margin=0) + "</div>")
     return ST.shell(inner, foot="Sources", spread=True)
 
 

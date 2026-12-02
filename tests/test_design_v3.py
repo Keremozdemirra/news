@@ -645,3 +645,17 @@ class Details(unittest.TestCase):
                 self.assertAlmostEqual(w / h, shape, delta=0.01, msg=str(size))
                 self.assertLessEqual(w, cards.W - 2 * cards.MX)
                 self.assertLessEqual(h, cards.LINE_Y - cards.TOP)
+
+    def test_a_portrait_stands_beside_its_figure_and_a_wide_photo_under_it(self):
+        # under a figure set across the card a tight portrait lost its forehead and chin (Spain's turnout, 29 Nov 2026)
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cutout, "available", return_value=False):
+            for shape, beside in ((0.75, True), (1.5, False)):
+                with mock.patch.object(cards, "_aspect", return_value=shape):
+                    s = story("Spain's election turnout reaches a record 67.7%", photo=(Path(tmp) / "p.jpg").as_uri(), kind="person",
+                              person="Pedro Sánchez", figure="67.7%")
+                    html = cards.cover(s, "number")
+                    w = int(re.search(r'class="win" style="left:\d+px;top:\d+px;width:(\d+)px', html).group(1))
+                    fig = re.search(r'class="fig num c-chips"[^>]*style="([^"]+)"', html).group(1)
+                    self.assertEqual(w < 500, beside, shape)
+                    self.assertEqual("bottom:" in fig, beside, shape)   # beside: the figure stands on the line
+                    self.assertIn(">67.7%<", html)

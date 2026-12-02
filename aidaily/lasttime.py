@@ -596,8 +596,10 @@ HILITE = T.BLACK      # the one highlighted phrase on frame 0: the system has no
 GREY_ON_DARK = T.GREY  # the name is from the dark Short; the ground is the field now and this is the secondary text on it
 
 
-def geom(card, pw, ph):
-    """Pixel positions inside a pw x ph plot: the line, the newest reading, the earlier one and the level between."""
+def geom(card, pw, ph, inset=20):
+    """Pixel positions inside a pw x ph plot: the line, the newest reading, the earlier one and the level between. The
+    series runs from `inset` to pw - inset, so the dot on the newest reading and the ring on the earlier one (14 px and
+    their strokes) stay inside the plot: at its edges they reached into the card's margin."""
     rows = [(d_(d), v) for d, v in card["points"]]
     t0, t1 = rows[0][0].toordinal(), rows[-1][0].toordinal()
     vals = [v for _, v in rows]
@@ -606,14 +608,14 @@ def geom(card, pw, ph):
     lo, hi = lo - pad, hi + pad
 
     def xy(d, v):
-        return (round((d.toordinal() - t0) / max(t1 - t0, 1) * pw, 1), round(ph - (float(v) - lo) / (hi - lo) * ph, 1))
+        return (round(inset + (d.toordinal() - t0) / max(t1 - t0, 1) * (pw - 2 * inset), 1), round(ph - (float(v) - lo) / (hi - lo) * ph, 1))
     pts = [xy(d, v) for d, v in rows]
     cur = xy(d_(card["obs_date"]), float(card["value"]))
     if card["earlier_date"]:
         ear = xy(d_(card["earlier_date"]), float(card["earlier_value"]))
     else:  # a record: the marker sits where the series begins
         ear = xy(d_(card["history_start"]), rows[0][1])
-        ear = (0.0, ear[1])
+        ear = (float(inset), ear[1])
     return {"pts": pts, "cur": cur, "ear": ear, "lo": lo, "hi": hi, "rows": rows}
 
 
@@ -849,11 +851,13 @@ def kicker(card):
 def slide_cover(card):
     l1, l2 = cover_words(card)
     inner = (f'<div style="margin-top:40px;font-size:40px;font-weight:700;line-height:1.15;color:{T.GREY}">{T.t(card["name"])}</div>'
-             f'<div class="serif" style="margin-top:14px;font-size:132px;font-weight:600;line-height:0.98;letter-spacing:{T.HEAD_TRACK}">{T.t(l1)}</div>'
-             f'<div class="serif" style="margin-top:4px;font-size:156px;font-weight:600;line-height:0.98;letter-spacing:-0.02em">{T.t(l2)}</div>'
+             # the two cover lines are one headline the browser sizes to the slide (templates._page runs the fit): at fixed
+             # sizes a long month pushed the foot off the card
+             f'<h1 class="serif" data-text data-fill data-max="150" data-lines="3" style="margin:14px 0 0;font-size:112px;font-weight:600;'
+             f'line-height:1;letter-spacing:{T.HEAD_TRACK}">{T.t(l1)}<br>{T.t(l2)}</h1>'
              f'<div class="num serif" style="margin-top:28px;font-size:66px;font-weight:600;letter-spacing:-0.02em">{T.t(card["value_text"])}'
              f'<span style="font-family:{T.SANS};font-size:34px;font-weight:600;color:{T.GREY};letter-spacing:0"> {T.t(card["obs_label"])}</span></div>'
-             + paper_chart(card, 936, 300) + axis_row(card) + credit(card, 22))
+             + paper_chart(card, 936, 280) + axis_row(card) + credit(card, 22))
     return T._paper(kicker(card), inner)
 
 

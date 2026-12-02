@@ -546,9 +546,13 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
                    + (f'<div style="margin-top:14px;font-size:22px;color:{GREY}">Source: {e(source)}</div>' if source else "") + '</div>')
     from . import desk
     src = desk.reported_by(outlets) if outlets else story.get("source", "")
+    # a filled slide shares the room its lines cannot take between the paragraphs (the fit stops at a whole line, which
+    # left a fifth of the slide empty under a two-sentence report); the block cannot shrink below its text, so the fit
+    # still sees a size that is too large
+    spread = "flex:1;display:flex;flex-direction:column;justify-content:space-evenly;" if fill else ""
     inner = (f'{headline_h2}{label_div}{where}'
-             f'<div data-fill data-max="{size}" class="serif" style="margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;'
-             f'line-height:1.26;letter-spacing:-0.006em">{paras}</div>{figure}{meaning}<div style="flex:1"></div>'
+             f'<div data-fill data-max="{size}" class="serif" style="{spread}margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;'
+             f'line-height:1.26;letter-spacing:-0.006em">{paras}</div>{figure}{meaning}{"" if fill else "<div style=flex:1></div>"}'
              f'{rule()}<div style="padding-top:24px;font-size:24px;color:{GREY};line-height:1.4">Reported by {e(src)}</div>')
     return _page(topic_label(story), day(story), inner, brand, end, _detail_logo(story))
 
@@ -681,7 +685,7 @@ def sources_slide(story, outlets, cta=False, brand=BRAND):
     n = len(shown)
     # the names are set as large as the slide allows (feedlayouts.FIT grows the list until the column is full): two
     # names at a fixed size left a sixth of the slide empty once the heading lost its count
-    fs = 150 if n <= 2 else 124 if n <= 3 else 96 if n <= 5 else 72
+    fs = 220 if n <= 2 else 160 if n <= 3 else 110 if n <= 5 else 72
     rows = "".join(f'<li style="border-bottom:1px solid {LINE};padding:0.12em 0 0.15em">{e(nm)}</li>' for nm in shown)
     more = f'<div style="margin-top:18px;font-size:30px;color:{GREY}">and {len(names) - 8} more</div>' if len(names) > 8 else ""
     # the foot already says where the full story and its sources are; the slide adds only the comment ask
