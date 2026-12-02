@@ -1,19 +1,19 @@
 {
  "latest": {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "feeds": {
    "EconSky": {
     "page": "https://bsky.app/profile/paulgp.com/feed/aaabqfmu2zuck",
     "uri": "at://did:plc:yw3qqfa7hrhmwbc6wyrq5u7f/app.bsky.feed.generator/aaabqfmu2zuck",
     "likes": 1430,
-    "read": 94,
+    "read": 100,
     "boardread_posts": []
    },
    "Stock Market": {
     "page": "https://bsky.app/profile/did:plc:u7et7kmw7evmiefdmlf2gztd/feed/aaai6g5vh2irq",
     "uri": "at://did:plc:u7et7kmw7evmiefdmlf2gztd/app.bsky.feed.generator/aaai6g5vh2irq",
     "likes": 114,
-    "read": 98,
+    "read": 100,
     "boardread_posts": []
    },
    "Trading": {
@@ -27,20 +27,20 @@
     "page": "https://bsky.app/profile/did:plc:5mh2hq3t3oqkxqbpgh34gcph/feed/aaaka7pwfbjt2",
     "uri": "at://did:plc:5mh2hq3t3oqkxqbpgh34gcph/app.bsky.feed.generator/aaaka7pwfbjt2",
     "likes": 18,
-    "read": 100,
+    "read": 99,
     "boardread_posts": []
    },
    "Trade Policy": {
     "page": "https://bsky.app/profile/did:plc:xqzu2eazvxb5fohoc4nap33y/feed/aaab5ctu4u4fc",
     "uri": "at://did:plc:xqzu2eazvxb5fohoc4nap33y/app.bsky.feed.generator/aaab5ctu4u4fc",
     "likes": 76,
-    "read": 39,
+    "read": 100,
     "boardread_posts": []
    },
    "aendra News": {
     "page": "https://bsky.app/profile/aendra.com/feed/verified-news",
     "uri": "at://did:plc:kkf4naxqmweop7dv4l2iqqf5/app.bsky.feed.generator/verified-news",
-    "likes": 24007,
+    "likes": 24006,
     "read": 99,
     "boardread_posts": []
    },
@@ -54,9 +54,7 @@
    "Finance": {
     "page": "https://bsky.app/profile/did:plc:fpomndzixozxww4ecxnilo35/feed/aaajwst4kvtni",
     "uri": "at://did:plc:fpomndzixozxww4ecxnilo35/app.bsky.feed.generator/aaajwst4kvtni",
-    "likes": 45,
-    "read": 100,
-    "boardread_posts": []
+    "error": "HTTP Error 400: Bad Request"
    },
    "Business News": {
     "page": "https://bsky.app/profile/did:plc:fl67s5eg6pugdspdhnhqexww/feed/business-news",
@@ -82,6 +80,11 @@
   {
    "date": "2026-11-30",
    "feeds_read": 10,
+   "feeds_with_boardread": []
+  },
+  {
+   "date": "2026-12-02",
+   "feeds_read": 9,
    "feeds_with_boardread": []
   }
  ]
