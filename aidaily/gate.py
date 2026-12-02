@@ -179,9 +179,16 @@ def blank_chips(png, chips):
     return out
 
 
-def face_box(photo_uri, box_w, box_h, top=0, about=None):
+def _where(photo_uri, box_w, box_h, about, pos):
+    """The photo's object-position as (x, y) shares: the one the card drew (`pos`, "center" or "40% 20%"), else the templates' crop."""
+    if pos:
+        return tuple(float(v.rstrip("%")) / 100 for v in ("50% 50%" if pos == "center" else pos).split())
+    return tuple(float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
+
+
+def face_box(photo_uri, box_w, box_h, top=0, about=None, pos=None):
     """(x1, y1, x2, y2) on the canvas of the face in a photo drawn at (0, top) as box_w x box_h with object-fit cover
-    and the crop the templates use, or None."""
+    and the crop the templates use (or `pos`, the position the card drew), or None."""
     from urllib.parse import unquote, urlparse
     path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
     if not path or not Path(path).exists():
@@ -194,10 +201,26 @@ def face_box(photo_uri, box_w, box_h, top=0, about=None):
     iw, ih = dims
     scale = max(box_w / iw, box_h / ih)
     dw, dh = iw * scale, ih * scale
-    px, py = (float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
+    px, py = _where(photo_uri, box_w, box_h, about, pos)
     ox, oy = (box_w - dw) * px, (box_h - dh) * py
     cx, cy, r = ox + fx * dw, top + oy + fy * dh, fw * dw / 2
     return (cx - r, cy - r * 1.3, cx + r, cy + r * 1.3)
+
+
+FACE_FILLS = 0.6  # a head wider than this share of the frame is cropped to eyes and nose: no card shows a stranger's mouth and chin
+
+
+def face_share(photo_uri, box_w, box_h, about=None, pos=None):
+    """The detected head's width as a share of the frame it is drawn in (0 when no head is found)."""
+    from urllib.parse import unquote, urlparse
+    path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
+    if not path or not Path(path).exists():
+        return 0.0
+    found, dims = focus.detect_face(path), focus.jpeg_size(path)
+    if not found or not dims:
+        return 0.0
+    scale = max(box_w / dims[0], box_h / dims[1])
+    return found[2] * dims[0] * scale / box_w
 
 
 SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that means a face or neck sits under it
@@ -206,7 +229,7 @@ SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that mean
 LETTERING = re.compile(r"\b(signs?|signage|plaques?|billboards?|banners?|nameplates?|marquees?|placards?|lettering)\b", re.I)
 
 
-def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
+def skin_under(photo_uri, box, box_w, box_h, top=0, about=None, pos=None):
     """The share of skin-toned pixels of the photo under a canvas box (x1, y1, x2, y2), the photo drawn at (0, top) as
     box_w x box_h with object-fit cover and the templates' crop. 0 when the photo cannot be read. The face detector
     finds no head in half the portraits (Kristen Michal's chin under the headline passed, audit 2026-12-01); skin under
@@ -225,7 +248,7 @@ def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
     mask = focus.skin_mask(raw, w, h)
     scale = max(box_w / iw, box_h / ih)
     dw, dh = iw * scale, ih * scale
-    px, py = (float(v.rstrip("%")) / 100 for v in T._pos(photo_uri, box_w, box_h, about).split())
+    px, py = _where(photo_uri, box_w, box_h, about, pos)
     ox, oy = (box_w - dw) * px, top + (box_h - dh) * py
     x1, y1, x2, y2 = box
     n = k = 0
@@ -239,25 +262,34 @@ def skin_under(photo_uri, box, box_w, box_h, top=0, about=None):
 
 
 def photo_text_problems(m, story, layout):
-    """Type over a face or over lettering on a full-bleed photo card."""
+    """Type over a face or over lettering on a full-bleed photo card, and a face cropped to eyes and nose."""
     a = (story or {}).get("_assets") or {}
     if layout != "photo" or not a.get("photo"):
         return []
     from . import feedlayouts as FL
-    ph = FL.photo_box(story, a)[0]
-    # the cover sets its type under the photo, on ink; only large type that reaches into the photo's box can cover a face
-    big = [t for t in m["text"] if t.get("fs", 0) >= 60 and t["y1"] < ph]
-    if not big:
-        return []
-    box = (min(t["x1"] for t in big), min(t["y1"] for t in big), max(t["x2"] for t in big), max(t["y2"] for t in big))
+    ph, pos = FL.photo_box(story, a)
+    about = {"person": story.get("person"), "photo_file": story.get("photo_file") or a.get("file", "")}
     out = []
-    if a.get("kind") == "person":
-        about = {"person": story.get("person"), "photo_file": story.get("photo_file") or a.get("file", "")}
-        share = skin_under(a["photo"], box, 1080, ph, 0, about)
-        if share > SKIN_UNDER_TEXT:
-            out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
-    if LETTERING.search(a.get("file", "") or ""):
-        out.append(f"text over lettering: the photo is a sign ({a.get('file')!r})")
+    # the cover sets its type under the photo, on ink; any text that reaches into the photo's box (the headline, the
+    # kicker; not the 22 px credit) is checked against the face the detector finds, whatever the photo is of: a crowd, a
+    # building's staff or a stand-in shows faces too (audit 2026-12-02: the kicker ran across a chin at y=723)
+    texts = [t for t in m["text"] if t.get("fs", 0) >= 24 and t["y1"] < ph]
+    if texts:
+        face = face_box(a["photo"], 1080, ph, 0, about, pos)
+        for t in texts:
+            if face and _hit((t["x1"], t["y1"], t["x2"], t["y2"]), face):
+                out.append(f"text over the face: {t['t']!r}")
+                break
+        big = [t for t in texts if t.get("fs", 0) >= 60]
+        if big and a.get("kind") == "person":
+            box = (min(t["x1"] for t in big), min(t["y1"] for t in big), max(t["x2"] for t in big), max(t["y2"] for t in big))
+            share = skin_under(a["photo"], box, 1080, ph, 0, about, pos)
+            if share > SKIN_UNDER_TEXT:
+                out.append(f"text over the face: {share:.0%} of the photo under the headline is skin")
+        if LETTERING.search(a.get("file", "") or "") and big:
+            out.append(f"text over lettering: the photo is a sign ({a.get('file')!r})")
+    if face_share(a["photo"], 1080, ph, about, pos) > FACE_FILLS:
+        out.append("the face fills the frame: a crop of eyes and nose is not a photo of the person")
     return out
 
 

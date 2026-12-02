@@ -127,7 +127,12 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     known = [co or "", story.get("venue") or ""] + list(story.get("orgs") or [])
     from . import leaders
     # every other entity the story names, then the company's leader: "no photo" is never a reason to hold (owner, 2026-12-01)
-    chances = [(tag, subject, None) for tag, subject in [("person", (story.get("person", ""), True, role)),
+    # a face goes on the card only for a person the cover headline names: the reader sees the face and the headline, not
+    # the report (2026-12-01-1359-1: Kristen Michal's face under "Estonia closes its Friendship Bridge")
+    face = story.get("person", "")
+    if face and not entities.surname_named(face, cover_title(story)):
+        face = ""
+    chances = [(tag, subject, None) for tag, subject in [("person", (face, True, role)),
                                                           ("company", (story.get("image_query", "") if sport else own_co, False)),
                                                           ("place", (venue, False, None, "venue"))]]
     # the picture the writer asked for names a place often enough ("Berlaymont building", "Parliament House Port

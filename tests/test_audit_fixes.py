@@ -156,7 +156,7 @@ class SubjectLogo(unittest.TestCase):
     def test_subject_chip_leads(self):
         story = {"company": "Amazon"}
         a = {"logos": ["file:///microsoft.svg", "file:///amazon.svg"], "logo_names": ["Microsoft", "Amazon"]}
-        self.assertEqual([n for _, n in T.card_logos(story, a, "Office.jpg")], ["Amazon", "Microsoft"])
+        self.assertEqual([n for _, n in T.card_logos(story, a, "Office.jpg")], ["Amazon"])  # the subject's own mark only (2e)
 
     def test_no_subject_logo_means_no_logo(self):
         story = {"company": "Amazon"}

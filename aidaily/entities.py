@@ -913,10 +913,10 @@ def surname_named(person, text):
     """True when `text` names the person: the whole name, or the surname as a whole word. A surname of three letters or
     fewer ("Un", "Ng", "Xi", "Li") counts only capitalised and whole, and a middle name or given name alone never counts:
     the audit tested "un" inside "under" and "ng" inside every "-ing" (2 Dec 2026, Kim Jong Un, Leo Ng)."""
+    person, text = _fold(person), _fold(text)  # "Sánchez" in a headline is "Sanchez" in a file name, and the other way round
     first, last, _ = split_name(person)
     if not last:
         return False
-    text = text or ""
     full = r"\s+".join(re.escape(w) for w in person.replace(".", " ").split())
     if re.search(rf"(?<![\w]){full}(?![\w])", text.replace(".", " "), re.I):
         return True

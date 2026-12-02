@@ -1,0 +1,115 @@
+{
+ "_about": "The leader and namesake regression set (audit 2026-12-02, PL-08 and IGC-01): headlines that must return no portrait (negative, surname) and ones that keep the leader. Read by tests/test_photo_gates.py and scripts/scorecard_checks/b_photos.py.",
+ "negative": [
+  [
+   "OpenAI faces FTC probe",
+   "OpenAI"
+  ],
+  [
+   "Nvidia hit by data breach",
+   "Nvidia"
+  ],
+  [
+   "Anthropic outage knocks Claude offline",
+   "Anthropic"
+  ],
+  [
+   "OpenAI is on pace to burn $45 billion",
+   "OpenAI"
+  ],
+  [
+   "Nvidia fined $500 million by EU",
+   "Nvidia"
+  ],
+  [
+   "OpenAI under investigation by EU regulator",
+   "OpenAI"
+  ],
+  [
+   "Nvidia suspends H20 sales amid scandal",
+   "Nvidia"
+  ],
+  [
+   "Anthropic sued over training data",
+   "Anthropic"
+  ],
+  [
+   "Nvidia lays off 500 staff in Santa Clara",
+   "Nvidia"
+  ],
+  [
+   "Nvidia executive arrested in smuggling case",
+   "Nvidia"
+  ],
+  [
+   "OpenAI pulls its video app after a safety flaw",
+   "OpenAI"
+  ],
+  [
+   "Anthropic hit by cyberattack on its model weights",
+   "Anthropic"
+  ],
+  [
+   "Nvidia shares plunge 8% after export ban",
+   "Nvidia"
+  ],
+  [
+   "OpenAI recalls an update after users report harm",
+   "OpenAI"
+  ],
+  [
+   "Anthropic faces new antitrust complaint",
+   "Anthropic"
+  ]
+ ],
+ "surname": [
+  [
+   "Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang",
+   "Nvidia"
+  ],
+  [
+   "Huang Wei, Nvidia supplier, is arrested in Taiwan",
+   "Nvidia"
+  ],
+  [
+   "Nvidia supplier Huang Xin charged in smuggling case",
+   "Nvidia"
+  ],
+  [
+   "Nvidia names Huang Mei as its head of Taiwan supply",
+   "Nvidia"
+  ]
+ ],
+ "positive": [
+  [
+   "Nvidia's Huang warns on China",
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  [
+   "Nvidia CEO Jensen Huang says the next chip ships in March",
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  [
+   "Nvidia raises its revenue guidance",
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  [
+   "Nvidia Huang says demand stays strong",
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  [
+   "OpenAI launches a new reasoning model for developers",
+   "OpenAI",
+   "Sam Altman"
+  ],
+  [
+   "Anthropic releases a coding agent",
+   "Anthropic",
+   "Dario Amodei"
+  ]
+ ]
+}

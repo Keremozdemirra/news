@@ -237,6 +237,27 @@ def truth_problems(post, now=None):
     return out
 
 
+def dhash(data):
+    """A 64-bit difference hash of an image's bytes (Pillow, 9x8 grey): two crops and re-encodings of one photo are a few
+    bits apart, two photos are not. None when the bytes are not an image or Pillow is missing."""
+    try:
+        import io
+        from PIL import Image
+        im = Image.open(io.BytesIO(data)).convert("L").resize((9, 8))
+    except Exception:  # noqa: BLE001
+        return None
+    px = list(im.tobytes())
+    bits = 0
+    for y in range(8):
+        for x in range(8):
+            bits = (bits << 1) | (px[y * 9 + x] > px[y * 9 + x + 1])
+    return bits
+
+
+def distance(a, b):
+    return bin(a ^ b).count("1")
+
+
 def build_verified(filename, credit, source=None, drawn=None):
     """photo_meta for a file from Commons' own record of it (truth), not from the credit string: {creator, licence, file,
     file_page, title, source} plus verified_at, commons_sha1, source_sha256 (the downloaded image the card was cut from)

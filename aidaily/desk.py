@@ -1497,14 +1497,14 @@ def audit(post):
     # a leader's photo stands for the company only when the headline names that company and no one else (leaders.py)
     ld = post.get("leader")
     if pf and ld and (post.get("person") or not R.T.in_headline(ld.get("company", ""), head_.lower())
-                      or leaders.for_story({"headline": head_, "company": post.get("company", "")})[0] != ld.get("name")):
+                      or leaders.for_story({"headline": head_, "company": post.get("company", ""), "dek": post.get("dek", "")})[0] != ld.get("name")):
         photo_problem(f"photo of {ld.get('name')} as the face of {ld.get('company')}, which the headline does not name alone")
     # any photo of a named person: the story must not give that surname to someone else (2 Dec 2026, Jensen Huang's
     # face over "firms tied to Alice Huang" went out on Instagram)
     face = (ld or {}).get("name") or (post.get("person") if post.get("photo_kind") == "person" else "")
     if pf and face and len(face.split()) >= 2:
-        other = E.namesake(face.split()[0], face.split()[-1], ". ".join([head_, post.get("dek", ""), post.get("body", "")]),
-                           name_words=face.split())
+        first_, last_, _ = E.split_name(face)  # "Donald Trump Jr." is Trump, not "Jr."
+        other = E.namesake(first_, last_, ". ".join([head_, post.get("dek", ""), post.get("body", "")]), name_words=face.split())
         if other:
             photo_problem(f"photo of {face}, but the story names {other}")
     if pf and post.get("photo_kind") == "person" and not post.get("person") and not ld \
@@ -1562,9 +1562,22 @@ def audit(post):
     if pf and not scene and (E.NOT_PHOTO.search(pf) or E.NATURE.search(pf) or E.ART.search(pf) or E.EVENT.search(pf)
                              or (not post.get("person") and E.CROWD.search(pf))):
         photo_problem(f"photo {pf!r} is not a news photo of the subject")
-    if pf and post.get("person") and post["person"].split()[-1].lower() not in (
-            head_ + " " + post.get("dek", "") + " " + post.get("body", "")).lower():
+    # whole words, never a substring: "un" of Kim Jong Un sits in "under", "ng" of Leo Ng in every "-ing" (2 Dec 2026)
+    if pf and post.get("person") and not E.surname_named(post["person"], head_ + " " + post.get("dek", "") + " " + post.get("body", "")):
         photo_problem(f"photo of {post['person']}, who the text does not name")
+    # a face is shown only for a person the cover headline itself names: a reader sees the face and the headline, not the
+    # report (2026-12-01-1359-1: Kristen Michal's face under "Estonia closes its Friendship Bridge", named only in the body)
+    if pf and post.get("person") and post.get("photo_kind") == "person" and not ld \
+            and not E.surname_named(post["person"], post.get("cover") or head_):
+        photo_problem(f"photo of {post['person']}, whom the cover headline does not name")
+    # the photo must share a whole-word name with the headline or dek (photofit), unless it is a vetted scene or a person's
+    # portrait (checked above): "The bank building facade.jpg" on "West Bank villages", a Melbourne skyline on the RBA, 2 Dec 2026
+    if pf and post.get("photo_kind") in ("company", "place") and not ld and post.get("topic") != "Sport" and not own_venue:
+        from . import photofit
+        known = [post.get("company") or "", post.get("venue") or "", post.get("person") or "", *(post.get("orgs") or []),
+                 *(post.get("logo_names") or [])]
+        if not photofit.depicts(pf, head_ + ". " + (post.get("dek") or ""), known):
+            photo_problem(f"photo {pf!r} shows nothing the headline or dek names")
     if post.get("topic") == "Sport" and pf and E.foreign_team(pf, head_ + " " + post.get("body", "") + " " + post.get("dek", "")):
         photo_problem(f"photo file names {E.foreign_team(pf, head_ + ' ' + post.get('body', ''))}, a team the article does not name")
     if post.get("photo_file") and not post.get("credit"):
@@ -1580,6 +1593,8 @@ def audit(post):
     # E027/E028: where each picture came from is stored with the post and must be the credit that is drawn
     if growth("photo_meta"):
         problems += [PhotoProblem(x) for x in photometa.check_post(post)]
+        # what Commons says now about the files drawn (refresh_truth), not the credit string the record carries
+        problems += [PhotoProblem(x) for x in photometa.truth_problems(post)]
     if growth("logo_gate"):
         problems += photometa.logo_problems(post)
     # the credit line must be the card photo's own: a second lookup once paired one photo with another's credit
@@ -3344,11 +3359,7 @@ def queue(day_dir, batch=None, render=True):
                 "photo_kind": s.get("_assets", {}).get("kind", ""),
                 "logo_meta": s.get("_assets", {}).get("logo_meta", [])}
         # the file the credit belongs to, and what Commons says about it, kept so the audit can read it back
-        meta = photometa.build(post["credit_file"] or post["photo_file"], post["credit"])
-        if meta:
-            post["photo_meta"] = meta
-        for ph in post.get("photos") or []:
-            ph["meta"] = photometa.build(ph.get("file"), ph.get("credit"))
+        photometa.seal(post, MEDIA / out.name if render else None)
         ctas += bool(cta)
         # newsroom diff (growth.source_diff): where the outlets differ on a figure, exported for the writer and editors
         # and shown on the article; a story with a verified difference also gets its share card. Never fails the post.
@@ -4833,6 +4844,7 @@ def reaudit_held(t=None, dry=False):
         if any(u in live for u in p.get("urls") or []):
             continue
         try:
+            photometa.refresh_truth(p, MEDIA / p["id"])
             problems = without_photo(p, path, audit(p), dry=dry)
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
@@ -5156,6 +5168,7 @@ def _publish(client, dry):
             continue
         if check_video(post):
             _save(path, post)
+        photometa.refresh_truth(post, MEDIA / post["id"])  # Commons again, at the moment of publishing
         problems = without_photo(post, path, audit(post), dry=dry)
         if problems:
             post.update(status="held", held=problems)
