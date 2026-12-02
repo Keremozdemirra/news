@@ -22,7 +22,7 @@
  "gate": [],
  "gate_version": 3,
  "render_version": 2,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo+",
  "cards": [
   "card.jpg",
@@ -138,7 +138,12 @@
   "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-02T03:18:05+00:00",
- "story": ""
+ "status": "published",
+ "published": "2026-12-02T07:51:30+00:00",
+ "story": "",
+ "publish_after": "2026-12-02T07:51:10+00:00",
+ "slot_fill": true,
+ "attempted": "2026-12-02T07:51:11+00:00",
+ "media_id": "18146294338720135",
+ "permalink": "https://www.instagram.com/p/DgcDz8gkTTK/"
 }
