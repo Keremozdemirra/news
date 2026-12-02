@@ -598,19 +598,30 @@ TAG_SUFFIX = re.compile(r"(?:[\s,]+(?:technologies|technology|tech|corporation|c
                         r"systems|electronics|motor|motors|bancorp|financial|worldwide|global|the))+\.?$", re.I)
 
 
+# letters NFKD cannot take apart: without this table "Ørsted" folded to "rsted" and "Straße" to "strae" (review 2026-12-02)
+_TRANSLIT = str.maketrans({"ø": "o", "Ø": "O", "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "ł": "l", "Ł": "L", "đ": "d", "Đ": "D",
+                           "ð": "d", "Ð": "D", "þ": "th", "Þ": "TH", "ß": "ss", "ẞ": "SS", "ı": "i", "ħ": "h", "Ħ": "H"})
+
+
+def fold_ascii(text):
+    """Lowercase letters and digits only, accents folded to their base letters ("Sánchez" -> "sanchez", "Ørsted" -> "orsted")."""
+    t = unicodedata.normalize("NFKD", (text or "").translate(_TRANSLIT)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
 def _tag(name, person=False):
     """One hashtag for a name, lowercase letters and digits, at most TAG_MAX characters, or "". Accents fold first:
     "Pedro Sánchez" is #pedrosanchez, not the broken #pedrosnchez (craft review 2026-11-30). A company loses its legal
     ending; a person with a long name is tagged by surname ("Chuck Schumer" #schumer)."""
     raw = re.sub(r"^the\s+", "", (name or "").strip(), flags=re.I)
-    fold = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower())  # noqa: E731
+    fold = fold_ascii
     if not person:
         short = TAG_SUFFIX.sub("", raw)
         raw = short if fold(short) else raw
     t = fold(raw)
     if person and len(t) > 11 and len(raw.split()) > 1 and len(fold(raw.split()[-1])) >= 4:
         t = fold(raw.split()[-1])
-    return f"#{t}" if 2 < len(t) <= TAG_MAX else ""
+    return f"#{t}" if 2 < len(t) <= TAG_MAX and not t.isdigit() else ""  # a number alone is no hashtag on Instagram
 
 
 def drop_news_tag(caption):
@@ -4368,7 +4379,10 @@ def cross_post(post, path, factories=None, names=None):
             continue
         # the caption lint on what this platform will carry: a text that fails it is not sent as composed (not recorded: the
         # next run composes it again)
-        why = platforms.payload_problems(post, name)
+        try:
+            why = platforms.payload_problems(post, name)
+        except Exception as e:  # noqa: BLE001  # a text builder that raises on an odd record must not take the other platforms down
+            why = [f"the lint could not read the text ({type(e).__name__}: {str(e)[:80]})"]
         if why:
             print(f"{post['id']}: {name} not sent, caption lint: {'; '.join(why)}")
             continue
@@ -5633,6 +5647,14 @@ def _publish(client, dry):
             continue
         # posts queued before today: the catch-all #news goes, the AI line comes last
         post["caption"] = with_ai_line(drop_news_tag(post["caption"]))
+        # the lint runs again on what is actually sent: dropping #news or fitting the AI line under the 2200 limit can take a
+        # caption below three tags (114 real captions, review 2026-12-02), and nothing leaves that fails it
+        late = captionlint.problems(post)
+        if late:
+            post.update(status="held", held=[f"caption lint: {x}" for x in late])
+            _save(path, post)
+            print(f"{post['id']}: held: {'; '.join(post['held'])}")
+            continue
         post["attempted"] = now().isoformat(timespec="seconds")
         _save(path, post)  # on disk before the call: a killed run still leaves the trace for the next check
         try:

@@ -4,7 +4,10 @@ Warren Buffett's tribute (0825-1), the one-tag captions, the old "Boardread" spe
 import unittest
 from unittest import mock
 
+import json
+
 from aidaily import captionlint as CL, desk, platforms
+from test_desk import FakeIG, Tmp
 
 AI = "Written by AI from named newsrooms."
 
@@ -380,6 +383,121 @@ class ThreadsReplyRetry(unittest.TestCase):
         with mock.patch.object(desk, "posts", return_value=[(self.post, "x")]):
             self.assertEqual(desk.retry_threads_replies({"threads": missing}), 0)
         self.assertEqual(self.saved, [])
+
+
+# 2026-11-26-1907-5: a lead that ends in a quote mark; the "#news" tag the send strips counted toward the three
+KUSHNER = post(id="2026-11-26-1907-5", topic="World", person="Jared Kushner",
+               headlines=["Jared Kushner says Gaza can be built into 'something new'"],
+               dek="Jared Kushner says the 'good thing' about Israel's war on Gaza is that it can be built into 'something new.'",
+               caption=cap("Jared Kushner says Gaza can be built into 'something new'",
+                           "Jared Kushner says the 'good thing' about Israel's war on Gaza is that it can be built into 'something new.'",
+                           "Reported by Al Jazeera; Axios.", "Send this to whoever on your team tracks global risk.", "#worldnews #kushner #news"))
+# 2026-11-26-2312-2: the old line names a person the record's fields do not
+RODGERS = post(id="2026-11-26-2312-2", topic="Sport", company="Steelers",
+               headlines=["Steelers owner Rooney backs McCarthy after Rodgers interview"],
+               caption=cap("Steelers owner Rooney backs McCarthy after Rodgers interview", "Aaron Rodgers · Sport",
+                           "Steelers owner Art Rooney II reacted to Wednesday's interview.", "Reported by ESPN.", "#sport #steelers #nfl", AI))
+
+
+class Review(unittest.TestCase):
+    """The independent review of 2 Dec 2026: #news, letters NFKD cannot fold, a lead taken for the old name line."""
+
+    def setUp(self):
+        setUp_growth(self)
+
+    def test_a_caption_that_has_three_tags_only_with_news_is_mended_before_the_send_strips_it(self):
+        self.assertIn("2 hashtags, not 3 to 5", CL.problems(KUSHNER))  # counted as it goes out
+        text, fixes = CL.repair(KUSHNER)
+        self.assertNotIn("#news", text.lower())
+        sent = desk.with_ai_line(desk.drop_news_tag(text))
+        self.assertEqual(CL.problems(KUSHNER, sent), [])
+        self.assertGreaterEqual(len(CL.tags(sent)), 3)
+
+    def test_the_lead_is_kept_and_the_name_line_is_inserted(self):
+        text, _ = CL.repair(KUSHNER)
+        self.assertIn(KUSHNER["dek"], text)
+        self.assertIn("Jared Kushner · World", text)
+        q = post(person="Pedro Sánchez", headlines=["Spain votes"], topic="Politics",
+                 caption=cap("Spain votes", "Is Pedro Sánchez the winner?", "Reported by France 24.", "#politics #spain #election", AI))
+        self.assertIn("Is Pedro Sánchez the winner?", CL.repair(q)[0])
+
+    def test_an_old_name_line_keeps_the_names_it_carried(self):
+        text, _ = CL.repair(RODGERS)
+        self.assertIn("Steelers, Aaron Rodgers · Sport", text)
+        self.assertEqual(CL.problems(RODGERS, text), [])
+        self.assertEqual(CL.repair(RODGERS, text)[0], text)  # idempotent
+
+    def test_an_old_line_that_already_has_the_writers_names_is_not_rewritten(self):
+        p = post(topic="Markets", company="Nvidia", headlines=["Nvidia climbs"],
+                 caption=cap("Nvidia climbs", "Nvidia, Jensen Huang · Markets", "Reported by CNBC.", "#markets #nvidia #stocks", AI))
+        self.assertEqual(CL.problems(p), [])
+
+    def test_letters_that_have_no_decomposition_are_transliterated(self):
+        for name, tag in (("Ørsted", "#orsted"), ("Bjørn Borg", "#bjornborg"), ("Straße Holdings", "#strasse"), ("Łukasz", "#lukasz"),
+                          ("Đoković", "#dokovic"), ("Æon", "#aeon")):
+            self.assertEqual(desk._tag(name), tag, name)
+        got = desk.hashtags({"headline": "Ørsted halts a wind project", "id": ""}, view_of(post(topic="Business", company="Ørsted")))
+        self.assertIn("#orsted", got)
+        self.assertNotIn("#rsted", got)
+
+    def test_the_lint_flags_and_mends_a_tag_the_old_code_wrote_from_such_a_name(self):
+        p = post(topic="Business", company="Ørsted", headlines=["Ørsted halts a wind project"],
+                 caption=cap("Ørsted halts a wind project", "Ørsted · Business", "Reported by Reuters.", "#business #rsted #wind", AI))
+        self.assertTrue(any("#rsted is mangled" in x for x in CL.problems(p)))
+        text, _ = CL.repair(p)
+        self.assertIn("#orsted", text)
+        self.assertEqual(CL.problems(p, text), [])
+
+    def test_a_rank_in_running_text_is_not_a_hashtag(self):
+        self.assertEqual(CL.tags("the #1 seed beats the #5 seed #sport #5g"), ["#sport", "#5g"])
+
+    def test_a_caption_cut_short_by_the_2200_limit_fails_the_lint_on_the_sent_form(self):
+        long_lead = " ".join(["word"] * 430)
+        p = post(topic="Markets", company="Nvidia", headlines=["Nvidia climbs"],
+                 caption=cap("Nvidia climbs", "Nvidia · Markets", long_lead, "#markets #nvidia #stocks", AI))
+        self.assertEqual(CL.problems(p), [])
+        sent = desk.with_ai_line(p["caption"])
+        self.assertTrue(CL.problems(p, sent))  # the send gate holds this instead of posting it
+
+
+def view_of(p):
+    return CL.view(p)
+
+
+class KwIG(FakeIG):
+    def post_carousel(self, urls, caption, **kw):
+        self.posted.append(urls)
+        return "m1", "https://instagram.com/p/x"
+
+
+class SendGate(Tmp):
+    """publish() lints the caption once more as it will be sent: #news stripped and the 2200 limit applied."""
+
+    def setUp(self):
+        super().setUp()
+        setUp_growth(self)
+
+    def put(self, caption):
+        return self.write_post("a", headlines=["Nvidia climbs"], topic="Markets", company="Nvidia", caption=caption)
+
+    def test_a_caption_the_send_would_cut_below_three_tags_is_held_not_sent(self):
+        long_lead = " ".join(["word"] * 425)
+        path = self.put(cap("Nvidia climbs", "Nvidia · Markets", long_lead, "#markets #nvidia #stocks"))  # fits until the AI line joins
+        ig = KwIG()
+        desk.publish(client=ig)
+        got = json.loads(path.read_text())
+        self.assertEqual(ig.posted, [])
+        self.assertEqual(got["status"], "held")
+        self.assertTrue(any("hashtags, not 3 to 5" in x or "2200" in x or "2,200" in x for x in got["held"]), got["held"])
+
+    def test_news_is_dropped_by_the_repair_and_the_post_goes_out_with_three_tags(self):
+        path = self.put(cap("Nvidia climbs", "Nvidia · Markets", "Reported by CNBC.", "#markets #news #nvidia", AI))
+        ig = KwIG()
+        desk.publish(client=ig)
+        got = json.loads(path.read_text())
+        self.assertEqual(len(ig.posted), 1, got.get("held"))
+        self.assertNotIn("#news", got["caption"])
+        self.assertGreaterEqual(len(CL.tags(got["caption"])), 3)
 
 
 if __name__ == "__main__":

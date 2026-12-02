@@ -15,15 +15,15 @@ import unicodedata
 
 from . import copy, desk
 
-TAG_MAX_CHARS = 18  # "#" included (audit 2026-12-02: #l3harristechnologies is 22)
+TAG_MAX_CHARS = desk.TAG_TOTAL_MAX  # "#" included (audit 2026-12-02: #l3harristechnologies is 22)
 ASK = re.compile(r"^(?:Send this\b|Follow for\b)")
 # an address, a handle or a path is not the brand's name in running text
 _BRAND = re.compile(r"(?<![\w@./-])(?:[Bb][Oo][Aa][Rr][Dd][Rr][Ee][Aa][Dd]|Board Read)(?![\w-]|\.\w)")
-_TAG = re.compile(r"(?<![\w&/])#(\w+)")
+_TAG = re.compile(r"(?<![\w&/])#(?!\d+\b)(\w+)")
 
 
 def _fold(text):
-    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower())
+    return desk.fold_ascii(text)
 
 
 def _dropped(text):
@@ -125,16 +125,52 @@ def stray_lane_rows(post, rows):
     return [r for r in rows if (m := _LANE_ROW.match(r)) and m.group(1) != (post.get("lane") or "")]
 
 
+_NAMED_ROW = re.compile(r"^([^.?!\"\u201c\u201d]{2,}?) · ([^.?!\"\u201c\u201d·]{1,30})$")
+
+
+def _split_row(row):
+    """(names, topic) of a "Name, Name · Topic" row, or None. A row with sentence punctuation is a lead, never a name line."""
+    m = _NAMED_ROW.match(row.strip())
+    return ([n.strip() for n in m.group(1).split(", ") if n.strip()], m.group(2).strip()) if m else None
+
+
 def _subtitle(rows, post):
-    """The index of the "Name · Topic" row (or a name on its own) under the headline, or -1."""
+    """The index of the old "Name · Topic" row (or a list of known names on its own) under the headline, or -1. Only a row of
+    that shape counts: a lead that happens to be short and to name the company ("Jared Kushner says ... 'something new.'",
+    2026-11-26-1907-5) is report text and stays."""
     names = {n.strip() for n in (post.get("company"), post.get("person"), *(post.get("orgs") or [])) if n}
     for i in range(2, min(len(rows), 4)):
         r = rows[i].strip()
-        if rows[i - 1].strip() or not r or r.startswith("BoardRead") or r.endswith(".") or len(r) > 110 or i + 1 < len(rows) and rows[i + 1].strip():
+        if rows[i - 1].strip() or not r or r.startswith("BoardRead") or i + 1 < len(rows) and rows[i + 1].strip():
             continue
-        if " · " in r or any(n in r for n in names):
+        if _split_row(r) or all(x.strip() in names for x in re.split(r",\s*| and ", r)):
             return i
     return -1
+
+
+def _name_line_ok(rows, want):
+    """Whether the name line the writer would give is there: exactly, or as an older row that names everything the writer names
+    under the same topic and may name more ("Steelers, Aaron Rodgers · Sport")."""
+    if want in rows:
+        return True
+    w = _split_row(want)
+    for i in range(2, min(len(rows), 4)):
+        got = _split_row(rows[i]) if not rows[i - 1].strip() else None
+        if got and w and got[1] == w[1] and all(n in got[0] for n in w[0]):
+            return True
+    return False
+
+
+def _merged_line(want, old_row):
+    """The writer's line plus any name the old row carried that the writer's lacks: a person who was on the line must not vanish."""
+    w, o = _split_row(want), _split_row(old_row)
+    if not w:
+        return want
+    names = list(w[0])
+    for n in (o[0] if o else [x.strip() for x in re.split(r",\s*| and ", old_row)]):
+        if n and not any(n.lower() in x.lower() or x.lower() in n.lower() for x in names):
+            names.append(n)
+    return f"{', '.join(names)} · {w[1]}"
 
 
 def problems(post, caption=None):
@@ -161,7 +197,7 @@ def problems(post, caption=None):
     if not feed:
         return out
     head = post["headlines"][0]
-    found = tags(cap)
+    found = tags(desk.drop_news_tag(cap))  # the send strips #news: count what goes out
     seen = set()
     for t in found:
         if t.lower() in seen:
@@ -176,7 +212,7 @@ def problems(post, caption=None):
         out.append(f"{len(found)} hashtags, not {desk.TAGS_MIN} to {desk.TAGS_MAX}")
     if desk.growth("keyword_caption"):
         want = desk.keyword_line(head, "", view(post))
-        if want and want not in rows:
+        if want and not _name_line_ok(rows, want):
             out.append(f"no {want!r} line under the headline")
     return out
 
@@ -247,6 +283,9 @@ def repair(post, caption=None):
     cap, fixes = cap or "", []
     if not cap.strip():
         return cap, fixes
+    stripped = desk.drop_news_tag(cap)  # the catch-all #news goes at the send; mend as the send will see the caption
+    if stripped != cap:
+        cap, fixes = stripped, fixes + ["dropped the catch-all #news"]
     feed = not post.get("kind") and bool(post.get("headlines"))
     strays = stray_lane_rows(post, _rows(cap))
     if strays:
@@ -267,9 +306,10 @@ def repair(post, caption=None):
         rows = _rows(cap)
         if desk.growth("keyword_caption"):
             want = desk.keyword_line(head, "", s)
-            if want and want not in rows:
+            if want and not _name_line_ok(rows, want):
                 i = _subtitle(rows, post)
                 if i >= 0:
+                    want = _merged_line(want, rows[i])
                     rows[i] = want
                 else:
                     rows[2:2] = [want, ""] if len(rows) > 2 else ["", want]
