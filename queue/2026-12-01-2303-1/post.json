@@ -20,7 +20,7 @@
   }
  ],
  "gate": [],
- "gate_version": 2,
+ "gate_version": 3,
  "tier": "web",
  "visual": "photo+",
  "cards": [
@@ -99,10 +99,10 @@
   "title": "Donald Trump official portrait",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'Donald Trump official portrait.jpg' is of a person the story does not name"
- ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 4,
+ "reaudited": "2026-12-02T08:00:20+00:00",
+ "published": "2026-12-02T08:00:20+00:00"
 }

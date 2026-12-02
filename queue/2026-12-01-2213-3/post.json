@@ -98,5 +98,6 @@
   "headline cause 'as fourth-quarter outlook misses expectations' is not in the dek or report",
   "headline claims a fall the dek and report do not state"
  ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 4
 }

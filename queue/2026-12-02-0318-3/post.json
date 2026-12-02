@@ -109,10 +109,10 @@
   "title": "ICC - The International Criminal Court - The Hague",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'ICC - The International Criminal Court - The Hague.jpg' names ['netherlands'], which the story does not"
- ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 4,
+ "reaudited": "2026-12-02T08:00:20+00:00",
+ "published": "2026-12-02T08:00:20+00:00"
 }

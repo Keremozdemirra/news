@@ -102,5 +102,6 @@
  "held": [
   "report too thin (0 sentences, 0 words beyond the dek)"
  ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 4
 }
