@@ -444,44 +444,49 @@ def _page(body, bg, fg):
 
 
 def place_card(story, brand=T.BRAND):
-    """The scene full width on top, a round portrait on a white rule over its lower edge, the headline on ink."""
+    """The scene full width on top, a round portrait on a white ring over its lower edge, then the kicker and the headline,
+    in the dark system of the photo cover."""
     x = extras(story)
-    title = story.get("headline") or story["title"]
+    title = T.cover_title(story)
     who = people_named(story)[0][0]
     top = 760
-    body = (f'<div style="position:absolute;left:0;top:0">{_img(x["scene"]["uri"], W, top, {"person": ""})}</div>'
-            f'<div style="position:absolute;left:0;top:{top}px;width:{W}px;height:{H - top}px;background:{T.BLACK}"></div>'
-            f'<div data-portrait style="position:absolute;right:{FEED_SAFE}px;top:{top - 200}px;width:300px;height:300px;'
-            f'border-radius:50%;overflow:hidden;border:6px solid {T.WHITE};background:{T.BLACK}">'
-            f'{_img(x["portrait"]["uri"], 288, 288, None)}</div>'
-            f'<div style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE + 330}px;top:{top + 40}px">{_meta(story, True)}</div>'
-            f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top + 140}px;bottom:{FEED_SAFE}px;'
-            f'display:flex;flex-direction:column;justify-content:space-between">'
-            f'{_headline_fill(title, H - top - 140 - FEED_SAFE - 130, T.WHITE, top=104)}<div style="flex:1;min-height:40px"></div>'
-            f'{_foot(brand, True, [("Place", x["scene"]), (who, x["portrait"])])}</div>')
-    return _page(body, T.BLACK, T.WHITE)
+    body = (f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{top}px;overflow:hidden">{_img(x["scene"]["uri"], W, top, {"person": ""})}</div>'
+            f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{top + 2}px;'
+            f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 56%,{BG} 100%)"></div>'
+            + _mark()
+            + f'<div data-portrait style="position:absolute;right:{FEED_SAFE}px;top:{top - 196}px;width:260px;height:260px;'
+            f'border-radius:50%;overflow:hidden;border:6px solid {T.WHITE};background:{BG}">{_img(x["portrait"]["uri"], 248, 248, None)}</div>'
+            f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top + 30}px;bottom:{FEED_SAFE_Y}px;'
+            f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
+            f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, [("Place", x["scene"]), (who, x["portrait"])])}</div>')
+    return _dark_page(body)
 
 
 def split_card(story, brand=T.BRAND):
-    """Two parties side by side, a white rule between them, each named on a black label; the headline on paper."""
+    """Two parties side by side with a thin ink rule between them, each named on a label, then the kicker and the headline,
+    in the dark system of the photo cover."""
     (n1, s1), (n2, s2) = extras(story)["pair"]
-    title = story.get("headline") or story["title"]
+    title = T.cover_title(story)
     ph = 760
     is_person = bool(people_named(story))
 
     def half(name, shot, left):
         about = None if is_person else {"person": ""}
-        art = _img(shot["uri"], 537, ph, about)
-        return (f'<div style="position:absolute;left:{left}px;top:0;width:537px;height:{ph}px;overflow:hidden">'
-                f'{art}'
-                f'<div data-text style="position:absolute;left:{FEED_SAFE if left == 0 else 30}px;bottom:28px;padding:10px 18px 9px;'
-                f'background:{T.BLACK};color:{T.WHITE};font-size:26px;font-weight:700">{T.e(name)}</div></div>')
-    body = (half(n1, s1, 0) + half(n2, s2, 543)
-            + f'<div style="position:absolute;left:537px;top:0;width:6px;height:{ph}px;background:{T.WHITE}"></div>'
-            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{ph + 44}px;bottom:{FEED_SAFE}px;'
-            f'display:flex;flex-direction:column">{_meta(story, False)}<div style="height:26px"></div>'
-            f'{_headline_fill(title, H - ph - 44 - 30 - 26 - FEED_SAFE - 130, T.BLACK, top=104)}<div style="flex:1;min-height:40px"></div>{_foot(brand, False, [(n1, s1), (n2, s2)])}</div>')
-    return _page(body, T.WHITE, T.BLACK)
+        art = (f'<div style="position:absolute;left:{left}px;top:0;width:537px;height:{ph}px;overflow:hidden">'
+               f'{_img(shot["uri"], 537, ph, about)}</div>')
+        label = (f'<div data-text style="position:absolute;left:{left + (FEED_SAFE if left == 0 else 30)}px;top:{ph - 82}px;padding:10px 18px 9px;'
+                 f'background:{T.WHITE};color:{T.BLACK};font-size:26px;font-weight:700;border-radius:10px">{T.e(name)}</div>')
+        return art, label
+    (a1, l1), (a2, l2) = half(n1, s1, 0), half(n2, s2, 543)
+    body = (a1 + a2
+            + f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph + 2}px;'
+            f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 62%,{BG} 100%)"></div>'
+            + f'<div style="position:absolute;left:537px;top:0;width:6px;height:{ph}px;background:{BG}"></div>'
+            + l1 + l2 + _mark()
+            + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{ph + 30}px;bottom:{FEED_SAFE_Y}px;'
+            f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
+            f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, [(n1, s1), (n2, s2)])}</div>')
+    return _dark_page(body)
 
 
 def _wrap_lines(text, size, width, em):
@@ -536,7 +541,7 @@ BG = T.COVER_BG
 
 def _mark():
     """The tiny brand mark, top left: the wordmark with its full stop in the accent."""
-    return (f'<div data-text style="position:absolute;left:{FEED_SAFE}px;top:{FEED_SAFE_Y}px;font-size:32px;font-weight:800;'
+    return (f'<div data-text style="position:absolute;left:{FEED_SAFE}px;top:{FEED_SAFE_Y}px;font-size:32px;font-weight:800;text-shadow:0 1px 14px rgba(0,0,0,.5);'
             f'letter-spacing:{T.TRACK};color:{T.WHITE}">{T.e(T.BRAND["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>')
 
 
@@ -572,7 +577,14 @@ def _dk_foot(story, shots):
 def _badge(story, a, size=132, shown=""):
     """The subject company's round logo badge from the story's own licensed logo chips (templates.card_logos): a white
     circle, or a pill for a long wordmark. Empty when the story has none."""
-    pairs = T.card_logos(story, a, shown)[:2]
+    pairs, seen = [], set()
+    for uri, name in T.card_logos(story, a, shown):
+        # one badge per company: "Hyundai Motor" and "Hyundai", or two files of "Samsung", would read as two companies
+        key = (name or uri).lower().split()[0]
+        if key not in seen:
+            seen.add(key)
+            pairs.append((uri, name))
+    pairs = pairs[:2]
     out = []
     for uri, _ in pairs:
         aspect = T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri)
@@ -662,19 +674,26 @@ def cover_card(story, brand=T.BRAND, band=None):
     ph, pos = photo_box(story, a)
     if band:
         ph = min(ph, band)
-    shown = a.get("file", "") if a.get("kind") == "company" else ""
-    badge = _badge(story, a, shown=shown)
+    # the badge stays on a photo of the company's own premises too: on a cover it is the round "who" mark, and the old rule
+    # (a sign in the photo already says it) left the Amazon and Morgan Stanley covers without one; card_logos still
+    # drops a bystander's logo and any organisation the subject is not
+    badge = _badge(story, a)
     credit = [("", {"credit": a["credit"]})] if a.get("credit") else []
-    top = max(ph + 24, 780)
+    # the badge sits on the photo's lower edge, in the fade into ink, so the text column starts just under the photo; a photo
+    # shown whole and short (a wide building) hands its spare height to a larger headline instead of leaving a band
+    top = ph + 30
+    big, lines = (92, 4) if ph >= 700 else (92 + (700 - ph) // 6, 5)
+    if len(title) < 50:
+        big = max(big, 112)  # a short headline takes the room a long one would
     body = (f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph}px;overflow:hidden">'
             f'<img src="{a["photo"]}" style="display:block;width:{W}px;height:{ph}px;object-fit:cover;object-position:{pos}"></div>'
             f'<div style="position:absolute;left:0;top:0;width:{W}px;height:{ph + 2}px;'
-            f'background:linear-gradient(180deg,rgba(13,13,13,.55) 0%,rgba(13,13,13,0) 16%,rgba(13,13,13,0) 52%,{BG} 100%)"></div>'
+            f'background:linear-gradient(180deg,rgba(13,13,13,.7) 0%,rgba(13,13,13,0) 18%,rgba(13,13,13,0) 52%,{BG} 100%)"></div>'
             + _mark()
-            + (f'<div style="position:absolute;left:{FEED_SAFE}px;top:{ph - 96}px;display:flex">{badge}</div>' if badge else "")
+            + (f'<div style="position:absolute;left:{FEED_SAFE - 6}px;top:{ph - 142}px;display:flex">{badge}</div>' if badge else "")
             + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{top}px;bottom:{FEED_SAFE_Y}px;'
             f'display:flex;flex-direction:column">{_kicker(story)}<div style="height:22px"></div>'
-            f'{_headline_sans(title, 92, lines=4)}{_dk_foot(story, credit)}</div>')
+            f'{_headline_sans(title, big, lines=lines)}{_dk_foot(story, credit)}</div>')
     return _dark_page(body)
 
 
@@ -687,13 +706,13 @@ def text_cover(story, brand=T.BRAND, figure=""):
     dek = _dek_html(story, "#BDBDBD", 40)
     visual = ""
     if figure:
-        size = min(300 if len(figure) <= 4 else 250 if len(figure) == 5 else 200, int((W - 2 * FEED_SAFE) / (0.66 * max(len(figure), 1))))
+        size = min(380 if len(figure) <= 3 else 340 if len(figure) == 4 else 290 if len(figure) == 5 else 230, int((W - 2 * FEED_SAFE) / (0.68 * max(len(figure), 1))))
         visual = (f'<div data-text class="num" style="margin-top:10px;font-size:{size}px;font-weight:800;line-height:0.86;'
                   f'letter-spacing:-0.04em;color:{T.WHITE}">{T.e(figure)}</div>')
     elif badge:
         visual = f'<div style="display:flex;margin-top:6px">{badge}</div>'
     # with no visual the headline takes the room itself: larger, and up to six lines
-    big, lines = (96, 4) if visual else (150, 6)
+    big, lines = (108 if figure else 96, 4) if visual else (150, 6)
     body = (_mark() + f'<div data-col style="position:absolute;left:{FEED_SAFE}px;right:{FEED_SAFE}px;top:{FEED_SAFE_Y + 78}px;bottom:{FEED_SAFE_Y}px;'
             f'display:flex;flex-direction:column">{visual}<div style="flex:1;min-height:24px"></div>{_kicker(story)}'
             f'<div style="height:22px"></div>{_headline_sans(title, big, lines=lines, floor=60)}{dek}'

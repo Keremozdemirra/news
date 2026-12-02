@@ -2,11 +2,11 @@
 "with images as much as possible": a photo cover whenever a licensed photo of the subject exists, the big-number
 cover next, type alone last (make_cover).
 
-Principles taken from a strong news-Reels account and set in BoardRead's own system (black and white, Libre Franklin,
-flat chips, no colour, no hype):
-  - a series mark on every cover, so the grid reads as one publication;
-  - a huge 2-4 word hook from the headline (hooks.py), one plain line under it; the full headline is frame 2;
-  - 2-3 small topic chips: who, which sector, what kind of event;
+The dark system of the feed (feedlayouts.py, grid study 2026-12-01): the near-black ground, the brand mark with its accent
+full stop, a small accent kicker, a white sentence-case claim, a round logo badge on the photo when the story's subject has a
+licensed logo, at most one accent word:
+  - a kicker on every cover (the lane, else the topic), so the grid reads as one publication;
+  - a claim of eight words or fewer from the headline (hooks.py), one plain line under it; the full headline is frame 2;
   - where the photo shows the story's subject (cardvideo.photo_fits), the subject cut out on flat black, its
     credit kept on the frame.
 """
@@ -18,7 +18,7 @@ from . import templates as T
 
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880  # the Reels/Shorts safe width (reelcard.py)
-INK, PAPER, GREY = T.BLACK, T.WHITE, "#9aa0a8"
+INK, PAPER, GREY = T.COVER_BG, T.WHITE, "#9aa0a8"
 FIT = """<script>
 document.fonts.ready.then(function(){document.querySelectorAll('[data-fit]').forEach(function(el){
   var max=+el.dataset.max,min=+el.dataset.min,lines=+el.dataset.lines,lh=parseFloat(el.dataset.lh);
@@ -29,7 +29,9 @@ document.fonts.ready.then(function(){document.querySelectorAll('[data-fit]').for
   if(el.scrollWidth>el.clientWidth+1)el.style.overflowWrap='anywhere';});
  // a photo starts below the text block, so no word ever sits on it
  document.querySelectorAll('[data-below]').forEach(function(img){var t=document.querySelector('[data-text]');
-  if(t){var y=Math.ceil(t.getBoundingClientRect().bottom)+36;img.style.top=y+'px';img.style.height=(1920-y)+'px';}});
+  if(t){var y=Math.ceil(t.getBoundingClientRect().bottom)+36;img.style.top=y+'px';img.style.height=(1920-y)+'px';
+   // the round logo badge sits on the photo's upper edge, left, where a portrait has background
+   document.querySelectorAll('[data-onphoto]').forEach(function(b){b.style.top=(y+28)+'px';});}});
  // a figure fills the box it is given: as tall as the box allows, never wider than the text width
  document.querySelectorAll('[data-fill]').forEach(function(el){var box=el.parentElement;
   var room=1500-box.getBoundingClientRect().top-parseFloat(getComputedStyle(box).paddingTop),wide=box.clientWidth;
@@ -60,7 +62,7 @@ def _chip(text, h=54):
 
 
 def _head():
-    return T.head().replace("<body>", f'<body style="margin:0;background:{T.STORY_BG}">')
+    return T.head().replace("<body>", f'<body style="margin:0;background:{T.COVER_BG}">')
 
 
 def key_number(hook, story):
@@ -82,9 +84,12 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
         as a quiet large word.
     The series mark sits on top of every cover. cutout_uri: the subject cut out instead of the crop (off until a
     Linux tool is approved; Apple's Vision runs only on a Mac)."""
-    mark = (f'<div style="position:absolute;left:{LEFT}px;top:250px;font-size:28px;font-weight:700;letter-spacing:6px;'
-            f'color:{GREY}">{T.e((series or "A BoardRead story").upper())}</div>')  # the series mark (E123)
-    row = "".join(_chip(c) for c in chips(story))
+    label = series or story.get("topic") or "A BoardRead story"
+    mark = (f'<div style="position:absolute;left:{LEFT}px;top:254px;font-size:34px;font-weight:800;letter-spacing:{T.TRACK};'
+            f'color:{PAPER}">{T.e(T.BRAND["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>')
+    row = (f'<div style="display:flex;align-items:center;gap:16px;margin-bottom:26px;font-size:28px;font-weight:700;letter-spacing:0.2em;'
+           f'text-transform:uppercase;color:{T.ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{T.ACCENT}"></span>'
+           f'{T.e(label)}</div>')
     pic_mode = bool(photo_uri or cutout_uri)
     if pic_mode and "\n" in hook:
         # E124 variant B: the key word set huge, the short claim under it
@@ -94,16 +99,14 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
                      f'<div data-fit data-max="104" data-min="64" data-lines="3" data-lh="1.05" style="margin-top:20px;'
                      f'font-size:104px;font-weight:800;line-height:1.05;letter-spacing:-0.02em">{T.e(rest)}</div>')
     elif pic_mode:
-        # the claim (E067/E070): a full sentence at the top, set large, one word in a white box (the brand is black and
-        # white, so the highlight is inverse type, not a colour)
+        # the claim (E067/E070): a full sentence at the top, set large, one word in the accent colour
         said = T.e(hook)
         if key and key.lower() in hook.lower():
             i = hook.lower().index(key.lower())
-            said = (T.e(hook[:i]) + f'<span data-key style="background:{PAPER};color:{INK};padding:0 0.12em;'
-                    f'box-decoration-break:clone;-webkit-box-decoration-break:clone">{T.e(hook[i:i + len(key)])}</span>'
+            said = (T.e(hook[:i]) + f'<span data-key style="color:{T.ACCENT}">{T.e(hook[i:i + len(key)])}</span>'
                     + T.e(hook[i + len(key):]))
-        hook_html = (f'<div data-fit data-max="150" data-min="72" data-lines="5" data-lh="1.02" style="font-size:150px;'
-                     f'font-weight:800;line-height:1.02;letter-spacing:-0.025em;text-wrap:balance">{said}</div>')
+        hook_html = (f'<div data-fit data-max="132" data-min="72" data-lines="5" data-lh="1.06" style="font-size:132px;'
+                     f'font-weight:700;line-height:1.06;letter-spacing:-0.02em;text-wrap:balance">{said}</div>')
     else:
         hook_html = (f'<div data-fit data-max="330" data-min="110" data-lines="3" data-lh="0.9" style="font-size:330px;'
                      f'font-weight:800;line-height:0.9;letter-spacing:-0.035em;text-transform:uppercase;text-wrap:balance">'
@@ -115,6 +118,13 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
     cred = (f'<div data-credit style="margin-top:14px;font-size:22px;line-height:1.3;color:{GREY}">{T.e(credit)}</div>'
             if credit else "")
     pic, art = "", ""
+    badge = ""
+    a_ = story.get("_assets")
+    if pic_mode and a_ and a_.get("logos"):
+        from . import feedlayouts as FL
+        inner = FL._badge(story, a_, size=128)
+        if inner:
+            badge = f'<div data-onphoto style="position:absolute;left:{LEFT - 6}px;top:1200px;display:flex">{inner}</div>'
     if pic_mode:
         if cutout_uri:
             pic = (f'<img src="{cutout_uri}" style="position:absolute;left:0;width:1080px;bottom:0;height:740px;'
@@ -146,7 +156,7 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
     text = (f'<div data-text style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:330px;'
             f'{"height:1170px;display:flex;flex-direction:column" if not pic_mode else ""}">{body}</div>')
     return _head() + (f'<div style="position:relative;width:{W}px;height:{H}px;overflow:hidden;color:{PAPER};'
-                      f"font-family:'Libre Franklin',sans-serif\">{pic}{mark}{text}</div>{FIT}</body></html>")
+                      f"font-family:'Libre Franklin',sans-serif\">{pic}{badge}{mark}{text}</div>{FIT}</body></html>")
 
 
 def today_card(items, day_label, fmt="feed"):
@@ -166,7 +176,8 @@ def today_card(items, day_label, fmt="feed"):
     return _head() + (
         f'<div style="position:relative;width:1080px;height:{h}px;overflow:hidden;color:{PAPER};padding:{pad_y}px {pad_x}px;'
         f"box-sizing:border-box;font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column\">"
-        f'<div style="font-size:26px;font-weight:700;letter-spacing:6px;color:{GREY}">A BOARDREAD STORY</div>'
+        f'<div style="display:flex;align-items:center;gap:16px;font-size:26px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;'
+        f'color:{T.ACCENT}"><span style="display:inline-block;width:44px;height:6px;background:{T.ACCENT}"></span>A BoardRead story</div>'
         f'<div style="margin-top:18px;font-size:150px;font-weight:800;line-height:0.9;letter-spacing:-0.04em">Today</div>'
         f'<div style="margin:14px 0 40px;font-size:40px;font-weight:500;color:{GREY}">{T.e(day_label)}</div>'
         f'<div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly">{rows}</div>'

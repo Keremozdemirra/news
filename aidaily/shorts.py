@@ -147,9 +147,9 @@ def end_frame(brand=T.BRAND):
     """The wordmark, the site and what is there, centred in the band no player UI covers."""
     return T._reel_shell(
         '<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 150px 180px 72px">'
-        f'<div style="font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1">{T.e(brand["name"])}</div>'
+        f'<div style="font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1">{T.e(brand["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>'
         f'<div style="margin-top:48px;font-size:64px;font-weight:700;letter-spacing:-1.5px">{T.e(desk.brand_domain())}</div>'
-        f'<div style="margin-top:20px;font-size:52px;font-weight:500;color:#9aa0a8;letter-spacing:-1px">'
+        f'<div style="margin-top:20px;font-size:52px;font-weight:500;color:{T.DK_MUTED};letter-spacing:-1px">'
         'Full story and sources</div></div>')
 
 

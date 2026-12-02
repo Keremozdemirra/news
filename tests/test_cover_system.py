@@ -44,6 +44,32 @@ class Cover(unittest.TestCase):
         self.assertIn("Business", html)
         self.assertIn(T.COVER_BG, html)
 
+    def test_the_badge_stays_on_a_photo_of_the_companys_own_premises(self):
+        # the Amazon and Morgan Stanley covers (2 Dec): the photo file names the company, which used to drop its chip
+        logo = Path(self.tmp.name) / "logo-apple.svg"
+        logo.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"><circle cx="20" cy="20" r="18"/></svg>')
+        s = story(self.tmp.name)
+        s["_assets"].update(logos=[logo.as_uri()], logo_names=["Apple"], logo_meta=[{"name": "Apple"}], file="Apple Infinite Loop.jpg")
+        self.assertIn("data-badge", FL.cover_card(s))
+        self.assertEqual(FL._badge(dict(s, company="Microsoft"), s["_assets"]), "")  # never another company's logo alone
+
+    def test_one_badge_per_company(self):
+        a = Path(self.tmp.name) / "a.svg"
+        b = Path(self.tmp.name) / "b.svg"
+        for f in (a, b):
+            f.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"><rect width="40" height="40"/></svg>')
+        s = story(self.tmp.name, company="Hyundai Motor")
+        s["_assets"].update(logos=[a.as_uri(), b.as_uri()], logo_names=["Hyundai Motor", "Hyundai"], logo_meta=[{}, {}])
+        self.assertEqual(FL._badge(s, s["_assets"]).count("data-badge"), 1)
+
+    def test_covers_slides_and_formats_share_one_accent(self):
+        from aidaily.formats import style
+        self.assertEqual(style.ACCENT, T.ACCENT)
+        s = story(self.tmp.name)
+        for page in (T.detail(s, "Apple filed on Monday.", ["Reuters"]), T.sources_slide(s, ["Reuters", "CNA"])):
+            self.assertIn(T.COVER_BG, page)
+            self.assertIn(T.ACCENT, page)
+
     def test_without_a_cover_field_the_full_headline_is_set(self):
         html = FL.cover_card(story(self.tmp.name, cover=""))
         self.assertIn("amended suit accuses OpenAI", html)

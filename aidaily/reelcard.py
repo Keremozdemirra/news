@@ -298,11 +298,11 @@ def layer(story, name, part):
                                               track="-0.015em", wrap="pretty") + "</div>"
     elif part == "end":
         # centred on the frame (craft review 2026-11-30: it sat high); the block still ends far above the app's bottom bar
-        inner = (f'<div style="position:absolute;inset:0;background:{T.STORY_BG};display:flex;flex-direction:column;'
+        inner = (f'<div style="position:absolute;inset:0;background:{T.COVER_BG};display:flex;flex-direction:column;'
                  f'justify-content:center;padding:0 {W - RIGHT}px 0 {LEFT}px">'
-                 f'<div style="font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1">{T.e(T.BRAND["name"])}</div>'
+                 f'<div style="font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1">{T.e(T.BRAND["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>'
                  f'<div style="margin-top:56px;font-size:60px;font-weight:700;letter-spacing:-1.5px;line-height:1.15">'
-                 f'<span style="color:#9aa0a8;font-weight:500">{T.e(story.get("end_line", "Full story:"))}</span><br>'
+                 f'<span style="color:{T.DK_MUTED};font-weight:500">{T.e(story.get("end_line", "Full story:"))}</span><br>'
                  f'{T.e(T.domain())}</div></div>')
     else:
         raise ValueError(part)

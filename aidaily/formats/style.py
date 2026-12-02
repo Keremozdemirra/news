@@ -4,20 +4,19 @@ Decision 2026-12-01 (boardread/competitor-grid-study, addendum): the calm system
 tabloid one. A near-black ground, a small letter-spaced accent kicker naming the format, a white sentence-case headline
 in a medium-bold sans, a tiny brand mark top-left, no all-caps headline, at most one accent word or figure per slide.
 
-ACCENT is the one colour of the formats. templates.py has none (brand v2 is black and white); when the cover redesign
-fixes the brand accent, change ACCENT here and nothing else.
+ACCENT is templates.ACCENT: the covers, the carousel slides and the formats share the one brand colour.
 
 Every slide is a 1080x1350 page that the visual gate (gate.py) measures: text inside the canvas, nothing under the
 Instagram counter (top right, 120 px), credits at 22 px or more, no empty band deeper than 15 % of the canvas.
 """
 from .. import templates as T
 
-INK = "#0C0E11"          # the ground
+INK = T.COVER_BG        # the ground, the covers' own
 INK_2 = "#161A20"        # a raised row
 RULE = "#2A303A"
 TEXT = "#F4F5F7"
 MUTED = "#A3ABB8"        # 7.9:1 on INK
-ACCENT = "#F2B84B"       # amber: not apexround's green or red, not technology's blue
+ACCENT = T.ACCENT
 W, H = 1080, 1350
 PAD = 84
 
