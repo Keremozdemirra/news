@@ -581,12 +581,13 @@ def dated_share(slug, dest):
         puzzle = json.loads((dest / "assets" / "data" / "today.json").read_text())
         when = dt.date.fromisoformat(puzzle["date"])
         from PIL import Image, ImageDraw, ImageFont
+        from . import templates as T
         im = Image.open(card).convert("RGB")
         if im.size != (1200, 630):
             return False
         font, draw, x = ImageFont.truetype(str(SHARE_FONT), 20), ImageDraw.Draw(im), 72.0
         for ch in f"No. {puzzle['no']} · {when:%a} {when.day} {when:%b %Y}".upper():      # set letter by letter: tracked caps, as on the card
-            draw.text((x, 504), ch, font=font, fill=(90, 90, 90))
+            draw.text((x, 504), ch, font=font, fill=tuple(int(T.DK_MUTED[i:i + 2], 16) for i in (1, 3, 5)))
             x += font.getlength(ch) + 2.4
         im.save(card, "JPEG", quality=90, optimize=True)
     except Exception as e:  # noqa: BLE001  a share image without a date is still a share image
@@ -618,6 +619,60 @@ def hub_body():
               f'<a href="{S.BASE}/play/catch-up/">Missed a day? Catch up on the last seven</a> · '
               f'<a href="{S.BASE}/play/archive/">Past puzzles and their answers</a></p>'
             + f'<script defer src="{S.BASE}/assets/play.js?v={S.ASSET_V}"></script>')
+
+
+def game_share_html(slug):
+    """The game's link-preview card (1200x630) in the cover system: dark ground, the accent mark, the name and its line on
+    the left, one picture of the game on the right. The puzzle's number and date are drawn on it later (dated_share) at
+    72,504, so the left column stays clear of that line. Never a word, figure or answer."""
+    from . import templates as T
+    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{S.ASSETS / 'fonts' / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    title, blurb = next((t, b) for s_, t, b, _ in GAMES if s_ == slug)
+    tile = {"g": "#3a9a64", "a": T.ACCENT, "x": "#3a3a3a", "r": "#d4584c"}
+    if slug == "tickerflip":
+        grid = ["xaxxg", "gxagx", "ggggg"]
+        art = '<div class="rule"></div><div class="art" style="left:752px;top:196px;display:grid;grid-template-columns:repeat(5,72px);gap:10px">' + "".join(
+            f'<i style="height:72px;background:{tile[c]}"></i>' for row in grid for c in row) + "</div>"
+    elif slug == "face-the-figure":
+        art = (f'<div class="rule"></div><div class="art" style="left:752px;top:196px"><div style="font-size:190px;font-weight:800;letter-spacing:-.05em;line-height:1">7'
+               f'<span style="font-size:64px;color:{T.DK_MUTED};letter-spacing:-.02em">/8</span></div>'
+               f'<div style="display:flex;gap:8px;margin-top:40px">' + "".join(
+                   f'<i style="width:44px;height:44px;background:{tile["r" if i == 2 else "g"]}"></i>' for i in range(8)) + "</div></div>")
+    else:
+        # the lift's tower in line: floors of windows up to the helipad, cropped by the card's foot as the game's own is
+        wins = "".join(f'<rect x="{x}" y="{y}" width="20" height="20"/>' for y in range(374, 640, 26) for x in (68, 96, 134, 162))
+        art = (f'<svg class="art" style="left:820px;top:0;overflow:visible" width="240" height="630" viewBox="0 0 240 630" fill="none" stroke="#fff" stroke-width="2">'
+               f'<line x1="168" y1="160" x2="168" y2="288"/><line x1="160" y1="178" x2="176" y2="178"/><line x1="160" y1="198" x2="176" y2="198"/>'
+               f'<circle cx="86" cy="262" r="15"/><path d="M80 252v20M92 252v20M80 262h12" stroke-width="2"/>'
+               f'<line x1="56" y1="288" x2="176" y2="288" stroke-width="4"/><path d="M78 288l10 24h60l10-24"/><rect x="90" y="312" width="68" height="24"/>'
+               f'<rect x="76" y="336" width="96" height="24"/><rect x="58" y="360" width="132" height="280"/><line x1="124" y1="360" x2="124" y2="640"/>'
+               f'<g stroke-width="1.5">{wins}</g>'
+               f'<text x="0" y="388" fill="#fff" stroke="none" font-size="22" font-weight="800" font-family="Libre Franklin">100</text>'
+               f'<text x="-6" y="270" fill="{T.DK_MUTED}" stroke="none" font-size="20" font-family="Libre Franklin">Helipad</text></svg>')
+    return f"""<!doctype html><meta charset="utf-8"><style>{face}
+*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{S.OG_W}px;height:{S.OG_H}px;background:{T.COVER_BG};color:#fff;font-family:'Libre Franklin',Arial,sans-serif;overflow:hidden}}
+.k{{position:absolute;left:72px;top:60px;display:flex;align-items:center;gap:16px;font-size:22px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{T.ACCENT}}}
+.k b{{display:inline-block;width:44px;height:6px;background:{T.ACCENT}}}
+h1{{position:absolute;left:72px;top:104px;width:600px;font-weight:800;font-size:{104 if len(title) < 12 else 96}px;line-height:.98;letter-spacing:-.04em}}
+.l{{position:absolute;left:72px;top:{330 if slug == "face-the-figure" else 262}px;width:540px;font-size:36px;font-weight:600;line-height:1.22;color:{T.DK_MUTED};letter-spacing:-.01em}}
+.u{{position:absolute;left:72px;top:540px;font-size:24px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}}
+.u span{{color:{T.ACCENT}}}.rule{{position:absolute;left:688px;top:64px;width:2px;height:502px;background:{T.DK_LINE}}}.art{{position:absolute}}</style>
+<body><div class="k"><b></b>Daily game</div><h1>{S.E(title)}</h1><p class="l">{T.t(blurb)}</p>{art}<div class="u">boardread<span>.</span>news/play</div></body>"""
+
+
+def game_share(slug, dest):
+    """Draw games/<slug>/assets/share.jpg from game_share_html with the browser the covers use, so the committed card is a
+    render, not a hand-edited picture. True when written."""
+    from . import render
+    png = Path(dest).with_suffix(".png")
+    try:
+        render.shoot(game_share_html(slug), png, S.OG_W, S.OG_H)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(png), "-q:v", "2", str(dest)], check=True, capture_output=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return False
+    finally:
+        png.unlink(missing_ok=True)
+    return Path(dest).exists()
 
 
 def hub_card_html(day, nos):

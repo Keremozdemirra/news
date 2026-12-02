@@ -1243,7 +1243,9 @@ class Formats(Tmp):
         chart, close = seen["chart"][0], seen["close"][0]
         self.assertIn("Brent", chart)
         self.assertIn("Up 31.1% since 16 Sep 2026", chart)
-        self.assertIn(f"color:{T.PAPER_UP}", chart)
+        self.assertIn(f"color:{T.UP}", chart)  # the dark ground's green; the line itself is the accent
+        self.assertIn(f'stroke="{T.ACCENT}"', chart)
+        self.assertIn(f"background:{T.COVER_BG}", chart)
         self.assertIn("Source: U.S. Energy Information Administration.", chart)
         dates = re.findall(r'data-date style="[^"]*">([^<]*)<', close)
         self.assertEqual(len(dates), 11)  # five currencies, the deposit rate, two yields, three energy prices
@@ -1253,7 +1255,7 @@ class Formats(Tmp):
         moves = re.findall(r'data-move style="[^"]*color:(#[0-9A-Fa-f]+)">([^<]*)<', close)
         self.assertEqual(len(moves), 11)
         for color, text in moves:
-            self.assertEqual(color, T.PAPER_UP if text.startswith("▲") else T.PAPER_DOWN if text.startswith("▼") else T.PAPER_FLAT, text)
+            self.assertEqual(color, T.UP if text.startswith("▲") else T.DOWN if text.startswith("▼") else T.FLAT, text)
         self.assertIn("Source: ECB, U.S. Treasury, U.S. Energy Information Administration. USD/JPY, GBP/USD calculated from ECB "
                       "reference rates.", close)
         cap = post["caption"]

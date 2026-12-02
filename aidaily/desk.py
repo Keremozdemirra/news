@@ -1601,7 +1601,7 @@ def _queue_story(pid, html, title, delay=0, **extra):
     png.unlink()
     when = (now() + timedelta(minutes=delay)).isoformat(timespec="seconds")
     post = {"id": pid, "kind": "story", "created": now().isoformat(timespec="seconds"),
-            "publish_after": when, "status": "queued", "story": "story.jpg",
+            "publish_after": when, "status": "queued", "story": "story.jpg", "render_version": R.T.RENDER_VERSION,
             "urls": [], "headlines": [title]}
     post.update(extra)
     if problems:  # a story frame has no safer layout to fall back to: it is held, and neither app takes it
@@ -2423,7 +2423,7 @@ def data_carousel():
         lines += [h] + [f"{n}: {v}, {c} {d}" if d.startswith(("since", "today")) else f"{n}: {v} ({d}), {c}" for n, v, c, d in rows] + [""]
     lines.append(_market_source(keys).replace("U.S. EIA", "U.S. Energy Information Administration"))
     post = {"id": pid, "kind": "data", "batch": pid, "n": 1, "created": t.isoformat(timespec="seconds"),
-            "tier": "instagram", "status": "queued", "publish_after": when.isoformat(timespec="seconds"),
+            "tier": "instagram", "status": "queued", "publish_after": when.isoformat(timespec="seconds"), "render_version": R.T.RENDER_VERSION,
             "cards": ["chart.jpg", "close.jpg"], "caption": "\n".join(lines), "urls": [], "headlines": [head_],
             "topic": "Markets", "series": k, "story": "",
             "alts": [f"Line chart of {name} over three months: {move}, from {first} to {last_}.",
@@ -3098,6 +3098,7 @@ def queue(day_dir, batch=None, render=True):
                 print(f"crosscheck: skipped: {str(e)[:160]}")
         post = {"id": out.name, "batch": batch, "n": n, "created": now().isoformat(timespec="seconds"),
                 "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [], "gate_version": gate_version(),
+                "render_version": R.T.RENDER_VERSION,
                 "tier": "web" if web else "instagram",
                 **({"visual": m["_visual"]} if m.get("_visual") else {}),
                 "cards": ["card.jpg"] + (["detail.jpg"] if not render or detail_needed(m, s, web, ctas) else [])
@@ -4642,6 +4643,11 @@ def publish(client=None, dry=False):
             fill_feed_slot()
         except Exception as e:  # noqa: BLE001  a failed pick never stops the publish step
             print(f"slot fill crashed: {str(e)[:200]}")
+        try:
+            from . import restyle
+            restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
+        except Exception as e:  # noqa: BLE001  a failed redraw keeps the old images and never stops the publish step
+            print(f"restyle crashed: {str(e)[:200]}")
     sent = _publish(client, dry)
     if dry and not paused():
         lead_report()

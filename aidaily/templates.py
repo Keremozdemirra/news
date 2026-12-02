@@ -25,6 +25,9 @@ WHITE, BLACK, GREY, GREY_DARK, LINE = "#FFFFFF", "#121212", "#5A5A5A", "#C9C9C9"
 ACCENT = "#FFC24B"
 COVER_BG = "#0D0D0D"
 DK_MUTED, DK_LINE = "#B8B8B8", "#2A2A2A"  # secondary text and hairlines on COVER_BG (carousel slides, video cards)
+# Stamped on every post when its images are drawn. Bump it when the covers or slides change look: restyle.run draws the
+# images of a queued, unsent post again when its stamp is older (no stamp: render 1, the white system).
+RENDER_VERSION = 2
 TRACK = "-0.03em"  # Franklin 800 headlines and the wordmark, as the site and the brand sheet set them
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",
          "statement": "Statement", "markets": "Markets", "business": "Business", "news": "News"}
@@ -818,25 +821,32 @@ def _story_pos(uri, w, h, portrait=True):
         return "50% 28%" if portrait else "50% 45%"
 
 
-def _kicker(kicker, label, on_photo=False):
+def _kicker(kicker, label, on_photo=False, dk=False):
+    if dk:  # the cover system's kicker: the accent bar and accent caps, the date in the muted grey
+        return (f'<div style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP}px;display:flex;justify-content:space-between;'
+                f'align-items:center;font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase">'
+                f'<span style="display:flex;align-items:center;gap:20px;color:{ACCENT}"><span style="display:inline-block;width:52px;height:7px;background:{ACCENT}"></span>{e(kicker)}</span>'
+                f'<span style="color:{DK_MUTED}">{e(label)}</span></div>')
     shade = "text-shadow:0 2px 18px rgba(0,0,0,.45);" if on_photo else ""
     return (f'<div style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP}px;display:flex;justify-content:space-between;'
             f'align-items:baseline;font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase;{shade}">'
             f'<span>{e(kicker)}</span><span style="color:{DIM if on_photo else MUTE}">{e(label)}</span></div>')
 
 
-def _foot_row(cta):
+def _foot_row(cta, dk=False):
     """The bottom of every story: the wordmark and what to do next, on one baseline."""
+    mark = f'boardread<span style="color:{ACCENT}">.</span>' if dk else "boardread."
     return (f'<div style="margin-top:56px;display:flex;justify-content:space-between;align-items:baseline">'
-            f'<span style="font-size:58px;font-weight:800;letter-spacing:-0.03em">boardread.</span>'
+            f'<span style="font-size:58px;font-weight:800;letter-spacing:-0.03em">{mark}</span>'
             f'<span style="font-size:34px;font-weight:700;color:{DIM}">{e(cta)}</span></div>')
 
 
-def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align="flex-end", fit=False):
+def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align="flex-end", fit=False, dk=False):
     """The 9:16 canvas. A photo runs edge to edge from the top of the frame, `depth` px deep, and fades into the ink
     ground, so the type below never sits on a face; it is cropped on its focal point. body is the bottom-anchored
     column; it grows upward from the foot row."""
     bg = ""
+    ground = COVER_BG if dk else STORY_BG
     if photo:
         pos = _story_pos(photo, 1080, depth, portrait)
         bg = (f'<img data-bleed src="{photo}" style="position:absolute;left:0;top:0;width:1080px;height:{depth}px;object-fit:cover;object-position:{pos}">'
@@ -849,10 +859,10 @@ def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align
         body = (f'<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:{align}">'
                 f'{body}{CENTRE_PAD if align == "center" else ""}</div>')
     return head() + f"""
-<div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:'Libre Franklin',sans-serif;overflow:hidden">
-{bg}{_kicker(kicker, label, bool(photo))}
+<div style="position:relative;width:1080px;height:1920px;background:{ground};color:{INK};font-family:'Libre Franklin',sans-serif;overflow:hidden">
+{bg}{_kicker(kicker, label, bool(photo), dk)}
 <div {"data-col " if fit else ""}style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{SAFE_TOP + 90}px;bottom:{SAFE_BOTTOM}px;display:flex;flex-direction:column;justify-content:{"flex-start" if fit else align}">
-{body}{CENTRE_PAD if align == "center" and fit else ""}{_foot_row(cta)}</div></div>{_fit_script() if fit else SHRINK}</body></html>"""
+{body}{CENTRE_PAD if align == "center" and fit else ""}{_foot_row(cta, dk)}</div></div>{_fit_script() if fit else SHRINK}</body></html>"""
 
 
 CENTRE_PAD = "<div style='flex:1'></div>"
@@ -1219,7 +1229,7 @@ UP, DOWN, FLAT = "#4cc38a", "#ff8a80", "#a0a0a0"
 PAPER_UP, PAPER_DOWN, PAPER_FLAT = "#0b6e3a", "#b42318", GREY
 
 
-def _move_color(move, paper=False):
+def _move_color(move, paper=False):  # paper: the white slides that remain (lasttime); the data carousel is dark now
     m = (move or "").lstrip()
     up, down, flat = (PAPER_UP, PAPER_DOWN, PAPER_FLAT) if paper else (UP, DOWN, FLAT)
     return up if m.startswith(("▲", "Up")) else down if m.startswith(("▼", "Down")) else flat
@@ -1232,17 +1242,18 @@ def story_markets(title, rows, label, source, more=False):
     gap = 64 if len(rows) <= 5 else 40
     items = "".join(f'<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;align-items:center;margin-top:{gap if i else 0}px">'
                     f'<div><div style="font-size:58px;font-weight:800;letter-spacing:-0.025em;line-height:1.05">{e(n)}</div>'
-                    + (f'<div style="margin-top:4px;font-size:34px;font-weight:600;color:{MUTE}">{e(d)}</div>' if d else "")
+                    + (f'<div style="margin-top:4px;font-size:34px;font-weight:600;color:{DK_MUTED}">{e(d)}</div>' if d else "")
                     + f'</div><div style="text-align:right;white-space:nowrap"><div style="font-size:72px;font-weight:800;letter-spacing:-0.04em;line-height:1">{e(v)}</div>'
                     f'<div data-move style="margin-top:6px;font-size:38px;font-weight:700;color:{_move_color(c)}">{e(c)}</div></div></div>'
                     for i, (n, v, c, d) in enumerate(rows))
     body = (f'{_story_head(e(title), 104)}<div style="flex:1;min-height:40px"></div>{items}'
-            f'<div data-credit style="margin-top:40px;font-size:28px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
-    return _frame(body, "Markets close", label, "Rates and energy next" if more else "Every rate: link in bio")
+            f'<div data-credit style="margin-top:40px;font-size:28px;line-height:1.3;color:{DK_MUTED}">{e(source)}</div>')
+    return _frame(body, "Markets close", label, "Rates and energy next" if more else "Every rate: link in bio", dk=True)
 
 
-def _chart_svg(pts, w=936, h=560, ink=INK, rule=RULE):
-    """A bare line chart: the series as one line, a hairline at its first value, the last value marked."""
+def _chart_svg(pts, w=936, h=560, ink=INK, rule=RULE, halo=None):
+    """A bare line chart: the series as one line, a hairline at its first value, the last value marked. halo is the
+    ground colour, drawn as a ring round the last point so the dot stands off the line on a dark slide."""
     vals = [v for _, v in pts]
     lo, hi = min(vals), max(vals)
     pad = (hi - lo) * 0.08 or 1
@@ -1253,7 +1264,7 @@ def _chart_svg(pts, w=936, h=560, ink=INK, rule=RULE):
     return (f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" style="display:block;overflow:visible">'
             f'<line x1="0" y1="{y0}" x2="{w}" y2="{y0}" stroke="{rule}" stroke-width="3" stroke-dasharray="10 10"/>'
             f'<polyline points="{line}" fill="none" stroke="{ink}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>'
-            f'<circle cx="{xy[-1][0]}" cy="{xy[-1][1]}" r="14" fill="{ink}"/></svg>')
+            f'<circle cx="{xy[-1][0]}" cy="{xy[-1][1]}" r="14" fill="{ink}"' + (f' stroke="{halo}" stroke-width="6"' if halo else "") + '/></svg>')
 
 
 def story_chart(name, pts, first, last, move, span, label, source):
@@ -1261,15 +1272,16 @@ def story_chart(name, pts, first, last, move, span, label, source):
     against the line, the first and last values with their dates under the ends of the line."""
     body = (f'{_h(e(name), 120, lh=0.92, track=-0.04)}'
             f'{_h(e(move), 64, color=_move_color(move), top=24, lh=1.05, track=-0.03)}'
-            f'<div style="flex:1;min-height:40px"></div>{_chart_svg(pts, h=820)}'
-            f'<div style="margin-top:28px;display:flex;justify-content:space-between;font-size:34px;font-weight:700;color:{DIM}">'
+            f'<div style="flex:1;min-height:40px"></div>{_chart_svg(pts, h=820, ink=ACCENT, rule=RULE, halo=COVER_BG)}'
+            f'<div style="margin-top:28px;display:flex;justify-content:space-between;font-size:34px;font-weight:700;color:{DK_MUTED}">'
             f'<span>{e(first)}</span><span style="color:{INK}">{e(last)}</span></div>'
-            f'<div data-credit style="margin-top:28px;font-size:28px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
-    return _frame(body, f"Chart · {span}", label, "More numbers: link in bio")
+            f'<div data-credit style="margin-top:28px;font-size:28px;line-height:1.3;color:{DK_MUTED}">{e(source)}</div>')
+    return _frame(body, f"Chart · {span}", label, "More numbers: link in bio", dk=True)
 
 
 def _paper(kicker, inner, brand=BRAND):
-    """A white 1080x1350 feed slide of the data carousel: kicker row on the 2px rule, the content, the footer."""
+    """A white 1080x1350 feed slide: kicker row on the 2px rule, the content, the footer. The last Last-time slides use
+    it; the data carousel moved to _data_slide."""
     return head() + f"""
 <div style="width:1080px;height:1350px;padding:72px;background:{WHITE};color:{BLACK};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
 <div style="min-height:68px;padding-bottom:20px;border-bottom:2px solid {BLACK};font-size:24px;color:{GREY};display:flex;align-items:center">{_meta_html(kicker, BLACK)}</div>
@@ -1280,33 +1292,46 @@ def _paper(kicker, inner, brand=BRAND):
 </div></body></html>"""
 
 
+def _data_slide(label, meta, inner, brand=BRAND):
+    """A dark 1080x1350 slide of the data carousel, in the cover system: the brand mark and the accent kicker on top
+    (dk_head), the content, the site at the foot. Nothing in the top-right square Instagram's counter covers."""
+    return head().replace("<body>", f'<body style="background:{COVER_BG}">') + f"""
+<div data-col style="width:1080px;height:1350px;padding:64px 72px;background:{COVER_BG};color:{WHITE};font-family:'Libre Franklin',sans-serif;display:flex;flex-direction:column">
+{dk_head(label, meta)}
+{inner}
+<div style="flex:1"></div>
+{_wordmark_row(brand)}
+</div></body></html>"""
+
+
 def feed_chart(name, pts, first, last, move, span, label, source):
-    """First slide of the data carousel: the series that moved most over the span, as on the Chart story, in ink on paper."""
+    """First slide of the data carousel: the series that moved most over the span, as on the Chart story: the line in the
+    accent on the dark ground, the first and last values with their dates under its ends."""
     inner = (f'<h2 style="margin:48px 0 0;font-size:96px;font-weight:800;line-height:0.95;letter-spacing:-0.04em">{e(name)}</h2>'
-             f'<div data-move style="margin-top:20px;font-size:44px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:{_move_color(move, True)}">{e(move)}</div>'
-             f'<div style="margin-top:72px">{_chart_svg(pts, 936, 660, ink=BLACK, rule=GREY_DARK)}</div>'
-             f'<div class="num" style="margin-top:28px;display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:{GREY}">'
-             f'<span>{e(first)}</span><span style="color:{BLACK}">{e(last)}</span></div>'
-             f'<div data-credit style="margin-top:28px;font-size:24px;line-height:1.35;color:{GREY}">{e(source)}</div>')
-    return _paper(f"Chart · {span} · {label}", inner)
+             f'<div data-move style="margin-top:20px;font-size:44px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;color:{_move_color(move)}">{e(move)}</div>'
+             f'<div style="margin-top:72px">{_chart_svg(pts, 936, 600, ink=ACCENT, rule=RULE, halo=COVER_BG)}</div>'
+             f'<div class="num" style="margin-top:28px;display:flex;justify-content:space-between;font-size:32px;font-weight:700;color:{DK_MUTED}">'
+             f'<span>{e(first)}</span><span style="color:{WHITE}">{e(last)}</span></div>'
+             f'<div data-credit style="margin-top:28px;font-size:26px;line-height:1.35;color:{DK_MUTED}">{e(source)}</div>')
+    return _data_slide(f"Chart \u00b7 {span}", label, inner)
 
 
 def feed_close(groups, label, source):
     """Second slide: the close as a table, every row with its own print date. groups is [(heading, rows)], a row
-    (name, value, move, date); moves in green, red or grey, the arrow carrying the direction too."""
+    (name, value, move, date); moves in green, red or grey on the dark ground, the arrow carrying the direction too."""
     def row(n, v, c, d):
         return (f'<div style="display:grid;grid-template-columns:1fr 150px 260px 156px;column-gap:16px;white-space:nowrap;align-items:baseline;'
-                f'padding:13px 0 12px;border-bottom:1px solid {LINE}">'
+                f'padding:13px 0 12px;border-bottom:1px solid {DK_LINE}">'
                 f'<span style="font-size:32px;font-weight:700;letter-spacing:-0.01em">{e(n)}</span>'
                 f'<span class="num" style="text-align:right;font-size:34px;font-weight:800;letter-spacing:-0.02em">{e(v)}</span>'
-                f'<span class="num" data-move style="text-align:right;font-size:27px;font-weight:700;color:{_move_color(c, True)}">{e(c)}</span>'
-                f'<span class="num" data-date style="text-align:right;font-size:25px;font-weight:500;color:{GREY}">{e(d)}</span></div>')
-    blocks = "".join(f'<div style="margin-top:{36 if i else 28}px;padding-bottom:8px;border-bottom:2px solid {BLACK};font-size:24px;'
-                     f'font-weight:700;letter-spacing:0.06em;text-transform:uppercase">{e(h)}</div>' + "".join(row(*r) for r in rows)
+                f'<span class="num" data-move style="text-align:right;font-size:27px;font-weight:700;color:{_move_color(c)}">{e(c)}</span>'
+                f'<span class="num" data-date style="text-align:right;font-size:26px;font-weight:500;color:{DK_MUTED}">{e(d)}</span></div>')
+    blocks = "".join(f'<div style="margin-top:{36 if i else 28}px;padding-bottom:8px;border-bottom:2px solid {WHITE};font-size:26px;'
+                     f'font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:{DK_MUTED}">{e(h)}</div>' + "".join(row(*r) for r in rows)
                      for i, (h, rows) in enumerate(groups))
     inner = (f'<h2 style="margin:40px 0 0;font-size:72px;font-weight:800;line-height:1;letter-spacing:-0.035em">Markets close.</h2>'
-             f'{blocks}<div data-credit style="margin-top:24px;font-size:24px;line-height:1.35;color:{GREY}">{e(source)}</div>')
-    return _paper(f"Markets close · {label}", inner)
+             f'{blocks}<div data-credit style="margin-top:24px;font-size:26px;line-height:1.35;color:{DK_MUTED}">{e(source)}</div>')
+    return _data_slide("Markets close", label, inner)
 
 
 def story_follow(handle, line, label):

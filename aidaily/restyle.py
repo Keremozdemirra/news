@@ -1,0 +1,154 @@
+"""Draw a queued, unsent feed post's card images again when they were rendered before the current cover system.
+
+A post is queued hours before it goes out. When the cover system changes in between (templates.RENDER_VERSION is bumped),
+the queue would still send the old look; this redraws the post's images from what the post record and its stored photo
+keep: headline, cover line, dek, report, sources, logos, credit, layout. It never touches a post that is anywhere past
+"queued", and a failure of any kind keeps the old images.
+"""
+import json
+import shutil
+import urllib.parse
+from datetime import datetime, timezone
+from pathlib import Path
+from unittest import mock
+
+from . import templates as T
+
+# layouts whose card needs more than the record keeps (two photos, the pair or the place and its person): left as drawn
+NOT_REDRAWABLE = {"split", "place"}
+MAX_TRIES = 2        # a post that failed twice keeps its old images and is not tried every run
+SKIP_KINDS = {"story", "reel", "data", "short", "digest"}   # one-frame posts built whole at queue time (stamped, never redrawn)
+
+
+def stale(post):
+    """Why this post is not redrawn ("" when it is due): only a queued, unsent feed post with an older render."""
+    if post.get("status") != "queued":
+        return "not queued"
+    if post.get("kind") in SKIP_KINDS:
+        return f"a {post.get('kind')} post is built whole"
+    if post.get("media_id") or post.get("permalink") or post.get("published") or post.get("attempted"):
+        return "already sent or being sent"  # `attempted` is written to disk before the Instagram call: mid-publish
+    if int(post.get("render_version") or 1) >= T.RENDER_VERSION:
+        return "current"
+    if int(post.get("restyle_tries") or 0) >= MAX_TRIES:
+        return "gave up after repeated failures"
+    return ""
+
+
+def _story(post, photo, logos, names):
+    from . import entities as E
+    head_ = post["headlines"][0]
+    story = {"title": head_, "headline": head_, "dek": post.get("dek", ""), "topic": post.get("topic", ""),
+             "summary": " ".join(x for x in (post.get("dek", ""), post.get("body", "")) if x),
+             "category": (post.get("categories") or ["news"])[0], "published": post.get("created"),
+             "source": (post.get("sources") or [""])[0], "newsrooms": post.get("sources") or [],
+             "person": post.get("person") or "", "company": post.get("company") or "", "score": post.get("score", 0),
+             "figure": post.get("figure", ""), "linkedin_post": post.get("body", ""),
+             "lane": "sport" if post.get("topic") == "Sport" else "", "person_role": post.get("person_role") or "",
+             "image_query": post.get("image_query") or "", "orgs": post.get("orgs") or [], "venue": post.get("venue") or "",
+             "photo_file": post.get("photo_file", ""), "photo_kind": post.get("photo_kind", ""),
+             **({"cover": post["cover"]} if post.get("cover") else {}), **({"share_for": post["share_for"]} if post.get("share_for") else {}),
+             "contribution": post.get("contribution"), "so_what": post.get("consequence", ""), "so_what_pass": post.get("so_what_pass", "")}
+    story["_assets"] = {"logo": logos[0].as_uri() if logos else "", "backer": "", "ticker": post.get("ticker"),
+                        "logos": [x.as_uri() for x in logos], "logo_names": names, "logo_meta": [E.logo_meta(n) for n in names],
+                        "photo": photo.resolve().as_uri() if photo else "", "credit": post.get("credit", ""),
+                        "file": post.get("photo_file", ""), "kind": post.get("photo_kind", ""), "alt": post.get("photo_alt", "")}
+    return story
+
+
+def redraw(post, path, desk=None, R=None):
+    """Draw the post's images again. Returns (True, "") when they were replaced, else (False, why); on False the old
+    images and the old record are as they were (the failure count aside)."""
+    from . import desk as D, entities as E, feedlayouts as FL, render as R_
+    desk, R = desk or D, R or R_
+    pid = post["id"]
+    img = desk.MEDIA / pid
+    layout = post.get("layout") or "photo"
+    if layout in NOT_REDRAWABLE:
+        return False, f"layout {layout} needs more than the record keeps"
+    if not (img / "card.jpg").exists():
+        return False, "no card.jpg to replace"
+    photo = img / "photo.jpg"
+    if post.get("photo_file") and layout in ("photo", "number") and not photo.exists():
+        return False, "its stored photo is not in the cache"  # the photo, credit and headline stay as they were drawn
+    if post.get("photo_file") and not post.get("credit"):
+        return False, "its photo has no credit on the record"  # a credit is never made up here
+    names = [n for n in post.get("logo_names") or [] if E.logo(n) and E.logo_meta(n)]
+    if post.get("logo_names") and not names:
+        return False, "its logos are not in the cache"
+    logos = [E.logo(n) for n in names]
+    story = _story(post, photo if photo.exists() and post.get("photo_file") else None, logos, names)
+    tmp = img / ".restyle"
+    shutil.rmtree(tmp, ignore_errors=True)
+    tmp.mkdir(parents=True)
+    try:
+        cards = post.get("cards") or ["card.jpg", "detail.jpg"]
+        extras = [c[:-4] for c in cards if c not in ("card.jpg", "detail.jpg")]
+        web = post.get("tier") == "web"
+        m = {"source": story["source"], "url": (post.get("urls") or [""])[0], "headline": story["headline"],
+             "score": post.get("score", 0), "category": story["category"]}
+        pages = {}
+        pages["card"] = FL.html(story, layout)
+        if "detail.jpg" in cards:
+            # detail_text asks extra_slides which later slides the post has: the record already says
+            with mock.patch.object(desk, "extra_slides", lambda *a: [(n, "") for n in extras]):
+                text = desk.detail_text(m, story, web, 0)
+                fig = desk.detail_figure_line(story, extras)
+            if fig:
+                text = " ".join(text.replace(fig, "").split())
+            note_label, note, note_src = desk.detail_note(story)
+            pages["detail"] = T.detail(story, text, desk.outlets(m, story), so_what=note, label=note_label, source=note_src,
+                                       end=not extras, info=desk.detail_info(story), figure_line=fig)
+        if "number" in extras:
+            pages["number"] = T.number_slide(story)
+        if "sources" in extras:
+            pages["sources"] = T.sources_slide(story, desk.outlets(m, story), cta=bool(post.get("source_cta")))
+        if not all(pages.values()):
+            return False, "a slide the record cannot rebuild"
+        for name, page in pages.items():
+            png = tmp / f"{name}.png"
+            R.shoot(page, png, 1080, 1350)
+            problems = desk._gate(page, png, story if name == "card" else None, layout if name == "card" else "", "")
+            if problems:
+                return False, f"visual gate on {name}: {'; '.join(problems)[:200]}"
+            R.jpeg(png)
+            png.unlink()
+        R.thumb(tmp / "card.jpg", tmp / "thumb.jpg", 540)
+        if (img / "story.jpg").exists():  # the card on the 9:16 canvas, drawn from the new card
+            desk.story_frame(tmp, "Breaking" if (post.get("score") or 0) >= desk.CONFIG["breaking_score"] else "New post")
+        # every file drawn: swap them in. os.replace is atomic per file; the record is saved last
+        for f in tmp.glob("*.jpg"):
+            f.replace(img / f.name)
+        return True, ""
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def run(limit=6, desk=None, R=None):
+    """Redraw every due queued post (a few a run: each takes seconds of Chrome). Returns how many were redrawn."""
+    from . import desk as D
+    desk = desk or D
+    done = 0
+    for post, path in desk.posts():
+        if stale(post) or done >= limit:
+            continue
+        pid = post["id"]
+        try:
+            ok, why = redraw(post, path, desk, R)
+        except Exception as e:  # noqa: BLE001  a redraw never costs a post: the old images stay
+            ok, why = False, f"{type(e).__name__}: {str(e)[:160]}"
+        fresh = json.loads(Path(path).read_text())          # read again: nothing else may have moved it meanwhile
+        if fresh.get("status") != "queued" or fresh.get("attempted") or fresh.get("media_id"):
+            print(f"restyle: {pid}: sent or being sent while redrawn; record untouched")
+            continue
+        if ok:
+            fresh.update(render_version=T.RENDER_VERSION, restyled=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+            fresh.pop("restyle_tries", None)
+            fresh.pop("restyle_note", None)
+            done += 1
+            print(f"restyle: {pid}: images redrawn in render {T.RENDER_VERSION}")
+        else:
+            fresh.update(restyle_tries=int(fresh.get("restyle_tries") or 0) + 1, restyle_note=why)
+            print(f"restyle: {pid}: old images kept ({why})")
+        desk._save(Path(path), fresh)
+    return done
