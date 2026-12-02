@@ -17,7 +17,9 @@ jobs:
       issues: write
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    # Held 28.2 minutes on 1 Dec 2026 (a stuck apt install) and blocked publish, engage and corrections behind it; the run itself
+    # takes 4 to 7 minutes. 15 minutes fails a hang fast and frees the `desk` group.
+    timeout-minutes: 15
     steps:
       # main as it is when the job starts, not the commit the run was queued on: a run that waited behind another
       # read the state from before that run's sends and posted the evening digest a second time (2026-11-27)
@@ -36,7 +38,7 @@ jobs:
       # 1 Dec 2026: apt update + install sat silent for 21 minutes here. Now every call has its own timeout and one
       # retry (scripts/ensure-tools.sh), and the step has a ceiling well under the job's, so a stuck mirror fails fast.
       - name: Tools
-        timeout-minutes: 12
+        timeout-minutes: 10
         run: scripts/ensure-tools.sh
       - name: Media branch
         run: scripts/media.sh pull

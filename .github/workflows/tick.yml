@@ -5,6 +5,8 @@ name: tick
 #
 # All desk workflows share one concurrency group, where only one run can wait and a newer one replaces it.
 # So a tick never stacks work: while any desk run is queued it dispatches nothing, otherwise exactly one.
+# The rules (what starts when, the once-a-day and once-a-week guards) are in scripts/tick_step.py, tested by
+# tests/test_tick_step.py; feeds, benchmark, sourcewatch and corrections run from there too, because their own cron never fired.
 on:
   workflow_dispatch:
   schedule:
@@ -17,6 +19,7 @@ jobs:
   tick:
     permissions:
       actions: write
+      contents: read   # the baseline checkout and the fetch of scripts/tick_step.py (the repository is public)
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
@@ -24,98 +27,47 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
+      # Only the baseline copy of the rules: the loop below fetches the current scripts/tick_step.py from main before every pass.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          sparse-checkout: scripts/tick_step.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
       - name: Dispatch
         run: |
-          # prints the one workflow worth starting now, or nothing
-          pick() {
-            local runs h dow today
-            runs=$(gh run list --limit 100 --json workflowName,status,createdAt) || return 1
-            if jq -e '[.[] | select(.workflowName | IN("publish","engage","daily","weekly"))
-                           | select(.status | IN("queued","pending","waiting"))] | length > 0' <<<"$runs" >/dev/null; then
-              return 0
+          # 2 Dec 2026: the rules used to live in this block, which a tick runs for 340 minutes, so a change to them reached
+          # the clock up to 5 h 40 min late. They are scripts/tick_step.py now; this loop fetches it from main every five
+          # minutes, keeps the copy only if it parses, and runs the last copy that worked if the new one crashes. Changing
+          # THIS block (the fetch, the failure count) still waits for the next tick.
+          step="$RUNNER_TEMP/tick_step.py"; new="$RUNNER_TEMP/tick_step.new.py"; good="$RUNNER_TEMP/tick_step.good.py"
+          cp scripts/tick_step.py "$step"; cp "$step" "$good"
+          echo "$(date -u +%H:%M) tick_step.py $(sha256sum "$step" | cut -c1-10) (checkout)"
+          fresh() {
+            gh api -H "Accept: application/vnd.github.raw" "repos/$GH_REPO/contents/scripts/tick_step.py?ref=main" > "$new" 2>/dev/null \
+              && [ -s "$new" ] \
+              && python3 -c 'import ast, sys; ast.parse(open(sys.argv[1]).read())' "$new" 2>/dev/null || return 1
+            if ! cmp -s "$new" "$step"; then
+              cp "$new" "$step"
+              echo "$(date -u +%H:%M) tick_step.py $(sha256sum "$step" | cut -c1-10) (fetched from main)"
             fi
-            since() { jq -r --arg n "$1" --arg t "$2" '[.[] | select(.workflowName == $n and .createdAt >= $t)] | length' <<<"$runs"; }
-            h=$((10#$(date -u +%H))); dow=$(date -u +%u); today=$(date -u +%FT00:00:00Z)
-            if [ "$dow" = 1 ] && [ "$h" -ge 6 ] && [ "$(since weekly "$today")" = 0 ]; then echo weekly.yml
-            elif [ "$(since daily "$(date -u -d '30 minutes ago' +%FT%TZ)")" = 0 ]; then echo daily.yml
-            elif [ $(( $(date +%s) / 300 % 2 )) = 0 ]; then echo publish.yml
-            else echo engage.yml; fi
           }
           fails=0; worst=0
           end=$(( $(date +%s) + 335*60 ))
           while [ "$(date +%s)" -lt "$end" ]; do
-            if ! next=$(pick); then
-              fails=$((fails + 1)); echo "$(date -u +%H:%M) could not read the run list ($fails in a row)"
-            elif [ -z "$next" ]; then
-              echo "$(date -u +%H:%M) a desk run is already queued"
-            elif gh workflow run "$next" --ref main >/dev/null 2>&1; then
-              fails=0; echo "$(date -u +%H:%M) $next"
-            else
-              fails=$((fails + 1)); echo "$(date -u +%H:%M) $next not started ($fails in a row)"
+            fresh || echo "$(date -u +%H:%M) could not fetch tick_step.py; using the copy already here"
+            rc=0; python3 "$step" || rc=$?
+            if [ "$rc" = 70 ] && ! cmp -s "$step" "$good"; then
+              echo "$(date -u +%H:%M) tick_step.py crashed; running the last version that worked"
+              rc=0; python3 "$good" || rc=$?
+            elif [ "$rc" != 70 ]; then
+              cp "$step" "$good"
             fi
-            # workflow_run from the publish runs stopped firing (2026-11-27, the site went 7 hours stale): start the site
-            # check every ten minutes as well; with auto=yes it builds only when its inputs changed
-            if [ $(( $(date +%s) / 300 % 2 )) = 1 ]; then
-              gh workflow run site.yml --ref main -f auto=yes >/dev/null 2>&1 || echo "$(date -u +%H:%M) site.yml not started"
-            fi
-            # once a night, in the first five-minute slot after 03:00 UTC: the browser checks on the site and the games
-            # (webcheck.yml, full), which no push exercises when nothing changed
-            if [ "$(date -u +%H)" = 03 ] && [ $(( $(date +%s) / 300 % 12 )) = 0 ]; then
-              gh workflow run webcheck.yml --ref main -f full=yes >/dev/null 2>&1 || echo "$(date -u +%H:%M) webcheck.yml not started"
-            fi
-            # once a week, Monday after 07:00 UTC: the golden-set eval (quality-eval.yml, 25 model calls on the 100-input set), checked in
-            # the first five-minute slot of each hour until one run exists today; its own concurrency group keeps it from
-            # replacing a waiting desk run
-            if [ "$(date -u +%u)" = 1 ] && [ "$((10#$(date -u +%H)))" -ge 7 ] && [ $(( $(date +%s) / 300 % 12 )) = 0 ]; then
-              seen=$(gh run list --workflow quality-eval.yml --limit 5 --json createdAt \
-                       --jq "[.[] | select(.createdAt >= \"$(date -u +%FT00:00:00Z)\")] | length" 2>/dev/null || echo 1)
-              if [ "$seen" = 0 ]; then
-                gh workflow run quality-eval.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) quality-eval.yml not started"
-              fi
-            fi
-            # once a week, Monday after 07:00 UTC: the dependency audit (audit.yml, one OSV query, no secrets)
-            if [ "$(date -u +%u)" = 1 ] && [ "$((10#$(date -u +%H)))" -ge 7 ] && [ $(( $(date +%s) / 300 % 12 )) = 1 ]; then
-              seen=$(gh run list --workflow audit.yml --limit 5 --json createdAt \
-                       --jq "[.[] | select(.createdAt >= \"$(date -u +%FT00:00:00Z)\")] | length" 2>/dev/null || echo 1)
-              if [ "$seen" = 0 ]; then
-                gh workflow run audit.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) audit.yml not started"
-              fi
-            fi
-            # once a week, Monday after 07:00 UTC: the token refresh (token-refresh.yml: Threads renewed into its secret,
-            # the Instagram token's end recorded)
-            if [ "$(date -u +%u)" = 1 ] && [ "$((10#$(date -u +%H)))" -ge 7 ] && [ $(( $(date +%s) / 300 % 12 )) = 2 ]; then
-              seen=$(gh run list --workflow token-refresh.yml --limit 5 --json createdAt \
-                       --jq "[.[] | select(.createdAt >= \"$(date -u +%FT00:00:00Z)\")] | length" 2>/dev/null || echo 1)
-              if [ "$seen" = 0 ]; then
-                gh workflow run token-refresh.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) token-refresh.yml not started"
-              fi
-            fi
-            # weekdays from 17:30 UTC: the daily email, whose workflow had only a cron (GitHub almost never fires them here),
-            # checked every five minutes until one run exists since 17:25 today. It waits in its own concurrency group:
-            # in the desk group the next desk run this loop starts would replace it while it is pending.
-            # From 18:30 a second run (until 20:00) reads Buttondown's status for the email back into state/newsletter.json
-            # (the send step polls four minutes; this one settles an email still queued then). It never sends twice.
-            if [ "$(date -u +%u)" -le 5 ] && [ "$(date -u +%H%M)" -ge 1730 ]; then
-              seen=$(gh run list --workflow newsletter.yml --limit 5 --json createdAt \
-                       --jq "[.[] | select(.createdAt >= \"$(date -u +%FT17:25:00Z)\")] | length" 2>/dev/null || echo 1)
-              again=1
-              if [ "$(date -u +%H%M)" -ge 1830 ] && [ "$(date -u +%H%M)" -le 2000 ]; then
-                again=$(gh run list --workflow newsletter.yml --limit 5 --json createdAt \
-                         --jq "[.[] | select(.createdAt >= \"$(date -u +%FT18:25:00Z)\")] | length" 2>/dev/null || echo 1)
-              fi
-              if [ "$seen" = 0 ] || [ "$again" = 0 ]; then
-                gh workflow run newsletter.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) the newsletter not started"
-              fi
-            fi
-            # 07:00-21:00 UTC, every two hours: the fixer (fixer.yml). Its own cron hardly ever fires here; it exits at
-            # once without calling a model when nothing is wrong
-            if [ "$(date -u +%H)" -ge 7 ] && [ "$(date -u +%H)" -le 21 ]; then
-              seen=$(gh run list --workflow fixer.yml --limit 5 --json createdAt \
-                       --jq "[.[] | select(.createdAt >= \"$(date -u -d '-2 hours' +%FT%H:%M:%SZ)\")] | length" 2>/dev/null || echo 1)
-              if [ "$seen" = 0 ]; then
-                gh workflow run fixer.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) fixer.yml not started"
-              fi
-            fi
+            case "$rc" in
+              0) fails=0 ;;
+              10) ;;   # a desk run was already waiting: nothing to count
+              *) fails=$((fails + 1)); echo "$(date -u +%H:%M) pass failed with code $rc ($fails in a row)" ;;
+            esac
             # A GitHub outage fails every dispatch; quitting early only turned each outage into a red run (an e-mail)
             # every 100 minutes. The loop rides it out, and the run turns red once, at the end, if it never recovered.
             [ "$fails" -gt "$worst" ] && worst=$fails

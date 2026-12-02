@@ -1,8 +1,8 @@
 name: weekly
 # Monday: read last month's numbers from every platform into category weights and learned timing, extend the token, warn before it expires.
 on:
-  schedule:
-    - cron: "1 6 * * 1"
+  # No cron: scripts/tick_step.py starts this once per period (a cron that fires hours late would be a second run: weekly ran 8 times on
+  # 30 Nov 2026, one of them from its own cron at 18:20). It used to be `cron: "1 6 * * 1"`.
   workflow_dispatch:
 permissions: {}  # none by default; each job states what it needs
 concurrency:
@@ -16,7 +16,7 @@ jobs:
       actions: read   # the health report reads the run list
     if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 10   # the desk group is held for the whole run; it takes 3 to 4 minutes
     steps:
       # main as it is when the job starts, not the commit the run was queued on: a run that waited behind another
       # read the state from before that run's sends and posted the evening digest a second time (2026-11-27)
