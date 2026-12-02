@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-02-1552-1",
+ "batch": "2026-12-02-1552",
+ "n": 1,
+ "created": "2026-12-02T15:52:20+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 24% of the canvas deep"
+ ],
+ "gate_version": 3,
+ "audit_version": 5,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "MLB lockout begins after owners and players' union miss a labor deal\n\nMajor League Baseball · Sport\n\nOwners and the players' union failed to agree on a collective bargaining agreement, and the start of the 2027 season is in doubt.\n\nReported by CBS Sports; BBC Sport.\n\nSend this on if you follow Major League Baseball.\n\n#dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/mlb/news/mlb-lockout-begins-iowa-replaces-alabama-in-cfp-bracket-nfl-qb-injuries-pile-up/"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/mlb/news/mlb-lockout-begins-iowa-replaces-alabama-in-cfp-bracket-nfl-qb-injuries-pile-up/"
+ ],
+ "headlines": [
+  "MLB lockout begins after owners and players' union miss a labor deal"
+ ],
+ "cover": "MLB lockout begins after no labor deal",
+ "share_for": "if you follow Major League Baseball",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.384,
+ "figure": "",
+ "company": "Major League Baseball",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Owners and the players' union failed to agree on a collective bargaining agreement, and the start of the 2027 season is in doubt.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "3d4cdfa40210",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-02T07:26:22+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-02T13:58:24+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/mlb/news/mlb-lockout-begins-iowa-replaces-alabama-in-cfp-bracket-nfl-qb-injuries-pile-up/",
+  "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 24% of the canvas deep"
+ ],
+ "reaudits": 3
+}

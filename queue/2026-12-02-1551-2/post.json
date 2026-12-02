@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-02-1551-2",
+ "batch": "2026-12-02-1551",
+ "n": 2,
+ "created": "2026-12-02T15:51:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 5,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK AI minister says Britons should consider two bank accounts\n\nAI minister Kanishka Narayan says a second account protects people if cyber-attacks or AI-related disruption hit their bank. Kanishka Narayan, the AI minister, gave the advice to the BBC as a precaution.\n\nReported by The Guardian; BBC.\n\nSend this to a colleague who follows policy.\n\n#narayan #banking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+ ],
+ "headlines": [
+  "UK AI minister says Britons should consider two bank accounts"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.119,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kanishka Narayan",
+ "person_role": "British Labour MP, UK AI minister",
+ "image_query": "cash machine",
+ "orgs": [
+  "BBC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "AI minister Kanishka Narayan says a second account protects people if cyber-attacks or AI-related disruption hit their bank.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kanishka Narayan, the AI minister, gave the advice to the BBC as a precaution.",
+ "supported": "792fb7b8bca1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-02T14:48:03+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-02T15:27:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+  "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T15:51:28+00:00",
+ "story": ""
+}

@@ -899,6 +899,18 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T15:50:13+00:00",
+   "checked": 10,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T15:52:11+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2011,6 +2023,15 @@
    "text": "SMBC Nikko's CEO targets 100 billion yen revenue from Jefferies venture",
    "why": "Dek and report are empty; neither states the claim",
    "at": "2026-12-02T15:15:36+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years",
+   "headline": "Brazil's GDP falls 0.4% on the quarter, first drop since 2021",
+   "claim": "C",
+   "text": "Brazil's GDP falls 0.4% on the quarter",
+   "why": "drops 'first since 2021' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T15:50:13+00:00"
   }
  ]
 }
