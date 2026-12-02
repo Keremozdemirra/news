@@ -1,11 +1,17 @@
 name: delete
-# Run by hand: deletes the named posts or stories from Instagram and marks them deleted, so the pages drop them.
+# Run by hand: takes the named posts down from Instagram. Stories are deleted through the API. Meta refuses DELETE on feed
+# posts, so for those the run fails on purpose: the record is marked and the error annotation carries the permalink and the
+# step (delete it in the app). Run it again with confirmed on once it is deleted: it checks the permalink and marks the record.
 on:
   workflow_dispatch:
     inputs:
       ids:
         description: "queue ids, space separated"
         required: true
+      confirmed:
+        description: "the feed posts are already deleted in the app: check and mark them"
+        type: boolean
+        default: false
 permissions: {}  # none by default; each job states what it needs
 concurrency:
   group: desk
@@ -27,7 +33,8 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IDS: ${{ inputs.ids }}
-        run: python3 -m aidaily delete $IDS
+        run: |
+          if [ "${{ inputs.confirmed }}" = "true" ]; then python3 -m aidaily delete --confirmed $IDS; else python3 -m aidaily delete $IDS; fi
       - name: Commit
         if: always()
         run: |

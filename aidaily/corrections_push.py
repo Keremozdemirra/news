@@ -5,6 +5,7 @@ corrections.json is the record; this puts one fixed line where the readers of th
 
   Bluesky    a reply under the original post
   Threads    a reply under the original post (the same reply call the desk's first-comment line uses)
+  Facebook   a comment from the Page under the Page post (the Page token, Facebook.comment)
   Telegram   a reply message under the channel message (the caption is no longer edited: that put free text in it)
   Instagram  the Graph API cannot edit a published caption (a media object accepts comment_enabled only), so the line
              goes as a comment from the account under the post, the one place the API allows
@@ -28,7 +29,10 @@ from datetime import datetime, timezone
 from . import desk
 from . import platforms as P
 
-CHANNELS = ("bluesky", "threads", "telegram", "instagram")
+# Every key a post can carry in post["platforms"] (platforms.NAMES) needs its channel here, or its correction never reaches
+# the readers of that copy: Facebook was missing, and the Spain turnout post (2026-11-29-1741-1) kept its wrong headline
+# there after the 30 Nov correction. tests/test_corrections_push.py fails when a platform has no channel.
+CHANNELS = ("bluesky", "threads", "facebook", "telegram", "instagram")
 MAX_TRIES = 5
 STATE = "corrections-push.json"
 
@@ -50,6 +54,7 @@ def drafts_text(post, c):
     plat = post.get("platforms") or {}
     on = {"bluesky": (plat.get("bluesky") or {}).get("id", "").startswith("at://"),
           "threads": bool((plat.get("threads") or {}).get("id")),
+          "facebook": bool((plat.get("facebook") or {}).get("id")),
           "telegram": bool((plat.get("telegram") or {}).get("id")),
           "instagram": bool(post.get("media_id") and post.get("status") == "published" and post.get("kind") != "story")}
     return {ch: reply_text(post) for ch in CHANNELS if on[ch]}
@@ -184,6 +189,13 @@ def _threads(client, post, text):
     return client.reply(slot["id"], text)
 
 
+def _facebook(client, post, text):
+    slot = (post.get("platforms") or {}).get("facebook") or {}
+    if not slot.get("id") or slot.get("removed"):
+        return None
+    return client.comment(str(slot["id"]), text)
+
+
 def _telegram(client, post, text):
     slot = (post.get("platforms") or {}).get("telegram") or {}
     if not slot.get("id") or slot.get("removed"):
@@ -201,7 +213,7 @@ def _instagram(client, post, text):
     return {"id": client.call("POST", f"{media}/comments", {"message": text})["id"]}
 
 
-SEND = {"bluesky": _bluesky, "threads": _threads, "telegram": _telegram, "instagram": _instagram}
+SEND = {"bluesky": _bluesky, "threads": _threads, "facebook": _facebook, "telegram": _telegram, "instagram": _instagram}
 
 
 def run(now=None, factories=None, state_path=None, corrections_path=None):

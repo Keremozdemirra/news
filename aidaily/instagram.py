@@ -225,8 +225,12 @@ class Client:
         return self.call("POST", f"{self.user_id}/messages",
                          {"recipient": json.dumps({"comment_id": comment_id}), "message": json.dumps({"text": text})})
 
-    def delete(self, media_id):
-        """Remove a post or story from the account. Meta answers {"success": true} when it is gone."""
+    def delete(self, media_id, story):
+        """Remove a story from the account. Meta answers {"success": true} when it is gone. Feed media (posts, carousels,
+        reels) is refused here without a request: Meta answers "Unsupported delete request" (HTTP 400, run 46839456984,
+        2026-12-02), so the desk's takedown for those is withdraw.instagram_takedown, which hands the step to the owner."""
+        if not story:
+            raise IGError("Meta does not allow deleting feed media through the API; delete it in the app")
         return self.call("DELETE", media_id).get("success", False)
 
     def own_username(self):

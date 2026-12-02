@@ -4917,6 +4917,10 @@ def publish(client=None, dry=False):
         except Exception as e:  # noqa: BLE001
             print(f"cross-post retries crashed: {str(e)[:200]}")
         try:
+            platforms_.complete_threads_replies()
+        except Exception as e:  # noqa: BLE001  a late Sources reply never stops the digest
+            print(f"threads replies crashed: {str(e)[:200]}")
+        try:
             evening_digest()
         except Exception as e:  # noqa: BLE001
             print(f"evening digest crashed: {str(e)[:200]}")
