@@ -207,7 +207,11 @@ def face_box(photo_uri, box_w, box_h, top=0, about=None, pos=None):
     return (cx - r, cy - r * 1.3, cx + r, cy + r * 1.3)
 
 
-FACE_FILLS = 0.6  # a head wider than this share of the frame is cropped to eyes and nose: no card shows a stranger's mouth and chin
+# The detector is a skin mask: a head with ears and neck reads 0.7 to 0.8 of the frame on portraits that show the whole face
+# (Jensen Huang's, viewed on the cards, 2 Dec 2026), so the finding's 60% would refuse most of them. At 0.9 the head fills the
+# frame edge to edge: the case is a torso with the head cut off (2026-12-02-0159-1, a leader's photo whose crop band landed on a
+# jacket and a microphone) or a face cut to eyes and nose.
+FACE_FILLS = 0.9
 
 
 def face_share(photo_uri, box_w, box_h, about=None, pos=None):
@@ -216,7 +220,7 @@ def face_share(photo_uri, box_w, box_h, about=None, pos=None):
     path = unquote(urlparse(photo_uri).path) if photo_uri.startswith("file:") else ""
     if not path or not Path(path).exists():
         return 0.0
-    found, dims = focus.detect_face(path), focus.jpeg_size(path)
+    found, dims = focus.detect_face(path, widest=1.0), focus.jpeg_size(path)  # 1.0: a head that fills the photo is the case
     if not found or not dims:
         return 0.0
     scale = max(box_w / dims[0], box_h / dims[1])

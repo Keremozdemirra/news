@@ -358,6 +358,17 @@ class LeaderAndNamesakeRegression(unittest.TestCase):
         self.assertFalse(s("", "anything"))
 
 
+class SceneNeedsAreNotLoose(unittest.TestCase):
+    def test_a_radio_tower_is_not_the_picture_for_government_networks(self):
+        """2026-12-01-0353-1: 'Katrin Radio Tower.jpg' on 'Canada says AI tools appear involved in intrusion into government networks'."""
+        from aidaily import scenes
+        data = scenes.load()
+        items = [i for r in data["rules"] + data["sport"] for i in r["files"]] + [i for t in data["topics"].values() for i in t]
+        tower = next(i for i in items if i["file"] == "Katrin Radio Tower.jpg")
+        self.assertFalse(scenes.fits(tower, "Canada says AI tools appear involved in intrusion into government networks"))
+        self.assertTrue(scenes.fits(tower, "Verizon expands its 5G mobile networks in rural areas"))
+
+
 class BadgeIsTheCompany(unittest.TestCase):
     def test_the_rival_in_the_headline_gets_no_badge(self):
         """2026-11-30-0843-2: 'Amazon announces AI word processor and spreadsheet apps to rival Microsoft': Microsoft's badge on the cover."""
@@ -413,11 +424,13 @@ class TypeNeverCoversAFace(unittest.TestCase):
             self.assertEqual(gate.photo_text_problems(credit, self.story("portrait-clear.jpg"), "photo"), [])
 
     def test_a_head_that_fills_the_frame_is_refused(self):
-        with mock.patch.object(gate, "face_box", return_value=None), mock.patch.object(gate, "face_share", return_value=0.72):
+        with mock.patch.object(gate, "face_box", return_value=None), mock.patch.object(gate, "face_share", return_value=0.95):
             got = gate.photo_text_problems({"text": []}, self.story("portrait-clear.jpg", "person"), "photo")
             self.assertTrue(any("fills the frame" in p for p in got), got)
-        with mock.patch.object(gate, "face_share", return_value=0.45):
-            self.assertEqual(gate.photo_text_problems({"text": []}, self.story("portrait-clear.jpg", "person"), "photo"), [])
+        # a whole face with ears and neck reads 0.7 to 0.8 on this detector (Jensen Huang's portraits): not refused
+        for share in (0.45, 0.8):
+            with mock.patch.object(gate, "face_share", return_value=share):
+                self.assertEqual(gate.photo_text_problems({"text": []}, self.story("portrait-clear.jpg", "person"), "photo"), [])
 
     def test_the_face_box_uses_the_position_the_card_drew(self):
         a = gate._where("file:///x.jpg", 1080, 770, None, "center")
