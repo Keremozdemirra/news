@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T09:16:41+00:00",
-   "url": "https://www.channelnewsasia.com/asia/thailand-clean-air-bill-polluters-6592381",
-   "facts": 0
-  },
-  {
    "at": "2026-11-30T10:26:34+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear",
    "facts": 2
@@ -1015,6 +1010,56 @@
      "period": "2026-09-16"
     }
    ]
+  },
+  {
+   "at": "2026-12-02T09:31:40+00:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "urls": [
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-02T09:31:40+00:00",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-rupiah-record-low-energy-costs-6598836",
+   "urls": [
+    "https://www.channelnewsasia.com/asia/indonesia-rupiah-record-low-energy-costs-6598836",
+    "https://www.straitstimes.com/business/indonesias-rupiah-hits-record-low-as-energy-costs-spike"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-01 3.75; DFEDTARU 2026-12-01 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-01"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-02T09:31:40+00:00",
+   "url": "https://www.channelnewsasia.com/business/gaia-telescope-data-offers-most-extensive-survey-yet-milky-way-6598961",
+   "urls": [
+    "https://www.channelnewsasia.com/business/gaia-telescope-data-offers-most-extensive-survey-yet-milky-way-6598961",
+    "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

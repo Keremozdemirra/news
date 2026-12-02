@@ -779,6 +779,12 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T09:36:27+00:00",
+   "checked": 12,
+   "held": 9,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1491,6 +1497,95 @@
    "text": "YouTrip receives approval to operate in Malaysia",
    "why": "Dek states early access, not the approval claimed.",
    "at": "2026-12-02T09:00:07+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+   "headline": "Pentagon says China tested a new space weapon in orbit",
+   "claim": "H",
+   "text": "Pentagon says China tested a new space weapon in orbit",
+   "why": "Dek and report never state China conducted the test.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/indonesia-rupiah-record-low-energy-costs-6598836",
+   "headline": "Indonesia's rupiah hits record low of 18,414 per dollar",
+   "claim": "H",
+   "text": "Indonesia's rupiah hits record low of 18,414 per dollar",
+   "why": "Dek and report never mention the rupiah's record low.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/malaysia-military-officers-suspected-smuggling-tonnes-drugs-6598921",
+   "headline": "Malaysia arrests at least 22 suspects in military drug smuggling case",
+   "claim": "H",
+   "text": "Malaysia arrests at least 22 suspects in military drug smuggling case",
+   "why": "Neither dek nor report states the 22-suspect figure.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612020101.html",
+   "headline": "Ghana crops authority says there is no outright ban on raw cashew exports",
+   "claim": "C",
+   "text": "Ghana says no outright ban on raw cashew exports",
+   "why": "Attributes assurance to Ghana, not the Tree Crops Development Authority.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612020101.html",
+   "headline": "Ghana crops authority says there is no outright ban on raw cashew exports",
+   "claim": "H",
+   "text": "Ghana crops authority says there is no outright ban on raw cashew exports",
+   "why": "Neither dek nor report states the no-ban assurance.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/totalenergies-to-acquire-assets-of-insolvent-german-solar-firm",
+   "headline": "TotalEnergies agrees to buy assets of insolvent German solar developer Enerparc",
+   "claim": "H",
+   "text": "TotalEnergies agrees to buy assets of insolvent German solar developer Enerparc",
+   "why": "Neither dek nor report says TotalEnergies agreed to buy.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/totalenergies-to-acquire-assets-of-insolvent-german-solar-firm",
+   "headline": "TotalEnergies agrees to buy assets of insolvent German solar developer Enerparc",
+   "claim": "S1",
+   "text": "TotalEnergies SE is further expanding in Germany, Europe's biggest power market.",
+   "why": "Source says Europe's biggest power market, never names Germany.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/swiss-regulator-warns-rising-cyberattack-risk-financial-sector-6598896",
+   "headline": "Swiss regulator says cyberattack risk is rising for financial sector",
+   "claim": "H",
+   "text": "Swiss regulator says cyberattack risk is rising for financial sector",
+   "why": "Dek and report never say the risk is rising.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+   "headline": "Bank of Japan reports its holdings of Japanese government bonds",
+   "claim": "H",
+   "text": "Bank of Japan reports its holdings of Japanese government bonds",
+   "why": "Dek and report are empty; nothing states the claim.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/youtrip-receives-approval-to-operate-in-malaysia-rolls-out-early-access",
+   "headline": "YouTrip gets Malaysia approval and opens early access",
+   "claim": "H",
+   "text": "YouTrip gets Malaysia approval and opens early access",
+   "why": "Dek covers the platform only; approval and early access unstated.",
+   "at": "2026-12-02T09:36:27+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-02/perfection-fresh-price-fixing-cartel-aldi-vegetables/107364684",
+   "headline": "ACCC asks Australia's Federal Court to fine Perfection Fresh $12 million",
+   "claim": "H",
+   "text": "ACCC asks Australia's Federal Court to fine Perfection Fresh $12 million",
+   "why": "Dek and report never say ACCC seeks the fine.",
+   "at": "2026-12-02T09:36:27+00:00"
   }
  ]
 }

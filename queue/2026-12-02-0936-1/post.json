@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-02-0936-1",
+ "batch": "2026-12-02-0936",
+ "n": 1,
+ "created": "2026-12-02T09:36:51+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 18% of the canvas deep"
+ ],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea plans 103.6 trillion won ($78.1 billion) rail expansion by 2035\n\nThe government and ruling Democratic Party agreed Wednesday on the fifth nationwide railway plan, for 2026-35, to promote balanced regional development. Rep. Bok Ki-wang told a press briefing that the government presented the plan at a policy consultation meeting with Democratic Party lawmakers at the National Assembly.\n\nReported by The Korea Herald.\n\nSend this to a colleague who follows policy.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10956263"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10956263"
+ ],
+ "headlines": [
+  "South Korea plans 103.6 trillion won ($78.1 billion) rail expansion by 2035"
+ ],
+ "cover": "South Korea plans 103.6 trillion won rail expansion",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.5,
+ "figure": "103.6 trillion won",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Korea Train Express",
+ "orgs": [
+  "Democratic Party",
+  "National Assembly"
+ ],
+ "venue": "National Assembly of South Korea",
+ "logo_names": [],
+ "dek": "The government and ruling Democratic Party agreed Wednesday on the fifth nationwide railway plan, for 2026-35, to promote balanced regional development.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The 103.6 trillion won plan aims to ease the burden on commuters living outside the capital area. Rep. Bok Ki-wang told a press briefing that the government presented the plan at a policy consultation meeting with Democratic Party lawmakers at the National Assembly.",
+ "supported": "a3c36f55c641",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-02T09:56:34+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "103.6 trillion",
+    "quote": "… Democratic Party agreed Wednesday to invest 103.6 trillion won ($78.1 billion) to …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10956263",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 38,
+    "s": "$78.1 billion",
+    "quote": "… $78.1 billion …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10956263",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 4,
+    "s": "103.6 trillion",
+    "quote": "… Democratic Party agreed Wednesday to invest 103.6 trillion won ($78.1 billion) to …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10956263",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10956263"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 18% of the canvas deep"
+ ]
+}
