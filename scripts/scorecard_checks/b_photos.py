@@ -302,8 +302,9 @@ def check_3a(ctx):
     elif not posts:
         return False, "no post published in the last 7 days to measure"
     ok = not bad and seen > 0
+    named = lambda xs, n: f" ({_ids(xs, n)})" if xs else ""  # noqa: E731
     return ok, (f"{seen} live images of {len(posts)} posts published in 7 days scanned ({missing} not on origin/media), {len(bad)} with ink "
-                f"within 72 px of an edge: {_ids(bad, 5)}{code or '; a render of today\'s layouts needs --live (tests/test_margins.py does it in CI)'}")
+                f"within 72 px of an edge{named(bad, 5)}{code or '; a render of today\'s layouts needs --live (tests/test_margins.py does it in CI)'}")
 
 
 _ROW = re.compile(r"^(?P<name>[^:]+): (?P<value>[^,(]+?)(?: \((?P<date>\d{1,2} [A-Z][a-z]{2})\))?, (?P<move>.+)$")
@@ -366,8 +367,9 @@ def check_3d(ctx):
                 repeats.append(f"{p['id']} repeats {q['id']} ({markets.SERIES[k][0]}, last point {point[0]})")
     ok = not stale and not unlabelled and not repeats and bool(window)
     note = "" if window else "; no data post in the last 7 days to measure (the weekday carousel is the evidence)"
-    return ok, (f"{len(window)} data posts in 7 days, {rows} close rows: {len(stale)} older than the close allows {_ids(stale, 4)}, "
-                f"{len(unlabelled)} without a date {_ids(unlabelled, 3)}; {len(repeats)} chart repeats {_ids(repeats, 3)}{note}; "
+    named = lambda xs, n: f" ({_ids(xs, n)})" if xs else ""  # noqa: E731
+    return ok, (f"{len(window)} data posts in 7 days, {rows} close rows: {len(stale)} older than the close allows{named(stale, 4)}, "
+                f"{len(unlabelled)} without a date{named(unlabelled, 3)}; {len(repeats)} chart repeats{named(repeats, 3)}{note}; "
                 f"the guard itself (desk._chart_pick, CLOSE_MAX_DAYS={desk.CLOSE_MAX_DAYS}) is covered by tests/test_chart_repeat.py")
 
 

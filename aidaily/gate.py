@@ -196,7 +196,7 @@ def edge_ink(png, fmt="feed", bleed=None, margin=EDGE, tol=40, least=6):
                     run.append(y)
                     continue
                 if len(run) >= least_rows:
-                    photo.update(range(run[0], min(h, run[-1] + 7)))  # the last rows of a fade are nearly ground on one side
+                    photo.update(range(max(0, run[0] - 24), min(h, run[-1] + 13)))  # the scrim over the photo's top and its fade at the foot are nearly ground
                 run = []
         for name, (where, marks) in marks_of.items():
             marks_of[name] = (where, [bytes(len(m)) if y in photo else m for (y, a, b), m in zip(where, marks)])
