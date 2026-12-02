@@ -231,10 +231,14 @@ class Social(Tmp):
             self.assertEqual(self.run_social(), 3)
         self.assertEqual(sorted(self.sent), [("bluesky", "biz"), ("telegram", "biz"), ("threads", "tech")])
 
-    def test_a_typographic_cover_reaches_social(self):
-        """Owner, 2026-12-01: a missing photo changes the layout, never the publish decision (it replaced Kerem's 2026-11-30 rule)."""
-        self.web("typ", 13, layout="type")
-        self.assertEqual(self.run_social(), 3)
+    def test_a_typographic_cover_stays_on_the_site(self):
+        """Owner, 2 Dec 2026: no post without a visual, on any channel (he removed the type cards from his grid that day).
+        A cover that shows no picture keeps its page and reaches no social feed (desk.social_allowed, card_photo_less).
+        From 1 Dec to 2 Dec the rule was the opposite: a missing photo changed the layout, never the publish decision."""
+        p = self.web("typ", 13, layout="type")
+        self.assertEqual(self.run_social(), 0)
+        self.assertEqual(self.sent, [])
+        self.assertNotIn("platforms", json.loads(p.read_text()))
 
     def test_below_social_min_score_stays_on_the_site_only(self):
         p = self.web("a", desk.CONFIG["social_min_score"] - 0.1)

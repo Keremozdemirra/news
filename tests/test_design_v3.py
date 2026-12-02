@@ -372,7 +372,7 @@ class Contract(unittest.TestCase):
             self.assertFalse(hasattr(FL, name), f"feedlayouts.{name}")
         for name in self.REMOVED_GATE:
             self.assertFalse(hasattr(gate, name), f"gate.{name}")
-        self.assertEqual((T.RENDER_VERSION, gate.GATE_VERSION), (3, 4))
+        self.assertEqual((T.RENDER_VERSION, gate.GATE_VERSION), (desk.V3_RENDER, 4))   # render 3 is main's neutral-accent stopgap
         self.assertFalse(T.hook_shown({"headline": "x", "dek": "y"}))
 
     def test_the_caption_points_to_the_article_and_the_cover_does_not_count_newsrooms(self):
