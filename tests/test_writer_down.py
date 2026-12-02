@@ -64,3 +64,11 @@ class FillRedraw(unittest.TestCase):
             got = json.loads(path.read_text())
             self.assertEqual((got["status"], got["tier"]), ("web", "web"))
             self.assertNotIn("slot_fill", got)
+
+
+class FilledNotStale(unittest.TestCase):
+    def test_a_filled_post_with_a_site_time_is_still_redrawn(self):
+        from aidaily import restyle
+        p = {"status": "queued", "slot_fill": True, "published": "2026-12-02T13:13:16+00:00", "render_version": 2}
+        self.assertEqual(restyle.stale(p), "")
+        self.assertEqual(restyle.stale({**p, "slot_fill": None}), "already sent or being sent")

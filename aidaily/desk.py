@@ -5855,6 +5855,9 @@ def _publish(client, dry):
             continue
         if check_video(post):
             _save(path, post)
+        if post.get("slot_fill") and int(post.get("render_version") or 0) < R.T.RENDER_VERSION:
+            print(f"{post['id']}: not sent: taken from the site and not yet redrawn in the current covers")
+            continue
         photometa.refresh_truth(post, MEDIA / post["id"])  # Commons again, at the moment of publishing
         from . import captionlint
         mended, fixes = captionlint.repair(post)

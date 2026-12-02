@@ -26,7 +26,8 @@ def stale(post):
         return "not queued"
     if post.get("kind") in SKIP_KINDS:
         return f"a {post.get('kind')} post is built whole"
-    if post.get("media_id") or post.get("permalink") or post.get("published") or post.get("attempted"):
+    # a post the slot fill took from the site carries the site's `published` time: that is not a send
+    if post.get("media_id") or post.get("permalink") or (post.get("published") and not post.get("slot_fill")) or post.get("attempted"):
         return "already sent or being sent"  # `attempted` is written to disk before the Instagram call: mid-publish
     if int(post.get("render_version") or 1) >= T.RENDER_VERSION:
         return "current"
