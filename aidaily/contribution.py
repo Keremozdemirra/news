@@ -88,6 +88,45 @@ def filer_named(row, post):
     return name.lower() == (post.get("company") or "").strip().lower() or bool(re.search(rf"(?<!\w){re.escape(name)}(?!\w)", seen))
 
 
+# A quarterly figure is "the latest" for about a quarter after the period it covers: by 105 days after it ended nearly every
+# company has reported the next one. Nvidia's quarter ended Jul 26 sat under three posts of 1 Dec 2026 (128 days later) after its
+# newer quarter had been reported (audit 2026-12-02). enrich.FRESH_DAYS["sec"] (460) is the window for finding a figure at all;
+# this is the window for calling it current.
+FILING_MAX_DAYS = 105
+_PERIOD_ENDED = re.compile(r"\b(?:quarter|year|period|months) ended ([A-Z][a-z]{2,8}\.? \d{1,2}, \d{4})")
+
+
+def filing_period(row):
+    """The last day of the period a filing row covers, as a date, or None: the row's own period, else the date in its text
+    ("for the quarter ended Jul 26, 2026"), else the period its SEC evidence line ends on."""
+    from . import enrich
+    per = (row.get("period") or "")[:10]
+    if not per:
+        m = _PERIOD_ENDED.search(row.get("text") or "")
+        if m:
+            for fmt in ("%b %d, %Y", "%B %d, %Y", "%b. %d, %Y"):
+                try:
+                    return datetime.strptime(m.group(1), fmt).date()
+                except ValueError:
+                    pass
+        m = enrich.SEC_END.search(row.get("evidence") or "")
+        per = m.group(1) if m else ""
+    try:
+        return date.fromisoformat(per) if per else None
+    except ValueError:
+        return None
+
+
+def filing_stale(row, ref=None):
+    """True for a filing row whose period ended more than FILING_MAX_DAYS before `ref` (the post's day; default now), or whose
+    period cannot be read: a figure of unknown date is not "the latest"."""
+    per = filing_period(row)
+    if per is None:
+        return True
+    day = (ref or datetime.now(timezone.utc)).date()
+    return (day - per).days > FILING_MAX_DAYS
+
+
 def primary(post):
     """The first enrich context row that names and links its primary source, passes enrich.audit and is about the
     story's own subject. A market wrap ("Nasdaq edges higher") is about the index, not the exchange operator's 10-Q."""
@@ -99,6 +138,8 @@ def primary(post):
         if not isinstance(r, dict) or not (r.get("text") or "").strip():
             continue
         if enrich.audit([r], ref) or not filer_named(r, post) or (wrap and r.get("kind") == "filing"):
+            continue
+        if r.get("kind") == "filing" and filing_stale(r, ref):
             continue
         return {"type": "primary", "label": LABELS.get(r.get("kind"), "From the source"), "text": r["text"].strip(),
                 "source": r.get("label", ""), "url": r.get("url", "")}
@@ -215,6 +256,26 @@ def _ordinal(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
+def _names_in(name, text):
+    """The subject's name stands in the text: the whole name, or for a person's full name its last word."""
+    last = name.split()[-1] if " " in name else name
+    return any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", text or "", re.I) for n in {name, last} if len(n) >= 3)
+
+
+def report_count(name, when, earlier, exclude=""):
+    """How many reports BoardRead's public record holds on `name` in the seven days before `when`: every public post that
+    carries the name as its company or person or in its headline, counted from the records and never from the thread alone.
+    "3rd report on Nvidia in seven days" was printed over 13 Nvidia headlines (2026-12-01-2058-1)."""
+    n = 0
+    for q in earlier:
+        qt = _when(q)
+        if q.get("id") == exclude or not qt or not public(q) or not timedelta(0) < when - qt <= timedelta(days=WEEK):
+            continue
+        if name in _subjects(q) or _names_in(name, f"{_head(q)}"):
+            n += 1
+    return n
+
+
 def archive(post, earlier):
     """BoardRead's latest earlier report in the same thread, and how many the week holds."""
     from . import desk
@@ -232,6 +293,9 @@ def archive(post, earlier):
         shared = names & _subjects(q)
         if not shared or len(mine & _thread_stems(q, names | _subjects(q))) < ARCHIVE_SHARED:
             continue
+        # the earlier headline or dek says the name: a company field alone is a tag the writer may have set for another reason
+        if not any(_names_in(n, f"{_head(q)} {q.get('dek') or ''}") for n in shared):
+            continue
         # same_story reads "headline"; a post keeps its headlines in a list
         if desk.same_story({**post, "headline": _head(post)}, {**q, "headline": _head(q)}):
             continue
@@ -240,10 +304,29 @@ def archive(post, earlier):
         return None
     hits.sort(key=lambda x: x[0])
     qt, q, name = hits[-1]
-    week = [h for h in hits if when - h[0] <= timedelta(days=WEEK)]
-    lead = f"BoardRead's {_ordinal(len(week) + 1)} report on {name} in seven days. " if len(week) >= 2 else ""
+    count = report_count(name, when, earlier, exclude=post.get("id", ""))
+    lead = f"BoardRead's {_ordinal(count + 1)} report on {name} in seven days. " if count >= 2 else ""
     return {"type": "archive", "label": LABELS["archive"], "source": "BoardRead", "url": desk.story_url(q["id"]),
             "ref": q["id"], "text": f"{lead}On {_day(qt)}: {_sentence(_head(q))}"}
+
+
+_LEAD = re.compile(r"^BoardRead's (\d+)(?:st|nd|rd|th) report on (.+?) in seven days\. ")
+
+
+def archive_line(c, post):
+    """The stored "Earlier on BoardRead" text as it may be printed now, or "" when it may not: the report it points to is no
+    longer public, and a count in its lead is the count of the records today ("3rd report on Nvidia" over 13 headlines)."""
+    text = c.get("text", "")
+    when, earlier = _when(post), archive_posts()
+    ref = next((q for q in earlier if q.get("id") == c.get("ref")), None)
+    if c.get("ref") and ref is not None and not public(ref):
+        return ""
+    m = _LEAD.match(text)
+    if m and when:
+        count = report_count(m.group(2), when, earlier, exclude=post.get("id", ""))
+        rest = text[m.end():]
+        text = f"BoardRead's {_ordinal(count + 1)} report on {m.group(2)} in seven days. {rest}" if count >= 2 else rest
+    return text
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -328,7 +411,14 @@ def line(post, with_source=True):
     # a filing figure stored before filer_named asked what the story is about (a hearing under quarterly revenue): not printed
     if c.get("label") == LABELS["filing"] and _head(post) and not FILING_STORY.search(f"{_head(post)} {post.get('dek') or ''}"):
         return ""
+    # a figure of an old period: not printed (the Jul-26 Nvidia quarter on 1 Dec, filing_stale)
+    if c.get("label") == LABELS["filing"] and _when(post) and filing_stale({"text": c["text"], "period": c.get("period", "")}, _when(post)):
+        return ""
     text = c["text"].strip()
+    if c.get("type") == "archive":
+        text = archive_line(c, post).strip()
+        if not text:
+            return ""
     src = c.get("source") or ""
     if with_source and c["type"] in ("primary", "data") and src and src.split(" (")[0].lower() not in text.lower():
         text = f"{_sentence(text)} Source: {_sentence(src)}"

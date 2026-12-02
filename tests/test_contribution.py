@@ -6,13 +6,19 @@ from unittest import mock
 from aidaily import contribution as K, desk, platforms, postcheck
 from aidaily import templates as T
 
-FILING = {"text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, "
+# a fixture, not Nvidia's print: a quarter that ended 37 days before the 1 Dec 2026 posts that use it, so it is still current
+# (the real Jul 26 quarter is STALE_FILING below)
+FILING = {"text": "Nvidia reported revenue of $96.22 billion for the quarter ended Oct 25, 2026, in its 10-Q filed Nov 20, 2026, "
                   "against $46.74 billion a year earlier.",
           "label": "U.S. Securities and Exchange Commission (EDGAR)",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-          "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; "
+          "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-11-20: 2026-07-27 to 2026-10-25 val 96221000000; "
                       "year earlier 2025-04-28 to 2025-07-27 val 46743000000",
           "kind": "filing"}
+STALE_FILING = dict(FILING, text="Nvidia filed a 10-Q on Aug 26, 2026 showing revenue of $96.22 billion for the quarter ended Jul 26, 2026, "
+                                 "against $46.74 billion a year earlier.",
+                    evidence="SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; "
+                             "year earlier 2025-04-28 to 2025-07-27 val 46743000000")
 MARKETS = {"dfr": {"value": 2.5, "since": "2026-09-16"},
            "series": {"ust10": [["2026-10-30", 4.75], ["2026-10-31", 4.91], ["2026-11-27", 4.94], ["2026-11-30", 4.93],
                                 ["2026-12-02", 4.80]],
