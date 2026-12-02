@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-02-0716-2",
+ "batch": "2026-12-02-0716",
+ "n": 2,
+ "created": "2026-12-02T07:16:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand prepares royal crematorium for Queen Sirikit's Dec. 16 cremation\n\nMore than 100 artisans worked for months on the ornate Royal Crematorium, where final preparations are under way. Sirikit died in October 2025 at age 93.\n\nReported by The Japan Times; The Straits Times; South China Morning Post.\n\nSend this to a colleague who tracks global risk.\n\n#sirikit\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/thailand-crematorium-former-queen/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/thailand-crematorium-former-queen/",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376479/thailand-readies-glittering-golden-crematorium-ahead-queen-sirikit-funeral",
+  "https://www.straitstimes.com/asia/se-asia/thailand-readies-glittering-crematorium-for-former-queen"
+ ],
+ "headlines": [
+  "Thailand prepares royal crematorium for Queen Sirikit's Dec. 16 cremation"
+ ],
+ "cover": "Thailand readies Queen Sirikit crematorium for Dec. 16",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.407,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sirikit",
+ "person_role": "Thai queen mother, wife of King Bhumibol",
+ "image_query": "Royal Crematorium Bangkok",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Queen Sirikit, mother of King Vajiralongkorn, will be cremated Dec. 16 at the purpose-built Royal Crematorium in Bangkok.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "More than 100 artisans worked for months on the ornate Royal Crematorium, where final preparations are under way. The pavilions are golden and richly decorated. Sirikit died in October 2025 at age 93. Sirikit was the wife of Thailand's longest-reigning monarch.",
+ "supported": "1a78fa0900b5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-01T11:50:00+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-01T14:36:57+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-02T03:13:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 10,
+    "s": "100",
+    "quote": "After months of construction involving more than 100 artisans …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376479/thailand-readies-glittering-golden-crematorium-ahead-queen-sirikit-funeral",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 197,
+    "s": "93",
+    "quote": "Sirikit died in October 2025 aged 93.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376479/thailand-readies-glittering-golden-crematorium-ahead-queen-sirikit-funeral",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/thailand-crematorium-former-queen/",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376479/thailand-readies-glittering-golden-crematorium-ahead-queen-sirikit-funeral",
+  "https://www.straitstimes.com/asia/se-asia/thailand-readies-glittering-crematorium-for-former-queen"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T07:16:23+00:00",
+ "story": ""
+}

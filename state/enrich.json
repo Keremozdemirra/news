@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T06:56:38+00:00",
-   "url": "https://www.wsj.com/business/deals/clariant-agrees-to-4-7-billion-acquisition-of-new-york-listed-ashland-b0897809?mod=rss_markets_main",
-   "facts": 2
-  },
-  {
    "at": "2026-11-30T08:41:40+00:00",
    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
    "facts": 2
@@ -955,6 +950,15 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-02T07:11:03+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02-0716-1",
+ "batch": "2026-12-02-0716",
+ "n": 1,
+ "created": "2026-12-02T07:16:20+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NICE recommends AI heart attack test for NHS patients in England\n\nNICE guidance published Wednesday recommends CaRi-Heart for everyone who has a cardiac CT scan after chest pain. CaRi-Heart predicts the risk of a heart attack a decade in advance by detecting hidden signs of inflammation in coronary arteries.\n\nReported by The Guardian.\n\nSend this on if you work in NHS cardiology or health AI.\n\n#nhs\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oUm1tOWphN0szMnh5dkJVeGJiZ1BOdmhQNmpNSHFzdnBNOXNtQkpQQkwwb3VkY3hLVDI4UlMybzZDOGoyd2hCd3RhYlhmRXUyYUhJWnlxa1I4dEE?oc=5",
+  "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk"
+ ],
+ "headlines": [
+  "NICE recommends AI heart attack test for NHS patients in England"
+ ],
+ "share_for": "if you work in NHS cardiology or health AI",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.007,
+ "figure": "",
+ "company": "NHS",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "CT scanner",
+ "orgs": [
+  "National Institute for Health and Care Excellence",
+  "NHS"
+ ],
+ "venue": "National Institute for Health and Care Excellence",
+ "logo_names": [],
+ "dek": "NICE guidance published Wednesday recommends CaRi-Heart for everyone who has a cardiac CT scan after chest pain.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CaRi-Heart predicts the risk of a heart attack a decade in advance by detecting hidden signs of inflammation in coronary arteries.",
+ "supported": "d589cb5bd62e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-02T06:00:25+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-02T06:10:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T07:16:20+00:00",
+ "story": ""
+}

@@ -743,6 +743,12 @@
    "checked": 5,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T07:15:23+00:00",
+   "checked": 8,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1325,6 +1331,41 @@
    "text": "Kyrgyzstan's economy grows as Russia sanctions boost its trade role",
    "why": "sources do not say sanctions boost its trade role",
    "at": "2026-12-02T05:29:38+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/a-man-of-extraordinary-wisdom-tim-cook-bill-gates-satya-nadella-pay-tribute-to-warren-buffett-11796181676056.html",
+   "headline": "Tim Cook and Bill Gates lead tributes after Warren Buffett dies at 96",
+   "claim": "S2",
+   "text": "Many of the CEOs paying tribute studied him.",
+   "why": "source says CEOs who studied him paid tribute; 'many' is added",
+   "at": "2026-12-02T07:15:23+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit",
+   "headline": "Xi Jinping pledges more inter-party exchanges with North Korea",
+   "claim": "C",
+   "text": "Xi pledges more party exchanges with North Korea",
+   "why": "drops 'inter-'; copy reads as party exchanges, not inter-party",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T07:15:23+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+   "headline": "NICE recommends AI heart attack test for NHS patients in England",
+   "claim": "C",
+   "text": "NICE recommends AI heart attack test for NHS patients",
+   "why": "drops 'in England'; NHS covers more than England",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T07:15:23+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/thales-alenia-space-cisco-announce-orbit-ai-partnership-6598641",
+   "headline": "Thales Alenia Space and Cisco announce AI partnership for orbit",
+   "claim": "C",
+   "text": "Thales Alenia Space, Cisco announce AI partnership",
+   "why": "drops 'for orbit'; partnership is no longer limited to orbit",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T07:15:23+00:00"
   }
  ]
 }

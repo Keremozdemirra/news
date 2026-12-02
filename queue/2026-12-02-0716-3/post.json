@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-02-0716-3",
+ "batch": "2026-12-02-0716",
+ "n": 3,
+ "created": "2026-12-02T07:16:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Xi Jinping on August 18, 2026 (cropped).jpg",
+   "credit": "Photo: Presidencia de la República del Ecuador, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Presidencia de la República del Ecuador",
+    "licence": "Public domain",
+    "file": "Xi Jinping on August 18, 2026 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_on_August_18%2C_2026_%28cropped%29.jpg",
+    "title": "Xi Jinping on August 18, 2026 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Xi Jinping pledges more inter-party exchanges with North Korea\n\nChinese President Xi Jinping told North Korean leader Kim Jong-un in Beijing on Wednesday he would step up inter-party exchanges. Kim left Pyongyang on Monday evening and arrived in Beijing at about 2 p.m. local time (0600 GMT) on his bulletproof train.\n\nReported by South China Morning Post; The Guardian.\n\nSend this on if you follow China and North Korea relations.\n\n#xijinping\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit"
+ ],
+ "links": [
+  "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit",
+  "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+ ],
+ "headlines": [
+  "Xi Jinping pledges more inter-party exchanges with North Korea"
+ ],
+ "share_for": "if you follow China and North Korea relations",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "Xi Jinping on August 18, 2026 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Xi Jinping on August 18, 2026 (cropped).jpg",
+ "score": 8.066,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Xi Jinping",
+ "person_role": "Chinese president, Communist Party general secretary",
+ "image_query": "Zhongnanhai",
+ "orgs": [
+  "Communist Party",
+  "KCNA"
+ ],
+ "venue": "Zhongnanhai",
+ "logo_names": [],
+ "dek": "Chinese President Xi Jinping told North Korean leader Kim Jong-un in Beijing on Wednesday he would step up inter-party exchanges.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Peng Liyuan, China's first lady, and Ri Sol-ju, the wife of North Korean leader Kim Jong-un, took part. Kim left Pyongyang on Monday evening and arrived in Beijing at about 2 p.m. local time (0600 GMT) on his bulletproof train. Xi and Kim held talks hours after the surprise arrival and discussed issues of common concern, the Guardian reported.",
+ "supported": "335ae6e571b5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-01T14:50:35+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-02T06:32:49+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 192,
+    "s": "0600",
+    "quote": "… 0600 GMT …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit",
+  "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+ ],
+ "credit": "Photo: Presidencia de la República del Ecuador, Public domain, via Wikimedia Commons",
+ "credit_file": "Xi Jinping on August 18, 2026 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Presidencia de la República del Ecuador",
+  "licence": "Public domain",
+  "file": "Xi Jinping on August 18, 2026 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_on_August_18%2C_2026_%28cropped%29.jpg",
+  "title": "Xi Jinping on August 18, 2026 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T07:16:27+00:00",
+ "story": ""
+}
