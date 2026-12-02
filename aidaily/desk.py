@@ -4761,7 +4761,12 @@ def fill_feed_slot(dry=False, strict_subject=True):
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:
         return ""
-    post, path = max(rows, key=lambda r: (r[0].get("score") or 0, r[0].get("published", "")))
+    # a story written in the last max_publish_age_hours goes before one released late from a hold, whatever their scores:
+    # on 2 Dec 2026 a 13-hour-old story with "1 Dec" on its card stood first in line for the 12:00 slot. The late one
+    # still takes the slot when nothing fresh is there (a strong story wrongly held is not lost).
+    fresh_from = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    post, path = max(rows, key=lambda r: ((_stamp(r[0].get("created", "")) or now()) > fresh_from, r[0].get("score") or 0,
+                                           r[0].get("published", "")))
     if dry:
         return post["id"]
     post.update(tier="instagram", status="queued", publish_after=now().isoformat(timespec="seconds"), slot_fill=True)

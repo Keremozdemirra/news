@@ -371,6 +371,17 @@ class SlotFill(Pacing):
             self.web("two", "Amazon announces apps to rival Microsoft", score=8.6, layout="split")
             self.assertEqual(desk.fill_feed_slot(dry=True), "two")
 
+    def test_a_fresh_story_goes_before_one_released_late_from_a_hold(self):
+        """2 Dec 2026: "House passes bill..." was written at 23:03, held, released at 08:00 with a new site stamp, and stood
+        first in line for the 12:00 slot with "1 Dec" on its card, ahead of a story written that morning."""
+        base = desk.now().replace(hour=12, minute=2, second=0, microsecond=0)
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
+            old = (base - timedelta(hours=13)).isoformat(timespec="seconds")
+            self.web("late", "House passes bill to speed energy permits", score=9.2, hours_ago=4, created=old)
+            self.assertEqual(desk.fill_feed_slot(dry=True), "late")  # alone, it still takes the slot
+            self.web("fresh", "Nvidia chief says under oath chips were diverted", score=8.1, hours_ago=7)
+            self.assertEqual(desk.fill_feed_slot(dry=True), "fresh")
+
     def test_a_card_drawn_under_an_older_gate_is_not_reoffered(self):
         base = desk.now().replace(hour=10, minute=20, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
