@@ -107,7 +107,6 @@ class Pin(unittest.TestCase):
         self.assertEqual(calls[1][1]["message_id"], 7)
 
 
-
 class Invites(Tmp):
     """One named Telegram invite link per place on the site, made once, so the app counts where joins came from."""
 
@@ -205,10 +204,6 @@ class ShareAndPreferred(unittest.TestCase):
             self.assertEqual(site.preferred_line(), "")  # a path-served site is not eligible
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class PreviewTest(unittest.TestCase):
     """E096: with growth.tg_preview_test on, half the text-only Telegram posts show the article's own og:image as the link preview."""
 
@@ -283,3 +278,7 @@ class Pins(unittest.TestCase):
         self.assertEqual(put["record"]["pinnedPost"], {"uri": "at://did:plc:me/app.bsky.feed.post/1", "cid": "c1"})
         self.assertEqual((put["record"]["description"], put["swapRecord"]), ("Bio.", "p0"))
         self.assertEqual(got["cid"], "c1")
+
+
+if __name__ == "__main__":
+    unittest.main()

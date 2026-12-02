@@ -92,10 +92,6 @@ class NoNameSearch(unittest.TestCase):
         self.assertFalse(any(k.get("strict") for _, k in calls))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Retired(unittest.TestCase):
     """Photo plan item 1: a retired file is in no list and no path picks it."""
     BAD = ("Example voting booth.jpg", "Hinchliffe Stadium (Paterson, NJ).jpg", "Cranes in the Port of Algeciras and Gibraltar.jpg",
@@ -177,3 +173,7 @@ class LastRung(unittest.TestCase):
              mock.patch.object(entities, "CACHE", Path(tempfile.mkdtemp())):
             _, _, f, _ = scenes.photo("Taiwan votes Saturday", "Politics", set(), batch=set(every))
         self.assertEqual(f, "")  # the story goes to the site as a type card (craft review 2026-11-30)
+
+
+if __name__ == "__main__":
+    unittest.main()

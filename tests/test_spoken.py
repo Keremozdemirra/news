@@ -58,10 +58,6 @@ class Gate(unittest.TestCase):
         self.assertIn("failed these checks", prompts[2])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Stiff(unittest.TestCase):
     def test_a_sentence_that_restates_an_earlier_one_fails(self):
         bad = GOOD.replace("The office had first called the quarter flat.", "The economy shrank in the third quarter, the office says.")
@@ -88,3 +84,7 @@ class Narration(unittest.TestCase):
         self.assertEqual(longer[0][-1][3], "end")
         self.assertGreater(longer[0][-1][1], plan[0][-1][1])
         self.assertIs(SF.stretch(plan, plan[1] - 1), plan)
+
+
+if __name__ == "__main__":
+    unittest.main()

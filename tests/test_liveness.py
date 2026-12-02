@@ -414,9 +414,6 @@ class InHealth(Base):
         self.assertIn("Threads has sent nothing", state["active"]["silent-threads"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 class FeedSlots(Base):
     """2 Dec 2026: the 07:00 Instagram slot stayed empty and no alarm could fire before 11:00."""
     def setUp(self):
@@ -446,3 +443,7 @@ class FeedSlots(Base):
         with mock.patch.dict(desk.CONFIG, {"platform_slots_utc": {}}):
             self.assertEqual(self.keys(liveness.missed_feed_slots, t), [])
         self.assertEqual(self.keys(liveness.missed_feed_slots, t + timedelta(days=8)), [])  # a week without: off, not missed
+
+
+if __name__ == "__main__":
+    unittest.main()

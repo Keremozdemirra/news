@@ -558,10 +558,6 @@ class Token(unittest.TestCase):
         self.assertIn("limit=25", seen["url"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Engage(Tmp):
     def test_replies_once_skips_own_and_bad_replies_and_respects_cap(self):
         self.write_post("a", status="published", published=desk.now().isoformat(), media_id="m1",
@@ -1451,25 +1447,6 @@ class Formats(Tmp):
         self.assertTrue(all(float(x[:-1]) <= 100 for x in desk.distractors("60%")))
         self.assertEqual(desk.distractors("five-year"), [])
         self.assertEqual(desk.distractors("AA-"), [])
-
-    @unittest.skip("complete-the-headline is out of the rotation: its decoys can also fit the headline")
-    def test_complete_the_headline_never_blanks_a_name_or_a_number(self):
-        w = _at(3, 11)  # Thursday
-        self.pub("a", "Nvidia halts chip shipments to 14 countries", w, 3, company="Nvidia", score=9)
-        for i, h in enumerate(["Mistral suspends cloud shipments", "Intel delays factory plan amid weak demand",
-                               "Google cuts costs across divisions", "Amazon limits warehouse hiring", "Meta raises investor payouts"]):
-            self.pub(f"o{i}", h, w, 20 + i, score=1)
-        out = self.run_at(w, "complete")
-        self.assertEqual(sorted(out), ["complete", "complete-a"])
-        letter, value = answer_of(out["complete-a"])
-        self.assertEqual(dict(OPT.findall(out["complete"]))[letter], value)
-        self.assertEqual(value, "halts")
-        q = out["complete"]
-        self.assertIn("Nvidia ", q)
-        self.assertIn("14 countries", q)
-        self.assertNotIn("Nvidia halts", q)
-        for _, o in OPT.findall(q):
-            self.assertTrue(o.islower() and o.isalpha() and len(o) >= 5, o)
 
     def test_blankable_words_are_lowercase_known_words_only(self):
         self.assertEqual(desk._pos("Nvidia"), "")
@@ -2431,3 +2408,7 @@ class CarouselFreshness(unittest.TestCase):
                                 "caption": f"Chart: {markets.SERIES[k2][0]}, up"}, None)]
             with mock.patch.object(desk, "posts", return_value=older):
                 self.assertEqual(desk._chart_pick({"series": {k1: big, k2: small}})[1], k2)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -413,10 +413,6 @@ class Assemble(unittest.TestCase):
             self.assertLess(data.find(b"moov"), data.find(b"mdat"))  # moov atom first
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class CompanySendLine(unittest.TestCase):
     def test_a_named_company_no_longer_makes_a_covers_line(self):
         """"Send this to a colleague who covers Hyundai" read as a template filled in (content audit 2026-12-01)."""
@@ -425,3 +421,7 @@ class CompanySendLine(unittest.TestCase):
             self.assertEqual(line, "Send this to a colleague who follows tech.")
             line = desk.send_line({"headline": "Chip shipments halted"}, {"company": "Nvidia", "topic": "Tech"})
             self.assertEqual(line, "Send this to a colleague who follows tech.")
+
+
+if __name__ == "__main__":
+    unittest.main()

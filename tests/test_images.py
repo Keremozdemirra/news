@@ -42,10 +42,6 @@ class Images(unittest.TestCase):
             self.assertTrue(site.photo_img({"id": "b", "_hires": True}, thumb=False).startswith("<img "))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Bundles(unittest.TestCase):
     def test_a_page_links_one_stylesheet_written_from_its_parts(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(site, "OUT", Path(d)):
@@ -55,3 +51,7 @@ class Bundles(unittest.TestCase):
             text = (Path(d) / "assets" / "site-views-reader.css").read_text()
             for part in ("site", "views", "reader"):
                 self.assertIn((site.ASSETS / f"{part}.css").read_text()[:200], text)
+
+
+if __name__ == "__main__":
+    unittest.main()

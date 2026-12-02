@@ -114,10 +114,6 @@ class Plan(Tmp):
         self.assertLessEqual(len(m["snippet"]["title"]), 100)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Refuse(unittest.TestCase):
     def test_a_structure_without_its_material_is_refused(self):
         p = post()
@@ -162,3 +158,7 @@ class GateSkip(Tmp):
         for fig in ("$3.642", "21.5 trillion", "0.2%", "500B won"):
             px = int(SF.big(fig).split("font-size:")[1].split("px")[0])
             self.assertLessEqual(px * 0.64 * len(fig), 760 + 1, fig)
+
+
+if __name__ == "__main__":
+    unittest.main()

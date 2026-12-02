@@ -245,10 +245,6 @@ class Backfill(unittest.TestCase):
         self.assertEqual(self.b.backfill(p), (False, []))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class CompanyPageLogo(unittest.TestCase):
     """/c/nvidia/ showed Gigabyte's mark: the stored logo is the card's first logo, not the page company's."""
 
@@ -282,3 +278,7 @@ class CompanyPageLogo(unittest.TestCase):
         crit = self.post("b", "Norse Atlantic files for bankruptcy", ["Norse Atlantic"], ["Norse Atlantic"])
         old = self.post("a", "Norse Atlantic adds a route", ["Norse Atlantic"], ["Norse Atlantic"])
         self.assertEqual(self.run_logo([crit, old], "Norse Atlantic"), "")
+
+
+if __name__ == "__main__":
+    unittest.main()

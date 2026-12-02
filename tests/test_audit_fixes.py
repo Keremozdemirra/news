@@ -298,10 +298,6 @@ class SecondPassReadsDirection(unittest.TestCase):
         self.assertTrue(rejected)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class MovesTooSmallToShow(unittest.TestCase):
     """A move that rounds to nothing at the series' decimals read "▼ 0.00 (0.00%)" in the close and "▲ 0.00" on the site."""
 
@@ -317,3 +313,7 @@ class MovesTooSmallToShow(unittest.TestCase):
         html = markets.change_html("ust10", -0.002, None)
         self.assertIn('class="chg flat"', html)
         self.assertIn("unchanged", html)
+
+
+if __name__ == "__main__":
+    unittest.main()

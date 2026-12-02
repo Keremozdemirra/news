@@ -325,10 +325,6 @@ class Render(Tmp):
         self.assertEqual(CV.audit_file(out, "reel"), [])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Windows(unittest.TestCase):
     def test_europe_and_america_evenings(self):
         from datetime import datetime, timezone
@@ -355,3 +351,7 @@ class OutletsLine(unittest.TestCase):
         self.assertEqual(SH.outlets_line({"sources": ["A", "B", "C", "D"]}), "A, B, C and D")
         self.assertEqual(SH.outlets_line({"sources": ["A"]}), "A")
         self.assertEqual(SH.outlets_line({}), "")
+
+
+if __name__ == "__main__":
+    unittest.main()

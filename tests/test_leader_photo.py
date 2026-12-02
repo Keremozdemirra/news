@@ -159,10 +159,6 @@ class Audit(unittest.TestCase):
         self.assertTrue([x for x in got if "face of" in x])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class Namesake(unittest.TestCase):
     """2 Dec 2026: Jensen Huang's face went out on Instagram over "firms tied to Alice Huang"."""
     def test_another_person_with_the_surname_is_named(self):
@@ -180,3 +176,7 @@ class Namesake(unittest.TestCase):
                                   ("Raffaele", "Fitto", "Vice-President Fitto said"),
                                   ("Donald", "Trump", "Officials brief Trump in Washington. Trump's aides")]:
             self.assertEqual(E.namesake(first, last, text, name_words=["Chris", "Van", "Hollen"] if last == "Hollen" else ()), "", text)
+
+
+if __name__ == "__main__":
+    unittest.main()
