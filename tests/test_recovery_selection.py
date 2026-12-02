@@ -190,9 +190,9 @@ class Recovery(Fixtures):
             return desk.reaudit_held()
 
     def test_the_window_is_the_one_in_desk_json(self):
-        self.assertEqual((desk.reaudit_hours(), REAL["reaudit_hours"]), (36, 36))
+        self.assertEqual((desk.reaudit_hours(), REAL["reaudit_hours"]), (72, 72))
         self.assertEqual((desk.reaudit_hours({"score": 9.6}), desk.reaudit_hours({"score": 8.0, "sources": ["A", "B", "C"]}),
-                          desk.reaudit_hours({"score": 8.0}), REAL["reaudit_strong_hours"]), (48, 48, 36, 48))
+                          desk.reaudit_hours({"score": 8.0}), REAL["reaudit_strong_hours"]), (96, 96, 72, 96))
 
     def test_the_hasan_ruling_held_for_no_photo_is_released_to_the_site_only(self):
         # 2026-12-01-0209-1, score 11.9: held for a rule the owner withdrew, 20 h old when the fix landed, found 34 h old
@@ -270,7 +270,7 @@ class Recovery(Fixtures):
         self.assertNotIn("released_late", p)
 
     def test_a_post_over_the_window_stays_held(self):
-        path = self.held("old", "Nvidia names a chief compliance officer", hours=37, score=8.6)
+        path = self.held("old", "Nvidia names a chief compliance officer", hours=desk.reaudit_hours() + 1, score=8.6)
         self.assertEqual(self.run_it(), [])
         self.assertEqual(self.load(path)["status"], "held")
 
@@ -337,7 +337,7 @@ class Recovery(Fixtures):
         self.assertEqual(self.run_it(), ["r"])
 
     def test_the_audit_version_gives_its_tries_back(self):
-        self.assertEqual(desk.AUDIT_VERSION, 8)
+        self.assertEqual(desk.AUDIT_VERSION, 9)
         path = self.held("a", "Nvidia names a chief compliance officer", hours=30, reaudits=desk.REAUDIT_MAX, audit_version=5)
         self.assertEqual(self.run_it(), ["a"])
         self.assertEqual(self.load(path)["status"], "web")
