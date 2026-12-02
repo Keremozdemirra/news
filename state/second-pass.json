@@ -767,6 +767,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T09:00:07+00:00",
+   "checked": 5,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T09:01:05+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1429,6 +1441,56 @@
    "why": "broadens 'new drug approvals' to all approvals",
    "verdict": "cover dropped",
    "at": "2026-12-02T08:25:05+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+   "headline": "Tencent, Alibaba, ByteDance shift Nvidia budgets to local chips, sources say",
+   "claim": "C",
+   "text": "Chinese tech firms shift Nvidia budgets, sources say",
+   "why": "Generalizes named firms to all Chinese tech firms; drops 'to local chips'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T09:00:07+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+   "headline": "China tested a new kinetic space weapon in orbit in October, sources say",
+   "claim": "C",
+   "text": "China tested new space weapon in October, sources say",
+   "why": "Drops 'kinetic', a qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T09:00:07+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+   "headline": "China tested a new kinetic space weapon in orbit in October, sources say",
+   "claim": "S1",
+   "text": "The Pentagon said Beijing is developing weapons that threaten American national security interests, and the US has tested weapons in space.",
+   "why": "Source says 'national security interests'; 'American' is added.",
+   "at": "2026-12-02T09:00:07+00:00"
+  },
+  {
+   "url": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+   "headline": "Yen falls to a four-month low against the dollar",
+   "claim": "H",
+   "text": "Yen falls to a four-month low against the dollar",
+   "why": "Dek and report are empty; neither states the claim.",
+   "at": "2026-12-02T09:00:07+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+   "headline": "Unesco lists Chinese cuisine",
+   "claim": "H",
+   "text": "Unesco lists Chinese cuisine",
+   "why": "Dek and report are empty; neither states the claim.",
+   "at": "2026-12-02T09:00:07+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/youtrip-receives-approval-to-operate-in-malaysia-rolls-out-early-access",
+   "headline": "YouTrip receives approval to operate in Malaysia",
+   "claim": "H",
+   "text": "YouTrip receives approval to operate in Malaysia",
+   "why": "Dek states early access, not the approval claimed.",
+   "at": "2026-12-02T09:00:07+00:00"
   }
  ]
 }

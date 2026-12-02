@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-02-0900-1",
+ "batch": "2026-12-02-0900",
+ "n": 1,
+ "created": "2026-12-02T09:00:45+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tencent, Alibaba, ByteDance shift Nvidia budgets to local chips, sources say\n\nTencent (HKEX: 700) · Tech\n\nFour people familiar with the matter say Tencent, Alibaba and ByteDance are revising 2027 spending plans and moving part of it to domestic alternatives. The US Commerce Department tightened remote access rules last month.\n\nReported by South China Morning Post; Reuters.\n\nSend this to a colleague who follows tech.\n\n#tencent #alibaba\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources"
+ ],
+ "links": [
+  "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+  "https://www.techmeme.com/261202/p1#a261202p1"
+ ],
+ "headlines": [
+  "Tencent, Alibaba, ByteDance shift Nvidia budgets to local chips, sources say"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Tencent Seafront Towers, the Tencent HQ in Shenzhen (2026) - img 04.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Tencent Seafront Towers, the Tencent HQ in Shenzhen (2026) - img 04.jpg",
+ "score": 9.154,
+ "figure": "",
+ "company": "Tencent",
+ "ticker": {
+  "exchange": "HKEX",
+  "symbol": "700"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia GPU chip",
+ "orgs": [
+  "Tencent",
+  "Alibaba",
+  "Nvidia"
+ ],
+ "venue": "United States Department of Commerce",
+ "logo_names": [
+  "Tencent",
+  "Alibaba"
+ ],
+ "dek": "Four people familiar with the matter say Tencent, Alibaba and ByteDance are revising 2027 spending plans and moving part of it to domestic alternatives.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The US Commerce Department tightened remote access rules last month. US scrutiny of Nvidia's business in China, the world's second-largest economy, has heightened.",
+ "supported": "ca132bd55f3b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Reuters"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-02T05:50:02+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-02T08:50:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources"
+ ],
+ "credit": "Photo: Chainwit., CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Tencent Seafront Towers, the Tencent HQ in Shenzhen (2026) - img 04.jpg",
+ "logo_meta": [
+  {
+   "name": "Tencent",
+   "file": "Tencent logo 2017.svg",
+   "licence": "Public domain",
+   "creator": "Tencent.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tencent_logo_2017.svg",
+   "retrieved": "2026-12-02"
+  },
+  {
+   "name": "Alibaba",
+   "file": "Alibaba en logo.svg",
+   "licence": "Public domain",
+   "creator": "Alibaba Group Holding Limited",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alibaba_en_logo.svg",
+   "retrieved": "2026-12-02"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Chainwit.",
+  "licence": "CC BY 4.0",
+  "file": "Tencent Seafront Towers, the Tencent HQ in Shenzhen (2026) - img 04.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tencent_Seafront_Towers%2C_the_Tencent_HQ_in_Shenzhen_%282026%29_-_img_04.jpg",
+  "title": "Tencent Seafront Towers, the Tencent HQ in Shenzhen (2026) - img 04",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T09:00:45+00:00",
+ "story": ""
+}

@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-02-0901-1",
+ "batch": "2026-12-02-0901",
+ "n": 1,
+ "created": "2026-12-02T09:01:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Denise O'Sullivan equals Ireland's record of 134 caps against Poland\n\nRepublic of Ireland midfielder Denise O'Sullivan matches Emma Byrne's record total of 134 caps in a match against Poland. Denise O'Sullivan says \"every cap gets better\" as she reflects on equalling the record.\n\nReported by BBC Sport.\n\nSend this on if you follow Republic of Ireland women's football.\n\n#osullivan\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Denise O'Sullivan equals Ireland's record of 134 caps against Poland"
+ ],
+ "cover": "Denise O'Sullivan equals Ireland's 134-cap record",
+ "share_for": "if you follow Republic of Ireland women's football",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.367,
+ "figure": "134",
+ "company": "Republic of Ireland",
+ "ticker": null,
+ "person": "Denise O'Sullivan",
+ "person_role": "Irish footballer, Republic of Ireland midfielder",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Republic of Ireland midfielder Denise O'Sullivan matches Emma Byrne's record total of 134 caps in a match against Poland.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Denise O'Sullivan says \"every cap gets better\" as she reflects on equalling the record.",
+ "supported": "5536dbd6434e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-02T08:07:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 45,
+    "s": "134",
+    "quote": "… on equalling Emma Byrne's record of 134 caps against Poland in the …",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 86,
+    "s": "134",
+    "quote": "… on equalling Emma Byrne's record of 134 caps against Poland in the …",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T09:01:15+00:00",
+ "story": ""
+}
