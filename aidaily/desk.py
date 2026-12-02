@@ -162,13 +162,27 @@ _OBIT_WORDS = re.compile(r"\b(?:tributes?|obituary|mourn\w*|condolences|remember
 _PERSON_NAME = re.compile(r"\b[A-Z][a-z]+(?:[ -](?:van|de|von|der|la|le|da|di|du|bin|al|[A-Z]\.))*[ -][A-Z][a-z'\u2019-]+")
 
 
-def obituary(headline, dek=""):
-    """True for a story about a named person's natural death (an obituary or the tributes to them)."""
+# Three newsrooms carrying the death of the person the writer names are corroboration enough without an age or a tribute in the
+# headline: "Berkshire Hathaway says Buffett has died" and "Buffett dies aged 96, Berkshire says" were still dropped as a skip
+# topic in the replay of the 1 Dec 2026 cluster (audit WP3). A death with a violent, accidental or criminal word stays skipped,
+# and so does one whose headline says how it happened ("dies after a fall").
+OBIT_NEWSROOMS = 3
+_CIRCUMSTANCE = re.compile(r"\b(?:after|following|while|during|when|from|amid|over|inside|outside|near|trying|attempt\w*|in an?)\b", re.I)
+
+
+def obituary(headline, dek="", newsrooms=0, person=""):
+    """True for a story about a named person's natural death (an obituary or the tributes to them). `newsrooms` (how many
+    carry it) and `person` (whom the writer says it is about) let a story with no age or tribute in its words through."""
     text = f"{headline or ''}. {dek or ''}"
     words = [m.group(0) for m in SKIP.finditer(text)]
     if not words or not all(_DEATH_WORD.match(w) for w in words) or _NOT_NATURAL.search(text):
         return False
-    return bool(_PERSON_NAME.search(headline or "")) and bool(_OBIT_AGE.search(text) or _OBIT_WORDS.search(text))
+    if _PERSON_NAME.search(headline or "") and (_OBIT_AGE.search(text) or _OBIT_WORDS.search(text)):
+        return True
+    last = (person or "").split()[-1] if (person or "").strip() else ""
+    if _CIRCUMSTANCE.search(headline or ""):
+        return False
+    return newsrooms >= OBIT_NEWSROOMS and len(last) >= 3 and bool(re.search(rf"(?<!\w){re.escape(last)}(?!\w)", headline or ""))
 
 
 def death_step(headline, dek=""):
@@ -182,15 +196,15 @@ def solemn(post):
     never the material of a quiz question (Who is this?, Fill the number, Guess the company, Complete the headline)."""
     head = (post.get("headlines") or [""])[0]
     dek = post.get("dek") if isinstance(post.get("dek"), str) else ""
-    return bool(GRAVE.search(head)) or obituary(head, dek)
+    return bool(GRAVE.search(head)) or obituary(head, dek, len(post.get("sources") or []), post.get("person") or "")
 
 
-def skip_topic(headline, dek=""):
+def skip_topic(headline, dek="", newsrooms=0, person=""):
     """The word that makes a story one the brand does not post (death and violence, desk.json skip_topics), or "". Only the
     headline and the dek are read: the source's own title and the body carry other stories' casualties (a Russian attack
     that damaged the UK ambassador's residence in Kyiv, 7 variants dropped on 2026-12-01). A named person's natural death
     (obituary()) is not skipped."""
-    if obituary(headline, dek):
+    if obituary(headline, dek, newsrooms, person):
         return ""
     m = SKIP.search(headline or "")
     if m:
@@ -315,7 +329,7 @@ def pick(manifest, stories, weights):
         announces = death_step(m["headline"], s.get("dek", ""))
         repeat = any(same_story(mine, r) and not (announces and not death_step(r.get("headline") or "")) for r in recent + taken)
         why = (f"copy {s.get('copy_status') or 'missing'}" if s.get("copy_status") != "ok" else thin
-               or ("skip topic" if skip_topic(m["headline"], s.get("dek", "")) else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
+               or ("skip topic" if skip_topic(m["headline"], s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or "") else "") or ("format" if FORMAT.search(s.get("title", "") + " " + m["headline"]) else "")
                or ("repeat" if repeat else "")
                or risk_hold_of(m["headline"], s))
         if why:
@@ -672,7 +686,7 @@ def send_line(m, s):
     Under a headline about deaths or violence there is no closing ask: "Send this to a colleague who tracks global risk"
     under "Floods kill at least 34" reads as promotion of a tragedy."""
     # nor under a death, the tributes included: "Send this on if you hold Berkshire" under an obituary reads as promotion
-    if grave(m.get("headline")) or obituary(m.get("headline"), s.get("dek", "")):
+    if grave(m.get("headline")) or obituary(m.get("headline"), s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or ""):
         return ""
     reason = (s.get("share_for") or "").strip().rstrip(".")
     if reason and not copy.share_problems(s, reason):
@@ -1208,6 +1222,8 @@ def craft_problems(post, head_):
 # carry. Three fixed checks, each a reason string: a number the text never states, a cause clause ("after ...", "amid
 # ...") whose words are mostly absent, an outcome verb (wins, falls, record) with no word of its kind in the text.
 HEAD_FROM = "2026-11-30T11:00:00"
+# accuracy.py (audit 2026-12-02): posts created from here on are held for what it finds; the posts already out are reported, not re-held
+ACCURACY_FROM = "2026-12-02T10:30:00"
 CAUSE = re.compile(r"\b(?:after|amid|(?<!takes )(?<!take )(?<!took )(?<!taking )over|(?<!over )(?<!serves )(?<!named )(?<!appointed )(?<!acts )(?<!hired )(?<!returns )(?<!return )(?<!returned )(?<!re-elected )(?<!elected )(?<!emerges )(?<!emerged )(?<!remains )(?<!stays )(?<!hailed )(?<!seen )(?<!known )(?<!works )as|following|(?<!is )(?<!are )(?<!was )due to|because of|despite)\s+(.+?)(?=[,;:]| as | after | amid |$)", re.I)
 # outcome words, by kind: a headline word of a kind needs a word of the same kind in the dek or report
 OUTCOMES = {
@@ -1425,6 +1441,10 @@ def audit(post):
         problems += craft_problems(post, head_)
     if (post.get("created") or "") >= HEAD_FROM:
         problems += post_headline_claims(post, head_)
+    # audit 2026-12-02: an event the sources lead with left out, a credited source that is not about the story, a sentence cut in two
+    if (post.get("created") or "") >= ACCURACY_FROM:
+        from . import accuracy
+        problems += accuracy.post_problems(post)
     # E023: a risk-class post needs two newsrooms and the second pass's yes (posts written from E023_FROM carry it)
     if (post.get("created") or "") >= E023_FROM:
         why = copy.risk_hold(head_, post.get("dek"), post.get("sources"), post.get("primary"),
@@ -1600,7 +1620,7 @@ def audit(post):
         elif not (E.PREMISES.search(pf.replace(subject, " ")) or (E.AIR_COMPANY.search(subject) and E.AIRCRAFT.search(pf))):
             photo_problem(f"photo {pf!r} shows something of {subject}'s, not its premises")
     texts = (head_, post.get("dek", ""), post.get("body", ""))
-    word = skip_topic(head_, post.get("dek", ""))
+    word = skip_topic(head_, post.get("dek", ""), len(post.get("sources") or []), post.get("person") or "")
     if word:
         problems.append(f"skipped topic {word!r}")
     for t in texts:
@@ -4717,7 +4737,8 @@ def _place_named(p):
 
 
 # bumped when audit() changes what it holds: a card held under an older audit gets its re-audit tries back once
-AUDIT_VERSION = 4
+# 5: accuracy.post_problems (2026-12-02)
+AUDIT_VERSION = 5
 
 
 def gate_version():

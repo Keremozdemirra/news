@@ -75,7 +75,11 @@ never leans on a name only the headline introduced, and a surname alone comes on
 The page lists its sources, so no sentence opens with a newsroom's name ("Bloomberg reports that ...") for a fact
 several newsrooms give, and a report names a newsroom at most once, only for a claim that newsroom alone makes or that
 the source hedges ("Reuters reported the revival, citing people familiar with the matter"). A hedged claim ("in talks",
-"could", "plans to") is never written as a plain fact. Reports do not all open the same
+"could", "plans to") is never written as a plain fact. A cause ("caused", "led to", "because of") is written only when a
+source states it as fact; a source that calls it suspected, possible or alleged keeps that word. A poll names its pollster,
+its field dates and the scenario it tests (a runoff that holds only if rivals drop out is not the poll's result). When the
+sources lead with a death, an arrest or a resignation, the headline or the dek says so in plain words; a tribute or a
+reaction story never leaves the event out. Reports do not all open the same
 way: not every one with "The company".
 A story with a "primary source" line is that institution's own statement: its facts are the institution's ("the ECB
 said", "the Bank of Japan's statement"), the institution is named before any newsroom, and no sentence says a newsroom
@@ -823,6 +827,10 @@ def verify(story, copy):
     problems += source_conflicts(story, copy)
     problems += allegation_problems(story, copy)
     problems += label_problems(story, copy)
+    # a cause or a poll result stated more firmly than the sources state it, an event the sources lead with left out
+    # (accuracy.py, audit 2026-12-02)
+    from . import accuracy
+    problems += accuracy.writer_problems(story, copy)
     for field in ("headline", "dek", "x_post", "linkedin_post"):
         problems += [f"{field}: {t}" for t in tells(copy.get(field, ""), headline=field == "headline")]
     if GAP.search(copy.get("headline", "")):
@@ -1173,7 +1181,7 @@ def second_pass(stories, ask=None, model=None):
 # E023: the stories where an error does the most harm. One needs two newsrooms (an institution's own statement counts as
 # one) and a "yes" from the second pass (E021) before it goes anywhere; otherwise it is held.
 RISK_CLASSES = (
-    ("death", r"\b(?:dies|died|dead|death toll|killed|kills?|fatal(?:ly)?)\b"),
+    ("death", r"\b(?:dies|died|dead|pass(?:es|ed)? away|death toll|killed|kills?|fatal(?:ly)?)\b"),
     ("election result", r"\b(?:wins? (?:the )?(?:election|vote|seats?|majority|presidency|runoff)|won (?:the )?(?:election|vote|seats?|"
                         r"majority)|(?:is |was )?elected\b|concedes?\b|election results?|landslide)"),
     ("merger or acquisition", r"\b(?:acquires?|acquisition of|to buy|buys|bought|merger|takeover|bid for|agrees? to (?:buy|acquire|sell|merge))\b"),
@@ -2130,6 +2138,13 @@ def apply(stories, reply_rows):
                 rejected.append((s["title"], [f"headline has a hole: {s['headline']!r}"]))
                 fall_back(s)
                 continue
+            # what capitalise_starts could not mend: a placeholder, a repeated word, a bracket that never closes. The page would print it.
+            from . import accuracy
+            frag = accuracy.fragment_problems(s)
+            if frag:
+                rejected.append((s["title"], frag))
+                fall_back(s)
+                continue
             # a cause clause the report does not carry is cut from the headline, not held for (2026-12-01: 9 of 21 holds)
             s["headline"] = trim_unsupported_cause(s["headline"], s.get("dek", ""), s.get("linkedin_post", ""))
             # what is left to show must stand behind the headline; a headline over another story's report is withheld
@@ -2138,6 +2153,9 @@ def apply(stories, reply_rows):
                 rejected.append((s["title"], [gap]))
                 fall_back(s)
                 continue
+            # a newsroom whose report shares no name or number with the headline is not credited for it (two shopping
+            # roundups were "Reported by" under a stocks story, 2026-11-30-1244-1)
+            accuracy.drop_unrelated_sources(s, s["headline"], s.get("dek", ""))
             s["supported"] = fingerprint(s["headline"], s.get("dek", ""), s.get("linkedin_post", ""))
             # log-only: stored for the post.json record, shown nowhere
             s["by_source"] = check_by_source(s, c.get("by_source")) if switch("by_source") else []
