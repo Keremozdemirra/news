@@ -217,7 +217,8 @@ def skin_share(src, drawn, box):
 
 def face_problems(m):
     """Type or a plate over a face, over the skin of a person's photo, or over a photo of lettering, on any layout: the
-    page reports where each photo is drawn and what the reader sees of it (MEASURE)."""
+    page reports where each photo is drawn and what the reader sees of it (MEASURE). The face is the whole head, chin
+    included: a plate that reached the chin was counted as a cut face by every judge of the 2 Dec 2026 panel."""
     out = []
     for ph in m.get("photos") or []:
         window = (ph["x1"], ph["y1"], ph["x2"], ph["y2"])
@@ -235,7 +236,7 @@ def face_problems(m):
                     out.append(f"type over the face: {what}")
             elif ph.get("kind") == "person" and not ph.get("cutout"):
                 share = skin_share(ph.get("src", ""), ph["drawn"], box)
-                if share > SKIN_UNDER_TEXT:
+                if share > (SKIN_UNDER_PLATE if what == "a plate" else SKIN_UNDER_TEXT):
                     out.append(f"type over the face: {share:.0%} of the photo under {what} is skin")
     return sorted(set(out))
 
@@ -340,9 +341,10 @@ def margin_ink(png, m, fmt):
     return [f"ink in the margin: {ink} of {len(ring)} margin pixels are not the ground"] if ink > max(10, len(ring) * 0.004) else []
 
 
-def dead_space(png, fmt):
+def dead_space(png, fmt, pictured=()):
     """The deepest band across the whole canvas with nothing in it, as a share of its height. Measured on a 54-wide
-    grey decode: a row is empty when its pixels hardly differ from one another."""
+    grey decode: a row is empty when its pixels hardly differ from one another. pictured: (y1, y2) spans in canvas px
+    where a photo fills the width; a clear sky there is the picture, and no row of it counts as empty."""
     w, h = 54, (67 if fmt == "feed" else 96)
     try:
         raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(png), "-vf", f"scale={w}:{h}:flags=area",
@@ -355,10 +357,12 @@ def dead_space(png, fmt):
     lo, hi = (0, h) if fmt == "feed" else (round(h * T.SAFE_TOP / 1920), round(h * (1920 - T.SAFE_BOTTOM) / 1920))
     if fmt == "reel":
         lo, hi = round(h * 250 / 1920), round(h * 1500 / 1920)
+    full = 1350 if fmt == "feed" else 1920
+    covered = lambda y: any(y1 <= (y + 0.5) * full / h <= y2 for y1, y2 in pictured)  # noqa: E731
     run = best = 0
     for y in range(lo, hi):
         row = raw[y * w:(y + 1) * w]
-        empty = max(row) - min(row) < 10
+        empty = max(row) - min(row) < 10 and not covered(y)
         run = run + 1 if empty else 0
         best = max(best, run)
     return best / h  # as a share of the whole canvas
@@ -385,6 +389,9 @@ def blank_logos(png, logos):
 
 
 SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that means a face or neck sits under it
+# a plate is far larger than a line of type, so a chin under its top edge is a small share of it: the Estonian prime
+# minister's chin and lower lip lay under a cover's plate at well under a third (2 Dec 2026, a face the finder missed)
+SKIN_UNDER_PLATE = 0.10
 # a photo whose subject is lettering: a sign, a plaque, a billboard. Type over it reads as one jumble (1216-1: the
 # headline over "2800 & 2806 Scott Blvd", audit 2026-12-01)
 # A printed sheet counts too: the Taipei mayor's campaign flyer ran cropped through its slogan and a bank number
@@ -423,7 +430,9 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None,
     if require_visual and not m.get("visuals"):
         problems.append("a cover without a visual")
     if png is not None:
-        d = dead_space(png, fmt)
+        # rows a photo fills from side to side (a full-bleed cover) are picture, whatever is in them
+        wide = [(ph["y1"], ph["y2"]) for ph in m.get("photos") or [] if ph["x2"] - ph["x1"] >= 0.9 * 1080]
+        d = dead_space(png, fmt, wide)
         if d > DEAD:
             problems.append(f"empty band {d:.0%} of the canvas deep")
         for _ in blank_logos(png, m.get("logos") or []):

@@ -64,12 +64,11 @@ def _day(d):
 
 
 def card(c):
-    inner = (f'<div>{ST.kicker("Quote", _day(c["date"]))}'
-             f'<div class="serif" style="margin-top:30px;font-size:220px;line-height:0.62;height:100px;font-weight:600;color:{ST.TEXT}">\u201c</div></div>'
+    inner = (f'<div>{ST.kicker("Quote", _day(c["date"]))}</div>'
              # the quote grows in the browser until the slide is full (to one and a half times its starting size at most):
              # centred at a fixed size, a short quote left a sixth of the slide empty
              f'<div class="serif" data-text data-fill data-max="{round(_size(c["quote"]) * 1.5)}" style="margin-top:36px;font-size:{_size(c["quote"])}px;'
-             f'font-weight:600;line-height:1.14;letter-spacing:-0.012em">{T.t(c["quote"])}</div>{ST.MID}'
+             f'font-weight:600;line-height:1.14;letter-spacing:-0.012em;text-wrap:pretty">\u201c{T.t(c["quote"])}\u201d</div>{ST.MID}'
              f'<div><div style="padding-top:30px;border-top:2px solid {ST.RULE}">'
              f'<div class="serif" style="font-size:52px;font-weight:600;letter-spacing:-0.012em">{T.t(c["person"])}</div>'
              f'<div style="margin-top:6px;font-size:34px;color:{ST.MUTED};font-weight:500">{T.t(c["role"])}</div></div>'

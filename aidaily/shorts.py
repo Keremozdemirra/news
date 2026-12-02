@@ -148,7 +148,7 @@ def end_frame(brand=T.BRAND):
     return T._reel_shell(
         f'<div style="flex:1;background:{T.FIELD};position:relative;padding:0 150px 180px 120px;display:flex;flex-direction:column;justify-content:center">'
         f'<span class="tab" style="align-self:flex-start;height:64px;padding:0 26px;font-size:34px;line-height:64px">{T.e(brand["name"])}</span>'
-        f'<div style="margin:64px -150px 0 -120px;height:3px;background:{T.BLACK}"></div>'
+        f'<div style="margin:64px -78px 0 0;height:3px;background:{T.BLACK}"></div>'
         f'<div class="serif" style="margin-top:40px;font-size:112px;font-weight:600;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">{T.e(desk.brand_domain())}</div>'
         f'<div class="serif" style="margin-top:20px;font-size:56px;font-weight:500;line-height:1.1;color:{T.GREY};letter-spacing:{T.HEAD_TRACK}">'
         'Full story and sources</div></div>')

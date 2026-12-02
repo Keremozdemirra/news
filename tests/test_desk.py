@@ -1408,7 +1408,10 @@ class Formats(Tmp):
         from aidaily import templates as T
         s = {"title": "Fed cuts rates", "headline": "Fed cuts rates", "topic": "Economy", "published": desk.now().isoformat(),
              "source": "X", "outlets": ["X"], "_assets": {"logo": "", "backer": "", "logos": [], "photo": "", "credit": "", "file": ""}}
-        self.assertNotIn("data-breaking", T.card(dict(s, score=desk.CONFIG["breaking_score"] - 1)))
+        # the style sheet of a plate cover names [data-breaking], so the label itself is what is looked for
+        below = T.card(dict(s, score=desk.CONFIG["breaking_score"] - 1))
+        self.assertNotIn("<span data-breaking", below)
+        self.assertNotIn(">Breaking<", below)
         self.assertIn(">Breaking<", T.card(dict(s, score=desk.CONFIG["breaking_score"])))
 
     def test_sport_reaches_no_story_format(self):

@@ -634,18 +634,18 @@ def game_share_html(slug):
     face += (f"@font-face{{font-family:'Newsreader';font-weight:400 700;src:url('file://{fonts / 'Newsreader-var.woff2'}') format('woff2');"
              f"unicode-range:{T.NEWSREADER_RANGE}}}")
     title, blurb = next((t, b) for s_, t, b, _ in GAMES if s_ == slug)
-    # the game's own states (tickerflip.css): right green, wrong red, and for the two in between ink and a mid grey; the
-    # amber "near" tile has no place in a system without an accent, so "a" is the grey that stays apart from ink and field
-    tile = {"g": "#2f7d4c", "a": "#8f8f8f", "x": T.BLACK, "r": "#b3372c"}
+    # the board in the system's own terms (no colour but a photo's, a logo's or a market move's): a right tile is ink, a
+    # near one mid grey, a wrong or empty one an outline
+    tile = {"g": T.BLACK, "a": "#8f8f8f", "x": "transparent", "r": "transparent"}
     if slug == "tickerflip":
         grid = ["xaxxg", "gxagx", "ggggg"]
         art = '<div class="art" style="left:728px;top:244px;display:grid;grid-template-columns:repeat(5,72px);gap:10px">' + "".join(
-            f'<i style="height:72px;background:{tile[c]}"></i>' for row in grid for c in row) + "</div>"
+            f'<i style="height:72px;background:{tile[c]};box-shadow:inset 0 0 0 2px {T.BLACK if c == "g" else "#8f8f8f"}"></i>' for row in grid for c in row) + "</div>"
     elif slug == "face-the-figure":
         art = (f'<div class="art" style="left:728px;top:200px"><div class="serif" style="font-size:190px;font-weight:600;letter-spacing:-.03em;line-height:1">7'
                f'<span style="font-size:64px;color:{T.GREY};letter-spacing:-.02em">/8</span></div>'
                f'<div style="display:flex;gap:8px;margin-top:40px">' + "".join(
-                   f'<i style="width:44px;height:44px;background:{tile["r" if i == 2 else "g"]}"></i>' for i in range(8)) + "</div></div>")
+                   f'<i style="width:44px;height:44px;background:{tile["r" if i == 2 else "g"]};box-shadow:inset 0 0 0 2px {T.BLACK}"></i>' for i in range(8)) + "</div></div>")
     else:
         # the lift's tower in line: floors of windows up to the helipad, cut off by the ink line as the game's own is by its foot
         wins = "".join(f'<rect x="{x}" y="{y}" width="20" height="20"/>' for y in range(374, 640, 26) for x in (68, 96, 134, 162))

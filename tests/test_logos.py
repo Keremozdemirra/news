@@ -73,16 +73,19 @@ class SignAlready(unittest.TestCase):
     def test_no_chip_for_a_brand_whose_sign_the_photo_shows(self):
         """Verizon, 2026-11-30: a store photo with the Verizon sign and a Verizon chip on top of it."""
         with tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False) as f:
-            f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50"><rect width="200" height="50"/></svg>')
+            f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50"><rect width="200" height="50" fill="#cd040b"/></svg>')
         uri = Path(f.name).as_uri()
         story = {"title": "Verizon is in talks to buy Fidium", "headline": "Verizon is in talks to buy Fidium", "topic": "Business",
                  "category": "business", "published": "2026-11-27T18:56:00+00:00", "source": "FT", "outlets": ["FT"], "timeline": [0],
                  "_assets": {"photo": "file:///x.jpg", "logo": uri, "logos": [uri], "logo_names": ["Verizon"], "credit": "Photo: A, CC0",
-                             "file": "A modern Verizon retail store in Burlington.jpg", "kind": "company", "alt": "", "ticker": None}}
+                             "file": "Verizon store sign in Burlington.jpg", "kind": "company", "alt": "", "ticker": None}}
         with mock.patch.object(T, "domain", return_value="boardread.news"):
             self.assertNotIn("data-logo", T.card(story))
-            story["_assets"]["file"] = "Office building in Burlington.jpg"
-            self.assertIn("data-logo", T.card(story))
+                        # a photo of the premises says no name until its logo does; on a plate cover the logo stands only when the file is the
+            # company's own (its name in the file's name), since a logo over a building of unknown owner would claim it
+            for name, shown in (("A modern Verizon retail store in Burlington.jpg", True), ("Office building in Burlington.jpg", False)):
+                story["_assets"]["file"] = name
+                self.assertEqual("data-logo" in T.card(story), shown, name)
 
 
 class Logo(unittest.TestCase):

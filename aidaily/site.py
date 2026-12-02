@@ -1023,6 +1023,8 @@ def card_html(p, photo=None):
     m = PHOTOS.get(p.get("id"), {})
     pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, m.get("dim") or focus.jpeg_size(photo) or (960, 640), ph_w / 400) if photo else ""
     img = (f'<div class="ph"><img src="file://{photo}" style="object-position:{pos}"></div>' if photo else "")
+    # the preview shows the photo wherever the link is shared, so the credit travels with it (the article carries it in full)
+    credit = f'<div class="c" data-credit>{T.e(entities.edited(credit_line(p)))}</div>' if photo and p.get("credit") else ""
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
 *{{box-sizing:border-box;margin:0}}body{{position:relative;width:{OG_W}px;height:{OG_H}px;background:{T.FIELD};color:{T.BLACK};overflow:hidden}}
 .tab{{position:absolute;left:56px;top:40px;height:44px;padding:0 18px;background:{T.BLACK};color:{T.WHITE};font:800 24px/44px {T.SANS};letter-spacing:{T.TRACK}}}
@@ -1030,8 +1032,9 @@ h1{{position:absolute;left:56px;top:118px;width:{OG_W - 112 - (ph_w + 40 if phot
 font:600 {size}px/1.07 {T.SERIF};letter-spacing:{T.HEAD_TRACK};text-wrap:balance}}
 .ln{{position:absolute;left:0;right:0;top:536px;height:3px;background:{T.BLACK}}}
 .u{{position:absolute;left:56px;top:560px;font:600 24px/1 {T.SANS};color:{T.GREY}}}
-.ph{{position:absolute;right:56px;top:40px;width:{ph_w}px;height:496px}}.ph img{{width:100%;height:100%;object-fit:cover;display:block}}</style>
-<body><div class="tab">boardread.</div><h1><span>{T.t(head)}</span></h1>{img}<div class="ln"></div><div class="u">boardread.news</div></body>"""
+.ph{{position:absolute;right:56px;top:40px;width:{ph_w}px;height:496px}}.ph img{{width:100%;height:100%;object-fit:cover;display:block}}
+.c{{position:absolute;right:56px;top:554px;width:760px;text-align:right;font:500 18px/1.3 {T.SANS};color:{T.GREY}}}</style>
+<body><div class="tab">boardread.</div><h1><span>{T.t(head)}</span></h1>{img}<div class="ln"></div><div class="u">boardread.news</div>{credit}</body>"""
 
 
 def share_card(p, photo, dest):

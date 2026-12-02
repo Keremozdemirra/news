@@ -237,9 +237,10 @@ def _credit_text(story):
 
 
 def _tabs(story=None, hidden=False):
-    """The wordmark's tab, and "Breaking" beside it for a story at the desk's bar."""
+    """The wordmark's tab (ink, on a plate and on paper alike), and "Breaking" on a paper tab beside it for a story at
+    the desk's bar."""
     more = T._breaking(story).replace('class="tab"', 'class="tab tall"') if story else ""
-    return (f'<div data-text style="display:flex;flex:none{";visibility:hidden" if hidden else ""}">'
+    return (f'<div data-text style="display:flex;flex:none;gap:2px{";visibility:hidden" if hidden else ""}">'
             f'<span class="tab tall">{T.e(T.BRAND["name"])}</span>{more}</div>')
 
 
@@ -260,8 +261,12 @@ def _column(name, body):
             f'display:flex;flex-direction:column;align-items:flex-start;justify-content:{just}">{body}</div>')
 
 
-def _plate(inner, hidden=False):
-    return (f'<div data-plate style="width:100%;flex:none;background:{T.WHITE};padding:{PAD[0]}px {PAD[1]}px {PAD[2]}px'
+def _plate(inner, hidden=False, ink=False):
+    """The plate a beat stands on over a full picture. ink: the Reel's own beats (headline, fact, source), on the ink
+    plate of the feed covers, white type. The Short's structures bring their own ink type and rules and keep a paper
+    plate (they are switched off and their replacement is built from the same tokens)."""
+    look = f"background:{T.BLACK};color:{T.WHITE}" if ink else f"background:{T.WHITE}"
+    return (f'<div data-plate style="width:100%;flex:none;{look};padding:{PAD[0]}px {PAD[1]}px {PAD[2]}px'
             f'{";visibility:hidden" if hidden else ""}">{inner}</div>')
 
 
@@ -271,19 +276,19 @@ def _ground(name, story=None, credit=""):
     the field, the tab, the line and the way to the article."""
     y0, y1 = GEO[name]["band"]
     if framed(name):
-        return (f'<div data-credit style="position:absolute;left:{LEFT}px;top:{CREDIT_Y}px;max-width:{RIGHT - LEFT}px;background:{T.WHITE};'
-                f'padding:8px 14px;font-size:{CREDIT_PX}px;font-weight:500;line-height:1.3;color:{T.GREY}">{credit}</div>' if credit else "")
+        return (f'<div data-credit style="position:absolute;left:{LEFT}px;top:{CREDIT_Y}px;max-width:{RIGHT - LEFT}px;background:{T.BLACK};'
+                f'padding:8px 14px;font-size:{CREDIT_PX}px;font-weight:500;line-height:1.3;color:{T.SOFT_ON_INK}">{credit}</div>' if credit else "")
     if name == "plain":
         return (f'<div style="position:absolute;inset:0;background:{T.FIELD}"></div>'
                 f'<div style="position:absolute;left:{LEFT}px;top:{SAFE_TOP}px">{_tabs(story)}</div>'
-                f'<div data-bleed style="position:absolute;left:0;right:0;top:{PLAIN_LINE}px;height:3px;background:{T.BLACK}"></div>'
+                f'<div data-bleed style="position:absolute;left:{LEFT}px;right:72px;top:{PLAIN_LINE}px;height:3px;background:{T.BLACK}"></div>'
                 f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{PLAIN_LINE + 26}px;font-size:34px;font-weight:500;'
                 f'color:{T.GREY}">{T.e((story or {}).get("end_line", "Full story:"))} '
                 f'<span style="color:{T.BLACK};font-weight:700">{T.e(T.domain())}</span></div>')
     cy = GEO[name].get("credit", CREDIT_Y)
     return (f'<div style="position:absolute;left:{WIN[0]}px;top:{y0}px;width:{WIN[2] - WIN[0]}px;height:{y1 - y0}px;'
             f'box-shadow:0 0 0 {H}px {T.FIELD}"></div>'   # the field everywhere but the window, where the picture shows through
-            f'<div data-bleed style="position:absolute;left:0;right:0;top:{y1}px;height:3px;background:{T.BLACK}"></div>'
+            f'<div data-bleed style="position:absolute;left:{LEFT}px;right:72px;top:{y1}px;height:3px;background:{T.BLACK}"></div>'
             f'<div style="position:absolute;left:{LEFT}px;top:{TAB_Y}px">{_tabs(story)}</div>'
             + (f'<div data-credit style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{cy}px;font-size:{CREDIT_PX}px;'
                f'font-weight:500;line-height:1.3;color:{T.GREY}">{credit}</div>' if credit else ""))
@@ -303,7 +308,7 @@ def layer(story, name, part):
         head = _fit(title, top_px, 52, 7 if big_type else 5, txt, 1.07)
         if framed(name):
             # the tab and its plate are two layers of one object: each page draws both and hides the other
-            inner = _column(name, _tabs(story, hidden=part == "head") + _plate(head, hidden=part == "meta"))
+            inner = _column(name, _tabs(story, hidden=part == "head") + _plate(head, hidden=part == "meta", ink=True))
         else:  # the tab stands on the base; the headline hangs from the line
             inner = _column(name, head) if part == "head" else ""
     elif part == "fact":
@@ -312,15 +317,15 @@ def layer(story, name, part):
         n = len(line)   # a short sentence is set larger, so its beat is not a small line in an empty frame
         top_px = (92 if n <= 45 else 80 if n <= 90 else 66) + (0 if framed(name) else 16) + (24 if name == "plain" else 0) - (12 if big else 0)
         parts += _fit(line, top_px, 40, 6 if big else 7, txt - (300 if big else 0), 1.16, weight=500, track="-0.008em", wrap="pretty")
-        inner = page_inner(name, parts, story)
+        inner = page_inner(name, parts, story, ink=True)
     elif part == "source":
-        inner = page_inner(name, _fit(source_line(story), 110 if name == "plain" else 76, 44, 5, txt, 1.1, weight=700, wrap="pretty"), story)
+        inner = page_inner(name, _fit(source_line(story), 110 if name == "plain" else 76, 44, 5, txt, 1.1, weight=700, wrap="pretty"), story, ink=True)
     elif part == "end":
         # the v3 end frame: the field, the tab, the ink line, the site in Newsreader and the way to it in grey; centred
         # on the frame (craft review 2026-11-30: it sat high), still far above the app's bottom bar
         inner = (f'<div style="position:absolute;inset:0;background:{T.FIELD};color:{T.BLACK}">'
                  f'<div class="tab tall" style="position:absolute;left:{LEFT}px;top:704px">{T.e(T.BRAND["name"])}</div>'
-                 f'<div style="position:absolute;left:0;right:0;top:832px;height:3px;background:{T.BLACK}"></div>'
+                 f'<div style="position:absolute;left:{LEFT}px;right:72px;top:832px;height:3px;background:{T.BLACK}"></div>'
                  f'<div style="position:absolute;left:{LEFT}px;right:{W - RIGHT}px;top:872px">'
                  f'<div class="serif" style="font-size:60px;font-weight:500;line-height:1.1;letter-spacing:{T.HEAD_TRACK};color:{T.GREY}">'
                  f'{T.e(story.get("end_line", "Full story:"))}</div>'
@@ -337,10 +342,10 @@ def _wrap(inner):
         f'overflow:hidden">{inner}</div>{FIT}</body></html>')
 
 
-def page_inner(name, inner, story=None):
+def page_inner(name, inner, story=None, ink=False):
     """`inner` as a beat of layout `name`: on a plate with the tab on its corner over a full picture, else straight on
-    the field under the line."""
-    return _column(name, _tabs(story) + _plate(inner) if framed(name) else inner)
+    the paper under the line."""
+    return _column(name, _tabs(story) + _plate(inner, ink=ink) if framed(name) else inner)
 
 
 def page(name, inner):

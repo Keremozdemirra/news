@@ -20,7 +20,8 @@ BRAND = {"name": "boardread.", "handle": "@boardread"}
 # The tokens. Ink, paper and the flat grey field every card stands on; one grey for secondary text (4.9:1 on the field,
 # 6.9:1 on paper) and one hairline. No accent: colour is the photo's, the footage's and the logo's (owner, 2 Dec 2026).
 WHITE, BLACK, GREY, LINE = "#FFFFFF", "#121212", "#5A5A5A", "#B4B4B4"
-FIELD = "#DCDCDC"                              # the flat ground of every card: covers, slides and frames
+FIELD = "#FFFFFF"   # the ground of every card without a full photo: paper. It was a grey (#DCDCDC) until the panel of 2 Dec 2026
+                    # set a chart card on each among photo covers: white sat with the white chart cards the owner's grid keeps
 SOFT_ON_INK, LINE_ON_INK = "#BDBDBD", "#3A3A3A"  # secondary text and hairlines on ink (a solemn card, a video end frame)
 SERIF = "'Newsreader',Georgia,serif"           # every headline, claim and figure
 SANS = "'Libre Franklin',Arial,sans-serif"     # labels, credits, tables, the wordmark
@@ -401,6 +402,48 @@ def logo_on_field(uri):
     return sum(c[3] > 250 and min(c[:3]) > 235 for c in corners) < 3   # three of four: a mark may touch one corner
 
 
+NAMED_PLAIN = {"none", "black", "white", "currentcolor", "inherit", "transparent", "url"}
+
+
+@functools.lru_cache(maxsize=256)
+def logo_look(uri):
+    """"light" for a pale mark (it does not show on paper), "plain" for dark letters or a dark mark with no colour of its
+    own, "colour" for the rest. A raster logo is sampled; a vector logo is read for the colours it names (none named:
+    black). A file that cannot be read counts as "colour": the gate's own logo check still sees the render."""
+    path = urllib.parse.unquote(urllib.parse.urlparse(uri).path) if (uri or "").startswith("file:") else ""
+    if not path:
+        return "colour"
+    if path.lower().endswith(".svg"):
+        try:
+            with open(path, encoding="utf-8", errors="replace") as f:
+                text = f.read()
+        except OSError:
+            return "colour"
+        names = {n.lower() for n in re.findall(r"""(?:fill|stroke|stop-color)\s*[:=]\s*["']?([A-Za-z]+)""", text)}
+        if re.search(r"<(?:linearGradient|radialGradient|image)\b", text) or names - NAMED_PLAIN:
+            return "colour"
+        cols = [tuple(int(("".join(c * 2 for c in h) if len(h) == 3 else h)[i:i + 2], 16) for i in (0, 2, 4))
+                for h in re.findall(r"#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b", text)]
+        cols += [tuple(int(v) for v in m) for m in re.findall(r"rgb\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*\)", text)]
+        cols += [(255, 255, 255)] if "white" in names else []
+        cols = cols or [(0, 0, 0)]
+        chroma = any(max(c) - min(c) > 48 for c in cols)
+    else:
+        try:
+            raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=24:24:flags=neighbor,format=rgba",
+                                  "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, timeout=30).stdout
+        except (OSError, subprocess.SubprocessError):
+            return "colour"
+        cols = [tuple(raw[i:i + 3]) for i in range(0, len(raw) - 3, 4) if raw[i + 3] > 128] if len(raw) == 24 * 24 * 4 else []
+        if not cols:
+            return "colour"
+        chroma = sum(max(c) - min(c) > 48 for c in cols) >= 0.05 * len(cols)
+    if chroma:
+        return "colour"
+    pale = sum(0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2] > 200 for c in cols)
+    return "light" if pale >= 0.9 * len(cols) else "plain"
+
+
 def logo_size(aspect, box):
     """(width, height) of a logo of this width/height ratio in a box `box` px tall."""
     aspect = max(aspect, 0.2)
@@ -558,9 +601,10 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
 
 
 def rule(side=72, top=0):
-    """The line: one ink rule across the whole width of a card, as on every cover. `side` is the padding of the column
-    it sits in, which it reaches across to the card's edges."""
-    return f'<div data-bleed style="margin:{top}px -{side}px 0;height:3px;background:{BLACK};flex:none"></div>'
+    """The line: one ink rule across a paper card, between its margins, as under every window. (It ran to the card's
+    edges until the panel of 2 Dec 2026: on white tiles in a grid the lines of neighbouring tiles joined up.) `side` is
+    kept for the callers that named their column's padding."""
+    return f'<div data-bleed style="margin:{top}px 0 0;height:3px;background:{BLACK};flex:none"></div>'
 
 
 def desk_reported(outlets, story):
@@ -725,6 +769,7 @@ def sources_slide(story, outlets, cta=False, brand=BRAND):
 STORY_BG = FIELD
 INK, DIM, MUTE, RULE = BLACK, "#3A3A3A", GREY, LINE
 SAFE_TOP, SAFE_BOTTOM, SIDE = 250, 250, 72
+PHOTO_TOP = SAFE_TOP + 64 + 18   # where a frame's photo begins: under the tab row
 CTA_ARTICLE, CTA_ARTICLES, CTA_ANSWER = "Full article: link in bio", "Full articles: link in bio", "Answer in the next story"
 
 
@@ -760,9 +805,11 @@ def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align
     from the foot row."""
     bg = ""
     if photo:
-        pos = _story_pos(photo, 1080, depth, portrait)
-        bg = (f'<img data-bleed data-photo data-kind="{"person" if portrait else "scene"}" src="{photo}" style="position:absolute;left:0;top:0;'
-              f'width:1080px;height:{depth}px;object-fit:cover;object-position:{pos}">')
+        # the photo starts under the tab row: laid over the photo, the row's labels sat on the subject's eyes and temple
+        # (round 2 of the design panel, 2 Dec 2026). The band above it is the field, which Instagram's own row covers.
+        pos = _story_pos(photo, 1080, depth - PHOTO_TOP, portrait)
+        bg = (f'<img data-bleed data-photo data-kind="{"person" if portrait else "scene"}" src="{photo}" style="position:absolute;left:0;top:{PHOTO_TOP}px;'
+              f'width:1080px;height:{depth - PHOTO_TOP}px;object-fit:cover;object-position:{pos}">')
     top = (depth + 44 if photo else SAFE_TOP + 108)
     if not fit:
         # a column set at fixed sizes grows upward from the foot row; with a long name and three long headlines it ran
@@ -772,7 +819,7 @@ def _frame(body, kicker, label, cta, photo="", portrait=False, depth=1060, align
                 f'{body}{CENTRE_PAD if align == "center" else ""}</div>')
     return head() + f"""
 <div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:{SANS};overflow:hidden">
-{bg}{_kicker(kicker, label, bool(photo), dk)}
+{bg}{_kicker(kicker, label, False, dk)}
 <div {"data-col " if fit else ""}style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{top}px;bottom:{SAFE_BOTTOM}px;display:flex;flex-direction:column;justify-content:{"flex-start" if fit else align}">
 {body}{CENTRE_PAD if align == "center" and fit else ""}{_foot_row(cta, dk)}</div></div>{_fit_script() if fit else SHRINK}</body></html>"""
 
@@ -1010,13 +1057,13 @@ def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo=
     # above the title with a hard edge, so no word of the quiz sits on it
     title_h = 116 if photo else QA_TITLE_H
     # the prompt's slot is the room between the title and the options (two lines and the credit beside a portrait)
-    slot = 196 if photo else max(round(prompt_size * 1.16), opt_top - 44 - QA_PROMPT_GAP - title_h - QA_TITLE_TOP)
+    slot = 236 if photo else max(round(prompt_size * 1.16), opt_top - 44 - QA_PROMPT_GAP - title_h - QA_TITLE_TOP)
     title_top = opt_top - 44 - slot - QA_PROMPT_GAP - title_h
     bg = ""
     if photo:
         depth = title_top - 40
-        pos = _story_pos(photo, 1080, depth, True)
-        bg = (f'<img data-bleed data-photo data-kind="person" src="{photo}" style="position:absolute;left:0;top:0;width:1080px;height:{depth}px;'
+        pos = _story_pos(photo, 1080, depth - PHOTO_TOP, True)
+        bg = (f'<img data-bleed data-photo data-kind="person" src="{photo}" style="position:absolute;left:0;top:{PHOTO_TOP}px;width:1080px;height:{depth - PHOTO_TOP}px;'
               f'object-fit:cover;object-position:{pos}">')
     title_html = (f'<div data-slot="title" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{title_top}px;height:{title_h}px;'
                   f'display:flex;align-items:flex-end;justify-content:space-between;gap:24px">'
@@ -1028,7 +1075,7 @@ def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo=
                    f'text-wrap:balance">{prompt}</div>{_credit(credit)}</div>')
     return head() + f"""
 <div style="position:relative;width:1080px;height:1920px;background:{STORY_BG};color:{INK};font-family:{SANS};overflow:hidden">
-{bg}{_kicker("Quiz", label, bool(photo))}{title_html}{prompt_html}
+{bg}{_kicker("Quiz", label)}{title_html}{prompt_html}
 <div data-slot="options" style="position:absolute;left:{SIDE}px;top:{opt_top}px;width:936px">{cells}</div>
 <div data-slot="foot" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{QA_FOOT_TOP}px">{_foot_row(cta).replace('margin-top:48px', 'margin-top:0')}</div>
 </div></body></html>"""

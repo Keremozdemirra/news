@@ -784,7 +784,8 @@ class OnlyArticlesWithAPage(unittest.TestCase):
 
 
 class TeaserLayout(unittest.TestCase):
-    """Topfloor teaser, 1 Dec 2026: the ladder ran through the line under it and the card was white."""
+    """Topfloor teaser, 1 Dec 2026: the ladder ran through the line under it and the card was white. Since design v3 the card
+    stands on the field (templates.FIELD), a light grey, so "clear" means the ground and nothing else."""
     def draw(self, text, tiers=5):
         import tempfile
         from pathlib import Path
@@ -801,13 +802,16 @@ class TeaserLayout(unittest.TestCase):
             self.assertTrue(play.teaser("topfloor", dest))
             return Image.open(dest / "assets" / "teaser.jpg").convert("L")
 
-    def test_dark_and_nothing_between_the_ladder_and_the_footer_rule(self):
+    def test_the_field_and_nothing_between_the_ladder_and_the_footer_rule(self):
         for text in ("Name a software company from Canada", "Name a software company from Canada that was founded before the year two thousand "
                      "and has more than ten thousand employees worldwide and sells to banks", "Name one"):
             im = self.draw(text)
-            self.assertLess(im.getpixel((5, 5)), 40)
+            from aidaily import templates as T
+            ground = round(sum(int(T.FIELD[i:i + 2], 16) for i in (1, 3, 5)) / 3)
+            self.assertAlmostEqual(im.getpixel((5, 5)), ground, delta=3)                     # the field, not white and not ink
             band = im.crop((0, play.TEASER - 190 - 22, play.TEASER, play.TEASER - 190 - 3))   # just above the footer rule
-            self.assertLess(max(band.getdata()), 40, text)
+            self.assertAlmostEqual(min(band.getdata()), ground, delta=3, msg=text)            # no ladder rung or text darker than it
+            self.assertAlmostEqual(max(band.getdata()), ground, delta=3, msg=text)
 
 
 if __name__ == "__main__":

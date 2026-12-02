@@ -114,7 +114,7 @@ def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0
     text = (f'<div data-text data-bottom="{BOTTOM}" style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{LINE_Y + 30}px">'
             f'{claim}{line_html}{cred}{date}{more}</div>')
     return _head() + (f'<div style="position:relative;width:{W}px;height:{H}px;overflow:hidden;background:{T.FIELD};color:{INK};'
-                      f"font-family:{T.SANS}\">{mark}{art}<div data-bleed style=\"position:absolute;left:0;top:{LINE_Y}px;width:{W}px;"
+                      f"font-family:{T.SANS}\">{mark}{art}<div data-bleed style=\"position:absolute;left:{LEFT}px;top:{LINE_Y}px;width:{W - LEFT - 72}px;"
                       f'height:3px;background:{INK}"></div>{text}</div>{FIT}</body></html>')
 
 

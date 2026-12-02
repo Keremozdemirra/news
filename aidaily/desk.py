@@ -2946,6 +2946,19 @@ def _card(img, m, s, prev):
         # choose() repeats `prev` only when the story has no other fitting layout (a pictured story keeps its photo).
         # Gating that repeat for variety sent every photo story to pure type and so off Instagram from 30 Nov 10:32.
         problems = _gate(page, png, s, lay, prev if lay != prev else "")
+        from . import cards
+        if problems and cards.framing(s, lay) == "plate" and cards.visual(s, lay) == "photo":
+            # the photo fills the card and its plate did not pass (a face the finder missed under it, most often): the
+            # same photo in its window, with nothing on it, before any other layout is tried
+            print(f"{img.name}: visual gate on {lay} with the plate: {'; '.join(problems)[:200]}; trying the window")
+            s["_frame"] = "window"
+            page2 = FL.html(s, lay)
+            R.shoot(page2, png, 1080, 1350)
+            again = _gate(page2, png, s, lay, prev if lay != prev else "")
+            if not again:
+                page, problems = page2, []
+            else:
+                s.pop("_frame", None)
         if problems and FL.photo_fit(s) == "high":
             # a story whose photo fits is not given up for pure type at the first failure: the single full photo,
             # then the photo strip over the headline, each gated again (craft review 2026-11-30: a person's photo

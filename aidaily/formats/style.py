@@ -16,7 +16,7 @@ import re
 from .. import templates as T
 
 INK = T.FIELD            # the ground
-INK_2 = T.WHITE          # a raised row: paper
+INK_2 = "#F0F0F0"        # a raised row: a tint of the paper it lies on
 RULE = T.LINE
 TEXT = T.BLACK
 MUTED = T.GREY           # 5.0:1 on the field, 6.9:1 on paper

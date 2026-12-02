@@ -24,14 +24,16 @@ STORY = {"title": "South Korean banks' net profit rises 2.1% to 21.5 trillion wo
 
 class Where(unittest.TestCase):
     def test_a_face_keeps_the_text_off_it(self):
-        high = RC.allowed(WIDE, (0.5, 0.2), face=True)  # a head in the upper part: the text may go low, not high
+        # the face margin is 380 px on this 9:16 frame, so a head a fifth of the way down already reaches the lower places:
+        # only a head high in the frame leaves the lower ones, and a head low in it the upper ones
+        high = RC.allowed(WIDE, (0.5, 0.1), face=True)
         self.assertIn("lower", high)
         self.assertNotIn("top", high)
         low = RC.allowed(WIDE, (0.5, 0.8), face=True)
         self.assertIn("top", low)
         self.assertNotIn("lower", low)
-        mid = RC.allowed(WIDE, (0.5, 0.5), face=True)  # in the middle: only the band layouts, text never on the photo
-        self.assertEqual(mid, ["photo-top"])
+        for fy in (0.2, 0.5):   # a head in the upper or the middle part: only the band layout, text never on the photo
+            self.assertEqual(RC.allowed(WIDE, (0.5, fy), face=True), ["photo-top"], fy)
 
     def test_the_face_margin_is_measured_on_the_frame(self):
         for fy in (0.1, 0.2, 0.3, 0.42, 0.6, 0.8, 0.9):
@@ -219,6 +221,24 @@ class V3Contract(unittest.TestCase):
 
     def test_a_band_layout_is_the_fallback_when_a_face_fills_the_frame(self):
         self.assertEqual(RC.allowed(WIDE, (0.5, 0.5), face=True), ["photo-top"])
+
+    def test_a_plate_over_a_full_picture_is_ink_with_an_ink_tab_and_an_ink_credit_strip(self):
+        s = dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons", "file": "p.jpg",
+                                 "kind": "photo", "logos": []})
+        for name in RC.PLACES:
+            self.assertTrue(RC.framed(name), name)
+            for part in ("head", "fact", "source"):
+                html = RC.layer(s, name, part)
+                plate = re.search(r'<div data-plate style="[^"]*"', html).group(0)
+                self.assertIn(f"background:{T.BLACK};color:{T.WHITE}", plate, f"{name}/{part}")
+                self.assertIn('<span class="tab tall">', html, f"{name}/{part}")     # the wordmark's tab is the ink one: no inline paper look
+            self.assertIn(f"background:{T.BLACK}", re.search(r'<div data-credit style="[^"]*"', RC.layer(s, name, "base")).group(0), name)
+
+    def test_the_breaking_tab_of_a_reel_plate_is_paper(self):
+        s = dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "x", "file": "p.jpg", "kind": "photo", "logos": []})
+        with mock.patch.object(T, "breaking", return_value=True):
+            html = RC.layer(s, "lower", "head")
+        self.assertRegex(html, rf'data-breaking class="tab tall" style="background:{T.WHITE};color:{T.BLACK}')
 
     def test_the_base_layer_carries_the_credit(self):
         s = dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons", "file": "p.jpg",

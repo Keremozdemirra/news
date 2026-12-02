@@ -102,24 +102,45 @@ class Frames(unittest.TestCase):
         page = T.story_list("Top five", [f"{WORD} rules on budget"] + [H90] * 4, "1 Dec", lead_photo=self.photo.as_uri(), lead_credit=CREDIT)
         self.assert_clean(page, "story")
 
-    def test_a_light_logo_on_the_field_is_held(self):
+    def light_and_dark(self, frame, file_):
+        """The gate's "logo does not show" problems of a cover carrying a near-white and a near-black logo, in one frame."""
         svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100"><rect x="10" y="20" width="280" height="60" fill="{}"/></svg>'
-        pages = {}
-        for name, colour in (("light", "#fafafa"), ("dark", "#111111")):
+        pages, covers = {}, {}
+        for name, colour in (("light", "#fafafa"), ("dark", "#0b2a6b")):   # a dark mark with a colour of its own (a plain black one is left off under a headline that names the company)
             logo = Path(self.tmp.name) / f"{name}.svg"
             logo.write_text(svg.format(colour))
             s = {"title": "Acme opens a plant", "headline": "Acme opens a plant", "topic": "Business", "category": "news",
                  "source": "Reuters", "outlets": ["Reuters"], "timeline": [0], "published": "2026-12-01T09:00:00+00:00",
-                 "company": "Acme",
-                 "_assets": {"photo": self.photo.as_uri(), "credit": CREDIT, "file": "Factory floor.jpg", "kind": "company",
+                 "company": "Acme", "_frame": frame,
+                 "_assets": {"photo": self.photo.as_uri(), "credit": CREDIT, "file": file_, "kind": "company",
                              "logo": logo.as_uri(), "backer": "", "logos": [logo.as_uri()], "logo_names": ["Acme"],
                              "alt": "", "ticker": None}}
             page = T.card(s)
-            png = Path(self.tmp.name) / f"{name}.png"
+            png = Path(self.tmp.name) / f"{frame}-{name}.png"
             render.shoot(page, png, 1080, 1350)
+            covers[name] = page
             pages[name] = [p for p in gate.check(page, "feed", png) if "a logo does not show on its ground" in p]
-        self.assertTrue(pages["light"])
+        return pages, covers
+
+    def test_a_light_logo_is_left_off_the_field(self):
+        # the window family stands the logo on the field (T.FIELD, white): a near-white mark would vanish there, and the gate
+        # would hold the card for it ("a logo does not show on its ground"). It is left off instead (cards.logo_ok)
+        pages, covers = self.light_and_dark("window", "Factory floor.jpg")
+        self.assertNotIn("data-logo", covers["light"])
+        self.assertIn("data-logo", covers["dark"])
+        self.assertEqual((pages["light"], pages["dark"]), ([], []))
+
+    def test_a_dark_logo_stands_on_the_label_of_a_plate_cover(self):
+        pages, covers = self.light_and_dark("plate", "Acme plant.jpg")
         self.assertEqual(pages["dark"], [])
+        self.assertIn("data-logo", covers["dark"])
+
+    # a near-white mark does not show on the paper label of a plate cover (the gate: "a logo does not show on its ground"),
+    # and a logo is never recoloured: it is left off (cards.logo_ok)
+    def test_a_light_logo_is_left_off_the_label_of_a_plate_cover(self):
+        pages, covers = self.light_and_dark("plate", "Acme plant.jpg")
+        self.assertNotIn("data-logo", covers["light"])
+        self.assertEqual(pages["light"], [])
 
 
 if __name__ == "__main__":

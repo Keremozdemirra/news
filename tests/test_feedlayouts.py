@@ -210,10 +210,15 @@ class EdgeCases(unittest.TestCase):
     def test_the_headline_sits_in_a_column_below_the_line_so_a_caron_has_room(self):
         """The caron of "Šefčovič" touched the meta line above it (2026-11-30-1609-1). v3 hangs the headline under the line in a
         column of its own at line-height 1.07; the rendered check is in test_design_v3 (gate on "Šefčovič")."""
-        html = FL.html(story("Šefčovič says EU trade ministers met", "file:///x.jpg", "company"), "photo")
+        window = story("Šefčovič says EU trade ministers met", "file:///x.jpg", "company")
+        window["_frame"] = "window"
+        html = FL.html(window, "photo")
         self.assertIn("Šefčovič says EU trade ministers met", html)
         self.assertIn('class="rule"', html)
         self.assertIn("data-fill", html)
+        plate = FL.html(story("Šefčovič says EU trade ministers met", "file:///x.jpg", "company"), "photo")   # the plate has its own padding
+        self.assertIn("Šefčovič says EU trade ministers met", plate)
+        self.assertIn("data-plate", plate)
 
     @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
     def test_a_word_wider_than_the_column_stays_on_the_card(self):

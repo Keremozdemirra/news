@@ -342,17 +342,31 @@ def _head():
 # A word too long for the column even at the floor (a German compound, a 13-digit figure) breaks inside itself instead,
 # at a size that splits it over two lines at most: it shrank the whole headline to 40 px and still ran off the card.
 # The floor never exceeds data-max (a 38 px report was set at 39).
+# A headline with data-steps ("96:2,84:2,72:3") is set at the first of those sizes at which it takes no more than that
+# size's lines and its column holds, so the covers of a grid share three sizes instead of one fitted size each. When none
+# fits, a column with data-grow may become that deep at the last size; after that the search below steps down from it.
+# Every size is set a hair under its number (0.985), the slack the search has always left against rounding.
+# A headline with data-even fills its measure line by line (text-wrap: pretty); when that leaves a last line shorter than
+# four tenths of the measure (one word under two full lines), its lines are evened out instead (text-wrap: balance).
 FIT = """<script>document.fonts.ready.then(()=>{document.querySelectorAll('[data-fill]').forEach(h=>{
-const col=h.closest('[data-col]');if(!col)return;const most=+(h.dataset.lines||99);
+const col=h.closest('[data-col]');if(!col)return;let most=+(h.dataset.lines||99);
 const lines=()=>Math.round(h.getBoundingClientRect().height/parseFloat(getComputedStyle(h).lineHeight));
-const fits=()=>col.scrollHeight<=col.clientHeight+1&&h.scrollWidth<=h.clientWidth+1&&(!h.dataset.lines||lines()<=most);
+const fits=()=>col.scrollHeight<=col.clientHeight+1&&h.scrollWidth<=h.clientWidth+1&&(most>=99||lines()<=most);
+const even=()=>{if(!('even' in h.dataset)||lines()<2)return;const r=document.createRange();r.selectNodeContents(h);
+const rs=[...r.getClientRects()].filter(q=>q.width>0);if(!rs.length)return;const y=Math.max(...rs.map(q=>q.top));
+if(rs.filter(q=>Math.abs(q.top-y)<4).reduce((a,q)=>a+q.width,0)<0.4*h.clientWidth)h.style.textWrap='balance'};
+if(h.dataset.steps){const steps=h.dataset.steps.split(',').map(x=>x.split(':').map(Number));let ok=false;
+for(const[s,n]of steps){most=n;h.style.fontSize=Math.floor(s*0.985)+'px';if(fits()){ok=true;break}}
+most=+(h.dataset.lines||99);
+if(!ok&&col.dataset.grow){col.style.maxHeight=col.dataset.grow+'px';ok=fits()}
+if(ok){even();return}}
 const search=()=>{let lo=Math.min(40,+h.dataset.max),hi=+h.dataset.max;while(hi-lo>1){const m=(lo+hi)>>1;h.style.fontSize=m+'px';fits()?lo=m:hi=m}return lo};
 let lo=search();h.style.fontSize=lo+'px';
 if(!fits()){const w=h.textContent.split(/\\s+/).reduce((a,b)=>b.length>a.length?b:a,''),s=document.createElement('span');
 s.textContent=w;s.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-size:100px';h.appendChild(s);
 const per=s.getBoundingClientRect().width/100;s.remove();h.style.overflowWrap='anywhere';
 h.dataset.max=Math.max(40,Math.min(+h.dataset.max,Math.floor(2*h.clientWidth/per)));lo=search()}
-h.style.fontSize=Math.floor(lo*0.985)+'px'});document.body.setAttribute('data-fitted','1')})</script>"""
+h.style.fontSize=Math.floor(lo*0.985)+'px';even()});document.body.setAttribute('data-fitted','1')})</script>"""
 
 
 def _wrap_lines(text, size, width, em):
