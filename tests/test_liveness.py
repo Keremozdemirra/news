@@ -184,13 +184,26 @@ class Newsletter(Base):
             got = liveness.newsletter_missed(tue.replace(minute=31))
             self.assertEqual([k for k, _ in got], ["newsletter-missed"])
             self.assertEqual([k for k, _ in liveness.newsletter_missed(tue + timedelta(hours=10))], ["newsletter-missed"])
-            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-01", "id": "em_1", "at": "2026-12-01T17:31:00+00:00"})
+            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-01", "id": "em_1", "status": "sent", "at": "2026-12-01T17:31:00+00:00"})
             self.assertEqual(liveness.newsletter_missed(tue.replace(minute=31)), [])
             sat = datetime(2026, 12, 5, 20, 0, tzinfo=timezone.utc)
             self.assertEqual(liveness.newsletter_missed(sat), [])
         with mock.patch.dict(desk.CONFIG["growth"], {"newsletter": False}):
             self.assertEqual(liveness.newsletter_missed(datetime(2026, 12, 2, 20, 0, tzinfo=timezone.utc)), [])
 
+    def test_an_email_created_but_not_read_back_as_sent_is_named_after_an_hour(self):
+        """state/newsletter.json sat at about_to_send for a day (2026-12-01): created is not delivered."""
+        tue = datetime(2026, 12, 1, 18, 40, tzinfo=timezone.utc)
+        with mock.patch.dict(desk.CONFIG["growth"], {"newsletter": True}):
+            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-01", "id": "em_1", "status": "about_to_send", "at": "2026-12-01T18:10:00+00:00"})
+            self.assertEqual(liveness.newsletter_missed(tue), [])  # 30 minutes: Buttondown's "within a few minutes"
+            (k, msg), = liveness.newsletter_missed(tue + timedelta(hours=1))
+            self.assertEqual(k, "newsletter-unconfirmed")
+            self.assertIn("about_to_send", msg)
+            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-01", "id": "em_1", "status": "errored", "at": "2026-12-01T18:10:00+00:00"})
+            self.assertEqual([k for k, _ in liveness.newsletter_missed(tue + timedelta(hours=1))], ["newsletter-unconfirmed"])
+            desk._save(desk.STATE / "newsletter.json", {"date": "2026-12-01", "id": "em_1", "status": "in_flight", "error": "buttondown status errored after the send"})
+            self.assertEqual([k for k, _ in liveness.newsletter_missed(tue)], ["newsletter-missed"])
 
     def test_a_quiet_day_is_not_a_missed_email_and_an_unanswered_send_says_so(self):
         fri = datetime(2026, 12, 25, 18, 40, tzinfo=timezone.utc)  # Christmas: a weekday with too few stories

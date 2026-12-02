@@ -25,6 +25,7 @@ SILENCE_HOURS = {"instagram": 3, "threads": 4.5, "bluesky": 4.5, "telegram": 4.5
 # Facebook follows its plan instead of a gap (facebook_plan): facebook_daily_min posts from facebook_floor_hours, each due this many
 # hours later. Since 1 Dec the Page sends both by early afternoon and then only news scoring 12+, so a gap limit alarmed nightly
 FACEBOOK_DUE_HOURS = 4
+NEWSLETTER_PENDING_MIN = 60  # a created email not read back as sent after this long is named
 NEWSLETTER_BY = (18, 30)    # newsletter.yml sends at 17:30 on weekdays; a weekday without it is named from here
 DUP_HOURS = 48
 EXPIRY_WARN_DAYS = 14
@@ -200,8 +201,18 @@ def newsletter_missed(t):
         return []
     got = desk._load(desk.STATE / "newsletter.json", {})
     mine = got.get("date") == f"{day:%Y-%m-%d}"
-    if mine and (got.get("id") or got.get("quiet")):
-        return []  # sent, or a quiet day with fewer stories than an email needs (newsletter.MIN_STORIES)
+    if mine and got.get("quiet"):
+        return []  # a quiet day with fewer stories than an email needs (newsletter.MIN_STORIES)
+    if mine and got.get("id") and not got.get("error"):
+        st = got.get("status") or ""
+        if st in ("sent", "imported"):
+            return []
+        # created but not read back as sent: Buttondown says "within a few minutes", so an hour of pending is a problem
+        at = _t(got.get("at")) or t
+        if st in ("about_to_send", "scheduled", "in_flight", "throttled", "resending", "") and t - at < timedelta(minutes=NEWSLETTER_PENDING_MIN):
+            return []
+        return [("newsletter-unconfirmed", f"The newsletter for {day:%a %d %b} was created at {at:%H:%M} UTC but Buttondown does not report it sent "
+                                           f"(status {st or 'unknown'}): check the archive and state/newsletter.json.")]
     why = f"; last error: {str(got['error'])[:120]}" if mine and got.get("error") else ""
     if mine and got.get("attempted") and not why:
         # the state is written before the call: a run killed mid-call may have sent it, and a resend is the worse mistake

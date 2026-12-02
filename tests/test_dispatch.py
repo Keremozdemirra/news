@@ -15,7 +15,7 @@ def flow(name):
 class Dispatch(unittest.TestCase):
     def test_the_tick_starts_the_weekday_newsletter_once_after_its_hour(self):
         tick = flow("tick.yml")
-        block = tick[tick.index("newsletter.yml") - 900:tick.index("newsletter.yml") + 300]
+        block = tick[tick.index("newsletter.yml") - 900:tick.index("newsletter.yml") + 1100]
         self.assertIn('date -u +%u)" -le 5', block)  # Monday to Friday
         self.assertRegex(block, r"1730")  # from 17:30 UTC
         self.assertIn("gh run list --workflow newsletter.yml", block)  # once: a run since 17:25 today counts

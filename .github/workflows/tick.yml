@@ -92,11 +92,18 @@ jobs:
             fi
             # weekdays from 17:30 UTC: the daily email, whose workflow had only a cron (GitHub almost never fires them here),
             # checked every five minutes until one run exists since 17:25 today. It waits in its own concurrency group:
-            # in the desk group the next desk run this loop starts would replace it while it is pending
+            # in the desk group the next desk run this loop starts would replace it while it is pending.
+            # From 18:30 a second run (until 20:00) reads Buttondown's status for the email back into state/newsletter.json
+            # (the send step polls four minutes; this one settles an email still queued then). It never sends twice.
             if [ "$(date -u +%u)" -le 5 ] && [ "$(date -u +%H%M)" -ge 1730 ]; then
               seen=$(gh run list --workflow newsletter.yml --limit 5 --json createdAt \
                        --jq "[.[] | select(.createdAt >= \"$(date -u +%FT17:25:00Z)\")] | length" 2>/dev/null || echo 1)
-              if [ "$seen" = 0 ]; then
+              again=1
+              if [ "$(date -u +%H%M)" -ge 1830 ] && [ "$(date -u +%H%M)" -le 2000 ]; then
+                again=$(gh run list --workflow newsletter.yml --limit 5 --json createdAt \
+                         --jq "[.[] | select(.createdAt >= \"$(date -u +%FT18:25:00Z)\")] | length" 2>/dev/null || echo 1)
+              fi
+              if [ "$seen" = 0 ] || [ "$again" = 0 ]; then
                 gh workflow run newsletter.yml --ref main >/dev/null 2>&1 || echo "$(date -u +%H:%M) the newsletter not started"
               fi
             fi

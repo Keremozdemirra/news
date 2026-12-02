@@ -120,6 +120,7 @@ a:hover>.h-xl,a:hover>.h-l,a:hover>.h-m,a:hover>.h-s,a:hover .hl{text-decoration
 .joinbtn:hover{opacity:.82}
 .join .also{font-size:13.5px}
 .join .also a{margin-left:10px;text-decoration:underline;text-underline-offset:3px}
+.join .signup{width:100%;max-width:30rem}.join .signup-note{font-size:13px;color:var(--soft)}
 @media print{.join{display:none}}
 
 /* page heads, listings */

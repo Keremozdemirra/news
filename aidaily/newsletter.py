@@ -2,8 +2,16 @@
 
 The stories are the day's brief: sitepages.brief_rows over the articles the site shows (quarantine and withdrawals
 applied, sport left out), the same selection and order as boardread.news/brief/<day>/. Nothing here ranks anything.
-Each story is its headline linking to its article page, its dek, and the newsrooms behind it; the subject is the
-lead headline. Fewer than MIN_STORIES stories, or fewer whose page the live site serves, and nothing is sent.
+The email is one plain intro line, a "By the numbers" block (official daily series, only those dated within two days of
+the send, three at least or the block is left out), then the stories grouped Markets / Business / AI & Tech / World:
+each is its cover headline linking to its article page, its dek (the one published sentence) and the newsrooms behind
+it. The subject names the top two stories. Fewer than MIN_STORIES stories, or fewer whose page the live site serves,
+and nothing is sent. Nothing is sent before SEND_FROM (17:25 UTC, the footer says 17:30) or on a weekend either: a
+manual dispatch at 13:40 on 2026-12-01 sent the day's email four hours early.
+
+Delivery is read back: Buttondown's status for the email is polled after the send, and a run that finds an earlier
+email still pending reads its status first. state/newsletter.json then says sent or carries the error, and
+liveness.newsletter_missed names a weekday with neither.
 
 Switch: desk.json growth.newsletter. Without --send the email is printed and nothing else happens. The key is
 BUTTONDOWN_API_KEY from the environment only. The day is written to state/newsletter.json before the call and
@@ -12,6 +20,7 @@ again after it, like the Telegram evening digest: a run that fails or is killed 
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 
@@ -20,6 +29,18 @@ from .feeds import CTX
 
 STATE = desk.STATE / "newsletter.json"
 MIN_STORIES = 5
+MAX_STORIES = 8
+SUBJECT_MAX = 120
+POLLS = 12  # status reads after a send, 20 s apart: four minutes, inside the workflow's ten
+SEND_FROM = (17, 25)  # UTC; the workflow's cron and the tick start at 17:30
+# Buttondown's email statuses (docs.buttondown.com/api-emails-create, read 2026-12-02): about_to_send is queued and goes
+# "within a few minutes"; in_flight, throttled and resending are being delivered; sent and imported are done. Anything
+# else after a send (errored, deleted, paused, partially_sent, draft) is a failure to name.
+PENDING = {"about_to_send", "scheduled", "in_flight", "throttled", "resending"}
+SENT = {"sent", "imported"}
+# the sections of the email, in order; each holds the site's topics it covers
+SECTIONS = (("Markets", ("Markets", "Economy")), ("Business", ("Business", "Culture")),
+            ("AI & Tech", ("AI", "Tech")), ("World", ("World", "Politics")))
 # Docs read 2026-12-01: https://docs.buttondown.com/api-emails-create (POST /v1/emails, "Authorization: Token <key>",
 # subject and body; body is markdown when it opens with the plaintext editor-mode comment; status "about_to_send" is
 # "queued to send out to subscribers, and will be sent automatically within a few minutes"; on API version 2026-04-01
@@ -48,24 +69,109 @@ def link(p):
     return desk.story_url(p["id"])
 
 
-def subject(rows):
-    return " ".join(rows[0]["headlines"][0].split())
+def cover(p):
+    """The cover headline (6 to 9 words, checked by the desk) when the story has one, else the full headline."""
+    return " ".join(str(p.get("cover") or p["headlines"][0]).split())
 
 
-def body(rows, day):
-    """Markdown: the date, then per story the linked headline, its dek and its newsrooms; the brief's address and the
-    AI line close it. Buttondown adds the unsubscribe footer."""
+def sentence(p):
+    """The one published sentence under a headline: the dek, as the article page prints it (never cut: "Sen." and "Dec."
+    are not sentence ends)."""
+    return " ".join(str(p.get("dek") or "").split())
+
+
+def sources(p, n=3):
+    """The newsrooms behind a story, the first n by name and a count for the rest."""
+    names = outlets.newsrooms(p)
+    if len(names) <= n:
+        return ", ".join(names)
+    return f"{', '.join(names[:n])} and {len(names) - n} more"
+
+
+def subject(rows, day=None):
+    """The day, then the top two stories by their cover headlines: 'BoardRead, Tue 2 Dec: A; B'. Over SUBJECT_MAX characters the
+    brand goes first, then the second story."""
     from datetime import date
-    d = date.fromisoformat(day)
-    out = [MODE, "", f"{d:%A} {d.day} {d:%B %Y}"]
+    one, two = cover(rows[0]), cover(rows[1]) if len(rows) > 1 else ""
+    d = date.fromisoformat(day) if day else None
+    when = f"{d:%a} {d.day} {d:%b}: " if d else ""
+    for head in (f"BoardRead, {when}", when):
+        text = head + "; ".join(x for x in (one, two) if x)
+        if len(text) <= SUBJECT_MAX:
+            return text
+    return when + one
+
+
+NUMBER_SOURCE = {"ecb": "ECB", "calc": "calculated from ECB rates", "ust": "US Treasury", "eia": "EIA"}
+
+
+def numbers(day, m=None):
+    """The 'By the numbers' lines: the daily series of the markets strip, each dated within two days of the send (three on
+    a Monday, for Friday's close). Weekly and monthly series never appear, nor does a series from a publisher that lags
+    (the EIA's spot prices run days behind). Fewer than three fresh series and there is no block."""
+    from datetime import date, timedelta
+    from . import markets
+    if m is None:
+        try:
+            m = markets.load(live=False)
+        except Exception as e:  # noqa: BLE001  the numbers are an extra, never a reason for no email
+            print(f"newsletter: markets data unreadable ({str(e)[:100]}), no numbers block")
+            return []
+    today = date.fromisoformat(day)
+    limit = 3 if today.weekday() == 0 else 2
+    out = []
+    for k in markets.IMPORTANCE:
+        s = markets.stat(m, k)
+        if not s or markets.SERIES[k][3] == "wb" or k == "gasoline":
+            continue
+        label, v, d, ch, _, _ = s
+        age = (today - date.fromisoformat(d)).days
+        if age < 0 or age > limit:
+            continue
+        unit = markets.SERIES[k][1]
+        nd = markets.SERIES[k][2]
+        move = ""
+        if ch is not None and round(ch, nd):
+            move = f", {'up' if ch > 0 else 'down'} {abs(ch):.{nd}f}{' points' if unit == '%' else ''}"
+        out.append(f"{label} {markets.fmt(k, v)}{move} ({NUMBER_SOURCE[markets.SERIES[k][3]]}, {date.fromisoformat(d).day} {date.fromisoformat(d):%b})")
+    return out[:5] if len(out) >= 3 else []
+
+
+def sections(rows):
+    """The stories grouped as SECTIONS, each group in the brief's own order; a story whose topic is none of them goes
+    under Business, like the site does."""
+    names = {t: name for name, ts in SECTIONS for t in ts}
+    groups = {name: [] for name, _ in SECTIONS}
     for p in rows:
-        out += ["", f"## [{_md(p['headlines'][0])}]({link(p)})", ""]
-        # a blank line between dek and sources: two adjacent markdown lines render as one paragraph
-        if (p.get("dek") or "").strip():
-            out += [_md(p["dek"]), ""]
-        names = outlets.newsrooms(p)
-        if names:
-            out.append(f"Sources: {_md(', '.join(names))}")
+        groups[names.get(p.get("topic"), "Business")].append(p)
+    return [(name, groups[name]) for name, _ in SECTIONS if groups[name]]
+
+
+def body(rows, day, m=None):
+    """Markdown: one intro line, the numbers, then the stories by section, each a linked cover headline, its sentence and
+    its newsrooms; the brief's address and the AI line close it. Buttondown adds the unsubscribe footer."""
+    from datetime import date
+    from . import sitepages
+    d = date.fromisoformat(day)
+    out = [MODE, ""]
+    if rows:
+        rooms = {re.sub(r"^the ", "", n.lower()) for p in rows for n in outlets.newsrooms(p)}
+        minutes = max(1, round(sitepages.brief_words(rows)[1] / 60))
+        out.append(f"{d:%A} {d.day} {d:%B}. {len(rows)} stories from {len(rooms)} newsrooms, about a {minutes}-minute read.")
+    else:
+        out.append(f"{d:%A} {d.day} {d:%B}.")
+    nums = numbers(day, m) if rows else []
+    if nums:
+        out += ["", "## By the numbers", ""] + [f"- {_md(n)}" for n in nums] + ["", "Official daily series, not live quotes."]
+    for name, group in sections(rows):
+        out += ["", f"## {_md(name)}"]
+        for p in group:
+            out += ["", f"**[{_md(cover(p))}]({link(p)})**", ""]
+            # a blank line between sentence and sources: two adjacent markdown lines render as one paragraph
+            if sentence(p):
+                out += [_md(sentence(p)), ""]
+            if sources(p):
+                out.append(f"Sources: {_md(sources(p))}")
     out += ["", "---", "", f"Today's brief on the site: {desk.CONFIG['site_url']}/brief/{day}/"]
     if desk.ai_line():
         out += ["", desk.ai_line()]
@@ -87,13 +193,7 @@ def live(rows, opener=urllib.request.urlopen):
     return ok
 
 
-def post(key, subj, text, slug, opener=urllib.request.urlopen):
-    """Create the email with status about_to_send: Buttondown sends it within minutes. Returns the API's answer."""
-    data = json.dumps({"subject": subj, "body": text, "status": "about_to_send", "slug": slug}).encode()
-    req = urllib.request.Request(API, data=data, method="POST", headers={
-        "Authorization": f"Token {key}", "Content-Type": "application/json",
-        # the documented confirmation for sending (not drafting) through the API; this code is the deliberate sender
-        "X-Buttondown-Live-Dangerously": "true"})
+def _call(req, opener):
     try:
         with opener(req, timeout=60, context=CTX) as r:
             return json.loads(r.read() or b"{}")
@@ -103,19 +203,76 @@ def post(key, subj, text, slug, opener=urllib.request.urlopen):
         raise RuntimeError(f"buttondown: {e.reason}") from None
 
 
-def run(send=False, day=None, opener=urllib.request.urlopen):
+def post(key, subj, text, slug, opener=urllib.request.urlopen):
+    """Create the email with status about_to_send: Buttondown sends it within minutes. Returns the API's answer."""
+    data = json.dumps({"subject": subj, "body": text, "status": "about_to_send", "slug": slug}).encode()
+    req = urllib.request.Request(API, data=data, method="POST", headers={
+        "Authorization": f"Token {key}", "Content-Type": "application/json",
+        # the documented confirmation for sending (not drafting) through the API; this code is the deliberate sender
+        "X-Buttondown-Live-Dangerously": "true"})
+    return _call(req, opener)
+
+
+def status_of(key, email_id, opener=urllib.request.urlopen):
+    """The email's status as Buttondown reports it now (GET /v1/emails/<id>)."""
+    return _call(urllib.request.Request(f"{API}/{email_id}", headers={"Authorization": f"Token {key}"}), opener).get("status", "")
+
+
+def confirm(key, state, opener=urllib.request.urlopen, tries=1, wait=20, sleep=time.sleep):
+    """Reads the status of the email in `state` and writes what it found into it: status always, `confirmed` once it is
+    sent, `error` when it ended any other way. Polls up to `tries` times while the email is still queued or going out.
+    A status that cannot be read leaves the state as it was (the next run reads it again). Returns the state."""
+    for n in range(tries):
+        try:
+            st = status_of(key, state["id"], opener)
+        except Exception as e:  # noqa: BLE001  not readable now: neither sent nor failed, the next run tries again
+            print(f"newsletter: status of {state['id']} not readable ({str(e).replace(key, '<secret>')[:120]})")
+            return state
+        state["status"] = st
+        if st in SENT:
+            state["confirmed"] = desk.now().isoformat(timespec="seconds")
+            state.pop("error", None)
+            break
+        if st not in PENDING:
+            state["error"] = f"buttondown status {st or 'empty'} after the send"
+            break
+        if n + 1 < tries:
+            sleep(wait)
+    return state
+
+
+def remember(state, old):
+    """The state with the email it replaces kept in a short history, so a day's outcome is not lost the next morning."""
+    keep = [h for h in (old.get("history") or [])]
+    if old.get("id"):
+        keep.append({k: old.get(k, "") for k in ("date", "id", "status", "confirmed", "error") if old.get(k)})
+    state["history"] = keep[-14:]
+    return state
+
+
+def run(send=False, day=None, opener=urllib.request.urlopen, sleep=time.sleep, now=None):
     """Prints what it did. Returns the state written for a send, else None."""
-    day = day or f"{desk.now():%Y-%m-%d}"
+    from datetime import date
+    now = now or desk.now()
+    day = day or f"{now:%Y-%m-%d}"
     if send and not desk.growth("newsletter"):
         print("newsletter: switched off (desk.json growth.newsletter), nothing sent")
         return None
     got = desk._load(STATE, {})
-    if send and got.get("date") == day and not got.get("quiet"):
-        print(f"newsletter: already sent for {day}, nothing sent")
-        return None
     key = os.environ.get("BUTTONDOWN_API_KEY", "").strip()
     if send and not key:
         print("newsletter: BUTTONDOWN_API_KEY is not set, nothing sent")
+        return None
+    if send and got.get("id") and got.get("status") in PENDING | {""}:
+        # an email created earlier whose delivery nobody has read back: settle it first, whatever day it was for
+        got = confirm(key, dict(got), opener, tries=1, sleep=sleep)
+        print(f"newsletter: {got.get('date')} email {got['id']} is {got.get('status') or 'unknown'}")
+        desk._save(STATE, got)
+    if send and got.get("date") == day and not got.get("quiet"):
+        print(f"newsletter: already {'attempted' if got.get('error') else 'sent'} for {day}, nothing sent")
+        return None
+    if send and ((now.hour, now.minute) < SEND_FROM or date.fromisoformat(day).weekday() > 4):
+        print(f"newsletter: not before {SEND_FROM[0]}:{SEND_FROM[1]:02d} UTC on a weekday, nothing sent")
         return None
     try:
         rows = stories(day)
@@ -126,25 +283,30 @@ def run(send=False, day=None, opener=urllib.request.urlopen):
         # a quiet day (a holiday, an empty batch) is no email by design: recorded, so the health check does not call it
         # a missed send, and a later run the same day still sends once the day has its stories
         print(f"newsletter: {len(rows)} stories for {day}, fewer than {MIN_STORIES}, nothing sent")
-        desk._save(STATE, {"date": day, "quiet": f"{len(rows)} stories, fewer than {MIN_STORIES}",
-                           "checked": desk.now().isoformat(timespec="seconds")})
+        desk._save(STATE, remember({"date": day, "quiet": f"{len(rows)} stories, fewer than {MIN_STORIES}",
+                                    "checked": desk.now().isoformat(timespec="seconds")}, got))
         return None
     if send:
         rows = live(rows, opener)  # stories the live site does not serve yet are a failure to name, not a quiet day
     if len(rows) < MIN_STORIES:
         print(f"newsletter: {len(rows)} stories for {day}, fewer than {MIN_STORIES}, nothing sent")
         return None
-    subj, text = subject(rows), body(rows, day)
+    rows = rows[:MAX_STORIES]
+    subj, text = subject(rows, day), body(rows, day)
     if not send:
         print(f"Subject: {subj}\n\n{text}")
         print("dry run: nothing sent. With --send it goes to the Buttondown newsletter.")
         return None
-    state = {"date": day, "attempted": desk.now().isoformat(timespec="seconds"), "subject": subj, "posts": [p["id"] for p in rows]}
+    state = remember({"date": day, "attempted": desk.now().isoformat(timespec="seconds"), "subject": subj, "posts": [p["id"] for p in rows]}, got)
     desk._save(STATE, state)
     try:
-        got = post(key, subj, text, f"boardread-{day}", opener)
-        state.update(id=got.get("id", ""), status=got.get("status", ""), at=desk.now().isoformat(timespec="seconds"))
-        print(f"newsletter: sent for {day} with {len(rows)} stories ({state['status'] or 'no status'})")
+        sent = post(key, subj, text, f"boardread-{day}", opener)
+        state.update(id=sent.get("id", ""), status=sent.get("status", ""), at=desk.now().isoformat(timespec="seconds"))
+        print(f"newsletter: created for {day} with {len(rows)} stories ({state['status'] or 'no status'})")
+        if state["id"]:
+            desk._save(STATE, state)  # the id is on disk before the wait: a run killed in it still knows what to read back
+            confirm(key, state, opener, tries=POLLS, sleep=sleep)
+            print(f"newsletter: Buttondown says {state.get('status') or 'nothing'}" + (f"; {state['error']}" if state.get("error") else ""))
     except Exception as e:  # noqa: BLE001  marked before the call: not retried today, read the error in the state
         state["error"] = str(e).replace(key, "<secret>")[:300]
         print(f"newsletter: failed, not retried today: {state['error'][:200]}")

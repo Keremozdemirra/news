@@ -870,17 +870,16 @@ def tg_invite(place):
 
 
 def join_prompt(place="site-article"):
-    """One plain invitation under an article and at the end of the front page: Telegram first (a join is one tap and
-    Telegram delivers every post to its members), then the other channels as small links. Empty without a Telegram
-    address in desk.json accounts. A visible button where there was only a footer list (2026-11-29)."""
+    """The signup under an article and on the front page: the daily email first, as a plain form (a label, a field, a
+    button and the send time, the same form as the footer's), then the channels as one small line, Telegram first (every
+    post goes to its members). It was Telegram alone, a channel with a handful of readers, while the email sat only in the
+    footer (audit 2026-12-02). `place` names the Telegram invite link and keeps the field id unique on the page."""
     accts = {a["name"]: a["url"] for a in accounts()}
     tg = tg_invite(place)
-    if not tg:
-        return ""
-    others = "".join(f'<a href="{E(accts[n])}" rel="me noopener">{E(n)}</a>' for n in ("YouTube", "Bluesky", "Instagram", "Threads") if n in accts)
-    also = '<p class="also">' + ("Also on " + others if others else "") + f'<a href="{BASE}/follow/">All channels</a></p>'
-    return ('<aside class="join" aria-label="Follow BoardRead"><p><b>Get the news as it lands.</b> The day\'s top reports go to our Telegram channel.</p>'
-            f'<a class="joinbtn" href="{E(tg)}" rel="me noopener">Join on Telegram</a>{also}</aside>')
+    links = ([f'<a href="{E(tg)}" rel="me noopener">Telegram</a>'] if tg else []) \
+        + [f'<a href="{E(accts[n])}" rel="me noopener">{E(n)}</a>' for n in ("YouTube", "Bluesky", "Instagram", "Threads") if n in accts]
+    also = '<p class="also">' + ("Also on " + "".join(links) if links else "") + f'<a href="{BASE}/follow/">All channels</a></p>'
+    return f'<aside class="join" aria-label="Daily email">{signup_form(place)}{also}</aside>'
 
 
 def tab_title(headline, suffix=" · BoardRead", limit=70):
@@ -1001,25 +1000,30 @@ LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
 
 
 def card_html(p, photo=None):
-    """The share card as a page: topic, headline, coverage meter and the address, the article photo on the right when it has one.
-    Same type and monochrome as the site; the fonts are read from the files, as this page is rendered from disk."""
-    head, n = p["headlines"][0], coverage(p)
-    size = 70 if len(head) <= 60 else 60 if len(head) <= 95 else 50 if len(head) <= 130 else 42
+    """The share card as a page, in the dark cover system of the social covers (templates.COVER_BG and ACCENT, Franklin 800
+    headline, the wordmark with its accent full stop, the topic in the accent after a short bar), so a link shared anywhere
+    matches the covers; the article photo on the right when it has one. It sets the cover headline when the story has one.
+    The fonts are read from the files, as this page is rendered from disk."""
+    from . import templates as T
+    head, n = T.cover_title({"cover": p.get("cover"), "headline": p["headlines"][0]}), coverage(p)
+    size = 76 if len(head) <= 50 else 66 if len(head) <= 75 else 56 if len(head) <= 100 else 46
     face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{ASSETS / 'fonts' / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
     m = PHOTOS.get(p.get("id"), {})
     pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, m.get("dim") or focus.jpeg_size(photo) or (960, 640), 420 / OG_H) if photo else ""
     img = (f'<div class="ph"><img src="file://{photo}" style="object-position:{pos}"></div>' if photo
            else "")
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{width:{OG_W}px;height:{OG_H}px;background:#fff;color:#111;font-family:'Libre Franklin',Arial,sans-serif;display:flex;overflow:hidden}}
+*{{box-sizing:border-box;margin:0}}body{{width:{OG_W}px;height:{OG_H}px;background:{T.COVER_BG};color:{T.WHITE};font-family:'Libre Franklin',Arial,sans-serif;display:flex;overflow:hidden}}
 .t{{flex:1;padding:52px 56px 48px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}}
-.w{{font-weight:800;font-size:38px;letter-spacing:-.055em}}.k{{font-weight:600;font-size:24px;color:#4d4d50;margin-top:34px}}
-h1{{font-weight:800;font-size:{size}px;line-height:1.06;letter-spacing:-.035em;margin-top:14px}}
-.b{{display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:600;border-top:2px solid #0a0a0a;padding-top:22px}}
-.c{{white-space:nowrap;font-size:24px;color:#5c5c5c}}
-.u{{color:#0a0a0a;font-weight:800;letter-spacing:-.02em}}
-.ph{{width:420px;flex:none;position:relative}}.ph.art{{color:#0a0a0a;background:#fff;border-left:2px solid #111}}.ph.art svg{{position:absolute;inset:0;width:100%;height:100%}}.ph img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}</style>
-<body><div class="t"><div><div class="w">boardread.</div><div class="k">{E(topic(p))}</div><h1>{E(head)}</h1></div>
+.w{{font-weight:800;font-size:38px;letter-spacing:{T.TRACK}}}.w i{{font-style:normal;color:{T.ACCENT}}}
+.k{{display:flex;align-items:center;gap:16px;font-weight:700;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:{T.ACCENT};margin-top:38px}}
+.k:before{{content:"";width:44px;height:6px;background:{T.ACCENT}}}
+h1{{font-weight:800;font-size:{size}px;line-height:1.06;letter-spacing:{T.TRACK};margin-top:22px}}
+.b{{display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:600;border-top:2px solid {T.DK_LINE};padding-top:22px}}
+.c{{white-space:nowrap;font-size:24px;color:{T.DK_MUTED}}}
+.u{{color:{T.WHITE};font-weight:800;letter-spacing:-.02em}}
+.ph{{width:420px;flex:none;position:relative}}.ph img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}</style>
+<body><div class="t"><div><div class="w">boardread<i>.</i></div><div class="k">{E(topic(p))}</div><h1>{E(head)}</h1></div>
 <div class="b"><span class="c">{n} newsroom{"" if n == 1 else "s"}</span><span class="u">boardread.news</span></div></div>{img}</body>"""
 
 

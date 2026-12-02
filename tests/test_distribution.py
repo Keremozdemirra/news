@@ -177,7 +177,9 @@ class Invites(Tmp):
             self.assertEqual(site.tg_invite("site-article"), "https://t.me/boardread")  # only a real invite link is used
             self.assertIn('href="https://t.me/+A"', site.about_page())
         with mock.patch.object(site, "accounts", return_value=[]):
-            self.assertEqual(site.join_prompt("site-front"), "")  # no channel, no prompt, whatever the state holds
+            h = site.join_prompt("site-front")  # no channel: the email form stays, no Telegram link, whatever the state holds
+            self.assertIn("Daily email", h)
+            self.assertNotIn("t.me", h)
 
     def test_front_page_asks_with_its_own_link(self):
         import inspect

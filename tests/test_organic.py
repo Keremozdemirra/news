@@ -94,10 +94,12 @@ class ShortsRules(Tmp):
 
 
 class Surfaces(unittest.TestCase):
-    def test_join_prompt_leads_with_telegram(self):
+    def test_join_prompt_leads_with_the_email_and_keeps_telegram_second(self):
         h = site.join_prompt()
-        self.assertIn("Join on Telegram", h)
-        self.assertIn("t.me/boardread", h)
+        self.assertLess(h.index("Daily email"), h.index("t.me/boardread"))
+        self.assertIn("Subscribe", h)
+        self.assertIn("Weekdays at 17:30 UTC", h)
+        self.assertNotIn("Join on Telegram", h)
 
     def test_threads_question_is_retired(self):
         """E076, 2026-11-30: the generic question closer is off."""
