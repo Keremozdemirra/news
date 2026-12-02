@@ -142,6 +142,18 @@ class Caption(unittest.TestCase):
         self.assertIn("#anthropic", text)
         self.assertLessEqual(text.count("#"), 5)
 
+    def test_the_caption_points_to_the_article_on_the_site(self):
+        """Owner, 2 Dec 2026: the card no longer prints how many newsrooms reported it; the caption names them and says
+        where the article and its sources are, in the one form that opens the page when typed (no scheme, no slash)."""
+        m, s = story(1)
+        s.update(company="Anthropic", linkedin_post="Anthropic released an agent.\nIt writes code.", outlets=["Outlet 1", "CNBC Technology"])
+        lines = desk.caption(m, s, pid="2026-12-02-0900-1").split("\n")
+        at = lines.index("Reported by Outlet 1; CNBC.")
+        self.assertEqual(lines[at + 1], "Full article and sources: boardread.news/s/2026-12-02-0900-1")
+        self.assertEqual(lines[at + 2], "")
+        self.assertNotIn("Full article and sources", desk.caption(m, s))  # no id: nothing to point at
+        self.assertNotIn("\n\n\n", desk.caption(m, s, pid="2026-12-02-0900-1"))
+
     def test_same_story_by_link_or_close_headline(self):
         a = {"url": "u1", "links": ["l1", "l2"], "headline": "Nvidia halts server shipments to Malaysia"}
         self.assertTrue(desk.same_story(a, {"url": "u9", "links": ["l2"], "headline": "Different"}))

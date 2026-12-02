@@ -559,7 +559,7 @@ def label_gaps(story, c):
 
 # the lines the desk adds itself: their numbers come from a primary source or from BoardRead's own archive, and
 # contribution.py and enrich.py check them there (the Huang post, 2026-12-01, was held for its own "From the filing" line)
-OWN_LINE = re.compile(r"\s*(?:Reported by|Source:|From the filing:|Official figure:|From the release:|BoardRead check|"
+OWN_LINE = re.compile(r"\s*(?:Reported by|Full article and sources:|Source:|From the filing:|Official figure:|From the release:|BoardRead check|"
                       r"Earlier on BoardRead:|Why it matters:|BoardRead['\u2019]s \d+(?:st|nd|rd|th) report)")
 _NOT_CLAIMS = re.compile(r"\((?:[A-Z][A-Za-z]{1,5} ?){1,3}:\s?[\w.-]+\)|#\w+|@\w+|https?://\S+")
 

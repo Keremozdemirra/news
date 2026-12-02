@@ -791,9 +791,18 @@ def added_facts(s, headline, limit=2):
     return [sents[i] for i in sorted(best)]
 
 
-def caption(m, s, cta=True):
+def site_line(post_id):
+    """The caption's pointer to the article page, where every source is linked (owner, 2 Dec 2026: the card no longer prints
+    how many newsrooms reported it; the caption points to the same article on the site). Instagram does not link a caption,
+    so the address is set in the shortest form that still opens the page when typed or copied: no scheme and no trailing
+    slash (the site answers /s/<id> with a redirect to the page)."""
+    return f"Full article and sources: {CONFIG['site_url'].split('://')[-1]}/s/{post_id}" if post_id else ""
+
+
+def caption(m, s, cta=True, pid=""):
     """Headline first (a statement hook), then the story's names, then the one or two most useful facts the headline lacks,
-    then who published it, the ask, one or two tags and the AI line last. The whole report is on the slides and the site."""
+    then who published it and where its article and sources are (pid: the post's id), the ask, one or two tags and the AI
+    line last. The whole report is on the slides and the site."""
     src = outlets(m, s)
     lead = " ".join(added_facts(s, m["headline"]))
     head_lines = [m["headline"], ""]
@@ -810,7 +819,7 @@ def caption(m, s, cta=True):
     elif so_what(s):
         mid += [f"{CONFIG.get('so_what_label', 'What it means')}: {so_what(s)}", ""]
     # no "Reported by ." when every name was an aggregator the config drops
-    foot = ([f"Reported by {reported_by(src)}.", ""] if src else []) + [
+    foot = ([f"Reported by {reported_by(src)}."] if src else []) + ([site_line(pid)] if pid else []) + ([""] if src or pid else []) + [
         CONFIG["source_line"] if cta else "", send_line(m, s), "", " ".join(hashtags(m, s))]
 
     def build(lead_):
@@ -3312,7 +3321,7 @@ def queue(day_dir, batch=None, render=True):
                 **({"visual": m["_visual"]} if m.get("_visual") else {}),
                 "cards": ["card.jpg"] + (["detail.jpg"] if not render or detail_needed(m, s, web, ctas) else [])
                          + [f"{n}.jpg" for n, _ in extra_slides(m, s, web, ctas)],
-                "caption": caption(m, s, cta=(cta := wants_source_cta(m, web, ctas))),
+                "caption": caption(m, s, cta=(cta := wants_source_cta(m, web, ctas)), pid=out.name),
                 "source_cta": cta,
                 "urls": [m["url"]], "links": s.get("links", []), "headlines": [m["headline"]],
                 **({"cover": s["cover"]} if s.get("cover") else {}), **({"share_for": s["share_for"]} if s.get("share_for") else {}),

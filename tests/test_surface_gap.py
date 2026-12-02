@@ -29,6 +29,12 @@ class Gap(unittest.TestCase):
                    "Send this to a friend. https://x.test/a/12345 #news2026 #business")
         self.assertEqual(self.gap(caption=caption), {})
 
+    def test_the_site_line_is_not_a_claim(self):
+        """The caption's pointer to the article carries the post id, whose digits are an address and no figure."""
+        caption = f"Taiwan votes\n\nVoters go.\n\nReported by The Guardian.\n{desk.site_line('2026-12-02-0900-1')}\n\n#taiwan"
+        self.assertEqual(desk.site_line("2026-12-02-0900-1"), "Full article and sources: boardread.news/s/2026-12-02-0900-1")
+        self.assertEqual(self.gap(caption=caption), {})
+
     def test_a_post_without_those_fields_has_no_gap(self):
         self.assertEqual(self.gap(), {})
 
