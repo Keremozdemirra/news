@@ -9,7 +9,7 @@
  "gate_version": 3,
  "audit_version": 4,
  "render_version": 2,
- "tier": "instagram",
+ "tier": "web",
  "visual": "photo+",
  "cards": [
   "card.jpg",
@@ -111,14 +111,12 @@
   "title": "Tencent Seafront Towers, the Tencent HQ in Shenzhen (2026) - img 04",
   "source": "wikimedia-commons"
  },
- "status": "published",
+ "status": "web",
  "published": "2026-12-02T10:00:33+00:00",
  "story": "",
  "publish_after": "2026-12-02T10:00:17+00:00",
  "slot_fill": true,
  "attempted": "2026-12-02T10:00:18+00:00",
- "media_id": "17910930306606271",
- "permalink": "https://www.instagram.com/p/DgcSleijif7/",
  "platforms": {
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3opma2gcx2v",
@@ -144,5 +142,11 @@
    "format": "photo",
    "removed": "2026-12-02T13:52:11+00:00"
   }
+ },
+ "ig_removed": {
+  "media_id": "17910930306606271",
+  "permalink": "https://www.instagram.com/p/DgcSleijif7/",
+  "at": "2026-12-02T12:10:00+00:00",
+  "why": "removed from Instagram by the owner on 2 Dec 2026 (the dark-amber card broke the grid); confirmed by him, not checked by the desk"
  }
 }
