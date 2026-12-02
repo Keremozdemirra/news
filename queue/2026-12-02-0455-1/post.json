@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-02-0455-1",
+ "batch": "2026-12-02-0455",
+ "n": 1,
+ "created": "2026-12-02T04:55:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China\n\nHouse lawmakers say they were unsatisfied with Nvidia CEO Jensen Huang's answers after more than 11 hours under oath. Huang did not invoke the Fifth Amendment.\n\nEarlier on BoardRead: On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says.\n\nReported by The Washington Sun; Bloomberg.\n\nSend this on if you hold Nvidia or sell to China.\n\n#nvidia #jensenhuang\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261201/p64#a261201p64"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+  "https://www.techmeme.com/261201/p64#a261201p64"
+ ],
+ "headlines": [
+  "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China"
+ ],
+ "share_for": "if you hold Nvidia or sell to China",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "score": 8.153,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American co-founder and CEO of Nvidia",
+ "image_query": "Nvidia headquarters Santa Clara",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "House lawmakers say they were unsatisfied with Nvidia CEO Jensen Huang's answers after more than 11 hours under oath.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia CEO Jensen Huang reversed years of denials that any breach of US trade curbs had occurred, Bloomberg reported. Huang did not invoke the Fifth Amendment.",
+ "supported": "e01daf7484b8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Washington Sun",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-02T03:57:49+00:00"
+  ],
+  [
+   "The Washington Sun",
+   "2026-12-02T04:45:00+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-2339-1/",
+  "ref": "2026-12-01-2339-1",
+  "text": "On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 97,
+    "s": "11",
+    "quote": "… Nvidia CEO Jensen Huang's answers after 11+ hours of questioning under oath; …",
+    "outlet": "The Washington Sun",
+    "url": "https://www.techmeme.com/261201/p64#a261201p64",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T04:55:05+00:00",
+ "story": ""
+}

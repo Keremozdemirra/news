@@ -7,14 +7,6 @@
   "at": "2026-12-01T07:38:41+00:00",
   "n": 2
  },
- "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/": {
-  "at": "2026-12-01T04:44:40+00:00",
-  "n": 2
- },
- "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx": {
-  "at": "2026-12-01T04:44:40+00:00",
-  "n": 1
- },
  "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1": {
   "at": "2026-12-01T05:18:06+00:00",
   "n": 3
@@ -554,5 +546,9 @@
  "https://www.scmp.com/week-asia/economics/article/3376478/how-new-us-tariffs-are-forcing-indonesia-rethink-reliance-chinese-capital": {
   "at": "2026-12-02T04:20:41+00:00",
   "n": 1
+ },
+ "https://www.straitstimes.com/asia/south-asia/a-netflix-romance-is-caught-in-the-rivalry-between-india-and-pakistan": {
+  "at": "2026-12-02T04:55:00+00:00",
+  "n": 2
  }
 }

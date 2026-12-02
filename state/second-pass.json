@@ -701,6 +701,18 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T04:54:43+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T04:55:32+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1248,6 +1260,33 @@
    "text": "Scotland coach Melissa Andreatta praised her side's performance and said it is \"only half-time\" in the tie.",
    "why": "Sources don't identify Andreatta as coach.",
    "at": "2026-12-02T04:21:14+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261201/p64#a261201p64",
+   "headline": "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
+   "claim": "W",
+   "text": "Investors in Nvidia get a sworn admission that its AI chips were diverted into China after years of denials.",
+   "why": "Sources never say investors get anything; consequence added",
+   "verdict": "line dropped",
+   "at": "2026-12-02T04:54:43+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261201/p64#a261201p64",
+   "headline": "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
+   "claim": "C",
+   "text": "Huang says Nvidia AI chips were diverted to China",
+   "why": "drops 'under oath' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T04:54:43+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+   "headline": "Sweden beat Scotland 2-0 in Women's World Cup playoff first leg",
+   "claim": "C",
+   "text": "Sweden beat Scotland 2-0 in World Cup playoff",
+   "why": "Drops 'first leg' from headline; implies playoff decided.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T04:55:32+00:00"
   }
  ]
 }

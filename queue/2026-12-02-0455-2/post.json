@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-02-0455-2",
+ "batch": "2026-12-02-0455",
+ "n": 2,
+ "created": "2026-12-02T04:55:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Papua New Guinea's parliament rejects Bougainville independence, 81 to 25\n\nThe vote on Wednesday followed a non-binding 2019 referendum in which Bougainville's residents overwhelmingly backed secession. In the 2019 referendum, 97.7% voted for independence.\n\nReported by The Guardian; The Straits Times.\n\nSend this on if you follow Pacific politics or Bougainville.\n\n#politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
+ ],
+ "links": [
+  "https://www.straitstimes.com/asia/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid",
+  "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
+ ],
+ "headlines": [
+  "Papua New Guinea's parliament rejects Bougainville independence, 81 to 25"
+ ],
+ "cover": "PNG parliament rejects Bougainville independence 81-25",
+ "share_for": "if you follow Pacific politics or Bougainville",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.063,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Parliament House Port Moresby",
+ "orgs": [
+  "Papua New Guinea's parliament"
+ ],
+ "venue": "National Parliament of Papua New Guinea",
+ "logo_names": [],
+ "dek": "The vote on Wednesday followed a non-binding 2019 referendum in which Bougainville's residents overwhelmingly backed secession.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "In the 2019 referendum, 97.7% voted for independence.",
+ "supported": "1a4f38789df4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-02T02:22:42+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-02T04:11:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 65,
+    "s": "81",
+    "quote": "Motion to ratify a 2019 referendum defeated by 81 votes to 25 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 71,
+    "s": "25",
+    "quote": "Motion to ratify a 2019 referendum defeated by 81 votes to 25 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 24,
+    "s": "97.7%",
+    "quote": "… voted 97.7% for independence in a 2019 referendum.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+  "https://www.straitstimes.com/asia/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T04:55:09+00:00",
+ "story": ""
+}
