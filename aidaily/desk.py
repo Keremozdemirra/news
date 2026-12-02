@@ -3190,6 +3190,7 @@ def queue(day_dir, batch=None, render=True):
         if capped:
             print(f"event cap: {m['headline'][:60]} stays on the site (the event has {EVENT_CAP} social posts in 24 hours)")
             web = True
+        slot_was = slot
         if not web:
             # a fixed offset of up to slot_jitter_minutes either way, never closer than spacing_minutes to the last slot
             when = (max(earliest, slot + gap) if slot else earliest) + timedelta(minutes=jitter(f"{batch}-{n + 1}", CONFIG.get("slot_jitter_minutes", 0)))
@@ -3210,6 +3211,10 @@ def queue(day_dir, batch=None, render=True):
             R.jpeg(day_dir / "pack" / m["file"]).replace(img / "card.jpg")
             tier = "web" if web else "instagram"
             layout, photos = _card(img, m, s, prev[tier])
+            if not web and layout not in IG_COVER_LAYOUTS:
+                # the story keeps its place on the site; the Instagram slot it would have taken goes back
+                print(f"{out.name}: {layout} cover, no photo on it: the site only until the new card design ({m['headline'][:60]})")
+                web, tier, slot = True, "web", slot_was
             prev[tier] = layout
             png = img / "detail.png"
             note_label, note, note_src = detail_note(s)
@@ -4720,6 +4725,12 @@ def gate_version():
     return gate.GATE_VERSION
 
 
+# Until the new card design ships, Instagram's feed takes only a cover that shows a photo. The owner on 2 Dec 2026, of the
+# type cover with two logo badges (2026-12-02-0900-1): "a very bad post". The story stays on the site and the other
+# channels; this line goes when the design/v3 covers are live.
+IG_COVER_LAYOUTS = ("photo", "split")
+
+
 def fill_feed_slot(dry=False, strict_subject=True):
     """An open Instagram slot takes the best photo story already on the site. A slot used to wait for the next batch to
     bring a fresh photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32
@@ -4744,7 +4755,8 @@ def fill_feed_slot(dry=False, strict_subject=True):
             and p.get("gate_version", 0) >= gate_version()
             and ((p.get("photo_kind") in ("person", "company") or _place_named(p)) if strict_subject
                  else bool(p.get("photo_kind") and p.get("photo_file")))
-            and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])]
+            and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
+            and p.get("layout", "photo") in IG_COVER_LAYOUTS]
     if not strict_subject:
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:
