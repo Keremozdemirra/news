@@ -1031,6 +1031,18 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T21:54:30+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T21:55:01+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2591,6 +2603,51 @@
    "text": "49ers need a win",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-02T21:21:00+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/telehealth-platform-lifestance-health-discloses-data-breach-6600241",
+   "headline": "LifeStance Health says it had a data breach",
+   "claim": "H",
+   "text": "An extortion gang says it holds over 2 million patient records and mass-emailed patients of the therapy platform to press its claim.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T21:54:30+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-6600316",
+   "headline": "Apple stores run short of iPhone Duo screens",
+   "claim": "H",
+   "text": "Cracked units keep arriving for repair and replacement parts are scarce, though supply of new iPhone Duo units for purchase has improved.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T21:54:30+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+   "headline": "Parents sue Google to pull Gemini from US schools",
+   "claim": "H",
+   "text": "The parents say the AI tool harms students' critical thinking, and Google says it would consider their claims.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T21:54:30+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
+   "headline": "49ers need a win",
+   "claim": "C",
+   "text": "49ers need to beat Giants to clinch playoff berth",
+   "why": "adds Giants and playoff berth, which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T21:55:01+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
+   "headline": "49ers need a win",
+   "claim": "H",
+   "text": "San Francisco is the only team able to clinch this week, but beating the Giants isn't enough without help in several other games.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T21:55:01+00:00"
   }
  ]
 }
