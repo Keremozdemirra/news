@@ -32,7 +32,8 @@ Champions League, Bundesliga, La Liga, Serie A, World Cup qualifiers, transfers)
 Formula 1, the NBA, the NFL, the tennis majors, the Olympics, cricket, the golf majors and boxing title fights.
 Readers want the result, the decision or the move, stated plainly."""
 RELEVANT = """false if a consultant or manager would not need it: crime and court cases about private
-  people, sports results, celebrity gossip, local news, weather, lifestyle, recipes, obituaries, opinion
+  people, sports results, celebrity gossip, local news, weather, lifestyle, recipes, obituaries of private people
+  (the death of a major business, political or cultural figure is news: true), opinion
   and advice pieces, personal-finance columns, explainers, product deals and reviews, a brand's marketing
   stunt or social-media post; true otherwise"""
 SPORT_RELEVANT = """false for betting tips and odds, gossip, fantasy-league advice, opinion and

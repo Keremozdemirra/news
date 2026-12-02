@@ -145,10 +145,47 @@ _HURT_PEOPLE = re.compile(r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nin
                           r"fans|victims|casualties)\b", re.I)
 
 
+# A named person's natural death is news the brand covers, not a tragedy it stays away from: Warren Buffett's death was
+# dropped as a "skip topic" for eight hours on 2 Dec 2026 (13 daily runs, every outlet's lead). It counts only when every
+# skip word is a plain death word, nothing in the headline or dek points at violence, an accident, a disaster or a crime,
+# the headline names a person, and the text gives an age or speaks of tributes.
+_DEATH_WORD = re.compile(r"^(?:died|dies|death of|death|dead)$", re.I)
+_NOT_NATURAL = re.compile(
+    r"\b(?:kill\w*|shoot\w*|shot|gun\w*|murder\w*|attack\w*|bomb\w*|blast|explosion|crash\w*|collision|accident\w*|fire|"
+    r"blaze|flood\w*|quake|earthquake|storm|hurricane|war|strikes?|missile\w*|drone\w*|overdose\w*|suicide|stabb\w*|"
+    r"terror\w*|execut\w*|hostage\w*|massacre|fatal\w*|wounded|injur\w*|victims?|bodies|toll|disaster|tragedy|tragic|"
+    r"police|arrest\w*|custody|prison|jail\w*|hanged|drown\w*|poison\w*|missing|found dead|mysterious|suspicious|"
+    r"riot\w*|clash\w*|protest\w*|outbreak|epidemic|pandemic|famine|heatwave)\b", re.I)
+_DEATH_IN_HEAD = re.compile(r"\b(?:died|dies|dead|death)\b", re.I)
+_OBIT_AGE = re.compile(r"\b(?:aged|at(?: the)? age(?: of)?|at)\s+(?:[2-9]\d|1[01]\d)\b", re.I)
+_OBIT_WORDS = re.compile(r"\b(?:tributes?|obituary|mourn\w*|condolences|remembered|legacy)\b", re.I)
+_PERSON_NAME = re.compile(r"\b[A-Z][a-z]+(?:[ -](?:van|de|von|der|la|le|da|di|du|bin|al|[A-Z]\.))*[ -][A-Z][a-z'\u2019-]+")
+
+
+def obituary(headline, dek=""):
+    """True for a story about a named person's natural death (an obituary or the tributes to them)."""
+    text = f"{headline or ''}. {dek or ''}"
+    words = [m.group(0) for m in SKIP.finditer(text)]
+    if not words or not all(_DEATH_WORD.match(w) for w in words) or _NOT_NATURAL.search(text):
+        return False
+    return bool(_PERSON_NAME.search(headline or "")) and bool(_OBIT_AGE.search(text) or _OBIT_WORDS.search(text))
+
+
+def solemn(post):
+    """True for a post about a death (an obituary, the tributes, or a headline with a death word): it is news, and it is
+    never the material of a quiz question (Who is this?, Fill the number, Guess the company, Complete the headline)."""
+    head = (post.get("headlines") or [""])[0]
+    dek = post.get("dek") if isinstance(post.get("dek"), str) else ""
+    return bool(GRAVE.search(head)) or obituary(head, dek)
+
+
 def skip_topic(headline, dek=""):
     """The word that makes a story one the brand does not post (death and violence, desk.json skip_topics), or "". Only the
     headline and the dek are read: the source's own title and the body carry other stories' casualties (a Russian attack
-    that damaged the UK ambassador's residence in Kyiv, 7 variants dropped on 2026-12-01)."""
+    that damaged the UK ambassador's residence in Kyiv, 7 variants dropped on 2026-12-01). A named person's natural death
+    (obituary()) is not skipped."""
+    if obituary(headline, dek):
+        return ""
     m = SKIP.search(headline or "")
     if m:
         return m.group(0)
@@ -621,7 +658,8 @@ def send_line(m, s):
     {company}" line is gone: "covers Hyundai" and "covers Vox" read as a template filled in (content audit 2026-12-01).
     Under a headline about deaths or violence there is no closing ask: "Send this to a colleague who tracks global risk"
     under "Floods kill at least 34" reads as promotion of a tragedy."""
-    if grave(m.get("headline")):
+    # nor under a death, the tributes included: "Send this on if you hold Berkshire" under an obituary reads as promotion
+    if grave(m.get("headline")) or obituary(m.get("headline"), s.get("dek", "")):
         return ""
     reason = (s.get("share_for") or "").strip().rstrip(".")
     if reason and not copy.share_problems(s, reason):
@@ -1101,6 +1139,12 @@ def event_crowded(m, s, cap=None):
         return False
     cut = (now() - timedelta(hours=24)).isoformat()
     n, earlier_step = 0, False
+
+    def step(headline, dek=""):
+        # an official step, or the announcement of a death itself ("Warren Buffett dies at 96"): on 2 Dec 2026 the tributes
+        # ran first, and the cap would have kept the announcement off every social channel
+        return bool((OFFICIAL_STEP.search(headline) and not PREDICTION.search(headline))
+                    or (obituary(headline, dek) and _DEATH_IN_HEAD.search(headline)))
     for p, _ in posts():
         if p.get("kind") or p.get("event_capped") or not p.get("headlines") or (p.get("created") or "") < cut:
             continue
@@ -1111,10 +1155,10 @@ def event_crowded(m, s, cap=None):
         theirs = (p.get("topic") or "", event_entities({"headline": p["headlines"][0]}, p))
         if same_event(mine, theirs):
             n += 1
-            earlier_step = earlier_step or bool(OFFICIAL_STEP.search(p["headlines"][0]) and not PREDICTION.search(p["headlines"][0]))
+            earlier_step = earlier_step or step(p["headlines"][0], p.get("dek") if isinstance(p.get("dek"), str) else "")
     # a later official step is a new post, once: it counts against the cap only when an earlier post was a step too
     mine_h = m.get("headline") or s.get("headline") or ""
-    if n and OFFICIAL_STEP.search(mine_h) and not PREDICTION.search(mine_h) and not earlier_step:
+    if n and step(mine_h, s.get("dek") or m.get("dek") or "") and not earlier_step:
         return False
     return n >= cap
 
@@ -1971,8 +2015,8 @@ def pick_company(day, recent, week):
     company under the same owner and never one the post itself names, so exactly one option fits. Peers that were
     in our own news this week come first, then the rest of the group."""
     from . import peers
-    cands = [p for p in recent if social_allowed(p) and p.get("company") and p.get("figure") and p["company"] in _head(p)
-             and peers.peers(p["company"])]
+    cands = [p for p in recent if social_allowed(p) and not solemn(p) and p.get("company") and p.get("figure")
+             and p["company"] in _head(p) and peers.peers(p["company"])]
     for p in sorted(cands, key=lambda p: -_score(p)):
         hint = _head(p).replace(p["company"], "___")
         text = " ".join([_head(p), p.get("dek") if isinstance(p.get("dek"), str) else "", p.get("body") or ""]).lower()
@@ -2001,7 +2045,7 @@ def _s_quiz(day, label):
 
 def pick_fill(day, recent):
     """Fill the number: the headline with its figure blanked, the figure and three plausible others as options."""
-    for p in sorted(filter(social_allowed, recent), key=lambda p: -_score(p)):
+    for p in sorted((p for p in recent if social_allowed(p) and not solemn(p)), key=lambda p: -_score(p)):
         fig, head_ = (p.get("figure") or "").strip(), _head(p)
         wrong = distractors(fig) if fig and _in_text(fig, head_) else []
         hint = _blank(fig, head_) if wrong else ""
@@ -2025,7 +2069,7 @@ def _s_fill(day, label):
 def _s_complete(day, label):
     """Complete the headline: one lowercase content word blanked, three words of the same kind from other recent headlines."""
     recent = _published(24 * 7)
-    for p in sorted(_published(48), key=lambda p: -_score(p)):
+    for p in sorted((p for p in _published(48) if not solemn(p)), key=lambda p: -_score(p)):
         head_ = _head(p)
         names = " ".join([p.get("company") or "", p.get("person") or ""] + list(p.get("logo_names") or [])).lower()
         words = [w for w in re.findall(r"[A-Za-z][A-Za-z'’-]*", head_)[1:] if _pos(w) and w.lower() not in names]
@@ -2075,7 +2119,7 @@ def _money(p):
 def pick_bigger(day, week):
     """Which is bigger?: two different companies' money figures of the same kind (valuation, raise or revenue) and
     currency from posts of the last 7 days. The question names the companies and the kind and shows no figure."""
-    best, rows = None, [(p, m) for p in week if social_allowed(p) and (m := _money(p))]
+    best, rows = None, [(p, m) for p in week if social_allowed(p) and not solemn(p) and (m := _money(p))]
     for i, (a, ma) in enumerate(rows):
         for b, mb in rows[i + 1:]:
             lo, hi = sorted((ma[3], mb[3]))
@@ -2114,7 +2158,7 @@ def pick_whois(day, week, recent, has_photo=lambda p: _photo(p, fresh=True)[0]):
     same presentation, all widely known). Peers in our own news this week come first. A person in no group, or a
     group with fewer than three fair names left, gives no question; nobody obscure is used as filler."""
     from . import people
-    week, recent = list(filter(social_allowed, week)), list(filter(social_allowed, recent))
+    week, recent = list(filter(social_allowed, week)), [p for p in recent if social_allowed(p) and not solemn(p)]
     in_news = {people.norm(q["person"]) for q in week if q.get("person")}
     for p in sorted(_people(recent, has_photo), key=lambda p: -_score(p)):
         text = " ".join([_head(p), p.get("dek") if isinstance(p.get("dek"), str) else ""]).lower()

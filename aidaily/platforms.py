@@ -221,7 +221,7 @@ def threads_reply_line(post):
     post per UTC day: the first post that asks claims the day in state/threads-reply-line.json, and the same post asking
     again (a rerun) gets it again. No question, no call to like, share or follow. Off with growth.threads_reply_line,
     which is its own switch and never turns on threads_question."""
-    if not desk.growth("threads_reply_line"):
+    if not desk.growth("threads_reply_line") or desk.solemn(post):  # never under a death: it is no place to ask for figures
         return ""
     path = desk.STATE / "threads-reply-line.json"
     day = f"{desk.now():%Y-%m-%d}"

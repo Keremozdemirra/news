@@ -1550,7 +1550,7 @@ def about_page():
 <li><div><b>Read.</b> Every 30 minutes the desk fetches {feeds_scanned()} feeds from newsrooms and research labs.</div></li>
 <li><div><b>Rank.</b> Coverage of one event becomes one article. Only articles above a fixed importance bar and under a day old go on.</div></li>
 <li><div><b>Write.</b> An AI model writes a short report from the text of the sources. It has no other input and no tools.</div></li>
-<li><div><b>Check.</b> Code checks the text before anything is public. Every number must appear in the source. Commentary is rejected. Stories about deaths, violence and abuse are skipped.</div></li>
+<li><div><b>Check.</b> Code checks the text before anything is public. Every number must appear in the source. Commentary is rejected. Stories about violence, abuse and deaths from accidents or disasters are skipped.</div></li>
 <li><div><b>Publish.</b> Each article names its newsrooms and links to them. Photos are licensed and credited.</div></li>
 </ol>
 <h2>Limits</h2>
@@ -1574,7 +1574,7 @@ def standards_page():
 <li><b>Photos are credited.</b> Images are licensed and credited under the picture. A photo shows the topic. It may not show the event.</li>
 <li><b>Logos are their owners' marks.</b> A company logo is used only from a public-domain source or the company's own press kit, with the source kept on record, and never on a story about a lawsuit, a death, fraud or layoffs. BoardRead is not affiliated with, endorsed by or sponsored by any company whose name or logo appears here.</li>
 <li><b>Times are UTC.</b></li>
-<li><b>Topics we skip.</b> The desk does not cover deaths, violence or abuse.</li>
+<li><b>Topics we skip.</b> The desk does not cover violence, abuse or deaths from accidents and disasters. The death of a public figure is reported as news.</li>
 </ul>
 <h2>Corrections</h2>
 <p>Every fix and withdrawal is on the <a href="{BASE}/corrections/">corrections page</a>. {count_line()} If an article gets a fact, name or number wrong, send the link and the correct information. We check the source first. If the source disagrees with the article, the article is corrected or withdrawn. If the source was corrected, the article follows.</p>
