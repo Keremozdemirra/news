@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-02-1829-4",
+ "batch": "2026-12-02-1829",
+ "n": 4,
+ "created": "2026-12-02T18:29:19+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK Parliament bans smart glasses and other recording wearables from Dec. 7\n\nThe ban, prompted by worries about covert filming, covers camera-equipped pin badges and some headphones, with exemptions possible for medical or disability needs.\n\nReported by The Guardian; CNA.\n\nSend this on if you work at or visit Parliament.\n\n#ukparliament #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/britain-bans-smart-glasses-parliament-6599821",
+  "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta"
+ ],
+ "headlines": [
+  "UK Parliament bans smart glasses and other recording wearables from Dec. 7"
+ ],
+ "cover": "UK Parliament bans smart glasses from Dec. 7",
+ "share_for": "if you work at or visit Parliament",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+ "score": 9.621,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smart glasses",
+ "orgs": [
+  "UK Parliament"
+ ],
+ "venue": "Palace of Westminster",
+ "logo_names": [],
+ "dek": "The ban, prompted by worries about covert filming, covers camera-equipped pin badges and some headphones, with exemptions possible for medical or disability needs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "708e877303bd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-02T15:55:23+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-02T18:03:55+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
+  "https://www.channelnewsasia.com/business/britain-bans-smart-glasses-parliament-6599821"
+ ],
+ "credit": "Photo: M-nemat, CC0, via Wikimedia Commons",
+ "credit_file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "M-nemat",
+  "licence": "CC0",
+  "file": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Eckfl%C3%BCgels_des_Palace_of_Westminster_Houses_of_Parliament_Mohammad_Nemat_Zadeh.jpg",
+  "title": "Eckflügels des Palace of Westminster Houses of Parliament Mohammad Nemat Zadeh",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

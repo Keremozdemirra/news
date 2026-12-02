@@ -959,6 +959,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T18:25:50+00:00",
+   "checked": 12,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T18:30:08+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2179,6 +2191,69 @@
    "why": "Drops 'regulators'; attributes the statement to the EU generally.",
    "verdict": "cover dropped",
    "at": "2026-12-02T17:50:55+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
+   "headline": "US Senate passes bill to release more Epstein files by unanimous vote",
+   "claim": "C",
+   "text": "Senate unanimously passes Epstein files release bill",
+   "why": "Drops 'more'; bill releases additional files, not all Epstein files.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T18:25:50+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
+   "headline": "UK Parliament bans smart glasses and other recording wearables from Dec. 7",
+   "claim": "W",
+   "text": "Staff and visitors at parliament cannot wear recording smart glasses unless granted an exception.",
+   "why": "Sources never say staff or visitors; exceptions 'may be granted'.",
+   "verdict": "line dropped",
+   "at": "2026-12-02T18:25:50+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
+   "headline": "Ford recalls nearly 800,000 SUVs",
+   "claim": "C",
+   "text": "Ford recalls nearly 800,000 SUVs over carbon monoxide",
+   "why": "Adds carbon monoxide reason absent from H headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T18:25:50+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
+   "headline": "Ford recalls nearly 800,000 SUVs",
+   "claim": "S1",
+   "text": "The recall applies to 2021-2024 model year Bronco Sport SUVs and 2020-2022 Escape SUVs with 1.5L engines in the United States.",
+   "why": "Source says 'some' Bronco Sport models; copy drops 'some'.",
+   "verdict": "line dropped",
+   "at": "2026-12-02T18:25:50+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
+   "headline": "UK Parliament bans smart glasses and other recording wearables from Dec. 7",
+   "claim": "H",
+   "text": "The ban, prompted by worries about covert filming, covers camera-equipped pin badges and some headphones, with exemptions possible for medical or disability needs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T18:25:50+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/02/jack-smith-trump-investigations-memoir-01188693",
+   "headline": "Ex-special counsel Jack Smith plans book on his Trump investigations",
+   "claim": "H",
+   "text": "Smith, who twice obtained indictments against Trump, will examine the Justice Department's later push to punish those who pursued the president.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T18:25:50+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
+   "headline": "Grimsby remove boy, 10, from stadium",
+   "claim": "C",
+   "text": "Grimsby remove boy, 10, after racial abuse report",
+   "why": "Adds racial-abuse cause absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T18:30:08+00:00"
   }
  ]
 }

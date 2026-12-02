@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-02-1830-1",
+ "batch": "2026-12-02-1830",
+ "n": 1,
+ "created": "2026-12-02T18:30:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Spanish federation rejects Real Madrid appeal over Jude Bellingham ban\n\nReal Madrid, Jude Bellingham · Sport\n\nReal Madrid midfielder Jude Bellingham misses the LaLiga game at Real Sociedad on Wednesday after the appeals committee kept his one-game ban. Bellingham was dismissed in Real Madrid's 2-1 defeat by Alaves.\n\nReported by ESPN; BBC Sport.\n\nSend this on if you follow Real Madrid or LaLiga.\n\n#realmadrid #bellingham #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50664658/jude-bellingham-real-madrid-red-card-ban-diving-alaves"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50664658/jude-bellingham-real-madrid-red-card-ban-diving-alaves"
+ ],
+ "headlines": [
+  "Spanish federation rejects Real Madrid appeal over Jude Bellingham ban"
+ ],
+ "cover": "Spain's federation rejects Bellingham ban appeal",
+ "share_for": "if you follow Real Madrid or LaLiga",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.111,
+ "figure": "",
+ "company": "Real Madrid",
+ "ticker": null,
+ "person": "Jude Bellingham",
+ "person_role": "English footballer, Real Madrid midfielder",
+ "image_query": "Santiago Bernabéu Stadium",
+ "orgs": [],
+ "venue": "Santiago Bernabéu Stadium",
+ "logo_names": [],
+ "dek": "Real Madrid midfielder Jude Bellingham misses the LaLiga game at Real Sociedad on Wednesday after the appeals committee kept his one-game ban.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bellingham was dismissed in Real Madrid's 2-1 defeat by Alaves. Real Madrid appealed to have the ban overturned before the match at Real Sociedad.",
+ "supported": "b12f7819967a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-02T16:19:21+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-02T18:00:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50664658/jude-bellingham-real-madrid-red-card-ban-diving-alaves",
+  "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T18:30:56+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

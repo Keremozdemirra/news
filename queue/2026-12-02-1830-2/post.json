@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02-1830-2",
+ "batch": "2026-12-02-1830",
+ "n": 2,
+ "created": "2026-12-02T18:30:59+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Grimsby remove boy, 10, from stadium\n\nGrimsby Town, Danny Cowley · Sport\n\nThe boy left Grimsby's home game against Colchester with an appropriate adult. Cowley says two other Colchester players were cut by glass when a window in their changing room was smashed after the 2-1 League Two defeat on Tuesday.\n\nReported by The Guardian; BBC Sport.\n\nSend this on if you follow Colchester, Grimsby or League Two.\n\n#grimsbytown #dannycowley #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused"
+ ],
+ "headlines": [
+  "Grimsby remove boy, 10, from stadium"
+ ],
+ "share_for": "if you follow Colchester, Grimsby or League Two",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.999,
+ "figure": "",
+ "company": "Grimsby Town",
+ "ticker": null,
+ "person": "Danny Cowley",
+ "person_role": "English football manager, Colchester United",
+ "image_query": "Blundell Park",
+ "orgs": [],
+ "venue": "Blundell Park",
+ "logo_names": [],
+ "dek": "The boy left Grimsby's home game against Colchester with an appropriate adult.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Cowley says two other Colchester players were cut by glass when a window in their changing room was smashed after the 2-1 League Two defeat on Tuesday. Police are investigating the allegation.",
+ "supported": "5451c2e7f89a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-02T17:16:36+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-02T17:18:30+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
+  "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T18:30:59+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

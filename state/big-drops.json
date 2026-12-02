@@ -1,0 +1,13 @@
+{
+ "https://www.lemonde.fr/en/international/article/2026/12/02/russian-attack-near-german-embassy-in-kyiv-kills-8_6793869_4.html": {
+  "at": "2026-12-02T18:21:49+00:00",
+  "first": "2026-12-02T18:21:49+00:00",
+  "headline": "Russian attack near German embassy in Kyiv kills 8",
+  "why": "select: skip topic 'kills 8'",
+  "newsrooms": 4,
+  "score": 10.55,
+  "dek": "",
+  "person": "",
+  "company": ""
+ }
+}

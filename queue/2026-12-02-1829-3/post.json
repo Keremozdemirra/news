@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-02-1829-3",
+ "batch": "2026-12-02-1829",
+ "n": 3,
+ "created": "2026-12-02T18:29:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_the_%E2%80%9CU.S._Leadership_in_AI%E2%80%9D_discussion%2C_Stanford_University%2C_2026_%28cropped%29.jpg",
+    "title": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'Reported by The New York Times; CNBC; Bl' (x 72 to 658, bottom 1327 of 1350)",
+  "detail slide: text off the canvas: 'Follow @boardread'",
+  "detail slide: text off the canvas: 'Full story and sources'",
+  "detail slide: text off the canvas: 'boardread.news'",
+  "detail slide: ink within 72 px of the bottom edge: 3656 px at x 74 to 657, y 1303 to 1324"
+ ],
+ "gate_version": 3,
+ "audit_version": 9,
+ "render_version": 3,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia CEO Jensen Huang makes a surprise appearance at GTC in Washington\n\nNvidia, Jensen Huang · Business\n\nNvidia CEO Jensen Huang talked about new products and domestic manufacturing Wednesday after missing day one to testify on Capitol Hill. Huang is due before a Senate panel on Thursday.\n\nEarlier on BoardRead: BoardRead's 10th report on Jensen Huang in seven days. On 30 Nov: Nvidia CEO Jensen Huang is due to testify before Congress this week.\n\nReported by The New York Times; CNBC; Bloomberg.\n\nSend this on if you hold Nvidia or sell to it.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-event-video",
+  "https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-video",
+  "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-ceo-huang-makes-surprise-appearance-at-gtc-expo-video",
+  "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+  "https://www.techmeme.com/261202/p25#a261202p25"
+ ],
+ "headlines": [
+  "Nvidia CEO Jensen Huang makes a surprise appearance at GTC in Washington"
+ ],
+ "cover": "Nvidia's Jensen Huang makes surprise GTC appearance",
+ "share_for": "if you hold Nvidia or sell to it",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+ "score": 8.914,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia chief executive",
+ "image_query": "Nvidia GPU",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nvidia CEO Jensen Huang talked about new products and domestic manufacturing Wednesday after missing day one to testify on Capitol Hill.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia holds its annual GTC expo in Washington. Nvidia CEO Jensen Huang spent hours Tuesday speaking to US lawmakers. Huang is due before a Senate panel on Thursday.",
+ "supported": "58b1a03a30cc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-02T15:37:19+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-02T17:16:53+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-02T17:50:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-0007-1/",
+  "ref": "2026-11-30-0007-1",
+  "text": "BoardRead's 10th report on Jensen Huang in seven days. On 30 Nov: Nvidia CEO Jensen Huang is due to testify before Congress this week."
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+  "https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-event-video",
+  "https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-video",
+  "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-ceo-huang-makes-surprise-appearance-at-gtc-expo-video"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_the_%E2%80%9CU.S._Leadership_in_AI%E2%80%9D_discussion%2C_Stanford_University%2C_2026_%28cropped%29.jpg",
+  "title": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'Reported by The New York Times; CNBC; Bl' (x 72 to 658, bottom 1327 of 1350)",
+  "visual gate: detail slide: text off the canvas: 'Follow @boardread'",
+  "visual gate: detail slide: text off the canvas: 'Full story and sources'",
+  "visual gate: detail slide: text off the canvas: 'boardread.news'",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 3656 px at x 74 to 657, y 1303 to 1324"
+ ]
+}
