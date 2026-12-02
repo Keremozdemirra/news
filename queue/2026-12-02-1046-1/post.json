@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-02-1046-1",
+ "batch": "2026-12-02-1046",
+ "n": 1,
+ "created": "2026-12-02T10:46:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Italy's competition regulator clears Intesa takeover of Monte dei Paschi\n\nIntesa Sanpaolo must sell numerous Monte dei Paschi bank branches to third parties. Intesa Sanpaolo must adopt detailed measures to preserve the competitive autonomy of Generali.\n\nReported by Euronews; The Wall Street Journal.\n\nSend this on if you hold Generali or bank with Monte dei Paschi.\n\n#montedeipaschi #intesasanpaolo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi"
+ ],
+ "links": [
+  "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi",
+  "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=pls_whats_news_us_business_f",
+  "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=rss_markets_main"
+ ],
+ "headlines": [
+  "Italy's competition regulator clears Intesa takeover of Monte dei Paschi"
+ ],
+ "share_for": "if you hold Generali or bank with Monte dei Paschi",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.663,
+ "figure": "",
+ "company": "Monte dei Paschi",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Intesa Sanpaolo skyscraper",
+ "orgs": [
+  "Intesa Sanpaolo",
+  "Monte dei Paschi",
+  "Generali"
+ ],
+ "venue": "Italian Competition Authority",
+ "logo_names": [],
+ "dek": "Intesa Sanpaolo must sell numerous Monte dei Paschi bank branches to third parties.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Intesa Sanpaolo must adopt detailed measures to preserve the competitive autonomy of Generali. The conditions bar commercially sensitive information from flowing between the two groups.",
+ "supported": "829bb996b371",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Euronews",
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "The Wall Street Journal",
+   "2026-12-02T09:45:00+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-02T10:38:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi",
+  "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=pls_whats_news_us_business_f",
+  "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=rss_markets_main"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "headline claims an approval the dek and report do not state"
+ ]
+}

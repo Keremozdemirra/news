@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-02-1046-2",
+ "batch": "2026-12-02-1046",
+ "n": 2,
+ "created": "2026-12-02T10:46:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+    "title": "Flickr - USCapitol - Supreme Court Building",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: empty band 28% of the canvas deep"
+ ],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Supreme Court hears arguments in two cases on AR-15-style rifle bans\n\nThe argument session is set for Wednesday.\n\nReported by The New York Times; NPR.\n\nSend this on if you follow gun policy or Supreme Court cases.\n\n#supremecourt\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
+ ],
+ "links": [
+  "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+  "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
+ ],
+ "headlines": [
+  "Supreme Court hears arguments in two cases on AR-15-style rifle bans"
+ ],
+ "share_for": "if you follow gun policy or Supreme Court cases",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "score": 9.567,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "The argument session is set for Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "bda355f6c526",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "NPR"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-02T10:00:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-02T10:03:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+  "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Supreme Court Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Supreme Court Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Supreme_Court_Building.jpg",
+  "title": "Flickr - USCapitol - Supreme Court Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: empty band 28% of the canvas deep",
+  "headline claims a rejection the dek and report do not state"
+ ]
+}

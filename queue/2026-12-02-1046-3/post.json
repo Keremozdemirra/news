@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-02-1046-3",
+ "batch": "2026-12-02-1046",
+ "n": 3,
+ "created": "2026-12-02T10:46:55+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Brussels-NATO headquarters.jpg",
+   "credit": "Photo: Romaine, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Romaine",
+    "licence": "CC0",
+    "file": "Brussels-NATO headquarters.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Brussels-NATO_headquarters.jpg",
+    "title": "Brussels-NATO headquarters",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rubio says the risk of the Ukraine war spreading has grown\n\nMarco Rubio · World\n\nFrench Foreign Minister Jean-Noël Barrot called dangerous proposals to quit Nato's integrated military command. Far-right contender Marine Le Pen and far-left contender Jean-Luc Mélenchon each call for it in next year's presidential race.\n\nReported by The Guardian; Financial Times.\n\nSend this on if you follow Nato, Ukraine or French politics.\n\n#marcorubio\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+ ],
+ "links": [
+  "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1",
+  "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+ ],
+ "headlines": [
+  "Rubio says the risk of the Ukraine war spreading has grown"
+ ],
+ "cover": "Rubio says risk of Ukraine war spreading has grown",
+ "share_for": "if you follow Nato, Ukraine or French politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Brussels-NATO headquarters.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Brussels-NATO headquarters.jpg",
+ "score": 8.064,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Marco Rubio",
+ "person_role": "American politician, US Secretary of State",
+ "image_query": "NATO headquarters Brussels",
+ "orgs": [
+  "Nato"
+ ],
+ "venue": "NATO headquarters",
+ "logo_names": [],
+ "dek": "Rubio said the risk has grown in an alarming way as Nato foreign ministers met in Brussels.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "French Foreign Minister Jean-Noël Barrot called dangerous proposals to quit Nato's integrated military command. Far-right contender Marine Le Pen and far-left contender Jean-Luc Mélenchon each call for it in next year's presidential race. The FT said the ministers met to discuss a response to Moscow's increasingly deadly attacks on European soil.",
+ "supported": "9520f7737cf4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-02T09:55:52+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-02T10:02:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+  "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Romaine, CC0, via Wikimedia Commons",
+ "credit_file": "Brussels-NATO headquarters.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Romaine",
+  "licence": "CC0",
+  "file": "Brussels-NATO headquarters.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Brussels-NATO_headquarters.jpg",
+  "title": "Brussels-NATO headquarters",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T10:46:55+00:00",
+ "story": ""
+}

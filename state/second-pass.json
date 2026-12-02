@@ -791,6 +791,18 @@
    "checked": 16,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T10:45:05+00:00",
+   "checked": 8,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T10:47:14+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1608,6 +1620,23 @@
    "text": "Germany is Europe's biggest power market, where TotalEnergies SE is expanding further.",
    "why": "Source never says Germany is Europe's biggest power market.",
    "at": "2026-12-02T10:11:15+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi",
+   "headline": "Italy's competition regulator clears Intesa takeover of Monte dei Paschi",
+   "claim": "C",
+   "text": "Italy clears Intesa takeover of Monte dei Paschi",
+   "why": "Says Italy clears; source says its competition regulator did.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T10:45:05+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+   "headline": "Coventry's Thomas-Asante scores first Premier League goals against Ipswich",
+   "claim": "H",
+   "text": "Coventry's Thomas-Asante scores first Premier League goals against Ipswich",
+   "why": "Dek and report are empty, so neither states the headline's claim",
+   "at": "2026-12-02T10:47:14+00:00"
   }
  ]
 }
