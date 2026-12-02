@@ -31,7 +31,7 @@ class Where(unittest.TestCase):
         self.assertIn("top", low)
         self.assertNotIn("lower", low)
         mid = RC.allowed(WIDE, (0.5, 0.5), face=True)  # in the middle: only the band layouts, text never on the photo
-        self.assertEqual(mid, ["photo-top", "photo-bottom"])
+        self.assertEqual(mid, ["photo-top"])
 
     def test_the_face_margin_is_measured_on_the_frame(self):
         for fy in (0.1, 0.2, 0.3, 0.42, 0.6, 0.8, 0.9):
@@ -117,10 +117,14 @@ class SafeArea(unittest.TestCase):
                 for part in ("base", "meta", "head", "fact", "source"):
                     png = Path(tmp) / f"{name}-{part}.png"
                     page = RC.layer(s, name, part)
-                    if part == "base":  # the wordmark and credit only: the scrim and black ground run edge to edge
-                        page = page.replace("</body>", '<style>div[style*="background"]{visibility:hidden}</style></body>')
+                    if part == "base":  # the tab and credit only: the field around the window and the line run edge to edge
+                        page = page.replace("</body>", '<style>[style*="box-shadow"],[data-bleed]{visibility:hidden}</style></body>')
                     CV.shoot_layer(page, png, CV.W, CV.HEIGHT["reel"])
-                    x1, y1, x2, y2 = bbox(png)
+                    try:
+                        x1, y1, x2, y2 = bbox(png)
+                    except IndexError:  # a layer with nothing on it (the band layouts' meta: the tab is on the base)
+                        self.assertTrue(part == "meta" and not RC.framed(name), f"{name}/{part} is empty")
+                        continue
                     where = f"{name}/{part}"
                     # the player crops ~54 px a side on a tall phone: 120 px leaves ~6% of the screen; 880 clears the buttons
                     self.assertGreaterEqual(x1, 112, where)
@@ -201,6 +205,26 @@ class Desk(Tmp):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+
+class V3Contract(unittest.TestCase):
+    def test_no_layer_of_any_layout_paints_the_old_dark_look(self):
+        for name in RC.LAYOUTS + ("check", "plain"):
+            for part in ("base", "meta", "head", "fact", "source", "end"):
+                html = RC.layer(dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons",
+                                                      "file": "p.jpg", "kind": "photo", "logos": []}), name, part)
+                for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
+                    self.assertNotIn(bad, html, f"{name}/{part}")
+
+    def test_a_band_layout_is_the_fallback_when_a_face_fills_the_frame(self):
+        self.assertEqual(RC.allowed(WIDE, (0.5, 0.5), face=True), ["photo-top"])
+
+    def test_the_base_layer_carries_the_credit(self):
+        s = dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons", "file": "p.jpg",
+                                 "kind": "photo", "logos": []})
+        for name in ("lower", "photo-top"):
+            self.assertIn("data-credit", RC.layer(s, name, "base"), name)
 
 
 class FaceAnywhere(unittest.TestCase):

@@ -1,10 +1,10 @@
 """Checked: a YouTube Short in which the verification is the content.
 
-Frame 0 is the claim, one full sentence with its figure in inverse type. Then each source is checked in turn: the
+Frame 0 is the claim, one full sentence with its figure in inverse type (white on an ink block). Then each source is checked in turn: the
 outlet's name, the words it used (a span of at most crosscheck.SPAN_WORDS words, taken word for word from the feed text
 the desk read), and a tick that lands when the source states the figure. A primary source (SEC, FRED, Eurostat, a
-central bank: enrich.py's checked facts) closes the check. When a source states another figure, the replay stops on a
-red "Sources differ" card with both figures.
+central bank: enrich.py's checked facts) closes the check. When a source states another figure, the replay stops on an
+ink "Sources differ" block with both figures; there is no colour in it.
 
 Everything on screen comes from the post's own "crosscheck" log (crosscheck.py, built when the post was made): the
 video adds no claim of its own. Silent, a thin photo band of the story above the checklist (every video carries a
@@ -32,9 +32,9 @@ ITEM_SECONDS = (4.6, 6.5)  # a source holds this long, longer when few sources w
 TICK_AT = 1.9           # seconds into a source's beat when its tick lands
 TARGET_SECONDS = 31.5   # the Short runs 30 to 40 s
 MIN_AGREE = 3           # sources (the primary source counts) that must state the figure, unless they disagree
-RED = "#c8102e"         # the one colour: a disagreement is the only thing that stops the replay, and it must read as one
-INK, PAPER, GREY = T.BLACK, T.WHITE, "#9aa0a8"
-HEAD_Y, LIST_Y = 0, 62  # inside the box: the header, then the checklist
+INK, PAPER, GREY = T.BLACK, T.WHITE, T.GREY  # ink on the field, grey for what is still to check; no colour: a disagreement is an ink block
+ROOM = RC.room(LAYOUT)  # the box's height, whatever the geometry makes it
+LIST_Y = 62             # inside the box: the header, then the checklist
 CARD_H = 330
 
 
@@ -119,23 +119,28 @@ def items_of(log):
     return out
 
 
-def _icon(kind, px=44, color=PAPER, bg=None):
-    """A tick or a cross drawn as SVG, so no font has to carry the glyph."""
-    disc = f'<circle cx="12" cy="12" r="11.2" fill="{bg}"/>' if bg else ""
-    mark = {"tick": '<polyline points="6.2,12.6 10.4,16.6 17.8,7.8"/>', "cross": '<path d="M7.4 7.4L16.6 16.6M16.6 7.4L7.4 16.6"/>',
-            "ring": '<circle cx="12" cy="12" r="9.6" stroke-width="1.6" opacity=".55"/>',
+def _icon(kind, px=44, color=INK, box=False):
+    """A tick or a cross drawn as SVG, so no font has to carry the glyph. `box`: set in an ink square in white, the one
+    emphasis of a beat (the square also covers the arrow it lands on)."""
+    ground = f'<rect width="24" height="24" fill="{INK}" stroke="none"/>' if box else ""
+    if box:
+        color = PAPER
+    mark = {"tick": '<polyline points="5.8,12.6 10.2,16.8 18.2,7.4"/>', "cross": '<path d="M7.2 7.2L16.8 16.8M16.8 7.2L7.2 16.8"/>',
+            "ring": '<circle cx="12" cy="12" r="9.2" stroke-width="2"/>',
             "arrow": '<polyline points="9,5.6 15.4,12 9,18.4"/>'}[kind]
-    return (f'<svg width="{px}" height="{px}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="2.4" '
-            f'stroke-linecap="round" stroke-linejoin="round">{disc}{mark}</svg>')
+    return (f'<svg width="{px}" height="{px}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="2.8" '
+            f'stroke-linecap="square" stroke-linejoin="miter">{ground}{mark}</svg>')
 
 
-def _mark_figure(text, figure):
-    """The text escaped, with the figure in inverse type (the brand is black and white: the highlight is a white box)."""
+def _mark_figure(text, figure, inverse=True):
+    """The text escaped, with the figure set apart: in inverse type (the one ink block of a frame) or, inside a quoted
+    extract, underlined."""
     m = CC.FIGURE.search(text or "") or (re.search(re.escape(figure), text or "", re.I) if figure else None)
     if not m:
         return T.t(text)
-    return (T.t(text[:m.start()]) + f'<span style="background:{PAPER};color:{INK};padding:0 .12em;box-decoration-break:clone;'
-            f'-webkit-box-decoration-break:clone">{T.t(m.group(0))}</span>' + T.t(text[m.end():]))
+    style = (f"background:{INK};color:{PAPER};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone" if inverse
+             else f"text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:7px")
+    return T.t(text[:m.start()]) + f'<span style="{style}">{T.t(m.group(0))}</span>' + T.t(text[m.end():])
 
 
 def shown(span):
@@ -154,8 +159,8 @@ def _box(inner, top=0, h=None):
 
 
 def _label(text, right=""):
-    return (f'<div style="display:flex;justify-content:space-between;font-size:34px;font-weight:700;letter-spacing:3px;'
-            f'text-transform:uppercase;color:{GREY}"><span>{T.e(text)}</span><span>{T.e(right)}</span></div>')
+    return (f'<div style="display:flex;justify-content:space-between;font-size:34px;font-weight:700;letter-spacing:-0.005em;'
+            f'color:{T.BLACK}"><span>{T.e(text)}</span><span>{T.e(right)}</span></div>')
 
 
 def _row_h(n):
@@ -192,8 +197,8 @@ def _name(it):
 
 def _state_icon(it, i, k):
     if i < k:
-        return _icon("cross" if it["verdict"] == "differ" else "tick", bg=None)
-    return _icon("arrow" if i == k else "ring")
+        return _icon("cross" if it["verdict"] == "differ" else "tick")
+    return _icon("arrow", color=INK) if i == k else _icon("ring", color=GREY)
 
 
 def claim_page(log, items):
@@ -201,12 +206,12 @@ def claim_page(log, items):
     said = _mark_figure(claim, log["figure"])
     names = " · ".join(_name(it) for it in items)
     top = _label("Checked", f"{len(items)} to check")
-    body = (f'<div style="margin-top:34px"><div data-fit data-max="112" data-min="64" data-lines="6" data-room="470" data-lh="1.06" '
-            f'style="font-size:112px;font-weight:800;line-height:1.06;letter-spacing:-0.025em;text-wrap:balance">{said}</div></div>')
-    foot = (f'<div style="position:absolute;left:0;right:0;top:600px"><div style="font-size:34px;font-weight:700;letter-spacing:3px;'
-            f'text-transform:uppercase;color:{GREY}">Checking against</div>'
-            f'<div style="margin-top:12px;font-size:46px;font-weight:600;line-height:1.2;color:#e9e9e7">{T.t(names)}</div></div>')
-    return RC._wrap(_box(top + body + foot, h=760))
+    body = (f'<div style="margin-top:34px"><div class="serif" data-fit data-max="112" data-min="64" data-lines="6" data-room="470" data-lh="1.07" '
+            f'style="font-size:112px;font-weight:600;line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:balance">{said}</div></div>')
+    foot = (f'<div style="position:absolute;left:0;right:0;top:570px"><div style="font-size:34px;font-weight:700;letter-spacing:-0.005em;'
+            f'color:{T.BLACK}">Checking against</div>'
+            f'<div style="margin-top:12px;font-size:44px;font-weight:600;line-height:1.2;color:{INK}">{T.t(names)}</div></div>')
+    return RC._wrap(_box(top + body + foot, h=ROOM))
 
 
 def beat_page(log, items, k):
@@ -214,18 +219,19 @@ def beat_page(log, items, k):
     rows = ""
     for i, it in enumerate(items):
         now, done = i == k, i < k
-        color = PAPER if (now or done) else "#6f747c"
-        rows += (f'<div style="position:absolute;left:0;top:{_row_y(i, n)}px;height:{_row_h(n)}px;display:flex;align-items:center;gap:22px">'
-                 f'{_state_icon(it, i, k)}<span style="font-size:{46 if n <= 4 else 42}px;font-weight:{800 if now else 600};'
+        color = INK if (now or done) else GREY
+        rows += (f'<div style="position:absolute;left:0;right:0;top:{_row_y(i, n)}px;height:{_row_h(n)}px;display:flex;align-items:center;gap:22px;'
+                 f'border-bottom:1px solid {T.LINE}">'
+                 f'{_state_icon(it, i, k)}<span style="font-size:{46 if n <= 4 else 42}px;font-weight:{700 if now else 600};'
                  f'letter-spacing:-0.01em;white-space:nowrap;color:{color}">{T.t(_name(it))}</span></div>')
     it = items[k]
-    card = (f'<div style="position:absolute;left:0;right:0;top:{_card_y(n)}px;height:{CARD_H}px;border:3px solid {PAPER};'
-            f'border-radius:14px;padding:24px 28px">'
-            f'<div style="font-size:30px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:{GREY}">'
+    card = (f'<div style="position:absolute;left:0;right:0;top:{_card_y(n)}px;height:{CARD_H}px;border-top:3px solid {INK};padding-top:22px">'
+            f'<div style="font-size:30px;font-weight:700;letter-spacing:-0.005em;color:{T.BLACK}">'
             f'{T.e("Primary source" if it["kind"] == "primary" else "Source")} {k + 1} of {n}</div>'
-            f'<div data-fit data-max="48" data-min="32" data-lines="3" data-room="170" data-lh="1.14" style="margin-top:12px;font-size:48px;'
-            f'font-weight:500;line-height:1.14;color:#f2f2f0">&ldquo;{_mark_figure(shown(it["span"]), it.get("figure", ""))}&rdquo;</div></div>')
-    return RC._wrap(_box(_label("Checked", f"{k + 1} / {n}") + rows + card, h=760))
+            f'<div class="serif" data-fit data-max="48" data-min="32" data-lines="3" data-room="170" data-lh="1.14" style="margin-top:12px;'
+            f'font-size:48px;font-weight:500;line-height:1.14;letter-spacing:{T.HEAD_TRACK}">'
+            f'&ldquo;{_mark_figure(shown(it["span"]), it.get("figure", ""), inverse=False)}&rdquo;</div></div>')
+    return RC._wrap(_box(_label("Checked", f"{k + 1} / {n}") + rows + card, h=ROOM))
 
 
 def tick_page(log, items, k):
@@ -234,36 +240,36 @@ def tick_page(log, items, k):
     n, it = len(items), items[k]
     differ = it["verdict"] == "differ"
     icon = (f'<div style="position:absolute;left:0;top:{_row_y(k, n) + (_row_h(n) - 44) // 2}px">'
-            f'{_icon("cross" if differ else "tick", color=INK, bg=PAPER)}</div>')
+            f'{_icon("cross" if differ else "tick", box=True)}</div>')
     said = (f"Says {it['figure']} instead" if differ else f"States {log['figure']}")
-    line = (f'<div style="position:absolute;left:28px;right:28px;top:{_card_y(n) + CARD_H - 76}px;display:flex;align-items:center;gap:16px;'
-            f'font-size:42px;font-weight:800;letter-spacing:-0.01em">{_icon("cross" if differ else "tick", 46, INK, PAPER)}'
+    line = (f'<div style="position:absolute;left:0;right:0;top:{_card_y(n) + CARD_H - 76}px;display:flex;align-items:center;gap:16px;'
+            f'font-size:42px;font-weight:700;letter-spacing:-0.01em">{_icon("cross" if differ else "tick", 46)}'
             f'<span>{T.t(said)}</span></div>')
-    return RC._wrap(_box(icon + line, h=760))
+    return RC._wrap(_box(icon + line, h=ROOM))
 
 
 def result_page(log, items):
-    """The count, or the red card that says the sources differ, with both figures."""
+    """The count, or the ink block that says the sources differ, with both figures. Both stand under the photo window like
+    every beat: the picture stays, so the verdict has the same frame as the check."""
     differ = items[-1]["verdict"] == "differ"
     if differ:
         agree = next((it for it in items if it["verdict"] == "agree"), None)
         pairs = ([(agree["outlet"], log["figure"])] if agree else []) + [(items[-1]["outlet"], items[-1]["figure"])]
-        lines = "".join(f'<div style="margin-top:26px;font-size:60px;font-weight:700;line-height:1.1">{T.t(o)}<span style="font-weight:500;'
-                        f'opacity:.85"> says </span>{T.t(f)}</div>' for o, f in pairs)
-        inner = (f'<div style="position:absolute;inset:0;background:{RED};color:{PAPER};padding:0 {RC.W - RC.RIGHT}px 0 {RC.LEFT}px;'
-                 f'display:flex;flex-direction:column;justify-content:center"><div style="font-size:34px;font-weight:700;letter-spacing:3px;'
-                 f'text-transform:uppercase;opacity:.9">Checked</div><div style="margin-top:22px;font-size:170px;font-weight:800;line-height:.92;'
-                 f'letter-spacing:-0.04em">Sources differ</div>{lines}</div>')
-        return RC._wrap(inner), "end"
+        lines = "".join(f'<div class="serif" style="margin-top:22px;font-size:54px;font-weight:600;line-height:1.1;letter-spacing:{T.HEAD_TRACK}">'
+                        f'{T.t(o)}<span style="font-weight:500;color:{GREY}"> says </span>{T.t(f)}</div>' for o, f in pairs)
+        block = (f'<div class="serif" style="margin-top:22px;background:{INK};color:{PAPER};padding:30px 36px 38px;font-size:150px;font-weight:600;'
+                 f'line-height:.98;letter-spacing:-0.02em">Sources<br>differ</div>')
+        return RC._wrap(_box(_label("Checked") + block + lines, h=ROOM)), "text"
     n = sum(it["verdict"] == "agree" for it in items)
     prim = next((it for it in items if it["kind"] == "primary"), None)
-    sub = f'<div style="margin-top:30px;font-size:46px;font-weight:500;line-height:1.2;color:#e9e9e7">Primary source: {T.t(prim["outlet"])}</div>' if prim else ""
+    sub = (f'<div class="serif" style="margin-top:30px;font-size:46px;font-weight:500;line-height:1.2;letter-spacing:{T.HEAD_TRACK}">'
+           f'<span style="color:{GREY}">Primary source:</span> {T.t(prim["outlet"])}</div>' if prim else "")
     inner = (_label("Result") +
-             f'<div style="margin-top:30px;font-size:250px;font-weight:800;line-height:.9;letter-spacing:-0.05em;white-space:nowrap">{n} of {len(items)}</div>'
-             f'<div style="margin-top:34px;font-size:70px;font-weight:800;line-height:1.1;letter-spacing:-0.02em">state '
-             f'<span style="background:{PAPER};color:{INK};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone">'
+             f'<div class="serif num" style="margin-top:30px;font-size:250px;font-weight:600;line-height:.92;letter-spacing:-0.03em;white-space:nowrap">{n} of {len(items)}</div>'
+             f'<div class="serif" style="margin-top:34px;font-size:70px;font-weight:600;line-height:1.1;letter-spacing:{T.HEAD_TRACK}">state '
+             f'<span style="background:{INK};color:{PAPER};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone">'
              f'{T.t(log["figure"])}</span></div>{sub}')
-    return RC._wrap(_box(inner, h=760)), "text"
+    return RC._wrap(_box(inner, h=ROOM)), "text"
 
 
 def with_credit(base, story):
@@ -278,7 +284,7 @@ def with_credit(base, story):
     if re.search(r"\bCC BY\b", credit) and not credit.endswith("Edited"):
         credit += ". Edited"
     line = (f'<div data-credit style="position:absolute;left:{RC.LEFT}px;width:{RC.RIGHT - RC.LEFT}px;top:{RC.GEO[LAYOUT]["credit"]}px;'
-            f'font-size:{RC.CREDIT_PX}px;line-height:1.3;color:{T.GREY_DARK};font-family:\'Libre Franklin\',sans-serif">{T.e(credit)}</div>')
+            f'font-size:{RC.CREDIT_PX - 2}px;font-weight:500;line-height:1.3;color:{T.GREY};font-family:\'Libre Franklin\',sans-serif">{T.e(credit)}</div>')
     return base.replace("</body>", line + "</body>", 1)
 
 

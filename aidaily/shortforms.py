@@ -32,25 +32,24 @@ UNKNOWN = re.compile(r"\b(did not (?:say|disclose|give|specify|comment)|didn't (
 # a quotation of at least six words with someone saying it: a programme or book title in quotes is not a quote
 QUOTE = re.compile(r"[“\"]((?:[^”\"\s]+\s+){5,}[^”\"]*)[”\"]")
 SAID = re.compile(r"\b(said|says|told|wrote|added|according to|warned|argued)\b", re.I)
-GREY = "#9aa0a8"
 
 
 # beats: the inner HTML of one layer, set in a layout's text box
 
 def label(text):
-    return (f'<div style="font-size:34px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:{GREY};'
+    return (f'<div style="font-size:34px;font-weight:700;letter-spacing:-0.005em;color:{T.BLACK};'
             f'margin-bottom:28px">{T.e(text)}</div>')
 
 
 def line(text, size=88, weight=700, lines=6, room=900, min_px=46):
-    return RC._fit(text, size, min_px, lines, room, 1.14, weight=weight, track="-0.01em", wrap="pretty")
+    return RC._fit(text, size, min_px, lines, room, 1.1, weight=weight, track=T.HEAD_TRACK, wrap="pretty")
 
 
 def big(text, room=330):
-    """A figure set large, sized from its length so it never runs past x 880 (a fitted "$3.642" did, under the
-    Shorts buttons, gate 2026-11-28): Franklin 800 figures are about 0.62 em wide, the text box 760 px."""
+    """A figure set large in Newsreader, sized from its length so it never runs past x 880 (a fitted "$3.642" did,
+    under the Shorts buttons, gate 2026-11-28): lining figures are about 0.6 em wide, the text box 760 px."""
     px = max(72, min(240, int((RC.RIGHT - RC.LEFT) / (0.64 * max(len(text), 1)))))
-    return (f'<div style="font-size:{px}px;font-weight:800;line-height:0.95;letter-spacing:-0.04em;white-space:nowrap;'
+    return (f'<div class="serif num" style="font-size:{px}px;font-weight:600;line-height:0.98;letter-spacing:-0.025em;white-space:nowrap;'
             f'margin-bottom:24px">{T.t(text)}</div>')
 
 
@@ -249,7 +248,7 @@ def brief_timeline(posts, outlets_of, markets=False, say=None):
         h = p["headlines"][0]
         who = outlets_of(p)
         inner = (label(f"{i} of 3 · {p.get('topic') or 'News'}") + line(h, 104, 800, 5, room - 260, 60)
-                 + (f'<div style="margin-top:36px;font-size:34px;color:{GREY}">Reported by {T.e(who)}</div>' if who else ""))
+                 + (f'<div style="margin-top:36px;font-size:34px;font-weight:600;color:{T.GREY}">Reported by {T.e(who)}</div>' if who else ""))
         beats.append(([RC.page("plain", inner)], read_seconds(h, 5.0, 7.0), h))
     story = {"end_line": "Full stories:"}
     return title, timeline(RC.layer(story, "plain", "base"), beats, RC.layer(story, "plain", "end"), say,
@@ -317,7 +316,7 @@ def data_text(m, key, why):
 
 
 def chart_svg(pts, w=760, h=520):
-    """The series as one white line with its first and last date and its low and high: drawn here, no library."""
+    """The series as one ink line with its first and last date and its low and high: drawn here, no library."""
     from . import markets as M
     vals = [v for _, v in pts]
     lo, hi = min(vals), max(vals)
@@ -326,11 +325,11 @@ def chart_svg(pts, w=760, h=520):
     poly = " ".join(f"{x:.1f},{y:.1f}" for x, y in xy)
     lx, ly = xy[-1]
     return (f'<svg width="{w}" height="{h + 70}" viewBox="0 0 {w} {h + 70}" style="overflow:visible">'
-            f'<line x1="0" y1="{h - 30}" x2="{w}" y2="{h - 30}" stroke="#3a3a3a" stroke-width="2"/>'
-            f'<polyline points="{poly}" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>'
-            f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="14" fill="#fff"/>'
-            f'<text x="0" y="{h + 40}" fill="{GREY}" font-size="30" font-family="Libre Franklin">{M.dmy(pts[0][0])}</text>'
-            f'<text x="{w}" y="{h + 40}" fill="{GREY}" font-size="30" font-family="Libre Franklin" text-anchor="end">{M.dmy(pts[-1][0])}</text>'
+            f'<line x1="0" y1="{h - 30}" x2="{w}" y2="{h - 30}" stroke="{T.LINE}" stroke-width="2"/>'
+            f'<polyline points="{poly}" fill="none" stroke="{T.BLACK}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="14" fill="{T.BLACK}"/>'
+            f'<text x="0" y="{h + 40}" fill="{T.GREY}" font-size="30" font-weight="600" font-family="Libre Franklin">{M.dmy(pts[0][0])}</text>'
+            f'<text x="{w}" y="{h + 40}" fill="{T.GREY}" font-size="30" font-weight="600" font-family="Libre Franklin" text-anchor="end">{M.dmy(pts[-1][0])}</text>'
             f'</svg>')
 
 
@@ -342,7 +341,7 @@ def data_timeline(m, key, why, n=90, say=None):
     beats = [([RC.page("plain", label("Number of the day") + big(value) + line(caption, 92, 500, 6, 640, 60))],
               read_seconds(caption, 5, 7.5), caption),
              ([RC.page("plain", label(f"Last {len(pts)} readings") + chart_svg(pts)
-                       + f'<div style="margin-top:20px;font-size:34px;color:{GREY}">Low {M.fmt(key, lo)} · High {M.fmt(key, hi)}</div>')], 6.0,
+                       + f'<div style="margin-top:20px;font-size:34px;font-weight:600;color:{T.GREY}">Low {M.fmt(key, lo)} · High {M.fmt(key, hi)}</div>')], 6.0,
               f"Over the last {len(pts)} readings, the low was {M.fmt(key, lo)} and the high {M.fmt(key, hi)}."),
              ([RC.page("plain", line(src, 84))], 3.0, src + ".")]
     story = {"end_line": "More numbers:"}

@@ -166,13 +166,13 @@ class Timeline(unittest.TestCase):
         self.assertEqual(kinds[-1], "end")
         self.assertLess(pages[-1][1], total)
 
-    def test_a_disagreement_ends_on_the_red_card(self):
+    def test_a_disagreement_ends_on_the_ink_block(self):
         pages, _ = self.pages(log_of(3, differ=True))
-        red = [p for p in pages if "Sources differ" in p[0]]
-        self.assertEqual(len(red), 1)
-        self.assertIn("$4.9 billion", red[0][0])
-        self.assertIn("$4.7 billion", red[0][0])
-        self.assertEqual(red[0][3], "end")
+        block = [p for p in pages if "Sources<br>differ" in p[0]]
+        self.assertEqual(len(block), 1)
+        self.assertIn("$4.9 billion", block[0][0])
+        self.assertIn("$4.7 billion", block[0][0])
+        self.assertEqual(block[0][3], "text")  # on the field under the photo window, then the end frame follows
 
     def test_too_few_sources_is_refused(self):
         with self.assertRaises(ValueError):
@@ -265,6 +265,19 @@ class Stored(Tmp):
         src = inspect.getsource(desk.queue)
         self.assertIn('growth("crosscheck_log")', src)
         self.assertIn('"crosscheck": check', src)
+
+
+
+class V3Contract(unittest.TestCase):
+    def test_a_disagreement_is_an_ink_block_with_its_word_and_no_red(self):
+        log = log_of(2, differ=True)
+        items = RP.items_of(log)
+        html, kind = RP.result_page(log, items)
+        self.assertIn("Sources", html)
+        self.assertIn(RP.INK, html)
+        for page in (html, RP.claim_page(log, items), RP.beat_page(log, items, 0), RP.tick_page(log, items, 0)):
+            for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
+                self.assertNotIn(bad, page)
 
 
 if __name__ == "__main__":

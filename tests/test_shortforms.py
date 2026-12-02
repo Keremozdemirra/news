@@ -114,6 +114,17 @@ class Plan(Tmp):
         self.assertLessEqual(len(m["snippet"]["title"]), 100)
 
 
+
+class V3Contract(unittest.TestCase):
+    def test_the_beats_are_ink_on_a_plate_or_the_field(self):
+        from aidaily import reelcard as RC
+        pts = series([4 + i * 0.01 for i in range(40)])
+        html = RC.page("plain", SF.label("Number") + SF.big("4.4%") + SF.chart_svg(pts) + SF.line("A sentence in the serif."))
+        for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
+            self.assertNotIn(bad, html)
+        self.assertIn("serif", html)
+
+
 if __name__ == "__main__":
     unittest.main()
 

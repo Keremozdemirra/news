@@ -1,20 +1,21 @@
-"""The 9:16 video card (a feed post sent as a Reel): the text goes where the picture leaves room, and a short
-sequence instead of one static block.
+"""The 9:16 video card (a feed post sent as a Reel, and the Short's beats): the overlay of post design v3
+(templates.py, cards.py), a short sequence instead of one static block.
 
-The 4:5 carousel card keeps its one layout (templates.card). A Reel places its text block in one of three places
-over the full-bleed photo, or, when none of them is free, beside the photo on black:
+Over a picture that fills the frame the words sit on a white plate with the black wordmark tab on its top-left corner,
+in one of three places:
 
-  top           text in the upper third over the card's scrim turned over (sky, ceiling, wall)
-  middle        text across the middle over a band of the same scrim
-  lower         text in the lower third over the card's scrim (the Reel as it was)
-  photo-top     the photo in the upper band, the text on black below it
-  photo-bottom  the text on black above, the photo in a band below it
+  top      the tab at the top of the safe area, the plate under it (sky, ceiling, wall behind)
+  middle   the plate across the middle
+  lower    the plate in the lower third
+
+When none of the three is free of a face and quiet, the picture goes into the window of the Reel's cover and the words
+hang from the line under it on the grey field (photo-top; photo-bottom is the same frame under its old name, so a queued
+Reel still renders). The band Reel therefore opens exactly on its cover. No picture at all (plain): type on the field.
 
 Where: each of the three places is measured on the frame. A place is out when a face is in it (focus.py's point, with
-room for the measured head); of the rest, the quietest wins (the least detail under the text), together with any
-within QUIET_RATIO of it. When every free place is busy (BUSY_MAX) or a face fills the frame, the band layouts take
-over. Among the places that qualify the post id picks one, and the last Reel's layout goes to the back, so the text
-does not sit in the same spot Reel after Reel when the picture allows another.
+room for the measured head); of the rest, the quietest wins (the least detail under the plate), together with any
+within QUIET_RATIO of it. When every free place is busy (BUSY_MAX) or a face fills the frame, the band layout takes
+over. Among the places that qualify the post id picks one, and the last Reel's layout goes to the back.
 
 Safe area, measured on the Instagram player of a 19.5:9 phone (2026-11-27): the 9:16 video fills the screen's
 height, so about 54 px of each side of a 1080 px frame is cut off, and the like/comment/share column covers the right
@@ -22,8 +23,8 @@ of the lower half. Text runs from x=120 to x=880 (about 6% of the screen on the 
 right 15%), from y=250 down to y=1500 (clear of the username and caption over the bottom fifth).
 
 The sequence: the headline, then one fact from the published dek set large on its own (a figure when the dek has
-one the headline lacks), then who reported it, then the end frame. Black and white type, the card's scrim and
-nothing else: no colour, no added imagery.
+one the headline lacks), then who reported it, then the end frame. Each beat is its own plate; the credit keeps one
+place through the whole video. Ink on paper, the field and nothing else: no gradient, no colour, no added imagery.
 
 (reel.py is the daily recap Reel, a different thing.)
 """
@@ -39,27 +40,26 @@ SAFE_TOP, SAFE_BOTTOM = 250, H - T.REEL_SAFE_BOTTOM  # 250 .. 1500
 LAYOUTS = ("top", "middle", "lower", "photo-top", "photo-bottom")
 PLACES = ("top", "middle", "lower")
 
-# per layout: the photo band (y0, y1); the text box (top, bottom, anchor); the foot (wordmark and credit) at a top edge
-# ("top", y) or bottom edge ("bottom", y); the scrim; the span the text and foot cover, which must be free of faces
+TAB_H, TAB_Y, LINE_Y = 64, 318, 960      # the tab's height; covers.TOP and covers.LINE_Y, so a band Reel opens on its cover
+WIN = (LEFT, 396, W - 72, LINE_Y)        # the photo window of the band layout (covers.cover): x0, y0, x1, y1
+PAD = (28, 36, 34)                       # the plate's padding: top, sides, bottom
+CREDIT_Y = 1383                          # the credit's one place on every layout: its top; three lines end at the safe bottom
+PLAIN_LINE = 1408                        # the line above the closing row of a frame with no picture
+
+# per layout: the band the picture fills (y0, y1); the box the words take (top, bottom, anchor); over a full picture the
+# span the tab and plate may cover, which must be free of faces
 GEO = {
-    "top": {"band": (0, H), "box": (410, 900, "start"), "foot": ("top", SAFE_TOP), "scrim": "top", "span": (SAFE_TOP, 900)},
-    "middle": {"band": (0, H), "box": (650, 1150, "center"), "foot": ("top", 1176), "scrim": "middle", "span": (640, 1300)},
-    "lower": {"band": (0, H), "box": (840, 1330, "end"), "foot": ("bottom", SAFE_BOTTOM), "scrim": "bottom",
-              "span": (840, SAFE_BOTTOM)},
-    "photo-top": {"band": (0, 760), "box": (880, 1390, "start"), "foot": ("bottom", SAFE_BOTTOM), "credit": 776},
-    "photo-bottom": {"band": (990, 1610), "box": (320, 890, "start"), "foot": ("top", SAFE_TOP), "credit": 904},
-    # no picture: type on black (the Short's data and brief structures); never picked for a photo
-    # the cross-check replay (replay.py): a thin photo band, the checklist and the source card under it
-    "check": {"band": (0, 560), "box": (640, 1400, "start"), "foot": ("bottom", SAFE_BOTTOM), "credit": 572},
-    "plain": {"band": (0, 0), "box": (330, 1400, "center"), "foot": ("top", SAFE_TOP), "credit": None},
+    "top": {"band": (0, H), "box": (SAFE_TOP, 900, "start"), "span": (SAFE_TOP, 900)},
+    "middle": {"band": (0, H), "box": (560, 1240, "center"), "span": (560, 1240)},
+    "lower": {"band": (0, H), "box": (753, 1371, "end"), "span": (753, SAFE_BOTTOM)},
+    "photo-top": {"band": (WIN[1], LINE_Y), "box": (LINE_Y + 30, 1371, "start")},
+    "photo-bottom": {"band": (WIN[1], LINE_Y), "box": (LINE_Y + 30, 1371, "start")},
+    # the cross-check replay (replay.py): a shallow window, the checklist and the source card under its line
+    "check": {"band": (WIN[1], 640), "box": (664, 1424, "start"), "credit": 1434},
+    # no picture: type on the field (the Short's data and brief structures); never picked for a photo
+    "plain": {"band": (0, 0), "box": (350, 1370, "center")},
 }
-SCRIM = {  # the card's own gradient (templates.card, tall), the same turned over, and the same as a band
-    "bottom": "rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 34%,rgba(0,0,0,.84) 58%,rgba(0,0,0,.94) 100%",
-    "top": "rgba(0,0,0,.94) 0%,rgba(0,0,0,.88) 30%,rgba(0,0,0,.6) 46%,rgba(0,0,0,0) 62%,rgba(0,0,0,0) 86%,rgba(0,0,0,.35) 100%",
-    "middle": "rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 24%,rgba(0,0,0,.84) 36%,rgba(0,0,0,.9) 50%,"
-              "rgba(0,0,0,.84) 66%,rgba(0,0,0,0) 78%,rgba(0,0,0,.35) 100%",
-}
-CREDIT_PX = 24  # legible on a phone, quiet in grey; the card's 16 px vanished in the Instagram player
+CREDIT_PX = 26  # the video session's jury (2 Dec 2026) could not read 24 px on a phone-sized crop, and the credit carries the licence
 # room kept around the subject's point: half a measured head plus a gap, or, when the head was not measured, a margin
 # that clears a close-up of a head and shoulders
 FACE_GAP, FACE_MARGIN = 60, 380
@@ -128,7 +128,7 @@ def face_margin(src_size, head):
 
 def allowed(src_size, fxy, face, path=None, head=None):
     """The layouts the text may take: the places free of a face and quiet enough (the quietest and any close to it),
-    else the two band layouts. Footage (src_size None) has no face to protect, the library holds no clips of people
+    else the band layout. Footage (src_size None) has no face to protect, the library holds no clips of people
     (broll), and moves, so every place is open."""
     if not src_size:
         return list(PLACES)
@@ -141,11 +141,8 @@ def allowed(src_size, fxy, face, path=None, head=None):
         if b:
             low = min(b)
             free = [n for n, v in zip(free, b) if v <= low * QUIET_RATIO and v <= BUSY_MAX]
-    if face:
-        # a face is cropped into its band and the text sits on black, so the band layouts are always safe: they keep
-        # two portrait Reels in a row from taking the same place (QA, 2026-11-27)
-        return free + ["photo-top", "photo-bottom"]
-    return free or ["photo-top", "photo-bottom"]
+    # a face is cropped into the window and the words hang from the line under it, so the band layout is always safe
+    return free + ["photo-top"] if face else free or ["photo-top"]
 
 
 def pick(seed, options, avoid=None):
@@ -225,85 +222,110 @@ document.fonts.ready.then(fit);
 </script>"""
 
 
-def _fit(text, max_px, min_px, lines, room, lh, weight=800, track=T.TRACK, extra="", wrap="balance"):
-    return (f'<div data-fit data-max="{max_px}" data-min="{min_px}" data-lines="{lines}" data-room="{room}" data-lh="{lh}" '
-            f'style="font-size:{max_px}px;font-weight:{weight};line-height:{lh};letter-spacing:{track};text-wrap:{wrap};'
-            f'overflow-wrap:normal;{extra}">{T.t(text)}</div>')
+def _fit(text, max_px, min_px, lines, room, lh, weight=800, track=T.HEAD_TRACK, extra="", wrap="balance"):
+    """Words the browser sizes to their room, in the serif: a weight of 700 or more is the headline's 600, anything
+    lighter the running text's 500 (the callers still name the weights of the old sans)."""
+    w = 600 if weight >= 700 else 500
+    return (f'<div class="serif" data-fit data-max="{max_px}" data-min="{min_px}" data-lines="{lines}" data-room="{room}" data-lh="{lh}" '
+            f'style="font-size:{max_px}px;font-weight:{w};line-height:{lh};letter-spacing:{track};text-wrap:{wrap};'
+            f'max-width:100%;overflow-wrap:normal;{extra}">{T.t(text)}</div>')  # max-width: in a flex column the box shrinks to its text, and the width test never fires
 
 
 def _credit_text(story):
-    """The photo or footage credit line exactly as the card's foot sets it (archive label, "Edited" for CC BY)."""
-    m = re.search(r'<div (?:data-credit )?style="margin-top:10px;font-size:\d+px;(?:line-height:[\d.]+;)?color:[^"]+">(.*?)</div>', T._foot(story, T.BRAND, dark=True, edited=True))
-    return m.group(1) if m else ""
+    """The photo or footage credit line exactly as every card sets it (archive label, "Edited" for CC BY)."""
+    return T.e(T.credit_line(story)) if T.layout(story) == "photo" else ""
+
+
+def _tabs(story=None, hidden=False):
+    """The wordmark's tab, and "Breaking" beside it for a story at the desk's bar."""
+    more = T._breaking(story).replace('class="tab"', 'class="tab tall"') if story else ""
+    return (f'<div data-text style="display:flex;flex:none{";visibility:hidden" if hidden else ""}">'
+            f'<span class="tab tall">{T.e(T.BRAND["name"])}</span>{more}</div>')
 
 
 def _wordmark():
-    """The foot's wordmark row (templates._foot) without the credit line."""
-    return (f'<div style="display:flex;justify-content:space-between;align-items:baseline;font-size:24px">'
-            f'<span style="font-size:34px;font-weight:800;letter-spacing:{T.TRACK}">{T.e(T.BRAND["name"])}</span>'
-            f'<span style="color:{T.GREY_DARK}">{T.e(T.domain())}</span></div>')
+    """The wordmark as every 9:16 frame carries it: the tab."""
+    return _tabs()
+
+
+def framed(name):
+    """True where the picture fills the frame, so the words need a plate under them."""
+    return GEO[name]["band"] == (0, H)
+
+
+def _column(name, body):
+    top, bottom, anchor = GEO[name]["box"]
+    just = "center" if anchor == "center" else "flex-" + anchor
+    return (f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{top}px;height:{bottom - top}px;'
+            f'display:flex;flex-direction:column;align-items:flex-start;justify-content:{just}">{body}</div>')
+
+
+def _plate(inner, hidden=False):
+    return (f'<div data-plate style="width:100%;flex:none;background:{T.WHITE};padding:{PAD[0]}px {PAD[1]}px {PAD[2]}px'
+            f'{";visibility:hidden" if hidden else ""}">{inner}</div>')
+
+
+def _ground(name, story=None, credit=""):
+    """What stays on screen under every beat of layout `name`: over a full picture only the credit on its strip; for the
+    band layouts the field around the window, the line the picture stands on, the tab and the credit; with no picture
+    the field, the tab, the line and the way to the article."""
+    y0, y1 = GEO[name]["band"]
+    if framed(name):
+        return (f'<div data-credit style="position:absolute;left:{LEFT}px;top:{CREDIT_Y}px;max-width:{RIGHT - LEFT}px;background:{T.WHITE};'
+                f'padding:8px 14px;font-size:{CREDIT_PX}px;font-weight:500;line-height:1.3;color:{T.GREY}">{credit}</div>' if credit else "")
+    if name == "plain":
+        return (f'<div style="position:absolute;inset:0;background:{T.FIELD}"></div>'
+                f'<div style="position:absolute;left:{LEFT}px;top:{SAFE_TOP}px">{_tabs(story)}</div>'
+                f'<div data-bleed style="position:absolute;left:0;right:0;top:{PLAIN_LINE}px;height:3px;background:{T.BLACK}"></div>'
+                f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{PLAIN_LINE + 26}px;font-size:34px;font-weight:500;'
+                f'color:{T.GREY}">{T.e((story or {}).get("end_line", "Full story:"))} '
+                f'<span style="color:{T.BLACK};font-weight:700">{T.e(T.domain())}</span></div>')
+    cy = GEO[name].get("credit", CREDIT_Y)
+    return (f'<div style="position:absolute;left:{WIN[0]}px;top:{y0}px;width:{WIN[2] - WIN[0]}px;height:{y1 - y0}px;'
+            f'box-shadow:0 0 0 {H}px {T.FIELD}"></div>'   # the field everywhere but the window, where the picture shows through
+            f'<div data-bleed style="position:absolute;left:0;right:0;top:{y1}px;height:3px;background:{T.BLACK}"></div>'
+            f'<div style="position:absolute;left:{LEFT}px;top:{TAB_Y}px">{_tabs(story)}</div>'
+            + (f'<div data-credit style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{cy}px;font-size:{CREDIT_PX}px;'
+               f'font-weight:500;line-height:1.3;color:{T.GREY}">{credit}</div>' if credit else ""))
 
 
 def layer(story, name, part):
-    """One transparent 1080x1920 layer of layout `name`: base (scrim or black ground, wordmark, credit), meta, head,
-    fact, source or end. Every part is drawn on its own page with the same geometry, so the layers line up."""
-    g = GEO[name]
-    top, bottom, anchor = g["box"]
-    room = bottom - top
-    y0, y1 = g["band"]
-    box = (f'position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{top}px;height:{room}px;display:flex;'
-           f'flex-direction:column;justify-content:{"center" if anchor == "center" else "flex-" + anchor}')
+    """One transparent 1080x1920 layer of layout `name`: base (what stays: the credit, and for a band or plain layout
+    the field, the line and the tab), meta (the tab of the headline's plate), head, fact, source or end. Every part is
+    drawn on its own page with the same geometry, so the layers line up."""
+    txt = room(name)
     if part == "base":
-        if g["band"] == (0, H):
-            inner = f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,{SCRIM[g["scrim"]]})"></div>'
-        else:  # black everywhere but the photo band
-            inner = (f'<div style="position:absolute;left:0;right:0;top:0;height:{y0}px;background:{T.BLACK}"></div>'
-                     f'<div style="position:absolute;left:0;right:0;top:{y1}px;bottom:0;background:{T.BLACK}"></div>')
-        side, y = g["foot"]
-        pos = f"bottom:{H - y}px" if side == "bottom" else f"top:{y}px"
-        credit = _credit_text(story) if name != "plain" else ""
-        cred = (f'<div data-credit style="margin-top:10px;font-size:{CREDIT_PX}px;line-height:1.3;color:{T.GREY_DARK}">{credit}</div>'
-                if credit else "")
-        if name == "plain":
-            # type on black: the wordmark row on top and the way to the full story at the foot, so the frame has no
-            # empty band deeper than the gate allows (gate.DEAD, 15% of the height)
-            inner += (f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;{pos}">{_wordmark()}</div>'
-                      f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;bottom:{H - SAFE_BOTTOM}px;'
-                      f'font-size:34px;font-weight:500;color:#9aa0a8">{T.e(story.get("end_line", "Full story:"))} '
-                      f'<span style="color:{T.WHITE};font-weight:700">{T.e(T.domain())}</span></div>')
-        elif "credit" in g:  # the band layouts: the wordmark row where the foot goes, the credit as a caption by the photo
-            inner += f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;{pos}">{_wordmark()}</div>'
-            if credit:
-                inner += (f'<div data-credit style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{g["credit"]}px;'
-                          f'font-size:{CREDIT_PX}px;line-height:1.3;color:{T.GREY_DARK}">{credit}</div>')
-        else:
-            inner += f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;{pos}">{_wordmark()}{cred}</div>'
+        inner = _ground(name, story, _credit_text(story) if name != "plain" else "")
     elif part in ("meta", "head"):
-        # both drawn and one hidden, so the headline sits exactly where it will under the meta line
-        meta = (f'<div style="font-size:30px;color:#D6D6D6;margin-bottom:24px;{"visibility:hidden" if part == "head" else ""}">'
-                f'{T._breaking(story, True)}{T._meta_html(T._meta_card(story), T.WHITE)}</div>')
-        # "pretty" fills each line and only keeps a last word from standing alone; "balance" would narrow every line
+        title = story.get("headline") or story["title"]
         big_type = name == "plain"  # no picture: the type fills the frame
-        head = _fit(story.get("headline") or story["title"], 190 if big_type else 136, 60, 6 if big_type else 4, room - 80,
-                    1.02, wrap="pretty", extra="visibility:hidden" if part == "meta" else "")
-        inner = f'<div style="{box}">{meta}{head}</div>'
+        top_px = 170 if big_type else (116 if len(title) <= 40 else 96) if not framed(name) else (104 if len(title) <= 40 else 88)
+        head = _fit(title, top_px, 52, 7 if big_type else 5, txt, 1.07)
+        if framed(name):
+            # the tab and its plate are two layers of one object: each page draws both and hides the other
+            inner = _column(name, _tabs(story, hidden=part == "head") + _plate(head, hidden=part == "meta"))
+        else:  # the tab stands on the base; the headline hangs from the line
+            inner = _column(name, head) if part == "head" else ""
     elif part == "fact":
         big, line = fact(story)
-        parts = _fit(big, 300, 120, 1, 330, 0.95, track="-0.04em", extra="margin-bottom:24px") if big else ""
-        parts += _fit(line, (72 if big else 88) + (24 if name == "plain" else 0), 44, 6 if big else 7, room - (360 if big else 0), 1.14,
-                      weight=500 if big else 700, track="-0.01em", wrap="pretty")
-        inner = f'<div style="{box}">{parts}</div>'
+        parts = _fit(big, 260, 110, 1, 280, 0.95, track="-0.025em", extra="margin-bottom:20px;white-space:nowrap") if big else ""
+        n = len(line)   # a short sentence is set larger, so its beat is not a small line in an empty frame
+        top_px = (92 if n <= 45 else 80 if n <= 90 else 66) + (0 if framed(name) else 16) + (24 if name == "plain" else 0) - (12 if big else 0)
+        parts += _fit(line, top_px, 40, 6 if big else 7, txt - (300 if big else 0), 1.16, weight=500, track="-0.008em", wrap="pretty")
+        inner = page_inner(name, parts, story)
     elif part == "source":
-        inner = f'<div style="{box}">' + _fit(source_line(story), 110 if name == "plain" else 84, 48, 5, room, 1.1, weight=700,
-                                              track="-0.015em", wrap="pretty") + "</div>"
+        inner = page_inner(name, _fit(source_line(story), 110 if name == "plain" else 76, 44, 5, txt, 1.1, weight=700, wrap="pretty"), story)
     elif part == "end":
-        # centred on the frame (craft review 2026-11-30: it sat high); the block still ends far above the app's bottom bar
-        inner = (f'<div style="position:absolute;inset:0;background:{T.COVER_BG};display:flex;flex-direction:column;'
-                 f'justify-content:center;padding:0 {W - RIGHT}px 0 {LEFT}px">'
-                 f'<div style="font-size:150px;font-weight:800;letter-spacing:-6px;line-height:1">{T.e(T.BRAND["name"].rstrip("."))}<span style="color:{T.ACCENT}">.</span></div>'
-                 f'<div style="margin-top:56px;font-size:60px;font-weight:700;letter-spacing:-1.5px;line-height:1.15">'
-                 f'<span style="color:{T.DK_MUTED};font-weight:500">{T.e(story.get("end_line", "Full story:"))}</span><br>'
-                 f'{T.e(T.domain())}</div></div>')
+        # the v3 end frame: the field, the tab, the ink line, the site in Newsreader and the way to it in grey; centred
+        # on the frame (craft review 2026-11-30: it sat high), still far above the app's bottom bar
+        inner = (f'<div style="position:absolute;inset:0;background:{T.FIELD};color:{T.BLACK}">'
+                 f'<div class="tab tall" style="position:absolute;left:{LEFT}px;top:704px">{T.e(T.BRAND["name"])}</div>'
+                 f'<div style="position:absolute;left:0;right:0;top:832px;height:3px;background:{T.BLACK}"></div>'
+                 f'<div style="position:absolute;left:{LEFT}px;right:{W - RIGHT}px;top:872px">'
+                 f'<div class="serif" style="font-size:60px;font-weight:500;line-height:1.1;letter-spacing:{T.HEAD_TRACK};color:{T.GREY}">'
+                 f'{T.e(story.get("end_line", "Full story:"))}</div>'
+                 f'<div class="serif" style="margin-top:12px;font-size:112px;font-weight:600;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">'
+                 f'{T.e(T.domain())}</div></div></div>')
     else:
         raise ValueError(part)
     return _wrap(inner)
@@ -311,18 +333,22 @@ def layer(story, name, part):
 
 def _wrap(inner):
     return T.head().replace("<body>", '<body style="background:transparent">') + (
-        f'<div style="position:relative;width:{W}px;height:{H}px;color:{T.WHITE};font-family:\'Libre Franklin\',sans-serif;'
+        f'<div style="position:relative;width:{W}px;height:{H}px;color:{T.BLACK};font-family:\'Libre Franklin\',sans-serif;'
         f'overflow:hidden">{inner}</div>{FIT}</body></html>')
 
 
+def page_inner(name, inner, story=None):
+    """`inner` as a beat of layout `name`: on a plate with the tab on its corner over a full picture, else straight on
+    the field under the line."""
+    return _column(name, _tabs(story) + _plate(inner) if framed(name) else inner)
+
+
 def page(name, inner):
-    """A transparent layer with `inner` in layout `name`'s text box: the Short's beats use the Reel's geometry."""
-    top, bottom, anchor = GEO[name]["box"]
-    just = "center" if anchor == "center" else "flex-" + anchor
-    return _wrap(f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{top}px;height:{bottom - top}px;'
-                 f'display:flex;flex-direction:column;justify-content:{just}">{inner}</div>')
+    """A transparent layer with `inner` as a beat of layout `name`: the Short's beats use the Reel's geometry."""
+    return _wrap(page_inner(name, inner))
 
 
 def room(name):
+    """The height the words of a beat may take: the box, less the tab and the plate's padding over a full picture."""
     top, bottom, _ = GEO[name]["box"]
-    return bottom - top
+    return bottom - top - (TAB_H + PAD[0] + PAD[2] if framed(name) else 0)

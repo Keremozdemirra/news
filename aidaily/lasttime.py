@@ -591,9 +591,9 @@ def due(now=None, path=None):
 
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880
-BG = "#121212"
-GOLD = "#FFFFFF"      # the one highlighted phrase on frame 0
-GREY_ON_DARK = "#9aa0a8"
+BG = T.FIELD
+HILITE = T.BLACK      # the one highlighted phrase on frame 0: the system has no accent, so it is underlined in ink
+GREY_ON_DARK = T.GREY  # the name is from the dark Short; the ground is the field now and this is the secondary text on it
 
 
 def geom(card, pw, ph):
@@ -623,7 +623,7 @@ def marker_label(card):
     return card["earlier_label"] if card["freq"] in ("daily", "weekly") else card["earlier_label"]
 
 
-def chart_parts(card, pw, ph, ink="#fff", grid="#2a2a2a", muted=GREY_ON_DARK, accent=GOLD, line_w=7, font=26, ring=BG):
+def chart_parts(card, pw, ph, ink=T.BLACK, grid=T.LINE, muted=GREY_ON_DARK, accent=HILITE, line_w=7, font=26, ring=BG):
     """{"line", "marker", "level"}: three SVGs of the same pw x ph box. line: three hairlines and the series with a dot on
     the newest reading. marker: the vertical line, a ring on the earlier reading, its date and value above the plot.
     level: the dashed line from the earlier reading across to the newest."""
@@ -650,11 +650,12 @@ def chart_parts(card, pw, ph, ink="#fff", grid="#2a2a2a", muted=GREY_ON_DARK, ac
     return {"line": line, "marker": marker, "level": level, "geom": g}
 
 
-def _hl(text, phrase):
-    """The claim as card text with `phrase` (the earlier date) in the highlight colour."""
+def _hl(text, phrase, color=HILITE):
+    """The claim as card text with `phrase` (the earlier date) set apart by an underline in `color`, the ink of its ground."""
     if phrase and phrase in text:
         a, b = text.split(phrase, 1)
-        return T.t(a) + f'<span style="color:{GOLD}">{T.t(phrase)}</span>' + T.t(b)
+        return (T.t(a) + f'<span style="color:{color};text-decoration:underline;text-decoration-thickness:5px;text-underline-offset:9px">'
+                f'{T.t(phrase)}</span>' + T.t(b))
     return T.t(text)
 
 
@@ -680,15 +681,16 @@ def base_html(card):
     from . import reelcard as RC
     px, py, pw, ph = PLOT
     first = day_label(d_(card["points"][0][0])) if card["freq"] in ("daily", "weekly") else month_year(d_(card["points"][0][0]), card["freq"])
-    claim_html = (f'<div data-fit data-max="96" data-min="56" data-lines="5" data-room="440" data-lh="1.04" style="font-size:96px;font-weight:800;'
-                  f'line-height:1.04;letter-spacing:-0.02em;text-wrap:pretty;overflow-wrap:normal">{_hl(card["claim"], earlier_phrase(card))}</div>')
+    claim_html = (f'<div class="serif" data-fit data-max="100" data-min="58" data-lines="5" data-room="440" data-lh="1.07" style="font-size:100px;font-weight:600;'
+                  f'line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:pretty;overflow-wrap:normal">{_hl(card["claim"], earlier_phrase(card))}</div>')
     inner = (f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:250px">{RC._wordmark()}</div>'
              f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:330px;height:440px;display:flex;'
              f'flex-direction:column;justify-content:flex-start">{claim_html}</div>'
              f'<div class="num" style="position:absolute;left:{px}px;width:{pw}px;top:{py + ph + 14}px;display:flex;justify-content:space-between;'
-             f'font-size:26px;font-weight:700;color:{GREY_ON_DARK}"><span>{T.e(first)}</span><span style="color:#fff">{T.e(card["obs_label"])}</span></div>'
-             f'<div data-credit style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{CHIP_Y + CHIP_H + 18}px;font-size:22px;'
-             f'line-height:1.3;color:{GREY_ON_DARK}">{T.e(short_source(card))}</div>')
+             f'font-size:26px;font-weight:700;color:{GREY_ON_DARK}"><span>{T.e(first)}</span><span style="color:{T.BLACK}">{T.e(card["obs_label"])}</span></div>'
+             f'<div data-bleed style="position:absolute;left:0;right:0;top:{CHIP_Y + CHIP_H + 4}px;height:3px;background:{T.BLACK}"></div>'
+             f'<div data-credit style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{CHIP_Y + CHIP_H + 22}px;font-size:22px;'
+             f'font-weight:500;line-height:1.3;color:{GREY_ON_DARK}">{T.e(short_source(card))}</div>')
     return _wrap_page(inner)
 
 
@@ -706,9 +708,9 @@ def svg_layer(svg, x, y):
 
 def chip_html(chip, i=0):
     return _wrap_page(
-        f'<div style="position:absolute;left:{LEFT + i * 260}px;top:{CHIP_Y}px;width:240px;height:{CHIP_H}px;border-top:3px solid {GOLD};padding-top:12px">'
+        f'<div style="position:absolute;left:{LEFT + i * 260}px;top:{CHIP_Y}px;width:240px;height:{CHIP_H}px;border-top:3px solid {HILITE};padding-top:12px">'
         f'<div style="font-size:24px;font-weight:700;color:{GREY_ON_DARK};line-height:1.15">{T.e(chip["name"])}</div>'
-        f'<div class="num" style="margin-top:6px;font-size:50px;font-weight:800;letter-spacing:-0.03em;line-height:1">{T.e(chip["value"])}</div></div>',
+        f'<div class="num serif" style="margin-top:6px;font-size:54px;font-weight:600;letter-spacing:-0.02em;line-height:1">{T.e(chip["value"])}</div></div>',
         bg=False)
 
 
@@ -813,9 +815,6 @@ def build_short(job, out_mp4):
 
 # --- Instagram: the cover and two slides --------------------------------------------------------------------------
 
-PAPER_ACCENT = "#121212"
-
-
 def cover_words(card):
     word = "Highest" if card["direction"] == "high" else "Lowest"
     if card["record"]:
@@ -827,8 +826,8 @@ def cover_words(card):
 
 def paper_chart(card, pw, ph):
     """The three chart SVGs stacked in one box, in ink on paper; room above for the marker's label."""
-    parts = chart_parts(card, pw, ph, ink=T.BLACK, grid=T.LINE, muted=T.GREY, accent=PAPER_ACCENT, line_w=7, font=30, ring=T.WHITE)
-    return (f'<div style="position:relative;width:{pw}px;height:{ph}px;margin-top:100px">{parts["line"]}{parts["level"]}{parts["marker"]}</div>')
+    parts = chart_parts(card, pw, ph, ink=T.BLACK, grid=T.LINE, muted=T.GREY, accent=T.BLACK, line_w=7, font=30, ring=T.WHITE)
+    return (f'<div style="position:relative;width:{pw}px;height:{ph}px;margin-top:100px;flex:none">{parts["line"]}{parts["level"]}{parts["marker"]}</div>')
 
 
 def axis_row(card):
@@ -850,17 +849,17 @@ def kicker(card):
 def slide_cover(card):
     l1, l2 = cover_words(card)
     inner = (f'<div style="margin-top:40px;font-size:40px;font-weight:700;line-height:1.15;color:{T.GREY}">{T.t(card["name"])}</div>'
-             f'<div style="margin-top:14px;font-size:124px;font-weight:800;line-height:0.95;letter-spacing:-0.04em">{T.t(l1)}</div>'
-             f'<div style="margin-top:6px;font-size:150px;font-weight:800;line-height:0.95;letter-spacing:-0.045em;color:{PAPER_ACCENT}">{T.t(l2)}</div>'
-             f'<div class="num" style="margin-top:28px;font-size:60px;font-weight:800;letter-spacing:-0.03em">{T.t(card["value_text"])}'
-             f'<span style="font-size:34px;font-weight:600;color:{T.GREY};letter-spacing:0"> {T.t(card["obs_label"])}</span></div>'
+             f'<div class="serif" style="margin-top:14px;font-size:132px;font-weight:600;line-height:0.98;letter-spacing:{T.HEAD_TRACK}">{T.t(l1)}</div>'
+             f'<div class="serif" style="margin-top:4px;font-size:156px;font-weight:600;line-height:0.98;letter-spacing:-0.02em">{T.t(l2)}</div>'
+             f'<div class="num serif" style="margin-top:28px;font-size:66px;font-weight:600;letter-spacing:-0.02em">{T.t(card["value_text"])}'
+             f'<span style="font-family:{T.SANS};font-size:34px;font-weight:600;color:{T.GREY};letter-spacing:0"> {T.t(card["obs_label"])}</span></div>'
              + paper_chart(card, 936, 300) + axis_row(card) + credit(card, 22))
     return T._paper(kicker(card), inner)
 
 
 def slide_chart(card):
-    inner = (f'<div style="margin-top:40px;font-size:62px;font-weight:800;line-height:1.04;letter-spacing:-0.03em;text-wrap:pretty">'
-             f'{_hl(card["claim"], earlier_phrase(card)).replace(GOLD, PAPER_ACCENT)}</div>'
+    inner = (f'<div class="serif" style="margin-top:40px;font-size:68px;font-weight:600;line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:pretty">'
+             f'{_hl(card["claim"], earlier_phrase(card), T.BLACK)}</div>'
              + paper_chart(card, 936, 560) + axis_row(card) + credit(card, 24))
     return T._paper(kicker(card), inner)
 
@@ -878,14 +877,14 @@ def slide_context(card):
     rows = "".join(
         f'<div style="display:flex;justify-content:space-between;align-items:baseline;padding:{pad}px 0;border-bottom:1px solid {T.LINE}">'
         f'<span style="font-size:{lab}px;font-weight:700">{T.t(n)}</span>'
-        f'<span class="num" style="font-size:{val}px;font-weight:800;letter-spacing:-0.03em">{T.t(v)}</span></div>' for n, v in pairs)
+        f'<span class="num serif" style="font-size:{val}px;font-weight:600;letter-spacing:-0.02em">{T.t(v)}</span></div>' for n, v in pairs)
     how = [f"Compared at the series' own frequency ({card['freq']}) and unit, {ADJ_WORDS[card['adj']]}."]
     if card["missing"]:
         how.append("No reading was published for " + ", ".join(card["missing"]) + (f" and {card['missing_more']} more" if card.get("missing_more") else "") + ".")
     how.append(f"Latest vintage, fetched {day_label(d_(card['fetched']))}: earlier readings may have been revised since first published.")
     if card.get("note"):
         how.append(card["note"])
-    inner = (f'<div style="margin-top:48px;font-size:74px;font-weight:800;line-height:1.02;letter-spacing:-0.035em">{T.t(head)}</div>'
+    inner = (f'<div class="serif" style="margin-top:48px;font-size:80px;font-weight:600;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">{T.t(head)}</div>'
              f'<div style="margin-top:30px">{rows}</div>'
              f'<div style="margin-top:52px;font-size:{38 if big else 34}px;line-height:1.38;color:{T.GREY}">{T.t(" ".join(how))}</div>' + credit(card, 26))
     return T._paper(kicker(card), inner)
@@ -1010,7 +1009,7 @@ def site_block(path=None, now=None, days=30, limit=4):
         return ""
     items = ""
     for c in cards:
-        parts = chart_parts(c, 520, 150, ink="currentColor", grid="#8884", muted="#888", accent=PAPER_ACCENT, line_w=4, font=22, ring="transparent")
+        parts = chart_parts(c, 520, 150, ink="currentColor", grid="#8884", muted="#888", accent="currentColor", line_w=4, font=22, ring="transparent")
         chart = f'<div style="position:relative;width:520px;max-width:100%;height:150px;margin:44px 0 26px">{parts["line"]}{parts["level"]}{parts["marker"]}</div>'
         items += (f'<article class="lt"><h3>{T.e(c["claim"])}</h3>{chart}'
                   f'<p class="attr">Latest reading {T.e(c["obs_label"])}. {T.e(c["source_text"])} '

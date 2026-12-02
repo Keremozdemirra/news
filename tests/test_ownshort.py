@@ -162,6 +162,18 @@ class Credit(unittest.TestCase):
         self.assertIn("Archive footage, not from this event", RC._credit_text(cardvideo.with_footage(story, clip)))
 
 
+
+class V3Contract(unittest.TestCase):
+    def test_no_element_paints_a_panel_or_a_colour(self):
+        now = datetime(2026, 12, 1, 8, 0, tzinfo=timezone.utc)
+        rows = [("Quarter to July", "$96.22 billion", 96.22), ("The same quarter last year", "$46.74 billion", 46.74)]
+        pages = [O.compare_html(rows, FACT), O.timeline_html([("Reuters", now), ("Bloomberg", now + timedelta(minutes=30))]),
+                 O.added_html([("Reuters", "One fact."), ("Bloomberg", "Another fact.")])]
+        for html in pages:
+            for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
+                self.assertNotIn(bad, html)
+
+
 if __name__ == "__main__":
     unittest.main()
 

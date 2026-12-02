@@ -427,5 +427,14 @@ class Hooks(unittest.TestCase):
         self.assertIn(">UNRATE</a>", html_)
 
 
+
+class V3Short(unittest.TestCase):
+    def test_the_short_is_ink_on_the_field(self):
+        html_ = L.base_html(dict(Hooks.CARD, source="fred", publisher="A Bureau", updated="2026-11-06", fetched="2026-11-30"))
+        self.assertIn(L.T.FIELD, html_)
+        for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
+            self.assertNotIn(bad, html_)
+
+
 if __name__ == "__main__":
     unittest.main()
