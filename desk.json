@@ -38,6 +38,9 @@
   "min_score": 7.0,
   "site_min_score": 8.0,
   "social_min_score": 8.8,
+  "instagram_min_score": 8.8,
+  "event_cap": 1,
+  "reaudit_hours": 36,
   "social_spacing_minutes": 20,
   "max_age_hours": 24,
   "max_publish_age_hours": 12,
@@ -172,6 +175,12 @@
   },
   "subject_repeat_hours": {
     "bluesky": 6
+  },
+  "subject_daily_max": {
+    "instagram": 2,
+    "threads": 2,
+    "bluesky": 2,
+    "telegram": 2
   },
   "telegram_sign_off": "t.me/boardread",
   "story_repeat_hours": 24,

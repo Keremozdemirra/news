@@ -371,9 +371,35 @@ def instagram_insights_refused(t):
              "account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.")]
 
 
+HELD_STRONG_MINUTES = 70  # two daily runs (they start at :06 and :36)
+
+
+def strong_held(rows, t):
+    """[(key, message)] for a story at STRONG_SCORE or more (9) that has stayed held for more than two runs with no post on the
+    same story out. A story this big is the site's lead: the Tesla/SpaceX merger (10.5), the Nidal Hasan execution ruling (11.9) and
+    the Tata Sons listing plan (9.6) sat held for 30 to 40 hours on 2 Dec 2026 and nothing said so. The hold's own reasons are in
+    the message, so the person reading it knows whether a gate or a text is at fault."""
+    cut, since = (t - timedelta(minutes=HELD_STRONG_MINUTES)).isoformat(), (t - timedelta(hours=48)).isoformat()
+    out = [p for p in rows if p.get("status") == "held" and not p.get("kind") and p.get("headlines")
+           and (p.get("score") or 0) >= desk.STRONG_SCORE and since < (p.get("created") or "") < cut]
+    live = [p for p in rows if p.get("status") in ("queued", "published", "web") and not p.get("kind") and p.get("headlines")]
+
+    def carried(p):
+        me = {"url": (p.get("urls") or [""])[0], "links": p.get("urls") or [], "headline": p["headlines"][0], "created": p.get("created")}
+        return any(set(p.get("urls") or []) & set(q.get("urls") or [])
+                   or desk.same_story(me, {"url": (q.get("urls") or [""])[0], "links": q.get("urls") or [], "headline": q["headlines"][0],
+                                           "created": q.get("created")}) for q in live)
+    out = sorted((p for p in out if not carried(p)), key=lambda p: -(p.get("score") or 0))
+    if not out:
+        return []
+    return [("strong-story-held", f"{len(out)} strong stor{'y is' if len(out) == 1 else 'ies are'} held and nothing on the story is out: "
+             + "; ".join(f"{p['id']} ({p.get('score'):.1f}) {p['headlines'][0][:70]!r}: {'; '.join(str(x) for x in p.get('held') or [])[:140]}" for p in out[:3])
+             + (f"; and {len(out) - 3} more" if len(out) > 3 else "") + ".")]
+
+
 def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date())
+    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date())
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})))

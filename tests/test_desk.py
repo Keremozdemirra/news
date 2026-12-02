@@ -82,7 +82,10 @@ class Tmp(unittest.TestCase):
                         mock.patch.dict(desk.CONFIG, {"platform_daily_max": {}, "platform_slots_utc": {}, "platform_topics": {},
                                                         "story_repeat_hours": 0, "instagram_feed_daily_max": 99,
                                                         "bluesky_link_cards_daily_max": None,
-                                                        "platform_min_score": {}, "subject_repeat_hours": {}})]
+                                                        "platform_min_score": {}, "subject_repeat_hours": {},
+                                                        # fixtures carry no score and no subject: the floor and the daily subject cap
+                                                        # have their own tests (test_recovery_selection)
+                                                        "instagram_min_score": 0, "subject_daily_max": {}})]
         # stopped last in, first out, and after every cleanup a subclass adds: stopping the two CONFIG patches in start
         # order left the first one applied, and a subclass's own CONFIG patch (stopped after tearDown) put both back, so one
         # CI shard ran its later tests without slots or caps (2 Dec 2026: the slot alarm's tests were red on main for 8 pushes)

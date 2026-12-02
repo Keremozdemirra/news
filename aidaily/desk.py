@@ -250,6 +250,8 @@ def social_blocks(item):
     item = item or {}
     if item.get("event_capped"):  # the event already had its two social posts today (event_crowded)
         yield "event cap: the event already had its social posts today"
+    if item.get("released_late"):  # a held story released after its news was over (reaudit_held): the site carries it, no platform does
+        yield f"released late: the story was over {CONFIG['max_publish_age_hours']} hours old when its hold ended"
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
         yield "withdrawn: taken down by the owner"
     # a card without a photo is a typographic cover and goes out like any other: a missing photo changes the layout, never the
@@ -1147,7 +1149,7 @@ LICENSED = ("S&P", "Dow", "Nasdaq", "DAX", "FTSE", "Nikkei", "Euro Stoxx", "Bitc
 # 2026-11-30: five posts on one Spanish election in 14 hours). Two stories are one event when they are in the same
 # section and share a named entity, a country counting under its adjective too ("Spanish" is Spain). Entities that
 # recur in unrelated news every day (Trump, China, the EU) are shared only in pairs.
-EVENT_CAP = 1  # one social post per event per 24 hours (content audit 2026-12-01: three Spain posts in 19 hours), but see OFFICIAL_STEP
+EVENT_CAP = CONFIG.get("event_cap", 1)  # one social post per event per 24 hours (content audit 2026-12-01: three Spain posts in 19 hours), but see OFFICIAL_STEP
 # a later official step of the same event is new news: the election result after the turnout, the ruling after the hearing
 OFFICIAL_STEP = re.compile(r"\b(?:results?|wins? (?:the )?(?:election|vote|seats?|majority|presidency|runoff|race)|won (?:the )?(?:election|vote|"
                            r"seats?|majority|presidency|runoff|race)|concedes?|conceded|(?:is |was )?elected|re-?elect\w*|approves?|"
@@ -1173,7 +1175,9 @@ GENERIC_CAPS = frozenset({"the", "prime", "minister", "president", "chief", "ceo
 def event_entities(m, s):
     """The named entities that tie a story to an event: capitalised words of the headline and dek (a sentence's first
     word only when it is a country's adjective), and the story's person, company and organisations."""
-    text = unicodedata.normalize("NFC", " ".join([m.get("headline") or s.get("headline") or "", s.get("dek") or m.get("dek") or ""]))
+    # a full stop between them: the dek's first word is a sentence start, not a name (a dek that opened "Lawmakers plan..." made
+    # "lawmakers" an entity of every story whose dek began so, and across sections that tied unrelated stories into one event)
+    text = unicodedata.normalize("NFC", ". ".join([m.get("headline") or s.get("headline") or "", s.get("dek") or m.get("dek") or ""]))
     out = set()
     for sent in re.split(r"(?<=[.!?])\s+", text):
         for i, raw in enumerate(re.findall(r"[A-Za-z\u00c0-\u024f][\w'\u2019.-]*", sent)):
@@ -1190,22 +1194,43 @@ def event_entities(m, s):
     return out
 
 
+COUNTRIES = frozenset(DEMONYMS.values())
+
+
 def same_event(a, b):
-    """a, b: (topic, entities). Same section, one shared distinctive entity or two shared recurring ones."""
-    if a[0] != b[0]:
-        return False
+    """a, b: (topic, entities). One shared distinctive entity or two shared recurring ones in the same section. Across
+    sections the label says nothing (the model assigns it, and one event gets several): three Instagram posts on Jensen
+    Huang's hearings ran under Politics, Politics and Tech (2026-11-30-0007-1, 2026-12-01-1216-1, 2026-12-02-0318-1). There a
+    shared name must be a person, a company or an institution: a country or a recurring name (Trump, China, the EU) is
+    in half of the day's news under every label (Spain's election and Spain's GDP are two events)."""
     shared = a[1] & b[1]
+    if a[0] != b[0]:
+        return len(shared - MEGA_ENTITIES - COUNTRIES) >= 1
     return len(shared - MEGA_ENTITIES) >= 1 or len(shared & MEGA_ENTITIES) >= 2
 
 
+def _sent_at(p):
+    """When a post last reached a platform, or its Instagram queue time: the newest of its platform sends, `published` for a post
+    Instagram carries, `publish_after` for a queued one, else None (a web post nothing has sent)."""
+    plat = p.get("platforms") or {}
+    stamps = [_stamp(slot.get("at") or "") for slot in plat.values() if isinstance(slot, dict) and slot.get("id")]
+    if p.get("status") == "published":
+        stamps.append(_stamp(p.get("published", "")) or _stamp(p.get("created", "")))
+    elif p.get("status") == "queued":
+        stamps.append(_stamp(p.get("publish_after", "")) or _stamp(p.get("created", "")))
+    return max((x for x in stamps if x), default=None)
+
+
 def event_crowded(m, s, cap=None):
-    """True when the story's event already has `cap` social posts (Instagram, or web at or above the social bar) in the
-    last 24 hours."""
+    """True when the story's event already has `cap` social posts in the last 24 hours: queued for Instagram, or actually sent
+    to a platform (Instagram, or a web-tier post that any platform took). A web post above social_min_score that nothing has
+    sent yet is no social post: counting it by score kept stories off Instagram for posts that never went anywhere, while a
+    Threads or Telegram send of the same event (floor 8.0, under that bar) did not count (audit 2026-12-02, G6)."""
     cap = EVENT_CAP if cap is None else cap
     mine = (s.get("topic") or m.get("topic") or "", event_entities(m, s))
     if not mine[1]:
         return False
-    cut = (now() - timedelta(hours=24)).isoformat()
+    cut = now() - timedelta(hours=24)
     n, earlier_step = 0, False
 
     def step(headline, dek=""):
@@ -1213,11 +1238,12 @@ def event_crowded(m, s, cap=None):
         # ran first, and the cap would have kept the announcement off every social channel
         return bool((OFFICIAL_STEP.search(headline) and not PREDICTION.search(headline)) or death_step(headline, dek))
     for p, _ in posts():
-        if p.get("kind") or p.get("event_capped") or not p.get("headlines") or (p.get("created") or "") < cut:
+        if p.get("kind") or p.get("event_capped") or not p.get("headlines") or p.get("status") not in ("published", "queued", "web"):
             continue
-        carried = (p.get("status") in ("published", "queued")
-                   or (p.get("status") == "web" and (p.get("score") or 0) >= CONFIG["social_min_score"]))
-        if not carried:
+        if s.get("id") and p.get("id") == s["id"]:  # a post is not its own earlier post (the re-audit and the slot fill ask about posts)
+            continue
+        out = _sent_at(p)
+        if not out or out < cut:
             continue
         theirs = (p.get("topic") or "", event_entities({"headline": p["headlines"][0]}, p))
         if same_event(mine, theirs):
@@ -3223,6 +3249,16 @@ def _note_visual(kinds):
     print("visual: " + ", ".join(f"{v} {k}" for k, v in sorted(row.items())) + " today")
 
 
+def slot_room_urls(ranked, ig_room):
+    """The urls of the batch's stories that take Instagram's room: the best ig_room of them at or above ig_floor. The slot goes to the
+    best story there is, not the best of this batch: a story the site already carries and the slot fill would queue
+    (feed_fill_candidates) that outranks every one of them keeps the slot for the next publish run, whose fill takes it. Slots were
+    handed out per batch, so an 8.2 in a fresh batch took a slot while a 10.9 on the site waited (audit 2026-12-02, G7)."""
+    waiting = max((rank.ig_priority(p.get("score"), p.get("topic")) for p, _ in feed_fill_candidates()), default=0)
+    return {m["url"] for m, s in [r for r in ranked if _row_score(r) >= ig_floor()
+                                  and rank.ig_priority(_row_score(r), r[1].get("topic") or r[0].get("topic")) >= waiting][:ig_room]}
+
+
 def queue(day_dir, batch=None, render=True):
     """One post per story: the story's card, then a detail slide. There is no daily quota: every story
     that clears the website bar is queued, in two tiers. The most important stories take Instagram's
@@ -3254,7 +3290,7 @@ def queue(day_dir, batch=None, render=True):
     _EXEMPT_BATCH.clear()
     for m, s in ranked:
         m["_visual"] = ensure_visual(m, s, fetch=render)
-    room_urls = {m["url"] for m, s in [r for r in ranked if _row_score(r) >= CONFIG["min_score"]][:ig_room]}
+    room_urls = slot_room_urls(ranked, ig_room)
     _note_visual([m["_visual"] for m, _ in ranked])
     batch = batch or now().strftime("%Y-%m-%d-%H%M")
     earliest = now() + timedelta(hours=CONFIG["veto_hours"])
@@ -3286,6 +3322,9 @@ def queue(day_dir, batch=None, render=True):
             print(f"event cap: {m['headline'][:60]} stays on the site (the event has {EVENT_CAP} social posts in 24 hours)")
             web = True
         slot_was = slot
+        if not web and (took := subject_over_cap({"company": s.get("company"), "person": s.get("person"), "score": m.get("score", 0)}, "instagram")):
+            print(f"{m['headline'][:60]}: web tier, not Instagram: its subject already has {len(took)} feed posts in 24 hours ({', '.join(took)})")
+            web = True
         if not web:
             # a fixed offset of up to slot_jitter_minutes either way, never closer than spacing_minutes to the last slot
             when = (max(earliest, slot + gap) if slot else earliest) + timedelta(minutes=jitter(f"{batch}-{n + 1}", CONFIG.get("slot_jitter_minutes", 0)))
@@ -3829,6 +3868,9 @@ def platform_skip(post, name):
     other = subject_sent_to(post, name)
     if other:
         return f"{name} posted about the same subject in the last {CONFIG['subject_repeat_hours'][name]} hours ({other})"
+    others = subject_over_cap(post, name)
+    if others:
+        return f"{name} took {len(others)} posts about the same subject in the last 24 hours ({', '.join(others)})"
     if name == "bluesky" and bluesky_link_cards_full() and photo_less_text(post) and not platforms.video_for(post, name):
         return "bluesky has had its link cards and this post has no image"
     return ""
@@ -3873,6 +3915,31 @@ def subject_sent_to(post, name):
         if stamp and stamp > cut and mine & {n.lower() for n in (q.get("company"), q.get("person")) if n}:
             return q["id"]
     return ""
+
+
+def subject_over_cap(post, name, hours=24):
+    """The ids of the posts that already use this platform's daily allowance for the post's company or person, or [] while it
+    has room (desk.json subject_daily_max: no subject more than twice a day on a platform; Threads took Huang three times in
+    21 hours on 30 Nov, 2026-11-30-0007-1, 1830-1 and 1214-2). A story at breaking_score is the news itself and goes past the cap.
+    Instagram counts its published and queued feed posts. subject_sent_to (Bluesky six hours) is the finer rule inside this one."""
+    cap = (CONFIG.get("subject_daily_max") or {}).get(name)
+    mine = {n.lower() for n in (post.get("company"), post.get("person")) if n}
+    if not cap or not mine or (post.get("score") or 0) >= CONFIG.get("breaking_score", 14):
+        return []
+    cut = now() - timedelta(hours=hours)
+    took = []
+    for q, _ in posts():
+        if q.get("id") == post.get("id") or q.get("kind") or q.get("status") in ("deleted", "held", "failed", "vetoed", "expired"):
+            continue
+        slot = (q.get("platforms") or {}).get(name) or {}
+        if name == "instagram":
+            stamp = _stamp(q.get("published") or "") if q.get("status") == "published" and q.get("media_id", True) \
+                else _stamp(q.get("publish_after") or "") if q.get("status") == "queued" and q.get("tier") == "instagram" else None
+        else:
+            stamp = _stamp(slot.get("at") or slot.get("attempted") or "") if (slot.get("id") or slot.get("attempted")) else None
+        if stamp and stamp > cut and mine & {n.lower() for n in (q.get("company"), q.get("person")) if n}:
+            took.append(q["id"])
+    return took if len(took) >= cap else []
 
 
 def _failed_send(slot):
@@ -4804,7 +4871,7 @@ def telegram_invites(factories=None):
 
 
 
-SLOT_FILL_HOURS = 8
+SLOT_FILL_HOURS = 12  # = max_publish_age_hours: a story the slot may still carry (audit G7: a story older than 8 h never filled a slot)
 PLACE_STOP = frozenset("the of and for de la le du des der die das".split())
 
 
@@ -4826,7 +4893,8 @@ def _place_named(p):
 # bumped when audit() changes what it holds: a card held under an older audit gets its re-audit tries back once
 # 5: accuracy.post_problems (2026-12-02)
 # 6 (2026-12-02): a social block names its own check; cards held as a "website-only topic" (0750-1) get their real reason
-AUDIT_VERSION = 6
+# 7 (2026-12-02): the publish job's re-audit used up a post's three tries on a photo hold it could not redraw (reaudit_held counts only verdicts now)
+AUDIT_VERSION = 7
 
 
 def gate_version():
@@ -4840,35 +4908,67 @@ def gate_version():
 IG_COVER_LAYOUTS = ("photo", "split")
 
 
+def ig_floor():
+    """The lowest score a story may have for an Instagram feed slot (desk.json instagram_min_score, else social_min_score). One
+    number for every path that hands out a slot: the batch queue, the slot fill and the publish step. The queue and the fill
+    used min_score (7.0) beside a documented 8.8, and 11 of the 18 posts Instagram carried from 30 Nov to 2 Dec were under 8.8
+    while 28 stories above it never went to any platform (audit 2026-12-02, G7). Chosen from the desk's own days: best-first
+    over the last 12 hours there was a story at 8.8 or more for every one of the 32 slots from 27 Nov to 2 Dec 10:00; a floor of 9.0
+    left one slot empty."""
+    return CONFIG.get("instagram_min_score", CONFIG["social_min_score"])
+
+
+def _card_photo(p):
+    """The card shows a photo. The full-photo, split and place layouts and a card from before layouts (the pack's full photo) show the
+    post's photo; type, number and brief cards show what `photos` lists, which is nothing when the photo did not fit the story."""
+    if not p.get("layout") or p["layout"] in ("photo", "split", "place"):
+        return bool(p.get("photo_file"))
+    return any(ph.get("file") for ph in p.get("photos") or [])
+
+
+def feed_fill_candidates(strict_subject=True, rows=None):
+    """The site's posts that may take an open Instagram slot, as (post, path): published to the site in the last SLOT_FILL_HOURS,
+    allowed on social, at or above ig_floor, never sent to Instagram, with no repeat photo, no second post on its event or its
+    subject today, drawn under the current visual gate, and either a typographic card or a photo of its own subject (person or
+    company, or the place the headline names). A card with no photo is as good as any (owner, 2026-12-01: a missing photo changes
+    the layout, not the decision): the earlier rule left every typographic story out of the slot, so a strong one waited while a
+    weaker photo story went (audit G7). A stock scene under a Samsung phone story is fine on the site, not as one of Instagram's six.
+    strict_subject=False (recover.py) takes any card that has a photo."""
+    cut = now() - timedelta(hours=SLOT_FILL_HOURS)
+    out = []
+    for p, path in rows if rows is not None else posts():
+        if not (p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
+                and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
+                and social_allowed(p) and (p.get("score") or 0) >= ig_floor() and not repeated_on(p)
+                # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
+                # had the headline over the PM's mouth
+                and p.get("gate_version", 0) >= gate_version()
+                and (not _card_photo(p) or p.get("photo_kind") in ("person", "company") or _place_named(p)
+                     if strict_subject else bool(p.get("photo_kind") and p.get("photo_file")))
+                and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
+                and p.get("layout", "photo") in IG_COVER_LAYOUTS
+                # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
+                # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
+                and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION):
+            continue
+        if event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram"):
+            continue
+        out.append((p, path))
+    return out
+
+
 def fill_feed_slot(dry=False, strict_subject=True):
-    """An open Instagram slot takes the best photo story already on the site. A slot used to wait for the next batch to
-    bring a fresh photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32
-    to midday). The candidate: published to the site in the last SLOT_FILL_HOURS, a photo card, allowed on social, at or
-    above min_score, never sent to Instagram, with no repeat photo and a photo of its own subject (person or company). It is queued now; the publish step's audit still
-    checks it before anything goes out. Returns its id or "".
+    """An open Instagram slot takes the best story already on the site. A slot used to wait for the next batch to bring a fresh
+    photo story, and with thin batches it stayed empty for hours (1 Dec 2026: no feed post from 30 Nov 10:32 to midday). The
+    candidates are feed_fill_candidates, best score first. It is queued now; the publish step's audit still checks it before
+    anything goes out. Returns its id or "".
     strict_subject=False (recover.py, Instagram silent for its alarm limit): any photo kind will do, a stock scene
     included; the photo itself, social_allowed, the score, the repeat rule and audit() (credit and licence) still hold."""
     if paused() or cooldown_until() or feed_room(news=True) < 1:
         return ""
     if any(p.get("status") == "queued" and p.get("kind") != "story" for p, _ in posts()):
         return ""
-    cut = now() - timedelta(hours=SLOT_FILL_HOURS)
-    rows = [(p, path) for p, path in posts()
-            if p.get("tier") == "web" and p.get("status") == "web" and not p.get("kind") and not p.get("held")
-            and not p.get("media_id") and (_stamp(p.get("published", "")) or cut) > cut
-            and social_allowed(p) and (p.get("score") or 0) >= CONFIG["min_score"] and not repeated_on(p)
-            # only a photo of the story's own subject: a stock scene (a steel mill under a Samsung phone story) is fine
-            # on the site, not as one of Instagram's six
-            # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
-            # had the headline over the PM's mouth
-            and p.get("gate_version", 0) >= gate_version()
-            and ((p.get("photo_kind") in ("person", "company") or _place_named(p)) if strict_subject
-                 else bool(p.get("photo_kind") and p.get("photo_file")))
-            and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
-            and p.get("layout", "photo") in IG_COVER_LAYOUTS
-            # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
-            # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
-            and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION]
+    rows = feed_fill_candidates(strict_subject)
     if not strict_subject:
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:
@@ -4887,21 +4987,37 @@ def fill_feed_slot(dry=False, strict_subject=True):
     return post["id"]
 
 
-REAUDIT_HOURS = 12
+REAUDIT_HOURS = 36  # when desk.json has no reaudit_hours: the site tier's recovery window (max_age_hours is 24)
 REAUDIT_MAX = 3
+
+
+def reaudit_hours():
+    return CONFIG.get("reaudit_hours", REAUDIT_HOURS)
+
+
+def _redraw_pending(post, problems):
+    """The hold is a photo the card still shows, and this job has no drawn card to redraw without it (the publish job has no media
+    checkout or Chrome; the daily job has both). Not a verdict: the next run that can draw decides."""
+    return photo_only(problems) and not (MEDIA / post["id"] / "card.jpg").exists()
 
 
 def reaudit_held(t=None, dry=False):
     """Held cards recover on their own when a fix to the gates makes their reasons obsolete (1 Dec 2026: a rule that held
     52 cards for "no photo" was fixed at 22:52 and the fresh stories among them still sat held until someone moved them).
-    A held post younger than REAUDIT_HOURS is audited again under the code as it is now; when nothing holds it any more it
+    A held post younger than reaudit_hours (36: the site's story life is 24, and the window was 12, so 52 of 75 held posts that
+    passed the audit by 2 Dec sat there for good, among them the Tesla/SpaceX merger, 10.5, and the Nidal Hasan execution
+    ruling, 11.9) is audited again under the code as it is now; when nothing holds it any more it
     is queued again, stamped with the current gate_version. Left alone: a post of another kind (a game, a story, data), one
     that has a media id or a published stamp (it already went out), one older than the window, one still failing
     (including a stored visual-gate result, which only a new render can change), one whose story another post already
-    carries (a duplicate), and one past REAUDIT_MAX tries. An Instagram post whose event is already crowded goes to the web
-    tier, as the queue would have put it. Returns the ids requeued."""
+    carries (a duplicate), and one past REAUDIT_MAX tries. Social is only for the news that is still fresh: a post older than
+    max_publish_age_hours when it is released goes to the site alone (released_late), and so does one whose event is already
+    crowded. A try counts only when the audit gave a verdict: a photo hold in a job that cannot redraw the card (the publish job
+    runs this every five minutes, and three of those used up Gold Fields' tries in 15 minutes) waits for one that can.
+    Returns the ids requeued."""
     t = t or now()
-    cut = t - timedelta(hours=REAUDIT_HOURS)
+    cut = t - timedelta(hours=reaudit_hours())
+    fresh = t - timedelta(hours=CONFIG["max_publish_age_hours"])
     rows = posts()
     live = {u for p, _ in rows if p.get("status") in ("queued", "published", "web") for u in p.get("urls") or []}
     done = []
@@ -4921,20 +5037,32 @@ def reaudit_held(t=None, dry=False):
         if any(u in live for u in p.get("urls") or []):
             continue
         try:
-            problems = without_photo(p, path, audit(p), dry=dry)
+            before = audit(p)
+            problems = without_photo(p, path, before, dry=dry)
         except Exception as e:  # noqa: BLE001  one unreadable post never stops the rest
             print(f"{p.get('id')}: re-audit failed: {str(e)[:120]}")
             continue
+        if problems and _redraw_pending(p, before):
+            continue
         p["reaudits"] = p.get("reaudits", 0) + 1
+        if not problems:
+            # The audit trusts the writer's source check (`supported`) for a headline figure the page does not repeat. A card held
+            # for that figure is let go on the page's own words only: 2026-12-01-1111-1 ("Netflix to pay more than EUR 400,000 over
+            # David joke") passes the audit and its dek is about the film 6 Underground, so no stamp makes it ready for the site.
+            problems = [x for x in headline_claims(p["headlines"][0], p.get("dek"), p.get("body")) if x.startswith("headline number")]
         if problems:
             p["held"] = problems
             if not dry:
                 _save(path, p)
             continue
         tier = p.get("tier") or "instagram"
-        if tier == "instagram" and event_crowded({"headline": p["headlines"][0]}, p):
+        late = born < fresh
+        if tier == "instagram" and (late or event_crowded({"headline": p["headlines"][0]}, p) or subject_over_cap(p, "instagram")
+                                    or (p.get("score") or 0) < ig_floor()):
             tier = "web"
         p.update(tier=tier, gate_version=gate_version(), reaudited=t.isoformat(timespec="seconds"))
+        if late:
+            p["released_late"] = True
         p.pop("held", None)
         if tier == "web":
             p.update(status="web", published=t.isoformat(timespec="seconds"))
@@ -4944,7 +5072,7 @@ def reaudit_held(t=None, dry=False):
             _save(path, p)
         live.update(p.get("urls") or [])
         done.append(p["id"])
-        print(f"{p['id']}: held reasons no longer apply, {p['status']} again: {p['headlines'][0][:60]}")
+        print(f"{p['id']}: held reasons no longer apply, {p['status']} again{' (site only, released late)' if late else ''}: {p['headlines'][0][:60]}")
     return done
 
 
@@ -5258,6 +5386,15 @@ def _publish(client, dry):
             continue
         if post.get("photo_dropped") and not dry:
             _save(path, post)  # the cards were drawn again without the photo: keep the record that says so
+        if not post.get("kind") and post.get("tier", "instagram") == "instagram" and (post.get("score") or 0) < ig_floor():
+            # the floor holds where the post would go out, whatever queued it (a post queued under the 7.0 bar, or before the floor moved)
+            if not dry:
+                post.update(status="web", tier="web", published=post.get("published") or post["created"], slot_fill=False, story="",
+                            web_at=now().isoformat(timespec="seconds"),
+                            web_reason=f"score {post.get('score')} is under Instagram's floor {ig_floor()}")
+                _save(path, post)
+            print(f"{post['id']}: score {post.get('score')} is under Instagram's floor {ig_floor()}, stays on the site")
+            continue
         if published_last_24h() >= daily_cap():
             print("daily post cap reached; waiting")
             return 0

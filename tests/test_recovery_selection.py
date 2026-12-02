@@ -1,0 +1,396 @@
+"""Audit 2026-12-02, work package 6: recovery of held posts and the choice of what goes where. Real cases from the queue as fixtures:
+the Huang posts (event cap, subject cap), the Tesla/SpaceX, Nidal Hasan and Netflix holds (recovery), the Instagram posts under 8.8
+(the floor). Nothing here starts Chrome."""
+import json
+import unittest
+from datetime import timedelta
+from pathlib import Path
+from unittest import mock
+
+from aidaily import desk, liveness
+
+from test_desk import FakeIG as _FakeIG, Tmp
+
+
+class FakeIG(_FakeIG):
+    def post_carousel(self, urls, caption, **kw):  # alt texts and the like: the fixture carries a photo
+        return super().post_carousel(urls, caption)
+
+REAL = json.loads(Path(__file__).resolve().parent.parent.joinpath("desk.json").read_text())
+
+# the 2026-11-30 to 2026-12-02 Nvidia posts, as they were stored
+PREVIEW_1 = ("Nvidia CEO Jensen Huang is due to testify before Congress this week", "Politics")      # 2026-11-30-0007-1, Instagram
+PREVIEW_2 = ("Nvidia's Huang is due before House committees in closed-door sessions", "Politics")     # 2026-12-01-1216-1, Instagram
+SERVERS = ("Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang", "Tech")          # 2026-12-02-0318-1, Instagram
+OUTCOME = ("Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy", "Business")  # 2026-12-01-1621-1, site only
+ROLES = ("Nvidia creates three compliance roles ahead of Huang's congressional hearings", "Business")  # 2026-11-30-1830-1, Threads
+HEARINGS = ("Congress returns for a week of Nvidia hearings and a Senate leader vote", "Politics")     # 2026-11-30-1214-2, Threads
+
+
+def ago(hours=0, minutes=0):
+    return (desk.now() - timedelta(hours=hours, minutes=minutes)).isoformat(timespec="seconds")
+
+
+class Fixtures(Tmp):
+    def post(self, pid, head, topic="Politics", status="web", hours=2, sent=(), **kw):
+        """A post as the queue stores it: created `hours` ago; `sent` is {platform: hours ago} for the platforms that took it."""
+        plat = {n: {"id": f"{n}-{pid}", "at": ago(hours=h)} for n, h in dict(sent).items()}
+        base = dict(headlines=[head], topic=topic, status=status, urls=[f"https://x/{pid}"], created=ago(hours=hours),
+                    company="Nvidia", person="Jensen Huang", score=9.0, tier="web", dek="Lawmakers plan a week of hearings in Washington.",
+                    **({"platforms": plat} if plat else {}))
+        if status == "published":
+            base.update(tier="instagram", published=ago(hours=hours), media_id="m")
+        base.update(kw)
+        return self.write_post(pid, **base)
+
+    def load(self, path):
+        return json.loads(path.read_text())
+
+
+class EventKey(Fixtures):
+    """5e: one event is one event whatever section the model filed it under, and only what was sent counts."""
+
+    def crowded(self, head, topic, **s):
+        return desk.event_crowded({"headline": head}, dict({"topic": topic, "headline": head, "dek": "", "company": "Nvidia"}, **s))
+
+    def test_the_event_cap_is_the_one_in_desk_json(self):
+        self.assertEqual((desk.EVENT_CAP, REAL["event_cap"]), (1, 1))
+
+    def test_the_huang_hearings_are_one_event_under_politics_and_tech(self):
+        self.post("0007", *PREVIEW_1, status="published", hours=13, person="Jensen Huang")
+        self.assertTrue(self.crowded(*SERVERS))                    # Tech, 13 h after a Politics post: was let through
+        self.assertTrue(self.crowded(*PREVIEW_2))                  # Politics again
+        self.assertTrue(self.crowded(*OUTCOME))                    # the outcome is a second post on the event, not an official step
+
+    def test_a_post_over_a_day_old_is_another_day(self):
+        self.post("0007", *PREVIEW_1, status="published", hours=25)
+        self.assertFalse(self.crowded(*SERVERS))
+
+    def test_a_site_story_nothing_has_sent_is_no_social_post(self):
+        # 10.0 is over social_min_score, and no platform took it: counting it kept Instagram from the next story on the event
+        self.post("1621", *OUTCOME, status="web", score=10.0, hours=3)
+        self.assertFalse(self.crowded(*SERVERS))
+
+    def test_a_send_to_any_platform_counts_even_at_a_score_under_the_social_bar(self):
+        self.post("1830", *ROLES, status="web", score=8.2, hours=5, sent={"threads": 4})  # Threads floor is 8.0, the bar 8.8
+        self.assertTrue(self.crowded(*SERVERS))
+
+    def test_a_queued_instagram_post_counts(self):
+        self.post("q", *PREVIEW_2, status="queued", tier="instagram", publish_after=ago(minutes=-30), hours=1)
+        self.assertTrue(self.crowded(*SERVERS))
+
+    def test_a_post_is_not_its_own_earlier_post(self):
+        path = self.post("0007", *PREVIEW_1, status="published", hours=3)
+        me = self.load(path)
+        self.assertFalse(desk.event_crowded({"headline": PREVIEW_1[0]}, me))
+
+    def test_two_sections_that_share_only_a_country_or_a_recurring_name_are_two_events(self):
+        self.post("e", "Spain's election turnout reaches a record 67.7%", "Politics", status="published", hours=3, company="", person="")
+        self.post("t", "Trump says China talks continue", "Politics", status="published", hours=3, company="", person="")
+        self.assertFalse(desk.event_crowded({"headline": "Spain's economy grows 0.6%"}, {"topic": "Economy", "dek": ""}))
+        self.assertFalse(desk.event_crowded({"headline": "Trump signs order on China chips"}, {"topic": "Business", "dek": ""}))
+
+    def test_an_official_step_still_goes_after_the_preview(self):
+        self.post("e", "Spain election turnout reaches record 67.7% by 6 p.m.", "Politics", status="published", hours=3, company="", person="")
+        self.assertFalse(desk.event_crowded({"headline": "Spain's People's Party wins election result"}, {"topic": "Politics", "dek": ""}))
+        self.assertTrue(desk.event_crowded({"headline": "Spain's Vox gains in survey ahead of election"}, {"topic": "Politics", "dek": ""}))
+
+    def test_same_event_ignores_the_label_for_a_name_and_not_for_a_country(self):
+        mine = ("Tech", {"nvidia", "huang", "alice"})
+        self.assertTrue(desk.same_event(mine, ("Politics", {"nvidia", "huang"})))
+        self.assertFalse(desk.same_event(("Economy", {"spain"}), ("Politics", {"spain"})))
+        self.assertTrue(desk.same_event(("Politics", {"spain"}), ("Politics", {"spain"})))        # the same section: as before
+        self.assertFalse(desk.same_event(("Politics", {"trump"}), ("World", {"trump"})))
+
+
+class SubjectCap(Fixtures):
+    """4f: no company or person more than twice on a platform in 24 hours."""
+
+    def setUp(self):
+        super().setUp()
+        cfg = mock.patch.dict(desk.CONFIG, {"subject_daily_max": REAL["subject_daily_max"], "breaking_score": 14})
+        cfg.start()
+        self.addCleanup(cfg.stop)
+
+    def threads_day(self):
+        """30 Nov on Threads: 01:01, 19:11 and 22:11 about Nvidia and Jensen Huang."""
+        self.post("0007", *PREVIEW_1, status="published", hours=21, sent={"threads": 21})
+        self.post("1830", *ROLES, hours=3, sent={"threads": 3})
+        return self.load(self.post("1214", *HEARINGS, hours=10, score=8.47))
+
+    def test_the_third_nvidia_post_in_21_hours_stays_off_threads(self):
+        third = self.threads_day()
+        self.assertEqual(sorted(desk.subject_over_cap(third, "threads")), ["0007", "1830"])
+        self.assertIn("took 2 posts about the same subject", desk.platform_skip(third, "threads"))
+
+    def test_the_second_is_fine_and_so_is_the_day_after(self):
+        self.post("0007", *PREVIEW_1, status="published", hours=21, sent={"threads": 21})
+        second = self.load(self.post("1830", *ROLES, hours=3))
+        self.assertEqual(desk.subject_over_cap(second, "threads"), [])
+        self.post("1830b", *ROLES, hours=3, sent={"threads": 3})
+        third = self.load(self.post("x", *HEARINGS, hours=1))
+        self.assertTrue(desk.subject_over_cap(third, "threads"))
+        with mock.patch.object(desk, "now", return_value=desk.now() + timedelta(hours=4)):   # the first send is 25 h old
+            self.assertEqual(desk.subject_over_cap(third, "threads"), [])
+
+    def test_a_breaking_story_goes_past_the_cap(self):
+        third = self.threads_day()
+        third["score"] = 14.2
+        self.assertEqual(desk.subject_over_cap(third, "threads"), [])
+
+    def test_another_company_or_person_is_not_the_subject(self):
+        self.threads_day()
+        other = {"id": "o", "company": "Cerebras", "person": "", "score": 8.4}
+        self.assertEqual(desk.subject_over_cap(other, "threads"), [])
+        self.assertEqual(desk.subject_over_cap({"id": "p", "company": "", "person": "", "score": 9}, "threads"), [])  # no subject, no cap
+
+    def test_a_platform_without_a_cap_has_none(self):
+        third = self.threads_day()
+        self.assertEqual(desk.subject_over_cap(third, "facebook"), [])
+
+    def test_a_failed_send_that_may_have_gone_out_counts_and_a_deleted_post_does_not(self):
+        p = self.post("a", *ROLES, hours=3)
+        d = self.load(p)
+        d["platforms"] = {"threads": {"attempted": ago(hours=3)}}
+        p.write_text(json.dumps(d))
+        self.post("b", *PREVIEW_1, hours=3, sent={"threads": 3}, status="deleted")
+        probe = {"id": "c", "company": "Nvidia", "person": "", "score": 9}
+        self.assertEqual(desk.subject_over_cap(probe, "threads"), [])       # one send that may have gone out, one withdrawn: under the cap
+        self.post("e", *HEARINGS, hours=3, sent={"threads": 3})
+        self.assertEqual(sorted(desk.subject_over_cap(probe, "threads")), ["a", "e"])
+
+    def test_instagram_counts_its_published_and_queued_feed_posts(self):
+        self.post("0007", *PREVIEW_1, status="published", hours=5)
+        self.post("1216", *PREVIEW_2, status="queued", tier="instagram", publish_after=ago(minutes=-20), hours=1)
+        probe = {"id": "c", "company": "Nvidia", "person": "", "score": 9}
+        self.assertEqual(sorted(desk.subject_over_cap(probe, "instagram")), ["0007", "1216"])
+
+
+class Recovery(Fixtures):
+    """G2: a held post that passes the audit does not stay held, and is not sent to a platform when its news is over."""
+
+    def held(self, pid, head, hours, **kw):
+        base = dict(status="held", held=["no photo"], tier="web", reaudits=0, audit_version=desk.AUDIT_VERSION, gate_version=1)
+        base.update(kw)
+        return self.post(pid, head, hours=hours, **base)
+
+    def run_it(self, problems=(), crowded=False):
+        with mock.patch.object(desk, "audit", lambda p: list(problems)), mock.patch.object(desk, "event_crowded", lambda m, s, cap=None: crowded):
+            return desk.reaudit_held()
+
+    def test_the_window_is_the_one_in_desk_json(self):
+        self.assertEqual((desk.reaudit_hours(), REAL["reaudit_hours"]), (36, 36))
+
+    def test_the_hasan_ruling_held_for_no_photo_is_released_to_the_site_only(self):
+        # 2026-12-01-0209-1, score 11.9: held for a rule the owner withdrew, 20 h old when the fix landed, found 34 h old
+        path = self.held("0209", "Kansas judge delays Nidal Hasan's execution by firing squad", hours=34, score=11.9, company="", person="Nidal Hasan")
+        self.assertEqual(self.run_it(), ["0209"])
+        p = self.load(path)
+        self.assertEqual((p["status"], p["tier"], p["released_late"]), ("web", "web", True))
+        self.assertNotIn("held", p)
+        self.assertFalse(desk.social_allowed(p))
+        self.assertIn("released late", desk.social_block(p))
+
+    def test_an_instagram_card_released_after_its_news_is_over_goes_to_the_site_only(self):
+        path = self.held("0849", "Asian tech stocks rise as investors return to AI shares", hours=27, tier="instagram", score=10.8, company="", person="")
+        self.assertEqual(self.run_it(), ["0849"])
+        p = self.load(path)
+        self.assertEqual((p["status"], p["tier"]), ("web", "web"))
+
+    def test_a_card_released_within_the_social_window_is_not_marked(self):
+        path = self.held("a", "Nvidia names a chief compliance officer", hours=5, tier="instagram")
+        self.assertEqual(self.run_it(), ["a"])
+        p = self.load(path)
+        self.assertEqual(p["status"], "queued")
+        self.assertNotIn("released_late", p)
+
+    def test_a_post_over_the_window_stays_held(self):
+        path = self.held("old", "Tesla and SpaceX agree an all-stock merger, the WSJ says", hours=37)
+        self.assertEqual(self.run_it(), [])
+        self.assertEqual(self.load(path)["status"], "held")
+
+    def test_a_card_that_still_fails_stays_held_and_counts_a_try(self):
+        path = self.held("a", "Nvidia names a chief compliance officer", hours=30)
+        self.assertEqual(self.run_it(["words"]), [])
+        p = self.load(path)
+        self.assertEqual((p["status"], p["reaudits"], p["held"]), ("held", 1, ["words"]))
+
+    def test_a_photo_hold_the_publish_job_cannot_redraw_does_not_use_up_a_try(self):
+        """2026-12-02-0750-1 sat at 3 of 3 after the publish job (every five minutes, no media checkout) audited it three times in 15 minutes."""
+        path = self.held("tesla", "Tesla and SpaceX agree an all-stock merger, the WSJ says", hours=20, score=10.5)
+        photo = [desk.PhotoProblem("photo 'New York Stock Exchange Flag.jpg' is not a news photo of the subject")]
+        for _ in range(5):
+            with mock.patch.object(desk, "audit", lambda p: list(photo)):
+                self.assertEqual(desk.reaudit_held(), [])
+        p = self.load(path)
+        self.assertEqual((p["status"], p["reaudits"]), ("held", 0))
+
+    def test_a_headline_figure_the_page_does_not_carry_is_not_let_out_on_the_writers_stamp(self):
+        """2026-12-01-1111-1: the audit passes it on the source check, and its dek is about the film 6 Underground."""
+        head = "Florence court orders Netflix to pay more than €400,000 over David joke"
+        path = self.held("1111", head, hours=25, score=9.5, company="Netflix", person="", dek="6 Underground is a 2019 action thriller by Michael Bay starring Ryan Reynolds.",
+                         body="The film stars Ryan Reynolds and was released in 2019.")
+        self.assertEqual(self.run_it(), [])
+        p = self.load(path)
+        self.assertEqual(p["status"], "held")
+        self.assertTrue(p["held"][0].startswith("headline number 400000 is not in the dek or report"), p["held"])
+        # the same story with its figure on the page goes out
+        ok = self.held("1111b", head, hours=25, score=9.5, company="Netflix", person="", urls=["b"], dek="The court in Florence set the fine at €400,000.",
+                       body="The Florence court ordered Netflix to pay €400,000 over a joke about David.")
+        self.assertEqual(self.run_it(), ["1111b"])
+        self.assertEqual(self.load(ok)["status"], "web")
+
+    def test_a_duplicate_of_a_live_post_stays_held(self):
+        self.post("live", "Nvidia names a chief compliance officer", hours=3, urls=["u"])
+        path = self.held("dup", "Nvidia names a chief compliance officer", hours=3, urls=["u"])
+        self.assertEqual(self.run_it(), [])
+        self.assertEqual(self.load(path)["status"], "held")
+
+    def test_the_rerun_changes_nothing(self):
+        self.held("a", "Nvidia names a chief compliance officer", hours=30)
+        self.assertEqual(self.run_it(), ["a"])
+        self.assertEqual(self.run_it(), [])
+
+    def test_an_old_record_without_the_new_fields_is_read(self):
+        path = self.held("r", "Nvidia names a chief compliance officer", hours=3, tier="instagram")
+        p = self.load(path)
+        for k in ("reaudits", "audit_version", "gate_version"):
+            p.pop(k, None)
+        path.write_text(json.dumps(p))
+        self.assertEqual(self.run_it(), ["r"])
+
+    def test_the_audit_version_gives_its_tries_back(self):
+        self.assertEqual(desk.AUDIT_VERSION, 6)
+        path = self.held("a", "Nvidia names a chief compliance officer", hours=30, reaudits=desk.REAUDIT_MAX, audit_version=5)
+        self.assertEqual(self.run_it(), ["a"])
+        self.assertEqual(self.load(path)["status"], "web")
+
+
+class StrongHeld(unittest.TestCase):
+    """The alarm for a strong story that stays held (liveness)."""
+
+    def row(self, pid, head, held, score=10.5, minutes=200, **kw):
+        t = desk.now()
+        return dict({"id": pid, "headlines": [head], "status": "held", "score": score, "held": held, "urls": [f"https://x/{pid}"],
+                     "created": (t - timedelta(minutes=minutes)).isoformat()}, **kw)
+
+    def test_a_held_story_at_nine_or_more_is_named_with_its_reasons(self):
+        t = desk.now()
+        rows = [self.row("1758", "Tesla and SpaceX agree an all-stock merger, the WSJ says", ["photo 'New York Stock Exchange Flag.jpg' is not a news photo of the subject"]),
+                self.row("low", "A smaller story", ["no photo"], score=8.9)]
+        [(key, msg)] = liveness.strong_held(rows, t)
+        self.assertEqual(key, "strong-story-held")
+        self.assertIn("1758", msg)
+        self.assertIn("New York Stock Exchange Flag.jpg", msg)
+        self.assertNotIn("low", msg)
+
+    def test_it_waits_two_runs_and_not_for_a_story_another_post_carries(self):
+        t = desk.now()
+        self.assertEqual(liveness.strong_held([self.row("new", "Tesla and SpaceX agree a merger", ["x"], minutes=40)], t), [])
+        held = self.row("held", "Tesla and SpaceX agree an all-stock merger, the WSJ says", ["x"], urls=["https://x/a"])
+        live = dict(held, id="live", status="web", urls=["https://x/a"], held=None)
+        self.assertEqual(liveness.strong_held([held, live], t), [])
+
+    def test_a_story_older_than_two_days_is_no_longer_news_to_name(self):
+        t = desk.now()
+        self.assertEqual(liveness.strong_held([self.row("old", "Tesla and SpaceX agree a merger", ["x"], minutes=60 * 49)], t), [])
+
+    def test_it_is_among_the_alarms(self):
+        t = desk.now()
+        rows = [self.row("1758", "Tesla and SpaceX agree an all-stock merger, the WSJ says", ["x"])]
+        self.assertIn("strong-story-held", [k for k, _ in liveness.problems(t, rows)])
+
+
+class Floor(Fixtures):
+    """5f, G7: the Instagram floor is one number, and the best story takes the slot."""
+
+    def setUp(self):
+        super().setUp()
+        cfg = mock.patch.dict(desk.CONFIG, {"instagram_min_score": REAL["instagram_min_score"]})
+        cfg.start()
+        self.addCleanup(cfg.stop)
+
+    def web(self, pid, head, score, topic="Business", hours=2, **kw):
+        fields = dict(published=ago(hours=hours), layout="photo", photo_file=f"{pid}.jpg", photo_kind="company",
+                      gate_version=desk.gate_version(), company=f"Co {pid}", person="")
+        return self.post(pid, head, topic, status="web", hours=hours, score=score, **{**fields, **kw})
+
+    def ids(self, **kw):
+        return sorted(p["id"] for p, _ in desk.feed_fill_candidates(**kw))
+
+    def test_the_floor_in_desk_json_is_the_floor_applied(self):
+        self.assertEqual(REAL["instagram_min_score"], 8.8)
+        self.assertEqual(desk.ig_floor(), 8.8)
+        with mock.patch.dict(desk.CONFIG, {"instagram_min_score": 9.1}):
+            self.assertEqual(desk.ig_floor(), 9.1)
+        with mock.patch.dict(desk.CONFIG, {"instagram_min_score": None}):   # no key: the documented social bar
+            desk.CONFIG.pop("instagram_min_score")
+            self.assertEqual(desk.ig_floor(), desk.CONFIG["social_min_score"])
+
+    def test_nothing_under_the_floor_fills_a_slot(self):
+        for pid, score in (("a", 8.1), ("b", 8.79), ("c", 8.8), ("d", 10.9)):   # the scores of the 11 Instagram posts under 8.8 were 8.07 to 8.6
+            self.web(pid, f"Story {pid} about its company", score)
+        self.assertEqual(self.ids(), ["c", "d"])
+
+    def test_a_typographic_story_is_as_good_as_any_and_a_stock_scene_is_not(self):
+        self.web("p", "Story p about its company", 9.0)
+        self.post("t", "Story t about another firm", status="web", hours=2, score=11.0, published=ago(hours=2), layout="type", photos=[],
+                  photo_file="", photo_kind="", gate_version=desk.gate_version(), company="Co t", person="")
+        self.web("s", "Story s about a stock scene", 12.0, photo_kind="scene")
+        self.assertEqual(self.ids(), ["p", "t"])
+        self.assertEqual(max(desk.feed_fill_candidates(), key=lambda r: r[0]["score"])[0]["id"], "t")   # the typographic 11.0 before the 9.0
+
+    def test_the_slot_may_take_a_story_up_to_twelve_hours_old(self):
+        self.web("a", "Story a about its company", 9.5, hours=11)
+        self.web("b", "Story b about its company", 9.5, hours=13)
+        self.assertEqual(self.ids(), ["a"])
+
+    def test_a_story_whose_event_or_subject_the_feed_already_carried_is_not_offered(self):
+        self.post("hear", *PREVIEW_2, status="published", hours=5)
+        self.web("o", OUTCOME[0], 10.0, company="Nvidia", person="Jensen Huang")
+        self.web("x", "Cerebras files for a new listing in the United States", 9.2)
+        self.assertEqual(self.ids(), ["x"])
+
+    def test_the_batch_story_takes_no_room_while_a_better_one_waits_on_the_site(self):
+        """A fresh 8.82 Business story and the 10.9 on the site (Kim Jong Un accepts Xi's invitation): the 10.9 gets the slot."""
+        self.web("kim", "Kim Jong Un accepts Xi invitation", 10.9, topic="Politics")
+        fresh = ({"url": "u1", "score": 8.82}, {"topic": "Business"})
+        better = ({"url": "u2", "score": 10.0}, {"topic": "Politics"})
+        self.assertEqual(desk.slot_room_urls([fresh], 1), set())
+        self.assertEqual(desk.slot_room_urls([better], 1), set())           # 10.0 Politics against 10.9 Politics
+        self.assertEqual(desk.slot_room_urls([({"url": "u3", "score": 11.5}, {"topic": "Politics"})], 1), {"u3"})
+
+    def test_the_batch_story_takes_the_slot_when_nothing_better_waits_and_not_under_the_floor(self):
+        rows = [({"url": "hi", "score": 9.3}, {"topic": "Politics"}), ({"url": "lo", "score": 8.4}, {"topic": "Business"})]
+        self.assertEqual(desk.slot_room_urls(rows, 1), {"hi"})
+        self.assertEqual(desk.slot_room_urls(rows[1:], 1), set())            # 8.4 is under 8.8 although min_score is 7.0
+        self.assertEqual(desk.slot_room_urls(rows, 2), {"hi"})
+
+    def test_a_due_post_under_the_floor_goes_to_the_site_and_the_next_one_goes_out(self):
+        low = self.post("low", "Story low about its company", "Business", status="queued", tier="instagram", score=8.3, publish_after=ago(minutes=5),
+                        company="Co low", person="")
+        high = self.post("high", "Story high about its company", "Business", status="queued", tier="instagram", score=9.1,
+                         publish_after=ago(minutes=4), company="Co high", person="")
+        ig = FakeIG()
+        self.assertEqual(desk.publish(client=ig), 1)
+        l, h = self.load(low), self.load(high)
+        self.assertEqual((l["status"], l["tier"]), ("web", "web"))
+        self.assertIn("floor", l["web_reason"])
+        self.assertEqual(h["status"], "published")
+        self.assertEqual(len(ig.posted), 1)
+
+    def test_a_post_that_clears_the_floor_keeps_its_slot(self):
+        ok = self.post("ok", "Story ok about its company", "Business", status="queued", tier="instagram", score=8.8, publish_after=ago(minutes=5),
+                       company="Co ok", person="")
+        self.assertEqual(desk.publish(client=FakeIG()), 1)
+        self.assertEqual(self.load(ok)["status"], "published")
+
+    def test_the_fill_queues_the_best_candidate(self):
+        self.web("a", "Story a about its company", 9.0)
+        self.web("b", "Story b about its company", 9.7)
+        with mock.patch.object(desk, "cooldown_until", return_value=None), mock.patch.object(desk, "feed_room", return_value=1):
+            self.assertEqual(desk.fill_feed_slot(), "b")
+
+
+if __name__ == "__main__":
+    unittest.main()

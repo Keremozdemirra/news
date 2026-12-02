@@ -171,7 +171,7 @@ class EventCap(Tmp):
 
 
 class ReAudit(Tmp):
-    """A held card younger than 12 h recovers when its reasons no longer apply under the code as it is now."""
+    """A held card younger than reaudit_hours (36) recovers when its reasons no longer apply under the code as it is now."""
     def held(self, pid, hours=2, **kw):
         base = dict(status="held", held=["old reason"], tier="instagram", urls=[pid], gate=[], gate_version=1,
                     created=(desk.now() - timedelta(hours=hours)).isoformat(timespec="seconds"))
@@ -194,7 +194,7 @@ class ReAudit(Tmp):
         self.assertTrue(p["publish_after"])
 
     def test_an_old_card_stays_held(self):
-        path = self.held("a", hours=13)
+        path = self.held("a", hours=desk.reaudit_hours() + 1)
         self.assertEqual(self.run_it(), [])
         self.assertEqual(self.load(path)["status"], "held")
 
