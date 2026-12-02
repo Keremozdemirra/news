@@ -405,5 +405,7 @@ class SlotFill(Pacing):
     def test_a_card_drawn_under_an_older_gate_is_not_reoffered(self):
         base = desk.now().replace(hour=10, minute=20, second=0, microsecond=0)
         with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None):
-            self.web("old", "Estonia closes its Friendship Bridge border crossing", score=9.0, gate_version=0)
+            # not re-offered as drawn: it is queued only to be drawn again under the current gate (restyle), and goes back to
+            # the site if that redraw fails (test_writer_down.FillRedraw); a pair it cannot redraw is never taken
+            self.web("old", "Estonia closes its Friendship Bridge border crossing", score=9.0, gate_version=0, layout="split")
             self.assertEqual(desk.fill_feed_slot(), "")

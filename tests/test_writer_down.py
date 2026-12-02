@@ -29,3 +29,38 @@ class WriterDown(unittest.TestCase):
 
     def test_an_empty_queue_changes_nothing(self):
         self.assertEqual(self.age([]), 12)
+
+
+class FillRedraw(unittest.TestCase):
+    """2 Dec 2026: after the cover change the slot fill had no candidate and the 20:00 Instagram slot passed empty."""
+    def test_a_single_photo_card_can_be_redrawn_and_a_pair_cannot(self):
+        self.assertTrue(desk._redrawable({"photo_file": "a.jpg", "layout": "photo"}))
+        self.assertTrue(desk._redrawable({"photo_file": "a.jpg"}))
+        self.assertFalse(desk._redrawable({"photo_file": "a.jpg", "layout": "split"}))
+        self.assertFalse(desk._redrawable({"layout": "photo"}))
+
+    def test_a_failed_redraw_puts_a_filled_post_back_on_the_site(self):
+        import json
+        from aidaily import restyle
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "post.json"
+            post = {"id": "p", "status": "queued", "tier": "instagram", "slot_fill": True, "publish_after": "x", "render_version": 2}
+            path.write_text(json.dumps(post))
+
+            class D:
+                @staticmethod
+                def posts():
+                    return [(json.loads(path.read_text()), path)]
+
+                @staticmethod
+                def _save(p, data):
+                    Path(p).write_text(json.dumps(data))
+
+                @staticmethod
+                def gate_version():
+                    return 4
+            with mock.patch.object(restyle, "redraw", return_value=(False, "visual gate on card: face")):
+                restyle.run(desk=D)
+            got = json.loads(path.read_text())
+            self.assertEqual((got["status"], got["tier"]), ("web", "web"))
+            self.assertNotIn("slot_fill", got)

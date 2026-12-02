@@ -5372,6 +5372,15 @@ def _card_photo(p):
     return any(ph.get("file") for ph in p.get("photos") or [])
 
 
+def _redrawable(p):
+    """A site post drawn before the current cover system that restyle can draw again from its record (a single photo layout).
+    The slot fill may queue it: restyle redraws it, under the current visual gate, before the send, and puts it back on the
+    site when the redraw fails, so the old look never goes out. Without this, the 2 Dec 2026 cover change left the slot fill
+    with no candidate at all (2 of 49 fresh posts drawn in the new system) and the 20:00 Instagram slot passed empty."""
+    from .restyle import NOT_REDRAWABLE
+    return bool(p.get("photo_file")) and (p.get("layout") or "photo") not in NOT_REDRAWABLE
+
+
 def feed_fill_candidates(strict_subject=True, rows=None):
     """The site's posts that may take an open Instagram slot, as (post, path): published to the site in the last SLOT_FILL_HOURS,
     allowed on social, at or above ig_floor, never sent to Instagram, with no repeat photo, no second post on its event or its
@@ -5389,13 +5398,13 @@ def feed_fill_candidates(strict_subject=True, rows=None):
                 and social_allowed(p) and (p.get("score") or 0) >= ig_floor() and not repeated_on(p)
                 # a card drawn under an older visual gate (no face or sign check) is not re-offered: 1 Dec, Estonia's card
                 # had the headline over the PM's mouth
-                and p.get("gate_version", 0) >= gate_version()
+                and (p.get("gate_version", 0) >= gate_version() or _redrawable(p))
                 and (not _card_photo(p) or p.get("photo_kind") in ("person", "company") or _place_named(p)
                      if strict_subject else bool(p.get("photo_kind") and p.get("photo_file")))
                 and len(set(p.get("logo_names") or [])) == len(p.get("logo_names") or [])
                 # a card drawn before the current look is not sent as it is (render 2 carried the amber accent the owner
                 # removed from the grid on 2 Dec 2026); a record without a stamp is an older fixture or the white system
-                and int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION):
+                and (int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION or _redrawable(p))):
             continue
         if event_crowded({"headline": p["headlines"][0]}, p, rows=rows) or subject_over_cap(p, "instagram", rows=rows):
             continue

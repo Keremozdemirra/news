@@ -142,7 +142,8 @@ def run(limit=6, desk=None, R=None):
             print(f"restyle: {pid}: sent or being sent while redrawn; record untouched")
             continue
         if ok:
-            fresh.update(render_version=T.RENDER_VERSION, restyled=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+            fresh.update(render_version=T.RENDER_VERSION, gate_version=desk.gate_version(),
+                         restyled=datetime.now(timezone.utc).isoformat(timespec="seconds"))
             fresh.pop("restyle_tries", None)
             fresh.pop("restyle_note", None)
             done += 1
@@ -150,5 +151,12 @@ def run(limit=6, desk=None, R=None):
         else:
             fresh.update(restyle_tries=int(fresh.get("restyle_tries") or 0) + 1, restyle_note=why)
             print(f"restyle: {pid}: old images kept ({why})")
+            if fresh.get("slot_fill"):
+                # taken from the site for an Instagram slot on the promise of a redraw: without one it goes back to the site
+                # rather than out in the old look
+                fresh.update(status="web", tier="web")
+                for k in ("publish_after", "slot_fill"):
+                    fresh.pop(k, None)
+                print(f"restyle: {pid}: back on the site, not sent in the old look")
         desk._save(Path(path), fresh)
     return done
