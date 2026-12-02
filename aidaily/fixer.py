@@ -49,7 +49,7 @@ FROZEN = ("aidaily/fixer.py", "tests/test_fixer.py", "tests/test_workflow_policy
 GUARDED = ("aidaily/desk.py", "aidaily/__main__.py", "aidaily/copy.py")
 # the legal pages are rendered from aidaily/site.py, so a path rule cannot protect them: any changed line or hunk that
 # names them, the corrections file or a credential is refused, and so is any hunk inside the site.py definitions below
-FORBIDDEN_TEXT = re.compile(r"impressum|privacy|LEGAL\b|OPERATOR\b|datenschutz|GDPR|TDDDG|consent|adsense|corrections\.json"
+FORBIDDEN_TEXT = re.compile(r"impressum|privacy|(?-i:\bLEGAL\b|\bOPERATOR\b|TDDDG|GDPR)|datenschutz|consent|adsense|corrections\.json"
                             r"|secrets\.|_TOKEN\b|_SECRET\b|api[_-]?key|password|credential|\"fixer\"", re.I)
 # site.py: the operator block, the legal and standards pages, the ads consent text and the security headers. Matched by
 # name against the base file's syntax tree, so a hunk inside one is refused whatever its lines say.
@@ -61,11 +61,11 @@ SITE_PROTECTED = ("LEGAL", "OPERATOR", "CONTACT_ISSUES", "SIGNUP_URL", "BUTTONDO
 # evaluating strings, or reaching the workflow's context. Only added lines count (a removal is always fine). A text rule
 # can be walked around by a determined writer; it stops the careless and the injected-prompt case, and the ruleset in the
 # report (a pull request and a green ci before main) is what stops the rest.
-DANGEROUS = re.compile(r"os\.environ|\bgetenv\b|\benviron\b|subprocess|os\.system|os\.exec|os\.spawn|os\.popen|\bpopen\b|pty\b"
+DANGEROUS = re.compile(r"os\.environ|\bgetenv\b|\benviron\b|subprocess|os\.system|os\.exec|os\.spawn|os\.popen|\bPopen\b|\bpty\.spawn"
                        r"|\bsocket\b|urllib|\brequests\b|http\.client|httpx|aiohttp|urlopen|smtplib|ftplib|paramiko"
-                       r"|base64|b64decode|binascii|codecs\.decode|\beval\s*\(|\bexec\s*\(|\bcompile\s*\(|__import__|importlib"
-                       r"|sys\.modules|\bpickle\b|\bmarshal\b|ctypes|\bvars\s*\(|\bglobals\s*\(|builtins"
-                       r"|GITHUB_|ACTIONS_|RUNNER_|\.github|\.ssh|/proc/|\.netrc|\.git/config", re.I)
+                       r"|base64|b64decode|binascii|codecs\.decode|(?<![.\w])(?:eval|exec|compile)\s*\(|__import__|importlib"
+                       r"|sys\.modules|\bpickle\b|\bmarshal\b|ctypes|(?<![.\w])(?:vars|globals)\s*\(|\bbuiltins\b"
+                       r"|\bGITHUB_|\bACTIONS_|\bRUNNER_|\.github\b|\.ssh\b|/proc/|\.netrc|\.git/config")
 # the site's own scripts and pages are served to every reader: no new network path, no cookie, no script injection
 DANGEROUS_WEB = re.compile(r"\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|EventSource|document\.cookie|localStorage"
                            r"|\beval\s*\(|new Function|importScripts|\bimport\s*\(|<script|https?://", re.I)
