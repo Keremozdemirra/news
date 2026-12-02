@@ -387,7 +387,10 @@ def blank_logos(png, logos):
 SKIN_UNDER_TEXT = 0.35  # share of skin-toned photo under the headline that means a face or neck sits under it
 # a photo whose subject is lettering: a sign, a plaque, a billboard. Type over it reads as one jumble (1216-1: the
 # headline over "2800 & 2806 Scott Blvd", audit 2026-12-01)
-LETTERING = re.compile(r"\b(signs?|signage|plaques?|billboards?|banners?|nameplates?|marquees?|placards?|lettering)\b", re.I)
+# A printed sheet counts too: the Taipei mayor's campaign flyer ran cropped through its slogan and a bank number
+# (28 Nov 2026).
+LETTERING = re.compile(r"\b(signs?|signage|plaques?|billboards?|banners?|nameplates?|marquees?|placards?|lettering|flyers?|"
+                       r"leaflets?|posters?|adverts?|advertisements?)\b", re.I)
 
 
 # bumped when the visual gate learns a new rule; a card drawn under an older gate is not offered again on its own.
