@@ -755,6 +755,18 @@
    "checked": 7,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T08:25:05+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T08:26:12+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1408,6 +1420,15 @@
    "why": "Drops 'disputed', leaving the four issues unspecified.",
    "verdict": "cover dropped",
    "at": "2026-12-02T07:50:19+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10957134",
+   "headline": "South Korea's drug ministry to use AI to speed new drug approvals from 2027",
+   "claim": "C",
+   "text": "S. Korea's drug ministry to speed approvals with AI",
+   "why": "broadens 'new drug approvals' to all approvals",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T08:25:05+00:00"
   }
  ]
 }

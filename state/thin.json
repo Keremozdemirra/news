@@ -1,8 +1,4 @@
 {
- "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1": {
-  "at": "2026-12-01T08:13:07+00:00",
-  "n": 2
- },
  "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-world-4025-rdf": {
   "at": "2026-12-01T08:49:49+00:00",
   "n": 3
@@ -525,6 +521,22 @@
  },
  "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss": {
   "at": "2026-12-02T07:50:36+00:00",
+  "n": 2
+ },
+ "https://www.straitstimes.com/asia/malaysias-king-orders-ex-transport-ministers-return-to-cabinet-pm-says": {
+  "at": "2026-12-02T08:25:39+00:00",
+  "n": 2
+ },
+ "https://www.koreaherald.com/article/10957134": {
+  "at": "2026-12-02T08:25:39+00:00",
+  "n": 1
+ },
+ "https://www.wsj.com/business/retail/kering-aims-to-double-jewelry-revenue-by-2030-b7da9490?mod=pls_whats_news_us_business_f": {
+  "at": "2026-12-02T08:25:39+00:00",
+  "n": 1
+ },
+ "https://www.cricinfo.com/ci/content/story/1565426.html?ex_cid=OTC-RSS": {
+  "at": "2026-12-02T08:26:17+00:00",
   "n": 2
  }
 }

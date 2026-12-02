@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-02-0825-1",
+ "batch": "2026-12-02-0825",
+ "n": 1,
+ "created": "2026-12-02T08:25:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "audit_version": 4,
+ "render_version": 2,
+ "tier": "instagram",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Business leaders pay tribute to Warren Buffett\n\nBerkshire Hathaway\n\nBill Gates, Tim Cook, Jamie Dimon and Melinda French Gates remember his investment wisdom, generosity and humility. The New York Times says business leaders and investors across generations took a homespun model from him.\n\nReported by Mint; Fortune; The New York Times; Bloomberg and 5 more.\n\nSend this on if you hold Berkshire Hathaway or follow investing.\n\n#buffett\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/a-man-of-extraordinary-wisdom-tim-cook-bill-gates-satya-nadella-pay-tribute-to-warren-buffett-11796181676056.html"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/01/warren-buffett-death-ceo-reactions-bill-gates-tim-cook-satya-nadella/",
+  "https://www.livemint.com/companies/news/a-man-of-extraordinary-wisdom-tim-cook-bill-gates-satya-nadella-pay-tribute-to-warren-buffett-11796181676056.html",
+  "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+  "https://www.bloomberg.com/news/articles/2026-12-02/japanese-investors-mourn-buffett-see-stock-bets-enduring",
+  "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/",
+  "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
+  "https://www.bangkokpost.com/business/general/3364949/investing-legend-warren-buffett-dead-at-96",
+  "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls_whats_news_us_business_f",
+  "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/videos/2026-12-02/what-set-warren-buffett-apart-as-an-investor-video"
+ ],
+ "headlines": [
+  "Business leaders pay tribute to Warren Buffett"
+ ],
+ "share_for": "if you hold Berkshire Hathaway or follow investing",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.818,
+ "figure": "",
+ "company": "Berkshire Hathaway",
+ "ticker": null,
+ "person": "Warren Buffett",
+ "person_role": "American investor, Berkshire Hathaway chairman",
+ "image_query": "Berkshire Hathaway headquarters",
+ "orgs": [
+  "Berkshire Hathaway"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bill Gates, Tim Cook, Jamie Dimon and Melinda French Gates remember his investment wisdom, generosity and humility.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The tributes describe the lasting personal impact he had on people who knew him. The New York Times says business leaders and investors across generations took a homespun model from him.",
+ "supported": "eead15e6017a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Fortune",
+  "The New York Times",
+  "Bloomberg",
+  "The Japan Times",
+  "The Wall Street Journal",
+  "Bangkok Post",
+  "Al Jazeera",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-02T00:11:57+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-02T01:29:14+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-02T03:42:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/a-man-of-extraordinary-wisdom-tim-cook-bill-gates-satya-nadella-pay-tribute-to-warren-buffett-11796181676056.html",
+  "https://fortune.com/2026/12/01/warren-buffett-death-ceo-reactions-bill-gates-tim-cook-satya-nadella/",
+  "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+  "https://www.bloomberg.com/news/articles/2026-12-02/japanese-investors-mourn-buffett-see-stock-bets-enduring",
+  "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "queued",
+ "publish_after": "2026-12-02T08:15:40+00:00",
+ "story": ""
+}
