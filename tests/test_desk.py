@@ -107,6 +107,11 @@ class Tmp(unittest.TestCase):
                         "interface from Monday."}
         post["photo_meta"] = photometa.build(post["photo_file"], post["credit"])
         post.update(kw)
+        # the report of a post the site would publish carries what its headline claims (site_holds, which social_allowed asks):
+        # a fixture whose headline is the point of the test gets it said in the report, unless it passes its own body
+        if "body" not in kw:
+            post["body"] += f" Reported: {post['headlines'][0].rstrip('.')}"  # no full stop: a headline ending in "a" would read as a gap
+        post.setdefault("supported", desk.copy.fingerprint(post["headlines"][0], post.get("dek", ""), post["body"]))
         (d / "post.json").write_text(json.dumps(post))
         return d / "post.json"
 

@@ -223,34 +223,75 @@ def skip_topic(headline, dek="", newsrooms=0, person=""):
 NO_SOCIAL_TOPICS = frozenset({"Sport"})
 
 
-def social_allowed(item):
-    """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, for a
-    post the owner withdrew, for a post whose card shows no photo (Kerem, 2026-11-30: "no posts without visuals,
-    anywhere": such a story stays on the site), and, with growth.require_contribution on, for a post that carries
-    nothing BoardRead added (postcheck.contribution)."""
+def site_holds(post):
+    """Why the site would not publish this post's page, as short reasons; [] when it would. The same two checks the site build
+    runs (site.content_problems, site.supported_headline), asked before any platform is: 2026-11-30-1028-1 went to Instagram,
+    Telegram, Bluesky and Threads with an empty body and its page answered 404 (a Sources link nobody could open), and
+    2026-12-01-1915-1 and 2133-2 were one 09:00 slot from going out the same way. The site's own text is the page's text, so
+    a headline the page replaces with another is no headline a platform may carry either. A post written before the gates
+    (no body key: a story format, a game, a data card) has no page and no verdict."""
+    if post.get("kind") or "body" not in post or not post.get("headlines"):  # a built post only: its page is made from `headlines`
+        return []
+    from . import site
+    why = site.content_problems(post)
+    if not why:
+        shown, why = site.supported_headline(post)
+        if not why and shown.get("headline_shown"):
+            why = [f"headline: the page shows another headline, as this one claims {'; '.join(site.headline_claims_of(post, post['headlines'][0]))}"]
+    if post.get("id") in withdrawn_ids():
+        why = why + ["withdrawn in corrections.json"]
+    return why
+
+
+def social_blocks(item):
+    """The reasons a post or story may not go to any platform, first failing check first, one string each that names the
+    check ("copy check: ...", "site page held back: ...", "withdrawn: ...", "<topic> is a website-only topic ..."). A hold must say
+    what failed: 2026-12-02-0750-1 was held as "Business is a website-only topic" when its report was empty."""
     item = item or {}
     if item.get("event_capped"):  # the event already had its two social posts today (event_crowded)
-        return False
+        yield "event cap: the event already had its social posts today"
     if item.get("withdrawn"):  # taken down by the owner: never mirrored, posted to stories or made a Short again
-        return False
-    # a card without a photo is a typographic cover and goes out like any other: a missing photo changes the layout, never
-    # the publish decision (owner, 2026-12-01; it replaced the 2026-11-30 "no social post without a visual" rule)
+        yield "withdrawn: taken down by the owner"
+    # a card without a photo is a typographic cover and goes out like any other: a missing photo changes the layout, never the
+    # publish decision (owner, 2026-12-01; it replaced the 2026-11-30 "no social post without a visual" rule)
     # a post whose words a copy editor would send back stays on the site (postcheck.py, audit 2026-12-01); a story
     # format has its own frames and no report
     if not item.get("kind") and "body" in item and (item.get("headlines") or item.get("headline")):
         from . import postcheck
-        if postcheck.reasons(item):
-            return False
+        if why := postcheck.reasons(item):
+            yield "copy check: " + "; ".join(why)
+        # a post whose page the site would hold back is sent nowhere (site_holds)
+        if why := site_holds(item):
+            yield "site page held back: " + "; ".join(why)
     # owner, 2026-12-01: a post carries something BoardRead added (contribution.py) or stays on the site, behind
     # growth.require_contribution; a story format (quiz, game, data card) is BoardRead's own work already
     if growth("require_contribution") and not item.get("kind") and (item.get("headlines") or item.get("headline")):
         from . import postcheck
         if not postcheck.contribution(item):
-            return False
-    if item.get("topic") not in NO_SOCIAL_TOPICS:
-        return True
-    bar = CONFIG.get("sport_social_min_score")
-    return bar is not None and (item.get("score") or 0) >= bar
+            yield "contribution: nothing BoardRead added (growth.require_contribution)"
+    if item.get("topic") in NO_SOCIAL_TOPICS:
+        bar = CONFIG.get("sport_social_min_score")
+        if bar is None or (item.get("score") or 0) < bar:
+            yield f"{item.get('topic')} is a website-only topic and may not enter a social queue"
+
+
+def social_block(item):
+    """The first reason social_blocks gives, or "" when the post may go out."""
+    return next(social_blocks(item), "")
+
+
+def social_allowed(item):
+    """False for a post or story on a website-only topic, unless it scores at the exceptional-sport bar, for a
+    post the owner withdrew, for a post whose page the site would hold back (site_holds), for a post whose words a copy
+    editor would send back, and, with growth.require_contribution on, for a post that carries nothing BoardRead added
+    (postcheck.contribution). social_blocks says which. (Kerem, 2026-11-30: "no posts without visuals, anywhere" was dropped
+    on 2026-12-01: a missing photo changes the layout, not the decision.)"""
+    return not social_block(item)
+
+
+def note_blocked(post, where):
+    """Name in the log a post a send path skipped because social_allowed is False."""
+    print(f"{post.get('id')}: not sent ({where}): {'; '.join(social_blocks(post))}")
 
 
 def _recent_posts(days):
@@ -1340,12 +1381,34 @@ def _amount(v):
     return f"{v:g}"
 
 
-def figure_conflicts(head_, text):
+def _years_of(text):
+    return set(YEAR.findall(text or ""))
+
+
+def _other_period(head_years, text, amount):
+    """True when every sentence of the text that states this amount names years, none of them a year of the headline: "$40 billion
+    in 2027" is not the figure a headline gives for 2026. A sentence without a year, or one that shares a year with the headline,
+    leaves it a rival (2026-12-01-1915-1: both newsrooms said $45 billion for 2026 and the report said $40 billion for 2027)."""
+    if not head_years:
+        return False
+    found = False
+    for sentence in re.split(r"(?<=[.!?])\s+", text or ""):
+        if any(abs(amount - w) < 1e-6 * max(amount, 1) for kind in _figures(sentence).values() for w in kind):
+            years = _years_of(sentence)
+            if not years or years & head_years:
+                return False
+            found = True
+    return found
+
+
+def figure_conflicts(head_, text, head_raw=None):
     """Reasons for each headline amount absent from the text although the text states other amounts of the same kind, unless
-    the headline's is their sum or difference ("$13 billion" beside "$2 billion more ... $15 billion in total")."""
+    the headline's is their sum or difference ("$13 billion" beside "$2 billion more ... $15 billion in total"), or the text's
+    amounts are all for another year than the headline's (head_raw: the headline with its years, which `head_` has lost)."""
     mine, theirs, out = _figures(head_), _figures(text), []
+    head_years = _years_of(head_raw)
     for kind in mine:
-        have = sorted(theirs[kind])
+        have = sorted(w for w in theirs[kind] if not _other_period(head_years, text, w))
         for v in sorted(mine[kind] - theirs[kind]):
             near = any(abs(v - w) < 1e-6 * max(v, 1) for a in have for b in have for w in (a + b, abs(a - b)))
             same_scale = any(0.7 <= w / v <= 1.43 for w in have if v)  # a rival is within a third ("$45 billion" over "$40 billion"); "$10M" beside "worth $1 billion", or a total beside its parts, is a gap the source fills
@@ -1373,7 +1436,7 @@ def headline_claims(head_, dek, body, numbers_grounded=False):
         for n in sorted(_numbers_of(plain) - numbers):
             out.append(f"headline number {n} is not in the dek or report")
     if numbers_grounded:  # a gap the source fills is no error; another figure of the same kind in its place is
-        out += figure_conflicts(plain, text)
+        out += figure_conflicts(plain, text, head_)
     have = _claim_stems(text, short=True)
     for m in CAUSE.finditer(head_):
         clause = _claim_stems(m.group(1))
@@ -1465,8 +1528,8 @@ def audit(post):
             problems.append(f"{field} has a newsroom announce the news: {said!r}")
     if post.get("topic") not in TOPICS:
         problems.append(f"topic {post.get('topic')!r} is not one of the nine")
-    if not social_allowed(post) and (post.get("tier") != "web" or post.get("status") not in ("web", "held")):
-        problems.append(f"{post.get('topic')} is a website-only topic and may not enter a social queue")
+    if post.get("tier") != "web" or post.get("status") not in ("web", "held"):
+        problems += list(social_blocks(post))  # each reason names the check that failed, not the topic rule for all of them
     if post.get("topic") == "Culture" and not copy.CULTURE.search(head_ + " " + post.get("body", "")):
         problems.append("Culture label on a story with no culture in it")
     for n in post.get("logo_names", []):
@@ -3206,7 +3269,18 @@ def queue(day_dir, batch=None, render=True):
         # what BoardRead adds to the newsrooms' report: shown on the detail slide, the caption and the text posts, and
         # read by social_allowed (growth.require_contribution). None: nothing that passes its checks
         s["contribution"] = contribution.best(contribution_view(m, s), contribution.markets_data(), earlier)
-        web = m["url"] not in room_urls or not social_allowed(s)
+        # the post as its page and the platforms will carry it. social_allowed reads the report and the site's own checks, and a
+        # story dict has no body: Gold Fields (2026-12-02-0750-1) passed as a story, took an Instagram slot and four drawn
+        # cards, and was held at the audit for a report it never had, under the wrong reason
+        probe = {**s, "headlines": [m["headline"]], "dek": s.get("dek", ""), "body": body(s), "so_what": so_what(s),
+                 "topic": s.get("topic", ""), "supported": s.get("supported") or None, "score": m.get("score", 0),
+                 "created": now().isoformat(timespec="seconds")}
+        site_why = site_holds(probe)  # the page would not be built: nothing is drawn and nothing is sent
+        blocked = social_block(probe)
+        draw = render and not site_why
+        web = m["url"] not in room_urls or bool(blocked)
+        if blocked and m["url"] in room_urls:
+            print(f"{m['headline'][:60]}: web tier, not Instagram: {blocked}")
         capped = not web and event_crowded(m, s)
         if capped:
             print(f"event cap: {m['headline'][:60]} stays on the site (the event has {EVENT_CAP} social posts in 24 hours)")
@@ -3226,7 +3300,7 @@ def queue(day_dir, batch=None, render=True):
         n += 1
         out = QUEUE / f"{batch}-{n}"
         out.mkdir(parents=True, exist_ok=True)
-        if render:
+        if draw:
             img = MEDIA / out.name
             img.mkdir(parents=True, exist_ok=True)
             R.jpeg(day_dir / "pack" / m["file"]).replace(img / "card.jpg")
@@ -3294,7 +3368,7 @@ def queue(day_dir, batch=None, render=True):
                     if fmt != "photo" or clip:
                         video = make_video(s, img, out.name, clip=clip, shape=None if fmt == "photo" else fmt)
                         ig_stills = bool(video) and fmt == "photo"
-        if not render:
+        if not draw:
             layout, photos = "", []
         # the cross-check log (crosscheck.py): what each newsroom's own text says about the headline's figure; stored, shown
         # nowhere, read by the verification Short (replay.py)
@@ -3306,11 +3380,11 @@ def queue(day_dir, batch=None, render=True):
             except Exception as e:  # noqa: BLE001  a log failure never costs the post
                 print(f"crosscheck: skipped: {str(e)[:160]}")
         post = {"id": out.name, "batch": batch, "n": n, "created": now().isoformat(timespec="seconds"),
-                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if render else [], "gate_version": gate_version(), "audit_version": AUDIT_VERSION,
+                "layout": layout, "photos": photos, "gate": s.pop("_gate", []) if draw else [], "gate_version": gate_version(), "audit_version": AUDIT_VERSION,
                 "render_version": R.T.RENDER_VERSION,
                 "tier": "web" if web else "instagram",
                 **({"visual": m["_visual"]} if m.get("_visual") else {}),
-                "cards": ["card.jpg"] + (["detail.jpg"] if not render or detail_needed(m, s, web, ctas) else [])
+                "cards": ["card.jpg"] + (["detail.jpg"] if not draw or detail_needed(m, s, web, ctas) else [])
                          + [f"{n}.jpg" for n, _ in extra_slides(m, s, web, ctas)],
                 "caption": caption(m, s, cta=(cta := wants_source_cta(m, web, ctas))),
                 "source_cta": cta,
@@ -3356,7 +3430,7 @@ def queue(day_dir, batch=None, render=True):
             from . import diff as newsdiff
             if sd := newsdiff.for_story(m, s):
                 post["source_diffs"] = sd
-                if render and sd["status"] == "differ":
+                if draw and sd["status"] == "differ":
                     try:
                         post["diff_card"] = newsdiff.render_card({**post, "published": now().isoformat(timespec="seconds")}, out)
                     except Exception as e:  # noqa: BLE001
@@ -3375,8 +3449,14 @@ def queue(day_dir, batch=None, render=True):
             post.update(status="web", published=now().isoformat(timespec="seconds"), story="")
         else:
             post.update(status="queued", publish_after=slot.isoformat(timespec="seconds"),
-                        story="story.jpg" if render and CONFIG.get("stories") else "")
-        problems = without_photo(post, out / "post.json", audit(post), images=render)
+                        story="story.jpg" if draw and CONFIG.get("stories") else "")
+        if site_why:
+            problems = [f"site page held back: {w}" for w in site_why]
+            post["unrendered"] = True  # no card, detail slide or footage was drawn: reaudit_held cannot queue it as it is
+        else:
+            problems = without_photo(post, out / "post.json", audit(post), images=draw)
+        if blocked and not site_why:
+            post["web_reason"] = blocked  # why this story is on the web tier although its score earned a slot
         if problems:
             post.update(status="held", held=problems)
             post.pop("published", None)  # held means nothing reached any channel
@@ -4068,6 +4148,7 @@ def cross_post(post, path, factories=None, names=None):
     looks; it is never retried here, which is what keeps a platform from showing the post twice."""
     from . import platforms
     if not social_allowed(post):
+        note_blocked(post, "cross-post")
         return
     for name in names or platforms.NAMES:
         if not CONFIG.get("platforms", {}).get(name):
@@ -4232,6 +4313,11 @@ def web_social(factories=None):
         return 0
     web = [(p, path) for p, path in posts() if p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and social_allowed(p)]
     cut = now() - timedelta(hours=CONFIG["max_publish_age_hours"])
+    # a fresh story kept off every platform says why in the log (its page held back, its words, its topic), not only that it is missing
+    for p, _ in posts():
+        if (p.get("status") == "web" and p.get("kind") not in NO_CROSSPOST and (_stamp(p.get("published", "")) or cut) > cut
+                and not p.get("platforms") and not social_allowed(p)):
+            note_blocked(p, "web posts")
     gap = timedelta(minutes=CONFIG.get("social_spacing_minutes", 0))
     quiet = now().hour in set(insights.learned_value("quiet_hours", []))
     sent = 0
@@ -4739,7 +4825,8 @@ def _place_named(p):
 
 # bumped when audit() changes what it holds: a card held under an older audit gets its re-audit tries back once
 # 5: accuracy.post_problems (2026-12-02)
-AUDIT_VERSION = 5
+# 6 (2026-12-02): a social block names its own check; cards held as a "website-only topic" (0750-1) get their real reason
+AUDIT_VERSION = 6
 
 
 def gate_version():
@@ -4819,7 +4906,8 @@ def reaudit_held(t=None, dry=False):
     live = {u for p, _ in rows if p.get("status") in ("queued", "published", "web") for u in p.get("urls") or []}
     done = []
     for p, path in rows:
-        if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published"):
+        if p.get("status") != "held" or p.get("kind") or not p.get("headlines") or p.get("media_id") or p.get("published") \
+                or p.get("unrendered"):  # nothing was drawn for it: the post needs a new story, not a new verdict
             continue
         born = _stamp(p.get("created", ""))
         if not born or born < cut:
@@ -5064,9 +5152,15 @@ def _publish(client, dry):
 
     ramp()
 
+    named = set()  # a blocked post is named once per run, not once per look at the queue
+
     def due_posts():
-        return sorted(((p, path) for p, path in posts() if p.get("status") == "queued" and social_allowed(p)
-                       and datetime.fromisoformat(p["publish_after"]) <= now()), key=lambda r: r[0]["publish_after"])
+        rows = [(p, path) for p, path in posts() if p.get("status") == "queued" and datetime.fromisoformat(p["publish_after"]) <= now()]
+        for p, _ in rows:
+            if p["id"] not in named and not social_allowed(p):
+                named.add(p["id"])
+                note_blocked(p, "Instagram")
+        return sorted(((p, path) for p, path in rows if social_allowed(p)), key=lambda r: r[0]["publish_after"])
 
     def rotated():
         return rotate(due_posts())
