@@ -97,10 +97,11 @@
   "title": "NYC New York City's financial district",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline cause 'after lung cancer drug beats Keytruda in trial' is not in the dek or report",
-  "headline claims a win the dek and report do not state"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

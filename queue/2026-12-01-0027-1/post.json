@@ -86,9 +86,11 @@
   "title": "OAKA Basketball Arena in December 2024",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'OAKA Basketball Arena in December 2024.jpg' is of a person the story does not name"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

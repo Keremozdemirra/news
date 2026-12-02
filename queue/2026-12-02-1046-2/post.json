@@ -106,9 +106,8 @@
  "status": "held",
  "story": "",
  "held": [
-  "visual gate: detail slide: empty band 28% of the canvas deep",
-  "headline claims a rejection the dek and report do not state"
+  "visual gate: detail slide: empty band 28% of the canvas deep"
  ],
- "reaudits": 3,
- "reaudit_gate": 5
+ "reaudits": 1,
+ "reaudit_gate": 6
 }

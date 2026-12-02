@@ -20,7 +20,7 @@
   }
  ],
  "gate": [],
- "tier": "instagram",
+ "tier": "web",
  "visual": "photo+",
  "cards": [
   "card.jpg",
@@ -105,10 +105,12 @@
   "title": "Wall Street (55314253740)",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "publish_after": "2026-12-01T08:49:50+00:00",
  "story": "",
- "held": [
-  "headline cause 'as investors return to AI shares' is not in the dek or report"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

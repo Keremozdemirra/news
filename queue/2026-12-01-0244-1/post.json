@@ -96,10 +96,11 @@
    "retrieved": "2026-12-01"
   }
  ],
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "no photo",
-  "caption states numbers the article does not: ['2206']"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

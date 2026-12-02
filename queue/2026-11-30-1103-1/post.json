@@ -66,6 +66,9 @@
  "status": "held",
  "story": "",
  "held": [
-  "no photo"
- ]
+  "headline claims an approval the dek and report do not state",
+  "logo 'Tata Sons' has no stored source"
+ ],
+ "reaudits": 1,
+ "reaudit_gate": 6
 }

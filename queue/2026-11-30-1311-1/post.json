@@ -87,7 +87,7 @@
  "status": "held",
  "story": "",
  "held": [
-  "headline claims a deal the dek and report do not state"
+  "logo 'Meta' has no stored source"
  ],
  "photo_meta": {
   "creator": "almathias",
@@ -111,5 +111,7 @@
    }
   ],
   "differences": []
- }
+ },
+ "reaudits": 1,
+ "reaudit_gate": 6
 }

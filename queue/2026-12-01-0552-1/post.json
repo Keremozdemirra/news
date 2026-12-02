@@ -114,9 +114,11 @@
   "title": "Hyundai Motor America Headquarters Fountain Valley California 2022",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "photo 'Hyundai Motor America Headquarters Fountain Valley California 2022.jpg' is a landscape, sign or monument, not the subject"
- ]
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

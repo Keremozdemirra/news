@@ -71,11 +71,8 @@
  ],
  "credit": "Photo: Markus Spiske markusspiske, CC0, via Wikimedia Commons",
  "credit_file": "Code on computer monitor (Unsplash).jpg",
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline number 138 is not in the dek or report"
- ],
  "photo_meta": {
   "creator": "Markus Spiske markusspiske",
   "licence": "CC0",
@@ -83,5 +80,10 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_%28Unsplash%29.jpg",
   "title": "Code on computer monitor (Unsplash)",
   "source": "wikimedia-commons"
- }
+ },
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "gate_version": 3,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }

@@ -20,7 +20,7 @@
   }
  ],
  "gate": [],
- "gate_version": 2,
+ "gate_version": 3,
  "tier": "web",
  "visual": "photo+",
  "cards": [
@@ -111,11 +111,10 @@
   "title": "Bloomfield Road July 2024",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "web",
  "story": "",
- "held": [
-  "headline cause 'after he leaves Manchester United' is not in the dek or report"
- ],
- "reaudits": 3,
- "reaudit_gate": 4
+ "reaudits": 1,
+ "reaudit_gate": 6,
+ "reaudited": "2026-12-02T17:53:02+00:00",
+ "published": "2026-12-02T17:53:02+00:00"
 }
