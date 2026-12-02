@@ -1,8 +1,4 @@
 {
- "https://www.thenationalnews.com/news/uk/2026/11/30/irans-bank-sepah-closes-uk-arm-after-sanctions-pressure/": {
-  "at": "2026-12-01T02:44:25+00:00",
-  "n": 2
- },
  "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main": {
   "at": "2026-12-01T06:28:23+00:00",
   "n": 3
@@ -10,18 +6,6 @@
  "https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election": {
   "at": "2026-12-01T07:38:41+00:00",
   "n": 2
- },
- "https://allafrica.com/stories/202612010001.html": {
-  "at": "2026-12-01T02:09:12+00:00",
-  "n": 2
- },
- "https://www.channelnewsasia.com/business/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-6594736": {
-  "at": "2026-12-01T02:44:25+00:00",
-  "n": 2
- },
- "https://www.bangkokpost.com/business/general/3363989/rejig-of-petroleum-rules-nears-completion": {
-  "at": "2026-12-01T02:44:25+00:00",
-  "n": 1
  },
  "https://www.abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598": {
   "at": "2026-12-01T04:09:14+00:00",
@@ -553,6 +537,22 @@
  },
  "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/": {
   "at": "2026-12-02T01:59:21+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video": {
+  "at": "2026-12-02T03:17:56+00:00",
+  "n": 2
+ },
+ "https://businessday.ng/news/article/inec-mock-election-puts-42-day-repair-window-under-pressure/": {
+  "at": "2026-12-02T03:17:56+00:00",
+  "n": 1
+ },
+ "https://www.channelnewsasia.com/east-asia/south-korea-public-ai-service-dec-15-6597936": {
+  "at": "2026-12-02T03:17:56+00:00",
+  "n": 1
+ },
+ "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?mod=rss_markets_main": {
+  "at": "2026-12-02T03:17:56+00:00",
   "n": 1
  }
 }

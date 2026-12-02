@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-02-0318-1",
+ "batch": "2026-12-02-0318",
+ "n": 1,
+ "created": "2026-12-02T03:18:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang\n\nThe nearly 400 servers hold some of Nvidia's most powerful AI chips, and US lawmakers are probing Nvidia's export controls. The New York Times reported that the restricted chips were found at firms in China, citing corporate filings.\n\nEarlier on BoardRead: BoardRead's 5th report on Nvidia in seven days. On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says.\n\nReported by The Straits Times; The New York Times.\n\nSend this on if you hold Nvidia or follow US chip export controls.\n\n#nvidia\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+  "https://www.straitstimes.com/business/restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang"
+ ],
+ "headlines": [
+  "Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang"
+ ],
+ "share_for": "if you hold Nvidia or follow US chip export controls",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Tech",
+ "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "score": 8.606,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "leader": {
+  "name": "Jensen Huang",
+  "company": "Nvidia"
+ },
+ "person_role": "",
+ "image_query": "server rack",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The nearly 400 servers hold some of Nvidia's most powerful AI chips, and US lawmakers are probing Nvidia's export controls.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The New York Times reported that the restricted chips were found at firms in China, citing corporate filings.",
+ "supported": "0f2ae1471735",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-02T00:50:42+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T02:48:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-2339-1/",
+  "ref": "2026-12-01-2339-1",
+  "text": "BoardRead's 5th report on Nvidia in seven days. On 1 Dec: Nvidia sticks with 75% revenue growth projection, CFO Kress says."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 20,
+    "s": "400",
+    "quote": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 11,
+    "s": "400",
+    "quote": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s …",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang",
+  "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-02T03:18:05+00:00",
+ "story": ""
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-02-0318-2",
+ "batch": "2026-12-02-0318",
+ "n": 2,
+ "created": "2026-12-02T03:18:08+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AIA Life Korea names Leo Ng as chief executive\n\nShareholders approved Leo Ng as chief executive in Seoul on Tuesday, and AIA Group regional chief executive Jacky Chan became chairman. AIA had named Leo Ng CEO designate in September, and the board appointed Jacky Chan as chairman and nonexecutive director on Tuesday.\n\nReported by The Korea Herald.\n\nSend this on if you work in Korean insurance or at AIA.\n\n#aialifekorea #leong\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10956613"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10956613"
+ ],
+ "headlines": [
+  "AIA Life Korea names Leo Ng as chief executive"
+ ],
+ "share_for": "if you work in Korean insurance or at AIA",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "AIA Life Korea",
+ "ticker": null,
+ "person": "Leo Ng",
+ "person_role": "insurance executive, AIA Life Korea chief executive",
+ "image_query": "",
+ "orgs": [
+  "AIA Life Korea",
+  "AIA Group"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Shareholders approved Leo Ng as chief executive in Seoul on Tuesday, and AIA Group regional chief executive Jacky Chan became chairman.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "AIA had named Leo Ng CEO designate in September, and the board appointed Jacky Chan as chairman and nonexecutive director on Tuesday.",
+ "supported": "3581b21143dd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-02T12:10:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10956613"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T03:18:08+00:00",
+ "story": ""
+}

@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-02-0318-3",
+ "batch": "2026-12-02-0318",
+ "n": 3,
+ "created": "2026-12-02T03:18:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "ICC - The International Criminal Court - The Hague.jpg",
+   "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Tony Webster",
+    "licence": "CC BY 2.0",
+    "file": "ICC - The International Criminal Court - The Hague.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+    "title": "ICC - The International Criminal Court - The Hague",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Duterte's lawyer says ICC case should be thrown out\n\nThe lawyer for former Philippine President Rodrigo Duterte told judges on Tuesday that he made the population healthier and wealthier. The lawyer says the court has supplanted the jurisdiction of the Philippines.\n\nReported by The Japan Times; CNA; The Straits Times.\n\nSend this on if you follow the Duterte case at the ICC.\n\n#duterte\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/crime-legal/duterte-philippines-defense-icc-trial/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/world/duterte-icc-trial-defence-crimes-against-humanity-6595766",
+  "https://www.channelnewsasia.com/world/icc-trial-rodrigo-duterte-defence-war-drugs-6595191",
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/crime-legal/duterte-philippines-defense-icc-trial/",
+  "https://www.straitstimes.com/asia/duterte-made-philippine-population-safer-defence-lawyer-tells-icc-trial"
+ ],
+ "headlines": [
+  "Duterte's lawyer says ICC case should be thrown out"
+ ],
+ "share_for": "if you follow the Duterte case at the ICC",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "score": 8.931,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Rodrigo Duterte",
+ "person_role": "Philippine politician, former President of the Philippines",
+ "image_query": "International Criminal Court building",
+ "orgs": [
+  "International Criminal Court"
+ ],
+ "venue": "International Criminal Court",
+ "logo_names": [],
+ "dek": "The lawyer for former Philippine President Rodrigo Duterte told judges on Tuesday that he made the population healthier and wealthier.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The lawyer says the court has supplanted the jurisdiction of the Philippines.",
+ "supported": "13c3f9b7d5e0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-01T04:58:04+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-01T11:02:45+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-02T02:46:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/crime-legal/duterte-philippines-defense-icc-trial/",
+  "https://www.channelnewsasia.com/world/duterte-icc-trial-defence-crimes-against-humanity-6595766",
+  "https://www.channelnewsasia.com/world/icc-trial-rodrigo-duterte-defence-war-drugs-6595191",
+  "https://www.straitstimes.com/asia/duterte-made-philippine-population-safer-defence-lawyer-tells-icc-trial"
+ ],
+ "credit": "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "ICC - The International Criminal Court - The Hague.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Tony Webster",
+  "licence": "CC BY 2.0",
+  "file": "ICC - The International Criminal Court - The Hague.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:ICC_-_The_International_Criminal_Court_-_The_Hague.jpg",
+  "title": "ICC - The International Criminal Court - The Hague",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'ICC - The International Criminal Court - The Hague.jpg' names ['netherlands'], which the story does not"
+ ]
+}

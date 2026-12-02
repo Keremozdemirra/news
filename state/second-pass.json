@@ -677,6 +677,12 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T03:17:12+00:00",
+   "checked": 9,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1180,6 +1186,24 @@
    "why": "'place... with SB Energy' drops data center; implies partnership, not sourced",
    "verdict": "cover dropped",
    "at": "2026-12-02T01:59:05+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang",
+   "headline": "Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang",
+   "claim": "C",
+   "text": "Filings tie nearly 400 Nvidia servers to Alice Huang",
+   "why": "ties servers to Huang directly; H says firms tied to her",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T03:17:12+00:00"
+  },
+  {
+   "url": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?mod=rss_markets_main",
+   "headline": "Asian stocks rise early Wednesday",
+   "claim": "C",
+   "text": "Asian stocks rise Wednesday as AI enthusiasm continues",
+   "why": "drops 'early'; adds AI-enthusiasm cause not in H",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T03:17:12+00:00"
   }
  ]
 }
