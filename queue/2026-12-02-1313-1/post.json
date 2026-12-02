@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "Bank of Montreal raises dividend as quarterly profit rises 10%\n\nThe lender maintained a strong balance sheet and posted another quarter of rising earnings. Canadian and U.S. banking helped results, while capital markets earnings were flat.\n\nReported by The Wall Street Journal; The Globe and Mail.\n\nSend this on if you own Bank of Montreal shares.\n\n#bankofmontreal #earnings\n\nWritten by AI from named newsrooms.",
+ "caption": "Bank of Montreal raises dividend as quarterly profit rises 10%\n\nBank of Montreal · Business\n\nThe lender maintained a strong balance sheet and posted another quarter of rising earnings. Canadian and U.S. banking helped results, while capital markets earnings were flat.\n\nReported by The Wall Street Journal; The Globe and Mail.\n\nSend this on if you own Bank of Montreal shares.\n\n#bankofmontreal #earnings #business\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main"
@@ -148,5 +148,21 @@
   }
  },
  "publish_after": "2026-12-02T20:10:30+00:00",
- "slot_fill": true
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-02T20:20:29+00:00",
+  "files": {
+   "Bank of Montreal branch in Chinatown, Toronto.jpg": {
+    "file": "Bank of Montreal branch in Chinatown, Toronto.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Al12si",
+    "licence": "CC0",
+    "credit": "Photo: Al12si, CC0, via Wikimedia Commons",
+    "sha1": "9d20107bea2ea6f01793d468a0ee0ac0b819c014",
+    "checked_at": "2026-12-02T20:20:29+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ }
 }
