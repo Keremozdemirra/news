@@ -1067,6 +1067,18 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T23:40:30+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T23:41:34+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2784,6 +2796,31 @@
    "text": "Brian Madjo's first-touch goal gives Aston Villa comeback win over Everton",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-02T23:08:15+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
+   "headline": "California sues Kalshi, saying it runs an illegal sports gambling platform",
+   "claim": "C",
+   "text": "California sues Kalshi, says it runs illegal gambling",
+   "why": "Drops 'sports' qualifier; broadens illegal sports gambling to gambling.",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T23:40:30+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-rise-wall-street-mixed-as-nvidia-leads-tech-slump-20261203-p61jdd.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Australian shares rise at the open after a mixed Wall Street session",
+   "claim": "H",
+   "text": "Australian shares rise at the open after a mixed Wall Street session",
+   "why": "DEK calls Wall Street session positive; sources say mixed.",
+   "at": "2026-12-02T23:40:30+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
+   "headline": "Trump administration says contractor L3Harris caused air traffic outage",
+   "claim": "H",
+   "text": "Trump administration says contractor L3Harris caused air traffic outage",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T23:40:30+00:00"
   }
  ]
 }

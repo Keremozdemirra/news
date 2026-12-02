@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-02-2341-2",
+ "batch": "2026-12-02-2341",
+ "n": 2,
+ "created": "2026-12-02T23:41:17+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Salesforce shares fall 10% after weak revenue forecast\n\nSalesforce (NYSE: CRM) · Markets\n\nSalesforce stock fell 10% after the company beat on revenue and earnings but gave a disappointing forecast for the current quarter.\n\nReported by CNBC; CNA.\nFull article and sources: boardread.news/s/2026-12-02-2341-2\n\nSend this on if you hold Salesforce shares.\n\n#salesforce #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+  "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571"
+ ],
+ "headlines": [
+  "Salesforce shares fall 10% after weak revenue forecast"
+ ],
+ "share_for": "if you hold Salesforce shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Salesforce Tower (34578890725).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Salesforce Tower (34578890725).jpg",
+ "score": 8.226,
+ "figure": "10%",
+ "company": "Salesforce",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "CRM"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Salesforce Tower",
+ "orgs": [
+  "Salesforce"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Salesforce"
+ ],
+ "dek": "Salesforce stock fell 10% after the company beat on revenue and earnings but gave a disappointing forecast for the current quarter.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "4c1a27d52b46",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-02T23:09:21+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Salesforce reported revenue of $11.35 billion for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $10.24 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001108524 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 11345000000; year earlier 2025-05-01 to 2025-07-31 val 10236000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-31"
+  },
+  {
+   "text": "Salesforce reported net income of $3.53 billion for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $1.89 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001108524 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 3526000000; year earlier 2025-05-01 to 2025-07-31 val 1887000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-31"
+  }
+ ],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 23,
+    "s": "10%",
+    "quote": "Salesforce stock sinks 10% on weak earnings and revenue forecast.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+    "primary": {
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm"
+    },
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 22,
+    "s": "10%",
+    "quote": "Salesforce stock sinks 10% on weak earnings and revenue forecast.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+    "primary": {
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm"
+    },
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+  "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571"
+ ],
+ "credit": "Photo: rulenumberone2 from San Francisco, CA, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Salesforce Tower (34578890725).jpg",
+ "logo_meta": [
+  {
+   "name": "Salesforce",
+   "file": "Salesforce.com logo.svg",
+   "licence": "Public domain",
+   "creator": "™/®Salesforce.com",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Salesforce.com_logo.svg",
+   "retrieved": "2026-12-02"
+  }
+ ],
+ "photo_meta": {
+  "creator": "rulenumberone2 from San Francisco, CA, USA",
+  "licence": "CC BY 2.0",
+  "file": "Salesforce Tower (34578890725).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_%2834578890725%29.jpg",
+  "title": "Salesforce Tower (34578890725)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

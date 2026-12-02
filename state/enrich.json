@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T23:12:00+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
-   "facts": 2
-  },
-  {
    "at": "2026-11-30T23:47:17+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
    "facts": 2
@@ -1238,6 +1233,66 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-02T23:36:40+00:00",
+   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Salesforce reported revenue of $11.35 billion for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $10.24 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001108524 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 11345000000; year earlier 2025-05-01 to 2025-07-31 val 10236000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001108524/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-07-31"
+    },
+    {
+     "text": "Salesforce reported net income of $3.53 billion for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $1.89 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001108524 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 3526000000; year earlier 2025-05-01 to 2025-07-31 val 1887000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001108524/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-31"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-02T23:36:40+00:00",
+   "url": "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571",
+   "urls": [
+    "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Salesforce reported revenue of $11.35 billion for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $10.24 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001108524 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 11345000000; year earlier 2025-05-01 to 2025-07-31 val 10236000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001108524/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-07-31"
+    },
+    {
+     "text": "Salesforce reported net income of $3.53 billion for the quarter ended Jul 31, 2026, in its 10-Q filed Aug 27, 2026, against $1.89 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001108524 10-Q filed 2026-08-27: 2026-05-01 to 2026-07-31 val 3526000000; year earlier 2025-05-01 to 2025-07-31 val 1887000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001108524/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-31"
+    }
+   ]
   }
  ]
 }

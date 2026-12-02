@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-02-2341-1",
+ "batch": "2026-12-02-2341",
+ "n": 1,
+ "created": "2026-12-02T23:41:17+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Paraguay charges ex-first lady Leticia Ocampos with money laundering\n\nUeno Bank, Leticia Ocampos · Politics\n\nProsecutors say former first lady Leticia Ocampos funneled about $350,000 in cash to furnish a summer home. Prosecutors accuse her husband, former President Santiago Peña, of directing the money.\n\nReported by South China Morning Post; BBC; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-02-2341-1\n\nSend this on if you follow Paraguay's Ueno Bank collapse.\n\n#uenobank #ocampos #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/americas/article/3376632/paraguay-charges-ex-first-lady-laundering-us350000-used-furnish-summer-home"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+  "https://www.scmp.com/news/world/americas/article/3376632/paraguay-charges-ex-first-lady-laundering-us350000-used-furnish-summer-home"
+ ],
+ "headlines": [
+  "Paraguay charges ex-first lady Leticia Ocampos with money laundering"
+ ],
+ "cover": "Paraguay charges ex-first lady with money laundering",
+ "share_for": "if you follow Paraguay's Ueno Bank collapse",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.566,
+ "figure": "",
+ "company": "Ueno Bank",
+ "ticker": null,
+ "person": "Leticia Ocampos",
+ "person_role": "Paraguayan former first lady, wife of Santiago Peña",
+ "image_query": "Palacio de López",
+ "orgs": [
+  "Ueno Bank"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prosecutors say former first lady Leticia Ocampos funneled about $350,000 in cash to furnish a summer home.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Prosecutors accuse her husband, former President Santiago Peña, of directing the money. Prosecutors asked a judge for house arrest with an electronic ankle monitor and an asset freeze. Ocampos denies being a co-perpetrator in the bank's collapse, which triggered a financial crisis.",
+ "supported": "ed2ad3d3bd7b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "BBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-02T17:17:36+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-02T19:10:02+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-02T20:47:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 65,
+    "s": "$350,000",
+    "quote": "Paraguay charges ex-first lady with laundering US$350,000 used to furnish summer home.",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/world/americas/article/3376632/paraguay-charges-ex-first-lady-laundering-us350000-used-furnish-summer-home",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/americas/article/3376632/paraguay-charges-ex-first-lady-laundering-us350000-used-furnish-summer-home",
+  "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-02T23:41:17+00:00",
+ "story": ""
+}
