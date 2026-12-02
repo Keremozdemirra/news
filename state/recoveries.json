@@ -22,5 +22,11 @@
   "alarm": "stale-game-topfloor",
   "action": "rebuild the site",
   "result": "serves 2026-12-01, today is 2026-12-02: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-02T02:00:21+00:00",
+  "alarm": "stale-game-topfloor",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-01, today is 2026-12-02: requested through the site fingerprint"
  }
 ]
