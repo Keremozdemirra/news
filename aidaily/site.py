@@ -907,7 +907,7 @@ def follow_page():
     # The email is a signup form, and this page carries one (the footer's, field em-foot): with no newsletter_url the row points at
     # that form instead of leaving the channel out. The line is the form's own ("Weekdays at 17:30 UTC"); the row said "weekly"
     # while the email goes out every weekday.
-    rows += row("Email", nl or "#em-foot", "Weekdays at 17:30 UTC.", me=False)
+    rows += row("Email", nl or "#em-foot", "The daily email, weekdays at 17:30 UTC.", me=False)
     return (pagehead("Follow BoardRead", "The same stories, on the channel you already use.")
             + f'<ul class="follow-list">{rows}</ul>'
             + f'<p class="follow-more">Sections and companies have their own feeds; see <a href="{BASE}/about/">About</a>.</p>')

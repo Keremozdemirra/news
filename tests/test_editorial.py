@@ -106,7 +106,8 @@ class Skips(unittest.TestCase):
                  "published": desk.now().isoformat()} for i, t in enumerate(
             ["What will Trump's latest tariffs mean for the world?", "SpaceX gets FCC nod: What it means for data centres",
              "Health Care Roundup: Market Talk", "SAP explores at least 10,000 job cuts"])]
-        with mock.patch.object(desk, "_recent_posts", return_value=[]):
+        # select's drops feed the big-drop alarm (state/big-drops.json): keep that write out of the repository
+        with mock.patch.object(desk, "_recent_posts", return_value=[]), mock.patch.object(desk, "_note_big_drops"):
             self.assertEqual([s["title"] for s in desk.select(rows)], ["SAP explores at least 10,000 job cuts"])
 
 

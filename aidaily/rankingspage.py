@@ -69,8 +69,7 @@ def index(items):
                  for slug, ds, rows in items)
     return (S.pagehead("Rankings", "The lists BoardRead posts as carousels, with the source of every figure.")
             + f'<div class="prose rankings"><ul class="rk-list">{li}</ul>'
-              f'<p>Lists rebuild with the site. A list with fewer than {R.MIN_ROWS} fully sourced rows is not shown. '
-              f'See also the <a href="{S.BASE}/explain/">explainers</a>.</p></div>')
+              f'<p>See also the <a href="{S.BASE}/explain/">explainers</a>.</p></div>')
 
 
 def build(out, sm, m):

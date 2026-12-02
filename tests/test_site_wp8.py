@@ -249,7 +249,7 @@ class Built(Tmp):
         self.assertTrue(m, "no Email row")
         self.assertIn('id="em-foot"', h)  # the footer form is the target
         self.assertNotIn("weekly top ten by email", h)
-        self.assertIn("Weekdays at 17:30 UTC", m.group(0))
+        self.assertIn("The daily email, weekdays at 17:30 UTC.", m.group(0))
 
     def test_the_email_row_uses_the_newsletter_address_when_there_is_one(self):
         out = self.build("https://news.example/subscribe")
