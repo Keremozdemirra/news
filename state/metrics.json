@@ -356,6 +356,93 @@
    "notes": {
     "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
    }
+  },
+  "2026-12-02": {
+   "at": "2026-12-02T23:10:28+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 2,
+     "followers": 18,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 5,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 70,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 2,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 5,
+     "followers": 7,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 2,
+     "comments": 1,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 5,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 6,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 0,
+     "narrated": 0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 1,
+     "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+     "refused": true
+    },
+    "threads": {
+     "count": 1,
+     "first": "threads: HTTP 400 · code 100/33 · Unsupported get request. Object with ID '18134156981487219' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
+    },
+    "facebook": {
+     "count": 1,
+     "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+    },
+    "youtube": {
+     "count": 2,
+     "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {

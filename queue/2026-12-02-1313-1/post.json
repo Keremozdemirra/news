@@ -164,5 +164,18 @@
   "drawn_sha256": ""
  },
  "restyle_tries": 1,
- "restyle_note": "no card.jpg to replace"
+ "restyle_note": "no card.jpg to replace",
+ "metrics": {
+  "bluesky": {
+   "likes": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-02T23:10:26+00:00"
+  },
+  "telegram": {
+   "views": 2,
+   "at": "2026-12-02T23:10:27+00:00"
+  }
+ }
 }

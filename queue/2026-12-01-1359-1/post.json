@@ -124,13 +124,14 @@
  },
  "metrics": {
   "threads": {
-   "views": 0,
+   "views": 2,
    "likes": 0,
-   "replies": 1,
+   "replies": 0,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "at": "2026-12-01T23:10:37+00:00"
+   "own_replies": 1,
+   "at": "2026-12-02T23:10:22+00:00"
   }
  }
 }
