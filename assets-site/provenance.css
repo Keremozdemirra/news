@@ -1,7 +1,7 @@
 /* Number provenance (growth.provenance). Without the script a traced figure is plain text and the note list stays open at the end of the
    article; the script adds .pv-js to <html>, which styles the buttons and tucks the list away. Nothing here changes a line's box. */
 .pvw{position:relative}
-.pv{font:inherit;color:inherit;letter-spacing:inherit;text-align:inherit;background:none;border:0;padding:10px 0;margin:-10px 0;display:inline;cursor:text}
+.pv{font:inherit;color:inherit;letter-spacing:inherit;text-align:inherit;background:none;border:0;padding:10px 15px;margin:-10px -15px;display:inline;cursor:text}
 /* vertical padding grows the tap box to 44 px; the equal negative margin stops the button (an atomic inline) from stretching its line (webcheck, 1 Dec: "$935 million" was 35 px) */
 .pv-js .pv{cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.2em}
 .pv-js .pv::after{content:"";position:absolute;inset:-.6em -.3em}
