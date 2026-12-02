@@ -29,7 +29,6 @@
   "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/",
   "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
   "https://www.bangkokpost.com/business/general/3364949/investing-legend-warren-buffett-dead-at-96",
-  "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls_whats_news_us_business_f",
   "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
   "https://www.bloomberg.com/news/videos/2026-12-02/what-set-warren-buffett-apart-as-an-investor-video"
  ],
@@ -57,7 +56,7 @@
  ],
  "venue": "",
  "logo_names": [],
- "dek": "Bill Gates, Tim Cook, Jamie Dimon and Melinda French Gates remember his investment wisdom, generosity and humility.",
+ "dek": "Buffett died on Dec. 1 at 96. Bill Gates, Tim Cook, Jamie Dimon and Melinda French Gates remember his investment wisdom, generosity and humility.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
  "body": "The tributes describe the lasting personal impact he had on people who knew him. The New York Times says business leaders and investors across generations took a homespun model from him.",
@@ -70,7 +69,6 @@
   "The New York Times",
   "Bloomberg",
   "The Japan Times",
-  "The Wall Street Journal",
   "Bangkok Post",
   "Al Jazeera",
   "BBC"

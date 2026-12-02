@@ -38,7 +38,7 @@
   "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa"
  ],
  "headlines": [
-  "FAA chief says bad router installation caused Nov. 13 nationwide ground stop"
+  "FAA chief links bad router installation and faulty cable to Nov. 13 ground stop"
  ],
  "categories": [
   "statement"
@@ -63,7 +63,7 @@
  "dek": "L3Harris Technologies, which maintains the system, said Monday that an incompatibility between two router types overwhelmed the network.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
- "body": "Bryan Bedford, the FAA administrator, told Congress a new router was installed badly at a remote site in El Dorado, Arkansas. The router sat on a fiber optic line, and the device set off a cascading flood of messages across the FAA network. The rare ground stop delayed or canceled thousands of US flights.",
+ "body": "Bryan Bedford, the FAA administrator, told Congress that a bad router installation at a remote site in El Dorado, Arkansas, and a faulty fiber optic cable were the suspected root causes of the Nov. 13 ground stop. The router sat on a fiber optic line, and the device set off a cascading flood of messages across the FAA network. The rare ground stop delayed or canceled thousands of US flights.",
  "supported": "7a7a7b65e96c",
  "by_source": [],
  "so_what": "",

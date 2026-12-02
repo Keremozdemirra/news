@@ -28,5 +28,17 @@
   "time": "2026-12-01T16:01:35+00:00",
   "wrong": "The \"By the numbers\" section gave revenue and net income of Post Holdings, a US food company, from its 10-K filed Nov 19, 2026. Post Holdings has nothing to do with the Post Office or the Horizon inquiry; our software matched the word \"Post\" to the wrong company.",
   "right": "The section is removed. Nothing else in the article changes."
+ },
+ {
+  "id": "2026-12-01-2011-1",
+  "time": "2026-12-02T09:40:00+00:00",
+  "wrong": "The headline said a bad router installation \"caused\" the Nov. 13 ground stop.",
+  "right": "The FAA administrator named a bad router installation and a faulty fiber optic cable as the suspected root causes. The headline and the report now say so. Nothing else in the article changes."
+ },
+ {
+  "id": "2026-12-02-0825-1",
+  "time": "2026-12-02T09:40:00+00:00",
+  "wrong": "The source list included a Wall Street Journal article on another subject, and the article did not say that Warren Buffett had died.",
+  "right": "That link is removed, and the article now states that Buffett died on Dec. 1 at 96. Nothing else in the article changes."
  }
 ]
