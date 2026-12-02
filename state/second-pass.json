@@ -689,6 +689,18 @@
    "checked": 6,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T04:20:17+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T04:21:14+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -1219,6 +1231,23 @@
    "why": "Adds Gemini classroom detail the headline does not state",
    "verdict": "cover dropped",
    "at": "2026-12-02T03:46:48+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+   "headline": "Sweden beat Scotland 2-0 in Women's World Cup playoff first leg",
+   "claim": "C",
+   "text": "Sweden beat Scotland 2-0 in Women's World Cup playoff",
+   "why": "drops 'first leg' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T04:21:14+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+   "headline": "Sweden beat Scotland 2-0 in Women's World Cup playoff first leg",
+   "claim": "S1",
+   "text": "Scotland coach Melissa Andreatta praised her side's performance and said it is \"only half-time\" in the tie.",
+   "why": "Sources don't identify Andreatta as coach.",
+   "at": "2026-12-02T04:21:14+00:00"
   }
  ]
 }

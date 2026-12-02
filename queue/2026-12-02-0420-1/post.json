@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-02-0420-1",
+ "batch": "2026-12-02-0420",
+ "n": 1,
+ "created": "2026-12-02T04:20:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+   "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Syced",
+    "licence": "CC0",
+    "file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_%2813864%29.jpg",
+    "title": "Artefacts at Tokyo Stock Exchange (13864)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 3,
+ "render_version": 2,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Buffett's $6 billion Japan bet returns more than 500% on average\n\nWarren Buffett · Markets\n\nBuffett spread the money across five Japanese trading houses.\n\nReported by The Straits Times; CNA.\n\nSend this on if you invest in Japan or follow Buffett's holdings.\n\n#buffett\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/buffetts-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881",
+  "https://www.straitstimes.com/asia/east-asia/buffetts-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally"
+ ],
+ "headlines": [
+  "Buffett's $6 billion Japan bet returns more than 500% on average"
+ ],
+ "cover": "Buffett's Japan bet returns more than 500% on average",
+ "share_for": "if you invest in Japan or follow Buffett's holdings",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Markets",
+ "photo_file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+ "score": 8.447,
+ "figure": "$6B",
+ "company": "",
+ "ticker": null,
+ "person": "Warren Buffett",
+ "person_role": "American investor, Berkshire Hathaway chairman and CEO",
+ "image_query": "Marunouchi Tokyo",
+ "orgs": [
+  "Nikkei"
+ ],
+ "venue": "Tokyo Stock Exchange",
+ "logo_names": [],
+ "dek": "Buffett spread the money across five Japanese trading houses.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f2321f34e9e3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-02T01:44:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T04:07:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 10,
+    "s": "$6 billion",
+    "quote": "Warren Buffett’s US$6 billion bet on five Japanese trading houses returned more …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "500%",
+    "quote": "… Japanese trading houses returned more than 500 per cent on average – …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/buffetts-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally",
+  "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881"
+ ],
+ "credit": "Photo: Syced, CC0, via Wikimedia Commons",
+ "credit_file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Syced",
+  "licence": "CC0",
+  "file": "Artefacts at Tokyo Stock Exchange (13864).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Artefacts_at_Tokyo_Stock_Exchange_%2813864%29.jpg",
+  "title": "Artefacts at Tokyo Stock Exchange (13864)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo file names Tokyo, which the story does not name",
+  "report too thin (0 sentences, 0 words beyond the dek)"
+ ]
+}
