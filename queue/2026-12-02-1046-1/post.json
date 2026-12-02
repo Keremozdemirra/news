@@ -87,5 +87,6 @@
  "held": [
   "headline claims an approval the dek and report do not state"
  ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 5
 }

@@ -1,6 +1,8 @@
 {
  "since": {
-  "silent-instagram": "2026-12-02T14:00:30+00:00"
+  "silent-instagram": "2026-12-02T14:00:30+00:00",
+  "token-instagram-insights": "2026-12-02T15:20:42+00:00",
+  "quality-drift": "2026-12-02T15:20:42+00:00"
  },
  "issue": 65,
  "reported": [
@@ -8,6 +10,8 @@
  ],
  "clear_since": null,
  "active": {
-  "silent-instagram": "Instagram has sent nothing for 7 hours (last at 01 Dec 23:42 UTC); cooling down until 21:30 UTC."
+  "silent-instagram": "Instagram has sent nothing for 7 hours (last at 01 Dec 23:42 UTC); cooling down until 09:00 UTC.",
+  "token-instagram-insights": "Instagram insights are refused since 2 Dec 12:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
+  "quality-drift": "Writer quality drift the writer prompt or model changed since the last golden-set run: run quality-eval"
  }
 }

@@ -104,6 +104,6 @@
  "held": [
   "Business is a website-only topic and may not enter a social queue"
  ],
- "reaudits": 3,
- "reaudit_gate": 4
+ "reaudits": 1,
+ "reaudit_gate": 5
 }

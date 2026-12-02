@@ -105,5 +105,7 @@
  "held": [
   "Markets is a website-only topic and may not enter a social queue",
   "photo file names Frankfurt, which the story does not name"
- ]
+ ],
+ "reaudits": 1,
+ "reaudit_gate": 5
 }

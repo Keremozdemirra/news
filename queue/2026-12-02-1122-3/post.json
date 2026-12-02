@@ -107,5 +107,6 @@
  "held": [
   "headline claims a first the dek and report do not state"
  ],
- "reaudits": 3
+ "reaudits": 1,
+ "reaudit_gate": 5
 }
