@@ -59,6 +59,11 @@ npm_install() {
   bin="$CLI_DIR/node_modules/.bin"
   export PATH="$bin:$PATH"
   [ -z "${GITHUB_PATH:-}" ] || echo "$bin" >> "$GITHUB_PATH"   # later steps
+  # this step too (2 Dec 2026 review): GITHUB_PATH reaches only LATER steps and a child process cannot change its caller's PATH,
+  # yet publish.yml (Shorts) and voiced-brief.yml run `python3 -m aidaily ...` in the same block, and copy.py calls `claude` by name.
+  # The old `npm install -g` put it on the runner's PATH at once; /usr/local/bin does the same. The two callers also export PATH
+  # themselves, so a runner without passwordless sudo cannot hide this.
+  sudo ln -sf "$bin/claude" /usr/local/bin/claude 2>/dev/null || true
   command -v claude >/dev/null
 }
 

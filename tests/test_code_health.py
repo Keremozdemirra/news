@@ -2,6 +2,7 @@
 third-party install checked by hash, and the end-of-shard guards of scripts/ci_tests.py. The checks live in
 scripts/scorecard_checks/k_code_health.py; here they run on the real files and on the real cases they were written for."""
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -99,6 +100,26 @@ class Installs(unittest.TestCase):
         self.assertNotIn("npm install", "\n".join(l for l in sh.splitlines() if not l.lstrip().startswith("#")))
         for wf in ("engage", "quality-eval"):
             self.assertIn("scripts/ensure-tools.sh claude", (ROOT / ".github" / "workflows" / f"{wf}.yml").read_text())
+
+    def test_a_cli_installed_in_a_step_is_on_the_path_of_that_same_step(self):
+        # 2 Dec 2026 review: GITHUB_PATH reaches later steps only; publish.yml (Shorts) and voiced-brief.yml use the CLI after
+        # `ensure-tools.sh ... claude` in one run block, so each must export the CLI directory itself.
+        def problems(text):
+            out = []
+            for step in re.split(r"\n(?=\s+- name:)", text):
+                lines = step.splitlines()
+                for i, l in enumerate(lines):
+                    if re.search(r"ensure-tools\.sh [^\n#]*\bclaude\b", l) and not l.lstrip().startswith("#"):
+                        rest = "\n".join(lines[i + 1:])
+                        if re.search(r"aidaily (shorts run|voiced-brief)|^\s*claude\b", rest, re.M) and "tools/claude-cli/node_modules/.bin" not in rest:
+                            out.append(l.strip())
+            return out
+        self.assertEqual(problems("      - name: x\n        run: |\n          scripts/ensure-tools.sh ffmpeg claude\n          python3 -m aidaily voiced-brief preview\n"),
+                         ["scripts/ensure-tools.sh ffmpeg claude"])
+        self.assertEqual(problems("      - name: x\n        run: scripts/ensure-tools.sh claude\n      - name: y\n        run: python3 -m aidaily voiced-brief preview\n"), [])
+        for wf in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
+            self.assertEqual(problems(wf.read_text()), [], wf.name)
+        self.assertIn('ln -sf "$bin/claude" /usr/local/bin/claude', (ROOT / "scripts" / "ensure-tools.sh").read_text())
 
     def test_a_pin_without_a_hash_or_a_lock_entry_without_integrity_fails(self):
         with tempfile.TemporaryDirectory() as tmp:
