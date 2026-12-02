@@ -107,10 +107,10 @@
   "site page held back: empty body",
   "photo file names Frankfurt, which the story does not name"
  ],
- "reaudits": 2,
+ "reaudits": 3,
  "reaudit_gate": 9,
  "photo_truth": {
-  "at": "2026-12-02T18:50:18+00:00",
+  "at": "2026-12-02T19:03:21+00:00",
   "files": {
    "European Central Bank building, Frankfurt.jpg": {
     "file": "European Central Bank building, Frankfurt.jpg",
@@ -120,7 +120,7 @@
     "licence": "CC BY 4.0",
     "credit": "Photo: acediscovery, CC BY 4.0, via Wikimedia Commons",
     "sha1": "4914bd42b00ef1b065b404651627d0456fe3e1c4",
-    "checked_at": "2026-12-02T18:50:18+00:00"
+    "checked_at": "2026-12-02T19:03:21+00:00"
    }
   },
   "drawn_sha256": ""

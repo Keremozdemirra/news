@@ -120,6 +120,21 @@
    "at": "2026-12-02T18:00:25+00:00",
    "format": "image",
    "alt": "Asian tech stocks rise as investors return to AI shares"
+  },
+  "threads": {
+   "id": "18112021481246272",
+   "url": "https://www.threads.com/@boardread/post/DgdQvOcj4yc",
+   "at": "2026-12-02T19:04:18+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "17879401968586354"
+   }
+  },
+  "telegram": {
+   "id": "95",
+   "url": "https://t.me/boardread/95",
+   "at": "2026-12-02T19:04:26+00:00",
+   "format": "photo"
   }
  }
 }

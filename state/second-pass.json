@@ -971,6 +971,18 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T19:00:16+00:00",
+   "checked": 9,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-02T19:02:34+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2254,6 +2266,93 @@
    "why": "Adds racial-abuse cause absent from headline",
    "verdict": "cover dropped",
    "at": "2026-12-02T18:30:08+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
+   "headline": "Ford says it will end car production in Germany by June 2028",
+   "claim": "C",
+   "text": "Ford says it will end German car production in 2028",
+   "why": "drops 'by June' deadline; headline says by June 2028",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/environment/article/2026/12/02/world-crosses-2-c-warming-threshold-for-first-time-in-november_6793867_114.html",
+   "headline": "Global temperatures pass 2ºC above preindustrial levels in November",
+   "claim": "C",
+   "text": "Global temperatures pass 2ºC above preindustrial levels",
+   "why": "drops 'in November' timing from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981",
+   "headline": "EU regulators say AI companies will likely come under financial supervision",
+   "claim": "C",
+   "text": "EU regulators say AI companies likely under supervision",
+   "why": "drops 'financial' from headline, widening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/us-threatens-to-withhold-funding-from-un-food-agency-over-disputed-appointment",
+   "headline": "US threatens to withhold UN food agency funding over appointment",
+   "claim": "C",
+   "text": "US threatens to withhold UN food agency funding",
+   "why": "drops 'over appointment' reason from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
+   "headline": "S&P cuts credit and financial-strength ratings on Mark Walter's biggest insurer",
+   "claim": "C",
+   "text": "S&P cuts ratings on Mark Walter's biggest insurer",
+   "why": "drops 'credit and financial-strength' specification from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
+   "headline": "US Senate unanimously passes bill to release more Epstein files",
+   "claim": "H",
+   "text": "The measure now goes to President Trump to sign or not, a day after the Republican-led House passed it, and it forces the Justice Department to release more files.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "headline": "SEC issues guidance on proxy voting duties of investment advisers",
+   "claim": "H",
+   "text": "SEC issues guidance on proxy voting duties of investment advisers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981",
+   "headline": "EU regulators say AI companies will likely come under financial supervision",
+   "claim": "H",
+   "text": "EU regulators say AI companies will likely come under financial supervision",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+   "headline": "Flock cuts 28% of its headcount, internal email says",
+   "claim": "H",
+   "text": "The surveillance-technology company called the past year its most challenging yet, according to an internal email obtained by 404 Media.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-02T19:00:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
+   "headline": "S&P cuts credit and financial-strength ratings on Mark Walter's biggest insurer",
+   "claim": "H",
+   "text": "S&P cuts credit and financial-strength ratings on Mark Walter's biggest insurer",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-02T19:00:16+00:00"
   }
  ]
 }
