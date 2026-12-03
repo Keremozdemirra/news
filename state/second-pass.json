@@ -1175,6 +1175,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T06:47:59+00:00",
+   "checked": 5,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T06:48:18+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3588,6 +3600,55 @@
    "text": "Razorpay files updated draft IPO papers seeking $375 million",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T06:14:39+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+   "headline": "Tech bonds reach 6.3% of FTSE US broad investment grade index",
+   "claim": "C",
+   "text": "Tech bonds reach 6.3% of FTSE US investment grade index",
+   "why": "drops 'broad'; names a different index",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T06:47:59+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/malaysias-ex-pm-muhyiddin-acquitted-of-sedition-charge-lawyer-says",
+   "headline": "Malaysian court acquits ex-PM Muhyiddin of sedition",
+   "claim": "H",
+   "text": "Malaysian court acquits ex-PM Muhyiddin of sedition",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T06:47:59+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+   "headline": "Dashcam footage shows missile striking central Kyiv in Russian attack",
+   "claim": "H",
+   "text": "Dashcam footage shows missile striking central Kyiv in Russian attack",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T06:47:59+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
+   "headline": "South Sudan's opposition parties condemn high election nomination fees",
+   "claim": "H",
+   "text": "South Sudan's opposition parties condemn high election nomination fees",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T06:47:59+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+   "headline": "Tech bonds reach 6.3% of FTSE US broad investment grade index",
+   "claim": "H",
+   "text": "Tech bonds reach 6.3% of FTSE US broad investment grade index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T06:47:59+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/companies-markets/india-payments-firm-razorpay-files-updated-draft-papers-for-375-million-ipo",
+   "headline": "Razorpay files revised IPO papers for a $375 million offering",
+   "claim": "H",
+   "text": "Razorpay files revised IPO papers for a $375 million offering",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T06:47:59+00:00"
   }
  ]
 }

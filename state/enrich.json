@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T06:26:27+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-   "facts": 2
-  },
-  {
    "at": "2026-12-01T07:01:47+00:00",
    "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
    "facts": 0
