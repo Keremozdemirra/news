@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T04:09:40+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T04:44:12+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T04:45:09+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,105 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T22:26:15+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T22:28:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-   "headline": "NSA urges faster shift to post-quantum cryptography",
-   "claim": "H",
-   "text": "NSA urges faster shift to post-quantum cryptography",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T21:19:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
-   "headline": "US jobs report is expected to show solid hiring despite discontent",
-   "claim": "H",
-   "text": "US jobs report is expected to show solid hiring despite discontent",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T21:19:06+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
-   "headline": "49ers need a win",
-   "claim": "C",
-   "text": "49ers need win and help to clinch playoff berth",
-   "why": "Adds 'help', which headline 'need a win' omits",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T21:21:00+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
-   "headline": "49ers need a win",
-   "claim": "H",
-   "text": "49ers need a win",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T21:21:00+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/telehealth-platform-lifestance-health-discloses-data-breach-6600241",
-   "headline": "LifeStance Health says it had a data breach",
-   "claim": "H",
-   "text": "An extortion gang says it holds over 2 million patient records and mass-emailed patients of the therapy platform to press its claim.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T21:54:30+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-6600316",
-   "headline": "Apple stores run short of iPhone Duo screens",
-   "claim": "H",
-   "text": "Cracked units keep arriving for repair and replacement parts are scarce, though supply of new iPhone Duo units for purchase has improved.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T21:54:30+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
-   "headline": "Parents sue Google to pull Gemini from US schools",
-   "claim": "H",
-   "text": "The parents say the AI tool harms students' critical thinking, and Google says it would consider their claims.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T21:54:30+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
-   "headline": "49ers need a win",
-   "claim": "C",
-   "text": "49ers need to beat Giants to clinch playoff berth",
-   "why": "adds Giants and playoff berth, which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T21:55:01+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
-   "headline": "49ers need a win",
-   "claim": "H",
-   "text": "San Francisco is the only team able to clinch this week, but beating the Giants isn't enough without help in several other games.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T21:55:01+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
-   "headline": "BlackRock nears deal with WTW for UK pension superfund",
-   "claim": "W",
-   "text": "Apollo and Brookfield face a new competitor in the market for taking over UK pension plans.",
-   "why": "Source says 'would compete'; deal is only nearing, not done.",
-   "verdict": "line dropped",
-   "at": "2026-12-02T22:29:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
-   "headline": "Bloomberg says US jobs report will show solid hiring despite discontent",
-   "claim": "C",
-   "text": "Bloomberg says US jobs report will show solid hiring",
-   "why": "Drops 'despite discontent' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T22:29:22+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
    "headline": "NSA urges faster move to post-quantum cryptography",
@@ -3734,6 +3638,101 @@
    "why": "drops 'four-year' from headline",
    "verdict": "cover dropped",
    "at": "2026-12-03T21:50:16+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
+   "claim": "C",
+   "text": "Ethiopia approves changes for Abiy to become president",
+   "why": "drops 'constitutional' from 'changes'",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "headline": "Canada's Carney drops 2030 climate target",
+   "claim": "C",
+   "text": "Carney drops 2030 climate target as Commons passes bill",
+   "why": "adds 'as Commons passes bill', absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+   "headline": "Mississippi Republicans pass new state Supreme Court districts",
+   "claim": "C",
+   "text": "Mississippi Republicans pass new state court districts",
+   "why": "drops 'Supreme', so it reads as any state court",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6063601/report-congress-blocks-navy-investigations-into-congressional-doctors",
+   "headline": "Congress blocked a Navy probe of doctors who serve lawmakers, report says",
+   "claim": "C",
+   "text": "Report says Congress blocked Navy probe of doctors",
+   "why": "drops 'who serve lawmakers' qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6063601/report-congress-blocks-navy-investigations-into-congressional-doctors",
+   "headline": "Congress blocked a Navy probe of doctors who serve lawmakers, report says",
+   "claim": "S1",
+   "text": "NPR's Juana Summers spoke with Washington Sun reporter Joe Gould about the reporting.",
+   "why": "describes NPR interview, not the blocked probe",
+   "verdict": "line dropped",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
+   "headline": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
+   "claim": "C",
+   "text": "Mercedes-Benz, UAW back revised Chinese vehicle ban",
+   "why": "says they back the ban, not the bill",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+   "headline": "Supreme Court denies Maine parent's religious vaccine exemption",
+   "claim": "C",
+   "text": "Supreme Court denies Maine parent's vaccine exemption",
+   "why": "drops 'religious' qualifier the sources state",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
+   "claim": "H",
+   "text": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "headline": "Canada's Carney drops 2030 climate target",
+   "claim": "H",
+   "text": "Canada's Carney drops 2030 climate target",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+   "headline": "Mississippi Republicans pass new state Supreme Court districts",
+   "claim": "H",
+   "text": "Mississippi Republicans pass new state Supreme Court districts",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
+   "headline": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
+   "claim": "H",
+   "text": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T22:26:15+00:00"
   }
  ]
 }

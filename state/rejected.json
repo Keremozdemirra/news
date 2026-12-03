@@ -1,9 +1,4 @@
 {
- "https://www.axios.com/2026/12/02/buffett-value-investor-stocks": {
-  "at": "2026-12-02T21:54:43+00:00",
-  "n": 2,
-  "why": "repeats recent headline R51"
- },
  "https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency/": {
   "at": "2026-12-02T22:29:48+00:00",
   "n": 2,
@@ -318,5 +313,25 @@
   "at": "2026-12-03T21:49:55+00:00",
   "n": 3,
   "why": "repeats recent headline R14"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-03/encryption-risks-why-ai-quantum-computing-are-raising-security-fears": {
+  "at": "2026-12-03T22:27:19+00:00",
+  "n": 5,
+  "why": "headline: drops the source's hedge ('Recent research from Anthropic PBC has raised the possibility that math problems un"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681": {
+  "at": "2026-12-03T22:27:19+00:00",
+  "n": 2,
+  "why": "repeats recent headline R26"
+ },
+ "https://www.theglobeandmail.com/world/article-nasa-contractor-lunar-rover-wheel-facebook-marketplace/": {
+  "at": "2026-12-03T22:27:19+00:00",
+  "n": 2,
+  "why": "headline: states an allegation as fact; say who alleges it: 'Former NASA contractor pleads guilty to stealing lunar rove"
+ },
+ "https://www.batimes.com.ar/news/sports/afa-referees-chief-faces-money-laundering-probe.phtml": {
+  "at": "2026-12-03T22:27:19+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

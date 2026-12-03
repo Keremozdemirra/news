@@ -1,40 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T22:12:26+00:00",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county",
-   "urls": [
-    "https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
-    "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-01T22:12:26+00:00",
-   "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
-   "urls": [
-    "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-    "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-01T22:12:26+00:00",
-   "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-   "urls": [
-    "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-01T22:12:26+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-01T22:31:15+00:00",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
    "urls": [
@@ -390,8 +356,7 @@
     "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
     "https://www.channelnewsasia.com/business/telehealth-platform-lifestance-health-discloses-data-breach-6600241"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-02T21:51:40+00:00",
@@ -401,8 +366,7 @@
     "https://www.channelnewsasia.com/business/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-6600316",
     "https://www.techmeme.com/261202/p36#a261202p36"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-02T22:26:27+00:00",
@@ -1317,6 +1281,62 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
      "src": "fred:FEDFUNDS",
      "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-03T22:21:54+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681",
+   "urls": [
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The preliminary findings concern Meta's handling of risk assessment and mitigation measures for protecting users from scams.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681",
+     "evidence": "Today's preliminary findings focus on Meta's risk assessment and mitigation measures when it comes to protecting users from such scams. Meta now has the possibility to exercise its right to defence.",
+     "kind": "release"
+    },
+    {
+     "text": "The Commission will consult the European Board for Digital Services alongside Meta's reply to the preliminary findings.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2681",
+     "evidence": "In parallel, the European Board for Digital Services will be consulted. If the Commission's views are ultimately confirmed, the Commission may issue a non-compliance decision, which can trigger a fine proportionate to the nature, gravity, recurrence and duration of the infringement and reach up to but not more than 6% of the total worldwide annual turnover of the provider.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-03T22:21:54+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-signs-63-pardons-commutations-in-flex-of-clemency-powers",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-03/trump-signs-63-pardons-commutations-in-flex-of-clemency-powers",
+    "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Flex reported revenue of $8.49 billion for the quarter ended Sep 25, 2026, in its 10-Q filed Oct 30, 2026, against $6.80 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000042/0000866374-26-000042-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0000866374 10-Q filed 2026-10-30: 2026-06-27 to 2026-09-25 val 8491000000; year earlier 2025-06-28 to 2025-09-26 val 6804000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000866374/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-25"
+    },
+    {
+     "text": "Flex reported net income of $880.0 million for the year ended Mar 31, 2026, in its 10-K filed May 20, 2026, against $838.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000012/0000866374-26-000012-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000866374 10-K filed 2026-05-20: 2025-04-01 to 2026-03-31 val 880000000; year earlier 2024-04-01 to 2025-03-31 val 838000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000866374/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-03-31"
     }
    ]
   }

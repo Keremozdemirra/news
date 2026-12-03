@@ -1,20 +1,4 @@
 {
- "https://www.channelnewsasia.com/business/telehealth-platform-lifestance-health-discloses-data-breach-6600241": {
-  "at": "2026-12-02T21:54:43+00:00",
-  "n": 2
- },
- "https://www.channelnewsasia.com/business/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-6600316": {
-  "at": "2026-12-02T21:54:43+00:00",
-  "n": 2
- },
- "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss": {
-  "at": "2026-12-02T21:54:43+00:00",
-  "n": 1
- },
- "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/": {
-  "at": "2026-12-02T21:56:12+00:00",
-  "n": 1
- },
  "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1": {
   "at": "2026-12-02T22:29:48+00:00",
   "n": 2
@@ -309,6 +293,18 @@
  },
  "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal": {
   "at": "2026-12-03T21:50:28+00:00",
+  "n": 2
+ },
+ "https://www.npr.org/2026/12/03/nx-s1-6063601/report-congress-blocks-navy-investigations-into-congressional-doctors": {
+  "at": "2026-12-03T22:27:20+00:00",
+  "n": 1
+ },
+ "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs": {
+  "at": "2026-12-03T22:27:20+00:00",
+  "n": 1
+ },
+ "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-03T22:28:24+00:00",
   "n": 2
  }
 }
