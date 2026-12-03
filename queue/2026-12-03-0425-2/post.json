@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-03-0425-2",
+ "batch": "2026-12-03-0425",
+ "n": 2,
+ "created": "2026-12-03T04:25:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kim Jong-un April 2019 (cropped).jpg",
+   "credit": "Photo: Alexei Nikolsky, The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Alexei Nikolsky, The Presidential Press and Information Office",
+    "licence": "CC BY 4.0",
+    "file": "Kim Jong-un April 2019 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_April_2019_%28cropped%29.jpg",
+    "title": "Kim Jong-un April 2019 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kim Jong Un tours Tianjin to end his first state visit to China\n\nKim Jong Un · World\n\nNorth Korean leader Kim Jong Un toured the port city on Wednesday after talks in Beijing. North Korean leader Kim Jong Un called building ties with China his country's primary strategic task in Beijing talks.\n\nEarlier on BoardRead: BoardRead's 3rd report on Kim Jong Un in seven days. On 2 Dec: Kim tells Xi ties with China are his top strategic task.\n\nReported by CNA; South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-03-0425-2\n\nSend this on if you track China and North Korea relations.\n\n#kimjongun #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
+  "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+  "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-visits-tianjin-in-china-kcna-reports"
+ ],
+ "headlines": [
+  "Kim Jong Un tours Tianjin to end his first state visit to China"
+ ],
+ "share_for": "if you track China and North Korea relations",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Kim Jong-un April 2019 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Kim Jong-un April 2019 (cropped).jpg",
+ "score": 8.785,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kim Jong Un",
+ "person_role": "North Korean leader, state affairs chairman",
+ "image_query": "Tianjin skyline",
+ "orgs": [
+  "Yonhap News Agency"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "North Korean leader Kim Jong Un toured the port city on Wednesday after talks in Beijing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "North Korean leader Kim Jong Un called building ties with China his country's primary strategic task in Beijing talks.",
+ "supported": "ee39df92b671",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-02T17:32:17+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-02T22:08:56+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T03:01:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-0645-2/",
+  "ref": "2026-12-02-0645-2",
+  "text": "BoardRead's 3rd report on Kim Jong Un in seven days. On 2 Dec: Kim tells Xi ties with China are his top strategic task."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
+  "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+  "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-visits-tianjin-in-china-kcna-reports"
+ ],
+ "credit": "Photo: Alexei Nikolsky, The Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Kim Jong-un April 2019 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Alexei Nikolsky, The Presidential Press and Information Office",
+  "licence": "CC BY 4.0",
+  "file": "Kim Jong-un April 2019 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_April_2019_%28cropped%29.jpg",
+  "title": "Kim Jong-un April 2019 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T04:25:58+00:00",
+ "story": ""
+}
