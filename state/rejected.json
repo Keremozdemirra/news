@@ -278,5 +278,20 @@
   "at": "2026-12-03T14:40:14+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois": {
+  "at": "2026-12-03T15:16:37+00:00",
+  "n": 2,
+  "why": "same event as story 1"
+ },
+ "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-03T15:16:37+00:00",
+  "n": 4,
+  "why": "repeats recent headline R8"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown": {
+  "at": "2026-12-03T15:16:37+00:00",
+  "n": 1,
+  "why": "same event as story 7"
  }
 }

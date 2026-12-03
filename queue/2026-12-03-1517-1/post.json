@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-1517-1",
+ "batch": "2026-12-03-1517",
+ "n": 1,
+ "created": "2026-12-03T15:17:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Roman Kopylov steps in to fight Israel Adesanya at UFC Saudi Arabia\n\nUFC, Roman Kopylov · Sport\n\nVeteran middleweight Roman Kopylov gets his first main event slot after Shara Magomedov withdrew from the card. Kopylov has only a few days to prepare for Adesanya, with BBC Sport putting the notice at two days.\n\nReported by CBS Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-03-1517-1\n\nSend this on if you follow UFC or Israel Adesanya's fights.\n\n#ufc #kopylov #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/ufc/news/ufc-fight-night-saudi-arabia-main-event-roman-kopylov-shara-magomedov-israel-adesanya/"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cqx2xe381kkeo?at_medium=RSS&at_campaign=rss",
+  "https://www.cbssports.com/ufc/news/ufc-fight-night-saudi-arabia-main-event-roman-kopylov-shara-magomedov-israel-adesanya/"
+ ],
+ "headlines": [
+  "Roman Kopylov steps in to fight Israel Adesanya at UFC Saudi Arabia"
+ ],
+ "cover": "Kopylov steps in to fight Adesanya at UFC Saudi Arabia",
+ "share_for": "if you follow UFC or Israel Adesanya's fights",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.095,
+ "figure": "",
+ "company": "UFC",
+ "ticker": null,
+ "person": "Roman Kopylov",
+ "person_role": "Russian middleweight fighter, UFC",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Veteran middleweight Roman Kopylov gets his first main event slot after Shara Magomedov withdrew from the card.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Kopylov has only a few days to prepare for Adesanya, with BBC Sport putting the notice at two days.",
+ "supported": "502f15c8503a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-03T14:38:59+00:00"
+  ],
+  [
+   "CBS Sports",
+   "2026-12-03T14:44:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/ufc/news/ufc-fight-night-saudi-arabia-main-event-roman-kopylov-shara-magomedov-israel-adesanya/",
+  "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cqx2xe381kkeo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T15:17:20+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "UFC arena construction White House Washington DC 2026-06-05 11-24-20.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'UFC arena construction White House Washington DC 2026-06-05 11-24-20.jpg' names ['us'], which the story does not"
+  ],
+  "at": "2026-12-03T15:17:24+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

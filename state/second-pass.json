@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T20:55:05+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-11-30T21:29:02+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T21:30:05+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 11,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T15:15:16+00:00",
+   "checked": 11,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T15:17:07+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
-   "headline": "Yen falls to a four-month low against the dollar",
-   "claim": "H",
-   "text": "Yen falls to a four-month low against the dollar",
-   "why": "Dek and report are empty; neither states the claim.",
-   "at": "2026-12-02T09:00:07+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-   "headline": "Unesco lists Chinese cuisine",
-   "claim": "H",
-   "text": "Unesco lists Chinese cuisine",
-   "why": "Dek and report are empty; neither states the claim.",
-   "at": "2026-12-02T09:00:07+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/youtrip-receives-approval-to-operate-in-malaysia-rolls-out-early-access",
-   "headline": "YouTrip receives approval to operate in Malaysia",
-   "claim": "H",
-   "text": "YouTrip receives approval to operate in Malaysia",
-   "why": "Dek states early access, not the approval claimed.",
-   "at": "2026-12-02T09:00:07+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
-   "headline": "Pentagon says China tested a new space weapon in orbit",
-   "claim": "H",
-   "text": "Pentagon says China tested a new space weapon in orbit",
-   "why": "Dek and report never state China conducted the test.",
-   "at": "2026-12-02T09:36:27+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/asia/indonesia-rupiah-record-low-energy-costs-6598836",
    "headline": "Indonesia's rupiah hits record low of 18,414 per dollar",
@@ -3740,6 +3708,40 @@
    "text": "Snowflake names Brad Floering CFO as product revenue grows 45%",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T14:39:20+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+   "headline": "TD raises dividend payout",
+   "claim": "C",
+   "text": "TD raises dividend payout after quarterly earnings miss",
+   "why": "adds 'after quarterly earnings miss' that H doesn't say",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T15:15:16+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/senegal-opens-probe-into-leak-of-military-documents-linked-to-france/",
+   "headline": "Senegal's military probes leak of France documents",
+   "claim": "H",
+   "text": "The army has opened an inquiry into confidential papers describing its military cooperation with France that were leaked.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T15:15:16+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
+   "headline": "BRP's third-quarter profit falls, revenue rises",
+   "claim": "H",
+   "text": "BRP's third-quarter profit falls, revenue rises",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T15:15:16+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+   "headline": "TD raises dividend payout",
+   "claim": "H",
+   "text": "TD raises dividend payout",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T15:15:16+00:00"
   }
  ]
 }

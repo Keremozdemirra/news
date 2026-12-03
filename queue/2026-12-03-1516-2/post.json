@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-03-1516-2",
+ "batch": "2026-12-03-1516",
+ "n": 2,
+ "created": "2026-12-03T15:16:47+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+    "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump-linked crypto venture files 40-for-1 share consolidation plan\n\nUnder the plan, common shares would consolidate at 40-for-1, though it has not been announced publicly. The venture is struggling and filed the plan under threat of delisting.\n\nReported by The Globe and Mail; CNA.\nFull article and sources: boardread.news/s/2026-12-03-1516-2\n\nSend this on if you hold shares in Trump-linked crypto companies.\n\n#crypto #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/investing/article-ai-financial-corporation-share-consolidation-plans-threat-of-delisting/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/exclusive-struggling-trump-linked-crypto-venture-files-share-consolidation-plans-under-threat-delisting-6602751",
+  "https://www.theglobeandmail.com/investing/article-ai-financial-corporation-share-consolidation-plans-threat-of-delisting/"
+ ],
+ "headlines": [
+  "Trump-linked crypto venture files 40-for-1 share consolidation plan"
+ ],
+ "cover": "Trump-linked crypto files 40-for-1 consolidation plan",
+ "share_for": "if you hold shares in Trump-linked crypto companies",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "score": 8.445,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Under the plan, common shares would consolidate at 40-for-1, though it has not been announced publicly.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The venture is struggling and filed the plan under threat of delisting.",
+ "supported": "836ddd8cf188",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-03T14:33:06+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-03T15:02:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "40",
+    "quote": "… common shares would consolidate 40-for-1",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/investing/article-ai-financial-corporation-share-consolidation-plans-threat-of-delisting/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 51,
+    "s": "40",
+    "quote": "… common shares would consolidate 40-for-1",
+    "outlet": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/investing/article-ai-financial-corporation-share-consolidation-plans-threat-of-delisting/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/investing/article-ai-financial-corporation-share-consolidation-plans-threat-of-delisting/",
+  "https://www.channelnewsasia.com/business/exclusive-struggling-trump-linked-crypto-venture-files-share-consolidation-plans-under-threat-delisting-6602751"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped_%28trimmed%29.jpg",
+  "title": "Donald Trump (29273256122) - Cropped (trimmed)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T15:16:47+00:00",
+ "story": ""
+}

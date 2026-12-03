@@ -33,12 +33,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-  "at": "2026-12-03T14:36:10+00:00",
+  "at": "2026-12-03T15:11:51+00:00",
   "first": "2026-12-03T11:02:00+00:00",
   "headline": "Thousands missing since Nepal flood disaster declared dead",
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
-  "score": 9.03,
+  "score": 8.96,
   "dek": "",
   "person": "",
   "company": ""
@@ -61,6 +61,17 @@
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
   "score": 10.43,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-03T15:11:51+00:00",
+  "first": "2026-12-03T15:11:51+00:00",
+  "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+  "why": "select: skip topic 'deadly'",
+  "newsrooms": 4,
+  "score": 10.64,
   "dek": "",
   "person": "",
   "company": ""

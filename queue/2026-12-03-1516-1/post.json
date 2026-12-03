@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-03-1516-1",
+ "batch": "2026-12-03-1516",
+ "n": 1,
+ "created": "2026-12-03T15:16:42+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mistral launches 1.5B-parameter Crashtral physics model for crash testing\n\nMistral · AI\n\nCrashtral trained on 40K vehicle crash simulations and aims to reduce compute time and costs. Mistral, a French AI company, announced the model on Thursday.\n\nReported by Semafor; CNA.\nFull article and sources: boardread.news/s/2026-12-03-1516-1\n\nSend this on if you build or test vehicles.\n\n#mistral #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261203/p34#a261203p34"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
+  "https://www.channelnewsasia.com/business/mistral-unveils-new-ai-model-car-crash-simulation-6602671",
+  "https://www.techmeme.com/261203/p34#a261203p34"
+ ],
+ "headlines": [
+  "Mistral launches 1.5B-parameter Crashtral physics model for crash testing"
+ ],
+ "share_for": "if you build or test vehicles",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.242,
+ "figure": "1.5B",
+ "company": "Mistral",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "crash test",
+ "orgs": [
+  "Mistral"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Crashtral trained on 40K vehicle crash simulations and aims to reduce compute time and costs.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mistral, a French AI company, announced the model on Thursday. Crashtral trains on physics simulations instead of text, unlike traditional large language models.",
+ "supported": "b7dbae5fc0cf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Semafor",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-03T14:03:06+00:00"
+  ],
+  [
+   "Semafor",
+   "2026-12-03T14:35:03+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-03T14:50:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 21,
+    "s": "40K",
+    "quote": "… 1.5B-parameter physics AI model trained on 40K vehicle crash simulations to reduce …",
+    "outlet": "Semafor",
+    "url": "https://www.techmeme.com/261203/p34#a261203p34",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/mistral-unveils-new-ai-model-car-crash-simulation-6602671"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T15:16:42+00:00",
+ "story": ""
+}
