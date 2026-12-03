@@ -1,16 +1,16 @@
 {
- "date": "2026-12-02",
- "attempted": "2026-12-02T17:30:22+00:00",
- "subject": "Wed 2 Dec: Kim tells Xi ties with China are his top strategic task",
+ "date": "2026-12-03",
+ "attempted": "2026-12-03T17:30:21+00:00",
+ "subject": "Thu 3 Dec: Norway's ruling party replaces Nobel committee chair; Court acquits ex-PM Muhyiddin of sedition, lawyer says",
  "posts": [
-  "2026-12-02-0645-2",
-  "2026-12-02-1313-3",
-  "2026-12-02-1046-3",
-  "2026-12-02-1340-3",
-  "2026-12-02-1551-2",
-  "2026-12-02-1236-1",
-  "2026-12-02-0825-1",
-  "2026-12-02-1012-3"
+  "2026-12-03-0949-1",
+  "2026-12-03-0725-1",
+  "2026-12-03-1220-1",
+  "2026-12-03-1551-4",
+  "2026-12-03-0838-1",
+  "2026-12-03-1707-1",
+  "2026-12-03-0915-2",
+  "2026-12-03-1516-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -24,16 +24,32 @@
    "confirmed": "2026-12-02T01:24:42+00:00",
    "at": "2026-12-01T13:40:56+00:00",
    "attempted": "2026-12-01T13:40:56+00:00"
+  },
+  {
+   "date": "2026-12-02",
+   "id": "em_14qvaw5r259eet4endcmeeyrn9",
+   "status": "sent",
+   "confirmed": "2026-12-02T17:30:42+00:00",
+   "at": "2026-12-02T17:30:22+00:00",
+   "attempted": "2026-12-02T17:30:22+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
   "2026-12-02": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-03": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_14qvaw5r259eet4endcmeeyrn9",
+ "id": "em_1sxesr8bvt9pzv10x185xj1jak",
  "status": "sent",
- "at": "2026-12-02T17:30:22+00:00",
- "confirmed": "2026-12-02T17:30:42+00:00"
+ "at": "2026-12-03T17:30:21+00:00",
+ "confirmed": "2026-12-03T17:30:42+00:00"
 }
