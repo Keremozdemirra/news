@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-03-0838-1",
+ "batch": "2026-12-03-0838",
+ "n": 1,
+ "created": "2026-12-03T08:38:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iran's parliament speaker calls US naval blockade worse than war\n\nMohammad Bagher Ghalibaf, Iran's parliament speaker, says the blockade is worse than conventional military conflict, and Iran would seek to raise its cost for the US. Iran's government braces for possible street protests around the anniversary of the 2026 uprising, the Guardian reported.\n\nReported by Al Jazeera; The Guardian.\nFull article and sources: boardread.news/s/2026-12-03-0838-1\n\nSend this on if you track Hormuz shipping or Iran risk.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+ ],
+ "headlines": [
+  "Iran's parliament speaker calls US naval blockade worse than war"
+ ],
+ "share_for": "if you track Hormuz shipping or Iran risk",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.048,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "Iranian politician, parliament speaker",
+ "image_query": "Strait of Hormuz",
+ "orgs": [],
+ "venue": "Islamic Consultative Assembly",
+ "logo_names": [],
+ "dek": "Mohammad Bagher Ghalibaf, Iran's parliament speaker, says the blockade is worse than conventional military conflict, and Iran would seek to raise its cost for the US.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Iran's government braces for possible street protests around the anniversary of the 2026 uprising, the Guardian reported. A \"no war, no peace\" stalemate with the US has left Iran's economy under sanctions.",
+ "supported": "3afd9b65f444",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-02T16:12:06+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-03T07:52:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict?traffic_source=rss",
+  "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T08:38:55+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Baharestan-majles.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Baharestan-majles.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-03T08:38:58+00:00"
+ }
+}
