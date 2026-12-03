@@ -633,16 +633,16 @@
    "alarms": []
   },
   "2026-12-03": {
-   "attempted": 89,
-   "rejected": 55,
+   "attempted": 100,
+   "rejected": 63,
    "voice_rejected": 0,
-   "copied_cut": 55,
+   "copied_cut": 61,
    "rejected_by": {
-    "other": 51,
-    "fact_mismatch": 4
+    "other": 58,
+    "fact_mismatch": 5
    },
    "models": {
-    "claude-sonnet-5-5": 89
+    "claude-sonnet-5-5": 100
    }
   }
  },

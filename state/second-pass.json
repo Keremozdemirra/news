@@ -1157,6 +1157,12 @@
    "checked": 6,
    "held": 4,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T05:38:36+00:00",
+   "checked": 7,
+   "held": 4,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3468,6 +3474,65 @@
    "text": "56 regulators write new rules",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+   "headline": "Trump administration proposes first federal definition of ultraprocessed food",
+   "claim": "C",
+   "text": "US proposes first ultraprocessed food definition",
+   "why": "Drops 'federal' and 'research', overstating scope of the proposed definition.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T05:38:36+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+   "headline": "56 insurance regulators work to keep up with private capital",
+   "claim": "C",
+   "text": "56 regulators work to keep up with private capital",
+   "why": "Drops 'insurance', broadening scope to all regulators.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T05:38:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
+   "headline": "China's central bank chief says AI firms have relatively healthy financing",
+   "claim": "C",
+   "text": "China's bank chief says AI financing relatively healthy",
+   "why": "Drops 'central' from 'central bank chief', making the official's role ambiguous.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T05:38:36+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "Critics question UN-approved carbon credits for Myanmar woodstoves",
+   "claim": "H",
+   "text": "Critics question UN-approved carbon credits for Myanmar woodstoves",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T05:38:36+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+   "headline": "56 insurance regulators work to keep up with private capital",
+   "claim": "H",
+   "text": "56 insurance regulators work to keep up with private capital",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T05:38:36+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/razorpay-files-updated-papers-for-ipo-tiger-global-ribbit-mastercard-among-selling-shareholders-11796272504856.html",
+   "headline": "Razorpay files updated IPO papers with ₹2,700 crore fresh issue",
+   "claim": "H",
+   "text": "Razorpay files updated IPO papers with ₹2,700 crore fresh issue",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T05:38:36+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-03/nsw-fair-trading-investigating-splend-rideshare-driver-contracts/107448734",
+   "headline": "NSW Fair Trading opens investigation into rent-to-own car firm Splend",
+   "claim": "H",
+   "text": "NSW Fair Trading opens investigation into rent-to-own car firm Splend",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T05:38:36+00:00"
   }
  ]
 }
