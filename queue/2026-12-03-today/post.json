@@ -3,11 +3,12 @@
  "kind": "story",
  "created": "2026-12-03T16:22:21+00:00",
  "publish_after": "2026-12-03T16:22:21+00:00",
- "status": "queued",
+ "status": "expired",
  "story": "story.jpg",
  "render_version": 4,
  "urls": [],
  "headlines": [
   "Today on BoardRead: EU preliminarily finds Meta failed to curb AI-made scam ads on its platforms; Bennett rules out joining a minority government led by Eisenkot; Sheikh Hasina will not disclose Bangladesh return date, citing sabotage fears; Kim Jong Un tours Tianjin to end his first state visit to China"
- ]
+ ],
+ "error": "too old to go out"
 }
