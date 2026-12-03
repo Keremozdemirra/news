@@ -101,9 +101,15 @@
  "story": "",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A8e-mZMzmLt4rWQBL3w1FQS\"}}",
-   "checked": "2026-12-03T21:51:01+00:00",
-   "checks": 1
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AT6YDuJXZ9p3Exg0Z23p_5E\"}}",
+   "checked": "2026-12-03T22:00:29+00:00",
+   "checks": 2
+  },
+  "telegram": {
+   "id": "115",
+   "url": "https://t.me/boardread/115",
+   "at": "2026-12-03T22:00:31+00:00",
+   "format": "photo"
   }
  }
 }
