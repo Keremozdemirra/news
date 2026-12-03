@@ -112,5 +112,11 @@
   "alarm": "stale-game-topfloor",
   "action": "rebuild the site",
   "result": "serves 2026-12-02, today is 2026-12-03: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-03T04:30:24+00:00",
+  "alarm": "stale-game-topfloor",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-02, today is 2026-12-03: requested through the site fingerprint"
  }
 ]
