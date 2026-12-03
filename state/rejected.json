@@ -1,14 +1,4 @@
 {
- "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing": {
-  "at": "2026-12-02T23:06:49+00:00",
-  "n": 2,
-  "why": "repeats recent headline R59"
- },
- "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards?traffic_source=rss": {
-  "at": "2026-12-02T23:06:49+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571": {
   "at": "2026-12-02T23:41:13+00:00",
   "n": 1,
@@ -250,7 +240,7 @@
   "why": "same event as story 2"
  },
  "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-03T17:07:39+00:00",
+  "at": "2026-12-03T23:41:11+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
  },
@@ -333,5 +323,15 @@
   "at": "2026-12-03T23:06:16+00:00",
   "n": 3,
   "why": "headline: states an allegation as fact; say who alleges it: 'Former NASA contractor pleads guilty to stealing lunar rove"
+ },
+ "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-03T23:39:48+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss": {
+  "at": "2026-12-03T23:39:48+00:00",
+  "n": 1,
+  "why": "repeats recent headline R18"
  }
 }

@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-03-2341-1",
+ "batch": "2026-12-03-2341",
+ "n": 1,
+ "created": "2026-12-03T23:41:21+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "LSU's Tiger Stadium at Sunset-2024.jpg",
+   "credit": "Photo: Maddielbeaver, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Maddielbeaver",
+    "licence": "CC0",
+    "file": "LSU's Tiger Stadium at Sunset-2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:LSU%27s_Tiger_Stadium_at_Sunset-2024.jpg",
+    "title": "LSU's Tiger Stadium at Sunset-2024",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "LSU stays in the SEC after agreement with conference\n\nLSU · Sport\n\nLSU and the SEC agreed Thursday that the Tigers stay in the conference after they ran afoul of rules on former professional athletes. The agreement includes steps that address how serious the issues are.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-03-2341-1\n\nSend this on if you follow LSU or the SEC.\n\n#lsu #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school"
+ ],
+ "links": [
+  "https://www.cbssports.com/college-basketball/news/sec-will-not-expel-lsu-after-rj-luis-saga/",
+  "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school"
+ ],
+ "headlines": [
+  "LSU stays in the SEC after agreement with conference"
+ ],
+ "share_for": "if you follow LSU or the SEC",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "LSU's Tiger Stadium at Sunset-2024.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "LSU's Tiger Stadium at Sunset-2024.jpg",
+ "score": 8.083,
+ "figure": "",
+ "company": "LSU",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Tiger Stadium (LSU)",
+ "orgs": [],
+ "venue": "Tiger Stadium (LSU)",
+ "logo_names": [],
+ "dek": "LSU and the SEC agreed Thursday that the Tigers stay in the conference after they ran afoul of rules on former professional athletes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The SEC and LSU keep the terms of their agreement confidential. The agreement includes steps that address how serious the issues are.",
+ "supported": "2b11a10767ac",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-03T21:33:30+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-03T23:04:54+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
+  "https://www.cbssports.com/college-basketball/news/sec-will-not-expel-lsu-after-rj-luis-saga/"
+ ],
+ "credit": "Photo: Maddielbeaver, CC0, via Wikimedia Commons",
+ "credit_file": "LSU's Tiger Stadium at Sunset-2024.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Maddielbeaver",
+  "licence": "CC0",
+  "file": "LSU's Tiger Stadium at Sunset-2024.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:LSU%27s_Tiger_Stadium_at_Sunset-2024.jpg",
+  "title": "LSU's Tiger Stadium at Sunset-2024",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T23:41:21+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

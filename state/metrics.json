@@ -716,18 +716,18 @@
    "alarms": []
   },
   "2026-12-03": {
-   "attempted": 462,
-   "rejected": 285,
-   "voice_rejected": 7,
-   "copied_cut": 266,
+   "attempted": 473,
+   "rejected": 290,
+   "voice_rejected": 8,
+   "copied_cut": 269,
    "rejected_by": {
-    "other": 245,
-    "fact_mismatch": 32,
+    "other": 248,
+    "fact_mismatch": 33,
     "headline_copy": 4,
-    "voice_tells": 7
+    "voice_tells": 8
    },
    "models": {
-    "claude-sonnet-5-5": 462
+    "claude-sonnet-5-5": 473
    }
   }
  },

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T05:18:40+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T05:52:40+00:00",
-   "checked": 5,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T05:53:22+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,86 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T23:39:12+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T23:40:33+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/characterai-sell-app-and-ongoing-business-247-million-cash-6600481",
-   "headline": "Character.ai plans to sell its app and business for $24.7 million cash",
-   "claim": "C",
-   "text": "Character.ai plans to sell app and business for $24.7M",
-   "why": "Drops 'cash' qualifier from the $24.7 million price.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T23:06:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
-   "headline": "Consumer spending and AI investment help fuel US hiring",
-   "claim": "H",
-   "text": "Consumer spending and AI investment help fuel US hiring",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T23:06:06+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
-   "headline": "Manchester City beat Leeds 2-0 to end winless Premier League run",
-   "claim": "C",
-   "text": "Man City beat Leeds 2-0 to end winless run",
-   "why": "drops 'Premier League' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T23:08:15+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/watch/video/13619361/aston-villa-2-1-everton-premier-league-highlights",
-   "headline": "Brian Madjo's first-touch goal gives Aston Villa comeback win over Everton",
-   "claim": "C",
-   "text": "Madjo's first-touch goal gives Villa win over Everton",
-   "why": "drops 'comeback' qualifier the headline has",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T23:08:15+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/watch/video/13619361/aston-villa-2-1-everton-premier-league-highlights",
-   "headline": "Brian Madjo's first-touch goal gives Aston Villa comeback win over Everton",
-   "claim": "H",
-   "text": "Brian Madjo's first-touch goal gives Aston Villa comeback win over Everton",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T23:08:15+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
-   "headline": "California sues Kalshi, saying it runs an illegal sports gambling platform",
-   "claim": "C",
-   "text": "California sues Kalshi, says it runs illegal gambling",
-   "why": "Drops 'sports' qualifier; broadens illegal sports gambling to gambling.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T23:40:30+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/markets/asx-set-to-rise-wall-street-mixed-as-nvidia-leads-tech-slump-20261203-p61jdd.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Australian shares rise at the open after a mixed Wall Street session",
-   "claim": "H",
-   "text": "Australian shares rise at the open after a mixed Wall Street session",
-   "why": "DEK calls Wall Street session positive; sources say mixed.",
-   "at": "2026-12-02T23:40:30+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-   "headline": "Trump administration says contractor L3Harris caused air traffic outage",
-   "claim": "H",
-   "text": "Trump administration says contractor L3Harris caused air traffic outage",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T23:40:30+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
-   "headline": "Many Senate Democrats appear reluctant to force shutdown",
-   "claim": "C",
-   "text": "Many Democrats appear reluctant to force war shutdown",
-   "why": "drops 'Senate' qualifier, broadening to all Democrats",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T00:14:34+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
    "headline": "Many Senate Democrats appear reluctant to force shutdown",
@@ -3733,6 +3656,85 @@
    "text": "Mississippi Republicans approve new state Supreme Court districts",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T23:05:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
+   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
+   "claim": "W",
+   "text": "Rival AI coding startups face a competitor with more than $3 billion in fresh funding.",
+   "why": "Source doesn't say rivals face competition; inference, not stated.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616",
+   "headline": "Florida court asks for a probe of prison AI use in an inmate's filings",
+   "claim": "C",
+   "text": "Florida court asks for probe of prison AI use",
+   "why": "Drops 'over inmate's filings' qualifier; scope becomes all prison AI use.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves changes to let Prime Minister Abiy Ahmed become president",
+   "claim": "C",
+   "text": "Ethiopia approves Abiy Ahmed becoming president",
+   "why": "Source says approved changes that pave way; C says approved his presidency.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
+   "headline": "Anthropic's IPO adds $1 billion in income tax revenue for California",
+   "claim": "C",
+   "text": "Anthropic IPO adds $1 billion to California taxes",
+   "why": "Drops 'income tax' qualifier; source says income tax boost.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+   "headline": "Japanese companies sell a record $130 billion of foreign-currency bonds",
+   "claim": "C",
+   "text": "Japan firms sell record $130 billion of foreign bonds",
+   "why": "'Foreign bonds' differs from source's 'foreign-currency bonds'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
+   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
+   "claim": "H",
+   "text": "The AI coding company's round was led by Avenir, Founders Fund, General Catalyst, Khosla Ventures and Lightspeed, and the valuation counts the new money.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "headline": "Tesla and SpaceX are not close to a merger deal, Tesla's board chair says",
+   "claim": "H",
+   "text": "Tesla and SpaceX are not close to a merger deal, Tesla's board chair says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves changes to let Prime Minister Abiy Ahmed become president",
+   "claim": "H",
+   "text": "Ethiopia approves changes to let Prime Minister Abiy Ahmed become president",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T23:39:12+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+   "headline": "Spurs draw 1-1 with Fulham on a deflected Bergvall strike",
+   "claim": "H",
+   "text": "Lucas Bergvall's goal took a deflection to save a point for Spurs, whose manager De Zerbi rested James Maddison and changed shape at halftime.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T23:40:33+00:00"
   }
  ]
 }

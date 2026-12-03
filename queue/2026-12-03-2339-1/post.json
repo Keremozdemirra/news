@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-03-2339-1",
+ "batch": "2026-12-03-2339",
+ "n": 1,
+ "created": "2026-12-03T23:39:48+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Florida court asks for a probe of prison AI use in an inmate's filings\n\nThe court seeks the investigation over how AI was used with an inmate's filings at a prison.\n\nReported by CNA.\nFull article and sources: boardread.news/s/2026-12-03-2339-1\n\nSend this to a colleague who follows policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkhySEVkM3JDdjQtOHp6Z1k3bTJQUUhPYkh4cnhfM2hQUGgtT1dVaXd1dmR3VVhSNUY3Zk4yU0RaRkJId0hZc1BjZ3p1Q0RQQ0lGM1RzLVg3V3cxUFBrV01HbC1sanN2Z0NsdDZ6X1NxeHo0WV83V3RCRUdRTC1hQXROSjd4S0Q0c3BWOHY1ZVpVX0pKbFFLNEhB?oc=5",
+  "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616"
+ ],
+ "headlines": [
+  "Florida court asks for a probe of prison AI use in an inmate's filings"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.618,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "prison",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The court seeks the investigation over how AI was used with an inmate's filings at a prison.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "878bda85d8d6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Yahoo",
+   "2026-12-03T23:16:18+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T23:17:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
