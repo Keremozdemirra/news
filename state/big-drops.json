@@ -33,12 +33,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-  "at": "2026-12-03T13:21:47+00:00",
+  "at": "2026-12-03T14:01:42+00:00",
   "first": "2026-12-03T11:02:00+00:00",
   "headline": "Thousands missing since Nepal flood disaster declared dead",
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
-  "score": 9.2,
+  "score": 9.11,
   "dek": "",
   "person": "",
   "company": ""
@@ -52,6 +52,17 @@
   "score": 11.09,
   "dek": "The former Army major, convicted of killing 13 at Fort Hood in 2009, filed with ACLU lawyers after an appeals court cleared a Saturday firing squad.",
   "person": "Nidal Hasan",
+  "company": ""
+ },
+ "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss": {
+  "at": "2026-12-03T14:01:42+00:00",
+  "first": "2026-12-03T14:01:42+00:00",
+  "headline": "Four killed in Russian attack on Kyiv shopping centre",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 10.52,
+  "dek": "",
+  "person": "",
   "company": ""
  }
 }

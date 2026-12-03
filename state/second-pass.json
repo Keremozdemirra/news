@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T20:16:15+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T20:54:11+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,71 +1193,15 @@
    "checked": 11,
    "held": 10,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T14:05:26+00:00",
+   "checked": 10,
+   "held": 4,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/a-man-of-extraordinary-wisdom-tim-cook-bill-gates-satya-nadella-pay-tribute-to-warren-buffett-11796181676056.html",
-   "headline": "Tim Cook and Bill Gates lead tributes after Warren Buffett dies at 96",
-   "claim": "S2",
-   "text": "Many of the CEOs paying tribute studied him.",
-   "why": "source says CEOs who studied him paid tribute; 'many' is added",
-   "at": "2026-12-02T07:15:23+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit",
-   "headline": "Xi Jinping pledges more inter-party exchanges with North Korea",
-   "claim": "C",
-   "text": "Xi pledges more party exchanges with North Korea",
-   "why": "drops 'inter-'; copy reads as party exchanges, not inter-party",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T07:15:23+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-   "headline": "NICE recommends AI heart attack test for NHS patients in England",
-   "claim": "C",
-   "text": "NICE recommends AI heart attack test for NHS patients",
-   "why": "drops 'in England'; NHS covers more than England",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T07:15:23+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/thales-alenia-space-cisco-announce-orbit-ai-partnership-6598641",
-   "headline": "Thales Alenia Space and Cisco announce AI partnership for orbit",
-   "claim": "C",
-   "text": "Thales Alenia Space, Cisco announce AI partnership",
-   "why": "drops 'for orbit'; partnership is no longer limited to orbit",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T07:15:23+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/cambodia-vows-help-for-citizens-forced-to-fight-in-ukraine",
-   "headline": "Cambodia says it will help citizens forced to fight in Ukraine",
-   "claim": "C",
-   "text": "Cambodia says it will help citizens forced to fight",
-   "why": "Drops 'in Ukraine', so the war location is unspecified.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T07:50:19+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video",
-   "headline": "Wealthy Asian families set up in the UAE despite Middle East tensions",
-   "claim": "C",
-   "text": "Wealthy Asian families set up in UAE despite tensions",
-   "why": "Drops 'Middle East', leaving tensions unspecified.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T07:50:19+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/",
-   "headline": "Japan lets police remotely access devices of criminal groups under a new law",
-   "claim": "C",
-   "text": "Japan law lets police remotely access crime ring phones",
-   "why": "Says 'phones' where headline says 'devices'; narrows scope.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T07:50:19+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
    "headline": "Iraq and Kurdistan governments agree on three of four disputed issues",
@@ -3747,6 +3685,65 @@
    "text": "Nigerian phone traders ask regulator to halt DMS implementation",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
+   "headline": "Supreme Court hears Connecticut and Illinois county rifle ban cases",
+   "claim": "C",
+   "text": "Supreme Court hears Connecticut and Illinois rifle bans",
+   "why": "drops 'county', implying a statewide Illinois ban",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+   "headline": "French bonds rally as David Lisnard gains in presidential polls",
+   "claim": "C",
+   "text": "French bonds rally as David Lisnard gains in polls",
+   "why": "drops 'presidential', so polls are unspecified",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/bhp-and-lundin-approve-us87-billion-copper-mine-in-argentina.phtml",
+   "headline": "BHP and Lundin approve $8.7 billion Argentina copper mine",
+   "claim": "H",
+   "text": "BHP and Lundin approve $8.7 billion Argentina copper mine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T14:05:26+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+   "headline": "Flo expands into telehealth, buys Elektra Health",
+   "claim": "H",
+   "text": "Flo expands into telehealth, buys Elektra Health",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/eu-parliament-centrists-coalition-rift-epp-commission-draft-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Draft EU Parliament pact would have commissioners consult lawmakers",
+   "claim": "H",
+   "text": "Centrists want commissioners to seek input from center-right, socialist and centrist MEPs before publishing sensitive proposals, to avert coalition rifts.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T14:05:26+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+   "headline": "TD raises targets after net income rises 28% in fourth quarter",
+   "claim": "H",
+   "text": "TD raises targets after net income rises 28% in fourth quarter",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T14:05:26+00:00"
+  },
+  {
+   "url": "https://businessday.ng/agriculture/article/nigeria-eyes-tripling-hibiscus-export-earnings-to-250m-via-mexican-market/",
+   "headline": "Nigeria targets $250 million in hibiscus export earnings via Mexico",
+   "claim": "H",
+   "text": "Nigeria targets $250 million in hibiscus export earnings via Mexico",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T14:05:26+00:00"
   }
  ]
 }

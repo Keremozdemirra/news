@@ -1,21 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T13:22:10+00:00",
-   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
-   "facts": 2
-  },
-  {
-   "at": "2026-12-01T13:57:13+00:00",
-   "url": "https://www.euronews.com/2026/12/01/outgoing-ecb-president-christine-lagarde-set-to-chair-the-world-economic-forum-reports-say",
-   "facts": 2
-  },
-  {
-   "at": "2026-12-01T13:57:13+00:00",
-   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
-   "facts": 2
-  },
-  {
    "at": "2026-12-01T14:32:47+00:00",
    "url": "https://www.channelnewsasia.com/asia/india-expand-parliament-lower-house-approve-bill-modi-6596401",
    "facts": 0
@@ -388,23 +373,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Cohesion policy plans \u20ac24 billion for sustainable urban development in the 2021-2027 period, and the European Urban Initiative has a \u20ac395 million budget for that period.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
-     "evidence": "In the current programming period (2021-2027), \u20ac24 billion is planned for sustainable urban development. A further \u20ac3.3 billion was redirected to affordable and sustainable housing in the 2025 cohesion policy mid-term review , while the European Urban Initiative, with a budget of \u20ac395 million in 2021-2027, is supporting cities with knowledge and capacity building, as well as innovative actions to solve common challenges.",
-     "kind": "release"
-    },
-    {
-     "text": "Cities and their urban areas hold about 75% of the EU population, according to the Commission.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
-     "evidence": "They are home to around 75% of the EU population and are engines of innovation, growth and opportunity.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-02T14:06:51+00:00",
