@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T01:35:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T02:08:49+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T02:09:36+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,45 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T19:29:28+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T19:30:27+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
-   "headline": "Ford recalls nearly 800,000 SUVs",
-   "claim": "S1",
-   "text": "The recall applies to 2021-2024 model year Bronco Sport SUVs and 2020-2022 Escape SUVs with 1.5L engines in the United States.",
-   "why": "Source says 'some' Bronco Sport models; copy drops 'some'.",
-   "verdict": "line dropped",
-   "at": "2026-12-02T18:25:50+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
-   "headline": "UK Parliament bans smart glasses and other recording wearables from Dec. 7",
-   "claim": "H",
-   "text": "The ban, prompted by worries about covert filming, covers camera-equipped pin badges and some headphones, with exemptions possible for medical or disability needs.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T18:25:50+00:00"
-  },
-  {
-   "url": "https://www.politico.com/news/2026/12/02/jack-smith-trump-investigations-memoir-01188693",
-   "headline": "Ex-special counsel Jack Smith plans book on his Trump investigations",
-   "claim": "H",
-   "text": "Smith, who twice obtained indictments against Trump, will examine the Justice Department's later push to punish those who pursued the president.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T18:25:50+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
-   "headline": "Grimsby remove boy, 10, from stadium",
-   "claim": "C",
-   "text": "Grimsby remove boy, 10, after racial abuse report",
-   "why": "Adds racial-abuse cause absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T18:30:08+00:00"
-  },
   {
    "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
    "headline": "Ford says it will end car production in Germany by June 2028",
@@ -3741,6 +3705,39 @@
    "text": "Lamine Yamal out until January with hamstring injury",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T19:26:00+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
+   "headline": "Cable One prepares for possible Chapter 11 filing, Bloomberg says",
+   "claim": "H",
+   "text": "Cable One prepares for possible Chapter 11 filing, Bloomberg says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T19:29:28+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/c120a3d0-6169-48c9-bdf6-5ac195c2a5b5?syn-25a6b1a6=1",
+   "headline": "Mexico arrests a mayor in an extortion probe",
+   "claim": "H",
+   "text": "Mexico arrests a mayor in an extortion probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T19:29:28+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
+   "headline": "Giants' Kayvon Thibodeaux says 49ers' Kyle Juszczyk broke a code",
+   "claim": "H",
+   "text": "Thibodeaux says Juszczyk's public complaint about end-of-game trash talk in the Seahawks-49ers game made him a target for opponents.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T19:30:27+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+   "headline": "Lamine Yamal out until January with hamstring injury",
+   "claim": "H",
+   "text": "Lamine Yamal out until January with hamstring injury",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T19:30:27+00:00"
   }
  ]
 }
