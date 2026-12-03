@@ -118,6 +118,13 @@
    "url": "https://t.me/boardread/103",
    "at": "2026-12-03T07:00:25+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3qt7hbrnz2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3qt7hbrnz2i",
+   "at": "2026-12-03T08:10:28+00:00",
+   "format": "image",
+   "alt": "Apple stores are short of iPhone Duo replacement screens, sources say"
   }
  }
 }
