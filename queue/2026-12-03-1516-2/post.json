@@ -142,6 +142,13 @@
    "url": "https://t.me/boardread/110",
    "at": "2026-12-03T17:10:35+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3s3gyd2wa2b",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3s3gyd2wa2b",
+   "at": "2026-12-03T20:10:30+00:00",
+   "format": "image",
+   "alt": "Trump-linked crypto venture files 40-for-1 share consolidation plan"
   }
  }
 }
