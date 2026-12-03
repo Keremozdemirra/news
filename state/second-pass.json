@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T04:45:09+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T05:17:47+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T05:18:40+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T23:05:22+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T23:06:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-   "headline": "NSA urges faster move to post-quantum cryptography",
-   "claim": "H",
-   "text": "NSA urges faster move to post-quantum cryptography",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T22:29:22+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-mixed-nvidia-weighs-on-nasdaq",
-   "headline": "Dow closes up 0.63% at 51,257.32 as Nvidia drops",
-   "claim": "H",
-   "text": "Dow closes up 0.63% at 51,257.32 as Nvidia drops",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T22:29:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
-   "headline": "Bloomberg says US jobs report will show solid hiring despite discontent",
-   "claim": "H",
-   "text": "Bloomberg says US jobs report will show solid hiring despite discontent",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T22:29:22+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-   "headline": "Apple stores are short of iPhone Duo replacement screens, sources say",
-   "claim": "C",
-   "text": "Apple stores short of iPhone Duo screens, sources say",
-   "why": "Drops 'replacement' qualifier, broadening the shortage claim.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T23:06:06+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-   "headline": "Apple stores are short of iPhone Duo replacement screens, sources say",
-   "claim": "S1",
-   "text": "Apple's iPhone Duo launch has not always gone smoothly, and the parts shortage is the latest hiccup.",
-   "why": "Source hedges shortage as 'reported'; copy states it flatly.",
-   "verdict": "line dropped",
-   "at": "2026-12-02T23:06:06+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-   "headline": "NSA urges faster shift to post-quantum encryption for national security systems",
-   "claim": "C",
-   "text": "NSA urges faster post-quantum encryption shift",
-   "why": "Drops 'for national security systems' scope qualifier.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T23:06:06+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/characterai-sell-app-and-ongoing-business-247-million-cash-6600481",
    "headline": "Character.ai plans to sell its app and business for $24.7 million cash",
@@ -3733,6 +3682,57 @@
    "text": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T22:26:15+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "headline": "Carney drops Canada's 2030 climate target",
+   "claim": "W",
+   "text": "Canada's energy and infrastructure developers move a step closer to faster project approvals.",
+   "why": "Sources never mention developers; faster approvals not yet law.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T23:05:22+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
+   "headline": "Mercedes-Benz, UAW back revised US bill to ban Chinese vehicles",
+   "claim": "C",
+   "text": "Mercedes-Benz, UAW back bill banning Chinese vehicles",
+   "why": "Drops 'revised', a qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T23:05:22+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "headline": "Tesla board chair Robin Denholm says no SpaceX merger deal is close",
+   "claim": "H",
+   "text": "Tesla board chair Robin Denholm says no SpaceX merger deal is close",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T23:05:22+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
+   "claim": "H",
+   "text": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T23:05:22+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "headline": "Carney drops Canada's 2030 climate target",
+   "claim": "H",
+   "text": "Carney said earlier goals no longer fit Canada's challenges, as his Bill C-39 to speed major project approvals cleared the House of Commons.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T23:05:22+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+   "headline": "Mississippi Republicans approve new state Supreme Court districts",
+   "claim": "H",
+   "text": "Mississippi Republicans approve new state Supreme Court districts",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T23:05:22+00:00"
   }
  ]
 }

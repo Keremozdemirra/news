@@ -1,14 +1,4 @@
 {
- "https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency/": {
-  "at": "2026-12-02T22:29:48+00:00",
-  "n": 2,
-  "why": "repeats recent headline R24"
- },
- "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-miami-alabama-nba-college-basketball-wednesday/": {
-  "at": "2026-12-02T22:30:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing": {
   "at": "2026-12-02T23:06:49+00:00",
   "n": 2,
@@ -333,5 +323,15 @@
   "at": "2026-12-03T22:27:19+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-03/huang-addresses-affairs-ai-chips-in-senate-hearing-video": {
+  "at": "2026-12-03T23:06:16+00:00",
+  "n": 7,
+  "why": "repeats recent headline R15"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3376786/ex-nasa-contractor-admits-he-stole-lunar-rover-wheel-put-it-facebook-marketplace": {
+  "at": "2026-12-03T23:06:16+00:00",
+  "n": 3,
+  "why": "headline: states an allegation as fact; say who alleges it: 'Former NASA contractor pleads guilty to stealing lunar rove"
  }
 }

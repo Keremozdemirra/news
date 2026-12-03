@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-03-2306-1",
+ "batch": "2026-12-03-2306",
+ "n": 1,
+ "created": "2026-12-03T23:06:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Twitch names Stephen Gillett CEO, effective Jan. 4\n\nTwitch, Stephen Gillett · Business\n\nStephen Gillett, most recently chairman and CEO of Verily, takes over from Dan Clancy, who is stepping down as Twitch head. At Verily and Google, Gillett oversaw health-tech and cyber-security initiatives.\n\nReported by Bloomberg; CNA; Variety.\nFull article and sources: boardread.news/s/2026-12-03-2306-1\n\nSend this on if you stream on Twitch or follow Amazon.\n\n#twitch #gillett #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261203/p61#a261203p61"
+ ],
+ "links": [
+  "https://variety.com/2026/digital/news/twitch-new-ceo-stephen-gillett-1236964896/",
+  "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+  "https://www.channelnewsasia.com/business/twitch-names-discord-chairman-stephen-gillett-ceo-6603456",
+  "https://www.techmeme.com/261203/p61#a261203p61"
+ ],
+ "headlines": [
+  "Twitch names Stephen Gillett CEO, effective Jan. 4"
+ ],
+ "share_for": "if you stream on Twitch or follow Amazon",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.774,
+ "figure": "",
+ "company": "Twitch",
+ "ticker": null,
+ "person": "Stephen Gillett",
+ "person_role": "American executive, Verily chairman and CEO",
+ "image_query": "streaming studio",
+ "orgs": [
+  "Twitch",
+  "Verily",
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Twitch"
+ ],
+ "dek": "Stephen Gillett, most recently chairman and CEO of Verily, takes over from Dan Clancy, who is stepping down as Twitch head.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Amazon.com Inc.'s Twitch says Stephen Gillett starts early next year, with the appointment effective Jan. 4. Gillett is a veteran of the tech industry and has an interest in video games. At Verily and Google, Gillett oversaw health-tech and cyber-security initiatives.",
+ "supported": "a75f4b7b7f3c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNA",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T20:37:37+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T21:23:53+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-03T21:37:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://variety.com/2026/digital/news/twitch-new-ceo-stephen-gillett-1236964896/",
+  "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+  "https://www.channelnewsasia.com/business/twitch-names-discord-chairman-stephen-gillett-ceo-6603456"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Twitch",
+   "file": "Twitch logo 2019.svg",
+   "licence": "Public domain",
+   "creator": "Twitch Interactive",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Twitch_logo_2019.svg",
+   "retrieved": "2026-12-03"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-03T23:06:24+00:00",
+ "story": ""
+}

@@ -1,24 +1,4 @@
 {
- "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1": {
-  "at": "2026-12-02T22:29:48+00:00",
-  "n": 2
- },
- "https://www.channelnewsasia.com/business/snowflake-lifts-annual-product-revenue-forecast-deepens-microsoft-azure-partnership-6600356": {
-  "at": "2026-12-02T22:29:48+00:00",
-  "n": 1
- },
- "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
-  "at": "2026-12-02T22:30:27+00:00",
-  "n": 1
- },
- "https://www.channelnewsasia.com/business/characterai-sell-app-and-ongoing-business-247-million-cash-6600481": {
-  "at": "2026-12-02T23:06:49+00:00",
-  "n": 1
- },
- "https://www.channelnewsasia.com/business/snowflake-lifts-annual-product-revenue-forecast-deepens-microsoft-partnership-6600356": {
-  "at": "2026-12-02T23:06:49+00:00",
-  "n": 1
- },
  "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/": {
   "at": "2026-12-02T23:41:13+00:00",
   "n": 2
@@ -305,6 +285,14 @@
  },
  "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-03T22:28:24+00:00",
+  "n": 2
+ },
+ "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516": {
+  "at": "2026-12-03T23:06:16+00:00",
+  "n": 1
+ },
+ "https://www.espn.com/soccer/report/_/gameId/401878749": {
+  "at": "2026-12-03T23:07:01+00:00",
   "n": 2
  }
 }

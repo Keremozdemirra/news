@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-03-2306-2",
+ "batch": "2026-12-03-2306",
+ "n": 2,
+ "created": "2026-12-03T23:06:27+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Thailand's Finance Ministry seeks cabinet approval for Tisa savings account\n\nThe Thailand Individual Savings Account is a long-term savings and investment scheme with tax deductions, aimed at a Jan. 1, 2027 launch. Thailand's Finance Ministry is preparing to submit the proposal to the cabinet this month.\n\nReported by Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-03-2306-2\n\nSend this on if you save or invest in Thailand.\n\n#financeministry #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3366130/finance-ministry-seeks-cabinet-approval-for-tisa-this-month"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3366130/finance-ministry-seeks-cabinet-approval-for-tisa-this-month"
+ ],
+ "headlines": [
+  "Thailand's Finance Ministry seeks cabinet approval for Tisa savings account"
+ ],
+ "cover": "Thai Finance Ministry seeks cabinet approval for Tisa",
+ "share_for": "if you save or invest in Thailand",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.421,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bangkok skyline",
+ "orgs": [
+  "Finance Ministry"
+ ],
+ "venue": "Ministry of Finance (Thailand)",
+ "logo_names": [],
+ "dek": "The Thailand Individual Savings Account is a long-term savings and investment scheme with tax deductions, aimed at a Jan. 1, 2027 launch.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Thailand's Finance Ministry is preparing to submit the proposal to the cabinet this month.",
+ "supported": "39bb7348bc16",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-03T22:33:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3366130/finance-ministry-seeks-cabinet-approval-for-tisa-this-month"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T23:06:27+00:00",
+ "story": ""
+}

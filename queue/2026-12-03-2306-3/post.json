@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-03-2306-3",
+ "batch": "2026-12-03-2306",
+ "n": 3,
+ "created": "2026-12-03T23:06:30+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026.jpg",
+   "credit": "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jasonhargrove",
+    "licence": "CC BY 4.0",
+    "file": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mark_Carney_portrait_in_Calgary_after_Canada%E2%80%93Alberta_energy_agreement%2C_May_15_2026.jpg",
+    "title": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Carney drops Canada's 2030 climate target\n\nMark Carney · Politics\n\nCarney said earlier goals no longer fit Canada's challenges, as his Bill C-39 to speed major project approvals cleared the House of Commons. Bill C-39 fast-tracks energy and infrastructure projects.\n\nReported by BBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-03-2306-3\n\nSend this to a colleague who follows policy.\n\n#markcarney #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-03/carney-s-bill-to-fast-track-major-projects-passes-house-despite-climate-backlash"
+ ],
+ "headlines": [
+  "Carney drops Canada's 2030 climate target"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026.jpg",
+ "score": 8.006,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Mark Carney",
+ "person_role": "Canadian prime minister, Liberal Party leader",
+ "image_query": "Parliament Hill Ottawa",
+ "orgs": [
+  "House of Commons"
+ ],
+ "venue": "House of Commons of Canada",
+ "logo_names": [],
+ "dek": "Carney said earlier goals no longer fit Canada's challenges, as his Bill C-39 to speed major project approvals cleared the House of Commons.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bill C-39 fast-tracks energy and infrastructure projects. Opposition parties did not support the bill in the House of Commons vote. The vote clears a major hurdle toward the bill becoming law.",
+ "supported": "068e11af2875",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T20:42:32+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-03T22:01:10+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-03/carney-s-bill-to-fast-track-major-projects-passes-house-despite-climate-backlash"
+ ],
+ "credit": "Photo: Jasonhargrove, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jasonhargrove",
+  "licence": "CC BY 4.0",
+  "file": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Mark_Carney_portrait_in_Calgary_after_Canada%E2%80%93Alberta_energy_agreement%2C_May_15_2026.jpg",
+  "title": "Mark Carney portrait in Calgary after Canada–Alberta energy agreement, May 15 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T23:06:30+00:00",
+ "story": ""
+}
