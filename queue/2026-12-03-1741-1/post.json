@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-03-1741-1",
+ "batch": "2026-12-03-1741",
+ "n": 1,
+ "created": "2026-12-03T17:41:24+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "WEF says employers expect 217 million new jobs by 2032\n\nThe WEF expects 128 million jobs to be displaced over the same period, with AI a leading driver of the change. The Japan Times reported that AI is the biggest driver of employment changes and that many workers may struggle.\n\nReported by DW; The Japan Times.\nFull article and sources: boardread.news/s/2026-12-03-1741-1\n\nSend this on if you hire, manage or train workers affected by AI.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf"
+ ],
+ "links": [
+  "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+  "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/"
+ ],
+ "headlines": [
+  "WEF says employers expect 217 million new jobs by 2032"
+ ],
+ "share_for": "if you hire, manage or train workers affected by AI",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.114,
+ "figure": "217M",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "office building",
+ "orgs": [
+  "World Economic Forum"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The WEF expects 128 million jobs to be displaced over the same period, with AI a leading driver of the change.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Japan Times reported that AI is the biggest driver of employment changes and that many workers may struggle.",
+ "supported": "6e5a0d40ac6d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "DW",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The Japan Times",
+   "2026-12-03T06:59:00+00:00"
+  ],
+  [
+   "DW",
+   "2026-12-03T17:16:00+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "217 million",
+    "quote": "… World Economic Forum says employers expect 217 million jobs to be created …",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 16,
+    "s": "128 million",
+    "quote": "… million jobs to be created and 128 million displaced by 2032, with …",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+  "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T17:41:24+00:00",
+ "story": ""
+}

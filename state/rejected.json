@@ -180,9 +180,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/": {
-  "at": "2026-12-03T10:23:39+00:00",
-  "n": 4,
-  "why": "repeats recent headline R28"
+  "at": "2026-12-03T17:41:18+00:00",
+  "n": 2,
+  "why": "repeats recent headline R46"
  },
  "https://www.scmp.com/news/hong-kong/health-environment/article/3376703/west-kowloon-arts-hub-chiefs-demand-probe-after-concertgoers-complain-about-green-powder": {
   "at": "2026-12-03T08:04:58+00:00",
@@ -323,5 +323,10 @@
   "at": "2026-12-03T17:07:39+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/world/video-nvidia-ceo-jensen-huang-apologizes-during-public-hearing/": {
+  "at": "2026-12-03T17:41:18+00:00",
+  "n": 2,
+  "why": "repeats recent headline R3"
  }
 }

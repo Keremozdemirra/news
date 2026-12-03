@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T23:15:33+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-11-30T23:49:40+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T23:50:45+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,94 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T17:40:33+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T17:41:52+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main",
-   "headline": "Bank of Montreal raises dividend as quarterly profit rises 10%",
-   "claim": "C",
-   "text": "Bank of Montreal raises dividend as profit rises 10%",
-   "why": "drops 'quarterly' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T13:11:26+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "headline": "Jio and Accenture start $480M venture aimed at US enterprise AI",
-   "claim": "W",
-   "text": "US enterprise AI vendors gain a rival with access to Accenture's global customers.",
-   "why": "rival consequence is inferred, not stated in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-02T13:11:26+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "headline": "US private employers add 76,000 jobs in November, ADP report shows",
-   "claim": "C",
-   "text": "US private employers add 76,000 jobs in November",
-   "why": "Drops the headline's 'ADP report shows' attribution",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T14:10:09+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-   "headline": "DWP restores online Universal Credit platform after cyber attack",
-   "claim": "C",
-   "text": "DWP restores Universal Credit after cyber attack",
-   "why": "Drops 'online platform'; implies the benefit itself restored.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T14:45:45+00:00"
-  },
-  {
-   "url": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f",
-   "headline": "Dangote refinery would consider international listing, CEO says",
-   "claim": "C",
-   "text": "Dangote would consider international listing, CEO says",
-   "why": "Drops 'refinery'; reads as Aliko Dangote personally considering listing",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f",
-   "headline": "Dangote refinery would consider international listing, CEO says",
-   "claim": "H",
-   "text": "Dangote refinery would consider international listing, CEO says",
-   "why": "Neither dek nor report states the 'would consider listing' claim",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years",
-   "headline": "Brazil's GDP falls 0.4% in the third quarter, first contraction since 2021",
-   "claim": "H",
-   "text": "Brazil's GDP falls 0.4% in the third quarter, first contraction since 2021",
-   "why": "Neither dek nor report states the 0.4% contraction",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
-   "headline": "Rockstar co-founder Dan Houser signs deal for satirical open-world game",
-   "claim": "H",
-   "text": "Rockstar co-founder Dan Houser signs deal for satirical open-world game",
-   "why": "Neither dek nor report says Houser signed the deal",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/europes-ban-on-nudifier-apps-tests-limits-of-policing-ai-powered-internet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "EU ban on nudifier apps tests how AI rules are policed",
-   "claim": "H",
-   "text": "EU ban on nudifier apps tests how AI rules are policed",
-   "why": "Dek and report are empty; neither states the claim",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
-   "headline": "BlackRock plans three hybrid ETFs to widen access to private markets",
-   "claim": "H",
-   "text": "BlackRock plans three hybrid ETFs to widen access to private markets",
-   "why": "Dek and report are empty; neither states the claim",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
   {
    "url": "https://businessday.ng/business-economy/article/nigeria-eyes-january-eurobond-sale-at-8-borrowing-cost/",
    "headline": "Nigeria plans to sell Eurobonds within two months, finance minister says",
@@ -3745,6 +3660,92 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T17:06:03+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "headline": "HHS and USDA propose first federal definition of ultraprocessed food",
+   "claim": "C",
+   "text": "HHS, USDA propose first ultraprocessed food definition",
+   "why": "drops 'federal' from the headline's qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
+   "headline": "US Supreme Court hears arguments on AR-15 bans in Connecticut, Illinois county",
+   "claim": "C",
+   "text": "US Supreme Court hears arguments on AR-15 bans",
+   "why": "drops the Connecticut and Illinois scope the headline states",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+   "headline": "WEF says employers expect 217 million new jobs by 2032",
+   "claim": "W",
+   "text": "Workers in displaced roles face rising demand for new skills.",
+   "why": "Sources say skill demand rises generally, not for displaced workers.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "headline": "HHS and USDA propose first federal definition of ultraprocessed food",
+   "claim": "H",
+   "text": "HHS and USDA propose first federal definition of ultraprocessed food",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/1872be17-9d64-4937-bb82-a73832eebf01?syn-25a6b1a6=1",
+   "headline": "Ofsted says criminal gangs are trying to run children's homes",
+   "claim": "H",
+   "text": "Ofsted found hundreds of children still living in illegal, unregistered homes lacking safeguards and independent oversight.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
+   "headline": "NASA's Europa Clipper flies past Earth for a course change",
+   "claim": "H",
+   "text": "The gravity assist, passing Earth Thursday afternoon, saves fuel and tests instruments on the way to Jupiter's icy moon.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+   "headline": "WEF says employers expect 217 million new jobs by 2032",
+   "claim": "H",
+   "text": "The WEF expects 128 million jobs to be displaced over the same period, with AI a leading driver of the change.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261203/p44#a261203p44",
+   "headline": "DeepSeek says it may withhold top AI models over safety concerns",
+   "claim": "H",
+   "text": "DeepSeek says it may withhold top AI models over safety concerns",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016",
+   "headline": "Anthropic shares hit a record high",
+   "claim": "H",
+   "text": "Anthropic shares hit a record high",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T17:40:33+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
+   "headline": "Kings fire head coach Doug Christie after 2-19 start",
+   "claim": "H",
+   "text": "Kings fire head coach Doug Christie after 2-19 start",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T17:41:52+00:00"
   }
  ]
 }
