@@ -265,7 +265,17 @@
   "why": "not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html": {
-  "at": "2026-12-03T14:09:18+00:00",
+  "at": "2026-12-03T14:40:14+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.straitstimes.com/business/from-batam-to-china-and-vietnam-how-sembcorp-took-singapores-industrial-park-playbook-abroad": {
+  "at": "2026-12-03T14:40:14+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.techmeme.com/261203/p32#a261203p32": {
+  "at": "2026-12-03T14:40:14+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }

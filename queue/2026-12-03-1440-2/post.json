@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-03-1440-2",
+ "batch": "2026-12-03-1440",
+ "n": 2,
+ "created": "2026-12-03T14:40:28+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "La Scala Opera House - panoramio.jpg",
+   "credit": "Photo: CyberCop, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "CyberCop",
+    "licence": "CC BY 3.0",
+    "file": "La Scala Opera House - panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:La_Scala_Opera_House_-_panoramio.jpg",
+    "title": "La Scala Opera House - panoramio",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "La Scala drops blackface in Otello for the first time\n\nLa Scala · Business\n\nLa Scala first staged Otello in 1887 and had not dropped blackface in the title role until this new production. Debate in Italy has reignited over the new production, The Guardian reports.\n\nReported by Africanews; The Guardian.\nFull article and sources: boardread.news/s/2026-12-03-1440-2\n\nSend this to a colleague who follows this sector.\n\n#lascala #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/03/milans-la-scala-production-of-otello-drops-blackface/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/03/milans-la-scala-production-of-otello-drops-blackface/",
+  "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera"
+ ],
+ "headlines": [
+  "La Scala drops blackface in Otello for the first time"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "La Scala Opera House - panoramio.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "La Scala Opera House - panoramio.jpg",
+ "score": 8.046,
+ "figure": "",
+ "company": "La Scala",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "La Scala",
+ "orgs": [
+  "La Scala"
+ ],
+ "venue": "La Scala",
+ "logo_names": [],
+ "dek": "La Scala first staged Otello in 1887 and had not dropped blackface in the title role until this new production.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Debate in Italy has reignited over the new production, The Guardian reports.",
+ "supported": "94093b6d9306",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-02T07:00:25+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-03T13:50:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 32,
+    "s": "1887",
+    "quote": "… role of the opera since it debuted at the theatre in 1887.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/03/milans-la-scala-production-of-otello-drops-blackface/",
+  "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera"
+ ],
+ "credit": "Photo: CyberCop, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "La Scala Opera House - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "CyberCop",
+  "licence": "CC BY 3.0",
+  "file": "La Scala Opera House - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:La_Scala_Opera_House_-_panoramio.jpg",
+  "title": "La Scala Opera House - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T14:40:28+00:00",
+ "story": ""
+}
