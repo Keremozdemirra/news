@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-03-0052-1",
+ "batch": "2026-12-03-0052",
+ "n": 1,
+ "created": "2026-12-03T00:52:19+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Dango Ouattara's 88th-minute equaliser gives Brentford a point against Arsenal\n\nBrentford, Dango Ouattara · Sport\n\nIt was Arsenal's third straight Premier League match without a win, after draws with Newcastle and Manchester City.\n\nReported by BBC Sport; The Guardian; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-03-0052-1\n\nSend this on if you follow Arsenal or Brentford.\n\n#brentford #ouattara #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights",
+  "https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report"
+ ],
+ "headlines": [
+  "Dango Ouattara's 88th-minute equaliser gives Brentford a point against Arsenal"
+ ],
+ "share_for": "if you follow Arsenal or Brentford",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.666,
+ "figure": "",
+ "company": "Brentford",
+ "ticker": null,
+ "person": "Dango Ouattara",
+ "person_role": "Burkinabe forward, Brentford",
+ "image_query": "Gtech Community Stadium",
+ "orgs": [],
+ "venue": "Gtech Community Stadium",
+ "logo_names": [],
+ "dek": "It was Arsenal's third straight Premier League match without a win, after draws with Newcastle and Manchester City.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "ffdc1484a3f9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-02T22:20:14+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-02T22:26:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-02T22:38:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights",
+  "https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
