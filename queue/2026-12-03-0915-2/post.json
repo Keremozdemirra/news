@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-03-0915-2",
+ "batch": "2026-12-03-0915",
+ "n": 2,
+ "created": "2026-12-03T09:15:46+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+   "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Press Information Department",
+    "licence": "Public domain",
+    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sheikh_Hasina_Attends_Business_Advisory_Committee_Meeting_2024-05-02_%28PID-0008829%29_%28portrait_cropped%29.jpg",
+    "title": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Sheikh Hasina will not disclose Bangladesh return date, citing sabotage fears\n\nSheikh Hasina · Politics\n\nThe exiled former prime minister, who had planned to come back on Dec 16, has an aide saying her return is inevitable and could come earlier. The aide says Hasina may travel on any day between Dec 16 and 31, or even earlier.\n\nReported by Al Jazeera; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-03-0915-2\n\nSend this on if you follow Bangladesh politics.\n\n#hasina #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-disclose-return-date-sabotage-fears-6601181",
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-ex-pm-hasina-defers-planned-homecoming-local-media-and-party-leader-say"
+ ],
+ "headlines": [
+  "Sheikh Hasina will not disclose Bangladesh return date, citing sabotage fears"
+ ],
+ "cover": "Hasina won't disclose return date, cites sabotage fears",
+ "share_for": "if you follow Bangladesh politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+ "score": 8.891,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sheikh Hasina",
+ "person_role": "Bangladeshi former prime minister, Awami League leader",
+ "image_query": "Dhaka",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The exiled former prime minister, who had planned to come back on Dec 16, has an aide saying her return is inevitable and could come earlier.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The aide says Hasina may travel on any day between Dec 16 and 31, or even earlier.",
+ "supported": "3b3b38b12620",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-03T04:30:10+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T07:58:18+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-03T08:31:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 62,
+    "s": "31",
+    "quote": "… travel on any day between December 16 and 31, or even earlier.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-disclose-return-date-sabotage-fears-6601181",
+  "https://www.straitstimes.com/asia/south-asia/bangladesh-ex-pm-hasina-defers-planned-homecoming-local-media-and-party-leader-say"
+ ],
+ "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+ "credit_file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Press Information Department",
+  "licence": "Public domain",
+  "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Sheikh_Hasina_Attends_Business_Advisory_Committee_Meeting_2024-05-02_%28PID-0008829%29_%28portrait_cropped%29.jpg",
+  "title": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T09:15:46+00:00",
+ "story": ""
+}

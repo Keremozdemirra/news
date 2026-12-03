@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-03-0915-1",
+ "batch": "2026-12-03-0915",
+ "n": 1,
+ "created": "2026-12-03T09:15:41+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Five carmakers recall 94,584 vehicles in South Korea\n\nHyundai Motor · Business\n\nHyundai Motor, Kia, KG Mobility, Ford and Volkswagen will fix defective components across 18 models, the transport ministry said Thursday. The Ministry of Land, Infrastructure and Transport puts the combined recall at 94,584 vehicles, including 30,906 Hyundai Motor Porter II Electric trucks.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-03-0915-1\n\nSend this to a colleague who follows this sector.\n\n#hyundai #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10957832"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10957832"
+ ],
+ "headlines": [
+  "Five carmakers recall 94,584 vehicles in South Korea"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "94,584",
+ "company": "Hyundai Motor",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Hyundai Porter",
+ "orgs": [
+  "Hyundai Motor Co.",
+  "Kia Corp.",
+  "KG Mobility Corp."
+ ],
+ "venue": "Ministry of Land, Infrastructure and Transport",
+ "logo_names": [],
+ "dek": "Hyundai Motor, Kia, KG Mobility, Ford and Volkswagen will fix defective components across 18 models, the transport ministry said Thursday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Ministry of Land, Infrastructure and Transport puts the combined recall at 94,584 vehicles, including 30,906 Hyundai Motor Porter II Electric trucks.",
+ "supported": "b5d1ae15a124",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-03T10:51:57+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 22,
+    "s": "94,584",
+    "quote": "… five automakers will recall a combined 94,584 vehicles across 18 models, according …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10957832",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 90,
+    "s": "18",
+    "quote": "… 584 vehicles across 18 models …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10957832",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 79,
+    "s": "94,584",
+    "quote": "… five automakers will recall a combined 94,584 vehicles across 18 models, according …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10957832",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 106,
+    "s": "30,906",
+    "quote": "Hyundai Motor will recall 30,906 Porter II Electric trucks, while Kia will …",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10957832",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10957832"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T09:15:41+00:00",
+ "story": ""
+}

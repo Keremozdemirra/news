@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T16:42:41+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-11-30T16:43:13+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T17:18:31+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,81 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T09:15:27+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T09:16:26+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
-   "headline": "Bolivia deploys army as transport unions start strike over diesel prices",
-   "claim": "H",
-   "text": "Bolivia deploys army as transport unions start strike over diesel prices",
-   "why": "Dek covers the strike, not the army deployment; report empty",
-   "at": "2026-11-30T19:06:17+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
-   "headline": "Two congressional Democrats plan bill to ban US leaders from prediction markets",
-   "claim": "S1",
-   "text": "Multiple political candidates and federal staffers have placed bets on platforms such as Kalshi and Polymarket.",
-   "why": "source says 'candidates or staffers', copy says 'and'",
-   "at": "2026-11-30T19:39:12+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/companies-markets/lvmh-replaces-ceo-at-its-biggest-brand-louis-vuitton",
-   "headline": "LVMH names Damien Bertrand chief executive of Louis Vuitton",
-   "claim": "S1",
-   "text": "Bertrand was Louis Vuitton's deputy before the appointment.",
-   "why": "Source says only 'Deputy Bertrand'; no Louis Vuitton deputy role stated",
-   "at": "2026-11-30T20:54:11+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50646952/fifa-women-world-cup-ticket-sales-starts",
-   "headline": "FIFA puts 2027 Women's World Cup tickets on sale from Dec. 1",
-   "claim": "H",
-   "text": "FIFA puts 2027 Women's World Cup tickets on sale from Dec. 1",
-   "why": "Dek and report never state the Dec. 1 sale date",
-   "at": "2026-11-30T22:06:27+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
-   "headline": "Florence court orders Netflix to pay more than €400,000 over a David joke",
-   "claim": "H",
-   "text": "Florence court orders Netflix to pay more than €400,000 over a David joke",
-   "why": "Neither dek nor report states the court's €400,000 payment order.",
-   "at": "2026-11-30T22:39:38+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10954784",
-   "headline": "US trade body orders import limits on some Samsung Galaxy S25 phones",
-   "claim": "H",
-   "text": "US trade body orders import limits on some Samsung Galaxy S25 phones",
-   "why": "source ties Galaxy S25 only to a possible export ban",
-   "at": "2026-12-01T00:58:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
-   "headline": "Amazon plans to sell Trainium AI chips directly to outside data centers",
-   "claim": "S1",
-   "text": "Amazon's Trainium4 chip joins efforts by AMD, Microsoft and other companies to dethrone Nvidia or at least dent its dominance.",
-   "why": "source says companies are hoping; copy drops the hedge",
-   "at": "2026-12-01T00:58:52+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
-   "headline": "Washington says new Chinese rules raise risks for US companies",
-   "claim": "S1",
-   "text": "Recent turmoil around Huang has raised concerns about US AI chips reaching China.",
-   "why": "Sentence concerns Huang's turmoil, a different event than the warning.",
-   "at": "2026-12-01T02:08:49+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/",
-   "headline": "Japan's firms raise capital spending 2.2% from the prior quarter",
-   "claim": "H",
-   "text": "Japan's firms raise capital spending 2.2% from the prior quarter",
-   "why": "Source's 2.2% excludes software; headline drops that qualifier.",
-   "at": "2026-12-01T02:08:49+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
    "headline": "Trump administration names Sara Brenner acting FDA commissioner",
@@ -3737,6 +3665,83 @@
    "text": "Suns are trading Jalen Green to Pelicans for Dejounte Murray, sources say",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T08:39:29+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "headline": "Ford recalls more than 700,000 vehicles",
+   "claim": "C",
+   "text": "Ford recalls more than 700,000 vehicles over leak risk",
+   "why": "adds 'over leak risk', a cause the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T09:15:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-03/horizons-middle-east-africa-12-3-2026-video",
+   "headline": "Oil prices keep rising",
+   "claim": "C",
+   "text": "Oil keeps rising as Hormuz attacks raise supply risks",
+   "why": "adds Hormuz attacks cause, which the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T09:15:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-to-restart-probe-into-orban-son-in-law-s-former-business",
+   "headline": "Hungary restarts probe into early business of Viktor Orban's son-in-law",
+   "claim": "C",
+   "text": "Hungary restarts probe into Orban son-in-law's business",
+   "why": "drops 'early' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T09:15:27+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss",
+   "headline": "Sheikh Hasina will not disclose Bangladesh return date, citing sabotage fears",
+   "claim": "H",
+   "text": "The exiled former prime minister, who had planned to come back on Dec 16, has an aide saying her return is inevitable and could come earlier.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T09:15:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-03/horizons-middle-east-africa-12-3-2026-video",
+   "headline": "Oil prices keep rising",
+   "claim": "H",
+   "text": "Oil prices keep rising",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T09:15:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-to-restart-probe-into-orban-son-in-law-s-former-business",
+   "headline": "Hungary restarts probe into early business of Viktor Orban's son-in-law",
+   "claim": "H",
+   "text": "Hungary restarts probe into early business of Viktor Orban's son-in-law",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T09:15:27+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
+   "headline": "South Sudan opposition parties warn of poll boycott over fees",
+   "claim": "H",
+   "text": "Opposition parties condemned the high nomination charges and urged the election commission to cut them substantially or face a possible boycott.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T09:15:27+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+   "headline": "Trump pardons late heavyweight champion Joe Louis over tax debt",
+   "claim": "H",
+   "text": "Trump pardons late heavyweight champion Joe Louis over tax debt",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T09:16:26+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
+   "headline": "Suns are trading Jalen Green to Pelicans for Dejounte Murray, sources say",
+   "claim": "H",
+   "text": "Suns are trading Jalen Green to Pelicans for Dejounte Murray, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T09:16:26+00:00"
   }
  ]
 }
