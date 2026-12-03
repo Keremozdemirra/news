@@ -108,5 +108,6 @@
   "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1312 of 1350)",
   "visual gate: detail slide: ink within 72 px of the bottom edge: 1276 px at x 815 to 1006, y 1287 to 1305",
   "visual gate: detail slide: ink in the margin: 139 of 19612 margin pixels are not the ground"
- ]
+ ],
+ "reaudits": 1
 }
