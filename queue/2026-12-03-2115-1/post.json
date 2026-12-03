@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-03-2115-1",
+ "batch": "2026-12-03-2115",
+ "n": 1,
+ "created": "2026-12-03T21:15:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Flipkart names former BlackRock executive Rohit Bhagat as CEO\n\nFlipkart, Rohit Bhagat · Business\n\nRohit Bhagat, BlackRock's former Asia Pacific chairman, starts as executive chair and CEO in late February 2027. Flipkart, which Walmart owns, announced on Thursday that Rohit Bhagat, BlackRock's former chairman of Asia Pacific, succeeds Kalyan Krishnamurthy, who is leaving.\n\nReported by CNBC; Mint.\nFull article and sources: boardread.news/s/2026-12-03-2115-1\n\nSend this on if you work with Flipkart or Walmart.\n\n#flipkart #rohitbhagat #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261203/p59#a261203p59"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/people/who-is-rohit-bhagat-flipkart-names-new-ceo-to-succeed-kalyan-krishnamurthy-enormous-opportunity-ahead-11796275707103.html",
+  "https://www.techmeme.com/261203/p59#a261203p59"
+ ],
+ "headlines": [
+  "Flipkart names former BlackRock executive Rohit Bhagat as CEO"
+ ],
+ "cover": "Flipkart names ex-BlackRock executive Rohit Bhagat CEO",
+ "share_for": "if you work with Flipkart or Walmart",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.426,
+ "figure": "",
+ "company": "Flipkart",
+ "ticker": null,
+ "person": "Rohit Bhagat",
+ "person_role": "Indian business executive, Flipkart CEO, former BlackRock Asia Pacific chairman",
+ "image_query": "Flipkart headquarters",
+ "orgs": [
+  "Flipkart",
+  "Walmart",
+  "BlackRock"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Flipkart",
+  "BlackRock"
+ ],
+ "dek": "Rohit Bhagat, BlackRock's former Asia Pacific chairman, starts as executive chair and CEO in late February 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Flipkart, which Walmart owns, announced on Thursday that Rohit Bhagat, BlackRock's former chairman of Asia Pacific, succeeds Kalyan Krishnamurthy, who is leaving. Balaji Thiagarajan leads Flipkart in the interim. CNBC reported rifts between Krishnamurthy and Walmart over IPO plans.",
+ "supported": "fb41c24219fd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-03T05:33:46+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-03T20:55:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.livemint.com/companies/people/who-is-rohit-bhagat-flipkart-names-new-ceo-to-succeed-kalyan-krishnamurthy-enormous-opportunity-ahead-11796275707103.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Flipkart",
+   "file": "Flipkart logo (2026).svg",
+   "licence": "Public domain",
+   "creator": "Flipkart",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flipkart_logo_%282026%29.svg",
+   "retrieved": "2026-12-03"
+  },
+  {
+   "name": "BlackRock",
+   "file": "BlackRock wordmark.svg",
+   "licence": "Public domain",
+   "creator": "BlackRock",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BlackRock_wordmark.svg",
+   "retrieved": "2026-12-03"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-03T21:15:56+00:00",
+ "story": ""
+}

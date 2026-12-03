@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-03-2115-2",
+ "batch": "2026-12-03-2115",
+ "n": 2,
+ "created": "2026-12-03T21:16:02+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jamieson Greer in 2025 (cropped).jpg",
+   "credit": "Photo: Österreichisches Außenministerium, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Österreichisches Außenministerium",
+    "licence": "CC BY 4.0",
+    "file": "Jamieson Greer in 2025 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jamieson_Greer_in_2025_%28cropped%29.jpg",
+    "title": "Jamieson Greer in 2025 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Trade Representative Greer says AI chip export loopholes need closing\n\nJamieson Greer · Economy\n\nUS Trade Representative Jamieson Greer discussed trade with China and the impact of tariffs on consumers in an exclusive interview. Greer discussed the upcoming G20 summit, which is to be held in south Florida.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-03-2115-2\n\nSend this on if you export chips or trade with China.\n\n#greer #semiconductors #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-03/ustr-greer-on-export-controls-tariffs-g20-meetings-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-03/ustr-greer-on-export-controls-tariffs-g20-meetings-video"
+ ],
+ "headlines": [
+  "US Trade Representative Greer says AI chip export loopholes need closing"
+ ],
+ "cover": "Greer says AI chip export loopholes need closing",
+ "share_for": "if you export chips or trade with China",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Economy",
+ "photo_file": "Jamieson Greer in 2025 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jamieson Greer in 2025 (cropped).jpg",
+ "score": 8.461,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Jamieson Greer",
+ "person_role": "American lawyer, United States Trade Representative",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "USTR",
+  "Bloomberg"
+ ],
+ "venue": "Office of the United States Trade Representative",
+ "logo_names": [],
+ "dek": "US Trade Representative Jamieson Greer discussed trade with China and the impact of tariffs on consumers in an exclusive interview.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Greer discussed the upcoming G20 summit, which is to be held in south Florida.",
+ "supported": "7cbf7a8fbe9e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T20:56:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-03/ustr-greer-on-export-controls-tariffs-g20-meetings-video"
+ ],
+ "credit": "Photo: Österreichisches Außenministerium, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jamieson Greer in 2025 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Österreichisches Außenministerium",
+  "licence": "CC BY 4.0",
+  "file": "Jamieson Greer in 2025 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jamieson_Greer_in_2025_%28cropped%29.jpg",
+  "title": "Jamieson Greer in 2025 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T21:16:02+00:00",
+ "story": ""
+}

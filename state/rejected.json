@@ -1,29 +1,4 @@
 {
- "https://www.livemint.com/companies/read-our-warren-buffett-coverage-the-legacy-quips-and-reaction-11796237134934.html": {
-  "at": "2026-12-02T19:39:12+00:00",
-  "n": 4,
-  "why": "repeats recent headline R47"
- },
- "https://www.bloomberg.com/news/articles/2026-12-02/new-epstein-disclosure-bill-passes-senate-heads-to-trump-s-desk": {
-  "at": "2026-12-02T19:39:12+00:00",
-  "n": 2,
-  "why": "same event as story 3"
- },
- "https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live": {
-  "at": "2026-12-02T20:10:03+00:00",
-  "n": 2,
-  "why": "headline: numbers not in source ['15', '8'], dek: numbers not in source ['15', '8'], x_post: numbers not in source ['15'"
- },
- "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-76ers-nuggets-alabama-miami-nba-wednesday/": {
-  "at": "2026-12-02T19:39:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-02T20:09:37+00:00",
-  "n": 2,
-  "why": "repeats recent headline R77"
- },
  "https://www.axios.com/2026/12/02/buffett-value-investor-stocks": {
   "at": "2026-12-02T21:54:43+00:00",
   "n": 2,
@@ -328,5 +303,10 @@
   "at": "2026-12-03T19:26:00+00:00",
   "n": 1,
   "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss": {
+  "at": "2026-12-03T21:15:47+00:00",
+  "n": 2,
+  "why": "repeats recent headline R1"
  }
 }

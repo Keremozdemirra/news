@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-03-2115-3",
+ "batch": "2026-12-03-2115",
+ "n": 3,
+ "created": "2026-12-03T21:16:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Russian embassy demands release of Channel One journalist held by ICE\n\nRussian embassy, Mikhail Akinchenko · World\n\nMikhail Akinchenko was arrested in Virginia on Wednesday, according to DHS, and the embassy says it is looking into the circumstances. Mikhail Akinchenko, a correspondent for Russian state broadcaster Channel One, was detained on Wednesday, the Russian embassy in Washington said.\n\nReported by The Guardian; Financial Times.\nFull article and sources: boardread.news/s/2026-12-03-2115-3\n\nSend this to a colleague who tracks global risk.\n\n#russianembassy #akinchenko #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment"
+ ],
+ "links": [
+  "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+  "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment"
+ ],
+ "headlines": [
+  "Russian embassy demands release of Channel One journalist held by ICE"
+ ],
+ "cover": "Russian embassy demands ICE free detained journalist",
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.312,
+ "figure": "",
+ "company": "Russian embassy",
+ "ticker": null,
+ "person": "Mikhail Akinchenko",
+ "person_role": "Russian journalist, Channel One correspondent",
+ "image_query": "Russian embassy Washington",
+ "orgs": [
+  "Channel One",
+  "Department of Homeland Security",
+  "Russian embassy"
+ ],
+ "venue": "Embassy of Russia, Washington, D.C.",
+ "logo_names": [],
+ "dek": "Mikhail Akinchenko was arrested in Virginia on Wednesday, according to DHS, and the embassy says it is looking into the circumstances.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mikhail Akinchenko, a correspondent for Russian state broadcaster Channel One, was detained on Wednesday, the Russian embassy in Washington said. The embassy said it is investigating the circumstances of the incident.",
+ "supported": "18c5d49fbd6d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-03T16:48:19+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-03T20:12:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+  "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T21:16:06+00:00",
+ "story": ""
+}
