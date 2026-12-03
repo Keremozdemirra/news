@@ -143,5 +143,6 @@
  "published": "2026-12-03T15:51:25+00:00",
  "story": "",
  "publish_after": "2026-12-03T15:52:48+00:00",
- "slot_fill": true
+ "slot_fill": true,
+ "issue": 69
 }
