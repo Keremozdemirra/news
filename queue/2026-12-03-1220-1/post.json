@@ -126,8 +126,28 @@
   "layout": "top",
   "hook_cover": "photo-claim"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-03T12:16:01+00:00",
  "story": "",
- "issue": 68
+ "issue": 68,
+ "photo_truth": {
+  "at": "2026-12-03T12:30:22+00:00",
+  "files": {
+   "Meta Platforms Headquarters Menlo Park California.jpg": {
+    "file": "Meta Platforms Headquarters Menlo Park California.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "LPS.1",
+    "licence": "CC0",
+    "credit": "Photo: LPS.1, CC0, via Wikimedia Commons",
+    "sha1": "39ec773eba73eab27985091ac3338de34d3098dd",
+    "checked_at": "2026-12-03T12:30:22+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-03T12:30:22+00:00",
+ "published": "2026-12-03T12:31:04+00:00",
+ "media_id": "18123755887966952",
+ "permalink": "https://www.instagram.com/reel/DgfIjZPzema/"
 }
