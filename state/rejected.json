@@ -328,5 +328,20 @@
   "at": "2026-12-03T17:41:18+00:00",
   "n": 2,
   "why": "repeats recent headline R3"
+ },
+ "https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking": {
+  "at": "2026-12-03T18:14:20+00:00",
+  "n": 2,
+  "why": "repeats recent headline R5"
+ },
+ "https://www.theglobeandmail.com/business/technology/article-tech-companies-nsa-issue-call-to-upgrade-cybersecurity-over-ai-fears/": {
+  "at": "2026-12-03T18:14:20+00:00",
+  "n": 1,
+  "why": "repeats recent headline R20"
+ },
+ "https://www.skysports.com/nfl/news/12040/13619504/josh-allen-isnt-playing-well-the-nfl-should-be-terrified-as-he-leads-buffalo-bills-super-bowl-dream-nfl-gameday-guide": {
+  "at": "2026-12-03T18:14:28+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

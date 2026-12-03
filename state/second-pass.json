@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T23:50:45+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T00:25:18+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T00:26:32+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T18:14:01+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T18:14:28+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/business-economy/article/nigeria-eyes-january-eurobond-sale-at-8-borrowing-cost/",
-   "headline": "Nigeria plans to sell Eurobonds within two months, finance minister says",
-   "claim": "H",
-   "text": "Nigeria plans to sell Eurobonds within two months, finance minister says",
-   "why": "Dek and report are empty; neither states the claim",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-nvidia-ceo-jensen-huang-on-capitol-hill-again-on-wednesday-morning/",
-   "headline": "Jensen Huang meets House intelligence committee member, source says",
-   "claim": "H",
-   "text": "Jensen Huang meets House intelligence committee member, source says",
-   "why": "Dek describes a Capitol Hill visit, not a committee member meeting",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/smbc-nikko-aims-hit-100-billion-yen-revenue-jefferies-jv-ceo-says-6599711",
-   "headline": "SMBC Nikko's CEO targets 100 billion yen revenue from Jefferies venture",
-   "claim": "H",
-   "text": "SMBC Nikko's CEO targets 100 billion yen revenue from Jefferies venture",
-   "why": "Dek and report are empty; neither states the claim",
-   "at": "2026-12-02T15:15:36+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years",
-   "headline": "Brazil's GDP falls 0.4% on the quarter, first drop since 2021",
-   "claim": "C",
-   "text": "Brazil's GDP falls 0.4% on the quarter",
-   "why": "drops 'first since 2021' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T15:50:13+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-jensen-huang-arrives-at-gtc-plans-to-speak-at-event",
-   "headline": "Nvidia CEO Jensen Huang takes the stage at GTC in Washington",
-   "claim": "C",
-   "text": "Nvidia CEO Jensen Huang takes the stage at GTC",
-   "why": "drops 'in Washington' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:00:19+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261202/p24#a261202p24",
-   "headline": "Jeff Dean's Discovery Loop raises $1.2 billion seed round",
-   "claim": "C",
-   "text": "Jeff Dean's Discovery Loop raises $1.2 billion",
-   "why": "drops 'seed round' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:00:19+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
-   "headline": "Analysts say deal-conscious shoppers split retail winners from laggards",
-   "claim": "C",
-   "text": "Analysts say shoppers split retail winners and laggards",
-   "why": "drops 'deal-conscious' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:00:19+00:00"
-  },
   {
    "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
    "headline": "Parents file a class action suit",
@@ -3746,6 +3686,65 @@
    "text": "Kings fire head coach Doug Christie after 2-19 start",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T17:41:52+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "headline": "Russia strikes a Kyiv shopping center, killing four",
+   "claim": "S2",
+   "text": "Police say no air-raid warning preceded the strike.",
+   "why": "Source gives no-warning fact without attributing it to police.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T18:14:01+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "headline": "Russia strikes a Kyiv shopping center, killing four",
+   "claim": "S3",
+   "text": "Attacks the day before killed at least a dozen people across Ukraine, authorities said.",
+   "why": "Source doesn't attribute the dozen deaths to authorities.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T18:14:01+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "headline": "HHS and USDA propose first federal definition of ultraprocessed food",
+   "claim": "H",
+   "text": "HHS and USDA propose first federal definition of ultraprocessed food",
+   "why": "Source says 'federal research definition'; headline drops 'research'.",
+   "at": "2026-12-03T18:14:01+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
+   "headline": "US Supreme Court hears gun rights challenge to AR-15 bans",
+   "claim": "W",
+   "text": "Buyers in Connecticut and the Illinois county remain barred from the rifles while the Court weighs the bans.",
+   "why": "Sources don't say bans stay in force while Court weighs.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T18:14:01+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "headline": "Tesla and SpaceX are in merger talks, sources say",
+   "claim": "H",
+   "text": "Tesla and SpaceX are in merger talks, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T18:14:01+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261203/p44#a261203p44",
+   "headline": "DeepSeek says it may stop making its top AI models open source",
+   "claim": "H",
+   "text": "DeepSeek says it may stop making its top AI models open source",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T18:14:01+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016",
+   "headline": "Anthropic stock reaches a record high",
+   "claim": "H",
+   "text": "Anthropic stock reaches a record high",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T18:14:01+00:00"
   }
  ]
 }

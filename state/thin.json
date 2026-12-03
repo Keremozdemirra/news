@@ -7,14 +7,6 @@
   "at": "2026-12-02T18:30:39+00:00",
   "n": 1
  },
- "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html": {
-  "at": "2026-12-02T17:52:04+00:00",
-  "n": 2
- },
- "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981": {
-  "at": "2026-12-02T17:52:04+00:00",
-  "n": 1
- },
  "https://www.politico.com/news/2026/12/02/jack-smith-trump-investigations-memoir-01188693": {
   "at": "2026-12-02T18:29:03+00:00",
   "n": 2
@@ -310,5 +302,9 @@
  "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby": {
   "at": "2026-12-03T17:41:19+00:00",
   "n": 1
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html": {
+  "at": "2026-12-03T18:14:20+00:00",
+  "n": 2
  }
 }

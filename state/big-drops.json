@@ -33,12 +33,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-  "at": "2026-12-03T17:36:31+00:00",
+  "at": "2026-12-03T18:11:14+00:00",
   "first": "2026-12-03T11:02:00+00:00",
   "headline": "Thousands missing since Nepal flood disaster declared dead",
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
-  "score": 8.66,
+  "score": 8.6,
   "dek": "",
   "person": "",
   "company": ""
@@ -77,13 +77,13 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine": {
-  "at": "2026-12-03T16:25:03+00:00",
+  "at": "2026-12-03T18:14:20+00:00",
   "first": "2026-12-03T15:51:20+00:00",
-  "headline": "Kyiv shopping center strike kills four, police say",
+  "headline": "Russia strikes a Kyiv shopping center, killing four",
   "why": "skip topic",
-  "newsrooms": 5,
-  "score": 11.0,
-  "dek": "Russia has hit Kyiv three days in a row. Thursday's strikes killed five people and sent 19 to hospital.",
+  "newsrooms": 4,
+  "score": 10.56,
+  "dek": "Russia bombed Kyiv for a third day in a row on Thursday, and strikes across the capital killed five people.",
   "person": "",
   "company": ""
  }
