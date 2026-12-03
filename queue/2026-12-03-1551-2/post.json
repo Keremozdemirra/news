@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 9,
  "render_version": 4,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -139,7 +139,9 @@
   "title": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-03T15:51:25+00:00",
- "story": ""
+ "story": "",
+ "publish_after": "2026-12-03T15:52:48+00:00",
+ "slot_fill": true
 }
