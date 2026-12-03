@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 9,
  "render_version": 4,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -106,7 +106,9 @@
   "title": "Naftali Bennett (8904863013) (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-03T02:05:54+00:00",
- "story": ""
+ "story": "",
+ "publish_after": "2026-12-03T07:00:22+00:00",
+ "slot_fill": true
 }
