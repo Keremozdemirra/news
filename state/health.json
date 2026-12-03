@@ -26,9 +26,9 @@
   "silent-instagram": "Instagram has sent nothing for 5 hours (last at 03 Dec 12:31 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Kyiv shopping center strike kills four, police say (5 newsrooms, dropped as: skip topic); Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (4 newsrooms, dropped as: select: skip topic 'deadly'); Thousands missing since Nepal flood disaster declared dead (4 newsrooms, dropped as: select: skip topic 'dead').",
   "strong-story-held": "19 strong stories are held and nothing on the story is out: 2026-12-02-1939-1 (11.0) 'Google says Gemini 4 Live is at least 3x faster': site page held back: empty body; 2026-12-03-1106-2 (10.0) \"India's Parliament approves bills to redraw electoral map\": visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1281 of 1350); visual gate: detail slide:; 2026-12-02-1939-2 (9.8) 'SEC issues proxy voting guidance for investment advisers': site page held back: empty body; and 16 more.",
-  "silent-ig-stories": "No story went out on Instagram for 3 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 3 hours (last 03 Dec 14:10 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 4 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 4 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 9 runs in a row, last at 2026-12-03 17:30 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A3Wvy_. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 10 runs in a row, last at 2026-12-03 17:42 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AkMeUR. Trace: state/step-failures.json."
  }
 }
