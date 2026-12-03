@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-03-1253-1",
+ "batch": "2026-12-03-1253",
+ "n": 1,
+ "created": "2026-12-03T12:53:31+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Arm's Rene Haas has a pay deal worth hundreds of millions, FT says\n\nArm (NASDAQ: ARM), Rene Haas · Business\n\nSources say Haas negotiated the package over a weekend, using Nvidia's interest in him as leverage. The package could make Haas one of the highest-paid bosses in the US.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-03-1253-1\n\nSend this on if you hold Arm or follow chip executive pay.\n\n#arm #renehaas #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261203/p22#a261203p22"
+ ],
+ "links": [
+  "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261203/p22#a261203p22"
+ ],
+ "headlines": [
+  "Arm's Rene Haas has a pay deal worth hundreds of millions, FT says"
+ ],
+ "cover": "FT says Arm's Haas deal worth hundreds of millions",
+ "share_for": "if you hold Arm or follow chip executive pay",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.098,
+ "figure": "",
+ "company": "Arm",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ARM"
+ },
+ "person": "Rene Haas",
+ "person_role": "American executive, Arm chief executive",
+ "image_query": "semiconductor wafer",
+ "orgs": [
+  "Arm",
+  "Nvidia",
+  "Financial Times"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Arm"
+ ],
+ "dek": "Sources say Haas negotiated the package over a weekend, using Nvidia's interest in him as leverage.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The package could make Haas one of the highest-paid bosses in the US.",
+ "supported": "90e90d6f8216",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-03T05:00:14+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-03T12:21:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Arm",
+   "file": "Arm logo 2025.svg",
+   "licence": "Public domain",
+   "creator": "ARM Holdings",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arm_logo_2025.svg",
+   "retrieved": "2026-12-03"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-03T12:53:31+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Nvidia sign.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Nvidia, which the story does not name"
+  ],
+  "at": "2026-12-03T12:53:35+00:00"
+ }
+}

@@ -1,11 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T12:13:11+00:00",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-   "facts": 2
-  },
-  {
    "at": "2026-12-01T12:47:52+00:00",
    "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
    "facts": 2
@@ -360,8 +355,7 @@
     "https://www.channelnewsasia.com/business/apple-wins-uk-court-ruling-overturning-502-million-patent-licence-award-optis-6599096",
     "https://www.techmeme.com/261202/p7#a261202p7"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-02T12:31:14+00:00",
@@ -371,16 +365,7 @@
     "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2650",
     "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "The Act sets up a voluntary joint priority setting mechanism for member states to pool funding, and requires multiannual national research and innovation plans outlining investments and reforms.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667",
-     "evidence": "We will establish a joint priority setting mechanism , that will allow Member States to pool funding for joint initiatives, on a voluntary basis, and with possible EU support. Member States will also design multiannual national R&I plans , outlining their investments and reforms, providing predictability to national actors and leveraging private investment.",
-     "kind": "release"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-02T12:31:14+00:00",
@@ -389,29 +374,7 @@
     "https://www.channelnewsasia.com/business/indias-jio-form-480-million-enterprise-ai-venture-accenture-6599181",
     "https://www.livemint.com/companies/news/mukesh-ambanis-jio-accenture-launch-480-million-ai-venture-targeting-us-europe-in-telecom-retail-and-energy-11796210867321.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Accenture reported revenue of $74.18 billion for the year ended Aug 31, 2026, in its 10-K filed Oct 16, 2026, against $69.67 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/0001467373-26-000049-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001467373 10-K filed 2026-10-16: 2025-09-01 to 2026-08-31 val 74183445000; year earlier 2024-09-01 to 2025-08-31 val 69672977000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467373/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    },
-    {
-     "text": "Accenture reported net income of $8.37 billion for the year ended Aug 31, 2026, in its 10-K filed Oct 16, 2026, against $7.68 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/0001467373-26-000049-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001467373 10-K filed 2026-10-16: 2025-09-01 to 2026-08-31 val 8367056000; year earlier 2024-09-01 to 2025-08-31 val 7678433000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467373/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-02T13:06:20+00:00",

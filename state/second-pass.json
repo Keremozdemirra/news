@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T19:40:02+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T20:15:31+00:00",
    "checked": 9,
    "held": 0,
@@ -1199,75 +1193,15 @@
    "checked": 11,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T12:51:41+00:00",
+   "checked": 10,
+   "held": 6,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f?syn-25a6b1a6=1",
-   "headline": "India's Lok Sabha passes Modi's bill to enlarge Parliament",
-   "claim": "H",
-   "text": "India's Lok Sabha passes Modi's bill to enlarge Parliament",
-   "why": "Sources say Parliament voted; none names Lok Sabha",
-   "at": "2026-12-01T15:44:21+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/01/opec-is-not-breaking-up-says-saudi-energy-minister-after-reports-of-iraq-leaving/",
-   "headline": "Saudi energy minister denies OPEC is falling apart after Iraq exit report",
-   "claim": "S1",
-   "text": "Questions about the group's stability and cohesion have grown since then, CNBC reported.",
-   "why": "Source ties growing questions to UAE's May exit, not Iraq report",
-   "at": "2026-12-01T15:44:21+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/india-expand-parliament-lower-house-approve-bill-modi-6596401",
-   "headline": "India's Lok Sabha approves bill to expand parliament and state legislatures",
-   "claim": "H",
-   "text": "India's Lok Sabha approves bill to expand parliament and state legislatures",
-   "why": "Sources say 'lower house'; 'Lok Sabha' is not stated.",
-   "at": "2026-12-01T16:55:30+00:00"
-  },
-  {
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "headline": "Google DeepMind launches CellGemma to predict how human cells respond",
-   "claim": "S1",
-   "text": "Google DeepMind announced CellGemma on Tuesday, and SiliconANGLE describes the model as lightweight.",
-   "why": "Sources say 'announced today'; no weekday given",
-   "at": "2026-12-01T17:29:17+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/",
-   "headline": "US job openings rise in October to the highest in more than two years",
-   "claim": "W",
-   "text": "US job seekers see more openings and fewer layoffs.",
-   "why": "Sources say openings rose and layoffs fell; nothing about job seekers.",
-   "verdict": "line dropped",
-   "at": "2026-12-01T18:45:14+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-   "headline": "India's Lok Sabha passes Modi government's bills to expand parliament",
-   "claim": "H",
-   "text": "India's Lok Sabha passes Modi government's bills to expand parliament",
-   "why": "Sources never name India or the Lok Sabha; say 'lower House'.",
-   "at": "2026-12-01T18:45:14+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-   "headline": "India's Lok Sabha passes Modi government's bills to expand parliament",
-   "claim": "H",
-   "text": "India's Lok Sabha passes Modi government's bills to expand parliament",
-   "why": "Sources say 'lower House', never name Lok Sabha or India.",
-   "at": "2026-12-01T19:15:05+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
-   "headline": "OpenAI is on pace to burn $45 billion in cash in 2026, The Information says",
-   "claim": "W",
-   "text": "Investors in OpenAI back a company whose 2026 cash burn exceeds its expected 2026 revenue.",
-   "why": "Sources never mention investors backing OpenAI.",
-   "verdict": "line dropped",
-   "at": "2026-12-01T19:15:05+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
    "headline": "South Africa's central bank speeds up release of rand assets",
@@ -3751,6 +3685,72 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T12:18:07+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+   "headline": "India's Rajya Sabha passes Modi's plan to expand parliament",
+   "claim": "C",
+   "text": "Rajya Sabha passes Modi's plan to expand parliament",
+   "why": "Rajya Sabha is not named in sources; says 'upper house'",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+   "headline": "India's Rajya Sabha passes Modi's plan to expand parliament",
+   "claim": "H",
+   "text": "India's Rajya Sabha passes Modi's plan to expand parliament",
+   "why": "Sources say 'upper house'; they never name Rajya Sabha",
+   "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/bhp-and-lundin-approve-us87-billion-copper-mine-in-argentina.phtml",
+   "headline": "BHP and Lundin approve $8.7 billion Argentina copper mine",
+   "claim": "H",
+   "text": "BHP and Lundin approve $8.7 billion Argentina copper mine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html",
+   "headline": "Goldman Sachs upgrades Micron to buy on tight DRAM supply",
+   "claim": "H",
+   "text": "Goldman Sachs upgrades Micron to buy on tight DRAM supply",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
+   "headline": "Anthropic will set up an AI lab in India",
+   "claim": "H",
+   "text": "Anthropic will set up an AI lab in India",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
+   "headline": "Von der Leyen welcomes Adopt AI Summit 2026 in video message",
+   "claim": "H",
+   "text": "Von der Leyen welcomes Adopt AI Summit 2026 in video message",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news/article/ampat-urges-ncc-to-halt-dms-implementation-suspend-device-onboarding/",
+   "headline": "Nigeria's AMPAT urges NCC to halt DMS implementation",
+   "claim": "H",
+   "text": "Nigeria's AMPAT urges NCC to halt DMS implementation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261203/p22#a261203p22",
+   "headline": "Arm's Rene Haas has a pay deal worth hundreds of millions, FT says",
+   "claim": "H",
+   "text": "Sources say Haas negotiated the package over a weekend, using Nvidia's interest in him as leverage.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T12:51:41+00:00"
   }
  ]
 }
