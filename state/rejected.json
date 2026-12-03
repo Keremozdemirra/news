@@ -180,9 +180,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/": {
-  "at": "2026-12-03T08:04:58+00:00",
-  "n": 3,
-  "why": "repeats recent headline R22"
+  "at": "2026-12-03T10:23:39+00:00",
+  "n": 4,
+  "why": "repeats recent headline R28"
  },
  "https://www.scmp.com/news/hong-kong/health-environment/article/3376703/west-kowloon-arts-hub-chiefs-demand-probe-after-concertgoers-complain-about-green-powder": {
   "at": "2026-12-03T08:04:58+00:00",
@@ -203,5 +203,15 @@
   "at": "2026-12-03T09:49:16+00:00",
   "n": 2,
   "why": "linkedin_post: numbers not in source ['1', '30'], not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html": {
+  "at": "2026-12-03T10:23:39+00:00",
+  "n": 3,
+  "why": "repeats recent headline R9"
+ },
+ "https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html": {
+  "at": "2026-12-03T10:23:39+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

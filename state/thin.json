@@ -3,37 +3,9 @@
   "at": "2026-12-02T17:02:07+00:00",
   "n": 1
  },
- "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf": {
-  "at": "2026-12-02T10:12:20+00:00",
-  "n": 1
- },
  "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html": {
   "at": "2026-12-02T17:36:00+00:00",
   "n": 2
- },
- "https://www.straitstimes.com/asia/south-asia/whatsapp-resists-indias-sim-card-rule-for-messaging-apps-in-latest-regulatory-spat": {
-  "at": "2026-12-02T10:12:20+00:00",
-  "n": 2
- },
- "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=rss_markets_main": {
-  "at": "2026-12-02T10:12:20+00:00",
-  "n": 2
- },
- "https://allafrica.com/stories/202612020101.html": {
-  "at": "2026-12-02T10:12:20+00:00",
-  "n": 1
- },
- "https://www.channelnewsasia.com/business/swiss-regulator-warns-rising-cyberattack-risk-financial-sector-6598896": {
-  "at": "2026-12-02T10:12:20+00:00",
-  "n": 1
- },
- "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx": {
-  "at": "2026-12-02T10:12:20+00:00",
-  "n": 1
- },
- "https://www.straitstimes.com/business/youtrip-receives-approval-to-operate-in-malaysia-rolls-out-early-access": {
-  "at": "2026-12-02T10:12:20+00:00",
-  "n": 1
  },
  "https://www.politico.eu/article/ilham-aliyev-azerbaijan-donald-trump-face-rug/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
   "at": "2026-12-02T10:46:39+00:00",
@@ -462,5 +434,17 @@
  "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray": {
   "at": "2026-12-03T09:50:17+00:00",
   "n": 2
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-03/horizons-middle-east-africa-12-3-2026-video": {
+  "at": "2026-12-03T10:23:39+00:00",
+  "n": 1
+ },
+ "https://allafrica.com/stories/202612030102.html": {
+  "at": "2026-12-03T10:23:39+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-03/hungary-to-restart-probe-into-orban-son-in-law-s-former-business": {
+  "at": "2026-12-03T10:23:39+00:00",
+  "n": 1
  }
 }
