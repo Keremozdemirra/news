@@ -243,5 +243,15 @@
   "at": "2026-12-03T11:40:54+00:00",
   "n": 1,
   "why": "same event as story 7"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2684": {
+  "at": "2026-12-03T12:20:00+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['3'], x_post: numbers not in source ['3'], headline: title case headline, not relevant to th"
+ },
+ "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231": {
+  "at": "2026-12-03T12:20:00+00:00",
+  "n": 1,
+  "why": "same event as story 11"
  }
 }

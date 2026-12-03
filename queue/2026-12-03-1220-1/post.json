@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-03-1220-1",
+ "batch": "2026-12-03-1220",
+ "n": 1,
+ "created": "2026-12-03T12:21:34+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Meta Platforms Headquarters Menlo Park California.jpg",
+   "credit": "Photo: LPS.1, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "LPS.1",
+    "licence": "CC0",
+    "file": "Meta Platforms Headquarters Menlo Park California.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+    "title": "Meta Platforms Headquarters Menlo Park California",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "EU preliminarily finds Meta failed to curb AI-made scam ads on its platforms\n\nMeta · Politics\n\nEU officials say Meta Platforms is not properly handling deceptive AI-generated ads that could be used for financial scams. The European Union has escalated its probe of Meta over the ads.\n\nReported by The New York Times; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-03-1220-1\n\nSend this on if you run ads on Facebook or Instagram.\n\n#meta #metaplatforms #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
+  "https://www.channelnewsasia.com/business/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-6602236",
+  "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+ ],
+ "headlines": [
+  "EU preliminarily finds Meta failed to curb AI-made scam ads on its platforms"
+ ],
+ "share_for": "if you run ads on Facebook or Instagram",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Meta Platforms Headquarters Menlo Park California.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Meta Platforms Headquarters Menlo Park California.jpg",
+ "score": 9.947,
+ "figure": "",
+ "company": "Meta",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Meta Platforms headquarters",
+ "orgs": [
+  "Meta",
+  "Meta Platforms",
+  "European Union"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "EU officials say Meta Platforms is not properly handling deceptive AI-generated ads that could be used for financial scams.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The findings could result in a significant fine for Meta. The European Union has escalated its probe of Meta over the ads.",
+ "supported": "0f03d484c0ae",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T11:00:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T11:03:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-03T11:51:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+  "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
+  "https://www.channelnewsasia.com/business/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-6602236"
+ ],
+ "credit": "Photo: LPS.1, CC0, via Wikimedia Commons",
+ "credit_file": "Meta Platforms Headquarters Menlo Park California.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "LPS.1",
+  "licence": "CC0",
+  "file": "Meta Platforms Headquarters Menlo Park California.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+  "title": "Meta Platforms Headquarters Menlo Park California",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "EU preliminarily finds Meta failed to curb AI-made scam ads on its platforms",
+  "photo_file": "Meta Platforms Headquarters Menlo Park California.jpg",
+  "credit": "Photo: LPS.1, CC0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 12.4,
+  "layout": "top",
+  "hook_cover": "photo-claim"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-03T12:16:01+00:00",
+ "story": ""
+}

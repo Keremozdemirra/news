@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T11:43:01+00:00",
-   "url": "https://www.techmeme.com/261201/p17#a261201p17",
-   "facts": 0
-  },
-  {
-   "at": "2026-12-01T11:43:01+00:00",
-   "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-   "facts": 3
-  },
-  {
    "at": "2026-12-01T12:13:11+00:00",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
    "facts": 2
@@ -1170,6 +1160,45 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-03T12:11:18+00:00",
+   "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-03T12:11:18+00:00",
+   "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Lockheed Martin reported revenue of $20.71 billion for the quarter ended Sep 27, 2026, in its 10-Q filed Oct 22, 2026, against $18.61 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/0001628280-26-066928-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0000936468 10-Q filed 2026-10-22: 2026-06-29 to 2026-09-27 val 20711000000; year earlier 2025-06-30 to 2025-09-28 val 18609000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000936468/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-27"
+    },
+    {
+     "text": "Lockheed Martin reported net income of $1.84 billion for the quarter ended Sep 27, 2026, in its 10-Q filed Oct 22, 2026, against $1.62 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/0001628280-26-066928-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000936468 10-Q filed 2026-10-22: 2026-06-29 to 2026-09-27 val 1845000000; year earlier 2025-06-30 to 2025-09-28 val 1619000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000936468/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-27"
     }
    ]
   }

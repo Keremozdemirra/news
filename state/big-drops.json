@@ -33,14 +33,25 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-  "at": "2026-12-03T11:36:27+00:00",
+  "at": "2026-12-03T12:11:18+00:00",
   "first": "2026-12-03T11:02:00+00:00",
   "headline": "Thousands missing since Nepal flood disaster declared dead",
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
-  "score": 9.46,
+  "score": 9.38,
   "dek": "",
   "person": "",
+  "company": ""
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-03/fort-hood-shooter-asks-us-supreme-court-to-delay-his-execution": {
+  "at": "2026-12-03T12:20:00+00:00",
+  "first": "2026-12-03T12:20:00+00:00",
+  "headline": "Nidal Hasan asks US Supreme Court to halt his execution",
+  "why": "skip topic",
+  "newsrooms": 4,
+  "score": 11.09,
+  "dek": "The former Army major, convicted of killing 13 at Fort Hood in 2009, filed with ACLU lawyers after an appeals court cleared a Saturday firing squad.",
+  "person": "Nidal Hasan",
   "company": ""
  }
 }

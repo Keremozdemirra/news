@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-03-1220-2",
+ "batch": "2026-12-03-1220",
+ "n": 2,
+ "created": "2026-12-03T12:21:39+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Lockheed Martin Office, Colorado Springs (54557169938).jpg",
+   "credit": "Photo: Lumen Wilde, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Lumen Wilde",
+    "licence": "CC BY 2.0",
+    "file": "Lockheed Martin Office, Colorado Springs (54557169938).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_Office%2C_Colorado_Springs_%2854557169938%29.jpg",
+    "title": "Lockheed Martin Office, Colorado Springs (54557169938)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lockheed Martin says new JASSM ACE GL missile costs up to half of JASSM-ER\n\nLockheed Martin (NYSE: LMT) · Business\n\nLockheed says the JASSM ACE GL will cost up to half as much as the JASSM-ER and offer a range of around 560 miles. Lockheed Martin says the JASSM ACE GL will have ground, air and surface launch options.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-03-1220-2\n\nSend this on if you supply or invest in defense contractors.\n\n#lockheedmartin #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+ ],
+ "headlines": [
+  "Lockheed Martin says new JASSM ACE GL missile costs up to half of JASSM-ER"
+ ],
+ "cover": "Lockheed says missile costs up to half of JASSM-ER",
+ "share_for": "if you supply or invest in defense contractors",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "Lockheed Martin Office, Colorado Springs (54557169938).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Lockheed Martin Office, Colorado Springs (54557169938).jpg",
+ "score": 8.206,
+ "figure": "",
+ "company": "Lockheed Martin",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "LMT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "JASSM missile",
+ "orgs": [
+  "Lockheed Martin"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Lockheed Martin"
+ ],
+ "dek": "Lockheed says the JASSM ACE GL will cost up to half as much as the JASSM-ER and offer a range of around 560 miles.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lockheed Martin says the JASSM ACE GL will have ground, air and surface launch options.",
+ "supported": "d647bd89ab5c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-03T11:36:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 104,
+    "s": "560",
+    "quote": "… will offer a range of around 560 miles and cost up to …",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+ ],
+ "credit": "Photo: Lumen Wilde, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Lockheed Martin Office, Colorado Springs (54557169938).jpg",
+ "logo_meta": [
+  {
+   "name": "Lockheed Martin",
+   "file": "Lockheed Martin logo (2011–2022).svg",
+   "licence": "Public domain",
+   "creator": "Lockheed Martin",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_logo_%282011%E2%80%932022%29.svg",
+   "retrieved": "2026-12-03"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Lumen Wilde",
+  "licence": "CC BY 2.0",
+  "file": "Lockheed Martin Office, Colorado Springs (54557169938).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_Office%2C_Colorado_Springs_%2854557169938%29.jpg",
+  "title": "Lockheed Martin Office, Colorado Springs (54557169938)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T12:21:39+00:00",
+ "story": ""
+}
