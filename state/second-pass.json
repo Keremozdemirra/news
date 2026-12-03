@@ -1127,6 +1127,12 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T02:39:00+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3138,6 +3144,47 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T02:06:43+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "headline": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
+   "claim": "C",
+   "text": "Supreme Court hears case on state AR-15 bans",
+   "why": "implies existing state bans; source only says whether states can",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T02:39:00+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season",
+   "headline": "Japan's izakaya chains see record bankruptcies",
+   "claim": "H",
+   "text": "Japan's izakaya chains see record bankruptcies",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T02:39:00+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "headline": "OpenAI and SpaceX reach deal for models in Grok Build",
+   "claim": "H",
+   "text": "OpenAI and SpaceX reach deal for models in Grok Build",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T02:39:00+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "headline": "Ransom ban is set for hospitals, schools and power plants",
+   "claim": "H",
+   "text": "Ransom ban is set for hospitals, schools and power plants",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T02:39:00+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "headline": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
+   "claim": "H",
+   "text": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T02:39:00+00:00"
   }
  ]
 }

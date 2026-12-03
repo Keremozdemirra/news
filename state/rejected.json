@@ -118,5 +118,10 @@
   "at": "2026-12-03T02:05:41+00:00",
   "n": 3,
   "why": "repeats recent headline R28"
+ },
+ "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-03T02:39:35+00:00",
+  "n": 3,
+  "why": "headline: drops the source's hedge ('Jensen Huang appears for public hearing'): \"Nvidia's Jensen Huang is due at a publi"
  }
 }
