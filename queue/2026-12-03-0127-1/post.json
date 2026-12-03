@@ -110,5 +110,20 @@
  },
  "status": "web",
  "published": "2026-12-03T01:27:44+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3qzegjjw32d",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3qzegjjw32d",
+   "at": "2026-12-03T10:00:37+00:00",
+   "format": "image",
+   "alt": "Jensen Huang jokes on stage at GTC DC after testifying to Congress. Archive portrait of Jensen Huang"
+  },
+  "telegram": {
+   "id": "105",
+   "url": "https://t.me/boardread/105",
+   "at": "2026-12-03T10:00:39+00:00",
+   "format": "photo"
+  }
+ }
 }
