@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T02:44:54+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T03:18:50+00:00",
-   "checked": 10,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T03:19:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,54 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T20:38:41+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T20:39:26+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-   "headline": "Ford recalls Escape and Bronco Sport SUVs",
-   "claim": "C",
-   "text": "Ford recalls SUVs over carbon monoxide risk",
-   "why": "adds 'carbon monoxide risk', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:36:51+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
-   "headline": "Ford to close Cologne plant by mid-2028, losing 2,300 jobs",
-   "claim": "C",
-   "text": "Ford to close Cologne plant, losing 2,300 jobs",
-   "why": "drops 'by mid-2028' timing from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:36:51+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "headline": "Nvidia CEO Jensen Huang jokes at GTC DC a day",
-   "claim": "C",
-   "text": "Nvidia's Jensen Huang jokes at GTC DC after questioning",
-   "why": "adds 'after questioning'; drops 'a day'",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:36:51+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981",
-   "headline": "EU regulators say AI firms will likely face financial supervision",
-   "claim": "C",
-   "text": "Regulators say AI firms likely face financial oversight",
-   "why": "drops 'EU', leaving regulators unspecified",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:36:51+00:00"
-  },
-  {
-   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "headline": "Google says Gemini 4 Live is at least 3x faster",
-   "claim": "H",
-   "text": "Google says Gemini 4 Live Translate cuts its initial translation latency by nearly half compared with before.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T19:36:51+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
    "headline": "Bernie Sanders calls AI a national emergency in Senate speech",
@@ -3737,6 +3692,49 @@
    "text": "Barcelona's Lamine Yamal is out until January with hamstring injury",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T20:05:44+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "headline": "UN complaint says OpenAI fails to prevent climate-linked harms",
+   "claim": "C",
+   "text": "UN complaint says OpenAI fails to prevent climate harm",
+   "why": "drops 'linked' qualifier from climate-linked harms",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T20:38:41+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+   "headline": "US agents detain Russian state TV journalist Mikhail Akinchenko",
+   "claim": "H",
+   "text": "Russia's embassy in Washington says DHS agents seized the Channel One correspondent on Wednesday and it is looking into what happened.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T20:38:41+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-billionaires-wealth-musk-bezos-huang/",
+   "headline": "Billionaires top 3,000 for the first time, UBS report says",
+   "claim": "H",
+   "text": "Billionaires top 3,000 for the first time, UBS report says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T20:38:41+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "headline": "UN complaint says OpenAI fails to prevent climate-linked harms",
+   "claim": "H",
+   "text": "A complaint to the UN Human Rights Council argues the company is not doing enough about climate effects of its energy-hungry AI data centers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T20:38:41+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/bucks-winning-streak-spurs-knicks-thunder-kelel-ware-tyler-herro/",
+   "headline": "Milwaukee Bucks beat three NBA title favorites after 2-18 start",
+   "claim": "H",
+   "text": "Milwaukee Bucks beat three NBA title favorites after 2-18 start",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T20:39:26+00:00"
   }
  ]
 }

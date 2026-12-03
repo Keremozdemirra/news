@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-03-2039-1",
+ "batch": "2026-12-03-2039",
+ "n": 1,
+ "created": "2026-12-03T20:39:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Bitcoin and cryptocurrency (38688311185).jpg",
+   "credit": "Photo: Stock Catalog, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Stock Catalog",
+    "licence": "CC BY 2.0",
+    "file": "Bitcoin and cryptocurrency (38688311185).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bitcoin_and_cryptocurrency_%2838688311185%29.jpg",
+    "title": "Bitcoin and cryptocurrency (38688311185)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "scene",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bitcoin drops to a two-year low after NSA warning on AI\n\nNSA · Markets\n\nBitcoin and Ether tumbled Thursday after the NSA said AI and quantum computing advances threaten cryptography. One of them is the method Bitcoin uses to sign transactions.\n\nEarlier on BoardRead: BoardRead's 3rd report on NSA in seven days. On 2 Dec: NSA urges faster shift to post-quantum encryption for national security systems.\n\nReported by Bloomberg; Euronews.\nFull article and sources: boardread.news/s/2026-12-03-2039-1\n\nSend this on if you hold Bitcoin or Ether.\n\n#nsa #bitcoin #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video",
+  "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+ ],
+ "headlines": [
+  "Bitcoin drops to a two-year low after NSA warning on AI"
+ ],
+ "share_for": "if you hold Bitcoin or Ether",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Markets",
+ "photo_file": "Bitcoin and cryptocurrency (38688311185).jpg",
+ "photo_kind": "scene",
+ "photo_alt": "A heap of bitcoin coins",
+ "photo_alt_file": "Bitcoin and cryptocurrency (38688311185).jpg",
+ "score": 8.607,
+ "figure": "",
+ "company": "NSA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Bitcoin coin",
+ "orgs": [
+  "NSA",
+  "Cloudflare"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bitcoin and Ether tumbled Thursday after the NSA said AI and quantum computing advances threaten cryptography.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bitcoin plunged to its lowest price in two years. One of them is the method Bitcoin uses to sign transactions.",
+ "supported": "04807495d3ca",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "Euronews"
+ ],
+ "coverage": [
+  [
+   "Euronews",
+   "2026-12-03T11:38:31+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-03T20:13:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-2306-2/",
+  "ref": "2026-12-02-2306-2",
+  "text": "BoardRead's 3rd report on NSA in seven days. On 2 Dec: NSA urges faster shift to post-quantum encryption for national security systems."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video",
+  "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+ ],
+ "credit": "Photo: Stock Catalog, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Bitcoin and cryptocurrency (38688311185).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Stock Catalog",
+  "licence": "CC BY 2.0",
+  "file": "Bitcoin and cryptocurrency (38688311185).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bitcoin_and_cryptocurrency_%2838688311185%29.jpg",
+  "title": "Bitcoin and cryptocurrency (38688311185)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T20:39:06+00:00",
+ "story": ""
+}

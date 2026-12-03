@@ -3,18 +3,6 @@
   "at": "2026-12-02T21:21:08+00:00",
   "n": 1
  },
- "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html": {
-  "at": "2026-12-02T20:09:37+00:00",
-  "n": 3
- },
- "https://www.lemonde.fr/en/international/article/2026/12/02/nato-allies-undergo-dramatic-shift-toward-ai-powered-warfare-with-palantir_6793871_4.html": {
-  "at": "2026-12-02T20:09:37+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire": {
-  "at": "2026-12-02T20:09:37+00:00",
-  "n": 1
- },
  "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas": {
   "at": "2026-12-02T20:43:19+00:00",
   "n": 3
@@ -310,5 +298,13 @@
  "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html": {
   "at": "2026-12-03T20:05:04+00:00",
   "n": 1
+ },
+ "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment": {
+  "at": "2026-12-03T20:39:01+00:00",
+  "n": 2
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": {
+  "at": "2026-12-03T20:39:01+00:00",
+  "n": 3
  }
 }

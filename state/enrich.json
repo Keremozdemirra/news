@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T20:08:26+00:00",
-   "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
-   "urls": [
-    "https://variety.com/2026/tv/news/huw-edwards-doc-pulled-by-channel-4-hours-before-broadcast-1236962239/",
-    "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
-    "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-01T22:12:26+00:00",
    "url": "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county",
    "urls": [
