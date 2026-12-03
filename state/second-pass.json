@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T20:15:31+00:00",
-   "checked": 9,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T20:16:15+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,147 +1193,15 @@
    "checked": 10,
    "held": 6,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T13:24:45+00:00",
+   "checked": 11,
+   "held": 10,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
-   "headline": "South Africa's central bank speeds up release of rand assets",
-   "claim": "H",
-   "text": "South Africa's central bank speeds up release of rand assets",
-   "why": "Source says bank only plans to speed up; headline asserts it.",
-   "at": "2026-12-01T20:39:19+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
-   "headline": "Hizbollah supporters block Beirut streets over cabinet ruling on truck case",
-   "claim": "S1",
-   "text": "Lebanon's government is attempting to disarm the militant group Hizbollah.",
-   "why": "source gives 'attempts to disarm', not that the government is doing it.",
-   "at": "2026-12-01T22:32:25+00:00"
-  },
-  {
-   "url": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-   "headline": "Marvell shares drop as the pending Lumentum deal weighs on results",
-   "claim": "H",
-   "text": "Marvell shares drop as the pending Lumentum deal weighs on results",
-   "why": "source says earnings upbeat; deal clouds the stock, not results.",
-   "at": "2026-12-01T22:32:25+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-   "headline": "El Salvador begins mass trial of more than 560 alleged gang members",
-   "claim": "S1",
-   "text": "Prosecutors have not presented evidence against many of the defendants.",
-   "why": "Source says evidence was not presented; copy makes prosecutors the actor",
-   "at": "2026-12-01T23:02:47+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/markets/asx-set-to-dip-wall-street-s-ai-rebound-continues-oil-prices-jump-20261202-p61iza.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "ASX rises as energy stocks rally",
-   "claim": "C",
-   "text": "ASX rises as energy stocks rally on Santos raid",
-   "why": "adds Santos raid as a cause; H omits it",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T00:57:13+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10956263",
-   "headline": "South Korea agrees to invest 103.6 trillion won in railways by 2035",
-   "claim": "C",
-   "text": "South Korea to invest 103.6 trillion won in railways",
-   "why": "drops 'by 2035' and agreement framing; reads as settled investment",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T01:59:05+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/openai-eyes-sb-energy-data-center-jalapeno-ai-chips-information-reports-6597836",
-   "headline": "OpenAI is in talks to put its Jalapeño chips in an SB Energy data center",
-   "claim": "C",
-   "text": "OpenAI in talks to place Jalapeño chips with SB Energy",
-   "why": "'place... with SB Energy' drops data center; implies partnership, not sourced",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T01:59:05+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang",
-   "headline": "Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang",
-   "claim": "C",
-   "text": "Filings tie nearly 400 Nvidia servers to Alice Huang",
-   "why": "ties servers to Huang directly; H says firms tied to her",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T03:17:12+00:00"
-  },
-  {
-   "url": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?mod=rss_markets_main",
-   "headline": "Asian stocks rise early Wednesday",
-   "claim": "C",
-   "text": "Asian stocks rise Wednesday as AI enthusiasm continues",
-   "why": "drops 'early'; adds AI-enthusiasm cause not in H",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T03:17:12+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-6597506",
-   "headline": "Parents file suit against Google",
-   "claim": "C",
-   "text": "Parents sue Google over Gemini AI tools in classrooms",
-   "why": "Adds Gemini classroom detail the headline does not state",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T03:46:48+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-   "headline": "Sweden beat Scotland 2-0 in Women's World Cup playoff first leg",
-   "claim": "C",
-   "text": "Sweden beat Scotland 2-0 in Women's World Cup playoff",
-   "why": "drops 'first leg' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T04:21:14+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-   "headline": "Sweden beat Scotland 2-0 in Women's World Cup playoff first leg",
-   "claim": "S1",
-   "text": "Scotland coach Melissa Andreatta praised her side's performance and said it is \"only half-time\" in the tie.",
-   "why": "Sources don't identify Andreatta as coach.",
-   "at": "2026-12-02T04:21:14+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261201/p64#a261201p64",
-   "headline": "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
-   "claim": "W",
-   "text": "Investors in Nvidia get a sworn admission that its AI chips were diverted into China after years of denials.",
-   "why": "Sources never say investors get anything; consequence added",
-   "verdict": "line dropped",
-   "at": "2026-12-02T04:54:43+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261201/p64#a261201p64",
-   "headline": "Nvidia CEO Jensen Huang says under oath AI chips were diverted to China",
-   "claim": "C",
-   "text": "Huang says Nvidia AI chips were diverted to China",
-   "why": "drops 'under oath' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T04:54:43+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-   "headline": "Sweden beat Scotland 2-0 in Women's World Cup playoff first leg",
-   "claim": "C",
-   "text": "Sweden beat Scotland 2-0 in World Cup playoff",
-   "why": "Drops 'first leg' from headline; implies playoff decided.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T04:55:32+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/features/2026-12-02/kyrgyzstan-s-economy-reaps-rewards-as-russia-sanctions-spur-growth",
-   "headline": "Kyrgyzstan's economy grows as Russia sanctions boost its trade role",
-   "claim": "H",
-   "text": "Kyrgyzstan's economy grows as Russia sanctions boost its trade role",
-   "why": "sources do not say sanctions boost its trade role",
-   "at": "2026-12-02T05:29:38+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/a-man-of-extraordinary-wisdom-tim-cook-bill-gates-satya-nadella-pay-tribute-to-warren-buffett-11796181676056.html",
    "headline": "Tim Cook and Bill Gates lead tributes after Warren Buffett dies at 96",
@@ -3751,6 +3613,140 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T12:51:41+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
+   "headline": "US Supreme Court hears arguments on state and county AR-15 bans",
+   "claim": "C",
+   "text": "Supreme Court hears arguments on AR-15 bans",
+   "why": "drops \"state and county\" qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "headline": "Anthropic leak poses theoretical threat to next-gen cryptographic standards",
+   "claim": "C",
+   "text": "Anthropic leak poses theoretical cryptography threat",
+   "why": "broadens to cryptography generally, drops \"next-gen standards\"",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
+   "headline": "Baird says it is time to buy Citigroup",
+   "claim": "C",
+   "text": "Baird says Citigroup is a buy after three-month drop",
+   "why": "adds \"after three-month drop\", which headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+   "headline": "UNRWA fires 70 Gaza staff",
+   "claim": "C",
+   "text": "UNRWA fires 70 Gaza staff over Israeli targeting fears",
+   "why": "adds \"over Israeli targeting fears\" absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
+   "headline": "Von der Leyen welcomes attendees to Adopt AI Summit 2026 by video",
+   "claim": "C",
+   "text": "Von der Leyen welcomes Adopt AI Summit by video",
+   "why": "welcomes the summit, not the attendees",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news/article/ampat-urges-ncc-to-halt-dms-implementation-suspend-device-onboarding/",
+   "headline": "Nigerian phone traders ask regulator to halt DMS implementation",
+   "claim": "C",
+   "text": "Nigerian phone traders ask regulator to halt DMS",
+   "why": "drops \"implementation\", so it halts DMS itself",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/fort-hood-shooter-asks-us-supreme-court-to-delay-his-execution",
+   "headline": "Nidal Hasan asks US Supreme Court to delay his execution",
+   "claim": "H",
+   "text": "Nidal Hasan asks US Supreme Court to delay his execution",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
+   "headline": "US Supreme Court hears arguments on state and county AR-15 bans",
+   "claim": "H",
+   "text": "US Supreme Court hears arguments on state and county AR-15 bans",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/bhp-and-lundin-approve-us87-billion-copper-mine-in-argentina.phtml",
+   "headline": "BHP and Lundin approve US$8.7 billion copper project in Argentina",
+   "claim": "H",
+   "text": "BHP and Lundin approve US$8.7 billion copper project in Argentina",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "headline": "Anthropic leak poses theoretical threat to next-gen cryptographic standards",
+   "claim": "H",
+   "text": "Anthropic leak poses theoretical threat to next-gen cryptographic standards",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
+   "headline": "Baird says it is time to buy Citigroup",
+   "claim": "H",
+   "text": "Baird says it is time to buy Citigroup",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+   "headline": "UNRWA fires 70 Gaza staff",
+   "claim": "H",
+   "text": "UNRWA fires 70 Gaza staff",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
+   "headline": "Anthropic will open an AI lab in India",
+   "claim": "H",
+   "text": "Anthropic will open an AI lab in India",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
+   "headline": "Von der Leyen welcomes attendees to Adopt AI Summit 2026 by video",
+   "claim": "H",
+   "text": "Von der Leyen welcomes attendees to Adopt AI Summit 2026 by video",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+   "headline": "TD raises dividend payout and targets after fourth-quarter earnings miss",
+   "claim": "H",
+   "text": "TD raises dividend payout and targets after fourth-quarter earnings miss",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news/article/ampat-urges-ncc-to-halt-dms-implementation-suspend-device-onboarding/",
+   "headline": "Nigerian phone traders ask regulator to halt DMS implementation",
+   "claim": "H",
+   "text": "Nigerian phone traders ask regulator to halt DMS implementation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T13:24:45+00:00"
   }
  ]
 }
