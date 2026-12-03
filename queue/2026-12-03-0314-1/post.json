@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-03-0314-1",
+ "batch": "2026-12-03-0314",
+ "n": 1,
+ "created": "2026-12-03T03:14:05+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan's izakaya chains face record bankruptcies\n\nRising food, rent and labour costs are squeezing the chains just as the year-end party season arrives, making this a record run of failures.\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-03-0314-1\n\nSend this on if you work in Japan's restaurant sector.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/inflation-latest-buzzkill-japans-year-end-party-season-6600806",
+  "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season"
+ ],
+ "headlines": [
+  "Japan's izakaya chains face record bankruptcies"
+ ],
+ "share_for": "if you work in Japan's restaurant sector",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.036,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "izakaya",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Rising food, rent and labour costs are squeezing the chains just as the year-end party season arrives, making this a record run of failures.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "854d82faf47e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-03T01:08:32+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-03T02:22:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season",
+  "https://www.channelnewsasia.com/business/inflation-latest-buzzkill-japans-year-end-party-season-6600806"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

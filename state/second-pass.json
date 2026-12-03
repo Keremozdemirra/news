@@ -1133,6 +1133,12 @@
    "checked": 6,
    "held": 4,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T03:13:35+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3185,6 +3191,33 @@
    "text": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T02:39:00+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
+   "headline": "Kim Jong Un tours Tianjin as his China state visit ends",
+   "claim": "H",
+   "text": "Kim visited Tianjin, as his father did before him, on the way home after talks with Xi Jinping in Beijing during his first state visit to China.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T03:13:35+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season",
+   "headline": "Japan's izakaya chains face record bankruptcies",
+   "claim": "H",
+   "text": "Rising food, rent and labour costs are squeezing the chains just as the year-end party season arrives, making this a record run of failures.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T03:13:35+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "headline": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
+   "claim": "H",
+   "text": "The deal makes the models available in the tool formerly called Cursor, after OpenAI said in August it would stop supplying it.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T03:13:35+00:00"
   }
  ]
 }

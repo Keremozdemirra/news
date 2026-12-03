@@ -123,5 +123,10 @@
   "at": "2026-12-03T02:39:35+00:00",
   "n": 3,
   "why": "headline: drops the source's hedge ('Jensen Huang appears for public hearing'): \"Nvidia's Jensen Huang is due at a publi"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/beijing-kim-jong-un-russia-trump/": {
+  "at": "2026-12-03T03:14:04+00:00",
+  "n": 2,
+  "why": "repeats recent headline R68"
  }
 }
