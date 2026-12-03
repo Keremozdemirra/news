@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T00:59:34+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T01:34:49+00:00",
-   "checked": 8,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T01:35:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,63 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T19:25:17+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T19:26:00+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-   "headline": "Many deepfake nude apps stay available in Europe despite ban",
-   "claim": "C",
-   "text": "Many deepfake nude apps remain available despite ban",
-   "why": "Drops 'in Europe', broadening the scope of the ban",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:34:46+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
-   "headline": "Ford says it will end car production in Germany by mid-2028",
-   "claim": "C",
-   "text": "Ford says it will end car production in Germany",
-   "why": "Drops 'by mid-2028' timing qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:50:55+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981",
-   "headline": "EU regulators say AI companies will likely come under financial oversight",
-   "claim": "C",
-   "text": "EU says AI firms will likely get financial oversight",
-   "why": "Drops 'regulators'; attributes the statement to the EU generally.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:50:55+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
-   "headline": "US Senate passes bill to release more Epstein files by unanimous vote",
-   "claim": "C",
-   "text": "Senate unanimously passes Epstein files release bill",
-   "why": "Drops 'more'; bill releases additional files, not all Epstein files.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T18:25:50+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
-   "headline": "UK Parliament bans smart glasses and other recording wearables from Dec. 7",
-   "claim": "W",
-   "text": "Staff and visitors at parliament cannot wear recording smart glasses unless granted an exception.",
-   "why": "Sources never say staff or visitors; exceptions 'may be granted'.",
-   "verdict": "line dropped",
-   "at": "2026-12-02T18:25:50+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
-   "headline": "Ford recalls nearly 800,000 SUVs",
-   "claim": "C",
-   "text": "Ford recalls nearly 800,000 SUVs over carbon monoxide",
-   "why": "Adds carbon monoxide reason absent from H headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T18:25:50+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
    "headline": "Ford recalls nearly 800,000 SUVs",
@@ -3744,6 +3690,57 @@
    "text": "Oregon Supreme Court upholds limit on gun magazine capacity",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T18:49:08+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "headline": "Russian strike on Kyiv shopping center kills four on third day of attacks",
+   "claim": "S4",
+   "text": "Daytime attacks increasingly hit areas of Kyiv once shielded from them.",
+   "why": "FT says attacks target shielded areas; copy says they hit them.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T19:25:17+00:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
+   "headline": "NSW Labor pledges to end native forest logging by 2030 if re-elected",
+   "claim": "C",
+   "text": "NSW Labor pledges to end native logging by 2030",
+   "why": "Drops 'if re-elected' condition, making pledge sound unconditional.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T19:25:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
+   "headline": "Cable One makes early preparations for possible Chapter 11 bankruptcy",
+   "claim": "C",
+   "text": "Cable One prepares for possible Chapter 11 filing",
+   "why": "Drops 'early', a qualifier the headline keeps.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T19:25:17+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "headline": "CFTC wants to limit prediction market incentive programs and marketing",
+   "claim": "H",
+   "text": "CFTC wants to limit prediction market incentive programs and marketing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T19:25:17+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
+   "headline": "Cable One makes early preparations for possible Chapter 11 bankruptcy",
+   "claim": "H",
+   "text": "Cable One makes early preparations for possible Chapter 11 bankruptcy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T19:25:17+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+   "headline": "Lamine Yamal out until January with hamstring injury",
+   "claim": "H",
+   "text": "Lamine Yamal out until January with hamstring injury",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T19:26:00+00:00"
   }
  ]
 }

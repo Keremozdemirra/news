@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-03-1925-1",
+ "batch": "2026-12-03-1925",
+ "n": 1,
+ "created": "2026-12-03T19:25:33+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NSW Labor pledges to end native forest logging by 2030 if re-elected\n\nNSW Labor · Politics\n\nA re-elected government would phase out hardwood logging from 2027 and end it by 2030 as timber supply agreements expire. The change would protect 1.5 million hectares of bushland.\n\nReported by ABC News Australia; The Guardian.\nFull article and sources: boardread.news/s/2026-12-03-1925-1\n\nSend this on if you work in NSW timber or forestry.\n\n#nswlabor #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
+  "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election"
+ ],
+ "headlines": [
+  "NSW Labor pledges to end native forest logging by 2030 if re-elected"
+ ],
+ "share_for": "if you work in NSW timber or forestry",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.131,
+ "figure": "",
+ "company": "NSW Labor",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "eucalyptus forest",
+ "orgs": [
+  "NSW Labor"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A re-elected government would phase out hardwood logging from 2027 and end it by 2030 as timber supply agreements expire.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The change would protect 1.5 million hectares of bushland. New South Wales would follow Victoria and Western Australia, which ban state hardwood forest harvesting. Campaigners say it would end decades of advocacy, and the state election is months away.",
+ "supported": "db9fa74e81bf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ABC News Australia",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-03T13:01:50+00:00"
+  ],
+  [
+   "ABC News Australia",
+   "2026-12-03T19:07:20+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
+  "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "report opens leaning on a sentence that is not there: 'The change would protect 1.5 million hectares of bushland.'"
+ ]
+}

@@ -1,19 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672": {
-  "at": "2026-12-02T19:02:14+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['2'], x_post: numbers not in source ['2'], does not fit its slot, not relevant to the audien"
- },
- "https://www.espn.com/soccer/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres": {
-  "at": "2026-12-02T19:02:34+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/rugby-union/articles/cqwy0x2pe17no?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-02T19:02:34+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.livemint.com/companies/read-our-warren-buffett-coverage-the-legacy-quips-and-reaction-11796237134934.html": {
   "at": "2026-12-02T19:39:12+00:00",
   "n": 4,
@@ -310,9 +295,9 @@
   "why": "headline: title case headline, not relevant to the audience"
  },
  "https://www.theglobeandmail.com/world/video-nvidia-ceo-jensen-huang-apologizes-during-public-hearing/": {
-  "at": "2026-12-03T17:41:18+00:00",
-  "n": 2,
-  "why": "repeats recent headline R3"
+  "at": "2026-12-03T19:25:29+00:00",
+  "n": 3,
+  "why": "repeats recent headline R7"
  },
  "https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking": {
   "at": "2026-12-03T18:14:20+00:00",
@@ -338,5 +323,10 @@
   "at": "2026-12-03T18:51:32+00:00",
   "n": 1,
   "why": "same event as story 1"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates": {
+  "at": "2026-12-03T19:26:00+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

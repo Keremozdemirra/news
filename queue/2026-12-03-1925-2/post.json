@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-03-1925-2",
+ "batch": "2026-12-03-1925",
+ "n": 2,
+ "created": "2026-12-03T19:25:37+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jared Kushner files defamation suit over book on Gulf payments\n\nSimon & Schuster, Jared Kushner · Politics\n\nJared Kushner, a US special envoy and Donald Trump's son-in-law, sues author Matthew Cole and Simon & Schuster, seeking damages. The book Princes and Thieves alleges Kushner has ties to bank accounts funded by Gulf states.\n\nReported by Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-03-1925-2\n\nSend this on if you follow Trump administration figures and Gulf ties.\n\n#simonschuster #kushner #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
+  "https://www.theguardian.com/us-news/2026/dec/03/jared-kushner-lawsuit-book-princes-and-thieves"
+ ],
+ "headlines": [
+  "Jared Kushner files defamation suit over book on Gulf payments"
+ ],
+ "share_for": "if you follow Trump administration figures and Gulf ties",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.418,
+ "figure": "",
+ "company": "Simon & Schuster",
+ "ticker": null,
+ "person": "Jared Kushner",
+ "person_role": "American businessman, US special envoy, Donald Trump's son-in-law",
+ "image_query": "courthouse",
+ "orgs": [
+  "Simon & Schuster"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Jared Kushner, a US special envoy and Donald Trump's son-in-law, sues author Matthew Cole and Simon & Schuster, seeking damages.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The book Princes and Thieves alleges Kushner has ties to bank accounts funded by Gulf states. The suit concerns alleged payments from Gulf states worth billions, the Financial Times said. Kushner says the bribery claims are preposterous and the allegations are categorically false.",
+ "supported": "4b509f355a4e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-03T17:37:19+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-03T17:46:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
+  "https://www.theguardian.com/us-news/2026/dec/03/jared-kushner-lawsuit-book-princes-and-thieves"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T19:25:37+00:00",
+ "story": ""
+}
