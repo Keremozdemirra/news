@@ -113,9 +113,22 @@
  "story": "",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AYXvKXuxQiDiOtwijf1U5_w\"}}",
-   "checked": "2026-12-03T20:50:29+00:00",
-   "checks": 2
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AgNwwBq6yywf_V-1nd-BC0w\"}}",
+   "checked": "2026-12-03T21:00:39+00:00",
+   "checks": 3
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3s6apwwa623",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3s6apwwa623",
+   "at": "2026-12-03T21:00:41+00:00",
+   "format": "image",
+   "alt": "Bitcoin drops to a two-year low after NSA warning on AI. A heap of bitcoin coins"
+  },
+  "telegram": {
+   "id": "114",
+   "url": "https://t.me/boardread/114",
+   "at": "2026-12-03T21:00:44+00:00",
+   "format": "photo"
   }
  }
 }

@@ -31,7 +31,7 @@
  "clear_since": null,
  "active": {
   "errors-threads": "Threads: 5 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
-  "stuck": "2 post(s) due for 4h but not published, and Instagram is not cooling down.",
+  "stuck": "2 post(s) due for 5h but not published, and Instagram is not cooling down.",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47024197920)).",
   "silent-instagram": "Instagram has sent nothing for 8 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 7 hours (last at 03 Dec 14:11 UTC).",
@@ -41,6 +41,6 @@
   "silent-ig-stories": "No story went out on Instagram for 7 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 7 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 27 runs in a row, last at 2026-12-03 20:50 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ADEJ1C. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 28 runs in a row, last at 2026-12-03 21:00 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AykhFn. Trace: state/step-failures.json."
  }
 }
