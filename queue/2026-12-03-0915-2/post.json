@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 9,
  "render_version": 4,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -123,7 +123,28 @@
   "title": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped)",
   "source": "wikimedia-commons"
  },
- "status": "web",
- "published": "2026-12-03T09:15:46+00:00",
- "story": ""
+ "status": "published",
+ "published": "2026-12-03T10:11:27+00:00",
+ "story": "",
+ "publish_after": "2026-12-03T10:10:29+00:00",
+ "slot_fill": true,
+ "photo_truth": {
+  "at": "2026-12-03T10:10:31+00:00",
+  "files": {
+   "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg": {
+    "file": "Prime Minister Sheikh Hasina Attends Business Advisory Committee Meeting 2024-05-02 (PID-0008829) (portrait cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Press Information Department",
+    "licence": "Public domain",
+    "credit": "Photo: Press Information Department, Public domain, via Wikimedia Commons",
+    "sha1": "0cd7465354dfa0c81f25a0aeba1ccf5de1ae40ec",
+    "checked_at": "2026-12-03T10:10:31+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-03T10:10:31+00:00",
+ "media_id": "18123648055759226",
+ "permalink": "https://www.instagram.com/p/Dge4kGMk-XJ/"
 }
