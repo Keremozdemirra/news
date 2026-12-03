@@ -1151,6 +1151,12 @@
    "checked": 6,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T05:04:22+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3376,6 +3382,92 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T04:24:56+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+   "headline": "HHS and USDA propose first uniform federal definition of ultraprocessed food",
+   "claim": "C",
+   "text": "HHS, USDA propose first ultraprocessed food definition",
+   "why": "drops 'uniform federal' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "UN-approved Myanmar woodstove carbon credit project draws criticism",
+   "claim": "W",
+   "text": "Carbon credit buyers face doubts about the emission cuts the Myanmar stove project claims.",
+   "why": "sources never say buyers face doubts",
+   "verdict": "line dropped",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "UN-approved Myanmar woodstove carbon credit project draws criticism",
+   "claim": "C",
+   "text": "Myanmar woodstove carbon credit project draws criticism",
+   "why": "drops 'UN-approved' from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
+   "headline": "Chi McBride, Hawaii Five-0 captain and Boston Public principal, dies at 65",
+   "claim": "C",
+   "text": "Actor Chi McBride, Hawaii Five-0 captain, dies at 65",
+   "why": "adds 'Actor', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+   "headline": "56 regulators write new rules",
+   "claim": "C",
+   "text": "56 regulators write rules as private capital enters",
+   "why": "adds 'as private capital enters', not in the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
+   "headline": "China's central bank governor says domestic AI firms are soundly financed",
+   "claim": "H",
+   "text": "China's central bank governor says domestic AI firms are soundly financed",
+   "why": "source says 'relatively healthy'; headline drops hedge to 'soundly'",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+   "headline": "HHS and USDA propose first uniform federal definition of ultraprocessed food",
+   "claim": "H",
+   "text": "HHS and USDA propose first uniform federal definition of ultraprocessed food",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "UN-approved Myanmar woodstove carbon credit project draws criticism",
+   "claim": "H",
+   "text": "UN-approved Myanmar woodstove carbon credit project draws criticism",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
+   "headline": "Chi McBride, Hawaii Five-0 captain and Boston Public principal, dies at 65",
+   "claim": "H",
+   "text": "The actor, whose career spanned 30 years, was confirmed dead by his ex-wife; his son called the death very unexpected and no cause was given.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T05:04:22+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+   "headline": "56 regulators write new rules",
+   "claim": "H",
+   "text": "56 regulators write new rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T05:04:22+00:00"
   }
  ]
 }
