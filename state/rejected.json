@@ -308,5 +308,15 @@
   "at": "2026-12-03T21:15:47+00:00",
   "n": 2,
   "why": "repeats recent headline R1"
+ },
+ "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/": {
+  "at": "2026-12-03T21:49:55+00:00",
+  "n": 1,
+  "why": "same event as story 0"
+ },
+ "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html": {
+  "at": "2026-12-03T21:49:55+00:00",
+  "n": 3,
+  "why": "repeats recent headline R14"
  }
 }

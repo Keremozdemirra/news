@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T03:53:52+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T04:09:01+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T04:09:40+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,60 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T21:49:35+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T21:50:16+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/it-take-a-globe-to-do-an-ipo-grippi-video",
-   "headline": "Evercore's Kristy Grippi discusses 2026 IPOs and the 2027 pipeline",
-   "claim": "H",
-   "text": "Appearing on \"Bloomberg Deals\" with Dani Burger, the Evercore equity capital markets head weighs in on the industrials sector.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T20:42:54+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/cardinals-could-join-nfl-history-kedon-slovis-arizona-fifth-starting-qb-six-weeks/",
-   "headline": "Kedon Slovis prepares to be Arizona's fifth starting quarterback in six weeks",
-   "claim": "H",
-   "text": "Kedon Slovis prepares to be Arizona's fifth starting quarterback in six weeks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T20:43:57+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
-   "headline": "49ers must beat Giants and get help elsewhere to clinch a playoff berth",
-   "claim": "H",
-   "text": "49ers must beat Giants and get help elsewhere to clinch a playoff berth",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T20:43:57+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-   "headline": "Ford recalls Escape and Bronco Sport SUVs",
-   "claim": "C",
-   "text": "Ford recalls Escape, Bronco Sport over carbon monoxide",
-   "why": "Adds carbon monoxide cause absent from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T21:19:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
-   "headline": "US jobs report is expected to show solid hiring despite discontent",
-   "claim": "C",
-   "text": "US jobs report expected to show solid hiring",
-   "why": "Drops 'despite discontent' qualifier from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T21:19:06+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-   "headline": "Ford recalls Escape and Bronco Sport SUVs",
-   "claim": "H",
-   "text": "Ford recalls Escape and Bronco Sport SUVs",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T21:19:06+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
    "headline": "NSA urges faster shift to post-quantum cryptography",
@@ -3735,6 +3684,56 @@
    "text": "Bucks beat three NBA title favorites after 2-18 start",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T21:16:23+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
+   "claim": "C",
+   "text": "Ethiopia approves changes for Abiy to become president",
+   "why": "drops 'constitutional' from 'changes'; headline says constitutional",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T21:49:35+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
+   "headline": "Cognition raises more than $3 billion at $78 billion valuation",
+   "claim": "H",
+   "text": "Cognition raises more than $3 billion at $78 billion valuation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T21:49:35+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
+   "claim": "H",
+   "text": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T21:49:35+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "headline": "Supreme Court hears arguments on state bans of AR-15-style weapons",
+   "claim": "H",
+   "text": "Supreme Court hears arguments on state bans of AR-15-style weapons",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T21:49:35+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+   "headline": "Trump says Fed Chairman Kevin Warsh called to praise US economy",
+   "claim": "H",
+   "text": "Trump says Fed Chairman Kevin Warsh called to praise US economy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T21:49:35+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
+   "headline": "Broncos agree to $52M, four-year extension with Ja'Quan McMillian",
+   "claim": "C",
+   "text": "Broncos agree to $52M extension with Ja'Quan McMillian",
+   "why": "drops 'four-year' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T21:50:16+00:00"
   }
  ]
 }
