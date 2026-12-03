@@ -118,9 +118,16 @@
  "story": "",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AGQJms4dGpcTfuyhRCaXq1g\"}}",
-   "checked": "2026-12-03T17:50:23+00:00",
-   "checks": 5
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A6Kj2H1wq209afDDWzSkclk\"}}",
+   "checked": "2026-12-03T18:00:37+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3ru6scd3s2b",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3ru6scd3s2b",
+   "at": "2026-12-03T18:00:39+00:00",
+   "format": "link"
   }
  }
 }
