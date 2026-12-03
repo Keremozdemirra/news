@@ -213,5 +213,15 @@
   "at": "2026-12-03T10:23:39+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/world/article-big-tech-issues-urgent-appeal-to-adopt-advanced-encryption-as-ai/": {
+  "at": "2026-12-03T11:06:16+00:00",
+  "n": 2,
+  "why": "repeats recent headline R9"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2680": {
+  "at": "2026-12-03T11:06:16+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['3'], x_post: numbers not in source ['3'], not relevant to the audience"
  }
 }

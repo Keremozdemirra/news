@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-03-1106-2",
+ "batch": "2026-12-03-1106",
+ "n": 2,
+ "created": "2026-12-03T11:06:29+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1281 of 1350)",
+  "detail slide: text within 72 px of the edge: 'Full story and sources' (x 737 to 1008, bottom 1280 of 1350)",
+  "detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1312 of 1350)",
+  "detail slide: ink within 72 px of the bottom edge: 1276 px at x 815 to 1006, y 1287 to 1305",
+  "detail slide: ink in the margin: 139 of 19612 margin pixels are not the ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "India's Parliament approves bills to redraw electoral map\n\nNarendra Modi · Politics\n\nParliament cleared the delimitation bills, which Prime Minister Narendra Modi says give women a greater say in decision-making. Opposition parties warn of a power grab and accuse the Bharatiya Janata Party of using women's quotas to redraw constituencies in its favor.\n\nEarlier on BoardRead: BoardRead's 3rd report on Narendra Modi in seven days. On 30 Nov: Modi's government pushes a 50 percent expansion of India's parliament.\n\nReported by CNBC; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-03-1106-2\n\nSend this to a colleague who follows policy.\n\n#modi #elections #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/india-parliament-approves-bill-expand-legislatures-6602011",
+  "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+  "https://www.straitstimes.com/asia/indias-parliament-approves-landmark-bills-to-expand-legislatures-redraw-electoral-map"
+ ],
+ "headlines": [
+  "India's Parliament approves bills to redraw electoral map"
+ ],
+ "cover": "India's Parliament backs bills to redraw electoral map",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.972,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Narendra Modi",
+ "person_role": "Indian politician, Prime Minister of India",
+ "image_query": "Sansad Bhavan",
+ "orgs": [
+  "Bharatiya Janata Party"
+ ],
+ "venue": "Parliament of India",
+ "logo_names": [],
+ "dek": "Parliament cleared the delimitation bills, which Prime Minister Narendra Modi says give women a greater say in decision-making.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The bills expand India's legislatures. Opposition parties warn of a power grab and accuse the Bharatiya Janata Party of using women's quotas to redraw constituencies in its favor. Modi says the bills ensure \"a greater canvas for fulfilling the aspirations of a rising India.\"",
+ "supported": "e63403d522d6",
+ "by_source": [],
+ "so_what": "Voters in India face a redrawn electoral map and larger legislatures.",
+ "sources": [
+  "CNBC",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-03T10:07:41+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T10:48:33+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-03T10:51:31+00:00"
+  ]
+ ],
+ "consequence": "Voters in India face a redrawn electoral map and larger legislatures.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-1907-3/",
+  "ref": "2026-11-30-1907-3",
+  "text": "BoardRead's 3rd report on Narendra Modi in seven days. On 30 Nov: Modi's government pushes a 50 percent expansion of India's parliament."
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+  "https://www.channelnewsasia.com/asia/india-parliament-approves-bill-expand-legislatures-6602011",
+  "https://www.straitstimes.com/asia/indias-parliament-approves-landmark-bills-to-expand-legislatures-redraw-electoral-map"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1281 of 1350)",
+  "visual gate: detail slide: text within 72 px of the edge: 'Full story and sources' (x 737 to 1008, bottom 1280 of 1350)",
+  "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1312 of 1350)",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 1276 px at x 815 to 1006, y 1287 to 1305",
+  "visual gate: detail slide: ink in the margin: 139 of 19612 margin pixels are not the ground"
+ ]
+}

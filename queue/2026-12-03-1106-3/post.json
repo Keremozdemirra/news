@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-03-1106-3",
+ "batch": "2026-12-03-1106",
+ "n": 3,
+ "created": "2026-12-03T11:06:33+00:00",
+ "layout": "split",
+ "photos": [
+  {
+   "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+   "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+   "name": "Amazon",
+   "meta": {
+    "creator": "Auledas",
+    "licence": "CC BY 4.0",
+    "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
+    "title": "BRS2 Amazon fulfilment centre drive unit robot",
+    "source": "wikimedia-commons"
+   }
+  },
+  {
+   "file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+   "credit": "Photo: Charles & Maggie Boyer, CC BY 4.0, via Wikimedia Commons",
+   "name": "Blue Origin",
+   "meta": {
+    "creator": "Charles & Maggie Boyer",
+    "licence": "CC BY 4.0",
+    "file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lunar_Plant_1%2C_Blue_Origin%2C_Space_Commerce_Way%2C_Merritt_Island%2C_FL_%2855608506062%29.jpg",
+    "title": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Amazon buys 120 more New Glenn launches from Blue Origin\n\nAmazon (NASDAQ: AMZN) · Business\n\nThe additional 120 launches expand cooperation between two companies founded by Jeff Bezos, in a race to rival SpaceX's Starlink. Amazon is building a broadband satellite network to rival SpaceX's Starlink.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-03-1106-3\n\nSend this on if you follow satellite internet or space launch.\n\n#amazon #blueorigin #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-6602166"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
+  "https://www.channelnewsasia.com/business/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-6602166"
+ ],
+ "headlines": [
+  "Amazon buys 120 more New Glenn launches from Blue Origin"
+ ],
+ "cover": "Amazon buys 120 more Blue Origin launches",
+ "share_for": "if you follow satellite internet or space launch",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "score": 8.403,
+ "figure": "120",
+ "company": "Amazon",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "AMZN"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "New Glenn rocket",
+ "orgs": [
+  "Amazon",
+  "Blue Origin",
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Amazon",
+  "Blue Origin"
+ ],
+ "dek": "The additional 120 launches expand cooperation between two companies founded by Jeff Bezos, in a race to rival SpaceX's Starlink.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Amazon is building a broadband satellite network to rival SpaceX's Starlink. The launches are for upgraded internet satellites, CNA reported.",
+ "supported": "d2b9dc246205",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T10:30:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T10:37:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "120",
+    "quote": "Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-6602166",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 15,
+    "s": "120",
+    "quote": "Amazon Buys 120 More Rocket Launches From Bezos’ Blue Origin.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-6602166",
+  "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin"
+ ],
+ "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+ "logo_meta": [
+  {
+   "name": "Amazon",
+   "file": "Amazon 2024.svg",
+   "licence": "Public domain",
+   "creator": "Amazon.com, Inc., Koto, and NaN (typeface creator)",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg",
+   "retrieved": "2026-12-03"
+  },
+  {
+   "name": "Blue Origin",
+   "file": "Blue Origin new logo.svg",
+   "licence": "Public domain",
+   "creator": "Blue Origin",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Origin_new_logo.svg",
+   "retrieved": "2026-12-03"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Auledas",
+  "licence": "CC BY 4.0",
+  "file": "BRS2 Amazon fulfilment centre drive unit robot.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
+  "title": "BRS2 Amazon fulfilment centre drive unit robot",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T11:06:33+00:00",
+ "story": ""
+}
