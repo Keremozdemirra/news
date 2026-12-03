@@ -1139,6 +1139,12 @@
    "checked": 5,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T03:50:07+00:00",
+   "checked": 7,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3218,6 +3224,82 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T03:13:35+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "Myanmar woodstove carbon credits, approved by the U.N., draw questions",
+   "claim": "C",
+   "text": "Myanmar woodstove carbon credits draw questions",
+   "why": "Drops 'approved by the U.N.', a qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/markets/japan-property-stocks-cheap/",
+   "headline": "Japan's real estate stocks look cheap against property values after slump",
+   "claim": "C",
+   "text": "Japan's real estate stocks look cheap on property value",
+   "why": "Drops 'after slump', a qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/japan-official-vows-to-maintain-coordination-with-us-on-yen",
+   "headline": "Japan says it will keep coordinating with US on currency after yen passes 160",
+   "claim": "C",
+   "text": "Japan says it keeps coordinating with US on yen",
+   "why": "Drops 'after yen passes 160' condition; 'will' becomes 'keeps'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
+   "headline": "China's central bank governor calls AI financing relatively healthy",
+   "claim": "C",
+   "text": "China's bank chief calls AI funding relatively healthy",
+   "why": "'Bank chief' drops 'central'; headline names central bank governor.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "Myanmar woodstove carbon credits, approved by the U.N., draw questions",
+   "claim": "H",
+   "text": "Myanmar woodstove carbon credits, approved by the U.N., draw questions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/markets/japan-property-stocks-cheap/",
+   "headline": "Japan's real estate stocks look cheap against property values after slump",
+   "claim": "H",
+   "text": "Japan's real estate stocks look cheap against property values after slump",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/japan-official-vows-to-maintain-coordination-with-us-on-yen",
+   "headline": "Japan says it will keep coordinating with US on currency after yen passes 160",
+   "claim": "H",
+   "text": "Japan says it will keep coordinating with US on currency after yen passes 160",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/south-koreas-supreme-court-upholds-5-year-prison-term-for-former-first-lady-kim",
+   "headline": "South Korea's Supreme Court upholds 5-year term for ex-first lady Kim Keon Hee",
+   "claim": "H",
+   "text": "South Korea's Supreme Court upholds 5-year term for ex-first lady Kim Keon Hee",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T03:50:07+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
+   "headline": "China's central bank governor calls AI financing relatively healthy",
+   "claim": "H",
+   "text": "China's central bank governor calls AI financing relatively healthy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T03:50:07+00:00"
   }
  ]
 }
