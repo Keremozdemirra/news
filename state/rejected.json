@@ -83,5 +83,20 @@
   "at": "2026-12-02T23:41:13+00:00",
   "n": 1,
   "why": "same event as story 2"
+ },
+ "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/": {
+  "at": "2026-12-03T00:14:34+00:00",
+  "n": 4,
+  "why": "repeats recent headline R56"
+ },
+ "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill": {
+  "at": "2026-12-03T00:14:34+00:00",
+  "n": 2,
+  "why": "repeats recent headline R26"
+ },
+ "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx": {
+  "at": "2026-12-03T00:14:34+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

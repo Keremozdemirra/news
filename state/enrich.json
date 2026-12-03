@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T23:47:17+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
-   "facts": 2
-  },
-  {
-   "at": "2026-11-30T23:47:17+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-tech-11-30-2026-video",
-   "facts": 2
-  },
-  {
    "at": "2026-12-01T00:22:29+00:00",
    "url": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main",
    "facts": 0
@@ -326,29 +316,7 @@
    "urls": [
     "https://www.theinformation.com/briefings/nvidia-cfo-export-controls-affect-revenue-growth-projection"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-02T00:16:49+00:00",
@@ -1291,6 +1259,70 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001108524/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-07-31"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-03T00:11:47+00:00",
+   "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
+   "urls": [
+    "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
+    "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-bus-2091-rdf",
+    "https://www.livemint.com/companies/people/warren-buffett-dies-meet-the-oracle-of-omaha-who-transformed-berkshire-hathaway-into-a-1-trillion-conglomerate-11796173999019.html",
+    "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-05-31"
+    },
+    {
+     "text": "Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-08-31"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-03T00:11:47+00:00",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+   "urls": [
+    "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+    "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
     }
    ]
   }

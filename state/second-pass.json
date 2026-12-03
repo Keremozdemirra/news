@@ -1079,6 +1079,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T00:14:34+00:00",
+   "checked": 4,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T00:14:49+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2821,6 +2833,47 @@
    "text": "Trump administration says contractor L3Harris caused air traffic outage",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-02T23:40:30+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
+   "headline": "Many Senate Democrats appear reluctant to force shutdown",
+   "claim": "C",
+   "text": "Many Democrats appear reluctant to force war shutdown",
+   "why": "drops 'Senate' qualifier, broadening to all Democrats",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T00:14:34+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
+   "headline": "Many Senate Democrats appear reluctant to force shutdown",
+   "claim": "H",
+   "text": "Many Senate Democrats appear reluctant to force shutdown",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T00:14:34+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
+   "headline": "US court approves $35 million payout from Epstein estate to victims",
+   "claim": "H",
+   "text": "US court approves $35 million payout from Epstein estate to victims",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T00:14:34+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/imf-approves-340-million-program-funding-sri-lanka-6600621",
+   "headline": "IMF approves $340 million for Sri Lanka under its program",
+   "claim": "H",
+   "text": "IMF approves $340 million for Sri Lanka under its program",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T00:14:34+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
+   "headline": "Trump administration blames L3Harris for air traffic outage",
+   "claim": "H",
+   "text": "Trump administration blames L3Harris for air traffic outage",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T00:14:34+00:00"
   }
  ]
 }
