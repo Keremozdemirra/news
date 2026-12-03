@@ -33,12 +33,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-  "at": "2026-12-03T15:11:51+00:00",
+  "at": "2026-12-03T16:22:21+00:00",
   "first": "2026-12-03T11:02:00+00:00",
   "headline": "Thousands missing since Nepal flood disaster declared dead",
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
-  "score": 8.96,
+  "score": 8.81,
   "dek": "",
   "person": "",
   "company": ""
@@ -77,13 +77,13 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine": {
-  "at": "2026-12-03T15:51:20+00:00",
+  "at": "2026-12-03T16:25:03+00:00",
   "first": "2026-12-03T15:51:20+00:00",
-  "headline": "Russia hits Kyiv shopping center on third straight day, killing four",
+  "headline": "Kyiv shopping center strike kills four, police say",
   "why": "skip topic",
   "newsrooms": 5,
-  "score": 11.1,
-  "dek": "A missile hit the roof of the Oasis mall in Obolon before 9 a.m., killing four and injuring 26, city police say.",
+  "score": 11.0,
+  "dek": "Russia has hit Kyiv three days in a row. Thursday's strikes killed five people and sent 19 to hospital.",
   "person": "",
   "company": ""
  }

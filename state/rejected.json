@@ -293,5 +293,25 @@
   "at": "2026-12-03T15:16:37+00:00",
   "n": 1,
   "why": "same event as story 7"
+ },
+ "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html": {
+  "at": "2026-12-03T16:25:03+00:00",
+  "n": 2,
+  "why": "repeats recent headline R4"
+ },
+ "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/": {
+  "at": "2026-12-03T16:25:03+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/": {
+  "at": "2026-12-03T16:25:03+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
+ },
+ "https://www.espn.com/college-football/story/_/id/50675574/bethune-cookman-hires-ex-nfl-star-desean-jackson-head-coach": {
+  "at": "2026-12-03T16:25:20+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

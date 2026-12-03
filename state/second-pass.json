@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T22:06:27+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-11-30T22:39:38+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T22:41:35+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,85 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T16:25:01+00:00",
+   "checked": 8,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T16:25:20+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-   "headline": "Oil gains about 1% on Wednesday",
-   "claim": "W",
-   "text": "Shippers and oil buyers see supply risk through the Strait of Hormuz.",
-   "why": "Sources mention traders and supply concerns, not shippers or buyers.",
-   "verdict": "line dropped",
-   "at": "2026-12-02T11:21:08+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-   "headline": "Oil gains about 1% on Wednesday",
-   "claim": "C",
-   "text": "Oil gains about 1% after Hormuz shipping attacks",
-   "why": "Adds the Hormuz shipping-attack cause the headline omits.",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T11:21:08+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
-   "headline": "Nvidia's Huang denies knowingly leaking company secrets",
-   "claim": "H",
-   "text": "Nvidia's Huang denies knowingly leaking company secrets",
-   "why": "Neither dek nor report states the denial.",
-   "at": "2026-12-02T11:21:08+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-   "headline": "Britain to sanction Russia's rival to the Starlink satellite system",
-   "claim": "H",
-   "text": "Britain to sanction Russia's rival to the Starlink satellite system",
-   "why": "Neither dek nor report states the sanction.",
-   "at": "2026-12-02T11:21:08+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-scotiabank-reports-higher-fourth-quarter-profit-on-interest-income/",
-   "headline": "Scotiabank's fourth-quarter profit rises on higher interest income",
-   "claim": "H",
-   "text": "Scotiabank's fourth-quarter profit rises on higher interest income",
-   "why": "Neither dek nor report states the profit rise.",
-   "at": "2026-12-02T11:21:08+00:00"
-  },
-  {
-   "url": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f",
-   "headline": "Dangote refinery says it raised $2 billion in Africa's biggest IPO",
-   "claim": "W",
-   "text": "Investors seeking Dangote shares outside Nigeria have no overseas listing available, since none is currently planned.",
-   "why": "sources say no plans, not that no listing is available",
-   "verdict": "line dropped",
-   "at": "2026-12-02T11:55:13+00:00"
-  },
-  {
-   "url": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f",
-   "headline": "Dangote refinery says it raised $2 billion in Africa's biggest IPO",
-   "claim": "H",
-   "text": "Dangote refinery says it raised $2 billion in Africa's biggest IPO",
-   "why": "dek and report never state the $2 billion raise",
-   "at": "2026-12-02T11:55:13+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-   "headline": "Oil gains about 1%",
-   "claim": "C",
-   "text": "Oil gains about 1% on Hormuz shipping attacks",
-   "why": "adds on Hormuz shipping attacks cause, absent from H",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T11:55:13+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-   "headline": "Oil gains about 1%",
-   "claim": "H",
-   "text": "Oil gains about 1%",
-   "why": "dek and report never state the 1% gain",
-   "at": "2026-12-02T11:55:13+00:00"
-  },
   {
    "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
    "headline": "US Supreme Court hears challenge to bans on semiautomatic weapons",
@@ -3748,6 +3672,80 @@
    "text": "TD raises dividend as fourth-quarter net income rises 28%",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T15:50:38+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "headline": "Kyiv shopping center strike kills four, police say",
+   "claim": "S3",
+   "text": "Attacks the day before killed at least a dozen people across Ukraine, authorities said.",
+   "why": "Source attributes 'authorities said' to the four deaths, not the dozen.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
+   "headline": "Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
+   "claim": "H",
+   "text": "Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
+   "why": "Source says a county in Illinois, not statewide Illinois.",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
+   "headline": "BRP raises full-year revenue outlook, reports lower third-quarter profit",
+   "claim": "C",
+   "text": "BRP raises revenue outlook, third-quarter profit falls",
+   "why": "Drops 'full-year' qualifier from revenue outlook.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
+   "headline": "NASA's Europa Clipper flies past Earth Thursday for a speed boost",
+   "claim": "H",
+   "text": "NASA's Europa Clipper flies past Earth Thursday for a speed boost",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.batimes.com.ar/news/economy/argentina-dusts-off-old-tool-kit-to-stem-month-long-drop-in-peso.phtml",
+   "headline": "Argentina's central bank steps up defense of the peso",
+   "claim": "H",
+   "text": "Argentina's central bank steps up defense of the peso",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+   "headline": "French bonds rally as David Lisnard gains in presidential polls",
+   "claim": "H",
+   "text": "French bonds rally as David Lisnard gains in presidential polls",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
+   "headline": "Lawsuit asks US customs to refund $31 billion in global tariffs",
+   "claim": "H",
+   "text": "Lawsuit asks US customs to refund $31 billion in global tariffs",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/libyas-eastern-based-government-bans-entry-of-bangladeshi-nationals",
+   "headline": "Libya's Benghazi-based government bans entry of Bangladeshi nationals",
+   "claim": "H",
+   "text": "Libya's Benghazi-based government bans entry of Bangladeshi nationals",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T16:25:01+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
+   "headline": "BRP raises full-year revenue outlook, reports lower third-quarter profit",
+   "claim": "H",
+   "text": "BRP raises full-year revenue outlook, reports lower third-quarter profit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T16:25:01+00:00"
   }
  ]
 }
