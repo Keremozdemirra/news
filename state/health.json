@@ -21,6 +21,7 @@
   "silent-fb-stories",
   "silent-ig-stories",
   "silent-instagram",
+  "silent-threads",
   "step-instagram-account-read",
   "strong-story-held",
   "stuck",
@@ -40,6 +41,6 @@
   "silent-ig-stories": "No story went out on Instagram for 5 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 5 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 18 runs in a row, last at 2026-12-03 19:10 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AX4dZn. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 19 runs in a row, last at 2026-12-03 19:18 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AqVNX0. Trace: state/step-failures.json."
  }
 }
