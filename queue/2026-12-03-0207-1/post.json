@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-03-0207-1",
+ "batch": "2026-12-03-0207",
+ "n": 1,
+ "created": "2026-12-03T02:07:12+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2012 Olympic Football - Old Trafford (4).jpg",
+   "credit": "Photo: Daniel, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel",
+    "licence": "CC BY 2.0",
+    "file": "2012 Olympic Football - Old Trafford (4).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%284%29.jpg",
+    "title": "2012 Olympic Football - Old Trafford (4)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pochettino says he will tell Man United they must be clinical in January\n\nManchester United, Mauricio Pochettino · Sport\n\nAfter a third straight league defeat, the manager has the club's worst start for a new boss in 105 years, with a key game next. The Telegraph puts the worst start at 96 years and says relegation fears are mounting.\n\nEarlier on BoardRead: BoardRead's 5th report on Manchester United in seven days. On 30 Nov: Man Utd ready to add to January transfer funds.\n\nReported by ESPN; The Telegraph; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-03-0207-1\n\nSend this on if you follow Manchester United.\n\n#manchesterunited #pochettino #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+  "https://www.telegraph.co.uk/football/2026/12/02/newcastle-vs-manchester-united-live-score-updates-premier/"
+ ],
+ "headlines": [
+  "Pochettino says he will tell Man United they must be clinical in January"
+ ],
+ "share_for": "if you follow Manchester United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2012 Olympic Football - Old Trafford (4).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2012 Olympic Football - Old Trafford (4).jpg",
+ "score": 8.952,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "Mauricio Pochettino",
+ "person_role": "Argentine football manager, Manchester United",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "Old Trafford",
+ "logo_names": [],
+ "dek": "After a third straight league defeat, the manager has the club's worst start for a new boss in 105 years, with a key game next.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Manchester United's next match is a must-win game, the same report says. The Telegraph puts the worst start at 96 years and says relegation fears are mounting.",
+ "supported": "df8069902a56",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Telegraph",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "The Telegraph",
+   "2026-12-02T23:22:30+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-03T00:16:50+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-03T01:23:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-1312-1/",
+  "ref": "2026-11-30-1312-1",
+  "text": "BoardRead's 5th report on Manchester United in seven days. On 30 Nov: Man Utd ready to add to January transfer funds."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 95,
+    "s": "105",
+    "quote": "Pochettino targets signings after making worst Man United start in 105 years.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 111,
+    "s": "96",
+    "quote": "Man Utd’s relegation fears mount after worst start for 96 years.",
+    "outlet": "The Telegraph",
+    "url": "https://www.telegraph.co.uk/football/2026/12/02/newcastle-vs-manchester-united-live-score-updates-premier/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+  "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+  "https://www.telegraph.co.uk/football/2026/12/02/newcastle-vs-manchester-united-live-score-updates-premier/"
+ ],
+ "credit": "Photo: Daniel, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "2012 Olympic Football - Old Trafford (4).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel",
+  "licence": "CC BY 2.0",
+  "file": "2012 Olympic Football - Old Trafford (4).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2012_Olympic_Football_-_Old_Trafford_%284%29.jpg",
+  "title": "2012 Olympic Football - Old Trafford (4)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T02:07:12+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

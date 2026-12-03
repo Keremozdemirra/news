@@ -1115,6 +1115,18 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T02:04:54+00:00",
+   "checked": 10,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T02:06:43+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3055,6 +3067,77 @@
    "text": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+   "headline": "Office for Students forecasts £1.4bn hole in English university budgets",
+   "claim": "C",
+   "text": "Regulator forecasts £1.4bn hole in university budgets",
+   "why": "drops 'English'; now implies all university budgets",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T02:04:54+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
+   "headline": "FTC sues with states to block Cintas' $5.5 billion UniFirst deal",
+   "claim": "C",
+   "text": "FTC sues to block Cintas' $5.5 billion UniFirst deal",
+   "why": "drops 'with states'; implies FTC sued alone",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T02:04:54+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10957832",
+   "headline": "Five carmakers recall 94,584 vehicles in South Korea",
+   "claim": "S1",
+   "text": "The Hyundai and Kia recalls start Friday.",
+   "why": "source gives Friday start only for Kia's recall",
+   "verdict": "line dropped",
+   "at": "2026-12-03T02:04:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+   "headline": "India's RBI is likely to raise rates for a second straight meeting",
+   "claim": "W",
+   "text": "Borrowers in India already face one rate hike from the central bank.",
+   "why": "Sources never mention borrowers; prior hike only implied by 'second consecutive'",
+   "verdict": "line dropped",
+   "at": "2026-12-03T02:04:54+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/asia/chinese-cuisine-unesco-recognition-6600821",
+   "headline": "UNESCO recognizes Chinese culinary traditions",
+   "claim": "H",
+   "text": "China's submission covered Lanzhou beef noodle techniques, fermented tofu, steamed buns, Spring Festival celebrations and tea processing.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T02:04:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+   "headline": "India's RBI is likely to raise rates for a second straight meeting",
+   "claim": "H",
+   "text": "The central bank is expected to act to contain broadening price pressures, while investors watch whether a larger hike could end tightening early.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T02:04:54+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "headline": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
+   "claim": "H",
+   "text": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T02:04:54+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+   "headline": "Pochettino says he will tell Man United they must be clinical in January",
+   "claim": "H",
+   "text": "After a third straight league defeat, the manager has the club's worst start for a new boss in 105 years, with a key game next.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T02:06:43+00:00"
   }
  ]
 }

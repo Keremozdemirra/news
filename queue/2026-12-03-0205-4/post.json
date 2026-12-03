@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-03-0205-4",
+ "batch": "2026-12-03-0205",
+ "n": 4,
+ "created": "2026-12-03T02:05:58+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Office for Students forecasts £1.4bn hole in English university budgets\n\nOffice for Students · Politics\n\nThe Office for Students classed 15 universities in England as having \"acute financial concerns\", its second most serious category. The regulator warns of a 15% fall in foreign students, the Financial Times reported.\n\nReported by The Guardian; Financial Times.\nFull article and sources: boardread.news/s/2026-12-03-0205-4\n\nSend this on if you work at or study at an English university.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs"
+ ],
+ "links": [
+  "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1",
+  "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs"
+ ],
+ "headlines": [
+  "Office for Students forecasts £1.4bn hole in English university budgets"
+ ],
+ "share_for": "if you work at or study at an English university",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.355,
+ "figure": "£1.4bn",
+ "company": "Office for Students",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "university building",
+ "orgs": [
+  "Office for Students"
+ ],
+ "venue": "Office for Students",
+ "logo_names": [],
+ "dek": "Income from international student fees is falling, and England's higher education regulator forecasts the shortfall for this year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Office for Students classed 15 universities in England as having \"acute financial concerns\", its second most serious category. A further 58 universities and colleges fall into the category of actual financial concerns. The regulator warns of a 15% fall in foreign students, the Financial Times reported. The regulator urges institutions to stop planning their finances too optimistically.",
+ "supported": "993e55cdb66e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-03T00:01:02+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-03T00:01:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 30,
+    "s": "£1.4bn",
+    "quote": "Universities in England face £1.4bn loss amid fall in foreign students …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 32,
+    "s": "15",
+    "quote": "Office for Students says at least 15 institutions have ‘acute financial concerns’ …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 141,
+    "s": "58",
+    "quote": "… serious category , while a further 58 universities and colleges were classed …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 248,
+    "s": "15%",
+    "quote": "Office for Students says at least 15 institutions have ‘acute financial concerns’ …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+  "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T02:05:58+00:00",
+ "story": ""
+}

@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-03-0205-2",
+ "batch": "2026-12-03-0205",
+ "n": 2,
+ "created": "2026-12-03T02:05:49+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UNESCO recognizes Chinese culinary traditions\n\nUNESCO · Business\n\nChina's submission covered Lanzhou beef noodle techniques, fermented tofu, steamed buns, Spring Festival celebrations and tea processing.\n\nReported by CNA; The Straits Times; BBC.\nFull article and sources: boardread.news/s/2026-12-03-0205-2\n\nSend this to a colleague who follows this sector.\n\n#unesco #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/chinese-cuisine-unesco-recognition-6600821"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+  "https://www.channelnewsasia.com/asia/chinese-cuisine-unesco-recognition-6600821",
+  "https://www.straitstimes.com/asia/east-asia/chinese-cuisine-gains-landmark-unesco-recognition"
+ ],
+ "headlines": [
+  "UNESCO recognizes Chinese culinary traditions"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "41th session of UNESCO 03.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "41th session of UNESCO 03.jpg",
+ "score": 8.919,
+ "figure": "",
+ "company": "UNESCO",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Lanzhou beef noodles",
+ "orgs": [
+  "UNESCO"
+ ],
+ "venue": "UNESCO",
+ "logo_names": [],
+ "dek": "China's submission covered Lanzhou beef noodle techniques, fermented tofu, steamed buns, Spring Festival celebrations and tea processing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "62d7a679c519",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-02T05:50:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-02T08:23:26+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T01:32:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/chinese-cuisine-unesco-recognition-6600821",
+  "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/east-asia/chinese-cuisine-gains-landmark-unesco-recognition"
+ ],
+ "credit": "Photo: Н. Шайдуллина, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "41th session of UNESCO 03.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Н. Шайдуллина",
+  "licence": "CC BY 4.0",
+  "file": "41th session of UNESCO 03.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:41th_session_of_UNESCO_03.jpg",
+  "title": "41th session of UNESCO 03",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

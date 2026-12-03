@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-03-0205-6",
+ "batch": "2026-12-03-0205",
+ "n": 6,
+ "created": "2026-12-03T02:06:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Maria Ressa (2018).jpg",
+   "credit": "Photo: CPJ Photos, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "CPJ Photos",
+    "licence": "CC BY 2.0",
+    "file": "Maria Ressa (2018).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Maria_Ressa_%282018%29.jpg",
+    "title": "Maria Ressa (2018)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Maria Ressa tells ICC of Duterte killings that began hours\n\nICC, Maria Ressa · World\n\nJournalist and Nobel Peace Prize winner Maria Ressa broke into tears while testifying about Duterte's \"war on drugs\". \"This is not the Philippines I call home,\" she said as her testimony was interrupted.\n\nReported by The Japan Times; CNA.\nFull article and sources: boardread.news/s/2026-12-03-0205-6\n\n#icc #mariaressa #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/nobel-ressa-duterte-killings-icc/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/duterte-icc-trial-maria-ressa-witness-6599171",
+  "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/nobel-ressa-duterte-killings-icc/"
+ ],
+ "headlines": [
+  "Maria Ressa tells ICC of Duterte killings that began hours"
+ ],
+ "cover": "Ressa tells ICC Duterte killings began hours into term",
+ "share_for": "if you follow the ICC case against Duterte",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Maria Ressa (2018).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Maria Ressa (2018).jpg",
+ "score": 8.138,
+ "figure": "",
+ "company": "ICC",
+ "ticker": null,
+ "person": "Maria Ressa",
+ "person_role": "Filipino journalist, Nobel Peace Prize winner",
+ "image_query": "",
+ "orgs": [
+  "ICC"
+ ],
+ "venue": "International Criminal Court",
+ "logo_names": [],
+ "dek": "Journalist and Nobel Peace Prize winner Maria Ressa broke into tears while testifying about Duterte's \"war on drugs\".",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ressa testified that the killings were committed as part of Duterte's brutal drug war and began only hours after he became president. \"This is not the Philippines I call home,\" she said as her testimony was interrupted.",
+ "supported": "5fe45fe23de3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-02T10:57:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-03T01:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/nobel-ressa-duterte-killings-icc/",
+  "https://www.channelnewsasia.com/asia/duterte-icc-trial-maria-ressa-witness-6599171"
+ ],
+ "credit": "Photo: CPJ Photos, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Maria Ressa (2018).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "CPJ Photos",
+  "licence": "CC BY 2.0",
+  "file": "Maria Ressa (2018).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Maria_Ressa_%282018%29.jpg",
+  "title": "Maria Ressa (2018)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T02:06:05+00:00",
+ "story": ""
+}
