@@ -2,11 +2,11 @@
  "steps": {
   "instagram account read": {
    "first_at": "2026-12-03T15:52:48.511434+00:00",
-   "at": "2026-12-03T16:00:23.034314+00:00",
-   "count": 2,
+   "at": "2026-12-03T16:10:26.304110+00:00",
+   "count": 3,
    "error_class": "IGError",
-   "message": "GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AQi6q5CeVLAQQg8RwtV1psZ\"}}",
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/news/news/aidaily/desk.py\", line 5783, in _publish\n    live = client.recent_media()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/instagram.py\", line 145, in recent_media\n    return self.call(\"GET\", f\"{self.user_id}/media\",\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/instagram.py\", line 66, in call\n    raise IGError(self._scrub(f\"{method} {path}: HTTP {e.code}: {body[:400]}\")) from None\naidaily.instagram.IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AQi6q5CeVLAQQg8RwtV1psZ\"}}\n"
+   "message": "GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Avrf4CVgEG4sfUiCIcp1v5r\"}}",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/news/news/aidaily/desk.py\", line 5783, in _publish\n    live = client.recent_media()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/instagram.py\", line 145, in recent_media\n    return self.call(\"GET\", f\"{self.user_id}/media\",\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/news/news/aidaily/instagram.py\", line 66, in call\n    raise IGError(self._scrub(f\"{method} {path}: HTTP {e.code}: {body[:400]}\")) from None\naidaily.instagram.IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Avrf4CVgEG4sfUiCIcp1v5r\"}}\n"
   }
  }
 }
