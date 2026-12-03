@@ -178,5 +178,15 @@
   "at": "2026-12-03T07:25:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/": {
+  "at": "2026-12-03T08:04:58+00:00",
+  "n": 3,
+  "why": "repeats recent headline R22"
+ },
+ "https://www.scmp.com/news/hong-kong/health-environment/article/3376703/west-kowloon-arts-hub-chiefs-demand-probe-after-concertgoers-complain-about-green-powder": {
+  "at": "2026-12-03T08:04:58+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

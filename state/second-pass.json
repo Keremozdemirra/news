@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T15:34:07+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-11-30T15:34:49+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-11-30T16:09:33+00:00",
    "checked": 8,
    "held": 1,
@@ -1199,65 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T08:04:44+00:00",
+   "checked": 7,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T08:05:27+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-   "headline": "Anthropic delays pretraining of its next model by at least six weeks",
-   "claim": "S1",
-   "text": "Anthropic will adopt a short waiting period before it deploys any new frontier model.",
-   "why": "Waiting period is a separate policy, not the pretraining delay.",
-   "at": "2026-11-30T16:09:33+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/watch/video/13618414/qatar-confident-in-chances-over-olympic-bid",
-   "headline": "Hassan Al Thawadi says Qatar is confident about its Olympic bid",
-   "claim": "H",
-   "text": "Hassan Al Thawadi says Qatar is confident about its Olympic bid",
-   "why": "Neither dek nor report states Qatar's confidence about the bid",
-   "at": "2026-11-30T16:10:19+00:00"
-  },
-  {
-   "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
-   "headline": "Oil futures rise after OPEC+ delays 2027 output decisions",
-   "claim": "H",
-   "text": "Oil futures rise after OPEC+ delays 2027 output decisions",
-   "why": "Dek and report are empty; neither states the main claim.",
-   "at": "2026-11-30T16:42:41+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
-   "headline": "Britain's Burnham calls for global action on self-improving AI",
-   "claim": "H",
-   "text": "Britain's Burnham calls for global action on self-improving AI",
-   "why": "Neither dek nor report states Burnham calls for global action.",
-   "at": "2026-11-30T16:42:41+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/nov/30/frosinone-massimiliano-alvini-serie-a",
-   "headline": "Former shoe salesman Massimiliano Alvini coaches free-scoring Frosinone",
-   "claim": "H",
-   "text": "Former shoe salesman Massimiliano Alvini coaches free-scoring Frosinone",
-   "why": "Dek and report never mention Alvini or coaching Frosinone",
-   "at": "2026-11-30T16:43:13+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
-   "headline": "Nvidia creates three senior compliance and security roles ahead of hearings",
-   "claim": "S1",
-   "text": "Huang testifies at two congressional hearings this week, after his exit and return as CEO.",
-   "why": "Sources say 'reinstated'; no exit stated; 'testifies' inferred.",
-   "at": "2026-11-30T17:57:45+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-   "headline": "US tech stocks rise on the last day of a volatile November",
-   "claim": "H",
-   "text": "US tech stocks rise on the last day of a volatile November",
-   "why": "Neither dek nor report states tech stocks rising.",
-   "at": "2026-11-30T17:57:45+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video",
    "headline": "Summit's lung cancer drug beats Merck's Keytruda in a late-stage trial",
@@ -3701,6 +3645,98 @@
    "text": "IT and data technology bonds reach 6.3% of FTSE US broad investment grade index",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T07:24:36+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
+   "headline": "WEF expects AI to add 19 million jobs, cut 18 million",
+   "claim": "W",
+   "text": "Workers whose roles disappear to AI face a harder search for new employment.",
+   "why": "source says 'may struggle'; copy states flatly, adds 'harder'",
+   "verdict": "line dropped",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10957622",
+   "headline": "South Korea tightens monitoring of cross-border crypto transfers",
+   "claim": "C",
+   "text": "South Korea tightens crypto transfer monitoring",
+   "why": "drops 'cross-border' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
+   "headline": "South Sudan opposition parties condemn high election nomination fees",
+   "claim": "C",
+   "text": "South Sudan opposition condemns high election fees",
+   "why": "'election fees' broadens source's 'nomination fees'",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+   "headline": "IT and data bonds reach 6.3% of FTSE US investment grade index",
+   "claim": "C",
+   "text": "IT bonds reach 6.3% of US investment grade index",
+   "why": "'IT bonds' narrows 'IT and data technology bonds'",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+   "headline": "IT and data bonds reach 6.3% of FTSE US investment grade index",
+   "claim": "H",
+   "text": "IT and data bonds reach 6.3% of FTSE US investment grade index",
+   "why": "source names the 'broad' investment grade index",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
+   "headline": "WEF expects AI to add 19 million jobs, cut 18 million",
+   "claim": "H",
+   "text": "WEF expects AI to add 19 million jobs, cut 18 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
+   "headline": "Fidelity says China's state buying cannot offset weak earnings",
+   "claim": "H",
+   "text": "Fidelity says China's state buying cannot offset weak earnings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/",
+   "headline": "Sakana AI CEO David Ha says time is right to build a Japan model",
+   "claim": "H",
+   "text": "Sakana AI CEO David Ha says time is right to build a Japan model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10957622",
+   "headline": "South Korea tightens monitoring of cross-border crypto transfers",
+   "claim": "H",
+   "text": "South Korea tightens monitoring of cross-border crypto transfers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
+   "headline": "South Sudan opposition parties condemn high election nomination fees",
+   "claim": "H",
+   "text": "South Sudan opposition parties condemn high election nomination fees",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T08:04:44+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
+   "headline": "Suns trade Jalen Green to Pelicans for Dejounte Murray, sources say",
+   "claim": "H",
+   "text": "Suns trade Jalen Green to Pelicans for Dejounte Murray, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T08:05:27+00:00"
   }
  ]
 }
