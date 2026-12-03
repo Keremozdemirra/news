@@ -223,5 +223,25 @@
   "at": "2026-12-03T11:06:16+00:00",
   "n": 1,
   "why": "dek: numbers not in source ['3'], x_post: numbers not in source ['3'], not relevant to the audience"
+ },
+ "https://www.techmeme.com/261203/p12#a261203p12": {
+  "at": "2026-12-03T11:40:54+00:00",
+  "n": 1,
+  "why": "repeats recent headline R25"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682": {
+  "at": "2026-12-03T11:40:54+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['3'], not relevant to the audience"
+ },
+ "https://www.politico.eu/article/uk-bans-public-sector-from-paying-off-hackers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+  "at": "2026-12-03T11:40:54+00:00",
+  "n": 1,
+  "why": "same event as story 8"
+ },
+ "https://www.theglobeandmail.com/business/article-cibc-reports-higher-quarterly-profit-on-interest-income-strength/": {
+  "at": "2026-12-03T11:40:54+00:00",
+  "n": 1,
+  "why": "same event as story 7"
  }
 }

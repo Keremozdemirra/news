@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-03-1141-1",
+ "batch": "2026-12-03-1141",
+ "n": 1,
+ "created": "2026-12-03T11:41:18+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump issues posthumous pardon to boxer Joe Louis over tax issues\n\nJoe Louis · Sport\n\nPresident Donald Trump gave the late heavyweight champion Joe Louis a \"full and complete\" pardon on Wednesday. Joe Louis, the American world heavyweight champion, died in 1981 at age 66.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-03-1141-1\n\nSend this on if you follow boxing history.\n\n#joelouis #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis"
+ ],
+ "headlines": [
+  "Trump issues posthumous pardon to boxer Joe Louis over tax issues"
+ ],
+ "cover": "Trump pardons boxer Joe Louis posthumously over taxes",
+ "share_for": "if you follow boxing history",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.619,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Joe Louis",
+ "person_role": "American heavyweight boxing champion",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "President Donald Trump gave the late heavyweight champion Joe Louis a \"full and complete\" pardon on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Joe Louis, the American world heavyweight champion, died in 1981 at age 66. Trump called Louis a great American who was forced to return to boxing to pay his debt to the IRS.",
+ "supported": "d3f3b5b2d5be",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-03T02:57:29+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-03T07:57:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 72,
+    "s": "66",
+    "quote": "… who died in 1981 at age 66 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T11:41:18+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
