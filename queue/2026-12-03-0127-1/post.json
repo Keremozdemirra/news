@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-03-0127-1",
+ "batch": "2026-12-03-0127",
+ "n": 1,
+ "created": "2026-12-03T01:27:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_010_%28cropped_3%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 010 (cropped 3)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jensen Huang jokes on stage at GTC DC after testifying to Congress\n\nNvidia, Jensen Huang · Tech\n\nNvidia CEO Jensen Huang missed the first day of the GTC DC developers conference in Washington while he testified on Capitol Hill. Huang drew laughs on stage with the line \"I missed Nvidia for like two weeks.\"\n\nReported by CNBC; Fortune; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-03-0127-1\n\nSend this on if you follow Nvidia and its scrutiny in Washington.\n\n#nvidia #jensenhuang #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/02/jensen-huang-nvidia-gtc-dc-joke-fired-reinstated-trump-congress-testimony/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
+  "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+ ],
+ "headlines": [
+  "Jensen Huang jokes on stage at GTC DC after testifying to Congress"
+ ],
+ "share_for": "if you follow Nvidia and its scrutiny in Washington",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Tech",
+ "photo_file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+ "score": 8.365,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "Nvidia CEO Jensen Huang missed the first day of the GTC DC developers conference in Washington while he testified on Capitol Hill.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Huang drew laughs on stage with the line \"I missed Nvidia for like two weeks.\"",
+ "supported": "3b8d0048cff7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Fortune",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-02T17:42:56+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-02T20:50:22+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-02T21:04:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+  "https://fortune.com/2026/12/02/jensen-huang-nvidia-gtc-dc-joke-fired-reinstated-trump-congress-testimony/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 010 (cropped 3).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_010_%28cropped_3%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 010 (cropped 3)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T01:27:44+00:00",
+ "story": ""
+}

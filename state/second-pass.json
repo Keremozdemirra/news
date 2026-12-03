@@ -1103,6 +1103,18 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T01:26:42+00:00",
+   "checked": 10,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T01:28:16+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -2969,6 +2981,80 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T00:51:17+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "headline": "Ford recalls more than 700,000 vehicles",
+   "claim": "C",
+   "text": "Ford recalls more than 700,000 vehicles over CO leaks",
+   "why": "adds 'over CO leaks', which the headline does not state",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "headline": "Supreme Court hears case on whether states can ban AR-15-style weapons",
+   "claim": "C",
+   "text": "Supreme Court hears case on state AR-15-style bans",
+   "why": "drops 'whether', implying state bans already exist",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+   "headline": "English universities face £1.4bn budget hole, regulator says",
+   "claim": "H",
+   "text": "English universities face £1.4bn budget hole, regulator says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/eisenkot-netanyahu-coalition-ally/",
+   "headline": "Eisenkot ally rules out minority government backed by Arab factions",
+   "claim": "H",
+   "text": "Eisenkot ally rules out minority government backed by Arab factions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+   "headline": "Reserve Bank of India is likely to raise rates for a second straight meeting",
+   "claim": "H",
+   "text": "Reserve Bank of India is likely to raise rates for a second straight meeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
+   "headline": "FTC sues to block Cintas' $5.5 billion UniFirst deal",
+   "claim": "H",
+   "text": "FTC sues to block Cintas' $5.5 billion UniFirst deal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "headline": "Supreme Court hears case on whether states can ban AR-15-style weapons",
+   "claim": "H",
+   "text": "Supreme Court hears case on whether states can ban AR-15-style weapons",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
+   "headline": "US court approves $35 million Epstein estate payout to victims",
+   "claim": "H",
+   "text": "US court approves $35 million Epstein estate payout to victims",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T01:26:42+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261202/p44#a261202p44",
+   "headline": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
+   "claim": "H",
+   "text": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T01:26:42+00:00"
   }
  ]
 }

@@ -98,5 +98,20 @@
   "at": "2026-12-03T00:14:34+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress": {
+  "at": "2026-12-03T01:27:38+00:00",
+  "n": 3,
+  "why": "repeats recent headline R9"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-03/big-take-the-future-of-berkshire-hathaway-and-buffett-s-billions": {
+  "at": "2026-12-03T01:27:38+00:00",
+  "n": 2,
+  "why": "repeats recent headline R56"
+ },
+ "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html": {
+  "at": "2026-12-03T01:27:38+00:00",
+  "n": 4,
+  "why": "repeats recent headline R26"
  }
 }
