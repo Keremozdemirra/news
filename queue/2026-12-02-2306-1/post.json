@@ -126,5 +126,18 @@
    "format": "image",
    "alt": "Apple stores are short of iPhone Duo replacement screens, sources say"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-03T23:10:58+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-03T23:11:01+00:00"
+  }
  }
 }
