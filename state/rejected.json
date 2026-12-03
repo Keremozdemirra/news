@@ -198,5 +198,10 @@
   "at": "2026-12-03T09:15:38+00:00",
   "n": 4,
   "why": "repeats recent headline R5"
+ },
+ "https://www.channelnewsasia.com/east-asia/hong-kong-hottest-december-day-record-6601951": {
+  "at": "2026-12-03T09:49:16+00:00",
+  "n": 2,
+  "why": "linkedin_post: numbers not in source ['1', '30'], not relevant to the audience"
  }
 }

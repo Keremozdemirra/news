@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-03-0949-1",
+ "batch": "2026-12-03-0949",
+ "n": 1,
+ "created": "2026-12-03T09:49:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Norway's ruling party replaces Nobel Peace Prize committee chair\n\nNobel Peace Prize committee · Politics\n\nJørgen Watne Frydnes is out, and defenders fear the rare move could call the committee's political independence into question. The normally staid committee risks being drawn into politics, and its reputation could suffer.\n\nReported by Bloomberg; The New York Times; BBC.\nFull article and sources: boardread.news/s/2026-12-03-0949-1\n\nSend this to a colleague who follows policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/nobel-peace-prize-head-to-change-as-norway-lawmakers-intervene"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-03/nobel-peace-prize-head-to-change-as-norway-lawmakers-intervene",
+  "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+ ],
+ "headlines": [
+  "Norway's ruling party replaces Nobel Peace Prize committee chair"
+ ],
+ "cover": "Norway's ruling party replaces Nobel committee chair",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.942,
+ "figure": "",
+ "company": "Nobel Peace Prize committee",
+ "ticker": null,
+ "person": "",
+ "person_role": "Norwegian human rights activist, Nobel Peace Prize committee chair",
+ "image_query": "Nobel Peace Center",
+ "orgs": [
+  "Nobel Peace Prize committee"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Jørgen Watne Frydnes is out, and defenders fear the rare move could call the committee's political independence into question.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The normally staid committee risks being drawn into politics, and its reputation could suffer.",
+ "supported": "02c2a3749fc6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-02T19:12:16+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-03T04:17:36+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-03T09:25:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/nobel-peace-prize-head-to-change-as-norway-lawmakers-intervene",
+  "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+  "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T09:49:20+00:00",
+ "story": ""
+}
