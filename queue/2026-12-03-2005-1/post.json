@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-03-2005-1",
+ "batch": "2026-12-03-2005",
+ "n": 1,
+ "created": "2026-12-03T20:05:04+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tesla and SpaceX aim for merger by Christmas, sources say\n\nTesla (NASDAQ: TSLA) · Business\n\nTesla and SpaceX want to agree a deal before Christmas and are in \"heated negotiations\", sources told CNBC's David Faber.\n\nFrom the filing: Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, against $28.09 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-03-2005-1\n\nSend this on if you follow Tesla or SpaceX.\n\n#tesla #spacex #mergers\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+ ],
+ "headlines": [
+  "Tesla and SpaceX aim for merger by Christmas, sources say"
+ ],
+ "cover": "Tesla, SpaceX aim for merger by Christmas, sources say",
+ "share_for": "if you follow Tesla or SpaceX",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "Tesla Visit 3 (9267529364).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Tesla Visit 3 (9267529364).jpg",
+ "score": 8.285,
+ "figure": "",
+ "company": "Tesla",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "TSLA"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Tesla Gigafactory",
+ "orgs": [
+  "Tesla",
+  "SpaceX",
+  "CNBC"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Tesla",
+  "SpaceX"
+ ],
+ "dek": "Tesla and SpaceX want to agree a deal before Christmas and are in \"heated negotiations\", sources told CNBC's David Faber.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "83ef7ddc8220",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-03T19:55:57+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, against $28.09 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Tesla reported net income of $787.0 million for that quarter, against $1.37 billion a year earlier, in its 10-Q filed Oct 22, 2026.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, against $28.09 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm"
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+ ],
+ "credit": "Photo: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Tesla Visit 3 (9267529364).jpg",
+ "logo_meta": [
+  {
+   "name": "Tesla",
+   "file": "Tesla Motors.svg",
+   "licence": "Public domain",
+   "creator": "Tesla",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+   "retrieved": "2026-12-03"
+  },
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-03"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Windell Oskay from Sunnyvale, CA, USA",
+  "licence": "CC BY 2.0",
+  "file": "Tesla Visit 3 (9267529364).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tesla_Visit_3_%289267529364%29.jpg",
+  "title": "Tesla Visit 3 (9267529364)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

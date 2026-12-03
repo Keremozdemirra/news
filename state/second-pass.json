@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T02:09:36+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T02:44:02+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T02:44:54+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,96 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T20:04:24+00:00",
+   "checked": 8,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T20:05:44+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
-   "headline": "Ford says it will end car production in Germany by June 2028",
-   "claim": "C",
-   "text": "Ford says it will end German car production in 2028",
-   "why": "drops 'by June' deadline; headline says by June 2028",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/environment/article/2026/12/02/world-crosses-2-c-warming-threshold-for-first-time-in-november_6793867_114.html",
-   "headline": "Global temperatures pass 2ºC above preindustrial levels in November",
-   "claim": "C",
-   "text": "Global temperatures pass 2ºC above preindustrial levels",
-   "why": "drops 'in November' timing from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981",
-   "headline": "EU regulators say AI companies will likely come under financial supervision",
-   "claim": "C",
-   "text": "EU regulators say AI companies likely under supervision",
-   "why": "drops 'financial' from headline, widening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/us-threatens-to-withhold-funding-from-un-food-agency-over-disputed-appointment",
-   "headline": "US threatens to withhold UN food agency funding over appointment",
-   "claim": "C",
-   "text": "US threatens to withhold UN food agency funding",
-   "why": "drops 'over appointment' reason from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
-   "headline": "S&P cuts credit and financial-strength ratings on Mark Walter's biggest insurer",
-   "claim": "C",
-   "text": "S&P cuts ratings on Mark Walter's biggest insurer",
-   "why": "drops 'credit and financial-strength' specification from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
-   "headline": "US Senate unanimously passes bill to release more Epstein files",
-   "claim": "H",
-   "text": "The measure now goes to President Trump to sign or not, a day after the Republican-led House passed it, and it forces the Justice Department to release more files.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-   "headline": "SEC issues guidance on proxy voting duties of investment advisers",
-   "claim": "H",
-   "text": "SEC issues guidance on proxy voting duties of investment advisers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-6599981",
-   "headline": "EU regulators say AI companies will likely come under financial supervision",
-   "claim": "H",
-   "text": "EU regulators say AI companies will likely come under financial supervision",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
-   "headline": "Flock cuts 28% of its headcount, internal email says",
-   "claim": "H",
-   "text": "The surveillance-technology company called the past year its most challenging yet, according to an internal email obtained by 404 Media.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
-   "headline": "S&P cuts credit and financial-strength ratings on Mark Walter's biggest insurer",
-   "claim": "H",
-   "text": "S&P cuts credit and financial-strength ratings on Mark Walter's biggest insurer",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-02T19:00:16+00:00"
-  },
   {
    "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
    "headline": "Ford recalls Escape and Bronco Sport SUVs",
@@ -3738,6 +3651,92 @@
    "text": "Lamine Yamal out until January with hamstring injury",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T19:30:27+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "headline": "Russian strikes on Kyiv kill five on third consecutive day",
+   "claim": "C",
+   "text": "Russian strikes on Kyiv kill five on third day",
+   "why": "drops 'consecutive' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "headline": "Russian strikes on Kyiv kill five on third consecutive day",
+   "claim": "S3",
+   "text": "Attacks on Wednesday killed at least a dozen people across Ukraine, authorities said.",
+   "why": "source doesn't attribute the dozen deaths to authorities",
+   "verdict": "line dropped",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://businessday.ng/climate-and-environment/article/strongest-el-nino-on-record-to-peak-in-january-wmo-warns/",
+   "headline": "WMO expects strongest El Niño on record to peak by January",
+   "claim": "C",
+   "text": "WMO expects strongest El Niño on record to peak",
+   "why": "drops 'by January' timing qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+   "headline": "Oregon Supreme Court backs state limits on gun magazine capacity",
+   "claim": "C",
+   "text": "Oregon Supreme Court backs limits on magazine capacity",
+   "why": "drops 'state' and 'gun' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://businessday.ng/climate-and-environment/article/strongest-el-nino-on-record-to-peak-in-january-wmo-warns/",
+   "headline": "WMO expects strongest El Niño on record to peak by January",
+   "claim": "H",
+   "text": "WMO expects strongest El Niño on record to peak by January",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+   "headline": "Ethiopia plans presidential system with Abiy Ahmed as president",
+   "claim": "H",
+   "text": "Ethiopia plans presidential system with Abiy Ahmed as president",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan",
+   "headline": "Salvadoran troops storm Haiti coast guard headquarters, power plant",
+   "claim": "H",
+   "text": "Backed by an armed robotic dog, Bukele's forces are pressing deeper into the anti-gang campaign, with no timetable for bringing them home.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
+   "headline": "Cable One prepares for possible Chapter 11 filing, sources say",
+   "claim": "H",
+   "text": "Cable One prepares for possible Chapter 11 filing, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+   "headline": "Oregon Supreme Court backs state limits on gun magazine capacity",
+   "claim": "H",
+   "text": "The decision could become entangled with the U.S. Supreme Court's consideration of whether bans on AR-15 rifles are legal.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T20:04:24+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+   "headline": "Barcelona's Lamine Yamal is out until January with hamstring injury",
+   "claim": "H",
+   "text": "Barcelona's Lamine Yamal is out until January with hamstring injury",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T20:05:44+00:00"
   }
  ]
 }

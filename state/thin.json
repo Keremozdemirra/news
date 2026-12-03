@@ -3,14 +3,6 @@
   "at": "2026-12-02T21:21:08+00:00",
   "n": 1
  },
- "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence?traffic_source=rss": {
-  "at": "2026-12-02T19:39:12+00:00",
-  "n": 2
- },
- "https://www.lemonde.fr/en/obituaries/article/2026/12/02/funk-legend-maceo-parker-dies-at-83_6793864_15.html": {
-  "at": "2026-12-02T19:39:12+00:00",
-  "n": 2
- },
  "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html": {
   "at": "2026-12-02T20:09:37+00:00",
   "n": 3
@@ -306,5 +298,17 @@
  "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk": {
   "at": "2026-12-03T19:30:49+00:00",
   "n": 2
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693": {
+  "at": "2026-12-03T20:05:04+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan": {
+  "at": "2026-12-03T20:05:04+00:00",
+  "n": 1
+ },
+ "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html": {
+  "at": "2026-12-03T20:05:04+00:00",
+  "n": 1
  }
 }
