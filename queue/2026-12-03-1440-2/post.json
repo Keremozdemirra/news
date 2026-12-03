@@ -118,5 +118,20 @@
  },
  "status": "web",
  "published": "2026-12-03T14:40:28+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3rk4skd472v",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3rk4skd472v",
+   "at": "2026-12-03T15:00:35+00:00",
+   "format": "image",
+   "alt": "La Scala drops blackface in Otello for the first time"
+  },
+  "telegram": {
+   "id": "109",
+   "url": "https://t.me/boardread/109",
+   "at": "2026-12-03T15:01:14+00:00",
+   "format": "photo"
+  }
+ }
 }
