@@ -106,10 +106,29 @@
   "title": "Naftali Bennett (8904863013) (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-03T02:05:54+00:00",
+ "status": "published",
+ "published": "2026-12-03T07:31:22+00:00",
  "story": "",
  "publish_after": "2026-12-03T07:00:22+00:00",
  "slot_fill": true,
- "issue": 67
+ "issue": 67,
+ "photo_truth": {
+  "at": "2026-12-03T07:30:23+00:00",
+  "files": {
+   "Naftali Bennett (8904863013) (cropped).jpg": {
+    "file": "Naftali Bennett (8904863013) (cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Maryland GovPics",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Maryland GovPics, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "06288c8dfb8ff1dd092bdc18adefe060bc7ce687",
+    "checked_at": "2026-12-03T07:30:23+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-03T07:30:23+00:00",
+ "media_id": "18119458883157006",
+ "permalink": "https://www.instagram.com/p/DgemPL0Iy_t/"
 }
