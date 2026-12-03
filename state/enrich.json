@@ -1,32 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T16:51:53+00:00",
-   "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
-   "urls": [
-    "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
-    "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
-    "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-01T16:51:53+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-01/bond-traders-eye-jobs-for-fed-rate-hike-path-clues-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-01/bond-traders-eye-jobs-for-fed-rate-hike-path-clues-video"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-01T16:51:53+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-01/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-01T18:42:52+00:00",
    "url": "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/",
    "urls": [
@@ -1168,6 +1142,97 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-03T17:01:45+00:00",
+   "url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+   "urls": [
+    "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/",
+    "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-03T17:01:45+00:00",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "urls": [
+    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-03T17:01:45+00:00",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "urls": [
+    "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-03-1707-3",
+ "batch": "2026-12-03-1707",
+ "n": 3,
+ "created": "2026-12-03T17:07:27+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Flock cuts 28% of its workforce\n\nFlock · Business\n\nFlock CEO Garrett Langley and chief people officer Paige Todd tell staff 28 percent of jobs go after its most challenging year. Flock, a public safety company, already cut staff in October.\n\nReported by The Verge; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-03-1707-3\n\nSend this on if you work at or sell to Flock.\n\n#flock #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year"
+ ],
+ "links": [
+  "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+  "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year"
+ ],
+ "headlines": [
+  "Flock cuts 28% of its workforce"
+ ],
+ "share_for": "if you work at or sell to Flock",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.049,
+ "figure": "28%",
+ "company": "Flock",
+ "ticker": null,
+ "person": "",
+ "person_role": "American entrepreneur, Flock Safety CEO",
+ "image_query": "license plate reader",
+ "orgs": [
+  "Flock"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Flock CEO Garrett Langley and chief people officer Paige Todd tell staff 28 percent of jobs go after its most challenging year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Flock, a public safety company, already cut staff in October. Automated license plate readers, the company's products, face backlash across the US.",
+ "supported": "425437ee2d97",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-02T19:39:10+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-03T16:16:56+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 73,
+    "s": "28 percent",
+    "quote": "Flock is laying off 28 percent of its workers after ‘challenging’ year.",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Flock cuts 28% of its workforce",
+  "figure": "28%",
+  "rows": [
+   {
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
+    "span": "Flock is laying off 28 percent of its employees as its automated",
+    "figure": "28%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+    "span": "Flock to lay off 28% of its staff.",
+    "figure": "28%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
+  "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T17:07:27+00:00",
+ "story": ""
+}

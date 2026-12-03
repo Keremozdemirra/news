@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-03-1707-1",
+ "batch": "2026-12-03-1707",
+ "n": 1,
+ "created": "2026-12-03T17:07:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Building Stone Damage (15401397061).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Capitol Building Stone Damage (15401397061).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
+    "title": "Capitol Building Stone Damage (15401397061)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate questions Nvidia CEO Jensen Huang over alleged affair\n\nNvidia, Jensen Huang · Business\n\nNvidia CEO Jensen Huang was asked about an alleged affair with a suspected Chinese spy in Senate testimony. Nvidia CEO Jensen Huang admitted an affair with an Nvidia employee at a fiery hearing.\n\nEarlier on BoardRead: BoardRead's 10th report on Jensen Huang in seven days. On 30 Nov: Congress returns for a week of Nvidia hearings and a Senate leader vote.\n\nReported by Financial Times; Fortune; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-03-1707-1\n\nSend this on if you hold Nvidia stock or work with Nvidia.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/",
+  "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+  "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+ ],
+ "headlines": [
+  "Senate questions Nvidia CEO Jensen Huang over alleged affair"
+ ],
+ "cover": "Senate questions Nvidia CEO Huang over alleged affair",
+ "share_for": "if you hold Nvidia stock or work with Nvidia",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "score": 8.665,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American, Nvidia co-founder and CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "Senate"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Nvidia CEO Jensen Huang was asked about an alleged affair with a suspected Chinese spy in Senate testimony.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia CEO Jensen Huang admitted an affair with an Nvidia employee at a fiery hearing.",
+ "supported": "138a63f83f94",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Fortune",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "Fortune",
+   "2026-12-03T12:00:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-03T16:59:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-1214-2/",
+  "ref": "2026-11-30-1214-2",
+  "text": "BoardRead's 10th report on Jensen Huang in seven days. On 30 Nov: Congress returns for a week of Nvidia hearings and a Senate leader vote."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+  "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/",
+  "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Capitol Building Stone Damage (15401397061).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Capitol Building Stone Damage (15401397061).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Stone_Damage_%2815401397061%29.jpg",
+  "title": "Capitol Building Stone Damage (15401397061)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T17:07:19+00:00",
+ "story": ""
+}

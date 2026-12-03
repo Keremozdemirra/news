@@ -295,9 +295,9 @@
   "why": "same event as story 7"
  },
  "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html": {
-  "at": "2026-12-03T16:25:03+00:00",
-  "n": 2,
-  "why": "repeats recent headline R4"
+  "at": "2026-12-03T17:07:15+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
  },
  "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/": {
   "at": "2026-12-03T16:25:03+00:00",
@@ -313,5 +313,15 @@
   "at": "2026-12-03T16:25:20+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": {
+  "at": "2026-12-03T17:07:15+00:00",
+  "n": 2,
+  "why": "same event as story 2"
+ },
+ "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-03T17:07:39+00:00",
+  "n": 2,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }
