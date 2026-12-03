@@ -1187,6 +1187,18 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T07:24:36+00:00",
+   "checked": 9,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T07:25:37+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3649,6 +3661,46 @@
    "text": "Razorpay files revised IPO papers for a $375 million offering",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T06:47:59+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
+   "headline": "WEF expects AI to add 19 million jobs and remove 18 million",
+   "claim": "H",
+   "text": "WEF expects AI to add 19 million jobs and remove 18 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T07:24:36+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
+   "headline": "Fidelity says China's state buying limits losses but not weak earnings",
+   "claim": "H",
+   "text": "Fidelity says China's state buying limits losses but not weak earnings",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T07:24:36+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10957622",
+   "headline": "South Korea tightens monitoring of cross-border crypto transfers",
+   "claim": "H",
+   "text": "South Korea tightens monitoring of cross-border crypto transfers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T07:24:36+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
+   "headline": "South Sudan opposition calls election fees too high",
+   "claim": "H",
+   "text": "South Sudan opposition calls election fees too high",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T07:24:36+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+   "headline": "IT and data technology bonds reach 6.3% of FTSE US broad investment grade index",
+   "claim": "H",
+   "text": "IT and data technology bonds reach 6.3% of FTSE US broad investment grade index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T07:24:36+00:00"
   }
  ]
 }

@@ -1,8 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html": {
-  "at": "2026-12-02T06:45:57+00:00",
-  "n": 2
- },
  "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/": {
   "at": "2026-12-02T17:02:07+00:00",
   "n": 1
@@ -14,22 +10,6 @@
  "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html": {
   "at": "2026-12-02T17:36:00+00:00",
   "n": 2
- },
- "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star": {
-  "at": "2026-12-02T07:16:13+00:00",
-  "n": 1
- },
- "https://www.channelnewsasia.com/business/thales-alenia-space-cisco-announce-orbit-ai-partnership-6598641": {
-  "at": "2026-12-02T07:16:13+00:00",
-  "n": 1
- },
- "https://allafrica.com/stories/202612020073.html": {
-  "at": "2026-12-02T07:16:13+00:00",
-  "n": 1
- },
- "http://www.africanews.com/2026/12/02/nigerias-dangote-shares-jump-around-30-per-cent-after-historic-ipo/": {
-  "at": "2026-12-02T07:16:13+00:00",
-  "n": 1
  },
  "https://www.straitstimes.com/asia/se-asia/cambodia-vows-help-for-citizens-forced-to-fight-in-ukraine": {
   "at": "2026-12-02T07:50:36+00:00",
@@ -505,6 +485,14 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-02/ai-to-create-millions-of-jobs-but-many-workers-risk-losing-out-wef-says": {
   "at": "2026-12-03T06:15:28+00:00",
+  "n": 1
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss": {
+  "at": "2026-12-03T07:25:10+00:00",
+  "n": 2
+ },
+ "https://www.straitstimes.com/business/companies-markets/india-payments-firm-razorpay-files-updated-draft-papers-for-375-million-ipo": {
+  "at": "2026-12-03T07:25:10+00:00",
   "n": 1
  }
 }

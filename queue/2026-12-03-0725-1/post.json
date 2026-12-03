@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-03-0725-1",
+ "batch": "2026-12-03-0725",
+ "n": 1,
+ "created": "2026-12-03T07:25:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia court acquits ex-PM Muhyiddin Yassin of sedition, lawyer says\n\nMuhyiddin Yassin · Politics\n\nA Malaysian court acquitted former Prime Minister Muhyiddin Yassin on Thursday, his lawyer said, after a pardon from the former king. Prosecutors withdrew the charge before the court acquitted former Prime Minister Muhyiddin Yassin, Bloomberg reported, citing The Edge.\n\nReported by CNA; Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-03-0725-1\n\nSend this on if you follow Malaysian politics.\n\n#yassin #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-former-pm-muhyiddin-yassin-acquitted-sedition-charge-6601671"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/malaysia-court-clears-ex-pm-muhyiddin-of-sedition-the-edge-says",
+  "https://www.channelnewsasia.com/asia/malaysia-former-pm-muhyiddin-yassin-acquitted-sedition-charge-6601671",
+  "https://www.straitstimes.com/asia/malaysias-ex-pm-muhyiddin-acquitted-of-sedition-charge-lawyer-says"
+ ],
+ "headlines": [
+  "Malaysia court acquits ex-PM Muhyiddin Yassin of sedition, lawyer says"
+ ],
+ "cover": "Court acquits ex-PM Muhyiddin of sedition, lawyer says",
+ "share_for": "if you follow Malaysian politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.978,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Muhyiddin Yassin",
+ "person_role": "Malaysian politician, former prime minister of Malaysia",
+ "image_query": "courthouse",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A Malaysian court acquitted former Prime Minister Muhyiddin Yassin on Thursday, his lawyer said, after a pardon from the former king.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Prosecutors withdrew the charge before the court acquitted former Prime Minister Muhyiddin Yassin, Bloomberg reported, citing The Edge.",
+ "supported": "abb54e68cabf",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T05:05:07+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-03T06:37:35+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T07:13:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-former-pm-muhyiddin-yassin-acquitted-sedition-charge-6601671",
+  "https://www.bloomberg.com/news/articles/2026-12-03/malaysia-court-clears-ex-pm-muhyiddin-of-sedition-the-edge-says",
+  "https://www.straitstimes.com/asia/malaysias-ex-pm-muhyiddin-acquitted-of-sedition-charge-lawyer-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T07:25:22+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Muhyiddin Yassin (51087589446) (cropped).jpg",
+  "kind": "person",
+  "why": [
+   "photo of Muhyiddin Yassin, whom the cover headline does not name"
+  ],
+  "at": "2026-12-03T07:25:26+00:00"
+ }
+}
