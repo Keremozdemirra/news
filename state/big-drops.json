@@ -75,5 +75,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine": {
+  "at": "2026-12-03T15:51:20+00:00",
+  "first": "2026-12-03T15:51:20+00:00",
+  "headline": "Russia hits Kyiv shopping center on third straight day, killing four",
+  "why": "skip topic",
+  "newsrooms": 5,
+  "score": 11.1,
+  "dek": "A missile hit the roof of the Oasis mall in Obolon before 9 a.m., killing four and injuring 26, city police say.",
+  "person": "",
+  "company": ""
  }
 }

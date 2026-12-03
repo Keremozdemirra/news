@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-03-1551-2",
+ "batch": "2026-12-03-1551",
+ "n": 2,
+ "created": "2026-12-03T15:51:25+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+   "credit": "Photo: USA International Trade Administration, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USA International Trade Administration",
+    "licence": "Public domain",
+    "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg",
+    "title": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Investor Warren Buffett dies at age 96\n\nBerkshire Hathaway, Warren Buffett · Business\n\nInvestor Warren Buffett died peacefully; Berkshire Hathaway, which he built over more than six decades, is worth about $1 trillion. Investor and billionaire philanthropist Warren Buffett was known as the Oracle of Omaha.\n\nReported by CNBC; Euronews; BBC.\nFull article and sources: boardread.news/s/2026-12-03-1551-2\n\n#buffett #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+  "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+  "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+  "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96"
+ ],
+ "headlines": [
+  "Investor Warren Buffett dies at age 96"
+ ],
+ "share_for": "if you own Berkshire Hathaway stock",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+ "score": 8.871,
+ "figure": "96",
+ "company": "Berkshire Hathaway",
+ "ticker": null,
+ "person": "Warren Buffett",
+ "person_role": "American investor, Berkshire Hathaway chairman",
+ "image_query": "Omaha skyline",
+ "orgs": [
+  "Berkshire Hathaway",
+  "Forbes"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Investor Warren Buffett died peacefully; Berkshire Hathaway, which he built over more than six decades, is worth about $1 trillion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Investor and billionaire philanthropist Warren Buffett was known as the Oracle of Omaha. People around the world are sharing love and admiration for Buffett, CNBC reported.",
+ "supported": "528c837a04a3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Euronews",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Euronews",
+   "2026-12-02T04:06:01+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-02T04:49:26+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-02T11:22:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "96",
+    "quote": "… who died \"peacefully\" yesterday at the age of 96.",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 119,
+    "s": "$1 trillion",
+    "quote": "… decades building Berkshire Hathaway into a sprawling conglomerate worth about $1 trillion.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+  "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+  "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+  "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96"
+ ],
+ "credit": "Photo: USA International Trade Administration, Public domain, via Wikimedia Commons",
+ "credit_file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USA International Trade Administration",
+  "licence": "Public domain",
+  "file": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg",
+  "title": "Warren Buffett at the 2015 SelectUSA Investment Summit (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T15:51:25+00:00",
+ "story": ""
+}

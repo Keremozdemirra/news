@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-03-1552-1",
+ "batch": "2026-12-03-1552",
+ "n": 1,
+ "created": "2026-12-03T15:52:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hugh Jackman is close to investing in Norwich City\n\nNorwich City, Hugh Jackman · Sport\n\nNorwich host Wrexham at Carrow Road on Saturday in a contest for a Championship playoff spot. Actor Ryan Reynolds, who plays Deadpool, visits with his Wrexham side.\n\nReported by The Guardian; ESPN.\nFull article and sources: boardread.news/s/2026-12-03-1552-1\n\nSend this on if you follow Norwich City or Wrexham.\n\n#norwichcity #hughjackman #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds",
+  "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship"
+ ],
+ "headlines": [
+  "Hugh Jackman is close to investing in Norwich City"
+ ],
+ "share_for": "if you follow Norwich City or Wrexham",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "Norwich City",
+ "ticker": null,
+ "person": "Hugh Jackman",
+ "person_role": "Australian actor, Wolverine star, Norwich investor",
+ "image_query": "Carrow Road",
+ "orgs": [],
+ "venue": "Carrow Road",
+ "logo_names": [],
+ "dek": "Norwich's majority shareholder says actor Hugh Jackman is \"very close\" to investing in the club.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Norwich host Wrexham at Carrow Road on Saturday in a contest for a Championship playoff spot. Actor Ryan Reynolds, who plays Deadpool, visits with his Wrexham side.",
+ "supported": "d78b38f45587",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-03T14:14:53+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-03T14:43:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+  "https://www.espn.com/soccer/story/_/id/50674133/hugh-jackman-norwich-wrexham-ryan-reynolds"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T15:52:19+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

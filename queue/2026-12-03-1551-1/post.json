@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-03-1551-1",
+ "batch": "2026-12-03-1551",
+ "n": 1,
+ "created": "2026-12-03T15:51:20+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "International Trade Center turns to AI to track regulatory changes\n\nInternational Trade Center · Business\n\nThe agency is counting on AI for faster, verifiable monitoring of regulatory changes that affect African exporters.\n\nReported by Africanews; Euronews.\nFull article and sources: boardread.news/s/2026-12-03-1551-1\n\nSend this on if you export goods from Africa.\n\n#trade #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
+  "https://www.euronews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa"
+ ],
+ "headlines": [
+  "International Trade Center turns to AI to track regulatory changes"
+ ],
+ "share_for": "if you export goods from Africa",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Ronald Reagan Building and International Trade Center (53840036176).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Ronald Reagan Building and International Trade Center (53840036176).jpg",
+ "score": 9.577,
+ "figure": "",
+ "company": "International Trade Center",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "International Trade Center"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The agency is counting on AI for faster, verifiable monitoring of regulatory changes that affect African exporters.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "98ad5dbe001b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Euronews"
+ ],
+ "coverage": [
+  [
+   "Euronews",
+   "2026-12-03T15:11:24+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-03T15:12:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
+  "https://www.euronews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Ronald Reagan Building and International Trade Center (53840036176).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 2.0",
+  "file": "Ronald Reagan Building and International Trade Center (53840036176).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ronald_Reagan_Building_and_International_Trade_Center_%2853840036176%29.jpg",
+  "title": "Ronald Reagan Building and International Trade Center (53840036176)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
