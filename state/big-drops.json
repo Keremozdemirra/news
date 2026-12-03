@@ -1,15 +1,4 @@
 {
- "https://www.lemonde.fr/en/international/article/2026/12/02/russian-attack-near-german-embassy-in-kyiv-kills-8_6793869_4.html": {
-  "at": "2026-12-02T18:21:49+00:00",
-  "first": "2026-12-02T18:21:49+00:00",
-  "headline": "Russian attack near German embassy in Kyiv kills 8",
-  "why": "select: skip topic 'kills 8'",
-  "newsrooms": 4,
-  "score": 10.55,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-03T07:21:20+00:00",
   "first": "2026-12-02T18:56:39+00:00",
@@ -33,12 +22,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-  "at": "2026-12-03T18:11:14+00:00",
+  "at": "2026-12-03T18:46:20+00:00",
   "first": "2026-12-03T11:02:00+00:00",
   "headline": "Thousands missing since Nepal flood disaster declared dead",
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
-  "score": 8.6,
+  "score": 8.54,
   "dek": "",
   "person": "",
   "company": ""
@@ -77,13 +66,13 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine": {
-  "at": "2026-12-03T18:14:20+00:00",
+  "at": "2026-12-03T18:50:12+00:00",
   "first": "2026-12-03T15:51:20+00:00",
-  "headline": "Russia strikes a Kyiv shopping center, killing four",
+  "headline": "Russia strikes Kyiv for a third straight day, killing five",
   "why": "skip topic",
   "newsrooms": 4,
-  "score": 10.56,
-  "dek": "Russia bombed Kyiv for a third day in a row on Thursday, and strikes across the capital killed five people.",
+  "score": 10.46,
+  "dek": "A strike on the Oasis mall in Obolon district killed four and injured 26, city police say, with no air-raid warning beforehand.",
   "person": "",
   "company": ""
  }

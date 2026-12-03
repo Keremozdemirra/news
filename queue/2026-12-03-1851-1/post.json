@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-03-1851-1",
+ "batch": "2026-12-03-1851",
+ "n": 1,
+ "created": "2026-12-03T18:51:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Golden 1 Center 2016.jpg",
+   "credit": "Photo: Rudy Garcia from Elk Grove, CA, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Rudy Garcia from Elk Grove, CA, USA",
+    "licence": "CC BY 2.0",
+    "file": "Golden 1 Center 2016.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Golden_1_Center_2016.jpg",
+    "title": "Golden 1 Center 2016",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kings fire coach Doug Christie after NBA-worst 2-19 start\n\nDoug Christie · Sport\n\nSacramento dismisses Kings head coach Doug Christie with the team at 2-19, the worst start in the NBA. The Kings reportedly did not want to change coaches during the rookie season of Darius Acuff Jr.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-03-1851-1\n\nSend this on if you follow the Sacramento Kings.\n\n#christie #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
+  "https://www.cbssports.com/nba/news/how-did-kings-get-here-inside-most-dysfunctional-franchise-in-nba/"
+ ],
+ "headlines": [
+  "Kings fire coach Doug Christie after NBA-worst 2-19 start"
+ ],
+ "cover": "Kings fire Doug Christie after NBA-worst 2-19 start",
+ "share_for": "if you follow the Sacramento Kings",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Golden 1 Center 2016.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Golden 1 Center 2016.jpg",
+ "score": 8.493,
+ "figure": "2-19",
+ "company": "",
+ "ticker": null,
+ "person": "Doug Christie",
+ "person_role": "American basketball coach, Sacramento Kings head coach",
+ "image_query": "Golden 1 Center",
+ "orgs": [],
+ "venue": "Golden 1 Center",
+ "logo_names": [],
+ "dek": "Sacramento dismisses Kings head coach Doug Christie with the team at 2-19, the worst start in the NBA.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Kings reportedly did not want to change coaches during the rookie season of Darius Acuff Jr.",
+ "supported": "99ba4c6b3328",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-03T18:43:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
+  "https://www.cbssports.com/nba/news/how-did-kings-get-here-inside-most-dysfunctional-franchise-in-nba/"
+ ],
+ "credit": "Photo: Rudy Garcia from Elk Grove, CA, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Golden 1 Center 2016.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Rudy Garcia from Elk Grove, CA, USA",
+  "licence": "CC BY 2.0",
+  "file": "Golden 1 Center 2016.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Golden_1_Center_2016.jpg",
+  "title": "Golden 1 Center 2016",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-03T18:51:40+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

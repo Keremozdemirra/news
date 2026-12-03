@@ -1,33 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T18:42:52+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
-    "https://www.theglobeandmail.com/business/article-us-job-openings-reach-more-than-2-year-high-layoffs-drop-further/"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-01T18:42:52+00:00",
-   "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most",
-    "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1"
-   ],
-   "facts": 3
-  },
-  {
-   "at": "2026-12-01T18:42:52+00:00",
-   "url": "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale",
-   "urls": [
-    "https://www.channelnewsasia.com/business/amazon-aims-raise-13-billion-through-convertible-bonds-sale-6596446",
-    "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-01T20:08:26+00:00",
    "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
    "urls": [
@@ -392,8 +365,7 @@
     "https://www.koreaherald.com/article/10956715",
     "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-02T18:56:39+00:00",

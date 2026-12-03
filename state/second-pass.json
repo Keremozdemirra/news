@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T00:26:32+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T00:58:52+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T00:59:34+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,54 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T18:49:08+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T18:51:00+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
-   "headline": "Parents file a class action suit",
-   "claim": "C",
-   "text": "Parents file class action over Google AI in schools",
-   "why": "adds 'over Google AI in schools', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:00:19+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/nigeria-lawmakers-launch-probe-chinese-retailers-over-threat-local-trade-jobs-6599906",
-   "headline": "Nigerian lawmakers open probe of Chinese retailers over local trade, jobs",
-   "claim": "C",
-   "text": "Nigerian lawmakers probe Chinese retailers over jobs",
-   "why": "drops 'local trade' scope from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:00:19+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html",
-   "headline": "Supreme Court justices may weigh old bans on dangerous weapons in AR-15 case",
-   "claim": "C",
-   "text": "Justices may weigh old bans on dangerous weapons",
-   "why": "drops 'AR-15 case' scope from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:00:19+00:00"
-  },
-  {
-   "url": "https://businessday.ng/companies/article/dangote-refinery-q3-export-earnings-rise-104-to-n7-8trn-on-increased-output/",
-   "headline": "Dangote Refinery's third-quarter export earnings rise 104% to N7.8 trillion",
-   "claim": "C",
-   "text": "Dangote Refinery export earnings rise 104%",
-   "why": "drops 'third-quarter' period and N7.8trn figure",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:00:19+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
-   "headline": "US Senate unanimously passes bill to force release of more Epstein files",
-   "claim": "C",
-   "text": "Senate unanimously votes to release more Epstein files",
-   "why": "Cover says Senate releases files; bill forces DOJ to release",
-   "verdict": "cover dropped",
-   "at": "2026-12-02T17:34:46+00:00"
-  },
   {
    "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
    "headline": "Many deepfake nude apps stay available in Europe despite ban",
@@ -3745,6 +3700,50 @@
    "text": "Anthropic stock reaches a record high",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T18:14:01+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "headline": "Russia strikes Kyiv for a third straight day, killing five",
+   "claim": "S2",
+   "text": "Attacks a day earlier killed at least a dozen people across Ukraine, authorities said.",
+   "why": "source attributes 'authorities said' to the four-death figure, not the dozen",
+   "verdict": "line dropped",
+   "at": "2026-12-03T18:49:08+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html",
+   "headline": "Cognition AI raises more than $3 billion at a $78 billion valuation",
+   "claim": "C",
+   "text": "Cognition AI raises more than $3 billion at $78 billion",
+   "why": "drops 'valuation'; '$78 billion' could read as the amount raised",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T18:49:08+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261203/p44#a261203p44",
+   "headline": "DeepSeek says it may stop open-sourcing its top models over safety",
+   "claim": "C",
+   "text": "DeepSeek says it may stop open-sourcing top models",
+   "why": "drops 'over safety', the stated reason qualifying the withholding",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T18:49:08+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+   "headline": "Meta is open to a phone-like device for Muse, CTO says",
+   "claim": "H",
+   "text": "Bosworth says Meta is reviving shelved hardware projects as it rebuilds its lineup around Muse, which it sees at the center of many devices.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T18:49:08+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+   "headline": "Oregon Supreme Court upholds limit on gun magazine capacity",
+   "claim": "H",
+   "text": "Oregon Supreme Court upholds limit on gun magazine capacity",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T18:49:08+00:00"
   }
  ]
 }
