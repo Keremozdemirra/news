@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-03-0615-2",
+ "batch": "2026-12-03-0615",
+ "n": 2,
+ "created": "2026-12-03T06:15:33+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia exam leak forces over 420,000 students to retake papers\n\nMalaysia's Education Minister condemns the leak as a betrayal against the country, and students sit the papers again in January. In all, 420,828 registered students are affected.\n\nReported by CNA; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-03-0615-2\n\nSend this on if you have a child sitting Malaysia's SPM exams.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-students-retake-6601281"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-students-retake-6601281",
+  "https://www.scmp.com/week-asia/people/article/3376670/betrayal-trust-paper-leak-scandal-rocks-malaysias-spm-exam"
+ ],
+ "headlines": [
+  "Malaysia exam leak forces over 420,000 students to retake papers"
+ ],
+ "cover": "Malaysia exam leak forces over 420,000 to retake papers",
+ "share_for": "if you have a child sitting Malaysia's SPM exams",
+ "categories": [
+  "research"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.083,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Malaysian Certificate of Education"
+ ],
+ "venue": "Ministry of Education (Malaysia)",
+ "logo_names": [],
+ "dek": "Malaysia's Education Minister condemns the leak as a betrayal against the country, and students sit the papers again in January.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CNA reports students must retake five papers, a count that differs from the six subjects listed. In all, 420,828 registered students are affected.",
+ "supported": "ef29a3899c03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-03T04:42:32+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-03T05:39:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "420,000",
+    "quote": "… country’: Malaysia Education Minister condemns exam paper leak affecting over 420,000 students.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-students-retake-6601281",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 105,
+    "s": "420,828",
+    "quote": "… an exam strongroom in the northern state of Perak, affecting 420,828 registered...",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/week-asia/people/article/3376670/betrayal-trust-paper-leak-scandal-rocks-malaysias-spm-exam",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-students-retake-6601281",
+  "https://www.scmp.com/week-asia/people/article/3376670/betrayal-trust-paper-leak-scandal-rocks-malaysias-spm-exam"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-03T06:15:33+00:00",
+ "story": ""
+}

@@ -11,14 +11,25 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-03T05:36:14+00:00",
+  "at": "2026-12-03T06:11:11+00:00",
   "first": "2026-12-02T18:56:39+00:00",
   "headline": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 9.87,
+  "score": 9.8,
   "dek": "",
   "person": "",
+  "company": ""
+ },
+ "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision": {
+  "at": "2026-12-03T06:15:28+00:00",
+  "first": "2026-12-03T06:15:28+00:00",
+  "headline": "Nidal Hasan asks Supreme Court to halt Saturday execution",
+  "why": "skip topic",
+  "newsrooms": 3,
+  "score": 10.39,
+  "dek": "Former US Army Maj. Nidal Hasan, convicted of killing 13 people in 2009, filed an emergency stay request with ACLU lawyers.",
+  "person": "Nidal Hasan",
   "company": ""
  }
 }

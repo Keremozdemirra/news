@@ -1163,6 +1163,18 @@
    "checked": 7,
    "held": 4,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T06:14:39+00:00",
+   "checked": 9,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-03T06:15:44+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
@@ -3533,6 +3545,49 @@
    "text": "NSW Fair Trading opens investigation into rent-to-own car firm Splend",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-03T05:38:36+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "UN-approved Myanmar stove carbon credits draw criticism",
+   "claim": "W",
+   "text": "Carbon credit buyers get credits whose claimed emission reductions are disputed.",
+   "why": "Sources never mention buyers; the buyer claim is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-03T06:14:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/ai-to-create-millions-of-jobs-but-many-workers-risk-losing-out-wef-says",
+   "headline": "WEF says AI will create millions of jobs over the next five years",
+   "claim": "C",
+   "text": "WEF says AI will create millions of jobs",
+   "why": "Drops the 'over the next five years' timeframe from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-03T06:14:39+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
+   "headline": "UN-approved Myanmar stove carbon credits draw criticism",
+   "claim": "H",
+   "text": "Critics question granting credits in a country at civil war and say the stove technology may overstate how much it cuts emissions.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-03T06:14:39+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+   "headline": "IT and data technology bonds reach 6.3% of FTSE US bond index",
+   "claim": "H",
+   "text": "IT and data technology bonds reach 6.3% of FTSE US bond index",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T06:14:39+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/companies-markets/india-payments-firm-razorpay-files-updated-draft-papers-for-375-million-ipo",
+   "headline": "Razorpay files updated draft IPO papers seeking $375 million",
+   "claim": "H",
+   "text": "Razorpay files updated draft IPO papers seeking $375 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-03T06:14:39+00:00"
   }
  ]
 }
