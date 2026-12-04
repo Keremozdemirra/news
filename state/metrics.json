@@ -526,6 +526,89 @@
      "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
     }
    }
+  },
+  "2026-12-04": {
+   "at": "2026-12-04T23:01:12+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 0,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 0,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "facebook": {
+     "posts": 0,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "bluesky": {
+     "posts": 3,
+     "followers": 7,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 2,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 2,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 0,
+     "narrated": 0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 4,
+     "first": "instagram insights refused: GET 18119458883157006/insights: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A-2"
+    },
+    "threads": {
+     "count": 5,
+     "first": "threads: HTTP 400 · code 200/5258005 · API access blocked."
+    },
+    "facebook": {
+     "count": 100,
+     "first": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AIehL51hbCwKUGkz2ucV4_m\"}}"
+    },
+    "youtube": {
+     "count": 2,
+     "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
+    }
+   }
   }
  },
  "writer": {
