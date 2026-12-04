@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T14:00:17+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T14:35:07+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T14:36:01+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T09:02:38+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T09:03:13+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
-   "headline": "South Sudan opposition calls election fees too high",
-   "claim": "H",
-   "text": "South Sudan opposition calls election fees too high",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T07:24:36+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
-   "headline": "IT and data technology bonds reach 6.3% of FTSE US broad investment grade index",
-   "claim": "H",
-   "text": "IT and data technology bonds reach 6.3% of FTSE US broad investment grade index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T07:24:36+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
-   "headline": "WEF expects AI to add 19 million jobs, cut 18 million",
-   "claim": "W",
-   "text": "Workers whose roles disappear to AI face a harder search for new employment.",
-   "why": "source says 'may struggle'; copy states flatly, adds 'harder'",
-   "verdict": "line dropped",
-   "at": "2026-12-03T08:04:44+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10957622",
    "headline": "South Korea tightens monitoring of cross-border crypto transfers",
@@ -3749,6 +3724,32 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T08:23:28+00:00"
+  },
+  {
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "headline": "Boris Vujčić gives ECB speech on AI opportunity for euro area",
+   "claim": "H",
+   "text": "Boris Vujčić gives ECB speech on AI opportunity for euro area",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T09:02:38+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round",
+   "headline": "McIlroy trails Niemann by six shots at Australian Open",
+   "claim": "S1",
+   "text": "Rory McIlroy was much happier with his game after the round than before it.",
+   "why": "source says much happier after the round; no comparison to before",
+   "verdict": "line dropped",
+   "at": "2026-12-04T09:03:13+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round",
+   "headline": "McIlroy trails Niemann by six shots at Australian Open",
+   "claim": "H",
+   "text": "Rory McIlroy shot a two-under 69 on Friday, a much-improved round, but sits six behind halfway leader Joaquin Niemann.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T09:03:13+00:00"
   }
  ]
 }
