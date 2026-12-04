@@ -321,29 +321,7 @@
     "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/",
     "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-03T17:01:45+00:00",
@@ -351,29 +329,7 @@
    "urls": [
     "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-03T17:01:45+00:00",
@@ -381,29 +337,7 @@
    "urls": [
     "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-03T17:36:31+00:00",
@@ -1549,6 +1483,56 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
      "src": "fred:FEDFUNDS",
      "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-04T17:06:44+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/hassett-doesn-t-see-pressure-on-fed-to-raise-rates-video",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-04/hassett-doesn-t-see-pressure-on-fed-to-raise-rates-video"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-10"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-09"
+    },
+    {
+     "text": "The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/LNS14000000",
+     "evidence": "BLS LNS14000000: 2026 M10 4.1; 2026 M11 4.0",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-11"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-04 3.75; DFEDTARU 2026-12-04 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-04"
     }
    ]
   }

@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R46"
  },
- "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html": {
-  "at": "2026-12-03T17:07:15+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
- "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": {
-  "at": "2026-12-03T17:07:15+00:00",
-  "n": 2,
-  "why": "same event as story 2"
- },
  "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-03T23:41:11+00:00",
   "n": 2,
@@ -250,9 +240,9 @@
   "why": "repeats recent headline R4"
  },
  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2700": {
-  "at": "2026-12-04T10:34:51+00:00",
+  "at": "2026-12-04T17:09:45+00:00",
   "n": 1,
-  "why": "dek: numbers not in source ['4'], headline: title case headline, not relevant to the audience"
+  "why": "x_post: numbers not in source ['4'], headline: title case headline, not relevant to the audience"
  },
  "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/": {
   "at": "2026-12-04T11:11:11+00:00",
@@ -328,5 +318,20 @@
   "at": "2026-12-04T16:35:57+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/04/bitcoin-ai-encryption-risk-gold.html": {
+  "at": "2026-12-04T17:09:45+00:00",
+  "n": 2,
+  "why": "repeats recent headline R42"
+ },
+ "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/": {
+  "at": "2026-12-04T17:09:45+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation": {
+  "at": "2026-12-04T17:09:45+00:00",
+  "n": 1,
+  "why": "same event as story 2"
  }
 }

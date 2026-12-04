@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T23:39:05+00:00",
-   "checked": 10,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T23:40:13+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,33 +1193,15 @@
    "checked": 7,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T17:09:21+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/fort-hood-shooter-asks-us-supreme-court-to-delay-his-execution",
-   "headline": "Nidal Hasan asks US Supreme Court to delay his execution",
-   "claim": "H",
-   "text": "Nidal Hasan asks US Supreme Court to delay his execution",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
-   "headline": "US Supreme Court hears arguments on state and county AR-15 bans",
-   "claim": "H",
-   "text": "US Supreme Court hears arguments on state and county AR-15 bans",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/bhp-and-lundin-approve-us87-billion-copper-mine-in-argentina.phtml",
-   "headline": "BHP and Lundin approve US$8.7 billion copper project in Argentina",
-   "claim": "H",
-   "text": "BHP and Lundin approve US$8.7 billion copper project in Argentina",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
    "headline": "Anthropic leak poses theoretical threat to next-gen cryptographic standards",
@@ -3759,6 +3735,31 @@
    "text": "Jefferies says buy Caterpillar after shares halve",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T16:35:10+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Woolworths says cyber criminals breached its 14 million customer database",
+   "claim": "H",
+   "text": "Woolworths says cyber criminals breached its 14 million customer database",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T17:09:21+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/hassett-doesn-t-see-pressure-on-fed-to-raise-rates-video",
+   "headline": "Hassett says he sees no pressure on Fed to raise rates",
+   "claim": "H",
+   "text": "The White House economic chief is intrigued by the idea that lower short-term rates could dampen inflation, after November payrolls unexpectedly lost 6,000 jobs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T17:09:21+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "headline": "Jefferies says buy Caterpillar after shares halve",
+   "claim": "H",
+   "text": "Jefferies says buy Caterpillar after shares halve",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T17:09:21+00:00"
   }
  ]
 }
