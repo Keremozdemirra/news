@@ -48,7 +48,7 @@
   "silent-ig-stories": "No story went out on Instagram for 27 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 27 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 95 runs in a row, last at 2026-12-04 17:10 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AUxFK7. Trace: state/step-failures.json.",
+  "step-instagram-account-read": "The step 'instagram account read' failed in 96 runs in a row, last at 2026-12-04 17:20 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AQR0wg. Trace: state/step-failures.json.",
   "quality-drift": "Writer quality drift on 2026-12-04: the voice gate rejects 8% of the writer's output (24 of 312) against 3% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 52}"
  }
 }
