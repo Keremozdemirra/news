@@ -36,10 +36,10 @@
  "active": {
   "errors-threads": "Threads: 9 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "errors-facebook": "Facebook: 5 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
-  "stuck": "1 post(s) due for 9h but not published, and Instagram is not cooling down.",
+  "stuck": "2 post(s) due for 9h but not published, and Instagram is not cooling down.",
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-04-last12 (HTTP 400 · code 200/5258005 · permission missing).",
   "silent-facebook": "Facebook has sent 0 of its 2 posts today (due by 19:00 UTC).",
-  "silent-instagram": "Instagram has sent nothing for 21 hours (last at 03 Dec 12:31 UTC).",
+  "silent-instagram": "Instagram has sent nothing for 22 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 20 hours (last at 03 Dec 14:11 UTC).",
   "missed-instagram-slot": "Instagram feed slots 12:00, 14:00, 17:00 UTC passed with no feed post.",
   "big-story-dropped": "Big story dropped and nothing on it is out: Five staff dead at Russian nuclear arms research facility in unspecified incident (4 newsrooms, dropped as: select: skip topic 'dead').",
@@ -47,6 +47,6 @@
   "silent-ig-stories": "No story went out on Instagram for 30 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 30 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 110 runs in a row, last at 2026-12-04 19:50 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A6GkZ-. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 111 runs in a row, last at 2026-12-04 20:01 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AzKipr. Trace: state/step-failures.json."
  }
 }
