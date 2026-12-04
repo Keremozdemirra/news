@@ -13,8 +13,7 @@
   "silent-ig-stories": "2026-12-03T16:50:44+00:00",
   "silent-fb-stories": "2026-12-03T16:50:44+00:00",
   "token-instagram-insights": "2026-12-02T15:20:42+00:00",
-  "step-instagram-account-read": "2026-12-03T15:53:02+00:00",
-  "quality-drift": "2026-12-04T17:11:02+00:00"
+  "step-instagram-account-read": "2026-12-03T15:53:02+00:00"
  },
  "issue": 65,
  "reported": [
@@ -37,18 +36,17 @@
  "active": {
   "errors-threads": "Threads: 12 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "errors-facebook": "Facebook: 5 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
-  "stuck": "2 post(s) due for 6h but not published, and Instagram is not cooling down.",
+  "stuck": "2 post(s) due for 7h but not published, and Instagram is not cooling down.",
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-04-last12 (HTTP 400 · code 200/5258005 · permission missing).",
   "silent-facebook": "Facebook has sent 0 of its 1 posts today (due by 14:00 UTC).",
   "silent-instagram": "Instagram has sent nothing for 19 hours (last at 03 Dec 12:31 UTC).",
-  "silent-threads": "Threads has sent nothing for 17 hours (last at 03 Dec 14:11 UTC).",
+  "silent-threads": "Threads has sent nothing for 18 hours (last at 03 Dec 14:11 UTC).",
   "missed-instagram-slot": "Instagram feed slots 12:00, 14:00 UTC passed with no feed post.",
-  "big-story-dropped": "Big story dropped and nothing on it is out: Five killed in fire at Russian nuclear research centre (5 newsrooms, dropped as: select: skip topic 'killed'); Five die in ‘serious incident’ at Russia’s secretive nuclear weapons centre (4 newsrooms, dropped as: select: skip topic 'Five die'); Nepal’s Official Death Toll From Summer Floods Rises Past 5,000 (4 newsrooms, dropped as: select: skip topic 'Death'); and 1 more.",
+  "big-story-dropped": "Big story dropped and nothing on it is out: Five killed in fire at Russian nuclear research centre (5 newsrooms, dropped as: select: skip topic 'killed'); Nepal’s Official Death Toll From Summer Floods Rises Past 5,000 (4 newsrooms, dropped as: select: skip topic 'Death'); Five staff dead at Russian nuclear arms research facility in unspecified incident (4 newsrooms, dropped as: select: skip topic 'dead').",
   "strong-story-held": "25 strong stories are held and nothing on the story is out: 2026-12-02-1939-1 (11.0) 'Google says Gemini 4 Live is at least 3x faster': site page held back: empty body; 2026-12-04-1112-1 (10.5) 'Verstappen goes fastest in first Abu Dhabi practice': site page held back: empty body; 2026-12-04-0306-1 (10.4) 'Australian court finds Woolworths ran fake discounts': site page held back: empty body; and 22 more.",
-  "silent-ig-stories": "No story went out on Instagram for 27 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 27 hours (last 03 Dec 14:10 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 28 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 28 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 97 runs in a row, last at 2026-12-04 17:30 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AFRFrj. Trace: state/step-failures.json.",
-  "quality-drift": "Writer quality drift on 2026-12-04: the voice gate rejects 8% of the writer's output (24 of 312) against 3% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 52}"
+  "step-instagram-account-read": "The step 'instagram account read' failed in 98 runs in a row, last at 2026-12-04 17:50 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AYDQIi. Trace: state/step-failures.json."
  }
 }
