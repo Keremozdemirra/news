@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T01:59:05+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T02:40:16+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,18 +1193,15 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T20:35:38+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 3
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Russia hits Kyiv shopping center on third straight day, killing four",
-   "claim": "C",
-   "text": "Russia hits Kyiv shopping center, killing four",
-   "why": "drops 'on third straight day' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
    "headline": "International Trade Center turns to AI to track regulatory changes",
@@ -3770,6 +3761,15 @@
    "text": "Nvidia shares slide on reports of a delayed regulatory filing",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T20:00:42+00:00"
+  },
+  {
+   "url": "",
+   "headline": "",
+   "claim": "",
+   "text": "",
+   "verdict": "error",
+   "why": "claude exited 1: ",
+   "at": "2026-12-04T20:35:38+00:00"
   }
  ]
 }

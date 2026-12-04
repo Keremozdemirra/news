@@ -250,9 +250,9 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.theglobeandmail.com/business/article-real-estate-housing-news-december-4/": {
-  "at": "2026-12-04T14:11:04+00:00",
+  "at": "2026-12-04T20:36:17+00:00",
   "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "why": "not relevant to the audience"
  },
  "https://www.straitstimes.com/asia/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang": {
   "at": "2026-12-04T14:11:04+00:00",
@@ -333,5 +333,15 @@
   "at": "2026-12-04T20:01:12+00:00",
   "n": 2,
   "why": "same event as story 2"
+ },
+ "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure": {
+  "at": "2026-12-04T20:36:17+00:00",
+  "n": 2,
+  "why": "repeats recent headline R5"
+ },
+ "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/": {
+  "at": "2026-12-04T20:36:17+00:00",
+  "n": 1,
+  "why": "repeats recent headline R26"
  }
 }

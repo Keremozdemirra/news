@@ -3,18 +3,6 @@
   "at": "2026-12-04T01:25:18+00:00",
   "n": 2
  },
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693": {
-  "at": "2026-12-03T20:05:04+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan": {
-  "at": "2026-12-03T20:05:04+00:00",
-  "n": 1
- },
- "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html": {
-  "at": "2026-12-03T20:05:04+00:00",
-  "n": 1
- },
  "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment": {
   "at": "2026-12-03T20:39:01+00:00",
   "n": 2
@@ -298,5 +286,9 @@
  "https://www.bloomberg.com/news/videos/2026-12-04/this-is-what-full-employment-looks-like-says-hassett-video": {
   "at": "2026-12-04T20:01:13+00:00",
   "n": 1
+ },
+ "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html": {
+  "at": "2026-12-04T20:36:17+00:00",
+  "n": 4
  }
 }

@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine": {
-  "at": "2026-12-03T20:05:04+00:00",
-  "first": "2026-12-03T15:51:20+00:00",
-  "headline": "Russian strikes on Kyiv kill five on third consecutive day",
-  "why": "skip topic",
-  "newsrooms": 4,
-  "score": 10.52,
-  "dek": "City police say the Oasis mall in Obolon was hit before 9 a.m., killing four and injuring 26.",
-  "person": "",
-  "company": ""
- },
  "https://www.channelnewsasia.com/east-asia/hong-kong-abby-choi-murder-ex-husband-former-in-laws-found-guilty-6604241": {
   "at": "2026-12-04T05:21:29+00:00",
   "first": "2026-12-04T05:21:29+00:00",
@@ -33,12 +22,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois": {
-  "at": "2026-12-04T19:56:33+00:00",
+  "at": "2026-12-04T20:31:39+00:00",
   "first": "2026-12-04T06:01:52+00:00",
   "headline": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 4,
-  "score": 8.48,
+  "score": 8.44,
   "dek": "",
   "person": "",
   "company": ""
