@@ -1284,6 +1284,97 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-04T00:06:59+00:00",
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-04T00:06:59+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Oracle reported revenue of $67.36 billion for the year ended May 31, 2026, in its 10-K filed Jun 22, 2026, against $57.40 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001341439 10-K filed 2026-06-22: 2025-06-01 to 2026-05-31 val 67357000000; year earlier 2024-06-01 to 2025-05-31 val 57399000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-05-31"
+    },
+    {
+     "text": "Oracle reported net income of $4.76 billion for the quarter ended Aug 31, 2026, in its 10-Q filed Sep 11, 2026, against $2.93 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001341439 10-Q filed 2026-09-11: 2026-06-01 to 2026-08-31 val 4760000000; year earlier 2025-06-01 to 2025-08-31 val 2927000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-08-31"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-04T00:06:59+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/",
+   "urls": [
+    "https://www.channelnewsasia.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-6603606",
+    "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "DoorDash reported revenue of $4.62 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $3.45 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001792789 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 4616000000; year earlier 2025-07-01 to 2025-09-30 val 3446000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001792789/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "DoorDash reported net income of $466.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $244.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001792789 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 466000000; year earlier 2025-07-01 to 2025-09-30 val 244000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001792789/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-04-0011-1",
+ "batch": "2026-12-04-0011",
+ "n": 1,
+ "created": "2026-12-04T00:11:25+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights.jpg",
+   "credit": "Photo: Daniel, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel",
+    "licence": "CC BY 2.0",
+    "file": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_-_South_Stand_and_pitch_with_grow_lights.jpg",
+    "title": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tottenham draw with Fulham after Bergvall's deflected goal\n\nLukas Bergvall · Sport\n\nTottenham manager Roberto De Zerbi made three changes at halftime. Fulham missed the chance to move five points clear of the bottom three in the Premier League.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-04-0011-1\n\nSend this on if you follow Tottenham or Fulham.\n\n#bergvall #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report"
+ ],
+ "headlines": [
+  "Tottenham draw with Fulham after Bergvall's deflected goal"
+ ],
+ "cover": "Tottenham draw with Fulham on Bergvall deflection",
+ "share_for": "if you follow Tottenham or Fulham",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights.jpg",
+ "score": 7.924,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Lukas Bergvall",
+ "person_role": "Swedish midfielder, Tottenham Hotspur",
+ "image_query": "Tottenham Hotspur Stadium",
+ "orgs": [],
+ "venue": "Tottenham Hotspur Stadium",
+ "logo_names": [],
+ "dek": "Fulham striker Rodrigo Muniz scored in the first half before Tottenham equalized through Lukas Bergvall's deflected shot.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Tottenham manager Roberto De Zerbi made three changes at halftime. Fulham missed the chance to move five points clear of the bottom three in the Premier League.",
+ "supported": "942f1c71c796",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-03T22:00:21+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-03T22:34:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report"
+ ],
+ "credit": "Photo: Daniel, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel",
+  "licence": "CC BY 2.0",
+  "file": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Tottenham_Hotspur_Stadium_-_South_Stand_and_pitch_with_grow_lights.jpg",
+  "title": "Tottenham Hotspur Stadium - South Stand and pitch with grow lights",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-04T00:11:25+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,16 +1,4 @@
 {
- "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/": {
-  "at": "2026-12-02T23:41:13+00:00",
-  "n": 2
- },
- "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks": {
-  "at": "2026-12-02T23:41:13+00:00",
-  "n": 1
- },
- "https://www.bangkokpost.com/business/general/3365419/nbtc-board-appoints-acting-chairman": {
-  "at": "2026-12-02T23:41:13+00:00",
-  "n": 1
- },
  "https://www.koreaherald.com/article/10957622": {
   "at": "2026-12-03T09:15:38+00:00",
   "n": 1
@@ -305,6 +293,18 @@
  },
  "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-03T23:41:11+00:00",
+  "n": 2
+ },
+ "https://allafrica.com/stories/202612030578.html": {
+  "at": "2026-12-04T00:10:22+00:00",
+  "n": 1
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline": {
+  "at": "2026-12-04T00:10:22+00:00",
+  "n": 1
+ },
+ "https://www.espn.com/soccer/story/_/id/50676189/endrick-real-madrid-winter-transfer-window-brazil": {
+  "at": "2026-12-04T00:11:21+00:00",
   "n": 2
  }
 }

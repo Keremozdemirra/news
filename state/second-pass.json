@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T05:53:22+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T06:28:11+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T06:28:57+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,41 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T00:09:39+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T00:11:00+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
-   "headline": "Many Senate Democrats appear reluctant to force shutdown",
-   "claim": "H",
-   "text": "Many Senate Democrats appear reluctant to force shutdown",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:14:34+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
-   "headline": "US court approves $35 million payout from Epstein estate to victims",
-   "claim": "H",
-   "text": "US court approves $35 million payout from Epstein estate to victims",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:14:34+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/imf-approves-340-million-program-funding-sri-lanka-6600621",
-   "headline": "IMF approves $340 million for Sri Lanka under its program",
-   "claim": "H",
-   "text": "IMF approves $340 million for Sri Lanka under its program",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:14:34+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-   "headline": "Trump administration blames L3Harris for air traffic outage",
-   "claim": "H",
-   "text": "Trump administration blames L3Harris for air traffic outage",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:14:34+00:00"
-  },
   {
    "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
    "headline": "Office for Students forecasts £1.4bn shortfall at English universities",
@@ -3735,6 +3703,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-03T23:40:33+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "headline": "Amazon launches its first open-weight AI model",
+   "claim": "H",
+   "text": "Amazon launches its first open-weight AI model",
+   "why": "Sources say open-weight debut, never 'first' model.",
+   "at": "2026-12-04T00:09:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline",
+   "headline": "Energy Transfer asks US regulators to approve pipeline for Oracle data center",
+   "claim": "C",
+   "text": "Energy Transfer asks US to approve Oracle gas pipeline",
+   "why": "Implies Oracle owns pipeline; Energy Transfer builds it; drops 'regulators'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T00:09:39+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves changes for Abiy Ahmed to become president",
+   "claim": "H",
+   "text": "Ethiopia approves changes for Abiy Ahmed to become president",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T00:09:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline",
+   "headline": "Energy Transfer asks US regulators to approve pipeline for Oracle data center",
+   "claim": "H",
+   "text": "The company told federal regulators that further delays threaten the timeline for the planned gas line serving Oracle's $165 billion New Mexico facility.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T00:09:39+00:00"
   }
  ]
 }
