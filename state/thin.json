@@ -1,8 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2685": {
-  "at": "2026-12-03T12:53:22+00:00",
-  "n": 1
- },
  "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-03T14:09:18+00:00",
   "n": 2
@@ -330,5 +326,17 @@
  "https://www.skysports.com/nfl/news/12040/13619843/justin-tucker-kansas-city-chiefs-kicker-makes-nfl-return-after-serving-10-game-suspension-last-year-following-sexual-misconduct-allegations": {
   "at": "2026-12-04T12:21:08+00:00",
   "n": 1
+ },
+ "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html": {
+  "at": "2026-12-04T12:56:47+00:00",
+  "n": 2
+ },
+ "https://www.straitstimes.com/asia/se-asia/singapore-unlikely-to-import-electricity-from-indonesia-at-proposed-price-of-27-us-centskwh-meti": {
+  "at": "2026-12-04T12:56:47+00:00",
+  "n": 2
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html": {
+  "at": "2026-12-04T12:56:47+00:00",
+  "n": 2
  }
 }

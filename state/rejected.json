@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R46"
  },
- "https://www.theglobeandmail.com/world/article-warren-buffett-own-words-advice-investing-wealth-giving-back/": {
-  "at": "2026-12-03T12:53:22+00:00",
-  "n": 7,
-  "why": "repeats recent headline R80"
- },
  "https://www.bloomberg.com/news/articles/2026-12-03/plaud-one-ai-earbuds-review-half-baked-for-now-with-more-features-coming": {
   "at": "2026-12-03T14:09:18+00:00",
   "n": 2,
@@ -325,8 +320,13 @@
   "why": "repeats recent headline R6"
  },
  "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump": {
-  "at": "2026-12-04T12:20:31+00:00",
-  "n": 2,
-  "why": "repeats recent headline R42"
+  "at": "2026-12-04T12:56:47+00:00",
+  "n": 3,
+  "why": "repeats recent headline R43"
+ },
+ "https://www.cbssports.com/nfl/news/week-13-nfl-best-bets-vikings-justin-jefferson-nfc-north-winner/": {
+  "at": "2026-12-04T12:57:04+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

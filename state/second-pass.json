@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T19:15:05+00:00",
-   "checked": 9,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T20:11:17+00:00",
-   "checked": 9,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T20:12:41+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,82 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T12:56:01+00:00",
+   "checked": 10,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T12:57:04+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/france/article/2026/12/03/france-marks-its-hottest-year-on-record-in-2026_6793987_7.html",
-   "headline": "France says 2026 is its hottest year on record",
-   "claim": "H",
-   "text": "France says 2026 is its hottest year on record",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T10:23:26+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612030102.html",
-   "headline": "Liberia's House of Representatives orders probe into Liberian dollar shortage",
-   "claim": "H",
-   "text": "Two House committees must report within two weeks on the banknote shortage, damaged currency and persistently high commodity prices.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T10:23:26+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
-   "headline": "Arm CEO Rene Haas reportedly negotiates pay deal worth hundreds of millions",
-   "claim": "H",
-   "text": "Arm CEO Rene Haas reportedly negotiates pay deal worth hundreds of millions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:06:02+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/uk-bans-public-sector-from-paying-off-hackers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "UK bars public sector organizations from paying hackers",
-   "claim": "H",
-   "text": "UK bars public sector organizations from paying hackers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:06:02+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-cibc-reports-higher-quarterly-profit-on-interest-income-strength/",
-   "headline": "CIBC lifts quarterly dividend to $1.27 per share",
-   "claim": "H",
-   "text": "CIBC lifts quarterly dividend to $1.27 per share",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:06:02+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-companies-announce-most-november-job-cuts-in-four-years",
-   "headline": "US employers announce most November job cuts since 2022",
-   "claim": "H",
-   "text": "US employers announce most November job cuts since 2022",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:06:02+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-   "headline": "EU says Meta fails to curb AI scam ads on Facebook, Instagram",
-   "claim": "H",
-   "text": "EU says Meta fails to curb AI scam ads on Facebook, Instagram",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:40:36+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
-   "headline": "Arm CEO Rene Haas reportedly negotiates hundreds of millions in pay",
-   "claim": "H",
-   "text": "Arm CEO Rene Haas reportedly negotiates hundreds of millions in pay",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:40:36+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-cibc-fourth-quarter-results-earnings-dividend-december-2026/",
-   "headline": "CIBC tops profit estimates, plans to raise dividend to $1.27",
-   "claim": "H",
-   "text": "CIBC tops profit estimates, plans to raise dividend to $1.27",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:40:36+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
    "headline": "Britain plans to ban ransom payments in cyberattacks",
@@ -3757,6 +3684,83 @@
    "text": "Dangote group listed companies reach N95.02 trillion in market value",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T12:19:39+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
+   "headline": "Ukraine's SBU says it found at least 42 members of a Russian sabotage network",
+   "claim": "C",
+   "text": "SBU says it found at least 42 network members",
+   "why": "drops 'Russian' and 'sabotage' qualifiers from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211",
+   "headline": "King Charles presents human-centered AI principles with tech firms",
+   "claim": "C",
+   "text": "King Charles presents AI principles with tech firms",
+   "why": "drops 'human-centered' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "headline": "Schumer says Nvidia's Jensen Huang cannot be trusted to tell the truth",
+   "claim": "H",
+   "text": "Schumer says Nvidia's Jensen Huang cannot be trusted to tell the truth",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+   "headline": "US futures fall on report of OpenAI revenue shortfall",
+   "claim": "H",
+   "text": "Big-tech shares declined before the bell as traders awaited the morning's US jobs data and what it means for the Federal Reserve.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/singapore-unlikely-to-import-electricity-from-indonesia-at-proposed-price-of-27-us-centskwh-meti",
+   "headline": "Singapore ministry says import of Indonesian power at 27 US cents is unlikely",
+   "claim": "H",
+   "text": "The ministry said the 27-cent price leaves out the cost of transmitting power to Singapore consumers, making it far costlier than local electricity.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
+   "headline": "Ukraine's SBU says it found at least 42 members of a Russian sabotage network",
+   "claim": "H",
+   "text": "The SBU said the network's members inside Ukraine were preparing attacks on targets that included Ukrainian soldiers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702",
+   "headline": "Commissioner Hansen speaks at EU food security meeting on feed market",
+   "claim": "H",
+   "text": "Commissioner Hansen speaks at EU food security meeting on feed market",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211",
+   "headline": "King Charles presents human-centered AI principles with tech firms",
+   "claim": "H",
+   "text": "King Charles presents human-centered AI principles with tech firms",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
+   "headline": "Companies linked to Aliko Dangote reach N95.02 trillion in market value",
+   "claim": "H",
+   "text": "Companies linked to Aliko Dangote reach N95.02 trillion in market value",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:56:01+00:00"
   }
  ]
 }

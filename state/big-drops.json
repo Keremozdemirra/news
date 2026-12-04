@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.bloomberg.com/news/articles/2026-12-03/fort-hood-shooter-asks-us-supreme-court-to-delay-his-execution": {
-  "at": "2026-12-03T12:20:00+00:00",
-  "first": "2026-12-03T12:20:00+00:00",
-  "headline": "Nidal Hasan asks US Supreme Court to halt his execution",
-  "why": "skip topic",
-  "newsrooms": 4,
-  "score": 11.09,
-  "dek": "The former Army major, convicted of killing 13 at Fort Hood in 2009, filed with ACLU lawyers after an appeals court cleared a Saturday firing squad.",
-  "person": "Nidal Hasan",
-  "company": ""
- },
  "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss": {
   "at": "2026-12-03T14:36:10+00:00",
   "first": "2026-12-03T14:01:42+00:00",
@@ -77,12 +66,12 @@
   "company": ""
  },
  "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss": {
-  "at": "2026-12-04T12:16:18+00:00",
+  "at": "2026-12-04T12:51:15+00:00",
   "first": "2026-12-04T09:01:11+00:00",
   "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 6,
-  "score": 10.53,
+  "score": 10.45,
   "dek": "",
   "person": "",
   "company": ""

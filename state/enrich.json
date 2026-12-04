@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T12:31:14+00:00",
-   "url": "https://www.techmeme.com/261202/p7#a261202p7",
-   "urls": [
-    "https://www.channelnewsasia.com/business/apple-wins-uk-court-ruling-overturning-502-million-patent-licence-award-optis-6599096",
-    "https://www.techmeme.com/261202/p7#a261202p7"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-02T12:31:14+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2649",
-    "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2650",
-    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2667"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-02T12:31:14+00:00",
-   "url": "https://www.livemint.com/companies/news/mukesh-ambanis-jio-accenture-launch-480-million-ai-venture-targeting-us-europe-in-telecom-retail-and-energy-11796210867321.html",
-   "urls": [
-    "https://www.channelnewsasia.com/business/indias-jio-form-480-million-enterprise-ai-venture-accenture-6599181",
-    "https://www.livemint.com/companies/news/mukesh-ambanis-jio-accenture-launch-480-million-ai-venture-targeting-us-europe-in-telecom-retail-and-energy-11796210867321.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-02T13:06:20+00:00",
    "url": "https://www.theglobeandmail.com/business/industry-news/energy-and-resources/article-enbridge-raises-dividend-forecasts-higher-2027-core-profit/",
    "urls": [
@@ -1408,6 +1380,55 @@
    "url": "https://businessday.ng/companies/article/beta-glass-appoints-former-diageo-executive-anyalebechi-as-ceo/",
    "urls": [
     "https://businessday.ng/companies/article/beta-glass-appoints-former-diageo-executive-anyalebechi-as-ceo/"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-04T12:51:15+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+   ],
+   "facts": 3,
+   "kept": [
+    {
+     "text": "The U.S. unemployment rate was 4.1% in October 2026, against 4.2% in September 2026.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/LNS14000000",
+     "evidence": "BLS LNS14000000: 2026 M09 4.2; 2026 M10 4.1",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-10"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-03 3.75; DFEDTARU 2026-12-03 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-03"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-04T12:51:15+00:00",
+   "url": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html"
    ],
    "facts": 0,
    "kept": []

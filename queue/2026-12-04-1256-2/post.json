@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-04-1256-2",
+ "batch": "2026-12-04-1256",
+ "n": 2,
+ "created": "2026-12-04T12:56:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US futures fall on report of OpenAI revenue shortfall\n\nOpenAI · Markets\n\nBig-tech shares declined before the bell as traders awaited the morning's US jobs data and what it means for the Federal Reserve. Traders will focus on this morning's US jobs data and its impact on Federal Reserve interest-rate decision making.\n\nOfficial figure: The US unemployment rate was 4.1% in October 2026, against 4.2% in September 2026. Source: U.S. Bureau of Labor Statistics.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-1256-2\n\nSend this on if you hold big-tech or AI stocks.\n\n#openai #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+ ],
+ "headlines": [
+  "US futures fall on report of OpenAI revenue shortfall"
+ ],
+ "share_for": "if you hold big-tech or AI stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.232,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Stock Exchange",
+ "orgs": [
+  "OpenAI",
+  "Federal Reserve"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Big-tech shares declined before the bell as traders awaited the morning's US jobs data and what it means for the Federal Reserve.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Traders will focus on this morning's US jobs data and its impact on Federal Reserve interest-rate decision making.",
+ "supported": "1e5cffcbe831",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-04T12:26:06+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The US unemployment rate was 4.1% in October 2026, against 4.2% in September 2026.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/LNS14000000",
+   "evidence": "The U.S. unemployment rate was 4.1% in October 2026, against 4.2% in September 2026. BLS LNS14000000: 2026 M09 4.2; 2026 M10 4.1 The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-03 3.75; DFEDTARU 2026-12-03 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-10"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The U.S. unemployment rate was 4.1% in October 2026, against 4.2% in September 2026. BLS LNS14000000: 2026 M09 4.2; 2026 M10 4.1 The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-03 3.75; DFEDTARU 2026-12-03 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The US unemployment rate was 4.1% in October 2026, against 4.2% in September 2026.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/LNS14000000"
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T12:56:57+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Federal Reserve Bank Building, Boston, Massachusetts.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Federal Reserve Bank Building, Boston, Massachusetts.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-04T12:57:01+00:00"
+ }
+}

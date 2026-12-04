@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-04-1256-1",
+ "batch": "2026-12-04-1256",
+ "n": 1,
+ "created": "2026-12-04T12:56:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OECD lifts 2026 world growth forecast to 3.2% from 2.9%\n\nOECD · Economy\n\nOn Friday the OECD raised its 2026 global GDP forecast from 2.9% to 3.2%, its latest upgrade. The global economy has \"defied expectations\" by continuing to expand, the OECD said in Paris.\n\nReported by Euronews; Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-04-1256-1\n\nSend this on if you plan around global growth forecasts.\n\n#oecd #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3366486/oecd-lifts-global-growth-outlook-despite-energy-shock",
+  "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock"
+ ],
+ "headlines": [
+  "OECD lifts 2026 world growth forecast to 3.2% from 2.9%"
+ ],
+ "share_for": "if you plan around global growth forecasts",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.515,
+ "figure": "3.2%",
+ "company": "OECD",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "OECD headquarters Paris",
+ "orgs": [
+  "OECD"
+ ],
+ "venue": "OECD",
+ "logo_names": [],
+ "dek": "On Friday the OECD raised its 2026 global GDP forecast from 2.9% to 3.2%, its latest upgrade.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The global economy has \"defied expectations\" by continuing to expand, the OECD said in Paris. AI investment supports growth even as interest rates and energy prices stay high.",
+ "supported": "e000c127ed96",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Euronews",
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-04T10:45:00+00:00"
+  ],
+  [
+   "Euronews",
+   "2026-12-04T11:53:54+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 41,
+    "s": "3.2%",
+    "quote": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 51,
+    "s": "2.9%",
+    "quote": "… has raised its global growth forecast for 2026 from 2.9% to 3.2%.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 60,
+    "s": "2.9%",
+    "quote": "… has raised its global growth forecast for 2026 from 2.9% to 3.2%.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 68,
+    "s": "3.2%",
+    "quote": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock.",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
+  "https://www.bangkokpost.com/business/general/3366486/oecd-lifts-global-growth-outlook-despite-energy-shock"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T12:56:53+00:00",
+ "story": ""
+}
