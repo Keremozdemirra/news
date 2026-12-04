@@ -1,46 +1,6 @@
 {
- "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1": {
-  "at": "2026-12-03T17:07:15+00:00",
-  "n": 2
- },
- "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html": {
-  "at": "2026-12-03T17:07:15+00:00",
-  "n": 1
- },
- "https://businessday.ng/companies/article/wema-bank-profit-beats-forecasts-as-loan-growth-eyes-n5-5-trillion/": {
-  "at": "2026-12-03T17:07:15+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds": {
-  "at": "2026-12-03T17:07:15+00:00",
-  "n": 1
- },
- "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/": {
-  "at": "2026-12-03T17:07:15+00:00",
-  "n": 1
- },
- "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby": {
-  "at": "2026-12-03T17:41:19+00:00",
-  "n": 1
- },
- "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html": {
-  "at": "2026-12-03T18:14:20+00:00",
-  "n": 2
- },
- "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html": {
-  "at": "2026-12-03T18:50:12+00:00",
-  "n": 2
- },
  "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/": {
   "at": "2026-12-04T01:25:18+00:00",
-  "n": 2
- },
- "https://www.techmeme.com/261203/p44#a261203p44": {
-  "at": "2026-12-03T18:50:12+00:00",
-  "n": 1
- },
- "https://www.skysports.com/football/news/12040/13615651/neil-mccann-kilmarnock-sack-manager-with-club-bottom-of-scottish-premiership-after-dismal-start-to-season": {
-  "at": "2026-12-03T18:51:32+00:00",
   "n": 2
  },
  "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html": {
@@ -333,6 +293,10 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-04/cftc-final-rules-bolster-sports-trading-amid-state-legal-fights": {
   "at": "2026-12-04T16:35:57+00:00",
+  "n": 1
+ },
+ "https://www.livemint.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-crisis-deepens-report-11796312371221.html": {
+  "at": "2026-12-04T18:53:41+00:00",
   "n": 1
  }
 }

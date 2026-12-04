@@ -14,16 +14,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html": {
-  "at": "2026-12-03T18:50:12+00:00",
-  "n": 3,
-  "why": "headline: drops the source's hedge ('IBM shares are up on the encryption fears. Why Big Blue could be a winner here'): '"
- },
- "https://www.cbssports.com/nba/news/how-did-kings-get-here-inside-most-dysfunctional-franchise-in-nba/": {
-  "at": "2026-12-03T18:51:32+00:00",
-  "n": 1,
-  "why": "same event as story 1"
- },
  "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates": {
   "at": "2026-12-03T19:26:00+00:00",
   "n": 1,
@@ -328,5 +318,10 @@
   "at": "2026-12-04T18:19:40+00:00",
   "n": 5,
   "why": "repeats recent headline R54"
+ },
+ "https://www.cnbc.com/2026/12/04/mcdonalds-stock-could-be-on-the-verge-of-a-major-turnaround.html": {
+  "at": "2026-12-04T18:53:41+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
