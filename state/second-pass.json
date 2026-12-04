@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T20:40:07+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T20:58:11+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,35 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T14:10:32+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
-   "headline": "UNESCO adds North Korea's taekwondo to intangible cultural heritage list",
-   "claim": "C",
-   "text": "UNESCO adds North Korea's taekwondo to heritage list",
-   "why": "Drops 'intangible cultural'; reads as a different UNESCO list.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T12:18:07+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/fort-hood-shooter-asks-us-supreme-court-to-delay-his-execution",
-   "headline": "Nidal Hasan asks US Supreme Court to halt his execution",
-   "claim": "H",
-   "text": "The former Army major, convicted of killing 13 at Fort Hood in 2009, filed with ACLU lawyers after an appeals court cleared a Saturday firing squad.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T12:18:07+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html",
-   "headline": "Goldman Sachs upgrades Micron to buy",
-   "claim": "H",
-   "text": "Goldman Sachs upgrades Micron to buy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T12:18:07+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
    "headline": "UNESCO adds North Korea's taekwondo to intangible cultural heritage list",
@@ -3762,6 +3736,32 @@
    "why": "drops the 'at halfway' qualifier from the headline",
    "verdict": "cover dropped",
    "at": "2026-12-04T13:34:05+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+   "headline": "US loses 6,000 jobs in November, unemployment rate edges down to 4.0%",
+   "claim": "C",
+   "text": "US loses 6,000 jobs in November, unemployment at 4.0%",
+   "why": "drops 'edges down' (slight decline) qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T14:10:32+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Big Tech and King Charles III agree new AI principles",
+   "claim": "H",
+   "text": "Big Tech and King Charles III agree new AI principles",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T14:10:32+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "headline": "DoorDash says hackers used automated AI tools to breach its systems",
+   "claim": "H",
+   "text": "The November cyberattack exposed users' addresses and contact details, and DoorDash says it has directly contacted those affected.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T14:10:32+00:00"
   }
  ]
 }

@@ -1,0 +1,193 @@
+{
+ "id": "2026-12-04-1411-1",
+ "batch": "2026-12-04-1411",
+ "n": 1,
+ "created": "2026-12-04T14:11:09+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Frances Perkins Building - Department of Labor (53839145147).jpg",
+   "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "ajay_suresh",
+    "licence": "CC BY 2.0",
+    "file": "Frances Perkins Building - Department of Labor (53839145147).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+    "title": "Frances Perkins Building - Department of Labor (53839145147)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1347 of 1350)",
+  "detail slide: text within 72 px of the edge: 'Full story and sources' (x 737 to 1008, bottom 1345 of 1350)",
+  "detail slide: text off the canvas: 'boardread.news'",
+  "detail slide: ink within 72 px of the bottom edge: 6569 px at x 74 to 1007, y 1314 to 1342",
+  "detail slide: ink in the margin: 596 of 19612 margin pixels are not the ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US loses 6,000 jobs in November, unemployment rate edges down to 4.0%\n\nSeptember job growth was revised to 3,000 from 60,000. October growth was revised to 144,000 from 165,000.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. Source: Federal Reserve Board via FRED.\n\nReported by Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-04-1411-1\n\nSend this on if you hire staff or follow Federal Reserve rate decisions.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+ ],
+ "headlines": [
+  "US loses 6,000 jobs in November, unemployment rate edges down to 4.0%"
+ ],
+ "share_for": "if you hire staff or follow Federal Reserve rate decisions",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "Frances Perkins Building - Department of Labor (53839145147).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Frances Perkins Building - Department of Labor (53839145147).jpg",
+ "score": 8.14,
+ "figure": "6,000",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Labor department",
+  "Federal Reserve"
+ ],
+ "venue": "United States Department of Labor",
+ "logo_names": [],
+ "dek": "The loss contradicts economists' predictions, and the Labor department lowered September and October job counts by a combined 78,000.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Labor department's data, published Friday, show employment fell by 6,000 in November. September job growth was revised to 3,000 from 60,000. October growth was revised to 144,000 from 165,000. The Federal Reserve meets next week.",
+ "supported": "432a3f4aacab",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-04T13:41:07+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-04T13:55:04+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-04 3.75; DFEDTARU 2026-12-04 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-04"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in both October and November 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-04 3.75; DFEDTARU 2026-12-04 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 9,
+    "s": "6,000",
+    "quote": "US economy unexpectedly loses 6,000 jobs in November.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "h",
+    "i": 0,
+    "at": 65,
+    "s": "4.0%",
+    "quote": "… though the unemployment rate ticked down slightly to 4.0% …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 126,
+    "s": "78,000",
+    "quote": "… past two months by a combined 78,000 fewer jobs than previously reported …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 71,
+    "s": "6,000",
+    "quote": "… than previously reported The US lost 6,000 jobs to the economy in …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Frances Perkins Building - Department of Labor (53839145147).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 2.0",
+  "file": "Frances Perkins Building - Department of Labor (53839145147).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_-_Department_of_Labor_%2853839145147%29.jpg",
+  "title": "Frances Perkins Building - Department of Labor (53839145147)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1347 of 1350)",
+  "visual gate: detail slide: text within 72 px of the edge: 'Full story and sources' (x 737 to 1008, bottom 1345 of 1350)",
+  "visual gate: detail slide: text off the canvas: 'boardread.news'",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 6569 px at x 74 to 1007, y 1314 to 1342",
+  "visual gate: detail slide: ink in the margin: 596 of 19612 margin pixels are not the ground"
+ ]
+}

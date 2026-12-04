@@ -55,12 +55,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois": {
-  "at": "2026-12-04T08:21:37+00:00",
+  "at": "2026-12-04T14:06:15+00:00",
   "first": "2026-12-04T06:01:52+00:00",
   "headline": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 5,
-  "score": 10.22,
+  "score": 9.52,
   "dek": "",
   "person": "",
   "company": ""
@@ -105,6 +105,17 @@
   "why": "select: skip topic 'killed'",
   "newsrooms": 5,
   "score": 10.1,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/": {
+  "at": "2026-12-04T14:06:15+00:00",
+  "first": "2026-12-04T14:06:15+00:00",
+  "headline": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+  "why": "select: skip topic 'dead'",
+  "newsrooms": 4,
+  "score": 9.18,
   "dek": "",
   "person": "",
   "company": ""
