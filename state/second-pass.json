@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T06:28:57+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T07:04:43+00:00",
-   "checked": 12,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T07:06:05+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,83 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T00:45:14+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T00:45:58+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
-   "headline": "Office for Students forecasts £1.4bn shortfall at English universities",
-   "claim": "H",
-   "text": "Office for Students forecasts £1.4bn shortfall at English universities",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:50:05+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
-   "headline": "Many Democratic senators appear wary of a shutdown",
-   "claim": "H",
-   "text": "Many Democratic senators appear wary of a shutdown",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:50:05+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-   "headline": "FTC and a group of states sue to stop Cintas buying UniFirst for $5.5 billion",
-   "claim": "H",
-   "text": "FTC and a group of states sue to stop Cintas buying UniFirst for $5.5 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:50:05+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "headline": "Supreme Court hears arguments on state bans of AR-15-style weapons",
-   "claim": "H",
-   "text": "Supreme Court hears arguments on state bans of AR-15-style weapons",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:50:05+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
-   "headline": "US court approves $35 million Epstein estate deal with victims",
-   "claim": "H",
-   "text": "US court approves $35 million Epstein estate deal with victims",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:50:05+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-   "headline": "Trump administration puts blame for air traffic outage on L3Harris",
-   "claim": "H",
-   "text": "Trump administration puts blame for air traffic outage on L3Harris",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:50:05+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261202/p44#a261202p44",
-   "headline": "OpenAI and SpaceX agree to put OpenAI models in Grok Build",
-   "claim": "H",
-   "text": "OpenAI and SpaceX agree to put OpenAI models in Grok Build",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T00:50:05+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Dango Ouattara's 88th-minute equaliser gives Brentford a point against Arsenal",
-   "claim": "S1",
-   "text": "Arteta got the last of them in Sunday's 2-2 home draw with Manchester City, and Arsenal had drawn at Newcastle the game before that.",
-   "why": "Sentence describes the Manchester City match, not the headline's Brentford game.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T00:51:17+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
-   "headline": "Mauricio Pochettino makes worst start of any new Man Utd manager",
-   "claim": "S1",
-   "text": "Man Utd have a match next that BBC Sport calls \"\" and a must-win.",
-   "why": "Quote is empty; source quotes \"massive\" and \"must-win\".",
-   "verdict": "line dropped",
-   "at": "2026-12-03T00:51:17+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
    "headline": "Dango Ouattara's 88th-minute equaliser gives Brentford a point against Arsenal",
@@ -3737,6 +3663,83 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T00:09:39+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
+   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
+   "claim": "W",
+   "text": "Competing AI coding startups face a rival that just raised more than $3 billion.",
+   "why": "Competitive-rivalry consequence is not stated in sources.",
+   "verdict": "line dropped",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
+   "headline": "Federal judge says suit against military transgender ban can be class action",
+   "claim": "C",
+   "text": "Judge says transgender troops' suit can be class action",
+   "why": "Names plaintiffs as troops; sources only imply it.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
+   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
+   "claim": "H",
+   "text": "The AI coding company, based in San Francisco, counts the new money in its valuation, with Avenir, Founders Fund, General Catalyst, Khosla and Lightspeed leading.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
+   "claim": "H",
+   "text": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "headline": "Amazon launches its first open-weight AI model",
+   "claim": "H",
+   "text": "Amazon launches its first open-weight AI model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/faxes-and-analogue-phones-europes-largest-fund-manager-readies-for-cyberrisks",
+   "headline": "Amundi says cyberthreats are among the biggest tail risks for markets",
+   "claim": "H",
+   "text": "Amundi says cyberthreats are among the biggest tail risks for markets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html",
+   "headline": "Generali Central CEO says 12-15% medical inflation pressures health premiums",
+   "claim": "H",
+   "text": "Generali Central's K.G. Krishnamoorthy Rao says hospital pricing regulation and transparency from the government could ease the situation.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
+   "headline": "Federal judge says suit against military transgender ban can be class action",
+   "claim": "H",
+   "text": "Federal judge says suit against military transgender ban can be class action",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+   "headline": "Federal judge halts Washington State's transgender sports ban for now",
+   "claim": "H",
+   "text": "Voters approved the ballot measure last month, but the judge stopped it from taking effect.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T00:45:14+00:00"
   }
  ]
 }

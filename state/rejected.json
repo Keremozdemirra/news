@@ -1,23 +1,8 @@
 {
- "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571": {
-  "at": "2026-12-02T23:41:13+00:00",
-  "n": 1,
-  "why": "same event as story 2"
- },
  "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/": {
   "at": "2026-12-03T06:47:59+00:00",
   "n": 4,
   "why": "repeats recent headline R68"
- },
- "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill": {
-  "at": "2026-12-03T00:14:34+00:00",
-  "n": 2,
-  "why": "repeats recent headline R26"
- },
- "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx": {
-  "at": "2026-12-03T00:14:34+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
  },
  "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress": {
   "at": "2026-12-03T01:27:38+00:00",
@@ -333,5 +318,15 @@
   "at": "2026-12-03T23:39:48+00:00",
   "n": 1,
   "why": "repeats recent headline R18"
+ },
+ "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681": {
+  "at": "2026-12-04T00:45:50+00:00",
+  "n": 5,
+  "why": "repeats recent headline R20"
+ },
+ "https://www.espn.com/soccer/story/_/id/50644408/premier-league-breakout-players-ian-darke": {
+  "at": "2026-12-04T00:45:58+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
