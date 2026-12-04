@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-04-1555-1",
+ "batch": "2026-12-04-1555",
+ "n": 1,
+ "created": "2026-12-04T15:55:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
+   "credit": "Photo: Nicolas Perriault, CC BY 3.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Nicolas Perriault",
+    "licence": "CC BY 3.0",
+    "file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Four_World_Trade_Center_and_One_Liberty_Plaza%2C_New_York_%28175047059%29.jpg",
+    "title": "Four World Trade Center and One Liberty Plaza, New York (175047059)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Korean brokerages overhaul US stock trading for 23-hour Wall Street day\n\nBrokerages in South Korea are rebuilding their overseas trading systems so clients can use traditional US exchanges, not just alternative venues, by day. Bangkok Post says the near around-the-clock format, called 23/5 trading, has not been welcomed by everyone.\n\nReported by The Korea Herald; Bangkok Post.\nFull article and sources: boardread.news/s/2026-12-04-1555-1\n\nSend this on if you trade US stocks from Korea.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10959617"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3366501/wall-street-gears-up-for-235-trading",
+  "https://www.koreaherald.com/article/10959617"
+ ],
+ "headlines": [
+  "Korean brokerages overhaul US stock trading for 23-hour Wall Street day"
+ ],
+ "cover": "Korean brokerages overhaul US trading for 23-hour day",
+ "share_for": "if you trade US stocks from Korea",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
+ "score": 8.47,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Stock Exchange",
+ "orgs": [
+  "Nasdaq",
+  "Intercontinental Exchange",
+  "Cboe EDGX"
+ ],
+ "venue": "Nasdaq",
+ "logo_names": [],
+ "dek": "Brokerages in South Korea are rebuilding their overseas trading systems so clients can use traditional US exchanges, not just alternative venues, by day.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Korean investors who wanted to trade US stocks during Korean daytime hours previously had to rely on alternative trading systems. Bangkok Post says the near around-the-clock format, called 23/5 trading, has not been welcomed by everyone.",
+ "supported": "de7662653861",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "Bangkok Post"
+ ],
+ "coverage": [
+  [
+   "Bangkok Post",
+   "2026-12-04T11:55:00+00:00"
+  ],
+  [
+   "The Korea Herald",
+   "2026-12-04T16:15:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "23",
+    "quote": "Korean brokerages gear up for 23-hour Wall Street trading.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10959617",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10959617",
+  "https://www.bangkokpost.com/business/general/3366501/wall-street-gears-up-for-235-trading"
+ ],
+ "credit": "Photo: Nicolas Perriault, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nicolas Perriault",
+  "licence": "CC BY 3.0",
+  "file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Four_World_Trade_Center_and_One_Liberty_Plaza%2C_New_York_%28175047059%29.jpg",
+  "title": "Four World Trade Center and One Liberty Plaza, New York (175047059)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Four World Trade Center and One Liberty Plaza, New York (175047059).jpg' shows nothing the headline or dek names",
+  "stock phrase 'not just'",
+  "not X but Y 'not just'",
+  "stock phrase 'not just'",
+  "not X but Y 'not just'"
+ ]
+}

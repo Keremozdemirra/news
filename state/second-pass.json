@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T22:13:35+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T22:32:25+00:00",
-   "checked": 5,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T23:02:47+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T15:53:44+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T15:55:53+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
-   "headline": "Anthropic will set up an AI lab in India",
-   "claim": "H",
-   "text": "Anthropic will set up an AI lab in India",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
-   "headline": "Von der Leyen welcomes Adopt AI Summit 2026 in video message",
-   "claim": "H",
-   "text": "Von der Leyen welcomes Adopt AI Summit 2026 in video message",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news/article/ampat-urges-ncc-to-halt-dms-implementation-suspend-device-onboarding/",
-   "headline": "Nigeria's AMPAT urges NCC to halt DMS implementation",
-   "claim": "H",
-   "text": "Nigeria's AMPAT urges NCC to halt DMS implementation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261203/p22#a261203p22",
-   "headline": "Arm's Rene Haas has a pay deal worth hundreds of millions, FT says",
-   "claim": "H",
-   "text": "Sources say Haas negotiated the package over a weekend, using Nvidia's interest in him as leverage.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
-   "headline": "US Supreme Court hears arguments on state and county AR-15 bans",
-   "claim": "C",
-   "text": "Supreme Court hears arguments on AR-15 bans",
-   "why": "drops \"state and county\" qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-   "headline": "Anthropic leak poses theoretical threat to next-gen cryptographic standards",
-   "claim": "C",
-   "text": "Anthropic leak poses theoretical cryptography threat",
-   "why": "broadens to cryptography generally, drops \"next-gen standards\"",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
-   "headline": "Baird says it is time to buy Citigroup",
-   "claim": "C",
-   "text": "Baird says Citigroup is a buy after three-month drop",
-   "why": "adds \"after three-month drop\", which headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
    "headline": "UNRWA fires 70 Gaza staff",
@@ -3761,6 +3701,66 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T15:21:23+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "headline": "Jefferies says buy Caterpillar shares",
+   "claim": "C",
+   "text": "Jefferies says buy Caterpillar after shares halve",
+   "why": "adds shares halving, which the headline omits",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T15:53:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
+   "headline": "Canada's jobless rate drops sharply",
+   "claim": "C",
+   "text": "Canada's jobless rate drops sharply as jobs rise",
+   "why": "adds jobs rising, which the headline omits",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T15:53:44+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10959617",
+   "headline": "Korean brokerages overhaul US stock trading for 23-hour Wall Street day",
+   "claim": "H",
+   "text": "Brokerages in South Korea are rebuilding their overseas trading systems so clients can use traditional US exchanges, not just alternative venues, by day.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T15:53:44+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "headline": "Jefferies says buy Caterpillar shares",
+   "claim": "H",
+   "text": "Jefferies says buy Caterpillar shares",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T15:53:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
+   "headline": "Pentagon tells defense contractors it will waive Chinese minerals ban",
+   "claim": "H",
+   "text": "Pentagon tells defense contractors it will waive Chinese minerals ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T15:53:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
+   "headline": "Canada's jobless rate drops sharply",
+   "claim": "H",
+   "text": "Canada's jobless rate drops sharply",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T15:53:44+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/",
+   "headline": "Klay Thompson moves into third on NBA career 3-point list",
+   "claim": "C",
+   "text": "Klay Thompson moves to third on NBA 3-point list",
+   "why": "drops 'career' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T15:55:53+00:00"
   }
  ]
 }

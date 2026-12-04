@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T15:46:34+00:00",
-   "url": "https://allafrica.com/stories/202612020399.html",
-   "urls": [
-    "https://allafrica.com/stories/202612020399.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-02T16:21:16+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-jensen-huang-arrives-at-gtc-plans-to-speak-at-event",
    "urls": [
@@ -321,8 +313,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/03/citigroup-sp-500-2027-target.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-03T15:46:36+00:00",
@@ -331,8 +322,7 @@
     "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
     "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-03T16:22:21+00:00",
@@ -1521,6 +1511,15 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-04T15:51:09+00:00",
+   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "urls": [
+    "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

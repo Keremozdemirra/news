@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-04-1556-1",
+ "batch": "2026-12-04-1556",
+ "n": 1,
+ "created": "2026-12-04T15:56:09+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Klay Thompson moves into third on NBA career 3-point list\n\nKlay Thompson · Sport\n\nThompson went past Ray Allen on Thursday to take third place on the all-time list for 3-pointers. Klay Thompson is in a bounce-back season with the Heat, CBS Sports says.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-04-1556-1\n\nSend this on if you follow the Heat or NBA records.\n\n#thompson #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/"
+ ],
+ "links": [
+  "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/"
+ ],
+ "headlines": [
+  "Klay Thompson moves into third on NBA career 3-point list"
+ ],
+ "share_for": "if you follow the Heat or NBA records",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.36,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Klay Thompson",
+ "person_role": "American basketball player, Miami Heat shooting guard",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Thompson went past Ray Allen on Thursday to take third place on the all-time list for 3-pointers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Klay Thompson is in a bounce-back season with the Heat, CBS Sports says.",
+ "supported": "4387a3365ad7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-04T14:59:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T15:56:09+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
