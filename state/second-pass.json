@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T07:39:11+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T08:12:46+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T08:13:44+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,36 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T01:53:49+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T01:55:02+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
-   "headline": "Office for Students forecasts £1.4bn hole in English university budgets",
-   "claim": "C",
-   "text": "Regulator forecasts £1.4bn hole in university budgets",
-   "why": "drops 'English'; now implies all university budgets",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T02:04:54+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-   "headline": "FTC sues with states to block Cintas' $5.5 billion UniFirst deal",
-   "claim": "C",
-   "text": "FTC sues to block Cintas' $5.5 billion UniFirst deal",
-   "why": "drops 'with states'; implies FTC sued alone",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T02:04:54+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10957832",
-   "headline": "Five carmakers recall 94,584 vehicles in South Korea",
-   "claim": "S1",
-   "text": "The Hyundai and Kia recalls start Friday.",
-   "why": "source gives Friday start only for Kia's recall",
-   "verdict": "line dropped",
-   "at": "2026-12-03T02:04:54+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
    "headline": "India's RBI is likely to raise rates for a second straight meeting",
@@ -3745,6 +3718,31 @@
    "text": "Luka Doncic records 45-point triple-double in Lakers comeback win",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T01:26:02+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/households-jgb/",
+   "headline": "Japan's retail government bond issuance hits ¥2.03 trillion in November",
+   "claim": "C",
+   "text": "Japan retail bond issuance hits ¥2.03 trillion",
+   "why": "drops 'government' and 'November' qualifiers from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T01:53:49+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
+   "headline": "Federal judge allows class action against military ban on transgender troops",
+   "claim": "H",
+   "text": "Federal judge allows class action against military ban on transgender troops",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T01:53:49+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win",
+   "headline": "Luka Doncic posts 45-point triple-double as Lakers rally to win",
+   "claim": "H",
+   "text": "Luka Doncic posts 45-point triple-double as Lakers rally to win",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T01:55:02+00:00"
   }
  ]
 }

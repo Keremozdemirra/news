@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-04-0156-1",
+ "batch": "2026-12-04-0156",
+ "n": 1,
+ "created": "2026-12-04T01:56:21+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manchester United lose again in midweek Premier League round\n\nManchester United · Sport\n\nManchester United lost another Premier League match in a near-full midweek slate of fixtures. Liverpool and Chelsea each won with late goals in the midweek Premier League round.\n\nEarlier on BoardRead: BoardRead's 6th report on Manchester United in seven days. On 30 Nov: Man Utd ready to add to January transfer funds.\n\nReported by ESPN.\nFull article and sources: boardread.news/s/2026-12-04-0156-1\n\nSend this on if you follow Manchester United, Liverpool or Chelsea.\n\n#manchesterunited #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+ ],
+ "links": [
+  "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+ ],
+ "headlines": [
+  "Manchester United lose again in midweek Premier League round"
+ ],
+ "cover": "Manchester United lose again in midweek Premier League",
+ "share_for": "if you follow Manchester United, Liverpool or Chelsea",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.902,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "Old Trafford",
+ "logo_names": [],
+ "dek": "Manchester United lost another Premier League match in a near-full midweek slate of fixtures.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Liverpool and Chelsea each won with late goals in the midweek Premier League round.",
+ "supported": "3e0daa9dcae2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-03T21:51:32+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-1312-1/",
+  "ref": "2026-11-30-1312-1",
+  "text": "BoardRead's 6th report on Manchester United in seven days. On 30 Nov: Man Utd ready to add to January transfer funds."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T01:56:21+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Manchester United old trafford Ank Kumar 01.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Manchester United old trafford Ank Kumar 01.jpg' does not show football",
+   "photo 'Manchester United old trafford Ank Kumar 01.jpg' shows something of Manchester United's, not its premises"
+  ],
+  "at": "2026-12-04T01:56:24+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
