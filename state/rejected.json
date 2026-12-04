@@ -4,11 +4,6 @@
   "n": 4,
   "why": "repeats recent headline R68"
  },
- "https://www.japantimes.co.jp/business/2026/12/03/tech/nvidia-ceo-lawyer-capitol-hill/": {
-  "at": "2026-12-03T03:50:31+00:00",
-  "n": 4,
-  "why": "repeats recent headline R34"
- },
  "https://www.techmeme.com/261202/p52#a261202p52": {
   "at": "2026-12-03T05:04:40+00:00",
   "n": 1,
@@ -220,8 +215,8 @@
   "why": "repeats recent headline R20"
  },
  "https://www.skysports.com/nfl/news/12040/13619504/josh-allen-isnt-playing-well-the-nfl-should-be-terrified-as-he-leads-buffalo-bills-super-bowl-dream-nfl-gameday-guide": {
-  "at": "2026-12-03T18:14:28+00:00",
-  "n": 2,
+  "at": "2026-12-04T04:14:40+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html": {
@@ -361,6 +356,21 @@
  },
  "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12": {
   "at": "2026-12-04T03:40:29+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss": {
+  "at": "2026-12-04T04:14:04+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://businessday.ng/world/article/world-in-brief-nvidia-chips-smuggled-into-china-ethiopia-clears-abiy-for-executive-presidency-libya-bans-bangladeshi-nationals-and-other-stories/": {
+  "at": "2026-12-04T04:14:04+00:00",
+  "n": 1,
+  "why": "repeats recent headline R28"
+ },
+ "https://www.skysports.com/boxing/news/12040/13619691/zak-chelli-i-deserved-world-title-shot-more-than-willy-hutchinson-or-joshua-buatsi-im-probably-the-best-in-britain": {
+  "at": "2026-12-04T04:14:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

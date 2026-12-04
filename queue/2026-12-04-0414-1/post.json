@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-04-0414-1",
+ "batch": "2026-12-04-0414",
+ "n": 1,
+ "created": "2026-12-04T04:14:44+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Empower Field at Mile High, 2025.jpg",
+   "credit": "Photo: MhcL947, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "MhcL947",
+    "licence": "CC BY 4.0",
+    "file": "Empower Field at Mile High, 2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Empower_Field_at_Mile_High%2C_2025.jpg",
+    "title": "Empower Field at Mile High, 2025",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Broncos agree to $52 million extension with cornerback Ja'Quan McMillian\n\nJa'Quan McMillian · Sport\n\nCornerback Ja'Quan McMillian's four-year extension with the Denver Broncos runs through 2030 and is worth $52 million. The deal locks in Denver's top three cornerbacks through 2029.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-04-0414-1\n\nSend this to a colleague who follows sport.\n\n#mcmillian #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/broncos-extend-cornerback-jaquan-mcmillian-4-year-52-million-top-three-cbs-through-2029/",
+  "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal"
+ ],
+ "headlines": [
+  "Broncos agree to $52 million extension with cornerback Ja'Quan McMillian"
+ ],
+ "cover": "Broncos agree to $52 million extension with McMillian",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Empower Field at Mile High, 2025.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Empower Field at Mile High, 2025.jpg",
+ "score": 7.586,
+ "figure": "$52M",
+ "company": "",
+ "ticker": null,
+ "person": "Ja'Quan McMillian",
+ "person_role": "American NFL cornerback, Denver Broncos",
+ "image_query": "Empower Field at Mile High",
+ "orgs": [],
+ "venue": "Empower Field at Mile High",
+ "logo_names": [],
+ "dek": "Cornerback Ja'Quan McMillian's four-year extension with the Denver Broncos runs through 2030 and is worth $52 million.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Broncos agreed to terms, ESPN reported, citing sources. The deal locks in Denver's top three cornerbacks through 2029.",
+ "supported": "b3cd30e606e2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-03T21:30:49+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-04T00:18:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 17,
+    "s": "$52 million",
+    "quote": "… Ja'Quan McMillian on a four-year extension through 2030 that's worth $52 million.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 106,
+    "s": "$52 million",
+    "quote": "… Ja'Quan McMillian on a four-year extension through 2030 that's worth $52 million.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Broncos agree to $52 million extension with cornerback Ja'Quan McMillian",
+  "figure": "$52 million",
+  "rows": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
+    "span": "Ja'Quan McMillian on a four-year extension through 2030 that's worth $52 million.",
+    "figure": "$52 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/broncos-extend-cornerback-jaquan-mcmillian-4-year-52-million-top-three-cbs-through-2029/",
+    "span": "$52 million deal, locking in top three CBs through 2029.",
+    "figure": "$52 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
+  "https://www.cbssports.com/nfl/news/broncos-extend-cornerback-jaquan-mcmillian-4-year-52-million-top-three-cbs-through-2029/"
+ ],
+ "credit": "Photo: MhcL947, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Empower Field at Mile High, 2025.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "MhcL947",
+  "licence": "CC BY 4.0",
+  "file": "Empower Field at Mile High, 2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Empower_Field_at_Mile_High%2C_2025.jpg",
+  "title": "Empower Field at Mile High, 2025",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-04T04:14:44+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

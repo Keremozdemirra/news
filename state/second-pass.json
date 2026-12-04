@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T09:59:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T10:34:03+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T10:34:51+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T04:13:44+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T04:14:35+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/markets/japan-property-stocks-cheap/",
-   "headline": "Japanese real estate stocks rank among the nation's worst performers",
-   "claim": "C",
-   "text": "Japanese real estate stocks rank among worst performers",
-   "why": "drops 'nation's' scope, broadening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-   "headline": "China's central bank governor says AI firms have sound financing",
-   "claim": "C",
-   "text": "China's central bank says AI firms have sound financing",
-   "why": "attributes to central bank, not its governor",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-   "headline": "China's central bank governor says AI firms have sound financing",
-   "claim": "H",
-   "text": "China's central bank governor says AI firms have sound financing",
-   "why": "source says 'relatively healthy'; headline drops hedge to 'sound'",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261202/p50#a261202p50",
-   "headline": "DayOne cuts ties with Megaspeed's Malaysian unit, sources say",
-   "claim": "C",
-   "text": "DayOne cuts ties with Megaspeed unit, sources say",
-   "why": "drops 'Malaysian', broadening the unit",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "Critics question UN-approved carbon credits for a Myanmar woodstove project",
-   "claim": "H",
-   "text": "Critics question UN-approved carbon credits for a Myanmar woodstove project",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/markets/japan-property-stocks-cheap/",
-   "headline": "Japanese real estate stocks rank among the nation's worst performers",
-   "claim": "H",
-   "text": "The slump leaves the sector looking cheap against its property holdings and solid earnings, which could make it a bright spot as tech momentum slows.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/us-snubs-imf-world-bank-chiefs-from-trumps-g-20-leaders-summit",
    "headline": "US leaves out IMF, World Bank heads from G20 summit",
@@ -3744,6 +3692,56 @@
    "text": "US administration officials meet AI accord signers on Thursday",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins Nasdaq 100",
+   "claim": "C",
+   "text": "Anthropic joins Nasdaq 100 after volatile IPO trading",
+   "why": "adds 'after volatile IPO trading', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T04:13:44+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins Nasdaq 100",
+   "claim": "H",
+   "text": "Anthropic joins Nasdaq 100",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T04:13:44+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+   "headline": "MiniMax shares surge after launching M4 AI model for Chinese chips",
+   "claim": "H",
+   "text": "MiniMax shares surge after launching M4 AI model for Chinese chips",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T04:13:44+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
+   "headline": "Foreign ownership of TSMC falls to around 68%, lowest since 2005",
+   "claim": "H",
+   "text": "Foreign ownership of TSMC falls to around 68%, lowest since 2005",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T04:13:44+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say",
+   "headline": "Japanese family court recognizes a same-sex marriage held abroad",
+   "claim": "H",
+   "text": "A Japanese family court recognized a couple's overseas same-sex marriage, which their lawyers say may be the first such ruling and set a precedent.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T04:13:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
+   "headline": "Dangote stands to receive about $1.24 billion after refinery IPO",
+   "claim": "H",
+   "text": "Dangote stands to receive about $1.24 billion after refinery IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T04:13:44+00:00"
   }
  ]
 }
