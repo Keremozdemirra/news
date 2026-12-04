@@ -111,6 +111,13 @@
    "url": "https://t.me/boardread/115",
    "at": "2026-12-03T22:00:31+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3td4px7k32i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3td4px7k32i",
+   "at": "2026-12-04T08:00:36+00:00",
+   "format": "image",
+   "alt": "US Trade Representative Greer says AI chip export loopholes need closing. Archive portrait of Jamieson Greer"
   }
  },
  "metrics": {
