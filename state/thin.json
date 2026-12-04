@@ -3,14 +3,6 @@
   "at": "2026-12-04T01:25:18+00:00",
   "n": 2
  },
- "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html": {
-  "at": "2026-12-03T19:29:47+00:00",
-  "n": 4
- },
- "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk": {
-  "at": "2026-12-03T19:30:49+00:00",
-  "n": 2
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693": {
   "at": "2026-12-03T20:05:04+00:00",
   "n": 1
@@ -302,5 +294,9 @@
  "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html": {
   "at": "2026-12-04T19:25:29+00:00",
   "n": 2
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-04/this-is-what-full-employment-looks-like-says-hassett-video": {
+  "at": "2026-12-04T20:01:13+00:00",
+  "n": 1
  }
 }

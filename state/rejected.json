@@ -9,11 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates": {
-  "at": "2026-12-03T19:26:00+00:00",
-  "n": 1,
-  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
- },
  "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss": {
   "at": "2026-12-03T21:15:47+00:00",
   "n": 2,
@@ -328,5 +323,15 @@
   "at": "2026-12-04T19:25:29+00:00",
   "n": 3,
   "why": "same event as story 4"
+ },
+ "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan": {
+  "at": "2026-12-04T20:01:12+00:00",
+  "n": 1,
+  "why": "same event as story 0"
+ },
+ "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html": {
+  "at": "2026-12-04T20:01:12+00:00",
+  "n": 2,
+  "why": "same event as story 2"
  }
 }

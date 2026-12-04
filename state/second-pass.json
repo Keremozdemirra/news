@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T01:25:22+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T01:59:05+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,25 +1193,15 @@
    "checked": 6,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T20:00:42+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
-   "headline": "BRP's third-quarter profit falls, revenue rises",
-   "claim": "H",
-   "text": "BRP's third-quarter profit falls, revenue rises",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T15:15:16+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
-   "headline": "TD raises dividend payout",
-   "claim": "H",
-   "text": "TD raises dividend payout",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T15:15:16+00:00"
-  },
   {
    "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
    "headline": "Russia hits Kyiv shopping center on third straight day, killing four",
@@ -3769,6 +3753,23 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/this-is-what-full-employment-looks-like-says-hassett-video",
+   "headline": "Kevin Hassett says he is intrigued by idea lower rates could cut inflation",
+   "claim": "C",
+   "text": "Hassett intrigued rate cuts could lower inflation",
+   "why": "drops 'says' attribution from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T20:00:42+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
+   "headline": "Nvidia shares slide on reports of a delayed regulatory filing",
+   "claim": "H",
+   "text": "Nvidia shares slide on reports of a delayed regulatory filing",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T20:00:42+00:00"
   }
  ]
 }

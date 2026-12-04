@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-04-2001-1",
+ "batch": "2026-12-04-2001",
+ "n": 1,
+ "created": "2026-12-04T20:01:22+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Supreme Court refuses to halt Nidal Hasan's firing squad execution\n\nNidal Hasan · Politics\n\nThe court denied the stay in a brief order Friday, with no noted dissents, ahead of former Army major Nidal Hasan's Saturday execution. Hasan's lawyers filed an emergency request late Wednesday night, asking the justices to pause the execution so he could challenge his conviction and death sentence in federal court.\n\nReported by The New York Times; Bloomberg; South China Morning Post; NPR and 1 more.\nFull article and sources: boardread.news/s/2026-12-04-2001-1\n\nSend this to a colleague who follows policy.\n\n#nidalhasan #supremecourt #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/supreme-court-allows-fort-hood-shooter-s-firing-squad-execution",
+  "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+  "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+  "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+  "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
+ ],
+ "headlines": [
+  "Supreme Court refuses to halt Nidal Hasan's firing squad execution"
+ ],
+ "cover": "Supreme Court refuses to halt Hasan's execution",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 11.129,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Nidal Hasan",
+ "person_role": "American former US Army psychiatrist, Fort Hood shooter",
+ "image_query": "Fort Hood entrance sign",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "The court denied the stay in a brief order Friday, with no noted dissents, ahead of former Army major Nidal Hasan's Saturday execution.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Hasan's lawyers filed an emergency request late Wednesday night, asking the justices to pause the execution so he could challenge his conviction and death sentence in federal court. The Supreme Court gave no reasoning in its order, as is common in emergency applications.",
+ "supported": "14be7ca8fdfe",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "Bloomberg",
+  "South China Morning Post",
+  "NPR",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-04T19:20:12+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-04T19:37:46+00:00"
+  ],
+  [
+   "NPR",
+   "2026-12-04T19:43:17+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-04T19:50:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+  "https://www.bloomberg.com/news/articles/2026-12-04/supreme-court-allows-fort-hood-shooter-s-firing-squad-execution",
+  "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+  "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+  "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T20:01:22+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "The Judicial building which housed the Supreme Court of Georgia.jpg",
+  "kind": "company",
+  "why": [
+   "photo file names Georgia, which the story does not name"
+  ],
+  "at": "2026-12-04T20:01:26+00:00"
+ }
+}
