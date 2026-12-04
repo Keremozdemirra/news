@@ -159,9 +159,10 @@
  "story": "",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Aw8u65-OLq0vLjJUpNTP34U\"}}",
-   "checked": "2026-12-04T18:00:35+00:00",
-   "checks": 5
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AtrmrBZcX3FntXM6Y68Yj1U\"}}",
+   "checked": "2026-12-04T18:10:31+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
   },
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3ubu54j6w2k",
@@ -176,9 +177,10 @@
    "format": "photo"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AlSYXx8fPoqXYOgZOtDwmde\"}}",
-   "checked": "2026-12-04T18:00:40+00:00",
-   "checks": 5
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"Avgzr5jRkVQz9moW_twjK93\"}}",
+   "checked": "2026-12-04T18:10:35+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
   }
  }
 }
