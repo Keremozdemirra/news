@@ -144,5 +144,22 @@
   "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1342 of 1350)",
   "visual gate: detail slide: ink within 72 px of the bottom edge: 7741 px at x 74 to 1007, y 1280 to 1335",
   "visual gate: detail slide: ink in the margin: 666 of 19612 margin pixels are not the ground"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-04T06:10:22+00:00",
+  "files": {
+   "Nvidia sign.jpg": {
+    "file": "Nvidia sign.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Will Buckner",
+    "licence": "CC BY 2.0",
+    "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+    "sha1": "62b120370ccdaa4d09ddba3f48c8825addabfb86",
+    "checked_at": "2026-12-04T06:10:22+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }

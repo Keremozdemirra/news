@@ -1,6 +1,7 @@
 {
  "since": {
   "errors-threads": "2026-12-03T18:30:46+00:00",
+  "ig-failed": "2026-12-04T06:10:44+00:00",
   "silent-instagram": "2026-12-03T15:40:39+00:00",
   "silent-threads": "2026-12-03T18:52:33+00:00",
   "big-story-dropped": "2026-12-03T11:11:49+00:00",
@@ -25,6 +26,7 @@
  "clear_since": null,
  "active": {
   "errors-threads": "Threads: 7 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-04-last12 (HTTP 400 · code 200/5258005 · permission missing).",
   "silent-instagram": "Instagram has sent nothing for 9 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 8 hours (last at 03 Dec 14:11 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Thousands missing since Nepal flood disaster declared dead (4 newsrooms, dropped as: select: skip topic 'dead').",
