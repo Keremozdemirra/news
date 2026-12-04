@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-04-last12",
+ "kind": "story",
+ "created": "2026-12-04T06:01:52+00:00",
+ "publish_after": "2026-12-04T06:01:52+00:00",
+ "status": "queued",
+ "story": "story.jpg",
+ "render_version": 4,
+ "urls": [],
+ "headlines": [
+  "Last 12 hours"
+ ],
+ "refs": [
+  "2026-12-04-0339-3",
+  "2026-12-03-1850-1",
+  "2026-12-04-0125-5"
+ ],
+ "photo_of": "2026-12-04-0339-3"
+}

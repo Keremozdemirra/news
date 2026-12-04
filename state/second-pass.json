@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T11:47:06+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T11:47:24+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T12:15:54+00:00",
    "checked": 6,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T06:04:09+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T06:05:28+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
-   "headline": "56 regulators write new rules",
-   "claim": "H",
-   "text": "56 regulators write new rules",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "headline": "Trump administration proposes first federal definition of ultraprocessed food",
-   "claim": "C",
-   "text": "US proposes first ultraprocessed food definition",
-   "why": "Drops 'federal' and 'research', overstating scope of the proposed definition.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T05:38:36+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
-   "headline": "56 insurance regulators work to keep up with private capital",
-   "claim": "C",
-   "text": "56 regulators work to keep up with private capital",
-   "why": "Drops 'insurance', broadening scope to all regulators.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T05:38:36+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
    "headline": "China's central bank chief says AI firms have relatively healthy financing",
@@ -3742,6 +3716,32 @@
    "text": "Anthropic joins Nasdaq 100",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T05:23:32+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "H",
+   "text": "Anthropic joins the Nasdaq 100",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T06:04:09+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/nvidia-chips-trained-ai-for-iranian-owned-chinese-satellite-that-targeted-us-bases-report-11796361335617.html",
+   "headline": "Documents say Nvidia chips trained AI for Iranian-owned satellite",
+   "claim": "H",
+   "text": "Nvidia's A800 chips, sellable in China for commercial use but not to military users, trained AI on a satellite that targeted US bases.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T06:04:09+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+   "headline": "Spurs draw 1-1 with Fulham",
+   "claim": "C",
+   "text": "Spurs draw 1-1 with Fulham via Bergvall deflection",
+   "why": "adds Bergvall deflection, which the H headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T06:05:28+00:00"
   }
  ]
 }

@@ -4,11 +4,6 @@
   "n": 4,
   "why": "repeats recent headline R68"
  },
- "https://www.techmeme.com/261202/p52#a261202p52": {
-  "at": "2026-12-03T05:04:40+00:00",
-  "n": 1,
-  "why": "repeats recent headline R74"
- },
  "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1": {
   "at": "2026-12-03T06:15:27+00:00",
   "n": 1,
@@ -373,5 +368,15 @@
   "at": "2026-12-04T04:14:40+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning": {
+  "at": "2026-12-04T06:04:28+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business": {
+  "at": "2026-12-04T06:04:28+00:00",
+  "n": 1,
+  "why": "same event as story 1"
  }
 }

@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-04-0604-2",
+ "batch": "2026-12-04-0604",
+ "n": 2,
+ "created": "2026-12-04T06:04:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Nvidia sign.jpg",
+   "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Will Buckner",
+    "licence": "CC BY 2.0",
+    "file": "Nvidia sign.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+    "title": "Nvidia sign",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1311 of 1350)",
+  "detail slide: text within 72 px of the edge: 'Full story and sources' (x 737 to 1008, bottom 1309 of 1350)",
+  "detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1342 of 1350)",
+  "detail slide: ink within 72 px of the bottom edge: 7741 px at x 74 to 1007, y 1280 to 1335",
+  "detail slide: ink in the margin: 666 of 19612 margin pixels are not the ground"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Documents say Nvidia chips trained AI for Iranian-owned satellite\n\nNvidia · AI\n\nNvidia's A800 chips, sellable in China for commercial use but not to military users, trained AI on a satellite that targeted US bases. Nvidia could lawfully sell its A800 chips in China for commercial use during parts of 2022 and 2023.\n\nEarlier on BoardRead: BoardRead's 21st report on Nvidia in seven days. On 2 Dec: Nvidia CEO Jensen Huang says under oath AI chips were diverted to China.\n\nReported by Mint; CNBC.\nFull article and sources: boardread.news/s/2026-12-04-0604-2\n\nSend this on if you hold Nvidia or sell chips to China.\n\n#nvidia #semiconductors #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/nvidia-chips-trained-ai-for-iranian-owned-chinese-satellite-that-targeted-us-bases-report-11796361335617.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
+  "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+  "https://www.livemint.com/companies/news/nvidia-chips-trained-ai-for-iranian-owned-chinese-satellite-that-targeted-us-bases-report-11796361335617.html"
+ ],
+ "headlines": [
+  "Documents say Nvidia chips trained AI for Iranian-owned satellite"
+ ],
+ "cover": "Documents say Nvidia chips trained Iranian satellite AI",
+ "share_for": "if you hold Nvidia or sell chips to China",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 8.072,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia GPU chip",
+ "orgs": [
+  "Nvidia",
+  "CNBC"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nvidia's A800 chips, sellable in China for commercial use but not to military users, trained AI on a satellite that targeted US bases.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Nvidia could lawfully sell its A800 chips in China for commercial use during parts of 2022 and 2023. Exports were barred when the end user was a military entity. CNBC's report says Iran then used the satellite to attack the U.S.",
+ "supported": "185cef7a850d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-03T11:00:01+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-04T05:25:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-0455-1/",
+  "ref": "2026-12-02-0455-1",
+  "text": "BoardRead's 21st report on Nvidia in seven days. On 2 Dec: Nvidia CEO Jensen Huang says under oath AI chips were diverted to China."
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/news/nvidia-chips-trained-ai-for-iranian-owned-chinese-satellite-that-targeted-us-bases-report-11796361335617.html",
+  "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Documents say Nvidia chips trained AI for Iranian-owned satellite",
+  "photo_file": "Nvidia sign.jpg",
+  "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "seconds": 8.0,
+  "footage": {
+   "id": "iss-earth-views",
+   "credit": "Archive footage, not from this event. Video: NASA, public domain, via NASA",
+   "page": "https://images.nasa.gov/details/Earth%20Views%20from%20the%20International%20Space%20Station",
+   "licence": "NASA media, not subject to copyright in the US"
+  }
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1311 of 1350)",
+  "visual gate: detail slide: text within 72 px of the edge: 'Full story and sources' (x 737 to 1008, bottom 1309 of 1350)",
+  "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1342 of 1350)",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 7741 px at x 74 to 1007, y 1280 to 1335",
+  "visual gate: detail slide: ink in the margin: 666 of 19612 margin pixels are not the ground"
+ ]
+}
