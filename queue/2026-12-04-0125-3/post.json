@@ -144,9 +144,9 @@
    "alt": "Bessent and Katayama discuss the yen after its decline. Archive portrait of Scott Bessent"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AhRJCHEpZ2QC_khW6X5ZIem\"}}",
-   "checked": "2026-12-04T11:30:31+00:00",
-   "checks": 3
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AY0U8ehclxcS4XOvQg8cYrk\"}}",
+   "checked": "2026-12-04T13:00:37+00:00",
+   "checks": 4
   }
  }
 }
