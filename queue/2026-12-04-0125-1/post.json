@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-04-0125-1",
+ "batch": "2026-12-04-0125",
+ "n": 1,
+ "created": "2026-12-04T01:25:20+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic's IPO adds $1 billion in income tax revenue to California\n\nAnthropic (NASDAQ: ANT) · Business\n\nAnthropic PBC's debut on the stock market is what produced the roughly $1 billion gain for California's tax coffers.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-0125-1\n\nSend this on if you track Anthropic or California's budget.\n\n#anthropic #anthropicpbc #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/anthropic-ipo-delivers-us1-billion-income-tax-boost-to-california"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
+  "https://www.straitstimes.com/business/anthropic-ipo-delivers-us1-billion-income-tax-boost-to-california"
+ ],
+ "headlines": [
+  "Anthropic's IPO adds $1 billion in income tax revenue to California"
+ ],
+ "cover": "Anthropic IPO adds $1 billion in California income tax",
+ "share_for": "if you track Anthropic or California's budget",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "Dario Amodei in 2023 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "Archive photo of Dario Amodei, chief executive of Anthropic",
+ "photo_alt_file": "Dario Amodei in 2023 (cropped).jpg",
+ "score": 9.386,
+ "figure": "$1B",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "leader": {
+  "name": "Dario Amodei",
+  "company": "Anthropic"
+ },
+ "person_role": "",
+ "image_query": "California State Capitol",
+ "orgs": [
+  "Anthropic",
+  "Anthropic PBC"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Anthropic PBC's debut on the stock market is what produced the roughly $1 billion gain for California's tax coffers.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "16fa6d41c5c6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T23:22:19+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-04T00:50:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 21,
+    "s": "$1 billion",
+    "quote": "Anthropic IPO delivers US$1 billion income tax boost to California.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/anthropic-ipo-delivers-us1-billion-income-tax-boost-to-california",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 71,
+    "s": "$1 billion",
+    "quote": "Anthropic IPO delivers US$1 billion income tax boost to California.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/anthropic-ipo-delivers-us1-billion-income-tax-boost-to-california",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Anthropic's IPO adds $1 billion in income tax revenue to California",
+  "figure": "$1 billion",
+  "rows": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/anthropic-ipo-delivers-us1-billion-income-tax-boost-to-california",
+    "span": "Anthropic IPO delivers US$1 billion income tax boost to California.",
+    "figure": "$1 billion",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
+    "span": "Anthropic IPO Delivers $1 Billion Income Tax Boost to California.",
+    "figure": "$1 billion",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/anthropic-ipo-delivers-us1-billion-income-tax-boost-to-california",
+  "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california"
+ ],
+ "credit": "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Dario Amodei in 2023 (cropped).jpg",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-04"
+  }
+ ],
+ "photo_meta": {
+  "creator": "UK Prime Minister",
+  "licence": "CC BY 2.0",
+  "file": "Dario Amodei in 2023 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023_%28cropped%29.jpg",
+  "title": "Dario Amodei in 2023 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

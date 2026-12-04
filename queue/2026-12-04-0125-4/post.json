@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-04-0125-4",
+ "batch": "2026-12-04-0125",
+ "n": 4,
+ "created": "2026-12-04T01:25:27+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ethiopia approves constitutional changes allowing Abiy Ahmed to be president\n\nAbiy Ahmed · Politics\n\nThe changes would put him in the presidency from next April for a six-year term, with one re-election allowed, under a presidential system adopted in 2027.\n\nReported by Africanews; BBC; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-04-0125-4\n\nSend this to a colleague who follows policy.\n\n#abiyahmed #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+  "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Ethiopia approves constitutional changes allowing Abiy Ahmed to be president"
+ ],
+ "cover": "Ethiopia approves changes to make Abiy president",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Abiy Ahmed - 2019.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Abiy Ahmed - 2019.jpg",
+ "score": 8.293,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Abiy Ahmed",
+ "person_role": "Ethiopian prime minister",
+ "image_query": "Addis Ababa",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The changes would put him in the presidency from next April for a six-year term, with one re-election allowed, under a presidential system adopted in 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "93168447d483",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "BBC",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-03T18:50:25+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-03T19:04:01+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-03T20:30:37+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+  "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: The Kremlin, Moscow, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Abiy Ahmed - 2019.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The Kremlin, Moscow",
+  "licence": "CC BY 4.0",
+  "file": "Abiy Ahmed - 2019.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Abiy_Ahmed_-_2019.jpg",
+  "title": "Abiy Ahmed - 2019",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-04-0125-3",
+ "batch": "2026-12-04-0125",
+ "n": 3,
+ "created": "2026-12-04T01:25:27+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Scott Bessent 2025 Official Portrait.jpg",
+   "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Treasury Department",
+    "licence": "Public domain",
+    "file": "Scott Bessent 2025 Official Portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
+    "title": "Scott Bessent 2025 Official Portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bessent and Katayama discuss the yen after its decline\n\nScott Bessent · Markets\n\nTreasury Secretary Scott Bessent and Japan's Finance Minister Satsuki Katayama spoke Thursday about foreign-exchange developments. The yen retreated past ¥160 against the US dollar.\n\nBoardRead check: One US dollar bought 160.35 yen on 3 Dec 2026, against 158.46 a month earlier. Source: ECB reference rates.\n\nReported by The Japan Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-0125-3\n\nSend this on if you trade yen or hold Japanese assets.\n\n#bessent #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop",
+  "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/"
+ ],
+ "headlines": [
+  "Bessent and Katayama discuss the yen after its decline"
+ ],
+ "share_for": "if you trade yen or hold Japanese assets",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "score": 8.124,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Scott Bessent",
+ "person_role": "American Treasury Secretary",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Treasury Secretary Scott Bessent and Japan's Finance Minister Satsuki Katayama spoke Thursday about foreign-exchange developments.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The yen retreated past ¥160 against the US dollar. Japanese authorities have warned they are ready to act in the market, and investors have remained on alert.",
+ "supported": "9ffbd3ecae5f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T15:12:13+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-04T01:04:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "One US dollar bought 160.35 yen on 3 Dec 2026, against 158.46 a month earlier.",
+  "source": "ECB reference rates",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 23,
+    "s": "¥160",
+    "quote": "Investors have been on alert after the yen retreated past ¥160 …",
+    "outlet": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+  "https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop"
+ ],
+ "credit": "Photo: Treasury Department, Public domain, via Wikimedia Commons",
+ "credit_file": "Scott Bessent 2025 Official Portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Treasury Department",
+  "licence": "Public domain",
+  "file": "Scott Bessent 2025 Official Portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
+  "title": "Scott Bessent 2025 Official Portrait",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-04T01:25:27+00:00",
+ "story": ""
+}

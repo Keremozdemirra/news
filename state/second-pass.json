@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T07:06:05+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T07:38:12+00:00",
-   "checked": 8,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T07:39:11+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,92 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T01:24:15+00:00",
+   "checked": 12,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T01:26:02+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
-   "headline": "Dango Ouattara's 88th-minute equaliser gives Brentford a point against Arsenal",
-   "claim": "H",
-   "text": "It was Arsenal's third straight Premier League match without a win, after draws with Newcastle and Manchester City.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T00:51:17+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-   "headline": "Ford recalls more than 700,000 vehicles",
-   "claim": "C",
-   "text": "Ford recalls more than 700,000 vehicles over CO leaks",
-   "why": "adds 'over CO leaks', which the headline does not state",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "headline": "Supreme Court hears case on whether states can ban AR-15-style weapons",
-   "claim": "C",
-   "text": "Supreme Court hears case on state AR-15-style bans",
-   "why": "drops 'whether', implying state bans already exist",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
-   "headline": "English universities face £1.4bn budget hole, regulator says",
-   "claim": "H",
-   "text": "English universities face £1.4bn budget hole, regulator says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/eisenkot-netanyahu-coalition-ally/",
-   "headline": "Eisenkot ally rules out minority government backed by Arab factions",
-   "claim": "H",
-   "text": "Eisenkot ally rules out minority government backed by Arab factions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-   "headline": "Reserve Bank of India is likely to raise rates for a second straight meeting",
-   "claim": "H",
-   "text": "Reserve Bank of India is likely to raise rates for a second straight meeting",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-   "headline": "FTC sues to block Cintas' $5.5 billion UniFirst deal",
-   "claim": "H",
-   "text": "FTC sues to block Cintas' $5.5 billion UniFirst deal",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "headline": "Supreme Court hears case on whether states can ban AR-15-style weapons",
-   "claim": "H",
-   "text": "Supreme Court hears case on whether states can ban AR-15-style weapons",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
-   "headline": "US court approves $35 million Epstein estate payout to victims",
-   "claim": "H",
-   "text": "US court approves $35 million Epstein estate payout to victims",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261202/p44#a261202p44",
-   "headline": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
-   "claim": "H",
-   "text": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T01:26:42+00:00"
-  },
   {
    "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
    "headline": "Office for Students forecasts £1.4bn hole in English university budgets",
@@ -3740,6 +3657,94 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T00:45:14+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
+   "headline": "Foreign ownership of TSMC falls to about 68%, lowest since 2005",
+   "claim": "C",
+   "text": "Foreign ownership of TSMC falls to about 68%",
+   "why": "drops 'lowest since 2005' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/eisenkot-new-israel-government/",
+   "headline": "Gadi Eisenkot nears forming Israel's government to replace Netanyahu",
+   "claim": "C",
+   "text": "Eisenkot nears forming new Israel government",
+   "why": "adds 'new'; drops 'to replace Netanyahu'",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "headline": "Amazon debuts open-weight AI models to compete for developers",
+   "claim": "C",
+   "text": "Amazon debuts open-weight AI models for developers",
+   "why": "drops 'to compete' purpose from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
+   "headline": "Federal judge allows class action against military ban on transgender troops",
+   "claim": "H",
+   "text": "Federal judge allows class action against military ban on transgender troops",
+   "why": "source says class action 'could be pursued', not allowed",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+   "headline": "Ethiopia approves constitutional changes allowing Abiy Ahmed to be president",
+   "claim": "H",
+   "text": "The changes would put him in the presidency from next April for a six-year term, with one re-election allowed, under a presidential system adopted in 2027.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+   "headline": "Meta CTO Andrew Bosworth says Meta is open to a phone-like device",
+   "claim": "H",
+   "text": "Bosworth says Meta sees a constellation of devices built around Muse, and the company is reviving hardware projects it had shelved.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/eisenkot-new-israel-government/",
+   "headline": "Gadi Eisenkot nears forming Israel's government to replace Netanyahu",
+   "claim": "H",
+   "text": "A partner's last-minute attempt to sink his coalition backfired, and he must decide whether to announce a government before a Sunday deadline.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "headline": "Amazon debuts open-weight AI models to compete for developers",
+   "claim": "H",
+   "text": "Amazon and Nvidia are widening access to open models as U.S. firms vie for developers while Chinese rivals gain traction.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+   "headline": "Mississippi Republicans approve redrawn state Supreme Court districts",
+   "claim": "H",
+   "text": "The new judicial districts come months after the U.S. Supreme Court weakened the Voting Rights Act, suggesting redistricting fights are not finished.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T01:24:15+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win",
+   "headline": "Luka Doncic records 45-point triple-double in Lakers comeback win",
+   "claim": "H",
+   "text": "Luka Doncic records 45-point triple-double in Lakers comeback win",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T01:26:02+00:00"
   }
  ]
 }

@@ -328,5 +328,10 @@
   "at": "2026-12-04T00:45:58+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/golf/story/_/id/50671942/australian-open-golf-round-2-results-rory-mcilroy": {
+  "at": "2026-12-04T01:26:02+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

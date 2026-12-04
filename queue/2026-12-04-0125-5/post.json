@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-04-0125-5",
+ "batch": "2026-12-04-0125",
+ "n": 5,
+ "created": "2026-12-04T01:25:30+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Cracked Stone on Capitol Building (13699969694).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Cracked Stone on Capitol Building (13699969694).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
+    "title": "Cracked Stone on Capitol Building (13699969694)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jake Johnson wins Minnesota recount, Democrats reach 260 House seats\n\nJake Johnson · Politics\n\nDemocrat Jake Johnson unseated Republican Rep. Brad Finstad in Minnesota's 1st District after a recount. Jake Johnson, a former high school math teacher, won the seat in southern Minnesota, the last race decided from the Nov. 3 midterms.\n\nReported by Politico; The New York Times.\nFull article and sources: boardread.news/s/2026-12-04-0125-5\n\nSend this on if you follow US House politics.\n\n#jakejohnson #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+  "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
+ ],
+ "headlines": [
+  "Jake Johnson wins Minnesota recount, Democrats reach 260 House seats"
+ ],
+ "cover": "Johnson wins recount, Democrats reach 260 House seats",
+ "share_for": "if you follow US House politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "score": 8.132,
+ "figure": "260",
+ "company": "",
+ "ticker": null,
+ "person": "Jake Johnson",
+ "person_role": "American Democratic politician, Minnesota House member-elect",
+ "image_query": "",
+ "orgs": [],
+ "venue": "United States House of Representatives",
+ "logo_names": [],
+ "dek": "Democrat Jake Johnson unseated Republican Rep. Brad Finstad in Minnesota's 1st District after a recount.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Jake Johnson, a former high school math teacher, won the seat in southern Minnesota, the last race decided from the Nov. 3 midterms. The New York Times calls Democrats' gains in those elections a midterm wave.",
+ "supported": "506385a1e7ee",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Politico",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-04T01:03:32+00:00"
+  ],
+  [
+   "Politico",
+   "2026-12-04T01:06:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 53,
+    "s": "260",
+    "quote": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his …",
+    "outlet": "Politico",
+    "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+  "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Cracked Stone on Capitol Building (13699969694).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Cracked Stone on Capitol Building (13699969694).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cracked_Stone_on_Capitol_Building_%2813699969694%29.jpg",
+  "title": "Cracked Stone on Capitol Building (13699969694)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-04T01:25:30+00:00",
+ "story": ""
+}
