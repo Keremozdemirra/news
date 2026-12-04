@@ -95,5 +95,17 @@
  },
  "status": "web",
  "published": "2026-12-04T11:44:20+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A9Z3LnQe_SvIftLTZhoIGXl\"}}",
+   "checked": "2026-12-04T11:50:30+00:00",
+   "checks": 1
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AO0meW-3sRommxuLS7VExnF\"}}",
+   "checked": "2026-12-04T11:50:33+00:00",
+   "checks": 1
+  }
+ }
 }
