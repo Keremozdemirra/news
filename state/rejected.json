@@ -323,5 +323,15 @@
   "at": "2026-12-04T01:56:09+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html": {
+  "at": "2026-12-04T02:30:10+00:00",
+  "n": 3,
+  "why": "same event as story 1"
+ },
+ "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid": {
+  "at": "2026-12-04T02:30:41+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T08:13:44+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T08:49:19+00:00",
-   "checked": 10,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T08:50:29+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,62 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T02:29:49+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T02:30:37+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-   "headline": "India's RBI is likely to raise rates for a second straight meeting",
-   "claim": "W",
-   "text": "Borrowers in India already face one rate hike from the central bank.",
-   "why": "Sources never mention borrowers; prior hike only implied by 'second consecutive'",
-   "verdict": "line dropped",
-   "at": "2026-12-03T02:04:54+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/asia/chinese-cuisine-unesco-recognition-6600821",
-   "headline": "UNESCO recognizes Chinese culinary traditions",
-   "claim": "H",
-   "text": "China's submission covered Lanzhou beef noodle techniques, fermented tofu, steamed buns, Spring Festival celebrations and tea processing.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T02:04:54+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-   "headline": "India's RBI is likely to raise rates for a second straight meeting",
-   "claim": "H",
-   "text": "The central bank is expected to act to contain broadening price pressures, while investors watch whether a larger hike could end tightening early.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T02:04:54+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "headline": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
-   "claim": "H",
-   "text": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T02:04:54+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
-   "headline": "Pochettino says he will tell Man United they must be clinical in January",
-   "claim": "H",
-   "text": "After a third straight league defeat, the manager has the club's worst start for a new boss in 105 years, with a key game next.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T02:06:43+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "headline": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
-   "claim": "C",
-   "text": "Supreme Court hears case on state AR-15 bans",
-   "why": "implies existing state bans; source only says whether states can",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T02:39:00+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season",
    "headline": "Japan's izakaya chains see record bankruptcies",
@@ -3743,6 +3690,56 @@
    "text": "Luka Doncic posts 45-point triple-double as Lakers rally to win",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T01:55:02+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "C",
+   "text": "Anthropic joins Nasdaq 100 after volatile IPO stretch",
+   "why": "adds 'after volatile IPO stretch', which H doesn't say",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T02:29:49+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "headline": "UBS says billionaires top 3,000 for the first time, holding nearly $20 trillion",
+   "claim": "S1",
+   "text": "The moonshot projects have uncertain but potentially transformative outcomes and span AI, robotics, energy and climate.",
+   "why": "source says 'areas like' examples; copy says projects span them",
+   "verdict": "line dropped",
+   "at": "2026-12-04T02:29:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "H",
+   "text": "Anthropic joins the Nasdaq 100",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T02:29:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
+   "headline": "South Korea's won reaches its highest against the dollar in 26 months",
+   "claim": "H",
+   "text": "South Korea's won reaches its highest against the dollar in 26 months",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T02:29:49+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "headline": "UBS says billionaires top 3,000 for the first time, holding nearly $20 trillion",
+   "claim": "H",
+   "text": "UBS says billionaires top 3,000 for the first time, holding nearly $20 trillion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T02:29:49+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
+   "headline": "Federal judge says challenge to military transgender ban can be a class action",
+   "claim": "H",
+   "text": "Federal judge says challenge to military transgender ban can be a class action",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T02:29:49+00:00"
   }
  ]
 }
