@@ -45,14 +45,14 @@
   "silent-facebook": "Facebook has sent 0 of its 1 posts today (due by 14:00 UTC).",
   "silent-instagram": "Instagram has sent nothing for 17 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 15 hours (last at 03 Dec 14:11 UTC).",
-  "silent-bluesky": "Bluesky has sent nothing for 5 hours (last at 04 Dec 10:04 UTC).",
+  "silent-bluesky": "Bluesky has sent nothing for 6 hours (last at 04 Dec 10:04 UTC).",
   "silent-telegram": "Telegram has sent nothing for 8 hours (last at 04 Dec 07:00 UTC).",
   "missed-instagram-slot": "Instagram feed slots 12:00, 14:00 UTC passed with no feed post.",
   "big-story-dropped": "Big story dropped and nothing on it is out: Five killed in fire at Russian nuclear research centre (5 newsrooms, dropped as: select: skip topic 'killed'); Five die in ‘serious incident’ at Russia’s secretive nuclear weapons centre (4 newsrooms, dropped as: select: skip topic 'Five die'); Nepal’s Official Death Toll From Summer Floods Rises Past 5,000 (4 newsrooms, dropped as: select: skip topic 'Death'); and 1 more.",
   "strong-story-held": "26 strong stories are held and nothing on the story is out: 2026-12-02-1939-1 (11.0) 'Google says Gemini 4 Live is at least 3x faster': site page held back: empty body; 2026-12-04-1112-1 (10.5) 'Verstappen goes fastest in first Abu Dhabi practice': site page held back: empty body; 2026-12-04-0306-1 (10.4) 'Australian court finds Woolworths ran fake discounts': site page held back: empty body; and 23 more.",
-  "silent-ig-stories": "No story went out on Instagram for 25 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 25 hours (last 03 Dec 14:10 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 26 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 26 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 87 runs in a row, last at 2026-12-04 15:30 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AaQaNw. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 88 runs in a row, last at 2026-12-04 15:40 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Aw8ouW. Trace: state/step-failures.json."
  }
 }
