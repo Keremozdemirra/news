@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-04-1034-1",
+ "batch": "2026-12-04-1034",
+ "n": 1,
+ "created": "2026-12-04T10:34:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Walmart store exterior 5266815680.jpg",
+   "credit": "Photo: Walmart Corporate from Bentonville, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Walmart Corporate from Bentonville, USA",
+    "licence": "CC BY 2.0",
+    "file": "Walmart store exterior 5266815680.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Walmart_store_exterior_5266815680.jpg",
+    "title": "Walmart store exterior 5266815680",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Walmart to buy back as much as 14% of eligible Flipkart staff shares\n\nWalmart (NASDAQ: WMT) · Business\n\nThe offer is limited and could disappoint Flipkart's top leadership, who counted on a much bigger liquidity event, Mint reports. Walmart Inc. aims to quell employee discontent over delays to the Indian subsidiary's stock market debut.\n\nFrom the filing: Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by Mint; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-1034-1\n\nSend this on if you work at Flipkart or follow its IPO.\n\n#walmart #flipkart #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-delayed",
+  "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html"
+ ],
+ "headlines": [
+  "Walmart to buy back as much as 14% of eligible Flipkart staff shares"
+ ],
+ "share_for": "if you work at Flipkart or follow its IPO",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "Walmart store exterior 5266815680.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Walmart store exterior 5266815680.jpg",
+ "score": 9.451,
+ "figure": "",
+ "company": "Walmart",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "WMT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "Walmart supercenter",
+ "orgs": [
+  "Walmart",
+  "Flipkart"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Walmart",
+  "Flipkart"
+ ],
+ "dek": "The offer is limited and could disappoint Flipkart's top leadership, who counted on a much bigger liquidity event, Mint reports.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Walmart offers eligible Flipkart employees a repurchase of as much as 14% of their shares, depending on when they were granted. Walmart Inc. aims to quell employee discontent over delays to the Indian subsidiary's stock market debut.",
+ "supported": "c1f939ab3556",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-04T05:39:37+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-04T10:24:27+00:00"
+  ]
+ ],
+ "consequence": "Flipkart employees get a partial chance to cash out their shares while the IPO is delayed.",
+ "so_what_pass": "yes",
+ "context": [
+  {
+   "text": "Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 188835000000; year earlier 2025-08-01 to 2025-10-31 val 179496000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-10-31"
+  },
+  {
+   "text": "Walmart reported net income of $4.95 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $6.14 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 4945000000; year earlier 2025-08-01 to 2025-10-31 val 6143000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-10-31"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "14%",
+    "quote": "… will buy back as much as 14% of the eligible shares, depending …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 70,
+    "s": "14%",
+    "quote": "… will buy back as much as 14% of the eligible shares, depending …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html",
+  "https://www.bloomberg.com/news/articles/2026-12-04/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-delayed"
+ ],
+ "credit": "Photo: Walmart Corporate from Bentonville, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Walmart store exterior 5266815680.jpg",
+ "logo_meta": [
+  {
+   "name": "Walmart",
+   "file": "Walmart logo (2025).svg",
+   "licence": "Public domain",
+   "creator": "Walmart",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Walmart_logo_%282025%29.svg",
+   "retrieved": "2026-12-04"
+  },
+  {
+   "name": "Flipkart",
+   "file": "Flipkart logo (2026).svg",
+   "licence": "Public domain",
+   "creator": "Flipkart",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flipkart_logo_%282026%29.svg",
+   "retrieved": "2026-12-04"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Walmart Corporate from Bentonville, USA",
+  "licence": "CC BY 2.0",
+  "file": "Walmart store exterior 5266815680.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Walmart_store_exterior_5266815680.jpg",
+  "title": "Walmart store exterior 5266815680",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-04T10:44:52+00:00",
+ "story": ""
+}
