@@ -1,19 +1,4 @@
 {
- "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss": {
-  "at": "2026-12-03T07:25:10+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/news/article/nepc-dhl-target-1250-smes-with-export-training-initiative-to-boost-non-oil-exports/": {
-  "at": "2026-12-03T07:25:10+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.bbc.co.uk/sport/football/articles/cmx2x4k1njnjo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-03T07:25:37+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/": {
   "at": "2026-12-03T17:41:18+00:00",
   "n": 2,
@@ -351,6 +336,11 @@
  },
  "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm": {
   "at": "2026-12-04T07:14:15+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/opinion/article/2026/12/04/to-support-ukraine-we-must-use-the-210-billion-in-russian-assets-frozen-through-eu-sanctions_6794812_23.html": {
+  "at": "2026-12-04T07:47:53+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

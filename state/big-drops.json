@@ -1,15 +1,4 @@
 {
- "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-03T07:21:20+00:00",
-  "first": "2026-12-02T18:56:39+00:00",
-  "headline": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 9.67,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
   "at": "2026-12-04T00:41:51+00:00",
   "first": "2026-12-03T11:02:00+00:00",
@@ -77,12 +66,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois": {
-  "at": "2026-12-04T07:11:43+00:00",
+  "at": "2026-12-04T07:46:18+00:00",
   "first": "2026-12-04T06:01:52+00:00",
   "headline": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 5,
-  "score": 10.39,
+  "score": 10.3,
   "dek": "",
   "person": "",
   "company": ""

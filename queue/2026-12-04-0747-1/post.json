@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-04-0747-1",
+ "batch": "2026-12-04-0747",
+ "n": 1,
+ "created": "2026-12-04T07:47:59+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japan aims to dissolve the loss-making Cool Japan Fund quickly\n\nCool Japan Fund · Business\n\nThe move follows a report a day earlier from an expert panel that urged the fund to halt new investments. The Straits Times reported the government wants the fund scrapped within two years.\n\nReported by The Japan Times; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-04-0747-1\n\nSend this on if you follow Japan's state-backed investment funds.\n\n#cooljapanfund #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/"
+ ],
+ "links": [
+  "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/",
+  "https://www.straitstimes.com/asia/east-asia/japan-aims-to-scrap-loss-making-cool-japan-fund-within-2-years"
+ ],
+ "headlines": [
+  "Japan aims to dissolve the loss-making Cool Japan Fund quickly"
+ ],
+ "share_for": "if you follow Japan's state-backed investment funds",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.123,
+ "figure": "",
+ "company": "Cool Japan Fund",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Cool Japan Fund"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The move follows a report a day earlier from an expert panel that urged the fund to halt new investments.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The government advisory panel said the fund should consider selling its existing holdings and be wound down as quickly as possible. The Straits Times reported the government wants the fund scrapped within two years.",
+ "supported": "41cfb3ae00c6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-04T05:37:00+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-04T07:29:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/",
+  "https://www.straitstimes.com/asia/east-asia/japan-aims-to-scrap-loss-making-cool-japan-fund-within-2-years"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T07:47:59+00:00",
+ "story": ""
+}
