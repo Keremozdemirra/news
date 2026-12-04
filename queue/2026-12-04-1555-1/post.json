@@ -129,7 +129,7 @@
   "not X but Y 'not just'"
  ],
  "photo_truth": {
-  "at": "2026-12-04T16:10:18+00:00",
+  "at": "2026-12-04T16:20:24+00:00",
   "files": {
    "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg": {
     "file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
@@ -139,10 +139,10 @@
     "licence": "CC BY 3.0",
     "credit": "Photo: Nicolas Perriault, CC BY 3.0, via Wikimedia Commons",
     "sha1": "e69e26ffc6d083ce769e32e86e674db635f4ec54",
-    "checked_at": "2026-12-04T16:10:18+00:00"
+    "checked_at": "2026-12-04T16:20:24+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 2
+ "reaudits": 3
 }
