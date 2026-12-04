@@ -9,11 +9,6 @@
   "n": 4,
   "why": "repeats recent headline R34"
  },
- "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-03T02:39:35+00:00",
-  "n": 3,
-  "why": "headline: drops the source's hedge ('Jensen Huang appears for public hearing'): \"Nvidia's Jensen Huang is due at a publi"
- },
  "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/beijing-kim-jong-un-russia-trump/": {
   "at": "2026-12-03T03:14:04+00:00",
   "n": 2,
@@ -331,6 +326,21 @@
  },
  "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid": {
   "at": "2026-12-04T02:30:41+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming": {
+  "at": "2026-12-04T03:06:46+00:00",
+  "n": 1,
+  "why": "repeats recent headline R24"
+ },
+ "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia": {
+  "at": "2026-12-04T03:07:31+00:00",
+  "n": 1,
+  "why": "the sources lead with a death the headline and dek never state, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nba/story/_/id/50598680/victor-wembanyama-defense-best-ever-spurs": {
+  "at": "2026-12-04T03:07:31+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

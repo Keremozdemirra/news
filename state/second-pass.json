@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T08:50:29+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T09:23:35+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T09:24:21+00:00",
    "checked": 4,
    "held": 0,
@@ -1199,59 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T03:05:48+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T03:07:25+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season",
-   "headline": "Japan's izakaya chains see record bankruptcies",
-   "claim": "H",
-   "text": "Japan's izakaya chains see record bankruptcies",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T02:39:00+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "headline": "OpenAI and SpaceX reach deal for models in Grok Build",
-   "claim": "H",
-   "text": "OpenAI and SpaceX reach deal for models in Grok Build",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T02:39:00+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-   "headline": "Ransom ban is set for hospitals, schools and power plants",
-   "claim": "H",
-   "text": "Ransom ban is set for hospitals, schools and power plants",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T02:39:00+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "headline": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
-   "claim": "H",
-   "text": "Supreme Court hears arguments on whether states can ban AR-15-style weapons",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T02:39:00+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
-   "headline": "Kim Jong Un tours Tianjin as his China state visit ends",
-   "claim": "H",
-   "text": "Kim visited Tianjin, as his father did before him, on the way home after talks with Xi Jinping in Beijing during his first state visit to China.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T03:13:35+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/inflation-is-latest-buzzkill-for-japans-year-end-party-season",
-   "headline": "Japan's izakaya chains face record bankruptcies",
-   "claim": "H",
-   "text": "Rising food, rent and labour costs are squeezing the chains just as the year-end party season arrives, making this a record run of failures.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T03:13:35+00:00"
-  },
   {
    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
    "headline": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
@@ -3740,6 +3690,58 @@
    "text": "Federal judge says challenge to military transgender ban can be a class action",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T02:29:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "C",
+   "text": "Anthropic joins Nasdaq 100 after volatile IPO trading",
+   "why": "adds 'after volatile IPO trading', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:05:48+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "H",
+   "text": "Anthropic joins the Nasdaq 100",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T03:05:48+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
+   "headline": "Foreign ownership of TSMC shares drops to around 68%, lowest since 2005",
+   "claim": "H",
+   "text": "Foreign ownership of TSMC shares drops to around 68%, lowest since 2005",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T03:05:48+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
+   "headline": "South Korean won hits 26-month high against dollar",
+   "claim": "H",
+   "text": "The won climbed to 1,321.3 per dollar, a 26-month high, as exporters sold dollars and foreign investors bought local shares.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T03:05:48+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors",
+   "headline": "Trump administration and six AI firms agree Dec. 31 deadline for auditors",
+   "claim": "H",
+   "text": "Under voluntary standards, the White House and six AI firms set Dec. 31 for labs to hire outside auditors and form safety teams.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T03:05:48+00:00"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win",
+   "headline": "Luka Doncic records 45-point triple-double in Lakers comeback win",
+   "claim": "C",
+   "text": "Luka Doncic posts 45-point triple-double in Lakers win",
+   "why": "drops 'comeback' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:07:25+00:00"
   }
  ]
 }

@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-04-0306-2",
+ "batch": "2026-12-04-0306",
+ "n": 2,
+ "created": "2026-12-04T03:06:54+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "State Department legal adviser Brock Dahl resigns\n\nBrock Dahl · Politics\n\nThe Senate confirmed State Department legal adviser Brock Dahl in June as the Trump administration's top international law official. Brock Dahl resigned abruptly from the State Department, the New York Times reported.\n\nReported by Al Jazeera; The New York Times.\nFull article and sources: boardread.news/s/2026-12-04-0306-2\n\nSend this on if you follow US foreign policy or State Department staffing.\n\n#brockdahl #statedepartment #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html"
+ ],
+ "headlines": [
+  "State Department legal adviser Brock Dahl resigns"
+ ],
+ "share_for": "if you follow US foreign policy or State Department staffing",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.061,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Brock Dahl",
+ "person_role": "American lawyer, US State Department legal adviser",
+ "image_query": "Harry S Truman Building",
+ "orgs": [
+  "State Department"
+ ],
+ "venue": "United States Department of State",
+ "logo_names": [],
+ "dek": "The Senate confirmed State Department legal adviser Brock Dahl in June as the Trump administration's top international law official.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Brock Dahl resigned abruptly from the State Department, the New York Times reported. Dahl's resignation is part of a wave of exits.",
+ "supported": "a0dfc60d4546",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-03T17:54:41+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-04T02:21:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+  "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T03:06:54+00:00",
+ "story": ""
+}

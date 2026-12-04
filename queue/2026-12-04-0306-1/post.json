@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-04-0306-1",
+ "batch": "2026-12-04-0306",
+ "n": 1,
+ "created": "2026-12-04T03:06:51+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australian court finds Woolworths ran fake discounts\n\nWoolworths · Business\n\nWoolworths displayed the discounts on \"prices dropped\" tickets, which the court found were not genuine.\n\nReported by The Straits Times; ABC News Australia; BBC.\nFull article and sources: boardread.news/s/2026-12-04-0306-1\n\nSend this on if you shop at Woolworths or sell groceries in Australia.\n\n#woolworths #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/australian-supermarket-woolworths-misled-consumers-over-discounts-court-finds"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396",
+  "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/asia/australianz/australian-supermarket-woolworths-misled-consumers-over-discounts-court-finds"
+ ],
+ "headlines": [
+  "Australian court finds Woolworths ran fake discounts"
+ ],
+ "share_for": "if you shop at Woolworths or sell groceries in Australia",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "Woolworths Johannesburg.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Woolworths Johannesburg.jpg",
+ "score": 10.42,
+ "figure": "",
+ "company": "Woolworths",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket",
+ "orgs": [
+  "Woolworths"
+ ],
+ "venue": "Federal Court of Australia",
+ "logo_names": [],
+ "dek": "Woolworths displayed the discounts on \"prices dropped\" tickets, which the court found were not genuine.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "db6b3990847c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "ABC News Australia",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-03T23:38:27+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-04T00:22:08+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-04T02:32:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/australian-supermarket-woolworths-misled-consumers-over-discounts-court-finds",
+  "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396",
+  "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Jeff Attaway, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Woolworths Johannesburg.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jeff Attaway",
+  "licence": "CC BY 2.0",
+  "file": "Woolworths Johannesburg.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_Johannesburg.jpg",
+  "title": "Woolworths Johannesburg",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
