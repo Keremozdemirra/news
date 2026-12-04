@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-04-1334-1",
+ "batch": "2026-12-04-1334",
+ "n": 1,
+ "created": "2026-12-04T13:34:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Niemann leads Australian Open at halfway, McIlroy six shots back\n\nAustralian Open, Joaquín Niemann · Sport\n\nFormer Australian Open champion Joaquín Niemann shot a 3-under 68 on Friday and holds a six-stroke halfway lead over Rory McIlroy. Rory McIlroy shot a 2-under 69 at the Capital.com Australian Open.\n\nReported by ESPN; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-04-1334-1\n\nSend this on if you follow McIlroy or the Australian Open.\n\n#australianopen #niemann #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open"
+ ],
+ "links": [
+  "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open",
+  "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round"
+ ],
+ "headlines": [
+  "Niemann leads Australian Open at halfway, McIlroy six shots back"
+ ],
+ "share_for": "if you follow McIlroy or the Australian Open",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.301,
+ "figure": "",
+ "company": "Australian Open",
+ "ticker": null,
+ "person": "Joaquín Niemann",
+ "person_role": "Chilean professional golfer, LIV Golf player",
+ "image_query": "Kingston Heath Golf Club",
+ "orgs": [],
+ "venue": "Kingston Heath Golf Club",
+ "logo_names": [],
+ "dek": "Former Australian Open champion Joaquín Niemann shot a 3-under 68 on Friday and holds a six-stroke halfway lead over Rory McIlroy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Former Australian Open champion Joaquín Niemann finished his round early on Friday at Kingston Heath Golf Club. None of the afternoon players matched his two-round total in tougher conditions. Rory McIlroy shot a 2-under 69 at the Capital.com Australian Open. Sky Sports said McIlroy was much happier after an improved round.",
+ "supported": "27dccb87edb4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-04T08:20:00+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-04T11:09:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 63,
+    "s": "68",
+    "quote": "… Joaquín Niemann shot an early 3-under 68 on Friday at Kingston Heath …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 221,
+    "s": "69",
+    "quote": "… was much happier after an improved two-under round of 69 on Friday.",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open",
+  "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T13:34:15+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

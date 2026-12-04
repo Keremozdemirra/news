@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T20:12:41+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T20:39:19+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T20:40:07+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T13:33:41+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T13:34:05+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
-   "headline": "Britain plans to ban ransom payments in cyberattacks",
-   "claim": "H",
-   "text": "Britain plans to ban ransom payments in cyberattacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:40:36+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-companies-announce-most-november-job-cuts-in-four-years",
-   "headline": "US employers announce most November job cuts since 2022",
-   "claim": "H",
-   "text": "US employers announce most November job cuts since 2022",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T11:40:36+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-   "headline": "EU preliminarily finds Meta failed to curb AI-made scam ads on its platforms",
-   "claim": "C",
-   "text": "EU finds Meta failed to curb AI-made scam ads",
-   "why": "Drops 'preliminarily' from H; findings are preliminary, not final.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T12:18:07+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-   "headline": "India's Rajya Sabha approves Modi's plan to expand parliament",
-   "claim": "H",
-   "text": "India's Rajya Sabha approves Modi's plan to expand parliament",
-   "why": "Sources say 'upper house', never 'Rajya Sabha'.",
-   "at": "2026-12-03T12:18:07+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
    "headline": "UNESCO adds North Korea's taekwondo to intangible cultural heritage list",
@@ -3761,6 +3728,40 @@
    "text": "Companies linked to Aliko Dangote reach N95.02 trillion in market value",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T12:56:01+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "King Charles III joins Big Tech in setting new AI principles",
+   "claim": "H",
+   "text": "King Charles III joins Big Tech in setting new AI principles",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T13:33:41+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/online-travel-agency-airasia-move-to-cut-up-to-30-of-staff-sources-say",
+   "headline": "AirAsia Move to cut up to 30% of staff, sources say",
+   "claim": "H",
+   "text": "The reported cuts at the online travel agency would affect about 160 employees.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T13:33:41+00:00"
+  },
+  {
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "headline": "ECB's Philip Lane speaks on independent fiscal institutions in the EU",
+   "claim": "H",
+   "text": "ECB's Philip Lane speaks on independent fiscal institutions in the EU",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T13:33:41+00:00"
+  },
+  {
+   "url": "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open",
+   "headline": "Niemann leads Australian Open at halfway, McIlroy six shots back",
+   "claim": "C",
+   "text": "Niemann leads Australian Open, McIlroy six shots back",
+   "why": "drops the 'at halfway' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T13:34:05+00:00"
   }
  ]
 }

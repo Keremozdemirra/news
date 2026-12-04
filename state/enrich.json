@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T13:06:20+00:00",
-   "url": "https://www.theglobeandmail.com/business/industry-news/energy-and-resources/article-enbridge-raises-dividend-forecasts-higher-2027-core-profit/",
-   "urls": [
-    "https://www.theglobeandmail.com/business/industry-news/energy-and-resources/article-enbridge-raises-dividend-forecasts-higher-2027-core-profit/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-02T13:06:20+00:00",
-   "url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "urls": [
-    "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-02T13:36:40+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
    "urls": [
@@ -344,29 +328,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Citigroup reported revenue of $85.22 billion for the year ended Dec 31, 2025, in its 10-K filed Feb 20, 2026, against $80.72 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/0000831001-26-000011-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000831001 10-K filed 2026-02-20: 2025-01-01 to 2025-12-31 val 85225000000; year earlier 2024-01-01 to 2024-12-31 val 80722000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000831001/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2025-12-31"
-    },
-    {
-     "text": "Citigroup reported net income of $14.31 billion for the year ended Dec 31, 2025, in its 10-K filed Feb 20, 2026, against $12.68 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/0000831001-26-000011-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000831001 10-K filed 2026-02-20: 2025-01-01 to 2025-12-31 val 14306000000; year earlier 2024-01-01 to 2024-12-31 val 12682000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000831001/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2025-12-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-03T14:36:10+00:00",
@@ -1432,6 +1394,43 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-04T13:31:41+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
+   ],
+   "facts": 3,
+   "kept": [
+    {
+     "text": "Turlov is separately charged with misleading Freedom's auditors under Exchange Act Rule 13b2-2.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+     "evidence": "The complaint also charges Turlov with misleading Freedom\u2019s auditors in violation of Exchange Act Rule 13b2-2. The SEC seeks permanent injunctions, disgorgement with prejudgment interest, and civil penalties against both defendants, as well as an officer-and-director bar against Turlov.",
+     "kind": "release"
+    },
+    {
+     "text": "Freedom Holding reported revenue of $910.1 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against $503.6 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/0000924805-26-000063-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0000924805 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val 910112000; year earlier 2025-07-01 to 2025-09-30 val 503641000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000924805/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Freedom Holding reported net income of $46.5 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against $35.7 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/0000924805-26-000063-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0000924805 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val 46525000; year earlier 2025-07-01 to 2025-09-30 val 35708000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000924805/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

@@ -260,7 +260,7 @@
   "why": "not relevant to the audience"
  },
  "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm": {
-  "at": "2026-12-04T07:14:15+00:00",
+  "at": "2026-12-04T13:33:43+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
@@ -326,6 +326,21 @@
  },
  "https://www.cbssports.com/nfl/news/week-13-nfl-best-bets-vikings-justin-jefferson-nfc-north-winner/": {
   "at": "2026-12-04T12:57:04+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates": {
+  "at": "2026-12-04T13:33:43+00:00",
+  "n": 2,
+  "why": "repeats recent headline R45"
+ },
+ "https://businessday.ng/newsletter/tax-360/article/selling-your-shares-at-a-profit-the-taxman-wants-a-cut/": {
+  "at": "2026-12-04T13:33:43+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race/": {
+  "at": "2026-12-04T13:33:43+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
