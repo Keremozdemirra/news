@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T18:04:32+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T18:45:14+00:00",
-   "checked": 9,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T19:15:05+00:00",
    "checked": 9,
    "held": 1,
@@ -1199,68 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T12:19:39+00:00",
+   "checked": 10,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T12:20:59+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
-   "headline": "Suns are trading Jalen Green to Pelicans for Dejounte Murray, sources say",
-   "claim": "H",
-   "text": "Suns are trading Jalen Green to Pelicans for Dejounte Murray, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T09:16:26+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
-   "headline": "WEF expects AI to add 19 million jobs, cut 18 million",
-   "claim": "W",
-   "text": "Employees whose jobs disappear to AI are the group the forum singles out for difficulty finding new work.",
-   "why": "Source says 'may struggle'; copy states it as fact, adds AI cause.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T09:49:06+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612030102.html",
-   "headline": "Liberia's House of Representatives orders probe of Liberian dollar shortage",
-   "claim": "H",
-   "text": "Liberia's House of Representatives orders probe of Liberian dollar shortage",
-   "why": "Source says 'alleged' shortage; headline states it as fact.",
-   "at": "2026-12-03T09:49:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/nobel-peace-prize-head-to-change-as-norway-lawmakers-intervene",
-   "headline": "Norway's ruling party replaces Nobel Peace Prize committee chair",
-   "claim": "H",
-   "text": "Jørgen Watne Frydnes is out, and defenders fear the rare move could call the committee's political independence into question.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T09:49:06+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
-   "headline": "WEF expects AI to add 19 million jobs, cut 18 million",
-   "claim": "H",
-   "text": "WEF expects AI to add 19 million jobs, cut 18 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T09:49:06+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-03/horizons-middle-east-africa-12-3-2026-video",
-   "headline": "Oil extends its rally with fresh Hormuz attacks",
-   "claim": "H",
-   "text": "Oil extends its rally with fresh Hormuz attacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T09:49:06+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
-   "headline": "Suns are trading Jalen Green to Pelicans for Dejounte Murray, sources say",
-   "claim": "H",
-   "text": "Phoenix sends a second-round pick and a swap of second-rounders; Murray had asked New Orleans for a trade, and Green struggled with the Suns.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T09:50:02+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/france/article/2026/12/03/france-marks-its-hottest-year-on-record-in-2026_6793987_7.html",
    "headline": "France says 2026 is its hottest year on record",
@@ -3758,6 +3699,64 @@
    "why": "Drops 'English' qualifier; 'eight players' broader than 'eight English cricketers'",
    "verdict": "cover dropped",
    "at": "2026-12-04T11:45:04+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
+   "headline": "Ukraine's SBU says it found at least 42 members of Russian sabotage network",
+   "claim": "C",
+   "text": "SBU says it found at least 42 network members",
+   "why": "drops 'Russian' qualifier on the network",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T12:19:39+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
+   "headline": "Ukraine's SBU says it found at least 42 members of Russian sabotage network",
+   "claim": "H",
+   "text": "Ukraine's SBU says it found at least 42 members of Russian sabotage network",
+   "why": "DEK makes the members SBU's own, not the network's",
+   "at": "2026-12-04T12:19:39+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
+   "headline": "Dangote group listed companies reach N95.02 trillion in market value",
+   "claim": "C",
+   "text": "Dangote group listed companies reach N95.02 trillion",
+   "why": "drops 'in market value', which defines the N95.02trn figure",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T12:19:39+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
+   "headline": "OECD raises 2026 global growth forecast to 3.2%",
+   "claim": "H",
+   "text": "OECD raises 2026 global growth forecast to 3.2%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:19:39+00:00"
+  },
+  {
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "headline": "ECB's Boris Vujčić gives speech on AI and the euro area",
+   "claim": "H",
+   "text": "ECB's Boris Vujčić gives speech on AI and the euro area",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:19:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+   "headline": "Fed expected to raise rates a second time this year",
+   "claim": "H",
+   "text": "Fed expected to raise rates a second time this year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:19:39+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
+   "headline": "Dangote group listed companies reach N95.02 trillion in market value",
+   "claim": "H",
+   "text": "Dangote group listed companies reach N95.02 trillion in market value",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T12:19:39+00:00"
   }
  ]
 }

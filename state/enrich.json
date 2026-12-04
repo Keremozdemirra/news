@@ -356,8 +356,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-03T12:11:18+00:00",
@@ -365,29 +364,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Lockheed Martin reported revenue of $20.71 billion for the quarter ended Sep 27, 2026, in its 10-Q filed Oct 22, 2026, against $18.61 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/0001628280-26-066928-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000936468 10-Q filed 2026-10-22: 2026-06-29 to 2026-09-27 val 20711000000; year earlier 2025-06-30 to 2025-09-28 val 18609000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000936468/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-27"
-    },
-    {
-     "text": "Lockheed Martin reported net income of $1.84 billion for the quarter ended Sep 27, 2026, in its 10-Q filed Oct 22, 2026, against $1.62 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/0001628280-26-066928-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000936468 10-Q filed 2026-10-22: 2026-06-29 to 2026-09-27 val 1845000000; year earlier 2025-06-30 to 2025-09-28 val 1619000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000936468/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-27"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-03T13:21:47+00:00",
@@ -1386,6 +1363,54 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-04T12:16:18+00:00",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "urls": [
+    "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-04T12:16:18+00:00",
+   "url": "https://www.theglobeandmail.com/business/article-national-banks-quarterly-profit-jumps-on-domestic-banking-strength/",
+   "urls": [
+    "https://www.theglobeandmail.com/business/article-national-banks-quarterly-profit-jumps-on-domestic-banking-strength/"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-04T12:16:18+00:00",
+   "url": "https://businessday.ng/companies/article/beta-glass-appoints-former-diageo-executive-anyalebechi-as-ceo/",
+   "urls": [
+    "https://businessday.ng/companies/article/beta-glass-appoints-former-diageo-executive-anyalebechi-as-ceo/"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R46"
  },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2684": {
-  "at": "2026-12-03T12:20:00+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['3'], x_post: numbers not in source ['3'], headline: title case headline, not relevant to th"
- },
- "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231": {
-  "at": "2026-12-03T12:20:00+00:00",
-  "n": 1,
-  "why": "same event as story 11"
- },
  "https://www.theglobeandmail.com/world/article-warren-buffett-own-words-advice-investing-wealth-giving-back/": {
   "at": "2026-12-03T12:53:22+00:00",
   "n": 7,
@@ -333,5 +323,10 @@
   "at": "2026-12-04T11:44:14+00:00",
   "n": 1,
   "why": "repeats recent headline R6"
+ },
+ "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump": {
+  "at": "2026-12-04T12:20:31+00:00",
+  "n": 2,
+  "why": "repeats recent headline R42"
  }
 }

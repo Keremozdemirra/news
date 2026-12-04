@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-04-1220-2",
+ "batch": "2026-12-04-1220",
+ "n": 2,
+ "created": "2026-12-04T12:20:36+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Chinese court cites data sovereignty to block $70 million US award\n\nThe October ruling from the Shanghai No 1 Intermediate People's Court shields a Shanghai AI company from a US robotic process automation company. The South China Morning Post calls it the first publicly reported ruling of its kind and a precedent for cross-border tech disputes.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-04-1220-2\n\nSend this on if you hold US arbitration awards against Chinese firms.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim"
+ ],
+ "links": [
+  "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim"
+ ],
+ "headlines": [
+  "Chinese court cites data sovereignty to block $70 million US award"
+ ],
+ "share_for": "if you hold US arbitration awards against Chinese firms",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.457,
+ "figure": "$70M",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "courthouse China",
+ "orgs": [],
+ "venue": "Supreme People's Court",
+ "logo_names": [],
+ "dek": "The October ruling from the Shanghai No 1 Intermediate People's Court shields a Shanghai AI company from a US robotic process automation company.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The South China Morning Post calls it the first publicly reported ruling of its kind and a precedent for cross-border tech disputes.",
+ "supported": "888edc55037d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-04T12:00:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 46,
+    "s": "$70 million",
+    "quote": "… to block the enforcement of a US$70 million American arbitration award, setting …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T12:20:36+00:00",
+ "story": ""
+}

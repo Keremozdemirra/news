@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-04-1220-1",
+ "batch": "2026-12-04-1220",
+ "n": 1,
+ "created": "2026-12-04T12:20:33+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "European Commission pays Ukraine €1.79 billion\n\nThe nearly €1.8 billion, from the €90 billion Ukraine Support Loan, goes to drones, ammunition and air and anti-missile defense systems. The European Commission said the payment responds to Ukraine's urgent military needs.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-04-1220-1\n\nSend this on if you work in European defense or Ukraine funding.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699"
+ ],
+ "headlines": [
+  "European Commission pays Ukraine €1.79 billion"
+ ],
+ "share_for": "if you work in European defense or Ukraine funding",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "European Commission Sofia Bulgaria 4.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "European Commission Sofia Bulgaria 4.jpg",
+ "score": 8.548,
+ "figure": "€1.79 billion",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The nearly €1.8 billion, from the €90 billion Ukraine Support Loan, goes to drones, ammunition and air and anti-missile defense systems.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The European Commission said the payment responds to Ukraine's urgent military needs.",
+ "supported": "451dfee1d89d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-04T09:19:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 33,
+    "s": "€1.79 billion",
+    "quote": "… the European Commission disbursed €1.79 billion to Ukraine …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 11,
+    "s": "€1.8 billion",
+    "quote": "Commission disburses nearly €1.8 billion to Ukraine for drones …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 34,
+    "s": "€90 billion",
+    "quote": "… under €90 billion Ukraine Support Loan.",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699"
+ ],
+ "credit": "Photo: Apostelgreek2, CC0, via Wikimedia Commons",
+ "credit_file": "European Commission Sofia Bulgaria 4.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Apostelgreek2",
+  "licence": "CC0",
+  "file": "European Commission Sofia Bulgaria 4.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:European_Commission_Sofia_Bulgaria_4.jpg",
+  "title": "European Commission Sofia Bulgaria 4",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: headline: headline figure 1.79 billion contradicts the 1.8 billion and 90 billion the dek and report state"
+ ]
+}
