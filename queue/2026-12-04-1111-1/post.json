@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-04-1111-1",
+ "batch": "2026-12-04-1111",
+ "n": 1,
+ "created": "2026-12-04T11:11:16+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kenya's Maraga-led coalition threatens court action over Sh1.12bn Miru deal\n\nMiru System Co. Ltd., David Maraga · Politics\n\nFormer Chief Justice David Maraga's coalition threatens to overturn the electoral commission's award of the 2027 election technology tender. The Independent Electoral and Boundaries Commission, known as IEBC, awarded the tender to South Korean firm Miru System Co.\n\nReported by AllAfrica.\nFull article and sources: boardread.news/s/2026-12-04-1111-1\n\nSend this to a colleague who follows policy.\n\n#mirusystemco #davidmaraga #dealmaking\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://allafrica.com/stories/202612040223.html"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612040223.html"
+ ],
+ "headlines": [
+  "Kenya's Maraga-led coalition threatens court action over Sh1.12bn Miru deal"
+ ],
+ "cover": "Maraga coalition threatens suit over Sh1.12bn Miru deal",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.317,
+ "figure": "",
+ "company": "Miru System Co. Ltd.",
+ "ticker": null,
+ "person": "David Maraga",
+ "person_role": "Kenyan former Chief Justice, coalition leader",
+ "image_query": "ballot box",
+ "orgs": [
+  "Independent Electoral and Boundaries Commission",
+  "Miru System Co. Ltd."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Former Chief Justice David Maraga's coalition threatens to overturn the electoral commission's award of the 2027 election technology tender.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Independent Electoral and Boundaries Commission, known as IEBC, awarded the tender to South Korean firm Miru System Co.",
+ "supported": "900036aafb20",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-04T09:58:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://allafrica.com/stories/202612040223.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T11:11:16+00:00",
+ "story": ""
+}

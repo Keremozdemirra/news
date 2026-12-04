@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-04-1112-1",
+ "batch": "2026-12-04-1112",
+ "n": 1,
+ "created": "2026-12-04T11:12:04+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Verstappen goes fastest in first Abu Dhabi practice\n\nAbu Dhabi Grand Prix, Max Verstappen · Sport\n\nMax Verstappen called his Red Bull a disaster yet topped the session at the final round of the season, ahead of the Ferraris.\n\nReported by ESPN; Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-04-1112-1\n\nSend this to a colleague who follows sport.\n\n#verstappen #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/f1/story/_/id/50673264/max-verstappen-first-practice-red-bullabu-dhabi-grand-prix-formula-1"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/f1/story/_/id/50673264/max-verstappen-first-practice-red-bullabu-dhabi-grand-prix-formula-1",
+  "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
+ ],
+ "headlines": [
+  "Verstappen goes fastest in first Abu Dhabi practice"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Por do sol no circuito Yas Marina - Sunset at Yas Marina circuit - Abu Dhabi (17173577080).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Por do sol no circuito Yas Marina - Sunset at Yas Marina circuit - Abu Dhabi (17173577080).jpg",
+ "score": 10.494,
+ "figure": "",
+ "company": "Abu Dhabi Grand Prix",
+ "ticker": null,
+ "person": "Max Verstappen",
+ "person_role": "Dutch Formula 1 driver, Red Bull",
+ "image_query": "Yas Marina Circuit",
+ "orgs": [],
+ "venue": "Yas Marina Circuit",
+ "logo_names": [],
+ "dek": "Max Verstappen called his Red Bull a disaster yet topped the session at the final round of the season, ahead of the Ferraris.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "ddd0e174f723",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-04T10:30:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-04T10:45:30+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-04T11:04:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/f1/story/_/id/50673264/max-verstappen-first-practice-red-bullabu-dhabi-grand-prix-formula-1",
+  "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
+ ],
+ "credit": "Photo: Cesar I. Martins from Jundiai, Brazil, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Por do sol no circuito Yas Marina - Sunset at Yas Marina circuit - Abu Dhabi (17173577080).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Cesar I. Martins from Jundiai, Brazil",
+  "licence": "CC BY 2.0",
+  "file": "Por do sol no circuito Yas Marina - Sunset at Yas Marina circuit - Abu Dhabi (17173577080).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Por_do_sol_no_circuito_Yas_Marina_-_Sunset_at_Yas_Marina_circuit_-_Abu_Dhabi_%2817173577080%29.jpg",
+  "title": "Por do sol no circuito Yas Marina - Sunset at Yas Marina circuit - Abu Dhabi (17173577080)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

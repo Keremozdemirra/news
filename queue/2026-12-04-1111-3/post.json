@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-04-1111-3",
+ "batch": "2026-12-04-1111",
+ "n": 3,
+ "created": "2026-12-04T11:11:23+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK foreign minister calls Russian claims\n\nBritain and France dismissed as fake a transcript claiming to show their leaders discussing aid plans for Ukraine.\n\nReported by The Guardian; BBC; Le Monde in English; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-04-1111-3\n\nSend this on if you follow Russia and Ukraine diplomacy.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+  "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/04/france-summons-russia-envoy-over-macron-burnham-fake-call_6794845_4.html"
+ ],
+ "headlines": [
+  "UK foreign minister calls Russian claims"
+ ],
+ "share_for": "if you follow Russia and Ukraine diplomacy",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.119,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Britain and France dismissed as fake a transcript claiming to show their leaders discussing aid plans for Ukraine.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "add7919dd37a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC",
+  "Le Monde in English",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "BBC",
+   "2026-12-03T18:48:17+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-04T10:47:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+  "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/04/france-summons-russia-envoy-over-macron-burnham-fake-call_6794845_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

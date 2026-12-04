@@ -4,16 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R46"
  },
- "https://www.theglobeandmail.com/world/article-big-tech-issues-urgent-appeal-to-adopt-advanced-encryption-as-ai/": {
-  "at": "2026-12-03T11:06:16+00:00",
-  "n": 2,
-  "why": "repeats recent headline R9"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2680": {
-  "at": "2026-12-03T11:06:16+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['3'], x_post: numbers not in source ['3'], not relevant to the audience"
- },
  "https://www.techmeme.com/261203/p12#a261203p12": {
   "at": "2026-12-03T11:40:54+00:00",
   "n": 1,
@@ -348,5 +338,15 @@
   "at": "2026-12-04T10:34:51+00:00",
   "n": 1,
   "why": "dek: numbers not in source ['4'], headline: title case headline, not relevant to the audience"
+ },
+ "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/": {
+  "at": "2026-12-04T11:11:11+00:00",
+  "n": 2,
+  "why": "repeats recent headline R39"
+ },
+ "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss": {
+  "at": "2026-12-04T11:11:11+00:00",
+  "n": 2,
+  "why": "same event as story 6"
  }
 }
