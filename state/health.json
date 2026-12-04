@@ -34,10 +34,10 @@
   "silent-instagram": "Instagram has sent nothing for 9 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 8 hours (last at 03 Dec 14:11 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Russian strikes on Kyiv kill five on third consecutive day (4 newsrooms, dropped as: skip topic); Thousands missing since Nepal flood disaster declared dead (4 newsrooms, dropped as: select: skip topic 'dead').",
-  "strong-story-held": "20 strong stories are held and nothing on the story is out: 2026-12-02-1939-1 (11.0) 'Google says Gemini 4 Live is at least 3x faster': site page held back: empty body; 2026-12-03-1106-2 (10.0) \"India's Parliament approves bills to redraw electoral map\": visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1281 of 1350); visual gate: detail slide:; 2026-12-02-1939-2 (9.8) 'SEC issues proxy voting guidance for investment advisers': site page held back: empty body; and 17 more.",
-  "silent-ig-stories": "No story went out on Instagram for 10 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 10 hours (last 03 Dec 14:10 UTC).",
+  "strong-story-held": "21 strong stories are held and nothing on the story is out: 2026-12-02-1939-1 (11.0) 'Google says Gemini 4 Live is at least 3x faster': site page held back: empty body; 2026-12-03-1106-2 (10.0) \"India's Parliament approves bills to redraw electoral map\": visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1281 of 1350); visual gate: detail slide:; 2026-12-02-1939-2 (9.8) 'SEC issues proxy voting guidance for investment advisers': site page held back: empty body; and 18 more.",
+  "silent-ig-stories": "No story went out on Instagram for 11 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 11 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 46 runs in a row, last at 2026-12-04 00:30 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AP184w. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 47 runs in a row, last at 2026-12-04 00:50 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AXVyYe. Trace: state/step-failures.json."
  }
 }
