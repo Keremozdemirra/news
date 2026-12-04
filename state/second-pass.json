@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T20:58:11+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T20:58:50+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,36 +1193,15 @@
    "checked": 7,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T14:44:37+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
-   "headline": "UNESCO adds North Korea's taekwondo to intangible cultural heritage list",
-   "claim": "H",
-   "text": "Pyongyang stresses the martial art's traditional roots, while Seoul promotes it mainly as a competitive sport.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T12:18:07+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html",
-   "headline": "Physicswallah plans to buy stakes in two firms for more than ₹134 crore",
-   "claim": "H",
-   "text": "The deals, for College Vidya and TeamLease Edtech, fit the company's push to grow in higher education and online skilling.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T12:18:07+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-   "headline": "India's Rajya Sabha passes Modi's plan to expand parliament",
-   "claim": "C",
-   "text": "Rajya Sabha passes Modi's plan to expand parliament",
-   "why": "Rajya Sabha is not named in sources; says 'upper house'",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
    "headline": "India's Rajya Sabha passes Modi's plan to expand parliament",
@@ -3762,6 +3735,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T14:10:32+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "headline": "Nasdaq pays $8 million to settle SEC charge",
+   "claim": "H",
+   "text": "Nasdaq pays $8 million to settle SEC charge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T14:44:37+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "King Charles III joins Big Tech to set AI principles",
+   "claim": "H",
+   "text": "The principles are fairly philosophical but acknowledge public anxieties about artificial intelligence.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T14:44:37+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/spacex-shares-to-double-on-space-data-center-plans-says-bernstein.html",
+   "headline": "Bernstein says SpaceX shares could nearly double on space data centers",
+   "claim": "H",
+   "text": "Bernstein says SpaceX shares could nearly double on space data centers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T14:44:37+00:00"
   }
  ]
 }

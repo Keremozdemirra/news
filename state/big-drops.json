@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss": {
-  "at": "2026-12-03T14:36:10+00:00",
-  "first": "2026-12-03T14:01:42+00:00",
-  "headline": "Four killed in Russian attack on Kyiv shopping centre",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 10.43,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-03T15:11:51+00:00",
   "first": "2026-12-03T15:11:51+00:00",
@@ -55,12 +44,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois": {
-  "at": "2026-12-04T14:06:15+00:00",
+  "at": "2026-12-04T14:41:31+00:00",
   "first": "2026-12-04T06:01:52+00:00",
   "headline": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 5,
-  "score": 9.52,
+  "score": 9.46,
   "dek": "",
   "person": "",
   "company": ""
@@ -110,12 +99,12 @@
   "company": ""
  },
  "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/": {
-  "at": "2026-12-04T14:06:15+00:00",
+  "at": "2026-12-04T14:41:31+00:00",
   "first": "2026-12-04T14:06:15+00:00",
   "headline": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
-  "score": 9.18,
+  "score": 9.1,
   "dek": "",
   "person": "",
   "company": ""

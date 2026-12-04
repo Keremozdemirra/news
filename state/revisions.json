@@ -164,16 +164,30 @@
      [
       "2026-11-06",
       "159128"
+     ],
+     [
+      "2026-12-04",
+      "159071"
      ]
     ],
     "2026-10-01": [
      [
       "2026-11-06",
       "159293"
+     ],
+     [
+      "2026-12-04",
+      "159215"
+     ]
+    ],
+    "2026-11-01": [
+     [
+      "2026-12-04",
+      "159209"
      ]
     ]
    },
-   "last": "2026-11-06",
+   "last": "2026-12-04",
    "vintages": [
     "2025-11-20",
     "2025-12-16",
@@ -187,7 +201,8 @@
     "2026-08-07",
     "2026-09-04",
     "2026-10-02",
-    "2026-11-06"
+    "2026-11-06",
+    "2026-12-04"
    ]
   },
   "cpi": {
@@ -685,6 +700,56 @@
    ]
   }
  },
- "events": [],
- "updated": "2026-12-04T12:16:24+00:00"
+ "events": [
+  {
+   "key": "payrolls-2026-09-01-2026-12-04",
+   "series": "payrolls",
+   "series_id": "PAYEMS",
+   "name": "US nonfarm payrolls",
+   "short": "payrolls",
+   "obs": "2026-09-01",
+   "obs_label": "September 2026",
+   "vintage": "2026-12-04",
+   "stamp": "REVISED",
+   "claim": "September 2026 payrolls were revised from +29K to +3K.",
+   "lines": [
+    {
+     "label": "1st print",
+     "vintage": "2026-10-02",
+     "vintage_label": "Oct 2, 2026",
+     "value": "+29K",
+     "change": "",
+     "level": "159044"
+    },
+    {
+     "label": "Revision 1",
+     "vintage": "2026-11-06",
+     "vintage_label": "Nov 6, 2026",
+     "value": "+60K",
+     "change": "+31K",
+     "level": "159128"
+    },
+    {
+     "label": "Revision 2",
+     "vintage": "2026-12-04",
+     "vintage_label": "Dec 4, 2026",
+     "value": "+3K",
+     "change": "−57K",
+     "level": "159071"
+    }
+   ],
+   "net": "−26K jobs",
+   "net_short": "−26K",
+   "relative": "The net revision is 90% of the first print.",
+   "headline": "Monthly change in jobs, thousands",
+   "caption": "September 2026 payrolls were revised from +29K to +3K. First print Oct 2, 2026, latest vintage Dec 4, 2026. Net change −26K jobs. The net revision is 90% of the first print. Source: ALFRED, Federal Reserve Bank of St. Louis (PAYEMS); vintage dates are the days ALFRED first held each figure. All vintages: https://boardread.news/revisions/payrolls/",
+   "url": "https://boardread.news/revisions/payrolls/",
+   "source": {
+    "name": "ALFRED, Federal Reserve Bank of St. Louis",
+    "url": "https://alfred.stlouisfed.org/series?seid=PAYEMS"
+   },
+   "created": "2026-12-04T14:41:33+00:00"
+  }
+ ],
+ "updated": "2026-12-04T14:41:33+00:00"
 }

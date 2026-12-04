@@ -4,21 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R46"
  },
- "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html": {
-  "at": "2026-12-03T14:40:14+00:00",
-  "n": 3,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.straitstimes.com/business/from-batam-to-china-and-vietnam-how-sembcorp-took-singapores-industrial-park-playbook-abroad": {
-  "at": "2026-12-03T14:40:14+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.techmeme.com/261203/p32#a261203p32": {
-  "at": "2026-12-03T14:40:14+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois": {
   "at": "2026-12-03T15:16:37+00:00",
   "n": 2,
@@ -353,5 +338,15 @@
   "at": "2026-12-04T14:11:04+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-04/trump-says-he-doesn-t-want-nvidia-to-lose-huang-video": {
+  "at": "2026-12-04T14:44:57+00:00",
+  "n": 2,
+  "why": "repeats recent headline R46"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702": {
+  "at": "2026-12-04T14:44:57+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['4'], not relevant to the audience"
  }
 }
