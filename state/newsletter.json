@@ -1,16 +1,16 @@
 {
- "date": "2026-12-03",
- "attempted": "2026-12-03T17:30:21+00:00",
- "subject": "Thu 3 Dec: Norway's ruling party replaces Nobel committee chair; Court acquits ex-PM Muhyiddin of sedition, lawyer says",
+ "date": "2026-12-04",
+ "attempted": "2026-12-04T17:30:27+00:00",
+ "subject": "Fri 4 Dec: Hassett says he sees no pressure on Fed to raise rates",
  "posts": [
-  "2026-12-03-0949-1",
-  "2026-12-03-0725-1",
-  "2026-12-03-1220-1",
-  "2026-12-03-1551-4",
-  "2026-12-03-0838-1",
-  "2026-12-03-1707-1",
-  "2026-12-03-0915-2",
-  "2026-12-03-1516-1"
+  "2026-12-04-1709-1",
+  "2026-12-04-1635-2",
+  "2026-12-04-1003-1",
+  "2026-12-04-1555-2",
+  "2026-12-04-0604-1",
+  "2026-12-04-1144-1",
+  "2026-12-04-1256-1",
+  "2026-12-04-1520-3"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -36,6 +36,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-03",
+   "id": "em_1sxesr8bvt9pzv10x185xj1jak",
+   "status": "sent",
+   "confirmed": "2026-12-03T17:30:42+00:00",
+   "at": "2026-12-03T17:30:21+00:00",
+   "attempted": "2026-12-03T17:30:21+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -46,10 +58,14 @@
   "2026-12-03": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-04": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_1sxesr8bvt9pzv10x185xj1jak",
+ "id": "em_3cyabr8n5r8fqs2nwjsrwryx0s",
  "status": "sent",
- "at": "2026-12-03T17:30:21+00:00",
- "confirmed": "2026-12-03T17:30:42+00:00"
+ "at": "2026-12-04T17:30:27+00:00",
+ "confirmed": "2026-12-04T17:30:47+00:00"
 }
