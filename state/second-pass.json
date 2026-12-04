@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T10:34:51+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T11:11:26+00:00",
-   "checked": 8,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T11:12:32+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,79 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T04:48:35+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T04:49:24+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/us-snubs-imf-world-bank-chiefs-from-trumps-g-20-leaders-summit",
-   "headline": "US leaves out IMF, World Bank heads from G20 summit",
-   "claim": "H",
-   "text": "The Trump administration is departing from longstanding practice of inviting the two Washington-based lenders' leaders to the summit in south Florida.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "headline": "HHS and USDA propose first uniform federal definition of ultraprocessed food",
-   "claim": "C",
-   "text": "HHS, USDA propose first ultraprocessed food definition",
-   "why": "drops 'uniform federal' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "UN-approved Myanmar woodstove carbon credit project draws criticism",
-   "claim": "W",
-   "text": "Carbon credit buyers face doubts about the emission cuts the Myanmar stove project claims.",
-   "why": "sources never say buyers face doubts",
-   "verdict": "line dropped",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "UN-approved Myanmar woodstove carbon credit project draws criticism",
-   "claim": "C",
-   "text": "Myanmar woodstove carbon credit project draws criticism",
-   "why": "drops 'UN-approved' from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
-   "headline": "Chi McBride, Hawaii Five-0 captain and Boston Public principal, dies at 65",
-   "claim": "C",
-   "text": "Actor Chi McBride, Hawaii Five-0 captain, dies at 65",
-   "why": "adds 'Actor', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
-   "headline": "56 regulators write new rules",
-   "claim": "C",
-   "text": "56 regulators write rules as private capital enters",
-   "why": "adds 'as private capital enters', not in the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-   "headline": "China's central bank governor says domestic AI firms are soundly financed",
-   "claim": "H",
-   "text": "China's central bank governor says domestic AI firms are soundly financed",
-   "why": "source says 'relatively healthy'; headline drops hedge to 'soundly'",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "headline": "HHS and USDA propose first uniform federal definition of ultraprocessed food",
-   "claim": "H",
-   "text": "HHS and USDA propose first uniform federal definition of ultraprocessed food",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
    "headline": "UN-approved Myanmar woodstove carbon credit project draws criticism",
@@ -3742,6 +3672,76 @@
    "text": "Dangote stands to receive about $1.24 billion after refinery IPO",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T04:13:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+   "headline": "OpenAI trails its internal revenue goal for the final quarter, WSJ says",
+   "claim": "C",
+   "text": "OpenAI trails internal revenue goal, WSJ says",
+   "why": "drops 'for the final quarter' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T04:48:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
+   "headline": "Aliko Dangote stands to receive about $1.24 billion in refinery dividends",
+   "claim": "C",
+   "text": "Dangote stands to get about $1.24 billion in dividends",
+   "why": "drops 'refinery' qualifier; dividend source unspecified",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T04:48:35+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100 after volatile start",
+   "claim": "H",
+   "text": "Anthropic joins the Nasdaq 100 after volatile start",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T04:48:35+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+   "headline": "TeraWulf seeks to raise $5 billion in bonds for Kentucky data center",
+   "claim": "H",
+   "text": "TeraWulf, an Anthropic data centre partner, wants $5 billion in bonds to pay for building its Kentucky facility.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T04:48:35+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "headline": "South Korean stocks pull back from bull market edge after 20% gain",
+   "claim": "H",
+   "text": "South Korean stocks pull back from bull market edge after 20% gain",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T04:48:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+   "headline": "OpenAI trails its internal revenue goal for the final quarter, WSJ says",
+   "claim": "H",
+   "text": "The WSJ reported OpenAI's revenue lags a target set for the last quarter, adding pressure ahead of a possible public listing.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T04:48:35+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
+   "headline": "Aliko Dangote stands to receive about $1.24 billion in refinery dividends",
+   "claim": "H",
+   "text": "Africa's richest man stands to get about $1.24 billion in dividends after his refinery raised $2.04 billion in Africa's biggest IPO.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T04:48:35+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Pro Ref admits assistant referee mistake before Liverpool's opener",
+   "claim": "C",
+   "text": "Pro Ref admits mistake before Liverpool's opener",
+   "why": "drops 'assistant referee' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T04:49:24+00:00"
   }
  ]
 }

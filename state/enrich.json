@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T04:16:48+00:00",
-   "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-   "urls": [
-    "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-    "https://www.lemonde.fr/en/international/article/2026/12/01/nvidia-chief-jensen-huang-arrives-at-us-congress-for-questioning-over-china-spy-scandal_6792865_4.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-02T04:51:35+00:00",
    "url": "https://www.techmeme.com/261201/p64#a261201p64",
    "urls": [
