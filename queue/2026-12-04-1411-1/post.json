@@ -191,7 +191,7 @@
   "visual gate: detail slide: ink in the margin: 596 of 19612 margin pixels are not the ground"
  ],
  "photo_truth": {
-  "at": "2026-12-04T14:20:18+00:00",
+  "at": "2026-12-04T14:30:24+00:00",
   "files": {
    "Frances Perkins Building - Department of Labor (53839145147).jpg": {
     "file": "Frances Perkins Building - Department of Labor (53839145147).jpg",
@@ -201,10 +201,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: ajay_suresh, CC BY 2.0, via Wikimedia Commons",
     "sha1": "c3d25f19162f94d7256a0be6fdedc872b62b7608",
-    "checked_at": "2026-12-04T14:20:18+00:00"
+    "checked_at": "2026-12-04T14:30:24+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 2
+ "reaudits": 3
 }
