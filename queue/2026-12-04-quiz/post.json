@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-04T11:06:33+00:00",
  "publish_after": "2026-12-04T11:06:33+00:00",
- "status": "queued",
+ "status": "expired",
  "story": "story.jpg",
  "render_version": 4,
  "urls": [],
@@ -12,5 +12,6 @@
  ],
  "refs": [
   "2026-12-02-1313-3"
- ]
+ ],
+ "error": "too old to go out"
 }

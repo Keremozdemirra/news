@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-04T11:06:34+00:00",
  "publish_after": "2026-12-04T11:07:34+00:00",
- "status": "queued",
+ "status": "expired",
  "story": "story.jpg",
  "render_version": 4,
  "urls": [],
@@ -13,5 +13,6 @@
  "after": "2026-12-04-quiz",
  "refs": [
   "2026-12-02-1313-3"
- ]
+ ],
+ "error": "too old to go out"
 }
