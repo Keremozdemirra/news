@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-04-1520-2",
+ "batch": "2026-12-04-1520",
+ "n": 2,
+ "created": "2026-12-04T15:20:54+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Media report says Nvidia is likely to delay its quarterly filing\n\nNvidia · Markets\n\nA media report says Nvidia's quarterly filing is likely to arrive late, after its finance chief said it was on track to finish on time.\n\nReported by The Globe and Mail; CNA.\nFull article and sources: boardread.news/s/2026-12-04-1520-2\n\nSend this on if you hold Nvidia shares or follow its earnings.\n\n#nvidia #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/investing/article-nvidia-likely-to-delay-its-quarterly-financial-report-media-report/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-6605386",
+  "https://www.theglobeandmail.com/investing/article-nvidia-likely-to-delay-its-quarterly-financial-report-media-report/"
+ ],
+ "headlines": [
+  "Media report says Nvidia is likely to delay its quarterly filing"
+ ],
+ "cover": "Report says Nvidia likely to delay quarterly filing",
+ "share_for": "if you hold Nvidia shares or follow its earnings",
+ "categories": [
+  "news"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.084,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A media report says Nvidia's quarterly filing is likely to arrive late, after its finance chief said it was on track to finish on time.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c87524c63540",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-04T14:20:29+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-04T14:45:17+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "In its 10-Q filed Aug 26, 2026, Nvidia showed revenue of $96.22 billion for the quarter to Jul 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "The same filing gives net income of $59.69 billion for that quarter, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theglobeandmail.com/investing/article-nvidia-likely-to-delay-its-quarterly-financial-report-media-report/",
+  "https://www.channelnewsasia.com/business/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-6605386"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

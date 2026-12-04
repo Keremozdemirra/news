@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-04-1520-3",
+ "batch": "2026-12-04-1520",
+ "n": 3,
+ "created": "2026-12-04T15:20:59+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judge keeps Trump's triumphal arch construction on hold\n\nThe judge sided with D.C. and Virginia in parallel cases in two districts, where construction had been temporarily halted. Democrats are poised to scrutinize the arch project further after taking control of Congress.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-04-1520-3\n\nSend this to a colleague who follows policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html"
+ ],
+ "headlines": [
+  "Judge keeps Trump's triumphal arch construction on hold"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.443,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "triumphal arch",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The judge sided with D.C. and Virginia in parallel cases in two districts, where construction had been temporarily halted.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Democrats are poised to scrutinize the arch project further after taking control of Congress.",
+ "supported": "8300c76c1436",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-04T14:55:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T15:20:59+00:00",
+ "story": ""
+}

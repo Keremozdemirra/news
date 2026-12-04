@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-03T15:11:51+00:00",
-  "first": "2026-12-03T15:11:51+00:00",
-  "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-  "why": "select: skip topic 'deadly'",
-  "newsrooms": 4,
-  "score": 10.64,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine": {
   "at": "2026-12-03T20:05:04+00:00",
   "first": "2026-12-03T15:51:20+00:00",
@@ -44,12 +33,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois": {
-  "at": "2026-12-04T14:41:31+00:00",
+  "at": "2026-12-04T15:16:47+00:00",
   "first": "2026-12-04T06:01:52+00:00",
   "headline": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 5,
-  "score": 9.46,
+  "score": 9.4,
   "dek": "",
   "person": "",
   "company": ""

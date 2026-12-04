@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T20:58:50+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T21:33:24+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T22:13:35+00:00",
    "checked": 5,
    "held": 0,
@@ -1199,33 +1187,21 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T15:19:57+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T15:21:23+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-   "headline": "India's Rajya Sabha passes Modi's plan to expand parliament",
-   "claim": "H",
-   "text": "India's Rajya Sabha passes Modi's plan to expand parliament",
-   "why": "Sources say 'upper house'; they never name Rajya Sabha",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/bhp-and-lundin-approve-us87-billion-copper-mine-in-argentina.phtml",
-   "headline": "BHP and Lundin approve $8.7 billion Argentina copper mine",
-   "claim": "H",
-   "text": "BHP and Lundin approve $8.7 billion Argentina copper mine",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html",
-   "headline": "Goldman Sachs upgrades Micron to buy on tight DRAM supply",
-   "claim": "H",
-   "text": "Goldman Sachs upgrades Micron to buy on tight DRAM supply",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T12:51:41+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
    "headline": "Anthropic will set up an AI lab in India",
@@ -3760,6 +3736,31 @@
    "text": "Bernstein says SpaceX shares could nearly double on space data centers",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T14:44:37+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Woolworths says cyber criminals breached its database of 14 million customers",
+   "claim": "H",
+   "text": "Woolworths says cyber criminals breached its database of 14 million customers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T15:19:57+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
+   "headline": "Canada's jobless rate falls sharply",
+   "claim": "H",
+   "text": "Canada's jobless rate falls sharply",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T15:19:57+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap",
+   "headline": "Lucy Bronze puts World Cup qualification before her 150th England cap",
+   "claim": "H",
+   "text": "The England defender is focused on qualifying for next summer's tournament in Brazil, ahead of Saturday's milestone appearance.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T15:21:23+00:00"
   }
  ]
 }

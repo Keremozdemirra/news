@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-04-1520-1",
+ "batch": "2026-12-04-1520",
+ "n": 1,
+ "created": "2026-12-04T15:20:54+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nasdaq pays $8 million penalty to settle SEC charge over microcap IPO reviews\n\nNasdaq · Markets\n\nThe $8 million civil penalty settles an SEC charge that Nasdaq did not follow its own listing rule when reviewing applications.\n\nReported by US SEC.\nFull article and sources: boardread.news/s/2026-12-04-1520-1\n\nSend this to a colleague who follows markets.\n\n#nasdaq #sec #ipo\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+ ],
+ "headlines": [
+  "Nasdaq pays $8 million penalty to settle SEC charge over microcap IPO reviews"
+ ],
+ "cover": "Nasdaq pays $8 million penalty to settle SEC charge",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
+ "score": 9.582,
+ "figure": "$8M",
+ "company": "Nasdaq",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nasdaq MarketSite",
+ "orgs": [
+  "Nasdaq",
+  "SEC"
+ ],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [
+  "Nasdaq"
+ ],
+ "dek": "The $8 million civil penalty settles an SEC charge that Nasdaq did not follow its own listing rule when reviewing applications.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "adb2b3276b81",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-04T13:55:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "In its 10-Q filed Oct 22, 2026, Nasdaq showed revenue of $2.39 billion for the quarter to Sep 30, 2026, against $1.98 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "The SEC found Nasdaq approved every microcap IPO application it had rated as highly likely to trade volatilely, covering a period from January 2024 through December 2025. According to the order, between Jan. 1, 2024, and Dec. 12, 2025, Nasdaq approved all 55 microcap IPO applications that it had identified as presenting a “high” possibility of volatile trading shortly after their IPOs; 51 ultimately completed IPOs. The order finds that a few of these issuers’ securities experienced volatile trading shortly after the IPO, and others experienced volatile trading within one year after the IPO. The SEC says Nasdaq violated Exchange Act Section 19(g)(1), which obliges exchanges to follow their own rules, because it did not use the information it held as grounds to deny listings. As a result, the SEC found that Nasdaq violated Section 19(g)(1) of the Exchange Act, which requires self-regulator",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "The same filing gives net income of $540.0 million for that quarter, against $423.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "The SEC found Nasdaq approved every microcap IPO application it had rated as highly likely to trade volatilely, covering a period from January 2024 through December 2025. According to the order, between Jan. 1, 2024, and Dec. 12, 2025, Nasdaq approved all 55 microcap IPO applications that it had identified as presenting a “high” possibility of volatile trading shortly after their IPOs; 51 ultimately completed IPOs. The order finds that a few of these issuers’ securities experienced volatile trading shortly after the IPO, and others experienced volatile trading within one year after the IPO. The SEC says Nasdaq violated Exchange Act Section 19(g)(1), which obliges exchanges to follow their own rules, because it did not use the information it held as grounds to deny listings. As a result, the SEC found that Nasdaq violated Section 19(g)(1) of the Exchange Act, which requires self-regulator",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "$8 million",
+    "quote": "… national securities exchange, will pay an $8 million civil penalty to settle …",
+    "outlet": "US SEC",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "$8 million",
+    "quote": "… national securities exchange, will pay an $8 million civil penalty to settle …",
+    "outlet": "US SEC",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+ ],
+ "credit": "Photo: Don Ramey Logan, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
+ "logo_meta": [
+  {
+   "name": "Nasdaq",
+   "file": "NASDAQ Logo.svg",
+   "licence": "Public domain",
+   "creator": "Nasdaq",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NASDAQ_Logo.svg",
+   "retrieved": "2026-12-04"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Don Ramey Logan",
+  "licence": "CC BY 4.0",
+  "file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:US_Security_and_Exchange_Commission_Office_photo_Don_Ramey_Logan.jpg",
+  "title": "US Security and Exchange Commission Office photo Don Ramey Logan",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
