@@ -131,9 +131,9 @@
    "format": "photo"
   },
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AZ3DJOtZ1ILZGcrlN-ntWSN\"}}",
-   "checked": "2026-12-04T10:10:30+00:00",
-   "checks": 2
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A_cqF9AqkX_pcjPAlzJCjVK\"}}",
+   "checked": "2026-12-04T10:20:29+00:00",
+   "checks": 3
   },
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3tjzmzzto2q",
