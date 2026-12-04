@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T23:36:40+00:00",
-   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-02T23:36:40+00:00",
-   "url": "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571",
-   "urls": [
-    "https://www.channelnewsasia.com/business/salesforce-shares-slide-weaker-expected-revenue-forecast-6600571"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-03T00:11:47+00:00",
    "url": "http://www.africanews.com/2026/12/02/wall-street-icon-warren-buffett-the-oracle-of-omaha-dies-at-96/",
    "urls": [
