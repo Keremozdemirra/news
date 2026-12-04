@@ -146,7 +146,7 @@
   "visual gate: detail slide: ink in the margin: 666 of 19612 margin pixels are not the ground"
  ],
  "photo_truth": {
-  "at": "2026-12-04T06:10:22+00:00",
+  "at": "2026-12-04T06:20:19+00:00",
   "files": {
    "Nvidia sign.jpg": {
     "file": "Nvidia sign.jpg",
@@ -156,10 +156,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
     "sha1": "62b120370ccdaa4d09ddba3f48c8825addabfb86",
-    "checked_at": "2026-12-04T06:10:22+00:00"
+    "checked_at": "2026-12-04T06:20:19+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
