@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T17:29:17+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T17:29:43+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T18:04:32+00:00",
    "checked": 7,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T11:43:53+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T11:45:04+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-to-restart-probe-into-orban-son-in-law-s-former-business",
-   "headline": "Hungary restarts probe into early business of Viktor Orban's son-in-law",
-   "claim": "H",
-   "text": "Hungary restarts probe into early business of Viktor Orban's son-in-law",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T09:15:27+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
-   "headline": "South Sudan opposition parties warn of poll boycott over fees",
-   "claim": "H",
-   "text": "Opposition parties condemned the high nomination charges and urged the election commission to cut them substantially or face a possible boycott.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T09:15:27+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-   "headline": "Trump pardons late heavyweight champion Joe Louis over tax debt",
-   "claim": "H",
-   "text": "Trump pardons late heavyweight champion Joe Louis over tax debt",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T09:16:26+00:00"
-  },
   {
    "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
    "headline": "Suns are trading Jalen Green to Pelicans for Dejounte Murray, sources say",
@@ -3758,6 +3733,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T11:10:46+00:00"
+  },
+  {
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "headline": "Boris Vujčić speaks on the AI opportunity for the euro area",
+   "claim": "H",
+   "text": "Boris Vujčić speaks on the AI opportunity for the euro area",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T11:43:53+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
+   "headline": "European Commission pays Ukraine €1.79 billion from €90 billion loan",
+   "claim": "H",
+   "text": "European Commission pays Ukraine €1.79 billion from €90 billion loan",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T11:43:53+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/cricket/news/12040/13619889/afghanistan-t20-league-ecb-could-block-english-cricketers-from-playing-including-moeen-ali",
+   "headline": "ECB could block eight English cricketers from Afghan league",
+   "claim": "C",
+   "text": "ECB could block eight players from Afghan league",
+   "why": "Drops 'English' qualifier; 'eight players' broader than 'eight English cricketers'",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T11:45:04+00:00"
   }
  ]
 }

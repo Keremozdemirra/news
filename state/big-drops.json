@@ -77,23 +77,34 @@
   "company": ""
  },
  "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss": {
-  "at": "2026-12-04T11:06:34+00:00",
+  "at": "2026-12-04T11:41:20+00:00",
   "first": "2026-12-04T09:01:11+00:00",
   "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 6,
-  "score": 10.69,
+  "score": 10.61,
   "dek": "",
   "person": "",
   "company": ""
  },
  "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html": {
-  "at": "2026-12-04T11:06:34+00:00",
+  "at": "2026-12-04T11:41:20+00:00",
   "first": "2026-12-04T09:59:59+00:00",
   "headline": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
   "why": "select: skip topic 'Death'",
   "newsrooms": 4,
-  "score": 9.39,
+  "score": 9.31,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1": {
+  "at": "2026-12-04T11:41:20+00:00",
+  "first": "2026-12-04T11:41:20+00:00",
+  "headline": "Five die in ‘serious incident’ at Russia’s secretive nuclear weapons centre",
+  "why": "select: skip topic 'Five die'",
+  "newsrooms": 4,
+  "score": 9.57,
   "dek": "",
   "person": "",
   "company": ""

@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T11:16:57+00:00",
-   "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
-    "https://www.bloomberg.com/news/videos/2026-12-02/key-takeaways-from-jensen-huang-s-house-testimony-video"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-02T12:31:14+00:00",
    "url": "https://www.techmeme.com/261202/p7#a261202p7",
    "urls": [

@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-04-1145-1",
+ "batch": "2026-12-04-1145",
+ "n": 1,
+ "created": "2026-12-04T11:45:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ECB could block eight English cricketers from Afghan league\n\nEngland and Wales Cricket Board · Sport\n\nFormer Test players Moeen Ali, Alex Hales and Olly Stone could be denied permission although the ICC ratified the league. The ECB stepped in this week to stop other former internationals playing in a 15-over competition in Kenya.\n\nReported by Sky Sports; The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-04-1145-1\n\nSend this to a colleague who follows sport.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.skysports.com/cricket/news/12040/13619889/afghanistan-t20-league-ecb-could-block-english-cricketers-from-playing-including-moeen-ali"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/cricket/news/12040/13619889/afghanistan-t20-league-ecb-could-block-english-cricketers-from-playing-including-moeen-ali",
+  "https://www.theguardian.com/sport/2026/dec/03/ecb-block-english-cricketers-playing-afghanistan-t20-franchise-league"
+ ],
+ "headlines": [
+  "ECB could block eight English cricketers from Afghan league"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.941,
+ "figure": "",
+ "company": "England and Wales Cricket Board",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Former Test players Moeen Ali, Alex Hales and Olly Stone could be denied permission although the ICC ratified the league.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The ECB is to block eight English cricketers from the inaugural Afghan Premier League, the Guardian reported, after independent legal advice. Concerns have been raised about the league's ownership structure. The ECB stepped in this week to stop other former internationals playing in a 15-over competition in Kenya.",
+ "supported": "bcd479c78a95",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Sky Sports",
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-03T13:56:40+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-04T09:58:59+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-04T11:20:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 286,
+    "s": "15",
+    "quote": "… former internationals taking part in a 15-over competition in Kenya this week.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/03/ecb-block-english-cricketers-playing-afghanistan-t20-franchise-league",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.skysports.com/cricket/news/12040/13619889/afghanistan-t20-league-ecb-could-block-english-cricketers-from-playing-including-moeen-ali",
+  "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/03/ecb-block-english-cricketers-playing-afghanistan-t20-franchise-league"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T11:45:11+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
