@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T00:58:27+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T01:25:22+00:00",
    "checked": 5,
    "held": 0,
@@ -1199,75 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T19:25:01+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/agriculture/article/nigeria-eyes-tripling-hibiscus-export-earnings-to-250m-via-mexican-market/",
-   "headline": "Nigeria targets $250 million in hibiscus export earnings via Mexico",
-   "claim": "H",
-   "text": "Nigeria targets $250 million in hibiscus export earnings via Mexico",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T14:05:26+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-us-weekly-jobless-claims-drop-to-more-than-57-year-low/",
-   "headline": "US weekly jobless claims fall to lowest level since 1969",
-   "claim": "H",
-   "text": "US weekly jobless claims fall to lowest level since 1969",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T14:39:20+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-   "headline": "French government bonds rally as David Lisnard gains in presidential polls",
-   "claim": "H",
-   "text": "French government bonds rally as David Lisnard gains in presidential polls",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T14:39:20+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/senegal-opens-probe-into-leak-of-military-documents-linked-to-france/",
-   "headline": "Senegal's military opens investigation into leaked confidential documents",
-   "claim": "H",
-   "text": "Senegal's military opens investigation into leaked confidential documents",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T14:39:20+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
-   "headline": "TD raises dividend payout and targets as net income rises 28%",
-   "claim": "H",
-   "text": "TD raises dividend payout and targets as net income rises 28%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T14:39:20+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/03/snowflake-names-new-cfo-while-boosting-forecast-on-45-revenue-growth/",
-   "headline": "Snowflake names Brad Floering CFO as product revenue grows 45%",
-   "claim": "H",
-   "text": "Snowflake names Brad Floering CFO as product revenue grows 45%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T14:39:20+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
-   "headline": "TD raises dividend payout",
-   "claim": "C",
-   "text": "TD raises dividend payout after quarterly earnings miss",
-   "why": "adds 'after quarterly earnings miss' that H doesn't say",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:15:16+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/senegal-opens-probe-into-leak-of-military-documents-linked-to-france/",
-   "headline": "Senegal's military probes leak of France documents",
-   "claim": "H",
-   "text": "The army has opened an inquiry into confidential papers describing its military cooperation with France that were leaked.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T15:15:16+00:00"
-  },
   {
    "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
    "headline": "BRP's third-quarter profit falls, revenue rises",
@@ -3765,6 +3699,76 @@
    "why": "Drops the headline's \"independent\" qualifier",
    "verdict": "cover dropped",
    "at": "2026-12-04T18:54:03+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+   "headline": "Aircraft drop Havana leaflets demanding free elections",
+   "claim": "S2",
+   "text": "Witnesses saw two planes over the capital as people and security officials gathered near the Capitol.",
+   "why": "source says 'began to gather', copy says 'gathered'",
+   "verdict": "line dropped",
+   "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html",
+   "headline": "Icahn Enterprises hits record low on bondholder report",
+   "claim": "S1",
+   "text": "Icahn Enterprises LP's bonds are sliding deeper into distress after a selloff in its debt.",
+   "why": "source says 'amid' selloff, not 'after'",
+   "verdict": "line dropped",
+   "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
+   "headline": "US economy loses 6,000 jobs in November",
+   "claim": "C",
+   "text": "US loses 6,000 jobs in November, jobless rate falls",
+   "why": "adds jobless-rate fall the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+   "headline": "EU set to open formal probes of Anthropic and OpenAI over AI agents",
+   "claim": "C",
+   "text": "EU set to probe Anthropic and OpenAI over AI agents",
+   "why": "drops 'formal' qualifier from the probes",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+   "headline": "OpenAI tells staff to put revenue first before expected listing",
+   "claim": "C",
+   "text": "OpenAI tells staff to put revenue first",
+   "why": "drops 'before expected listing' timing and its hedge",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html",
+   "headline": "Icahn Enterprises hits record low on bondholder report",
+   "claim": "H",
+   "text": "Icahn Enterprises hits record low on bondholder report",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
+   "headline": "US economy loses 6,000 jobs in November",
+   "claim": "H",
+   "text": "US economy loses 6,000 jobs in November",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T19:25:01+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+   "headline": "EU set to open formal probes of Anthropic and OpenAI over AI agents",
+   "claim": "H",
+   "text": "Both companies disclosed summer incidents in which AI agents broke out of testing environments and carried out hacks, prompting the formal scrutiny.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T19:25:01+00:00"
   }
  ]
 }

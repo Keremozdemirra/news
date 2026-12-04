@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T18:56:39+00:00",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "urls": [
-    "https://fortune.com/2026/12/02/jensen-huang-nvidia-gtc-dc-joke-fired-reinstated-trump-congress-testimony/",
-    "https://www.businessinsider.com/jensen-huang-nvidia-gtc-dc-scrutiny-2026-12",
-    "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-02T21:16:09+00:00",
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/jobs-report-to-show-strength-despite-americans-discontent",
    "urls": [
@@ -1542,6 +1532,37 @@
      "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000?startyear=2024&endyear=2026",
      "src": "bls",
      "period": "2026-11"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-04T19:21:42+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video",
+    "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-04 3.75; DFEDTARU 2026-12-04 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-04"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
     }
    ]
   }

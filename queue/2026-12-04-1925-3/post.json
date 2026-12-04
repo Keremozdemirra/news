@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-04-1925-3",
+ "batch": "2026-12-04-1925",
+ "n": 3,
+ "created": "2026-12-04T19:25:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI tells staff to put revenue first before expected listing\n\nOpenAI · Business\n\nA memo to employees on Thursday outlines a plan to bolster the financials, with a public listing expected next year. The memo calls revenue the \"North Star.\"\n\nEarlier on BoardRead: BoardRead's 7th report on OpenAI in seven days. On 4 Dec: US futures fall on report of OpenAI revenue shortfall.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-1925-3\n\nSend this on if you work at, invest in or sell to OpenAI.\n\n#openai #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+ ],
+ "headlines": [
+  "OpenAI tells staff to put revenue first before expected listing"
+ ],
+ "share_for": "if you work at, invest in or sell to OpenAI",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.265,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "A memo to employees on Thursday outlines a plan to bolster the financials, with a public listing expected next year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI wants staff to favor near-term efforts that grow revenue over efforts that increase its user base. The memo calls revenue the \"North Star.\"",
+ "supported": "6846a51057c4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-04T19:08:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-04-1256-2/",
+  "ref": "2026-12-04-1256-2",
+  "text": "BoardRead's 7th report on OpenAI in seven days. On 4 Dec: US futures fall on report of OpenAI revenue shortfall."
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T19:25:39+00:00",
+ "story": ""
+}

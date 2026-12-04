@@ -4,11 +4,6 @@
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
  },
- "https://www.theglobeandmail.com/world/video-nvidia-ceo-jensen-huang-apologizes-during-public-hearing/": {
-  "at": "2026-12-03T19:25:29+00:00",
-  "n": 3,
-  "why": "repeats recent headline R7"
- },
  "https://www.skysports.com/nfl/news/12040/13619504/josh-allen-isnt-playing-well-the-nfl-should-be-terrified-as-he-leads-buffalo-bills-super-bowl-dream-nfl-gameday-guide": {
   "at": "2026-12-04T04:14:40+00:00",
   "n": 1,
@@ -323,5 +318,15 @@
   "at": "2026-12-04T18:53:41+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video": {
+  "at": "2026-12-04T19:25:29+00:00",
+  "n": 2,
+  "why": "repeats recent headline R55"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video": {
+  "at": "2026-12-04T19:25:29+00:00",
+  "n": 3,
+  "why": "same event as story 4"
  }
 }
