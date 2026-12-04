@@ -4,31 +4,6 @@
   "n": 4,
   "why": "repeats recent headline R68"
  },
- "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1": {
-  "at": "2026-12-03T06:15:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1": {
-  "at": "2026-12-03T06:15:27+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo": {
-  "at": "2026-12-03T06:15:27+00:00",
-  "n": 1,
-  "why": "same event as story 9"
- },
- "https://www.abc.net.au/news/2026-12-03/nsw-fair-trading-investigating-splend-rideshare-driver-contracts/107448734": {
-  "at": "2026-12-03T06:15:27+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.skysports.com/nfl/news/12040/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles": {
-  "at": "2026-12-03T06:15:44+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.livemint.com/companies/razorpay-files-updated-papers-for-ipo-tiger-global-ribbit-mastercard-among-selling-shareholders-11796272504856.html": {
   "at": "2026-12-03T06:47:59+00:00",
   "n": 1,
@@ -378,5 +353,10 @@
   "at": "2026-12-04T06:04:28+00:00",
   "n": 1,
   "why": "same event as story 1"
+ },
+ "https://www.scmp.com/news/world/europe/article/3376826/prepping-goes-mainstream-britain-government-promotes-be-ready-campaign": {
+  "at": "2026-12-04T06:38:05+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }

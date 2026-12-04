@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision": {
-  "at": "2026-12-03T06:15:28+00:00",
-  "first": "2026-12-03T06:15:28+00:00",
-  "headline": "Nidal Hasan asks Supreme Court to halt Saturday execution",
-  "why": "skip topic",
-  "newsrooms": 3,
-  "score": 10.39,
-  "dek": "Former US Army Maj. Nidal Hasan, convicted of killing 13 people in 2009, filed an emergency stay request with ACLU lawyers.",
-  "person": "Nidal Hasan",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
   "at": "2026-12-04T00:41:51+00:00",
   "first": "2026-12-03T11:02:00+00:00",
@@ -88,12 +77,12 @@
   "company": ""
  },
  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois": {
-  "at": "2026-12-04T06:01:52+00:00",
+  "at": "2026-12-04T06:36:39+00:00",
   "first": "2026-12-04T06:01:52+00:00",
   "headline": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
   "why": "select: skip topic 'murder'",
   "newsrooms": 5,
-  "score": 10.57,
+  "score": 10.48,
   "dek": "",
   "person": "",
   "company": ""

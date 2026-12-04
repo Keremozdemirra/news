@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T12:15:54+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T12:16:44+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T12:51:21+00:00",
    "checked": 8,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T06:37:40+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T06:38:50+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-   "headline": "China's central bank chief says AI firms have relatively healthy financing",
-   "claim": "C",
-   "text": "China's bank chief says AI financing relatively healthy",
-   "why": "Drops 'central' from 'central bank chief', making the official's role ambiguous.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T05:38:36+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "Critics question UN-approved carbon credits for Myanmar woodstoves",
-   "claim": "H",
-   "text": "Critics question UN-approved carbon credits for Myanmar woodstoves",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T05:38:36+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
-   "headline": "56 insurance regulators work to keep up with private capital",
-   "claim": "H",
-   "text": "56 insurance regulators work to keep up with private capital",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T05:38:36+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/razorpay-files-updated-papers-for-ipo-tiger-global-ribbit-mastercard-among-selling-shareholders-11796272504856.html",
    "headline": "Razorpay files updated IPO papers with ₹2,700 crore fresh issue",
@@ -3742,6 +3717,31 @@
    "why": "adds Bergvall deflection, which the H headline does not say",
    "verdict": "cover dropped",
    "at": "2026-12-04T06:05:28+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+   "headline": "Japanese family court recognizes same-sex marriage performed in France",
+   "claim": "H",
+   "text": "Japanese family court recognizes same-sex marriage performed in France",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T06:37:40+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "H",
+   "text": "Anthropic joins the Nasdaq 100",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T06:37:40+00:00"
+  },
+  {
+   "url": "https://www.espn.com/soccer/story/_/id/50676189/endrick-real-madrid-winter-transfer-window-brazil",
+   "headline": "Endrick asks Real Madrid to let him leave in January",
+   "claim": "H",
+   "text": "The Brazilian forward has told the Spanish club of his wish to depart in the winter window, with AC Milan reported to be interested in him.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T06:38:50+00:00"
   }
  ]
 }

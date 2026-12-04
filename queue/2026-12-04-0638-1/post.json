@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-04-0638-1",
+ "batch": "2026-12-04-0638",
+ "n": 1,
+ "created": "2026-12-04T06:38:10+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI trails its internal revenue goal, WSJ says\n\nOpenAI · Business\n\nOpenAI ended November at $50 billion annualized revenue, 20% below its internal outlook, the Wall Street Journal says. OpenAI's annualized revenue is roughly where it stood two months earlier, according to sources cited by the Wall Street Journal.\n\nReported by Bloomberg; The Wall Street Journal.\nFull article and sources: boardread.news/s/2026-12-04-0638-1\n\nSend this on if you follow OpenAI's potential public offering.\n\n#openai #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+  "https://www.techmeme.com/261203/p70#a261203p70"
+ ],
+ "headlines": [
+  "OpenAI trails its internal revenue goal, WSJ says"
+ ],
+ "share_for": "if you follow OpenAI's potential public offering",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.925,
+ "figure": "$50B",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "OpenAI",
+  "Wall Street Journal"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI ended November at $50 billion annualized revenue, 20% below its internal outlook, the Wall Street Journal says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI's annualized revenue is roughly where it stood two months earlier, according to sources cited by the Wall Street Journal. The shortfall comes ahead of a potential initial public offering of the company.",
+ "supported": "25c44ce3ac0a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "Wall Street Journal",
+   "2026-12-04T03:25:05+00:00"
+  ],
+  [
+   "Bloomberg.com",
+   "2026-12-04T04:12:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-04T04:12:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 25,
+    "s": "$50 billion",
+    "quote": "… OpenAI ended November with $50B in annualized revenue …",
+    "outlet": "Wall Street Journal",
+    "url": "https://www.techmeme.com/261203/p70#a261203p70",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 57,
+    "s": "20%",
+    "quote": "… it stood two months earlier and 20% lower than its internal outlook …",
+    "outlet": "Wall Street Journal",
+    "url": "https://www.techmeme.com/261203/p70#a261203p70",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T06:38:10+00:00",
+ "story": ""
+}

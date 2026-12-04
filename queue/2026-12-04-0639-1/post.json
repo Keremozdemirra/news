@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-04-0639-1",
+ "batch": "2026-12-04-0639",
+ "n": 1,
+ "created": "2026-12-04T06:40:02+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Aerial view of SoFi Stadium (July 2022).jpg",
+   "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Benoît Prieur",
+    "licence": "CC0",
+    "file": "Aerial view of SoFi Stadium (July 2022).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_SoFi_Stadium_%28July_2022%29.jpg",
+    "title": "Aerial view of SoFi Stadium (July 2022)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rams' Garrett tweaks both hamstrings in loss to Chiefs\n\nMyles Garrett · Sport\n\nRams pass rusher Myles Garrett tweaked both hamstrings in Thursday night's loss to the Chiefs and says he will be fine. Rams pass rusher Myles Garrett left the game early, CBS Sports reported.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-04-0639-1\n\nSend this on if you follow the Rams.\n\n#garrett #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/",
+  "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries"
+ ],
+ "headlines": [
+  "Rams' Garrett tweaks both hamstrings in loss to Chiefs"
+ ],
+ "share_for": "if you follow the Rams",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Aerial view of SoFi Stadium (July 2022).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial view of SoFi Stadium (July 2022).jpg",
+ "score": 8.085,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Myles Garrett",
+ "person_role": "American NFL defensive end, Los Angeles Rams",
+ "image_query": "SoFi Stadium",
+ "orgs": [],
+ "venue": "SoFi Stadium",
+ "logo_names": [],
+ "dek": "Rams pass rusher Myles Garrett tweaked both hamstrings in Thursday night's loss to the Chiefs and says he will be fine.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Rams pass rusher Myles Garrett left the game early, CBS Sports reported. Matthew Stafford downplayed any injury concerns after the game.",
+ "supported": "c9292b4e9e11",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-04T05:23:40+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-04T06:00:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
+  "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/"
+ ],
+ "credit": "Photo: Benoît Prieur, CC0, via Wikimedia Commons",
+ "credit_file": "Aerial view of SoFi Stadium (July 2022).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Benoît Prieur",
+  "licence": "CC0",
+  "file": "Aerial view of SoFi Stadium (July 2022).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_SoFi_Stadium_%28July_2022%29.jpg",
+  "title": "Aerial view of SoFi Stadium (July 2022)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-04T06:40:02+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
