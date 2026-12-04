@@ -3,12 +3,13 @@
  "kind": "story",
  "created": "2026-12-03T22:21:53+00:00",
  "publish_after": "2026-12-03T22:22:53+00:00",
- "status": "queued",
+ "status": "expired",
  "story": "story.jpg",
  "render_version": 4,
  "urls": [],
  "headlines": [
   "Markets close: rates and energy"
  ],
- "after": "2026-12-03-markets"
+ "after": "2026-12-03-markets",
+ "error": "too old to go out"
 }

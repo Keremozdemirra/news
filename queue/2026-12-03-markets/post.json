@@ -3,11 +3,12 @@
  "kind": "story",
  "created": "2026-12-03T22:21:51+00:00",
  "publish_after": "2026-12-03T22:21:51+00:00",
- "status": "queued",
+ "status": "expired",
  "story": "story.jpg",
  "render_version": 4,
  "urls": [],
  "headlines": [
   "Markets close: currencies"
- ]
+ ],
+ "error": "too old to go out"
 }
