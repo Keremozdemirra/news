@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T23:02:47+00:00",
-   "checked": 6,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T23:39:05+00:00",
    "checked": 10,
    "held": 0,
@@ -1199,36 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T16:35:10+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-   "headline": "UNRWA fires 70 Gaza staff",
-   "claim": "C",
-   "text": "UNRWA fires 70 Gaza staff over Israeli targeting fears",
-   "why": "adds \"over Israeli targeting fears\" absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
-   "headline": "Von der Leyen welcomes attendees to Adopt AI Summit 2026 by video",
-   "claim": "C",
-   "text": "Von der Leyen welcomes Adopt AI Summit by video",
-   "why": "welcomes the summit, not the attendees",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news/article/ampat-urges-ncc-to-halt-dms-implementation-suspend-device-onboarding/",
-   "headline": "Nigerian phone traders ask regulator to halt DMS implementation",
-   "claim": "C",
-   "text": "Nigerian phone traders ask regulator to halt DMS",
-   "why": "drops \"implementation\", so it halts DMS itself",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/fort-hood-shooter-asks-us-supreme-court-to-delay-his-execution",
    "headline": "Nidal Hasan asks US Supreme Court to delay his execution",
@@ -3761,6 +3734,31 @@
    "why": "drops 'career' from headline",
    "verdict": "cover dropped",
    "at": "2026-12-04T15:55:53+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
+   "headline": "Pentagon says it will offer waivers to Chinese critical minerals ban",
+   "claim": "C",
+   "text": "Pentagon says it will offer minerals ban waivers",
+   "why": "drops 'Chinese', so the ban's scope is unspecified",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T16:35:10+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
+   "headline": "Hassett points to idea that Fed rate cuts could lower inflation",
+   "claim": "H",
+   "text": "Hassett points to idea that Fed rate cuts could lower inflation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T16:35:10+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "headline": "Jefferies says buy Caterpillar after shares halve",
+   "claim": "H",
+   "text": "Jefferies says buy Caterpillar after shares halve",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T16:35:10+00:00"
   }
  ]
 }

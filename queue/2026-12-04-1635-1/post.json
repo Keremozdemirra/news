@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-04-1635-1",
+ "batch": "2026-12-04-1635",
+ "n": 1,
+ "created": "2026-12-04T16:36:02+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pampa Energía nears financing for $2.7 billion fertilizer plant\n\nPampa Energía · Business\n\nThe project would be the first large-scale urea fertilizer plant built in Argentina in 25 years. Pampa Energía is on the cusp of securing the financing, according to people familiar with the matter.\n\nReported by Buenos Aires Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-1635-1\n\nSend this on if you follow Argentina's energy or fertilizer sector.\n\n#pampaenergia #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.batimes.com.ar/news/economy/pampa-energianears-deal-for-us27-billion-fertiliser-plant.phtml"
+ ],
+ "links": [
+  "https://www.batimes.com.ar/news/economy/pampa-energianears-deal-for-us27-billion-fertiliser-plant.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant"
+ ],
+ "headlines": [
+  "Pampa Energía nears financing for $2.7 billion fertilizer plant"
+ ],
+ "cover": "Pampa nears financing for $2.7 billion fertilizer plant",
+ "share_for": "if you follow Argentina's energy or fertilizer sector",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.114,
+ "figure": "$2.7B",
+ "company": "Pampa Energía",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "urea fertilizer plant",
+ "orgs": [
+  "Pampa Energia SA"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Pampa Energía"
+ ],
+ "dek": "The project would be the first large-scale urea fertilizer plant built in Argentina in 25 years.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pampa Energía is on the cusp of securing the financing, according to people familiar with the matter.",
+ "supported": "85efa4422ac6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Buenos Aires Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T21:19:44+00:00"
+  ],
+  [
+   "Buenos Aires Times",
+   "2026-12-04T16:10:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "$2.7 billion",
+    "quote": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 87,
+    "s": "25",
+    "quote": "… first large-scale urea fertilizer plant in 25 years, according to people familiar …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.batimes.com.ar/news/economy/pampa-energianears-deal-for-us27-billion-fertiliser-plant.phtml",
+  "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Pampa Energía",
+   "file": "Pampa energia arg logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pampa_energia_arg_logo.svg",
+   "retrieved": "2026-12-04"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-04T16:36:02+00:00",
+ "story": ""
+}

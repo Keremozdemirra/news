@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-04-1635-2",
+ "batch": "2026-12-04-1635",
+ "n": 2,
+ "created": "2026-12-04T16:36:07+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Aerial photograph of the Pentagon.jpg",
+   "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David",
+    "licence": "CC BY 2.0",
+    "file": "Aerial photograph of the Pentagon.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+    "title": "Aerial photograph of the Pentagon",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pentagon says it will offer waivers to Chinese critical minerals ban\n\nPentagon · Politics\n\nThe Pentagon is telling defense contractors the waivers will stay available after tighter White House restrictions start Jan. 1. The US military faces a challenge in developing alternative supplies of critical minerals.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-1635-2\n\nSend this on if you supply or work with US defense contractors.\n\n#pentagon #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban"
+ ],
+ "headlines": [
+  "Pentagon says it will offer waivers to Chinese critical minerals ban"
+ ],
+ "share_for": "if you supply or work with US defense contractors",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Aerial photograph of the Pentagon.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial photograph of the Pentagon.jpg",
+ "score": 8.293,
+ "figure": "",
+ "company": "Pentagon",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Pentagon building",
+ "orgs": [
+  "Pentagon",
+  "White House"
+ ],
+ "venue": "The Pentagon",
+ "logo_names": [],
+ "dek": "The Pentagon is telling defense contractors the waivers will stay available after tighter White House restrictions start Jan. 1.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The US military faces a challenge in developing alternative supplies of critical minerals.",
+ "supported": "17b655dd03ce",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-04T15:13:45+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban"
+ ],
+ "credit": "Photo: David, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Aerial photograph of the Pentagon.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David",
+  "licence": "CC BY 2.0",
+  "file": "Aerial photograph of the Pentagon.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+  "title": "Aerial photograph of the Pentagon",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-04T16:36:07+00:00",
+ "story": ""
+}

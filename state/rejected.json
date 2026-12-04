@@ -4,39 +4,9 @@
   "n": 2,
   "why": "repeats recent headline R46"
  },
- "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois": {
-  "at": "2026-12-03T15:16:37+00:00",
-  "n": 2,
-  "why": "same event as story 1"
- },
- "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-03T15:16:37+00:00",
-  "n": 4,
-  "why": "repeats recent headline R8"
- },
- "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown": {
-  "at": "2026-12-03T15:16:37+00:00",
-  "n": 1,
-  "why": "same event as story 7"
- },
  "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html": {
   "at": "2026-12-03T17:07:15+00:00",
   "n": 3,
-  "why": "not relevant to the audience"
- },
- "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/": {
-  "at": "2026-12-03T16:25:03+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
- "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/": {
-  "at": "2026-12-03T16:25:03+00:00",
-  "n": 3,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/college-football/story/_/id/50675574/bethune-cookman-hires-ex-nfl-star-desean-jackson-head-coach": {
-  "at": "2026-12-03T16:25:20+00:00",
-  "n": 2,
   "why": "not relevant to the audience"
  },
  "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": {
@@ -348,5 +318,15 @@
   "at": "2026-12-04T14:44:57+00:00",
   "n": 1,
   "why": "dek: numbers not in source ['4'], not relevant to the audience"
+ },
+ "https://www.livemint.com/companies/news/msedcl-ipo-state-owned-power-distributor-to-raise-10-000-cr-by-feb-check-fy26-revenue-debt-and-profit-11796397950160.html": {
+  "at": "2026-12-04T16:35:57+00:00",
+  "n": 1,
+  "why": "repeats recent headline R71"
+ },
+ "https://fortune.com/2026/12/04/anthropic-ipo-boom-or-bust-venture-capital-retail-investors-vessel/": {
+  "at": "2026-12-04T16:35:57+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
