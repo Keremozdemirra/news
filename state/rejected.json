@@ -4,21 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R46"
  },
- "https://www.scmp.com/news/hong-kong/health-environment/article/3376703/west-kowloon-arts-hub-chiefs-demand-probe-after-concertgoers-complain-about-green-powder": {
-  "at": "2026-12-03T08:04:58+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.japantimes.co.jp/news/2026/12/03/world/science-health/tech-companies-advanced-encryption-warning/": {
-  "at": "2026-12-03T08:38:50+00:00",
-  "n": 2,
-  "why": "repeats recent headline R4"
- },
- "https://www.thenationalnews.com/future/technology/2026/12/03/us-tech-companies-call-for-adoption-of-advanced-encryption-as-soon-as-possible/": {
-  "at": "2026-12-03T09:15:38+00:00",
-  "n": 4,
-  "why": "repeats recent headline R5"
- },
  "https://www.channelnewsasia.com/east-asia/hong-kong-hottest-december-day-record-6601951": {
   "at": "2026-12-03T09:49:16+00:00",
   "n": 2,
@@ -342,6 +327,21 @@
  "https://www.lemonde.fr/en/opinion/article/2026/12/04/to-support-ukraine-we-must-use-the-210-billion-in-russian-assets-frozen-through-eu-sanctions_6794812_23.html": {
   "at": "2026-12-04T07:47:53+00:00",
   "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates": {
+  "at": "2026-12-04T09:39:45+00:00",
+  "n": 4,
+  "why": "same event as story 6"
+ },
+ "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html": {
+  "at": "2026-12-04T09:39:45+00:00",
+  "n": 2,
+  "why": "same event as story 3"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live": {
+  "at": "2026-12-04T09:39:50+00:00",
+  "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }

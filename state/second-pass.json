@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T14:36:01+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T15:10:23+00:00",
-   "checked": 11,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T15:11:27+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T09:39:27+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T09:39:50+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10957622",
-   "headline": "South Korea tightens monitoring of cross-border crypto transfers",
-   "claim": "C",
-   "text": "South Korea tightens crypto transfer monitoring",
-   "why": "drops 'cross-border' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T08:04:44+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
-   "headline": "South Sudan opposition parties condemn high election nomination fees",
-   "claim": "C",
-   "text": "South Sudan opposition condemns high election fees",
-   "why": "'election fees' broadens source's 'nomination fees'",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T08:04:44+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
-   "headline": "IT and data bonds reach 6.3% of FTSE US investment grade index",
-   "claim": "C",
-   "text": "IT bonds reach 6.3% of US investment grade index",
-   "why": "'IT bonds' narrows 'IT and data technology bonds'",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T08:04:44+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
-   "headline": "IT and data bonds reach 6.3% of FTSE US investment grade index",
-   "claim": "H",
-   "text": "IT and data bonds reach 6.3% of FTSE US investment grade index",
-   "why": "source names the 'broad' investment grade index",
-   "at": "2026-12-03T08:04:44+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
-   "headline": "WEF expects AI to add 19 million jobs, cut 18 million",
-   "claim": "H",
-   "text": "WEF expects AI to add 19 million jobs, cut 18 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T08:04:44+00:00"
-  },
   {
    "url": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
    "headline": "Fidelity says China's state buying cannot offset weak earnings",
@@ -3750,6 +3707,49 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T09:03:13+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Woolworths says hackers breached its database of 14 million customers",
+   "claim": "C",
+   "text": "Woolworths says hackers breached 14 million customers",
+   "why": "says customers breached, not the database holding them",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T09:39:27+00:00"
+  },
+  {
+   "url": "https://www.bangkokpost.com/business/general/3366420/malaysias-airasia-thai-airasia-thai-airasia-x-to-add-carbon-surcharge-on-international-routes",
+   "headline": "AirAsia adds carbon surcharge on all international flights from Jan 15",
+   "claim": "C",
+   "text": "AirAsia adds international carbon surcharge from Jan 15",
+   "why": "drops 'all' scope qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T09:39:27+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Woolworths says hackers breached its database of 14 million customers",
+   "claim": "H",
+   "text": "Woolworths says hackers breached its database of 14 million customers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T09:39:27+00:00"
+  },
+  {
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "headline": "ECB's Boris Vujčić speaks on AI and the euro area",
+   "claim": "H",
+   "text": "ECB's Boris Vujčić speaks on AI and the euro area",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T09:39:27+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/warburg-backed-super-app-momo-is-said-to-consider-vietnam-ipo",
+   "headline": "MoMo is weighing a Vietnam IPO, people familiar say",
+   "claim": "H",
+   "text": "The Warburg-backed fintech super-app has contacted banks about handling a possible domestic share sale, people familiar say.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T09:39:27+00:00"
   }
  ]
 }

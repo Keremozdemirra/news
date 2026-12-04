@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-04-0939-1",
+ "batch": "2026-12-04-0939",
+ "n": 1,
+ "created": "2026-12-04T09:39:47+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "AirAsia adds carbon surcharge on all international flights from Jan 15\n\nAirAsia · Business\n\nThe surcharge covers international services of AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia.\n\nReported by Bangkok Post; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-04-0939-1\n\nSend this on if you fly AirAsia internationally.\n\n#airasia #airasiax #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bangkokpost.com/business/general/3366420/malaysias-airasia-thai-airasia-thai-airasia-x-to-add-carbon-surcharge-on-international-routes"
+ ],
+ "links": [
+  "https://www.bangkokpost.com/business/general/3366420/malaysias-airasia-thai-airasia-thai-airasia-x-to-add-carbon-surcharge-on-international-routes",
+  "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
+  "https://www.straitstimes.com/business/airasia-to-enforce-up-to-4-60-carbon-surcharge-on-international-flights-from-jan-15-2027"
+ ],
+ "headlines": [
+  "AirAsia adds carbon surcharge on all international flights from Jan 15"
+ ],
+ "share_for": "if you fly AirAsia internationally",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.872,
+ "figure": "",
+ "company": "AirAsia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "AirAsia Airbus A320",
+ "orgs": [
+  "AirAsia",
+  "Thai AirAsia",
+  "AirAsia X"
+ ],
+ "venue": "",
+ "logo_names": [
+  "AirAsia",
+  "AirAsia X"
+ ],
+ "dek": "The surcharge covers international services of AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "32ff1ac0c28e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bangkok Post",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-04T06:01:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-04T08:06:00+00:00"
+  ],
+  [
+   "Bangkok Post",
+   "2026-12-04T08:49:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bangkokpost.com/business/general/3366420/malaysias-airasia-thai-airasia-thai-airasia-x-to-add-carbon-surcharge-on-international-routes",
+  "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
+  "https://www.straitstimes.com/business/airasia-to-enforce-up-to-4-60-carbon-surcharge-on-international-flights-from-jan-15-2027"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "AirAsia",
+   "file": "AirAsia New Logo (2020).svg",
+   "licence": "Public domain",
+   "creator": "AirAsia",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AirAsia_New_Logo_%282020%29.svg",
+   "retrieved": "2026-12-04"
+  },
+  {
+   "name": "AirAsia X",
+   "file": "AirAsia X Logo.svg",
+   "licence": "Public domain",
+   "creator": "AirAsia X",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AirAsia_X_Logo.svg",
+   "retrieved": "2026-12-04"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
