@@ -4,6 +4,7 @@
   "errors-facebook": "2026-12-04T11:50:45+00:00",
   "stuck": "2026-12-04T13:00:55+00:00",
   "ig-failed": "2026-12-04T06:10:44+00:00",
+  "silent-facebook": "2026-12-04T14:01:03+00:00",
   "silent-instagram": "2026-12-03T15:40:39+00:00",
   "silent-threads": "2026-12-03T18:52:33+00:00",
   "silent-telegram": "2026-12-04T12:30:46+00:00",
@@ -38,6 +39,7 @@
   "errors-facebook": "Facebook: 3 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "stuck": "4 post(s) due for 3h but not published, and Instagram is not cooling down.",
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-04-last12 (HTTP 400 · code 200/5258005 · permission missing).",
+  "silent-facebook": "Facebook has sent 0 of its 1 posts today (due by 14:00 UTC).",
   "silent-instagram": "Instagram has sent nothing for 15 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 14 hours (last at 03 Dec 14:11 UTC).",
   "silent-telegram": "Telegram has sent nothing for 6 hours (last at 04 Dec 07:00 UTC).",
@@ -47,6 +49,6 @@
   "silent-ig-stories": "No story went out on Instagram for 24 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 24 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 78 runs in a row, last at 2026-12-04 13:50 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Ad3yXg. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 79 runs in a row, last at 2026-12-04 14:00 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AKmx09. Trace: state/step-failures.json."
  }
 }
