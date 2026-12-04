@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-04-1745-1",
+ "batch": "2026-12-04-1745",
+ "n": 1,
+ "created": "2026-12-04T17:45:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "King Charles and AI leaders set 10 non-binding principles for AI\n\nThe Dumfries House Principles, drawn up after a summit King Charles III hosted in Scotland, do not call for tough new regulation. Politico called the principles fairly philosophical and said they acknowledge worries about AI.\n\nReported by The New York Times; CNA; Politico Europe; Politico.\nFull article and sources: boardread.news/s/2026-12-04-1745-1\n\nSend this on if you build AI products or follow AI policy.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
+  "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211",
+  "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+  "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+  "https://www.techmeme.com/261204/p16#a261204p16"
+ ],
+ "headlines": [
+  "King Charles and AI leaders set 10 non-binding principles for AI"
+ ],
+ "cover": "King Charles, AI leaders set 10 non-binding principles",
+ "share_for": "if you build AI products or follow AI policy",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.607,
+ "figure": "10",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "British monarch, King of the United Kingdom",
+ "image_query": "Dumfries House",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Dumfries House Principles, drawn up after a summit King Charles III hosted in Scotland, do not call for tough new regulation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The 10 principles guide responsible AI development. Politico called the principles fairly philosophical and said they acknowledge worries about AI.",
+ "supported": "62ae09cf155c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "CNA",
+  "Politico Europe",
+  "Politico"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-04T12:36:37+00:00"
+  ],
+  [
+   "Politico Europe",
+   "2026-12-04T13:08:50+00:00"
+  ],
+  [
+   "Politico",
+   "2026-12-04T14:40:03+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-04T17:07:44+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-04T17:18:53+00:00"
+  ]
+ ],
+ "consequence": "AI companies take on no binding obligations under the principles.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+  "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211",
+  "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T17:45:03+00:00",
+ "story": ""
+}
