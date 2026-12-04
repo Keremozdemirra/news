@@ -3,11 +3,13 @@
  "kind": "story",
  "created": "2026-12-04T22:16:31+00:00",
  "publish_after": "2026-12-04T22:16:31+00:00",
- "status": "queued",
+ "status": "failed",
  "story": "story.jpg",
  "render_version": 4,
  "urls": [],
  "headlines": [
   "Markets close: currencies"
- ]
+ ],
+ "attempted": "2026-12-04T22:50:24+00:00",
+ "error": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ATuSV_3BMLPhpI_tV3wSpOK\"}}"
 }
