@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T15:11:27+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T15:44:21+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T15:44:50+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T10:02:50+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T10:03:28+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
-   "headline": "Fidelity says China's state buying cannot offset weak earnings",
-   "claim": "H",
-   "text": "Fidelity says China's state buying cannot offset weak earnings",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T08:04:44+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/",
    "headline": "Sakana AI CEO David Ha says time is right to build a Japan model",
@@ -3750,6 +3742,14 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T09:39:27+00:00"
+  },
+  {
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "headline": "Boris Vujčić speaks on the AI opportunity for the euro area and the ECB",
+   "claim": "H",
+   "text": "Boris Vujčić speaks on the AI opportunity for the euro area and the ECB",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T10:02:50+00:00"
   }
  ]
 }
