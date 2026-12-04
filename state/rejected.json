@@ -9,11 +9,6 @@
   "n": 4,
   "why": "repeats recent headline R34"
  },
- "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/beijing-kim-jong-un-russia-trump/": {
-  "at": "2026-12-03T03:14:04+00:00",
-  "n": 2,
-  "why": "repeats recent headline R68"
- },
  "https://www.techmeme.com/261202/p52#a261202p52": {
   "at": "2026-12-03T05:04:40+00:00",
   "n": 1,
@@ -341,6 +336,31 @@
  },
  "https://www.espn.com/nba/story/_/id/50598680/victor-wembanyama-defense-best-ever-spurs": {
   "at": "2026-12-04T03:07:31+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss": {
+  "at": "2026-12-04T03:39:57+00:00",
+  "n": 2,
+  "why": "repeats recent headline R17"
+ },
+ "https://www.thenationalnews.com/business/money/2026/12/04/why-high-global-yields-are-not-a-threat-to-stocks/": {
+  "at": "2026-12-04T03:39:57+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/soccer/news/barcelona-will-be-fine-in-champions-league-without-lamine-yamal-but-young-star-needs-more-rest/": {
+  "at": "2026-12-04T03:40:29+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://www.espn.com/nfl/story/_/id/50664405/2026-rookies-ranking-top-10-reese-bailey-styles-mendoza": {
+  "at": "2026-12-04T03:40:29+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12": {
+  "at": "2026-12-04T03:40:29+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

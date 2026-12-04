@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-04-0339-2",
+ "batch": "2026-12-04-0339",
+ "n": 2,
+ "created": "2026-12-04T03:40:03+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's won rises to its strongest against the dollar in 26 months\n\nThe won strengthened to 1,321.3 per dollar as chipmakers sold foreign currency earnings and overseas investors bought local stocks. At one point in afternoon trading on Thursday, the won rose to 1,318.5 per dollar.\n\nReported by Bloomberg; The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-04-0339-2\n\nSend this on if you trade Korean won or export from South Korea.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
+  "https://www.koreaherald.com/article/10958471"
+ ],
+ "headlines": [
+  "South Korea's won rises to its strongest against the dollar in 26 months"
+ ],
+ "cover": "South Korean won hits 26-month high against dollar",
+ "share_for": "if you trade Korean won or export from South Korea",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.178,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "South Korean won banknotes",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The won strengthened to 1,321.3 per dollar as chipmakers sold foreign currency earnings and overseas investors bought local stocks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Dollar selling by local exporters supported the won, including South Korea's giant chipmakers converting their foreign-exchange earnings into local currency. At one point in afternoon trading on Thursday, the won rose to 1,318.5 per dollar.",
+ "supported": "8f8e2970ac5c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-03T16:44:31+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-04T01:45:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 63,
+    "s": "26",
+    "quote": "S. Korean won hits 26-month high against US dollar.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10958471",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
+  "https://www.koreaherald.com/article/10958471"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T03:40:03+00:00",
+ "story": ""
+}

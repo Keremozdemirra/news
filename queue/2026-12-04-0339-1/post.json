@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-04-0339-1",
+ "batch": "2026-12-04-0339",
+ "n": 1,
+ "created": "2026-12-04T03:40:00+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia's fiscal authorities expect A$14 billion less revenue over four years\n\nFiscal authorities expect slower growth and higher unemployment to cut the tax take by A$14 billion ($9.3 billion) over four years. Elevated borrowing costs and stubbornly strong inflation have buffeted Australia's economy.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-0339-1\n\nSend this on if you follow Australia's budget or economy.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/australia-to-see-reduced-government-revenue-as-economy-slows",
+  "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows"
+ ],
+ "headlines": [
+  "Australia's fiscal authorities expect A$14 billion less revenue over four years"
+ ],
+ "share_for": "if you follow Australia's budget or economy",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.466,
+ "figure": "A$14 billion",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Parliament House Canberra",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Fiscal authorities expect slower growth and higher unemployment to cut the tax take by A$14 billion ($9.3 billion) over four years.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Elevated borrowing costs and stubbornly strong inflation have buffeted Australia's economy. Australia's fiscal authorities anticipate the revenue loss ahead of a budget update.",
+ "supported": "22c2cdefb3ec",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T11:30:00+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-04T03:35:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 40,
+    "s": "14 billion",
+    "quote": "Australia’s fiscal authorities anticipate a A$14 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/australia-to-see-reduced-government-revenue-as-economy-slows",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 89,
+    "s": "14 billion",
+    "quote": "Australia’s fiscal authorities anticipate a A$14 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/australia-to-see-reduced-government-revenue-as-economy-slows",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 101,
+    "s": "$9.3 billion",
+    "quote": "… $9.3 billion …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/australia-to-see-reduced-government-revenue-as-economy-slows",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows",
+  "https://www.bloomberg.com/news/articles/2026-12-03/australia-to-see-reduced-government-revenue-as-economy-slows"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T03:40:00+00:00",
+ "story": ""
+}

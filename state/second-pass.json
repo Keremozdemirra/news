@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T09:24:21+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T09:58:44+00:00",
-   "checked": 11,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T09:59:44+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,103 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T03:39:33+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T03:40:29+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "headline": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
-   "claim": "H",
-   "text": "The deal makes the models available in the tool formerly called Cursor, after OpenAI said in August it would stop supplying it.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T03:13:35+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "Myanmar woodstove carbon credits, approved by the U.N., draw questions",
-   "claim": "C",
-   "text": "Myanmar woodstove carbon credits draw questions",
-   "why": "Drops 'approved by the U.N.', a qualifier the headline has.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/markets/japan-property-stocks-cheap/",
-   "headline": "Japan's real estate stocks look cheap against property values after slump",
-   "claim": "C",
-   "text": "Japan's real estate stocks look cheap on property value",
-   "why": "Drops 'after slump', a qualifier the headline has.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/japan-official-vows-to-maintain-coordination-with-us-on-yen",
-   "headline": "Japan says it will keep coordinating with US on currency after yen passes 160",
-   "claim": "C",
-   "text": "Japan says it keeps coordinating with US on yen",
-   "why": "Drops 'after yen passes 160' condition; 'will' becomes 'keeps'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-   "headline": "China's central bank governor calls AI financing relatively healthy",
-   "claim": "C",
-   "text": "China's bank chief calls AI funding relatively healthy",
-   "why": "'Bank chief' drops 'central'; headline names central bank governor.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "Myanmar woodstove carbon credits, approved by the U.N., draw questions",
-   "claim": "H",
-   "text": "Myanmar woodstove carbon credits, approved by the U.N., draw questions",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/markets/japan-property-stocks-cheap/",
-   "headline": "Japan's real estate stocks look cheap against property values after slump",
-   "claim": "H",
-   "text": "Japan's real estate stocks look cheap against property values after slump",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/japan-official-vows-to-maintain-coordination-with-us-on-yen",
-   "headline": "Japan says it will keep coordinating with US on currency after yen passes 160",
-   "claim": "H",
-   "text": "Japan says it will keep coordinating with US on currency after yen passes 160",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/south-koreas-supreme-court-upholds-5-year-prison-term-for-former-first-lady-kim",
-   "headline": "South Korea's Supreme Court upholds 5-year term for ex-first lady Kim Keon Hee",
-   "claim": "H",
-   "text": "South Korea's Supreme Court upholds 5-year term for ex-first lady Kim Keon Hee",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-   "headline": "China's central bank governor calls AI financing relatively healthy",
-   "claim": "H",
-   "text": "China's central bank governor calls AI financing relatively healthy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T03:50:07+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
-   "headline": "Kim Jong Un tours Tianjin to end his first state visit to China",
-   "claim": "C",
-   "text": "Kim Jong Un tours Tianjin to end China visit",
-   "why": "drops 'first' from 'first state visit'",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T04:24:56+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/03/markets/japan-property-stocks-cheap/",
    "headline": "Japanese real estate stocks rank among the nation's worst performers",
@@ -3742,6 +3648,102 @@
    "why": "drops 'comeback' qualifier from the headline",
    "verdict": "cover dropped",
    "at": "2026-12-04T03:07:25+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows",
+   "headline": "Australia's fiscal authorities expect A$14 billion less revenue over four years",
+   "claim": "C",
+   "text": "Australia sees A$14 billion less revenue in four years",
+   "why": "Says 'Australia sees', not fiscal authorities; 'in' not 'over' four years.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100 after a volatile start",
+   "claim": "C",
+   "text": "Anthropic joins Nasdaq 100 after volatile IPO start",
+   "why": "Adds 'IPO', which the headline doesn't say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
+   "headline": "Philippine VP Sara Duterte testifies at her Senate impeachment trial",
+   "claim": "C",
+   "text": "Sara Duterte testifies at her impeachment trial",
+   "why": "Drops 'Senate' from the headline's impeachment trial.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
+   "headline": "Foreign ownership of TSMC falls to about 68%, the lowest since 2005",
+   "claim": "C",
+   "text": "Foreign ownership of TSMC falls to about 68%",
+   "why": "Drops 'the lowest since 2005', a qualifier the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/foreign-banks-ease-lending-rules/",
+   "headline": "Japan's FSA panel backs draft easing lending rules for foreign banks and funds",
+   "claim": "C",
+   "text": "FSA panel backs easing lending rules for foreigners",
+   "why": "'Foreigners' broadens 'foreign banks and funds'; drops 'draft'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981",
+   "headline": "US administration officials meet AI accord signers on Thursday",
+   "claim": "C",
+   "text": "US officials meet AI accord signers on Thursday",
+   "why": "'US officials' broader than 'administration officials'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100 after a volatile start",
+   "claim": "H",
+   "text": "Anthropic joins the Nasdaq 100 after a volatile start",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
+   "headline": "Foreign ownership of TSMC falls to about 68%, the lowest since 2005",
+   "claim": "H",
+   "text": "Foreign ownership of TSMC falls to about 68%, the lowest since 2005",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
+   "headline": "South Korea's won rises to its strongest against the dollar in 26 months",
+   "claim": "H",
+   "text": "The won strengthened to 1,321.3 per dollar as chipmakers sold foreign currency earnings and overseas investors bought local stocks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/foreign-banks-ease-lending-rules/",
+   "headline": "Japan's FSA panel backs draft easing lending rules for foreign banks and funds",
+   "claim": "H",
+   "text": "Japan's FSA panel endorsed looser lending rules for foreign banks and funds as rising corporate borrowing may outstrip domestic lenders.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T03:39:33+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981",
+   "headline": "US administration officials meet AI accord signers on Thursday",
+   "claim": "H",
+   "text": "US administration officials meet AI accord signers on Thursday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T03:39:33+00:00"
   }
  ]
 }

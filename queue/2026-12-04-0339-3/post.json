@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-04-0339-3",
+ "batch": "2026-12-04-0339",
+ "n": 3,
+ "created": "2026-12-04T03:40:13+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Philippine VP Sara Duterte testifies at her Senate impeachment trial\n\nSara Duterte · Politics\n\nVice President Sara Duterte took the stand Friday to refute unexplained wealth allegations as the trial nears its close. The proceedings could derail her 2028 presidential ambitions.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-0339-3\n\nSend this to a colleague who follows policy.\n\n#saraduterte #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/philippine-vp-duterte-fights-for-political-future-in-crucial-testimony",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future"
+ ],
+ "headlines": [
+  "Philippine VP Sara Duterte testifies at her Senate impeachment trial"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Sara Duterte (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Sara Duterte (cropped).jpg",
+ "score": 9.122,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sara Duterte",
+ "person_role": "Philippine Vice President",
+ "image_query": "Philippine Senate building",
+ "orgs": [],
+ "venue": "Senate of the Philippines",
+ "logo_names": [],
+ "dek": "Vice President Sara Duterte took the stand Friday to refute unexplained wealth allegations as the trial nears its close.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Philippine Vice President Sara Duterte said many questions about her declaration of assets could be answered only by her. The proceedings could derail her 2028 presidential ambitions.",
+ "supported": "63a0ab387795",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-04T00:30:10+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-04T03:19:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
+  "https://www.bloomberg.com/news/articles/2026-12-04/philippine-vp-duterte-fights-for-political-future-in-crucial-testimony"
+ ],
+ "credit": "Photo: George Parilla, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Sara Duterte (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "George Parilla",
+  "licence": "CC BY 2.0",
+  "file": "Sara Duterte (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sara_Duterte_%28cropped%29.jpg",
+  "title": "Sara Duterte (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-04T03:40:13+00:00",
+ "story": ""
+}
