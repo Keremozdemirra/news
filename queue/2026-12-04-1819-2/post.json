@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-04-1819-2",
+ "batch": "2026-12-04-1819",
+ "n": 2,
+ "created": "2026-12-04T18:19:46+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "World Economic Forum names Christine Lagarde chair\n\nWorld Economic Forum, Christine Lagarde · Business\n\nThe ex-ECB chief is expected to take up the Davos forum's top post in the second half of March, as it tries to move past Klaus Schwab's exit.\n\nOfficial figure: The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.\n\nReported by The Globe and Mail; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-1819-2\n\nSend this on if you follow Davos or the World Economic Forum.\n\n#lagarde #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+  "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/"
+ ],
+ "headlines": [
+  "World Economic Forum names Christine Lagarde chair"
+ ],
+ "share_for": "if you follow Davos or the World Economic Forum",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Christine Lagarde, 2023.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Christine Lagarde, 2023.jpg",
+ "score": 8.152,
+ "figure": "",
+ "company": "World Economic Forum",
+ "ticker": null,
+ "person": "Christine Lagarde",
+ "person_role": "French lawyer, European Central Bank president",
+ "image_query": "Davos Congress Centre",
+ "orgs": [
+  "World Economic Forum",
+  "European Central Bank"
+ ],
+ "venue": "World Economic Forum",
+ "logo_names": [],
+ "dek": "The ex-ECB chief is expected to take up the Davos forum's top post in the second half of March, as it tries to move past Klaus Schwab's exit.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "72b6fa613e03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-04T17:49:09+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-04T18:09:41+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-11-30T14:56:49.813+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  },
+  {
+   "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
+   "label": "European Central Bank",
+   "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+   "evidence": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-11-30T14:56:49.813+00:00 The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026. ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
+   "kind": "stat",
+   "src": "ecb",
+   "period": "2026-09-16"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
+  "source": "European Central Bank",
+  "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV"
+ },
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/",
+  "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair"
+ ],
+ "credit": "Photo: European Parliament from EU, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Christine Lagarde, 2023.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "European Parliament from EU",
+  "licence": "CC BY 2.0",
+  "file": "Christine Lagarde, 2023.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Christine_Lagarde%2C_2023.jpg",
+  "title": "Christine Lagarde, 2023",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

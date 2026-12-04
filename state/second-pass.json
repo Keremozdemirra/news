@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T00:19:20+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T00:20:19+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,33 +1193,15 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T18:19:23+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
-   "headline": "Baird says it is time to buy Citigroup",
-   "claim": "H",
-   "text": "Baird says it is time to buy Citigroup",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-   "headline": "UNRWA fires 70 Gaza staff",
-   "claim": "H",
-   "text": "UNRWA fires 70 Gaza staff",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
-   "headline": "Anthropic will open an AI lab in India",
-   "claim": "H",
-   "text": "Anthropic will open an AI lab in India",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T13:24:45+00:00"
-  },
   {
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2683",
    "headline": "Von der Leyen welcomes attendees to Adopt AI Summit 2026 by video",
@@ -3760,6 +3736,32 @@
    "text": "France receives first €2.3 billion payment under SAFE defense instrument",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-04T17:44:16+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
+   "headline": "Leaflets dropped over Havana call for free elections in Cuba",
+   "claim": "H",
+   "text": "Leaflets dropped over Havana call for free elections in Cuba",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T18:19:23+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/",
+   "headline": "World Economic Forum names Christine Lagarde chair",
+   "claim": "H",
+   "text": "The ex-ECB chief is expected to take up the Davos forum's top post in the second half of March, as it tries to move past Klaus Schwab's exit.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T18:19:23+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/prism-ipo-oyo-parent-company-to-raise-up-to-3-350-crore-eyes-december-launch-check-fy26-revenue-profit-key-details-11796404510201.html",
+   "headline": "OYO parent PRISM reportedly targets December IPO of up to ₹3,350 crore",
+   "claim": "H",
+   "text": "The all-fresh-share issue is about half the original plan and could fund debt repayment, following stronger FY26 revenue, EBITDA and profit.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T18:19:23+00:00"
   }
  ]
 }
