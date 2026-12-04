@@ -4,7 +4,6 @@
   "ig-failed": "2026-12-04T06:10:44+00:00",
   "silent-instagram": "2026-12-03T15:40:39+00:00",
   "silent-threads": "2026-12-03T18:52:33+00:00",
-  "big-story-dropped": "2026-12-03T11:11:49+00:00",
   "strong-story-held": "2026-12-02T18:40:33+00:00",
   "silent-ig-stories": "2026-12-03T16:50:44+00:00",
   "silent-fb-stories": "2026-12-03T16:50:44+00:00",
@@ -13,7 +12,6 @@
  },
  "issue": 65,
  "reported": [
-  "big-story-dropped",
   "errors-threads",
   "ig-failed",
   "silent-fb-stories",
@@ -30,7 +28,6 @@
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-04-last12 (HTTP 400 · code 200/5258005 · permission missing).",
   "silent-instagram": "Instagram has sent nothing for 9 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 8 hours (last at 03 Dec 14:11 UTC).",
-  "big-story-dropped": "Big story dropped and nothing on it is out: Thousands missing since Nepal flood disaster declared dead (4 newsrooms, dropped as: select: skip topic 'dead').",
   "strong-story-held": "25 strong stories are held and nothing on the story is out: 2026-12-02-1939-1 (11.0) 'Google says Gemini 4 Live is at least 3x faster': site page held back: empty body; 2026-12-04-0306-1 (10.4) 'Australian court finds Woolworths ran fake discounts': site page held back: empty body; 2026-12-03-1106-2 (10.0) \"India's Parliament approves bills to redraw electoral map\": visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1281 of 1350); visual gate: detail slide:; and 22 more.",
   "silent-ig-stories": "No story went out on Instagram for 17 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 17 hours (last 03 Dec 14:10 UTC).",
