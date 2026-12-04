@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-04-0523-1",
+ "batch": "2026-12-04-0523",
+ "n": 1,
+ "created": "2026-12-04T05:24:01+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "MiniMax shares jump after it launches M4 AI model for Chinese chips\n\nMiniMax · AI\n\nMiniMax shares rose as much as 42% on Friday by the South China Morning Post's count, and 48% by Bloomberg's. MiniMax built M4 for Chinese chips from Huawei, Alibaba and other makers.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-04-0523-1\n\nSend this on if you follow Chinese AI and chip stocks.\n\n#minimax #semiconductors #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+  "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"
+ ],
+ "headlines": [
+  "MiniMax shares jump after it launches M4 AI model for Chinese chips"
+ ],
+ "cover": "MiniMax shares jump after launching M4 AI model",
+ "share_for": "if you follow Chinese AI and chip stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.254,
+ "figure": "",
+ "company": "MiniMax",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Huawei Ascend",
+ "orgs": [
+  "MiniMax",
+  "Huawei Technologies",
+  "Alibaba"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "MiniMax shares rose as much as 42% on Friday by the South China Morning Post's count, and 48% by Bloomberg's.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "MiniMax built M4 for Chinese chips from Huawei, Alibaba and other makers.",
+ "supported": "2a477570bb78",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-03T15:52:13+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-04T04:00:54+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 31,
+    "s": "42%",
+    "quote": "… firm MiniMax surged as much as 42 per cent on Friday after …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 90,
+    "s": "48%",
+    "quote": "MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+  "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-04T05:24:01+00:00",
+ "story": ""
+}

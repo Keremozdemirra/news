@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T11:12:32+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T11:47:06+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,26 +1193,15 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T05:23:32+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "UN-approved Myanmar woodstove carbon credit project draws criticism",
-   "claim": "H",
-   "text": "UN-approved Myanmar woodstove carbon credit project draws criticism",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
-   "headline": "Chi McBride, Hawaii Five-0 captain and Boston Public principal, dies at 65",
-   "claim": "H",
-   "text": "The actor, whose career spanned 30 years, was confirmed dead by his ex-wife; his son called the death very unexpected and no cause was given.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T05:04:22+00:00"
-  },
   {
    "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
    "headline": "56 regulators write new rules",
@@ -3742,6 +3725,23 @@
    "why": "drops 'assistant referee' qualifier from headline",
    "verdict": "cover dropped",
    "at": "2026-12-04T04:49:24+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+   "headline": "MiniMax shares jump after it launches M4 AI model for Chinese chips",
+   "claim": "W",
+   "text": "Chinese developers running on domestic chips get a frontier model tuned for that hardware.",
+   "why": "Sources never call M4 a frontier model.",
+   "verdict": "line dropped",
+   "at": "2026-12-04T05:23:32+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins Nasdaq 100",
+   "claim": "H",
+   "text": "Anthropic joins Nasdaq 100",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T05:23:32+00:00"
   }
  ]
 }

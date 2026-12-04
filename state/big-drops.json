@@ -75,5 +75,16 @@
   "dek": "City police say the Oasis mall in Obolon was hit before 9 a.m., killing four and injuring 26.",
   "person": "",
   "company": ""
+ },
+ "https://www.channelnewsasia.com/east-asia/hong-kong-abby-choi-murder-ex-husband-former-in-laws-found-guilty-6604241": {
+  "at": "2026-12-04T05:21:29+00:00",
+  "first": "2026-12-04T05:21:29+00:00",
+  "headline": "Ex-husband, 2 former in-laws found guilty of murdering Hong Kong socialite Abby Choi",
+  "why": "select: skip topic 'murdering'",
+  "newsrooms": 4,
+  "score": 9.57,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
