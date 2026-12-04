@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T07:11:03+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-02T08:56:25+00:00",
    "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
    "urls": [

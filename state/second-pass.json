@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T12:51:21+00:00",
-   "checked": 8,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T12:52:21+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T13:24:27+00:00",
    "checked": 5,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T07:13:48+00:00",
+   "checked": 5,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T07:14:25+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/razorpay-files-updated-papers-for-ipo-tiger-global-ribbit-mastercard-among-selling-shareholders-11796272504856.html",
-   "headline": "Razorpay files updated IPO papers with ₹2,700 crore fresh issue",
-   "claim": "H",
-   "text": "Razorpay files updated IPO papers with ₹2,700 crore fresh issue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T05:38:36+00:00"
-  },
-  {
-   "url": "https://www.abc.net.au/news/2026-12-03/nsw-fair-trading-investigating-splend-rideshare-driver-contracts/107448734",
-   "headline": "NSW Fair Trading opens investigation into rent-to-own car firm Splend",
-   "claim": "H",
-   "text": "NSW Fair Trading opens investigation into rent-to-own car firm Splend",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T05:38:36+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "UN-approved Myanmar stove carbon credits draw criticism",
-   "claim": "W",
-   "text": "Carbon credit buyers get credits whose claimed emission reductions are disputed.",
-   "why": "Sources never mention buyers; the buyer claim is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T06:14:39+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/ai-to-create-millions-of-jobs-but-many-workers-risk-losing-out-wef-says",
-   "headline": "WEF says AI will create millions of jobs over the next five years",
-   "claim": "C",
-   "text": "WEF says AI will create millions of jobs",
-   "why": "Drops the 'over the next five years' timeframe from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T06:14:39+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/environment/2026/12/03/climate-change/un-carbon-credit-project-myanmar/",
-   "headline": "UN-approved Myanmar stove carbon credits draw criticism",
-   "claim": "H",
-   "text": "Critics question granting credits in a country at civil war and say the stove technology may overstate how much it cuts emissions.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T06:14:39+00:00"
-  },
   {
    "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
    "headline": "IT and data technology bonds reach 6.3% of FTSE US bond index",
@@ -3742,6 +3699,50 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T06:38:50+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100 after volatile trading since its IPO",
+   "claim": "C",
+   "text": "Anthropic joins the Nasdaq 100 after volatile IPO",
+   "why": "Says IPO itself was volatile; sources say post-IPO trading",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T07:13:48+00:00"
+  },
+  {
+   "url": "https://businessday.ng/companies/article/dangote-refinerys-n30-7trn-revenue-nears-fgs-full-year-target/",
+   "headline": "Dangote Refinery books N30.74 trillion revenue in nine months of 2026",
+   "claim": "C",
+   "text": "Dangote books N30.74 trillion revenue in nine months",
+   "why": "Drops the 2026 period qualifier the headline has",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T07:13:48+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+   "headline": "Japanese family court recognizes a same-sex marriage performed in France",
+   "claim": "H",
+   "text": "The couple's lawyers say the decision, the first of its kind in Japan, could set a precedent for other same-sex unions formed abroad.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T07:13:48+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100 after volatile trading since its IPO",
+   "claim": "H",
+   "text": "Anthropic joins the Nasdaq 100 after volatile trading since its IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T07:13:48+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612040127.html",
+   "headline": "Ghana's Mahama signs agreements to cut Africa's reliance on foreign capital",
+   "claim": "H",
+   "text": "The Ghanaian president put his name to several memoranda of understanding aimed at a financially healthier continent that leans less on outside capital.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T07:13:48+00:00"
   }
  ]
 }

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-04-0714-1",
+ "batch": "2026-12-04-0714",
+ "n": 1,
+ "created": "2026-12-04T07:14:16+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Japanese family court recognizes a same-sex marriage performed in France\n\nThe couple's lawyers say the decision, the first of its kind in Japan, could set a precedent for other same-sex unions formed abroad.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-04-0714-1\n\nSend this on if you follow same-sex marriage law in Japan.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+  "https://www.straitstimes.com/asia/east-asia/japan-court-recognises-same-sex-marriage-of-couple-wed-in-france",
+  "https://www.straitstimes.com/asia/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say"
+ ],
+ "headlines": [
+  "Japanese family court recognizes a same-sex marriage performed in France"
+ ],
+ "cover": "Japan court recognizes same-sex marriage from France",
+ "share_for": "if you follow same-sex marriage law in Japan",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.447,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The couple's lawyers say the decision, the first of its kind in Japan, could set a precedent for other same-sex unions formed abroad.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "564335ec438a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-04T02:00:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-04T05:48:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
+  "https://www.straitstimes.com/asia/east-asia/japan-court-recognises-same-sex-marriage-of-couple-wed-in-france",
+  "https://www.straitstimes.com/asia/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
