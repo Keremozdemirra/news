@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-04-0823-1",
+ "batch": "2026-12-04-0823",
+ "n": 1,
+ "created": "2026-12-04T08:23:53+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic joins the Nasdaq 100\n\nAnthropic (NASDAQ: ANT) · Markets\n\nThe inclusion in the index could give the stock a fresh boost after a volatile ride following its IPO.\n\nFrom the filing: Nasdaq reported revenue of $2.39 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.98 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-04-0823-1\n\nSend this on if you hold Anthropic shares.\n\n#anthropic #nasdaq #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride-6603856",
+  "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride"
+ ],
+ "headlines": [
+  "Anthropic joins the Nasdaq 100"
+ ],
+ "share_for": "if you hold Anthropic shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Nasdaq Tower May 2026.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nasdaq Tower May 2026.jpg",
+ "score": 8.627,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Anthropic",
+  "Nasdaq"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic",
+  "Nasdaq"
+ ],
+ "dek": "The inclusion in the index could give the stock a fresh boost after a volatile ride following its IPO.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "76c1871901b7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-04T02:17:58+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-04T02:25:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nasdaq reported revenue of $2.39 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.98 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 2393000000; year earlier 2025-07-01 to 2025-09-30 val 1979000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Nasdaq reported net income of $540.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $423.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001120193 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 540000000; year earlier 2025-07-01 to 2025-09-30 val 423000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Nasdaq reported revenue of $2.39 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.98 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019326000020/0001120193-26-000020-index.htm"
+ },
+ "source_urls": [
+  "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+  "https://www.channelnewsasia.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride-6603856"
+ ],
+ "credit": "Photo: Nielsoncaetanosalmeron, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Nasdaq Tower May 2026.jpg",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-04"
+  },
+  {
+   "name": "Nasdaq",
+   "file": "NASDAQ Logo.svg",
+   "licence": "Public domain",
+   "creator": "Nasdaq",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NASDAQ_Logo.svg",
+   "retrieved": "2026-12-04"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Nielsoncaetanosalmeron",
+  "licence": "CC BY 4.0",
+  "file": "Nasdaq Tower May 2026.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg",
+  "title": "Nasdaq Tower May 2026",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

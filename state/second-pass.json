@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-01T13:25:14+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-01T13:59:19+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-01T14:00:17+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,65 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T08:23:28+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-04T08:24:08+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
-   "headline": "Dashcam footage shows missile striking central Kyiv in Russian attack",
-   "claim": "H",
-   "text": "Dashcam footage shows missile striking central Kyiv in Russian attack",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T06:47:59+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
-   "headline": "South Sudan's opposition parties condemn high election nomination fees",
-   "claim": "H",
-   "text": "South Sudan's opposition parties condemn high election nomination fees",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T06:47:59+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
-   "headline": "Tech bonds reach 6.3% of FTSE US broad investment grade index",
-   "claim": "H",
-   "text": "Tech bonds reach 6.3% of FTSE US broad investment grade index",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T06:47:59+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/companies-markets/india-payments-firm-razorpay-files-updated-draft-papers-for-375-million-ipo",
-   "headline": "Razorpay files revised IPO papers for a $375 million offering",
-   "claim": "H",
-   "text": "Razorpay files revised IPO papers for a $375 million offering",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T06:47:59+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
-   "headline": "WEF expects AI to add 19 million jobs and remove 18 million",
-   "claim": "H",
-   "text": "WEF expects AI to add 19 million jobs and remove 18 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T07:24:36+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
-   "headline": "Fidelity says China's state buying limits losses but not weak earnings",
-   "claim": "H",
-   "text": "Fidelity says China's state buying limits losses but not weak earnings",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T07:24:36+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10957622",
-   "headline": "South Korea tightens monitoring of cross-border crypto transfers",
-   "claim": "H",
-   "text": "South Korea tightens monitoring of cross-border crypto transfers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T07:24:36+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/03/south-sudanese-opposition-parties-condemn-high-election-nomination-fees/",
    "headline": "South Sudan opposition calls election fees too high",
@@ -3745,6 +3689,66 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-04T07:47:38+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Woolworths says hackers breached its database of 14 million customers",
+   "claim": "C",
+   "text": "Woolworths says hackers breached 14 million customers",
+   "why": "says customers breached, not the database of customers",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T08:23:28+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "C",
+   "text": "Anthropic joins Nasdaq 100 after a volatile IPO run",
+   "why": "adds 'after a volatile IPO run', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-04T08:23:28+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Woolworths says hackers breached its database of 14 million customers",
+   "claim": "H",
+   "text": "Woolworths says hackers breached its database of 14 million customers",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T08:23:28+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+   "headline": "Oil dips as US supply growth offsets Hormuz disruption",
+   "claim": "H",
+   "text": "Oil dips as US supply growth offsets Hormuz disruption",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T08:23:28+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+   "headline": "Anthropic joins the Nasdaq 100",
+   "claim": "H",
+   "text": "The inclusion in the index could give the stock a fresh boost after a volatile ride following its IPO.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T08:23:28+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
+   "headline": "AirAsia adds a carbon surcharge on international flights from Jan 15",
+   "claim": "H",
+   "text": "AirAsia adds a carbon surcharge on international flights from Jan 15",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-04T08:23:28+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
+   "headline": "Swiss Re sets a lower profit target for next year, blaming margins",
+   "claim": "H",
+   "text": "Chief executive Andreas Berger announced the disappointing target, saying pressure on margins is weighing on next year's profit outlook.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-04T08:23:28+00:00"
   }
  ]
 }
