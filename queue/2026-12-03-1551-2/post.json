@@ -144,5 +144,13 @@
  "story": "",
  "publish_after": "2026-12-03T15:52:48+00:00",
  "slot_fill": false,
- "issue": 69
+ "issue": 69,
+ "platforms": {
+  "telegram": {
+   "id": "127",
+   "url": "https://t.me/boardread/127",
+   "at": "2026-12-05T12:00:53+00:00",
+   "format": "photo"
+  }
+ }
 }

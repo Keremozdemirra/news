@@ -113,6 +113,13 @@
    "refused": "2026-12-05T10:30:37+00:00",
    "refusals": 3,
    "skipped": "refused 3 times"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3waz72tvb2m",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3waz72tvb2m",
+   "at": "2026-12-05T12:00:49+00:00",
+   "format": "image",
+   "alt": "Dangote refinery begins trading on Nigerian Exchange after Africa's largest IPO"
   }
  }
 }
