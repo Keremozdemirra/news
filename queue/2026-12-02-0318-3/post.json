@@ -117,9 +117,10 @@
  "published": "2026-12-02T08:00:20+00:00",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AF2vIZNHLBh6Y8TwQjQhtyL\"}}",
-   "checked": "2026-12-05T20:30:31+00:00",
-   "checks": 5
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ABWnFdhCpMteHcOJMt79cLC\"}}",
+   "checked": "2026-12-05T20:40:35+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
   }
  }
 }
