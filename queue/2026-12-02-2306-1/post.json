@@ -125,6 +125,11 @@
    "at": "2026-12-03T08:10:28+00:00",
    "format": "image",
    "alt": "Apple stores are short of iPhone Duo replacement screens, sources say"
+  },
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AT-ELn_COmZI96aGFpAFsFj\"}}",
+   "checked": "2026-12-05T14:00:36+00:00",
+   "checks": 1
   }
  },
  "metrics": {

@@ -115,6 +115,13 @@
    "refused": "2026-12-05T11:10:38+00:00",
    "refusals": 3,
    "skipped": "refused 3 times"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3whpjctvi2r",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3whpjctvi2r",
+   "at": "2026-12-05T14:00:40+00:00",
+   "format": "image",
+   "alt": "Iraq denies it is considering suspending its OPEC membership"
   }
  }
 }
