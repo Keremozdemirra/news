@@ -206,6 +206,11 @@
    "checked": "2026-12-05T11:20:33+00:00",
    "checks": 6,
    "skipped": "account could not be checked 6 times"
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ANoOO80ZaVIBv6bypy_ewKD\"}}",
+   "checked": "2026-12-05T13:50:55+00:00",
+   "checks": 1
   }
  }
 }
