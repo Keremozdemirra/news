@@ -42,5 +42,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack": {
+  "at": "2026-12-05T21:45:52+00:00",
+  "first": "2026-12-05T21:45:52+00:00",
+  "headline": "One Australian hostage killed by militants in Pakistan mine attack",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 7,
+  "score": 10.95,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
