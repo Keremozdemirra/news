@@ -11,12 +11,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-05T20:36:22+00:00",
+  "at": "2026-12-05T21:11:19+00:00",
   "first": "2026-12-05T12:11:34+00:00",
   "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
   "why": "select: skip topic 'killed'",
   "newsrooms": 5,
-  "score": 10.15,
+  "score": 10.06,
   "dek": "",
   "person": "",
   "company": ""
@@ -28,6 +28,17 @@
   "why": "select: skip topic 'fatally'",
   "newsrooms": 4,
   "score": 9.55,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1": {
+  "at": "2026-12-05T21:11:19+00:00",
+  "first": "2026-12-05T21:11:19+00:00",
+  "headline": "US military executes Fort Hood murderer by firing squad",
+  "why": "select: skip topic 'murderer'",
+  "newsrooms": 7,
+  "score": 10.99,
   "dek": "",
   "person": "",
   "company": ""
