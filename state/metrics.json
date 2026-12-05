@@ -609,6 +609,89 @@
      "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
     }
    }
+  },
+  "2026-12-05": {
+   "at": "2026-12-05T23:00:25+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 0,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 0,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "facebook": {
+     "posts": 0,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": null,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "bluesky": {
+     "posts": 1,
+     "followers": 8,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 1,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 1,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 0,
+     "narrated": 0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "photo_repeat_share": null,
+   "errors": {
+    "facebook": {
+     "count": 46,
+     "first": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AkJ20iLplagw_oitVIvth0t\"}}"
+    },
+    "instagram": {
+     "count": 1,
+     "first": "GET 17841480765165673: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AJiJERsUdT6Un5aC_E0bMjd\"}}"
+    },
+    "threads": {
+     "count": 1,
+     "first": "threads: HTTP 400 · code 200/5258005 · API access blocked."
+    },
+    "youtube": {
+     "count": 2,
+     "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
+    }
+   }
   }
  },
  "writer": {
