@@ -21,28 +21,6 @@
   "person": "",
   "company": ""
  },
- "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html": {
-  "at": "2026-12-04T12:16:18+00:00",
-  "first": "2026-12-04T09:59:59+00:00",
-  "headline": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-  "why": "select: skip topic 'Death'",
-  "newsrooms": 4,
-  "score": 9.22,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident": {
-  "at": "2026-12-04T12:16:18+00:00",
-  "first": "2026-12-04T12:16:18+00:00",
-  "headline": "Five killed in fire at Russian nuclear research centre",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 5,
-  "score": 10.1,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/": {
   "at": "2026-12-04T14:41:31+00:00",
   "first": "2026-12-04T14:06:15+00:00",
@@ -66,12 +44,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-05T12:11:34+00:00",
+  "at": "2026-12-05T12:46:04+00:00",
   "first": "2026-12-05T12:11:34+00:00",
   "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 9.57,
+  "score": 9.48,
   "dek": "",
   "person": "",
   "company": ""
