@@ -165,6 +165,11 @@
    "reply": {
     "id": "18272135317307250"
    }
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"A6kLqtfdVRhcTxZuDkPezuR\"}}",
+   "checked": "2026-12-05T10:30:47+00:00",
+   "checks": 2
   }
  },
  "metrics": {
