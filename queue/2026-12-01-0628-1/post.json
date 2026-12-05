@@ -128,9 +128,9 @@
    "skipped": "account could not be checked 6 times"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"A1SlIVH3g_o0HDD-5xcTtmM\"}}",
-   "checked": "2026-12-05T18:50:35+00:00",
-   "checks": 3
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"A6WHKhXH3L-ZRfYOfS2TDnR\"}}",
+   "checked": "2026-12-05T19:00:56+00:00",
+   "checks": 4
   }
  }
 }
