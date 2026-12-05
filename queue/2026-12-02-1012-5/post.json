@@ -131,5 +131,12 @@
  },
  "status": "web",
  "published": "2026-12-02T10:13:59+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AGAtr5p8O2bGMp_LU-67QCr\"}}",
+   "checked": "2026-12-05T22:40:32+00:00",
+   "checks": 1
+  }
+ }
 }
