@@ -181,8 +181,8 @@
  "platforms": {
   "telegram": {
    "error": "fetch image: HTTP 404: 404: Not Found",
-   "refused": "2026-12-05T21:00:38+00:00",
-   "refusals": 1
+   "refused": "2026-12-05T21:20:28+00:00",
+   "refusals": 2
   }
  }
 }
