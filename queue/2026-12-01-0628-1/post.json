@@ -122,9 +122,10 @@
    "alt": "Dangote refinery begins trading on Nigerian Exchange after Africa's largest IPO"
   },
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AS76efY0YdNGU1E-Y-4v_Nv\"}}",
-   "checked": "2026-12-05T16:00:35+00:00",
-   "checks": 5
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AVcHlrKia2SKlpR_WzrOP6M\"}}",
+   "checked": "2026-12-05T16:10:33+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
   }
  }
 }
