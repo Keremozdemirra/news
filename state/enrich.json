@@ -358,19 +358,7 @@
     "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
     "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/LNS14000000",
-     "evidence": "BLS LNS14000000: 2026 M10 4.1; 2026 M11 4.0",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-04T19:21:42+00:00",
