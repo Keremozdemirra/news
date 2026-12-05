@@ -861,7 +861,42 @@
    },
    "models": {
     "claude-sonnet-5-5": 354
-   }
+   },
+   "posts": 63,
+   "held": 22,
+   "holds": {
+    "thin": 0,
+    "no_dek": 0,
+    "voice_tells": 1,
+    "gaps": 0,
+    "fact_mismatch": 0,
+    "copied_run": 0,
+    "headline_copy": 0
+   },
+   "shares": {
+    "thin": 0.0,
+    "no_dek": 0.0,
+    "voice_tells": 0.0159,
+    "gaps": 0.0,
+    "fact_mismatch": 0.0,
+    "copied_run": 0.0,
+    "headline_copy": 0.0
+   },
+   "median_report_words": 19,
+   "baseline": {
+    "posts": 481,
+    "shares": {
+     "thin": 0.0748,
+     "no_dek": 0.0,
+     "voice_tells": 0.0021,
+     "gaps": 0.0104,
+     "fact_mismatch": 0.0042,
+     "copied_run": 0.0,
+     "headline_copy": 0.0
+    },
+    "median_report_words": 21
+   },
+   "alarms": []
   }
  },
  "shorts": {}
