@@ -418,5 +418,17 @@
   "alarm": "stale-game-topfloor",
   "action": "rebuild the site",
   "result": "serves 2026-12-04, today is 2026-12-05: requested through the site fingerprint"
+ },
+ {
+  "time": "2026-12-05T20:30:21+00:00",
+  "alarm": "silent-instagram",
+  "action": "fill_feed_slot without the subject-photo rule",
+  "result": "no candidate passed the photo, licence and audit gates"
+ },
+ {
+  "time": "2026-12-05T20:30:21+00:00",
+  "alarm": "stale-game-topfloor",
+  "action": "rebuild the site",
+  "result": "serves 2026-12-04, today is 2026-12-05: requested through the site fingerprint"
  }
 ]
