@@ -114,5 +114,12 @@
  "reaudits": 1,
  "reaudit_gate": 4,
  "reaudited": "2026-12-02T08:00:20+00:00",
- "published": "2026-12-02T08:00:20+00:00"
+ "published": "2026-12-02T08:00:20+00:00",
+ "platforms": {
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ACUYMnw6EfE3defAm7-NvYo\"}}",
+   "checked": "2026-12-05T19:40:33+00:00",
+   "checks": 1
+  }
+ }
 }
