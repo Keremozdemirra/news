@@ -37,7 +37,7 @@
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-05-follow (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47470743111)).",
   "silent-facebook": "Facebook has sent 0 of its 2 posts today (due by 19:00 UTC).",
-  "silent-instagram": "Instagram has sent nothing for 35 hours (last at 03 Dec 12:31 UTC).",
+  "silent-instagram": "Instagram has sent nothing for 36 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 34 hours (last at 03 Dec 14:11 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Three foreigners among eight killed in militant attack on Pakistan mine (4 newsrooms, dropped as: select: skip topic 'killed').",
   "strong-story-held": "13 strong stories are held and nothing on the story is out: 2026-12-04-1112-1 (10.5) 'Verstappen goes fastest in first Abu Dhabi practice': site page held back: empty body; 2026-12-04-1854-1 (10.5) \"NFL and NFLPA open independent review of Eagles' care for Jalen Hurts\": photo 'Lincoln Financial Field (Aerial view).jpg' is not a news photo of the subject; photo could not be dropped: its card was not redrawn (; 2026-12-04-0306-1 (10.4) 'Australian court finds Woolworths ran fake discounts': site page held back: empty body; and 10 more.",

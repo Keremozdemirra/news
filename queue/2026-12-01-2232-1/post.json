@@ -114,6 +114,13 @@
    "url": "https://t.me/boardread/128",
    "at": "2026-12-05T13:00:38+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3x4ev65tu2z",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3x4ev65tu2z",
+   "at": "2026-12-05T20:10:32+00:00",
+   "format": "image",
+   "alt": "Morgan Stanley units settle SEC charges"
   }
  }
 }
