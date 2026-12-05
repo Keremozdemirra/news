@@ -32,8 +32,8 @@
  ],
  "clear_since": null,
  "active": {
-  "errors-threads": "Threads: 10 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
-  "errors-facebook": "Facebook: 13 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "errors-threads": "Threads: 9 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "errors-facebook": "Facebook: 12 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-04-markets (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47470743111)).",
   "silent-facebook": "Facebook has sent 0 of its 1 posts today (due by 14:00 UTC).",
