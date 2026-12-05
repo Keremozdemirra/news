@@ -127,6 +127,11 @@
    "url": "https://t.me/boardread/131",
    "at": "2026-12-05T19:00:41+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AJMmUlfatmibceZg5WIL7TS\"}}",
+   "checked": "2026-12-05T23:50:26+00:00",
+   "checks": 1
   }
  }
 }
