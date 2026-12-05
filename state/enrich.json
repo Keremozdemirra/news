@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T18:11:14+00:00",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-03T19:22:05+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
    "urls": [
@@ -357,29 +349,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
     "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The European Central Bank's main refinancing rate has stood at 2.65% since Sep 16, 2026, up from 2.4% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.MRR_FR.LEV: 2026-06-17 2.4; 2026-09-16 2.65; prepared 2026-11-30T14:56:49.813+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    },
-    {
-     "text": "The European Central Bank's deposit facility rate has stood at 2.5% since Sep 16, 2026, up from 2.25% on Jun 17, 2026.",
-     "label": "European Central Bank",
-     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
-     "evidence": "ECB data portal FM B.U2.EUR.4F.KR.DFR.LEV: 2026-06-17 2.25; 2026-09-16 2.5; prepared 2026-11-22T20:02:04.402+00:00",
-     "kind": "stat",
-     "data_url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=jsondata",
-     "src": "ecb",
-     "period": "2026-09-16"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-04T18:50:42+00:00",
