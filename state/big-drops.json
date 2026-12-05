@@ -1,26 +1,4 @@
 {
- "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead": {
-  "at": "2026-12-04T00:41:51+00:00",
-  "first": "2026-12-03T11:02:00+00:00",
-  "headline": "Thousands missing since Nepal flood disaster declared dead",
-  "why": "select: skip topic 'dead'",
-  "newsrooms": 4,
-  "score": 8.01,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.channelnewsasia.com/east-asia/hong-kong-abby-choi-murder-ex-husband-former-in-laws-found-guilty-6604241": {
-  "at": "2026-12-04T05:21:29+00:00",
-  "first": "2026-12-04T05:21:29+00:00",
-  "headline": "Ex-husband, 2 former in-laws found guilty of murdering Hong Kong socialite Abby Choi",
-  "why": "select: skip topic 'murdering'",
-  "newsrooms": 4,
-  "score": 9.57,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois": {
   "at": "2026-12-04T20:31:39+00:00",
   "first": "2026-12-04T06:01:52+00:00",
@@ -83,6 +61,17 @@
   "why": "select: skip topic 'dead'",
   "newsrooms": 4,
   "score": 9.1,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html": {
+  "at": "2026-12-05T09:55:55+00:00",
+  "first": "2026-12-05T09:55:55+00:00",
+  "headline": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
+  "why": "select: skip topic 'deadly'",
+  "newsrooms": 4,
+  "score": 9.57,
   "dek": "",
   "person": "",
   "company": ""
