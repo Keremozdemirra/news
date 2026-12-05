@@ -124,9 +124,9 @@
    "alt": "Lucasfilm releases first trailer for Star Wars: Starfighter with Ryan Gosling. Archive portrait of Ryan Gosling"
   },
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ABDsxInobvGVW8JUvG899Xr\"}}",
-   "checked": "2026-12-05T19:10:27+00:00",
-   "checks": 4
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AhC_bpa9-x6tmF_CgdRTJPz\"}}",
+   "checked": "2026-12-05T19:20:33+00:00",
+   "checks": 5
   }
  }
 }
