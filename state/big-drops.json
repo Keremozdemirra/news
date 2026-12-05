@@ -32,17 +32,6 @@
   "person": "",
   "company": ""
  },
- "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1": {
-  "at": "2026-12-04T11:41:20+00:00",
-  "first": "2026-12-04T11:41:20+00:00",
-  "headline": "Five die in ‘serious incident’ at Russia’s secretive nuclear weapons centre",
-  "why": "select: skip topic 'Five die'",
-  "newsrooms": 4,
-  "score": 9.57,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident": {
   "at": "2026-12-04T12:16:18+00:00",
   "first": "2026-12-04T12:16:18+00:00",
@@ -72,6 +61,17 @@
   "why": "select: skip topic 'deadly'",
   "newsrooms": 4,
   "score": 9.32,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-05T12:11:34+00:00",
+  "first": "2026-12-05T12:11:34+00:00",
+  "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 9.57,
   "dek": "",
   "person": "",
   "company": ""

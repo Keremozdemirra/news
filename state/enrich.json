@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T12:11:18+00:00",
-   "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-03T12:11:18+00:00",
-   "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-03T13:21:47+00:00",
    "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
    "urls": [
