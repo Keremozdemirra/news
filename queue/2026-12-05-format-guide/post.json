@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-05-format-guide",
+ "kind": "data",
+ "format": "guide",
+ "batch": "2026-12-05-format-guide",
+ "n": 1,
+ "created": "2026-12-05T10:22:59+00:00",
+ "tier": "instagram",
+ "status": "held",
+ "publish_after": "2026-12-05T10:22:59+00:00",
+ "cards": [
+  "cover.jpg",
+  "step1.jpg",
+  "step2.jpg",
+  "step3.jpg",
+  "step4.jpg",
+  "sources.jpg"
+ ],
+ "caption": "How to read an ECB rate decision: the three key rates\n\nThe ECB sets three rates. Only one is the one to watch.\n\n1. Three rates, set at every decision. The deposit facility rate, the main refinancing rate and the marginal lending rate. Together they say what banks earn or pay when they deal with the ECB.\n2. Today: 2.50, 2.65 and 2.90 per cent. Deposit facility 2.50, main refinancing 2.65 and marginal lending 2.90, in force since 16 September 2026.\n3. The ECB steers through the deposit rate. Since March 2024 the Governing Council has used the deposit facility rate to set its policy stance.\n4. It is the one that interbank rates follow. The Banco de España notes that interbank rates have followed the deposit rate most closely in recent years, and those rates pass through to loans and mortgages.\n\nSource: European Central Bank; Banco de España. Dates and links:\nEuropean Central Bank, Official interest rates, page read 2026-12-01: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html\nBanco de España, Which ECB interest rate affects my loan or mortgage?, published 2023-10-25: https://www.bde.es/wbe/en/noticias-eventos/blog/cual-es-el-tipo-de-interes-del-bce-relevante-para-mi-credito-o-hipoteca-.html\n\nEach statement was checked against the text of these sources. It explains how things work; it is not advice or a forecast.\n\nWritten by AI from named sources.",
+ "urls": [],
+ "headlines": [
+  "How to read an ECB rate decision: the three key rates"
+ ],
+ "topic": "Guide",
+ "story": "",
+ "alts": [
+  "Guide: How to read an ECB rate decision: the three key rates.",
+  "Three rates, set at every decision. The deposit facility rate, the main refinancing rate and the marginal lending rate. Together they say what banks earn or pay when they deal with the ECB.",
+  "Today: 2.50, 2.65 and 2.90 per cent. Deposit facility 2.50, main refinancing 2.65 and marginal lending 2.90, in force since 16 September 2026.",
+  "The ECB steers through the deposit rate. Since March 2024 the Governing Council has used the deposit facility rate to set its policy stance.",
+  "It is the one that interbank rates follow. The Banco de España notes that interbank rates have followed the deposit rate most closely in recent years, and those rates pass through to loans and mortgages.",
+  "Sources: European Central Bank; Banco de España."
+ ],
+ "format_sources": [
+  {
+   "publisher": "European Central Bank",
+   "title": "Official interest rates",
+   "date": "2026-12-01",
+   "date_kind": "page read",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+  },
+  {
+   "publisher": "Banco de España",
+   "title": "Which ECB interest rate affects my loan or mortgage?",
+   "date": "2023-10-25",
+   "date_kind": "published",
+   "url": "https://www.bde.es/wbe/en/noticias-eventos/blog/cual-es-el-tipo-de-interes-del-bce-relevante-para-mi-credito-o-hipoteca-.html"
+  }
+ ],
+ "refs": [],
+ "held": [
+  "visual gate, cover slide: text within 72 px of the edge: 'Every statement checked against its sour' (x 72 to 556, bottom 1286 of 1350)",
+  "visual gate, cover slide: text within 72 px of the edge: 'boardread.news' (x 829 to 1008, bottom 1286 of 1350)",
+  "visual gate, cover slide: ink within 72 px of the bottom edge: 48 px at x 122 to 386, y 1280 to 1283",
+  "visual gate, step1 slide: text within 72 px of the edge: 'Evergreen' (x 72 to 186, bottom 1286 of 1350)",
+  "visual gate, step1 slide: text within 72 px of the edge: 'boardread.news' (x 829 to 1008, bottom 1286 of 1350)",
+  "visual gate, step1 slide: ink within 72 px of the bottom edge: 30 px at x 122 to 134, y 1280 to 1283",
+  "visual gate, step2 slide: text within 72 px of the edge: 'Evergreen' (x 72 to 186, bottom 1286 of 1350)",
+  "visual gate, step2 slide: text within 72 px of the edge: 'boardread.news' (x 829 to 1008, bottom 1286 of 1350)",
+  "visual gate, step2 slide: ink within 72 px of the bottom edge: 30 px at x 122 to 134, y 1280 to 1283",
+  "visual gate, step3 slide: text within 72 px of the edge: 'Evergreen' (x 72 to 186, bottom 1286 of 1350)",
+  "visual gate, step3 slide: text within 72 px of the edge: 'boardread.news' (x 829 to 1008, bottom 1286 of 1350)",
+  "visual gate, step3 slide: ink within 72 px of the bottom edge: 30 px at x 122 to 134, y 1280 to 1283",
+  "visual gate, step4 slide: text within 72 px of the edge: 'Evergreen' (x 72 to 186, bottom 1286 of 1350)",
+  "visual gate, step4 slide: text within 72 px of the edge: 'boardread.news' (x 829 to 1008, bottom 1286 of 1350)",
+  "visual gate, step4 slide: ink within 72 px of the bottom edge: 30 px at x 122 to 134, y 1280 to 1283",
+  "visual gate, sources slide: text within 72 px of the edge: 'Sources' (x 72 to 164, bottom 1286 of 1350)",
+  "visual gate, sources slide: text within 72 px of the edge: 'boardread.news' (x 829 to 1008, bottom 1286 of 1350)"
+ ]
+}
