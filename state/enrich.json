@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T14:36:10+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-03T14:36:10+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-us-weekly-jobless-claims-drop-to-more-than-57-year-low/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
-    "https://www.theglobeandmail.com/business/article-us-weekly-jobless-claims-drop-to-more-than-57-year-low/"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-03T14:36:10+00:00",
-   "url": "https://fortune.com/2026/12/03/snowflake-names-new-cfo-while-boosting-forecast-on-45-revenue-growth/",
-   "urls": [
-    "https://fortune.com/2026/12/03/snowflake-names-new-cfo-while-boosting-forecast-on-45-revenue-growth/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-03T15:11:51+00:00",
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/nvidia-s-jensen-huang-faces-skeptical-senate-raised-stakes",
    "urls": [

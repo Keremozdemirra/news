@@ -10,17 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/": {
-  "at": "2026-12-04T14:41:31+00:00",
-  "first": "2026-12-04T14:06:15+00:00",
-  "headline": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
-  "why": "select: skip topic 'dead'",
-  "newsrooms": 4,
-  "score": 9.1,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html": {
   "at": "2026-12-05T11:31:26+00:00",
   "first": "2026-12-05T09:55:55+00:00",
@@ -33,12 +22,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-05T14:31:01+00:00",
+  "at": "2026-12-05T15:11:14+00:00",
   "first": "2026-12-05T12:11:34+00:00",
   "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
   "why": "select: skip topic 'killed'",
   "newsrooms": 5,
-  "score": 9.77,
+  "score": 10.12,
   "dek": "",
   "person": "",
   "company": ""
