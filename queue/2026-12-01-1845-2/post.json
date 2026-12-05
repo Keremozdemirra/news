@@ -160,6 +160,13 @@
    "url": "https://t.me/boardread/130",
    "at": "2026-12-05T17:00:39+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3x76fkyeq2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3x76fkyeq2i",
+   "at": "2026-12-05T21:00:36+00:00",
+   "format": "image",
+   "alt": "Amazon plans to raise $13 billion in convertible notes sale"
   }
  }
 }
