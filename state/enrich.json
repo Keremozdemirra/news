@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T13:21:47+00:00",
-   "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-03T14:36:10+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown",
    "urls": [
@@ -372,36 +364,7 @@
    "urls": [
     "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
    ],
-   "facts": 3,
-   "kept": [
-    {
-     "text": "Turlov is separately charged with misleading Freedom's auditors under Exchange Act Rule 13b2-2.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-     "evidence": "The complaint also charges Turlov with misleading Freedom\u2019s auditors in violation of Exchange Act Rule 13b2-2. The SEC seeks permanent injunctions, disgorgement with prejudgment interest, and civil penalties against both defendants, as well as an officer-and-director bar against Turlov.",
-     "kind": "release"
-    },
-    {
-     "text": "Freedom Holding reported revenue of $910.1 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against $503.6 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/0000924805-26-000063-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000924805 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val 910112000; year earlier 2025-07-01 to 2025-09-30 val 503641000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000924805/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Freedom Holding reported net income of $46.5 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 16, 2026, against $35.7 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/0000924805-26-000063-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000924805 10-Q filed 2026-11-16: 2026-07-01 to 2026-09-30 val 46525000; year earlier 2025-07-01 to 2025-09-30 val 35708000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000924805/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 3
   },
   {
    "at": "2026-12-04T14:06:15+00:00",
@@ -1117,6 +1080,37 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-05T13:56:05+00:00",
+   "url": "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/",
+   "urls": [
+    "https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/",
+    "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }
