@@ -120,6 +120,11 @@
    "url": "https://bsky.app/profile/boardread.news/post/3n3vu57y7xh2l",
    "at": "2026-12-05T08:10:25+00:00",
    "format": "link"
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AYzpIQqsgrAqYj5LC5fdRfM\"}}",
+   "checked": "2026-12-05T10:10:53+00:00",
+   "checks": 2
   }
  },
  "metrics": {

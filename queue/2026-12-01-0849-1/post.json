@@ -135,6 +135,11 @@
    "url": "https://t.me/boardread/95",
    "at": "2026-12-02T19:04:26+00:00",
    "format": "photo"
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AoIIALr2MdSzBasAcva10b_\"}}",
+   "checked": "2026-12-05T10:10:52+00:00",
+   "checks": 1
   }
  },
  "metrics": {
