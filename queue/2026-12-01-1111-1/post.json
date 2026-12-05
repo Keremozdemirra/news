@@ -196,6 +196,11 @@
    "url": "https://t.me/boardread/99",
    "at": "2026-12-02T22:02:35+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A9lh-NH26K7Maky5D3e34H5\"}}",
+   "checked": "2026-12-05T09:10:38+00:00",
+   "checks": 1
   }
  },
  "metrics": {
