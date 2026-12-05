@@ -166,6 +166,13 @@
    "checked": "2026-12-05T12:01:12+00:00",
    "checks": 6,
    "skipped": "account could not be checked 6 times"
+  },
+  "telegram": {
+   "id": "132",
+   "url": "https://t.me/boardread/132",
+   "at": "2026-12-05T22:50:26+00:00",
+   "video": true,
+   "format": "video"
   }
  }
 }
