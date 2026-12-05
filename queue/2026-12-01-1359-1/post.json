@@ -122,9 +122,10 @@
    }
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"APbM4BrEyrFbSNKBd3bCCOw\"}}",
-   "checked": "2026-12-05T10:50:52+00:00",
-   "checks": 5
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"A97jbc2ymsyo2jEdfnHRau2\"}}",
+   "checked": "2026-12-05T11:10:47+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
   }
  },
  "metrics": {
