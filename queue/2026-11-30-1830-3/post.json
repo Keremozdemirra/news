@@ -115,6 +115,13 @@
    "refused": "2026-12-05T11:50:46+00:00",
    "refusals": 3,
    "skipped": "refused 3 times"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3wl2tzi5k2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3wl2tzi5k2i",
+   "at": "2026-12-05T15:00:42+00:00",
+   "format": "image",
+   "alt": "Lucasfilm releases first trailer for Star Wars: Starfighter with Ryan Gosling. Archive portrait of Ryan Gosling"
   }
  }
 }

@@ -128,6 +128,12 @@
    "url": "https://bsky.app/profile/boardread.news/post/3n3ru6scd3s2b",
    "at": "2026-12-03T18:00:39+00:00",
    "format": "link"
+  },
+  "telegram": {
+   "id": "129",
+   "url": "https://t.me/boardread/129",
+   "at": "2026-12-05T15:00:45+00:00",
+   "format": "photo"
   }
  },
  "metrics": {
