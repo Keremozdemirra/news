@@ -122,6 +122,11 @@
    "at": "2026-12-05T14:00:40+00:00",
    "format": "image",
    "alt": "Iraq denies it is considering suspending its OPEC membership"
+  },
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AzBkqpbLPcxJYnWQ1Y3uxQy\"}}",
+   "checked": "2026-12-05T17:40:31+00:00",
+   "checks": 1
   }
  }
 }
