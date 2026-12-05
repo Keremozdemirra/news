@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T09:11:49+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2674",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2674"
-   ],
-   "facts": 1
-  },
-  {
-   "at": "2026-12-03T09:11:49+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-03/dollar-gains-need-hawkish-fed-validation-3-minutes-mliv-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-03/dollar-gains-need-hawkish-fed-validation-3-minutes-mliv-video",
-    "https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-03T11:02:00+00:00",
    "url": "https://www.channelnewsasia.com/business/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-6602166",
    "urls": [
@@ -1324,6 +1307,15 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-05T09:21:29+00:00",
+   "url": "https://www.livemint.com/companies/news/itc-in-advanced-talks-to-acquire-vahdam-for-rs-1-200-crore-here-s-all-you-need-to-know-about-the-premium-tea-brand-11796459873008.html",
+   "urls": [
+    "https://www.livemint.com/companies/news/itc-in-advanced-talks-to-acquire-vahdam-for-rs-1-200-crore-here-s-all-you-need-to-know-about-the-premium-tea-brand-11796459873008.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
