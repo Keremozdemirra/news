@@ -333,29 +333,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-04/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-delayed",
     "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 188835000000; year earlier 2025-08-01 to 2025-10-31 val 179496000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    },
-    {
-     "text": "Walmart reported net income of $4.95 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $6.14 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 4945000000; year earlier 2025-08-01 to 2025-10-31 val 6143000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-04T10:31:33+00:00",
@@ -363,29 +341,7 @@
    "urls": [
     "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses/"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Walmart reported revenue of $188.84 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $179.50 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 188835000000; year earlier 2025-08-01 to 2025-10-31 val 179496000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    },
-    {
-     "text": "Walmart reported net income of $4.95 billion for the quarter ended Oct 31, 2026, in its 10-Q filed Nov 30, 2026, against $6.14 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000104169 10-Q filed 2026-11-30: 2026-08-01 to 2026-10-31 val 4945000000; year earlier 2025-08-01 to 2025-10-31 val 6143000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-10-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-04T11:06:34+00:00",
