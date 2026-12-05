@@ -200,6 +200,11 @@
    "at": "2026-12-05T10:10:40+00:00",
    "format": "image",
    "alt": "Walmart to buy back as much as 14% of eligible Flipkart staff shares"
+  },
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AuIZiu-VZctCiqaGCD7RCGN\"}}",
+   "checked": "2026-12-05T10:20:34+00:00",
+   "checks": 1
   }
  }
 }
