@@ -162,9 +162,9 @@
    "format": "video"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AINtbpBflR9VqtwO4LfPRt2\"}}",
-   "checked": "2026-12-05T11:41:04+00:00",
-   "checks": 4
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ADVUUPv0sjKsec0bSr5tyUj\"}}",
+   "checked": "2026-12-05T11:51:05+00:00",
+   "checks": 5
   }
  }
 }
