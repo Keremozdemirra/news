@@ -33,7 +33,7 @@
   "ig-failed": "2 Instagram post(s) failed in 24 hours: 2026-12-04-markets (HTTP 400 · code 200/5258005 · permission missing), 2026-12-04-top5 (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47470743111)).",
   "silent-instagram": "Instagram has sent nothing for 25 hours (last at 03 Dec 12:31 UTC).",
-  "silent-threads": "Threads has sent nothing for 23 hours (last at 03 Dec 14:11 UTC).",
+  "silent-threads": "Threads has sent nothing for 24 hours (last at 03 Dec 14:11 UTC).",
   "strong-story-held": "17 strong stories are held and nothing on the story is out: 2026-12-04-1112-1 (10.5) 'Verstappen goes fastest in first Abu Dhabi practice': site page held back: empty body; 2026-12-04-1854-1 (10.5) \"NFL and NFLPA open independent review of Eagles' care for Jalen Hurts\": photo 'Lincoln Financial Field (Aerial view).jpg' is not a news photo of the subject; photo could not be dropped: its card was not redrawn (; 2026-12-04-0306-1 (10.4) 'Australian court finds Woolworths ran fake discounts': site page held back: empty body; and 14 more.",
   "silent-ig-stories": "No story went out on Instagram for 44 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 44 hours (last 03 Dec 14:10 UTC).",
