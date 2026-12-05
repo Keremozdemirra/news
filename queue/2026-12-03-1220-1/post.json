@@ -160,6 +160,11 @@
    },
    "video": true,
    "format": "video"
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AqfCTTc48ehzQl5B1HFf1_8\"}}",
+   "checked": "2026-12-05T10:40:27+00:00",
+   "checks": 1
   }
  }
 }
