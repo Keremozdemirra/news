@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T23:21:47+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-delays-10-q-as-board-probes-huang-relationships-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-delays-10-q-as-board-probes-huang-relationships-video",
-    "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-04T23:21:47+00:00",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-   "urls": [
-    "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-    "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-05T01:06:29+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips",
    "urls": [
@@ -213,6 +195,16 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-06T23:30:52+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+    "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
