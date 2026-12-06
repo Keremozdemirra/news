@@ -132,6 +132,13 @@
    "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AJMmUlfatmibceZg5WIL7TS\"}}",
    "checked": "2026-12-05T23:50:26+00:00",
    "checks": 1
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3ye2i2szm2b",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3ye2i2szm2b",
+   "at": "2026-12-06T08:00:33+00:00",
+   "format": "image",
+   "alt": "Google plans to invest $17 billion in a Georgia data center campus"
   }
  }
 }
