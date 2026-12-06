@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T17:41:57+00:00",
-   "url": "https://www.abc.net.au/news/2026-12-05/trump-defends-jensen-huang-as-nvidia-stocks-tumble/107464998",
-   "urls": [
-    "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-    "https://www.abc.net.au/news/2026-12-05/trump-defends-jensen-huang-as-nvidia-stocks-tumble/107464998",
-    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T18:16:25+00:00",
    "url": "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/",
    "urls": [
