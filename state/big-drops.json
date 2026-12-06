@@ -1,22 +1,11 @@
 {
- "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html": {
-  "at": "2026-12-05T11:31:26+00:00",
-  "first": "2026-12-05T09:55:55+00:00",
-  "headline": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
-  "why": "select: skip topic 'deadly'",
-  "newsrooms": 4,
-  "score": 9.32,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-06T11:30:52+00:00",
+  "at": "2026-12-06T12:06:16+00:00",
   "first": "2026-12-05T12:11:34+00:00",
   "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 8.55,
+  "score": 8.49,
   "dek": "",
   "person": "",
   "company": ""
