@@ -1,11 +1,11 @@
 {
  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-06T15:05:51+00:00",
+  "at": "2026-12-06T15:40:53+00:00",
   "first": "2026-12-05T12:11:34+00:00",
   "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 8.21,
+  "score": 8.16,
   "dek": "",
   "person": "",
   "company": ""
@@ -33,12 +33,12 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-06T15:05:51+00:00",
+  "at": "2026-12-06T15:40:53+00:00",
   "first": "2026-12-06T12:40:53+00:00",
   "headline": "Hamas military chief killed in overnight Gaza strike",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 10.21,
+  "score": 10.13,
   "dek": "",
   "person": "",
   "company": ""
@@ -50,6 +50,17 @@
   "why": "select: skip topic 'shooting'",
   "newsrooms": 4,
   "score": 9.32,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss": {
+  "at": "2026-12-06T15:40:53+00:00",
+  "first": "2026-12-06T15:40:53+00:00",
+  "headline": "Australians honour Bondi victims one year since mass shooting",
+  "why": "select: skip topic 'shooting'",
+  "newsrooms": 4,
+  "score": 9.59,
   "dek": "",
   "person": "",
   "company": ""

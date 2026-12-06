@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T15:16:47+00:00",
-   "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
-   "urls": [
-    "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-04T15:16:47+00:00",
-   "url": "https://www.theglobeandmail.com/investing/article-nvidia-likely-to-delay-its-quarterly-financial-report-media-report/",
-   "urls": [
-    "https://www.channelnewsasia.com/business/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-6605386",
-    "https://www.theglobeandmail.com/investing/article-nvidia-likely-to-delay-its-quarterly-financial-report-media-report/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T15:51:09+00:00",
    "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
    "urls": [
