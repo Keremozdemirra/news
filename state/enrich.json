@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T00:06:59+00:00",
-   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-04T00:06:59+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-04T00:06:59+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/",
-   "urls": [
-    "https://www.channelnewsasia.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-6603606",
-    "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T01:20:56+00:00",
    "url": "https://www.straitstimes.com/business/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
    "urls": [
