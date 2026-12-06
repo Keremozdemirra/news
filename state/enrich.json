@@ -1,22 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T12:51:15+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
-   ],
-   "facts": 3
-  },
-  {
-   "at": "2026-12-04T12:51:15+00:00",
-   "url": "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-04T13:31:41+00:00",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
    "urls": [

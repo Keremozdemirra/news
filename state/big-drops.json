@@ -1,11 +1,11 @@
 {
  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-06T12:40:53+00:00",
+  "at": "2026-12-06T13:16:12+00:00",
   "first": "2026-12-05T12:11:34+00:00",
   "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
   "why": "select: skip topic 'killed'",
   "newsrooms": 5,
-  "score": 8.96,
+  "score": 8.9,
   "dek": "",
   "person": "",
   "company": ""
@@ -44,12 +44,23 @@
   "company": ""
  },
  "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-06T12:40:53+00:00",
+  "at": "2026-12-06T13:16:12+00:00",
   "first": "2026-12-06T12:40:53+00:00",
   "headline": "Hamas military chief killed in overnight Gaza strike",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 10.58,
+  "score": 10.48,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-06T13:16:12+00:00",
+  "first": "2026-12-06T13:16:12+00:00",
+  "headline": "One year on from Bondi Beach shooting, Australia remembers",
+  "why": "select: skip topic 'shooting'",
+  "newsrooms": 4,
+  "score": 9.61,
   "dek": "",
   "person": "",
   "company": ""
