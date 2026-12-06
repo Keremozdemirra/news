@@ -1,30 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T12:16:18+00:00",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "urls": [
-    "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-04T12:16:18+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-national-banks-quarterly-profit-jumps-on-domestic-banking-strength/",
-   "urls": [
-    "https://www.theglobeandmail.com/business/article-national-banks-quarterly-profit-jumps-on-domestic-banking-strength/"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-04T12:16:18+00:00",
-   "url": "https://businessday.ng/companies/article/beta-glass-appoints-former-diageo-executive-anyalebechi-as-ceo/",
-   "urls": [
-    "https://businessday.ng/companies/article/beta-glass-appoints-former-diageo-executive-anyalebechi-as-ceo/"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-04T12:51:15+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
    "urls": [

@@ -1,11 +1,11 @@
 {
  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-06T12:06:16+00:00",
+  "at": "2026-12-06T12:40:53+00:00",
   "first": "2026-12-05T12:11:34+00:00",
   "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
   "why": "select: skip topic 'killed'",
-  "newsrooms": 4,
-  "score": 8.49,
+  "newsrooms": 5,
+  "score": 8.96,
   "dek": "",
   "person": "",
   "company": ""
@@ -39,6 +39,17 @@
   "why": "select: skip topic 'killed'",
   "newsrooms": 7,
   "score": 10.95,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-06T12:40:53+00:00",
+  "first": "2026-12-06T12:40:53+00:00",
+  "headline": "Hamas military chief killed in overnight Gaza strike",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 10.58,
   "dek": "",
   "person": "",
   "company": ""
