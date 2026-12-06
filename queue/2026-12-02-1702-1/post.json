@@ -142,9 +142,9 @@
    "alt": "Google plans to invest $17 billion in a Georgia data center campus"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AkhOmoXwioCDsnxner82RPu\"}}",
-   "checked": "2026-12-06T14:50:40+00:00",
-   "checks": 1
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"Ax5K3sl62pFyP1v6azYxjsC\"}}",
+   "checked": "2026-12-06T15:00:40+00:00",
+   "checks": 2
   }
  }
 }

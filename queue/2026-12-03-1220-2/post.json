@@ -141,6 +141,11 @@
    "url": "https://bsky.app/profile/boardread.news/post/3n3rhesquvt2k",
    "at": "2026-12-03T14:11:22+00:00",
    "format": "link"
+  },
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AgAWYQtTR3Sam4CNvblOy8X\"}}",
+   "checked": "2026-12-06T15:00:28+00:00",
+   "checks": 1
   }
  },
  "metrics": {

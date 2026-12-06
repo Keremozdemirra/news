@@ -92,6 +92,13 @@
    "refused": "2026-12-05T22:00:32+00:00",
    "refusals": 3,
    "skipped": "refused 3 times"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3z3jh3l4a2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3z3jh3l4a2i",
+   "at": "2026-12-06T15:00:31+00:00",
+   "format": "image",
+   "alt": "Korea Exchange says hackers exposed data of 138 people"
   }
  }
 }
