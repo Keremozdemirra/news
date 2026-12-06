@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T11:06:34+00:00",
-   "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-   "urls": [
-    "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html"
-   ],
-   "facts": 4
-  },
-  {
-   "at": "2026-12-04T11:06:34+00:00",
-   "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
-   "urls": [
-    "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
-    "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T12:16:18+00:00",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
    "urls": [
