@@ -197,29 +197,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Bank Of America Corp /De/ reported revenue of $29.96 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $29.04 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/0000070858-26-000548-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0000070858 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 29958000000; year earlier 2025-07-01 to 2025-09-30 val 29040000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000070858/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Bank Of America Corp /De/ reported net income of $6.93 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $8.33 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/0000070858-26-000548-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0000070858 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 6933000000; year earlier 2025-07-01 to 2025-09-30 val 8332000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000070858/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-05T18:10:56+00:00",
