@@ -1,30 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T21:41:17+00:00",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "urls": [
-    "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-04T21:41:17+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-04T21:41:17+00:00",
-   "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
-   "urls": [
-    "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T22:16:33+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707",
    "urls": [
