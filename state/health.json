@@ -2,6 +2,7 @@
  "since": {
   "errors-threads": "2026-12-03T18:30:46+00:00",
   "errors-facebook": "2026-12-04T11:50:45+00:00",
+  "ig-failed": "2026-12-06T16:20:59+00:00",
   "wf-webcheck": "2026-12-06T03:20:44+00:00",
   "silent-facebook": "2026-12-06T14:00:57+00:00",
   "silent-instagram": "2026-12-03T15:40:39+00:00",
@@ -32,6 +33,7 @@
  "active": {
   "errors-threads": "Threads: 15 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "errors-facebook": "Facebook: 13 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-06-week (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47600999238)).",
   "silent-facebook": "Facebook has sent 0 of its 1 posts today (due by 14:00 UTC).",
   "silent-instagram": "Instagram has sent nothing for 46 hours (last at 03 Dec 12:31 UTC).",

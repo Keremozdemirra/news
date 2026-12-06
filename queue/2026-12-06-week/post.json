@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-06T16:15:58+00:00",
  "publish_after": "2026-12-06T16:15:58+00:00",
- "status": "queued",
+ "status": "failed",
  "story": "story.jpg",
  "render_version": 4,
  "urls": [],
@@ -17,5 +17,7 @@
   "2026-12-02-1122-1",
   "2026-12-01-2011-1"
  ],
- "photo_of": "2026-12-01-0849-1"
+ "photo_of": "2026-12-01-0849-1",
+ "attempted": "2026-12-06T16:20:20+00:00",
+ "error": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ATqXHE1z5nBCL37z0J7HM8t\"}}"
 }
