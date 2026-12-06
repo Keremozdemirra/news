@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T10:31:33+00:00",
-   "url": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-04/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-delayed",
-    "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-04T10:31:33+00:00",
-   "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses/",
-   "urls": [
-    "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T11:06:34+00:00",
    "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
    "urls": [
