@@ -120,9 +120,10 @@
    "alt": "US Trade Representative Greer says AI chip export loopholes need closing. Archive portrait of Jamieson Greer"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ApVRT7S2EJgOuPgh21HvZ_-\"}}",
-   "checked": "2026-12-06T20:20:34+00:00",
-   "checks": 5
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ADnJDsL--GnsXKuL4xhxWYN\"}}",
+   "checked": "2026-12-06T20:30:30+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
   }
  },
  "metrics": {
