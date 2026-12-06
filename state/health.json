@@ -39,7 +39,7 @@
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-06-week (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47600999238)).",
   "silent-facebook": "Facebook has sent 0 of its 1 posts today (due by 14:00 UTC).",
-  "silent-instagram": "Instagram has sent nothing for 46 hours (last at 03 Dec 12:31 UTC).",
+  "silent-instagram": "Instagram has sent nothing for 47 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 45 hours (last at 03 Dec 14:11 UTC).",
   "silent-telegram": "Telegram has sent nothing for 5 hours (last at 06 Dec 12:00 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Hamas military chief killed in overnight Gaza strike (4 newsrooms, dropped as: select: skip topic 'killed'); Australians honour Bondi victims one year since mass shooting (4 newsrooms, dropped as: select: skip topic 'shooting'); Three foreigners among eight killed in militant attack on Pakistan mine (4 newsrooms, dropped as: select: skip topic 'killed').",
