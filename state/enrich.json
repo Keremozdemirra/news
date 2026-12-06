@@ -1,24 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T18:16:25+00:00",
-   "url": "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
-    "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-04T18:50:42+00:00",
-   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
-   "urls": [
-    "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
-    "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html"
-   ],
-   "facts": 1
-  },
-  {
    "at": "2026-12-04T19:21:42+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video",
    "urls": [
