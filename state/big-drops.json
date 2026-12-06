@@ -64,5 +64,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.theglobeandmail.com/world/article-barrick-mine-pakistan-reko-diq/": {
+  "at": "2026-12-06T20:35:50+00:00",
+  "first": "2026-12-06T20:35:50+00:00",
+  "headline": "Barrick mine in Pakistan comes under attack, eight employees killed",
+  "why": "select: skip topic 'killed'",
+  "newsrooms": 4,
+  "score": 9.47,
+  "dek": "",
+  "person": "",
+  "company": ""
  }
 }
