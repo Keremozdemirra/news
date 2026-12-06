@@ -32,8 +32,8 @@
  ],
  "clear_since": null,
  "active": {
-  "errors-threads": "Threads: 15 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
-  "errors-facebook": "Facebook: 13 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "errors-threads": "Threads: 16 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "errors-facebook": "Facebook: 12 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-06-week (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47600999238)).",
   "silent-facebook": "Facebook has sent 0 of its 2 posts today (due by 19:00 UTC).",
@@ -41,8 +41,8 @@
   "silent-threads": "Threads has sent nothing for 49 hours (last at 03 Dec 14:11 UTC).",
   "silent-telegram": "Telegram has sent nothing for 10 hours (last at 06 Dec 12:00 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Hamas military chief killed in overnight Gaza strike (4 newsrooms, dropped as: select: skip topic 'killed'); Barrick mine in Pakistan comes under attack, eight employees killed (4 newsrooms, dropped as: select: skip topic 'killed'); Australians honour Bondi victims one year since mass shooting (4 newsrooms, dropped as: select: skip topic 'shooting').",
-  "silent-ig-stories": "No story went out on Instagram for 79 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 79 hours (last 03 Dec 14:10 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 80 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 80 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
   "step-instagram-account-read": "The step 'instagram account read' failed in 124 runs in a row, last at 2026-12-04 22:30 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AV7NWv. Trace: state/step-failures.json."
  }
