@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T19:56:33+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNlZvaDQyQ0M3dzVWY2d3Z0JDYWFwWFZNbEFlUjN2NjRFMkFCOVNpREdISnNPTVM3ZWRDckQyUnc2YU0wRVFsYXdSVzM5TG50MnBhUngzRU9PZ0g2dHpnQzE3N0F0cU94TVpFWlpjVWxfXzk3WlBvMHA3TmtPT2xzSEI5MWZFa1NEaHdkNlBDRHV2ZFNVSjJBSjYzNHVZbVlEb2hQb0gyeXo4RUdQTnFpX1ppX3RIR0ZuMzA0V3B6MF9YX3FROXdURGZLYnBTLWtUWk01OVAycw?oc=5",
-    "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T21:41:17+00:00",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
    "urls": [
