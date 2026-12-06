@@ -30,7 +30,7 @@
  ],
  "clear_since": null,
  "active": {
-  "errors-threads": "Threads: 14 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "errors-threads": "Threads: 13 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "errors-facebook": "Facebook: 13 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-06-week (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47600999238)).",
@@ -39,8 +39,8 @@
   "silent-threads": "Threads has sent nothing for 50 hours (last at 03 Dec 14:11 UTC).",
   "silent-telegram": "Telegram has sent nothing for 10 hours (last at 06 Dec 12:00 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Hamas military chief killed in overnight Gaza strike (4 newsrooms, dropped as: select: skip topic 'killed'); Barrick mine in Pakistan comes under attack, eight employees killed (4 newsrooms, dropped as: select: skip topic 'killed'); Australians honour Bondi victims one year since mass shooting (4 newsrooms, dropped as: select: skip topic 'shooting').",
-  "silent-ig-stories": "No story went out on Instagram for 81 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 81 hours (last 03 Dec 14:10 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 82 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 82 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data."
  }
 }
