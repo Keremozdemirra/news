@@ -118,8 +118,8 @@
   },
   "telegram": {
    "error": "fetch image: HTTP 404: 404: Not Found",
-   "refused": "2026-12-06T13:00:32+00:00",
-   "refusals": 1
+   "refused": "2026-12-06T13:10:32+00:00",
+   "refusals": 2
   }
  }
 }
