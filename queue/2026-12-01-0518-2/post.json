@@ -193,9 +193,9 @@
    "alt": "Macau casino shares fall as China sets cross-border gambling rules"
   },
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ArHXFES83ir3r0dgFPSrc7b\"}}",
-   "checked": "2026-12-06T17:40:29+00:00",
-   "checks": 3
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AdvgNqYkk9J416MwLbYpSPr\"}}",
+   "checked": "2026-12-06T17:50:24+00:00",
+   "checks": 4
   }
  }
 }
