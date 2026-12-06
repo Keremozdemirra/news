@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T15:51:09+00:00",
-   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
-   "urls": [
-    "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-04T16:31:14+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
    "urls": [
