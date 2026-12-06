@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T22:47:02+00:00",
-   "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-   "urls": [
-    "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-    "https://www.techmeme.com/261204/p38#a261204p38"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T23:21:47+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-delays-10-q-as-board-probes-huang-relationships-video",
    "urls": [
