@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T13:31:41+00:00",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-   "urls": [
-    "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
-   ],
-   "facts": 3
-  },
-  {
    "at": "2026-12-04T14:06:15+00:00",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
    "urls": [
