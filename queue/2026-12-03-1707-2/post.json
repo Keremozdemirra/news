@@ -134,9 +134,9 @@
    "alt": "Amazon requires approval before sellers list AI toys"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AIIYpClRptvs0JxFgggkqTY\"}}",
-   "checked": "2026-12-06T23:10:34+00:00",
-   "checks": 2
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AeD0DRDfw4KS9odAuumWUN6\"}}",
+   "checked": "2026-12-06T23:20:32+00:00",
+   "checks": 3
   }
  },
  "metrics": {
