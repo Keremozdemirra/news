@@ -151,9 +151,9 @@
    "alt": "Trump-linked crypto venture files 40-for-1 share consolidation plan"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AGS6dkH3aiKJDMeLdw_2Hzq\"}}",
-   "checked": "2026-12-06T21:00:43+00:00",
-   "checks": 3
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AquBTfQjxQ_Yfxe3AnFW9Fz\"}}",
+   "checked": "2026-12-06T21:20:40+00:00",
+   "checks": 4
   }
  },
  "metrics": {
