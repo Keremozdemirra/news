@@ -105,9 +105,9 @@
  "story": "",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AQNjLVokPfW3XwMz6f9EGJb\"}}",
-   "checked": "2026-12-06T21:50:24+00:00",
-   "checks": 2
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AJTcvJTgzUdpm4cNU4niDYI\"}}",
+   "checked": "2026-12-06T22:00:25+00:00",
+   "checks": 3
   }
  }
 }
