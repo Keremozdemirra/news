@@ -30,16 +30,16 @@
  ],
  "clear_since": null,
  "active": {
-  "errors-threads": "Threads: 16 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
-  "errors-facebook": "Facebook: 14 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "errors-threads": "Threads: 15 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
+  "errors-facebook": "Facebook: 13 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-05-follow (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47600999238)).",
   "silent-instagram": "Instagram has sent nothing for 42 hours (last at 03 Dec 12:31 UTC).",
-  "silent-threads": "Threads has sent nothing for 40 hours (last at 03 Dec 14:11 UTC).",
-  "big-story-dropped": "Big story dropped and nothing on it is out: Three foreigners among eight killed in militant attack on Pakistan mine (4 newsrooms, dropped as: select: skip topic 'killed').",
+  "silent-threads": "Threads has sent nothing for 41 hours (last at 03 Dec 14:11 UTC).",
+  "big-story-dropped": "Big story dropped and nothing on it is out: Three foreigners among eight killed in militant attack on Pakistan mine (5 newsrooms, dropped as: select: skip topic 'killed'); Hamas military chief killed in overnight Gaza strike (4 newsrooms, dropped as: select: skip topic 'killed').",
   "strong-story-held": "4 strong stories are held and nothing on the story is out: 2026-12-04-1854-1 (10.5) \"NFL and NFLPA open independent review of Eagles' care for Jalen Hurts\": photo 'Lincoln Financial Field (Aerial view).jpg' is not a news photo of the subject; photo could not be dropped: its card was not redrawn (; 2026-12-04-1520-1 (9.6) 'Nasdaq pays $8 million penalty to settle SEC charge over microcap IPO ': site page held back: empty body; 2026-12-04-1853-1 (9.5) 'John Bolton gets six months in prison for mishandling classified infor': site page held back: empty body; and 1 more.",
-  "silent-ig-stories": "No story went out on Instagram for 70 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 70 hours (last 03 Dec 14:10 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 71 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 71 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
   "step-instagram-account-read": "The step 'instagram account read' failed in 124 runs in a row, last at 2026-12-04 22:30 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AV7NWv. Trace: state/step-failures.json."
  }
