@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T04:11:42+00:00",
-   "url": "https://businessday.ng/world/article/world-in-brief-nvidia-chips-smuggled-into-china-ethiopia-clears-abiy-for-executive-presidency-libya-bans-bangladeshi-nationals-and-other-stories/",
-   "urls": [
-    "https://businessday.ng/world/article/world-in-brief-nvidia-chips-smuggled-into-china-ethiopia-clears-abiy-for-executive-presidency-libya-bans-bangladeshi-nationals-and-other-stories/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-04T05:21:29+00:00",
    "url": "https://fortune.com/2026/12/03/cloudflare-ceo-matthew-prince-ai-encryption-threat/",
    "urls": [
