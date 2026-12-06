@@ -124,6 +124,13 @@
    "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Asqo85eYkHKU-0DaLgdT6Pc\"}}",
    "checked": "2026-12-03T23:50:30+00:00",
    "checks": 5
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3yrhrqyog2d",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3yrhrqyog2d",
+   "at": "2026-12-06T12:00:37+00:00",
+   "format": "image",
+   "alt": "Amazon requires approval before sellers list AI toys"
   }
  },
  "metrics": {
