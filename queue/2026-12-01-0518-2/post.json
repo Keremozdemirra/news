@@ -184,6 +184,13 @@
    "refused": "2026-12-05T21:30:31+00:00",
    "refusals": 3,
    "skipped": "refused 3 times"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n3yy6b5t7x2s",
+   "url": "https://bsky.app/profile/boardread.news/post/3n3yy6b5t7x2s",
+   "at": "2026-12-06T14:00:34+00:00",
+   "format": "image",
+   "alt": "Macau casino shares fall as China sets cross-border gambling rules"
   }
  }
 }
