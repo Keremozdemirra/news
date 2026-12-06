@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T22:16:33+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-04T22:16:33+00:00",
-   "url": "https://www.channelnewsasia.com/commentary/gold-price-buy-interest-rates-stock-market-6604566",
-   "urls": [
-    "https://www.channelnewsasia.com/commentary/gold-price-buy-interest-rates-stock-market-6604566",
-    "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-04T22:47:02+00:00",
    "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
    "urls": [
