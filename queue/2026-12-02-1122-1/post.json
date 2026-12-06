@@ -147,6 +147,12 @@
    "url": "https://www.facebook.com/1508957942295455_122103329697564316",
    "at": "2026-12-02T17:04:41+00:00",
    "format": "link"
+  },
+  "telegram": {
+   "id": "135",
+   "url": "https://t.me/boardread/135",
+   "at": "2026-12-06T10:00:38+00:00",
+   "format": "photo"
   }
  },
  "metrics": {
