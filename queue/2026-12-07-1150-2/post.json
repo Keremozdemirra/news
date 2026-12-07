@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-07-1150-2",
+ "batch": "2026-12-07-1150",
+ "n": 2,
+ "created": "2026-12-07T11:51:11+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Judd Trump beats Wu Yize 10-6 to win third UK Championship\n\nUK Championship, Judd Trump · Sport\n\nChina's Wu Yize, the reigning world champion, made three straight breaks over 70 from 8-3 down, including a clearance of 121. Wu becomes world No 1 on Monday.\n\nReported by BBC Sport; Sky Sports; The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-1150-2\n\nSend this on if you follow snooker or Wu Yize.\n\n#ukchampionship #juddtrump #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/snooker/news/12040/13620962/judd-trump-wins-third-uk-championship-title-as-he-holds-off-fightback-from-world-champion-wu-yize",
+  "https://www.theguardian.com/sport/2026/dec/06/judd-trump-beats-new-world-no-1-wu-yize-uk-snooker-championship"
+ ],
+ "headlines": [
+  "Judd Trump beats Wu Yize 10-6 to win third UK Championship"
+ ],
+ "cover": "Trump beats Wu Yize 10-6 for third UK title",
+ "share_for": "if you follow snooker or Wu Yize",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Judd Trump 2026 (1).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Judd Trump 2026 (1).jpg",
+ "score": 7.586,
+ "figure": "10-6",
+ "company": "UK Championship",
+ "ticker": null,
+ "person": "Judd Trump",
+ "person_role": "English professional snooker player",
+ "image_query": "Barbican Centre, York",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Englishman Judd Trump, 37, finishes the York final 10-6 ahead of Wu Yize and rises to third in the rankings.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "England's Judd Trump closed out the final at the Barbican Centre in York with a clearance of 66. China's Wu Yize, the reigning world champion, made three straight breaks over 70 from 8-3 down, including a clearance of 121. Wu becomes world No 1 on Monday. Trump said he felt very nervy during Wu's fightback.",
+ "supported": "3f369330d4e7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-06T16:27:23+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-06T22:53:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-06T22:55:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 175,
+    "s": "70",
+    "quote": "… down with three straight breaks over 70 – including a quickfire clearance …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/06/judd-trump-beats-new-world-no-1-wu-yize-uk-snooker-championship",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 218,
+    "s": "121",
+    "quote": "… including a quickfire clearance of 121 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/06/judd-trump-beats-new-world-no-1-wu-yize-uk-snooker-championship",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/snooker/news/12040/13620962/judd-trump-wins-third-uk-championship-title-as-he-holds-off-fightback-from-world-champion-wu-yize",
+  "https://www.theguardian.com/sport/2026/dec/06/judd-trump-beats-new-world-no-1-wu-yize-uk-snooker-championship"
+ ],
+ "credit": "Photo: Andrej146, CC0, via Wikimedia Commons",
+ "credit_file": "Judd Trump 2026 (1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Andrej146",
+  "licence": "CC0",
+  "file": "Judd Trump 2026 (1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Judd_Trump_2026_%281%29.jpg",
+  "title": "Judd Trump 2026 (1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T11:51:11+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

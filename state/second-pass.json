@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T08:25:05+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T08:26:12+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T09:00:07+00:00",
    "checked": 5,
    "held": 4,
@@ -1199,138 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T11:49:52+00:00",
+   "checked": 9,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T11:50:52+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/climate-and-environment/article/strongest-el-nino-on-record-to-peak-in-january-wmo-warns/",
-   "headline": "WMO expects strongest El Niño on record to peak by January",
-   "claim": "C",
-   "text": "WMO expects strongest El Niño on record to peak",
-   "why": "drops 'by January' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-   "headline": "Oregon Supreme Court backs state limits on gun magazine capacity",
-   "claim": "C",
-   "text": "Oregon Supreme Court backs limits on magazine capacity",
-   "why": "drops 'state' and 'gun' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://businessday.ng/climate-and-environment/article/strongest-el-nino-on-record-to-peak-in-january-wmo-warns/",
-   "headline": "WMO expects strongest El Niño on record to peak by January",
-   "claim": "H",
-   "text": "WMO expects strongest El Niño on record to peak by January",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
-   "headline": "Ethiopia plans presidential system with Abiy Ahmed as president",
-   "claim": "H",
-   "text": "Ethiopia plans presidential system with Abiy Ahmed as president",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan",
-   "headline": "Salvadoran troops storm Haiti coast guard headquarters, power plant",
-   "claim": "H",
-   "text": "Backed by an armed robotic dog, Bukele's forces are pressing deeper into the anti-gang campaign, with no timetable for bringing them home.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
-   "headline": "Cable One prepares for possible Chapter 11 filing, sources say",
-   "claim": "H",
-   "text": "Cable One prepares for possible Chapter 11 filing, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-   "headline": "Oregon Supreme Court backs state limits on gun magazine capacity",
-   "claim": "H",
-   "text": "The decision could become entangled with the U.S. Supreme Court's consideration of whether bans on AR-15 rifles are legal.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
-   "headline": "Barcelona's Lamine Yamal is out until January with hamstring injury",
-   "claim": "H",
-   "text": "Barcelona's Lamine Yamal is out until January with hamstring injury",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T20:05:44+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "headline": "UN complaint says OpenAI fails to prevent climate-linked harms",
-   "claim": "C",
-   "text": "UN complaint says OpenAI fails to prevent climate harm",
-   "why": "drops 'linked' qualifier from climate-linked harms",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T20:38:41+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-   "headline": "US agents detain Russian state TV journalist Mikhail Akinchenko",
-   "claim": "H",
-   "text": "Russia's embassy in Washington says DHS agents seized the Channel One correspondent on Wednesday and it is looking into what happened.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T20:38:41+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/world/article-billionaires-wealth-musk-bezos-huang/",
-   "headline": "Billionaires top 3,000 for the first time, UBS report says",
-   "claim": "H",
-   "text": "Billionaires top 3,000 for the first time, UBS report says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T20:38:41+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "headline": "UN complaint says OpenAI fails to prevent climate-linked harms",
-   "claim": "H",
-   "text": "A complaint to the UN Human Rights Council argues the company is not doing enough about climate effects of its energy-hungry AI data centers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T20:38:41+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/bucks-winning-streak-spurs-knicks-thunder-kelel-ware-tyler-herro/",
-   "headline": "Milwaukee Bucks beat three NBA title favorites after 2-18 start",
-   "claim": "H",
-   "text": "Milwaukee Bucks beat three NBA title favorites after 2-18 start",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T20:39:26+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
-   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
-   "claim": "W",
-   "text": "Rival AI coding startups now compete with a company holding fresh funding from major venture firms.",
-   "why": "Sources never mention rivals or competition; the consequence is added.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T21:15:06+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/world/article-billionaires-wealth-musk-bezos-huang/",
-   "headline": "UBS says billionaires top 3,000 with nearly $20 trillion",
-   "claim": "S1",
-   "text": "The areas named are AI, robotics, energy and climate.",
-   "why": "Source says \"areas like\" these four; copy implies a complete list.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T21:15:06+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
    "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
@@ -3769,6 +3640,134 @@
    "text": "Scottie Scheffler wins Hero World Challenge by two shots",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T11:14:30+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+   "headline": "Fed prepares another rate rise",
+   "claim": "C",
+   "text": "Fed prepares rate rise as Warsh keeps views private",
+   "why": "adds 'Warsh keeps views private', absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+   "headline": "Zelensky says Russia will step up hybrid attacks on UK markets",
+   "claim": "C",
+   "text": "Zelensky says Russia will increase hybrid attacks",
+   "why": "drops 'on UK markets' scope, broadening the claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "headline": "China tests space weapon that can intercept missiles, US official says",
+   "claim": "C",
+   "text": "US says China tests space missile interceptor",
+   "why": "drops 'official' from attribution, broadening the source",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
+   "headline": "South East Water speaks to investors ahead of sterling bond sale",
+   "claim": "C",
+   "text": "South East Water speaks to investors on sterling bond",
+   "why": "drops 'ahead of' timing; sale not framed as upcoming",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p27#a261207p27",
+   "headline": "Koc agrees to buy 75% of data center cooling maker Güntner",
+   "claim": "C",
+   "text": "Koc agrees to buy 75% of cooling maker Güntner",
+   "why": "drops 'data center' qualifier from maker description",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+   "headline": "US Supreme Court hears parents' case against Washington State policy",
+   "claim": "C",
+   "text": "Supreme Court hears parents' case on Washington policy",
+   "why": "drops 'against' direction; 'on' is neutral",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
+   "headline": "Competition Bureau gets court order to question GFL's CEO under oath",
+   "claim": "C",
+   "text": "Competition Bureau can question GFL's CEO under oath",
+   "why": "drops 'court order' basis; says bureau 'can' question",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+   "headline": "Fed prepares another rate rise",
+   "claim": "H",
+   "text": "Fed prepares another rate rise",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+   "headline": "Zelensky says Russia will step up hybrid attacks on UK markets",
+   "claim": "H",
+   "text": "Zelensky says Russia will step up hybrid attacks on UK markets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "headline": "China tests space weapon that can intercept missiles, US official says",
+   "claim": "H",
+   "text": "China tests space weapon that can intercept missiles, US official says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
+   "headline": "South East Water speaks to investors ahead of sterling bond sale",
+   "claim": "H",
+   "text": "South East Water speaks to investors ahead of sterling bond sale",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+   "headline": "US Supreme Court hears parents' case against Washington State policy",
+   "claim": "H",
+   "text": "US Supreme Court hears parents' case against Washington State policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
+   "headline": "Competition Bureau gets court order to question GFL's CEO under oath",
+   "claim": "H",
+   "text": "Competition Bureau gets court order to question GFL's CEO under oath",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too",
+   "headline": "Anthropic's Amodei says US should pause AI only if China does",
+   "claim": "H",
+   "text": "Anthropic's Amodei says US should pause AI only if China does",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:49:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey beat Kuwait by six wickets for first qualifier win",
+   "claim": "C",
+   "text": "Jersey beat Kuwait by six wickets for first win",
+   "why": "drops 'qualifier'; 'first win' is broader than sources.",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:50:52+00:00"
   }
  ]
 }
