@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-2043-4",
+ "batch": "2026-12-07-2043",
+ "n": 4,
+ "created": "2026-12-07T20:43:27+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nolan's The Odyssey gets nine Golden Globe nominations\n\nChristopher Nolan · Culture\n\nGolden Globes organizers announced the nominees for the 2027 ceremony on Monday. The ceremony takes place January 10.\n\nReported by Le Monde in English; The New York Times; Variety.\nFull article and sources: boardread.news/s/2026-12-07-2043-4\n\nSend this on if you follow film awards season.\n\n#nolan #goldenglobes #entertainment\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/culture/article/2026/12/07/the-odyssey-leads-golden-globes-with-nine-nominations_6797683_30.html"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/the-diplomat-leads-golden-globes-drama-noms-frontrunner-1236967916/",
+  "https://www.lemonde.fr/en/culture/article/2026/12/07/the-odyssey-leads-golden-globes-with-nine-nominations_6797683_30.html",
+  "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html"
+ ],
+ "headlines": [
+  "Nolan's The Odyssey gets nine Golden Globe nominations"
+ ],
+ "share_for": "if you follow film awards season",
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.79,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Christopher Nolan",
+ "person_role": "British-American film director",
+ "image_query": "Golden Globe Award statue",
+ "orgs": [
+  "Golden Globes"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Nine nominations put The Odyssey ahead of La Bola Negra and The Invite, which have seven each.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Golden Globes organizers announced the nominees for the 2027 ceremony on Monday. Christopher Nolan's adaptation of Homer's epic poem is nominated in several categories, including acting and directing. The ceremony takes place January 10.",
+ "supported": "1920e69b6b4d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "The New York Times",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-07T15:06:46+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-07T15:25:35+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-07T19:18:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.lemonde.fr/en/culture/article/2026/12/07/the-odyssey-leads-golden-globes-with-nine-nominations_6797683_30.html",
+  "https://variety.com/2026/tv/news/the-diplomat-leads-golden-globes-drama-noms-frontrunner-1236967916/",
+  "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "Culture label on a story with no culture in it"
+ ]
+}

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T14:11:24+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T14:45:45+00:00",
    "checked": 9,
    "held": 0,
@@ -1199,69 +1193,15 @@
    "checked": 8,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T20:41:52+00:00",
+   "checked": 10,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
-   "headline": "Foreign ownership of TSMC falls to around 68%, lowest since 2005",
-   "claim": "H",
-   "text": "Foreign ownership of TSMC falls to around 68%, lowest since 2005",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T04:13:44+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say",
-   "headline": "Japanese family court recognizes a same-sex marriage held abroad",
-   "claim": "H",
-   "text": "A Japanese family court recognized a couple's overseas same-sex marriage, which their lawyers say may be the first such ruling and set a precedent.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T04:13:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
-   "headline": "Dangote stands to receive about $1.24 billion after refinery IPO",
-   "claim": "H",
-   "text": "Dangote stands to receive about $1.24 billion after refinery IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T04:13:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
-   "headline": "OpenAI trails its internal revenue goal for the final quarter, WSJ says",
-   "claim": "C",
-   "text": "OpenAI trails internal revenue goal, WSJ says",
-   "why": "drops 'for the final quarter' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T04:48:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
-   "headline": "Aliko Dangote stands to receive about $1.24 billion in refinery dividends",
-   "claim": "C",
-   "text": "Dangote stands to get about $1.24 billion in dividends",
-   "why": "drops 'refinery' qualifier; dividend source unspecified",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T04:48:35+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100 after volatile start",
-   "claim": "H",
-   "text": "Anthropic joins the Nasdaq 100 after volatile start",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T04:48:35+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-   "headline": "TeraWulf seeks to raise $5 billion in bonds for Kentucky data center",
-   "claim": "H",
-   "text": "TeraWulf, an Anthropic data centre partner, wants $5 billion in bonds to pay for building its Kentucky facility.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T04:48:35+00:00"
-  },
   {
    "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
    "headline": "South Korean stocks pull back from bull market edge after 20% gain",
@@ -3765,6 +3705,67 @@
    "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T19:05:31+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html",
+   "headline": "Service links DoorDash to breach involving 274 million email addresses",
+   "claim": "C",
+   "text": "Service links DoorDash to breach of 274 million emails",
+   "why": "Says breach 'of' 274M emails; headline says breach 'involving' them",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T20:41:52+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+   "headline": "Trump says shutdown would force US troop withdrawals overseas",
+   "claim": "C",
+   "text": "Trump says shutdown would force US troop withdrawals",
+   "why": "Drops 'overseas' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T20:41:52+00:00"
+  },
+  {
+   "url": "https://businessday.ng/business-economy/article/non-crude-exports-lose-momentum-as-crude-oil-reclaims-majority-share-of-earnings/",
+   "headline": "Crude oil retakes majority of Nigeria's export earnings in third quarter of 2026",
+   "claim": "C",
+   "text": "Crude oil retakes majority of Nigeria's export earnings",
+   "why": "Drops 'in third quarter of 2026' time qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T20:41:52+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html",
+   "headline": "Service links DoorDash to breach involving 274 million email addresses",
+   "claim": "H",
+   "text": "Service links DoorDash to breach involving 274 million email addresses",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T20:41:52+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3377194/icc-willing-talk-us-about-sanctions-will-not-concede-independence",
+   "headline": "ICC resolution says court is open to talks with US",
+   "claim": "H",
+   "text": "Ending its annual governance meeting, the tribunal unanimously set up a group for dialogue with outside countries but kept its independence.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T20:41:52+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+   "headline": "Trump says shutdown would force US troop withdrawals overseas",
+   "claim": "H",
+   "text": "With a funding deadline Friday, Trump threatened aid cuts, though Pentagon guidance says a shutdown would not require pulling troops home.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T20:41:52+00:00"
+  },
+  {
+   "url": "https://businessday.ng/business-economy/article/non-crude-exports-lose-momentum-as-crude-oil-reclaims-majority-share-of-earnings/",
+   "headline": "Crude oil retakes majority of Nigeria's export earnings in third quarter of 2026",
+   "claim": "H",
+   "text": "Crude oil retakes majority of Nigeria's export earnings in third quarter of 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T20:41:52+00:00"
   }
  ]
 }

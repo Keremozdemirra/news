@@ -42,8 +42,7 @@
     "https://www.techmeme.com/261206/p7#a261206p7",
     "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-06T20:35:50+00:00",
@@ -52,29 +51,7 @@
     "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
     "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-06T23:30:52+00:00",
@@ -790,6 +767,61 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T20:37:18+00:00",
+   "url": "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html",
+   "urls": [
+    "https://www.channelnewsasia.com/business/doordash-linked-breach-involving-274-million-email-addresses-notification-service-says-6618221",
+    "https://www.cnbc.com/2026/12/07/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "DoorDash reported revenue of $4.62 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $3.45 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001792789 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 4616000000; year earlier 2025-07-01 to 2025-09-30 val 3446000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001792789/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "DoorDash reported net income of $466.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $244.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000070/0001792789-26-000070-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001792789 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 466000000; year earlier 2025-07-01 to 2025-09-30 val 244000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001792789/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T20:37:18+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Authorities seized 541 tonnes of precursors and dismantled nearly 500 illegal production sites in 2023, and designer precursors made up 90% of the seized volume.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716",
+     "evidence": "Nearly 500 illegal production sites were dismantled, and 541 tonnes of precursors were seized in 2023 alone, 90% of which were designer precursors. The new rules introduce a general prohibition of designer precursors.",
+     "kind": "release"
+    },
+    {
+     "text": "Parliament and the Council still have to formally adopt the package, and it takes effect 20 days after publication in the Official Journal.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716",
+     "evidence": "Next steps The European Parliament and the Council must now formally adopt the p ackage before it can enter into force. It will enter into force 20 days after its publication in the Official Journal of the EU. Background In December 2025, the Commission presented a proposal to enhance the control of drug precursors .",
+     "kind": "release"
     }
    ]
   }

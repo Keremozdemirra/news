@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-07-2043-5",
+ "batch": "2026-12-07-2043",
+ "n": 5,
+ "created": "2026-12-07T20:43:33+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Donald Trump (29273256122) - Cropped.jpg",
+   "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "file": "Donald Trump (29273256122) - Cropped.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped.jpg",
+    "title": "Donald Trump (29273256122) - Cropped",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump says shutdown would force US troop withdrawals overseas\n\nDonald Trump · Politics\n\nWith a funding deadline Friday, Trump threatened aid cuts, though Pentagon guidance says a shutdown would not require pulling troops home. Pentagon guidance says a shutdown would not require them, while House Democrats largely avoid using a shutdown threat to end the war in Iran.\n\nReported by Axios.\nFull article and sources: boardread.news/s/2026-12-07-2043-5\n\nSend this on if you work in defense, aid or federal contracting.\n\n#donaldtrump #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+ ],
+ "headlines": [
+  "Trump says shutdown would force US troop withdrawals overseas"
+ ],
+ "share_for": "if you work in defense, aid or federal contracting",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Politics",
+ "photo_file": "Donald Trump (29273256122) - Cropped.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Donald Trump (29273256122) - Cropped.jpg",
+ "score": 8.265,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American politician, 47th US president",
+ "image_query": "Pentagon building",
+ "orgs": [
+  "Pentagon"
+ ],
+ "venue": "The Pentagon",
+ "logo_names": [],
+ "dek": "With a funding deadline Friday, Trump threatened aid cuts, though Pentagon guidance says a shutdown would not require pulling troops home.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pentagon guidance says a shutdown would not require them, while House Democrats largely avoid using a shutdown threat to end the war in Iran.",
+ "supported": "c58a4edc4294",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-07T20:24:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+ ],
+ "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+ "credit_file": "Donald Trump (29273256122) - Cropped.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+  "licence": "CC BY 2.5",
+  "file": "Donald Trump (29273256122) - Cropped.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%2829273256122%29_-_Cropped.jpg",
+  "title": "Donald Trump (29273256122) - Cropped",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T20:43:33+00:00",
+ "story": ""
+}
