@@ -99,7 +99,8 @@ STORIES = {
               P(CYR + "(19-12-2025) (cropped 2).jpg", .5, .25, "push", True, 1.0, .05, who="Vladimir Putin", role="Russian president"),
               P("John Ratcliffe at KETR (16593339912).jpg", .5, .3, "push", True, 1.0, .06, who="John Ratcliffe"),
               P("John Ratcliffe at KETR (16406958990).jpg", .5, .35, "push", True, 1.0, .06, who="John Ratcliffe"),
-              P("Vice President JD Vance swears in John Ratcliffe.jpg", .5, .35, "drift_r", True, who="John Ratcliffe", role="Sworn in as CIA director"),
+              P("Vice President JD Vance swears in John Ratcliffe.jpg", .49, .38, "push", True, 1.0, .03, who="John Ratcliffe", role="Sworn in as CIA director",
+                group=True, head=(.45, .30, .53, .47), others=[(.25, .24, .37, .48), (.645, .42, .76, .60)]),  # Vance in profile, the officiant's wife
               P(CYR + "(2025-05-22) cropped.jpg", .5, .25, "push", True, 1.0, .05, who="Vladimir Putin", role="Russian president")],
         sentences=[
             ("Ratcliffe thinks Putin is unlikely to consider peace before spring.", [S(0)]),
@@ -198,6 +199,26 @@ def spec_of(slug, folder):
     return spec
 
 
+DESCRIPTIONS = {
+    "1-huang-blanche": "AG Blanche told ABC's This Week the DOJ has no evidence Nvidia or Huang broke the law, probes stay open, it could change tomorrow; sources line: ABC News (read).",
+    "2-schumer-retire": "Chuck Schumer tells The New York Times he will not seek re-election in 2028; 1974 Assembly seat figure; Senate Democrats re-elected him a week earlier; sources line: UPI (read).",
+    "3-ratcliffe-putin": "Ratcliffe thinks Putin is unlikely to consider peace before spring (CNBC, Reagan National Defense Forum); every picture labelled file photo with its year; sources line: CNBC (read).",
+    "4-f16-hormuz": "Central Command's preliminary finding that another US aircraft incorrectly targeted an F-16 near Hormuz; whole jets, all labelled file photos; sources line: Fox News (read).",
+    "5-tiktok-trump": "NYT says TikTok's $300 million settlement was reportedly used for Trump's D.C. projects (CNBC); NPS donations account, arch injunction, $345M figure; sources line: CNBC (read).",
+}
+
+
+def write_descriptions(out):
+    """descriptions.txt beside the videos, each length read from the rendered file, never typed."""
+    import subprocess
+    lines = []
+    for mp4 in sorted(Path(out).glob("[1-9]-*.mp4")):
+        secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+                                    capture_output=True, text=True).stdout)
+        lines.append(f"{mp4.name} ({secs:.1f} s): {DESCRIPTIONS.get(mp4.stem, '')}")
+    (Path(out) / "descriptions.txt").write_text("\n".join(lines) + "\n")
+
+
 def main(argv):
     out = Path(argv[0])
     out.mkdir(parents=True, exist_ok=True)
@@ -213,6 +234,7 @@ def main(argv):
         (out / f"{slug}.json").write_text(json.dumps(dict(id=spec["id"], seconds=info["seconds"], credits=credits, logo=info.get("logo"), checked=STORIES[slug]["checked"], read=STORIES[slug]["read"],
                                                            sentences=[s["text"] for s in spec["sentences"]], beats=info["beats"]), indent=1))
         print(slug, info["seconds"], "s")
+    write_descriptions(out)
 
 
 if __name__ == "__main__":
