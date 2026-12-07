@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-07-1906-3",
+ "batch": "2026-12-07-1906",
+ "n": 3,
+ "created": "2026-12-07T19:06:40+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mexico raises 2027 minimum wage 10.5%\n\nThe 10.5% increase for 2027 takes the wage above 10,000 pesos a month for the first time, under a deal with companies. The basic salary stands at $17.55 per day, almost four times its 2018 level.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1906-3\n\nSend this on if you employ staff in Mexico.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies",
+  "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Mexico raises 2027 minimum wage 10.5%"
+ ],
+ "share_for": "if you employ staff in Mexico",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.223,
+ "figure": "10.5%",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "peso banknotes",
+ "orgs": [],
+ "venue": "Bank of Mexico",
+ "logo_names": [],
+ "dek": "The 10.5% increase for 2027 takes the wage above 10,000 pesos a month for the first time, under a deal with companies.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The basic salary stands at $17.55 per day, almost four times its 2018 level. Bloomberg reports the increase may complicate Mexico's central bank in its fight to tame inflation.",
+ "supported": "9aa21ac3c0f2",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T15:11:56+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-07T16:06:58+00:00"
+  ]
+ ],
+ "consequence": "Minimum-wage workers in Mexico get a pay rise in 2027 while some economists warn of fewer formal jobs.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "10.5%",
+    "quote": "Mexico Raises 2027 Minimum Wage 10.5% in Deal With Companies.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "10.5%",
+    "quote": "Mexico Raises 2027 Minimum Wage 10.5% in Deal With Companies.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 49,
+    "s": "10,000",
+    "quote": "… in 2027, bringing it to over 10,000 pesos per month for the …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 27,
+    "s": "$17.55",
+    "quote": "Basic salary is almost four times 2018 levels at $17.55 per day …",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T19:06:40+00:00",
+ "story": ""
+}

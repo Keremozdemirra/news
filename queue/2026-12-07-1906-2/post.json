@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-07-1906-2",
+ "batch": "2026-12-07-1906",
+ "n": 2,
+ "created": "2026-12-07T19:06:36+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EQB plans to add a million customers after buying PC Financial\n\nPC Financial · Business\n\nEQB Inc., a digital-first bank, targets one million additional customers, five months after closing the acquisition. PC Financial was the mass-market banking arm of Loblaw Cos., Canada's largest grocer.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-07-1906-2\n\nSend this to a colleague who follows this sector.\n\n#business #companies #businessnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/eqb-targets-a-million-new-customers-after-pc-financial-takeover-11796668282143.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/eqb-targets-a-million-new-customers-after-pc-financial-takeover-11796668282143.html"
+ ],
+ "headlines": [
+  "EQB plans to add a million customers after buying PC Financial"
+ ],
+ "cover": "EQB plans to add a million customers after PC Financial",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.419,
+ "figure": "",
+ "company": "PC Financial",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Loblaws supermarket",
+ "orgs": [
+  "EQB Inc.",
+  "PC Financial",
+  "Loblaw Cos."
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "EQB Inc., a digital-first bank, targets one million additional customers, five months after closing the acquisition.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "PC Financial was the mass-market banking arm of Loblaw Cos., Canada's largest grocer.",
+ "supported": "22f215a72d6d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-07T18:31:21+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/eqb-targets-a-million-new-customers-after-pc-financial-takeover-11796668282143.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T19:06:36+00:00",
+ "story": ""
+}

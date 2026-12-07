@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-07-1906-1",
+ "batch": "2026-12-07-1906",
+ "n": 1,
+ "created": "2026-12-07T19:06:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia, Microsoft, OpenAI and Notion form AI agent standards group\n\nNvidia · AI\n\nThe four companies commit to \"Interoperable Context\" standards so agents can share skills, plugins and instructions. Bloomberg reported earlier that the consortium aims to expand support for the standards so users can exchange data and context across agents.\n\nEarlier on BoardRead: BoardRead's 18th report on Nvidia in seven days. On 1 Dec: Nvidia's Huang is due before House committees in closed-door sessions.\n\nReported by The Verge; Bloomberg; CNA.\nFull article and sources: boardread.news/s/2026-12-07-1906-1\n\nSend this on if you build or buy AI agents.\n\n#nvidia #microsoft #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+  "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-6618316",
+  "https://www.techmeme.com/261207/p47#a261207p47",
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+ ],
+ "headlines": [
+  "Nvidia, Microsoft, OpenAI and Notion form AI agent standards group"
+ ],
+ "cover": "Nvidia, Microsoft, OpenAI, Notion form AI agent group",
+ "share_for": "if you build or buy AI agents",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.549,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Nvidia",
+  "Microsoft",
+  "OpenAI"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The four companies commit to \"Interoperable Context\" standards so agents can share skills, plugins and instructions.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Some of the standards are new and others already exist. Bloomberg reported earlier that the consortium aims to expand support for the standards so users can exchange data and context across agents.",
+ "supported": "6af0b446092b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Bloomberg",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T16:30:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-07T17:31:07+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-07T17:31:27+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-07T18:26:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-1216-1/",
+  "ref": "2026-12-01-1216-1",
+  "text": "BoardRead's 18th report on Nvidia in seven days. On 1 Dec: Nvidia's Huang is due before House committees in closed-door sessions."
+ },
+ "source_urls": [
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+  "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-6618316"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T19:06:28+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Aerial Microsoft West Campus August 2009.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Aerial Microsoft West Campus August 2009.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-07T19:06:32+00:00"
+ }
+}

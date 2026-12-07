@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T14:10:09+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T14:11:24+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1193,15 @@
    "checked": 5,
    "held": 3,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T19:05:31+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981",
-   "headline": "US administration officials meet AI accord signers on Thursday",
-   "claim": "H",
-   "text": "US administration officials meet AI accord signers on Thursday",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins Nasdaq 100",
-   "claim": "C",
-   "text": "Anthropic joins Nasdaq 100 after volatile IPO trading",
-   "why": "adds 'after volatile IPO trading', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T04:13:44+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins Nasdaq 100",
-   "claim": "H",
-   "text": "Anthropic joins Nasdaq 100",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T04:13:44+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
-   "headline": "MiniMax shares surge after launching M4 AI model for Chinese chips",
-   "claim": "H",
-   "text": "MiniMax shares surge after launching M4 AI model for Chinese chips",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T04:13:44+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
    "headline": "Foreign ownership of TSMC falls to around 68%, lowest since 2005",
@@ -3764,6 +3731,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-07T18:23:08+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "headline": "Kalshi asks Supreme Court to delay sports prediction markets case",
+   "claim": "C",
+   "text": "Kalshi asks Supreme Court to delay sports markets case",
+   "why": "drops 'prediction', so 'sports markets' misdescribes the case",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T19:05:31+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs",
+   "headline": "Nvidia investor sues board over Jensen Huang's return as CEO",
+   "claim": "H",
+   "text": "Nvidia investor sues board over Jensen Huang's return as CEO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T19:05:31+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+   "headline": "Wing and DoorDash plan drone delivery in 50 communities across 10 metro areas",
+   "claim": "H",
+   "text": "The Alphabet unit's expansion with DoorDash in 2027 adds Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia to current operations.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T19:05:31+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p42#a261207p42",
+   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "claim": "H",
+   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T19:05:31+00:00"
   }
  ]
 }
