@@ -440,6 +440,36 @@ class DeskGroupHold(unittest.TestCase):
                 out[f.stem] = int(m.group(1))
         return out
 
+    def every_job(self):
+        """(workflow, job) -> its timeout-minutes (None when it has none), for EVERY job of every workflow in the desk group: a
+        second job added after the first was read by nobody (the cutouts job of publish.yml, 7 Dec 2026, would have been)."""
+        out = {}
+        for f in sorted(FLOWS.glob("*.yml")):
+            text = f.read_text()
+            if not re.search(r"(?m)^  group: desk$", text):
+                continue
+            body = text.split("\njobs:\n", 1)[1]
+            for block in re.split(r"(?m)^  (?=[A-Za-z0-9_-]+:\s*$)", body)[1:]:
+                name = block.split(":", 1)[0]
+                m = re.search(r"(?m)^    timeout-minutes: (\d+)", block)
+                out[(f.stem, name)] = int(m.group(1)) if m else None
+        return out
+
+    def test_every_job_of_every_desk_group_workflow_has_its_own_timeout_of_at_most_15_minutes(self):
+        jobs = self.every_job()
+        self.assertGreaterEqual(len(jobs), 12)
+        for key, t in jobs.items():
+            self.assertIsNotNone(t, f"{key[0]}.yml job {key[1]} has no timeout-minutes")
+            self.assertLessEqual(t, 15, key)
+
+    def test_publish_waits_for_no_other_job(self):
+        """Cut-outs come from the cutouts workflow; the publish workflow has one job and no `needs` (a macOS queue never holds a post)."""
+        text = (FLOWS / "publish.yml").read_text()
+        self.assertNotRegex(text, r"(?m)^\s+needs:")
+        self.assertNotIn("macos", text)
+        self.assertIn("macos-latest", (FLOWS / "cutouts.yml").read_text())
+        self.assertNotRegex((FLOWS / "cutouts.yml").read_text(), r"(?m)^  group: desk$")
+
     def test_every_desk_group_job_has_a_timeout_of_at_most_15_minutes(self):
         jobs = self.jobs()
         self.assertEqual(set(jobs), {"benchmark", "corrections", "crosspost", "daily", "delete", "engage", "feeds", "publish",

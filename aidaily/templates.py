@@ -12,7 +12,7 @@ import subprocess
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import entities, photofit, photometa, relevance, scenes
+from . import cutout, entities, photofit, photometa, relevance, scenes
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&"
          "family=Newsreader:opsz,wght@6..72,400..700&display=swap")
@@ -27,8 +27,8 @@ SERIF = "'Newsreader',Georgia,serif"           # every headline, claim and figur
 SANS = "'Libre Franklin',Arial,sans-serif"     # labels, credits, tables, the wordmark
 # Stamped on every post when its images are drawn. Bump it when the covers or slides change look: restyle.run draws the
 # images of a queued, unsent post again when its stamp is older (no stamp: render 1, the white system; 2: the dark covers
-# with the amber accent, 1 Dec 2026; 3: the same covers with the accent made neutral, 2 Dec 2026; 4: post design v3).
-RENDER_VERSION = 4
+# with the amber accent, 1 Dec 2026; 3: the same covers with the accent made neutral, 2 Dec 2026; 4: post design v3; 5: full-bleed photo under a black fade, 7 Dec 2026).
+RENDER_VERSION = 5
 TRACK = "-0.03em"  # the wordmark's tracking, as the site sets it
 HEAD_TRACK = "-0.012em"  # Newsreader headlines
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",
@@ -36,10 +36,32 @@ LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "poli
 FIGURE = re.compile(r"(?:(?<![A-Za-z])(?:[A-Z]{1,2})?[$€£]\s?\d[\d,.]*\s?(?:[BMK]\b|billion|million|trillion|bn)?|\b\d[\d,.]*\s?(?:%|percent))", re.I)
 
 
+# the nature of a sum of money: a short line that drops it makes TikTok the payer ("TikTok's $300 million funded D.C. projects" for a
+# settlement the government took from TikTok)
+MONEY_NATURE = re.compile(r"\b(settlements?|fines?|fined|penalt(?:y|ies)|bail-?outs?|loans?|grants?|bribes?|donations?|payments?|"
+                          r"tariffs?|taxes|levy|damages|compensation|subsid(?:y|ies)|bonus(?:es)?|ransom|seized|forfeit\w*)\b", re.I)
+
+
+def cover_drops_meaning(headline, cover, person=""):
+    """True when the short cover line drops what the headline is about: the story's person (named in the headline) or the nature
+    of the money in it. 2026-12-07-0821-3: "NYT says TikTok's $300 million settlement funded Trump's D.C. projects" became
+    "NYT says TikTok's $300 million funded D.C. projects", which says TikTok paid for them."""
+    if not headline or not cover or headline.strip() == cover.strip():
+        return False
+    low = cover.lower()
+    if person and entities.surname_named(person, headline) and not entities.surname_named(person, cover):
+        return True
+    return any(m.group(0).lower() not in low for m in MONEY_NATURE.finditer(headline))
+
+
 def cover_title(story):
-    """What the cover sets: the writer's 6-to-9 word cover headline when it passed its checks, else the full headline.
-    Everywhere else (site, slide 2, alt text, Bluesky) the full headline stays."""
-    return story.get("cover") or story.get("headline") or story.get("title") or ""
+    """What the cover sets: the writer's 6-to-9 word cover headline when it passed its checks and keeps what the headline is about
+    (cover_drops_meaning), else the full headline. Everywhere else (site, slide 2, alt text, Bluesky) the full headline stays."""
+    full = story.get("headline") or story.get("title") or ""
+    cover = story.get("cover") or ""
+    if cover and cover_drops_meaning(full, cover, story.get("person", "")):
+        return full
+    return cover or full
 
 
 def e(s):
@@ -103,6 +125,12 @@ LAST = {}  # file -> when a post last used it, for the scene photos' least-recen
 BATCH = set()  # scene files this run's cards carry: none twice in one batch
 
 
+# an agency named by its short name has no Wikidata company entity, but its headquarters is a place a story can show full bleed when the
+# person it is about has no usable photo ("CIA's Ratcliffe" with no photo of him: the Langley headquarters, never a type-only card)
+AGENCY_VENUE = {"cia": "Central Intelligence Agency", "fbi": "Federal Bureau of Investigation", "nsa": "National Security Agency",
+                "dhs": "United States Department of Homeland Security", "doj": "United States Department of Justice"}
+
+
 def pick_photo(story, head_, co, fetch=True, sport=False):
     """(path, credit, Commons file, kind, alt) of the photo a story carries; kind is person, company or scene.
 
@@ -120,7 +148,7 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     own_co = co if co and in_headline(co, head_) else ""
     # then the named institution or ground (a central bank, a court, a parliament, a stadium; a club's home ground),
     # resolved by its Wikidata class: Bank of Japan's head office, not Antwerp's cranes
-    venue = story.get("venue", "") or (co if sport else "")
+    venue = story.get("venue", "") or (co if sport else "") or AGENCY_VENUE.get((co or "").strip().lower(), "")
     # a sport story's person is checked too: "Thomas Frank" found an American author for a Palace manager's first win
     role = story.get("person_role", "") or ("football soccer basketball tennis cricket golf racing driver boxer athlete "
                                              "player manager coach sportsperson" if sport else "")
@@ -200,8 +228,19 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                                     cats=relevance.categories(file_), headline=title) if relevance.enabled() else ""
             # a company's or venue's photo must show it by name: the headline or dek names what the Commons title
             # shows (photofit; audit 2026-12-01: an Orlando stadium for the Browns, a Melbourne skyline for the RBA)
-            if not why and tag != "person" and not photofit.depicts(file_, named, known):
+            # a place resolved on Wikidata (the venue) comes from that place's own images: its title naming the place is enough
+            named_place = len(subject) > 3 and subject[3] == "venue" and entities.phrase_in(subject[0], file_)
+            if not why and tag != "person" and not named_place and not photofit.depicts(file_, named, known):
                 why = "photo shows nothing the headline or dek names"
+            # a face is the person the words name: a person-kind photo must show the post's own person (the file's title or
+            # its Commons "depicts"); a file that says nothing passes only for the subject searched by that name
+            if not why and tag == "person" and story.get("person"):
+                of = entities.photo_is_of(file_, story["person"])
+                if of is False or (of is None and entities.surname_named(story["person"], subject[0]) is False):
+                    why = f"photo is not of {story['person']}"
+            # a portrait of an earlier office carries that office's seal and flag: only with the subject cut out on a dark field (cards)
+            if not why and file_ in entities.FORMER_OFFICE and not cutout.make(ph):
+                why = "a former-office portrait needs a cut-out of its subject"
             if not why:
                 break
             rejected.add(file_)
@@ -261,7 +300,21 @@ def assets(story, fetch=True):
                 logos.append(f.as_uri())
                 logo_names.append(n)
                 logo_meta.append(meta)
-        ph, credit, file_, kind, alt = pick_photo(story, head_, co, fetch, sport)
+        # a post keeps the photo it carries: asking the picker again gave a different one on each run. A person-kind photo
+        # still has to show the post's person (entities.photo_is_of): 2026-12-07-1005-2 carried Putin's portrait
+        ph, credit, file_, kind, alt = None, "", "", "", ""
+        pin, pin_kind = story.get("photo_file") or "", story.get("photo_kind") or ""
+        # a story whose cover headline names its person wants that face: a stored photo of something else (TikTok's headquarters
+        # under a headline about Trump's projects) gives way to the picker
+        wants_face = bool(story.get("person")) and entities.surname_named(story["person"], cover_title(story))
+        if pin and fetch and not (wants_face and pin_kind != "person"):
+            of = entities.photo_is_of(pin, story.get("person", "")) if pin_kind == "person" and story.get("person") else True
+            got, pin_credit = entities.stored_photo(pin) if of is not False else (None, "")
+            if got:
+                ph, credit, file_, kind, alt = got, pin_credit, pin, pin_kind or "scene", story.get("photo_alt", "")
+                USED.add(file_)
+        if not file_:
+            ph, credit, file_, kind, alt = pick_photo(story, head_, co, fetch, sport)
         # a ticker names a listed company, so it follows the logo rule: the story's own company, named in the headline
         tk = entities.ticker(co, fetch=fetch) if co and co in names else None
         story["_assets"] = {"logo": lg.as_uri() if lg else "", "backer": bk.as_uri() if bk else "", "ticker": tk,

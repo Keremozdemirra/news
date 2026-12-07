@@ -24,3 +24,7 @@ tests/.durations.json
 
 # the claude CLI installed by scripts/ensure-tools.sh (npm ci from the lock)
 tools/claude-cli/node_modules/
+
+# cut-outs made by scripts/make_cutouts.py (the cutouts workflow uploads them as an artifact; the cache holds them, never git)
+cutouts-out/
+assets/cache/cut-*.png

@@ -4,10 +4,11 @@ The system is black, white and greys. Colour comes from the photos, the footage 
 the visuals you use and of the company logos are enough"); green and red only mark a market move, beside an arrow.
 
 Two kinds of cover, one voice:
-  - picture (`plate_cover`): the photo fills the card in its own colours; the headline stands in white Newsreader on a
-    solid ink plate in the lower third, the wordmark on an ink tab on the plate's corner, the credit inside the plate.
-    The plate is one depth, so its top edge is one height across a grid, and it never touches a head (`plate_room`).
-    There is no gradient: a plate's edge can be measured against a face, a wash cannot;
+  - picture (`plate_cover`, name kept; render version 5, 7 Dec 2026): the photo fills the card in its own colours; a soft
+    black fade rises from the bottom and carries the headline in white Libre Franklin 800 under a small grey label, the
+    wordmark top left, the credit at the foot. No plate, no tab, no accent colour. The photo is placed so the head ends above
+    the label (`fade_room`), and a company's logo stands beside its person (`_scene_logo`). The v3 plate (386 px of solid ink,
+    Newsreader) was replaced by the owner's direction after the 7 Dec samples;
   - paper (`cover` with `framing` "window"): white paper, the tab top-left, the photo whole in a hard-edged window
     standing on one ink line, the headline hanging from the line. It is kept for a photo that may not be covered or
     cropped (a sign, a source that forbids edits), a head no plate can stay under and a photo too small to fill the
@@ -25,6 +26,8 @@ classes c-grad (the plate's ground), c-meta (the tab), c-head (the headline), c-
 and figure), which cardvideo.py shows one at a time as the layers of a video.
 """
 import re
+import urllib.parse
+from pathlib import Path
 
 from . import focus
 from . import templates as T
@@ -60,6 +63,11 @@ h1[data-even]{{text-wrap:pretty}}
 .lk .tab[data-breaking]{{margin-left:2px}}
 .tall .tab{{height:64px;padding:0 26px;font-size:34px;line-height:64px}}.tall .cr{{font-size:26px}}
 .fill{{position:absolute;overflow:hidden;background:{HAIR}}}.fill img{{display:block;width:100%;height:100%;object-fit:cover}}
+.fd{{justify-content:flex-start}}.fdtop{{font:500 26px/1.15 {SANS};letter-spacing:.12em;text-transform:uppercase;color:#d2d2d2;margin-bottom:20px}}
+.fd .fdh{{font-family:{SANS};font-weight:800;line-height:1.04;letter-spacing:-0.025em;color:{PAPER};text-wrap:balance}}
+.fdrow{{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-top:24px}}
+.fdrow .cr.fdcr{{flex:1;color:#a8a8a8;font:500 22px/1.32 {SANS}}}.fdsite{{flex:none;color:#d6d6d6;font:500 22px/1.32 {SANS};white-space:nowrap}}
+.fdmark{{position:absolute;color:{PAPER};font:800 52px/1 {SANS};letter-spacing:-0.03em;text-shadow:0 2px 14px rgba(0,0,0,.45)}}
 .who{{position:absolute;height:{TAB_H}px;padding:0 18px;display:flex;align-items:center;background:{INK};color:{PAPER};font:700 26px/1 {SANS};
 letter-spacing:-0.005em;white-space:nowrap}}.who[data-art]{{background:{PAPER};outline:1px solid {KEYLINE};outline-offset:-1px}}.who img{{display:block}}
 """
@@ -338,13 +346,9 @@ def _beside(story, a, figure, line=LINE_Y):
 PLATE_STD = 386          # a plate's depth: three lines at 72 px over a two-line credit, to the pixel (the fit counts a column's
 # content box, so at 382 the same lines were four pixels into the plate's bottom padding). No plate on a standard cover is
 # shallower, so its top edge is one height on every tile of a grid (the third panel of 2 Dec 2026 counted four in twelve)
-PLATE_TIGHT = 351        # the smaller plate over a close portrait, at its deepest: three lines at 60 px
-PLATE_MAX = 470          # a headline that needs a fourth line makes the plate this deep at most: about a third of the card
 STEPS = "96:2,84:2,72:3,64:3"    # the headline's sizes on a plate, each with the lines it may take: the first that fits is set.
 # The last is the reserve of a headline a few letters too long for three lines at 72 px: one size down keeps the plate's depth,
 # where a fourth line made it deeper and left four short lines in it (SpaceX, 28 Nov 2026)
-TIGHT_STEPS = "84:2,72:2,60:3"   # the same on the smaller plate
-CLOSE = 0.5              # a head half the card's height or more is a close portrait: it takes the smaller plate
 FINDER_SLACK = 0.12      # the share of a head's height the face finder's chin has been off by (Warren Buffett's portrait,
 # 2 Dec 2026: the plate's edge sat on his chin): a photo with room to move is placed that much higher
 FULL_BLEED_SCALE = 1.6   # a photo enlarged more than this to fill the card shows its pixels: it keeps the window
@@ -380,44 +384,68 @@ def low_subject(uri):
     return detail(27, 44) > 1.6 * max(detail(0, 18), 0.5)
 
 
+def _sane_face(face, dims):
+    """The finder's face, or None when it is a miss. A skin blob far to one side or low in the frame is not a head (a helmeted
+    player's arm and jersey: "face" at 85 percent across and 55 percent down put the helmet's top out of the card, 7 Dec 2026), and
+    nor is one a third of a wide photo's width (several people merged into one blob)."""
+    if not face or not 0.2 <= face[0] <= 0.8 or face[1] > 0.5:
+        return None
+    if dims[0] > 1.2 * dims[1] and face[2] > 0.3:
+        return None
+    return face
+
+
+def _gate_face(path, dims):
+    """The face a cover hands the gate (data-face): the finder's own when it is sane, and in a portrait photo whatever it found
+    (as the gate always had it; a helmeted player's blob keeps the skin test off his forearm); none in a wide photo, where the gate
+    measures the skin under the text instead."""
+    raw = focus.detect_face(path)
+    if _sane_face(raw, dims) or (raw and dims[1] >= dims[0]):
+        return raw
+    return None
+
+
 def _head(uri):
     """(face, head height, drawn height, drawn width) of the person in a photo that fills the card, in card px: the
     finder's (centre x, centre y, width, as shares of the photo) and the head from its top to the chin as the gate
     measures it (gate.MEASURE). None without a readable photo or a face."""
     path = _path(uri)
     dims = focus.jpeg_size(path) if path else None
-    face = focus.detect_face(path) if dims else None
+    face = _sane_face(focus.detect_face(path), dims) if dims else None
     if not face:
         return None
     scale = max(W / dims[0], H / dims[1])
     return face, face[2] * dims[0] * scale * 1.3, dims[1] * scale, dims[0] * scale
 
 
-def plate_room(story, a, title):
-    """(least, most, steps, clear) of the plate a one-photo cover takes, or None when no plate stays clear of the head
-    (the cover then keeps the photo in a window). least and most: the plate's depth in px (least 0: it hugs its
-    lines); steps: the headline's sizes; clear: the height the lockup may begin at, which the photo is placed for.
-      - every plate is PLATE_STD deep; a headline that needs a fourth line at its smallest size makes it deeper, as far
-        as PLATE_MAX and the head allow (where they do not, the browser steps the type down instead);
-      - a close portrait (CLOSE), and a head the standard plate cannot stay under, take the smaller plate when the
-        headline fits three lines at 60 px;
-      - a face the finder misses takes the standard plate: the gate measures skin under it on the rendered card."""
-    from . import feedlayouts as FL
-    lines = FL._wrap_lines(title, 64, MEASURE * 0.97, 0.47)      # at the smallest of its sizes
-    want = min(PLATE_MAX, PLATE_STD + max(0, lines - 3) * 69)
-    clear = H - MB - TAB_H - want
-    head = _head(a.get("photo", "")) if a.get("kind") == "person" else None
-    if not head:
-        return PLATE_STD, PLATE_MAX, STEPS, clear
+TEXT_BOXES = ((MX, 900, 330, 950), (MX, 950, W - MX, 1190), (MX, 1215, W - MX, 1290))   # the label, the headline and the credit row
 
-    def room(at):   # how deep a plate may be under the chin once the photo is placed for a lockup that begins at `at`
-        return H - MB - TAB_H - CHIN_ROOM - _fill_pos(a["photo"], "person", story.get("person", ""), at)[3]
-    if head[1] < CLOSE * H and room(clear) >= PLATE_STD:
-        return PLATE_STD, int(min(PLATE_MAX, room(clear))), STEPS, clear
-    clear = H - MB - TAB_H - PLATE_TIGHT
-    if room(clear) >= PLATE_TIGHT and FL._wrap_lines(title, 60, MEASURE * 0.97, 0.47) <= 3:
-        return 0, PLATE_TIGHT, TIGHT_STEPS, clear
-    return None
+
+def _held_high(uri, pos):
+    """The crop of a person's photo the finder found no usable head in: held at 22 percent down or higher (a helmet's top, a forehead
+    stay in the card) and, in a photo wider than the card, slid sideways, to the first position that leaves no skin-toned part of the
+    photo under the label, the headline or the credit row, which the gate would refuse (a player's forearm under "boardread.news",
+    the orange wood of a table in a Situation Room photo). The finder's own side comes first."""
+    from . import gate
+    path = _path(uri)
+    dims = focus.jpeg_size(path) if path else None
+    x_, y_ = (float(v) for v in pos.replace("%", "").split())
+    if not dims:
+        return f"{x_:.1f}% {min(y_, 22.0):.1f}%"
+    scale = max(W / dims[0], H / dims[1])
+    ws, hs = dims[0] * scale, dims[1] * scale
+    xs = [x_] + ([100.0, 85.0, 70.0, 50.0, 30.0, 0.0] if ws > W + 1 else [])
+    ys = [min(y_, 22.0), 12.0, 30.0, 6.0] if hs > H + 1 else [y_]
+    best = None
+    for y in ys:
+        for x in xs:
+            drawn = ((W - ws) * x / 100, (H - hs) * y / 100, ws, hs)
+            worst = max(gate.skin_share(uri, drawn, box) for box in TEXT_BOXES)
+            if worst <= gate.SKIN_UNDER_TEXT:
+                return f"{x:.1f}% {y:.1f}%"
+            if best is None or worst < best[0]:
+                best = (worst, x, y)
+    return f"{best[1]:.1f}% {best[2]:.1f}%"
 
 
 def _fill_pos(uri, kind, person, clear):
@@ -429,7 +457,10 @@ def _fill_pos(uri, kind, person, clear):
     head = _head(uri) if kind == "person" else None
     if not head:
         try:
-            return T._pos(uri, W, H, {"person": person or "portrait"} if kind == "person" else {"scene": True}), None, True, 0
+            pos = T._pos(uri, W, H, {"person": person or "portrait"} if kind == "person" else {"scene": True})
+            if kind == "person":   # no usable head: the crop is held high, the way the approved samples frame a portrait
+                pos = _held_high(uri, pos)
+            return pos, None, True, 0
         except Exception:  # noqa: BLE001  an unreadable file: a portrait is held high, a scene at its centre
             return ("50% 22%" if kind == "person" else "50% 45%"), None, True, 0
     face, fh, hs, ws = head
@@ -462,11 +493,44 @@ def framing(story, layout):
     dims = focus.jpeg_size(_path(a["photo"])) if _path(a["photo"]) else None
     if dims and max(W / dims[0], H / dims[1]) > FULL_BLEED_SCALE:
         return "window"
-    return "plate" if plate_room(story, a, T.cover_title(story)) else "window"
+    return "plate" if fade_room(story, a, T.cover_title(story))[1] else "window"
 
 
-def _filled(uri, left, width, kind, file_="", person="", clear=H):
-    """A photo that fills the card from top to bottom between `left` and `left + width`."""
+WORDMARK = (MX, MY, MX + 262, MY + 52)   # where "boardread." stands (52 px, weight 800)
+HEADROOMS = (112, 150)                   # how far a photo is let down when its head would lie under the wordmark
+
+
+def _wordmark_clear(uri, kind, pos, top):
+    """True when the wordmark does not lie on the face or the skin of a person's photo drawn from `top` down in the card at `pos`:
+    the gate's own test (face box when the finder has one, else the skin under the box)."""
+    from . import gate
+    path = _path(uri)
+    dims = focus.jpeg_size(path) if path else None
+    if kind != "person" or not dims:
+        return True
+    px_, py_ = (float(v) / 100 for v in pos.replace("%", "").split())
+    hh = H - top
+    scale = max(W / dims[0], hh / dims[1])
+    ws, hs = dims[0] * scale, dims[1] * scale
+    ox, oy = (W - ws) * px_, top + (hh - hs) * py_
+    face = _gate_face(path, dims)
+    if face:
+        fx, fy, fw = face[0] * ws + ox, face[1] * hs + oy, face[2] * ws
+        fh = fw * 1.3
+        return not (fx - fw / 2 < WORDMARK[2] and WORDMARK[0] < fx + fw / 2 and fy - fh / 2 < WORDMARK[3] and WORDMARK[1] < fy + fh / 2)
+    return gate.skin_share(uri, (ox, oy, ws, hs), WORDMARK) <= gate.SKIN_UNDER_TEXT
+
+
+def _headroom(uri, kind, pos):
+    """0, or how far the photo is let down so the wordmark stands clear of the head (a tight crop whose forehead reaches the top of
+    the card: Schumer's "ad." lay on his hair). The photo fades in from the card's ink; nothing is drawn over the face."""
+    if _wordmark_clear(uri, kind, pos, 0):
+        return 0
+    return next((t for t in HEADROOMS if _wordmark_clear(uri, kind, pos, t)), HEADROOMS[-1])
+
+
+def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
+    """A photo that fills the card from `top` (0, or the headroom under the wordmark) to the bottom between `left` and `left + width`."""
     from . import gate
     pos, face = _fill_pos(uri, kind, person, clear)[:2] if width >= W - 1 else (None, None)
     if pos is None:   # a half: cropped on its subject like a window
@@ -475,95 +539,405 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H):
         except Exception:  # noqa: BLE001
             pos = "50% 25%" if kind == "person" else "50% 45%"
         face = focus.detect_face(_path(uri)) if kind == "person" and _path(uri) else None
+    dims_ = focus.jpeg_size(_path(uri)) if _path(uri) else None
+    if kind == "person" and face is None and width >= W - 1 and dims_:
+        face = _gate_face(_path(uri), dims_)   # placement no longer trusts a finder miss; the gate keeps what it always had
     attrs = (f'data-photo data-bleed data-kind="{T.e(kind)}"'
              + (f' data-face="{face[0]:.3f},{face[1]:.3f},{face[2]:.3f}"' if face else "")
              + (" data-lettering" if gate.LETTERING.search(file_ or "") else ""))
-    return (f'<div class="fill" style="left:{left}px;top:0;width:{width}px;height:{H}px">'
+    top_css = f"{top}px" if top else "0"
+    fade = (f";-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px);mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px)"
+            if top else "")
+    return (f'<div class="fill" style="left:{left}px;top:{top_css};width:{width}px;height:{H - top}px{fade}">'
             f'<img {attrs} src="{uri}" style="object-position:{pos}"></div>')
 
 
-def _plate_logo(story, a):
-    """The one logo a plate cover may carry, as markup, or "": the logo of the story's subject, and only when the picture
-    is its own: a person of the story, or premises whose file name carries the company's name. Two logos over one
-    building said the building was both companies' (Tencent's towers under Tencent and Alibaba, 2 Dec 2026); a photo
-    of the company's sign needs none."""
+def _subject_logo(story, a, title):
+    """(uri, name) of the one logo a photo cover may carry, or None: the logo of the story's subject, and only when the
+    picture is its own: a person of the story, or premises whose file name carries the company's name. Two logos over one
+    building said the building was both companies' (Tencent's towers under Tencent and Alibaba, 2 Dec 2026); a photo of the
+    company's sign needs none. A logo that brings its own pale box is left off; a pale or dark mark is kept, since the
+    scene's variant of the mark (_scene_logo) makes it readable on the photo."""
     from . import entities, gate
     file_ = a.get("file", "") or ""
     if gate.LETTERING.search(file_):
-        return ""
-    pairs = [p for p in T.card_logos(story, a) if logo_ok(p[0])][:1]
+        return None
+    pairs = [p for p in T.card_logos(story, a) if T.logo_on_field(p[0])][:1]
     if not pairs:
-        return ""
+        return None
     uri, name = pairs[0]
     if a.get("kind") != "person" and not (name and entities.phrase_in(name, file_)):
-        return ""
+        return None
     # a logo that is the name in dark letters says nothing the headline has not said: over a tower with the firm's sign,
     # under a headline that opens with its name, it was the name a third time (Morgan Stanley, the third panel of
     # 2 Dec 2026). A logo with a colour of its own is the company's picture and stays
     if name and T.logo_look(uri) == "plain" and entities.phrase_in(name, T.cover_title(story)):
+        return None
+    return uri, name
+
+
+def _logo_credit(a, name, edited=False):
+    """The logo's credit, always: "Logo: TikTok, public domain", "Logo: Nvidia, Apache 2.0", "Logo: Acme, press kit"; "Edited" after
+    it ("edited" after a comma, never a capital mid-line) when the mark was recoloured for its wall."""
+    from . import entities
+    metas = {m.get("name"): m for m in a.get("logo_meta") or [] if isinstance(m, dict)}
+    m = metas.get(name) or {}
+    lic = (m.get("licence") or "").strip()
+    if not lic:
         return ""
-    return _logo_imgs(pairs, 9000, LABEL_H - 22)[0][0]
+    if entities.PD_LICENCE.match(lic):
+        lic = "public domain"
+    elif lic == "press kit":
+        lic = "press kit"
+    else:
+        lic = re.sub(r"(?i)^Apache(?:[- ]License)?[- ]2\.0$", "Apache 2.0", lic)
+    return f"Logo: {name}, {lic}" + (", edited" if edited else "")
 
 
 def logo_ok(uri):
-    """A logo a paper label or the paper field can carry: no pale box of its own round it, and not a pale mark (a white
-    logo does not show on paper, and a logo is never recoloured)."""
+    """A logo the paper field can carry: no pale box of its own round it, and not a pale mark (a white logo does not show
+    on paper, and a logo is never recoloured)."""
     return T.logo_on_field(uri) and T.logo_look(uri) != "light"
 
 
+def _luma_under(path, box, scale, py, px, dims, top=0):
+    """Mean luminance 0..1 of the photo under a card-px box (x1, y1, x2, y2); 0.5 when it cannot be read. `top`: the photo is let
+    down that far (the headroom under the wordmark) and fills the card below it."""
+    import subprocess
+    hs, ws = dims[1] * scale, dims[0] * scale
+    ox, oy = (W - ws) * px, top + (H - top - hs) * py
+    x1, y1 = max(0, int((box[0] - ox) / scale)), max(0, int((box[1] - oy) / scale))
+    w, h = max(1, int((box[2] - box[0]) / scale)), max(1, int((box[3] - box[1]) / scale))
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", f"crop={w}:{h}:{x1}:{y1},scale=1:1:flags=area,format=gray",
+                              "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, timeout=30, check=True).stdout
+        return raw[0] / 255 if raw else 0.5
+    except (OSError, subprocess.SubprocessError, IndexError):
+        return 0.5
+
+
+HAIR_ALPHA, HAIR_GAP = 6, 28   # a stray hair is a few percent of a 192 px cell: any alpha above this counts; the logo stands this far from it
+LOGO_W_MAX, LOGO_H_MAX, LOGO_W_MIN = 330, 150, 220   # a scene logo: as large as the room beside the head allows (the approved samples: 285 and 330 px)
+STAGE_SCALE, STAGE_SHIFT_Y = 0.82, 40   # a subject too wide for any room beside it stands this much smaller on a dark field
+# the stage's dark ground is an image (an svg in a data uri), so the gate counts it as running to the card's edge like a photo
+_STAGE_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1350'><defs><radialGradient id='g' cx='55%' cy='30%' r='75%'>"
+              "<stop offset='0' stop-color='#2a2420'/><stop offset='1' stop-color='#0a0908'/></radialGradient></defs>"
+              "<rect width='1080' height='1350' fill='url(#g)'/></svg>")
+STAGE_FIELD = "url(data:image/svg+xml;utf8," + urllib.parse.quote(_STAGE_SVG, safe="") + ")"
+
+
+def _edges_dark(a, pos, top=0):
+    """True when the photo's left, right and top edges are near black: a studio portrait on a dark ground, whose subject may
+    stand smaller on a field of the same dark without a seam."""
+    path = _path(a["photo"])
+    dims = focus.jpeg_size(path)
+    if not dims:
+        return False
+    px_, py_ = (float(v) / 100 for v in pos.replace("%", "").split())
+    scale = max(W / dims[0], (H - top) / dims[1])
+    return all(_luma_under(path, box, scale, py_, px_, dims, top) < 0.2 for box in ((0, top, 60, H), (W - 60, top, W, H), (0, top, W, top + 60)))
+
+
+def _scene_logo(story, a, title, pos, cutting, xf=None, top=0):
+    """The logo as part of the scene: (markup under the subject, markup of the subject's cut-out or "", credit text, markup of
+    the stage's field or ""). The room is read from the photo, never fixed: with a cut-out the subject's own silhouette across
+    the rows of the head, else the face finder's head box. The logo, 220 to 330 px wide, goes on the side with more room,
+    level with the upper head and never over the face; with a cut-out it stands right against the silhouette, under it in
+    the layers, so it reads as part of the picture. xf = (scale, x, y) stages the cut-out smaller on a dark field to make
+    that room (a studio portrait that fills the card). No room of 220 px: no logo, and the post goes on."""
+    none = ("", "", "", "")
+    pair = _subject_logo(story, a, title)
+    if not pair:
+        return none
+    uri, name = pair
+    person = a.get("kind") == "person"
+    px_, py_ = (float(v) / 100 for v in pos.replace("%", "").split())
+    path = _path(a["photo"])
+    dims = focus.jpeg_size(path)
+    if not dims and person:   # a head cannot be placed in a photo that cannot be read
+        return none
+    hh = H - top   # the photo fills the card from `top` (the headroom under the wordmark) down
+    scale = max(W / dims[0], hh / dims[1]) if dims else 1.0
+    hs, ws = (dims[1] * scale, dims[0] * scale) if dims else (hh, W)
+    ox, oy = (W - ws) * px_, top + (hh - hs) * py_
+    k, tx, ty = xf or (1.0, 0.0, 0.0)
+    to_x = lambda share: tx + k * (share * ws + ox)   # noqa: E731  a share of the photo's width -> card x
+    to_y = lambda share: ty + k * (share * hs + oy)   # noqa: E731
+    src_row = lambda y: ((y - ty) / k - oy) / hs       # noqa: E731  card y -> a share of the photo's height
+    cut_html, base = "", ""
+    aspect = max(T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri), 0.2)
+    if person:
+        tucked, box = False, None
+        if cutting is not None:
+            from . import cutout
+            box = cutout.head_box(cutting)
+        if box:   # the silhouette's own head: its top, the shoulders' row and its extent
+            top_s, shoulder_s, l_s, r_s = box
+            head_top, head_bot, head_l, head_r = to_y(top_s), to_y(shoulder_s), to_x(l_s), to_x(r_s)
+            tucked = True
+            # on the stage the cut-out's own frame edge would stand as a hard vertical seam through the shoulder: it fades out into the field
+            side_fade = "to right" if tx > 0 else "to left"
+            move = (f";transform-origin:0 0;transform:translate({tx:.0f}px,{ty:.0f}px) scale({k})"
+                    f";-webkit-mask-image:linear-gradient({side_fade},transparent 0,#000 170px);mask-image:linear-gradient({side_fade},transparent 0,#000 170px)") if xf else ""
+            fade = (f";-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px);mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px)"
+                    if top and not xf else "")
+            cut_html = (f'<div class="fill" style="left:0;top:{top}px;width:{W}px;height:{hh}px;background:none{fade}{move}"><img data-cutout data-kind="person" '
+                        f'src="{cutting.as_uri()}" style="object-position:{pos}"></div>')
+            if xf:
+                base = f'<div style="position:absolute;inset:0;background:{STAGE_FIELD} 0 0/100% 100%"></div>'
+        elif xf:
+            return none
+        else:     # no cut-out: the face finder's head box, when it found one
+            head = _head(a.get("photo", ""))
+            if not head:
+                return none
+            face, fh, _, _ = head
+            fx, fy, fw = face[0] * ws + ox, face[1] * hs + oy, face[2] * ws
+            if abs(fx - W / 2) > 0.2 * W:   # the cover centres a found face; one that stays far off centre is a finder miss (a tan wall)
+                return none
+            # the finder's box is skin only: hair and ears stand outside it, so the logo keeps clear of a box grown by a third of the
+            # face on each side and over the top (the fallback must not touch hair: 24 px clear or no logo)
+            head_top, head_bot = fy - fh / 2 - 0.35 * fh, fy + fh / 2
+            head_l, head_r = fx - fw / 2 - 0.33 * fw, fx + fw / 2 + 0.33 * fw
+        cy = head_top + 0.17 * H * k + LOGO_H_MAX * 0.2   # at the upper head and eyes, as in the approved samples (a logo 290 to 300 px down)
+        gap = HAIR_GAP if tucked else 24               # clear of the silhouette, hairs included (the cut-out's faint alpha counts)
+        edge = MX if xf else MX * 0.4                  # on the stage the logo is no photo's ink: it keeps the gate's 72 px margin
+
+        def room(y1, y2):
+            """(left free, right free) over the card rows y1..y2: the silhouette's own edge there, else the head's box."""
+            l_edge, r_edge = head_l, head_r
+            if tucked:
+                from . import cutout
+                ext = cutout.row_extent(cutting, max(0.0, src_row(y1)), min(1.0, src_row(y2)), thresh=HAIR_ALPHA)
+                if ext:
+                    l_edge, r_edge = to_x(ext[0]), to_x(ext[1])
+            return (l_edge - gap - edge, W - edge - (r_edge + gap)), l_edge, r_edge
+
+        h = LOGO_H_MAX
+        for _ in range(4):   # the logo's height sets its rows, its rows set the room, the room sets its size
+            y1 = max(MY + 100, min(cy - h / 2, H * 0.55 - h))
+            (rl, rr), l_edge, r_edge = room(y1 - 12, y1 + h + 12)
+            side = "right" if rr >= rl else "left"
+            w = min(LOGO_W_MAX, max(rl, rr), LOGO_H_MAX * aspect)
+            h = w / aspect
+        y1 = max(MY + 100, min(cy - h / 2, H * 0.55 - h))
+        (rl, rr), l_edge, r_edge = room(y1 - 12, y1 + h + 12)   # the final rows decide the final edge
+        room_side = rr if side == "right" else rl
+        if w < LOGO_W_MIN or h < 36 or room_side < w:
+            return none
+        free = room_side - w
+        x1 = r_edge + gap + min(36, free / 2) if side == "right" else l_edge - gap - w - min(36, free / 2)
+    else:     # premises or a place: the logo stands top right under the slide counter's zone, where the photo has room
+        w = min(300, 110 * aspect)
+        h = w / aspect
+        x1, y1 = W - MX - w, 150
+    box = (x1, y1, x1 + w, y1 + h)
+    lum = _luma_under(path, (box[0] - 30, box[1] - 30, box[2] + 30, box[3] + 30), scale, py_, px_, dims, top) if dims and not xf else (0.05 if xf else 0.5)
+    tone = _logo_tone(uri)
+    # a dark mark on a light wall (Nvidia on grey) needs nothing; a dark mark on a dark wall is not readable: its dark parts go white (the
+    # owner's samples of 7 Dec show the marks white, with the colours the mark names kept), and the credit says it was edited
+    # No pools, boxes or shadows: the variant of the mark is chosen from the wall's brightness behind it (owner, 7 Dec 2026). On a
+    # dark wall the dark parts of the mark go white (the colours it names stay); on a light wall a pale mark goes dark; a mark that
+    # already contrasts with its wall is left as it is. A mark that cannot be made to contrast at this spot is not shown.
+    shown, css, edited = uri, "", False
+    if lum < 0.4 and tone < 0.6:
+        shown = _white_variant(uri)
+        css, edited = ("" if shown != uri else ";filter:brightness(0) invert(1)"), True
+    elif lum > 0.45 and tone > 0.6:
+        shown = _dark_variant(uri)
+        css, edited = ("" if shown != uri else ";filter:brightness(0)"), True
+    img = (f'<img data-logo src="{shown}" style="position:absolute;left:{x1:.0f}px;top:{y1:.0f}px;width:{w:.0f}px;height:{h:.0f}px{css}">')
+    return img, cut_html, _logo_credit(a, name, edited), base
+
+
+def _white_variant(uri):
+    """The uri of the logo with the fill of its svg root set to white, so every part that names no colour of its own turns
+    white and the ones that do (TikTok's cyan and red, Nvidia's green) stay; the file is cached beside the logo. The uri
+    itself for a raster or an svg that cannot be read (the caller then whitens it with a filter)."""
+    import hashlib
+    path = _path(uri)
+    if not path.lower().endswith(".svg"):
+        return uri
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+        root = re.search(r"<svg\b[^>]*>", text)
+        if not root:
+            return uri
+        tag = re.sub(r"\sfill=(?:\"[^\"]*\"|'[^']*')", "", root.group(0))
+        tag = tag.replace("<svg", '<svg fill="#ffffff"', 1)
+        # parts that name black themselves (Nvidia's lettering is style="fill:black") go white too; the colours stay
+        black = r"(?:black|#000(?:000)?|rgb\(\s*0\s*,\s*0\s*,\s*0\s*\))(?![0-9a-fA-F])"
+        text = re.sub(rf"(fill\s*:\s*){black}", r"\1#ffffff", text)
+        text = re.sub(rf"(fill\s*=\s*[\"']){black}", r"\1#ffffff", text)
+        root = re.search(r"<svg\b[^>]*>", text)
+        out = Path(path).with_name(f"{Path(path).stem}-white-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
+        if not out.exists():
+            out.write_text(text.replace(root.group(0), tag, 1), encoding="utf-8")
+        return out.as_uri()
+    except OSError:
+        return uri
+
+
+def _dark_variant(uri):
+    """The mirror of _white_variant for a pale mark on a light wall: the svg root's fill goes black and the parts that name
+    white go black, the colours stay. The uri itself for a raster or an unreadable svg (the caller then darkens it with a filter)."""
+    import hashlib
+    path = _path(uri)
+    if not path.lower().endswith(".svg"):
+        return uri
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+        root = re.search(r"<svg\b[^>]*>", text)
+        if not root:
+            return uri
+        white = r"(?:white|#fff(?:fff)?|rgb\(\s*255\s*,\s*255\s*,\s*255\s*\))(?![0-9a-fA-F])"
+        body = re.sub(rf"(fill\s*:\s*){white}", r"\1#000000", text, flags=re.I)
+        body = re.sub(rf"(fill\s*=\s*[\"']){white}", r"\1#000000", body, flags=re.I)
+        root = re.search(r"<svg\b[^>]*>", body)
+        tag = re.sub(r"\sfill=(?:\"[^\"]*\"|'[^']*')", "", root.group(0)).replace("<svg", '<svg fill="#000000"', 1)
+        out = Path(path).with_name(f"{Path(path).stem}-dark-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
+        if not out.exists():
+            out.write_text(body.replace(root.group(0), tag, 1), encoding="utf-8")
+        return out.as_uri()
+    except OSError:
+        return uri
+
+
+def _logo_tone(uri):
+    """Mean luminance 0..1 of a logo's own colours: a vector logo by the colours it names (none named: black), a raster
+    by a 24 x 24 sample of its opaque pixels. 0.5 when unreadable."""
+    import subprocess
+    path = _path(uri)
+    if not path:
+        return 0.5
+    lum = lambda c: (0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]) / 255  # noqa: E731
+    if path.lower().endswith(".svg"):
+        try:
+            text = open(path, encoding="utf-8", errors="replace").read()
+        except OSError:
+            return 0.5
+        cols = [tuple(int(("".join(c * 2 for c in h) if len(h) == 3 else h)[i:i + 2], 16) for i in (0, 2, 4))
+                for h in re.findall(r"#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b", text)]
+        cols += [(255, 255, 255)] * len(re.findall(r"(?:fill|stop-color)\s*[:=]\s*[\"']?white", text))
+        cols += [(0, 0, 0)] * len(re.findall(r"(?:fill|stop-color)\s*[:=]\s*[\"']?black", text))
+        return sum(map(lum, cols)) / len(cols) if cols else 0.0
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", "scale=24:24:flags=neighbor,format=rgba",
+                              "-frames:v", "1", "-f", "rawvideo", "-"], capture_output=True, timeout=30).stdout
+    except (OSError, subprocess.SubprocessError):
+        return 0.5
+    cols = [tuple(raw[i:i + 3]) for i in range(0, len(raw) - 3, 4) if raw[i + 3] > 128] if len(raw) == 24 * 24 * 4 else []
+    return sum(map(lum, cols)) / len(cols) if cols else 0.5
+
+
+FADE_STEPS = "88:2,80:3,72:3,64:4,56:4"   # the headline's sizes over the fade (Libre Franklin 800), each with the lines it may take
+FADE_BOX = 430           # the text block's depth: topic label, up to four lines at 64 px, credit row
+FADE_MEASURE = W - 2 * MX
+FADE_CREDIT = 82         # the credit row (two lines at 22 px) and its gap above it
+
+
+def fade_room(story, a, title):
+    """The photo cover's room: (clear, ok). clear is where the topic label above the headline begins (card px), which the
+    photo is placed for; ok is False when the head cannot stay above it. The headline's lines are counted at the size the
+    fit will pick (the first of FADE_STEPS whose lines it can take)."""
+    from . import feedlayouts as FL
+    size, lines = 56, 4
+    for step in FADE_STEPS.split(","):
+        sz, n = (int(v) for v in step.split(":"))
+        if FL._wrap_lines(title, sz, FADE_MEASURE * 0.97, 0.56) <= n:
+            size, lines = sz, FL._wrap_lines(title, sz, FADE_MEASURE * 0.97, 0.56)
+            break
+    clear = H - MB - FADE_CREDIT - lines * size * 1.04 - 52
+    if a.get("kind") != "person":
+        return clear, True
+    return clear, _fill_pos(a.get("photo", ""), "person", story.get("person", ""), clear)[2]
+
+
 def plate_cover(story, layout, a, title, dark):
-    """The cover whose photo fills the card: in the lower third an ink plate with the headline in white Newsreader, the
-    wordmark's tab on the plate's corner, the credit inside the plate under a hairline. Two parties fill a half each.
-    A name the headline lacks and the subject's logo stand on labels of the tab's own height at the top left. A picture
-    whose subject lies low takes the lockup at the top instead. A solemn story's photo is set in greyscale."""
+    """The cover whose photo fills the card (the owner's direction of 7 Dec 2026, from the Barron's grid and the first posts
+    of 30 Nov to 1 Dec): the photo full bleed in its own colours, a soft black fade rising from the bottom that carries the
+    headline in white Libre Franklin 800, a small grey label (the topic, and the person's name when the headline lacks it)
+    above it, "boardread." top left, the credit small at the foot with the domain beside it. No accent colour, no plate, no
+    box. When the subject is a person of a company, its logo stands beside them as part of the scene (_scene_logo): between
+    the photo and a cut-out of the person where a cut-out exists. Two parties fill a half each. A picture whose subject lies
+    low takes the text at the top instead. A solemn story's photo is set in greyscale."""
+    from . import entities
     from . import feedlayouts as FL
     x = story.get("_extras") or {}
     single = layout not in ("split", "place")
     top = single and a.get("kind") not in ("person", "company") and low_subject(a.get("photo", ""))
-    least, most, steps, clear = (plate_room(story, a, title) if single else None) or (PLATE_STD, PLATE_MAX, STEPS, H)
-    if top:
-        clear = H
-    label = lambda text, left: f'<div class="who c-chips" data-text style="left:{left}px;top:{MY}px">{T.e(text)}</div>'  # noqa: E731
-    labels = ""
+    clear = fade_room(story, a, title)[0] if single and not top else H
+    who = ""
+    scene, cut, logo_credit = "", "", ""
     if layout == "split" and len(x.get("pair") or []) == 2:
         (n1, s1), (n2, s2) = x["pair"]
         half = (W - GAP) // 2
         kind = "person" if FL.people_named(story) else "company"
         pics = (_filled(s1["uri"], 0, half, kind, s1.get("file", ""), n1) + _filled(s2["uri"], half + GAP, W - half - GAP, kind, s2.get("file", ""), n2))
-        from . import entities
         missing = lambda n: not entities.phrase_in(n.split()[-1] if kind == "person" else n, title)  # noqa: E731
-        labels = (label(n1, MX) if missing(n1) else "") + (label(n2, half + GAP + 24) if missing(n2) else "")   # only a name the headline lacks
+        who = " and ".join(n for n in (n1, n2) if missing(n))   # only a name the headline lacks
         credit = FL.compact_credit([(n1, s1), (n2, s2)])
     elif layout == "place" and x.get("portrait") and x.get("scene"):
-        who = (FL.people_named(story) or [(story.get("person") or "", "")])[0][0]
+        person = (FL.people_named(story) or [(story.get("person") or "", "")])[0][0]
         half = (W - GAP) // 2
-        pics = (_filled(x["portrait"]["uri"], 0, half, "person", x["portrait"].get("file", ""), who)
+        pics = (_filled(x["portrait"]["uri"], 0, half, "person", x["portrait"].get("file", ""), person)
                 + _filled(x["scene"]["uri"], half + GAP, W - half - GAP, "place", x["scene"].get("file", "")))
-        from . import entities
-        labels = "" if not who or entities.phrase_in(who.split()[-1], title) else label(who, MX)
-        credit = FL.compact_credit([(who, x["portrait"]), ("Place", x["scene"])])
+        who = "" if not person or entities.phrase_in(person.split()[-1], title) else person
+        credit = FL.compact_credit([(person, x["portrait"]), ("Place", x["scene"])])
     else:
-        pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear)
+        head_pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
+        lowered = 0 if top else _headroom(a["photo"], a.get("kind", ""), head_pos)
+        pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear, lowered)
+        from . import entities as _E
+        if a.get("file") in _E.FORMER_OFFICE and a.get("kind") == "person":
+            # a portrait of an earlier office stands alone on a dark field: its seal and flag are cut away with the background
+            from . import cutout as _C
+            iso = _C.make(_path(a["photo"]))
+            if iso is not None:
+                pics = (f'<div style="position:absolute;inset:0;background:{STAGE_FIELD} 0 0/100% 100%"></div>'
+                        f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none"><img data-cutout data-kind="person" '
+                        f'src="{iso.as_uri()}" style="object-position:{head_pos}"></div>')
+                lowered = 0
         credit = T.credit_line(story)
-        name = _named(story, title) if a.get("kind") == "person" else ""
-        logo = "" if dark or top else _plate_logo(story, a)   # the top is the lockup's on a low-subject scene
-        labels = (f'<div style="position:absolute;left:{MX}px;top:{MY}px;display:flex;gap:2px">'
-                  + (f'<div class="who c-chips" data-text style="position:static">{T.e(name)}</div>' if name else "")
-                  + (f'<div class="who c-chips" data-art style="position:static">{logo}</div>' if logo else "") + '</div>') if name or logo else ""
-    cr = f'<div class="cr c-foot" data-credit>{T.e(credit)}</div>' if credit else ""
-    where = f"top:{MY}px" if top else f"bottom:{MB}px"
-    # the plate keeps its depth while the headline steps down through its sizes (feedlayouts.FIT); only a headline that
-    # fits none of them lets it grow, as far as data-grow. A headline of two lines stands at the plate's foot, on the
-    # credit's hairline, with the spare room above it: under it the room read as an empty band (the fourth look, 2 Dec 2026)
-    depth = f"min-height:{least}px;max-height:{least}px" if least else f"max-height:{most}px"
-    grow = f' data-grow="{most}"' if least and most > least else ""
-    first, last = steps.split(",")[0].split(":")[0], steps.split(",")[-1].split(":")[0]
-    lock = (f'<div class="lk" data-lockup style="left:{MX}px;{where};width:{W - 2 * MX}px">'
-            f'<div class="c-meta" data-text style="display:flex"><span class="tab">{T.e(T.BRAND["name"])}</span>{T._breaking(story)}</div>'
-            f'<div class="pl fix" data-plate data-col style="{depth}"{grow}><div class="plbg c-grad"></div><div style="flex:1"></div>'
-            f'<h1 class="c-head" data-text data-fill data-even data-steps="{steps}" data-max="{last}" data-lines="5" style="font-size:{first}px">{T.t(glue(title))}</h1>'
-            f'{cr}</div></div>')
-    return page(pics + labels + lock, H, INK, cls=" sol" if dark else "")
+        who = _named(story, title) if a.get("kind") == "person" else ""
+        if not dark and not top:
+            person = a.get("kind") == "person"
+            pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
+            cutting = None
+            if person:
+                from . import cutout
+                cutting = cutout.make(_path(a["photo"])) if _subject_logo(story, a, title) else None
+            stages = [None]
+            if cutting is not None and _edges_dark(a, pos, lowered):   # no room beside a head that fills the card: stand it smaller on its dark ground
+                stages += [(STAGE_SCALE, W * (1 - STAGE_SCALE) + 60, STAGE_SHIFT_Y), (STAGE_SCALE, -60.0, STAGE_SHIFT_Y)]
+            for xf in stages:
+                scene, cut, logo_credit, base = _scene_logo(story, a, title, pos, cutting, xf, lowered)
+                if scene:
+                    break
+            if scene and base:
+                pics = base
+    if logo_credit:
+        credit = f"{credit} · {logo_credit}"
+    # "Breaking" (a story at the desk's bar) leads the grey label, in the same type: the second tab beside the wordmark is gone
+    label = " · ".join(t for t in ("Breaking" if T.breaking(story) and not dark else "",
+                                   story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News"), who) if t)
+    cr = f'<div class="cr c-foot fdcr" data-credit>{T.e(credit)}</div>' if credit else ""
+    steps = FADE_STEPS
+    last = steps.split(",")[-1].split(":")[0]
+    first = steps.split(",")[0].split(":")[0]
+    where = f"top:{MY + 84}px" if top else f"bottom:{MB}px"
+    edge = f"top:0;height:{FADE_BOX + MY + 300}px;background:linear-gradient(to bottom,#000 0%,#000 28%,rgba(0,0,0,.82) 50%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)" if top else \
+        f"bottom:0;height:{FADE_BOX + MB + 330}px;background:linear-gradient(to top,#000 0%,#000 30%,rgba(0,0,0,.82) 52%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)"
+    block = (f'<div class="col fd c-head-wrap" data-lockup data-col style="left:{MX}px;right:{MX}px;{where};height:{FADE_BOX}px">'
+             + ('' if top else '<div style="flex:1;min-height:0"></div>')
+             + f'<div class="fdtop c-meta" data-text>{T.e(label)}</div>'
+             f'<h1 class="c-head fdh" data-text data-fill data-even data-steps="{steps}" data-max="{last}" data-lines="5" style="font-size:{first}px">{T.t(glue(title))}</h1>'
+             + ('<div style="flex:1;min-height:0"></div>' if top else '')
+             + f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
+    mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
+    washes = (f'<div style="position:absolute;left:0;right:0;{edge}"></div>'
+              f'<div style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
+    return page(pics + scene + cut + washes + mark + block, H, INK, cls=" sol" if dark else "")
 
 
 def cover(story, layout="photo", height=H, motion=False):
@@ -599,7 +973,7 @@ def cover(story, layout="photo", height=H, motion=False):
     credit, name, pics = "", "", ""
     from . import cutout
     if (pictured and head_h and layout in ("photo", "number") and a.get("kind") == "person" and a.get("photo")
-            and _aspect(a["photo"]) < 1.1 and not cutout.available()):
+            and _aspect(a["photo"]) < 1.1 and not cutout.available(_path(a["photo"]))):
         # a portrait and a figure or logos: side by side (a cut-out, where a tool makes one, stands under them instead)
         pics, credit, name, head_html = _beside(story, a, fig, line), T.credit_line(story), _named(story, title), ""
     elif pictured:

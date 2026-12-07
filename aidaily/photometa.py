@@ -390,7 +390,7 @@ def alt_problems(post):
 
 # --- logos -------------------------------------------------------------------------------------------------------
 
-LOGO_SOURCES = ("public-domain", "press-kit")
+LOGO_SOURCES = ("public-domain", "free-licence", "press-kit")
 # a story about the company's own trouble never carries its mark: a logo beside "sues", "fraud" or "lays off" reads
 # as the company speaking, or as an endorsement of the allegation
 CRITICAL = re.compile(
@@ -450,4 +450,6 @@ def logo_problems(post):
             out.append(f"logo {n!r} source {m.get('source')!r} is not a public-domain or press-kit source with a page")
         elif m["source"] == "public-domain" and not NO_ATTRIBUTION.match((m.get("licence") or "").strip()):
             out.append(f"logo {n!r} is marked public domain but its licence is {m.get('licence')!r}")
+        elif m["source"] == "free-licence" and not entities.FREE_LOGO_LICENCE.match((m.get("licence") or "").strip()):
+            out.append(f"logo {n!r} is marked free-licence but its licence is {m.get('licence')!r}")
     return out

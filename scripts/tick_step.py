@@ -128,6 +128,10 @@ class Tick:
         # every ten minutes as well; with auto=yes it builds only when its inputs changed
         if self.slot % 2 == 1:
             self.start("site", "auto=yes")
+        # the cut-outs for the covers (cutouts.yml, a macOS runner): every ten minutes, in the slot the site check leaves; publish
+        # never waits for it
+        if self.slot % 2 == 0:
+            self.start("cutouts")
         # once a night, in the first five-minute slot after 03:00 UTC: the browser checks on the site and the games
         # (webcheck.yml, full), which no push exercises when nothing changed
         if h == 3 and slot12 == 0:

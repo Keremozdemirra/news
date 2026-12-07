@@ -135,11 +135,11 @@ class Frames(unittest.TestCase):
         self.assertEqual(pages["dark"], [])
         self.assertIn("data-logo", covers["dark"])
 
-    # a near-white mark does not show on the paper label of a plate cover (the gate: "a logo does not show on its ground"),
-    # and a logo is never recoloured: it is left off (cards.logo_ok)
-    def test_a_light_logo_is_left_off_the_label_of_a_plate_cover(self):
+    # render 5: a near-white mark stands on the photo itself, on a soft dark pool where the wall is light (cards._scene_logo),
+    # so it shows on its ground and the gate passes it
+    def test_a_light_logo_stands_on_the_photo_of_a_plate_cover(self):
         pages, covers = self.light_and_dark("plate", "Acme plant.jpg")
-        self.assertNotIn("data-logo", covers["light"])
+        self.assertIn("data-logo", covers["light"])
         self.assertEqual(pages["light"], [])
 
 

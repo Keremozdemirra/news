@@ -23,6 +23,17 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+      # Cut-outs for the covers come from the `cutouts` workflow (Apple's Vision on a macOS runner, started by the tick), never from
+      # a job this run waits for: the latest successful run's artifact is fetched if there is one, and a post goes out without it
+      # (the logo then stands in the free space beside the head). restyle draws a queued card again once its cut-out is in the cache.
+      - name: Cut-outs from the latest cutouts run
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list --workflow cutouts.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          [ -z "$id" ] || gh run download "$id" -n cutouts -D assets/cache
       - name: Publish
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}  # public view counts only; empty = YouTube numbers skipped

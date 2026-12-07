@@ -245,6 +245,11 @@ def _site_has(claims, name):
     return False
 
 
+# a company whose Wikidata logo is the wordmark alone, where Commons holds the full mark (icon and wordmark) under a free
+# licence; checked by the same licence gate as any logo file (7 Dec 2026: TikTok's note icon was missing)
+LOGO_FILE = {"tiktok": "TikTok logo.svg"}
+
+
 def pick_logo(label, claims):
     """The current logo: no end date, preferred rank first, then a file named after the current label."""
     rows = []
@@ -296,6 +301,10 @@ def clean_credit(credit):
         return credit or ""
     rest = strip_label(m.group(2))
     rest = re.sub(r"^https?://(?:www\.)?([^/\s,]+)[^\s,]*,?", r"\1,", rest)
+    # a name followed by its address ("Senate Democrats https://www.flickr.com/photos/sdmc/") prints the name only
+    rest = re.sub(r"\s*\(?https?://[^\s,)]+\)?", "", rest).strip()
+    for wrong, right in AGENCY_NAMES.items():
+        rest = re.sub(rf"(?i)\b{re.escape(wrong)}\b", right, rest)
     return f"{m.group(1)}: {rest}"
 
 
@@ -378,6 +387,10 @@ def photo_ok(info):
 
 LOGO_SOURCES_FILE = Path(__file__).resolve().parent / "logo_sources.json"
 PD_LICENCE = re.compile(r"^(CC0(?: 1\.0)?|Public domain)$", re.I)
+# A logo under a permissive free licence (Apache 2.0, MIT, BSD, CC BY; owner's decision of 7 Dec 2026) may stand on a cover when the card carries the licence's
+# credit ("Logo: Nvidia, Apache 2.0"). Why: the licence grants reuse and adaptation, and the credit is its only condition;
+# the credit states the licence, not the brand's consent. ShareAlike, NonCommercial and NoDerivatives stay out.
+FREE_LOGO_LICENCE = re.compile(r"^(Apache(?:[- ]License)?[- ]2\.0|CC BY \d(?:\.\d)?|MIT(?: License)?|BSD(?:[- ][1-4][- ]Clause)?(?: License)?)$", re.I)
 
 
 def press_kit(name):
@@ -434,18 +447,18 @@ def logo(name, domain="", fetch=True):
             label, claims = name, {}
             if not domain:
                 raise LookupError(f"{name!r} is a place on Wikidata")
-        f = pick_logo(label or name, claims)
+        f = LOGO_FILE.get(_slug(name)) or pick_logo(label or name, claims)
         if not f:
             raise LookupError("no logo on Wikidata")
-        # the same licence gate as a photo, and then only public domain or CC0: a CC BY logo is still the brand's
-        # trademark and its credit would read as the brand's consent. Nothing is scraped from a website.
+        # the same licence gate as a photo (agency, AI-made, US-only rules), then public domain, CC0 or a permissive free
+        # licence whose credit the card carries (FREE_LOGO_LICENCE). Nothing is scraped from a website.
         url = _commons_info(f, width=600 if not f.lower().endswith(".svg") else None)
-        ok, credit = photo_ok(url)
-        lic = url.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "").strip()
-        if not ok:
+        ok, credit, why, who, lic = photo_verdict(url)
+        free = bool(FREE_LOGO_LICENCE.match(lic)) and (ok or "is not CC0" in why)  # a free licence, and nothing else failed
+        if not ok and not free:
             raise LookupError(f"logo {f!r} fails the licence check")
-        if not PD_LICENCE.match(lic):
-            raise LookupError(f"logo {f!r} is {lic!r}, not public domain")
+        if not (ok and PD_LICENCE.match(lic)) and not free:
+            raise LookupError(f"logo {f!r} is {lic!r}, not public domain or a free licence")
         src = url.get("thumburl") or url["url"]
         ext = "svg" if f.lower().endswith(".svg") else "png"
         data = _get(src, raw=True)
@@ -456,8 +469,8 @@ def logo(name, domain="", fetch=True):
         p = CACHE / f"logo-{_slug(name)}.{ext}"
         p.write_bytes(data)
         (CACHE / f"logo-{_slug(name)}.json").write_text(json.dumps(
-            {"name": name, "file": f, "licence": lic, "creator": credit.removeprefix("Photo: ").rsplit(", ", 2)[0],
-             "source": "public-domain", "source_url": file_page(f), "retrieved": datetime.now(timezone.utc).date().isoformat()}))
+            {"name": name, "file": f, "licence": lic, "creator": who,
+             "source": "public-domain" if PD_LICENCE.match(lic) else "free-licence", "source_url": file_page(f), "retrieved": datetime.now(timezone.utc).date().isoformat()}))
         return p
     except LookupError:  # a real miss is recorded so the next run does not ask again
         (CACHE / f"logo-{_slug(name)}.none").write_text("")
@@ -1204,6 +1217,130 @@ def _category(cat):
             [m["title"][9:] for m in got if m["title"].startswith("Category:")])
 
 
+DEMONYMS = {"american", "british", "french", "german", "chinese", "russian", "indian", "japanese", "canadian", "australian", "italian",
+            "spanish", "dutch", "swedish", "korean", "brazilian", "mexican", "turkish", "israeli", "ukrainian", "polish", "irish"}
+# an office a portrait may belong to from before the story's role: its title says it ("Director of National Intelligence")
+PREVIOUS_OFFICE = re.compile(r"\b(former|formerly|ex-|director of (?:national )?intelligence|dni|odni|congress(?:man|woman)?|representative|"
+                             r"\d{2,3}(?:st|nd|rd|th)\s*cong\w*|candidate|campaign)\b", re.I)
+
+
+# a description that says the picture was altered: insignia or setting edited in ("photoshopping the CIA's flag in the background")
+COMPOSITE_EDIT = re.compile(r"\b(photoshop\w*|composit\w*|superimpos\w*|digitally (?:added|inserted|altered|edited|replaced)|"
+                            r"(?:flag|seal|insignia|logo|background|setting)\b[^.]{0,60}\b(?:edited|added|inserted|replaced|superimposed|pasted)|"
+                            r"(?:edited|added|inserted|replaced|pasted)\b[^.]{0,30}\b(?:in|into|onto)\b[^.]{0,30}\b(?:flag|seal|insignia|background|setting)|"
+                            r"using his old portrait|using her old portrait|old portrait as)\b", re.I)
+
+
+def photo_evidence(info):
+    """The words a Commons file says about itself: description, name, author, credit and attribution, as one string."""
+    meta = info.get("extmetadata", {})
+    return " ".join(re.sub(r"<[^>]+>", " ", (meta.get(k) or {}).get("value", "")) for k in
+                    ("ImageDescription", "ObjectName", "Artist", "Credit", "Attribution", "Copyright"))
+
+
+# a crop or edit of another Commons file: "- Cropped", "(cropped)", "(cropped 3)", "(crop)", "(edit)" in the title
+CROP_TITLE = re.compile(r"\s*(?:[-\u2013]\s*)?\(?\b(?:cropped|crop|edit|edited|restored|retouched)\b(?:\s*\d+)?\)?(?=(?:\s*\(|\.[A-Za-z0-9]+$|$))", re.I)
+
+
+def parent_files(filename, info):
+    """The Commons files a crop or edit comes from: its title without the "- Cropped" mark, and any file its description links
+    ("cropped from [[File:...]]"). Empty for a file that is not marked as one."""
+    out = []
+    base, dot, ext = filename.rpartition(".")
+    stripped = CROP_TITLE.sub("", base).strip(" -\u2013") if base else ""
+    if stripped and stripped != base:
+        out.append(stripped + dot + ext)
+    desc = (info.get("extmetadata", {}).get("ImageDescription") or {}).get("value", "")
+    for m in re.finditer(r"(?:wiki/|\[\[)File:([^\"'<>\]|]+\.(?:jpe?g|png|webp|tif+))", desc, re.I):
+        name = urllib.parse.unquote(m.group(1)).replace("_", " ")
+        if name != filename:
+            out.append(name)
+    return list(dict.fromkeys(out))
+
+
+def derivative_blocked(filename, info, depth=0):
+    """True when the file is a crop or edit of another whose licence we do not take. A crop carries its own label ("CC BY 2.5") but
+    the picture is the parent's, and the parent's terms bind it: "Donald Trump (29273256122) - Cropped.jpg" says CC BY 2.5, its
+    parent is CC BY-SA 2.0, so the cover would be bound by ShareAlike. The stricter licence of the chain decides; a parent that
+    cannot be read is no evidence either way. photo_verdict (the video code's) is called, not changed."""
+    if depth > 3:
+        return False
+    for parent in parent_files(filename, info):
+        try:
+            pinfo = _commons_info(parent)
+        except Exception:  # noqa: BLE001
+            continue
+        ok, _, why, _, _ = photo_verdict(pinfo)
+        if not ok and why.startswith("licence"):
+            return True
+        if derivative_blocked(parent, pinfo, depth + 1):
+            return True
+    return False
+
+
+def edited_composite(info):
+    """True when the file's own description says insignia or setting were edited in. Such a picture shows a place or an office the
+    person was never photographed in: the CIA's "official portrait" of John Ratcliffe is his 2020 DNI photo with the CIA's flag
+    photoshopped in (its description says so). Refused wherever a photo is picked (fresh_photo, official_files); photo_verdict,
+    which the video code owns, is left alone."""
+    return bool(COMPOSITE_EDIT.search(photo_evidence(info)))
+
+
+# portraits of an earlier office the picker offered: the cover may use one only with its subject cut out on a dark field
+FORMER_OFFICE = set()
+
+
+def _current_role_words(role):
+    """The words of the person's role that name the office ("CIA", "director"), without the nationality."""
+    return {w for w in _role_words(role or "") if w.lower() not in DEMONYMS}
+
+
+def official_files(name, role=None):
+    """Commons files that may show a person when no Wikidata entity fits the role the copy gave (Ratcliffe: "American
+    attorney and politician" against "CIA director"): a search by the full name, keeping only titles that carry the whole name
+    and say "official portrait", "official photo", "portrait" or "headshot", official ones first. A portrait of the current role
+    comes first and a portrait whose title names an earlier office is refused when one of the current role exists: the 2020 DNI
+    headshot put an ODNI seal behind "CIA's Ratcliffe" (the same class of error as "former CEO"). Each file still goes through
+    fresh_photo's checks, the licence gate and the face/name check (templates._look)."""
+    q = urllib.parse.quote(f'"{_flat(name)}" filetype:bitmap')
+    got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]
+    files = [m["title"][5:] for m in got]
+    keep = [f for f in files if phrase_in(name, f) and re.search(r"\b(official|portrait|headshot)\b", f, re.I)
+            and not GROUP.search(re.sub(re.escape(name), " ", f, flags=re.I)) and not PEOPLE_ART.search(f) and not OLD_TITLE.search(f)]
+    want = _current_role_words(role)
+
+    def current(f):   # the title names the current office: "Official Portrait of CIA Director John Ratcliffe"
+        return bool(want) and want <= _role_words(re.sub(r"[_.]", " ", f))
+    ok, former = [], []
+    for f in keep[:8]:
+        try:
+            info = _commons_info(f)
+        except Exception:  # noqa: BLE001
+            continue
+        if edited_composite(info):
+            continue   # insignia or setting edited in: never offered
+        # a portrait that names an earlier office in its title, credit or description is a former-office image (the ODNI seal behind
+        # "CIA's Ratcliffe") unless the title names the current office; with no such portrait the person has no photo, and the story's
+        # own organisation or a scene stands in
+        if want and not current(f) and PREVIOUS_OFFICE.search(f + " " + photo_evidence(info)):
+            former.append(f)
+            continue
+        ok.append(f)
+    now = [f for f in ok if current(f)]
+    if now or ok:
+        return sorted(now or ok, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
+    # no portrait of the current office: a portrait of an earlier one, which the cover may use only with its subject cut out on a dark
+    # field (the earlier office's seal and flag stay out of the picture); the picker refuses it without a cut-out (FORMER_OFFICE).
+    # Photos of several people are never offered: fading the others left ghosts, and a crop cannot keep them out
+    FORMER_OFFICE.update(former)
+    return sorted(former, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
+
+
+# agencies Commons authors spell wrongly or loosely: what the credit prints
+AGENCY_NAMES = {"office of the director of intelligence": "Office of the Director of National Intelligence",
+                "cia central intelligence agency": "Central Intelligence Agency"}
+
+
 def candidates(subject, person=False, company=False, role=None, venue=False):
     """Commons JPEG names that may show the subject: a person's Wikidata image and category, or a search
     whose hits must name the subject in their own title and must not be photos of people or events.
@@ -1227,7 +1364,7 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
     elif person:
         label, claims = _entity(subject) if role is None else person_entity(subject, role)
         if role is not None and not claims:
-            return []
+            return official_files(subject, role)
         # the name as the person's Wikidata label spells it ("Kim Jong-un") beside the one the story used ("Kim Jong Un")
         forms = [subject] + ([label] if label and _flat(label) != _flat(subject) else [])
         lead = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]
@@ -1382,6 +1519,40 @@ def _depicted_humans(filename):
                    for c in it.get("claims", {}).get("P31", []))]
 
 
+def photo_is_of(filename, person):
+    """Whether a Commons file shows `person`: True when its title names the surname or Commons "depicts" (P180) lists a
+    human with it, False when "depicts" lists only other humans, None when the file says nothing either way. A cover's face is
+    read as the person the words name (owner, 2 Dec 2026), so a photo of someone else is never theirs: 2026-12-07-1005-2 ran
+    Putin's portrait on a story about CIA director Ratcliffe, picked as another entity the headline names."""
+    _, last, _ = split_name(person or "")
+    last = _flat(last).split()[-1] if _flat(last) else ""
+    if not last:
+        return None
+    if last in _flat(filename).split():
+        return True
+    humans = [h for h in _depicted_humans(filename) if _flat(h).split()]
+    if humans:
+        return any(_flat(h).split()[-1] == last for h in humans)
+    return None
+
+
+def stored_photo(filename):
+    """(path, credit) of the Commons file a post already carries, through the same licence gate as any photo, or (None, "").
+    A post keeps its photo: picking again gave a different one on each run."""
+    try:
+        info = _commons_info(filename, width=1600)
+        ok, credit = photo_ok(info)
+        if not ok or derivative_blocked(filename, info):
+            return None, ""
+        CACHE.mkdir(parents=True, exist_ok=True)
+        p = CACHE / cache_name(filename)
+        if not p.exists():
+            p.write_bytes(_get(info.get("thumburl") or info["url"], raw=True))
+        return p, credit
+    except Exception:  # noqa: BLE001  no answer: the picker looks again
+        return None, ""
+
+
 def shows_person(filename, cats, named, depicted=None):
     """The person a non-person photo shows, when the story's text (`named`) does not name them; "" when it shows
     nobody, or only people the text names."""
@@ -1475,6 +1646,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             except Exception:  # noqa: BLE001
                 continue
             ok, credit = photo_ok(info)
+            if ok and (edited_composite(info) or derivative_blocked(f, info)):
+                continue   # insignia or setting edited in (the CIA's flag photoshopped behind a 2020 DNI portrait); a crop of a ShareAlike file
             desc = re.sub(r"<[^>]+>", " ", (info.get("extmetadata", {}).get("ImageDescription") or {}).get("value", ""))
             # the title says what is shown; a description is often a caption about something else, so it
             # is checked for brands only, and only when the file is not a photo of the story's own subject

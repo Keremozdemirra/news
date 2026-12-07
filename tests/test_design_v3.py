@@ -123,7 +123,9 @@ class Contract(unittest.TestCase):
 
     def common(self, s, layout, html, photos):
         """What every cover says, whichever family it is in."""
-        self.assertEqual(html.count('class="tab"'), 1)
+        plate = photos and "data-lockup" in html     # render 5: the wordmark is plain white type top left, not a tab
+        self.assertEqual(html.count('class="tab"'), 0 if plate else 1)
+        self.assertEqual(html.count('class="fdmark'), 1 if plate else 0)
         self.assertEqual(html.count("data-photo"), photos)
         self.assertEqual(cards.visual(s, layout), "photo" if photos else cards.visual(s, layout))
         self.assertIn("<h1", html)
@@ -134,9 +136,10 @@ class Contract(unittest.TestCase):
         self.assertNotRegex(text, rf"\b{MONTHS}\s+\d{{1,2}}\b")
         self.assertNotRegex(text, DAYS)
         self.assertNotIn("2026", text)
-        for never in ("Reported by", "newsrooms", "newsroom", "border-radius", "gradient", "box-shadow", "data-chip", "data-badge",
-                      "Backed by", "text-transform:uppercase"):
-            self.assertNotIn(never, html)
+        # the black fade and the small grey label of a photo cover (render 5) are the one place a gradient and capitals stand
+        for never in ("Reported by", "newsrooms", "newsroom", "border-radius", "box-shadow", "data-chip", "data-badge", "Backed by",
+                      *(() if plate else ("gradient", "text-transform:uppercase"))):
+            self.assertNotIn(never, re.sub(r"<style>.*?</style>", "", bare(html), flags=re.S))   # the markup; the sheet holds the fade's classes
         self.assertEqual(sum(1 for t in re.findall(r'data-credit', html)), 1 if photos else 0)
 
     def test_every_layout_has_the_same_skeleton(self):
@@ -151,7 +154,7 @@ class Contract(unittest.TestCase):
                 if not photos:
                     self.assertIn(T.FIELD, html)
                     self.assertEqual(html.count('class="rule"'), 1)
-                    self.assertNotIn("data-plate", html)
+                    self.assertNotIn("data-lockup", html)
                     continue
                 self.assertEqual(cards.framing(s, layout), "plate")
                 self.assertEqual(html.count('class="rule"'), 0)
@@ -160,23 +163,17 @@ class Contract(unittest.TestCase):
                 self.assertEqual(html.count('class="fill"'), photos)                   # a half for each photo of a pair
                 self.assertEqual(html.count("data-bleed"), photos)                     # the photos run to the card's edge
                 self.assertEqual(html.count("data-lockup"), 1)
-                self.assertEqual(html.count("data-plate"), 1)
-                lock = re.search(r'<div class="lk" data-lockup style="left:72px;bottom:72px;width:936px">(.*)</div></div></div></body>', html, re.S)
-                self.assertIsNotNone(lock, "the lockup stands at 72 px from the left and 72 px from the bottom, 936 px wide")
+                lock = re.search(r'<div class="col fd c-head-wrap" data-lockup data-col style="left:72px;right:72px;bottom:72px;height:%dpx">(.*)</div></div></div></body>'
+                                 % cards.FADE_BOX, html, re.S)
+                self.assertIsNotNone(lock, "the text block stands at 72 px from the left, right and bottom")
                 lock = lock.group(1)
-                self.assertRegex(lock, r'^<div class="c-meta" data-text style="display:flex"><span class="tab">')   # the tab row, then the plate
-                # the plate keeps one depth (its top edge is one height across a grid) and may grow for a fourth line
-                plate = re.search(r'<div class="pl fix" data-plate data-col style="min-height:%dpx;max-height:%dpx" data-grow="%d">(.*)$'
-                                  % (cards.PLATE_STD, cards.PLATE_STD, cards.PLATE_MAX), lock, re.S)
-                self.assertIsNotNone(plate)
-                self.assertIn('<div class="plbg c-grad"></div>', plate.group(1))
-                # the headline's size is one of three steps, not a fit: three sizes across a grid
-                self.assertIn(f'<h1 class="c-head" data-text data-fill data-even data-steps="{cards.STEPS}" data-max="64" data-lines="5" style="font-size:96px">',
-                              plate.group(1))
-                # the headline stands at the plate's foot, on the credit: spare room is above it, under the tab
-                self.assertRegex(plate.group(1), r'^<div class="plbg c-grad"></div><div style="flex:1"></div><h1 ')
-                # the credit is inside the plate, at its foot, and nowhere else
-                self.assertRegex(plate.group(1), r'</h1><div class="cr c-foot" data-credit>.+</div>$')
+                # the spare room is above the label, so the credit row stays at one height across a grid
+                self.assertRegex(lock, r'^<div style="flex:1;min-height:0"></div><div class="fdtop c-meta" data-text>')
+                self.assertIn(f'<h1 class="c-head fdh" data-text data-fill data-even data-steps="{cards.FADE_STEPS}" data-max="56" data-lines="5" style="font-size:88px">', lock)
+                # the credit and the domain share the foot row, and nowhere else
+                self.assertRegex(lock, r'</h1><div class="fdrow"><div class="cr c-foot fdcr" data-credit>.+</div><span class="fdsite c-foot" data-text>[^<]+</span>$')
+                self.assertNotIn("data-plate", html)                                   # no plate, no tab: the photo and a fade
+                self.assertIn("linear-gradient(to top,#000 0%", html)
 
     def test_the_line_runs_between_the_margins(self):
         # it ran to the card's edges until the panel of 2 Dec 2026: on white tiles in a grid the lines of neighbours joined up
@@ -197,12 +194,11 @@ class Contract(unittest.TestCase):
                 self.assertIn(T.FIELD, html)
                 self.assertEqual(html.count('class="rule"'), 1)
                 self.assertEqual(html.count('class="win"'), 1)
-                self.assertNotIn("data-plate", html)
+                self.assertNotIn("data-lockup", html)
                 self.assertNotIn('class="fill"', html)
 
     def test_split_and_place_are_two_fills_and_label_only_a_name_the_headline_lacks(self):
-        label = r'<div class="who c-chips" data-text style="left:\d+px;top:64px">([^<]+)</div>'
-        for name, headline, who in (("split", "Trump says he asked Putin to pull back", []),                   # both named: no label
+        for name, headline, who in (("split", "Trump says he asked Putin to pull back", []),                   # both named: no name in the label
                                     ("split", "Two leaders met in Geneva on Monday", ["Donald Trump", "Vladimir Putin"]),
                                     ("split", "Trump says he met the Russian leader", ["Vladimir Putin"]),     # the second only
                                     ("place", "Trump says he asked Putin to pull back", [])):
@@ -214,32 +210,33 @@ class Contract(unittest.TestCase):
                 self.assertEqual(len(halves), 2)
                 self.assertLessEqual(abs(halves[0] - halves[1]), 2)
                 self.assertEqual(sum(halves) + cards.GAP, cards.W)
-                self.assertEqual(re.findall(label, html), who)
-                self.assertEqual(html.count("data-plate"), 1)
+                inner = re.search(r'<div class="fdtop c-meta" data-text>([^<]*)</div>', html).group(1)   # "Topic" or "Topic · Names"
+                self.assertEqual(inner.split(" · ", 1)[1] if " · " in inner else "", " and ".join(who))
+                self.assertEqual(html.count("data-lockup"), 1)
                 self.assertEqual(html.count("data-credit"), 1)
 
     def test_the_credit_stands_inside_the_plate(self):
         s = story("Nvidia opens a plant in Arizona", FIX["std"])
         html = FL.html(s, "photo")
         html = bare(html)
-        plate_at, credit_at = html.index("data-plate"), html.index("data-credit")
+        plate_at, credit_at = html.index("data-lockup"), html.index("data-credit")
         self.assertGreater(credit_at, html.index("</h1>", plate_at))
         self.assertLess(credit_at, html.index("</div></div></div></body>"))
         self.assertEqual(html.count("data-credit"), 1)
         # a window cover keeps its credit at the foot of the card, outside any plate
         window = FL.html(dict(s, _frame="window"), "photo")
-        self.assertNotIn("data-plate", window)
+        self.assertNotIn("data-lockup", window)
         self.assertEqual(window.count("data-credit"), 1)
 
     def test_the_credit_says_archive_and_edited_for_cc_by(self):
         std = FIX["std"]
         html = FL.html(story("Nvidia opens a plant in Arizona", std), "photo")
-        credit = re.search(r'<div class="cr c-foot" data-credit>(.*?)</div>', html).group(1)
+        credit = re.search(r'data-credit>(.*?)</div>', html).group(1)
         self.assertTrue(credit.startswith("Archive photo, not from this event."), credit)
         self.assertTrue(credit.endswith(". Edited"), credit)
         s = story("Nvidia opens a plant in Arizona", std)
         s["_assets"]["credit"] = PD
-        credit = re.search(r'<div class="cr c-foot" data-credit>(.*?)</div>', FL.html(s, "photo")).group(1)
+        credit = re.search(r'data-credit>(.*?)</div>', FL.html(s, "photo")).group(1)
         self.assertTrue(credit.startswith("Archive photo, not from this event."))
         self.assertNotIn("Edited", credit)
         # two photos: the archive line says so in the plural, and "Edited" stands once
@@ -255,34 +252,33 @@ class Contract(unittest.TestCase):
                   dek="Prime Minister Kristen Michal said the crossing would stay closed.")
         html = FL.html(s, "photo")
         self.assertEqual(cards.framing(s, "photo"), "plate")
-        self.assertIn('<div style="position:absolute;left:72px;top:64px;display:flex;gap:2px"><div class="who c-chips" data-text style="position:static">Kristen Michal</div></div>', html)
+        self.assertRegex(html, r'<div class="fdtop c-meta" data-text>[^<]*· Kristen Michal</div>')    # in the small grey label above the headline
         self.assertNotIn("<b>", html)                           # no longer bold text before the credit
         self.assertNotIn("Kristen Michal.", re.search(r"data-credit>(.*?)</div>", html).group(1))
         named = story("Estonia's Michal says the border crossing stays closed", FIX["square"], "person", person="Kristen Michal")
-        self.assertNotIn('class="who', FL.html(named, "photo"))
+        self.assertNotIn("Kristen Michal</div>", FL.html(named, "photo"))
         self.assertNotIn("<b>", FL.html(named, "photo"))
 
-    def test_a_company_photo_has_no_name_label_and_one_logo_stands_on_a_label_only_if_the_picture_is_its_own(self):
+    def test_a_company_photo_has_no_name_label_and_its_logo_stands_top_right_only_if_the_picture_is_its_own(self):
         s = story("Nvidia opens a plant in Arizona", FIX["std"], company="Nvidia")
-        self.assertNotIn('class="who', FL.html(s, "photo"))
+        self.assertNotIn("Nvidia</div>", FL.html(s, "photo"))
         s["_assets"].update(logos=[FIX["logo_a"]], logo_names=["Nvidia"], logo_meta=[{}], file="Nvidia headquarters.jpg")
         html = FL.html(s, "photo")
-        label = re.search(r'<div style="position:absolute;left:72px;top:64px;display:flex;gap:2px">(<div class="who c-chips" data-art style="position:static">'
-                          r'<img data-logo [^>]*></div>)</div>', html)
-        self.assertIsNotNone(label, "the logo stands on a label at the top left")
-        self.assertNotIn("data-logo", html.split("data-lockup", 1)[1])   # none inside the plate: it would say the name twice
+        self.assertEqual(html.count("data-logo"), 1, "the premises' own logo stands top right, under the slide counter's zone")
+        self.assertNotIn("data-logo", html.split("data-lockup", 1)[1])   # none in the text block: it would say the name twice
         # premises whose file does not carry the company's name are not justified as its own: no logo
         s["_assets"]["file"] = "Own premises.jpg"
         self.assertNotIn("data-logo", FL.html(s, "photo"))
         # a photo of the company's own sign says the name already
         s["_assets"]["file"] = "Nvidia store sign.jpg"
         self.assertNotIn("data-logo", FL.html(s, "photo"))
-        # a person's photo carries the subject's logo whatever the file is called
+        # a person's photo carries the subject's logo only beside a head the cover can place: this test frame has none to find,
+        # and a logo is never set where it might lie on a face
         p = story("Nvidia's Huang opens a plant in Arizona", FIX["std"], "person", person="Jensen Huang", company="Nvidia")
         p["_assets"].update(logos=[FIX["logo_a"]], logo_names=["Nvidia"], logo_meta=[{}], file="Jensen Huang 2024.jpg")
-        self.assertEqual(FL.html(p, "photo").count("data-logo"), 1)
+        self.assertEqual(FL.html(p, "photo").count("data-logo"), 0)
 
-    def test_at_most_one_logo_label_stands_on_a_plate_cover_and_it_shares_the_row_with_a_name(self):
+    def test_at_most_one_logo_stands_on_a_photo_cover(self):
         marks = []
         for name, fill in (("wide-a", "#c33"), ("wide-b", "#3c3")):   # two different files: the dedupe keeps one per image
             f = Path(_TMP.name) / f"{name}.svg"
@@ -292,29 +288,21 @@ class Contract(unittest.TestCase):
         s["_assets"].update(logos=marks, logo_names=["Amazon", "Microsoft"], logo_meta=[{}, {}], file="Amazon Seattle campus.jpg")
         html = FL.html(s, "photo")
         self.assertEqual(html.count("data-logo"), 1)                       # two logos over one building said it was both companies'
-        self.assertEqual(html.count('class="who c-chips" data-art'), 1)
-        # under a name the logo stands beside it, in the one row of labels
-        p = story("Estonia closes its crossing with Russia", FIX["std"], "person", person="Kristen Michal", company="Acme",
-                  dek="Prime Minister Kristen Michal said the crossing would stay closed.")
-        p["_assets"].update(logos=[FIX["logo_a"]], logo_names=["Acme"], logo_meta=[{}])
-        html = FL.html(p, "photo")
-        row = re.search(r'<div style="position:absolute;left:72px;top:64px;display:flex;gap:2px">(.*?)</div></div>', html).group(1)
-        self.assertLess(row.index("Kristen Michal"), row.index("data-logo"))
+        self.assertNotIn('class="who', html)                               # no label row any more: the name is in the grey label
 
-    def test_a_scene_whose_subject_lies_low_puts_the_lockup_at_the_top_and_a_person_or_company_never_does(self):
+    def test_a_scene_whose_subject_lies_low_puts_the_text_at_the_top_and_a_person_or_company_never_does(self):
         scene = story("Skyline at dusk over the bay", FIX["std"], "scene")
         company = story("Nvidia opens a plant in Arizona", FIX["std"], "company")
         person = story("Estonia closes its crossing", FIX["std"], "person", person="Kristen Michal")
         for low, st, top in ((True, scene, True), (False, scene, False), (True, company, False), (True, person, False)):
             with mock.patch.object(cards, "low_subject", return_value=low), self.subTest(low=low, kind=st["_assets"]["kind"]):
-                at = "top:64px" if top else "bottom:72px"
-                self.assertIn(f'<div class="lk" data-lockup style="left:72px;{at};width:936px">', FL.html(st, "photo"))
-        # no logo label when the lockup is at the top: the labels stand at the top left, where it is
+                at = f"top:{cards.MY + 84}px" if top else "bottom:72px"
+                self.assertIn(f'data-lockup data-col style="left:72px;right:72px;{at};height:{cards.FADE_BOX}px">', FL.html(st, "photo"))
+        # no logo when the text is at the top: the wordmark and the text are there
         scene["_assets"].update(logos=[FIX["logo_a"]], logo_names=["Nvidia"], logo_meta=[{}], file="Nvidia headquarters.jpg")
         with mock.patch.object(cards, "low_subject", return_value=True):
             html = FL.html(scene, "photo")
         self.assertNotIn("data-logo", html)
-        self.assertNotIn('class="who', html)
 
     def test_a_solemn_cover_is_an_ink_plate_over_a_greyscale_photo(self):
         s = story("Veteran actor Bob Smith dies at 96", FIX["std"], "person", person="Bob Smith")
@@ -322,7 +310,7 @@ class Contract(unittest.TestCase):
         self.assertEqual(cards.framing(s, "photo"), "plate")
         self.assertIn('class="card sol"', html)
         self.assertIn(".sol .fill img{filter:grayscale(1)", html)
-        self.assertIn("data-plate", html)
+        self.assertIn("data-lockup", html)
         self.assertNotIn(">Breaking<", html)
         self.assertNotIn("data-logo", html)                    # a solemn cover carries no logo
         # on paper it is the paper cover with its photo in greyscale: no field and no tab of its own (the tab was white
@@ -336,20 +324,14 @@ class Contract(unittest.TestCase):
             self.assertNotIn(".sol{color", page)
         self.assertFalse(hasattr(cards, "GRAPHITE"))
 
-    def test_a_story_at_the_breaking_bar_gets_a_second_tab(self):
+    def test_a_story_at_the_breaking_bar_leads_its_label_with_breaking(self):
         s = story("Arsenal beat Chelsea 2-1 in stoppage time", FIX["std"], score=desk.CONFIG["breaking_score"])
         html = FL.html(s, "photo")
-        self.assertEqual(html.count('class="tab"'), 2)
-        self.assertIn(">Breaking<", html)
-        # both tabs sit in the tab row above the plate, not in it
-        row = re.search(r'<div class="c-meta" data-text style="display:flex">(.*?)</div><div class="pl fix" data-plate', html).group(1)
-        self.assertEqual(row.count("<span"), 2)
-        self.assertIn(">Breaking<", row)
-        # the wordmark's tab is ink on the plate as everywhere; "Breaking" beside it is the paper tab
-        self.assertNotIn(".lk .tab{background", html)
-        self.assertRegex(row, rf'<span data-breaking class="tab" style="background:{T.WHITE};color:{T.BLACK}')
+        self.assertEqual(html.count('class="tab"'), 0)                     # render 5 has no tabs: "Breaking" leads the grey label
+        self.assertRegex(html, r'<div class="fdtop c-meta" data-text>Breaking · ')
+        # the paper cover keeps its second tab
         self.assertIn(">Breaking<", FL.html(dict(s, _frame="window"), "photo"))
-        self.assertNotIn(">Breaking<", FL.html(story("Arsenal beat Chelsea 2-1 in stoppage time", FIX["std"]), "photo"))
+        self.assertNotIn("Breaking", re.search(r'data-lockup.*', FL.html(story("Arsenal beat Chelsea 2-1 in stoppage time", FIX["std"]), "photo"), re.S).group(0))
 
     def test_a_sign_is_never_cropped_and_a_face_is_marked_for_the_gate(self):
         s = story("Verizon buys Fidium", FIX["wide"])
@@ -372,7 +354,8 @@ class Contract(unittest.TestCase):
             self.assertFalse(hasattr(FL, name), f"feedlayouts.{name}")
         for name in self.REMOVED_GATE:
             self.assertFalse(hasattr(gate, name), f"gate.{name}")
-        self.assertEqual((T.RENDER_VERSION, gate.GATE_VERSION), (desk.V3_RENDER, 4))   # render 3 is main's neutral-accent stopgap
+        self.assertEqual((T.RENDER_VERSION, gate.GATE_VERSION), (5, 4))   # render 5: the full-bleed photo under a black fade (7 Dec 2026); desk.V3_RENDER stays the cut where records began to list their photos
+        self.assertEqual(desk.V3_RENDER, 4)
         self.assertFalse(T.hook_shown({"headline": "x", "dek": "y"}))
 
     def test_the_caption_points_to_the_article_and_the_cover_does_not_count_newsrooms(self):
@@ -460,7 +443,7 @@ class EdgeCovers(unittest.TestCase):
         # (a photo it would enlarge more than cards.FULL_BLEED_SCALE to fill the card keeps its window)
         want = "plate" if visual and frame != "window" and name not in SMALL else "window"
         self.assertEqual(cards.framing(s, layout) if visual else want, want, name)
-        self.assertEqual("data-plate" in html, visual and want == "plate", name)
+        self.assertEqual("data-lockup" in html, visual and want == "plate", name)
         key = f"{name}-{frame}" if frame else name
         problems = checked(key, html, "feed", s, layout, require_visual=visual)
         self.assertEqual(problems, [], key)
@@ -490,11 +473,11 @@ class EdgeCovers(unittest.TestCase):
                 self.assertNotIn('class="who', html)             # the headline names the person: no label
 
     def test_an_accented_name_on_the_label(self):
-        # the headline does not name the person, so the paper label does, with its carons and its stroke through the d
+        # the headline does not name the person, so the grey label above it does, with its carons and its stroke through the d
         for name, label in (("accented_label", "Maroš Šefčovič"), ("accented_label_stroke", "Novak Đoković")):
             with self.subTest(case=name):
                 html = self.run_case(name)
-                self.assertIn(f'<div class="who c-chips" data-text style="position:static">{label}</div>', html)
+                self.assertRegex(html, rf'<div class="fdtop c-meta" data-text>[^<]*· {label}</div>')
 
     def test_a_right_to_left_name_inside_an_english_headline(self):
         self.run_case("right_to_left")
@@ -557,7 +540,7 @@ class EdgeCovers(unittest.TestCase):
     def test_two_logos(self):
         html = self.run_case("two_logos")
         self.assertEqual(html.count("data-logo"), 1)             # one logo, for the company the picture is of: two over one building
-        self.assertIn('class="who c-chips" data-art', html)      # said it was both companies' (Tencent's towers, 2 Dec 2026)
+        # said it was both companies' (Tencent's towers, 2 Dec 2026)
 
     def test_no_logo(self):
         html = self.run_case("no_logo")
@@ -568,7 +551,8 @@ class EdgeCovers(unittest.TestCase):
 
     def test_a_breaking_scoreline(self):
         html = self.run_case("breaking_scoreline")
-        self.assertEqual(html.count('class="tab"'), 2)
+        self.assertEqual(html.count('class="tab"'), 0)
+        self.assertRegex(html, r'<div class="fdtop c-meta" data-text>Breaking · ')
 
 
 def slides():
@@ -979,82 +963,50 @@ class Details(unittest.TestCase):
                     self.assertIn(">67.7%<", html)
 
 
-STD = (cards.PLATE_STD, cards.PLATE_MAX, cards.STEPS, cards.H - cards.MB - cards.TAB_H - cards.PLATE_STD)   # the standard plate's room
-
-
 @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
 class Steps(unittest.TestCase):
-    """The headline on a rendered cover: one of three sizes in a plate of one depth, whose top edge is one height across
-    a grid (the third panel of 2 Dec 2026 counted four heights and a size for every tile)."""
+    """The headline on a rendered cover (render 5): one of the fade's sizes, standing on one foot row, so the credit and the
+    domain sit at one height across a grid."""
 
-    SIZES = (94, 82, 70)          # 96, 84 and 72 px, each set 1.5 percent under its number (feedlayouts.FIT)
-    RESERVE = 63                  # 64 px: a headline a few letters too long for three lines at 72
-    TOP = cards.H - cards.MB - cards.PLATE_STD
+    SIZES = (86, 78, 70, 63, 55)      # 88, 80, 72, 64 and 56 px, each set 1.5 percent under its number (feedlayouts.FIT)
 
-    def cover(self, key, title, room=None, frame=""):
+    def cover(self, key, title, frame=""):
         s = story(title, FIX["std"])
         if frame:
             s["_frame"] = frame
-        with mock.patch.object(cards, "plate_room", return_value=room or STD):
-            html = FL.html(s, "photo")
+        html = FL.html(s, "photo")
         _, m = rendered("steps-" + key, html)
         head = max(m["text"], key=lambda t: t["fs"])
-        return round(head["fs"]), (m["plates"] or [None])[0], head
+        foot = next((t for t in m["text"] if t["t"].startswith("boardread.news")), None)   # the paper cover has no foot row
+        return round(head["fs"]), foot, head
 
-    def test_a_short_line_is_set_large_and_a_full_headline_small_in_the_same_plate(self):
+    def test_a_short_line_is_set_large_and_a_full_headline_small_on_the_same_foot_row(self):
         got = [self.cover(k, t) for k, t in (("short", "Fed holds rates"), ("mid", "Burnham wants global AI guardrails"),
                                              ("full", "FAA chief links bad router installation and faulty cable to Nov. 13 ground stop"))]
         sizes = [g[0] for g in got]
-        self.assertEqual((sizes[0], sizes[-1]), (self.SIZES[0], self.SIZES[-1]))
+        self.assertEqual(sizes[0], self.SIZES[0])
         self.assertEqual(sizes, sorted(sizes, reverse=True))
-        for fs, plate, _ in got:
+        for fs, foot, _ in got:
             self.assertIn(fs, self.SIZES)
-            self.assertAlmostEqual(plate["y1"], self.TOP, delta=1)                     # one top edge
-            self.assertAlmostEqual(plate["y2"] - plate["y1"], cards.PLATE_STD, delta=1)
+            self.assertAlmostEqual(foot["y2"], cards.H - cards.MB, delta=12)           # one foot row: the credit never moves
 
-    def test_a_headline_a_little_too_long_for_three_lines_steps_down_once_in_the_same_plate(self):
-        # 67 characters ran to four lines at 72 px; at 64 px they are three, and the plate keeps its depth and its top edge
-        fs, plate, _ = self.cover("reserve", "Elon Musk says Google wants to rent more computing capacity from SpaceX")
-        self.assertIn(fs, (self.SIZES[-1], self.RESERVE))
-        self.assertAlmostEqual(plate["y1"], self.TOP, delta=1)
-        self.assertAlmostEqual(plate["y2"] - plate["y1"], cards.PLATE_STD, delta=1)
-
-    def test_a_headline_that_needs_a_fourth_line_makes_the_plate_deeper_at_the_reserve_size(self):
-        fs, plate, _ = self.cover("four", "Prime Minister says the government will not withdraw the controversial tax reform before the vote")
-        self.assertEqual(fs, self.RESERVE)
-        depth = plate["y2"] - plate["y1"]
-        self.assertGreater(depth, cards.PLATE_STD + 40)
-        self.assertLessEqual(depth, cards.PLATE_MAX + 1)
-
-    def test_a_plate_that_may_not_grow_steps_the_type_down_instead(self):
-        # the head allows no more than the standard depth: the headline of four lines is set smaller, in the same plate
-        room = (cards.PLATE_STD, cards.PLATE_STD, cards.STEPS, STD[3])
-        fs, plate, _ = self.cover("held", "Prime Minister says the government will not withdraw the controversial tax reform before the vote", room)
-        self.assertLess(fs, self.RESERVE)
-        self.assertGreaterEqual(fs, 40)
-        self.assertAlmostEqual(plate["y2"] - plate["y1"], cards.PLATE_STD, delta=1)
-
-    def test_the_smaller_plate_hugs_its_lines_and_never_passes_its_depth(self):
-        tight = (0, cards.PLATE_TIGHT, cards.TIGHT_STEPS, cards.H - cards.MB - cards.TAB_H - cards.PLATE_TIGHT)
-        fs, plate, _ = self.cover("tight-short", "Tributes to Warren Buffett", tight)
-        self.assertEqual(fs, 82)                                                       # 84 px on the smaller plate
-        self.assertLess(plate["y2"] - plate["y1"], cards.PLATE_TIGHT)                  # two lines: it hugs them, shallower than three at 60 px
-        fs, plate, _ = self.cover("tight-full", "Pedro Sanchez steps down as Socialist Party leader and lawmaker", tight)
-        self.assertEqual(fs, 59)                                                       # 60 px
-        self.assertLessEqual(plate["y2"] - plate["y1"], cards.PLATE_TIGHT + 1)
+    def test_a_headline_that_needs_a_fourth_line_steps_down_to_the_reserve_in_the_same_block(self):
+        fs, foot, head = self.cover("four", "Prime Minister says the government will not withdraw the controversial tax reform before the vote")
+        self.assertLessEqual(fs, self.SIZES[3])
+        self.assertAlmostEqual(foot["y2"], cards.H - cards.MB, delta=12)
+        self.assertLess(head["y1"], cards.H - cards.MB)
 
     def test_a_last_line_of_one_word_is_evened_out_and_full_lines_are_left(self):
         _, _, short = self.cover("orphan", "Van Hollen says he has more than 15 votes against Schumer")
-        self.assertLess(short["x2"] - short["x1"], 0.86 * cards.MEASURE)               # "Schumer" alone: the three lines are evened
+        self.assertLess(short["x2"] - short["x1"], 0.99 * cards.FADE_MEASURE)           # "Schumer" alone: the lines are balanced
         _, _, full = self.cover("full", "FAA chief links bad router installation and faulty cable to Nov. 13 ground stop")
-        self.assertGreater(full["x2"] - full["x1"], 0.9 * cards.MEASURE)               # three full lines stay as they fall
+        self.assertGreater(full["x2"] - full["x1"], 0.8 * cards.FADE_MEASURE)
 
     def test_the_paper_cover_takes_the_same_sizes(self):
         for key, title, want in (("p-short", "Fed holds rates", 94), ("p-full", "Reserve Bank of Australia official says operational risk is rising", 70)):
-            fs, plate, head = self.cover(key, title, frame="window")
-            self.assertIsNone(plate)
+            fs, foot, head = self.cover(key, title, frame="window")
             self.assertEqual(fs, want)
-            self.assertGreater(head["y1"], cards.LINE_PIC)                             # under the line, which runs where a plate's top edge is
+            self.assertGreater(head["y1"], cards.LINE_PIC)                             # under the line, which runs where a plate's top edge was
             self.assertLessEqual(head["x2"] - head["x1"], cards.MEASURE + 1)
 
 
@@ -1067,23 +1019,23 @@ class Framing(unittest.TestCase):
         return s
 
     def test_a_plain_picture_takes_the_plate(self):
-        with mock.patch.object(cards, "plate_room", return_value=STD):
+        with mock.patch.object(cards, "fade_room", return_value=(840.0, True)):
             self.assertEqual(cards.framing(self.pictured(), "photo"), "plate")
             self.assertEqual(cards.framing(self.pictured(), "number"), "plate")
 
     def test_every_window_case(self):
-        with mock.patch.object(cards, "plate_room", return_value=STD):
+        with mock.patch.object(cards, "fade_room", return_value=(840.0, True)):
             self.assertEqual(cards.framing(self.pictured(photo=""), "photo"), "window")                       # no picture
             self.assertEqual(cards.framing(self.pictured(untouched=True), "photo"), "window")                 # terms forbid edits
             for file_ in ("Verizon store sign.jpg", "Flyer for the sale.jpg", "Billboard on Broadway.jpg"):   # gate.LETTERING
                 self.assertTrue(gate.LETTERING.search(file_), file_)
                 self.assertEqual(cards.framing(self.pictured(file=file_), "photo"), "window", file_)
             self.assertEqual(cards.framing(dict(self.pictured(), _frame="window"), "photo"), "window")        # the desk's retry
-        with mock.patch.object(cards, "plate_room", return_value=None):                                           # a face the plate cannot stay under
+        with mock.patch.object(cards, "fade_room", return_value=(840.0, False)):                                           # a face the plate cannot stay under
             self.assertEqual(cards.framing(self.pictured(kind="person"), "photo"), "window")
 
     def test_a_forced_value_wins_over_every_case(self):
-        with mock.patch.object(cards, "plate_room", return_value=None):
+        with mock.patch.object(cards, "fade_room", return_value=(840.0, False)):
             for layout in ("photo", "number", "split", "place"):
                 forced = dict(self.pictured(untouched=True, file="Verizon store sign.jpg"), _frame="plate")
                 self.assertEqual(cards.framing(forced, layout), "plate", layout)
@@ -1091,132 +1043,46 @@ class Framing(unittest.TestCase):
             self.assertEqual(cards.framing(dict(self.pictured(photo=""), _frame="plate"), "photo"), "plate")
 
     def test_a_pair_is_always_two_plates_whatever_the_picture(self):
-        with mock.patch.object(cards, "plate_room", return_value=None):
+        with mock.patch.object(cards, "fade_room", return_value=(840.0, False)):
             for layout in ("split", "place"):
                 self.assertEqual(cards.framing(self.pictured(untouched=True), layout), "plate", layout)
 
     def test_a_photo_too_small_to_fill_the_card_keeps_the_window(self):
         # enlarged more than cards.FULL_BLEED_SCALE it would show its pixels
-        with mock.patch.object(cards, "plate_room", return_value=STD), mock.patch.object(cards, "_path", return_value="/x/p.jpg"):
+        with mock.patch.object(cards, "fade_room", return_value=(840.0, True)), mock.patch.object(cards, "_path", return_value="/x/p.jpg"):
             for dims, want in (((1080, 1350), "plate"), ((1000, 1350 / 1.5), "plate"), ((600, 700), "window"), ((1080 / 1.7, 1350 / 1.7), "window")):
                 with mock.patch.object(cards.focus, "jpeg_size", return_value=dims):
                     self.assertEqual(cards.framing(self.pictured(), "photo"), want, dims)
                     self.assertEqual(cards.framing(dict(self.pictured(), _frame="plate"), "photo"), "plate", dims)   # forced, whatever its size
 
     def test_an_unknown_forced_value_is_ignored(self):
-        with mock.patch.object(cards, "plate_room", return_value=STD):
+        with mock.patch.object(cards, "fade_room", return_value=(840.0, True)):
             self.assertEqual(cards.framing(dict(self.pictured(), _frame="banner"), "photo"), "plate")
 
 
-class PlateRoom(unittest.TestCase):
-    """cards.plate_room(): how deep the plate may be over the photo, the sizes its headline steps through and where the
-    lockup may begin; None when the head cannot stay clear of it. The finder is mocked: a photo 1000 px square fills the
-    card at 1350 px and cannot move, so a head at (cx, cy, w) has its centre cy * 1350 px down and is w * 1350 * 1.3 px tall."""
+class FadeRoom(unittest.TestCase):
+    """cards.fade_room(): where the grey label above the headline begins, which the photo is placed for, and whether the head
+    can stay above it. The finder is mocked: a photo 1000 px square fills the card at 1350 px and cannot move, so a head at
+    (cx, cy, w) has its centre cy * 1350 px down and is w * 1350 * 1.3 px tall."""
 
     A = {"photo": "file:///x/p.jpg", "kind": "person", "file": "A.jpg"}
-    TITLE = "Estonia closes its crossing"
-    FOUR = "Prime Minister says the government will not withdraw the controversial tax reform"   # four lines at 64 px
-    LONG = FOUR + " before the vote in the spring"                                                # more
-    FLOOR = cards.H - cards.MB - cards.TAB_H - cards.CHIN_ROOM    # a plate's depth is this less the chin's height
 
-    def finder(self, face, dims=(1000, 1000)):
-        return (mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=dims),
-                mock.patch.object(cards.focus, "detect_face", return_value=face))
+    def room(self, face, title="Estonia closes its crossing", kind="person", dims=(1000, 1000)):
+        a = dict(self.A, kind=kind)
+        with mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=dims), \
+                mock.patch.object(cards.focus, "detect_face", return_value=face):
+            return cards.fade_room({"person": "A"}, a, title)
 
-    def room(self, face, title=TITLE, dims=(1000, 1000)):
-        p1, p2, p3 = self.finder(face, dims)
-        with p1, p2, p3:
-            return cards.plate_room({"person": "A"}, self.A, title)
+    def test_a_scene_or_company_always_has_room_and_the_label_begins_by_the_lines_the_headline_takes(self):
+        short, ok = self.room(None, "Fed holds rates", "company")
+        long_, ok2 = self.room(None, "Prime Minister says the government will not withdraw the controversial tax reform before the vote", "company")
+        self.assertTrue(ok and ok2)
+        self.assertGreater(short, long_)                       # more lines: the block is deeper and the label begins higher
+        self.assertLess(long_, cards.H - cards.MB - cards.FADE_CREDIT - 52)
 
-    def cy(self, depth, w=0.2):
-        """The head centre (as a share of the photo's height) whose chin leaves room for a plate `depth` px deep."""
-        return (self.FLOOR - depth - w * 1350 * 1.3 / 2) / 1350
-
-    def test_the_sizes(self):
-        self.assertEqual((cards.STEPS, cards.TIGHT_STEPS), ("96:2,84:2,72:3,64:3", "84:2,72:2,60:3"))
-        self.assertEqual((cards.PLATE_TIGHT, cards.PLATE_STD, cards.PLATE_MAX), (351, 386, 470))
-        self.assertEqual(STD[3], 840)
-        self.assertEqual(cards.LINE_PIC, cards.H - cards.MB - cards.PLATE_STD)   # a paper cover's line is where a plate's top edge is
-
-    def test_a_scene_takes_the_standard_plate_and_no_face_is_looked_for(self):
-        scene = dict(self.A, kind="company")
-        for low in (False, True):                               # a low subject moves the lockup to the top; it does not change the plate
-            with mock.patch.object(cards, "low_subject", return_value=low), mock.patch.object(cards, "_head") as head:
-                self.assertEqual(cards.plate_room({}, scene, "Nvidia opens a plant in Arizona"), STD)
-                head.assert_not_called()
-
-    def test_a_headline_of_four_lines_asks_for_a_deeper_plate(self):
-        self.assertEqual(FL._wrap_lines(self.FOUR, 64, cards.MEASURE * 0.97, 0.47), 4)
-        least, most, steps, clear = cards.plate_room({}, dict(self.A, kind="company"), self.FOUR)
-        self.assertEqual((least, most, steps), STD[:3])
-        self.assertEqual(clear, STD[3] - 69)                    # the photo is placed for a plate one line deeper
-        deepest = cards.H - cards.MB - cards.TAB_H - cards.PLATE_MAX
-        self.assertEqual(cards.plate_room({}, dict(self.A, kind="company"), self.LONG)[3], deepest)   # and never for one deeper than PLATE_MAX
-
-    def test_a_face_the_finder_misses_takes_the_standard_plate(self):
-        self.assertEqual(self.room(None), STD)                  # the gate measures skin under it on the rendered card
-
-    def test_a_head_well_above_the_lockup_takes_the_standard_plate(self):
-        self.assertEqual(self.room((0.5, 0.3, 0.2)), STD)
-
-    def test_the_plate_grows_only_as_far_as_the_head_allows(self):
-        least, most, steps, clear = self.room((0.5, self.cy(420), 0.2))
-        self.assertEqual((least, steps, clear), (cards.PLATE_STD, cards.STEPS, STD[3]))
-        self.assertIn(most, (419, 420))                         # never into the head: the browser steps the type down instead
-
-    def test_a_head_the_standard_plate_cannot_stay_under_takes_the_smaller_plate(self):
-        tight = (0, cards.PLATE_TIGHT, cards.TIGHT_STEPS, cards.H - cards.MB - cards.TAB_H - cards.PLATE_TIGHT)
-        self.assertEqual(self.room((0.5, self.cy(360), 0.2)), tight)
-        self.assertGreater(tight[3], STD[3])                    # its lockup begins lower: more of the face above it
-
-    def test_a_head_neither_plate_clears_gets_no_plate(self):
-        self.assertIsNone(self.room((0.5, self.cy(300), 0.2)))
-
-    def test_a_close_portrait_takes_the_smaller_plate_even_with_room_for_the_standard_one(self):
-        w = 0.4                                                 # a head 702 px tall: more than half the card
-        self.assertGreaterEqual(w * 1350 * 1.3, cards.CLOSE * cards.H)
-        got = self.room((0.5, self.cy(440, w), w))
-        self.assertEqual(got[:3], (0, cards.PLATE_TIGHT, cards.TIGHT_STEPS))
-        self.assertEqual(self.room((0.5, self.cy(440), 0.2))[::2], STD[::2])   # the same chin under a smaller head keeps the standard plate
-
-    def test_a_close_portrait_under_a_headline_too_long_for_the_smaller_plate_gets_no_plate(self):
-        w = 0.4
-        long_ = "Prime Minister says the government will not withdraw the controversial tax reform before the vote in March"
-        self.assertGreater(FL._wrap_lines(long_, 60, cards.MEASURE * 0.97, 0.47), 3)
-        self.assertIsNone(self.room((0.5, self.cy(440, w), w), long_))
-
-    def test_the_whole_head_chin_included_must_end_above_the_lockup(self):
-        """_fill_pos through the finder: the head centre is 405 px down and the head 351 px tall, so its chin ends at 580.5 px
-        and the lockup must start CHIN_ROOM px under that."""
-        chin = 0.3 * 1350 + 0.2 * 1350 * 1.3 / 2
-        edge = chin + cards.CHIN_ROOM
-        p1, p2, p3 = self.finder((0.5, 0.3, 0.2))
-        with p1, p2, p3:
-            pos, face, ok, at = cards._fill_pos("file:///x/p.jpg", "person", "A", edge + 40)
-            self.assertTrue(ok)
-            self.assertEqual(face, (0.5, 0.3, 0.2))
-            self.assertAlmostEqual(at, chin)
-            self.assertTrue(cards._fill_pos("file:///x/p.jpg", "person", "A", edge + 0.5)[2])
-            self.assertFalse(cards._fill_pos("file:///x/p.jpg", "person", "A", edge - 1)[2])   # the chin plus its room would touch it
-            self.assertFalse(cards._fill_pos("file:///x/p.jpg", "person", "A", chin - 60)[2])  # a lockup over the mouth is far from it
-
-    def test_a_photo_with_room_to_move_is_placed_higher_by_the_finders_slack(self):
-        """A photo 1000 x 2000 px fills the card 1080 px wide and 2160 px tall: it can move 810 px. Its head is put a third
-        of the way down when the lockup is far, and otherwise so high that the chin ends CHIN_ROOM + 12 px and the finder's
-        slack above the lockup (the finder put Warren Buffett's chin about an eighth of his head too high, 2 Dec 2026)."""
-        face = (0.5, 0.4, 0.3)
-        fh = 0.3 * 1080 * 1.3
-        p1, p2, p3 = self.finder(face, (1000, 2000))
-        with p1, p2, p3:
-            far = cards._fill_pos("file:///x/p.jpg", "person", "A", 1200)
-            self.assertAlmostEqual(far[3] - fh / 2, 0.34 * cards.H, places=1)
-            near = cards._fill_pos("file:///x/p.jpg", "person", "A", 700)
-            self.assertTrue(near[2])
-            self.assertAlmostEqual(700 - near[3] - cards.CHIN_ROOM - 12, cards.FINDER_SLACK * fh, places=1)
-
-    def test_a_face_the_finder_misses_is_placed_by_the_photos_focal_point(self):
-        with mock.patch.object(cards, "_head", return_value=None), mock.patch.object(cards.T, "_pos", return_value="50% 31%"):
-            self.assertEqual(cards._fill_pos("file:///x/p.jpg", "person", "A", 852), ("50% 31%", None, True, 0))
+    def test_a_head_that_stays_above_the_label_fits_and_one_that_cannot_does_not(self):
+        self.assertTrue(self.room((0.5, 0.30, 0.18))[1])         # a head in the upper third
+        self.assertFalse(self.room((0.5, 0.5, 0.38))[1])        # a head low in a photo that cannot move: its chin would lie under the headline
 
 
 class GateRules(unittest.TestCase):
@@ -1307,7 +1173,7 @@ class DeskRetriesTheWindow(unittest.TestCase):
         seen = []
 
         def gate_(page, png, st, lay, prev, *a, **kw):
-            seen.append((lay, st.get("_frame"), "data-plate" in page))
+            seen.append((lay, st.get("_frame"), "data-lockup" in page))
             return gate_results[len(seen) - 1]
 
         def shoot(page, png, w, h):
@@ -1319,7 +1185,7 @@ class DeskRetriesTheWindow(unittest.TestCase):
             return out
         with mock.patch.object(desk, "_gate", side_effect=gate_), mock.patch.object(desk.R, "shoot", side_effect=shoot), \
                 mock.patch.object(desk.R, "jpeg", side_effect=jpg), mock.patch.object(FL, "choose", return_value="photo"), \
-                mock.patch.object(cards, "plate_room", return_value=STD), mock.patch.object(FL, "photo_fit", return_value="high"):
+                mock.patch.object(cards, "fade_room", return_value=(840.0, True)), mock.patch.object(FL, "photo_fit", return_value="high"):
             lay, _ = desk._card(img, {}, s, "")
         return lay, seen, s
 

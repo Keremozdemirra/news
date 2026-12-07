@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 from aidaily import cards
@@ -46,10 +47,12 @@ class Cover(unittest.TestCase):
         html = FL.html(story(self.tmp.name), "photo")
         self.assertIn(COVER_LINE, html)
         self.assertNotIn("amended suit", html)                 # the full headline stays on the site
-        self.assertIn('data-plate', html)                      # a picture fills the card: the field shows only on a window cover
-        self.assertIn('data-lockup', html)
+        self.assertIn('data-lockup', html)                     # the photo fills the card under a black fade (render 5): no plate, no tab
+        self.assertNotIn('data-plate', html)
         self.assertNotIn('class="win"', html)
-        self.assertIn('class="tab"', html)
+        self.assertIn('class="fdmark', html)
+        self.assertIn('Libre Franklin', html)
+        self.assertNotIn('class="tab"', html)
 
     def test_the_cover_sets_the_cover_headline_on_the_field_in_a_window(self):
         s = story(self.tmp.name, _frame="window")
@@ -87,7 +90,7 @@ class Cover(unittest.TestCase):
         pale.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" fill="#fff"/></svg>')
         self.assertEqual([T.logo_look(f.as_uri()) for f in (dark, red, pale)], ["plain", "colour", "light"])
         s = story(self.tmp.name, _frame="plate")
-        for f, named, want in ((dark, True, False), (red, True, True), (dark, False, True), (pale, False, False), (pale, True, False)):
+        for f, named, want in ((dark, True, False), (red, True, True), (dark, False, True), (pale, False, True), (pale, True, True)):   # a pale mark stands on the photo (render 5 sets it on a pool)
             s["_assets"].update(logos=[f.as_uri()], logo_names=["Apple"], logo_meta=[{"name": "Apple"}])
             s["cover"] = "Apple says OpenAI took at least 481 trade secrets" if named else "Suit says OpenAI took at least 481 trade secrets"
             self.assertEqual("data-logo" in FL.html(s, "photo"), want, (f.name, named))
@@ -114,7 +117,7 @@ class Cover(unittest.TestCase):
             self.assertIn(T.FIELD, page)
             self.assertIn('class="tab"', page)
             self.assertNotIn("gradient", page)
-        self.assertIn('class="tab"', FL.html(s, "photo"))
+        self.assertIn('class="fdmark', FL.html(s, "photo"))
 
     def test_a_wide_photo_of_a_company_sign_is_shown_whole_not_cropped_through_its_sign(self):
         s = story(self.tmp.name)
@@ -181,10 +184,10 @@ class Cover(unittest.TestCase):
         s = {"headline": "Estonia closes its Friendship Bridge border crossing with Russia", "person": "Kristen Michal",
              "dek": "Prime Minister Kristen Michal said so.", "_assets": a, "_frame": "plate"}
         html = cards.cover(s, "photo")
-        self.assertRegex(html, r'<div class="who c-chips" data-text style="[^"]*">Kristen Michal</div>')
+        self.assertRegex(html, r'<div class="fdtop c-meta" data-text>News · Kristen Michal</div>')   # the name sits in the grey label
         self.assertNotIn("<b>", html)
         s["headline"] = "Estonia's Michal says other countries could close borders"
-        self.assertNotIn('class="who', cards.cover(s, "photo"))
+        self.assertNotIn("Kristen Michal</div>", cards.cover(s, "photo"))
 
     @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
     def test_the_rendered_cover_passes_the_gate(self):
@@ -212,6 +215,304 @@ class LogoDedupe(unittest.TestCase):
             self.assertEqual(cards.cover(s, "type").count("data-logo"), 1)
             self.assertEqual(T.logo_hash(paths[0]), T.logo_hash(paths[1]))
             self.assertNotEqual(T.logo_hash(paths[0]), T.logo_hash(paths[2]))
+
+
+def _alpha_png(path, rows):
+    """A 96 x 96 RGBA PNG whose alpha is opaque on the (left, right) span given for each row (None: clear)."""
+    import struct
+    import zlib
+    raw = b""
+    for r in rows:
+        raw += b"\x00" + b"".join(b"\xff\xff\xff\xff" if r and r[0] <= x < r[1] else b"\x00\x00\x00\x00" for x in range(96))
+    def chunk(tag, data):
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data))
+    Path(path).write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 96, 96, 8, 6, 0, 0, 0))
+                           + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
+
+
+@unittest.skipUnless(shutil.which("ffmpeg"), "needs ffmpeg")
+class SceneLogo(unittest.TestCase):
+    def test_the_head_is_read_from_the_silhouette_and_the_room_beside_it_from_its_rows(self):
+        from aidaily import cutout
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "cut.png"
+            # head 30 px wide (x 33 to 63) over rows 6 to 39, then shoulders 80 px wide (x 8 to 88)
+            _alpha_png(png, [None] * 6 + [(33, 63)] * 34 + [(8, 88)] * 56)
+            top, shoulder, left, right = cutout.head_box(png)
+            self.assertAlmostEqual(top, 6 / 96, places=2)
+            self.assertAlmostEqual(shoulder, 40 / 96, delta=0.04)
+            self.assertAlmostEqual(left, 33 / 96, places=2)
+            self.assertAlmostEqual(right, 63 / 96, places=2)
+            ext = cutout.row_extent(png, 0.1, 0.3)
+            self.assertAlmostEqual(ext[0], 33 / 96, places=2)
+            self.assertIsNone(cutout.row_extent(png, 0.0, 0.03))
+
+    def test_every_logo_carries_its_credit(self):
+        meta = lambda lic: {"logo_meta": [{"name": "Nvidia", "licence": lic, "creator": "Nvidia"}]}  # noqa: E731
+        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia"), "Logo: Nvidia, Apache 2.0")
+        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia", True), "Logo: Nvidia, Apache 2.0, edited")
+        self.assertEqual(cards._logo_credit(meta("Public domain"), "Nvidia"), "Logo: Nvidia, public domain")   # every logo is credited
+        self.assertEqual(cards._logo_credit({"logo_meta": [{"name": "TikTok", "licence": "Public domain", "creator": "ByteDance Ltd"}]}, "TikTok"), "Logo: TikTok, public domain")
+
+    def test_the_logo_licence_gate_takes_apache_and_cc_by_but_not_sharealike(self):
+        from aidaily import entities, photometa
+        for lic, ok in (("Apache License 2.0", True), ("CC BY 4.0", True), ("MIT License", True), ("BSD-3-Clause", True),
+                        ("CC BY-SA 4.0", False), ("CC BY-NC 4.0", False), ("GPL", False)):
+            self.assertEqual(bool(entities.FREE_LOGO_LICENCE.match(lic)), ok, lic)
+        good = {"logo_names": ["Nvidia"], "headlines": ["Nvidia launches a chip"],
+                "logo_meta": [{"name": "Nvidia", "source": "free-licence", "licence": "Apache License 2.0", "source_url": "https://commons.wikimedia.org/wiki/File:x.svg"}]}
+        self.assertEqual(photometa.logo_problems(good), [])
+        bad = dict(good, logo_meta=[dict(good["logo_meta"][0], licence="CC BY-SA 4.0")])
+        self.assertTrue(photometa.logo_problems(bad))
+
+
+
+class PhotoOfThePerson(unittest.TestCase):
+    """A post keeps its stored photo, and a person-kind photo must show the post's person (2026-12-07-1005-2 carried Putin's)."""
+
+    def test_the_title_or_the_depicts_statement_decides_who_a_photo_shows(self):
+        from aidaily import entities
+        with mock.patch.object(entities, "_depicted_humans", return_value=[]):
+            self.assertTrue(entities.photo_is_of("Official Portrait of CIA Director John Ratcliffe.webp", "John Ratcliffe"))
+            self.assertIsNone(entities.photo_is_of("IMG_1234.jpg", "John Ratcliffe"))
+        with mock.patch.object(entities, "_depicted_humans", return_value=["Vladimir Putin"]):
+            self.assertFalse(entities.photo_is_of("Vladimir Putin (08-03-2024).jpg", "John Ratcliffe"))
+            self.assertTrue(entities.photo_is_of("Vladimir Putin (08-03-2024).jpg", "Vladimir Putin"))
+        with mock.patch.object(entities, "_depicted_humans", return_value=["John Ratcliffe"]):
+            self.assertTrue(entities.photo_is_of("IMG_1234.jpg", "John Ratcliffe"))
+
+    def test_a_post_keeps_its_stored_photo_and_never_asks_the_picker(self):
+        from aidaily import entities
+        s = {"headline": "CIA's Ratcliffe says Putin unlikely to consider peace", "person": "John Ratcliffe", "photo_kind": "person",
+             "photo_file": "Official Portrait of CIA Director John Ratcliffe.webp"}
+        with mock.patch.object(entities, "stored_photo", return_value=(Path("/x/p.jpg"), "Photo: CIA, Public domain")), \
+                mock.patch.object(T, "pick_photo", side_effect=AssertionError("the picker was asked")), \
+                mock.patch.object(entities, "logo", return_value=None), mock.patch.object(entities, "_depicted_humans", return_value=[]):
+            a = T.assets(s)
+        self.assertEqual((a["file"], a["kind"]), (s["photo_file"], "person"))
+
+    def test_a_stored_photo_of_someone_else_is_refused_and_the_picker_takes_over(self):
+        from aidaily import entities
+        s = {"headline": "CIA's Ratcliffe says Putin unlikely to consider peace", "person": "John Ratcliffe", "photo_kind": "person",
+             "photo_file": "Vladimir Putin (08-03-2024).jpg"}
+        picked = (Path("/x/q.jpg"), "Photo: CIA, Public domain", "Official Portrait of CIA Director John Ratcliffe.webp", "person", "")
+        with mock.patch.object(entities, "stored_photo", side_effect=AssertionError("Putin's photo was fetched")), \
+                mock.patch.object(T, "pick_photo", return_value=picked), \
+                mock.patch.object(entities, "logo", return_value=None), mock.patch.object(entities, "_depicted_humans", return_value=["Vladimir Putin"]):
+            a = T.assets(s)
+        self.assertEqual(a["file"], picked[2])
+
+
+class WhiteVariant(unittest.TestCase):
+    def test_the_root_fill_goes_white_and_the_colours_a_mark_names_stay(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            svg = Path(tmp) / "logo.svg"
+            svg.write_text('<svg xmlns="http://www.w3.org/2000/svg" fill="#000" viewBox="0 0 10 10"><path d="M0 0h5v5z"/><path fill="#FF004F" d="M5 5h5v5z"/><path style="fill:black" d="M2 2h1v1z"/></svg>')
+            out = Path(cards._white_variant(svg.as_uri()).removeprefix("file://"))
+            text = out.read_text()
+            self.assertIn('<svg fill="#ffffff"', text)
+            self.assertNotIn('fill="#000"', text)
+            self.assertIn('fill="#FF004F"', text)
+            self.assertIn("fill:#ffffff", text)                     # a part that names black itself goes white too
+            self.assertNotIn("fill:black", text)
+            png = Path(tmp) / "logo.png"
+            png.write_bytes(b"x")
+            self.assertEqual(cards._white_variant(png.as_uri()), png.as_uri())   # a raster is whitened by a filter instead
+
+
+class CutoutCache(unittest.TestCase):
+    """Cut-outs are made on a Mac (Vision) and used wherever the cover is drawn: a cut-out in the cache is found by the photo's bytes."""
+
+    def test_a_cut_out_in_the_cache_is_used_without_a_tool_and_a_photo_without_one_gets_none(self):
+        from aidaily import cutout, desk
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cutout, "_cache", return_value=Path(tmp)), \
+                mock.patch.object(cutout, "_tool", return_value=None), mock.patch.object(desk, "growth", return_value=True), \
+                mock.patch.object(cutout, "coverage", return_value=0.5):
+            ph = photo(400, 500, tmp)
+            self.assertIsNone(cutout.make(ph))                      # no cut-out and no tool
+            cutout.name_for(ph).write_bytes(b"png")
+            (Path(tmp) / "cut-other.png").write_bytes(b"x")
+            self.assertEqual(cutout.make(ph), cutout.name_for(ph))  # found by the photo's own bytes
+            other = Path(tmp) / "other.jpg"
+            other.write_bytes(b"another photo")
+            self.assertIsNone(cutout.make(other))
+
+    def test_the_switch_off_means_no_cut_out_whatever_the_cache_holds(self):
+        from aidaily import cutout, desk
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cutout, "_cache", return_value=Path(tmp)), \
+                mock.patch.object(desk, "growth", return_value=False):
+            ph = photo(400, 500, tmp)
+            cutout.name_for(ph).write_bytes(b"png")
+            self.assertIsNone(cutout.make(ph))
+
+
+class LogoVariant(unittest.TestCase):
+    """The variant of a logo is chosen from the wall behind it: no pool, no box, no shadow (owner, 7 Dec 2026)."""
+
+    def logo_html(self, svg, wall):
+        with tempfile.TemporaryDirectory() as tmp:
+            logo = Path(tmp) / "mark.svg"
+            logo.write_text(svg)
+            ph = photo(1400, 900, tmp)
+            a = {"photo": ph.as_uri(), "file": "Acme plant.jpg", "kind": "company", "credit": "Photo: x, CC0", "logos": [logo.as_uri()],
+                 "logo_names": ["Acme"], "logo_meta": [{"name": "Acme", "licence": "Public domain"}]}
+            s = {"headline": "A new plant opens in Arizona", "company": "Acme", "topic": "Business", "_assets": a}
+            with mock.patch.object(cards, "_luma_under", return_value=wall):
+                html = cards._scene_logo(s, a, "A new plant opens in Arizona", "50% 50%", None)[0]
+            src = re.search(r'data-logo src="file://([^"]+)"', html).group(1)
+            return html, Path(src.replace("%20", " ")).read_text()
+
+    def test_a_pale_mark_on_a_light_wall_is_drawn_dark_and_a_dark_mark_on_a_dark_wall_white(self):
+        pale = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" fill="#fff"/><path fill="#ff004f" d="M0 0h9v9z"/></svg>'
+        dark = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" style="fill:black"/></svg>'
+        html, svg = self.logo_html(pale, 0.9)
+        self.assertIn('fill="#000000"', svg)
+        self.assertIn('fill="#ff004f"', svg)                       # the colour the mark names stays
+        html, svg = self.logo_html(dark, 0.05)
+        self.assertIn("fill:#ffffff", svg)
+        for page in (html,):
+            for never in ("radial-gradient", "drop-shadow", "box-shadow", "border-radius"):
+                self.assertNotIn(never, page)
+
+    def test_a_mark_that_already_contrasts_with_its_wall_is_left_alone(self):
+        dark = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" style="fill:black"/></svg>'
+        _, svg = self.logo_html(dark, 0.9)
+        self.assertIn("fill:black", svg)
+
+
+class CreditsAndPortraits(unittest.TestCase):
+    def test_an_address_after_the_author_is_not_printed(self):
+        from aidaily import entities
+        self.assertEqual(entities.clean_credit("Photo: Senate Democrats https://www.flickr.com/photos/sdmc/, CC BY 2.0, via Wikimedia Commons"),
+                         "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons")
+        self.assertEqual(entities.clean_credit("Photo: Jane Doe (https://example.org/jane), CC BY 4.0"), "Photo: Jane Doe, CC BY 4.0")
+        # an address alone is still named by its site
+        self.assertEqual(entities.clean_credit("Photo: http://www.president.gov.ua/, CC BY 4.0"), "Photo: president.gov.ua, CC BY 4.0")
+
+    def test_without_a_role_entity_the_full_name_finds_official_portraits_first(self):
+        from aidaily import entities
+        hits = [{"title": "File:" + n} for n in ("John Ratcliffe observing strikes (cropped).jpg", "John Ratcliffe Portrait 114thCong2.jpg",
+                                                 "Official Portrait of CIA Director John Ratcliffe.webp", "John Ratcliffe official photo.jpg",
+                                                 "Vladimir Putin official portrait.jpg", "John Ratcliffe with Putin portrait.jpg")]
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}), mock.patch.object(entities, "_commons_info", return_value={}):
+            got = entities.official_files("John Ratcliffe")
+        self.assertEqual(got[:2], ["John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp"])
+        self.assertNotIn("Vladimir Putin official portrait.jpg", got)           # the whole name must be in the title
+        self.assertNotIn("John Ratcliffe observing strikes (cropped).jpg", got)  # not a portrait
+
+
+class CoverLineKeepsMeaning(unittest.TestCase):
+    HEAD = "NYT says TikTok's $300 million settlement funded Trump's D.C. projects"
+    COVER = "NYT says TikTok's $300 million funded D.C. projects"
+
+    def test_a_cover_line_that_drops_the_person_or_the_nature_of_the_money_gives_way_to_the_full_headline(self):
+        story = {"headline": self.HEAD, "cover": self.COVER, "person": "Donald Trump"}
+        self.assertEqual(T.cover_title(story), self.HEAD)
+        self.assertEqual(T.cover_title(dict(story, person="")), self.HEAD)          # "settlement" alone is enough
+        only_person = {"headline": "Trump's team met Putin in Geneva", "cover": "Team met Putin in Geneva", "person": "Donald Trump"}
+        self.assertEqual(T.cover_title(only_person), only_person["headline"])
+
+    def test_a_cover_line_that_keeps_both_stands(self):
+        story = {"headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+                 "cover": "Blanche says no evidence Nvidia or Huang broke law", "person": "Jensen Huang"}
+        self.assertEqual(T.cover_title(story), story["cover"])
+        kept = {"headline": self.HEAD, "cover": "NYT: TikTok's $300 million settlement funded Trump's D.C. projects", "person": "Donald Trump"}
+        self.assertEqual(T.cover_title(kept), kept["cover"])
+
+
+class CurrentRolePortrait(unittest.TestCase):
+    HITS = [{"title": "File:" + n} for n in ("John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp",
+                                             "John Ratcliffe Portrait 114thCong2.jpg", "Official portrait of CIA Director John Ratcliffe (2026).jpg")]
+    META = {
+        "John Ratcliffe official photo.jpg": {"ImageDescription": "John Ratcliffe official photo", "Artist": "Office of the Director of Intelligence",
+                                              "Credit": "https://www.odni.gov/files/images/headshots/DNI_John_Ratcliffe.jpg"},
+        "Official Portrait of CIA Director John Ratcliffe.webp": {"ImageDescription": "Official portrait of CIA Director John Ratcliffe (Note: The CIA published his official "
+                                                                  "portrait using his old portrait as Director of National Intelligence in 2020, then photoshopping the CIA's flag in the background)",
+                                                                  "Artist": "CIA"},
+        "John Ratcliffe Portrait 114thCong2.jpg": {"ImageDescription": "Portrait of US Rep. John Ratcliffe"},
+        "Official portrait of CIA Director John Ratcliffe (2026).jpg": {"ImageDescription": "Official portrait of CIA Director John Ratcliffe", "Artist": "CIA"},
+    }
+
+    def offered(self, hits):
+        from aidaily import entities
+        info = lambda name, **kw: {"extmetadata": {k: {"value": v} for k, v in self.META.get(name, {}).items()}}   # noqa: E731
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}), mock.patch.object(entities, "_commons_info", side_effect=info):
+            return entities.official_files("John Ratcliffe", "American CIA director")
+
+    def test_a_photoshopped_composite_is_never_offered_and_a_former_office_portrait_only_for_a_cut_out(self):
+        from aidaily import entities
+        entities.FORMER_OFFICE.clear()
+        # the CIA's "official portrait" is the 2020 DNI photo with the CIA flag edited in; the 2020 headshot has the ODNI seal behind it:
+        # the picker offers the headshot last and marks it, so the cover stands it cut out on a dark field (and the picker refuses it
+        # where no cut-out exists)
+        self.assertEqual(self.offered(self.HITS[:3]), ["John Ratcliffe official photo.jpg", "John Ratcliffe Portrait 114thCong2.jpg"])
+        self.assertEqual(entities.FORMER_OFFICE, {"John Ratcliffe official photo.jpg", "John Ratcliffe Portrait 114thCong2.jpg"})
+
+    def test_a_genuine_portrait_of_the_current_office_is_the_only_one_offered(self):
+        self.assertEqual(self.offered(self.HITS), ["Official portrait of CIA Director John Ratcliffe (2026).jpg"])
+
+    def test_the_picker_refuses_a_file_whose_description_says_insignia_were_edited_in(self):
+        from aidaily import entities
+        self.assertTrue(entities.edited_composite({"extmetadata": {"ImageDescription": {"value": "then photoshopping the CIA's flag in the background"}}}))
+        self.assertTrue(entities.edited_composite({"extmetadata": {"ImageDescription": {"value": "The seal was edited into the background"}}}))
+        self.assertFalse(entities.edited_composite({"extmetadata": {"ImageDescription": {"value": "Official portrait; a flag stands behind him"}}}))
+
+    def test_the_credit_prints_the_agency_by_its_name(self):
+        from aidaily import entities
+        self.assertEqual(entities.clean_credit("Photo: Office of the Director of Intelligence, Public domain, via Wikimedia Commons"),
+                         "Photo: Office of the Director of National Intelligence, Public domain, via Wikimedia Commons")
+
+    def test_a_stored_photo_of_something_else_gives_way_when_the_headline_names_the_person(self):
+        from aidaily import entities
+        s = {"headline": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects", "cover": "NYT says TikTok's $300 million funded D.C. projects",
+             "person": "Donald Trump", "company": "TikTok", "photo_kind": "company", "photo_file": "TikTok Headquarters.jpg"}
+        picked = (Path("/x/t.jpg"), "Photo: x, Public domain", "Donald Trump official portrait.jpg", "person", "")
+        with mock.patch.object(entities, "stored_photo", side_effect=AssertionError("the stored company photo was kept")), \
+                mock.patch.object(T, "pick_photo", return_value=picked), mock.patch.object(entities, "logo", return_value=None):
+            self.assertEqual(T.assets(s)["file"], picked[2])
+
+
+class WordmarkAndFraming(unittest.TestCase):
+    def test_a_photo_whose_head_reaches_the_wordmark_is_let_down_under_it(self):
+        uri = "file:///x/p.jpg"
+        with mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=(1000, 1350)):
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.30, 0.04, 0.30)):   # a forehead at the card's top left
+                self.assertFalse(cards._wordmark_clear(uri, "person", "50% 0%", 0))
+                self.assertEqual(cards._headroom(uri, "person", "50% 0%"), cards.HEADROOMS[0] if cards._wordmark_clear(uri, "person", "50% 0%", cards.HEADROOMS[0]) else cards.HEADROOMS[-1])
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.55, 0.40, 0.20)):   # a head lower down and to the right
+                self.assertTrue(cards._wordmark_clear(uri, "person", "50% 0%", 0))
+                self.assertEqual(cards._headroom(uri, "person", "50% 0%"), 0)
+
+    def test_a_skin_blob_far_to_the_side_or_low_in_the_frame_is_not_a_head_for_placement(self):
+        with mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=(1781, 2396)):
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.85, 0.55, 0.22)):   # a helmeted player's arm
+                self.assertIsNone(cards._head("file:///x/p.jpg"))
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.5, 0.3, 0.3)):
+                self.assertIsNotNone(cards._head("file:///x/p.jpg"))
+
+
+class DerivativeLicence(unittest.TestCase):
+    def info(self, lic):
+        return {"extmetadata": {"LicenseShortName": {"value": lic}, "Artist": {"value": "Gage Skidmore"}, "ImageDescription": {"value": "Donald Trump speaking"}}}
+
+    def test_a_crop_of_a_sharealike_file_is_refused_whatever_it_says_itself(self):
+        from aidaily import entities
+        crop, parent = "Donald Trump (29273256122) - Cropped.jpg", "Donald Trump (29273256122).jpg"
+        self.assertEqual(entities.parent_files(crop, self.info("CC BY 2.5")), [parent])
+        infos = {crop: self.info("CC BY 2.5"), parent: self.info("CC BY-SA 2.0")}
+        with mock.patch.object(entities, "_commons_info", side_effect=lambda f, **k: infos[f]):
+            self.assertTrue(entities.derivative_blocked(crop, infos[crop]))
+        infos[parent] = self.info("CC BY 2.0")
+        with mock.patch.object(entities, "_commons_info", side_effect=lambda f, **k: infos[f]):
+            self.assertFalse(entities.derivative_blocked(crop, infos[crop]))      # a free parent: the crop stands
+        self.assertEqual(entities.parent_files("Carson Schwesinger 2025 Browns Camp (cropped).jpg", {}), ["Carson Schwesinger 2025 Browns Camp.jpg"])
+        self.assertEqual(entities.parent_files("Donald Trump official portrait.jpg", {}), [])
+
+    def test_the_isolation_helper_names_a_crowd_by_its_title_and_shape(self):
+        from aidaily import cutout
+        self.assertTrue(cutout.is_crowd("CIA Director John Ratcliffe listens during a meeting (1).jpg", (3000, 2000)))
+        self.assertFalse(cutout.is_crowd("John Ratcliffe official photo.jpg", (1440, 1800)))
+        self.assertFalse(cutout.is_crowd("Official portrait of a minister.jpg", (3000, 2000)))
 
 
 if __name__ == "__main__":

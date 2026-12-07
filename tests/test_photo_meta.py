@@ -138,7 +138,7 @@ class Logos(unittest.TestCase):
 
 
 class Fetch(unittest.TestCase):
-    """entities.logo stores the source beside the file, and refuses a licence that is only free with credit."""
+    """entities.logo stores the source beside the file, and takes public domain and free licences (Apache 2.0, CC BY) and refuses ShareAlike and NonCommercial."""
 
     def run_logo(self, lic):
         claims = {"P154": [{"mainsnak": {"datavalue": {"value": "Acme logo.svg"}}}]}
@@ -161,11 +161,19 @@ class Fetch(unittest.TestCase):
         self.assertEqual(meta["licence"], "Public domain")
         self.assertEqual(photometa.logo_problems({"headlines": ["Acme opens"], "logo_names": ["Acme"], "logo_meta": [meta]}), [])
 
-    def test_a_cc_by_logo_is_refused(self):
-        got, meta, cache = self.run_logo("CC BY 4.0")
-        self.assertIsNone(got)
-        self.assertIsNone(meta)
-        self.assertTrue((cache / "logo-acme.none").exists())
+    def test_a_cc_by_logo_is_taken_as_a_free_licence_with_its_credit(self):
+        # 7 Dec 2026: permissive free licences (Apache 2.0, CC BY) are taken, the card carries the licence's credit
+        got, meta, _ = self.run_logo("CC BY 4.0")
+        self.assertIsNotNone(got)
+        self.assertEqual((meta["source"], meta["licence"]), ("free-licence", "CC BY 4.0"))
+        self.assertEqual(photometa.logo_problems({"headlines": ["Acme opens"], "logo_names": ["Acme"], "logo_meta": [meta]}), [])
+
+    def test_a_sharealike_or_noncommercial_logo_is_refused(self):
+        for lic in ("CC BY-SA 4.0", "CC BY-NC 4.0"):
+            got, meta, cache = self.run_logo(lic)
+            self.assertIsNone(got, lic)
+            self.assertIsNone(meta, lic)
+            self.assertTrue((cache / "logo-acme.none").exists(), lic)
 
     def test_a_cached_logo_without_a_stored_source_is_not_used(self):
         d = tempfile.TemporaryDirectory()
