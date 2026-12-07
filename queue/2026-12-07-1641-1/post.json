@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-07-1641-1",
+ "batch": "2026-12-07-1641",
+ "n": 1,
+ "created": "2026-12-07T16:41:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US stock exchanges start 23-hour trading\n\nAustralians can trade US shares effectively around the clock from Monday. Nvidia stock fell as trading began, ahead of a classified hearing for Jensen Huang and the Federal Reserve's last meeting of the year.\n\nReported by BBC; The Straits Times; The Sydney Morning Herald; Fortune and 1 more.\nFull article and sources: boardread.news/s/2026-12-07-1641-1\n\nSend this on if you trade US shares from Asia or Australia.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://fortune.com/2026/12/06/stock-market-today-23-5-trading-nvidia-jensen-huang-intelligence-hearing-fed-rate-hike-fomc-meeting/",
+  "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+  "https://www.smh.com.au/business/markets/wall-street-is-moving-to-23-hour-trading-here-s-how-it-affects-australians-20261207-p61kbq.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.straitstimes.com/business/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street",
+  "https://www.straitstimes.com/business/what-23-hour-trading-on-wall-street-means-for-investors-in-asia"
+ ],
+ "headlines": [
+  "US stock exchanges start 23-hour trading"
+ ],
+ "share_for": "if you trade US shares from Asia or Australia",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.786,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nasdaq MarketSite",
+ "orgs": [
+  "Nasdaq",
+  "Nvidia"
+ ],
+ "venue": "Nasdaq",
+ "logo_names": [],
+ "dek": "US exchange activity now starts in the morning in Asia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Australians can trade US shares effectively around the clock from Monday. Nvidia stock fell as trading began, ahead of a classified hearing for Jensen Huang and the Federal Reserve's last meeting of the year.",
+ "supported": "e105685e6444",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Straits Times",
+  "The Sydney Morning Herald",
+  "Fortune",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-06T22:40:00+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-07T01:17:48+00:00"
+  ],
+  [
+   "Fortune",
+   "2026-12-07T02:53:41+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-07T11:22:45+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-07T11:56:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 25,
+    "s": "23",
+    "quote": "New 23-hour-a-day Wall Street trading kicks off.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 5
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+  "https://fortune.com/2026/12/06/stock-market-today-23-5-trading-nvidia-jensen-huang-intelligence-hearing-fed-rate-hike-fomc-meeting/",
+  "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+  "https://www.smh.com.au/business/markets/wall-street-is-moving-to-23-hour-trading-here-s-how-it-affects-australians-20261207-p61kbq.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.straitstimes.com/business/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T16:41:26+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Four World Trade Center and One Liberty Plaza, New York (175047059).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Four World Trade Center and One Liberty Plaza, New York (175047059).jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-07T16:41:31+00:00"
+ }
+}

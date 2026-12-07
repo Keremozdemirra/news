@@ -108,5 +108,20 @@
   "at": "2026-12-07T16:06:12+00:00",
   "n": 1,
   "why": "same event as story 10"
+ },
+ "https://businessday.ng/sports/article/jeff-bezos-consortium-cleared-to-acquire-38-liverpool-stake/": {
+  "at": "2026-12-07T16:41:16+00:00",
+  "n": 1,
+  "why": "repeats recent headline R9"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/": {
+  "at": "2026-12-07T16:41:16+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/": {
+  "at": "2026-12-07T16:41:16+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

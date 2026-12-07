@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T13:11:26+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T13:14:04+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,137 +1193,15 @@
    "checked": 11,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T16:40:26+00:00",
+   "checked": 14,
+   "held": 12,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves constitutional changes allowing Abiy Ahmed to be president",
-   "claim": "H",
-   "text": "The changes would put him in the presidency from next April for a six-year term, with one re-election allowed, under a presidential system adopted in 2027.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
-   "headline": "Meta CTO Andrew Bosworth says Meta is open to a phone-like device",
-   "claim": "H",
-   "text": "Bosworth says Meta sees a constellation of devices built around Muse, and the company is reviving hardware projects it had shelved.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/eisenkot-new-israel-government/",
-   "headline": "Gadi Eisenkot nears forming Israel's government to replace Netanyahu",
-   "claim": "H",
-   "text": "A partner's last-minute attempt to sink his coalition backfired, and he must decide whether to announce a government before a Sunday deadline.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "headline": "Amazon debuts open-weight AI models to compete for developers",
-   "claim": "H",
-   "text": "Amazon and Nvidia are widening access to open models as U.S. firms vie for developers while Chinese rivals gain traction.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-   "headline": "Mississippi Republicans approve redrawn state Supreme Court districts",
-   "claim": "H",
-   "text": "The new judicial districts come months after the U.S. Supreme Court weakened the Voting Rights Act, suggesting redistricting fights are not finished.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win",
-   "headline": "Luka Doncic records 45-point triple-double in Lakers comeback win",
-   "claim": "H",
-   "text": "Luka Doncic records 45-point triple-double in Lakers comeback win",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T01:26:02+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/households-jgb/",
-   "headline": "Japan's retail government bond issuance hits ¥2.03 trillion in November",
-   "claim": "C",
-   "text": "Japan retail bond issuance hits ¥2.03 trillion",
-   "why": "drops 'government' and 'November' qualifiers from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T01:53:49+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
-   "headline": "Federal judge allows class action against military ban on transgender troops",
-   "claim": "H",
-   "text": "Federal judge allows class action against military ban on transgender troops",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T01:53:49+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win",
-   "headline": "Luka Doncic posts 45-point triple-double as Lakers rally to win",
-   "claim": "H",
-   "text": "Luka Doncic posts 45-point triple-double as Lakers rally to win",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T01:55:02+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "C",
-   "text": "Anthropic joins Nasdaq 100 after volatile IPO stretch",
-   "why": "adds 'after volatile IPO stretch', which H doesn't say",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T02:29:49+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-   "headline": "UBS says billionaires top 3,000 for the first time, holding nearly $20 trillion",
-   "claim": "S1",
-   "text": "The moonshot projects have uncertain but potentially transformative outcomes and span AI, robotics, energy and climate.",
-   "why": "source says 'areas like' examples; copy says projects span them",
-   "verdict": "line dropped",
-   "at": "2026-12-04T02:29:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "H",
-   "text": "Anthropic joins the Nasdaq 100",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T02:29:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
-   "headline": "South Korea's won reaches its highest against the dollar in 26 months",
-   "claim": "H",
-   "text": "South Korea's won reaches its highest against the dollar in 26 months",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T02:29:49+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-   "headline": "UBS says billionaires top 3,000 for the first time, holding nearly $20 trillion",
-   "claim": "H",
-   "text": "UBS says billionaires top 3,000 for the first time, holding nearly $20 trillion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T02:29:49+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
-   "headline": "Federal judge says challenge to military transgender ban can be a class action",
-   "claim": "H",
-   "text": "Federal judge says challenge to military transgender ban can be a class action",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T02:29:49+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
    "headline": "Anthropic joins the Nasdaq 100",
@@ -3771,6 +3643,129 @@
    "text": "US Supreme Court rejects Intel and Google patent-review policy challenge",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T16:05:11+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+   "headline": "Hernández de Cos says ECB would act decisively in bond market turmoil",
+   "claim": "C",
+   "text": "Hernández de Cos says ECB would act decisively",
+   "why": "drops 'in bond market turmoil' condition from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+   "headline": "UK to give Ukraine more Storm Shadow missiles during Zelenskyy visit",
+   "claim": "C",
+   "text": "UK to give Ukraine more Storm Shadow missiles",
+   "why": "drops 'during Zelenskyy visit' timing qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+   "headline": "Nigeria says it is free of Ebola",
+   "claim": "C",
+   "text": "Nigeria says it is Ebola-free after 42 days",
+   "why": "adds 'after 42 days', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+   "headline": "Hernández de Cos says ECB would act decisively in bond market turmoil",
+   "claim": "H",
+   "text": "Hernández de Cos says ECB would act decisively in bond market turmoil",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
+   "headline": "IBM stock beats a weak market on quantum security bets",
+   "claim": "H",
+   "text": "IBM stock beats a weak market on quantum security bets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p42#a261207p42",
+   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "claim": "H",
+   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/crossmark-s-doll-expects-fed-rate-hike-year-end-rally-video",
+   "headline": "Crossmark's Bob Doll expects Fed rate hike and year-end rally",
+   "claim": "H",
+   "text": "Crossmark's Bob Doll expects Fed rate hike and year-end rally",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video",
+   "headline": "Trump presses the Fed for a giant rate cut",
+   "claim": "H",
+   "text": "Trump presses the Fed for a giant rate cut",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds",
+   "headline": "New York Fed survey finds Americans' inflation expectations eased",
+   "claim": "H",
+   "text": "New York Fed survey finds Americans' inflation expectations eased",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Meta releases AI assistant Muse in the European Union",
+   "claim": "H",
+   "text": "Meta releases AI assistant Muse in the European Union",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+   "headline": "UK to give Ukraine more Storm Shadow missiles during Zelenskyy visit",
+   "claim": "H",
+   "text": "UK to give Ukraine more Storm Shadow missiles during Zelenskyy visit",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+   "headline": "Nigeria says it is free of Ebola",
+   "claim": "H",
+   "text": "Nigeria says it is free of Ebola",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "headline": "Trump administration waives pollution rules at a Texas plant",
+   "claim": "H",
+   "text": "Trump administration waives pollution rules at a Texas plant",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://businessday.ng/news/legal-business/article/court-dismisses-sowores-bid-to-compel-inec-chairmans-testimony-adjourns-case-to-dec-14/",
+   "headline": "Nigerian court throws out Sowore request for INEC chairman to testify",
+   "claim": "H",
+   "text": "Nigerian court throws out Sowore request for INEC chairman to testify",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
+   "headline": "US Supreme Court turns away Intel, Google challenge to patent policy",
+   "claim": "H",
+   "text": "US Supreme Court turns away Intel, Google challenge to patent policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:40:26+00:00"
   }
  ]
 }
