@@ -125,6 +125,12 @@ LAST = {}  # file -> when a post last used it, for the scene photos' least-recen
 BATCH = set()  # scene files this run's cards carry: none twice in one batch
 
 
+# an agency named by its short name has no Wikidata company entity, but its headquarters is a place a story can show full bleed when the
+# person it is about has no usable photo ("CIA's Ratcliffe" with no photo of him: the Langley headquarters, never a type-only card)
+AGENCY_VENUE = {"cia": "Central Intelligence Agency", "fbi": "Federal Bureau of Investigation", "nsa": "National Security Agency",
+                "dhs": "United States Department of Homeland Security", "doj": "United States Department of Justice"}
+
+
 def pick_photo(story, head_, co, fetch=True, sport=False):
     """(path, credit, Commons file, kind, alt) of the photo a story carries; kind is person, company or scene.
 
@@ -142,7 +148,7 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
     own_co = co if co and in_headline(co, head_) else ""
     # then the named institution or ground (a central bank, a court, a parliament, a stadium; a club's home ground),
     # resolved by its Wikidata class: Bank of Japan's head office, not Antwerp's cranes
-    venue = story.get("venue", "") or (co if sport else "")
+    venue = story.get("venue", "") or (co if sport else "") or AGENCY_VENUE.get((co or "").strip().lower(), "")
     # a sport story's person is checked too: "Thomas Frank" found an American author for a Palace manager's first win
     role = story.get("person_role", "") or ("football soccer basketball tennis cricket golf racing driver boxer athlete "
                                              "player manager coach sportsperson" if sport else "")
@@ -222,7 +228,9 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                                     cats=relevance.categories(file_), headline=title) if relevance.enabled() else ""
             # a company's or venue's photo must show it by name: the headline or dek names what the Commons title
             # shows (photofit; audit 2026-12-01: an Orlando stadium for the Browns, a Melbourne skyline for the RBA)
-            if not why and tag != "person" and not photofit.depicts(file_, named, known):
+            # a place resolved on Wikidata (the venue) comes from that place's own images: its title naming the place is enough
+            named_place = len(subject) > 3 and subject[3] == "venue" and entities.phrase_in(subject[0], file_)
+            if not why and tag != "person" and not named_place and not photofit.depicts(file_, named, known):
                 why = "photo shows nothing the headline or dek names"
             # a face is the person the words name: a person-kind photo must show the post's own person (the file's title or
             # its Commons "depicts"); a file that says nothing passes only for the subject searched by that name
