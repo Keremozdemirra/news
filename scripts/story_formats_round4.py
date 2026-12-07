@@ -19,6 +19,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from aidaily import desk, entities  # noqa: E402
 from aidaily import render as R  # noqa: E402
 
@@ -65,9 +66,13 @@ def main(out, media=None, only=None):
     out, media = Path(out), Path(media or Path.home() / "agents/worktrees/st-media")
     out.mkdir(parents=True, exist_ok=True)
     real_stories = [dict(p) for p, _ in desk.posts() if p.get("kind") == "story" and (p.get("created") or "") < NOW.isoformat()]
+    # the feed posts come from the latest queue checkout (so 7 Dec is complete to the evening), as story_day_render loads them
+    import story_day_render as D
+    snap = Path.home() / "agents/worktrees/st-data/queue"
+    feed = D.load(snap)[0] if snap.exists() else [dict(p) for p, _ in desk.posts() if not p.get("kind")]
     pool = []
-    for p, _ in desk.posts():
-        if p.get("kind") or p.get("status") not in ("published", "web", "queued") or p["id"] < "2026-12-01" or p["id"] in EXCLUDE:
+    for p in feed:
+        if p["id"] < "2026-12-01" or p["id"] in EXCLUDE:
             continue
         when = min(p.get("published") or p.get("publish_after") or NOW.isoformat(), (NOW - desk.timedelta(minutes=5)).isoformat())
         if p["id"] in PHOTO_SWAP:
@@ -155,6 +160,34 @@ def main(out, media=None, only=None):
             desk.STORY_SLOTS["markets"][1]("2026-12-04", "markets", desk._story_label("markets", friday))
     for p in patches:
         p.stop()
+    # the company file of a person's company with the person's portrait (the cover branch's Apache-licensed Nvidia logo): the portrait is set
+    # smaller, under the logo, and the rows start below the chin
+    logo = Path.home() / "Desktop/Everything/boardread/previews/covers-1207/src/nvidia-white.svg"
+    huang = media / "2026-12-07-0821-1" / "photo.jpg"
+    if logo.exists() and huang.exists() and (not only or "company" in only):
+        from aidaily import templates as T
+        html = T.story_company(logo.as_uri(), "Nvidia", [("07 Dec", "Lawmakers unite in questioning Nvidia CEO Jensen Huang in testimony"),
+                                                         ("07 Dec", "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law"),
+                                                         ("03 Dec", "Senate questions Nvidia CEO Jensen Huang over alleged affair")],
+                               "7 Dec", huang.as_uri(), "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons", "Logo: Nvidia, Apache License 2.0", "person")
+        png = out / "company-nvidia.png"
+        R.shoot(html, png, 1080, 1920)
+        from aidaily import gate
+        seen.append(("company-nvidia", "Company file: Nvidia (portrait)", gate.check(html, "story", png)))
+    # the list whose lead is the Blue Origin post: its photo names Blue Origin ("Lunar Plant 1, Blue Origin, ...") and is cropped on the plant
+    # (the sky above it is dropped); drawn by the real _led and story_list with a lead that carries its own headline
+    byid = {p["id"]: p for p in pool}
+    rows_ = [byid[i] for i in ("2026-12-07-1113-1", "2026-12-03-1220-1", "2026-12-01-1656-2") if i in byid]
+    if len(rows_) == 3 and (not only or "list" in only):
+        with mock.patch.object(desk, "now", return_value=NOW), mock.patch.object(desk, "MEDIA", media), \
+                mock.patch.object(desk, "posts", lambda: [(p, None) for p in pool]):
+            rows_, lead = desk._led(rows_)
+            from aidaily import templates as T
+            html = T.story_list("Most shared<br>this week.", [desk._head(p) for p in rows_], "Week 50", kicker="Most shared", **lead)
+        png = out / "list-blue-origin.png"
+        R.shoot(html, png, 1080, 1920)
+        from aidaily import gate
+        seen.append(("list-blue-origin", "Most shared: Blue Origin lead", gate.check(html, "story", png)))
     for name, title, problems in sorted(seen):
         print(f"{name:20} {title[:34]:34} {'; '.join(problems)[:160] or 'gate clean'}")
     print(f"{len(seen)} images in {out}")

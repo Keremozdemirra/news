@@ -28,26 +28,32 @@ def _tall(uri):
     return bool(dims) and dims[1] / dims[0] > 1.15
 
 
-def scene_pos(uri):
-    """object-position for a scene photo covering a 9:16 frame: the horizontal window with the most detail (edges), so the building
-    or the machine is in the frame and not the sky beside it. Height is fitted, so only x is free; y is the middle."""
+def scene_crop(uri):
+    """(object-position, zoom) for a scene photo covering a 9:16 frame. Height is fitted, so x is the only free axis: the window with the
+    most detail (edges) keeps the building or the machine in frame and not the sky beside it. When the detail lies low (a sign under
+    a sky), the photo is also drawn larger from its bottom edge, which drops the empty top."""
     path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
     try:
         from PIL import Image, ImageFilter
         im = Image.open(path).convert("L")
         w, h = im.size
-        frac = min(1.0, (1080 / 1920) / (w / h))  # the share of the photo's width a 9:16 frame shows
-        if frac >= 0.98:
-            return "50% 50%"
         small = im.resize((96, max(8, round(96 * h / w))))
         edges = small.filter(ImageFilter.FIND_EDGES)
-        cols = [sum(edges.getpixel((x, y)) for y in range(edges.size[1])) for x in range(edges.size[0])]
-        win = max(1, round(frac * len(cols)))
-        best = max(range(len(cols) - win + 1), key=lambda i: sum(cols[i:i + win]))
-        room = len(cols) - win
-        return f"{round(100 * best / room) if room else 50}% 50%"
+        W, H = edges.size
+        frac = min(1.0, (1080 / 1920) / (w / h))  # the share of the photo's width a 9:16 frame shows
+        cols = [sum(edges.getpixel((x, y)) for y in range(H)) for x in range(W)]
+        win = max(1, round(frac * W))
+        best = max(range(W - win + 1), key=lambda i: sum(cols[i:i + win])) if frac < 0.98 else 0
+        room = W - win
+        x = round(100 * best / room) if room else 50
+        rows = [sum(edges.getpixel((xx, y)) for xx in range(best, best + win)) for y in range(H)]
+        total = sum(rows) or 1
+        cut = int(H * 0.45)
+        top, bottom = sum(rows[:cut]) / max(cut, 1), sum(rows[cut:]) / max(H - cut, 1)
+        # the upper 45% is smooth next to the lower part: a sky over the subject
+        return (f"{x}% 100%", 1.55) if top < 0.7 * bottom else (f"{x}% 50%", 1.0)
     except Exception:  # noqa: BLE001  an unreadable file keeps the centre
-        return "50% 50%"
+        return "50% 50%", 1.0
 
 
 def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
@@ -55,7 +61,10 @@ def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
     cropped. A portrait would show a face the size of the screen, so it is set the frame's width from `top` down, and its own
     blurred, darkened enlargement fills the rest: the picture still runs edge to edge, with no band of black."""
     kind = kind or "scene"  # "person" only when the caller knows the photo is of a person (the post's photo_kind), never from its shape
-    pos = pos or (T._story_pos(photo_uri, 1080, 1920, True) if kind == "person" else scene_pos(photo_uri))
+    if pos is None and kind != "person":
+        pos, auto = scene_crop(photo_uri)
+        zoom = zoom if zoom != 1.0 else auto
+    pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
     box = (f"inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos};"
            f"transform:scale({zoom});transform-origin:{pos}")
     mask = "-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%);"

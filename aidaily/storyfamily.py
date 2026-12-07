@@ -143,20 +143,20 @@ def story_numbers(rows, label):
 def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit="", photo_kind=""):
     """Company file: the company's last headlines with their dates. On a photo the kicker and the white logo stand together high in the
     frame (so neither lies on a sign or a face lower down) and the rows lie on the fade; the logo's credit has its own line."""
+    small = bool(photo) and photo_kind == "person" and storycover._tall(photo)  # a portrait: set smaller, rows below the chin, type a step down
+    steps = ((55, 44), (80, 40), (999, 38)) if small else ((55, 58), (80, 52), (999, 46))
     items = "".join(f'<div style="{"flex:1;" if not photo else ""}margin-top:{30 if photo and i else 0}px;padding-top:22px;border-top:1px solid {HAIR};'
                     f'display:flex;flex-direction:column;justify-content:center">'
-                    f'<div class="num" style="font-size:32px;font-weight:700;color:{DIM}">{e(d)}</div>'
-                    f'<div style="margin-top:8px;font-size:{_fit(h, ((55, 58), (80, 52), (999, 46)))}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
+                    f'<div class="num" style="font-size:{28 if small else 32}px;font-weight:700;color:{DIM}">{e(d)}</div>'
+                    f'<div style="margin-top:8px;font-size:{_fit(h, steps)}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
     logo = _logo_white(logo_uri, 130)
     mark = logo or _head(t(name), 120, lh=1.0)
     credits = [c for c in (credit, logo_credit if logo else "") if c]
     if photo:
         extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{_kicker("Company file")}{mark}</div>'
-        person = photo_kind == "person"
-        small = person and storycover._tall(photo)  # a portrait is set smaller, under the logo, so the rows start below the chin
-        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra, top=520 if small else 120,
-                     scale=0.62 if small else 1.0, kind="person" if person else None)
+        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra, top=330 if small else 120,
+                     scale=0.56 if small else 1.0, kind="person" if photo_kind == "person" else None)
     body = (_kicker("Company file") + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
     return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, align="flex-start")
 
