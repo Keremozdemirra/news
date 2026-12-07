@@ -1,5 +1,5 @@
 {
  "links": {},
- "tried": "2026-12-06",
+ "tried": "2026-12-07",
  "error": "telegram createChatInviteLink: HTTP 400: {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: not enough rights to manage chat invite link\"}"
 }
