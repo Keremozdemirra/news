@@ -56,7 +56,7 @@ def fetch(post, media):
     print("no photo", post["id"])
 
 
-def main(out, media=None):
+def main(out, media=None, only=None):
     out, media = Path(out), Path(media or Path.home() / "agents/worktrees/st-media")
     out.mkdir(parents=True, exist_ok=True)
     pool = []
@@ -108,6 +108,8 @@ def main(out, media=None):
     day = NOW.strftime("%Y-%m-%d")
     base = state["pool"]
     for slot, (_, build) in desk.STORY_SLOTS.items():
+        if only and slot not in only.split(","):
+            continue
         for fill in (False, True):
             state["fill"] = fill
             state["pool"] = filled() if fill else base
@@ -118,6 +120,8 @@ def main(out, media=None):
     allp = [dict(p, status="published", published=min(p.get("published") or p.get("publish_after") or NOW.isoformat(), (NOW - desk.timedelta(minutes=5)).isoformat()))
             for p, _ in desk.posts() if p.get("kind") is None and p.get("status") in ("published", "web", "queued") and p["id"] >= "2026-11-26" and p["id"] not in EXCLUDE]
     state["pool"], state["fill"] = allp, True
+    if only:
+        allp = []
     with mock.patch.object(desk, "_published", lambda hours: [p for p in allp if desk.social_allowed(p)]):
         for slot in ("bigger", "fill"):
             desk.STORY_SLOTS[slot][1](day, slot, desk._story_label(slot, NOW))
@@ -125,7 +129,8 @@ def main(out, media=None):
     friday = datetime(2026, 12, 4, 22, 0, tzinfo=timezone.utc)
     state["fill"] = False
     with mock.patch.object(desk, "now", return_value=friday):
-        desk.STORY_SLOTS["markets"][1]("2026-12-04", "markets", desk._story_label("markets", friday))
+        if not only or "markets" in only:
+            desk.STORY_SLOTS["markets"][1]("2026-12-04", "markets", desk._story_label("markets", friday))
     for p in patches:
         p.stop()
     for name, title, problems in sorted(seen):
@@ -134,4 +139,4 @@ def main(out, media=None):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:4])

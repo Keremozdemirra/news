@@ -28,7 +28,7 @@ def _tall(uri):
     return bool(dims) and dims[1] / dims[0] > 1.15
 
 
-def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None):
+def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
     """The photo as the bottom layer of a 1080x1920 story. A landscape or square photo covers all 1920 px, scaled up and
     cropped. A portrait would show a face the size of the screen, so it is set the frame's width from `top` down, and its own
     blurred, darkened enlargement fills the rest: the picture still runs edge to edge, with no band of black."""
@@ -37,6 +37,13 @@ def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None):
            f"transform:scale({zoom});transform-origin:{pos}")
     mask = "-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%);"
     kind = kind or ("person" if _tall(photo_uri) else "scene")
+    if _tall(photo_uri) and scale != 1.0:  # a tight crop drawn smaller: its sides are feathered into the enlargement behind it
+        w = round(1080 * scale)
+        mask = ("-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%),"
+                "linear-gradient(to right,transparent 0,#000 110px,#000 calc(100% - 110px),transparent 100%);-webkit-mask-composite:source-in;")
+        return (f'<img src="{photo_uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
+                f'object-fit:cover;object-position:{pos};filter:blur(46px) brightness(.55) saturate(1.1)">'
+                f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;top:{top}px;left:{(1080 - w) // 2}px;width:{w}px;height:auto;{mask}">')
     if _tall(photo_uri):
         return (f'<img src="{photo_uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
                 f'object-fit:cover;object-position:{pos};filter:blur(46px) brightness(.55) saturate(1.1)">'

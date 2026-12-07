@@ -26,10 +26,10 @@ def _fit(text, steps):
     return T._scale(re.sub(r"<[^>]+>", " ", text), steps)
 
 
-def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zoom=1.0, align="flex-end", extra="", kind=None):
+def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zoom=1.0, align="flex-end", extra="", kind=None, scale=1.0):
     """The 1080x1920 frame. body fills the column between y 360 and the foot row (which ends at y 1620); it is shrunk
     as one block when it would not fit (templates.SHRINK)."""
-    layer = storycover.photo_layer(photo, pos, top, zoom, kind) if photo else ""
+    layer = storycover.photo_layer(photo, pos, top, zoom, kind, scale) if photo else ""
     washes = ('<div style="position:absolute;left:0;right:0;top:0;height:700px;background:linear-gradient(to bottom,rgba(0,0,0,.84) 0%,'
               'rgba(0,0,0,.62) 40%,rgba(0,0,0,0) 100%)"></div>'
               '<div style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,'
@@ -58,7 +58,7 @@ def _head(text, size, color=WHITE, top=0, weight=800, lh=1.02, track=-0.03):
 
 
 def _kicker(text):
-    return f'<div style="font-size:30px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:{DIM};margin-bottom:22px">{e(text)}</div>'
+    return f'<div style="font-size:30px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#f2f2f2;margin-bottom:22px;text-shadow:0 2px 12px rgba(0,0,0,.5)">{e(text)}</div>'
 
 
 def _logo_white(uri, h=120):
@@ -138,7 +138,7 @@ def story_company(logo_uri, name, rows, label, photo="", credit=""):
     """Company file: the company's last headlines with their dates, under its logo (white, on the picture)."""
     items = "".join(f'<div style="{"flex:1;" if not photo else ""}margin-top:{30 if photo and i else 0}px;padding-top:22px;border-top:1px solid {HAIR};'
                     f'display:flex;flex-direction:column;justify-content:center">'
-                    f'<div class="num" style="font-size:32px;font-weight:700;color:{MUTE}">{e(d)}</div>'
+                    f'<div class="num" style="font-size:32px;font-weight:700;color:{DIM}">{e(d)}</div>'
                     f'<div style="margin-top:8px;font-size:{_fit(h, ((55, 58), (80, 52), (999, 46)))}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
     top = _logo_white(logo_uri, 130) or _head(t(name), 120, lh=1.0)
@@ -148,10 +148,13 @@ def story_company(logo_uri, name, rows, label, photo="", credit=""):
 
 
 def story_person(photo_uri, name, headline, credit, label):
-    """In the news: the person of the day in a licensed portrait, full bleed, with the headline that put them there."""
-    body = (_kicker("In the news") + _head(t(name), _fit(name, ((14, 150), (20, 124), (999, 104))), lh=1.0)
-            + _head(t(headline), _fit(headline, ((55, 60), (80, 54), (999, 48))), color=DIM, top=30, weight=500, lh=1.14, track=-0.01))
-    return stage(body, label=label, foot=T.CTA_ARTICLE, photo=photo_uri, credit=credit, top=230, kind="person")
+    """In the news: the person of the day in a licensed portrait, full bleed, with the headline that put them there. The name
+    is one line, so the block stays below the chin."""
+    size = max(64, min(124, int(936 / (0.6 * max(len(name), 1)))))
+    body = (_kicker("In the news")
+            + f'<div style="font-size:{size}px;font-weight:800;line-height:1;letter-spacing:-0.03em;white-space:nowrap">{t(name)}</div>'
+            + _head(t(headline), _fit(headline, ((55, 52), (80, 46), (999, 42))), color=DIM, top=22, weight=500, lh=1.14, track=-0.01))
+    return stage(body, label=label, foot=T.CTA_ARTICLE, photo=photo_uri, credit=credit, top=330, kind="person", scale=0.86)
 
 
 def story_today(logo_uris, label):
