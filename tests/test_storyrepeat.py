@@ -83,6 +83,58 @@ class StoryRepeat(unittest.TestCase):
         self.assertEqual(self.check("whois", [ALICE["id"]], [q], "2026-12-03T11:02:58", pid="2026-12-03-whois-a",
                                     after="2026-12-03-whois", person="Alice Huang"), "")
 
+    def test_a_story_the_page_took_after_instagram_let_it_expire_counts(self):
+        page = story("2026-11-30-whois", "2026-11-30T11:02:15+00:00", [HUANG_30["id"]], status="expired", person="Jensen Huang",
+                     fb_story={"id": "fb1", "at": "2026-11-30T11:30:00+00:00"})
+        self.assertIn("same person", self.check("whois", [HUANG_3["id"]], [page], "2026-12-03T11:00:00", person="Jensen Huang"))
+        unsent = dict(page, fb_story=None)
+        self.assertEqual(self.check("whois", [HUANG_3["id"]], [unsent], "2026-12-03T11:00:00", person="Jensen Huang"), "")
+
+    def test_names_match_as_people_do(self):
+        for a, b in (("Jensen Huang", "Jen-Hsun Huang"), ("Chuck Schumer", "Charles Schumer"), ("Pablo Hernández de Cos", "Pablo Hernandez de Cos"),
+                     ("Huang", "Jensen Huang"), ("Chuck Schumer", "Charles E. Schumer")):
+            self.assertTrue(SR.same_person(a, b), (a, b))
+        for a, b in (("Alice Huang", "Jensen Huang"), ("Chuck Schumer", "Chuck Grassley"), ("Donald Trump", "Eric Trump")):
+            self.assertFalse(SR.same_person(a, b), (a, b))
+        sch = post("2026-12-07-0748-3", "2026-12-07T07:48:00+00:00", "Schumer won't run", "Charles Schumer", company="")
+        everything = rows(sch, story("2026-12-07-person", "2026-12-07T13:30:00+00:00", [sch["id"]], person="Charles Schumer"))
+        other = dict(sch, id="2026-12-08-0100-1", person="Chuck Schumer")
+        self.assertIn("same person", SR.repeat_of(SR.index(everything), "whois", [other], at=at("2026-12-08T11:00:00")))
+
+    def test_a_list_row_then_a_whois_on_the_same_person_within_a_day_is_a_repeat(self):
+        last12 = story("2026-12-03-last12", "2026-12-03T06:15:00+00:00", [HUANG_3["id"], ALICE["id"]])
+        why = self.check("whois", [HUANG_1["id"]], [last12], "2026-12-03T11:00:00", person="Jensen Huang")
+        self.assertIn("same person", why)
+        self.assertEqual(self.check("whois", [HUANG_1["id"]], [last12], "2026-12-05T11:00:00", person="Jensen Huang"), "")
+        # a quiz on a post that names a person, then a person feature on them
+        quiz = story("2026-12-03-quiz", "2026-12-03T11:00:00+00:00", [HUANG_3["id"]])
+        self.assertIn("same person", self.check("person", [HUANG_1["id"]], [quiz], "2026-12-03T13:30:00", person="Jensen Huang"))
+
+    def test_list_frames_do_not_lead_with_the_same_post_or_share_more_than_two_rows(self):
+        a = [HUANG_30["id"], HUANG_1["id"], HUANG_3["id"], ALICE["id"], TRUMP["id"]]
+        top5 = story("2026-12-03-top5", "2026-12-03T19:30:00+00:00", a)
+        everything = rows(HUANG_30, HUANG_1, HUANG_3, ALICE, TRUMP, top5)
+        idx = SR.index(everything)
+        now = at("2026-12-03T20:00:00")
+        self.assertIn("led with", SR.list_repeat(idx, [a[0], "x1", "x2"], at=now))
+        self.assertIn("3 rows in common", SR.list_repeat(idx, ["y", a[1], a[2], a[3]], at=now))
+        self.assertEqual(SR.list_repeat(idx, ["y", a[1], a[2], "z"], at=now), "")
+        self.assertEqual(SR.list_repeat(idx, [a[0], "x1", "x2"], at=at("2026-12-05T20:00:00")), "")  # a day later
+        picked = SR.pick_list(idx, [dict(p) for p, _ in everything[:5]], 3, at=now)
+        self.assertNotEqual(picked[0]["id"], a[0])
+        self.assertLessEqual(len({p["id"] for p in picked} & set(a)), 2)
+
+    def test_a_record_with_no_timestamp_is_dated_by_its_id_and_never_blocks_for_good(self):
+        old = story("2026-11-30-whois", "", [HUANG_30["id"]], person="Jensen Huang")
+        old.pop("created")
+        self.assertEqual(SR._when(old).date().isoformat(), "2026-11-30")
+        recent = self.check("whois", [HUANG_3["id"]], [old], "2026-12-03T11:00:00", person="Jensen Huang")
+        self.assertIn("same person", recent)  # dated by its id: 3 days, inside the 14
+        self.assertEqual(self.check("whois", [HUANG_3["id"]], [old], "2027-01-20T11:00:00", person="Jensen Huang"), "")
+        nameless = dict(old, id="x-y-z-whois")
+        self.assertIsNone(SR._when(nameless))
+        self.assertEqual(self.check("whois", [HUANG_3["id"]], [nameless], "2026-12-03T11:00:00", person="Jensen Huang"), "")
+
     def test_replaying_the_real_queue_blocks_the_two_deleted_stories(self):
         """The records of 30 Nov to 7 Dec as they stand in queue/: every "Who is this?" after the first is refused."""
         import json

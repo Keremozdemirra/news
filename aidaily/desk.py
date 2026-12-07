@@ -2052,6 +2052,11 @@ def _queue_story(pid, html, title, delay=0, **extra):
         return QUEUE / pid / "post.json"
     from . import storyrepeat
     kind = storyrepeat.spotlight_kind(pid)
+    if storyrepeat.list_kind(pid) and extra.get("refs"):
+        why = storyrepeat.list_repeat(storyrepeat.index(posts()), extra["refs"], pid=pid)
+        if why:
+            print(f"{pid}: not built, it repeats {why}")
+            return None
     if kind and extra.get("refs"):
         # the last gate, after every picker: a story about a post, person or company an earlier story covered is not made
         # (30 Nov and 3 Dec 2026: "Who is this?" asked about Jensen Huang twice)
@@ -2243,6 +2248,18 @@ def _unseen(kind, rows, idx=None):
     return [p for p in rows if not storyrepeat.repeat_of(idx, kind, [p])]
 
 
+def _pick(rows, n):
+    """The first n rows (best first) a list frame may show: none that an earlier list frame of the day repeats (the same lead post,
+    or more than two rows in common; aidaily/storyrepeat.py)."""
+    from . import storyrepeat
+    return storyrepeat.pick_list(_story_index(), rows, n)
+
+
+def _top(rows, n):
+    """_pick with at most one website-only-topic row (_mixed)."""
+    return _pick(_mixed(rows, 99), n)
+
+
 def _listable(rows):
     """The posts a list frame may show: without those a one-post story (Who is this, Number, Fill the number...) carried
     in the last story_ref_hours."""
@@ -2313,7 +2330,7 @@ def _quiz_pair(day, slot, question, answer, title, **extra):
 
 
 def _s_last12(day, label, pid=None, skip=()):
-    top = _mixed(sorted((p for p in _listable(_published(12)) if p["id"] not in skip), key=lambda p: -_score(p)), 3)
+    top = _top(sorted((p for p in _listable(_published(12)) if p["id"] not in skip), key=lambda p: -_score(p)), 3)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2585,14 +2602,14 @@ def _s_board(day, label):
     if not rows:
         return []
     topic = max(rows)[2]
-    top = sorted(by[topic], key=lambda p: -_score(p))[:4]
+    top = _pick(sorted(by[topic], key=lambda p: -_score(p)), 4)
     lead = _lead(top)
     return [_queue_story(f"{day}-board", R.T.story_list(f"{topic}<br>this week.", [_head(p) for p in top], label, kicker=topic, **lead),
                          f"{topic} this week", refs=[p["id"] for p in top], topic=topic, **_photo_of(top, lead))]
 
 
 def _s_top5(day, slot, label):
-    top = _mixed(sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)), 5)
+    top = _top(sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2603,8 +2620,8 @@ def _s_top5(day, slot, label):
 def _s_today(day, label):
     # the numbered Today card (covers.today_card, Kerem 2026-11-28: "Ship all"): the day's four top stories, one plain
     # line each; the logo grid and the last-12-hours frame remain for a day with fewer than four
-    top = [p for p in sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p))
-           if social_allowed(p)][:4]
+    top = _pick([p for p in sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p))
+                 if social_allowed(p)], 4)
     if len(top) == 4 and growth("today_card"):
         from . import storyfamily
         when = datetime.fromisoformat(f"{day}T12:00:00+00:00").strftime("%A %-d %B")
@@ -2630,7 +2647,7 @@ def _s_ranked(day, slot, label):
     metric = "shares" if slot == "shared" else "saved"
     rows = sorted([p for p in _listable(_published(24 * 7)) if ((p.get("insights") or {}).get(metric) or 0) > 0],
                   key=lambda p: (-p["insights"][metric], -_score(p)))
-    rows = _mixed(rows, 3)
+    rows = _top(rows, 3)
     if len(rows) < 3:
         return []
     title = f"Most {'shared' if metric == 'shares' else 'saved'}<br>this week."
@@ -2644,7 +2661,7 @@ def _s_sofar(day, slot, label):
     nothing. Needs three; otherwise the slot stays empty."""
     shown = {r for q, _ in posts() if q.get("kind") == "story" and q.get("created", "")[:10] == day for r in q.get("refs", [])}
     pool = [p for p in _published(24) if p.get("published", "")[:10] == day and p["id"] not in shown]
-    top = _mixed(sorted(pool, key=lambda p: -_score(p)), 5)
+    top = _top(sorted(pool, key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2658,7 +2675,7 @@ def _s_week(day, label):
     could be built (Instagram's own counts are the better signal; this is the fallback when there are none)."""
     if (QUEUE / f"{day}-shared" / "post.json").exists() or (QUEUE / f"{day}-saved" / "post.json").exists():
         return []
-    top = _mixed(sorted(_listable(_published(24 * 7)), key=lambda p: -_score(p)), 5)
+    top = _top(sorted(_listable(_published(24 * 7)), key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2668,8 +2685,9 @@ def _s_week(day, label):
 
 
 def _s_numbers(day, label):
-    figs = sorted([(p, m) for p in _mixed(sorted(_listable(_published(24 * 7)), key=lambda p: -_score(p)), 99) if (m := _meaningful(p))],
-                  key=lambda x: -_score(x[0]))[:4]  # five overflowed the frame at a readable size (gate.py)
+    with_fig = {p["id"]: m for p in _mixed(sorted(_listable(_published(24 * 7)), key=lambda p: -_score(p)), 99) if (m := _meaningful(p))}
+    # five overflowed the frame at a readable size (gate.py)
+    figs = [(p, with_fig[p["id"]]) for p in _pick(sorted((p for p in _published(24 * 7) if p["id"] in with_fig), key=lambda p: -_score(p)), 4)]
     if len(figs) < 3:
         return []
     return [_queue_story(f"{day}-numbers", R.T.story_numbers([(m[0], _head(q), m[1], _qualifier(q)) for q, m in figs], label),

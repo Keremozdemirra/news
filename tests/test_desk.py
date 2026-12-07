@@ -1138,8 +1138,12 @@ class Formats(Tmp):
         self.assertIn("data-photo", out["last12"])  # the lead's photo, full width (data-bleed now also marks every frame's rules)
         self.assertIn("CC BY 4.0", out["last12"])
         self.assertEqual(json.loads((desk.QUEUE / "2026-11-24-last12" / "post.json").read_text())["photo_of"], "2026-11-2x-a")
+        # the same three posts again would be the same list under another name: no frame is built
+        self.assertEqual(self.run_at(_at(1, 19, 40), "top5"), {})
+        self.pub("d", "Oil jumps", _at(1, 19, 40), 1, score=11)
         out = self.run_at(_at(1, 19, 40), "top5")
         self.assertNotIn("data-photo", out["top5"])  # the same photo does not lead a second story that day
+        self.assertLess(out["top5"].index("Oil jumps"), out["top5"].index("Fed holds rates"))  # and the lead is another post
         with mock.patch.object(desk, "now", return_value=w):
             self.assertEqual(desk._photo(json.loads((desk.QUEUE / "2026-11-2x-b" / "post.json").read_text())), ("", ""))
 
@@ -1795,9 +1799,13 @@ class Formats(Tmp):
             d = json.loads(p.read_text())
             d["insights"]["saved"] = 1 + i
             p.write_text(json.dumps(d))
+        # the same three posts under another count are the same list: no second frame (two lists share at most two rows)
+        self.assertEqual(self.run_at(_at(6, 17), "shared", "saved"), {})
+        for i in range(3):
+            self.pub(f"j{i}", f"Other headline {i}", w, 24 * (i + 1), insights={"shares": 0, "saved": 9 - i})
         out = self.run_at(_at(6, 17), "shared", "saved")
         self.assertEqual(list(out), ["saved"])
-        self.assertLess(out["saved"].index("Insight headline 2"), out["saved"].index("Insight headline 0"))
+        self.assertLess(out["saved"].index("Other headline 0"), out["saved"].index("Other headline 2"))
         self.assertIn("Most saved<br>this week.", out["saved"])
 
     def test_most_shared_skips_when_two_posts_have_numbers(self):
