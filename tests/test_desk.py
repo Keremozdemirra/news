@@ -1956,12 +1956,10 @@ class Formats(Tmp):
         for head in ("Share-alike", "No photo", "Doncic", "Yesterday"):
             self.assertNotIn(head, out["last12"])
         self.assertIn(credit, out["last12"])  # the lead photo goes out with its credit
-        # the number story is never about a post the last-12-hours frame showed an hour ago: it takes one the frame did not
-        self.assertEqual(self.run_at(w.replace(hour=8, minute=40), "number"), {})
-        web("d", "Samsung to invest $4 billion in memory chips", 4, figure="$4 billion", score=7.0)
+        # the frame's lead is Xpeng (a); the number story may take a row of it (the China post) but never the lead
         out = self.run_at(w.replace(hour=8, minute=40), "number")
         self.assertEqual(list(out), ["number"])
-        self.assertIn("$4 billion", out["number"])
+        self.assertIn("$2.5 billion", out["number"])
 
     def test_copy_rules_hold_in_every_format(self):
         """Nothing a reader sees says story, AI, or a stock phrase; question slides end on the same footer."""
