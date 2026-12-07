@@ -28,6 +28,22 @@ def _tall(uri):
     return bool(dims) and dims[1] / dims[0] > 1.15
 
 
+def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None):
+    """The photo as the bottom layer of a 1080x1920 story. A landscape or square photo covers all 1920 px, scaled up and
+    cropped. A portrait would show a face the size of the screen, so it is set the frame's width from `top` down, and its own
+    blurred, darkened enlargement fills the rest: the picture still runs edge to edge, with no band of black."""
+    pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
+    box = (f"inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos};"
+           f"transform:scale({zoom});transform-origin:{pos}")
+    mask = "-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%);"
+    kind = kind or ("person" if _tall(photo_uri) else "scene")
+    if _tall(photo_uri):
+        return (f'<img src="{photo_uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
+                f'object-fit:cover;object-position:{pos};filter:blur(46px) brightness(.55) saturate(1.1)">'
+                f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;top:{top}px;left:0;width:1080px;height:auto;{mask}">')
+    return f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;{box}">'
+
+
 def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", logo_credit="", pos=None, shade="", zoom=1.0,
                 white_logo=False, top=0):
     """photo_uri: the licensed photo (file://); credit: its credit line; logo_uri: a licensed logo (a white one is drawn);
@@ -37,14 +53,7 @@ def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", lo
     # a landscape or square photo covers all 1920 px, scaled up and cropped. A portrait would show a face the size of the screen,
     # so it is set the frame's width from `top` down, and its own blurred, darkened enlargement fills the rest: the picture
     # still runs edge to edge, with no band of black, and the fade carries the lower part into the type
-    tall = _tall(photo_uri)
-    box = (f"inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos};"
-           f"transform:scale({zoom});transform-origin:{pos}")
-    mask = "-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%);"
-    under = (f'<img src="{photo_uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
-             f'object-fit:cover;object-position:{pos};filter:blur(46px) brightness(.55) saturate(1.1)">'
-             f'<img data-bleed data-photo data-kind="person" src="{photo_uri}" style="position:absolute;top:{top}px;left:0;width:1080px;height:auto;{mask}">'
-             if tall else f'<img data-bleed data-photo data-kind="person" src="{photo_uri}" style="position:absolute;{box}">')
+    under = photo_layer(photo_uri, pos, top, zoom)
     credit = re.sub(r"\s+https?://[^\s,]+", "", credit or "")  # a source address inside a credit is not read aloud on a story
     line = " · ".join(x for x in (entities.edited(entities.clean_credit(credit)), logo_credit) if x)
     logo = (f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse 420px 240px at {shade},rgba(0,0,0,.6),rgba(0,0,0,0) 100%)"></div>'
