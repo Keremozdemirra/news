@@ -149,7 +149,7 @@ def logo_layer(svg, css, shade=None, white=True):
     pool = (f'<div class=a style="{shade};width:560px;height:340px;background:radial-gradient(ellipse at center,rgba(0,0,0,.62),rgba(0,0,0,0) 70%)"></div>'
             if shade else "")
     tint = "brightness(0) invert(1) " if white else ""
-    body = (pool + f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};filter:{tint}drop-shadow(0 4px 18px rgba(0,0,0,.55))">')
+    body = (pool + f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};filter:{tint}drop-shadow(0 2px 10px rgba(0,0,0,.55)) drop-shadow(0 0 3px rgba(0,0,0,.45))">')
     return page(body)
 
 
