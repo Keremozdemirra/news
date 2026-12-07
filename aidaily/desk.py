@@ -2050,6 +2050,23 @@ def _queue_story(pid, html, title, delay=0, **extra):
         # were lost (1 Dec 2026: quiz-sofar rebuilt by five daily runs, four Instagram and three Page sends)
         print(f"{pid}: already in the queue, left as it is")
         return QUEUE / pid / "post.json"
+    from . import storyrepeat
+    kind = storyrepeat.spotlight_kind(pid)
+    if storyrepeat.list_kind(pid) and extra.get("refs"):
+        why = storyrepeat.list_repeat(storyrepeat.index(posts()), extra["refs"], pid=pid)
+        if why:
+            print(f"{pid}: not built, it repeats {why}")
+            return None
+    if kind and extra.get("refs"):
+        # the last gate, after every picker: a story about a post, person or company an earlier story covered is not made
+        # (30 Nov and 3 Dec 2026: "Who is this?" asked about Jensen Huang twice)
+        rows = posts()
+        by_id = {p["id"]: p for p, _ in rows}
+        why = storyrepeat.repeat_of(storyrepeat.index(rows), kind, [by_id[r] for r in extra["refs"] if r in by_id], pid=pid,
+                                    person=extra.get("person", ""), company=extra.get("company", ""), after=extra.get("after", ""))
+        if why:
+            print(f"{pid}: not built, it repeats {why}")
+            return None
     img = MEDIA / pid
     img.mkdir(parents=True, exist_ok=True)
     png = img / "story.png"
@@ -2216,6 +2233,41 @@ def _photos_today():
     return {q.get("photo_of") for q, _ in posts() if q.get("kind") == "story" and q.get("created", "")[:10] == day} - {None}
 
 
+def _story_index(rows=None):
+    """What every story queued, sent or deleted carried (storyrepeat.index): the one memory the builders ask."""
+    from . import storyrepeat
+    return storyrepeat.index(posts() if rows is None else rows)
+
+
+def _unseen(kind, rows, idx=None):
+    """The posts a `kind` story may still be about: those no earlier story makes a repeat (same post, same person or
+    company, same event; aidaily/storyrepeat.py). The builders pick from this, so a repeat moves them to the next
+    candidate instead of leaving the slot empty."""
+    from . import storyrepeat
+    idx = _story_index() if idx is None else idx
+    return [p for p in rows if not storyrepeat.repeat_of(idx, kind, [p])]
+
+
+def _pick(rows, n):
+    """The first n rows (best first) a list frame may show: none that an earlier list frame of the day repeats (the same lead post,
+    or more than two rows in common; aidaily/storyrepeat.py)."""
+    from . import storyrepeat
+    return storyrepeat.pick_list(_story_index(), rows, n)
+
+
+def _top(rows, n):
+    """_pick with at most one website-only-topic row (_mixed)."""
+    return _pick(_mixed(rows, 99), n)
+
+
+def _listable(rows):
+    """The posts a list frame may show: without those a one-post story (Who is this, Number, Fill the number...) carried
+    in the last story_ref_hours."""
+    from . import storyrepeat
+    gone = storyrepeat.carried(_story_index())
+    return [p for p in rows if p["id"] not in gone]
+
+
 def _photo(p, fresh=False):
     """(uri, credit) of the post's licensed photo, or ("", ""): a photo goes on a story only with its credit.
     fresh: not when another story showed that photo today."""
@@ -2271,12 +2323,14 @@ def _quiz_pair(day, slot, question, answer, title, **extra):
     """The question now, the answer a minute later: it is the very next story. The answer carries "after", the
     question's id, and the publish step sends it only once that question is out, the same day."""
     q = _queue_story(f"{day}-{slot}", question, title, **extra)
+    if q is None:  # the question repeats an earlier story: its answer goes nowhere either
+        return []
     a = _queue_story(f"{day}-{slot}-a", answer, f"{title} answer", delay=1, after=f"{day}-{slot}", **extra)
     return [q, a]
 
 
 def _s_last12(day, label, pid=None, skip=()):
-    top = _mixed(sorted((p for p in _published(12) if p["id"] not in skip), key=lambda p: -_score(p)), 3)
+    top = _top(sorted((p for p in _listable(_published(12)) if p["id"] not in skip), key=lambda p: -_score(p)), 3)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2324,7 +2378,7 @@ def _qualifier(p):
 
 def _number(day, slot, label):
     used = {r for p in _story_posts(slot, 1) for r in p.get("refs", [])}
-    nums = [(p, m) for p in _published(18) if p["id"] not in used and (m := _meaningful(p))]
+    nums = [(p, m) for p in _unseen("number", _published(18)) if p["id"] not in used and (m := _meaningful(p))]
     if not nums:
         return []
     p, (fig, unit) = max(nums, key=lambda x: _score(x[0]))
@@ -2359,7 +2413,7 @@ def pick_company(day, recent, week):
 
 
 def _s_quiz(day, label):
-    q = pick_company(day, _published(48), _published(24 * 7))
+    q = pick_company(day, _unseen("quiz", _published(48)), _published(24 * 7))
     if not q:
         return []
     p = q["posts"][0]
@@ -2382,7 +2436,7 @@ def pick_fill(day, recent):
 
 
 def _s_fill(day, label):
-    q = pick_fill(day, _published(48))
+    q = pick_fill(day, _unseen("fill", _published(48)))
     if not q:
         return []
     p = q["posts"][0]
@@ -2394,7 +2448,7 @@ def _s_fill(day, label):
 def _s_complete(day, label):
     """Complete the headline: one lowercase content word blanked, three words of the same kind from other recent headlines."""
     recent = _published(24 * 7)
-    for p in sorted((p for p in _published(48) if not solemn(p)), key=lambda p: -_score(p)):
+    for p in sorted((p for p in _unseen("complete", _published(48)) if not solemn(p)), key=lambda p: -_score(p)):
         head_ = _head(p)
         names = " ".join([p.get("company") or "", p.get("person") or ""] + list(p.get("logo_names") or [])).lower()
         words = [w for w in re.findall(r"[A-Za-z][A-Za-z'’-]*", head_)[1:] if _pos(w) and w.lower() not in names]
@@ -2462,7 +2516,7 @@ def pick_bigger(day, week):
 
 
 def _s_bigger(day, label):
-    q = pick_bigger(day, _published(24 * 7))
+    q = pick_bigger(day, _unseen("bigger", _published(24 * 7)))
     if not q:
         return []
     (first, mf), (second, ms) = q["first"], q["second"]
@@ -2499,7 +2553,7 @@ def pick_whois(day, week, recent, has_photo=lambda p: _photo(p, fresh=True)[0]):
 
 
 def _s_whois(day, label):
-    q = pick_whois(day, _published(24 * 7), _published(48))
+    q = pick_whois(day, _published(24 * 7), _unseen("whois", _published(48)))
     if not q:
         return []
     p, photo = q["posts"][0], _media(q["posts"][0], "photo.jpg")
@@ -2509,7 +2563,7 @@ def _s_whois(day, label):
 
 
 def _s_person(day, label):
-    cut_day = [p for p in _published(24) if p.get("published", "")[:10] == day]
+    cut_day = [p for p in _unseen("person", _published(24)) if p.get("published", "")[:10] == day]
     quizzed = {q.get("person") for q in _story_posts("whois", 1)}
     # a portrait only: the file must carry the person's name (a scene photo of their company is not them)
     people = [p for p in _people(cut_day, lambda p: _photo(p, fresh=True)[0]) if p["person"] not in quizzed]
@@ -2520,10 +2574,17 @@ def _s_person(day, label):
                          f"In the news: {p['person']}", refs=[p["id"]], photo_of=p["id"])]
 
 
+def _logo_credit(name):
+    """The credit line of a company's logo ("Logo: Amazon, public domain"), or "": a logo is drawn with its source named."""
+    from . import entities
+    meta = entities.logo_meta(name)
+    return f"Logo: {meta['name']}, {meta['licence']}" if meta else ""
+
+
 def _s_company(day, label):
     """Company file: the company's last three headlines with their dates, under its logo."""
     by = {}
-    for p in _published(24 * 14):
+    for p in _unseen("company", _published(24 * 14)):
         if p.get("company") and _logo(p):
             by.setdefault(p["company"], []).append(p)
     shown = {q.get("company") for q in _story_posts("company", 14)[:2]}
@@ -2533,14 +2594,15 @@ def _s_company(day, label):
     _, _, name, items = max(rows)
     last = sorted(items, key=lambda q: q["published"], reverse=True)[:3]
     shot = next((q for q in last if _photo(q, fresh=True)[0]), None)
-    return [_queue_story(f"{day}-company", R.T.story_company(_logo(last[0]), name, [(_date(q), _head(q)) for q in last], label, *_photo(shot)),
+    return [_queue_story(f"{day}-company", R.T.story_company(_logo(last[0]), name, [(_date(q), _head(q)) for q in last], label, *_photo(shot),
+                                                  logo_credit=_logo_credit(name)),
                          f"Company file: {name}", refs=[q["id"] for q in last], company=name, **({"photo_of": shot["id"]} if shot else {}))]
 
 
 def _s_board(day, label):
     """Topic board: four headlines of the week's busiest topic, never the topic of the last board."""
     by = {}
-    for p in _published(24 * 7):
+    for p in _listable(_published(24 * 7)):
         if p.get("topic") in TOPICS and p["topic"] not in NO_SOCIAL_TOPICS:  # a sport item may join a mixed list, never lead a board
             by.setdefault(p["topic"], []).append(p)
     last = (_story_posts("board", 7) or [{}])[0].get("topic")
@@ -2548,14 +2610,14 @@ def _s_board(day, label):
     if not rows:
         return []
     topic = max(rows)[2]
-    top = sorted(by[topic], key=lambda p: -_score(p))[:4]
+    top = _pick(sorted(by[topic], key=lambda p: -_score(p)), 4)
     lead = _lead(top)
     return [_queue_story(f"{day}-board", R.T.story_list(f"{topic}<br>this week.", [_head(p) for p in top], label, kicker=topic, **lead),
                          f"{topic} this week", refs=[p["id"] for p in top], topic=topic, **_photo_of(top, lead))]
 
 
 def _s_top5(day, slot, label):
-    top = _mixed(sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)), 5)
+    top = _top(sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2566,21 +2628,24 @@ def _s_top5(day, slot, label):
 def _s_today(day, label):
     # the numbered Today card (covers.today_card, Kerem 2026-11-28: "Ship all"): the day's four top stories, one plain
     # line each; the logo grid and the last-12-hours frame remain for a day with fewer than four
-    top = [p for p in sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p))
-           if social_allowed(p)][:4]
+    top = _pick([p for p in sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p))
+                 if social_allowed(p)], 4)
     if len(top) == 4 and growth("today_card"):
-        from . import covers
+        from . import storyfamily
         when = datetime.fromisoformat(f"{day}T12:00:00+00:00").strftime("%A %-d %B")
-        return [_queue_story(f"{day}-today", covers.today_card([p["headlines"][0] for p in top], when, "story"),
-                             "Today on BoardRead: " + "; ".join(p["headlines"][0] for p in top))]
-    seen, tiles = set(), []
-    for p in sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):
+        return [_queue_story(f"{day}-today", storyfamily.today_card([p["headlines"][0] for p in top], when, "story"),
+                             "Today on BoardRead: " + "; ".join(p["headlines"][0] for p in top), refs=[p["id"] for p in top])]
+    seen, cand = set(), []
+    for p in sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):
         key = ((p.get("logo_names") or [p.get("company")])[0] or "").lower()
         if key and key not in seen and _logo(p):
             seen.add(key)
-            tiles.append(_logo(p))
-    if len(tiles) >= 4:  # the grid takes 4, 6 or 9 tiles (templates.story_today)
-        return [_queue_story(f"{day}-today", R.T.story_today(tiles[:9], label), "In the news today")]
+            cand.append(p)
+    cand = _pick(cand, 9)  # no earlier list frame of the day repeats its lead or more than two of its rows
+    if len(cand) >= 4:  # the grid takes 4, 6 or 9 tiles (templates.story_today); the rows it shows are its refs
+        cand = cand[:9] if len(cand) >= 9 else cand[:6] if len(cand) >= 6 else cand[:4]
+        return [_queue_story(f"{day}-today", R.T.story_today([_logo(p) for p in cand], label), "In the news today",
+                             refs=[p["id"] for p in cand])]
     # too few logos (many of the day's posts name no company): the afternoon slot carries the last 12 hours instead,
     # without the stories the morning frame already showed. On 2026-11-27 this slot found 3 logos and the Friday
     # timetable had nothing else between 16:00 and 19:30, so Instagram went without a story all afternoon.
@@ -2591,9 +2656,9 @@ def _s_today(day, label):
 def _s_ranked(day, slot, label):
     """Most shared / Most saved this week: the top three by Instagram's own count, when three posts have one."""
     metric = "shares" if slot == "shared" else "saved"
-    rows = sorted([p for p in _published(24 * 7) if ((p.get("insights") or {}).get(metric) or 0) > 0],
+    rows = sorted([p for p in _listable(_published(24 * 7)) if ((p.get("insights") or {}).get(metric) or 0) > 0],
                   key=lambda p: (-p["insights"][metric], -_score(p)))
-    rows = _mixed(rows, 3)
+    rows = _top(rows, 3)
     if len(rows) < 3:
         return []
     title = f"Most {'shared' if metric == 'shares' else 'saved'}<br>this week."
@@ -2607,7 +2672,7 @@ def _s_sofar(day, slot, label):
     nothing. Needs three; otherwise the slot stays empty."""
     shown = {r for q, _ in posts() if q.get("kind") == "story" and q.get("created", "")[:10] == day for r in q.get("refs", [])}
     pool = [p for p in _published(24) if p.get("published", "")[:10] == day and p["id"] not in shown]
-    top = _mixed(sorted(pool, key=lambda p: -_score(p)), 5)
+    top = _top(sorted(pool, key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2621,7 +2686,7 @@ def _s_week(day, label):
     could be built (Instagram's own counts are the better signal; this is the fallback when there are none)."""
     if (QUEUE / f"{day}-shared" / "post.json").exists() or (QUEUE / f"{day}-saved" / "post.json").exists():
         return []
-    top = _mixed(sorted(_published(24 * 7), key=lambda p: -_score(p)), 5)
+    top = _top(sorted(_listable(_published(24 * 7)), key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
     lead = _lead(top)
@@ -2631,8 +2696,9 @@ def _s_week(day, label):
 
 
 def _s_numbers(day, label):
-    figs = sorted([(p, m) for p in _mixed(sorted(_published(24 * 7), key=lambda p: -_score(p)), 99) if (m := _meaningful(p))],
-                  key=lambda x: -_score(x[0]))[:4]  # five overflowed the frame at a readable size (gate.py)
+    with_fig = {p["id"]: m for p in _mixed(sorted(_listable(_published(24 * 7)), key=lambda p: -_score(p)), 99) if (m := _meaningful(p))}
+    # five overflowed the frame at a readable size (gate.py)
+    figs = [(p, with_fig[p["id"]]) for p in _pick(sorted((p for p in _published(24 * 7) if p["id"] in with_fig), key=lambda p: -_score(p)), 4)]
     if len(figs) < 3:
         return []
     return [_queue_story(f"{day}-numbers", R.T.story_numbers([(m[0], _head(q), m[1], _qualifier(q)) for q, m in figs], label),
@@ -3061,7 +3127,7 @@ def scheduled_stories():
         # a different minute each day, so the stories do not keep one clock
         start += timedelta(minutes=jitter(f"{day}-{slot}", CONFIG.get("story_jitter_minutes", 0)))
         if start <= t < start + timedelta(hours=CONFIG.get("story_grace_hours", 3)):
-            got = build(day, slot, _story_label(slot, t))
+            got = [g for g in build(day, slot, _story_label(slot, t)) if g]  # a story that repeats an earlier one is None
             # a slot that built nothing Instagram can show (too little data, or its frame held by the gate) still
             # carries a story: what is new today. Saturday 2026-11-28 went ten hours without one.
             # Most shared and Most saved have Top of the week as their own fallback, and two lists of "so far today" are

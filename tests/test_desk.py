@@ -1017,6 +1017,7 @@ class Formats(Tmp):
     def pub(self, n, head, when, hours_ago=1, logo=False, photo=False, **kw):
         pid = f"2026-11-2x-{n}"
         kw.setdefault("score", 10)
+        kw.setdefault("urls", [f"https://x/{n}"])  # two posts are two reports: a shared link would make them one event
         self.write_post(pid, status="published", published=(when - timedelta(hours=hours_ago)).isoformat(), headlines=[head], **kw)
         (desk.MEDIA / pid).mkdir(parents=True, exist_ok=True)
         if logo:
@@ -1137,8 +1138,12 @@ class Formats(Tmp):
         self.assertIn("data-photo", out["last12"])  # the lead's photo, full width (data-bleed now also marks every frame's rules)
         self.assertIn("CC BY 4.0", out["last12"])
         self.assertEqual(json.loads((desk.QUEUE / "2026-11-24-last12" / "post.json").read_text())["photo_of"], "2026-11-2x-a")
+        # the same three posts again would be the same list under another name: no frame is built
+        self.assertEqual(self.run_at(_at(1, 19, 40), "top5"), {})
+        self.pub("d", "Oil jumps", _at(1, 19, 40), 1, score=11)
         out = self.run_at(_at(1, 19, 40), "top5")
         self.assertNotIn("data-photo", out["top5"])  # the same photo does not lead a second story that day
+        self.assertLess(out["top5"].index("Oil jumps"), out["top5"].index("Fed holds rates"))  # and the lead is another post
         with mock.patch.object(desk, "now", return_value=w):
             self.assertEqual(desk._photo(json.loads((desk.QUEUE / "2026-11-2x-b" / "post.json").read_text())), ("", ""))
 
@@ -1214,8 +1219,9 @@ class Formats(Tmp):
         moves = re.findall(r'data-move style="[^"]*color:(#[0-9A-Fa-f]+)">([^<]*)<', fx + rates)
         self.assertEqual(len(moves), 11)
         for color, text in moves:  # green up, red down, grey unchanged: arrow and number in one coloured span
-            self.assertEqual(color, T.UP if text.startswith("▲") else T.DOWN if text.startswith("▼") else T.FLAT, text)
-        self.assertEqual({c for c, _ in moves}, {T.UP, T.DOWN, T.FLAT})
+            from aidaily import storyfamily as SF
+            self.assertEqual(color, SF.UP if text.startswith("▲") else SF.DOWN if text.startswith("▼") else SF.MUTE, text)
+        self.assertEqual({c for c, _ in moves}, {SF.UP, SF.DOWN, SF.MUTE})
         second = json.loads((desk.QUEUE / "2026-11-23-markets-b" / "post.json").read_text())
         self.assertEqual(second["after"], "2026-11-23-markets")  # never shown without the first frame
 
@@ -1400,8 +1406,8 @@ class Formats(Tmp):
             out = self.run_at(_at(6, 15, 10), "chart")
         self.assertIn("Brent", out["chart"])
         self.assertIn("Up ", out["chart"])
-        from aidaily import templates as T
-        self.assertIn(f"color:{T.UP}", out["chart"])
+        from aidaily import storyfamily as SF  # the stories set a move in the lighter green and red that read on the dark field
+        self.assertIn(f"color:{SF.UP}", out["chart"])
         self.assertIn("<polyline", out["chart"])
         flat = self._markets(move=0.0)
         flat["series"] = {k: [[d, 1.0] for d, _ in v] for k, v in flat["series"].items()}
@@ -1544,6 +1550,69 @@ class Formats(Tmp):
         self.assertEqual(self.run_at(_at(0, 16), "person", "whois"), {})  # once a day
         self.assertEqual(self.run_at(_at(6, 13), "person"), {})  # not on Sunday
 
+    def people_again(self, w, names=("Jensen Huang", "Donald Trump", "Kathy Hochul", "Pablo Hernández de Cos", "Sam Altman")):
+        """The same names in the news again on a later day, as new posts with their own links; the first scores highest."""
+        for i, name in enumerate(names):
+            self.pub(f"q{i}", f"{name} is in the news again", w, 2 + i, person=name, photo=True, score=12 - i,
+                     photo_file=f"{name.split()[-1]} portrait 2026.jpg", credit="Photo: Someone, CC BY 4.0, via Wikimedia Commons")
+
+    def test_whois_never_asks_about_a_person_again_within_two_weeks(self):
+        """30 Nov and 3 Dec 2026: "Who is this?" asked about Jensen Huang twice, built on two different posts."""
+        self.people(_at(0, 11), 5)
+        first = self.run_at(_at(0, 11), "whois")
+        self.assertEqual(answer_of(first["whois-a"])[1], "Jensen Huang")
+        # Thursday: Huang is in the news again with a new report that still scores highest
+        self.people_again(_at(3, 11))
+        second = self.run_at(_at(3, 11), "whois")
+        self.assertEqual(sorted(second), ["whois", "whois-a"])
+        self.assertNotEqual(answer_of(second["whois-a"])[1], "Jensen Huang")
+        # nobody else to ask about: no question, rather than the same person
+        for sid in ("2026-11-26-whois", "2026-11-26-whois-a"):
+            (desk.QUEUE / sid).rename(desk.QUEUE / (sid + "-old"))
+        for pid in list(desk.QUEUE.iterdir()):
+            d = json.loads((pid / "post.json").read_text())
+            if d.get("person") not in ("Jensen Huang", None) and d.get("kind") != "story":
+                (pid / "post.json").write_text(json.dumps({**d, "status": "deleted"}))
+        self.assertEqual(self.run_at(_at(3, 12), "whois"), {})
+
+    def test_a_story_deleted_in_the_app_still_counts_but_a_held_one_does_not(self):
+        self.people(_at(0, 11), 5)
+        self.run_at(_at(0, 11), "whois")
+        for sid in ("2026-11-23-whois", "2026-11-23-whois-a"):
+            path = desk.QUEUE / sid / "post.json"
+            path.write_text(json.dumps({**json.loads(path.read_text()), "status": "deleted", "media_id": "ig-" + sid}))
+        self.people_again(_at(3, 11))
+        self.assertNotEqual(answer_of(self.run_at(_at(3, 11), "whois")["whois-a"])[1], "Jensen Huang")
+        # a held story never reached a reader: it blocks nothing
+        for sid in ("2026-11-23-whois", "2026-11-23-whois-a"):
+            path = desk.QUEUE / sid / "post.json"
+            path.write_text(json.dumps({**json.loads(path.read_text()), "status": "held", "media_id": ""}))
+        for sid in ("2026-11-26-whois", "2026-11-26-whois-a"):
+            (desk.QUEUE / sid).rename(desk.QUEUE / (sid + "-old"))
+        self.assertEqual(answer_of(self.run_at(_at(3, 12), "whois")["whois-a"])[1], "Jensen Huang")
+
+    def test_a_post_a_one_post_story_showed_leaves_the_next_list_frame_that_day(self):
+        w = _at(0, 11)
+        self.people(w, 5)
+        self.run_at(w, "whois")
+        with mock.patch.object(desk, "now", return_value=_at(0, 16)):
+            left = {p["id"] for p in desk._listable(desk._published(24))}
+        self.assertNotIn("2026-11-2x-p0", left)  # the quiz showed Huang's post a few hours ago
+        self.assertIn("2026-11-2x-p1", left)
+
+    def test_the_story_gate_refuses_a_repeat_whatever_picker_built_it(self):
+        self.people(_at(0, 11), 5)
+        self.run_at(_at(0, 11), "whois")
+        with mock.patch.object(desk, "now", return_value=_at(3, 11)), mock.patch.object(desk.R, "shoot") as shot:
+            got = desk._queue_story("2026-11-26-whois", "<p>x</p>", "Who is this", refs=["2026-11-2x-p0"], person="Jensen Huang")
+        self.assertIsNone(got)
+        shot.assert_not_called()
+        self.assertFalse((desk.QUEUE / "2026-11-26-whois").exists())
+        # the answer frame of a story is the same story: it is not a repeat of its own question
+        with mock.patch.object(desk, "now", return_value=_at(0, 12)), mock.patch.object(desk.R, "shoot"), mock.patch.object(desk.R, "jpeg"), \
+             mock.patch.object(Path, "unlink"), mock.patch.object(desk, "_gate", return_value=[]):
+            self.assertIsNotNone(desk._queue_story("2026-11-23-other-a", "<p>x</p>", "x", refs=["2026-11-2x-p4"], after="2026-11-23-whois"))
+
     def test_bigger_compares_two_companies_valuations_and_shows_no_figure(self):
         w = _at(5, 11)  # Saturday
         self.pub("a", "ElevenLabs in talks to raise at a $33B valuation", w, 3, figure="$33B", company="ElevenLabs", logo=True, score=9)
@@ -1642,7 +1711,7 @@ class Formats(Tmp):
         self.pub("x", "Other news", w, 3, company="Altria")
         out = self.run_at(w, "company", "board")
         self.assertEqual(list(out), ["company"])
-        self.assertIn("Company<br>file.", out["company"])
+        self.assertIn("Company file", out["company"])
         for h in range(3):
             self.assertIn(f"Nvidia headline {h}", out["company"])
         self.assertIn("22 Nov", out["company"])  # 30 hours before Monday 13:40
@@ -1690,7 +1759,8 @@ class Formats(Tmp):
             self.pub(f"c{i}", f"Company {i} news", w, 1 + i % 3, company=f"Co{i}", logo=True)
         out = self.run_at(w, "today")
         self.assertEqual(out["today"].count("<img"), 4)  # five logos: the full 2x2 rows, never a lone tile
-        (desk.QUEUE / "2026-11-26-today").rename(desk.QUEUE / "2026-11-26-today-old")
+        import shutil
+        shutil.rmtree(desk.QUEUE / "2026-11-26-today")  # a second grid would share its rows with the first: that is the list rule's case
         self.pub("c5", "Company 5 news", w, 1, company="Co5", logo=True)
         self.pub("dup", "Co5 again", w, 1, company="Co5", logo=True)
         self.pub("nologo", "No logo news", w, 1, company="CoX")
@@ -1730,9 +1800,13 @@ class Formats(Tmp):
             d = json.loads(p.read_text())
             d["insights"]["saved"] = 1 + i
             p.write_text(json.dumps(d))
+        # the same three posts under another count are the same list: no second frame (two lists share at most two rows)
+        self.assertEqual(self.run_at(_at(6, 17), "shared", "saved"), {})
+        for i in range(3):
+            self.pub(f"j{i}", f"Other headline {i}", w, 24 * (i + 1), insights={"shares": 0, "saved": 9 - i})
         out = self.run_at(_at(6, 17), "shared", "saved")
         self.assertEqual(list(out), ["saved"])
-        self.assertLess(out["saved"].index("Insight headline 2"), out["saved"].index("Insight headline 0"))
+        self.assertLess(out["saved"].index("Other headline 0"), out["saved"].index("Other headline 2"))
         self.assertIn("Most saved<br>this week.", out["saved"])
 
     def test_most_shared_skips_when_two_posts_have_numbers(self):
@@ -1883,6 +1957,7 @@ class Formats(Tmp):
         for head in ("Share-alike", "No photo", "Doncic", "Yesterday"):
             self.assertNotIn(head, out["last12"])
         self.assertIn(credit, out["last12"])  # the lead photo goes out with its credit
+        # the frame's lead is Xpeng (a); the number story may take a row of it (the China post) but never the lead
         out = self.run_at(w.replace(hour=8, minute=40), "number")
         self.assertEqual(list(out), ["number"])
         self.assertIn("$2.5 billion", out["number"])
@@ -1893,7 +1968,7 @@ class Formats(Tmp):
         self.pub("a", "Tech giant is fined since 1997 by regulators", w, 3, figure="1997", company="Tech giant")
         out = self.run_at(w)
         for html in out.values():
-            text = re.sub(r"<[^>]+>", " ", html).lower()
+            text = re.sub(r"file://\S+", " ", re.sub(r"<[^>]+>", " ", html)).lower()  # a checkout path may say "stories"
             self.assertNotIn("stories", text)
             self.assertNotRegex(text, r"\bai\b|as it breaks|right here|all day")
         self.assertIn("Answer in the next story", out["fill"])
