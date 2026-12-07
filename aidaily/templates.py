@@ -202,6 +202,12 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
             # shows (photofit; audit 2026-12-01: an Orlando stadium for the Browns, a Melbourne skyline for the RBA)
             if not why and tag != "person" and not photofit.depicts(file_, named, known):
                 why = "photo shows nothing the headline or dek names"
+            # a face is the person the words name: a person-kind photo must show the post's own person (the file's title or
+            # its Commons "depicts"); a file that says nothing passes only for the subject searched by that name
+            if not why and tag == "person" and story.get("person"):
+                of = entities.photo_is_of(file_, story["person"])
+                if of is False or (of is None and entities.surname_named(story["person"], subject[0]) is False):
+                    why = f"photo is not of {story['person']}"
             if not why:
                 break
             rejected.add(file_)
@@ -261,7 +267,18 @@ def assets(story, fetch=True):
                 logos.append(f.as_uri())
                 logo_names.append(n)
                 logo_meta.append(meta)
-        ph, credit, file_, kind, alt = pick_photo(story, head_, co, fetch, sport)
+        # a post keeps the photo it carries: asking the picker again gave a different one on each run. A person-kind photo
+        # still has to show the post's person (entities.photo_is_of): 2026-12-07-1005-2 carried Putin's portrait
+        ph, credit, file_, kind, alt = None, "", "", "", ""
+        pin, pin_kind = story.get("photo_file") or "", story.get("photo_kind") or ""
+        if pin and fetch:
+            of = entities.photo_is_of(pin, story.get("person", "")) if pin_kind == "person" and story.get("person") else True
+            got, pin_credit = entities.stored_photo(pin) if of is not False else (None, "")
+            if got:
+                ph, credit, file_, kind, alt = got, pin_credit, pin, pin_kind or "scene", story.get("photo_alt", "")
+                USED.add(file_)
+        if not file_:
+            ph, credit, file_, kind, alt = pick_photo(story, head_, co, fetch, sport)
         # a ticker names a listed company, so it follows the logo rule: the story's own company, named in the headline
         tk = entities.ticker(co, fetch=fetch) if co and co in names else None
         story["_assets"] = {"logo": lg.as_uri() if lg else "", "backer": bk.as_uri() if bk else "", "ticker": tk,

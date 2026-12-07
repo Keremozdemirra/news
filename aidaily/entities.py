@@ -245,6 +245,11 @@ def _site_has(claims, name):
     return False
 
 
+# a company whose Wikidata logo is the wordmark alone, where Commons holds the full mark (icon and wordmark) under a free
+# licence; checked by the same licence gate as any logo file (7 Dec 2026: TikTok's note icon was missing)
+LOGO_FILE = {"tiktok": "TikTok logo.svg"}
+
+
 def pick_logo(label, claims):
     """The current logo: no end date, preferred rank first, then a file named after the current label."""
     rows = []
@@ -414,7 +419,7 @@ def logo(name, domain="", fetch=True):
             label, claims = name, {}
             if not domain:
                 raise LookupError(f"{name!r} is a place on Wikidata")
-        f = pick_logo(label or name, claims)
+        f = LOGO_FILE.get(_slug(name)) or pick_logo(label or name, claims)
         if not f:
             raise LookupError("no logo on Wikidata")
         # the same licence gate as a photo (agency, AI-made, US-only rules), then public domain, CC0 or a permissive free
@@ -1360,6 +1365,40 @@ def _depicted_humans(filename):
     return [(it.get("labels", {}).get("en") or {}).get("value", "") for it in items.values()
             if any(c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") == "Q5"
                    for c in it.get("claims", {}).get("P31", []))]
+
+
+def photo_is_of(filename, person):
+    """Whether a Commons file shows `person`: True when its title names the surname or Commons "depicts" (P180) lists a
+    human with it, False when "depicts" lists only other humans, None when the file says nothing either way. A cover's face is
+    read as the person the words name (owner, 2 Dec 2026), so a photo of someone else is never theirs: 2026-12-07-1005-2 ran
+    Putin's portrait on a story about CIA director Ratcliffe, picked as another entity the headline names."""
+    _, last, _ = split_name(person or "")
+    last = _flat(last).split()[-1] if _flat(last) else ""
+    if not last:
+        return None
+    if last in _flat(filename).split():
+        return True
+    humans = [h for h in _depicted_humans(filename) if _flat(h).split()]
+    if humans:
+        return any(_flat(h).split()[-1] == last for h in humans)
+    return None
+
+
+def stored_photo(filename):
+    """(path, credit) of the Commons file a post already carries, through the same licence gate as any photo, or (None, "").
+    A post keeps its photo: picking again gave a different one on each run."""
+    try:
+        info = _commons_info(filename, width=1600)
+        ok, credit = photo_ok(info)
+        if not ok:
+            return None, ""
+        CACHE.mkdir(parents=True, exist_ok=True)
+        p = CACHE / cache_name(filename)
+        if not p.exists():
+            p.write_bytes(_get(info.get("thumburl") or info["url"], raw=True))
+        return p, credit
+    except Exception:  # noqa: BLE001  no answer: the picker looks again
+        return None, ""
 
 
 def shows_person(filename, cats, named, depicted=None):
