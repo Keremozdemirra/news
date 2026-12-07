@@ -13,13 +13,13 @@ sys.path.insert(0, str(ROOT))
 from aidaily import desk, entities, storycover  # noqa: E402
 from aidaily import render as R  # noqa: E402
 
-# post id, photo file, object-position, logo name (None: no licensed logo), logo css, shade, [photo top, zoom]
+# post id, photo file, object-position, logo name (None: no licensed logo), logo css, shade, [zoom, white logo, photo top]
 SAMPLES = [
-    ("2026-12-07-0821-1", "huang.jpg", "50% 14%", None, "", ""),
-    ("2026-12-07-0748-3", "schumer.jpg", "50% 8%", None, "", "", 330),
-    ("2026-12-07-0821-3", "tiktok.jpg", "50% 50%", "TikTok", "right:72px;top:560px;width:330px", "80% 34%"),
-    ("2026-12-07-1005-2", "ratcliffe.jpg", "50% 8%", None, "", ""),
-    ("2026-12-07-1005-1", "pentagon.jpg", "40% 100%", None, "", "", 230, 1.75),
+    ("2026-12-07-0821-1", "huang.jpg", "50% 14%", "Nvidia", "right:30px;top:600px;width:285px", "86% 36%", 1.0, True, 120),
+    ("2026-12-07-0748-3", "schumer.jpg", "50% 8%", None, "", "", 1.0, False, 340),
+    ("2026-12-07-0821-3", "tiktok.jpg", "50% 50%", "TikTok", "right:72px;top:560px;width:330px", "80% 34%", 1.0, True),
+    ("2026-12-07-1005-2", "ratcliffe.jpg", "50% 8%", None, "", "", 1.0, False, 120),
+    ("2026-12-07-1005-1", "pentagon.jpg", "40% 100%", None, "", "", 1.75),
 ]
 
 
@@ -27,17 +27,23 @@ SAMPLES = [
 CREDIT = {"ratcliffe.jpg": "Photo: CIA, public domain, via Wikimedia Commons"}
 
 
-def main(photos, out):
+def main(photos, out, only=None):
     photos, out = Path(photos), Path(out)
     out.mkdir(parents=True, exist_ok=True)
     for n, (pid, photo, pos, logo_name, logo_css, shade, *more) in enumerate(SAMPLES, 1):
+        if only and str(n) != only:
+            continue
         post = json.loads((ROOT / "queue" / pid / "post.json").read_text())
         logo = entities.logo(logo_name, fetch=False) if logo_name else None
-        meta = entities.logo_meta(logo_name) if logo else None
+        if logo_name == "Nvidia":  # Commons "NVIDIA logo white.svg", Apache 2.0 (owner, 7 Dec: permissive licences are allowed)
+            logo = photos / "nvidia-white.svg"
+        if logo_name == "TikTok":  # the full mark with the note, white for a dark ground (Commons "TikTok logo.svg", public domain)
+            logo = photos / "tiktok-white.svg"
+        meta = entities.logo_meta(logo_name) if logo else None  # TikTok: public domain, ByteDance
         html = storycover.story_cover(
             (photos / photo).resolve().as_uri(), post["headlines"][0], post.get("topic") or "News", CREDIT.get(photo, post.get("credit", "")),
             logo.resolve().as_uri() if logo else "", logo_css,
-            f"Logo: {meta['name']}, {meta['licence'].lower()}" if meta else "", pos, shade, *more)
+            ("Logo: Nvidia, Apache 2.0" if logo_name == "Nvidia" else f"Logo: {meta['name']}, {meta['licence'].lower()}") if meta or logo_name == "Nvidia" else "", pos, shade, *more)
         png = out / f"{n}-{pid[11:]}.png"
         R.shoot(html, png, 1080, 1920)
         problems = desk._gate(html, png, None, "", "", fmt="story")
@@ -45,4 +51,4 @@ def main(photos, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:4])
