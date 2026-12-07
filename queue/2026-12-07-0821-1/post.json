@@ -112,5 +112,20 @@
  },
  "status": "web",
  "published": "2026-12-07T08:21:33+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n42vvewnbr23",
+   "url": "https://bsky.app/profile/boardread.news/post/3n42vvewnbr23",
+   "at": "2026-12-07T08:25:08+00:00",
+   "format": "image",
+   "alt": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law"
+  },
+  "telegram": {
+   "id": "137",
+   "url": "https://t.me/boardread/137",
+   "at": "2026-12-07T08:25:11+00:00",
+   "format": "photo"
+  }
+ }
 }
