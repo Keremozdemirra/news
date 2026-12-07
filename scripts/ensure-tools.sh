@@ -8,9 +8,6 @@
 #                 both ffmpeg variants fall back to a pinned static build when apt fails (see static_ffmpeg)
 #   sandbox       bubblewrap and socat (the fixer agent's CLI sandbox)
 #   claude        the claude CLI, pinned
-#   cutout        the Linux cut-out provider (aidaily/cutout.py): onnxruntime, numpy and Pillow by hash (requirements-cutout.txt)
-#                 and the model file u2net_human_seg.onnx by sha256. A failure here is a warning, never an error: a cover
-#                 without a cut-out is drawn all the same.
 set -u
 ARCHIVES="${APT_ARCHIVES:-$HOME/apt-archives}"   # the .debs; the workflow caches this directory
 STATIC="${FFMPEG_STATIC_DIR:-$HOME/ffmpeg-static}"   # the extracted binaries; the workflow caches this directory too
@@ -25,14 +22,13 @@ FF_URL="https://github.com/BtbN/FFmpeg-Builds/releases/download/$FF_TAG/$FF_FILE
 NET=(-o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20)
 want=("$@"); [ ${#want[@]} -gt 0 ] || want=(ffmpeg claude)
 
-pkgs=(); flags=(); npm_wanted=0; rc=0; ffmpeg_wanted=0; cutout_wanted=0
+pkgs=(); flags=(); npm_wanted=0; rc=0; ffmpeg_wanted=0
 for t in "${want[@]}"; do
   case "$t" in
     ffmpeg) command -v ffmpeg >/dev/null || { pkgs+=(ffmpeg); ffmpeg_wanted=1; } ;;
     ffmpeg-lean) command -v ffmpeg >/dev/null || { pkgs+=(ffmpeg); ffmpeg_wanted=1; flags=(--no-install-recommends); } ;;
     sandbox) command -v bwrap >/dev/null && command -v socat >/dev/null || pkgs+=(bubblewrap socat); flags=(--no-install-recommends) ;;
     claude) command -v claude >/dev/null || npm_wanted=1 ;;
-    cutout) cutout_wanted=1 ;;
     *) echo "unknown tool: $t" >&2; rc=2 ;;
   esac
 done
@@ -110,43 +106,6 @@ static_ffmpeg() {
   command -v ffmpeg >/dev/null
 }
 
-# 7 Dec 2026: cut-outs where the desk publishes. The model is u2net_human_seg.onnx, 175,997,641 bytes, from the rembg project's
-# release v0.0.0 (https://github.com/danielgatis/rembg/releases/tag/v0.0.0; rembg is MIT). The weights are Xuebin Qin's U-2-Net
-# (https://github.com/xuebinqin/U-2-Net, Apache License 2.0). Read 7 Dec 2026: the U-2-Net README says the human-segmentation
-# model was trained on the Supervisely Person Dataset, whose posted terms are non-commercial; neither repository states a
-# licence for the weights apart from the repository's Apache 2.0. The sha256 below is the file's own, computed on 7 Dec 2026.
-# ~/cutout is what the workflow caches; assets/cache/models is a link to its models directory.
-CUT_DIR="${CUTOUT_DIR:-$HOME/cutout}"
-CUT_URL="https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net_human_seg.onnx"
-CUT_SHA256=01eb6a29a5c4d8edb30b56adad9bb3a2a0535338e480724a213e0acfd2d1c73c
-ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-cutout_install() {
-  local model="$CUT_DIR/models/u2net_human_seg.onnx" req="$ROOT_DIR/requirements-cutout.txt" mark n tmp
-  mkdir -p "$CUT_DIR/models" "$CUT_DIR/site" "$ROOT_DIR/assets/cache"
-  if [ "$(sha256sum "$model" 2>/dev/null | cut -d' ' -f1)" != "$CUT_SHA256" ]; then
-    tmp=$(mktemp) || return 1
-    for n in 1 2; do
-      curl -fsSL --connect-timeout 20 --max-time 120 -o "$tmp" "$CUT_URL" && break
-      echo "::warning::cut-out model download attempt $n failed"
-      [ "$n" = 2 ] && { rm -f "$tmp"; return 1; }
-    done
-    if [ "$(sha256sum "$tmp" | cut -d' ' -f1)" != "$CUT_SHA256" ]; then
-      echo "::warning::cut-out model sha256 mismatch (expected $CUT_SHA256); not used"; rm -f "$tmp"; return 1
-    fi
-    mv "$tmp" "$model"
-  fi
-  rm -rf "$ROOT_DIR/assets/cache/models"; ln -sfn "$CUT_DIR/models" "$ROOT_DIR/assets/cache/models"
-  mark="$CUT_DIR/site/.installed-$(sha256sum "$req" | cut -c1-16)"
-  if [ ! -f "$mark" ]; then
-    rm -rf "$CUT_DIR/site"; mkdir -p "$CUT_DIR/site"
-    timeout 240 python3 -m pip install --quiet --require-hashes --only-binary=:all: --no-deps --target "$CUT_DIR/site" -r "$req" || return 1
-    touch "$mark"
-  fi
-  export PYTHONPATH="$CUT_DIR/site${PYTHONPATH:+:$PYTHONPATH}"
-  [ -z "${GITHUB_ENV:-}" ] || echo "PYTHONPATH=$PYTHONPATH" >> "$GITHUB_ENV"   # later steps
-  PYTHONPATH="$PYTHONPATH" python3 -c "import onnxruntime, numpy, PIL" 2>/dev/null
-}
-
 if [ ${#pkgs[@]} -gt 0 ]; then
   if ! apt_install; then
     if [ "$ffmpeg_wanted" = 1 ]; then
@@ -161,5 +120,4 @@ if [ ${#pkgs[@]} -gt 0 ]; then
 fi
 release_archives
 if [ "$npm_wanted" = 1 ]; then npm_install || { echo "::error::claude CLI did not install"; rc=1; }; fi
-if [ "$cutout_wanted" = 1 ]; then cutout_install || echo "::warning::cut-outs are not available on this run; covers are drawn without them"; fi
 exit $rc

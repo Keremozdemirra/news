@@ -1,15 +1,12 @@
 """Subject cut-outs: a PNG with alpha of a photo's subject. Background removal only: nothing is drawn, moved or changed.
 
 Post design v3 (2 Dec 2026) composes a named person over a flat field with the company's logo behind them. That needs a
-matte. Two providers, tried in this order:
-  - Apple's Vision on a Mac, through scripts/cutout.swift, compiled once with the system's own swiftc into the asset cache;
-  - u2net_human_seg on Linux, where the desk publishes, run with onnxruntime (cutout_onnx below). The model file is
-    u2net_human_seg.onnx from the rembg project's release v0.0.0 (https://github.com/danielgatis/rembg/releases/download/v0.0.0/
-    u2net_human_seg.onnx, 175,997,641 bytes, sha256 01eb6a29a5c4d8edb30b56adad9bb3a2a0535338e480724a213e0acfd2d1c73c);
-    weights of Xuebin Qin's U-2-Net, Apache 2.0 (github.com/xuebinqin/U-2-Net), run by rembg (MIT). scripts/ensure-tools.sh
-    cutout fetches it once, checks the hash and keeps it where the workflow caches it (CACHE/models); a render never
-    downloads anything: without the file or the packages the provider is simply absent.
-With neither, `make` returns None and the cover keeps the photo whole and puts a logo in the free space beside the head.
+matte. One provider: Apple's Vision on a Mac, through scripts/cutout.swift, compiled once with the system's own swiftc into the asset
+cache. The desk publishes from Linux, where no cut-out model is available (the one open model found, u2net_human_seg, was
+trained on a dataset with non-commercial terms and nothing establishes its own licence: what cannot be established is not
+used). The cut-outs are made on a macOS runner (scripts/make_cutouts.py, the `cutouts` job of publish.yml) and handed to the
+Linux job as an artifact; a cut-out already in the cache is used wherever the cover is drawn, and `make` returns None for a
+photo that has none and no tool to make one, so the cover puts its logo in the free space beside the head instead.
 Switch: desk.json growth.cutouts, off by default so a card looks the same wherever it is rendered.
 """
 import hashlib
@@ -31,7 +28,7 @@ def _cache():
 
 def _tool():
     """The compiled Vision tool, built on first use; None off macOS or without swiftc."""
-    if sys.platform != "darwin" or not SOURCE.exists() or not shutil.which("swiftc") or os.environ.get("BR_CUTOUT_PROVIDER") == "onnx":
+    if sys.platform != "darwin" or not SOURCE.exists() or not shutil.which("swiftc") or os.environ.get("BR_CUTOUT_PROVIDER") == "none":
         return None
     tool = _cache() / "tools" / f"cutout-{hashlib.sha1(SOURCE.read_bytes()).hexdigest()[:10]}"
     if not tool.exists():
@@ -43,73 +40,15 @@ def _tool():
     return tool
 
 
-MODEL = "u2net_human_seg.onnx"
-MODEL_SHA256 = "01eb6a29a5c4d8edb30b56adad9bb3a2a0535338e480724a213e0acfd2d1c73c"
-
-
-def _model():
-    """Path of the cached model, or None: absent, or not the file whose hash is pinned here."""
-    path = _cache() / "models" / MODEL
-    try:
-        if not path.exists():
-            return None
-        key = (str(path), path.stat().st_size, path.stat().st_mtime_ns)
-        if key not in _VERIFIED:
-            _VERIFIED[key] = hashlib.sha256(path.read_bytes()).hexdigest() == MODEL_SHA256
-        return path if _VERIFIED[key] else None
-    except OSError:
-        return None
-
-
-_VERIFIED = {}
-_SESSION = []
-
-
-def _onnx_session():
-    """An onnxruntime session over the pinned model, or None (no package, no model, a broken runtime)."""
-    if os.environ.get("BR_CUTOUT_PROVIDER") == "vision":   # a preview pins one provider to compare them
-        return None
-    if _SESSION:
-        return _SESSION[0]
-    session = None
-    model = _model()
-    if model is not None:
-        try:
-            import onnxruntime
-            session = onnxruntime.InferenceSession(str(model), providers=["CPUExecutionProvider"])
-        except Exception:  # noqa: BLE001  a missing package or a broken runtime is "no provider", not a failed post
-            session = None
-    _SESSION.append(session)
-    return session
+def name_for(photo):
+    """The cache file a photo's cut-out lives in: named by the photo's own bytes, so a runner that holds the same file finds it."""
+    return _cache() / f"cut-{hashlib.sha1(Path(photo).read_bytes()).hexdigest()[:16]}.png"
 
 
 def available():
+    """The switch is on and a cut-out can be had here: a tool that makes one, or cut-outs already in the cache."""
     from . import desk
-    return bool(desk.growth("cutouts")) and (_tool() is not None or _onnx_session() is not None)
-
-
-def cutout_onnx(photo, out, session=None):
-    """Write the photo's subject as a PNG with alpha (the photo's own size) with u2net_human_seg, the way rembg runs it:
-    320 x 320, ImageNet mean and deviation, the output scaled to 0..1 by its own minimum and maximum."""
-    session = session or _onnx_session()
-    if session is None:
-        return False
-    try:
-        import numpy as np
-        from PIL import Image
-        img = Image.open(photo).convert("RGB")
-        x = np.asarray(img.resize((320, 320), Image.Resampling.LANCZOS), dtype=np.float32)
-        x = x / max(float(x.max()), 1e-6)
-        x = (x - np.array([0.485, 0.456, 0.406], dtype=np.float32)) / np.array([0.229, 0.224, 0.225], dtype=np.float32)
-        pred = session.run(None, {session.get_inputs()[0].name: x.transpose(2, 0, 1)[None].astype(np.float32)})[0][0][0]
-        pred = (pred - pred.min()) / max(float(pred.max() - pred.min()), 1e-6)
-        mask = Image.fromarray((pred * 255).astype("uint8")).resize(img.size, Image.Resampling.LANCZOS)
-        out_img = img.convert("RGBA")
-        out_img.putalpha(mask)
-        out_img.save(out)
-        return True
-    except Exception:  # noqa: BLE001
-        return False
+    return bool(desk.growth("cutouts")) and (_tool() is not None or any(_cache().glob("cut-*.png")))
 
 
 def coverage(png):
@@ -189,21 +128,19 @@ def head_box(png, n=96):
 
 
 def make(photo):
-    """Path of the photo's subject as a PNG with alpha (the photo's own pixel size), or None: the switch is off, no
-    provider runs here, the tool found no subject, or what it found is a speck or the whole frame."""
+    """Path of the photo's subject as a PNG with alpha (the photo's own pixel size), or None: the switch is off, the cut-out is
+    not in the cache and no tool runs here, the tool found no subject, or what it found is a speck or the whole frame."""
     photo = Path(photo)
     if not photo.exists() or not available():
         return None
-    out = _cache() / f"cut-{hashlib.sha1(photo.read_bytes()).hexdigest()[:16]}.png"
+    out = name_for(photo)
     if not out.exists():
-        done = False
-        if _tool() is not None:
-            try:
-                subprocess.run([str(_tool()), str(photo), str(out)], check=True, capture_output=True, timeout=120)
-                done = True
-            except (OSError, subprocess.SubprocessError):
-                out.unlink(missing_ok=True)
-        if not done and not cutout_onnx(photo, out):
+        tool = _tool()
+        if tool is None:
+            return None
+        try:
+            subprocess.run([str(tool), str(photo), str(out)], check=True, capture_output=True, timeout=120)
+        except (OSError, subprocess.SubprocessError):
             out.unlink(missing_ok=True)
             return None
     return out if out.exists() and MIN_AREA <= coverage(out) <= MAX_AREA else None

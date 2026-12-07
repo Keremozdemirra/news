@@ -40,17 +40,6 @@ jobs:
       - name: Tools
         timeout-minutes: 10
         run: scripts/ensure-tools.sh
-      # Cut-outs for the covers (aidaily/cutout.py): the model u2net_human_seg.onnx is fetched once, pinned by sha256, with its
-      # packages by hash (scripts/ensure-tools.sh cutout, which carries the source, the licence and the size); this cache keeps
-      # both, so a run pays for the download once. A failure is a warning: a cover without a cut-out is drawn all the same.
-      - name: Cut-out cache
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/cutout
-          key: cutout-${{ runner.os }}-u2net_human_seg-${{ hashFiles('requirements-cutout.txt') }}
-      - name: Cut-out tools
-        timeout-minutes: 8
-        run: scripts/ensure-tools.sh cutout
       - name: Media branch
         run: scripts/media.sh pull
       - name: Run the day

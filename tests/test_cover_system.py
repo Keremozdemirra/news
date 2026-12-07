@@ -319,16 +319,30 @@ class WhiteVariant(unittest.TestCase):
             self.assertEqual(cards._white_variant(png.as_uri()), png.as_uri())   # a raster is whitened by a filter instead
 
 
-class CutoutProvider(unittest.TestCase):
-    def test_without_the_pinned_model_there_is_no_provider_and_nothing_is_downloaded(self):
-        from aidaily import cutout
-        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cutout, "_cache", return_value=Path(tmp)):
-            self.assertIsNone(cutout._model())
-            (Path(tmp) / "models").mkdir()
-            (Path(tmp) / "models" / cutout.MODEL).write_bytes(b"not the model")
-            cutout._VERIFIED.clear()
-            self.assertIsNone(cutout._model())                     # a file whose hash is not the pinned one is not used
+class CutoutCache(unittest.TestCase):
+    """Cut-outs are made on a Mac (Vision) and used wherever the cover is drawn: a cut-out in the cache is found by the photo's bytes."""
 
+    def test_a_cut_out_in_the_cache_is_used_without_a_tool_and_a_photo_without_one_gets_none(self):
+        from aidaily import cutout, desk
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cutout, "_cache", return_value=Path(tmp)), \
+                mock.patch.object(cutout, "_tool", return_value=None), mock.patch.object(desk, "growth", return_value=True), \
+                mock.patch.object(cutout, "coverage", return_value=0.5):
+            ph = photo(400, 500, tmp)
+            self.assertIsNone(cutout.make(ph))                      # no cut-out and no tool
+            cutout.name_for(ph).write_bytes(b"png")
+            (Path(tmp) / "cut-other.png").write_bytes(b"x")
+            self.assertEqual(cutout.make(ph), cutout.name_for(ph))  # found by the photo's own bytes
+            other = Path(tmp) / "other.jpg"
+            other.write_bytes(b"another photo")
+            self.assertIsNone(cutout.make(other))
+
+    def test_the_switch_off_means_no_cut_out_whatever_the_cache_holds(self):
+        from aidaily import cutout, desk
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cutout, "_cache", return_value=Path(tmp)), \
+                mock.patch.object(desk, "growth", return_value=False):
+            ph = photo(400, 500, tmp)
+            cutout.name_for(ph).write_bytes(b"png")
+            self.assertIsNone(cutout.make(ph))
 
 
 class LogoVariant(unittest.TestCase):
