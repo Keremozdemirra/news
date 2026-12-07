@@ -105,14 +105,14 @@
  "story": "",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AW8bi1NTppKSaSvjUiYy-lD\"}}",
-   "checked": "2026-12-07T12:00:27+00:00",
-   "checks": 2
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ALtrfkYo-pYrwLBPE2UCiEZ\"}}",
+   "checked": "2026-12-07T12:10:25+00:00",
+   "checks": 3
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AAiMr8hwn8wJtYGMr7YWPvs\"}}",
-   "checked": "2026-12-07T12:00:40+00:00",
-   "checks": 2
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AGfoCHQzadtEzXV2-RRJlaI\"}}",
+   "checked": "2026-12-07T12:10:30+00:00",
+   "checks": 3
   }
  }
 }
