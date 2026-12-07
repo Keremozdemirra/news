@@ -143,9 +143,29 @@ def callout_layer(big, small):
     return page(body)
 
 
-def logo_layer(svg, css):
-    body = (f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};filter:brightness(0) invert(1) drop-shadow(0 4px 18px rgba(0,0,0,.55))">')
+def logo_layer(svg, css, shade=None, white=True):
+    """A brand mark on the picture. `white` turns a one-colour Commons file white; a file already made for a dark ground keeps its
+    colours. `shade` is the centre of a soft dark pool under a mark that would sit on a light wall (css left/top of the pool)."""
+    pool = (f'<div class=a style="{shade};width:560px;height:340px;background:radial-gradient(ellipse at center,rgba(0,0,0,.62),rgba(0,0,0,0) 70%)"></div>'
+            if shade else "")
+    tint = "brightness(0) invert(1) " if white else ""
+    body = (pool + f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};filter:{tint}drop-shadow(0 4px 18px rgba(0,0,0,.55))">')
     return page(body)
+
+
+def inset_on_dark(path, dest, width=1000, right=-90, top=210):
+    """A studio portrait set smaller on a dark field (the covers' treatment), as a 1080 x 1920 picture: the field takes the colour of
+    the photo's own ground and the photo melts into it through a feathered edge, which frees room beside the head for a logo."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageStat
+    photo = Image.open(path).convert("RGB")
+    ground = tuple(round(v) for v in ImageStat.Stat(photo.crop((0, 0, 60, 60))).mean)
+    field = Image.new("RGB", (W, H), ground)
+    photo = photo.resize((width, round(photo.height * width / photo.width)), Image.LANCZOS)
+    mask = Image.new("L", photo.size, 0)
+    ImageDraw.Draw(mask).rectangle((110, 110, photo.width - 110, photo.height - 160), fill=255)
+    field.paste(photo, (W - width - right, top), mask.filter(ImageFilter.GaussianBlur(70)))
+    field.save(dest, quality=95)
+    return Path(dest)
 
 
 def caption_html(chunk, active):
@@ -489,14 +509,15 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
         label = f"{sh['strap'][0]} \u00b7 " if k == 0 and sh.get("strap") else ""  # the headline owns the hook's lower third
-        jobs.append((f"base{k}", base_layer(label + on_screen_credit(pic["credit"]) + " \u00b7 Voice: AI", site=k == last)))
+        logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
+        jobs.append((f"base{k}", base_layer(label + on_screen_credit(pic["credit"]) + logo_note + " \u00b7 Voice: AI", site=k == last)))
         if sh.get("strap") and k > 0:
             jobs.append((f"strap{k}", strap_layer(*sh["strap"])))
         if sh.get("callout"):
             jobs.append((f"call{k}", callout_layer(*sh["callout"])))
     jobs.append(("headline", headline_layer(spec["headline"], spec["topic"])))
     if spec.get("logo"):
-        jobs.append(("logo", logo_layer(spec["logo"]["svg"], spec["logo"]["css"])))
+        jobs.append(("logo", logo_layer(spec["logo"]["svg"], spec["logo"]["css"], spec["logo"].get("shade"), spec["logo"].get("white", True))))
     layers = shoot_all(tmp, jobs)
 
     prepared, beats = {}, []

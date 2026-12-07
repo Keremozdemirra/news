@@ -19,6 +19,8 @@ from aidaily import entities as E  # noqa: E402
 from aidaily import newsshort as N  # noqa: E402
 from aidaily import voice as VO  # noqa: E402
 
+# Brand marks made for a dark ground (Nvidia: Apache 2.0; TikTok: public domain from Commons "TikTok logo.svg"), kept with the covers.
+LOGO_DIR = Path.home() / "Desktop/Everything/boardread/previews/covers-1207/src"
 FILE = ("File photo", "")
 
 
@@ -41,7 +43,7 @@ SAVE = "Chuck Schumer at Stop the SAVE Act rally Washington DC 2026-03-18 %s.jpg
 STORIES = {
     "1-huang-blanche": dict(
         id="2026-12-07-0821-1", topic="Business", headline="Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
-        sources=["Bloomberg", "CNBC", "TechCrunch"],
+        sources=["Bloomberg", "CNBC", "TechCrunch"], logo=("nvidia-white.svg", "Logo: Nvidia, Apache 2.0", "right:50px;top:470px;width:300px", "right:-10px;top:360px"),
         checked="ABC This Week (6 Dec): no evidence of a crime by Nvidia or Huang, 'absolutely not'; multiple export-law investigations; Nvidia and Huang 'not the targets'; 'good corporate citizen up to this point'; 'could change tomorrow'",
         pics=[P(STAN % "2026-04-30 008", .46, .21), P(STAN % "2026-04-30 011", .47, .22, "drift_r"),
               P(STAN % "2026-04-30 036", .45, .25), P(STAN % "2026-04-09 033", .45, .22, "pull"),
@@ -119,9 +121,9 @@ STORIES = {
             ("Le Monde, CNBC, The New York Times and The Guardian reported the story.", [S(8, FILE)])]),
     "5-tiktok-trump": dict(
         id="2026-12-07-0821-3", topic="Politics", headline="NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
-        sources=["The New York Times", "The Verge", "CNBC"], logo="TikTok logo.svg",
+        sources=["The New York Times", "The Verge", "CNBC"], logo=("tiktok-white.svg", "Logo: TikTok", "left:64px;top:300px;width:330px", None), inset=0,
         checked="CNBC 7 Dec on the NYT report: $300 million routed to a National Park Service donations account per a DOJ spokesperson; ballroom and triumphal arch; settlement of a children's-privacy lawsuit; Democrats ask about $345 million in donations to the National Park Service",
-        pics=[P("Official Presidential Portrait of President Donald J. Trump (2025).jpg", .42, .3, "push", True, 1.0, .04),
+        pics=[P("Official Presidential Portrait of President Donald J. Trump (2025).jpg", .5, .5, "push", False, 1.0, .03),
               P("Memorial Circle from Memorial Bridge Washington DC 2026-09-07 09-24-41.jpg", .3, .5, "drift_r", False),
               P("P20260519JB-0353 President Donald Trump visits Ballroom and East Wing construction.jpg", .65, .45, "drift_l"),
               P("TikTok Headquarters.jpg", .45, .4, "push", False),
@@ -156,10 +158,15 @@ def spec_of(slug, folder):
         pics.append(dict(path=path, credit=credit, fx=fx, fy=fy, move=move, face=face, z=z, amt=amt))
     spec = dict(id=s["id"], headline=s["headline"], topic=s["topic"], sources=s["sources"], pics=pics,
                 sentences=[dict(text=t, shots=shots) for t, shots in s["sentences"]])
+    if s.get("inset") is not None:  # the hook portrait is set smaller on a dark field, as on the covers
+        i = s["inset"]
+        pics[i]["path"] = N.inset_on_dark(pics[i]["path"], Path(folder) / f"{slug}-inset.png")
     if s.get("logo"):
-        # the full mark with its note icon, public domain from Commons; the page turns it white and puts it on the dark shoulder
-        svg = N.fetch_logo(s["logo"], Path(folder) / f"{slug}-logo.svg")
-        spec["logo"] = dict(svg=str(svg), css="left:64px;top:925px;width:300px")
+        name, credit, css, shade = s["logo"]
+        svg = LOGO_DIR / name
+        if not svg.exists():
+            sys.exit(f"logo file missing: {svg}")
+        spec["logo"] = dict(svg=str(svg), css=css, shade=shade, credit=credit, white=False)
     return spec
 
 
