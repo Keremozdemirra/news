@@ -146,7 +146,7 @@ def callout_layer(big, small):
 def logo_layer(svg, css, shade=None, white=True):
     """A brand mark on the picture. `white` turns a one-colour Commons file white; a file already made for a dark ground keeps its
     colours. `shade` is the centre of a soft dark pool under a mark that would sit on a light wall (css left/top of the pool)."""
-    pool = (f'<div class=a style="{shade};width:560px;height:340px;background:radial-gradient(ellipse at center,rgba(0,0,0,.62),rgba(0,0,0,0) 70%)"></div>'
+    pool = (f'<div class=a style="{shade};width:340px;height:110px;border-radius:55px;background:rgba(0,0,0,.3);filter:blur(14px)"></div>'
             if shade else "")
     tint = "brightness(0) invert(1) " if white else ""
     body = (pool + f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};filter:{tint}drop-shadow(0 2px 10px rgba(0,0,0,.55)) drop-shadow(0 0 3px rgba(0,0,0,.45))">')

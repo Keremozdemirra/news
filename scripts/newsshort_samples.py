@@ -43,7 +43,7 @@ SAVE = "Chuck Schumer at Stop the SAVE Act rally Washington DC 2026-03-18 %s.jpg
 STORIES = {
     "1-huang-blanche": dict(
         id="2026-12-07-0821-1", topic="Business", headline="Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
-        sources=["Bloomberg", "CNBC", "TechCrunch"], logo=("nvidia-white.svg", "Logo: Nvidia, Apache 2.0", "right:50px;top:470px;width:300px", None),
+        sources=["Bloomberg", "CNBC", "TechCrunch"], logo=("nvidia-white.svg", "Logo: Nvidia, Apache 2.0", "right:50px;top:470px;width:300px", "right:30px;top:465px"),
         checked="ABC This Week (6 Dec): no evidence of a crime by Nvidia or Huang, 'absolutely not'; multiple export-law investigations; Nvidia and Huang 'not the targets'; 'good corporate citizen up to this point'; 'could change tomorrow'",
         pics=[P(STAN % "2026-04-30 008", .46, .21), P(STAN % "2026-04-30 011", .47, .22, "drift_r"),
               P(STAN % "2026-04-30 036", .45, .25), P(STAN % "2026-04-09 033", .45, .22, "pull"),
