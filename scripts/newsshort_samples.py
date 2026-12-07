@@ -92,7 +92,7 @@ STORIES = {
         id="2026-12-07-1005-2", topic="World", headline="CIA's Ratcliffe says Putin unlikely to consider peace before spring",
         sources=["CNBC"], read=["CNBC (7 Dec), Reagan National Defense Forum remarks of 5 Dec"],
         checked="CNBC 7 Dec: Ratcliffe at the Reagan National Defense Forum on 5 Dec; 'I think even he will be in a position to have to consider' diplomacy; Putin betting winter weakens Kyiv; Ukraine seen holding through winter; long-range strikes could bring Putin to the table; 'Putin was getting rosier assessments'. 'Unlikely before spring' is CNBC's paraphrase",
-        pics=[P("John Ratcliffe official photo.jpg", .45, .2, "push", True, 1.0, .05, who="John Ratcliffe", role="CIA director"),
+        pics=[P("Official Portrait of CIA Director John Ratcliffe.webp", .5, .3, "push", True, 1.0, .05, who="John Ratcliffe", role="CIA director"),
               P(CYR + "(08-12-2025).jpg", .55, .25, "push", True, 1.0, .08, who="Vladimir Putin", role="Russian president"),
               P("Moscow - 2026-3 - Kremlin at spring.jpg", .45, .5, "drift_r", False, place="The Kremlin, Moscow"),
               P("Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia - Corrected and Cropped.jpg", .45, .5, "drift_r", False, place="CIA headquarters, Langley"),
