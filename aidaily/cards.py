@@ -391,7 +391,9 @@ def _head(uri):
     path = _path(uri)
     dims = focus.jpeg_size(path) if path else None
     face = focus.detect_face(path) if dims else None
-    if not face:
+    # a skin blob far to one side or low in the frame is a finder miss (a helmeted player's arm and jersey: "face" at 85 percent
+    # across and 55 percent down put the helmet's top out of the card, 7 Dec 2026), not a head
+    if not face or not 0.2 <= face[0] <= 0.8 or face[1] > 0.5:
         return None
     scale = max(W / dims[0], H / dims[1])
     return face, face[2] * dims[0] * scale * 1.3, dims[1] * scale, dims[0] * scale
@@ -406,7 +408,11 @@ def _fill_pos(uri, kind, person, clear):
     head = _head(uri) if kind == "person" else None
     if not head:
         try:
-            return T._pos(uri, W, H, {"person": person or "portrait"} if kind == "person" else {"scene": True}), None, True, 0
+            pos = T._pos(uri, W, H, {"person": person or "portrait"} if kind == "person" else {"scene": True})
+            if kind == "person":   # no usable head: the crop is held high, the way the approved samples frame a portrait
+                x_, y_ = (float(v) for v in pos.replace("%", "").split())
+                pos = f"{x_:.1f}% {min(y_, 22.0):.1f}%"
+            return pos, None, True, 0
         except Exception:  # noqa: BLE001  an unreadable file: a portrait is held high, a scene at its centre
             return ("50% 22%" if kind == "person" else "50% 45%"), None, True, 0
     face, fh, hs, ws = head
@@ -543,11 +549,12 @@ def logo_ok(uri):
     return T.logo_on_field(uri) and T.logo_look(uri) != "light"
 
 
-def _luma_under(path, box, scale, py, px, dims):
-    """Mean luminance 0..1 of the photo under a card-px box (x1, y1, x2, y2); 0.5 when it cannot be read."""
+def _luma_under(path, box, scale, py, px, dims, top=0):
+    """Mean luminance 0..1 of the photo under a card-px box (x1, y1, x2, y2); 0.5 when it cannot be read. `top`: the photo is let
+    down that far (the headroom under the wordmark) and fills the card below it."""
     import subprocess
     hs, ws = dims[1] * scale, dims[0] * scale
-    ox, oy = (W - ws) * px, (H - hs) * py
+    ox, oy = (W - ws) * px, top + (H - top - hs) * py
     x1, y1 = max(0, int((box[0] - ox) / scale)), max(0, int((box[1] - oy) / scale))
     w, h = max(1, int((box[2] - box[0]) / scale)), max(1, int((box[3] - box[1]) / scale))
     try:
@@ -567,7 +574,7 @@ _STAGE_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1350
 STAGE_FIELD = "url(data:image/svg+xml;utf8," + urllib.parse.quote(_STAGE_SVG, safe="") + ")"
 
 
-def _edges_dark(a, pos):
+def _edges_dark(a, pos, top=0):
     """True when the photo's left, right and top edges are near black: a studio portrait on a dark ground, whose subject may
     stand smaller on a field of the same dark without a seam."""
     path = _path(a["photo"])
@@ -575,11 +582,11 @@ def _edges_dark(a, pos):
     if not dims:
         return False
     px_, py_ = (float(v) / 100 for v in pos.replace("%", "").split())
-    scale = max(W / dims[0], H / dims[1])
-    return all(_luma_under(path, box, scale, py_, px_, dims) < 0.2 for box in ((0, 0, 60, H), (W - 60, 0, W, H), (0, 0, W, 60)))
+    scale = max(W / dims[0], (H - top) / dims[1])
+    return all(_luma_under(path, box, scale, py_, px_, dims, top) < 0.2 for box in ((0, top, 60, H), (W - 60, top, W, H), (0, top, W, top + 60)))
 
 
-def _scene_logo(story, a, title, pos, cutting, xf=None):
+def _scene_logo(story, a, title, pos, cutting, xf=None, top=0):
     """The logo as part of the scene: (markup under the subject, markup of the subject's cut-out or "", credit text, markup of
     the stage's field or ""). The room is read from the photo, never fixed: with a cut-out the subject's own silhouette across
     the rows of the head, else the face finder's head box. The logo, 220 to 330 px wide, goes on the side with more room,
@@ -597,9 +604,10 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
     dims = focus.jpeg_size(path)
     if not dims and person:   # a head cannot be placed in a photo that cannot be read
         return none
-    scale = max(W / dims[0], H / dims[1]) if dims else 1.0
-    hs, ws = (dims[1] * scale, dims[0] * scale) if dims else (H, W)
-    ox, oy = (W - ws) * px_, (H - hs) * py_
+    hh = H - top   # the photo fills the card from `top` (the headroom under the wordmark) down
+    scale = max(W / dims[0], hh / dims[1]) if dims else 1.0
+    hs, ws = (dims[1] * scale, dims[0] * scale) if dims else (hh, W)
+    ox, oy = (W - ws) * px_, top + (hh - hs) * py_
     k, tx, ty = xf or (1.0, 0.0, 0.0)
     to_x = lambda share: tx + k * (share * ws + ox)   # noqa: E731  a share of the photo's width -> card x
     to_y = lambda share: ty + k * (share * hs + oy)   # noqa: E731
@@ -619,7 +627,9 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
             side_fade = "to right" if tx > 0 else "to left"
             move = (f";transform-origin:0 0;transform:translate({tx:.0f}px,{ty:.0f}px) scale({k})"
                     f";-webkit-mask-image:linear-gradient({side_fade},transparent 0,#000 170px);mask-image:linear-gradient({side_fade},transparent 0,#000 170px)") if xf else ""
-            cut_html = (f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none{move}"><img data-cutout data-kind="person" '
+            fade = (f";-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px);mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px)"
+                    if top and not xf else "")
+            cut_html = (f'<div class="fill" style="left:0;top:{top}px;width:{W}px;height:{hh}px;background:none{fade}{move}"><img data-cutout data-kind="person" '
                         f'src="{cutting.as_uri()}" style="object-position:{pos}"></div>')
             if xf:
                 base = f'<div style="position:absolute;inset:0;background:{STAGE_FIELD} 0 0/100% 100%"></div>'
@@ -670,7 +680,7 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
         h = w / aspect
         x1, y1 = W - MX - w, 150
     box = (x1, y1, x1 + w, y1 + h)
-    lum = _luma_under(path, (box[0] - 30, box[1] - 30, box[2] + 30, box[3] + 30), scale, py_, px_, dims) if dims and not xf else (0.05 if xf else 0.5)
+    lum = _luma_under(path, (box[0] - 30, box[1] - 30, box[2] + 30, box[3] + 30), scale, py_, px_, dims, top) if dims and not xf else (0.05 if xf else 0.5)
     tone = _logo_tone(uri)
     # a dark mark on a light wall (Nvidia on grey) needs nothing; a dark mark on a dark wall is not readable: its dark parts go white (the
     # owner's samples of 7 Dec show the marks white, with the colours the mark names kept), and the credit says it was edited
@@ -828,7 +838,7 @@ def plate_cover(story, layout, a, title, dark):
         pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear, lowered)
         credit = T.credit_line(story)
         who = _named(story, title) if a.get("kind") == "person" else ""
-        if not dark and not top and not lowered:   # a photo let down has other geometry: no logo beside the head there
+        if not dark and not top:
             person = a.get("kind") == "person"
             pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
             cutting = None
@@ -836,10 +846,10 @@ def plate_cover(story, layout, a, title, dark):
                 from . import cutout
                 cutting = cutout.make(_path(a["photo"])) if _subject_logo(story, a, title) else None
             stages = [None]
-            if cutting is not None and _edges_dark(a, pos):   # no room beside a head that fills the card: stand it smaller on its dark ground
+            if cutting is not None and _edges_dark(a, pos, lowered):   # no room beside a head that fills the card: stand it smaller on its dark ground
                 stages += [(STAGE_SCALE, W * (1 - STAGE_SCALE) + 60, STAGE_SHIFT_Y), (STAGE_SCALE, -60.0, STAGE_SHIFT_Y)]
             for xf in stages:
-                scene, cut, logo_credit, base = _scene_logo(story, a, title, pos, cutting, xf)
+                scene, cut, logo_credit, base = _scene_logo(story, a, title, pos, cutting, xf, lowered)
                 if scene:
                     break
             if scene and base:
