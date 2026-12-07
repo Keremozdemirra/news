@@ -58,7 +58,7 @@ STORIES = {
         pics=[P(STAN % "2026-04-30 008", .46, .21, who="Jensen Huang"), P(STAN % "2026-04-30 036", .45, .25, who="Jensen Huang"),
               P(STAN % "2026-04-09 033", .45, .22, "pull", who="Jensen Huang"), P(STAN % "2026-04-30 009", .47, .22, "push", True, 1.0, .06, who="Jensen Huang"),
               P("2025 Todd Blanche official portrait (cropped).jpg", .5, .5, "push", True, 1.0, .03, who="Todd Blanche", headroom=.28),
-              P(OVAL % 3, .22, .4, "push", True, 1.0, .05, who="Todd Blanche", role="US attorney general"),
+              P(OVAL % 3, .2, .4, "push", True, 1.12, .03, who="Todd Blanche", role="US attorney general"),
               P(OVAL % 2, .2, .45, "push", True, 1.0, .05, who="Todd Blanche", role="US attorney general"),
               P("US Department of Justice building with road.jpg", .4, .5, "drift_l", False, place="Justice Department, Washington"),
               P("DOJ building corner Washington DC 2025-02-07 13-25-05 1.jpg", .6, .45, "drift_r", False, place="Justice Department, Washington")],
