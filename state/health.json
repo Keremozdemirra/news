@@ -22,9 +22,9 @@
  "active": {
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47739320346)).",
   "silent-instagram": "Instagram has sent nothing for 57 hours (last at 03 Dec 12:31 UTC); cooling down until 00:00 UTC.",
-  "silent-threads": "Threads has sent nothing for 55 hours (last at 03 Dec 14:11 UTC); cooling down until 00:00 UTC.",
+  "silent-threads": "Threads has sent nothing for 56 hours (last at 03 Dec 14:11 UTC); cooling down until 00:00 UTC.",
   "big-story-dropped": "Big story dropped and nothing on it is out: US military strike on a boat in Caribbean kills two people, described as 'narco-terrorists (4 newsrooms, dropped as: select: skip topic 'kills two').",
-  "strong-story-held": "5 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; 2026-12-07-1006-1 (9.5) 'England face Northern Ireland, Tonga and Namibia in Netball World Cup ': site page held back: empty body; and 2 more.",
+  "strong-story-held": "8 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 5 more.",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
   "step-instagram-account-read": "The step 'instagram account read' failed in 145 runs in a row, last at 2026-12-07 12:10 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Ao0nho. Trace: state/step-failures.json."
  }
