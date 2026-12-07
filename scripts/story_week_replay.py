@@ -12,6 +12,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from aidaily import desk, entities, storyrepeat  # noqa: E402
 from aidaily import render as R  # noqa: E402
 
@@ -20,13 +21,10 @@ EXCLUDE = {"2026-12-03-0205-3", "2026-12-01-2011-1"}
 
 
 def feed_posts():
-    rows = []
-    for p, _ in desk.posts():
-        if p.get("kind") or p.get("status") not in ("published", "web", "queued") or p["id"] < "2026-11-24" or p["id"] in EXCLUDE:
-            continue
-        # a post still queued at the snapshot goes out at its publish_after
-        rows.append(dict(p, status="published", published=p.get("published") or p.get("publish_after") or p.get("created")))
-    return rows
+    """The feed posts of the week from the latest queue checkout (so 7 Dec is complete to the evening), as story_day_render loads them."""
+    import story_day_render as D
+    snap = Path.home() / "agents/worktrees/st-data/queue"
+    return [p for p in D.load(snap)[0] if p["id"] >= "2026-11-24"]
 
 
 def link_logos(feed, media):
