@@ -30,30 +30,30 @@ def _tall(uri):
 
 def scene_crop(uri):
     """(object-position, zoom) for a scene photo covering a 9:16 frame. Height is fitted, so x is the only free axis: the window with the
-    most detail (edges) keeps the building or the machine in frame and not the sky beside it. When the detail lies low (a sign under
-    a sky), the photo is also drawn larger from its bottom edge, which drops the empty top."""
+    most detail (edges) keeps the building or the machine in frame and not the sky beside it. When the upper part is smooth next to the
+    lower (a sky over the subject), the photo is also drawn larger from its bottom edge, which drops the empty top."""
     path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
-    try:
-        from PIL import Image, ImageFilter
-        im = Image.open(path).convert("L")
-        w, h = im.size
-        small = im.resize((96, max(8, round(96 * h / w))))
-        edges = small.filter(ImageFilter.FIND_EDGES)
-        W, H = edges.size
-        frac = min(1.0, (1080 / 1920) / (w / h))  # the share of the photo's width a 9:16 frame shows
-        cols = [sum(edges.getpixel((x, y)) for y in range(H)) for x in range(W)]
-        win = max(1, round(frac * W))
-        best = max(range(W - win + 1), key=lambda i: sum(cols[i:i + win])) if frac < 0.98 else 0
-        room = W - win
-        x = round(100 * best / room) if room else 50
-        rows = [sum(edges.getpixel((xx, y)) for xx in range(best, best + win)) for y in range(H)]
-        total = sum(rows) or 1
-        cut = int(H * 0.45)
-        top, bottom = sum(rows[:cut]) / max(cut, 1), sum(rows[cut:]) / max(H - cut, 1)
-        # the upper 45% is smooth next to the lower part: a sky over the subject
-        return (f"{x}% 100%", 1.55) if top < 0.7 * bottom else (f"{x}% 50%", 1.0)
-    except Exception:  # noqa: BLE001  an unreadable file keeps the centre
+    dims = focus.jpeg_size(path) if path and Path(path).exists() else None
+    if not dims:
         return "50% 50%", 1.0
+    w, h = dims
+    W = 96
+    H = max(8, round(W * h / w))
+    raw = focus._decode(path, W, H)
+    if raw is None:
+        return "50% 50%", 1.0
+    y = [[0.299 * raw[(r * W + c) * 3] + 0.587 * raw[(r * W + c) * 3 + 1] + 0.114 * raw[(r * W + c) * 3 + 2] for c in range(W)] for r in range(H)]
+    edge = [[abs(y[r][c] - y[r][c - 1]) + abs(y[r][c] - y[r - 1][c]) if r and c else 0.0 for c in range(W)] for r in range(H)]
+    frac = min(1.0, (1080 / 1920) / (w / h))  # the share of the photo's width a 9:16 frame shows
+    cols = [sum(edge[r][c] for r in range(H)) for c in range(W)]
+    win = max(1, round(frac * W))
+    best = max(range(W - win + 1), key=lambda i: sum(cols[i:i + win])) if frac < 0.98 else 0
+    room = W - win
+    x = round(100 * best / room) if room else 50
+    rows = [sum(edge[r][best:best + win]) for r in range(H)]
+    cut = int(H * 0.45)
+    top, bottom = sum(rows[:cut]) / max(cut, 1), sum(rows[cut:]) / max(H - cut, 1)
+    return (f"{x}% 100%", 1.55) if top < 0.7 * bottom else (f"{x}% 50%", 1.0)
 
 
 def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
