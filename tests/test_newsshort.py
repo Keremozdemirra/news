@@ -75,22 +75,62 @@ class Layers(unittest.TestCase):
         html = N.headline_layer("A headline", "World")
         self.assertNotIn("background:#", html.split("<body>")[1])
 
-    def test_consecutive_sentences_on_one_picture_make_one_beat(self):
-        spec = {"id": "x", "headline": "h", "topic": "t", "pics": [{"path": "p", "credit": "c", "fx": .5, "fy": .5}] * 2,
-                "sentences": [{"text": "a.", "pic": 0}, {"text": "b.", "pic": 0}, {"text": "c.", "pic": 1}]}
-        seen = {}
+    def test_cuts_land_on_word_starts_and_every_shot_follows_the_last(self):
+        sentences = [{"text": "Hook line.", "shots": [{"pic": 0}]},
+                     {"text": "A longer sentence here now.", "shots": [{"pic": 1}, {"pic": 2}]}]
+        spoken = [(Path("a.mp3"), words("Hook line."), 2.0), (Path("b.mp3"), words("A longer sentence here now.", 0.5), 3.0)]
+        starts, w, total = N.timeline(spoken)
+        plan = N.shot_plan(sentences, starts, spoken, total)
+        self.assertEqual([p["pic"] for p in plan], [0, 1, 2])
+        self.assertEqual(plan[0]["t0"], 0.0)
+        self.assertEqual(plan[2]["t1"], total)
+        word_starts = [a for _, a, _ in w]
+        self.assertTrue(any(abs(plan[2]["t0"] + 0.05 - x) < 1e-6 for x in word_starts))
+        for a, b in zip(plan, plan[1:]):
+            self.assertEqual(a["t1"], b["t0"])
 
-        def fake_beat(tmp, name, ph, move, seconds, timed):
-            seen[name] = seconds
-            return Path(tmp) / f"{name}.mp4"
-        spoken = [(Path("a.mp3"), words("a."), 2.0)] * 3
-        with mock.patch.object(N, "speak_all", return_value=spoken), mock.patch.object(N, "mix"), \
-                mock.patch.object(N, "shoot_all", side_effect=lambda tmp, jobs: {n: Path(n) for n, _ in jobs}), \
-                mock.patch.object(N.BM, "canvas", return_value=(2160, 2880)), mock.patch.object(N, "beat_video", fake_beat), \
-                mock.patch.object(N, "caption_stream"), mock.patch.object(N, "assemble"):
-            info = N.build(spec, "o.mp4", "k", tmp="/tmp/test-newsshort", keep=True)
-        self.assertEqual([b[2] for b in info["beats"]], [0, 1])
-        self.assertEqual(len(seen), 2)
+
+class Pace(unittest.TestCase):
+    def test_a_long_shot_becomes_two_framings_and_a_long_hook_hands_over_to_captions(self):
+        pics = [{"move": "push"}, {"move": "drift_r"}]
+        plan = [{"pic": 0, "t0": 0.0, "t1": 6.0, "first": True}, {"pic": 1, "t0": 6.0, "t1": 12.0, "first": True}]
+        words_ = [("w", t, t + 0.2) for t in range(0, 12)]
+        out = N.split_long(plan, pics, words_)
+        self.assertEqual([p["pic"] for p in out], [0, 0, 1, 1])
+        self.assertLessEqual(out[0]["t1"], N.HOOK_MAX + 0.1)
+        self.assertEqual(out[0]["t1"], out[1]["t0"])
+        self.assertEqual(out[3]["move"], "push")
+        self.assertEqual(len(N.split_long([{"pic": 0, "t0": 0.0, "t1": 3.0, "first": True}], pics, words_)), 1)
+
+    def test_a_hook_that_would_leave_a_flicker_is_cut_earlier_or_kept_whole(self):
+        pics = [{"move": "push"}]
+        ws = [("w", 2.5, 2.7), ("w", 3.2, 3.4), ("w", 3.9, 4.1)]
+        out = N.split_long([{"pic": 0, "t0": 0.0, "t1": 4.4, "first": True}], pics, ws)
+        self.assertEqual(len(out), 2)
+        self.assertGreaterEqual(out[1]["t1"] - out[1]["t0"], 1.5)
+        out = N.split_long([{"pic": 0, "t0": 0.0, "t1": 3.9, "first": True}], pics, [("w", 2.5, 2.7), ("w", 3.2, 3.4)])
+        self.assertEqual(len(out), 1)
+
+
+class Voice(unittest.TestCase):
+    def test_acronyms_are_spelled_for_the_voice_and_folded_back_for_the_screen(self):
+        voiced, counts = N.respell("CNBC and The Guardian reported.")
+        self.assertEqual(voiced, "C N B C and The Guardian reported.")
+        spoken_words = [(t, i * 0.2, i * 0.2 + 0.1) for i, t in enumerate(voiced.split())]
+        shown = N.to_display(spoken_words, "CNBC and The Guardian reported.", counts)
+        self.assertEqual([x[0] for x in shown], ["CNBC", "and", "The", "Guardian", "reported."])
+        self.assertAlmostEqual(shown[0][2], spoken_words[3][2])
+
+    def test_ratcliffe_is_told_to_say_its_t(self):
+        self.assertEqual(N.respell("Ratcliffe expects")[0], "Rat-cliff expects")
+
+    def test_a_token_count_the_voice_changed_is_left_alone(self):
+        w = [("only", 0, 1)]
+        self.assertEqual(N.to_display(w, "two words", [1, 1]), w)
+
+    def test_apostrophes_are_curly_on_screen(self):
+        self.assertEqual(N.curly("Schumer won't seek"), "Schumer won\u2019t seek")
+        self.assertIn("\u2019", N.headline_layer("It's here", "World"))
 
 
 if __name__ == "__main__":

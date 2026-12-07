@@ -38,7 +38,9 @@ from . import video as V
 from . import voicedbrief as VB
 
 W, H, FPS = 1080, 1920, 30
-LEAD, GAP, TAIL = 0.25, 0.32, 1.0
+LEAD, GAP, TAIL = 0.2, 0.25, 0.6
+HOOK_MAX = 3.5  # the headline's shot: a longer hook sentence hands over to captions on a second framing of its picture
+MAX_SHOT = 4.4  # a picture held longer than this is cut to a second framing of itself (never a third)
 LEFT, TEXT_W = 64, 840  # the text column: clear of the right-hand button column the players draw
 SAFE_BOTTOM = 1570  # YouTube draws its title, channel and caption in the bottom 350 px
 CAP_BOTTOM = 1500
@@ -89,6 +91,11 @@ def move_for(style, fx, fy, face=True, z=1.0, amt=0.12):
 BASE_CSS = ("*{text-shadow:0 2px 18px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.45)}")
 
 
+def curly(text):
+    """Typographic apostrophes for everything shown on screen (the speech keeps what the script says)."""
+    return re.sub(r"(?<=\w)'(?=\w)", "\u2019", text or "")
+
+
 def page(body, css=""):
     return V.head_css() + f"<style>{BASE_CSS}{css}</style>" + body + "</body></html>"
 
@@ -118,20 +125,20 @@ if(Math.round(el.getBoundingClientRect().height/(s*1.04))<=+el.dataset.lines&&el
 def headline_layer(text, topic):
     body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM}px">'
             f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:20px">{T.e(topic)}</div>'
-            f'<div id=h data-max=94 data-min=60 data-lines=4 style="font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(text)}</div></div>')
+            f'<div id=h data-max=94 data-min=60 data-lines=4 style="font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
     return page(body) .replace("</body>", FIT_JS + "</body>")
 
 
 def strap_layer(name, role):
-    body = (f'<div class=a style="left:{LEFT}px;top:1236px;width:{TEXT_W}px;font-size:38px;font-weight:800;letter-spacing:-0.01em">{T.e(name)}'
-            + (f'<span style="font-weight:500;color:rgba(255,255,255,.82)"> &nbsp;{T.e(role)}</span>' if role else "") + "</div>")
+    body = (f'<div class=a style="left:{LEFT}px;top:1236px;width:{TEXT_W}px;font-size:38px;font-weight:800;letter-spacing:-0.01em">{T.e(curly(name))}'
+            + (f'<span style="font-weight:500;color:rgba(255,255,255,.82)"> &nbsp;{T.e(curly(role))}</span>' if role else "") + "</div>")
     return page(body)
 
 
 def callout_layer(big, small):
     body = (f'<div class=a style="left:{LEFT}px;top:820px;width:{TEXT_W}px">'
-            f'<div style="font-size:230px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(big)}</div>'
-            + (f'<div style="font-size:44px;font-weight:600;margin-top:10px;color:rgba(255,255,255,.92);line-height:1.12">{T.e(small)}</div>' if small else "")
+            f'<div style="font-size:230px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
+            + (f'<div style="font-size:44px;font-weight:600;margin-top:10px;color:rgba(255,255,255,.92);line-height:1.12">{T.e(curly(small))}</div>' if small else "")
             + "</div>")
     return page(body)
 
@@ -147,7 +154,7 @@ def caption_html(chunk, active):
         spans = []
         for w in line:
             cls = "on" if k == active else "past" if k < active else "next"
-            spans.append(f'<span class="w {cls}">{T.e(w)}</span>')
+            spans.append(f'<span class="w {cls}">{T.e(curly(w))}</span>')
             k += 1
         rows.append(f'<div class="l">{" ".join(spans)}</div>')
     css = (f".cap{{position:absolute;left:{LEFT - 12}px;width:{TEXT_W + 24}px;bottom:0;text-align:center}}"
@@ -233,20 +240,50 @@ def _post(url, headers, body, timeout=120):
 SETTINGS = VB.SETTINGS  # eleven_v4 takes no speed setting (a request with one comes back identical): pace is in the script
 
 
+# What the voice ran together or could be misheard as, found by transcribing the renders with whisper on 7 Dec: acronyms are read
+# letter by letter at a steady pace and "Ratcliffe" is told to say its T; the screen keeps the original spelling.
+RESPELL = {"CIA": "C I A", "CNBC": "C N B C", "NPR": "N P R", "NYT": "N Y T", "DOJ": "D O J", "Ratcliffe": "Rat-cliff"}
+
+
+def respell(text):
+    """(text for the voice, spoken tokens per original word): each original word becomes one or more spoken tokens."""
+    out, counts = [], []
+    for w in text.split():
+        core = re.sub(r"^\W+|\W+$", "", w)
+        rep_ = RESPELL.get(core)
+        spoken = w.replace(core, rep_, 1) if rep_ else w
+        out.append(spoken)
+        counts.append(len(spoken.split()))
+    return " ".join(out), counts
+
+
+def to_display(words, text, counts):
+    """The voice's word timings (one entry per spoken token) folded back to the script's own words."""
+    shown = text.split()
+    if sum(counts) != len(words) or len(counts) != len(shown):
+        return words  # the voice or VO.spoken changed the token count: keep what it gave
+    out, k = [], 0
+    for w, c in zip(shown, counts):
+        out.append((w, words[k][1], words[k + c - 1][2]))
+        k += c
+    return out
+
+
 def speak(text, out_mp3, key, post=_post):
-    """(path, words) for one sentence. The cache (BOARDREAD_TTS_CACHE, a local preview setting) is keyed on text, voice, model and
-    these settings, so an unchanged sentence costs no characters on a re-render."""
+    """(path, words) for one sentence, words as the script spells them. The cache (BOARDREAD_TTS_CACHE, a local preview setting)
+    is keyed on the voiced text, voice, model and settings, so an unchanged sentence costs no characters on a re-render."""
     import base64
     import hashlib
     import os
     from . import voice as VO
+    voiced, counts = respell(text)
     cache = os.environ.get("BOARDREAD_TTS_CACHE")
-    h = hashlib.sha1(json.dumps([VO.spoken(text), VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
+    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
     hit = (Path(cache) / f"ns-{h}.mp3", Path(cache) / f"ns-{h}.json") if cache else None
     if hit and hit[0].exists() and hit[1].exists():
         shutil.copy(hit[0], out_mp3)
-        return Path(out_mp3), [tuple(w) for w in json.loads(hit[1].read_text())]
-    body = json.dumps({"text": VO.spoken(text), "model_id": VB.MODEL, "voice_settings": SETTINGS}).encode()
+        return Path(out_mp3), to_display([tuple(w) for w in json.loads(hit[1].read_text())], text, counts)
+    body = json.dumps({"text": VO.spoken(voiced), "model_id": VB.MODEL, "voice_settings": SETTINGS}).encode()
     code, raw = post(VO.TIMED.format(voice=VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
     try:
         got = json.loads(raw or b"{}")
@@ -261,7 +298,7 @@ def speak(text, out_mp3, key, post=_post):
         hit[0].parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(out_mp3, hit[0])
         hit[1].write_text(json.dumps(words))
-    return Path(out_mp3), words
+    return Path(out_mp3), to_display(words, text, counts)
 
 
 TEMPO = 1.1  # the voice reads about 2.4 words a second, slow for a Short; ffmpeg's atempo keeps the pitch at this size
@@ -274,7 +311,9 @@ def speak_all(tmp, sentences, key, speak_fn=speak):
     for i, text in enumerate(sentences):
         mp3, words = speak_fn(text, Path(tmp) / f"v{i}.mp3", key)
         fast = Path(tmp) / f"v{i}f.mp3"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af", f"atempo={TEMPO}", str(fast)])
+        # trailing silence is trimmed (the word timings do not move); the leading edge is left alone
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af",
+             f"atempo={TEMPO},areverse,silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB,areverse", str(fast)])
         out.append((fast, [(w, a / TEMPO, b / TEMPO) for w, a, b in words], mp3_seconds(fast)))
     return out
 
@@ -358,84 +397,135 @@ def assemble(tmp, beats, captions, wav, total, out_mp4):
     return out_mp4
 
 
+def fetch_logo(name, dest):
+    """A logo file from Commons with its licence read again: public domain or CC0 only. Returns the path."""
+    from . import entities as E
+    info = E._commons_info(name)
+    lic = ((info.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+    if not E.PD_LICENCE.match(lic.strip()):
+        raise ValueError(f"{name}: licence {lic!r} is not public domain")
+    Path(dest).write_bytes(E._get(info["url"], raw=True))
+    return Path(dest)
+
+
+OTHER_MOVE = {"push": "pull", "pull": "push", "drift_r": "push", "drift_l": "push"}
+
+
+def _abs_words(spoken, starts, i):
+    return [(w, a + starts[i], b + starts[i]) for w, a, b in spoken[i][1]]
+
+
+def shot_plan(sentences, starts, spoken, total):
+    """The cuts. Each sentence carries one to three shots; the sentence's speech is divided evenly and every cut lands on the nearest
+    word start, so a picture changes where the voice does. Returns [{pic, t0, t1, sentence, ...shot keys}]."""
+    plan = []
+    for i, s in enumerate(sentences):
+        shots = s["shots"]
+        word_starts = [a for _, a, _ in _abs_words(spoken, starts, i)]
+        for j, sh in enumerate(shots):
+            if j == 0:
+                t0 = 0.0 if i == 0 else starts[i] - GAP / 2
+            else:
+                ideal = starts[i] + spoken[i][2] * j / len(shots)
+                t0 = min(word_starts, key=lambda w: abs(w - ideal)) - 0.05 if word_starts else ideal
+            plan.append(dict(sh, t0=t0, sentence=i, first=j == 0))
+    for a, b in zip(plan, plan[1:]):
+        a["t1"] = b["t0"]
+    plan[-1]["t1"] = total
+    return plan
+
+
+def split_long(plan, pics, words):
+    """The hook hands over to captions on a second framing of its picture when it runs past HOOK_MAX (cut early enough that the
+    second framing lasts at least a second and a half, else the hook stays whole). Any other shot longer than MAX_SHOT becomes two
+    framings of its picture, cut on the word nearest its middle; a shot beside another framing of the same picture is left whole."""
+    out = []
+    for k, sh in enumerate(plan):
+        dur = sh["t1"] - sh["t0"]
+        base_move = sh.get("move", pics[sh["pic"]].get("move", "push"))
+        if k == 0 and dur > HOOK_MAX + 0.3:
+            inside = [a for _, a, _ in words if 2.4 < a < sh["t1"] - 0.8]
+            cut = (min(inside, key=lambda a: abs(a - HOOK_MAX + 0.2)) - 0.05) if inside else HOOK_MAX
+            if sh["t1"] - cut < 1.5:
+                early = [a for a in inside if sh["t1"] - a + 0.05 >= 1.5]
+                if not early:
+                    out.append(sh)
+                    continue
+                cut = max(early) - 0.05
+            out += [dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))]
+            continue
+        same_as_prev = k > 0 and plan[k - 1]["pic"] == sh["pic"]
+        same_as_next = k + 1 < len(plan) and plan[k + 1]["pic"] == sh["pic"]
+        if k > 0 and dur > MAX_SHOT and not same_as_prev and not same_as_next:
+            mid = sh["t0"] + dur / 2
+            inside = [a for _, a, _ in words if sh["t0"] + 1.8 < a < sh["t1"] - 1.8]
+            cut = (min(inside, key=lambda a: abs(a - mid)) - 0.05) if inside else mid
+            out += [dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))]
+        else:
+            out.append(sh)
+    return out
+
+
 def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     """Render one Short.
 
     spec = {id, headline, topic, sources:[...],
-            pics: [{path, credit, fx, fy, move: push|pull|drift_r|drift_l, face: bool}],
-            sentences: [{text, pic: index into pics, strap: (name, role) | None, callout: (big, small) | None}],
+            pics: [{path, credit, fx, fy, move: push|pull|drift_r|drift_l, face: bool, z, amt}],
+            sentences: [{text, shots: [{pic: index into pics, strap: (name, role) | None, callout: (big, small) | None,
+                                        move, fx, fy, z, amt: overrides for a second framing of the same picture}]}],
             logo: {svg, css} | None}
-    The first sentence is the hook the headline carries: no caption under it. Consecutive sentences on one picture are
-    one beat. Returns {"seconds", "beats", "words"}."""
+    The first sentence is the hook the headline carries; captions start where the headline's shot ends.
+    Returns {"seconds", "beats", "words"}."""
     tmp = Path(tmp or tempfile.mkdtemp(prefix="newsshort-"))
     tmp.mkdir(parents=True, exist_ok=True)
-    texts = [s["text"] for s in spec["sentences"]]
-    spoken = speak_all(tmp, texts, key, speak_fn)
+    sentences = spec["sentences"]
+    spoken = speak_all(tmp, [s["text"] for s in sentences], key, speak_fn)
     starts, words, total = timeline(spoken)
     wav = mix(tmp, spoken, starts, total)
-
-    groups = []  # consecutive sentences on one picture
-    for i, s in enumerate(spec["sentences"]):
-        if groups and groups[-1]["pic"] == s["pic"]:
-            groups[-1]["idx"].append(i)
-        else:
-            groups.append({"pic": s["pic"], "idx": [i]})
-    for g in groups:
-        g["t0"] = 0.0 if g is groups[0] else starts[g["idx"][0]] - GAP / 2
-    for a, b in zip(groups, groups[1:]):
-        a["t1"] = b["t0"]
-    groups[-1]["t1"] = total
+    plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
+    last = len(plan) - 1
 
     jobs = []
-    for k, g in enumerate(groups):
-        pic = spec["pics"][g["pic"]]
-        first = spec["sentences"][g["idx"][0]] if k == 0 else None
-        label = f"{first['strap'][0]} · " if first and first.get("strap") else ""  # the headline owns the hook beat's lower third
-        credit = label + on_screen_credit(pic["credit"]) + " · Voice: AI"
-        jobs.append((f"base{k}", base_layer(credit, site=g is groups[-1])))
-        for i in g["idx"]:
-            s = spec["sentences"][i]
-            if s.get("strap") and i > 0:
-                jobs.append((f"strap{i}", strap_layer(*s["strap"])))
-            if s.get("callout"):
-                jobs.append((f"call{i}", callout_layer(*s["callout"])))
+    for k, sh in enumerate(plan):
+        pic = spec["pics"][sh["pic"]]
+        label = f"{sh['strap'][0]} \u00b7 " if k == 0 and sh.get("strap") else ""  # the headline owns the hook's lower third
+        jobs.append((f"base{k}", base_layer(label + on_screen_credit(pic["credit"]) + " \u00b7 Voice: AI", site=k == last)))
+        if sh.get("strap") and k > 0:
+            jobs.append((f"strap{k}", strap_layer(*sh["strap"])))
+        if sh.get("callout"):
+            jobs.append((f"call{k}", callout_layer(*sh["callout"])))
     jobs.append(("headline", headline_layer(spec["headline"], spec["topic"])))
     if spec.get("logo"):
         jobs.append(("logo", logo_layer(spec["logo"]["svg"], spec["logo"]["css"])))
     layers = shoot_all(tmp, jobs)
 
-    prepared = {}
-    beats = []
-    for k, g in enumerate(groups):
-        pic = spec["pics"][g["pic"]]
-        if g["pic"] not in prepared:
-            cv = tmp / f"canvas{g['pic']}.png"
+    prepared, beats = {}, []
+    for k, sh in enumerate(plan):
+        pic = spec["pics"][sh["pic"]]
+        if sh["pic"] not in prepared:
+            cv = tmp / f"canvas{sh['pic']}.png"
             cw, ch = BM.canvas(pic["path"], cv, H, W)
-            prepared[g["pic"]] = (cv, cw, ch)
-        cv, cw, ch = prepared[g["pic"]]
+            prepared[sh["pic"]] = (cv, cw, ch)
+        cv, cw, ch = prepared[sh["pic"]]
         ph = {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}
-        seconds = g["t1"] - g["t0"]
-        move = move_for(pic.get("move", "push"), pic["fx"], pic["fy"], pic.get("face", True), pic.get("z", 1.0), pic.get("amt", 0.12))
+        seconds = sh["t1"] - sh["t0"]
+        g = lambda key_, d=None: sh.get(key_, pic.get(key_, d))  # noqa: E731  a shot may override its picture's framing
+        move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
         timed = []
         if k == 0:
-            timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[g["idx"][-1]] + spoken[g["idx"][-1]][2] + 0.35), 0))
+            timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:
-                timed.append((layers["logo"], 0.0, min(seconds, 4.5), 0))
-        for i in g["idx"]:
-            s = spec["sentences"][i]
-            rel0 = max(starts[i] - g["t0"], 0.0) + 0.05
-            rel1 = min(starts[i] + spoken[i][2] + 0.2 - g["t0"], seconds)
-            if s.get("strap") and i > 0:
-                timed.append((layers[f"strap{i}"], rel0, rel1 + 0.5, 12))
-            if s.get("callout"):
-                timed.append((layers[f"call{i}"], rel0, rel1 + 0.4, 30))
+                timed.append((layers["logo"], 0.0, min(seconds, 3.6), 0))
+        if sh.get("strap") and k > 0:
+            timed.append((layers[f"strap{k}"], 0.05, seconds - 0.1, 12))
+        if sh.get("callout"):
+            timed.append((layers[f"call{k}"], 0.1, seconds - 0.1, 30))
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
 
-    # the hook's words are the headline: captions start with the second sentence
-    cap_words = [w for w in words if w[1] >= starts[1] - 0.05] if len(starts) > 1 else []
-    captions = caption_stream(tmp, cap_words, total)
+    cap_from = plan[0]["t1"] - 0.05  # captions take over where the headline leaves
+    captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from], total)
     assemble(tmp, beats, captions, wav, total, out_mp4)
-    info = {"seconds": round(total, 2), "beats": [(round(g["t0"], 2), round(g["t1"], 2), g["pic"]) for g in groups],
+    info = {"seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],
             "words": [(w, round(a, 2), round(b, 2)) for w, a, b in words], "starts": [round(x, 2) for x in starts]}
     if not keep:
         shutil.rmtree(tmp, ignore_errors=True)
