@@ -518,7 +518,10 @@ def _luma_under(path, box, scale, py, px, dims):
 
 LOGO_W_MAX, LOGO_H_MAX, LOGO_W_MIN = 330, 150, 220   # a scene logo: as large as the room beside the head allows (the approved samples: 285 and 330 px)
 STAGE_SCALE, STAGE_SHIFT_Y = 0.82, 40   # a subject too wide for any room beside it stands this much smaller on a dark field
-STAGE_FIELD = "radial-gradient(ellipse at 55% 30%,#2a2420,#0a0908 70%)"
+# the stage's dark ground is an image (an svg in a data uri), so the gate counts it as running to the card's edge like a photo
+STAGE_FIELD = ("url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1350'>"
+               "<defs><radialGradient id='g' cx='55%' cy='30%' r='75%'><stop offset='0' stop-color='%232a2420'/>"
+               "<stop offset='1' stop-color='%230a0908'/></radialGradient></defs><rect width='1080' height='1350' fill='url(%23g)'/></svg>\")")
 
 
 def _edges_dark(a, pos):
@@ -573,7 +576,7 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
             cut_html = (f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none{move}"><img data-cutout data-kind="person" '
                         f'src="{cutting.as_uri()}" style="object-position:{pos}"></div>')
             if xf:
-                base = f'<div style="position:absolute;inset:0;background:{STAGE_FIELD}"></div>'
+                base = f'<div style="position:absolute;inset:0;background:{STAGE_FIELD} 0 0/100% 100%"></div>'
         elif xf:
             return none
         else:     # no cut-out: the face finder's head box, when it found one
@@ -585,7 +588,7 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
             if abs(fx - W / 2) > 0.2 * W:   # the cover centres a found face; one that stays far off centre is a finder miss (a tan wall)
                 return none
             head_top, head_bot, head_l, head_r = fy - fh / 2, fy + fh / 2, fx - fw / 2, fx + fw / 2
-        cy = head_top + (head_bot - head_top) * 0.40   # level with the eyes and the upper head
+        cy = head_top + 0.17 * H * k + LOGO_H_MAX * 0.2   # at the upper head and eyes, as in the approved samples (a logo 290 to 300 px down)
         gap = 14 if tucked else 24                     # a cut-out's edge is exact: the logo stands right against it
 
         def room(y1, y2):
@@ -600,12 +603,12 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
 
         h = LOGO_H_MAX
         for _ in range(4):   # the logo's height sets its rows, its rows set the room, the room sets its size
-            y1 = max(MY + 90, min(cy - h / 2, H * 0.55 - h))
+            y1 = max(MY + 100, min(cy - h / 2, H * 0.55 - h))
             (rl, rr), l_edge, r_edge = room(y1 - 12, y1 + h + 12)
             side = "right" if rr >= rl else "left"
             w = min(LOGO_W_MAX, max(rl, rr), LOGO_H_MAX * aspect)
             h = w / aspect
-        y1 = max(MY + 90, min(cy - h / 2, H * 0.55 - h))
+        y1 = max(MY + 100, min(cy - h / 2, H * 0.55 - h))
         (rl, rr), l_edge, r_edge = room(y1 - 12, y1 + h + 12)   # the final rows decide the final edge
         room_side = rr if side == "right" else rl
         if w < LOGO_W_MIN or h < 36 or room_side < w:
