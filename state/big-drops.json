@@ -44,23 +44,23 @@
   "company": ""
  },
  "https://www.theglobeandmail.com/world/article-barrick-mine-pakistan-reko-diq/": {
-  "at": "2026-12-07T01:41:13+00:00",
+  "at": "2026-12-07T02:15:52+00:00",
   "first": "2026-12-06T20:35:50+00:00",
   "headline": "Barrick halts operations at mine in Pakistan after eight employees killed in attack",
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
-  "score": 9.77,
+  "score": 9.71,
   "dek": "",
   "person": "",
   "company": ""
  },
  "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss": {
-  "at": "2026-12-07T01:41:13+00:00",
+  "at": "2026-12-07T02:15:52+00:00",
   "first": "2026-12-07T01:05:49+00:00",
   "headline": "US military launches another boat strike in Caribbean Sea, killing two",
   "why": "select: skip topic 'killing two'",
   "newsrooms": 3,
-  "score": 10.13,
+  "score": 10.05,
   "dek": "",
   "person": "",
   "company": ""
