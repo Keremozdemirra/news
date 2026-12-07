@@ -11,8 +11,8 @@ A story is a spotlight when it is about one post, one person or one company; a l
 the boards, the weekly lists and so far today. Before one is built, and again before one is queued, it is compared with
 the stories already queued, sent or deleted (a story the Page took after Instagram let it expire counts as sent):
 
-  same ref      a post a spotlight already showed is never a spotlight again; a post any story carried in the last
-                story_ref_hours (24) is not one either, and a post that led a list is not a spotlight that day
+  same ref      a post a spotlight already showed is never a spotlight again, and a post that led a list frame in the last
+                story_ref_hours (24) is not a spotlight that day (nor a list's lead a post a spotlight showed)
   same person   a person with a "Who is this?" or a person story in the last story_subject_days (14) is not asked about
                 again; a person any story mentioned in the last 24 hours (a list row, a quiz) gets no such story; the
                 names are matched as people.norm and the nickname table say (Jen-Hsun is Jensen, Chuck is Charles)
@@ -190,8 +190,8 @@ def repeat_of(idx, kind, posts, pid="", person="", company="", after="", at=None
         if shared and kind != "company":
             if q["kind"] in ONE_POST:
                 return f"{q['id']}: it already showed {shared[0]}"
-            if age < ref_hours:
-                return f"{q['id']}: it showed {shared[0]} in the last {ref_hours} hours"
+            if q["list"] and q["lead"] in ids and age < ref_hours:
+                return f"{q['id']}: it led with {q['lead']} in the last {ref_hours} hours"
         # the same person, whatever the role of the earlier story: a list row or a quiz a day ago is a mention
         if kind in ("whois", "person") and age < ref_hours and any_person(mine_p, q["persons"]):
             return f"{q['id']}: same person ({sorted(mine_p)[0]}) in the last {ref_hours} hours"
