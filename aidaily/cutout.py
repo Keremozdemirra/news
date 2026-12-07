@@ -3,13 +3,17 @@
 Post design v3 (2 Dec 2026) composes a named person over a flat field with the company's logo behind them. That needs a
 matte. Two providers, tried in this order:
   - Apple's Vision on a Mac, through scripts/cutout.swift, compiled once with the system's own swiftc into the asset cache;
-  - rembg (the U2-Net family, Apache 2.0) on Linux, where the desk publishes: used only when the `rembg` package is
-    importable AND the model file is already in CACHE/models (u2net_human_seg.onnx, 176 MB, from the rembg project's
-    GitHub release; a provisioning step downloads it once and checks its hash). Nothing is downloaded by a render.
+  - u2net_human_seg on Linux, where the desk publishes, run with onnxruntime (cutout_onnx below). The model file is
+    u2net_human_seg.onnx from the rembg project's release v0.0.0 (https://github.com/danielgatis/rembg/releases/download/v0.0.0/
+    u2net_human_seg.onnx, 175,997,641 bytes, sha256 01eb6a29a5c4d8edb30b56adad9bb3a2a0535338e480724a213e0acfd2d1c73c);
+    weights of Xuebin Qin's U-2-Net, Apache 2.0 (github.com/xuebinqin/U-2-Net), run by rembg (MIT). scripts/ensure-tools.sh
+    cutout fetches it once, checks the hash and keeps it where the workflow caches it (CACHE/models); a render never
+    downloads anything: without the file or the packages the provider is simply absent.
 With neither, `make` returns None and the cover keeps the photo whole and puts a logo in the free space beside the head.
 Switch: desk.json growth.cutouts, off by default so a card looks the same wherever it is rendered.
 """
 import hashlib
+import os
 import shutil
 import subprocess
 import sys
@@ -27,7 +31,7 @@ def _cache():
 
 def _tool():
     """The compiled Vision tool, built on first use; None off macOS or without swiftc."""
-    if sys.platform != "darwin" or not SOURCE.exists() or not shutil.which("swiftc"):
+    if sys.platform != "darwin" or not SOURCE.exists() or not shutil.which("swiftc") or os.environ.get("BR_CUTOUT_PROVIDER") == "onnx":
         return None
     tool = _cache() / "tools" / f"cutout-{hashlib.sha1(SOURCE.read_bytes()).hexdigest()[:10]}"
     if not tool.exists():
@@ -39,35 +43,70 @@ def _tool():
     return tool
 
 
-REMBG_MODEL = "u2net_human_seg"
+MODEL = "u2net_human_seg.onnx"
+MODEL_SHA256 = "01eb6a29a5c4d8edb30b56adad9bb3a2a0535338e480724a213e0acfd2d1c73c"
 
 
-def _rembg_session():
-    """A rembg session over the model file already in the cache, or None (no package, no model: never a download)."""
+def _model():
+    """Path of the cached model, or None: absent, or not the file whose hash is pinned here."""
+    path = _cache() / "models" / MODEL
     try:
-        import os
-        model = _cache() / "models" / f"{REMBG_MODEL}.onnx"
-        if not model.exists():
+        if not path.exists():
             return None
-        os.environ.setdefault("U2NET_HOME", str(model.parent))
-        from rembg import new_session
-        return new_session(REMBG_MODEL)
-    except Exception:  # noqa: BLE001  a missing package or a broken runtime is "no provider", not a failed post
+        key = (str(path), path.stat().st_size, path.stat().st_mtime_ns)
+        if key not in _VERIFIED:
+            _VERIFIED[key] = hashlib.sha256(path.read_bytes()).hexdigest() == MODEL_SHA256
+        return path if _VERIFIED[key] else None
+    except OSError:
         return None
+
+
+_VERIFIED = {}
+_SESSION = []
+
+
+def _onnx_session():
+    """An onnxruntime session over the pinned model, or None (no package, no model, a broken runtime)."""
+    if os.environ.get("BR_CUTOUT_PROVIDER") == "vision":   # a preview pins one provider to compare them
+        return None
+    if _SESSION:
+        return _SESSION[0]
+    session = None
+    model = _model()
+    if model is not None:
+        try:
+            import onnxruntime
+            session = onnxruntime.InferenceSession(str(model), providers=["CPUExecutionProvider"])
+        except Exception:  # noqa: BLE001  a missing package or a broken runtime is "no provider", not a failed post
+            session = None
+    _SESSION.append(session)
+    return session
 
 
 def available():
     from . import desk
-    return bool(desk.growth("cutouts")) and (_tool() is not None or _rembg_session() is not None)
+    return bool(desk.growth("cutouts")) and (_tool() is not None or _onnx_session() is not None)
 
 
-def _run_rembg(photo, out):
-    session = _rembg_session()
+def cutout_onnx(photo, out, session=None):
+    """Write the photo's subject as a PNG with alpha (the photo's own size) with u2net_human_seg, the way rembg runs it:
+    320 x 320, ImageNet mean and deviation, the output scaled to 0..1 by its own minimum and maximum."""
+    session = session or _onnx_session()
     if session is None:
         return False
     try:
-        from rembg import remove
-        out.write_bytes(remove(Path(photo).read_bytes(), session=session))
+        import numpy as np
+        from PIL import Image
+        img = Image.open(photo).convert("RGB")
+        x = np.asarray(img.resize((320, 320), Image.Resampling.LANCZOS), dtype=np.float32)
+        x = x / max(float(x.max()), 1e-6)
+        x = (x - np.array([0.485, 0.456, 0.406], dtype=np.float32)) / np.array([0.229, 0.224, 0.225], dtype=np.float32)
+        pred = session.run(None, {session.get_inputs()[0].name: x.transpose(2, 0, 1)[None].astype(np.float32)})[0][0][0]
+        pred = (pred - pred.min()) / max(float(pred.max() - pred.min()), 1e-6)
+        mask = Image.fromarray((pred * 255).astype("uint8")).resize(img.size, Image.Resampling.LANCZOS)
+        out_img = img.convert("RGBA")
+        out_img.putalpha(mask)
+        out_img.save(out)
         return True
     except Exception:  # noqa: BLE001
         return False
@@ -164,7 +203,7 @@ def make(photo):
                 done = True
             except (OSError, subprocess.SubprocessError):
                 out.unlink(missing_ok=True)
-        if not done and not _run_rembg(photo, out):
+        if not done and not cutout_onnx(photo, out):
             out.unlink(missing_ok=True)
             return None
     return out if out.exists() and MIN_AREA <= coverage(out) <= MAX_AREA else None
