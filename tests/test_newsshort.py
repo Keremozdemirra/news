@@ -132,6 +132,37 @@ class Logos(unittest.TestCase):
         self.assertNotIn("<div", img)
 
 
+class Labels(unittest.TestCase):
+    def test_every_picture_older_than_the_story_is_a_file_photo(self):
+        self.assertEqual(N.file_label("2015-02-20 14:10"), "File photo, 2015")
+        self.assertEqual(N.file_label("2026-04-30"), "File photo, Apr 2026")
+        self.assertEqual(N.file_label("between 1980 and 2006"), "File photo")
+        self.assertIsNone(N.file_label("2026-12-06"))
+
+    def test_the_name_line_comes_from_the_picture_so_every_shot_of_it_carries_it(self):
+        pic = {"who": "Todd Blanche", "role": "US attorney general", "file": "File photo, Mar 2025"}
+        self.assertEqual(N.shot_strap(pic), ("Todd Blanche", "US attorney general \u00b7 File photo, Mar 2025"))
+
+    def test_a_place_picture_names_the_place_and_never_a_person(self):
+        self.assertEqual(N.shot_strap({"place": "Memorial Circle", "file": "File photo, Sep 2026"}), ("Memorial Circle", "File photo, Sep 2026"))
+        self.assertIsNone(N.shot_strap({}))
+
+    def test_protected_phrases_are_not_split_across_captions(self):
+        w = [(t, i * 0.3, i * 0.3 + 0.2) for i, t in enumerate("Todd Blanche said so on ABC's This Week on Sunday.".split())]
+        for c in N.chunks(w):
+            text = " ".join(x[0] for x in c)
+            self.assertNotIn(text, ("Todd Blanche said so on ABC's", "This Week on Sunday."))
+        joined = [" ".join(x[0] for x in c) for c in N.chunks(w)]
+        self.assertTrue(any("ABC's This Week" in j for j in joined))
+
+    def test_a_phrase_is_not_split_across_the_two_lines_either(self):
+        c = [(t, 0, 1) for t in "the money went to a National Park Service account".split()]
+        for line in N.lines_of(c):
+            text = " ".join(line)
+            self.assertNotEqual(text.split()[-1], "National")
+            self.assertNotEqual(text.split()[0], "Service")
+
+
 class Voice(unittest.TestCase):
     def test_acronyms_are_spelled_for_the_voice_and_folded_back_for_the_screen(self):
         voiced, counts = N.respell("CNBC and The Guardian reported.")

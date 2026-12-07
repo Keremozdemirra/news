@@ -134,15 +134,47 @@ def headline_layer(text, topic):
 
 
 def strap_layer(name, role):
-    body = (f'<div class=a style="left:{LEFT}px;top:1236px;width:{TEXT_W}px;font-size:38px;font-weight:800;letter-spacing:-0.01em">{T.e(curly(name))}'
-            + (f'<span style="font-weight:500;color:rgba(255,255,255,.82)"> &nbsp;{T.e(curly(role))}</span>' if role else "") + "</div>")
+    """The line under a picture: who or where it shows (bold) and, under it, what it is (role, file photo and its date)."""
+    body = (f'<div class=a style="left:{LEFT}px;top:1206px;width:{TEXT_W}px">'
+            f'<div style="font-size:38px;font-weight:800;letter-spacing:-0.01em;line-height:1.1">{T.e(curly(name))}</div>'
+            + (f'<div style="font-size:28px;font-weight:500;color:rgba(255,255,255,.85);line-height:1.2;margin-top:2px">{T.e(curly(role))}</div>' if role else "")
+            + "</div>")
     return page(body)
+
+
+MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def file_label(date_text, story_date="2026-12-06"):
+    """"File photo, <when>" for a picture that is not from the event: any photo dated before the story's day. A year for older
+    pictures, month and year for this year's; "File photo" alone when Commons gives no usable date."""
+    text = re.sub(r"<[^>]+>", " ", date_text or "")
+    iso = re.search(r"\b((?:19|20)\d{2})-(\d{2})-(\d{2})\b", text)
+    if iso and "-".join(iso.groups()) >= story_date:
+        return None
+    if re.search(r"(?i)\bbetween\b|unknown", text) or not re.search(r"\b(?:19|20)\d{2}\b", text):
+        return "File photo"
+    year = re.search(r"\b((?:19|20)\d{2})\b", text).group(1)
+    if iso and year == story_date[:4]:
+        return f"File photo, {MONTHS[int(iso.group(2)) - 1]} {year}"
+    named = re.search(r"(?i)\b(january|february|march|april|may|june|july|august|september|october|november|december)\s+((?:19|20)\d{2})", text)
+    if named and named.group(2) == story_date[:4]:
+        return f"File photo, {named.group(1)[:3].title()} {named.group(2)}"
+    return f"File photo, {year}"
+
+
+def shot_strap(pic, hook=False):
+    """The name line a shot carries, from its picture alone, so it survives every cut and split: the person's name only when that
+    person's face is in the picture, otherwise the place; the file-photo label whenever the picture is older than the story."""
+    name = pic.get("who") or pic.get("place")
+    role = " \u00b7 ".join(x for x in (pic.get("role"), pic.get("file")) if x)
+    return (name, role) if (name or role) else None
 
 
 def callout_layer(big, small):
     body = (f'<div class=a style="left:{LEFT}px;top:820px;width:{TEXT_W}px">'
             f'<div style="font-size:230px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
-            + (f'<div style="font-size:44px;font-weight:600;margin-top:10px;color:rgba(255,255,255,.92);line-height:1.12">{T.e(curly(small))}</div>' if small else "")
+            + (f'<div style="font-size:44px;font-weight:600;margin-top:10px;color:rgba(255,255,255,.92);line-height:1.12;text-wrap:balance;max-width:760px">{T.e(curly(small))}</div>' if small else "")
             + "</div>")
     return page(body)
 
@@ -170,18 +202,37 @@ def pick_logo(luma, on_dark, on_light):
     return on_light if on_light and luma > LIGHT_WALL else on_dark
 
 
-def inset_on_dark(path, dest, width=1000, right=-90, top=210):
+def inset_on_dark(path, dest, width=1000, right=-90, top=210, ground_at="tl"):
     """A studio portrait set smaller on a dark field (the covers' treatment), as a 1080 x 1920 picture: the field takes the colour of
-    the photo's own ground and the photo melts into it through a feathered edge, which frees room beside the head for a logo."""
+    the photo's own ground (read at a corner: "tl" or "tr") and the photo melts into it through a feathered edge, which frees room
+    above and beside the head for the wordmark and a logo."""
     from PIL import Image, ImageDraw, ImageFilter, ImageStat
     photo = Image.open(path).convert("RGB")
-    ground = tuple(round(v) for v in ImageStat.Stat(photo.crop((0, 0, 60, 60))).mean)
+    box = (0, 0, 60, 60) if ground_at == "tl" else (photo.width - 60, 0, photo.width, 60)
+    ground = tuple(round(v) for v in ImageStat.Stat(photo.crop(box)).mean)
     field = Image.new("RGB", (W, H), ground)
     photo = photo.resize((width, round(photo.height * width / photo.width)), Image.LANCZOS)
     mask = Image.new("L", photo.size, 0)
     ImageDraw.Draw(mask).rectangle((110, 110, photo.width - 110, photo.height - 160), fill=255)
     field.paste(photo, (W - width - right, top), mask.filter(ImageFilter.GaussianBlur(70)))
     field.save(dest, quality=95)
+    return Path(dest)
+
+
+def fit_on_blur(path, dest, top=330):
+    """A wide picture whose subject would be cut by a 9:16 crop (a jet seen from above): the whole picture fitted to the frame's width,
+    over a blurred, darkened copy of itself that fills the rest (the stills treatment of CNBC and Barron's, benchmark note 2)."""
+    from PIL import Image, ImageEnhance, ImageFilter
+    photo = Image.open(path).convert("RGB")
+    ground = photo.copy()
+    scale = max(W / ground.width, H / ground.height)
+    ground = ground.resize((round(ground.width * scale), round(ground.height * scale)), Image.LANCZOS)
+    left, upper = (ground.width - W) // 2, (ground.height - H) // 2
+    ground = ground.crop((left, upper, left + W, upper + H)).filter(ImageFilter.GaussianBlur(40))
+    ground = ImageEnhance.Brightness(ground).enhance(0.55)
+    fitted = photo.resize((W, round(photo.height * W / photo.width)), Image.LANCZOS)
+    ground.paste(fitted, (0, top))
+    ground.save(dest, quality=95)
     return Path(dest)
 
 
@@ -201,20 +252,48 @@ def caption_html(chunk, active):
     return V.head_css() + f"<style>{css}</style><div class=cap>{''.join(rows)}</div></body></html>"
 
 
+# Phrases a caption never breaks across two chunks or two lines.
+PROTECTED = ("ABC's This Week", "The New York Times", "New York State Assembly", "National Park Service", "Justice Department",
+             "Central Command", "Strait of Hormuz", "Revolutionary Guard", "White House", "Democratic leader", "Reagan National Defense Forum")
+
+
+def _phrase_spans(tokens):
+    """[(start, end)] token ranges of every protected phrase in a token list (compared without punctuation and case)."""
+    norm = [re.sub(r"[^\w']", "", t).lower() for t in tokens]
+    spans = []
+    for ph in PROTECTED:
+        want = [re.sub(r"[^\w']", "", t).lower() for t in ph.split()]
+        for i in range(len(norm) - len(want) + 1):
+            if norm[i:i + len(want)] == want:
+                spans.append((i, i + len(want)))
+    return spans
+
+
 CAP_BAND = 250  # tall enough for two 66 px lines
 LINE_CHARS, CHUNK_CHARS, CHUNK_WORDS = 21, 40, 7  # 66 px bold: about 21 letters fill the 840 px column
 
 
 def chunks(words):
-    """Caption chunks of at most two lines: a sentence end closes one, a comma closes one of three words or more."""
+    """Caption chunks of at most two lines: a sentence end closes one, a comma closes one of three words or more, and a chunk never
+    ends inside a protected phrase (the phrase moves to the next chunk whole)."""
+    merged = VB.merge_domain(words)
+    spans = _phrase_spans([w[0] for w in merged])
+    inside = {i for a, b in spans for i in range(a + 1, b)}  # a cut before these tokens would split a phrase
     out, cur = [], []
-    for w in VB.merge_domain(words):
-        if cur and (len(cur) >= CHUNK_WORDS or len(" ".join(x[0] for x in cur + [w])) > CHUNK_CHARS):
+    for k, w in enumerate(merged):
+        over = cur and (len(cur) >= CHUNK_WORDS or len(" ".join(x[0] for x in cur + [w])) > CHUNK_CHARS)
+        if over and k not in inside:
             out.append(cur)
             cur = []
+        elif over:  # the limit falls inside a phrase: hand the phrase's start over to the next chunk
+            start = max(a for a, b in spans if a < k < b)
+            keep = len(cur) - (k - start)
+            if keep > 0:
+                out.append(cur[:keep])
+                cur = cur[keep:]
         cur.append(w)
         end = w[0][-1:]
-        if end in ".!?" or (end in ",;:" and len(cur) >= 3):
+        if end in ".!?" or (end in ",;:" and len(cur) >= 3 and (k + 1) not in inside):
             out.append(cur)
             cur = []
     if cur:
@@ -226,7 +305,10 @@ def lines_of(chunk):
     ws = [w[0] for w in chunk]
     if len(" ".join(ws)) <= LINE_CHARS:
         return [ws]
-    best = min(range(1, len(ws)), key=lambda i: abs(len(" ".join(ws[:i])) - len(" ".join(ws[i:]))))
+    spans = _phrase_spans(ws)
+    inside = {i for a, b in spans for i in range(a + 1, b)}
+    options = [i for i in range(1, len(ws)) if i not in inside] or list(range(1, len(ws)))
+    best = min(options, key=lambda i: abs(len(" ".join(ws[:i])) - len(" ".join(ws[i:]))))
     return [ws[:best], ws[best:]]
 
 
@@ -507,8 +589,9 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     """Render one Short.
 
     spec = {id, headline, topic, sources:[...],
-            pics: [{path, credit, fx, fy, move: push|pull|drift_r|drift_l, face: bool, z, amt}],
-            sentences: [{text, shots: [{pic: index into pics, strap: (name, role) | None, callout: (big, small) | None,
+            pics: [{path, credit, fx, fy, move: push|pull|drift_r|drift_l, face: bool, z, amt,
+                    who: person whose face is in the picture, place: what a place picture shows, role, file: "File photo, <when>"}],
+            sentences: [{text, shots: [{pic: index into pics, callout: (big, small) | None,
                                         move, fx, fy, z, amt: overrides for a second framing of the same picture}]}],
             logo: {svg, css} | None}
     The first sentence is the hook the headline carries; captions start where the headline's shot ends.
@@ -520,16 +603,16 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     starts, words, total = timeline(spoken)
     wav = mix(tmp, spoken, starts, total)
     plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
-    last = len(plan) - 1
 
     jobs = []
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
-        label = f"{sh['strap'][0]} \u00b7 " if k == 0 and sh.get("strap") else ""  # the headline owns the hook's lower third
+        strap = shot_strap(pic)
+        label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
-        jobs.append((f"base{k}", base_layer(label + on_screen_credit(pic["credit"]) + logo_note + " \u00b7 Voice: AI", site=k == last)))
-        if sh.get("strap") and k > 0:
-            jobs.append((f"strap{k}", strap_layer(*sh["strap"])))
+        jobs.append((f"base{k}", base_layer(label + on_screen_credit(pic["credit"]) + logo_note + " \u00b7 Voice: AI")))
+        if strap and k > 0:
+            jobs.append((f"strap{k}", strap_layer(*strap)))
         if sh.get("callout"):
             jobs.append((f"call{k}", callout_layer(*sh["callout"])))
     jobs.append(("headline", headline_layer(spec["headline"], spec["topic"])))
@@ -567,8 +650,8 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:
                 timed.append((layers["logo"], 0.0, min(seconds, 3.6), 0))
-        if sh.get("strap") and k > 0:
-            timed.append((layers[f"strap{k}"], 0.05, seconds - 0.1, 12))
+        if shot_strap(pic) and k > 0:
+            timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if sh.get("callout"):
             timed.append((layers[f"call{k}"], 0.1, seconds - 0.1, 30))
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
