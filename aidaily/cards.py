@@ -464,7 +464,7 @@ def _subject_logo(story, a, title):
     picture is its own: a person of the story, or premises whose file name carries the company's name. Two logos over one
     building said the building was both companies' (Tencent's towers under Tencent and Alibaba, 2 Dec 2026); a photo of the
     company's sign needs none. A logo that brings its own pale box is left off; a pale or dark mark is kept, since the
-    scene's drop shadow (_scene_logo) makes it readable on the photo."""
+    scene's variant of the mark (_scene_logo) makes it readable on the photo."""
     from . import entities, gate
     file_ = a.get("file", "") or ""
     if gate.LETTERING.search(file_):
@@ -627,16 +627,18 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
     tone = _logo_tone(uri)
     # a dark mark on a light wall (Nvidia on grey) needs nothing; a dark mark on a dark wall is not readable: its dark parts go white (the
     # owner's samples of 7 Dec show the marks white, with the colours the mark names kept), and the credit says it was edited
-    knockout = tone < 0.6 and lum < 0.4
-    # a pale mark on a light wall gets a shadow that hugs its letters (35 percent, 8 px blur), never a pool: a pool read as a
-    # grey stain on the video's Huang hook
-    shadow = tone > 0.6 and lum > 0.45
-    shown, css = uri, ";filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))" if shadow else ""
-    if knockout:
+    # No pools, boxes or shadows: the variant of the mark is chosen from the wall's brightness behind it (owner, 7 Dec 2026). On a
+    # dark wall the dark parts of the mark go white (the colours it names stay); on a light wall a pale mark goes dark; a mark that
+    # already contrasts with its wall is left as it is. A mark that cannot be made to contrast at this spot is not shown.
+    shown, css, edited = uri, "", False
+    if lum < 0.4 and tone < 0.6:
         shown = _white_variant(uri)
-        css = "" if shown != uri else ";filter:brightness(0) invert(1)"
+        css, edited = ("" if shown != uri else ";filter:brightness(0) invert(1)"), True
+    elif lum > 0.45 and tone > 0.6:
+        shown = _dark_variant(uri)
+        css, edited = ("" if shown != uri else ";filter:brightness(0)"), True
     img = (f'<img data-logo src="{shown}" style="position:absolute;left:{x1:.0f}px;top:{y1:.0f}px;width:{w:.0f}px;height:{h:.0f}px{css}">')
-    return img, cut_html, _logo_credit(a, name, knockout), base
+    return img, cut_html, _logo_credit(a, name, edited), base
 
 
 def _white_variant(uri):
@@ -662,6 +664,31 @@ def _white_variant(uri):
         out = Path(path).with_name(f"{Path(path).stem}-white-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
         if not out.exists():
             out.write_text(text.replace(root.group(0), tag, 1), encoding="utf-8")
+        return out.as_uri()
+    except OSError:
+        return uri
+
+
+def _dark_variant(uri):
+    """The mirror of _white_variant for a pale mark on a light wall: the svg root's fill goes black and the parts that name
+    white go black, the colours stay. The uri itself for a raster or an unreadable svg (the caller then darkens it with a filter)."""
+    import hashlib
+    path = _path(uri)
+    if not path.lower().endswith(".svg"):
+        return uri
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+        root = re.search(r"<svg\b[^>]*>", text)
+        if not root:
+            return uri
+        white = r"(?:white|#fff(?:fff)?|rgb\(\s*255\s*,\s*255\s*,\s*255\s*\))(?![0-9a-fA-F])"
+        body = re.sub(rf"(fill\s*:\s*){white}", r"\1#000000", text, flags=re.I)
+        body = re.sub(rf"(fill\s*=\s*[\"']){white}", r"\1#000000", body, flags=re.I)
+        root = re.search(r"<svg\b[^>]*>", body)
+        tag = re.sub(r"\sfill=(?:\"[^\"]*\"|'[^']*')", "", root.group(0)).replace("<svg", '<svg fill="#000000"', 1)
+        out = Path(path).with_name(f"{Path(path).stem}-dark-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
+        if not out.exists():
+            out.write_text(body.replace(root.group(0), tag, 1), encoding="utf-8")
         return out.as_uri()
     except OSError:
         return uri

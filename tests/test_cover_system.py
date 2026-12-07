@@ -331,19 +331,38 @@ class CutoutProvider(unittest.TestCase):
 
 
 
-class LogoShadow(unittest.TestCase):
-    def test_a_pale_logo_on_a_light_wall_gets_a_tight_shadow_and_no_pool(self):
+class LogoVariant(unittest.TestCase):
+    """The variant of a logo is chosen from the wall behind it: no pool, no box, no shadow (owner, 7 Dec 2026)."""
+
+    def logo_html(self, svg, wall):
         with tempfile.TemporaryDirectory() as tmp:
-            logo = Path(tmp) / "pale.svg"
-            logo.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" fill="#fff"/></svg>')
+            logo = Path(tmp) / "mark.svg"
+            logo.write_text(svg)
             ph = photo(1400, 900, tmp)
             a = {"photo": ph.as_uri(), "file": "Acme plant.jpg", "kind": "company", "credit": "Photo: x, CC0", "logos": [logo.as_uri()],
                  "logo_names": ["Acme"], "logo_meta": [{"name": "Acme", "licence": "Public domain"}]}
-            s = {"headline": "Acme opens a plant", "company": "Acme", "topic": "Business", "_assets": a}
-            with mock.patch.object(cards, "_luma_under", return_value=0.9):
-                html = cards._scene_logo(s, a, "Acme opens a plant", "50% 50%", None)[0]
-            self.assertIn("drop-shadow(0 2px 8px rgba(0,0,0,.35))", html)
-            self.assertNotIn("radial-gradient", html)
+            s = {"headline": "A new plant opens in Arizona", "company": "Acme", "topic": "Business", "_assets": a}
+            with mock.patch.object(cards, "_luma_under", return_value=wall):
+                html = cards._scene_logo(s, a, "A new plant opens in Arizona", "50% 50%", None)[0]
+            src = re.search(r'data-logo src="file://([^"]+)"', html).group(1)
+            return html, Path(src.replace("%20", " ")).read_text()
+
+    def test_a_pale_mark_on_a_light_wall_is_drawn_dark_and_a_dark_mark_on_a_dark_wall_white(self):
+        pale = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" fill="#fff"/><path fill="#ff004f" d="M0 0h9v9z"/></svg>'
+        dark = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" style="fill:black"/></svg>'
+        html, svg = self.logo_html(pale, 0.9)
+        self.assertIn('fill="#000000"', svg)
+        self.assertIn('fill="#ff004f"', svg)                       # the colour the mark names stays
+        html, svg = self.logo_html(dark, 0.05)
+        self.assertIn("fill:#ffffff", svg)
+        for page in (html,):
+            for never in ("radial-gradient", "drop-shadow", "box-shadow", "border-radius"):
+                self.assertNotIn(never, page)
+
+    def test_a_mark_that_already_contrasts_with_its_wall_is_left_alone(self):
+        dark = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" style="fill:black"/></svg>'
+        _, svg = self.logo_html(dark, 0.9)
+        self.assertIn("fill:black", svg)
 
 
 if __name__ == "__main__":
