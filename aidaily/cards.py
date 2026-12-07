@@ -399,6 +399,32 @@ def _head(uri):
     return face, face[2] * dims[0] * scale * 1.3, dims[1] * scale, dims[0] * scale
 
 
+TEXT_BOXES = ((MX, 950, W - MX, 1190), (MX, 1215, W - MX, 1290))   # where the headline and the credit row stand
+
+
+def _held_high(uri, pos):
+    """The crop of a person's photo the finder found no head in: held at 22 percent down or higher (a helmet's top, a forehead stay
+    in the card), and at the first of 12, 22 and 30 percent that leaves no skin-toned part of the photo under the headline or the
+    credit row, which the gate would refuse (a player's forearm under "boardread.news")."""
+    from . import gate
+    path = _path(uri)
+    dims = focus.jpeg_size(path) if path else None
+    x_, y_ = (float(v) for v in pos.replace("%", "").split())
+    if not dims:
+        return f"{x_:.1f}% {min(y_, 22.0):.1f}%"
+    scale = max(W / dims[0], H / dims[1])
+    ws, hs = dims[0] * scale, dims[1] * scale
+    best = None
+    for y in (min(y_, 22.0), 12.0, 30.0, 6.0):
+        drawn = ((W - ws) * x_ / 100, (H - hs) * y / 100, ws, hs)
+        worst = max(gate.skin_share(uri, drawn, box) for box in TEXT_BOXES)
+        if worst <= gate.SKIN_UNDER_TEXT:
+            return f"{x_:.1f}% {y:.1f}%"
+        best = best or (worst, y)
+        best = min(best, (worst, y))
+    return f"{x_:.1f}% {best[1]:.1f}%"
+
+
 def _fill_pos(uri, kind, person, clear):
     """(object-position, face or None, ok, chin) for a photo that fills a 4:5 card: a portrait's face is put a third of
     the way down, or as high as it must be for the chin to end above `clear` (where the lockup begins) with the finder's
@@ -410,8 +436,7 @@ def _fill_pos(uri, kind, person, clear):
         try:
             pos = T._pos(uri, W, H, {"person": person or "portrait"} if kind == "person" else {"scene": True})
             if kind == "person":   # no usable head: the crop is held high, the way the approved samples frame a portrait
-                x_, y_ = (float(v) for v in pos.replace("%", "").split())
-                pos = f"{x_:.1f}% {min(y_, 22.0):.1f}%"
+                pos = _held_high(uri, pos)
             return pos, None, True, 0
         except Exception:  # noqa: BLE001  an unreadable file: a portrait is held high, a scene at its centre
             return ("50% 22%" if kind == "person" else "50% 45%"), None, True, 0
@@ -491,6 +516,9 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
         except Exception:  # noqa: BLE001
             pos = "50% 25%" if kind == "person" else "50% 45%"
         face = focus.detect_face(_path(uri)) if kind == "person" and _path(uri) else None
+    if kind == "person" and face is None and width >= W - 1 and _path(uri):
+        # the gate keeps the finder's own face as it always did (a skin blob it may have got wrong); placement no longer trusts it
+        face = focus.detect_face(_path(uri))
     attrs = (f'data-photo data-bleed data-kind="{T.e(kind)}"'
              + (f' data-face="{face[0]:.3f},{face[1]:.3f},{face[2]:.3f}"' if face else "")
              + (" data-lettering" if gate.LETTERING.search(file_ or "") else ""))

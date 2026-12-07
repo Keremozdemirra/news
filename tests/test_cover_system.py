@@ -450,5 +450,24 @@ class CurrentRolePortrait(unittest.TestCase):
             self.assertEqual(T.assets(s)["file"], picked[2])
 
 
+class WordmarkAndFraming(unittest.TestCase):
+    def test_a_photo_whose_head_reaches_the_wordmark_is_let_down_under_it(self):
+        uri = "file:///x/p.jpg"
+        with mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=(1000, 1350)):
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.30, 0.04, 0.30)):   # a forehead at the card's top left
+                self.assertFalse(cards._wordmark_clear(uri, "person", "50% 0%", 0))
+                self.assertEqual(cards._headroom(uri, "person", "50% 0%"), cards.HEADROOMS[0] if cards._wordmark_clear(uri, "person", "50% 0%", cards.HEADROOMS[0]) else cards.HEADROOMS[-1])
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.55, 0.40, 0.20)):   # a head lower down and to the right
+                self.assertTrue(cards._wordmark_clear(uri, "person", "50% 0%", 0))
+                self.assertEqual(cards._headroom(uri, "person", "50% 0%"), 0)
+
+    def test_a_skin_blob_far_to_the_side_or_low_in_the_frame_is_not_a_head_for_placement(self):
+        with mock.patch.object(cards, "_path", return_value="/x/p.jpg"), mock.patch.object(cards.focus, "jpeg_size", return_value=(1781, 2396)):
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.85, 0.55, 0.22)):   # a helmeted player's arm
+                self.assertIsNone(cards._head("file:///x/p.jpg"))
+            with mock.patch.object(cards.focus, "detect_face", return_value=(0.5, 0.3, 0.3)):
+                self.assertIsNotNone(cards._head("file:///x/p.jpg"))
+
+
 if __name__ == "__main__":
     unittest.main()
