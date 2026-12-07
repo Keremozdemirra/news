@@ -10,7 +10,8 @@
   "big-story-dropped": "2026-12-05T10:05:29+00:00",
   "silent-ig-stories": "2026-12-03T16:50:44+00:00",
   "silent-fb-stories": "2026-12-03T16:50:44+00:00",
-  "token-instagram-insights": "2026-12-02T15:20:42+00:00"
+  "token-instagram-insights": "2026-12-02T15:20:42+00:00",
+  "step-instagram-account-read": "2026-12-07T08:00:44+00:00"
  },
  "issue": 65,
  "reported": [
@@ -35,9 +36,10 @@
   "silent-instagram": "Instagram has sent nothing for 51 hours (last at 03 Dec 12:31 UTC).",
   "silent-threads": "Threads has sent nothing for 50 hours (last at 03 Dec 14:11 UTC).",
   "silent-telegram": "Telegram has sent nothing for 10 hours (last at 06 Dec 12:00 UTC).",
-  "big-story-dropped": "Big story dropped and nothing on it is out: Barrick halts operations at mine in Pakistan after eight employees killed in attack (4 newsrooms, dropped as: select: skip topic 'killed'); US military launches another boat strike in Caribbean Sea, killing two (3 newsrooms, dropped as: select: skip topic 'killing two').",
-  "silent-ig-stories": "No story went out on Instagram for 89 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 89 hours (last 03 Dec 14:10 UTC).",
-  "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data."
+  "big-story-dropped": "Big story dropped and nothing on it is out: US military strike on a boat in Caribbean kills two people, described as 'narco-terrorists (4 newsrooms, dropped as: select: skip topic 'kills two'); Barrick halts operations at mine in Pakistan after eight employees killed in attack (4 newsrooms, dropped as: select: skip topic 'killed').",
+  "silent-ig-stories": "No story went out on Instagram for 90 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 90 hours (last 03 Dec 14:10 UTC).",
+  "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
+  "step-instagram-account-read": "The step 'instagram account read' failed in 125 runs in a row, last at 2026-12-07 08:00 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A_wMth. Trace: state/step-failures.json."
  }
 }
