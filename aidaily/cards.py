@@ -657,6 +657,11 @@ def _white_variant(uri):
             return uri
         tag = re.sub(r"\sfill=(?:\"[^\"]*\"|'[^']*')", "", root.group(0))
         tag = tag.replace("<svg", '<svg fill="#ffffff"', 1)
+        # parts that name black themselves (Nvidia's lettering is style="fill:black") go white too; the colours stay
+        black = r"(?:black|#000(?:000)?|rgb\(\s*0\s*,\s*0\s*,\s*0\s*\))(?![0-9a-fA-F])"
+        text = re.sub(rf"(fill\s*:\s*){black}", r"\1#ffffff", text)
+        text = re.sub(rf"(fill\s*=\s*[\"']){black}", r"\1#ffffff", text)
+        root = re.search(r"<svg\b[^>]*>", text)
         out = Path(path).with_name(f"{Path(path).stem}-white-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
         if not out.exists():
             out.write_text(text.replace(root.group(0), tag, 1), encoding="utf-8")

@@ -306,12 +306,14 @@ class WhiteVariant(unittest.TestCase):
     def test_the_root_fill_goes_white_and_the_colours_a_mark_names_stay(self):
         with tempfile.TemporaryDirectory() as tmp:
             svg = Path(tmp) / "logo.svg"
-            svg.write_text('<svg xmlns="http://www.w3.org/2000/svg" fill="#000" viewBox="0 0 10 10"><path d="M0 0h5v5z"/><path fill="#FF004F" d="M5 5h5v5z"/></svg>')
+            svg.write_text('<svg xmlns="http://www.w3.org/2000/svg" fill="#000" viewBox="0 0 10 10"><path d="M0 0h5v5z"/><path fill="#FF004F" d="M5 5h5v5z"/><path style="fill:black" d="M2 2h1v1z"/></svg>')
             out = Path(cards._white_variant(svg.as_uri()).removeprefix("file://"))
             text = out.read_text()
             self.assertIn('<svg fill="#ffffff"', text)
             self.assertNotIn('fill="#000"', text)
             self.assertIn('fill="#FF004F"', text)
+            self.assertIn("fill:#ffffff", text)                     # a part that names black itself goes white too
+            self.assertNotIn("fill:black", text)
             png = Path(tmp) / "logo.png"
             png.write_bytes(b"x")
             self.assertEqual(cards._white_variant(png.as_uri()), png.as_uri())   # a raster is whitened by a filter instead
