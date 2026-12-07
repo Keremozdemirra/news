@@ -138,18 +138,10 @@ def shift_clear(move, head, others, src_size, step=0.01, limit=0.3):
     return None
 
 
-def cutout_on_dark(path, dest):
-    """A person set on a dark field (the covers' treatment) when a photograph has no frame that shows them without someone else's face or
-    an agency's seal: Apple Vision's matte (aidaily/cutout.py's tool, run directly: this is a preview render on a Mac, the desk's
-    growth.cutouts switch is for the published cards) of the one person in the picture, scaled to stand in the lower three
-    quarters of the frame with room above the head for the wordmark. Raises when no matte can be made."""
-    import subprocess as _sp
+def stage_cutout(cut, dest):
+    """A cut-out PNG (alpha) set on a dark field, scaled to stand in the lower three quarters with room above the head for the
+    wordmark. Raises when the matte is not a single subject."""
     from . import cutout
-    tool = cutout._tool()
-    if tool is None:
-        raise RuntimeError("no cut-out tool on this machine")
-    cut = Path(dest).with_suffix(".cut.png")
-    _sp.run([str(tool), str(path), str(cut)], check=True, capture_output=True, timeout=120)
     box = cutout.bbox(cut)
     if not box or not 0.08 <= cutout.coverage(cut) <= 0.92:
         raise RuntimeError("the matte found no single subject")
@@ -162,6 +154,69 @@ def cutout_on_dark(path, dest):
          f"[1:v]crop={cw}:{ch}:{round(x0 * sw)}:{round(y0 * sh)},scale={ow}:{oh}[c];[0:v][c]overlay=x={(W - ow) // 2}:y={1500 - oh}:format=auto,format=rgb24[o]",
          "-map", "[o]", "-frames:v", "1", str(dest)])
     return Path(dest)
+
+
+def cached_cutout(path):
+    """The cut-out already in the desk's cut-out cache for this photograph (aidaily/cutout.py names it by the photo's hash), or None.
+    Nothing is made here: a render never waits on, or fails for, a matte."""
+    import hashlib
+    from . import cutout
+    try:
+        out = cutout._cache() / f"cut-{hashlib.sha1(Path(path).read_bytes()).hexdigest()[:16]}.png"
+    except OSError:
+        return None
+    return out if out.exists() else None
+
+
+def cutout_on_dark(path, dest):
+    """A person set on a dark field (the covers' treatment) when a photograph has no frame that shows them without someone else's face or
+    an agency's seal: Apple Vision's matte (aidaily/cutout.py's tool, run directly: this is a preview render on a Mac, the desk's
+    growth.cutouts switch is for the published cards) of the one person in the picture. Raises when no matte can be made."""
+    import subprocess as _sp
+    from . import cutout
+    tool = cutout._tool()
+    if tool is None:
+        raise RuntimeError("no cut-out tool on this machine")
+    cut = Path(dest).with_suffix(".cut.png")
+    _sp.run([str(tool), str(path), str(cut)], check=True, capture_output=True, timeout=120)
+    return stage_cutout(cut, dest)
+
+
+def resolve_unclear(plan, spec, tmp):
+    """A render never stops for a head that no window shows without another person's face. For each such shot, in order: the cut-out of
+    that photograph when one is already cached (set on a dark field, credited as edited); else the next eligible picture of the story
+    that no shot uses yet; else a place picture (the story's place, never a face). The shot's picture index is replaced in the plan; labels
+    and credits follow the new picture."""
+    tmp = Path(tmp)
+    used = {sh["pic"] for sh in plan}
+
+    def clear(pic):
+        head, others = pic.get("head"), pic.get("others", ())
+        return not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None
+
+    for sh in plan:
+        pic = spec["pics"][sh["pic"]]
+        head, others = sh.get("head", pic.get("head")), sh.get("others", pic.get("others", ()))
+        if not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None:
+            continue
+        cut = cached_cutout(pic["path"])
+        if cut:
+            try:
+                staged = stage_cutout(cut, tmp / f"cut{sh['pic']}.png")
+                spec["pics"].append(dict(pic, path=staged, fx=.5, fy=.5, face=False, edited=True, head=None, others=(), move="push", z=1.0, amt=0.04))
+                sh["pic"] = len(spec["pics"]) - 1
+                continue
+            except (RuntimeError, OSError, subprocess.SubprocessError):
+                pass
+        spare = [i for i, p in enumerate(spec["pics"]) if i not in used and i != sh["pic"] and clear(p)]
+        if not spare:
+            spare = [i for i, p in enumerate(spec["pics"]) if p.get("place") and not p.get("who") and i != sh["pic"]]
+        if not spare:
+            spare = [i for i in range(len(spec["pics"])) if i != sh["pic"]]
+        if spare:
+            sh["pic"] = spare[0]
+            used.add(spare[0])
+    return plan
 
 
 def head_plan(path, head, dest, amt=0.04, others=()):
@@ -746,6 +801,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     starts, words, total = timeline(spoken)
     wav = mix(tmp, spoken, starts, total)
     plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
+    plan = resolve_unclear(plan, spec, tmp)
 
     for sh in plan:  # a head that needs ground added above it makes its picture an edited one: the credit says so first
         pic = spec["pics"][sh["pic"]]
@@ -793,10 +849,9 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         g = lambda key_, d=None: sh.get(key_, pic.get(key_, d))  # noqa: E731  a shot may override its picture's framing
         if g("head"):
             hp, move, ext = head_plan(pic["path"], g("head"), tmp / f"head{sh['pic']}.png", g("amt", 0.04), g("others", ()))
-            if move is None:
-                raise ValueError(f"{pic.get('who') or pic.get('place')}: no window shows the whole head without another person's face; "
-                                 "give the picture a cut-out or another picture")
-            if ext and hp != pic["path"]:
+            if move is None:  # unreachable after resolve_unclear; a render never stops here either
+                move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
+            elif ext and hp != pic["path"]:
                 cv = tmp / f"canvasH{sh['pic']}.png"
                 cw, ch = BM.canvas(hp, cv, H, W)
                 ph = dict(ph, canvas=cv, cw=cw, ch=ch)
