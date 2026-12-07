@@ -576,3 +576,47 @@ class CropsAndEdges(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MatteEdgeIsDecontaminated(unittest.TestCase):
+    """The cut-out's rim must not carry the background's colour: Ratcliffe's jacket edge had a red fringe from the flag behind him
+    in the source photo. Checked on the real cut-out (made by the macOS tool, so absent, and skipped, where no Mac made it)."""
+    def test_jacket_edge_is_not_red(self):
+        from aidaily import cutout
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow is not installed")
+        photo = Path(cutout.ROOT) / "assets" / "cache" / "img-john-ratcliffe-official-photo-jpg.jpg"
+        if not photo.exists() or not cutout.name_for(photo).exists():
+            self.skipTest("the Ratcliffe cut-out is made on a Mac and is not in this cache")
+        im = Image.open(cutout.name_for(photo)).convert("RGBA")
+        w, h = im.size
+        px = im.load()
+        red_rim = rim = 0
+        # the jacket: below the chin, outside the neck and collar (skin and a lapel pin are legitimately warm there)
+        for y in range(int(h * 0.44), h):
+            for x in list(range(0, int(w * 0.28))) + list(range(int(w * 0.73), w)):
+                r, g, b, a = px[x, y]
+                if a <= 40:
+                    continue
+                # an edge pixel: a transparent pixel within 5 px up, down, left or right
+                if not any(0 <= x + dx < w and 0 <= y + dy < h and px[x + dx, y + dy][3] < 20
+                           for dx, dy in ((5, 0), (-5, 0), (0, 5), (0, -5), (3, 0), (-3, 0), (0, 3), (0, -3))):
+                    continue
+                rim += 1
+                if r - (g + b) / 2 > 30 and (r + g + b) / 3 < 110:
+                    red_rim += 1
+        self.assertGreater(rim, 500, "no edge was found: the check looks at the wrong place")
+        self.assertLess(red_rim / rim, 0.005, f"{red_rim} of {rim} rim pixels on the jacket are still red-tinted")
+
+    def test_version_changes_the_cache_name(self):
+        """A cut-out made before the edge treatment must not be picked up: its name carries the matte version."""
+        from aidaily import cutout
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.jpg"
+            f.write_bytes(b"abc")
+            with mock.patch.object(cutout, "_cache", return_value=Path(d)):
+                a = cutout.name_for(f)
+                with mock.patch.object(cutout, "MATTE", "edge-old"):
+                    self.assertNotEqual(a, cutout.name_for(f))

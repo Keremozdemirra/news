@@ -41,10 +41,15 @@ def _tool():
     return tool
 
 
+# bumped when the matte's edge treatment changes, so a cut-out made with the old one is not found and is made again
+MATTE = "edge-2"
+
+
 def name_for(photo, primary=False):
     """The cache file a photo's cut-out lives in: named by the photo's own bytes, so a runner that holds the same file finds it.
     `primary`: the one person nearest the camera, not everyone in the frame."""
-    return _cache() / f"cut-{hashlib.sha1(Path(photo).read_bytes()).hexdigest()[:16]}{'p' if primary else ''}.png"
+    key = Path(photo).read_bytes() + MATTE.encode()
+    return _cache() / f"cut-{hashlib.sha1(key).hexdigest()[:16]}{'p' if primary else ''}.png"
 
 
 PORTRAIT_TITLE = re.compile(r"\b(official|portrait|headshot)\b", re.I)
