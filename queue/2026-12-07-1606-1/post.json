@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-07-1606-1",
+ "batch": "2026-12-07-1606",
+ "n": 1,
+ "created": "2026-12-07T16:06:19+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_U.S._Supreme_Court_Building.jpg",
+    "title": "Flickr - USCapitol - U.S. Supreme Court Building",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Supreme Court hears parents' challenge to Washington State youth policy\n\nA group of parents objects to Washington State's family notification policies for runaway children who seek gender-transition treatments. The justices consider whether parents can sue a state when a transgender minor runs away from home.\n\nReported by The Guardian; The New York Times.\nFull article and sources: boardread.news/s/2026-12-07-1606-1\n\nSend this on if you follow state policy on minors and parental rights.\n\n#supremecourt #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+  "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
+  "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+ ],
+ "headlines": [
+  "US Supreme Court hears parents' challenge to Washington State youth policy"
+ ],
+ "cover": "Supreme Court hears parents' Washington State challenge",
+ "share_for": "if you follow state policy on minors and parental rights",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+ "score": 9.647,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "A group of parents objects to Washington State's family notification policies for runaway children who seek gender-transition treatments.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The justices consider whether parents can sue a state when a transgender minor runs away from home.",
+ "supported": "344b223ff53f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-07T10:03:01+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-07T14:32:50+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+  "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+  "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - U.S. Supreme Court Building.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_U.S._Supreme_Court_Building.jpg",
+  "title": "Flickr - USCapitol - U.S. Supreme Court Building",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T16:06:19+00:00",
+ "story": ""
+}

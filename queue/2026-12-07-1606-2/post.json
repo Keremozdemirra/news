@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-07-1606-2",
+ "batch": "2026-12-07-1606",
+ "n": 2,
+ "created": "2026-12-07T16:06:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OpenAI chief scientist proposes enforceable pretraining stop for AI labs\n\nOpenAI, Jakub Pachocki · AI\n\nOpenAI Chief Scientist Jakub Pachocki says AI labs would set that stopping point using their in-house perplexity scores. OpenAI Chief Scientist Jakub Pachocki told MIT Technology Review last Tuesday that an arms race on AI is the scenario that concerns him most.\n\nReported by MIT Technology Review; MIT Tech Review.\nFull article and sources: boardread.news/s/2026-12-07-1606-2\n\nSend this on if you build, buy or regulate AI systems.\n\n#openai #pachocki #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261207/p45#a261207p45"
+ ],
+ "links": [
+  "https://www.techmeme.com/261207/p45#a261207p45",
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+ ],
+ "headlines": [
+  "OpenAI chief scientist proposes enforceable pretraining stop for AI labs"
+ ],
+ "cover": "OpenAI scientist proposes enforceable pretraining stop",
+ "share_for": "if you build, buy or regulate AI systems",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.126,
+ "figure": "",
+ "company": "OpenAI",
+ "ticker": null,
+ "person": "Jakub Pachocki",
+ "person_role": "Polish computer scientist, OpenAI chief scientist",
+ "image_query": "data center",
+ "orgs": [
+  "OpenAI",
+  "MIT Technology Review"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OpenAI Chief Scientist Jakub Pachocki says AI labs would set that stopping point using their in-house perplexity scores.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "OpenAI Chief Scientist Jakub Pachocki told MIT Technology Review last Tuesday that an arms race on AI is the scenario that concerns him most.",
+ "supported": "4f3445e33610",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "MIT Technology Review",
+  "MIT Tech Review"
+ ],
+ "coverage": [
+  [
+   "MIT Tech Review",
+   "2026-12-07T11:21:08+00:00"
+  ],
+  [
+   "MIT Technology Review",
+   "2026-12-07T15:45:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T16:06:23+00:00",
+ "story": ""
+}

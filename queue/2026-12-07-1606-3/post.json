@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-07-1606-3",
+ "batch": "2026-12-07-1606",
+ "n": 3,
+ "created": "2026-12-07T16:06:26+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Man slaps Vincent Bollore\n\nVincent Bollore · Politics\n\nReuters images showed an unidentified older man in a suit approach French billionaire Vincent Bollore outside the courtroom on Monday. The man pointed his finger at Bollore and shouted, \"You are a thief.\"\n\nReported by Al Jazeera; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-07-1606-3\n\nSend this on if you follow French media or corporate corruption cases.\n\n#bollore #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+  "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial"
+ ],
+ "headlines": [
+  "Man slaps Vincent Bollore"
+ ],
+ "share_for": "if you follow French media or corporate corruption cases",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.479,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Vincent Bollore",
+ "person_role": "French billionaire, media tycoon, Bollore Group chairman",
+ "image_query": "courthouse",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Reuters images showed an unidentified older man in a suit approach French billionaire Vincent Bollore outside the courtroom on Monday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Bollore offered his hand to shake before the man slapped him in the face. The man pointed his finger at Bollore and shouted, \"You are a thief.\"",
+ "supported": "4b6ede064636",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-07T12:53:24+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-07T14:50:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+  "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T16:06:26+00:00",
+ "story": ""
+}

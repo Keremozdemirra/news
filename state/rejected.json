@@ -98,5 +98,15 @@
   "at": "2026-12-07T15:23:23+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html": {
+  "at": "2026-12-07T16:06:12+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss": {
+  "at": "2026-12-07T16:06:12+00:00",
+  "n": 1,
+  "why": "same event as story 10"
  }
 }

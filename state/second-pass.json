@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T12:37:18+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T13:11:26+00:00",
    "checked": 7,
    "held": 0,
@@ -1199,70 +1193,15 @@
    "checked": 3,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T16:05:11+00:00",
+   "checked": 11,
+   "held": 5,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html",
-   "headline": "Generali Central CEO says 12-15% medical inflation pressures health premiums",
-   "claim": "H",
-   "text": "Generali Central's K.G. Krishnamoorthy Rao says hospital pricing regulation and transparency from the government could ease the situation.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T00:45:14+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
-   "headline": "Federal judge says suit against military transgender ban can be class action",
-   "claim": "H",
-   "text": "Federal judge says suit against military transgender ban can be class action",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T00:45:14+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
-   "headline": "Federal judge halts Washington State's transgender sports ban for now",
-   "claim": "H",
-   "text": "Voters approved the ballot measure last month, but the judge stopped it from taking effect.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T00:45:14+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
-   "headline": "Foreign ownership of TSMC falls to about 68%, lowest since 2005",
-   "claim": "C",
-   "text": "Foreign ownership of TSMC falls to about 68%",
-   "why": "drops 'lowest since 2005' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/eisenkot-new-israel-government/",
-   "headline": "Gadi Eisenkot nears forming Israel's government to replace Netanyahu",
-   "claim": "C",
-   "text": "Eisenkot nears forming new Israel government",
-   "why": "adds 'new'; drops 'to replace Netanyahu'",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "headline": "Amazon debuts open-weight AI models to compete for developers",
-   "claim": "C",
-   "text": "Amazon debuts open-weight AI models for developers",
-   "why": "drops 'to compete' purpose from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
-   "headline": "Federal judge allows class action against military ban on transgender troops",
-   "claim": "H",
-   "text": "Federal judge allows class action against military ban on transgender troops",
-   "why": "source says class action 'could be pursued', not allowed",
-   "at": "2026-12-04T01:24:15+00:00"
-  },
   {
    "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
    "headline": "Ethiopia approves constitutional changes allowing Abiy Ahmed to be president",
@@ -3774,6 +3713,64 @@
    "text": "Supreme Court rejects Intel and Google challenge to patent-review policy",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T15:23:01+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+   "headline": "Man slaps Vincent Bollore",
+   "claim": "C",
+   "text": "Man slaps Vincent Bollore arriving at Paris court",
+   "why": "adds 'arriving at Paris court', which H does not say.",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T16:05:11+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+   "headline": "Pakistan accuses India's spy agency",
+   "claim": "C",
+   "text": "Pakistan accuses India's spy agency over mine attack",
+   "why": "adds 'over mine attack', absent from headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T16:05:11+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Wall Street starts 23-hour trading for US shares",
+   "claim": "H",
+   "text": "Wall Street starts 23-hour trading for US shares",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:05:11+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video",
+   "headline": "Trump wants a giant Fed rate cut",
+   "claim": "H",
+   "text": "Trump wants a giant Fed rate cut",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:05:11+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
+   "headline": "New York City Council sets Dec. 14 hearing on prediction market bills",
+   "claim": "H",
+   "text": "New York City Council sets Dec. 14 hearing on prediction market bills",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:05:11+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "headline": "Chemical industry presses Trump administration to exempt scores of polluters",
+   "claim": "H",
+   "text": "Chemical industry presses Trump administration to exempt scores of polluters",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:05:11+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
+   "headline": "US Supreme Court rejects Intel and Google patent-review policy challenge",
+   "claim": "H",
+   "text": "US Supreme Court rejects Intel and Google patent-review policy challenge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T16:05:11+00:00"
   }
  ]
 }
