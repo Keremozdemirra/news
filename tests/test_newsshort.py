@@ -185,6 +185,31 @@ class HeadFrame(unittest.TestCase):
         self.assertEqual(z0, 1.0)
 
 
+class OtherFaces(unittest.TestCase):
+    def test_a_window_is_shifted_sideways_until_no_other_face_is_in_it(self):
+        size = (3000, 2000)
+        head = (.50, .20, .62, .55)
+        mv = N.head_move(head, size)
+        other = (.30, .15, .49, .45)  # a face just left of the head
+        self.assertFalse(N.clear_of_others(mv, [other], size))
+        shifted = N.shift_clear(mv, head, [other], size)
+        self.assertIsNotNone(shifted)
+        wx0, _, wx1, _ = N.window_box(shifted, size)
+        self.assertLessEqual(wx0, head[0])
+        self.assertGreaterEqual(wx1, head[2])
+        self.assertTrue(N.clear_of_others(shifted, [other], size))
+
+    def test_when_no_window_can_hold_the_whole_head_without_the_other_face_the_rule_says_so(self):
+        size = (3000, 2000)
+        head = (.50, .20, .62, .55)
+        mv = N.head_move(head, size)
+        self.assertIsNone(N.shift_clear(mv, head, [(.45, .15, .53, .45)], size))  # the other face overlaps the head itself
+
+    def test_a_picture_with_no_other_face_is_left_alone(self):
+        mv = N.head_move((.3, .2, .5, .5), (3000, 2000))
+        self.assertEqual(N.shift_clear(mv, (.3, .2, .5, .5), [], (3000, 2000)), mv)
+
+
 class Credits(unittest.TestCase):
     def test_an_extended_or_composited_picture_is_credited_as_edited(self):
         self.assertEqual(N.credit_with_edit("Photo: X, Public domain, via Wikimedia Commons", True), "Photo: X, Public domain, via Wikimedia Commons. Edited")

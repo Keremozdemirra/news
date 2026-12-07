@@ -103,7 +103,68 @@ def head_headroom(head, src_size):
     return (head[1] - (cy - vh / 2)) / vh
 
 
-def head_plan(path, head, dest, amt=0.04):
+def window_box(move, src_size):
+    """The picture region (x0, y0, x1, y1 as fractions) a camera move shows at its widest (the end of a pull, the start of a push)."""
+    z = min(move[0], move[1])
+    (cx, cy) = move[2]
+    sw, sh = src_size
+    k = max(W * ZM / sw, H * ZM / sh)
+    vw, vh = W * ZM / (sw * k) / z, H * ZM / (sh * k) / z
+    return (cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2)
+
+
+def overlaps(a, b):
+    return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+
+
+def clear_of_others(move, others, src_size):
+    """No part of another person's face (boxes given for the picture, as fractions) falls inside the window of the move."""
+    win = window_box(move, src_size)
+    return not any(overlaps(win, o) for o in others)
+
+
+def shift_clear(move, head, others, src_size, step=0.01, limit=0.3):
+    """Move the window sideways, as little as it takes, until no other face is in it while the whole head still is. Returns the new move
+    or None when no such window exists (the caller falls back: a cut-out on a dark field, or another picture)."""
+    if clear_of_others(move, others, src_size):
+        return move
+    (cx, cy) = move[2]
+    for i in range(1, int(limit / step) + 1):
+        for sign in (1, -1):
+            m = (move[0], move[1], (cx + sign * i * step, cy), (cx + sign * i * step, cy))
+            wx0, _, wx1, _ = window_box(m, src_size)
+            if wx0 <= head[0] and head[2] <= wx1 and clear_of_others(m, others, src_size):
+                return m
+    return None
+
+
+def cutout_on_dark(path, dest):
+    """A person set on a dark field (the covers' treatment) when a photograph has no frame that shows them without someone else's face or
+    an agency's seal: Apple Vision's matte (aidaily/cutout.py's tool, run directly: this is a preview render on a Mac, the desk's
+    growth.cutouts switch is for the published cards) of the one person in the picture, scaled to stand in the lower three
+    quarters of the frame with room above the head for the wordmark. Raises when no matte can be made."""
+    import subprocess as _sp
+    from . import cutout
+    tool = cutout._tool()
+    if tool is None:
+        raise RuntimeError("no cut-out tool on this machine")
+    cut = Path(dest).with_suffix(".cut.png")
+    _sp.run([str(tool), str(path), str(cut)], check=True, capture_output=True, timeout=120)
+    box = cutout.bbox(cut)
+    if not box or not 0.08 <= cutout.coverage(cut) <= 0.92:
+        raise RuntimeError("the matte found no single subject")
+    sw, sh = CV.probe_size(cut)
+    x0, y0, x1, y1 = box
+    cw, ch = round((x1 - x0) * sw), round((y1 - y0) * sh)
+    scale = min(1000 / cw, 1330 / ch)
+    ow, oh = round(cw * scale), round(ch * scale)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c=0x15110e:s={W}x{H}", "-i", str(cut), "-filter_complex",
+         f"[1:v]crop={cw}:{ch}:{round(x0 * sw)}:{round(y0 * sh)},scale={ow}:{oh}[c];[0:v][c]overlay=x={(W - ow) // 2}:y={1500 - oh}:format=auto,format=rgb24[o]",
+         "-map", "[o]", "-frames:v", "1", str(dest)])
+    return Path(dest)
+
+
+def head_plan(path, head, dest, amt=0.04, others=()):
     """(picture path, move) that keep a whole head in frame with HEAD_TOP of headroom. When the photograph has too little room above
     the head, the ground above it is extended (extend_top) by the smallest amount that gives the headroom, and the head box and the
     credit follow. Returns (path, move, edited)."""
@@ -116,9 +177,15 @@ def head_plan(path, head, dest, amt=0.04):
             break
         f += 0.03
     box = (x0, (y0 + f) / (1 + f), x1, (y1 + f) / (1 + f))
+    move = head_move(box, (sw, round(sh * (1 + f))), amt)
+    if others:  # other faces are given for the original picture: their boxes follow the extension too
+        shifted = [(o[0], (o[1] + f) / (1 + f), o[2], (o[3] + f) / (1 + f)) for o in others]
+        move = shift_clear(move, box, shifted, (sw, round(sh * (1 + f))))
+        if move is None:
+            return None, None, False
     if f > 0:
         path = extend_top(path, dest, f)
-    return path, head_move(box, (sw, round(sh * (1 + f))), amt), f > 0
+    return path, move, f > 0
 
 
 def move_for(style, fx, fy, face=True, z=1.0, amt=0.12):
@@ -683,7 +750,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     for sh in plan:  # a head that needs ground added above it makes its picture an edited one: the credit says so first
         pic = spec["pics"][sh["pic"]]
         if sh.get("head", pic.get("head")) and "edited" not in pic:
-            _, _, pic["edited"] = head_plan(pic["path"], sh.get("head", pic.get("head")), tmp / f"head{sh['pic']}.png")
+            _, mv, pic["edited"] = head_plan(pic["path"], sh.get("head", pic.get("head")), tmp / f"head{sh['pic']}.png", others=sh.get("others", pic.get("others", ())))
     jobs = []
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
@@ -725,7 +792,10 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         seconds = sh["t1"] - sh["t0"]
         g = lambda key_, d=None: sh.get(key_, pic.get(key_, d))  # noqa: E731  a shot may override its picture's framing
         if g("head"):
-            hp, move, ext = head_plan(pic["path"], g("head"), tmp / f"head{sh['pic']}.png", g("amt", 0.04))
+            hp, move, ext = head_plan(pic["path"], g("head"), tmp / f"head{sh['pic']}.png", g("amt", 0.04), g("others", ()))
+            if move is None:
+                raise ValueError(f"{pic.get('who') or pic.get('place')}: no window shows the whole head without another person's face; "
+                                 "give the picture a cut-out or another picture")
             if ext and hp != pic["path"]:
                 cv = tmp / f"canvasH{sh['pic']}.png"
                 cw, ch = BM.canvas(hp, cv, H, W)
