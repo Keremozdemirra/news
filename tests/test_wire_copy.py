@@ -26,6 +26,16 @@ class WireCopy(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("composite", why)
 
+    def test_a_credit_that_demands_an_active_link_is_refused(self):
+        ok, _, why, _, _ = E.photo_verdict(info("Bitcoin and cryptocurrency. Please credit www.quotecatalog.com with an active link"))
+        self.assertFalse(ok)
+        self.assertIn("live link", why)
+
+    def test_a_credit_in_the_permission_field_is_read_too(self):
+        i = info()
+        i["extmetadata"]["Permission"] = {"value": "You must include a hyperlink to the source page"}
+        self.assertFalse(E.photo_verdict(i)[0])
+
     def test_a_plain_crop_note_is_not_a_composite(self):
         self.assertTrue(E.photo_verdict(info("Official portrait of the director, cropped from the original"))[0])
 
