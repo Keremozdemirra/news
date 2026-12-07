@@ -74,6 +74,53 @@ def fetch_photo(name, dest, width=2400):
     return Path(dest), shown
 
 
+HEAD_TOP = 0.13  # a head's top sits this far (of the window's height) below the window's top: clear of the wordmark
+
+
+def head_move(head, src_size, amt=0.04):
+    """A camera move that keeps a whole head in frame with headroom: `head` is the head's box as fractions of the picture
+    (x0, y0, x1, y1), src_size its pixel size. The zoom is the largest at which the head is at most half the window's height and
+    three quarters of its width, never under 1; the window's centre puts the head's top HEAD_TOP below the window's top. The move
+    is a slow pull (from that zoom outwards), so the head never leaves the frame while it moves. Returns BM.camera's tuple."""
+    x0, y0, x1, y1 = head
+    sw, sh = src_size
+    k = max(W * ZM / sw, H * ZM / sh)  # the canvas is the picture scaled to cover a window ZM times the output
+    cw, ch = sw * k, sh * k
+    vw1, vh1 = W * ZM / cw, H * ZM / ch  # the window's size as fractions of the picture at zoom 1
+    z = max(1.0, min(0.75 * vw1 / max(x1 - x0, 1e-6), 0.5 * vh1 / max(y1 - y0, 1e-6)))
+    vh = vh1 / z
+    cy = min(1 - vh / 2, max(vh / 2, y0 + (0.5 - HEAD_TOP) * vh))
+    cx = (x0 + x1) / 2
+    return (z, max(1.0, z - amt), (cx, cy), (cx, cy))
+
+
+def head_headroom(head, src_size):
+    """The head's top as a fraction of the window's height below the window's top, with the best centre the picture allows."""
+    z0, _, (_, cy), _ = head_move(head, src_size)
+    sw, sh = src_size
+    k = max(W * ZM / sw, H * ZM / sh)
+    vh = H * ZM / (sh * k) / z0
+    return (head[1] - (cy - vh / 2)) / vh
+
+
+def head_plan(path, head, dest, amt=0.04):
+    """(picture path, move) that keep a whole head in frame with HEAD_TOP of headroom. When the photograph has too little room above
+    the head, the ground above it is extended (extend_top) by the smallest amount that gives the headroom, and the head box and the
+    credit follow. Returns (path, move, edited)."""
+    sw, sh = CV.probe_size(path)
+    x0, y0, x1, y1 = head
+    f = 0.0
+    while f < 0.6:
+        box = (x0, (y0 + f) / (1 + f), x1, (y1 + f) / (1 + f))
+        if head_headroom(box, (sw, round(sh * (1 + f)))) >= HEAD_TOP - 0.005:
+            break
+        f += 0.03
+    box = (x0, (y0 + f) / (1 + f), x1, (y1 + f) / (1 + f))
+    if f > 0:
+        path = extend_top(path, dest, f)
+    return path, head_move(box, (sw, round(sh * (1 + f))), amt), f > 0
+
+
 def move_for(style, fx, fy, face=True, z=1.0, amt=0.12):
     """A camera move (BM.camera's tuple). fx, fy is the subject's centre as a fraction of the picture. A face is kept in the
     upper half of the frame: the window centre sits below the face, so the face lands at about a third of the frame height.
@@ -633,6 +680,10 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     wav = mix(tmp, spoken, starts, total)
     plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
 
+    for sh in plan:  # a head that needs ground added above it makes its picture an edited one: the credit says so first
+        pic = spec["pics"][sh["pic"]]
+        if sh.get("head", pic.get("head")) and "edited" not in pic:
+            _, _, pic["edited"] = head_plan(pic["path"], sh.get("head", pic.get("head")), tmp / f"head{sh['pic']}.png")
     jobs = []
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
@@ -673,7 +724,14 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         ph = {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}
         seconds = sh["t1"] - sh["t0"]
         g = lambda key_, d=None: sh.get(key_, pic.get(key_, d))  # noqa: E731  a shot may override its picture's framing
-        move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
+        if g("head"):
+            hp, move, ext = head_plan(pic["path"], g("head"), tmp / f"head{sh['pic']}.png", g("amt", 0.04))
+            if ext and hp != pic["path"]:
+                cv = tmp / f"canvasH{sh['pic']}.png"
+                cw, ch = BM.canvas(hp, cv, H, W)
+                ph = dict(ph, canvas=cv, cw=cw, ch=ch)
+        else:
+            move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
         timed = []
         if k == 0:
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))

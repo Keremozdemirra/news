@@ -168,6 +168,23 @@ class Labels(unittest.TestCase):
             self.assertNotEqual(text.split()[0], "Service")
 
 
+class HeadFrame(unittest.TestCase):
+    def test_a_head_with_room_above_is_kept_whole_with_headroom_and_pulls_out(self):
+        head = (.45, .3, .65, .7)  # plenty of picture above it
+        z0, z1, (cx, cy), _ = N.head_move(head, (3000, 2000))
+        self.assertGreaterEqual(N.head_headroom(head, (3000, 2000)), N.HEAD_TOP - 0.005)
+        self.assertGreater(z0, z1)
+        self.assertGreaterEqual(z1, 1.0)
+
+    def test_a_head_under_the_top_edge_needs_the_ground_extended(self):
+        head = (.45, .05, .65, .46)
+        self.assertLess(N.head_headroom(head, (3000, 2000)), N.HEAD_TOP)
+
+    def test_a_tall_head_zooms_out_to_fit(self):
+        z0, _, _, _ = N.head_move((.3, .0, .7, .8), (2000, 3000))
+        self.assertEqual(z0, 1.0)
+
+
 class Credits(unittest.TestCase):
     def test_an_extended_or_composited_picture_is_credited_as_edited(self):
         self.assertEqual(N.credit_with_edit("Photo: X, Public domain, via Wikimedia Commons", True), "Photo: X, Public domain, via Wikimedia Commons. Edited")
