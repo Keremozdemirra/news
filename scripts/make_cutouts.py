@@ -27,8 +27,8 @@ def main(argv):
     made = tried = 0
     for post, _path in desk.posts():
         photo = desk.MEDIA / post.get("id", "") / "photo.jpg"
-        if post.get("photo_kind") != "person" or not post.get("logo_names") or not photo.exists():
-            continue   # a cut-out only stands between the photo and a logo (cards._scene_logo)
+        if post.get("photo_kind") != "person" or not photo.exists() or not (every or post.get("logo_names")):
+            continue   # a cut-out only stands between the photo and a logo (cards._scene_logo); --all ignores that, for a local test
         if not every and (post.get("status") != "queued" or post.get("media_id") or post.get("attempted")):
             continue
         tried += 1
