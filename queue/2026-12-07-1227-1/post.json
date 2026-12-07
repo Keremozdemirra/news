@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-07-1227-1",
+ "batch": "2026-12-07-1227",
+ "n": 1,
+ "created": "2026-12-07T12:27:35+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The SpaceX Factory.jpg",
+   "credit": "Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Steve Jurvetson",
+    "licence": "CC BY 2.0",
+    "file": "The SpaceX Factory.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+    "title": "The SpaceX Factory",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Tesla ends merger talks with SpaceX\n\nTesla (NASDAQ: TSLA) · Business\n\nThe Elon Musk-led companies could not agree on terms of a combination, with how to value each business a key sticking point, Tesla said in a filing. Business Insider calls the proposed merger long awaited.\n\nFrom the filing: Tesla's revenue for the quarter ended Sep 30, 2026 was $28.05 billion, compared with $28.09 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by Business Insider; Financial Times; CNBC; BBC.\nFull article and sources: boardread.news/s/2026-12-07-1227-1\n\nSend this on if you invest in Tesla or SpaceX.\n\n#tesla #spacex #mergers\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+  "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
+  "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+  "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+ ],
+ "headlines": [
+  "Tesla ends merger talks with SpaceX"
+ ],
+ "share_for": "if you invest in Tesla or SpaceX",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "The SpaceX Factory.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "The SpaceX Factory.jpg",
+ "score": 10.623,
+ "figure": "",
+ "company": "Tesla",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "TSLA"
+ },
+ "person": "",
+ "person_role": "American businessman, CEO of Tesla and SpaceX",
+ "image_query": "SpaceX Starship",
+ "orgs": [
+  "Tesla",
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Tesla",
+  "SpaceX"
+ ],
+ "dek": "The Elon Musk-led companies could not agree on terms of a combination, with how to value each business a key sticking point, Tesla said in a filing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Business Insider calls the proposed merger long awaited.",
+ "supported": "cce23b752d5b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Financial Times",
+  "CNBC",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-07T11:59:01+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-07T12:07:03+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-07T12:11:54+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-07T12:13:21+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [
+  {
+   "text": "Tesla's revenue for the quarter ended Sep 30, 2026 was $28.05 billion, compared with $28.09 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "Net income for that quarter came to $787.0 million, down from $1.37 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "evidence": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier. SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000 Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "Tesla's revenue for the quarter ended Sep 30, 2026 was $28.05 billion, compared with $28.09 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm"
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
+  "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+  "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+ ],
+ "credit": "Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "The SpaceX Factory.jpg",
+ "logo_meta": [
+  {
+   "name": "Tesla",
+   "file": "Tesla Motors.svg",
+   "licence": "Public domain",
+   "creator": "Tesla",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "name": "SpaceX",
+   "file": "SpaceX logo black.svg",
+   "licence": "Public domain",
+   "creator": "SpaceX",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Steve Jurvetson",
+  "licence": "CC BY 2.0",
+  "file": "The SpaceX Factory.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_SpaceX_Factory.jpg",
+  "title": "The SpaceX Factory",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T12:27:35+00:00",
+ "story": ""
+}

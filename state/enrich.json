@@ -470,6 +470,70 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-07T12:21:11+00:00",
+   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+    "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
+    "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Tesla reported revenue of $28.05 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $28.09 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 28046000000; year earlier 2025-07-01 to 2025-09-30 val 28095000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Tesla reported net income of $787.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 22, 2026, against $1.37 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001318605 10-Q filed 2026-10-22: 2026-07-01 to 2026-09-30 val 787000000; year earlier 2025-07-01 to 2025-09-30 val 1373000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T12:21:11+00:00",
+   "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
+   "urls": [
+    "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
+    "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-06"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
   }
  ]
 }

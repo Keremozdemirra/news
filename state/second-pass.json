@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T09:00:07+00:00",
-   "checked": 5,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T09:01:05+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T09:36:27+00:00",
    "checked": 12,
    "held": 9,
@@ -1199,93 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T12:26:08+00:00",
+   "checked": 12,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T12:28:31+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
-   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
-   "claim": "H",
-   "text": "The AI coding company, based in San Francisco, was backed by Avenir, Founders Fund, General Catalyst, Khosla and Lightspeed, and the valuation counts the new cash.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T21:15:06+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves changes that let Abiy Ahmed become president",
-   "claim": "H",
-   "text": "Ethiopia approves changes that let Abiy Ahmed become president",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T21:15:06+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-   "headline": "Russian embassy demands release of Channel One journalist held by ICE",
-   "claim": "H",
-   "text": "Mikhail Akinchenko was arrested in Virginia on Wednesday, according to DHS, and the embassy says it is looking into the circumstances.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T21:15:06+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/world/article-billionaires-wealth-musk-bezos-huang/",
-   "headline": "UBS says billionaires top 3,000 with nearly $20 trillion",
-   "claim": "H",
-   "text": "The Swiss bank's report credits AI investment and attractive IPOs for this year's gains, and finds most billionaires want to back moonshot projects.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T21:15:06+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/bucks-winning-streak-spurs-knicks-thunder-kelel-ware-tyler-herro/",
-   "headline": "Bucks beat three NBA title favorites after 2-18 start",
-   "claim": "H",
-   "text": "Bucks beat three NBA title favorites after 2-18 start",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T21:16:23+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
-   "claim": "C",
-   "text": "Ethiopia approves changes for Abiy to become president",
-   "why": "drops 'constitutional' from 'changes'; headline says constitutional",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T21:49:35+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
-   "headline": "Cognition raises more than $3 billion at $78 billion valuation",
-   "claim": "H",
-   "text": "Cognition raises more than $3 billion at $78 billion valuation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T21:49:35+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
-   "claim": "H",
-   "text": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T21:49:35+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "headline": "Supreme Court hears arguments on state bans of AR-15-style weapons",
-   "claim": "H",
-   "text": "Supreme Court hears arguments on state bans of AR-15-style weapons",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T21:49:35+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
-   "headline": "Trump says Fed Chairman Kevin Warsh called to praise US economy",
-   "claim": "H",
-   "text": "Trump says Fed Chairman Kevin Warsh called to praise US economy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T21:49:35+00:00"
-  },
   {
    "url": "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
    "headline": "Broncos agree to $52M, four-year extension with Ja'Quan McMillian",
@@ -3768,6 +3684,95 @@
    "why": "drops 'qualifier'; 'first win' is broader than sources.",
    "verdict": "cover dropped",
    "at": "2026-12-07T11:50:52+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
+   "headline": "Tesla ends merger talks with SpaceX",
+   "claim": "W",
+   "text": "Investors in Tesla and SpaceX keep two separate companies after the talks end.",
+   "why": "investors and their consequence not stated in sources",
+   "verdict": "line dropped",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
+   "headline": "Tesla ends merger talks with SpaceX",
+   "claim": "C",
+   "text": "Tesla ends SpaceX merger talks, no agreement on terms",
+   "why": "adds 'no agreement on terms', not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/standard-chartered-suffers-extended-online-bank-outage-after-cyberattacks",
+   "headline": "Standard Chartered suspends online retail banking across Asia and Africa",
+   "claim": "C",
+   "text": "StanChart suspends online banking in Asia, Africa",
+   "why": "drops 'retail', widening scope beyond online retail banking",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+   "headline": "Bernstein cuts Micron to market-perform from outperform",
+   "claim": "S1",
+   "text": "Bernstein expects DRAM chip pricing to peak, according to the analyst note.",
+   "why": "source says some memory prices soften, copy says all DRAM",
+   "verdict": "line dropped",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+   "headline": "Fed Chair Kevin Warsh avoids sharing policy views",
+   "claim": "C",
+   "text": "Warsh avoids sharing policy views as debate grows",
+   "why": "adds causal 'as debate grows' link not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
+   "headline": "Tesla ends merger talks with SpaceX",
+   "claim": "H",
+   "text": "The Elon Musk-led companies could not agree on terms of a combination, with how to value each business a key sticking point, Tesla said in a filing.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
+   "headline": "North Korean state TV shows citizens donating by app to build warships",
+   "claim": "H",
+   "text": "North Korean state TV shows citizens donating by app to build warships",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
+   "headline": "Supreme Court hears parents' challenge to Washington State's notification rules",
+   "claim": "H",
+   "text": "The parents object to the state's policies on notifying them when runaway children seek gender-transition treatments.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T12:26:08+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/watch/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
+   "headline": "Sandro Tonali is booked for kicking a ball off a cone in north London derby",
+   "claim": "C",
+   "text": "Tonali booked for kicking ball off cone in derby",
+   "why": "drops 'north London' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T12:28:31+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/watch/video/13621139/ref-watch-premier-league-crackdown-on-kicking-ball-off-cones-analysed",
+   "headline": "Sandro Tonali is booked for kicking a ball off a cone in north London derby",
+   "claim": "H",
+   "text": "The yellow card came during celebrations of Spurs' opener, and Sky's Ref Watch looks at the Premier League's clampdown on the offence.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T12:28:31+00:00"
   }
  ]
 }

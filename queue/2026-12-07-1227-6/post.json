@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-07-1227-6",
+ "batch": "2026-12-07-1227",
+ "n": 6,
+ "created": "2026-12-07T12:27:43+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China names Zhang Guoqing Shanghai party chief to replace Chen Jining\n\nZhang Guoqing · Politics\n\nVice Premier Zhang Guoqing, 62, a Politburo member, will hold the Shanghai post concurrently, state news agency Xinhua said.\n\nReported by The Straits Times; CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1227-6\n\nSend this on if you follow China's leadership changes.\n\n#guoqing #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/east-asia/china-picks-vice-premier-zhang-guoqing-to-replace-shanghai-chief-chen-jining-under-probe"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/china-picks-vice-premier-to-replace-shanghai-chief-under-probe",
+  "https://www.channelnewsasia.com/east-asia/china-zhang-guoqing-shanghai-party-chief-6616026",
+  "https://www.straitstimes.com/asia/east-asia/china-picks-vice-premier-zhang-guoqing-to-replace-shanghai-chief-chen-jining-under-probe"
+ ],
+ "headlines": [
+  "China names Zhang Guoqing Shanghai party chief to replace Chen Jining"
+ ],
+ "cover": "China names Zhang Guoqing Shanghai party chief",
+ "share_for": "if you follow China's leadership changes",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.423,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Zhang Guoqing",
+ "person_role": "Chinese vice premier, Politburo member, Communist Party",
+ "image_query": "Shanghai skyline",
+ "orgs": [
+  "Xinhua",
+  "Politburo"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Vice Premier Zhang Guoqing, 62, a Politburo member, will hold the Shanghai post concurrently, state news agency Xinhua said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f1eca9df8096",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-07T10:33:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-07T10:40:38+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-07T11:53:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "62",
+    "quote": "… 62 …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/east-asia/china-zhang-guoqing-shanghai-party-chief-6616026",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/east-asia/china-picks-vice-premier-zhang-guoqing-to-replace-shanghai-chief-chen-jining-under-probe",
+  "https://www.bloomberg.com/news/articles/2026-12-07/china-picks-vice-premier-to-replace-shanghai-chief-under-probe",
+  "https://www.channelnewsasia.com/east-asia/china-zhang-guoqing-shanghai-party-chief-6616026"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

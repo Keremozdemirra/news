@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-07-1228-1",
+ "batch": "2026-12-07-1228",
+ "n": 1,
+ "created": "2026-12-07T12:28:45+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Serhou Guirassy 2024 2 (cropped).jpg",
+   "credit": "Photo: Fédération Guinéenne Football, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Fédération Guinéenne Football",
+    "licence": "Public domain",
+    "file": "Serhou Guirassy 2024 2 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_2024_2_%28cropped%29.jpg",
+    "title": "Serhou Guirassy 2024 2 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Guirassy scores for Dortmund at Schalke in first Revierderby since 2023\n\nBorussia Dortmund, Serhou Guirassy · Sport\n\nDortmund's Serhou Guirassy scored at the Veltins Arena, where Schalke have not scored a goal this season. A header by Kenan Karaman in the previous Revierderby, in March 2023, stopped Borussia Dortmund leaving Gelsenkirchen with a win.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-1228-1\n\nSend this on if you follow Schalke or Borussia Dortmund.\n\n#borussiadortmund #guirassy #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/07/nothing-to-shout-about-schalke-record-home-drought-revierderby-dortmund"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/07/nothing-to-shout-about-schalke-record-home-drought-revierderby-dortmund"
+ ],
+ "headlines": [
+  "Guirassy scores for Dortmund at Schalke in first Revierderby since 2023"
+ ],
+ "share_for": "if you follow Schalke or Borussia Dortmund",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Serhou Guirassy 2024 2 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Serhou Guirassy 2024 2 (cropped).jpg",
+ "score": 7.419,
+ "figure": "",
+ "company": "Borussia Dortmund",
+ "ticker": null,
+ "person": "Serhou Guirassy",
+ "person_role": "Guinean footballer, Borussia Dortmund forward",
+ "image_query": "Veltins-Arena",
+ "orgs": [],
+ "venue": "Veltins-Arena",
+ "logo_names": [],
+ "dek": "Dortmund's Serhou Guirassy scored at the Veltins Arena, where Schalke have not scored a goal this season.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A header by Kenan Karaman in the previous Revierderby, in March 2023, stopped Borussia Dortmund leaving Gelsenkirchen with a win.",
+ "supported": "8d7f65b59ea0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-07T11:51:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/07/nothing-to-shout-about-schalke-record-home-drought-revierderby-dortmund"
+ ],
+ "credit": "Photo: Fédération Guinéenne Football, Public domain, via Wikimedia Commons",
+ "credit_file": "Serhou Guirassy 2024 2 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Fédération Guinéenne Football",
+  "licence": "Public domain",
+  "file": "Serhou Guirassy 2024 2 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Serhou_Guirassy_2024_2_%28cropped%29.jpg",
+  "title": "Serhou Guirassy 2024 2 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T12:28:45+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

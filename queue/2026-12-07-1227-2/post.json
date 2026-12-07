@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-1227-2",
+ "batch": "2026-12-07-1227",
+ "n": 2,
+ "created": "2026-12-07T12:27:39+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Cyberattacks disrupt manufacturing, finance and IPO plans worldwide\n\nGrowing concern that AI is making cyberattacks quicker, cheaper and harder to detect precedes the disruptions. Companies in entertainment and other sectors are reporting attacks, from factory floors to planned share listings.\n\nReported by The Globe and Mail; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-07-1227-2\n\nSend this on if you work in manufacturing, finance or entertainment.\n\n#ipo #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/world/article-cyberattacks-hit-global-companies/"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-6609101",
+  "https://www.straitstimes.com/asia/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans",
+  "https://www.theglobeandmail.com/world/article-cyberattacks-hit-global-companies/"
+ ],
+ "headlines": [
+  "Cyberattacks disrupt manufacturing, finance and IPO plans worldwide"
+ ],
+ "cover": "Cyberattacks disrupt manufacturing, finance, IPO plans",
+ "share_for": "if you work in manufacturing, finance or entertainment",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.197,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Growing concern that AI is making cyberattacks quicker, cheaper and harder to detect precedes the disruptions.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Companies in entertainment and other sectors are reporting attacks, from factory floors to planned share listings.",
+ "supported": "d07918149af5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-07T03:44:27+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-07T03:53:12+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-07T11:43:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/world/article-cyberattacks-hit-global-companies/",
+  "https://www.channelnewsasia.com/business/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-6609101",
+  "https://www.straitstimes.com/asia/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T12:27:39+00:00",
+ "story": ""
+}

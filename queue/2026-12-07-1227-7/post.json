@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-07-1227-7",
+ "batch": "2026-12-07-1227",
+ "n": 7,
+ "created": "2026-12-07T12:27:50+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+   "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Anders Eidesvik",
+    "licence": "CC BY 4.0",
+    "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+    "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lawmakers unite in questioning Nvidia CEO Jensen Huang in testimony\n\nNvidia, Jensen Huang · Politics\n\nBloomberg says lawmakers showed sudden unity in questioning Jensen Huang, Nvidia's chief executive, in his congressional testimony. CNBC columnist Jim Cramer wrote about the testimony in his Sunday column, addressing the path forward for investors.\n\nEarlier on BoardRead: BoardRead's 19th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions.\n\nReported by Bloomberg; CNBC.\nFull article and sources: boardread.news/s/2026-12-07-1227-7\n\nSend this on if you hold Nvidia or follow chip trade policy.\n\n#nvidia #jensenhuang #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/newsletters/2026-12-07/jensen-huang-and-trade-and-congress"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/newsletters/2026-12-07/jensen-huang-and-trade-and-congress",
+  "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html"
+ ],
+ "headlines": [
+  "Lawmakers unite in questioning Nvidia CEO Jensen Huang in testimony"
+ ],
+ "cover": "Lawmakers unite in questioning Nvidia CEO Jensen Huang",
+ "share_for": "if you hold Nvidia or follow chip trade policy",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "score": 8.614,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "Jensen Huang",
+ "person_role": "Taiwanese-American businessman, Nvidia CEO",
+ "image_query": "Nvidia headquarters Santa Clara",
+ "orgs": [
+  "Nvidia",
+  "Congress"
+ ],
+ "venue": "United States Capitol",
+ "logo_names": [],
+ "dek": "Bloomberg says lawmakers showed sudden unity in questioning Jensen Huang, Nvidia's chief executive, in his congressional testimony.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CNBC columnist Jim Cramer wrote about the testimony in his Sunday column, addressing the path forward for investors.",
+ "supported": "55c84c83fcde",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-06T20:36:32+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-07T12:00:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-1446-4/",
+  "ref": "2026-12-02-1446-4",
+  "text": "BoardRead's 19th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/newsletters/2026-12-07/jensen-huang-and-trade-and-congress",
+  "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen huang stanford 2026-04-30 009 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009_%28cropped%29.jpg",
+  "title": "Jensen huang stanford 2026-04-30 009 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T12:27:50+00:00",
+ "story": ""
+}

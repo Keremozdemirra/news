@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-07-1227-5",
+ "batch": "2026-12-07-1227",
+ "n": 5,
+ "created": "2026-12-07T12:27:43+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bernstein cuts Micron to market-perform from outperform\n\nBernstein · Markets\n\nBernstein lowered its rating on Micron Technology and says some memory prices are likely to soften, an analyst note said.\n\nReported by CNBC.\nFull article and sources: boardread.news/s/2026-12-07-1227-5\n\nSend this on if you hold Micron or follow memory chip prices.\n\n#bernstein #micron #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+ ],
+ "headlines": [
+  "Bernstein cuts Micron to market-perform from outperform"
+ ],
+ "share_for": "if you hold Micron or follow memory chip prices",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.08,
+ "figure": "",
+ "company": "Bernstein",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "DRAM chip",
+ "orgs": [
+  "Micron Technology",
+  "Bernstein"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bernstein lowered its rating on Micron Technology and says some memory prices are likely to soften, an analyst note said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "becb0bfe08b1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNBC",
+   "2026-12-07T11:48:22+00:00"
+  ],
+  [
+   "CNBC Investing",
+   "2026-12-07T11:48:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

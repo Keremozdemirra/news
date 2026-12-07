@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-07-1227-8",
+ "batch": "2026-12-07-1227",
+ "n": 8,
+ "created": "2026-12-07T12:27:54+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Kevin Warsh webtake (cropped1).jpg",
+   "credit": "Photo: The White House, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "The White House",
+    "licence": "Public domain",
+    "file": "Kevin Warsh webtake (cropped1).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kevin_Warsh_webtake_%28cropped1%29.jpg",
+    "title": "Kevin Warsh webtake (cropped1)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Fed Chair Kevin Warsh avoids sharing policy views\n\nKevin Warsh · Economy\n\nFederal Reserve Chairman Kevin M. Warsh has been averse to sharing his preferences, stoking uncertainty about its inflation strategy. The Fed prepares to raise rates again.\n\nOfficial figure: The U.S. consumer price index was 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. Source: U.S. Bureau of Labor Statistics.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-07-1227-8\n\nSend this on if you follow Federal Reserve rate decisions.\n\n#kevinwarsh #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+ ],
+ "headlines": [
+  "Fed Chair Kevin Warsh avoids sharing policy views"
+ ],
+ "share_for": "if you follow Federal Reserve rate decisions",
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Kevin Warsh webtake (cropped1).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Kevin Warsh webtake (cropped1).jpg",
+ "score": 8.14,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Kevin Warsh",
+ "person_role": "American economist, Federal Reserve chairman",
+ "image_query": "Eccles Building",
+ "orgs": [
+  "Federal Reserve"
+ ],
+ "venue": "Federal Reserve",
+ "logo_names": [],
+ "dek": "Federal Reserve Chairman Kevin M. Warsh has been averse to sharing his preferences, stoking uncertainty about its inflation strategy.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Fed prepares to raise rates again.",
+ "supported": "e979ac8b2959",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-07T10:03:01+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. consumer price index was 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-10"
+  },
+  {
+   "text": "In September 2026 the index was 3.7% above its level a year earlier, at 336.940 against 324.800.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-09"
+  },
+  {
+   "text": "The Fed's target range for the federal funds rate has been 3.75% to 4.00% since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-06"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, the same as in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. consumer price index was 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+ ],
+ "credit": "Photo: The White House, Public domain, via Wikimedia Commons",
+ "credit_file": "Kevin Warsh webtake (cropped1).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The White House",
+  "licence": "Public domain",
+  "file": "Kevin Warsh webtake (cropped1).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kevin_Warsh_webtake_%28cropped1%29.jpg",
+  "title": "Kevin Warsh webtake (cropped1)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T12:27:54+00:00",
+ "story": ""
+}
