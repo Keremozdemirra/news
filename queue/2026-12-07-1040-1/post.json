@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-07-1040-1",
+ "batch": "2026-12-07-1040",
+ "n": 1,
+ "created": "2026-12-07T10:40:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong police widen probe after at least 11 HSBC ATM withdrawal reports\n\nHSBC · Business\n\nPolice have at least 11 reports citywide, including at least seven from the Eastern district, one from cases first disclosed Sunday. The Eastern police district covers Shau Kei Wan, Chai Wan and North Point.\n\nReported by South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-07-1040-1\n\nSend this on if you bank with HSBC in Hong Kong.\n\n#hsbc #hongkongpolice #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain"
+ ],
+ "links": [
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain"
+ ],
+ "headlines": [
+  "Hong Kong police widen probe after at least 11 HSBC ATM withdrawal reports"
+ ],
+ "cover": "HK police widen HSBC probe after at least 11 reports",
+ "share_for": "if you bank with HSBC in Hong Kong",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.41,
+ "figure": "",
+ "company": "HSBC",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "HSBC ATM",
+ "orgs": [
+  "HSBC",
+  "Hong Kong police"
+ ],
+ "venue": "",
+ "logo_names": [
+  "HSBC"
+ ],
+ "dek": "Police have at least 11 reports citywide, including at least seven from the Eastern district, one from cases first disclosed Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Eastern police district covers Shau Kei Wan, Chai Wan and North Point. Its reports combine with similar cases in other districts to make up the citywide total.",
+ "supported": "4b75c410d87f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-07T10:03:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 44,
+    "s": "11",
+    "quote": "Hong Kong police probe 11 reports of unauthorised HSBC ATM withdrawals in …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 21,
+    "s": "11",
+    "quote": "Hong Kong police probe 11 reports of unauthorised HSBC ATM withdrawals in …",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "HSBC",
+   "file": "HSBC logo (2018).svg",
+   "licence": "Public domain",
+   "creator": "HSBC",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HSBC_logo_%282018%29.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-07T10:40:20+00:00",
+ "story": ""
+}

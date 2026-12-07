@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-07-1040-2",
+ "batch": "2026-12-07-1040",
+ "n": 2,
+ "created": "2026-12-07T10:40:24+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hong Kong developer index rises 1.75% Monday after Politburo housing pledge\n\nPolitburo · Markets\n\nThe Communist Party's Politburo pledged to stabilize the housing market in 2027 and to support capital markets. China Vanke, Agile Group, China Jinmao and Longfor Group gained in Hong Kong trading.\n\nReported by The Straits Times; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-07-1040-2\n\nSend this on if you hold Chinese property stocks.\n\n#politburo #housing #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets"
+ ],
+ "links": [
+  "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
+  "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets"
+ ],
+ "headlines": [
+  "Hong Kong developer index rises 1.75% Monday after Politburo housing pledge"
+ ],
+ "share_for": "if you hold Chinese property stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.395,
+ "figure": "1.75%",
+ "company": "Politburo",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "apartment buildings China",
+ "orgs": [
+  "Sunac China",
+  "China Vanke",
+  "Politburo"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Communist Party's Politburo pledged to stabilize the housing market in 2027 and to support capital markets.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "China Vanke, Agile Group, China Jinmao and Longfor Group gained in Hong Kong trading.",
+ "supported": "db1b54140880",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "South China Morning Post",
+   "2026-12-07T08:33:10+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-07T10:09:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "1.75%",
+    "quote": "A Hong Kong index tracking mainland developers rose 1.75%.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Hong Kong developer index rises 1.75% Monday after Politburo housing pledge",
+  "figure": "1.75%",
+  "rows": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
+    "span": "A Hong Kong index tracking mainland developers rose 1.75%.",
+    "figure": "1.75%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
+    "span": "as 13.4 per cent before closing 4.5 per cent higher in Hong",
+    "figure": "4.5 per cent",
+    "verdict": "differ"
+   }
+  ],
+  "primary": null,
+  "verdict": "differ",
+  "agree": 1,
+  "differ": 1
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
+  "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T10:40:24+00:00",
+ "story": ""
+}
