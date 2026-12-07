@@ -153,5 +153,10 @@
   "at": "2026-12-07T17:19:37+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2714": {
+  "at": "2026-12-07T17:49:41+00:00",
+  "n": 1,
+  "why": "linkedin_post: numbers not in source ['7'], headline: title case headline, not relevant to the audience"
  }
 }
