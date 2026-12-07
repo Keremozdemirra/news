@@ -1,25 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-05T01:06:29+00:00",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips",
-    "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-05T01:38:52+00:00",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "urls": [
-    "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "https://www.bloomberg.com/news/videos/2026-12-04/balance-of-power-late-edition-12-4-2026-video",
-    "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-05T09:21:29+00:00",
    "url": "https://www.livemint.com/companies/news/itc-in-advanced-talks-to-acquire-vahdam-for-rs-1-200-crore-here-s-all-you-need-to-know-about-the-premium-tea-brand-11796459873008.html",
    "urls": [
