@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-07-0930-1",
+ "batch": "2026-12-07-0930",
+ "n": 1,
+ "created": "2026-12-07T09:30:17+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Kyrgios denies Pat Cash's claim he abused a female player\n\nNick Kyrgios · Sport\n\nAustralian tennis player Nick Kyrgios calls the allegations \"completely false\" and denies verbally abusing the player. The claim concerns a charity tennis event in the Caribbean.\n\nReported by BBC Sport; ESPN; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-07-0930-1\n\nSend this on if you follow tennis and the Kyrgios dispute.\n\n#nickkyrgios #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/tennis/story/_/id/50711409/tennis-news-nick-kyrgios-claps-back-abuse-claim",
+  "https://www.skysports.com/tennis/news/12040/13621055/nick-kyrgios-denies-pat-cashs-claims-he-mysogynistically-abused-female-tennis-player"
+ ],
+ "headlines": [
+  "Kyrgios denies Pat Cash's claim he abused a female player"
+ ],
+ "cover": "Kyrgios denies Cash's claim he abused female player",
+ "share_for": "if you follow tennis and the Kyrgios dispute",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.978,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Nick Kyrgios",
+ "person_role": "Australian tennis player",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Australian tennis player Nick Kyrgios calls the allegations \"completely false\" and denies verbally abusing the player.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pat Cash alleges the abuse was unprovoked and misogynistic. The claim concerns a charity tennis event in the Caribbean.",
+ "supported": "05a39916744d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "ESPN",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "ESPN",
+   "2026-12-07T05:06:39+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-07T07:07:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-07T09:18:33+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/tennis/story/_/id/50711409/tennis-news-nick-kyrgios-claps-back-abuse-claim",
+  "https://www.skysports.com/tennis/news/12040/13621055/nick-kyrgios-denies-pat-cashs-claims-he-mysogynistically-abused-female-tennis-player"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T09:30:17+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-07-0930-2",
+ "batch": "2026-12-07-0930",
+ "n": 2,
+ "created": "2026-12-07T09:30:20+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Carson Schwesinger 2025 Browns Camp (cropped).jpg",
+   "credit": "Photo: Erik Drost, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Erik Drost",
+    "licence": "CC BY 4.0",
+    "file": "Carson Schwesinger 2025 Browns Camp (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Carson_Schwesinger_2025_Browns_Camp_%28cropped%29.jpg",
+    "title": "Carson Schwesinger 2025 Browns Camp (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Browns linebacker Carson Schwesinger fractures leg, out for the season\n\nCarson Schwesinger · Sport\n\nLinebacker Carson Schwesinger, the reigning Defensive Rookie of the Year, broke his tibia and fibula in a win over the Bengals. Schwesinger will miss the rest of the season and was to have surgery Sunday night.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-07-0930-2\n\nSend this on if you follow the Browns.\n\n#schwesinger #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/carson-schwesinger-injury-browns-season-ending-injury-win-bengals/",
+  "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals"
+ ],
+ "headlines": [
+  "Browns linebacker Carson Schwesinger fractures leg, out for the season"
+ ],
+ "cover": "Browns' Schwesinger fractures leg, out for the season",
+ "share_for": "if you follow the Browns",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Carson Schwesinger 2025 Browns Camp (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Carson Schwesinger 2025 Browns Camp (cropped).jpg",
+ "score": 7.836,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Carson Schwesinger",
+ "person_role": "American football linebacker, Cleveland Browns",
+ "image_query": "Huntington Bank Field",
+ "orgs": [],
+ "venue": "Huntington Bank Field",
+ "logo_names": [],
+ "dek": "Linebacker Carson Schwesinger, the reigning Defensive Rookie of the Year, broke his tibia and fibula in a win over the Bengals.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Schwesinger will miss the rest of the season and was to have surgery Sunday night.",
+ "supported": "bb938a97ea64",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-06T23:53:44+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-07T07:19:07+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
+  "https://www.cbssports.com/nfl/news/carson-schwesinger-injury-browns-season-ending-injury-win-bengals/"
+ ],
+ "credit": "Photo: Erik Drost, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Carson Schwesinger 2025 Browns Camp (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Erik Drost",
+  "licence": "CC BY 4.0",
+  "file": "Carson Schwesinger 2025 Browns Camp (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Carson_Schwesinger_2025_Browns_Camp_%28cropped%29.jpg",
+  "title": "Carson Schwesinger 2025 Browns Camp (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T09:30:20+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-07-0930-3",
+ "batch": "2026-12-07-0930",
+ "n": 3,
+ "created": "2026-12-07T09:30:23+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Bills make Keon Coleman inactive for disciplinary reason in loss\n\nBuffalo Bills, Keon Coleman · Sport\n\nBills coach Joe Brady says receiver Keon Coleman sat out for disciplinary reasons; the Patriots won 26-24 on Sunday. Coleman, a former second-round pick, has not recorded more than 17 receiving yards in five straight games, CBS Sports reported.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-07-0930-3\n\nSend this on if you follow the Bills.\n\n#buffalobills #keoncoleman #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/bills-keon-coleman-inactive-vs-patriots-coaching-decision/",
+  "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose"
+ ],
+ "headlines": [
+  "Bills make Keon Coleman inactive for disciplinary reason in loss"
+ ],
+ "cover": "Bills make Coleman inactive for disciplinary reason",
+ "share_for": "if you follow the Bills",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.835,
+ "figure": "",
+ "company": "Buffalo Bills",
+ "ticker": null,
+ "person": "Keon Coleman",
+ "person_role": "American football wide receiver, Buffalo Bills",
+ "image_query": "Highmark Stadium",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Bills coach Joe Brady says receiver Keon Coleman sat out for disciplinary reasons; the Patriots won 26-24 on Sunday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Coleman, a former second-round pick, has not recorded more than 17 receiving yards in five straight games, CBS Sports reported.",
+ "supported": "01706af951d4",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-06T20:32:30+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-07T07:18:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 100,
+    "s": "26",
+    "quote": "… not being active for the Bills' 26-24 loss to the New England …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 64,
+    "s": "17",
+    "quote": "… has failed to record more than 17 receiving yards in five consecutive …",
+    "outlet": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/bills-keon-coleman-inactive-vs-patriots-coaching-decision/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose",
+  "https://www.cbssports.com/nfl/news/bills-keon-coleman-inactive-vs-patriots-coaching-decision/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T09:30:23+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

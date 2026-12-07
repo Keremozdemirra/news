@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T04:55:32+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T05:29:38+00:00",
-   "checked": 4,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T05:29:56+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,59 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T09:28:30+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T09:29:44+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-   "headline": "HHS and USDA propose first federal definition of ultraprocessed food",
-   "claim": "H",
-   "text": "HHS and USDA propose first federal definition of ultraprocessed food",
-   "why": "Source says 'federal research definition'; headline drops 'research'.",
-   "at": "2026-12-03T18:14:01+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
-   "headline": "US Supreme Court hears gun rights challenge to AR-15 bans",
-   "claim": "W",
-   "text": "Buyers in Connecticut and the Illinois county remain barred from the rifles while the Court weighs the bans.",
-   "why": "Sources don't say bans stay in force while Court weighs.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T18:14:01+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "headline": "Tesla and SpaceX are in merger talks, sources say",
-   "claim": "H",
-   "text": "Tesla and SpaceX are in merger talks, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T18:14:01+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261203/p44#a261203p44",
-   "headline": "DeepSeek says it may stop making its top AI models open source",
-   "claim": "H",
-   "text": "DeepSeek says it may stop making its top AI models open source",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T18:14:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016",
-   "headline": "Anthropic stock reaches a record high",
-   "claim": "H",
-   "text": "Anthropic stock reaches a record high",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T18:14:01+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Russia strikes Kyiv for a third straight day, killing five",
-   "claim": "S2",
-   "text": "Attacks a day earlier killed at least a dozen people across Ukraine, authorities said.",
-   "why": "source attributes 'authorities said' to the four-death figure, not the dozen",
-   "verdict": "line dropped",
-   "at": "2026-12-03T18:49:08+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html",
    "headline": "Cognition AI raises more than $3 billion at a $78 billion valuation",
@@ -3768,6 +3718,58 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-07T08:59:42+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/ntt-data-overseas-data-center-financing/",
+   "headline": "NTT seeks investors for overseas data centers, targets 3 gigawatts",
+   "claim": "C",
+   "text": "NTT seeks investors for data centers, 3-gigawatt target",
+   "why": "drops 'overseas' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T09:28:30+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+   "headline": "Malaysia starts second repatriation round of Myanmar nationals",
+   "claim": "H",
+   "text": "The operation covers only Myanmar nationals who finished sentences for immigration offenses and were held at depots, coming weeks after a UN court genocide ruling.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T09:28:30+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans",
+   "headline": "Asian companies in finance, entertainment and factories report cyberattacks",
+   "claim": "H",
+   "text": "Asian companies in finance, entertainment and factories report cyberattacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T09:28:30+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p20#a261207p20",
+   "headline": "Asset managers hire specialists to revamp sites for AI tools",
+   "claim": "H",
+   "text": "Fund groups such as BlackRock and Vanguard want to draw traffic as consumers increasingly turn to new technology for financial advice.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T09:28:30+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/ntt-data-overseas-data-center-financing/",
+   "headline": "NTT seeks investors for overseas data centers, targets 3 gigawatts",
+   "claim": "H",
+   "text": "Japan's biggest data center operator wants equity and debt backers to compete in AI infrastructure and plans a project-financed U.S. facility.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T09:28:30+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
+   "headline": "Japan plans age checks for children on social media",
+   "claim": "H",
+   "text": "Japan plans age checks for children on social media",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T09:28:30+00:00"
   }
  ]
 }
