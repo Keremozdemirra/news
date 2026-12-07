@@ -501,5 +501,16 @@ class WordmarkAndFraming(unittest.TestCase):
                 self.assertIsNotNone(cards._head("file:///x/p.jpg"))
 
 
+class CrowdFade(unittest.TestCase):
+    def test_a_wide_photo_of_several_people_dims_the_side_the_subject_is_not_on_and_a_portrait_is_left_alone(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            s = story(tmp, person="John Ratcliffe")
+            s["_assets"].update(kind="person", file="CIA Director John Ratcliffe listens during a meeting (1).jpg")
+            html = cards.cover(s, "photo")
+            self.assertRegex(html, r"linear-gradient\(to (?:right|left),rgba\(0,0,0,\.97\) 0%")
+            s["_assets"]["file"] = "John Ratcliffe official photo.jpg"
+            self.assertNotIn("rgba(0,0,0,.97) 0%", cards.cover(s, "photo"))
+
+
 if __name__ == "__main__":
     unittest.main()

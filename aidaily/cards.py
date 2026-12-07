@@ -924,7 +924,17 @@ def plate_cover(story, layout, a, title, dark):
              + ('<div style="flex:1;min-height:0"></div>' if top else '')
              + f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
     mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
-    washes = (f'<div style="position:absolute;left:0;right:0;{edge}"></div>'
+    # a wide photo of several people (a Situation Room meeting) shows the person the story is about at one side: the other side goes
+    # under a black fade, so the others do not read as the subject (the owner's rule: crop them out or skip the photo)
+    crowd = ""
+    if single and a.get("kind") == "person" and not dark and not top:
+        dims_ = focus.jpeg_size(_path(a["photo"])) if _path(a["photo"]) else None
+        if dims_ and dims_[0] > 1.2 * dims_[1] and not re.search(r"\b(official|portrait|headshot)\b", a.get("file", ""), re.I):
+            at = float(head_pos.split()[0].rstrip("%")) if head_pos else 50.0
+            to = "to right" if at >= 50 else "to left"
+            crowd = (f'<div style="position:absolute;top:0;bottom:0;left:0;right:0;background:linear-gradient({to},rgba(0,0,0,.97) 0%,'
+                     f'rgba(0,0,0,.92) 32%,rgba(0,0,0,.7) 43%,rgba(0,0,0,0) 54%)"></div>')
+    washes = (crowd + f'<div style="position:absolute;left:0;right:0;{edge}"></div>'
               f'<div style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
     return page(pics + scene + cut + washes + mark + block, H, INK, cls=" sol" if dark else "")
 
