@@ -29,7 +29,7 @@
   "card.jpg",
   "detail.jpg"
  ],
- "caption": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects\n\nTikTok, Donald Trump · Politics\n\nThe money went to projects including the stalled arch and the White House ballroom. Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.\n\nEarlier on BoardRead: BoardRead's 16th report on Donald Trump in seven days. On 3 Dec: Azerbaijan's Aliyev gives Trump a rug bearing his face.\n\nReported by The New York Times; The Verge; CNBC.\nFull article and sources: boardread.news/s/2026-12-07-0821-3\n\nSend this on if you follow US government spending or TikTok.\n\n#tiktok #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "caption": "NYT says TikTok's $300 million settlement was used for Trump's D.C. projects\n\nTikTok, Donald Trump · Politics\n\nTikTok's $300 million settlement went to a National Park Service donations account that can support projects including the stalled arch and the White House ballroom. Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.\n\nEarlier on BoardRead: BoardRead's 16th report on Donald Trump in seven days. On 3 Dec: Azerbaijan's Aliyev gives Trump a rug bearing his face.\n\nReported by The New York Times; The Verge; CNBC.\nFull article and sources: boardread.news/s/2026-12-07-0821-3\n\nSend this on if you follow US government spending or TikTok.\n\n#tiktok #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
  "source_cta": false,
  "urls": [
   "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
@@ -40,9 +40,9 @@
   "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
  ],
  "headlines": [
-  "NYT says TikTok's $300 million settlement funded Trump's D.C. projects"
+  "NYT says TikTok's $300 million settlement was used for Trump's D.C. projects"
  ],
- "cover": "NYT says TikTok's $300 million funded D.C. projects",
+ "cover": "NYT says TikTok's $300 million settlement was used for D.C. projects",
  "share_for": "if you follow US government spending or TikTok",
  "categories": [
   "news"
@@ -68,7 +68,7 @@
  "logo_names": [
   "TikTok"
  ],
- "dek": "The money went to projects including the stalled arch and the White House ballroom.",
+ "dek": "TikTok's $300 million settlement went to a National Park Service donations account that can support projects including the stalled arch and the White House ballroom.",
  "copy_model": "claude-sonnet-5-5",
  "second_pass": "yes",
  "body": "Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.",
