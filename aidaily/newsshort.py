@@ -127,7 +127,7 @@ if(Math.round(el.getBoundingClientRect().height/(s*1.04))<=+el.dataset.lines&&el
 
 
 def headline_layer(text, topic):
-    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM}px">'
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM + 35}px">'
             f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:20px">{T.e(topic)}</div>'
             f'<div id=h data-max=94 data-min=60 data-lines=4 style="font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
     return page(body) .replace("</body>", FIT_JS + "</body>")
@@ -231,7 +231,12 @@ def fit_on_blur(path, dest, top=330):
     ground = ground.crop((left, upper, left + W, upper + H)).filter(ImageFilter.GaussianBlur(40))
     ground = ImageEnhance.Brightness(ground).enhance(0.55)
     fitted = photo.resize((W, round(photo.height * W / photo.width)), Image.LANCZOS)
-    ground.paste(fitted, (0, top))
+    from PIL import ImageDraw
+    mask = Image.new("L", fitted.size, 255)
+    ImageDraw.Draw(mask).rectangle((0, 0, fitted.width, fitted.height), outline=0, width=2)
+    fade = Image.new("L", fitted.size, 0)
+    ImageDraw.Draw(fade).rectangle((0, 70, fitted.width, fitted.height - 70), fill=255)  # the top and bottom edges melt into the blur
+    ground.paste(fitted, (0, top), fade.filter(ImageFilter.GaussianBlur(45)))
     ground.save(dest, quality=95)
     return Path(dest)
 
