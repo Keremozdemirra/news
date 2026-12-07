@@ -561,13 +561,17 @@ class CropsAndEdges(unittest.TestCase):
         crop, parent = "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg", "Official Presidential Portrait of President Donald J. Trump (2025).jpg"
         self.assertTrue(entities.is_crop(crop))
         self.assertFalse(entities.is_crop(parent))
-        with mock.patch.object(cutout, "available", return_value=True), \
+        with mock.patch.object(cutout, "available", return_value=True), mock.patch.object(cutout, "make", return_value=None), \
                 mock.patch.object(entities, "stored_photo", return_value=(Path("/x/parent.jpg"), "Photo: Torok, Public domain")):
             self.assertEqual(T.prefer_parent(Path("/x/crop.jpg"), "c", crop, "Donald Trump"), (Path("/x/parent.jpg"), "Photo: Torok, Public domain", parent))
         with mock.patch.object(cutout, "available", return_value=True), mock.patch.object(entities, "stored_photo", return_value=(None, "")):
             self.assertEqual(T.prefer_parent(Path("/x/crop.jpg"), "c", crop, "Donald Trump")[2], crop)       # the parent is not allowed: the crop stays
         with mock.patch.object(cutout, "available", return_value=False):
             self.assertEqual(T.prefer_parent(Path("/x/crop.jpg"), "c", crop, "Donald Trump")[2], crop)       # no cut-out to be had: nothing to fix
+        plain = "Carson Schwesinger 2025 Browns Camp (cropped).jpg"
+        with mock.patch.object(cutout, "available", return_value=True), mock.patch.object(cutout, "make", return_value=None), \
+                mock.patch.object(entities, "stored_photo", return_value=(Path("/x/parent.jpg"), "c")):
+            self.assertEqual(T.prefer_parent(Path("/x/c.jpg"), "c", plain, "Carson Schwesinger")[2], plain)    # a plain crop keeps its framing
 
 
 if __name__ == "__main__":

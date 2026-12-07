@@ -217,6 +217,11 @@ def prefer_parent(ph, credit, file_, person):
     ("(2025) (3x4).jpg" under Trump, 7 Dec 2026). The crop stays when the parent is not allowed."""
     if not file_ or not entities.is_crop(file_) or not cutout.available(ph):
         return ph, credit, file_
+    # only a crop that cut into the head: a portrait-ratio crop ("3x4", "close cropped") that removes the crown, or one whose cut-out meets
+    # the top of the frame or a side above the shoulders; a plain "(cropped)" photo (a player's helmet, a speaker) keeps its framing
+    cut = cutout.make(ph)
+    if not (re.search(r"\d+x\d+|close\s+cropped", file_, re.I) or (cut and cutout.touches_edge(cut))):
+        return ph, credit, file_
     for parent in entities.parent_files(file_, {}):
         got, pcredit = entities.stored_photo(parent)
         if got and (not person or entities.photo_is_of(parent, person) is not False):
