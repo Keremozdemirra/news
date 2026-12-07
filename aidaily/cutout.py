@@ -11,6 +11,7 @@ Switch: desk.json growth.cutouts, off by default so a card looks the same wherev
 """
 import hashlib
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -45,10 +46,18 @@ def name_for(photo):
     return _cache() / f"cut-{hashlib.sha1(Path(photo).read_bytes()).hexdigest()[:16]}.png"
 
 
-def available():
-    """The switch is on and a cut-out can be had here: a tool that makes one, or cut-outs already in the cache."""
+def available(photo=None):
+    """The switch is on and a cut-out can be had for THIS photo: it is in the cache (a runner far from a Mac was handed it), or a
+    tool here makes it. With no photo: the switch is on and a tool runs here."""
     from . import desk
-    return bool(desk.growth("cutouts")) and (_tool() is not None or any(_cache().glob("cut-*.png")))
+    if not desk.growth("cutouts"):
+        return False
+    if photo is None:
+        return _tool() is not None
+    try:
+        return name_for(photo).exists() or _tool() is not None
+    except OSError:
+        return False
 
 
 def coverage(png):
@@ -128,19 +137,25 @@ def head_box(png, n=96):
 
 
 def make(photo):
-    """Path of the photo's subject as a PNG with alpha (the photo's own pixel size), or None: the switch is off, the cut-out is
-    not in the cache and no tool runs here, the tool found no subject, or what it found is a speck or the whole frame."""
+    """Path of the photo's subject as a PNG with alpha (the photo's own pixel size), or None: the switch is off, this photo's
+    cut-out is not in the cache and no tool runs here, the tool found no subject, or what it found is a speck or the whole frame."""
     photo = Path(photo)
-    if not photo.exists() or not available():
+    if not photo.exists() or not available(photo):
         return None
     out = name_for(photo)
+    share = None
     if not out.exists():
         tool = _tool()
         if tool is None:
             return None
         try:
-            subprocess.run([str(tool), str(photo), str(out)], check=True, capture_output=True, timeout=120)
+            done = subprocess.run([str(tool), str(photo), str(out)], check=True, capture_output=True, timeout=120, text=True)
         except (OSError, subprocess.SubprocessError):
             out.unlink(missing_ok=True)
             return None
-    return out if out.exists() and MIN_AREA <= coverage(out) <= MAX_AREA else None
+        got = re.search(r"coverage=([0-9.]+)", done.stdout or "")
+        share = float(got.group(1)) if got else None   # the tool says it: no ffmpeg needed on the Mac that makes cut-outs
+    if not out.exists():
+        return None
+    share = coverage(out) if share is None else share
+    return out if MIN_AREA <= share <= MAX_AREA else None

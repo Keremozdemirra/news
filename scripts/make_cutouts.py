@@ -4,10 +4,10 @@
 
 The cover puts a company's logo between the photo and a cut-out of the person (cards._scene_logo). The desk publishes from
 Linux, where nothing makes a cut-out (the one open model found was trained on a dataset with non-commercial terms and nothing
-establishes its weights' licence: not used), so the `cutouts` job of publish.yml runs this on a macOS runner and hands the
-files to the Linux job as an artifact; restyle.run then draws the card again with them in the cache.
+establishes its weights' licence: not used), so the cutouts.yml runs this on a macOS runner and uploads the files as an
+artifact that publish.yml fetches; restyle.run then draws the card again with them in the cache.
 
-For every queued, unsent post whose photo is a person's and whose stored photo is in media/<id>/photo.jpg, the cut-out is made
+For every queued, unsent post that carries a logo and whose photo is a person's and whose stored photo is in media/<id>/photo.jpg, the cut-out is made
 (the file is named by the photo's bytes, cutout.name_for) and copied to <out dir>. --all includes posts of any status (a local
 test). Always exits 0: a failure here costs a card its logo edit, never a post.
 """
@@ -27,8 +27,8 @@ def main(argv):
     made = tried = 0
     for post, _path in desk.posts():
         photo = desk.MEDIA / post.get("id", "") / "photo.jpg"
-        if post.get("photo_kind") != "person" or not photo.exists():
-            continue
+        if post.get("photo_kind") != "person" or not post.get("logo_names") or not photo.exists():
+            continue   # a cut-out only stands between the photo and a logo (cards._scene_logo)
         if not every and (post.get("status") != "queued" or post.get("media_id") or post.get("attempted")):
             continue
         tried += 1

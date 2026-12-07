@@ -852,7 +852,7 @@ def cover(story, layout="photo", height=H, motion=False):
     credit, name, pics = "", "", ""
     from . import cutout
     if (pictured and head_h and layout in ("photo", "number") and a.get("kind") == "person" and a.get("photo")
-            and _aspect(a["photo"]) < 1.1 and not cutout.available()):
+            and _aspect(a["photo"]) < 1.1 and not cutout.available(_path(a["photo"]))):
         # a portrait and a figure or logos: side by side (a cut-out, where a tool makes one, stands under them instead)
         pics, credit, name, head_html = _beside(story, a, fig, line), T.credit_line(story), _named(story, title), ""
     elif pictured:
