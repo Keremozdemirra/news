@@ -2268,6 +2268,26 @@ def _listable(rows):
     return [p for p in rows if p["id"] not in gone]
 
 
+def _subject_named(p):
+    """True when the post's photo shows its subject: the Commons file title (or the stored title) names the post's person, company,
+    organisation, place or product, or a proper name its headline carries. A photo of a person must carry the person's surname. A
+    generic archive scene (photo_kind "scene") is judged by feedlayouts.photo_fit instead. "Lunar Plant 1, Blue Origin, ..." is a
+    Blue Origin photo; a blue sky is not."""
+    kind = p.get("photo_kind") or ""
+    if kind not in ("person", "company", "place", "product", "venue"):
+        return True
+    hay = unicodedata.normalize("NFKD", " ".join([p.get("photo_file") or "", (p.get("photo_meta") or {}).get("title") or ""])
+                                ).encode("ascii", "ignore").decode().lower()
+    flat = lambda t: unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower().strip()  # noqa: E731
+    if kind == "person" and p.get("person"):
+        last = flat(p["person"]).split()[-1] if flat(p["person"]).split() else ""
+        return bool(last) and last in hay
+    needles = [p.get("company"), p.get("person"), p.get("venue"), p.get("image_query")] + list(p.get("orgs") or []) + list(p.get("logo_names") or [])
+    head_ = (p.get("headlines") or [""])[0]
+    needles += re.findall(r"(?:[A-Z][\w'.&-]+\s)*[A-Z][\w'.&-]{3,}", head_)  # the proper names the headline carries
+    return any(len(flat(n)) >= 4 and flat(n) in hay for n in needles if n)
+
+
 def _photo(p, fresh=False):
     """(uri, credit) of the post's licensed photo, or ("", ""): a photo goes on a story only with its credit.
     fresh: not when another story showed that photo today."""
@@ -2276,6 +2296,8 @@ def _photo(p, fresh=False):
     from . import feedlayouts
     if p and feedlayouts.photo_fit(p) == "low":
         return ("", "")  # a generic archive scene says nothing about the story; the frame goes without a photo
+    if p and not _subject_named(p):
+        return ("", "")  # a photo that does not name the story's subject says nothing about it: the next row's photo, or type
     uri = _media(p, "photo.jpg") if p else ""
     credit = (p or {}).get("credit", "")
     # a share-alike licence would reach the whole story image; cards refuse CC BY-SA and so do stories
@@ -2285,7 +2307,23 @@ def _photo(p, fresh=False):
 def _lead(rows):
     """story_list keywords for a list whose first post has a photo nobody showed today."""
     uri, credit = _photo(rows[0], fresh=True) if rows else ("", "")
-    return {"lead_photo": uri, "lead_credit": credit}
+    return {"lead_photo": uri, "lead_credit": credit, "lead_kind": (rows[0].get("photo_kind") or "") if uri else ""}
+
+
+def _led(rows, ranked=False):
+    """(rows, story_list keywords) with the first row that has a photo that shows its subject and no other story showed today as
+    the lead. The row moves to the front, so the photo and the headline beside it are one post (a portrait is never set over
+    another person's headline); a row that led a list in the last 24 hours is not moved up (the list rules refuse it). With no
+    such row the frame is type. ranked: the order is a count the frame claims (Most shared, Most saved), so no row moves up; only
+    the first row's photo may lead."""
+    from . import storyrepeat
+    rows = list(rows)
+    leads = {q["lead"] for q in _story_index() if q["list"]} if storyrepeat.ENABLED else set()
+    for i, p in enumerate(rows[:1] if ranked else rows):
+        if (i == 0 or p["id"] not in leads) and _photo(p, fresh=True)[0]:
+            rows.insert(0, rows.pop(i))
+            break
+    return rows, _lead(rows)
 
 
 def _photo_of(rows, used):
@@ -2333,7 +2371,7 @@ def _s_last12(day, label, pid=None, skip=()):
     top = _top(sorted((p for p in _listable(_published(12)) if p["id"] not in skip), key=lambda p: -_score(p)), 3)
     if len(top) < 3:
         return []
-    lead = _lead(top)
+    top, lead = _led(top)
     return [_queue_story(pid or f"{day}-last12", R.T.story_list("Last 12<br>hours.", [_head(p) for p in top], label, kicker="Last 12 hours", **lead), "Last 12 hours",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
@@ -2383,7 +2421,7 @@ def _number(day, slot, label):
         return []
     p, (fig, unit) = max(nums, key=lambda x: _score(x[0]))
     ph = _photo(p, fresh=True)
-    return [_queue_story(f"{day}-{slot}", R.T.story_number(fig, _head(p), label, unit, _qualifier(p), *ph), "Number", refs=[p["id"]],
+    return [_queue_story(f"{day}-{slot}", R.T.story_number(fig, _head(p), label, unit, _qualifier(p), *ph, photo_kind=p.get("photo_kind") or ""), "Number", refs=[p["id"]],
                          **({"photo_of": p["id"]} if ph[0] else {}))]
 
 
@@ -2595,7 +2633,7 @@ def _s_company(day, label):
     last = sorted(items, key=lambda q: q["published"], reverse=True)[:3]
     shot = next((q for q in last if _photo(q, fresh=True)[0]), None)
     return [_queue_story(f"{day}-company", R.T.story_company(_logo(last[0]), name, [(_date(q), _head(q)) for q in last], label, *_photo(shot),
-                                                  logo_credit=_logo_credit(name)),
+                                                  logo_credit=_logo_credit(name), photo_kind=(shot or {}).get("photo_kind") or ""),
                          f"Company file: {name}", refs=[q["id"] for q in last], company=name, **({"photo_of": shot["id"]} if shot else {}))]
 
 
@@ -2611,7 +2649,7 @@ def _s_board(day, label):
         return []
     topic = max(rows)[2]
     top = _pick(sorted(by[topic], key=lambda p: -_score(p)), 4)
-    lead = _lead(top)
+    top, lead = _led(top)
     return [_queue_story(f"{day}-board", R.T.story_list(f"{topic}<br>this week.", [_head(p) for p in top], label, kicker=topic, **lead),
                          f"{topic} this week", refs=[p["id"] for p in top], topic=topic, **_photo_of(top, lead))]
 
@@ -2620,7 +2658,7 @@ def _s_top5(day, slot, label):
     top = _top(sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
-    lead = _lead(top)
+    top, lead = _led(top)
     return [_queue_story(f"{day}-{slot}", R.T.story_list(f"Today's<br>top {len(top)}.", [_head(p) for p in top], label, kicker=f"Top {len(top)}", **lead),
                          f"Today's top {len(top)}", refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
@@ -2662,7 +2700,7 @@ def _s_ranked(day, slot, label):
     if len(rows) < 3:
         return []
     title = f"Most {'shared' if metric == 'shares' else 'saved'}<br>this week."
-    lead = _lead(rows[:3])
+    rows, lead = _led(rows[:3], ranked=True)
     return [_queue_story(f"{day}-{slot}", R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}", **lead),
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
 
@@ -2675,7 +2713,7 @@ def _s_sofar(day, slot, label):
     top = _top(sorted(pool, key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
-    lead = _lead(top)
+    top, lead = _led(top)
     return [_queue_story(f"{day}-{slot}-sofar", R.T.story_list("So far<br>today.", [_head(p) for p in top], label,
                                                               kicker="So far today", **lead), "So far today",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
@@ -2689,7 +2727,7 @@ def _s_week(day, label):
     top = _top(sorted(_listable(_published(24 * 7)), key=lambda p: -_score(p)), 5)
     if len(top) < 3:
         return []
-    lead = _lead(top)
+    top, lead = _led(top)
     return [_queue_story(f"{day}-week", R.T.story_list("Top of<br>the week.", [_head(p) for p in top], label,
                                                       kicker="Top of the week", **lead), "Top of the week",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]

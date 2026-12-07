@@ -28,15 +28,37 @@ def _tall(uri):
     return bool(dims) and dims[1] / dims[0] > 1.15
 
 
+def scene_pos(uri):
+    """object-position for a scene photo covering a 9:16 frame: the horizontal window with the most detail (edges), so the building
+    or the machine is in the frame and not the sky beside it. Height is fitted, so only x is free; y is the middle."""
+    path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
+    try:
+        from PIL import Image, ImageFilter
+        im = Image.open(path).convert("L")
+        w, h = im.size
+        frac = min(1.0, (1080 / 1920) / (w / h))  # the share of the photo's width a 9:16 frame shows
+        if frac >= 0.98:
+            return "50% 50%"
+        small = im.resize((96, max(8, round(96 * h / w))))
+        edges = small.filter(ImageFilter.FIND_EDGES)
+        cols = [sum(edges.getpixel((x, y)) for y in range(edges.size[1])) for x in range(edges.size[0])]
+        win = max(1, round(frac * len(cols)))
+        best = max(range(len(cols) - win + 1), key=lambda i: sum(cols[i:i + win]))
+        room = len(cols) - win
+        return f"{round(100 * best / room) if room else 50}% 50%"
+    except Exception:  # noqa: BLE001  an unreadable file keeps the centre
+        return "50% 50%"
+
+
 def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
     """The photo as the bottom layer of a 1080x1920 story. A landscape or square photo covers all 1920 px, scaled up and
     cropped. A portrait would show a face the size of the screen, so it is set the frame's width from `top` down, and its own
     blurred, darkened enlargement fills the rest: the picture still runs edge to edge, with no band of black."""
-    pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
+    kind = kind or "scene"  # "person" only when the caller knows the photo is of a person (the post's photo_kind), never from its shape
+    pos = pos or (T._story_pos(photo_uri, 1080, 1920, True) if kind == "person" else scene_pos(photo_uri))
     box = (f"inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos};"
            f"transform:scale({zoom});transform-origin:{pos}")
     mask = "-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%);"
-    kind = kind or ("person" if _tall(photo_uri) else "scene")
     if _tall(photo_uri) and scale != 1.0:  # a tight crop drawn smaller: its sides are feathered into the enlargement behind it
         w = round(1080 * scale)
         mask = ("-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%),"
@@ -60,7 +82,7 @@ def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", lo
     # a landscape or square photo covers all 1920 px, scaled up and cropped. A portrait would show a face the size of the screen,
     # so it is set the frame's width from `top` down, and its own blurred, darkened enlargement fills the rest: the picture
     # still runs edge to edge, with no band of black, and the fade carries the lower part into the type
-    under = photo_layer(photo_uri, pos, top, zoom)
+    under = photo_layer(photo_uri, pos, top, zoom, "person")
     credit = re.sub(r"\s+https?://[^\s,]+", "", credit or "")  # a source address inside a credit is not read aloud on a story
     line = " · ".join(x for x in (entities.edited(entities.clean_credit(credit)), logo_credit) if x)
     logo = (f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse 420px 240px at {shade},rgba(0,0,0,.6),rgba(0,0,0,0) 100%)"></div>'
