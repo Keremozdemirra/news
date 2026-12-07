@@ -394,7 +394,7 @@ class CreditsAndPortraits(unittest.TestCase):
         hits = [{"title": "File:" + n} for n in ("John Ratcliffe observing strikes (cropped).jpg", "John Ratcliffe Portrait 114thCong2.jpg",
                                                  "Official Portrait of CIA Director John Ratcliffe.webp", "John Ratcliffe official photo.jpg",
                                                  "Vladimir Putin official portrait.jpg", "John Ratcliffe with Putin portrait.jpg")]
-        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}):
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}), mock.patch.object(entities, "_commons_info", return_value={}):
             got = entities.official_files("John Ratcliffe")
         self.assertEqual(got[:2], ["John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp"])
         self.assertNotIn("Vladimir Putin official portrait.jpg", got)           # the whole name must be in the title
@@ -422,18 +422,35 @@ class CoverLineKeepsMeaning(unittest.TestCase):
 
 class CurrentRolePortrait(unittest.TestCase):
     HITS = [{"title": "File:" + n} for n in ("John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp",
-                                             "John Ratcliffe Portrait 114thCong2.jpg", "Director of National Intelligence John Ratcliffe official portrait.jpg")]
+                                             "John Ratcliffe Portrait 114thCong2.jpg", "Official portrait of CIA Director John Ratcliffe (2026).jpg")]
+    META = {
+        "John Ratcliffe official photo.jpg": {"ImageDescription": "John Ratcliffe official photo", "Artist": "Office of the Director of Intelligence",
+                                              "Credit": "https://www.odni.gov/files/images/headshots/DNI_John_Ratcliffe.jpg"},
+        "Official Portrait of CIA Director John Ratcliffe.webp": {"ImageDescription": "Official portrait of CIA Director John Ratcliffe (Note: The CIA published his official "
+                                                                  "portrait using his old portrait as Director of National Intelligence in 2020, then photoshopping the CIA's flag in the background)",
+                                                                  "Artist": "CIA"},
+        "John Ratcliffe Portrait 114thCong2.jpg": {"ImageDescription": "Portrait of US Rep. John Ratcliffe"},
+        "Official portrait of CIA Director John Ratcliffe (2026).jpg": {"ImageDescription": "Official portrait of CIA Director John Ratcliffe", "Artist": "CIA"},
+    }
 
-    def test_a_portrait_of_the_current_office_is_the_only_one_offered_when_it_exists(self):
+    def offered(self, hits):
         from aidaily import entities
-        with mock.patch.object(entities, "_get", return_value={"query": {"search": self.HITS}}):
-            self.assertEqual(entities.official_files("John Ratcliffe", "American CIA director"),
-                             ["Official Portrait of CIA Director John Ratcliffe.webp"])
+        info = lambda name, **kw: {"extmetadata": {k: {"value": v} for k, v in self.META.get(name, {}).items()}}   # noqa: E731
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}), mock.patch.object(entities, "_commons_info", side_effect=info):
+            return entities.official_files("John Ratcliffe", "American CIA director")
 
-    def test_without_one_the_portraits_of_an_earlier_office_are_dropped_before_the_rest(self):
+    def test_a_photoshopped_composite_and_a_former_office_portrait_are_never_offered(self):
+        # the CIA's "official portrait" is the 2020 DNI photo with the CIA flag edited in; the 2020 headshot has the ODNI seal behind it
+        self.assertEqual(self.offered(self.HITS[:3]), [])
+
+    def test_a_genuine_portrait_of_the_current_office_is_the_only_one_offered(self):
+        self.assertEqual(self.offered(self.HITS), ["Official portrait of CIA Director John Ratcliffe (2026).jpg"])
+
+    def test_the_picker_refuses_a_file_whose_description_says_insignia_were_edited_in(self):
         from aidaily import entities
-        with mock.patch.object(entities, "_get", return_value={"query": {"search": self.HITS[:1] + self.HITS[3:]}}):
-            self.assertEqual(entities.official_files("John Ratcliffe", "American CIA director"), ["John Ratcliffe official photo.jpg"])
+        self.assertTrue(entities.edited_composite({"extmetadata": {"ImageDescription": {"value": "then photoshopping the CIA's flag in the background"}}}))
+        self.assertTrue(entities.edited_composite({"extmetadata": {"ImageDescription": {"value": "The seal was edited into the background"}}}))
+        self.assertFalse(entities.edited_composite({"extmetadata": {"ImageDescription": {"value": "Official portrait; a flag stands behind him"}}}))
 
     def test_the_credit_prints_the_agency_by_its_name(self):
         from aidaily import entities

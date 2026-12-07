@@ -1196,8 +1196,30 @@ def _category(cat):
 DEMONYMS = {"american", "british", "french", "german", "chinese", "russian", "indian", "japanese", "canadian", "australian", "italian",
             "spanish", "dutch", "swedish", "korean", "brazilian", "mexican", "turkish", "israeli", "ukrainian", "polish", "irish"}
 # an office a portrait may belong to from before the story's role: its title says it ("Director of National Intelligence")
-PREVIOUS_OFFICE = re.compile(r"\b(former|formerly|ex-|director of national intelligence|dni|odni|congress(?:man|woman)?|representative|"
-                             r"\d{2,3}(?:st|nd|rd|th) congress|candidate|campaign)\b", re.I)
+PREVIOUS_OFFICE = re.compile(r"\b(former|formerly|ex-|director of (?:national )?intelligence|dni|odni|congress(?:man|woman)?|representative|"
+                             r"\d{2,3}(?:st|nd|rd|th)\s*cong\w*|candidate|campaign)\b", re.I)
+
+
+# a description that says the picture was altered: insignia or setting edited in ("photoshopping the CIA's flag in the background")
+COMPOSITE_EDIT = re.compile(r"\b(photoshop\w*|composit\w*|superimpos\w*|digitally (?:added|inserted|altered|edited|replaced)|"
+                            r"(?:flag|seal|insignia|logo|background|setting)\b[^.]{0,60}\b(?:edited|added|inserted|replaced|superimposed|pasted)|"
+                            r"(?:edited|added|inserted|replaced|pasted)\b[^.]{0,30}\b(?:in|into|onto)\b[^.]{0,30}\b(?:flag|seal|insignia|background|setting)|"
+                            r"using his old portrait|using her old portrait|old portrait as)\b", re.I)
+
+
+def photo_evidence(info):
+    """The words a Commons file says about itself: description, name, author, credit and attribution, as one string."""
+    meta = info.get("extmetadata", {})
+    return " ".join(re.sub(r"<[^>]+>", " ", (meta.get(k) or {}).get("value", "")) for k in
+                    ("ImageDescription", "ObjectName", "Artist", "Credit", "Attribution", "Copyright"))
+
+
+def edited_composite(info):
+    """True when the file's own description says insignia or setting were edited in. Such a picture shows a place or an office the
+    person was never photographed in: the CIA's "official portrait" of John Ratcliffe is his 2020 DNI photo with the CIA's flag
+    photoshopped in (its description says so). Refused wherever a photo is picked (fresh_photo, official_files); photo_verdict,
+    which the video code owns, is left alone."""
+    return bool(COMPOSITE_EDIT.search(photo_evidence(info)))
 
 
 def _current_role_words(role):
@@ -1221,13 +1243,22 @@ def official_files(name, role=None):
 
     def current(f):   # the title names the current office: "Official Portrait of CIA Director John Ratcliffe"
         return bool(want) and want <= _role_words(re.sub(r"[_.]", " ", f))
-    now = [f for f in keep if current(f)]
-    if now:
-        keep = now
-    else:
-        later = [f for f in keep if not PREVIOUS_OFFICE.search(f)]
-        keep = later or keep
-    return sorted(keep, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
+    ok = []
+    for f in keep[:8]:
+        try:
+            info = _commons_info(f)
+        except Exception:  # noqa: BLE001
+            continue
+        if edited_composite(info):
+            continue   # insignia or setting edited in: never offered
+        # a portrait that names an earlier office in its title, credit or description is a former-office image (the ODNI seal behind
+        # "CIA's Ratcliffe") unless the title names the current office; with no such portrait the person has no photo, and the story's
+        # own organisation or a scene stands in
+        if want and not current(f) and PREVIOUS_OFFICE.search(f + " " + photo_evidence(info)):
+            continue
+        ok.append(f)
+    now = [f for f in ok if current(f)]
+    return sorted(now or ok, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
 
 
 # agencies Commons authors spell wrongly or loosely: what the credit prints
@@ -1540,6 +1571,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             except Exception:  # noqa: BLE001
                 continue
             ok, credit = photo_ok(info)
+            if ok and edited_composite(info):
+                continue   # insignia or setting edited in (the CIA's flag photoshopped behind a 2020 DNI portrait)
             desc = re.sub(r"<[^>]+>", " ", (info.get("extmetadata", {}).get("ImageDescription") or {}).get("value", ""))
             # the title says what is shown; a description is often a caption about something else, so it
             # is checked for brands only, and only when the file is not a photo of the story's own subject
