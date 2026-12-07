@@ -1,16 +1,14 @@
 {
- "date": "2026-12-04",
- "attempted": "2026-12-04T17:30:27+00:00",
- "subject": "Fri 4 Dec: Hassett says he sees no pressure on Fed to raise rates",
+ "date": "2026-12-07",
+ "attempted": "2026-12-07T17:30:25+00:00",
+ "subject": "BoardRead, Mon 7 Dec: US stock exchanges start 23-hour trading; Supreme Court hears parents' Washington State challenge",
  "posts": [
-  "2026-12-04-1709-1",
-  "2026-12-04-1635-2",
-  "2026-12-04-1003-1",
-  "2026-12-04-1555-2",
-  "2026-12-04-0604-1",
-  "2026-12-04-1144-1",
-  "2026-12-04-1256-1",
-  "2026-12-04-1520-3"
+  "2026-12-07-1641-1",
+  "2026-12-07-1606-1",
+  "2026-12-07-0858-2",
+  "2026-12-07-1227-1",
+  "2026-12-07-0748-5",
+  "2026-12-07-0748-6"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -48,6 +46,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-04",
+   "id": "em_3cyabr8n5r8fqs2nwjsrwryx0s",
+   "status": "sent",
+   "confirmed": "2026-12-04T17:30:47+00:00",
+   "at": "2026-12-04T17:30:27+00:00",
+   "attempted": "2026-12-04T17:30:27+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -66,10 +76,14 @@
   "2026-12-05": {
    "subscribers": 1,
    "pending": 0
+  },
+  "2026-12-07": {
+   "subscribers": 1,
+   "pending": 0
   }
  },
- "id": "em_3cyabr8n5r8fqs2nwjsrwryx0s",
+ "id": "em_5xe5w9gqsc8a2vfzr24rnchwx6",
  "status": "sent",
- "at": "2026-12-04T17:30:27+00:00",
- "confirmed": "2026-12-04T17:30:47+00:00"
+ "at": "2026-12-07T17:30:25+00:00",
+ "confirmed": "2026-12-07T17:31:26+00:00"
 }
