@@ -808,5 +808,27 @@
    "body": "The tributes describe the lasting personal impact he had on people who knew him. The New York Times says business leaders and investors across generations took a homespun model from him.",
    "numbers": ""
   }
+ ],
+ "2026-12-07-0821-3": [
+  {
+   "at": "2026-12-07T08:21:53+00:00",
+   "sha": "6df175d8dc47d20aef11833d8bda9a83a31d895a",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
+   "dek": "The money went to projects including the stalled arch and the White House ballroom.",
+   "body": "Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-07T21:46:28+00:00",
+   "sha": "e3b821d96c9a367da3c2bbb363a79c6adf08d086",
+   "kind": "correction",
+   "reason": "Correction: The summary now says the money went to a National Park Service donations account that can support projects including the stalled arch and the White House ballroom, and the headline says the settlement \"was used for\" Trump's D.C. projects.",
+   "headline": "NYT says TikTok's $300 million settlement was used for Trump's D.C. projects",
+   "dek": "The money went to a National Park Service donations account that can support projects including the stalled arch and the White House ballroom.",
+   "body": "Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.",
+   "numbers": ""
+  }
  ]
 }
