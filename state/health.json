@@ -36,8 +36,8 @@
   "silent-threads": "Threads has sent nothing for 50 hours (last at 03 Dec 14:11 UTC).",
   "silent-telegram": "Telegram has sent nothing for 10 hours (last at 06 Dec 12:00 UTC).",
   "big-story-dropped": "Big story dropped and nothing on it is out: Barrick halts operations at mine in Pakistan after eight employees killed in attack (4 newsrooms, dropped as: select: skip topic 'killed'); US military launches another boat strike in Caribbean Sea, killing two (3 newsrooms, dropped as: select: skip topic 'killing two').",
-  "silent-ig-stories": "No story went out on Instagram for 84 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 84 hours (last 03 Dec 14:10 UTC).",
+  "silent-ig-stories": "No story went out on Instagram for 85 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 85 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data."
  }
 }
