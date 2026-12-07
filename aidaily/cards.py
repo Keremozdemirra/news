@@ -26,6 +26,7 @@ classes c-grad (the plate's ground), c-meta (the tab), c-head (the headline), c-
 and figure), which cardvideo.py shows one at a time as the layers of a video.
 """
 import re
+import urllib.parse
 from pathlib import Path
 
 from . import focus
@@ -519,9 +520,10 @@ def _luma_under(path, box, scale, py, px, dims):
 LOGO_W_MAX, LOGO_H_MAX, LOGO_W_MIN = 330, 150, 220   # a scene logo: as large as the room beside the head allows (the approved samples: 285 and 330 px)
 STAGE_SCALE, STAGE_SHIFT_Y = 0.82, 40   # a subject too wide for any room beside it stands this much smaller on a dark field
 # the stage's dark ground is an image (an svg in a data uri), so the gate counts it as running to the card's edge like a photo
-STAGE_FIELD = ("url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1350'>"
-               "<defs><radialGradient id='g' cx='55%' cy='30%' r='75%'><stop offset='0' stop-color='%232a2420'/>"
-               "<stop offset='1' stop-color='%230a0908'/></radialGradient></defs><rect width='1080' height='1350' fill='url(%23g)'/></svg>\")")
+_STAGE_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1350'><defs><radialGradient id='g' cx='55%' cy='30%' r='75%'>"
+              "<stop offset='0' stop-color='#2a2420'/><stop offset='1' stop-color='#0a0908'/></radialGradient></defs>"
+              "<rect width='1080' height='1350' fill='url(#g)'/></svg>")
+STAGE_FIELD = "url(data:image/svg+xml;utf8," + urllib.parse.quote(_STAGE_SVG, safe="") + ")"
 
 
 def _edges_dark(a, pos):
