@@ -61,5 +61,20 @@
    "refute": "Searched for reporting that the $300 million was paid straight to the arch or ballroom: the NYT headline says the settlement was used to fund the D.C. makeover, but no source says it was paid to the projects directly; CNBC adds that the filed settlement only says the payment is wired to the Treasurer of the United States.",
    "at": "2026-12-07T21:25:35+00:00"
   }
+ },
+ {
+  "id": "2026-12-07-1150-1",
+  "time": "2026-12-07T23:00:46+00:00",
+  "wrong": "The headline said the EU adopted looser merger \"rules\". The European Commission adopted new Merger Guidelines on 7 December 2026; the EU Merger Regulation itself is unchanged.",
+  "right": "The headline now says the EU adopted looser merger guidelines. The guidelines apply to mergers notified to the Commission from 1 January 2027.",
+  "checked": {
+   "sources": [
+    "https://competition-policy.ec.europa.eu/mergers/review-merger-guidelines_en",
+    "https://www.lemonde.fr/en/economy/article/2026/12/07/eu-eases-merger-rules-in-strategic-shift-to-help-firms-take-on-us-chinese-rivals_6797221_19.html"
+   ],
+   "latest": "European Commission, 7 Dec 2026: 'On 7 December 2026, the Commission adopted the new Merger Guidelines'; they replace the 2004 and 2008 guidelines and apply to mergers notified from 1 January 2027.",
+   "refute": "Searched for a change to the EU Merger Regulation itself adopted in December 2026: none found; the Commission page and law-firm notes describe guidelines replacing the 2004 Horizontal and 2008 Non-Horizontal Merger Guidelines.",
+   "at": "2026-12-07T23:00:46+00:00"
+  }
  }
 ]
