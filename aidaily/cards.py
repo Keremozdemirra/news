@@ -384,28 +384,48 @@ def low_subject(uri):
     return detail(27, 44) > 1.6 * max(detail(0, 18), 0.5)
 
 
+def _sane_face(face, dims):
+    """The finder's face, or None when it is a miss. A skin blob far to one side or low in the frame is not a head (a helmeted
+    player's arm and jersey: "face" at 85 percent across and 55 percent down put the helmet's top out of the card, 7 Dec 2026), and
+    nor is one a third of a wide photo's width (several people merged into one blob)."""
+    if not face or not 0.2 <= face[0] <= 0.8 or face[1] > 0.5:
+        return None
+    if dims[0] > 1.2 * dims[1] and face[2] > 0.3:
+        return None
+    return face
+
+
+def _gate_face(path, dims):
+    """The face a cover hands the gate (data-face): the finder's own when it is sane, and in a portrait photo whatever it found
+    (as the gate always had it; a helmeted player's blob keeps the skin test off his forearm); none in a wide photo, where the gate
+    measures the skin under the text instead."""
+    raw = focus.detect_face(path)
+    if _sane_face(raw, dims) or (raw and dims[1] >= dims[0]):
+        return raw
+    return None
+
+
 def _head(uri):
     """(face, head height, drawn height, drawn width) of the person in a photo that fills the card, in card px: the
     finder's (centre x, centre y, width, as shares of the photo) and the head from its top to the chin as the gate
     measures it (gate.MEASURE). None without a readable photo or a face."""
     path = _path(uri)
     dims = focus.jpeg_size(path) if path else None
-    face = focus.detect_face(path) if dims else None
-    # a skin blob far to one side or low in the frame is a finder miss (a helmeted player's arm and jersey: "face" at 85 percent
-    # across and 55 percent down put the helmet's top out of the card, 7 Dec 2026), not a head
-    if not face or not 0.2 <= face[0] <= 0.8 or face[1] > 0.5:
+    face = _sane_face(focus.detect_face(path), dims) if dims else None
+    if not face:
         return None
     scale = max(W / dims[0], H / dims[1])
     return face, face[2] * dims[0] * scale * 1.3, dims[1] * scale, dims[0] * scale
 
 
-TEXT_BOXES = ((MX, 950, W - MX, 1190), (MX, 1215, W - MX, 1290))   # where the headline and the credit row stand
+TEXT_BOXES = ((MX, 900, 330, 950), (MX, 950, W - MX, 1190), (MX, 1215, W - MX, 1290))   # the label, the headline and the credit row
 
 
 def _held_high(uri, pos):
-    """The crop of a person's photo the finder found no head in: held at 22 percent down or higher (a helmet's top, a forehead stay
-    in the card), and at the first of 12, 22 and 30 percent that leaves no skin-toned part of the photo under the headline or the
-    credit row, which the gate would refuse (a player's forearm under "boardread.news")."""
+    """The crop of a person's photo the finder found no usable head in: held at 22 percent down or higher (a helmet's top, a forehead
+    stay in the card) and, in a photo wider than the card, slid sideways, to the first position that leaves no skin-toned part of the
+    photo under the label, the headline or the credit row, which the gate would refuse (a player's forearm under "boardread.news",
+    the orange wood of a table in a Situation Room photo). The finder's own side comes first."""
     from . import gate
     path = _path(uri)
     dims = focus.jpeg_size(path) if path else None
@@ -414,15 +434,18 @@ def _held_high(uri, pos):
         return f"{x_:.1f}% {min(y_, 22.0):.1f}%"
     scale = max(W / dims[0], H / dims[1])
     ws, hs = dims[0] * scale, dims[1] * scale
+    xs = [x_] + ([100.0, 85.0, 70.0, 50.0, 30.0, 0.0] if ws > W + 1 else [])
+    ys = [min(y_, 22.0), 12.0, 30.0, 6.0] if hs > H + 1 else [y_]
     best = None
-    for y in (min(y_, 22.0), 12.0, 30.0, 6.0):
-        drawn = ((W - ws) * x_ / 100, (H - hs) * y / 100, ws, hs)
-        worst = max(gate.skin_share(uri, drawn, box) for box in TEXT_BOXES)
-        if worst <= gate.SKIN_UNDER_TEXT:
-            return f"{x_:.1f}% {y:.1f}%"
-        best = best or (worst, y)
-        best = min(best, (worst, y))
-    return f"{x_:.1f}% {best[1]:.1f}%"
+    for y in ys:
+        for x in xs:
+            drawn = ((W - ws) * x / 100, (H - hs) * y / 100, ws, hs)
+            worst = max(gate.skin_share(uri, drawn, box) for box in TEXT_BOXES)
+            if worst <= gate.SKIN_UNDER_TEXT:
+                return f"{x:.1f}% {y:.1f}%"
+            if best is None or worst < best[0]:
+                best = (worst, x, y)
+    return f"{best[1]:.1f}% {best[2]:.1f}%"
 
 
 def _fill_pos(uri, kind, person, clear):
@@ -490,7 +513,7 @@ def _wordmark_clear(uri, kind, pos, top):
     scale = max(W / dims[0], hh / dims[1])
     ws, hs = dims[0] * scale, dims[1] * scale
     ox, oy = (W - ws) * px_, top + (hh - hs) * py_
-    face = focus.detect_face(path)
+    face = _gate_face(path, dims)
     if face:
         fx, fy, fw = face[0] * ws + ox, face[1] * hs + oy, face[2] * ws
         fh = fw * 1.3
@@ -516,9 +539,9 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
         except Exception:  # noqa: BLE001
             pos = "50% 25%" if kind == "person" else "50% 45%"
         face = focus.detect_face(_path(uri)) if kind == "person" and _path(uri) else None
-    if kind == "person" and face is None and width >= W - 1 and _path(uri):
-        # the gate keeps the finder's own face as it always did (a skin blob it may have got wrong); placement no longer trusts it
-        face = focus.detect_face(_path(uri))
+    dims_ = focus.jpeg_size(_path(uri)) if _path(uri) else None
+    if kind == "person" and face is None and width >= W - 1 and dims_:
+        face = _gate_face(_path(uri), dims_)   # placement no longer trusts a finder miss; the gate keeps what it always had
     attrs = (f'data-photo data-bleed data-kind="{T.e(kind)}"'
              + (f' data-face="{face[0]:.3f},{face[1]:.3f},{face[2]:.3f}"' if face else "")
              + (" data-lettering" if gate.LETTERING.search(file_ or "") else ""))

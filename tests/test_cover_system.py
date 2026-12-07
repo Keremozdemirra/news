@@ -446,6 +446,21 @@ class CurrentRolePortrait(unittest.TestCase):
     def test_a_genuine_portrait_of_the_current_office_is_the_only_one_offered(self):
         self.assertEqual(self.offered(self.HITS), ["Official portrait of CIA Director John Ratcliffe (2026).jpg"])
 
+    def test_without_a_portrait_a_genuine_recent_photo_led_by_the_person_in_office_is_offered(self):
+        from aidaily import entities
+        hits = [{"title": "File:" + n} for n in ("John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp",
+                                                 "CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room (1).jpg",
+                                                 "CIA Director John Ratcliffe and Secretary of State Marco Rubio walk on the West Colonnade (2).jpg",
+                                                 "CIA Director John Ratcliffe at an old briefing (3).jpg")]
+        meta = dict(self.META)
+        meta["CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room (1).jpg"] = {"ImageDescription": "CIA Director John Ratcliffe listens", "DateTimeOriginal": "2025-06-21"}
+        meta["CIA Director John Ratcliffe at an old briefing (3).jpg"] = {"ImageDescription": "briefing", "DateTimeOriginal": "2019-03-01"}
+        info = lambda name, **kw: {"extmetadata": {k: {"value": v} for k, v in meta.get(name, {}).items()}}   # noqa: E731
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}), mock.patch.object(entities, "_commons_info", side_effect=info), \
+                mock.patch.object(entities, "_depicted_humans", return_value=["John Ratcliffe", "Donald Trump"]):
+            got = entities.official_files("John Ratcliffe", "American CIA director")
+        self.assertEqual(got, ["CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room (1).jpg"])
+
     def test_the_picker_refuses_a_file_whose_description_says_insignia_were_edited_in(self):
         from aidaily import entities
         self.assertTrue(entities.edited_composite({"extmetadata": {"ImageDescription": {"value": "then photoshopping the CIA's flag in the background"}}}))

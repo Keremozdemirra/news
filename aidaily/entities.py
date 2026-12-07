@@ -1258,7 +1258,41 @@ def official_files(name, role=None):
             continue
         ok.append(f)
     now = [f for f in ok if current(f)]
-    return sorted(now or ok, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
+    if now or ok:
+        return sorted(now or ok, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
+    return current_role_photos(name, want, files, role)
+
+
+def current_role_photos(name, want, files, role=""):
+    """Genuine photos of the person in the current office when no portrait of it exists: a title that leads with the office and
+    the full name and is about them alone ("CIA Director John Ratcliffe listens during a meeting ..."; not "... and Secretary of
+    State Marco Rubio walk ..."), a White House or agency source from 2025 on, no edit in the description, not a crowd (Commons
+    "depicts" names at most three humans). Newest first. Empty without a role."""
+    if not want:
+        return []
+    q = urllib.parse.quote(f'"{_flat(name)}" ' + " ".join(w for w in (role or "").split() if w.lower() not in DEMONYMS) + " filetype:bitmap")
+    try:
+        more = [m["title"][5:] for m in _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
+                                              f"&srnamespace=6&srlimit=30&srsearch={q}")["query"]["search"]]
+    except Exception:  # noqa: BLE001
+        more = []
+    out = []
+    for f in dict.fromkeys(list(files) + more):
+        title = re.sub(r"[_.]", " ", f)
+        lead = re.match(rf"^\W*((?:[A-Za-z]+\W+){{0,4}}?){re.escape(name)}\b(.*)", title)
+        if not (phrase_in(name, f) and lead and want <= _role_words(lead.group(1)) and not re.match(r"^\s*(?:and|&)\s", lead.group(2))):
+            continue
+        try:
+            info = _commons_info(f)
+        except Exception:  # noqa: BLE001
+            continue
+        year = re.search(r"\b(20\d\d)\b", re.sub(r"<[^>]+>", "", (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")))
+        if edited_composite(info) or not year or int(year.group(1)) < 2025 or len(_depicted_humans(f)) > 3:
+            continue
+        out.append((year.group(1), f))
+        if len(out) >= 4:
+            break
+    return [f for _, f in sorted(out, reverse=True)]
 
 
 # agencies Commons authors spell wrongly or loosely: what the credit prints
