@@ -41,8 +41,7 @@
     "https://www.businessinsider.com/bumble-sale-whitney-wolfe-herd-exit-package-board-advisor-2026-12",
     "https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-06T14:30:58+00:00",
@@ -257,6 +256,16 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-07T03:26:14+00:00",
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+    "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
