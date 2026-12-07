@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-07-0821-3",
+ "batch": "2026-12-07-0821",
+ "n": 3,
+ "created": "2026-12-07T08:21:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "TikTok Headquarters.jpg",
+   "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Coolcaesar",
+    "licence": "CC BY 4.0",
+    "file": "TikTok Headquarters.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg",
+    "title": "TikTok Headquarters",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects\n\nTikTok, Donald Trump · Politics\n\nThe money went to projects including the stalled arch and the White House ballroom. Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.\n\nEarlier on BoardRead: BoardRead's 16th report on Donald Trump in seven days. On 3 Dec: Azerbaijan's Aliyev gives Trump a rug bearing his face.\n\nReported by The New York Times; The Verge; CNBC.\nFull article and sources: boardread.news/s/2026-12-07-0821-3\n\nSend this on if you follow US government spending or TikTok.\n\n#tiktok #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+  "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+  "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+ ],
+ "headlines": [
+  "NYT says TikTok's $300 million settlement funded Trump's D.C. projects"
+ ],
+ "cover": "NYT says TikTok's $300 million funded D.C. projects",
+ "share_for": "if you follow US government spending or TikTok",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "TikTok Headquarters.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "TikTok Headquarters.jpg",
+ "score": 8.922,
+ "figure": "$300M",
+ "company": "TikTok",
+ "ticker": null,
+ "person": "Donald Trump",
+ "person_role": "American businessman, 47th president of the United States",
+ "image_query": "White House",
+ "orgs": [
+  "TikTok",
+  "National Park Service",
+  "The New York Times"
+ ],
+ "venue": "White House",
+ "logo_names": [
+  "TikTok"
+ ],
+ "dek": "The money went to projects including the stalled arch and the White House ballroom.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.",
+ "supported": "4fdecdca9041",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Verge",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-07T01:05:21+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-07T05:49:05+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-07T07:47:28+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-03-0239-1/",
+  "ref": "2026-12-03-0239-1",
+  "text": "BoardRead's 16th report on Donald Trump in seven days. On 3 Dec: Azerbaijan's Aliyev gives Trump a rug bearing his face."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 18,
+    "s": "$300 million",
+    "quote": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+    "primary": null,
+    "n": 3
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
+  "figure": "$300 million",
+  "rows": [
+   {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+    "span": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover.",
+    "figure": "$300 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "span": "reporting that the Trump administration used $300 million from the TikTok settlement",
+    "figure": "$300 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+    "span": "TikTok's $300 million settlement reportedly used for Trump's D.C.",
+    "figure": "$300 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+  "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+  "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+ ],
+ "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "TikTok Headquarters.jpg",
+ "logo_meta": [
+  {
+   "name": "TikTok",
+   "file": "Tiktok logo text.svg",
+   "licence": "Public domain",
+   "creator": "ByteDance",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tiktok_logo_text.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Coolcaesar",
+  "licence": "CC BY 4.0",
+  "file": "TikTok Headquarters.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg",
+  "title": "TikTok Headquarters",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T08:21:53+00:00",
+ "story": ""
+}

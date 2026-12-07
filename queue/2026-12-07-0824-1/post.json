@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-07-0824-1",
+ "batch": "2026-12-07-0824",
+ "n": 1,
+ "created": "2026-12-07T08:24:23+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Gillette Stadium Patriots Home Sign.JPG",
+   "credit": "Photo: Yunner, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Yunner",
+    "licence": "Public domain",
+    "file": "Gillette Stadium Patriots Home Sign.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gillette_Stadium_Patriots_Home_Sign.JPG",
+    "title": "Gillette Stadium Patriots Home Sign",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Patriots sweep Bills to end Buffalo's win streak\n\nThe Patriots beat Buffalo on Sunday in NFL week 13, stopping the Bills' winning run. The San Francisco 49ers win again in week 13.\n\nReported by BBC Sport.\nFull article and sources: boardread.news/s/2026-12-07-0824-1\n\nSend this to a colleague who follows sport.\n\n#sport #sports #sportsnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Patriots sweep Bills to end Buffalo's win streak"
+ ],
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Gillette Stadium Patriots Home Sign.JPG",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Gillette Stadium Patriots Home Sign.JPG",
+ "score": 8.234,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Gillette Stadium",
+ "orgs": [],
+ "venue": "Gillette Stadium",
+ "logo_names": [],
+ "dek": "The Patriots beat Buffalo on Sunday in NFL week 13, stopping the Bills' winning run.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The San Francisco 49ers win again in week 13. The 49ers stand alone as the NFL pacesetters.",
+ "supported": "9233e0b54e55",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-07T06:35:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Yunner, Public domain, via Wikimedia Commons",
+ "credit_file": "Gillette Stadium Patriots Home Sign.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Yunner",
+  "licence": "Public domain",
+  "file": "Gillette Stadium Patriots Home Sign.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Gillette_Stadium_Patriots_Home_Sign.JPG",
+  "title": "Gillette Stadium Patriots Home Sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T08:24:23+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

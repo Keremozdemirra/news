@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-07-0824-2",
+ "batch": "2026-12-07-0824",
+ "n": 2,
+ "created": "2026-12-07T08:24:29+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2 22 Cameron Bancroft.jpg",
+   "credit": "Photo: Dave Morton, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Dave Morton",
+    "licence": "Public domain",
+    "file": "2 22 Cameron Bancroft.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2_22_Cameron_Bancroft.jpg",
+    "title": "2 22 Cameron Bancroft",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia pick Jake Weatherald over Cameron Bancroft for New Zealand Tests\n\nAustralia, Cameron Bancroft · Sport\n\nAustralia batter Travis Head says the team is \"prepared\" for a hostile reception from its own fans in the series. The sandpaper scandal took place during Australia's 2018 tour of South Africa.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-07-0824-2\n\nSend this to a colleague who follows sport.\n\n#australia #bancroft #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/07/australia-prepare-for-boos-perth-cricket-test-cameron-bancroft"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/07/australia-prepare-for-boos-perth-cricket-test-cameron-bancroft"
+ ],
+ "headlines": [
+  "Australia pick Jake Weatherald over Cameron Bancroft for New Zealand Tests"
+ ],
+ "cover": "Australia pick Jake Weatherald over Cameron Bancroft",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "2 22 Cameron Bancroft.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "2 22 Cameron Bancroft.jpg",
+ "score": 7.059,
+ "figure": "",
+ "company": "Australia",
+ "ticker": null,
+ "person": "Cameron Bancroft",
+ "person_role": "Australian cricketer, Western Australia batter",
+ "image_query": "Optus Stadium",
+ "orgs": [],
+ "venue": "Optus Stadium",
+ "logo_names": [],
+ "dek": "Batter Cameron Bancroft, 34, misses the New Zealand series squad after selectors recall Jake Weatherald.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Australia batter Travis Head says the team is \"prepared\" for a hostile reception from its own fans in the series. There is a very real prospect that Western Australia fans voice displeasure at Optus Stadium in Perth, Bancroft's home town. The sandpaper scandal took place during Australia's 2018 tour of South Africa.",
+ "supported": "15d2b3ae3812",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-06T09:22:24+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-06T23:56:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/07/australia-prepare-for-boos-perth-cricket-test-cameron-bancroft",
+  "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Dave Morton, Public domain, via Wikimedia Commons",
+ "credit_file": "2 22 Cameron Bancroft.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dave Morton",
+  "licence": "Public domain",
+  "file": "2 22 Cameron Bancroft.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2_22_Cameron_Bancroft.jpg",
+  "title": "2 22 Cameron Bancroft",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T08:24:29+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

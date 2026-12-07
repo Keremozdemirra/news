@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T03:46:48+00:00",
-   "checked": 6,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T04:20:17+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T04:21:14+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,99 +1187,21 @@
    "checked": 4,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T08:20:55+00:00",
+   "checked": 15,
+   "held": 11,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T08:22:55+00:00",
+   "checked": 4,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
-   "headline": "Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
-   "claim": "H",
-   "text": "Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
-   "why": "Source says a county in Illinois, not statewide Illinois.",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
-   "headline": "BRP raises full-year revenue outlook, reports lower third-quarter profit",
-   "claim": "C",
-   "text": "BRP raises revenue outlook, third-quarter profit falls",
-   "why": "Drops 'full-year' qualifier from revenue outlook.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
-   "headline": "NASA's Europa Clipper flies past Earth Thursday for a speed boost",
-   "claim": "H",
-   "text": "NASA's Europa Clipper flies past Earth Thursday for a speed boost",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/argentina-dusts-off-old-tool-kit-to-stem-month-long-drop-in-peso.phtml",
-   "headline": "Argentina's central bank steps up defense of the peso",
-   "claim": "H",
-   "text": "Argentina's central bank steps up defense of the peso",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-   "headline": "French bonds rally as David Lisnard gains in presidential polls",
-   "claim": "H",
-   "text": "French bonds rally as David Lisnard gains in presidential polls",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
-   "headline": "Lawsuit asks US customs to refund $31 billion in global tariffs",
-   "claim": "H",
-   "text": "Lawsuit asks US customs to refund $31 billion in global tariffs",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/libyas-eastern-based-government-bans-entry-of-bangladeshi-nationals",
-   "headline": "Libya's Benghazi-based government bans entry of Bangladeshi nationals",
-   "claim": "H",
-   "text": "Libya's Benghazi-based government bans entry of Bangladeshi nationals",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
-   "headline": "BRP raises full-year revenue outlook, reports lower third-quarter profit",
-   "claim": "H",
-   "text": "BRP raises full-year revenue outlook, reports lower third-quarter profit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
-   "headline": "Lawsuit seeks about $31 billion in refunds of expired Trump tariffs",
-   "claim": "C",
-   "text": "Lawsuit seeks about $31 billion in Trump tariff refunds",
-   "why": "Drops 'expired', which qualifies the tariffs in the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-   "headline": "HHS and USDA propose first federal ultraprocessed food definition",
-   "claim": "H",
-   "text": "HHS and USDA propose first federal ultraprocessed food definition",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
-   "headline": "NASA's Europa Clipper flies past Earth Thursday for a speed boost",
-   "claim": "H",
-   "text": "NASA's Europa Clipper flies past Earth Thursday for a speed boost",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
    "headline": "More than 100 feared dead as migrant boat runs aground",
@@ -3766,6 +3676,94 @@
    "text": "49ers win again to stand alone atop the NFL in week 13",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T07:50:13+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage",
+   "headline": "Standard Chartered gets mobile banking running again",
+   "claim": "H",
+   "text": "Standard Chartered gets mobile banking running again",
+   "why": "CNA says restored only in some countries; headline implies all.",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+   "headline": "NSA weighs limits on AI-powered cryptography research",
+   "claim": "H",
+   "text": "NSA weighs limits on AI-powered cryptography research",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
+   "headline": "Israel's Eisenkot says he has formed a government to replace Netanyahu",
+   "claim": "H",
+   "text": "Israel's Eisenkot says he has formed a government to replace Netanyahu",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
+   "headline": "SoftBank's credit risk climbs to its highest level since 2009",
+   "claim": "H",
+   "text": "SoftBank's credit risk climbs to its highest level since 2009",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+   "headline": "Malaysia repatriates Myanmar nationals in second round of returns",
+   "claim": "H",
+   "text": "Malaysia repatriates Myanmar nationals in second round of returns",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+   "headline": "Hezbollah supporters withdraw from Beirut airport road after group's call",
+   "claim": "H",
+   "text": "Hezbollah supporters withdraw from Beirut airport road after group's call",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+   "headline": "CSRC draft rule treats quant funds' model parameters as protected data",
+   "claim": "H",
+   "text": "CSRC draft rule treats quant funds' model parameters as protected data",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p7#a261207p7",
+   "headline": "Greg Brockman becomes OpenAI's de facto number two ahead of IPO",
+   "claim": "H",
+   "text": "Greg Brockman becomes OpenAI's de facto number two ahead of IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html",
+   "headline": "Meta says Australia's under-16 ban hit 1.5 million teen accounts in a year",
+   "claim": "H",
+   "text": "Meta says Australia's under-16 ban hit 1.5 million teen accounts in a year",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3377098/chinese-apparel-brand-tanboer-seeks-us78-million-long-awaited-hong-kong-ipo",
+   "headline": "Tanboer opens books for Hong Kong IPO of up to HK$613.4 million",
+   "claim": "H",
+   "text": "Tanboer opens books for Hong Kong IPO of up to HK$613.4 million",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+   "headline": "India's market regulator says AI threat to markets is growing more immediate",
+   "claim": "H",
+   "text": "India's market regulator says AI threat to markets is growing more immediate",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:20:55+00:00"
   }
  ]
 }
