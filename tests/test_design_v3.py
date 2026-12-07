@@ -1082,7 +1082,7 @@ class FadeRoom(unittest.TestCase):
 
     def test_a_head_that_stays_above_the_label_fits_and_one_that_cannot_does_not(self):
         self.assertTrue(self.room((0.5, 0.30, 0.18))[1])         # a head in the upper third
-        self.assertFalse(self.room((0.5, 0.80, 0.30))[1])        # a head low in a photo that cannot move
+        self.assertFalse(self.room((0.5, 0.5, 0.38))[1])        # a head low in a photo that cannot move: its chin would lie under the headline
 
 
 class GateRules(unittest.TestCase):

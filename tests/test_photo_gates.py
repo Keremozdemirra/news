@@ -402,7 +402,12 @@ class PersonPhotoNeedsTheNameOnTheCover(unittest.TestCase):
         self.assertEqual(self.pick(named)[0][1][0], "Kristen Michal")
 
     def test_the_cover_headline_decides(self):
+        # a cover line that drops the story's person gives way to the full headline (templates.cover_drops_meaning), which names him
         s = {"headline": "Estonia's Michal closes the Friendship Bridge", "cover": "Estonia shuts its Russian border bridge",
+             "person": "Kristen Michal", "topic": "World"}
+        self.assertEqual(self.pick(s)[0][1][0], "Kristen Michal")
+        # a cover line that keeps no name of his, over a headline that never named him either, searches nobody
+        s = {"headline": "Estonia closes its Friendship Bridge border crossing", "cover": "Estonia shuts its Russian border bridge",
              "person": "Kristen Michal", "topic": "World"}
         self.assertEqual(self.pick(s)[0][1][0], "")
 
