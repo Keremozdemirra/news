@@ -26,6 +26,7 @@ classes c-grad (the plate's ground), c-meta (the tab), c-head (the headline), c-
 and figure), which cardvideo.py shows one at a time as the layers of a video.
 """
 import re
+from pathlib import Path
 
 from . import focus
 from . import templates as T
@@ -515,53 +516,76 @@ def _luma_under(path, box, scale, py, px, dims):
         return 0.5
 
 
-LOGO_W_MAX, LOGO_H_MAX, LOGO_W_MIN = 320, 120, 190   # a scene logo: as large as the room beside the head allows, to these px
+LOGO_W_MAX, LOGO_H_MAX, LOGO_W_MIN = 330, 150, 220   # a scene logo: as large as the room beside the head allows (the approved samples: 285 and 330 px)
+STAGE_SCALE, STAGE_SHIFT_Y = 0.82, 40   # a subject too wide for any room beside it stands this much smaller on a dark field
+STAGE_FIELD = "radial-gradient(ellipse at 55% 30%,#2a2420,#0a0908 70%)"
 
 
-def _scene_logo(story, a, title, pos, cutting):
-    """The logo as part of the scene: (markup under the subject, markup of the subject's cut-out or "", credit text). The
-    room is read from the photo, never fixed: the head's box from the face finder (cards._head), and with a cut-out the
-    subject's own silhouette across the rows the head covers. The logo goes on the side with more room, level with the upper
-    head, never over the face; with a cut-out it tucks a little behind the silhouette, which is what makes it part of the
-    picture, otherwise it stands in the free space beside the head. Nothing fits: no logo, and the post goes on."""
+def _edges_dark(a, pos):
+    """True when the photo's left, right and top edges are near black: a studio portrait on a dark ground, whose subject may
+    stand smaller on a field of the same dark without a seam."""
+    path = _path(a["photo"])
+    dims = focus.jpeg_size(path)
+    if not dims:
+        return False
+    px_, py_ = (float(v) / 100 for v in pos.replace("%", "").split())
+    scale = max(W / dims[0], H / dims[1])
+    return all(_luma_under(path, box, scale, py_, px_, dims) < 0.2 for box in ((0, 0, 60, H), (W - 60, 0, W, H), (0, 0, W, 60)))
+
+
+def _scene_logo(story, a, title, pos, cutting, xf=None):
+    """The logo as part of the scene: (markup under the subject, markup of the subject's cut-out or "", credit text, markup of
+    the stage's field or ""). The room is read from the photo, never fixed: with a cut-out the subject's own silhouette across
+    the rows of the head, else the face finder's head box. The logo, 220 to 330 px wide, goes on the side with more room,
+    level with the upper head and never over the face; with a cut-out it stands right against the silhouette, under it in
+    the layers, so it reads as part of the picture. xf = (scale, x, y) stages the cut-out smaller on a dark field to make
+    that room (a studio portrait that fills the card). No room of 220 px: no logo, and the post goes on."""
+    none = ("", "", "", "")
     pair = _subject_logo(story, a, title)
     if not pair:
-        return "", "", ""
+        return none
     uri, name = pair
     person = a.get("kind") == "person"
     px_, py_ = (float(v) / 100 for v in pos.replace("%", "").split())
     path = _path(a["photo"])
     dims = focus.jpeg_size(path)
     if not dims and person:   # a head cannot be placed in a photo that cannot be read
-        return "", "", ""
+        return none
     scale = max(W / dims[0], H / dims[1]) if dims else 1.0
     hs, ws = (dims[1] * scale, dims[0] * scale) if dims else (H, W)
     ox, oy = (W - ws) * px_, (H - hs) * py_
-    cut_html = ""
+    k, tx, ty = xf or (1.0, 0.0, 0.0)
+    to_x = lambda share: tx + k * (share * ws + ox)   # noqa: E731  a share of the photo's width -> card x
+    to_y = lambda share: ty + k * (share * hs + oy)   # noqa: E731
+    src_row = lambda y: ((y - ty) / k - oy) / hs       # noqa: E731  card y -> a share of the photo's height
+    cut_html, base = "", ""
+    aspect = max(T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri), 0.2)
     if person:
-        cut_html, tucked = "", False
-        box = None
+        tucked, box = False, None
         if cutting is not None:
             from . import cutout
             box = cutout.head_box(cutting)
         if box:   # the silhouette's own head: its top, the shoulders' row and its extent
             top_s, shoulder_s, l_s, r_s = box
-            head_top, head_bot = top_s * hs + oy, shoulder_s * hs + oy
-            head_l, head_r = l_s * ws + ox, r_s * ws + ox
+            head_top, head_bot, head_l, head_r = to_y(top_s), to_y(shoulder_s), to_x(l_s), to_x(r_s)
             tucked = True
-            cut_html = (f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none"><img data-cutout data-kind="person" '
+            move = f";transform-origin:0 0;transform:translate({tx:.0f}px,{ty:.0f}px) scale({k})" if xf else ""
+            cut_html = (f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none{move}"><img data-cutout data-kind="person" '
                         f'src="{cutting.as_uri()}" style="object-position:{pos}"></div>')
+            if xf:
+                base = f'<div style="position:absolute;inset:0;background:{STAGE_FIELD}"></div>'
+        elif xf:
+            return none
         else:     # no cut-out: the face finder's head box, when it found one
             head = _head(a.get("photo", ""))
             if not head:
-                return "", "", ""
+                return none
             face, fh, _, _ = head
             fx, fy, fw = face[0] * ws + ox, face[1] * hs + oy, face[2] * ws
             if abs(fx - W / 2) > 0.2 * W:   # the cover centres a found face; one that stays far off centre is a finder miss (a tan wall)
-                return "", "", ""
+                return none
             head_top, head_bot, head_l, head_r = fy - fh / 2, fy + fh / 2, fx - fw / 2, fx + fw / 2
-        aspect = max(T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri), 0.2)
-        cy = head_top + (head_bot - head_top) * 0.28   # level with the upper head
+        cy = head_top + (head_bot - head_top) * 0.40   # level with the eyes and the upper head
         gap = 14 if tucked else 24                     # a cut-out's edge is exact: the logo stands right against it
 
         def room(y1, y2):
@@ -569,10 +593,10 @@ def _scene_logo(story, a, title, pos, cutting):
             l_edge, r_edge = head_l, head_r
             if tucked:
                 from . import cutout
-                ext = cutout.row_extent(cutting, (y1 - oy) / hs, (y2 - oy) / hs)
+                ext = cutout.row_extent(cutting, max(0.0, src_row(y1)), min(1.0, src_row(y2)))
                 if ext:
-                    l_edge, r_edge = ext[0] * ws + ox, ext[1] * ws + ox
-            return (l_edge - gap - MX * 0.5, W - MX * 0.5 - (r_edge + gap)), l_edge, r_edge
+                    l_edge, r_edge = to_x(ext[0]), to_x(ext[1])
+            return (l_edge - gap - MX * 0.4, W - MX * 0.4 - (r_edge + gap)), l_edge, r_edge
 
         h = LOGO_H_MAX
         for _ in range(4):   # the logo's height sets its rows, its rows set the room, the room sets its size
@@ -581,40 +605,58 @@ def _scene_logo(story, a, title, pos, cutting):
             side = "right" if rr >= rl else "left"
             w = min(LOGO_W_MAX, max(rl, rr), LOGO_H_MAX * aspect)
             h = w / aspect
-        if w < LOGO_W_MIN or h < 36:
-            return "", "", ""
-        free = max(rl, rr) - w
-        if side == "right":
-            x1 = r_edge + gap + min(36, free / 2)
-        else:
-            x1 = l_edge - gap - w - min(36, free / 2)
         y1 = max(MY + 90, min(cy - h / 2, H * 0.55 - h))
         (rl, rr), l_edge, r_edge = room(y1 - 12, y1 + h + 12)   # the final rows decide the final edge
-        if (rr if side == "right" else rl) < w:
-            return "", "", ""
-        x1 = r_edge + gap + min(36, (rr - w) / 2) if side == "right" else l_edge - gap - w - min(36, (rl - w) / 2)
-    else:     # premises or a place: the logo stands top right, level with the wordmark, where the photo has room
-        cut_html = ""
-        aspect = max(T._aspect(uri) if uri.endswith(".svg") else T._raster_aspect(uri), 0.2)
-        w = min(LOGO_W_MAX * 0.85, 96 * aspect)
+        room_side = rr if side == "right" else rl
+        if w < LOGO_W_MIN or h < 36 or room_side < w:
+            return none
+        free = room_side - w
+        x1 = r_edge + gap + min(36, free / 2) if side == "right" else l_edge - gap - w - min(36, free / 2)
+    else:     # premises or a place: the logo stands top right under the slide counter's zone, where the photo has room
+        w = min(300, 110 * aspect)
         h = w / aspect
-        x1, y1 = W - MX - w, 150   # under the slide counter the feed draws top right
+        x1, y1 = W - MX - w, 150
     box = (x1, y1, x1 + w, y1 + h)
-    lum = _luma_under(path, (box[0] - 30, box[1] - 30, box[2] + 30, box[3] + 30), scale, py_, px_, dims) if dims else 0.5
+    lum = _luma_under(path, (box[0] - 30, box[1] - 30, box[2] + 30, box[3] + 30), scale, py_, px_, dims) if dims and not xf else (0.05 if xf else 0.5)
     tone = _logo_tone(uri)
-    # a pool only where a pale mark meets a light wall: a soft dark pool under it; a dark mark on a light wall (Nvidia on
-    # grey) needs none
-    # a dark mark on a dark wall is not readable and a light pool under it reads as a smudge: it stands as a plain white
-    # silhouette of itself (the owner's samples of 7 Dec show the marks white), and the credit says it was edited
-    knockout = tone < 0.4 and lum < 0.4
+    # a pale mark on a light wall gets a soft dark pool under it; a dark mark on a light wall (Nvidia on grey) needs none; a
+    # dark mark on a dark wall is not readable and a light pool under it reads as a smudge: its dark parts go white (the
+    # owner's samples of 7 Dec show the marks white, with the colours the mark names kept), and the credit says it was edited
+    knockout = tone < 0.6 and lum < 0.4
     col = "0,0,0" if (tone > 0.6 and lum > 0.45) else ""
     pool = ""
     if col:
         pool = (f'<div style="position:absolute;left:{x1 - w * 0.3:.0f}px;top:{y1 - h * 0.8:.0f}px;width:{w * 1.6:.0f}px;height:{h * 2.6:.0f}px;'
                 f'background:radial-gradient(ellipse at 50% 50%,rgba({col},.6) 0%,rgba({col},.3) 40%,rgba({col},0) 70%)"></div>')
-    img = (f'<img data-logo src="{uri}" style="position:absolute;left:{x1:.0f}px;top:{y1:.0f}px;width:{w:.0f}px;height:{h:.0f}px'
-           + (';filter:brightness(0) invert(1)' if knockout else '') + '">')
-    return pool + img, cut_html, _logo_credit(a, name, knockout)
+    shown, css = uri, ""
+    if knockout:
+        shown = _white_variant(uri)
+        css = "" if shown != uri else ";filter:brightness(0) invert(1)"
+    img = (f'<img data-logo src="{shown}" style="position:absolute;left:{x1:.0f}px;top:{y1:.0f}px;width:{w:.0f}px;height:{h:.0f}px{css}">')
+    return pool + img, cut_html, _logo_credit(a, name, knockout), base
+
+
+def _white_variant(uri):
+    """The uri of the logo with the fill of its svg root set to white, so every part that names no colour of its own turns
+    white and the ones that do (TikTok's cyan and red, Nvidia's green) stay; the file is cached beside the logo. The uri
+    itself for a raster or an svg that cannot be read (the caller then whitens it with a filter)."""
+    import hashlib
+    path = _path(uri)
+    if not path.lower().endswith(".svg"):
+        return uri
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+        root = re.search(r"<svg\b[^>]*>", text)
+        if not root:
+            return uri
+        tag = re.sub(r"\sfill=(?:\"[^\"]*\"|'[^']*')", "", root.group(0))
+        tag = tag.replace("<svg", '<svg fill="#ffffff"', 1)
+        out = Path(path).with_name(f"{Path(path).stem}-white-{hashlib.sha1(text.encode()).hexdigest()[:8]}.svg")
+        if not out.exists():
+            out.write_text(text.replace(root.group(0), tag, 1), encoding="utf-8")
+        return out.as_uri()
+    except OSError:
+        return uri
 
 
 def _logo_tone(uri):
@@ -709,7 +751,15 @@ def plate_cover(story, layout, a, title, dark):
             if person:
                 from . import cutout
                 cutting = cutout.make(_path(a["photo"])) if _subject_logo(story, a, title) else None
-            scene, cut, logo_credit = _scene_logo(story, a, title, pos, cutting)
+            stages = [None]
+            if cutting is not None and _edges_dark(a, pos):   # no room beside a head that fills the card: stand it smaller on its dark ground
+                stages += [(STAGE_SCALE, W * (1 - STAGE_SCALE) + 60, STAGE_SHIFT_Y), (STAGE_SCALE, -60.0, STAGE_SHIFT_Y)]
+            for xf in stages:
+                scene, cut, logo_credit, base = _scene_logo(story, a, title, pos, cutting, xf)
+                if scene:
+                    break
+            if scene and base:
+                pics = base
     if logo_credit:
         credit = f"{credit} · {logo_credit}"
     # "Breaking" (a story at the desk's bar) leads the grey label, in the same type: the second tab beside the wordmark is gone
