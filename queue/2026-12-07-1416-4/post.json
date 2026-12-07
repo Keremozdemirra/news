@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-07-1416-4",
+ "batch": "2026-12-07-1416",
+ "n": 4,
+ "created": "2026-12-07T14:16:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 19% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Human Rights Watch accuses UAE of training Colombian mercenaries and RSF\n\nHuman Rights Watch · World\n\nHuman Rights Watch alleges UAE authorities guided their military operations in Sudan. Human Rights Watch says it uncovered evidence that UAE authorities trained the mercenaries and fighters of the Rapid Support Forces.\n\nReported by Africanews; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-07-1416-4\n\nSend this to a colleague who tracks global risk.\n\n#humanrightswatch #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/07/uae-accused-of-training-colombian-mercenaries-and-rsf-to-fight-in-sudan-hrw/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/07/uae-accused-of-training-colombian-mercenaries-and-rsf-to-fight-in-sudan-hrw/",
+  "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss"
+ ],
+ "headlines": [
+  "Human Rights Watch accuses UAE of training Colombian mercenaries and RSF"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.046,
+ "figure": "",
+ "company": "Human Rights Watch",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Abu Dhabi skyline",
+ "orgs": [
+  "Human Rights Watch",
+  "Rapid Support Forces"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Human Rights Watch alleges UAE authorities guided their military operations in Sudan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Human Rights Watch says it uncovered evidence that UAE authorities trained the mercenaries and fighters of the Rapid Support Forces.",
+ "supported": "fb3a6fc5315d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-07T08:53:59+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-07T13:25:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/07/uae-accused-of-training-colombian-mercenaries-and-rsf-to-fight-in-sudan-hrw/",
+  "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 19% of the canvas deep"
+ ]
+}

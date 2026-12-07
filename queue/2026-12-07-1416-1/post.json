@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-07-1416-1",
+ "batch": "2026-12-07-1416",
+ "n": 1,
+ "created": "2026-12-07T14:16:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "New York Times Building (4488915494).jpg",
+   "credit": "Photo: Razvan Orendovici from United States, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Razvan Orendovici from United States",
+    "licence": "CC BY 2.0",
+    "file": "New York Times Building (4488915494).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Times_Building_%284488915494%29.jpg",
+    "title": "New York Times Building (4488915494)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New York Times buys film platform Letterboxd for $330 million\n\nLetterboxd · Business\n\nLetterboxd projects about $15 million in 2026 earnings and will keep running as a standalone platform. Letterboxd adds 35 million monthly users to the Times' products.\n\nReported by The Verge; The New York Times; Variety.\nFull article and sources: boardread.news/s/2026-12-07-1416-1\n\nSend this on if you follow media deals or use Letterboxd.\n\n#letterboxd #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
+ ],
+ "links": [
+  "https://variety.com/2026/tv/news/new-york-times-letterboxd-buy-330-million-1236967542/",
+  "https://www.techmeme.com/261207/p35#a261207p35",
+  "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
+ ],
+ "headlines": [
+  "New York Times buys film platform Letterboxd for $330 million"
+ ],
+ "cover": "New York Times buys Letterboxd for $330 million",
+ "share_for": "if you follow media deals or use Letterboxd",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "New York Times Building (4488915494).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "New York Times Building (4488915494).jpg",
+ "score": 9.912,
+ "figure": "$330M",
+ "company": "Letterboxd",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "New York Times Building",
+ "orgs": [
+  "Letterboxd",
+  "The New York Times"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Letterboxd"
+ ],
+ "dek": "Letterboxd projects about $15 million in 2026 earnings and will keep running as a standalone platform.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The New York Times agrees to pay $330 million for Letterboxd, with the deal set to close in early 2027. The Times says Letterboxd stays free to access, keeps its subscription options and retains the same leadership team. Letterboxd adds 35 million monthly users to the Times' products. The purchase expands the Times' portfolio of non-news operations and moves its business into film fandom. Print advertisers tied to film fans have found other channels to reach them besides newspapers and news sites.",
+ "supported": "9f7cb99f7a6c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "The New York Times",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "New York Times",
+   "2026-12-07T13:09:58+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-07T13:09:58+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-07T13:38:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 49,
+    "s": "$330 million",
+    "quote": "The New York Times is buying Letterboxd for $330 million.",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 33,
+    "s": "$330 million",
+    "quote": "The New York Times is buying Letterboxd for $330 million.",
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "New York Times buys film platform Letterboxd for $330 million",
+  "figure": "$330 million",
+  "rows": [
+   {
+    "outlet": "The Verge",
+    "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+    "span": "for $330 million.",
+    "figure": "$330 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "Variety",
+    "url": "https://variety.com/2026/tv/news/new-york-times-letterboxd-buy-330-million-1236967542/",
+    "span": "portfolio of non-news operations with a $330 million acquisition of movie-aficionado platform",
+    "figure": "$330 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "New York Times",
+    "url": "https://www.techmeme.com/261207/p35#a261207p35",
+    "span": "The NYT agrees to acquire Letterboxd for $330M",
+    "figure": "$330 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 3,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+  "https://variety.com/2026/tv/news/new-york-times-letterboxd-buy-330-million-1236967542/"
+ ],
+ "credit": "Photo: Razvan Orendovici from United States, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "New York Times Building (4488915494).jpg",
+ "logo_meta": [
+  {
+   "name": "Letterboxd",
+   "file": "Letterboxd-Logo-H-Pos-RGB.svg",
+   "licence": "Public domain",
+   "creator": "Letterboxd",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Letterboxd-Logo-H-Pos-RGB.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Razvan Orendovici from United States",
+  "licence": "CC BY 2.0",
+  "file": "New York Times Building (4488915494).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:New_York_Times_Building_%284488915494%29.jpg",
+  "title": "New York Times Building (4488915494)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T14:16:05+00:00",
+ "story": ""
+}

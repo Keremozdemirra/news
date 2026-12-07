@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T11:21:08+00:00",
-   "checked": 12,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T11:23:28+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T11:55:13+00:00",
    "checked": 10,
    "held": 7,
@@ -1199,42 +1187,21 @@
    "checked": 2,
    "held": 2,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T14:14:54+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T14:16:42+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-   "headline": "Tesla and SpaceX are not close to a merger deal, Tesla's board chair says",
-   "claim": "H",
-   "text": "Tesla and SpaceX are not close to a merger deal, Tesla's board chair says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves changes to let Prime Minister Abiy Ahmed become president",
-   "claim": "H",
-   "text": "Ethiopia approves changes to let Prime Minister Abiy Ahmed become president",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
-   "headline": "Spurs draw 1-1 with Fulham on a deflected Bergvall strike",
-   "claim": "H",
-   "text": "Lucas Bergvall's goal took a deflection to save a point for Spurs, whose manager De Zerbi rested James Maddison and changed shape at halftime.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T23:40:33+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "headline": "Amazon launches its first open-weight AI model",
-   "claim": "H",
-   "text": "Amazon launches its first open-weight AI model",
-   "why": "Sources say open-weight debut, never 'first' model.",
-   "at": "2026-12-04T00:09:39+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline",
    "headline": "Energy Transfer asks US regulators to approve pipeline for Oracle data center",
@@ -3770,6 +3737,41 @@
    "text": "George Liddard fights Michel Soro for IBO middleweight title",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T13:42:24+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p38#a261207p38",
+   "headline": "DoorDash expands Wing drone delivery to seven new cities in 2027",
+   "claim": "C",
+   "text": "DoorDash adds Wing drone delivery in seven new cities",
+   "why": "drops 2027 timing from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T14:14:54+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p38#a261207p38",
+   "headline": "DoorDash expands Wing drone delivery to seven new cities in 2027",
+   "claim": "H",
+   "text": "The Alphabet unit and DoorDash will cover 50 communities across 10 major cities next year, adding to existing service in Dallas-Fort Worth and Atlanta.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T14:14:54+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
+   "headline": "Tata Sons explores stake sales by group firms ahead of IPO",
+   "claim": "H",
+   "text": "Tata Sons explores stake sales by group firms ahead of IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T14:14:54+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o?at_medium=RSS&at_campaign=rss",
+   "headline": "NFL week 13 best plays include touchdowns by receivers Tate and Virgil",
+   "claim": "H",
+   "text": "Wide receivers Carnell Tate and Reggie Virgil made big touchdown catches that stood out among the week 13 highlights.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T14:16:42+00:00"
   }
  ]
 }

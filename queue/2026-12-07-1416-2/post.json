@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-07-1416-2",
+ "batch": "2026-12-07-1416",
+ "n": 2,
+ "created": "2026-12-07T14:16:10+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SpiceJet's auditor resigns after going-concern warning\n\nSpiceJet · Business\n\nThe statutory auditor flagged gaps in financial records for FY26 and uncertainty over whether the airline can continue operating. SpiceJet Ltd. is a cash-strapped, unprofitable budget carrier working to revive its business.\n\nReported by Mint; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1416-2\n\nSend this on if you fly SpiceJet or invest in the airline.\n\n#spicejet #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/spicejet-s-future-in-doubt-as-auditor-flags-funding-uncertainty",
+  "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html"
+ ],
+ "headlines": [
+  "SpiceJet's auditor resigns after going-concern warning"
+ ],
+ "share_for": "if you fly SpiceJet or invest in the airline",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.552,
+ "figure": "",
+ "company": "SpiceJet",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "SpiceJet Boeing 737",
+ "orgs": [
+  "SpiceJet"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The statutory auditor flagged gaps in financial records for FY26 and uncertainty over whether the airline can continue operating.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "SpiceJet Ltd. is a cash-strapped, unprofitable budget carrier working to revive its business. The auditor cited an inability to verify whether SpiceJet can secure the funding its turnaround plans need.",
+ "supported": "e36523e2f64a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T06:40:51+00:00"
+  ],
+  [
+   "Mint",
+   "2026-12-07T10:02:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html",
+  "https://www.bloomberg.com/news/articles/2026-12-07/spicejet-s-future-in-doubt-as-auditor-flags-funding-uncertainty"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T14:16:10+00:00",
+ "story": ""
+}

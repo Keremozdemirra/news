@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-07-1416-3",
+ "batch": "2026-12-07-1416",
+ "n": 3,
+ "created": "2026-12-07T14:16:14+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Vietnam plans $919 million Trump Tower in Hanoi\n\nThe $919 million project has an 86-story, 360-meter tower, six basement levels and 30 villas. Vietnam faces steep U.S. tariffs again and is seeking a trade deal.\n\nReported by The New York Times; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-07-1416-3\n\nSend this to a colleague who follows policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+  "https://www.straitstimes.com/asia/se-asia/vietnam-says-us919-million-trump-tower-project-planned-in-hanoi"
+ ],
+ "headlines": [
+  "Vietnam plans $919 million Trump Tower in Hanoi"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.226,
+ "figure": "$919M",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Trump Tower",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The $919 million project has an 86-story, 360-meter tower, six basement levels and 30 villas.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Vietnam faces steep U.S. tariffs again and is seeking a trade deal. Vietnam favors a project that enriches the Trump family.",
+ "supported": "945f8b4b10e3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-07T06:00:00+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-07T12:39:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 14,
+    "s": "$919 million",
+    "quote": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "$919 million",
+    "quote": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower.",
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 32,
+    "s": "86",
+    "quote": "The proposed development will feature an 86-story …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/vietnam-says-us919-million-trump-tower-project-planned-in-hanoi",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 42,
+    "s": "360",
+    "quote": "… 360m tower …",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/vietnam-says-us919-million-trump-tower-project-planned-in-hanoi",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 83,
+    "s": "30",
+    "quote": "… six basement levels and 30 villas.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/vietnam-says-us919-million-trump-tower-project-planned-in-hanoi",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Vietnam plans $919 million Trump Tower in Hanoi",
+  "figure": "$919 million",
+  "rows": [
+   {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+    "span": "Unveils Plans for $919 Million Trump Tower.",
+    "figure": "$919 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/se-asia/vietnam-says-us919-million-trump-tower-project-planned-in-hanoi",
+    "span": "Vietnam says US$919 million Trump Tower project planned in Hanoi.",
+    "figure": "$919 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+  "https://www.straitstimes.com/asia/se-asia/vietnam-says-us919-million-trump-tower-project-planned-in-hanoi"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T14:16:14+00:00",
+ "story": ""
+}

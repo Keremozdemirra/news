@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-05T13:56:05+00:00",
-   "url": "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/",
-   "urls": [
-    "https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/",
-    "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-05T14:31:01+00:00",
    "url": "https://www.cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html",
    "urls": [
@@ -602,6 +593,37 @@
      "evidence": "SEC EDGAR NetIncomeLoss CIK0001996810 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 1291000000; year earlier 2025-07-01 to 2025-09-30 val 452000000",
      "kind": "filing",
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001996810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-07T14:11:09+00:00",
+   "url": "https://www.techmeme.com/261207/p38#a261207p38",
+   "urls": [
+    "https://www.techmeme.com/261207/p38#a261207p38",
+    "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Alphabet reported revenue of $127.58 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $102.35 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001652044 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 127577000000; year earlier 2025-07-01 to 2025-09-30 val 102346000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Alphabet reported net income of $26.47 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $34.98 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001652044 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 26468000000; year earlier 2025-07-01 to 2025-09-30 val 34979000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-09-30"
     }
