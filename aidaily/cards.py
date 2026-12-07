@@ -853,6 +853,11 @@ def fade_room(story, a, title):
     return clear, _fill_pos(a.get("photo", ""), "person", story.get("person", ""), clear)[2]
 
 
+def _former_office():
+    from . import entities
+    return entities.FORMER_OFFICE
+
+
 def plate_cover(story, layout, a, title, dark):
     """The cover whose photo fills the card (the owner's direction of 7 Dec 2026, from the Barron's grid and the first posts
     of 30 Nov to 1 Dec): the photo full bleed in its own colours, a soft black fade rising from the bottom that carries the
@@ -868,6 +873,7 @@ def plate_cover(story, layout, a, title, dark):
     top = single and a.get("kind") not in ("person", "company") and low_subject(a.get("photo", ""))
     clear = fade_room(story, a, title)[0] if single and not top else H
     who = ""
+    lowered, base = 0, ""
     scene, cut, logo_credit = "", "", ""
     if layout == "split" and len(x.get("pair") or []) == 2:
         (n1, s1), (n2, s2) = x["pair"]
@@ -916,6 +922,10 @@ def plate_cover(story, layout, a, title, dark):
                     break
             if scene and base:
                 pics = base
+    # a photo set on a dark field with its subject cut out, scaled, or let down under the wordmark is edited: the credit says so, once
+    changed = bool(lowered) or bool(cut and base) or (bool(single and a.get("file") in _former_office() and "data-cutout" in pics))
+    if changed and credit and not re.search(r"\bedited\b", credit, re.I):
+        credit = credit.rstrip(".") + ", edited"
     if logo_credit:
         credit = f"{credit} · {logo_credit}"
     # "Breaking" (a story at the desk's bar) leads the grey label, in the same type: the second tab beside the wordmark is gone
