@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-07-1341-2",
+ "batch": "2026-12-07-1341",
+ "n": 2,
+ "created": "2026-12-07T13:41:42+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Dario Amodei in 2023 (cropped).jpg",
+   "credit": "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "UK Prime Minister",
+    "licence": "CC BY 2.0",
+    "file": "Dario Amodei in 2023 (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023_%28cropped%29.jpg",
+    "title": "Dario Amodei in 2023 (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic CEO says US should pause AI only with China\n\nAnthropic (NASDAQ: ANT), Dario Amodei · AI\n\nAnthropic CEO Dario Amodei says the industry should not pause alone and needs a verifiable global slowdown that includes China. Anthropic Chief Executive Officer Dario Amodei says a global pause could give researchers extra time to advance safety and alignment work.\n\nReported by The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1341-2\n\nSend this on if you build or regulate AI.\n\n#anthropic #darioamodei #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
+  "https://www.straitstimes.com/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too"
+ ],
+ "headlines": [
+  "Anthropic CEO says US should pause AI only with China"
+ ],
+ "share_for": "if you build or regulate AI",
+ "categories": [
+  "statement"
+ ],
+ "topic": "AI",
+ "photo_file": "Dario Amodei in 2023 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Dario Amodei in 2023 (cropped).jpg",
+ "score": 8.668,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "Dario Amodei",
+ "person_role": "American AI executive, Anthropic chief executive",
+ "image_query": "",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "Anthropic CEO Dario Amodei says the industry should not pause alone and needs a verifiable global slowdown that includes China.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Anthropic Chief Executive Officer Dario Amodei says a global pause could give researchers extra time to advance safety and alignment work.",
+ "supported": "346130975260",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T08:37:50+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-07T11:11:00+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-07T11:29:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too",
+  "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
+ ],
+ "credit": "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Dario Amodei in 2023 (cropped).jpg",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "photo_meta": {
+  "creator": "UK Prime Minister",
+  "licence": "CC BY 2.0",
+  "file": "Dario Amodei in 2023 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023_%28cropped%29.jpg",
+  "title": "Dario Amodei in 2023 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo of Dario Amodei, whom the cover headline does not name",
+  "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 16% of the canvas deep)"
+ ]
+}

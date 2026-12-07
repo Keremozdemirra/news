@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T10:45:05+00:00",
-   "checked": 8,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T10:47:14+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T11:21:08+00:00",
    "checked": 12,
    "held": 3,
@@ -1199,122 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T13:40:34+00:00",
+   "checked": 11,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T13:42:24+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
-   "headline": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
-   "claim": "H",
-   "text": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "headline": "Carney drops Canada's 2030 climate target",
-   "claim": "W",
-   "text": "Canada's energy and infrastructure developers move a step closer to faster project approvals.",
-   "why": "Sources never mention developers; faster approvals not yet law.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T23:05:22+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
-   "headline": "Mercedes-Benz, UAW back revised US bill to ban Chinese vehicles",
-   "claim": "C",
-   "text": "Mercedes-Benz, UAW back bill banning Chinese vehicles",
-   "why": "Drops 'revised', a qualifier the headline has.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T23:05:22+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-   "headline": "Tesla board chair Robin Denholm says no SpaceX merger deal is close",
-   "claim": "H",
-   "text": "Tesla board chair Robin Denholm says no SpaceX merger deal is close",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T23:05:22+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
-   "claim": "H",
-   "text": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T23:05:22+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "headline": "Carney drops Canada's 2030 climate target",
-   "claim": "H",
-   "text": "Carney said earlier goals no longer fit Canada's challenges, as his Bill C-39 to speed major project approvals cleared the House of Commons.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T23:05:22+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-   "headline": "Mississippi Republicans approve new state Supreme Court districts",
-   "claim": "H",
-   "text": "Mississippi Republicans approve new state Supreme Court districts",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T23:05:22+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
-   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
-   "claim": "W",
-   "text": "Rival AI coding startups face a competitor with more than $3 billion in fresh funding.",
-   "why": "Source doesn't say rivals face competition; inference, not stated.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616",
-   "headline": "Florida court asks for a probe of prison AI use in an inmate's filings",
-   "claim": "C",
-   "text": "Florida court asks for probe of prison AI use",
-   "why": "Drops 'over inmate's filings' qualifier; scope becomes all prison AI use.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves changes to let Prime Minister Abiy Ahmed become president",
-   "claim": "C",
-   "text": "Ethiopia approves Abiy Ahmed becoming president",
-   "why": "Source says approved changes that pave way; C says approved his presidency.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
-   "headline": "Anthropic's IPO adds $1 billion in income tax revenue for California",
-   "claim": "C",
-   "text": "Anthropic IPO adds $1 billion to California taxes",
-   "why": "Drops 'income tax' qualifier; source says income tax boost.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
-   "headline": "Japanese companies sell a record $130 billion of foreign-currency bonds",
-   "claim": "C",
-   "text": "Japan firms sell record $130 billion of foreign bonds",
-   "why": "'Foreign bonds' differs from source's 'foreign-currency bonds'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
-   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
-   "claim": "H",
-   "text": "The AI coding company's round was led by Avenir, Founders Fund, General Catalyst, Khosla Ventures and Lightspeed, and the valuation counts the new money.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T23:39:12+00:00"
-  },
   {
    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
    "headline": "Tesla and SpaceX are not close to a merger deal, Tesla's board chair says",
@@ -3771,6 +3658,118 @@
    "text": "Tata Sons explores stake sales by group firms before a possible IPO",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
+   "headline": "US stock futures waver",
+   "claim": "C",
+   "text": "US stock futures waver as Huang prepares for hearings",
+   "why": "adds Huang hearings, which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
+   "headline": "JPMorgan downgrades GE Vernova",
+   "claim": "C",
+   "text": "JPMorgan downgrades GE Vernova, sees AI spending peak",
+   "why": "adds AI spending-peak rationale absent from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
+   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
+   "claim": "C",
+   "text": "Tata Sons explores stake sales before possible IPO",
+   "why": "drops 'by group firms', leaving whose stakes unclear",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-ai-market-selloff-healthy-development-bank-for-international/",
+   "headline": "Bank for International Settlements says AI selloff is healthy",
+   "claim": "H",
+   "text": "The central bank body says investors have grown more discerning after a stretch of exuberance in AI markets.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
+   "headline": "Federal Reserve expected to raise rates to 4.0% to 4.25% in December",
+   "claim": "H",
+   "text": "Federal Reserve expected to raise rates to 4.0% to 4.25% in December",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+   "headline": "Vietnam says it plans $919 million Trump Tower in Hanoi",
+   "claim": "H",
+   "text": "Vietnam says it plans $919 million Trump Tower in Hanoi",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show",
+   "headline": "China shows stealth fighters and drones at Zhuhai air show",
+   "claim": "H",
+   "text": "China displayed stealth fighters and drones at Zhuhai, where a top US Air Force officer attended in a sign of warming military ties.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
+   "headline": "US stock futures waver",
+   "claim": "H",
+   "text": "US equity futures waver as Nvidia's Huang faces more House questioning, while cybersecurity and quantum-computing stocks rise.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
+   "headline": "JPMorgan downgrades GE Vernova",
+   "claim": "H",
+   "text": "JPMorgan cut its rating on GE Vernova, expecting AI buildout spending to peak and then slow, which could weigh on the shares.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
+   "headline": "Iran attacks Fujairah ship-transfer hub over the weekend",
+   "claim": "H",
+   "text": "Weekend Iranian strikes on Fujairah may unnerve ship owners, though the industry has found wartime workarounds before.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
+   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
+   "claim": "H",
+   "text": "Tata Sons explores stake sales by group firms before a possible IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:40:34+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o?at_medium=RSS&at_campaign=rss",
+   "headline": "Carnell Tate and Reggie Virgil score touchdowns in NFL week 13",
+   "claim": "H",
+   "text": "Carnell Tate and Reggie Virgil score touchdowns in NFL week 13",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:42:24+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cklyldgne02po?at_medium=RSS&at_campaign=rss",
+   "headline": "George Liddard fights Michel Soro for IBO middleweight title",
+   "claim": "H",
+   "text": "George Liddard fights Michel Soro for IBO middleweight title",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:42:24+00:00"
   }
  ]
 }

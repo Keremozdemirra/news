@@ -83,5 +83,10 @@
   "at": "2026-12-07T13:06:59+00:00",
   "n": 2,
   "why": "repeats recent headline R20"
+ },
+ "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss": {
+  "at": "2026-12-07T13:41:30+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

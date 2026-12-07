@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-07-1341-3",
+ "batch": "2026-12-07-1341",
+ "n": 3,
+ "created": "2026-12-07T13:41:53+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CD Projekt RED plans more than 20% developer growth\n\nCD Projekt RED · Business\n\nThe Polish studio targets more than 1,300 developers by the end of 2027 and a 2028 release for The Witcher 4. CD Projekt RED, listed as CDR.WA, is Poland's biggest video game developer.\n\nReported by Reuters; CNA.\nFull article and sources: boardread.news/s/2026-12-07-1341-3\n\nSend this on if you hold CD Projekt shares or follow game studios.\n\n#cdprojektred #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261207/p36#a261207p36"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/cd-projekt-red-plans-boost-developer-workforce-over-1300-end-2027-6612316",
+  "https://www.techmeme.com/261207/p36#a261207p36"
+ ],
+ "headlines": [
+  "CD Projekt RED plans more than 20% developer growth"
+ ],
+ "share_for": "if you hold CD Projekt shares or follow game studios",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.44,
+ "figure": "",
+ "company": "CD Projekt RED",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "The Witcher 3",
+ "orgs": [
+  "CD Projekt RED"
+ ],
+ "venue": "",
+ "logo_names": [
+  "CD Projekt RED"
+ ],
+ "dek": "The Polish studio targets more than 1,300 developers by the end of 2027 and a 2028 release for The Witcher 4.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CD Projekt RED, listed as CDR.WA, is Poland's biggest video game developer.",
+ "supported": "32c1bed0aaa9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Reuters",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-07T08:13:24+00:00"
+  ],
+  [
+   "Reuters",
+   "2026-12-07T13:25:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "20%",
+    "quote": "… to grow its developer workforce by 20%+ to 1,300+ by the end …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261207/p36#a261207p36",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 36,
+    "s": "1,300",
+    "quote": "… its developer workforce by 20%+ to 1,300+ by the end of 2027 …",
+    "outlet": "Reuters",
+    "url": "https://www.techmeme.com/261207/p36#a261207p36",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/cd-projekt-red-plans-boost-developer-workforce-over-1300-end-2027-6612316"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "CD Projekt RED",
+   "file": "Cdprojectred-logo.svg",
+   "licence": "Public domain",
+   "creator": "CD Projekt S.A.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cdprojectred-logo.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-07T13:41:53+00:00",
+ "story": ""
+}

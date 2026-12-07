@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-07-1341-4",
+ "batch": "2026-12-07-1341",
+ "n": 4,
+ "created": "2026-12-07T13:41:53+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "JPMorgan downgrades GE Vernova\n\nGE Vernova · Markets\n\nJPMorgan cut its rating on GE Vernova, expecting AI buildout spending to peak and then slow, which could weigh on the shares.\n\nFrom the filing: GE Vernova reported revenue of $12.64 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $9.97 billion a year earlier. Source: U.S. Securities and Exchange Commission (EDGAR).\n\nReported by CNBC Investing.\nFull article and sources: boardread.news/s/2026-12-07-1341-4\n\nSend this to a colleague who follows markets.\n\n#gevernova #jpmorgan #markets\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html"
+ ],
+ "headlines": [
+  "JPMorgan downgrades GE Vernova"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "JPMorgan Chase Tower, Houston Texas.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "JPMorgan Chase Tower, Houston Texas.jpg",
+ "score": 8.21,
+ "figure": "",
+ "company": "GE Vernova",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gas turbine",
+ "orgs": [
+  "JPMorgan",
+  "GE Vernova"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "JPMorgan cut its rating on GE Vernova, expecting AI buildout spending to peak and then slow, which could weigh on the shares.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "1bc4692b4b14",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC Investing"
+ ],
+ "coverage": [
+  [
+   "CNBC Investing",
+   "2026-12-07T13:02:53+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "GE Vernova reported revenue of $12.64 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $9.97 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/0001996810-26-000163-index.htm",
+   "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001996810 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 12642000000; year earlier 2025-07-01 to 2025-09-30 val 9969000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  },
+  {
+   "text": "GE Vernova reported net income of $1.29 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $452.0 million a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/0001996810-26-000163-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001996810 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 1291000000; year earlier 2025-07-01 to 2025-09-30 val 452000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-09-30"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the filing",
+  "text": "GE Vernova reported revenue of $12.64 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $9.97 billion a year earlier.",
+  "source": "U.S. Securities and Exchange Commission (EDGAR)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/0001996810-26-000163-index.htm"
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html"
+ ],
+ "credit": "Photo: Jim Porter from Houston, usa, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "JPMorgan Chase Tower, Houston Texas.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jim Porter from Houston, usa",
+  "licence": "CC BY 2.0",
+  "file": "JPMorgan Chase Tower, Houston Texas.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:JPMorgan_Chase_Tower%2C_Houston_Texas.jpg",
+  "title": "JPMorgan Chase Tower, Houston Texas",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
