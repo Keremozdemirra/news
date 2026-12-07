@@ -442,8 +442,41 @@ def framing(story, layout):
     return "plate" if fade_room(story, a, T.cover_title(story))[1] else "window"
 
 
-def _filled(uri, left, width, kind, file_="", person="", clear=H):
-    """A photo that fills the card from top to bottom between `left` and `left + width`."""
+WORDMARK = (MX, MY, MX + 262, MY + 52)   # where "boardread." stands (52 px, weight 800)
+HEADROOMS = (112, 150)                   # how far a photo is let down when its head would lie under the wordmark
+
+
+def _wordmark_clear(uri, kind, pos, top):
+    """True when the wordmark does not lie on the face or the skin of a person's photo drawn from `top` down in the card at `pos`:
+    the gate's own test (face box when the finder has one, else the skin under the box)."""
+    from . import gate
+    path = _path(uri)
+    dims = focus.jpeg_size(path) if path else None
+    if kind != "person" or not dims:
+        return True
+    px_, py_ = (float(v) / 100 for v in pos.replace("%", "").split())
+    hh = H - top
+    scale = max(W / dims[0], hh / dims[1])
+    ws, hs = dims[0] * scale, dims[1] * scale
+    ox, oy = (W - ws) * px_, top + (hh - hs) * py_
+    face = focus.detect_face(path)
+    if face:
+        fx, fy, fw = face[0] * ws + ox, face[1] * hs + oy, face[2] * ws
+        fh = fw * 1.3
+        return not (fx - fw / 2 < WORDMARK[2] and WORDMARK[0] < fx + fw / 2 and fy - fh / 2 < WORDMARK[3] and WORDMARK[1] < fy + fh / 2)
+    return gate.skin_share(uri, (ox, oy, ws, hs), WORDMARK) <= gate.SKIN_UNDER_TEXT
+
+
+def _headroom(uri, kind, pos):
+    """0, or how far the photo is let down so the wordmark stands clear of the head (a tight crop whose forehead reaches the top of
+    the card: Schumer's "ad." lay on his hair). The photo fades in from the card's ink; nothing is drawn over the face."""
+    if _wordmark_clear(uri, kind, pos, 0):
+        return 0
+    return next((t for t in HEADROOMS if _wordmark_clear(uri, kind, pos, t)), HEADROOMS[-1])
+
+
+def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
+    """A photo that fills the card from `top` (0, or the headroom under the wordmark) to the bottom between `left` and `left + width`."""
     from . import gate
     pos, face = _fill_pos(uri, kind, person, clear)[:2] if width >= W - 1 else (None, None)
     if pos is None:   # a half: cropped on its subject like a window
@@ -455,7 +488,9 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H):
     attrs = (f'data-photo data-bleed data-kind="{T.e(kind)}"'
              + (f' data-face="{face[0]:.3f},{face[1]:.3f},{face[2]:.3f}"' if face else "")
              + (" data-lettering" if gate.LETTERING.search(file_ or "") else ""))
-    return (f'<div class="fill" style="left:{left}px;top:0;width:{width}px;height:{H}px">'
+    fade = (f";-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px);mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px)"
+            if top else "")
+    return (f'<div class="fill" style="left:{left}px;top:{top}px;width:{width}px;height:{H - top}px{fade}">'
             f'<img {attrs} src="{uri}" style="object-position:{pos}"></div>')
 
 
@@ -574,7 +609,10 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
             top_s, shoulder_s, l_s, r_s = box
             head_top, head_bot, head_l, head_r = to_y(top_s), to_y(shoulder_s), to_x(l_s), to_x(r_s)
             tucked = True
-            move = f";transform-origin:0 0;transform:translate({tx:.0f}px,{ty:.0f}px) scale({k})" if xf else ""
+            # on the stage the cut-out's own frame edge would stand as a hard vertical seam through the shoulder: it fades out into the field
+            side_fade = "to right" if tx > 0 else "to left"
+            move = (f";transform-origin:0 0;transform:translate({tx:.0f}px,{ty:.0f}px) scale({k})"
+                    f";-webkit-mask-image:linear-gradient({side_fade},transparent 0,#000 170px);mask-image:linear-gradient({side_fade},transparent 0,#000 170px)") if xf else ""
             cut_html = (f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none{move}"><img data-cutout data-kind="person" '
                         f'src="{cutting.as_uri()}" style="object-position:{pos}"></div>')
             if xf:
@@ -776,10 +814,12 @@ def plate_cover(story, layout, a, title, dark):
         who = "" if not person or entities.phrase_in(person.split()[-1], title) else person
         credit = FL.compact_credit([(person, x["portrait"]), ("Place", x["scene"])])
     else:
-        pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear)
+        head_pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
+        lowered = 0 if top else _headroom(a["photo"], a.get("kind", ""), head_pos)
+        pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear, lowered)
         credit = T.credit_line(story)
         who = _named(story, title) if a.get("kind") == "person" else ""
-        if not dark and not top:
+        if not dark and not top and not lowered:   # a photo let down has other geometry: no logo beside the head there
             person = a.get("kind") == "person"
             pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
             cutting = None
@@ -813,7 +853,7 @@ def plate_cover(story, layout, a, title, dark):
              f'<h1 class="c-head fdh" data-text data-fill data-even data-steps="{steps}" data-max="{last}" data-lines="5" style="font-size:{first}px">{T.t(glue(title))}</h1>'
              + ('<div style="flex:1;min-height:0"></div>' if top else '')
              + f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
-    mark = f'<div class="fdmark c-meta" data-text data-chrome style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
+    mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
     washes = (f'<div style="position:absolute;left:0;right:0;{edge}"></div>'
               f'<div style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
     return page(pics + scene + cut + washes + mark + block, H, INK, cls=" sol" if dark else "")
