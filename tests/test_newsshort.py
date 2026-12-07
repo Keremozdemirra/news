@@ -1,0 +1,200 @@
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from aidaily import newsshort as N
+
+
+def words(text, step=0.3, t0=0.0):
+    return [(w, t0 + i * step, t0 + i * step + step * 0.8) for i, w in enumerate(text.split())]
+
+
+class Captions(unittest.TestCase):
+    def test_a_chunk_never_passes_two_lines_of_the_column(self):
+        w = words("Democratic lawmakers are pressing for answers over $345 million deposited in that account.")
+        for c in N.chunks(w):
+            self.assertLessEqual(len(" ".join(x[0] for x in c)), N.CHUNK_CHARS)
+            for line in N.lines_of(c):
+                self.assertLessEqual(len(" ".join(line)), N.LINE_CHARS + 8)  # a single long word may pass by a few letters
+
+    def test_a_sentence_end_closes_a_chunk(self):
+        out = N.chunks(words("One two. Three four."))
+        self.assertEqual([[x[0] for x in c] for c in out], [["One", "two."], ["Three", "four."]])
+
+    def test_the_spoken_domain_is_written_as_the_address(self):
+        out = N.chunks(words("see boardread dot news now"))
+        self.assertIn("boardread.news", [x[0] for c in out for x in c])
+
+
+class Timeline(unittest.TestCase):
+    def test_sentences_follow_each_other_with_a_gap_and_the_words_carry_the_offset(self):
+        spoken = [(Path("a.mp3"), words("Hello there."), 2.0), (Path("b.mp3"), words("Second one."), 1.5)]
+        starts, w, total = N.timeline(spoken)
+        self.assertEqual(starts, [N.LEAD, N.LEAD + 2.0 + N.GAP])
+        self.assertAlmostEqual(w[0][1], N.LEAD)
+        self.assertAlmostEqual(w[2][1], starts[1])
+        self.assertAlmostEqual(total, starts[1] + 1.5 + N.TAIL)
+
+
+class Camera(unittest.TestCase):
+    def test_a_face_sits_in_the_upper_half(self):
+        z0, z1, a, b = N.move_for("push", 0.5, 0.2)
+        self.assertGreater(a[1], 0.2)  # the window centre sits below the face
+        self.assertLess(a[1], 0.5)
+        self.assertEqual((z0 < z1), True)
+
+    def test_a_place_keeps_its_centre(self):
+        _, _, a, _ = N.move_for("push", 0.5, 0.4, face=False)
+        self.assertEqual(a[1], 0.4)
+
+    def test_pull_ends_wider_than_it_starts(self):
+        z0, z1, _, _ = N.move_for("pull", 0.5, 0.2, z=1.0, amt=0.1)
+        self.assertGreater(z0, z1)
+
+    def test_a_drift_moves_across(self):
+        _, _, a, b = N.move_for("drift_r", 0.5, 0.3, face=False)
+        self.assertLess(a[0], b[0])
+
+    def test_unknown_style_is_refused(self):
+        with self.assertRaises(ValueError):
+            N.move_for("spin", 0.5, 0.5)
+
+
+class Layers(unittest.TestCase):
+    def test_a_layer_at_zero_is_on_from_the_first_frame(self):
+        chain, _ = N.layer_chain(2, "x", 0.0, 4.0)
+        self.assertNotIn("fade=t=in", chain)
+        chain, _ = N.layer_chain(2, "x", 1.0, 4.0)
+        self.assertIn("fade=t=in", chain)
+
+    def test_text_stays_above_the_players_bottom_zone(self):
+        self.assertLessEqual(N.CAP_BOTTOM, N.SAFE_BOTTOM - 60)
+        self.assertLessEqual(1560, N.SAFE_BOTTOM)  # the credit line's bottom edge
+
+    def test_the_headline_page_has_no_box(self):
+        html = N.headline_layer("A headline", "World")
+        self.assertNotIn("background:#", html.split("<body>")[1])
+
+    def test_cuts_land_on_word_starts_and_every_shot_follows_the_last(self):
+        sentences = [{"text": "Hook line.", "shots": [{"pic": 0}]},
+                     {"text": "A longer sentence here now.", "shots": [{"pic": 1}, {"pic": 2}]}]
+        spoken = [(Path("a.mp3"), words("Hook line."), 2.0), (Path("b.mp3"), words("A longer sentence here now.", 0.5), 3.0)]
+        starts, w, total = N.timeline(spoken)
+        plan = N.shot_plan(sentences, starts, spoken, total)
+        self.assertEqual([p["pic"] for p in plan], [0, 1, 2])
+        self.assertEqual(plan[0]["t0"], 0.0)
+        self.assertEqual(plan[2]["t1"], total)
+        word_starts = [a for _, a, _ in w]
+        self.assertTrue(any(abs(plan[2]["t0"] + 0.05 - x) < 1e-6 for x in word_starts))
+        for a, b in zip(plan, plan[1:]):
+            self.assertEqual(a["t1"], b["t0"])
+
+
+class Pace(unittest.TestCase):
+    def test_a_long_shot_becomes_two_framings_and_a_long_hook_hands_over_to_captions(self):
+        pics = [{"move": "push"}, {"move": "drift_r"}]
+        plan = [{"pic": 0, "t0": 0.0, "t1": 6.0, "first": True}, {"pic": 1, "t0": 6.0, "t1": 12.0, "first": True}]
+        words_ = [("w", t, t + 0.2) for t in range(0, 12)]
+        out = N.split_long(plan, pics, words_)
+        self.assertEqual([p["pic"] for p in out], [0, 0, 1, 1])
+        self.assertLessEqual(out[0]["t1"], N.HOOK_MAX + 0.1)
+        self.assertEqual(out[0]["t1"], out[1]["t0"])
+        self.assertEqual(out[3]["move"], "push")
+        self.assertEqual(len(N.split_long([{"pic": 0, "t0": 0.0, "t1": 3.0, "first": True}], pics, words_)), 1)
+
+    def test_a_hook_that_would_leave_a_flicker_is_cut_earlier_or_kept_whole(self):
+        pics = [{"move": "push"}]
+        ws = [("w", 2.5, 2.7), ("w", 3.2, 3.4), ("w", 3.9, 4.1)]
+        out = N.split_long([{"pic": 0, "t0": 0.0, "t1": 4.4, "first": True}], pics, ws)
+        self.assertEqual(len(out), 2)
+        self.assertGreaterEqual(out[1]["t1"] - out[1]["t0"], 1.5)
+        out = N.split_long([{"pic": 0, "t0": 0.0, "t1": 3.9, "first": True}], pics, [("w", 2.5, 2.7), ("w", 3.2, 3.4)])
+        self.assertEqual(len(out), 1)
+
+
+class Logos(unittest.TestCase):
+    def test_the_variant_follows_the_wall_and_a_single_variant_is_kept(self):
+        self.assertEqual(N.pick_logo(40, "white.svg", "dark.svg"), "white.svg")
+        self.assertEqual(N.pick_logo(200, "white.svg", "dark.svg"), "dark.svg")
+        self.assertEqual(N.pick_logo(200, "white.svg", None), "white.svg")
+
+    def test_luma_behind_a_box_is_read_from_the_frame(self):
+        import subprocess
+        import tempfile
+        png = Path(tempfile.mkdtemp()) / "f.png"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=white:s=200x100", "-frames:v", "1", str(png)], check=True)
+        self.assertGreater(N.backdrop_luma(png, (10, 10, 50, 20)), 200)
+
+    def test_logo_has_no_pool_or_shadow(self):
+        img = N.logo_layer("/tmp/x.svg", "left:0").split("<img")[1]
+        self.assertNotIn("shadow", img)
+        self.assertNotIn("gradient", img)
+        self.assertNotIn("<div", img)
+
+
+class Labels(unittest.TestCase):
+    def test_every_picture_older_than_the_story_is_a_file_photo(self):
+        self.assertEqual(N.file_label("2015-02-20 14:10"), "File photo, 2015")
+        self.assertEqual(N.file_label("2026-04-30"), "File photo, Apr 2026")
+        self.assertEqual(N.file_label("between 1980 and 2006"), "File photo")
+        self.assertIsNone(N.file_label("2026-12-06"))
+
+    def test_the_name_line_comes_from_the_picture_so_every_shot_of_it_carries_it(self):
+        pic = {"who": "Todd Blanche", "role": "US attorney general", "file": "File photo, Mar 2025"}
+        self.assertEqual(N.shot_strap(pic), ("Todd Blanche", "US attorney general \u00b7 File photo, Mar 2025"))
+
+    def test_under_a_figure_the_place_is_not_named_only_the_file_label(self):
+        pic = {"place": "White House ballroom construction", "file": "File photo, Jun 2026"}
+        self.assertEqual(N.shot_strap(pic, callout=True), ("File photo, Jun 2026", ""))
+        self.assertEqual(N.shot_strap(pic)[0], "White House ballroom construction")
+
+    def test_a_place_picture_names_the_place_and_never_a_person(self):
+        self.assertEqual(N.shot_strap({"place": "Memorial Circle", "file": "File photo, Sep 2026"}), ("Memorial Circle", "File photo, Sep 2026"))
+        self.assertIsNone(N.shot_strap({}))
+
+    def test_protected_phrases_are_not_split_across_captions(self):
+        w = [(t, i * 0.3, i * 0.3 + 0.2) for i, t in enumerate("Todd Blanche said so on ABC's This Week on Sunday.".split())]
+        for c in N.chunks(w):
+            text = " ".join(x[0] for x in c)
+            self.assertNotIn(text, ("Todd Blanche said so on ABC's", "This Week on Sunday."))
+        joined = [" ".join(x[0] for x in c) for c in N.chunks(w)]
+        self.assertTrue(any("ABC's This Week" in j for j in joined))
+
+    def test_a_phrase_is_not_split_across_the_two_lines_either(self):
+        c = [(t, 0, 1) for t in "the money went to a National Park Service account".split()]
+        for line in N.lines_of(c):
+            text = " ".join(line)
+            self.assertNotEqual(text.split()[-1], "National")
+            self.assertNotEqual(text.split()[0], "Service")
+
+
+class Credits(unittest.TestCase):
+    def test_an_extended_or_composited_picture_is_credited_as_edited(self):
+        self.assertEqual(N.credit_with_edit("Photo: X, Public domain, via Wikimedia Commons", True), "Photo: X, Public domain, via Wikimedia Commons. Edited")
+        self.assertEqual(N.credit_with_edit("Photo: X, CC BY 4.0. Edited", True), "Photo: X, CC BY 4.0. Edited")
+        self.assertEqual(N.credit_with_edit("Photo: X", False), "Photo: X")
+
+
+class Voice(unittest.TestCase):
+    def test_acronyms_are_spelled_for_the_voice_and_folded_back_for_the_screen(self):
+        voiced, counts = N.respell("CNBC and The Guardian reported.")
+        self.assertEqual(voiced, "C N B C and The Guardian reported.")
+        spoken_words = [(t, i * 0.2, i * 0.2 + 0.1) for i, t in enumerate(voiced.split())]
+        shown = N.to_display(spoken_words, "CNBC and The Guardian reported.", counts)
+        self.assertEqual([x[0] for x in shown], ["CNBC", "and", "The", "Guardian", "reported."])
+        self.assertAlmostEqual(shown[0][2], spoken_words[3][2])
+
+    def test_ratcliffe_is_told_to_say_its_t(self):
+        self.assertEqual(N.respell("Ratcliffe expects")[0], "Rat-cliff expects")
+
+    def test_a_token_count_the_voice_changed_is_left_alone(self):
+        w = [("only", 0, 1)]
+        self.assertEqual(N.to_display(w, "two words", [1, 1]), w)
+
+    def test_apostrophes_are_curly_on_screen(self):
+        self.assertEqual(N.curly("Schumer won't seek"), "Schumer won\u2019t seek")
+        self.assertIn("\u2019", N.headline_layer("It's here", "World"))
+
+
+if __name__ == "__main__":
+    unittest.main()

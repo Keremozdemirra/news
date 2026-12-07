@@ -1,0 +1,695 @@
+"""A news Short in the look of the feed covers: a full-bleed photo of the story's subject, a soft black fade rising from the
+bottom, one white headline, the wordmark top-left, and the voice's words as captions over the fade.
+
+Why this module exists (7 Dec 2026). Eight samples of the earlier builds scored 7.0 at best against a 7.5 bar, and the
+owner rejected the look they shared. What failed, in the judges' own words, and what this builder does instead:
+
+  - Pictures. One photo of a sign or a building held through three framings; a tree hiding the tower. Here every beat is a
+    different on-subject picture (a person's portrait for a person, the place for a place), found for the story, looked at
+    by a person before a render, and a picture is never repeated.
+  - Dark empty cards. A figure card, a sum card and an end card were flat dark frames with type on them: the shape the owner
+    rejected on 2 Dec. Nothing here is type on a flat field. A figure is set large over the photo; the end is the last photo.
+  - Boxes. Plates, credit chips and a black box behind every caption line. Here type sits straight on the photo and its
+    fade; the only dark is the bottom gradient.
+  - Captions on lettering and on the headline plate. The headline is the first beat's only text and its sentence is the
+    one the voice speaks; captions begin with the second beat, in a band that ends above YouTube's bottom 350 px.
+  - A caption that left a speaker half-covered by a plate in a close-up. The face is placed in the upper half of every
+    framing by the beat's camera centre, and a picture of a person who is not the story's subject carries a name line.
+
+The voice is the one the owner picked (ElevenLabs, voicedbrief.VOICE_ID); every sentence is spoken on its own so the
+words, their timings and the cuts come from the same source. Sentences come from the record (dek and body) and from
+what the newsrooms named for the story reported, nothing else.
+
+Standard library, numpy-free: Chrome shoots the text layers, ffmpeg does the camera, the cuts and the mix.
+"""
+import json
+import math
+import re
+import shutil
+import subprocess
+import tempfile
+import urllib.parse
+from pathlib import Path
+
+from . import briefmotion as BM
+from . import cardvideo as CV
+from . import templates as T
+from . import video as V
+from . import voicedbrief as VB
+
+W, H, FPS = 1080, 1920, 30
+LEAD, GAP, TAIL = 0.2, 0.25, 0.6
+HOOK_MAX = 3.5  # the headline's shot: a longer hook sentence hands over to captions on a second framing of its picture
+MAX_SHOT = 4.4  # a picture held longer than this is cut to a second framing of itself (never a third)
+LEFT, TEXT_W = 64, 840  # the text column: clear of the right-hand button column the players draw
+SAFE_BOTTOM = 1570  # YouTube draws its title, channel and caption in the bottom 350 px
+CAP_BOTTOM = 1500
+ZM = BM.ZM
+LUFS, PEAK = -14.0, -1.5
+ENC = ["-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "18", "-maxrate", "9M", "-bufsize", "18M",
+       "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-pix_fmt", "yuv420p",
+       "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+       "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-use_editlist", "0"]
+
+
+def run(cmd, timeout=900):
+    return subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=timeout)
+
+
+def run_bytes(cmd, timeout=900):
+    return subprocess.run(cmd, check=True, capture_output=True, timeout=timeout).stdout
+
+
+# ---- pictures ---------------------------------------------------------------------------------------------------------
+
+def fetch_photo(name, dest, width=2400):
+    """(path, credit) of a Commons file with its licence read again now: CC0, CC BY or public domain, no agency."""
+    from . import entities as E
+    info = E._commons_info(name, width=width)
+    ok, credit = E.photo_ok(info)
+    if not ok:
+        raise ValueError(f"{name}: licence does not allow reuse")
+    Path(dest).write_bytes(E._get(info.get("thumburl") or info["url"], raw=True))
+    shown = E.clean_credit(credit) + (". Edited" if re.search(r"\bCC BY\b", credit) else "")
+    return Path(dest), shown
+
+
+def move_for(style, fx, fy, face=True, z=1.0, amt=0.12):
+    """A camera move (BM.camera's tuple). fx, fy is the subject's centre as a fraction of the picture. A face is kept in the
+    upper half of the frame: the window centre sits below the face, so the face lands at about a third of the frame height.
+    push: a slow move in; drift: a slow pan across; pull: a slow move out."""
+    cy = min(0.72, fy + (0.13 if face else 0.0))
+    if style == "push":
+        return (z, z + amt, (fx, cy), (fx, cy))
+    if style == "pull":
+        return (z + amt, z, (fx, cy), (fx, cy))
+    if style == "drift_r":
+        return (z + amt, z + amt, (max(0.0, fx - 0.07), cy), (min(1.0, fx + 0.07), cy))
+    if style == "drift_l":
+        return (z + amt, z + amt, (min(1.0, fx + 0.07), cy), (max(0.0, fx - 0.07), cy))
+    raise ValueError(style)
+
+
+# ---- text layers (Chrome, transparent) ----------------------------------------------------------------------------------
+
+BASE_CSS = ("*{text-shadow:0 2px 18px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.45)}")
+
+
+def curly(text):
+    """Typographic apostrophes for everything shown on screen (the speech keeps what the script says)."""
+    return re.sub(r"(?<=\w)'(?=\w)", "\u2019", text or "")
+
+
+def page(body, css=""):
+    return V.head_css() + f"<style>{BASE_CSS}{css}</style>" + body + "</body></html>"
+
+
+def on_screen_credit(credit):
+    """The credit as one line on screen: author and licence kept, the host named in the description instead."""
+    return re.sub(r",? via Wikimedia Commons", "", credit)
+
+
+def credit_with_edit(credit, edited):
+    """A picture the renderer extended, fitted on a blurred ground or set on a field has been edited: its credit says so."""
+    return credit if not edited or re.search(r"(?i)\bedited\b", credit) else credit.rstrip(". ") + ". Edited"
+
+
+def base_layer(credit, site=False):
+    """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark, the credit."""
+    body = (f'<div class=a style="left:0;top:0;width:{W}px;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))"></div>'
+            f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.9) 17%,rgba(0,0,0,.8) 28%,'
+            f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>'
+            f'<div class=a style="left:{LEFT}px;top:112px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+            f'<div class=a style="left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
+            f'color:rgba(255,255,255,.78);line-height:1.25">{T.e(credit)}</div>'
+            + (f'<div class=a style="right:{W - 900}px;bottom:{H - 1560}px;font-size:26px;font-weight:600;color:#fff">boardread.news</div>' if site else ""))
+    return page(body)
+
+
+FIT_JS = """<script>document.fonts.ready.then(function(){var el=document.getElementById('h');
+for(var s=+el.dataset.max;s>=+el.dataset.min;s-=2){el.style.fontSize=s+'px';
+if(Math.round(el.getBoundingClientRect().height/(s*1.04))<=+el.dataset.lines&&el.scrollWidth<=el.clientWidth+1)break;}});</script>"""
+
+
+def headline_layer(text, topic):
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM + 35}px">'
+            f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:20px">{T.e(topic)}</div>'
+            f'<div id=h data-max=94 data-min=60 data-lines=4 style="font-weight:800;letter-spacing:-0.03em;line-height:1.04;font-size:94px">{T.e(curly(text))}</div></div>')
+    return page(body) .replace("</body>", FIT_JS + "</body>")
+
+
+def strap_layer(name, role):
+    """The line under a picture: who or where it shows (bold) and, under it, what it is (role, file photo and its date)."""
+    body = (f'<div class=a style="left:{LEFT}px;top:1206px;width:{TEXT_W}px">'
+            f'<div style="font-size:38px;font-weight:800;letter-spacing:-0.01em;line-height:1.1">{T.e(curly(name))}</div>'
+            + (f'<div style="font-size:28px;font-weight:500;color:rgba(255,255,255,.85);line-height:1.2;margin-top:2px">{T.e(curly(role))}</div>' if role else "")
+            + "</div>")
+    return page(body)
+
+
+MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def file_label(date_text, story_date="2026-12-06"):
+    """"File photo, <when>" for a picture that is not from the event: any photo dated before the story's day. A year for older
+    pictures, month and year for this year's; "File photo" alone when Commons gives no usable date."""
+    text = re.sub(r"<[^>]+>", " ", date_text or "")
+    iso = re.search(r"\b((?:19|20)\d{2})-(\d{2})-(\d{2})\b", text)
+    if iso and "-".join(iso.groups()) >= story_date:
+        return None
+    if re.search(r"(?i)\bbetween\b|unknown", text) or not re.search(r"\b(?:19|20)\d{2}\b", text):
+        return "File photo"
+    year = re.search(r"\b((?:19|20)\d{2})\b", text).group(1)
+    if iso and year == story_date[:4]:
+        return f"File photo, {MONTHS[int(iso.group(2)) - 1]} {year}"
+    named = re.search(r"(?i)\b(january|february|march|april|may|june|july|august|september|october|november|december)\s+((?:19|20)\d{2})", text)
+    if named and named.group(2) == story_date[:4]:
+        return f"File photo, {named.group(1)[:3].title()} {named.group(2)}"
+    return f"File photo, {year}"
+
+
+def shot_strap(pic, callout=False):
+    """The name line a shot carries, from its picture alone, so it survives every cut and split: the person's name only when that
+    person's face is in the picture, otherwise the place; the file-photo label whenever the picture is older than the story. Under a
+    large figure a place is not named (a figure over "White House ballroom" reads as the ballroom's cost): the label alone."""
+    name = pic.get("who") or (None if callout else pic.get("place"))
+    role = " \u00b7 ".join(x for x in (pic.get("role"), pic.get("file")) if x)
+    if not name and role:
+        return (role, "")
+    return (name, role) if (name or role) else None
+
+
+def callout_layer(big, small):
+    body = (f'<div class=a style="left:{LEFT}px;top:820px;width:{TEXT_W}px">'
+            f'<div style="font-size:230px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
+            + (f'<div style="font-size:44px;font-weight:600;margin-top:10px;color:rgba(255,255,255,.92);line-height:1.12;text-wrap:balance;max-width:760px">{T.e(curly(small))}</div>' if small else "")
+            + "</div>")
+    return page(body)
+
+
+def logo_layer(svg, css, white=False):
+    """A brand mark on the picture, with no pool and no shadow: the variant that suits the ground is chosen by pick_logo.
+    `white` turns a one-colour file white."""
+    tint = "filter:brightness(0) invert(1);" if white else ""
+    return page(f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};{tint}">')
+
+
+LIGHT_WALL = 150  # mean luma (0-255) behind a mark above which the dark-text variant is used
+
+
+def backdrop_luma(frame_png, box):
+    """Mean luma of the picture behind a logo: the first frame of the hook, cropped to the logo's box (x, y, w, h)."""
+    x, y, w, h = box
+    out = run_bytes(["ffmpeg", "-loglevel", "error", "-i", str(frame_png), "-vf", f"crop={w}:{h}:{x}:{y},scale=1:1,format=gray",
+                     "-f", "rawvideo", "-"])
+    return out[0] if out else 0
+
+
+def pick_logo(luma, on_dark, on_light):
+    """The white-text variant on a dark wall, the dark-text variant on a light one; a mark with only one variant keeps it."""
+    return on_light if on_light and luma > LIGHT_WALL else on_dark
+
+
+def _mean_rgb(path, box):
+    """Mean colour of a (x, y, w, h) patch of a picture, as hex, read with ffmpeg."""
+    x, y, w, h = box
+    raw = run_bytes(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vf", f"crop={w}:{h}:{x}:{y},scale=1:1,format=rgb24", "-f", "rawvideo", "-"])
+    return "0x%02x%02x%02x" % tuple(raw[:3])
+
+
+def _feather(w, h, inset_xy, inset_bottom, sigma):
+    """A black ground with a white rectangle blurred into a soft mask, as a filter-graph source."""
+    return (f"color=c=black:s={w}x{h},drawbox=x={inset_xy}:y={inset_xy}:w={w - 2 * inset_xy}:h={h - inset_xy - inset_bottom}:color=white:t=fill,"
+            f"gblur=sigma={sigma},format=gray")
+
+
+def inset_on_dark(path, dest, width=1000, right=-90, top=210, ground_at="tl"):
+    """A studio portrait set smaller on a dark field (the covers' treatment), as a 1080 x 1920 picture: the field takes the colour of
+    the photo's own ground (read at a corner: "tl" or "tr") and the photo melts into it through a feathered edge, which frees room
+    above and beside the head for the wordmark and a logo. ffmpeg only: the desk takes no imaging library at run time."""
+    sw, sh = CV.probe_size(path)
+    height = round(sh * width / sw)
+    ground = _mean_rgb(path, (0, 0, 60, 60) if ground_at == "tl" else (sw - 60, 0, 60, 60))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-f", "lavfi", "-i", f"color=c={ground}:s={W}x{H}",
+         "-f", "lavfi", "-i", _feather(width, height, 110, 160, 70),
+         "-filter_complex", f"[0:v]scale={width}:{height}:flags=lanczos,format=rgba[p];[2:v]format=gray[m];[p][m]alphamerge[pa];"
+                            f"[1:v][pa]overlay=x={W - width - right}:y={top}:format=auto,format=rgb24[o]",
+         "-map", "[o]", "-frames:v", "1", str(dest)])
+    return Path(dest)
+
+
+def extend_top(path, dest, frac=0.28):
+    """A tight portrait whose head meets the top edge: the ground above it is extended (the top row smeared upward and softened), so a
+    full-bleed 9:16 crop puts the head lower and the wordmark clear of it, with no inset and no visible edge."""
+    sw, sh = CV.probe_size(path)
+    pad = round(sh * frac)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-vf",
+         f"pad=iw:ih+{pad}:0:{pad}:color=black,fillborders=top={pad}:mode=smear,split[a][b];"
+         f"[b]gblur=sigma=25,crop=iw:{pad + 80}:0:0[bt];[a][bt]overlay=0:0,format=rgb24", "-frames:v", "1", str(dest)])
+    return Path(dest)
+
+
+def fit_on_blur(path, dest, top=330):
+    """A wide picture whose subject would be cut by a 9:16 crop (a jet seen from above): the whole picture fitted to the frame's width,
+    over a blurred, darkened copy of itself that fills the rest and melts into the picture's top and bottom edges (the stills
+    treatment of CNBC and Barron's, benchmark note 2)."""
+    sw, sh = CV.probe_size(path)
+    height = round(sh * W / sw)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-f", "lavfi",
+         "-i", f"color=c=black:s={W}x{height},drawbox=x=0:y=70:w={W}:h={height - 140}:color=white:t=fill",
+         "-filter_complex", f"[0:v]split[a][b];[a]crop=iw:ih*0.1:0:0,scale={W}:{H // 2}[t];[b]crop=iw:ih*0.1:0:ih*0.9,scale={W}:{H // 2}[u];"
+                            f"[t][u]vstack,gblur=sigma=60,eq=brightness=-0.1[g];"
+                            f"[0:v]scale={W}:{height}:flags=lanczos,format=rgba[f];[1:v]gblur=sigma=45,format=gray[m];[f][m]alphamerge[fa];"
+                            f"[g][fa]overlay=x=0:y={top}:format=auto,format=rgb24[o]",
+         "-map", "[o]", "-frames:v", "1", str(dest)])
+    return Path(dest)
+
+
+def caption_html(chunk, active):
+    rows, k = [], 0
+    for line in lines_of(chunk):
+        spans = []
+        for w in line:
+            cls = "on" if k == active else "past" if k < active else "next"
+            spans.append(f'<span class="w {cls}">{T.e(curly(w))}</span>')
+            k += 1
+        rows.append(f'<div class="l">{" ".join(spans)}</div>')
+    css = (f".cap{{position:absolute;left:{LEFT - 12}px;width:{TEXT_W + 24}px;bottom:0;text-align:center}}"
+           ".l{font-size:66px;font-weight:800;letter-spacing:-0.02em;line-height:1.2;white-space:nowrap}"
+           ".w{text-shadow:0 3px 20px rgba(0,0,0,.95),0 0 4px rgba(0,0,0,.7)}"
+           ".past{color:#fff}.next{color:rgba(255,255,255,.55)}.on{color:#fff}")
+    return V.head_css() + f"<style>{css}</style><div class=cap>{''.join(rows)}</div></body></html>"
+
+
+# Phrases a caption never breaks across two chunks or two lines.
+PROTECTED = ("ABC's This Week", "The New York Times", "New York State Assembly", "National Park Service", "Justice Department",
+             "Central Command", "Strait of Hormuz", "Revolutionary Guard", "White House", "Democratic leader", "Reagan National Defense Forum")
+
+
+def _phrase_spans(tokens):
+    """[(start, end)] token ranges of every protected phrase in a token list (compared without punctuation and case)."""
+    norm = [re.sub(r"[^\w']", "", t).lower() for t in tokens]
+    spans = []
+    for ph in PROTECTED:
+        want = [re.sub(r"[^\w']", "", t).lower() for t in ph.split()]
+        for i in range(len(norm) - len(want) + 1):
+            if norm[i:i + len(want)] == want:
+                spans.append((i, i + len(want)))
+    return spans
+
+
+CAP_BAND = 250  # tall enough for two 66 px lines
+LINE_CHARS, CHUNK_CHARS, CHUNK_WORDS = 21, 40, 7  # 66 px bold: about 21 letters fill the 840 px column
+
+
+def chunks(words):
+    """Caption chunks of at most two lines: a sentence end closes one, a comma closes one of three words or more, and a chunk never
+    ends inside a protected phrase (the phrase moves to the next chunk whole)."""
+    merged = VB.merge_domain(words)
+    spans = _phrase_spans([w[0] for w in merged])
+    inside = {i for a, b in spans for i in range(a + 1, b)}  # a cut before these tokens would split a phrase
+    out, cur = [], []
+    for k, w in enumerate(merged):
+        over = cur and (len(cur) >= CHUNK_WORDS or len(" ".join(x[0] for x in cur + [w])) > CHUNK_CHARS)
+        if over and k not in inside:
+            out.append(cur)
+            cur = []
+        elif over:  # the limit falls inside a phrase: hand the phrase's start over to the next chunk
+            start = max(a for a, b in spans if a < k < b)
+            keep = len(cur) - (k - start)
+            if keep > 0:
+                out.append(cur[:keep])
+                cur = cur[keep:]
+        cur.append(w)
+        end = w[0][-1:]
+        if end in ".!?" or (end in ",;:" and len(cur) >= 3 and (k + 1) not in inside):
+            out.append(cur)
+            cur = []
+    if cur:
+        out.append(cur)
+    return out
+
+
+def lines_of(chunk):
+    ws = [w[0] for w in chunk]
+    if len(" ".join(ws)) <= LINE_CHARS:
+        return [ws]
+    spans = _phrase_spans(ws)
+    inside = {i for a, b in spans for i in range(a + 1, b)}
+    options = [i for i in range(1, len(ws)) if i not in inside] or list(range(1, len(ws)))
+    best = min(options, key=lambda i: abs(len(" ".join(ws[:i])) - len(" ".join(ws[i:]))))
+    return [ws[:best], ws[best:]]
+
+
+def caption_stream(tmp, words, total):
+    """The concat list that shows each word's caption for as long as it is the word being said (voicedbrief's method, this
+    module's type)."""
+    chunks_ = chunks(words)
+    d = Path(tmp) / "captions"
+    d.mkdir(exist_ok=True)
+    blank = BM.shoot("<!doctype html><html><body style='background:transparent'></body></html>", d / "blank.png", W, CAP_BAND)
+    jobs = [(d / f"c{ci}w{wi}.png", chunk, wi) for ci, chunk in enumerate(chunks_) for wi in range(len(chunk))]
+    BM.pmap(lambda j: CV.shoot_layer(caption_html(j[1], j[2]), j[0], W, CAP_BAND), jobs)
+    lines, t = [], 0.0
+    for ci, chunk in enumerate(chunks_):
+        for wi, (_, a, b) in enumerate(chunk):
+            nxt = chunk[wi + 1][1] if wi + 1 < len(chunk) else (chunks_[ci + 1][0][1] if ci + 1 < len(chunks_) else b + 0.25)
+            end = max(min(nxt, b + 0.5), a + 0.08)
+            if a > t + 0.01:
+                lines += [f"file '{blank}'", f"duration {a - t:.3f}"]
+            lines += [f"file '{d / f'c{ci}w{wi}.png'}'", f"duration {end - max(a, t):.3f}"]
+            t = end
+    lines += [f"file '{blank}'", f"duration {max(total - t, 0.5):.3f}", f"file '{blank}'"]
+    lst = d / "list.txt"
+    lst.write_text("\n".join(lines))
+    return lst
+
+
+# ---- voice -------------------------------------------------------------------------------------------------------------
+
+def mp3_seconds(path):
+    out = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)]).stdout.strip()
+    return float(out)
+
+
+def _post(url, headers, body, timeout=120):
+    """voice._post with the desk's certificate context (entities.CTX): a python.org build has no system roots of its own."""
+    import urllib.error
+    import urllib.request
+    from . import entities as E
+    req = urllib.request.Request(url, data=body, method="POST", headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout, context=E.CTX) as r:
+            return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()
+
+
+SETTINGS = VB.SETTINGS  # eleven_v4 takes no speed setting (a request with one comes back identical): pace is in the script
+
+
+# What the voice ran together or could be misheard as, found by transcribing the renders with whisper on 7 Dec: acronyms are read
+# letter by letter at a steady pace and "Ratcliffe" is told to say its T; the screen keeps the original spelling.
+RESPELL = {"CIA": "C I A", "CNBC": "C N B C", "NPR": "N P R", "NYT": "N Y T", "DOJ": "D O J", "Ratcliffe": "Rat-cliff"}
+
+
+def respell(text):
+    """(text for the voice, spoken tokens per original word): each original word becomes one or more spoken tokens."""
+    out, counts = [], []
+    for w in text.split():
+        core = re.sub(r"^\W+|\W+$", "", w)
+        rep_ = RESPELL.get(core)
+        spoken = w.replace(core, rep_, 1) if rep_ else w
+        out.append(spoken)
+        counts.append(len(spoken.split()))
+    return " ".join(out), counts
+
+
+def to_display(words, text, counts):
+    """The voice's word timings (one entry per spoken token) folded back to the script's own words."""
+    shown = text.split()
+    if sum(counts) != len(words) or len(counts) != len(shown):
+        return words  # the voice or VO.spoken changed the token count: keep what it gave
+    out, k = [], 0
+    for w, c in zip(shown, counts):
+        out.append((w, words[k][1], words[k + c - 1][2]))
+        k += c
+    return out
+
+
+def speak(text, out_mp3, key, post=_post):
+    """(path, words) for one sentence, words as the script spells them. The cache (BOARDREAD_TTS_CACHE, a local preview setting)
+    is keyed on the voiced text, voice, model and settings, so an unchanged sentence costs no characters on a re-render."""
+    import base64
+    import hashlib
+    import os
+    from . import voice as VO
+    voiced, counts = respell(text)
+    cache = os.environ.get("BOARDREAD_TTS_CACHE")
+    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
+    hit = (Path(cache) / f"ns-{h}.mp3", Path(cache) / f"ns-{h}.json") if cache else None
+    if hit and hit[0].exists() and hit[1].exists():
+        shutil.copy(hit[0], out_mp3)
+        return Path(out_mp3), to_display([tuple(w) for w in json.loads(hit[1].read_text())], text, counts)
+    body = json.dumps({"text": VO.spoken(voiced), "model_id": VB.MODEL, "voice_settings": SETTINGS}).encode()
+    code, raw = post(VO.TIMED.format(voice=VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
+    try:
+        got = json.loads(raw or b"{}")
+    except ValueError:
+        got = {}
+    if code != 200 or not got.get("audio_base64"):
+        d = got.get("detail")
+        raise VO.VoiceError(f"text-to-speech refused ({code}): {d.get('status') if isinstance(d, dict) else str(d)[:80]}")
+    Path(out_mp3).write_bytes(base64.b64decode(got["audio_base64"]))
+    words = VB.words_of(got.get("alignment") or got.get("normalized_alignment") or {})
+    if hit:
+        hit[0].parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(out_mp3, hit[0])
+        hit[1].write_text(json.dumps(words))
+    return Path(out_mp3), to_display(words, text, counts)
+
+
+TEMPO = 1.1  # the voice reads about 2.4 words a second, slow for a Short; ffmpeg's atempo keeps the pitch at this size
+
+
+def speak_all(tmp, sentences, key, speak_fn=speak):
+    """[(mp3, words, seconds)] one per sentence, sped up by TEMPO with the word timings scaled to match. Each sentence is its
+    own request, so the cuts follow the thought."""
+    out = []
+    for i, text in enumerate(sentences):
+        mp3, words = speak_fn(text, Path(tmp) / f"v{i}.mp3", key)
+        fast = Path(tmp) / f"v{i}f.mp3"
+        # trailing silence is trimmed (the word timings do not move); the leading edge is left alone
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af",
+             f"atempo={TEMPO},areverse,silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB,areverse", str(fast)])
+        out.append((fast, [(w, a / TEMPO, b / TEMPO) for w, a, b in words], mp3_seconds(fast)))
+    return out
+
+
+def timeline(spoken):
+    """Start of each sentence on the clock, the whole voice's words with those offsets, and the total length."""
+    t, starts, words = LEAD, [], []
+    for _, w, secs in spoken:
+        starts.append(t)
+        words += [(x, a + t, b + t) for x, a, b in w]
+        t += secs + GAP
+    return starts, words, t - GAP + TAIL
+
+
+def mix(tmp, spoken, starts, total):
+    """One WAV: each sentence at its start, levelled to -14 LUFS (the level YouTube plays at), true peak under -1.5 dBTP."""
+    ins, parts = [], []
+    for i, (mp3, _, _) in enumerate(spoken):
+        ins += ["-i", str(mp3)]
+        parts.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(starts[i] * 1000)}:all=1[a{i}]")
+    mixed = "".join(f"[a{i}]" for i in range(len(spoken))) + f"amix=inputs={len(spoken)}:normalize=0:duration=longest,apad=whole_dur={total:.3f}"
+    chain = ";".join(parts) + f";{mixed},loudnorm=I={LUFS}:TP={PEAK}:LRA=7,aresample=48000,aformat=channel_layouts=stereo[a]"
+    wav = Path(tmp) / "voice.wav"
+    run(["ffmpeg", "-y", "-loglevel", "error"] + ins + ["-filter_complex", chain, "-map", "[a]", "-t", f"{total:.3f}", str(wav)])
+    return wav
+
+
+# ---- beats -------------------------------------------------------------------------------------------------------------
+
+def shoot_all(tmp, jobs):
+    """jobs: [(name, html)] -> {name: png}, shot in parallel."""
+    d = Path(tmp) / "layers"
+    d.mkdir(exist_ok=True)
+
+    def one(j):
+        png = d / f"{j[0]}.png"
+        CV.shoot_layer(j[1], png, W, H)
+        return j[0], png
+    return dict(BM.pmap(one, jobs))
+
+
+def layer_chain(idx, label, t0, t1, rise=0, fade_in=0.35, fade_out=0.3):
+    """An overlay of input idx that fades in at t0 and out at t1, rising `rise` px as it arrives. A layer that starts at 0 is on
+    from the first frame (a feed shows that frame as the cover)."""
+    out_st = max(t1 - fade_out, t0 + fade_in)
+    fin = f"fade=t=in:st={t0:.3f}:d={fade_in}:alpha=1," if t0 > 0 else ""
+    y = f"{rise}*pow(1-min(max((t-{t0})/0.55,0),1),3)" if rise else "0"
+    return f"[{idx}:v]format=rgba,{fin}fade=t=out:st={out_st:.3f}:d={fade_out}:alpha=1[{label}]", y
+
+
+def beat_video(tmp, name, ph, move, seconds, layers):
+    """One beat as a silent MP4: the picture with its camera move, the base layer, then timed layers
+    [(png, t0, t1, rise)] (headline, name line, figure, logo)."""
+    out = Path(tmp) / f"{name}.mp4"
+    n = lambda: f"-loop 1 -framerate {FPS} -t {seconds + 0.2:.3f}".split()  # noqa: E731
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"] + n() + ["-i", str(ph["canvas"])] + n() + ["-i", str(ph["base"])]
+    for png, *_ in layers:
+        cmd += n() + ["-i", str(png)]
+    chain = [BM.camera(ph["cw"], ph["ch"], H, move, seconds + 0.2, W), f"[1:v]format=rgba[bl]",
+             "[win][bl]overlay=0:0:format=auto[b0]"]
+    last = "b0"
+    for k, (_, t0, t1, rise) in enumerate(layers):
+        fc, y = layer_chain(k + 2, f"l{k}", t0, t1, rise)
+        chain += [fc, f"[{last}][l{k}]overlay=x=0:y='{y}':format=auto:eval=frame[b{k + 1}]"]
+        last = f"b{k + 1}"
+    chain.append(f"[{last}]trim=duration={seconds:.3f},setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[v]")
+    run(cmd + ["-filter_complex", ";".join(chain), "-map", "[v]", "-t", f"{seconds:.3f}"] + BM.BEAT_ENC + [str(out)])
+    return out
+
+
+def assemble(tmp, beats, captions, wav, total, out_mp4):
+    tmp = Path(tmp)
+    lst = tmp / "beats.txt"
+    lst.write_text("\n".join(f"file '{b}'" for b in beats))
+    y = CAP_BOTTOM - CAP_BAND
+    chain = (f"[0:v]fps={FPS},setsar=1[b];[1:v]fps={FPS},format=rgba[c];"
+             f"[b][c]overlay=x=0:y={y}:format=auto:eval=frame:shortest=0,trim=duration={total:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "concat", "-safe", "0",
+         "-i", str(captions), "-i", str(wav), "-filter_complex", chain, "-map", "[v]", "-map", "2:a", "-t", f"{total:.3f}",
+         "-r", str(FPS)] + ENC + [str(out_mp4)])
+    return out_mp4
+
+
+def fetch_logo(name, dest):
+    """A logo file from Commons with its licence read again: public domain, CC0, Apache, MIT or BSD (credit on screen). Returns the path."""
+    from . import entities as E
+    info = E._commons_info(name)
+    lic = ((info.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+    if not (E.PD_LICENCE.match(lic.strip()) or re.match(r"^(Apache|MIT|BSD)\b", lic.strip(), re.I)):
+        raise ValueError(f"{name}: licence {lic!r} is not public domain, Apache, MIT or BSD")
+    Path(dest).write_bytes(E._get(info["url"], raw=True))
+    return Path(dest)
+
+
+OTHER_MOVE = {"push": "pull", "pull": "push", "drift_r": "push", "drift_l": "push"}
+
+
+def _abs_words(spoken, starts, i):
+    return [(w, a + starts[i], b + starts[i]) for w, a, b in spoken[i][1]]
+
+
+def shot_plan(sentences, starts, spoken, total):
+    """The cuts. Each sentence carries one to three shots; the sentence's speech is divided evenly and every cut lands on the nearest
+    word start, so a picture changes where the voice does. Returns [{pic, t0, t1, sentence, ...shot keys}]."""
+    plan = []
+    for i, s in enumerate(sentences):
+        shots = s["shots"]
+        word_starts = [a for _, a, _ in _abs_words(spoken, starts, i)]
+        for j, sh in enumerate(shots):
+            if j == 0:
+                t0 = 0.0 if i == 0 else starts[i] - GAP / 2
+            else:
+                ideal = starts[i] + spoken[i][2] * j / len(shots)
+                t0 = min(word_starts, key=lambda w: abs(w - ideal)) - 0.05 if word_starts else ideal
+            plan.append(dict(sh, t0=t0, sentence=i, first=j == 0))
+    for a, b in zip(plan, plan[1:]):
+        a["t1"] = b["t0"]
+    plan[-1]["t1"] = total
+    return plan
+
+
+def split_long(plan, pics, words):
+    """The hook hands over to captions on a second framing of its picture when it runs past HOOK_MAX (cut early enough that the
+    second framing lasts at least a second and a half, else the hook stays whole). Any other shot longer than MAX_SHOT becomes two
+    framings of its picture, cut on the word nearest its middle; a shot beside another framing of the same picture is left whole."""
+    out = []
+    for k, sh in enumerate(plan):
+        dur = sh["t1"] - sh["t0"]
+        base_move = sh.get("move", pics[sh["pic"]].get("move", "push"))
+        if k == 0 and dur > HOOK_MAX + 0.3:
+            inside = [a for _, a, _ in words if 2.4 < a < sh["t1"] - 0.8]
+            cut = (min(inside, key=lambda a: abs(a - HOOK_MAX + 0.2)) - 0.05) if inside else HOOK_MAX
+            if sh["t1"] - cut < 1.5:
+                early = [a for a in inside if sh["t1"] - a + 0.05 >= 1.5]
+                if not early:
+                    out.append(sh)
+                    continue
+                cut = max(early) - 0.05
+            out += [dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))]
+            continue
+        same_as_prev = k > 0 and plan[k - 1]["pic"] == sh["pic"]
+        same_as_next = k + 1 < len(plan) and plan[k + 1]["pic"] == sh["pic"]
+        if k > 0 and dur > MAX_SHOT and not same_as_prev and not same_as_next:
+            mid = sh["t0"] + dur / 2
+            inside = [a for _, a, _ in words if sh["t0"] + 1.8 < a < sh["t1"] - 1.8]
+            cut = (min(inside, key=lambda a: abs(a - mid)) - 0.05) if inside else mid
+            out += [dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))]
+        else:
+            out.append(sh)
+    return out
+
+
+def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
+    """Render one Short.
+
+    spec = {id, headline, topic, sources:[...],
+            pics: [{path, credit, fx, fy, move: push|pull|drift_r|drift_l, face: bool, z, amt,
+                    who: person whose face is in the picture, place: what a place picture shows, role, file: "File photo, <when>"}],
+            sentences: [{text, shots: [{pic: index into pics, callout: (big, small) | None,
+                                        move, fx, fy, z, amt: overrides for a second framing of the same picture}]}],
+            logo: {svg, css} | None}
+    The first sentence is the hook the headline carries; captions start where the headline's shot ends.
+    Returns {"seconds", "beats", "words"}."""
+    tmp = Path(tmp or tempfile.mkdtemp(prefix="newsshort-"))
+    tmp.mkdir(parents=True, exist_ok=True)
+    sentences = spec["sentences"]
+    spoken = speak_all(tmp, [s["text"] for s in sentences], key, speak_fn)
+    starts, words, total = timeline(spoken)
+    wav = mix(tmp, spoken, starts, total)
+    plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
+
+    jobs = []
+    for k, sh in enumerate(plan):
+        pic = spec["pics"][sh["pic"]]
+        strap = shot_strap(pic, bool(sh.get('callout')))
+        label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
+        logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
+        jobs.append((f"base{k}", base_layer(label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + " \u00b7 Voice: AI")))
+        if strap and k > 0:
+            jobs.append((f"strap{k}", strap_layer(*strap)))
+        if sh.get("callout"):
+            jobs.append((f"call{k}", callout_layer(*sh["callout"])))
+    jobs.append(("headline", headline_layer(spec["headline"], spec["topic"])))
+    layers = shoot_all(tmp, jobs)
+
+    prepared, beats = {}, []
+    if spec.get("logo"):
+        lg = spec["logo"]
+        pic0 = spec["pics"][plan[0]["pic"]]
+        cv0 = tmp / f"canvas{plan[0]['pic']}.png"
+        cw0, ch0 = BM.canvas(pic0["path"], cv0, H, W)
+        prepared[plan[0]["pic"]] = (cv0, cw0, ch0)
+        g0 = lambda key_, d=None: plan[0].get(key_, pic0.get(key_, d))  # noqa: E731
+        probe = beat_video(tmp, "probe", {"canvas": cv0, "cw": cw0, "ch": ch0, "base": layers["base0"]},
+                           move_for(g0("move", "push"), g0("fx"), g0("fy"), g0("face", True), g0("z", 1.0), g0("amt", 0.12)), 0.2, [])
+        frame0 = tmp / "probe.png"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(probe), "-frames:v", "1", str(frame0)])
+        luma = backdrop_luma(frame0, lg["box"])
+        svg = pick_logo(luma, lg["on_dark"], lg.get("on_light"))
+        layers.update(shoot_all(tmp, [("logo", logo_layer(svg, lg["css"], lg.get("white", False)))]))
+        spec["logo_chosen"] = {"file": Path(svg).name, "luma": luma}
+    for k, sh in enumerate(plan):
+        pic = spec["pics"][sh["pic"]]
+        if sh["pic"] not in prepared:
+            cv = tmp / f"canvas{sh['pic']}.png"
+            cw, ch = BM.canvas(pic["path"], cv, H, W)
+            prepared[sh["pic"]] = (cv, cw, ch)
+        cv, cw, ch = prepared[sh["pic"]]
+        ph = {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}
+        seconds = sh["t1"] - sh["t0"]
+        g = lambda key_, d=None: sh.get(key_, pic.get(key_, d))  # noqa: E731  a shot may override its picture's framing
+        move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
+        timed = []
+        if k == 0:
+            timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
+            if "logo" in layers:
+                timed.append((layers["logo"], 0.0, min(seconds, 3.6), 0))
+        if shot_strap(pic, bool(sh.get('callout'))) and k > 0:
+            timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
+        if sh.get("callout"):
+            timed.append((layers[f"call{k}"], 0.1, seconds - 0.1, 30))
+        beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
+
+    cap_from = plan[0]["t1"] - 0.05  # captions take over where the headline leaves
+    captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from], total)
+    assemble(tmp, beats, captions, wav, total, out_mp4)
+    info = {"logo": spec.get("logo_chosen"), "seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],
+            "words": [(w, round(a, 2), round(b, 2)) for w, a, b in words], "starts": [round(x, 2) for x in starts]}
+    if not keep:
+        shutil.rmtree(tmp, ignore_errors=True)
+    return info
