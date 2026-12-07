@@ -38,11 +38,11 @@ def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zo
             f'color:{WHITE};text-shadow:0 2px 14px rgba(0,0,0,.6)">{e(label)}</div>') if label else ""
     cred = re.sub(r"\s+https?://[^\s,]+", "", credit or "")
     cred = T.entities.edited(T.entities.clean_credit(cred)) if cred else ""
-    foot_row = (f'<div style="margin-top:30px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px">'
-                f'<div style="max-width:700px">'
-                + (f'<div data-credit style="font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:10px">{e(cred)}</div>' if cred else "")
-                + f'<div style="font-size:30px;font-weight:700;color:{DIM}">{e(foot)}</div></div>'
-                f'<div style="font-size:26px;font-weight:600;color:{DIM};white-space:nowrap">boardread.news</div></div>')
+    foot_row = (f'<div style="margin-top:30px">'
+                + (f'<div data-credit style="font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px">{e(cred)}</div>' if cred else "")
+                + f'<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:40px">'
+                f'<div style="font-size:30px;font-weight:700;color:{DIM}">{e(foot)}</div>'
+                f'<div style="font-size:26px;font-weight:600;color:{DIM};white-space:nowrap">boardread.news</div></div></div>')
     return T.head() + f"""
 <div style="position:relative;width:1080px;height:1920px;overflow:hidden;background:{FIELD};color:{WHITE};{FRANKLIN}">
 {layer}{washes}{extra}
@@ -81,20 +81,22 @@ def _rows(items, size, num_size, gap, fill=False):
 
 
 def story_list(title, headlines, label, foot=T.CTA_ARTICLES, lead_photo="", lead_credit="", kicker="Briefing"):
-    """A numbered list. With a lead photo it is the front page: the photo full bleed, the lead big, the rest under it. Without
-    one the title is set large and the rows share the frame. A portrait lead is not used: the rows would lie over the face."""
+    """A numbered list. With a lead photo it is the front page: the photo full bleed at the top, the lead big, the rest under it,
+    never over a face (a portrait is set smaller, from y 330, and the rows start below the chin). Without a photo the title is set
+    large and the rows share the frame."""
     n = len(headlines)
-    if lead_photo and storycover._tall(lead_photo):
-        lead_photo = ""
     if lead_photo and n >= 3:
         lead, rest = headlines[0], list(enumerate(headlines[1:], 2))
-        size = 40 if n >= 5 else 44
+        tall = storycover._tall(lead_photo)
+        # a portrait is set smaller and from y 330, so its face ends above the rows; a scene covers the frame and the rows lie on its fade
+        size = (34 if n >= 5 else 38) if tall else (40 if n >= 5 else 44)
+        lead_px = _fit(lead, ((50, 62), (75, 56), (999, 50))) if tall else _fit(lead, ((50, 78), (75, 68), (999, 60)))
         body = (_kicker(kicker)
-                + f'<div style="display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:16px;align-items:baseline">'
-                f'<span style="font-size:76px;font-weight:800;letter-spacing:-0.03em;line-height:1">1</span>'
-                f'{_head(t(lead), _fit(lead, ((50, 78), (75, 68), (999, 60))), lh=1.04, track=-0.025)}</div>'
-                f'<div style="margin-top:34px">{_rows(rest, size, 40, 17)}</div>')
-        return stage(body, label=label, foot=foot, photo=lead_photo, credit=lead_credit)
+                + f'<div style="display:grid;grid-template-columns:{70 if tall else 84}px minmax(0,1fr);column-gap:16px;align-items:baseline">'
+                f'<span style="font-size:{62 if tall else 76}px;font-weight:800;letter-spacing:-0.03em;line-height:1">1</span>'
+                f'{_head(t(lead), lead_px, lh=1.04, track=-0.025)}</div>'
+                f'<div style="margin-top:{22 if tall else 34}px">{_rows(rest, size, 36 if tall else 40, 12 if tall else 17)}</div>')
+        return stage(body, label=label, foot=foot, photo=lead_photo, credit=lead_credit, top=330, scale=0.66, kind="person" if tall else None)
     size = 66 if n <= 3 else 54 if n == 4 else 46
     body = (_head(title, 132 if n <= 3 else 124, lh=0.98) + f'<div style="margin-top:40px;flex:1;display:flex;flex-direction:column">'
             f'{_rows(list(enumerate(headlines, 1)), size, 62, 0, fill=True)}</div>')
@@ -134,17 +136,21 @@ def story_numbers(rows, label):
     return stage(body, label=label, foot=T.CTA_ARTICLES, align="flex-start")
 
 
-def story_company(logo_uri, name, rows, label, photo="", credit=""):
-    """Company file: the company's last headlines with their dates, under its logo (white, on the picture)."""
+def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit=""):
+    """Company file: the company's last headlines with their dates, under its logo (white, on the picture, high in the frame so it
+    never crowds a sign or a face lower down). logo_credit is the logo's own credit line, set with the photo's."""
     items = "".join(f'<div style="{"flex:1;" if not photo else ""}margin-top:{30 if photo and i else 0}px;padding-top:22px;border-top:1px solid {HAIR};'
                     f'display:flex;flex-direction:column;justify-content:center">'
                     f'<div class="num" style="font-size:32px;font-weight:700;color:{DIM}">{e(d)}</div>'
                     f'<div style="margin-top:8px;font-size:{_fit(h, ((55, 58), (80, 52), (999, 46)))}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
-    top = _logo_white(logo_uri, 130) or _head(t(name), 120, lh=1.0)
-    body = (_kicker("Company file") + f'<div style="margin-bottom:34px">{top}</div>'
-            + (items if photo else f'<div style="flex:1;display:flex;flex-direction:column">{items}</div>'))
-    return stage(body, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credit, align="flex-end" if photo else "flex-start")
+    mark = _logo_white(logo_uri, 130) or _head(t(name), 120, lh=1.0)
+    credit = " · ".join(x for x in (credit, logo_credit if _logo_white(logo_uri, 130) else "") if x)
+    if photo:
+        extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{mark}</div>'
+        return stage(_kicker("Company file") + items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credit, extra=extra)
+    body = (_kicker("Company file") + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
+    return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credit, align="flex-start")
 
 
 def story_person(photo_uri, name, headline, credit, label):
@@ -187,7 +193,7 @@ def today_card(items, day_label, fmt="story"):
 
 # ---- quiz pairs ----------------------------------------------------------------------------------------------------------
 BLANK = f'<span style="display:inline-block;min-width:220px;border-bottom:10px solid {WHITE}">&nbsp;</span>'
-QA_FOOT_TOP = 1540
+QA_FOOT_TOP = 1520
 
 
 def _marked(headline, mark):
@@ -199,12 +205,23 @@ def _marked(headline, mark):
             f'-webkit-box-decoration-break:clone">{e(m.group(0))}</span>{e(headline[m.end():])}')
 
 
+def _slots(options, kind, photo):
+    """(columns, cell height, option top) as templates._qa_slots, but beside a portrait the four names stand two by two, so the
+    options take half the room and the face keeps its."""
+    cols, cell_h, top = T._qa_slots(options, kind, photo)
+    if photo:
+        cols = 2
+        rows = -(-len(options) // cols)
+        top = QA_FOOT_TOP - 56 - (rows * cell_h + (rows - 1) * T.QA_OPT_GAP)
+    return cols, cell_h, top
+
+
 def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo="", credit="", chip="",
         right=None, figs=(), subs=(), kinds=(), cta=T.CTA_ANSWER, text_px=None):
     """One frame of a quiz pair. right=None is the question; an index is the answer with that option lit (reversed:
     white ground, black type, as the other rows go grey). Both frames come from the same slots, so swiping from the question to
     the answer lights an option in place."""
-    cols, cell_h, _ = T._qa_slots(options, kind, photo)
+    cols, cell_h, _ = _slots(options, kind, photo)
     cell_w = (936 - (cols - 1) * 20) // cols
     px = text_px or T._fit_px(options, cell_w - 64 - 90, 92 if kind == "bigger" else 58 if cols == 1 else 56)
     rows = -(-len(options) // cols)
@@ -238,7 +255,7 @@ def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo=
     title_h = 116 if photo else 280
     slot = 200 if photo else max(round(prompt_size * 1.16), opt_top - 44 - 40 - title_h - TOP)
     title_top = opt_top - 44 - slot - 40 - title_h if not photo else TOP
-    p_top = title_top + title_h + 40
+    p_top = (opt_top - 44 - slot) if photo else title_top + title_h + 40  # beside a portrait the prompt sits under the chin, above the options
     title_html = (f'<div data-slot="title" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{title_top}px;height:{title_h}px;'
                   f'display:flex;align-items:flex-end;justify-content:space-between;gap:24px">'
                   f'<div style="font-size:{104 if photo else 136}px;font-weight:800;line-height:1;letter-spacing:-0.035em">{title}</div>{chip}</div>')
@@ -247,18 +264,19 @@ def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo=
     prompt_html = (f'<div data-slot="prompt" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{p_top}px;height:{opt_top - 44 - p_top}px;'
                    f'display:flex;flex-direction:column;justify-content:flex-end">'
                    f'<div style="font-size:{prompt_size}px;font-weight:700;line-height:1.16;letter-spacing:-0.02em;color:{WHITE if right is None else DIM};'
-                   f'text-wrap:balance">{prompt}</div>'
-                   + (f'<div data-credit style="margin-top:14px;font-size:22px;line-height:1.3;color:{MUTE}">{e(cred)}</div>' if cred else "") + '</div>')
+                   f'text-wrap:balance">{prompt}</div></div>')
     layer = ""
     washes = ""
     if photo:
         # the portrait is set from under the title (a quiz title never sits on the face); the fade carries it down to the options
-        layer = storycover.photo_layer(photo, None, 330, 1.0, "person")
+        layer = storycover.photo_layer(photo, None, 380, 1.0, "person", 0.6)
         washes = ('<div style="position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(to bottom,rgba(0,0,0,.7),rgba(0,0,0,0))"></div>'
                   f'<div style="position:absolute;left:0;right:0;top:{opt_top - 330}px;bottom:0;background:linear-gradient(to bottom,rgba(0,0,0,0),'
                   'rgba(0,0,0,.82) 40%,rgba(0,0,0,.9))"></div>')
-    foot = (f'<div data-slot="foot" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{QA_FOOT_TOP}px;display:flex;justify-content:space-between;'
-            f'font-size:30px;font-weight:700;color:{DIM}"><span>{e(cta)}</span><span style="font-size:26px;font-weight:600">boardread.news</span></div>')
+    foot = (f'<div data-slot="foot" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{QA_FOOT_TOP}px">'
+            + (f'<div data-credit style="font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px">{e(cred)}</div>' if cred else "")
+            + f'<div style="display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:{DIM}"><span>{e(cta)}</span>'
+            f'<span style="font-size:26px;font-weight:600">boardread.news</span></div></div>')
     return T.head() + f"""
 <div style="position:relative;width:1080px;height:1920px;overflow:hidden;background:{FIELD};color:{WHITE};{FRANKLIN}">
 {layer}{washes}
@@ -274,14 +292,15 @@ def quiz_pair(title, options, right, label, *, hint="", headline="", mark="", ki
               logo_uri="", figs=(), subs=(), kinds=()):
     """(question, answer) for one quiz, from one set of slots. hint is the question's headline with ___ for the gap;
     headline and mark are the answer's full headline and the value picked out in it."""
-    cols, cell_h, opt_top = T._qa_slots(options, kind, photo)
+    cols, cell_h, opt_top = _slots(options, kind, photo)
     from . import feedlayouts as FL
     room = opt_top - 44 - T.QA_PROMPT_GAP - T.QA_TITLE_H - T.QA_TITLE_TOP
     size = (44 if photo else FL.fill_size(max(hint, headline, key=len), 936, room, lh=1.16, top=104, floor=52)) if (hint or headline) else 60
     px = T._fit_px(options, (936 - (cols - 1) * 20) // cols - 64 - 90, 92 if kind == "bigger" else 58 if cols == 1 else 56)
     size = int(size * 0.9) if not photo else size  # the prompt sits in a slot a line shorter than the old one
     common = dict(prompt_size=size, kind=kind, photo=photo, figs=figs, subs=subs, kinds=kinds, text_px=px)
-    q = _qa(options, label, title=title, prompt=e(hint).replace("___", BLANK), credit=q_credit, **common)
+    # a possessive or a comma stays on the blank's line: "___'s $300 million" never starts a line with "'s"
+    q = _qa(options, label, title=title, prompt=re.sub(r"___(\S*)", lambda m: f'<span style="white-space:nowrap">{BLANK}{m.group(1)}</span>', e(hint)), credit=q_credit, **common)
     chip = _logo_white(logo_uri, 64) if logo_uri else ""
     title_a = f'<span style="white-space:nowrap">Answer {"ABCD"[right]}</span>'
     if kind == "bigger" and len(figs) == 2 and len(options) == 2:

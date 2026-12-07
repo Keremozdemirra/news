@@ -25,6 +25,8 @@ from aidaily import render as R  # noqa: E402
 # posts whose headline the check against the latest reporting did not hold: left out of the samples
 EXCLUDE = {"2026-12-03-0205-3": "Bennett: he ruled out a minority government that relies on the Joint List, not one led by Eisenkot; Eisenkot has since said he formed a government",
            "2026-12-01-2011-1": "FAA chief: officials say the root cause of the 13 Nov ground stop is still under investigation"}
+# a photo whose Commons page asks for more credit than a story can carry ("Credit www.quotecatalog.com with an active link"): swapped
+PHOTO_SWAP = {"2026-12-03-2039-1": ("Holding Bitcoin cryptocurrency coin.jpg", "Photo: Satheesh Sankaran, CC BY 2.0, via Wikimedia Commons")}
 NOW = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)  # a Monday noon: the morning's posts are in, the evening slots are not
 UA = "boardread-desk/1.0 (story preview)"
 
@@ -59,11 +61,15 @@ def fetch(post, media):
 def main(out, media=None, only=None):
     out, media = Path(out), Path(media or Path.home() / "agents/worktrees/st-media")
     out.mkdir(parents=True, exist_ok=True)
+    real_stories = [dict(p) for p, _ in desk.posts() if p.get("kind") == "story" and (p.get("created") or "") < NOW.isoformat()]
     pool = []
     for p, _ in desk.posts():
         if p.get("kind") or p.get("status") not in ("published", "web", "queued") or p["id"] < "2026-12-01" or p["id"] in EXCLUDE:
             continue
         when = min(p.get("published") or p.get("publish_after") or NOW.isoformat(), (NOW - desk.timedelta(minutes=5)).isoformat())
+        if p["id"] in PHOTO_SWAP:
+            p = dict(p, photo_file=PHOTO_SWAP[p["id"]][0], credit=PHOTO_SWAP[p["id"]][1])
+            (media / p["id"] / "photo.jpg").unlink(missing_ok=True)
         pool.append(dict(p, status="published", published=when))
     with ThreadPoolExecutor(3) as ex:
         list(ex.map(lambda p: fetch(p, media), pool))
@@ -108,7 +114,7 @@ def main(out, media=None, only=None):
     day = NOW.strftime("%Y-%m-%d")
     base = state["pool"]
     for slot, (_, build) in desk.STORY_SLOTS.items():
-        if only and slot not in only.split(","):
+        if (only and slot not in only.split(",")) or slot == "whois":
             continue
         for fill in (False, True):
             state["fill"] = fill
@@ -116,6 +122,19 @@ def main(out, media=None, only=None):
             if build(day, slot, desk._story_label(slot, NOW)):
                 break
     state["pool"] = base
+    # Who is this? with the desk's real repeat history: the stories it really sent (30 Nov and 3 Dec asked about Jensen Huang) are in
+    # the data, and it is drawn at 3 Dec 11:00, the hour the desk built its second Huang question, to show who it would pick instead
+    if not only or "whois" in only:
+        wnow = datetime(2026, 12, 3, 11, 0, tzinfo=timezone.utc)
+        early = [p for p in base if p["published"] <= wnow.isoformat()]
+        past = [dict(p) for p in real_stories if (p.get("created") or "") < wnow.isoformat()]
+        state["pool"], state["fill"] = early + past, False
+        for name in ("whois", "whois-a"):
+            (out / f"{name}.png").unlink(missing_ok=True)
+        with mock.patch.object(desk, "now", return_value=wnow):
+            made = desk.STORY_SLOTS["whois"][1](wnow.strftime("%Y-%m-%d"), "whois", desk._story_label("whois", wnow))
+        print("whois at 3 Dec 11:00 with the real history:", "built" if made else "nothing built: no other person to ask about")
+        state["pool"] = base
     # Which is bigger? and Fill the number want a money pair or a figure inside 7 days: drawn on older real posts of the desk
     allp = [dict(p, status="published", published=min(p.get("published") or p.get("publish_after") or NOW.isoformat(), (NOW - desk.timedelta(minutes=5)).isoformat()))
             for p, _ in desk.posts() if p.get("kind") is None and p.get("status") in ("published", "web", "queued") and p["id"] >= "2026-11-26" and p["id"] not in EXCLUDE]

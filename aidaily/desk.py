@@ -2574,6 +2574,13 @@ def _s_person(day, label):
                          f"In the news: {p['person']}", refs=[p["id"]], photo_of=p["id"])]
 
 
+def _logo_credit(name):
+    """The credit line of a company's logo ("Logo: Amazon, public domain"), or "": a logo is drawn with its source named."""
+    from . import entities
+    meta = entities.logo_meta(name)
+    return f"Logo: {meta['name']}, {meta['licence']}" if meta else ""
+
+
 def _s_company(day, label):
     """Company file: the company's last three headlines with their dates, under its logo."""
     by = {}
@@ -2587,7 +2594,8 @@ def _s_company(day, label):
     _, _, name, items = max(rows)
     last = sorted(items, key=lambda q: q["published"], reverse=True)[:3]
     shot = next((q for q in last if _photo(q, fresh=True)[0]), None)
-    return [_queue_story(f"{day}-company", R.T.story_company(_logo(last[0]), name, [(_date(q), _head(q)) for q in last], label, *_photo(shot)),
+    return [_queue_story(f"{day}-company", R.T.story_company(_logo(last[0]), name, [(_date(q), _head(q)) for q in last], label, *_photo(shot),
+                                                  logo_credit=_logo_credit(name)),
                          f"Company file: {name}", refs=[q["id"] for q in last], company=name, **({"photo_of": shot["id"]} if shot else {}))]
 
 
