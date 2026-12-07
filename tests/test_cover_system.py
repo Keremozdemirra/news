@@ -247,11 +247,12 @@ class SceneLogo(unittest.TestCase):
             self.assertAlmostEqual(ext[0], 33 / 96, places=2)
             self.assertIsNone(cutout.row_extent(png, 0.0, 0.03))
 
-    def test_a_free_licence_logo_carries_its_credit_and_a_public_domain_one_does_not(self):
+    def test_every_logo_carries_its_credit(self):
         meta = lambda lic: {"logo_meta": [{"name": "Nvidia", "licence": lic, "creator": "Nvidia"}]}  # noqa: E731
         self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia"), "Logo: Nvidia, Apache 2.0")
-        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia", True), "Logo: Nvidia, Apache 2.0, edited")
-        self.assertEqual(cards._logo_credit(meta("Public domain"), "Nvidia"), "")
+        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia", True), "Logo: Nvidia, Apache 2.0, Edited")
+        self.assertEqual(cards._logo_credit(meta("Public domain"), "Nvidia"), "Logo: Nvidia, public domain")   # every logo is credited
+        self.assertEqual(cards._logo_credit({"logo_meta": [{"name": "TikTok", "licence": "Public domain", "creator": "ByteDance Ltd"}]}, "TikTok"), "Logo: TikTok, public domain")
 
     def test_the_logo_licence_gate_takes_apache_and_cc_by_but_not_sharealike(self):
         from aidaily import entities, photometa

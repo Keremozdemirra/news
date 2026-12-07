@@ -488,9 +488,10 @@ def _filled(uri, left, width, kind, file_="", person="", clear=H, top=0):
     attrs = (f'data-photo data-bleed data-kind="{T.e(kind)}"'
              + (f' data-face="{face[0]:.3f},{face[1]:.3f},{face[2]:.3f}"' if face else "")
              + (" data-lettering" if gate.LETTERING.search(file_ or "") else ""))
+    top_css = f"{top}px" if top else "0"
     fade = (f";-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px);mask-image:linear-gradient(to bottom,transparent 0,#000 {top * 0.9:.0f}px)"
             if top else "")
-    return (f'<div class="fill" style="left:{left}px;top:{top}px;width:{width}px;height:{H - top}px{fade}">'
+    return (f'<div class="fill" style="left:{left}px;top:{top_css};width:{width}px;height:{H - top}px{fade}">'
             f'<img {attrs} src="{uri}" style="object-position:{pos}"></div>')
 
 
@@ -519,16 +520,21 @@ def _subject_logo(story, a, title):
 
 
 def _logo_credit(a, name, edited=False):
-    """"Logo: Nvidia, Apache 2.0" for a logo under a free licence that asks for its credit; "" for public domain, CC0 and
-    press-kit logos."""
+    """The logo's credit, always: "Logo: TikTok, public domain", "Logo: Nvidia, Apache 2.0", "Logo: Acme, press kit"; "Edited" after
+    it, in the photo credit's casing, when the mark was recoloured for its wall."""
     from . import entities
     metas = {m.get("name"): m for m in a.get("logo_meta") or [] if isinstance(m, dict)}
     m = metas.get(name) or {}
     lic = (m.get("licence") or "").strip()
-    if not lic or entities.PD_LICENCE.match(lic) or lic == "press kit":
+    if not lic:
         return ""
-    lic = re.sub(r"(?i)^Apache(?:[- ]License)?[- ]2\.0$", "Apache 2.0", lic)
-    return f"Logo: {m.get('creator') or name}, {lic}" + (", edited" if edited else "")
+    if entities.PD_LICENCE.match(lic):
+        lic = "public domain"
+    elif lic == "press kit":
+        lic = "press kit"
+    else:
+        lic = re.sub(r"(?i)^Apache(?:[- ]License)?[- ]2\.0$", "Apache 2.0", lic)
+    return f"Logo: {name}, {lic}" + (", Edited" if edited else "")
 
 
 def logo_ok(uri):
@@ -627,7 +633,10 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
             fx, fy, fw = face[0] * ws + ox, face[1] * hs + oy, face[2] * ws
             if abs(fx - W / 2) > 0.2 * W:   # the cover centres a found face; one that stays far off centre is a finder miss (a tan wall)
                 return none
-            head_top, head_bot, head_l, head_r = fy - fh / 2, fy + fh / 2, fx - fw / 2, fx + fw / 2
+            # the finder's box is skin only: hair and ears stand outside it, so the logo keeps clear of a box grown by a third of the
+            # face on each side and over the top (the fallback must not touch hair: 24 px clear or no logo)
+            head_top, head_bot = fy - fh / 2 - 0.35 * fh, fy + fh / 2
+            head_l, head_r = fx - fw / 2 - 0.33 * fw, fx + fw / 2 + 0.33 * fw
         cy = head_top + 0.17 * H * k + LOGO_H_MAX * 0.2   # at the upper head and eyes, as in the approved samples (a logo 290 to 300 px down)
         gap = 14 if tucked else 24                     # a cut-out's edge is exact: the logo stands right against it
         edge = MX if xf else MX * 0.4                  # on the stage the logo is no photo's ink: it keeps the gate's 72 px margin
