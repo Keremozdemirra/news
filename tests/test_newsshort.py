@@ -112,6 +112,26 @@ class Pace(unittest.TestCase):
         self.assertEqual(len(out), 1)
 
 
+class Logos(unittest.TestCase):
+    def test_the_variant_follows_the_wall_and_a_single_variant_is_kept(self):
+        self.assertEqual(N.pick_logo(40, "white.svg", "dark.svg"), "white.svg")
+        self.assertEqual(N.pick_logo(200, "white.svg", "dark.svg"), "dark.svg")
+        self.assertEqual(N.pick_logo(200, "white.svg", None), "white.svg")
+
+    def test_luma_behind_a_box_is_read_from_the_frame(self):
+        import subprocess
+        import tempfile
+        png = Path(tempfile.mkdtemp()) / "f.png"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=white:s=200x100", "-frames:v", "1", str(png)], check=True)
+        self.assertGreater(N.backdrop_luma(png, (10, 10, 50, 20)), 200)
+
+    def test_logo_has_no_pool_or_shadow(self):
+        img = N.logo_layer("/tmp/x.svg", "left:0").split("<img")[1]
+        self.assertNotIn("shadow", img)
+        self.assertNotIn("gradient", img)
+        self.assertNotIn("<div", img)
+
+
 class Voice(unittest.TestCase):
     def test_acronyms_are_spelled_for_the_voice_and_folded_back_for_the_screen(self):
         voiced, counts = N.respell("CNBC and The Guardian reported.")

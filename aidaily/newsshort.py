@@ -56,6 +56,10 @@ def run(cmd, timeout=900):
     return subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=timeout)
 
 
+def run_bytes(cmd, timeout=900):
+    return subprocess.run(cmd, check=True, capture_output=True, timeout=timeout).stdout
+
+
 # ---- pictures ---------------------------------------------------------------------------------------------------------
 
 def fetch_photo(name, dest, width=2400):
@@ -143,14 +147,27 @@ def callout_layer(big, small):
     return page(body)
 
 
-def logo_layer(svg, css, shade=None, white=True):
-    """A brand mark on the picture. `white` turns a one-colour Commons file white; a file already made for a dark ground keeps its
-    colours. `shade` is the centre of a soft dark pool under a mark that would sit on a light wall (css left/top of the pool)."""
-    pool = (f'<div class=a style="{shade};width:340px;height:110px;border-radius:55px;background:rgba(0,0,0,.3);filter:blur(14px)"></div>'
-            if shade else "")
-    tint = "brightness(0) invert(1) " if white else ""
-    body = (pool + f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};filter:{tint}drop-shadow(0 2px 10px rgba(0,0,0,.55)) drop-shadow(0 0 3px rgba(0,0,0,.45))">')
-    return page(body)
+def logo_layer(svg, css, white=False):
+    """A brand mark on the picture, with no pool and no shadow: the variant that suits the ground is chosen by pick_logo.
+    `white` turns a one-colour file white."""
+    tint = "filter:brightness(0) invert(1);" if white else ""
+    return page(f'<img src="{Path(svg).as_uri()}" style="position:absolute;{css};{tint}">')
+
+
+LIGHT_WALL = 150  # mean luma (0-255) behind a mark above which the dark-text variant is used
+
+
+def backdrop_luma(frame_png, box):
+    """Mean luma of the picture behind a logo: the first frame of the hook, cropped to the logo's box (x, y, w, h)."""
+    x, y, w, h = box
+    out = run_bytes(["ffmpeg", "-loglevel", "error", "-i", str(frame_png), "-vf", f"crop={w}:{h}:{x}:{y},scale=1:1,format=gray",
+                     "-f", "rawvideo", "-"])
+    return out[0] if out else 0
+
+
+def pick_logo(luma, on_dark, on_light):
+    """The white-text variant on a dark wall, the dark-text variant on a light one; a mark with only one variant keeps it."""
+    return on_light if on_light and luma > LIGHT_WALL else on_dark
 
 
 def inset_on_dark(path, dest, width=1000, right=-90, top=210):
@@ -418,12 +435,12 @@ def assemble(tmp, beats, captions, wav, total, out_mp4):
 
 
 def fetch_logo(name, dest):
-    """A logo file from Commons with its licence read again: public domain or CC0 only. Returns the path."""
+    """A logo file from Commons with its licence read again: public domain, CC0, Apache, MIT or BSD (credit on screen). Returns the path."""
     from . import entities as E
     info = E._commons_info(name)
     lic = ((info.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
-    if not E.PD_LICENCE.match(lic.strip()):
-        raise ValueError(f"{name}: licence {lic!r} is not public domain")
+    if not (E.PD_LICENCE.match(lic.strip()) or re.match(r"^(Apache|MIT|BSD)\b", lic.strip(), re.I)):
+        raise ValueError(f"{name}: licence {lic!r} is not public domain, Apache, MIT or BSD")
     Path(dest).write_bytes(E._get(info["url"], raw=True))
     return Path(dest)
 
@@ -516,11 +533,24 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if sh.get("callout"):
             jobs.append((f"call{k}", callout_layer(*sh["callout"])))
     jobs.append(("headline", headline_layer(spec["headline"], spec["topic"])))
-    if spec.get("logo"):
-        jobs.append(("logo", logo_layer(spec["logo"]["svg"], spec["logo"]["css"], spec["logo"].get("shade"), spec["logo"].get("white", True))))
     layers = shoot_all(tmp, jobs)
 
     prepared, beats = {}, []
+    if spec.get("logo"):
+        lg = spec["logo"]
+        pic0 = spec["pics"][plan[0]["pic"]]
+        cv0 = tmp / f"canvas{plan[0]['pic']}.png"
+        cw0, ch0 = BM.canvas(pic0["path"], cv0, H, W)
+        prepared[plan[0]["pic"]] = (cv0, cw0, ch0)
+        g0 = lambda key_, d=None: plan[0].get(key_, pic0.get(key_, d))  # noqa: E731
+        probe = beat_video(tmp, "probe", {"canvas": cv0, "cw": cw0, "ch": ch0, "base": layers["base0"]},
+                           move_for(g0("move", "push"), g0("fx"), g0("fy"), g0("face", True), g0("z", 1.0), g0("amt", 0.12)), 0.2, [])
+        frame0 = tmp / "probe.png"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(probe), "-frames:v", "1", str(frame0)])
+        luma = backdrop_luma(frame0, lg["box"])
+        svg = pick_logo(luma, lg["on_dark"], lg.get("on_light"))
+        layers.update(shoot_all(tmp, [("logo", logo_layer(svg, lg["css"], lg.get("white", False)))]))
+        spec["logo_chosen"] = {"file": Path(svg).name, "luma": luma}
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
         if sh["pic"] not in prepared:
@@ -546,7 +576,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     cap_from = plan[0]["t1"] - 0.05  # captions take over where the headline leaves
     captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from], total)
     assemble(tmp, beats, captions, wav, total, out_mp4)
-    info = {"seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],
+    info = {"logo": spec.get("logo_chosen"), "seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],
             "words": [(w, round(a, 2), round(b, 2)) for w, a, b in words], "starts": [round(x, 2) for x in starts]}
     if not keep:
         shutil.rmtree(tmp, ignore_errors=True)

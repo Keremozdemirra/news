@@ -43,7 +43,7 @@ SAVE = "Chuck Schumer at Stop the SAVE Act rally Washington DC 2026-03-18 %s.jpg
 STORIES = {
     "1-huang-blanche": dict(
         id="2026-12-07-0821-1", topic="Business", headline="Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
-        sources=["Bloomberg", "CNBC", "TechCrunch"], logo=("nvidia-white.svg", "Logo: Nvidia, Apache 2.0", "right:50px;top:470px;width:300px", "right:30px;top:440px"),
+        sources=["Bloomberg", "CNBC", "TechCrunch"], logo=("nvidia-white.svg", "Logo: Nvidia, Apache 2.0", "right:50px;top:470px;width:300px", (730, 470, 300, 55), "NVIDIA logo.svg"),
         checked="ABC This Week (6 Dec): no evidence of a crime by Nvidia or Huang, 'absolutely not'; multiple export-law investigations; Nvidia and Huang 'not the targets'; 'good corporate citizen up to this point'; 'could change tomorrow'",
         pics=[P(STAN % "2026-04-30 008", .46, .21), P(STAN % "2026-04-30 011", .47, .22, "drift_r"),
               P(STAN % "2026-04-30 036", .45, .25), P(STAN % "2026-04-09 033", .45, .22, "pull"),
@@ -121,7 +121,7 @@ STORIES = {
             ("Le Monde, CNBC, The New York Times and The Guardian reported the story.", [S(8, FILE)])]),
     "5-tiktok-trump": dict(
         id="2026-12-07-0821-3", topic="Politics", headline="NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
-        sources=["The New York Times", "The Verge", "CNBC"], logo=("tiktok-white.svg", "Logo: TikTok", "left:64px;top:300px;width:330px", None), inset=0,
+        sources=["The New York Times", "The Verge", "CNBC"], logo=("tiktok-white.svg", "Logo: TikTok", "left:64px;top:300px;width:330px", (64, 300, 330, 95), "TikTok logo.svg"), inset=0,
         checked="CNBC 7 Dec on the NYT report: $300 million routed to a National Park Service donations account per a DOJ spokesperson; ballroom and triumphal arch; settlement of a children's-privacy lawsuit; Democrats ask about $345 million in donations to the National Park Service",
         pics=[P("Official Presidential Portrait of President Donald J. Trump (2025).jpg", .5, .5, "push", False, 1.0, .03),
               P("Memorial Circle from Memorial Bridge Washington DC 2026-09-07 09-24-41.jpg", .3, .5, "drift_r", False),
@@ -162,11 +162,13 @@ def spec_of(slug, folder):
         i = s["inset"]
         pics[i]["path"] = N.inset_on_dark(pics[i]["path"], Path(folder) / f"{slug}-inset.png")
     if s.get("logo"):
-        name, credit, css, shade = s["logo"]
-        svg = LOGO_DIR / name
-        if not svg.exists():
-            sys.exit(f"logo file missing: {svg}")
-        spec["logo"] = dict(svg=str(svg), css=css, shade=shade, credit=credit, white=False)
+        name, credit, css, box, on_light = s["logo"]
+        on_dark = LOGO_DIR / name
+        if not on_dark.exists():
+            sys.exit(f"logo file missing: {on_dark}")
+        # both variants: the white-text file for a dark wall, Commons' dark-text file for a light one (chosen by the wall's brightness)
+        spec["logo"] = dict(on_dark=str(on_dark), on_light=str(N.fetch_logo(on_light, Path(folder) / f"{slug}-logo-light.svg")),
+                            css=css, box=box, credit=credit)
     return spec
 
 
@@ -182,7 +184,7 @@ def main(argv):
         spec = spec_of(slug, work)
         info = N.build(spec, out / f"{slug}.mp4", key, tmp=work / slug, keep=False)
         credits = [p["credit"] for p in spec["pics"]]
-        (out / f"{slug}.json").write_text(json.dumps(dict(id=spec["id"], seconds=info["seconds"], credits=credits, checked=STORIES[slug]["checked"],
+        (out / f"{slug}.json").write_text(json.dumps(dict(id=spec["id"], seconds=info["seconds"], credits=credits, logo=info.get("logo"), checked=STORIES[slug]["checked"],
                                                            sentences=[s["text"] for s in spec["sentences"]], beats=info["beats"]), indent=1))
         print(slug, info["seconds"], "s")
 
