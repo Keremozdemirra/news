@@ -303,6 +303,8 @@ def clean_credit(credit):
     rest = re.sub(r"^https?://(?:www\.)?([^/\s,]+)[^\s,]*,?", r"\1,", rest)
     # a name followed by its address ("Senate Democrats https://www.flickr.com/photos/sdmc/") prints the name only
     rest = re.sub(r"\s*\(?https?://[^\s,)]+\)?", "", rest).strip()
+    for wrong, right in AGENCY_NAMES.items():
+        rest = re.sub(rf"(?i)\b{re.escape(wrong)}\b", right, rest)
     return f"{m.group(1)}: {rest}"
 
 
@@ -1191,18 +1193,46 @@ def _category(cat):
             [m["title"][9:] for m in got if m["title"].startswith("Category:")])
 
 
-def official_files(name):
+DEMONYMS = {"american", "british", "french", "german", "chinese", "russian", "indian", "japanese", "canadian", "australian", "italian",
+            "spanish", "dutch", "swedish", "korean", "brazilian", "mexican", "turkish", "israeli", "ukrainian", "polish", "irish"}
+# an office a portrait may belong to from before the story's role: its title says it ("Director of National Intelligence")
+PREVIOUS_OFFICE = re.compile(r"\b(former|formerly|ex-|director of national intelligence|dni|odni|congress(?:man|woman)?|representative|"
+                             r"\d{2,3}(?:st|nd|rd|th) congress|candidate|campaign)\b", re.I)
+
+
+def _current_role_words(role):
+    """The words of the person's role that name the office ("CIA", "director"), without the nationality."""
+    return {w for w in _role_words(role or "") if w.lower() not in DEMONYMS}
+
+
+def official_files(name, role=None):
     """Commons files that may show a person when no Wikidata entity fits the role the copy gave (Ratcliffe: "American
     attorney and politician" against "CIA director"): a search by the full name, keeping only titles that carry the whole name
-    and say "official portrait", "official photo", "portrait" or "headshot", official ones first. Each still goes through
-    fresh_photo's checks, the licence gate and the face/name check (templates._look). 2026-12-07-1005-2 had no face of its own
-    once Putin's photo was refused."""
+    and say "official portrait", "official photo", "portrait" or "headshot", official ones first. A portrait of the current role
+    comes first and a portrait whose title names an earlier office is refused when one of the current role exists: the 2020 DNI
+    headshot put an ODNI seal behind "CIA's Ratcliffe" (the same class of error as "former CEO"). Each file still goes through
+    fresh_photo's checks, the licence gate and the face/name check (templates._look)."""
     q = urllib.parse.quote(f'"{_flat(name)}" filetype:bitmap')
     got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]
     files = [m["title"][5:] for m in got]
     keep = [f for f in files if phrase_in(name, f) and re.search(r"\b(official|portrait|headshot)\b", f, re.I)
             and not GROUP.search(re.sub(re.escape(name), " ", f, flags=re.I)) and not PEOPLE_ART.search(f) and not OLD_TITLE.search(f)]
+    want = _current_role_words(role)
+
+    def current(f):   # the title names the current office: "Official Portrait of CIA Director John Ratcliffe"
+        return bool(want) and want <= _role_words(re.sub(r"[_.]", " ", f))
+    now = [f for f in keep if current(f)]
+    if now:
+        keep = now
+    else:
+        later = [f for f in keep if not PREVIOUS_OFFICE.search(f)]
+        keep = later or keep
     return sorted(keep, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
+
+
+# agencies Commons authors spell wrongly or loosely: what the credit prints
+AGENCY_NAMES = {"office of the director of intelligence": "Office of the Director of National Intelligence",
+                "cia central intelligence agency": "Central Intelligence Agency"}
 
 
 def candidates(subject, person=False, company=False, role=None, venue=False):
@@ -1228,7 +1258,7 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
     elif person:
         label, claims = _entity(subject) if role is None else person_entity(subject, role)
         if role is not None and not claims:
-            return official_files(subject)
+            return official_files(subject, role)
         # the name as the person's Wikidata label spells it ("Kim Jong-un") beside the one the story used ("Kim Jong Un")
         forms = [subject] + ([label] if label and _flat(label) != _flat(subject) else [])
         lead = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]

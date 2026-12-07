@@ -419,5 +419,35 @@ class CoverLineKeepsMeaning(unittest.TestCase):
         self.assertEqual(T.cover_title(kept), kept["cover"])
 
 
+class CurrentRolePortrait(unittest.TestCase):
+    HITS = [{"title": "File:" + n} for n in ("John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp",
+                                             "John Ratcliffe Portrait 114thCong2.jpg", "Director of National Intelligence John Ratcliffe official portrait.jpg")]
+
+    def test_a_portrait_of_the_current_office_is_the_only_one_offered_when_it_exists(self):
+        from aidaily import entities
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": self.HITS}}):
+            self.assertEqual(entities.official_files("John Ratcliffe", "American CIA director"),
+                             ["Official Portrait of CIA Director John Ratcliffe.webp"])
+
+    def test_without_one_the_portraits_of_an_earlier_office_are_dropped_before_the_rest(self):
+        from aidaily import entities
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": self.HITS[:1] + self.HITS[3:]}}):
+            self.assertEqual(entities.official_files("John Ratcliffe", "American CIA director"), ["John Ratcliffe official photo.jpg"])
+
+    def test_the_credit_prints_the_agency_by_its_name(self):
+        from aidaily import entities
+        self.assertEqual(entities.clean_credit("Photo: Office of the Director of Intelligence, Public domain, via Wikimedia Commons"),
+                         "Photo: Office of the Director of National Intelligence, Public domain, via Wikimedia Commons")
+
+    def test_a_stored_photo_of_something_else_gives_way_when_the_headline_names_the_person(self):
+        from aidaily import entities
+        s = {"headline": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects", "cover": "NYT says TikTok's $300 million funded D.C. projects",
+             "person": "Donald Trump", "company": "TikTok", "photo_kind": "company", "photo_file": "TikTok Headquarters.jpg"}
+        picked = (Path("/x/t.jpg"), "Photo: x, Public domain", "Donald Trump official portrait.jpg", "person", "")
+        with mock.patch.object(entities, "stored_photo", side_effect=AssertionError("the stored company photo was kept")), \
+                mock.patch.object(T, "pick_photo", return_value=picked), mock.patch.object(entities, "logo", return_value=None):
+            self.assertEqual(T.assets(s)["file"], picked[2])
+
+
 if __name__ == "__main__":
     unittest.main()

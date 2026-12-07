@@ -293,7 +293,10 @@ def assets(story, fetch=True):
         # still has to show the post's person (entities.photo_is_of): 2026-12-07-1005-2 carried Putin's portrait
         ph, credit, file_, kind, alt = None, "", "", "", ""
         pin, pin_kind = story.get("photo_file") or "", story.get("photo_kind") or ""
-        if pin and fetch:
+        # a story whose cover headline names its person wants that face: a stored photo of something else (TikTok's headquarters
+        # under a headline about Trump's projects) gives way to the picker
+        wants_face = bool(story.get("person")) and entities.surname_named(story["person"], cover_title(story))
+        if pin and fetch and not (wants_face and pin_kind != "person"):
             of = entities.photo_is_of(pin, story.get("person", "")) if pin_kind == "person" and story.get("person") else True
             got, pin_credit = entities.stored_photo(pin) if of is not False else (None, "")
             if got:
