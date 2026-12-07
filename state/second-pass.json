@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T05:29:56+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T06:04:01+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T06:04:48+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,53 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T10:05:07+00:00",
+   "checked": 7,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T10:06:51+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.livemint.com/companies/ai-coding-startup-cognition-valued-at-78-billion-in-new-round-11796323183963.html",
-   "headline": "Cognition AI raises more than $3 billion at a $78 billion valuation",
-   "claim": "C",
-   "text": "Cognition AI raises more than $3 billion at $78 billion",
-   "why": "drops 'valuation'; '$78 billion' could read as the amount raised",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T18:49:08+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261203/p44#a261203p44",
-   "headline": "DeepSeek says it may stop open-sourcing its top models over safety",
-   "claim": "C",
-   "text": "DeepSeek says it may stop open-sourcing top models",
-   "why": "drops 'over safety', the stated reason qualifying the withholding",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T18:49:08+00:00"
-  },
-  {
-   "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
-   "headline": "Meta is open to a phone-like device for Muse, CTO says",
-   "claim": "H",
-   "text": "Bosworth says Meta is reviving shelved hardware projects as it rebuilds its lineup around Muse, which it sees at the center of many devices.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T18:49:08+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-   "headline": "Oregon Supreme Court upholds limit on gun magazine capacity",
-   "claim": "H",
-   "text": "Oregon Supreme Court upholds limit on gun magazine capacity",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T18:49:08+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Russian strike on Kyiv shopping center kills four on third day of attacks",
-   "claim": "S4",
-   "text": "Daytime attacks increasingly hit areas of Kyiv once shielded from them.",
-   "why": "FT says attacks target shielded areas; copy says they hit them.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T19:25:17+00:00"
-  },
   {
    "url": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
    "headline": "NSW Labor pledges to end native forest logging by 2030 if re-elected",
@@ -3770,6 +3726,50 @@
    "text": "Japan plans age checks for children on social media",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T09:28:30+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/07/us-says-downed-f-16-incorrectly-targeted-by-own-side_6797089_4.html",
+   "headline": "US says its own aircraft incorrectly targeted F-16 near Hormuz",
+   "claim": "H",
+   "text": "Central Command said the Friday downing followed Iranian drone and missile threats, the pilot is in good condition, and the Pentagon is dropping the term friendly fire.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T10:05:07+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
+   "headline": "European Commission ends merger rules review with new guidelines",
+   "claim": "H",
+   "text": "European Commission ends merger rules review with new guidelines",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T10:05:07+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+   "headline": "CIA's Ratcliffe says Putin unlikely to consider peace before spring",
+   "claim": "H",
+   "text": "Ratcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T10:05:07+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
+   "headline": "Japan proposes social media age checks instead of a ban for children",
+   "claim": "H",
+   "text": "The plan aims to shield children from addiction, harmful content and cybercrime by checking users' ages rather than imposing a blanket prohibition.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T10:05:07+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/netball/news/12040/13621081/netball-world-cup-2027-england-drawn-against-northern-ireland-in-group-stages-scotland-to-play-defending-champions-australia",
+   "headline": "England face Northern Ireland, Tonga and Namibia in Netball World Cup pool",
+   "claim": "H",
+   "text": "The draw for the 2027 tournament in Australia puts two-time runners-up England in a group stage that includes Northern Ireland.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T10:06:51+00:00"
   }
  ]
 }

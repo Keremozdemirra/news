@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-07-1005-2",
+ "batch": "2026-12-07-1005",
+ "n": 2,
+ "created": "2026-12-07T10:06:02+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+   "credit": "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Пресс-служба Президента РФ",
+    "licence": "CC BY 4.0",
+    "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%2808-03-2024%29_%28cropped%29_%28higher_res%29_2.jpg",
+    "title": "Владимир Путин (08-03-2024) (cropped) (higher res) 2",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "CIA's Ratcliffe says Putin unlikely to consider peace before spring\n\nCIA, John Ratcliffe · World\n\nRatcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg. Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it.\n\nReported by CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-1005-2\n\nSend this on if you track the Ukraine war and peace talks.\n\n#cia #ratcliffe #worldnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+  "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+ ],
+ "headlines": [
+  "CIA's Ratcliffe says Putin unlikely to consider peace before spring"
+ ],
+ "share_for": "if you track the Ukraine war and peace talks",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+ "score": 8.151,
+ "figure": "",
+ "company": "CIA",
+ "ticker": null,
+ "person": "John Ratcliffe",
+ "person_role": "American CIA director",
+ "image_query": "CIA headquarters building",
+ "orgs": [
+  "CIA"
+ ],
+ "venue": "Central Intelligence Agency",
+ "logo_names": [],
+ "dek": "Ratcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it. Ratcliffe says the Kremlin's view of the war is rosier than that of U.S. intelligence.",
+ "supported": "633fd5a19349",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-06T05:15:15+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-07T09:54:25+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+  "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+ ],
+ "credit": "Photo: Пресс-служба Президента РФ, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Пресс-служба Президента РФ",
+  "licence": "CC BY 4.0",
+  "file": "Владимир Путин (08-03-2024) (cropped) (higher res) 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%2808-03-2024%29_%28cropped%29_%28higher_res%29_2.jpg",
+  "title": "Владимир Путин (08-03-2024) (cropped) (higher res) 2",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T10:06:02+00:00",
+ "story": ""
+}

@@ -38,5 +38,15 @@
   "at": "2026-12-07T09:30:00+00:00",
   "n": 2,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.theguardian.com/sport/2026/dec/07/how-hyrox-is-breaking-down-athletics-barriers-olympics": {
+  "at": "2026-12-07T10:06:52+00:00",
+  "n": 1,
+  "why": "headline: drops the source's hedge ('Experienced triathletes are concerned Hyrox boom could cannibalise their programme'"
+ },
+ "https://www.espn.com/mlb/story/_/id/50710001/bruce-bochy-dusty-baker-elected-baseball-hall-fame": {
+  "at": "2026-12-07T10:06:52+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
  }
 }
