@@ -23,7 +23,8 @@
   "silent-instagram",
   "silent-telegram",
   "silent-threads",
-  "token-instagram-insights"
+  "token-instagram-insights",
+  "wf-webcheck"
  ],
  "clear_since": null,
  "active": {
