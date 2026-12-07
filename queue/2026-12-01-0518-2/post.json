@@ -197,5 +197,14 @@
    "checked": "2026-12-06T17:50:24+00:00",
    "checks": 4
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-07T06:03:07+00:00"
+  }
  }
 }

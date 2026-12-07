@@ -135,5 +135,14 @@
    "checks": 6,
    "skipped": "account could not be checked 6 times"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-07T06:03:07+00:00"
+  }
  }
 }

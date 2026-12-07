@@ -100,5 +100,14 @@
    "format": "image",
    "alt": "Korea Exchange says hackers exposed data of 138 people"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-07T06:03:07+00:00"
+  }
  }
 }
