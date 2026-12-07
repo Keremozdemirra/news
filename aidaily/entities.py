@@ -1212,10 +1212,7 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
     elif person:
         label, claims = _entity(subject) if role is None else person_entity(subject, role)
         if role is not None and not claims:
-            # no Wikidata entity whose description fits the role (Ratcliffe: "American attorney and politician" for a "CIA
-            # director"): the name search below still runs, and each hit must prove itself in fresh_photo (the role words in
-            # its description or categories, or the person depicted), as every searched file does
-            label, claims = subject, {}
+            return []
         # the name as the person's Wikidata label spells it ("Kim Jong-un") beside the one the story used ("Kim Jong Un")
         forms = [subject] + ([label] if label and _flat(label) != _flat(subject) else [])
         lead = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]
