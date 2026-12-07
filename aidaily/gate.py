@@ -66,7 +66,7 @@ while(walk.nextNode()){const n=walk.currentNode;if(!n.textContent.trim())continu
  const area=(mt.fontBoundingBoxAscent+mt.fontBoundingBoxDescent)||fs*1.15,pad=Math.max(0,(area-lh)/2);
  out.text.push({t:el.textContent.trim().slice(0,40),x1:b.left,y1:b.top+pad,x2:b.right,y2:b.bottom-pad,fs:fs,
    block:(el.closest('h1,h2,p,[data-text],[data-credit],span,div')||el).tagName,color:s.color,weight:+s.fontWeight||400,
-   family:(s.fontFamily.split(',')[0]||'').replace(/["']/g,'').trim(),free:!!el.closest('[data-bleed]'),
+   family:(s.fontFamily.split(',')[0]||'').replace(/["']/g,'').trim(),free:!!el.closest('[data-bleed]'),chrome:!!el.closest('[data-chrome]'),
    plate:[...document.querySelectorAll('[data-plate]')].findIndex(p=>p.contains(el))});els.push(el);
  if(el.scrollWidth>el.clientWidth+2&&s.overflow!=='visible'||el.scrollHeight>el.clientHeight+2&&s.overflow==='hidden')
    out.clipped.push(el.textContent.trim().slice(0,40));}
@@ -194,10 +194,12 @@ def layout_problems(m, fmt):
 
 
 def _regions(m):
-    """What may not lie on a face: every plate, and every text box of 18 px or more that is not inside one."""
+    """What may not lie on a face: every plate, and every text box of 18 px or more that is not inside one. The brand's own
+    wordmark (data-chrome) is the one exception: it stands top left on every cover by the owner's direction of 7 Dec 2026,
+    over whatever the photo holds there, and its contrast is checked on the screenshot like any text."""
     out = [(p["x1"], p["y1"], p["x2"], p["y2"], "a plate") for p in m.get("plates") or []]
     return out + [(t["x1"], t["y1"], t["x2"], t["y2"], repr(t["t"])) for t in m["text"]
-                  if t.get("fs", 0) >= 18 and t.get("plate", -1) < 0]
+                  if t.get("fs", 0) >= 18 and t.get("plate", -1) < 0 and not t.get("chrome")]
 
 
 def skin_share(src, drawn, box):

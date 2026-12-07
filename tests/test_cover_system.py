@@ -46,10 +46,12 @@ class Cover(unittest.TestCase):
         html = FL.html(story(self.tmp.name), "photo")
         self.assertIn(COVER_LINE, html)
         self.assertNotIn("amended suit", html)                 # the full headline stays on the site
-        self.assertIn('data-plate', html)                      # a picture fills the card: the field shows only on a window cover
-        self.assertIn('data-lockup', html)
+        self.assertIn('data-lockup', html)                     # the photo fills the card under a black fade (render 5): no plate, no tab
+        self.assertNotIn('data-plate', html)
         self.assertNotIn('class="win"', html)
-        self.assertIn('class="tab"', html)
+        self.assertIn('class="fdmark', html)
+        self.assertIn('Libre Franklin', html)
+        self.assertNotIn('class="tab"', html)
 
     def test_the_cover_sets_the_cover_headline_on_the_field_in_a_window(self):
         s = story(self.tmp.name, _frame="window")
@@ -87,7 +89,7 @@ class Cover(unittest.TestCase):
         pale.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" fill="#fff"/></svg>')
         self.assertEqual([T.logo_look(f.as_uri()) for f in (dark, red, pale)], ["plain", "colour", "light"])
         s = story(self.tmp.name, _frame="plate")
-        for f, named, want in ((dark, True, False), (red, True, True), (dark, False, True), (pale, False, False), (pale, True, False)):
+        for f, named, want in ((dark, True, False), (red, True, True), (dark, False, True), (pale, False, True), (pale, True, True)):   # a pale mark stands on the photo (render 5 sets it on a pool)
             s["_assets"].update(logos=[f.as_uri()], logo_names=["Apple"], logo_meta=[{"name": "Apple"}])
             s["cover"] = "Apple says OpenAI took at least 481 trade secrets" if named else "Suit says OpenAI took at least 481 trade secrets"
             self.assertEqual("data-logo" in FL.html(s, "photo"), want, (f.name, named))
@@ -114,7 +116,7 @@ class Cover(unittest.TestCase):
             self.assertIn(T.FIELD, page)
             self.assertIn('class="tab"', page)
             self.assertNotIn("gradient", page)
-        self.assertIn('class="tab"', FL.html(s, "photo"))
+        self.assertIn('class="fdmark', FL.html(s, "photo"))
 
     def test_a_wide_photo_of_a_company_sign_is_shown_whole_not_cropped_through_its_sign(self):
         s = story(self.tmp.name)
@@ -181,10 +183,10 @@ class Cover(unittest.TestCase):
         s = {"headline": "Estonia closes its Friendship Bridge border crossing with Russia", "person": "Kristen Michal",
              "dek": "Prime Minister Kristen Michal said so.", "_assets": a, "_frame": "plate"}
         html = cards.cover(s, "photo")
-        self.assertRegex(html, r'<div class="who c-chips" data-text style="[^"]*">Kristen Michal</div>')
+        self.assertRegex(html, r'<div class="fdtop c-meta" data-text>News · Kristen Michal</div>')   # the name sits in the grey label
         self.assertNotIn("<b>", html)
         s["headline"] = "Estonia's Michal says other countries could close borders"
-        self.assertNotIn('class="who', cards.cover(s, "photo"))
+        self.assertNotIn("Kristen Michal</div>", cards.cover(s, "photo"))
 
     @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
     def test_the_rendered_cover_passes_the_gate(self):
@@ -212,6 +214,55 @@ class LogoDedupe(unittest.TestCase):
             self.assertEqual(cards.cover(s, "type").count("data-logo"), 1)
             self.assertEqual(T.logo_hash(paths[0]), T.logo_hash(paths[1]))
             self.assertNotEqual(T.logo_hash(paths[0]), T.logo_hash(paths[2]))
+
+
+def _alpha_png(path, rows):
+    """A 96 x 96 RGBA PNG whose alpha is opaque on the (left, right) span given for each row (None: clear)."""
+    import struct
+    import zlib
+    raw = b""
+    for r in rows:
+        raw += b"\x00" + b"".join(b"\xff\xff\xff\xff" if r and r[0] <= x < r[1] else b"\x00\x00\x00\x00" for x in range(96))
+    def chunk(tag, data):
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data))
+    Path(path).write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 96, 96, 8, 6, 0, 0, 0))
+                           + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
+
+
+@unittest.skipUnless(shutil.which("ffmpeg"), "needs ffmpeg")
+class SceneLogo(unittest.TestCase):
+    def test_the_head_is_read_from_the_silhouette_and_the_room_beside_it_from_its_rows(self):
+        from aidaily import cutout
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "cut.png"
+            # head 30 px wide (x 33 to 63) over rows 6 to 39, then shoulders 80 px wide (x 8 to 88)
+            _alpha_png(png, [None] * 6 + [(33, 63)] * 34 + [(8, 88)] * 56)
+            top, shoulder, left, right = cutout.head_box(png)
+            self.assertAlmostEqual(top, 6 / 96, places=2)
+            self.assertAlmostEqual(shoulder, 40 / 96, delta=0.04)
+            self.assertAlmostEqual(left, 33 / 96, places=2)
+            self.assertAlmostEqual(right, 63 / 96, places=2)
+            ext = cutout.row_extent(png, 0.1, 0.3)
+            self.assertAlmostEqual(ext[0], 33 / 96, places=2)
+            self.assertIsNone(cutout.row_extent(png, 0.0, 0.03))
+
+    def test_a_free_licence_logo_carries_its_credit_and_a_public_domain_one_does_not(self):
+        meta = lambda lic: {"logo_meta": [{"name": "Nvidia", "licence": lic, "creator": "Nvidia"}]}  # noqa: E731
+        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia"), "Logo: Nvidia, Apache 2.0")
+        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia", True), "Logo: Nvidia, Apache 2.0, edited")
+        self.assertEqual(cards._logo_credit(meta("Public domain"), "Nvidia"), "")
+
+    def test_the_logo_licence_gate_takes_apache_and_cc_by_but_not_sharealike(self):
+        from aidaily import entities, photometa
+        for lic, ok in (("Apache License 2.0", True), ("CC BY 4.0", True), ("MIT License", True), ("BSD-3-Clause", True),
+                        ("CC BY-SA 4.0", False), ("CC BY-NC 4.0", False), ("GPL", False)):
+            self.assertEqual(bool(entities.FREE_LOGO_LICENCE.match(lic)), ok, lic)
+        good = {"logo_names": ["Nvidia"], "headlines": ["Nvidia launches a chip"],
+                "logo_meta": [{"name": "Nvidia", "source": "free-licence", "licence": "Apache License 2.0", "source_url": "https://commons.wikimedia.org/wiki/File:x.svg"}]}
+        self.assertEqual(photometa.logo_problems(good), [])
+        bad = dict(good, logo_meta=[dict(good["logo_meta"][0], licence="CC BY-SA 4.0")])
+        self.assertTrue(photometa.logo_problems(bad))
+
 
 
 if __name__ == "__main__":

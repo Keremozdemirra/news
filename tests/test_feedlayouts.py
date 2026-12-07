@@ -218,7 +218,7 @@ class EdgeCases(unittest.TestCase):
         self.assertIn("data-fill", html)
         plate = FL.html(story("Šefčovič says EU trade ministers met", "file:///x.jpg", "company"), "photo")   # the plate has its own padding
         self.assertIn("Šefčovič says EU trade ministers met", plate)
-        self.assertIn("data-plate", plate)
+        self.assertIn("data-lockup", plate)
 
     @unittest.skipUnless(HAVE, "needs ffmpeg and Chrome")
     def test_a_word_wider_than_the_column_stays_on_the_card(self):

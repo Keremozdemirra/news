@@ -354,6 +354,10 @@ def photo_ok(info):
 
 LOGO_SOURCES_FILE = Path(__file__).resolve().parent / "logo_sources.json"
 PD_LICENCE = re.compile(r"^(CC0(?: 1\.0)?|Public domain)$", re.I)
+# A logo under a permissive free licence (Apache 2.0, MIT, BSD, CC BY; owner's decision of 7 Dec 2026) may stand on a cover when the card carries the licence's
+# credit ("Logo: Nvidia, Apache 2.0"). Why: the licence grants reuse and adaptation, and the credit is its only condition;
+# the credit states the licence, not the brand's consent. ShareAlike, NonCommercial and NoDerivatives stay out.
+FREE_LOGO_LICENCE = re.compile(r"^(Apache(?:[- ]License)?[- ]2\.0|CC BY \d(?:\.\d)?|MIT(?: License)?|BSD(?:[- ][1-4][- ]Clause)?(?: License)?)$", re.I)
 
 
 def press_kit(name):
@@ -413,15 +417,15 @@ def logo(name, domain="", fetch=True):
         f = pick_logo(label or name, claims)
         if not f:
             raise LookupError("no logo on Wikidata")
-        # the same licence gate as a photo, and then only public domain or CC0: a CC BY logo is still the brand's
-        # trademark and its credit would read as the brand's consent. Nothing is scraped from a website.
+        # the same licence gate as a photo (agency, AI-made, US-only rules), then public domain, CC0 or a permissive free
+        # licence whose credit the card carries (FREE_LOGO_LICENCE). Nothing is scraped from a website.
         url = _commons_info(f, width=600 if not f.lower().endswith(".svg") else None)
-        ok, credit = photo_ok(url)
-        lic = url.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "").strip()
-        if not ok:
+        ok, credit, why, who, lic = photo_verdict(url)
+        free = bool(FREE_LOGO_LICENCE.match(lic)) and (ok or "is not CC0" in why)  # a free licence, and nothing else failed
+        if not ok and not free:
             raise LookupError(f"logo {f!r} fails the licence check")
-        if not PD_LICENCE.match(lic):
-            raise LookupError(f"logo {f!r} is {lic!r}, not public domain")
+        if not (ok and PD_LICENCE.match(lic)) and not free:
+            raise LookupError(f"logo {f!r} is {lic!r}, not public domain or a free licence")
         src = url.get("thumburl") or url["url"]
         ext = "svg" if f.lower().endswith(".svg") else "png"
         data = _get(src, raw=True)
@@ -432,8 +436,8 @@ def logo(name, domain="", fetch=True):
         p = CACHE / f"logo-{_slug(name)}.{ext}"
         p.write_bytes(data)
         (CACHE / f"logo-{_slug(name)}.json").write_text(json.dumps(
-            {"name": name, "file": f, "licence": lic, "creator": credit.removeprefix("Photo: ").rsplit(", ", 2)[0],
-             "source": "public-domain", "source_url": file_page(f), "retrieved": datetime.now(timezone.utc).date().isoformat()}))
+            {"name": name, "file": f, "licence": lic, "creator": who,
+             "source": "public-domain" if PD_LICENCE.match(lic) else "free-licence", "source_url": file_page(f), "retrieved": datetime.now(timezone.utc).date().isoformat()}))
         return p
     except LookupError:  # a real miss is recorded so the next run does not ask again
         (CACHE / f"logo-{_slug(name)}.none").write_text("")

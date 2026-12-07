@@ -27,8 +27,8 @@ SERIF = "'Newsreader',Georgia,serif"           # every headline, claim and figur
 SANS = "'Libre Franklin',Arial,sans-serif"     # labels, credits, tables, the wordmark
 # Stamped on every post when its images are drawn. Bump it when the covers or slides change look: restyle.run draws the
 # images of a queued, unsent post again when its stamp is older (no stamp: render 1, the white system; 2: the dark covers
-# with the amber accent, 1 Dec 2026; 3: the same covers with the accent made neutral, 2 Dec 2026; 4: post design v3).
-RENDER_VERSION = 4
+# with the amber accent, 1 Dec 2026; 3: the same covers with the accent made neutral, 2 Dec 2026; 4: post design v3; 5: full-bleed photo under a black fade, 7 Dec 2026).
+RENDER_VERSION = 5
 TRACK = "-0.03em"  # the wordmark's tracking, as the site sets it
 HEAD_TRACK = "-0.012em"  # Newsreader headlines
 LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "policy": "Policy",
