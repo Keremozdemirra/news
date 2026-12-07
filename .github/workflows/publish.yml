@@ -9,38 +9,6 @@ concurrency:
   group: desk
   cancel-in-progress: false
 jobs:
-  # Cut-outs for the covers: Apple's Vision on a macOS runner (the repository is public, so the minutes are free). Linux has no
-  # cut-out tool (the one open model found, u2net_human_seg, was trained on a dataset with non-commercial terms and nothing
-  # establishes its weights' licence: not used). The job cuts out the person in the stored photo of every queued, unsent post
-  # (scripts/make_cutouts.py) and hands the PNGs to the publish job as an artifact; restyle then draws those cards again with the
-  # logo between the photo and the person. If this job fails, is skipped or finds nothing, the publish job goes on without it and
-  # the cover puts its logo in the free space beside the head: a post is never held for a cut-out.
-  cutouts:
-    permissions:
-      contents: read
-    if: vars.DESK_PAUSED != '1'
-    runs-on: macos-latest
-    timeout-minutes: 8
-    continue-on-error: true
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: main
-      - name: ffmpeg (reads the cut-out's alpha)
-        continue-on-error: true
-        run: command -v ffmpeg >/dev/null || timeout 240 brew install ffmpeg
-      - name: Cut out the queued people
-        continue-on-error: true
-        run: |
-          scripts/media.sh pull
-          python3 scripts/make_cutouts.py cutouts-out
-      - name: Hand the cut-outs over
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: cutouts
-          path: cutouts-out
-          if-no-files-found: ignore
-          retention-days: 1
   publish:
     needs: cutouts
     permissions:
@@ -157,3 +125,35 @@ jobs:
         if: always()
         run: |
           scripts/commit.sh "desk: publish $(date -u +%F-%H%M)"
+  # Cut-outs for the covers: Apple's Vision on a macOS runner (the repository is public, so the minutes are free). Linux has no
+  # cut-out tool (the one open model found, u2net_human_seg, was trained on a dataset with non-commercial terms and nothing
+  # establishes its weights' licence: not used). The job cuts out the person in the stored photo of every queued, unsent post
+  # (scripts/make_cutouts.py) and hands the PNGs to the publish job as an artifact; restyle then draws those cards again with the
+  # logo between the photo and the person. If this job fails, is skipped or finds nothing, the publish job goes on without it and
+  # the cover puts its logo in the free space beside the head: a post is never held for a cut-out.
+  cutouts:
+    permissions:
+      contents: read
+    if: vars.DESK_PAUSED != '1'
+    runs-on: macos-latest
+    timeout-minutes: 8
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: ffmpeg (reads the cut-out's alpha)
+        continue-on-error: true
+        run: command -v ffmpeg >/dev/null || timeout 240 brew install ffmpeg
+      - name: Cut out the queued people
+        continue-on-error: true
+        run: |
+          scripts/media.sh pull
+          python3 scripts/make_cutouts.py cutouts-out
+      - name: Hand the cut-outs over
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cutouts
+          path: cutouts-out
+          if-no-files-found: ignore
+          retention-days: 1
