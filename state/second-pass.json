@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T09:36:27+00:00",
-   "checked": 12,
-   "held": 9,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T10:11:15+00:00",
-   "checked": 16,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T10:45:05+00:00",
    "checked": 8,
    "held": 0,
@@ -1199,105 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T13:06:22+00:00",
+   "checked": 10,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T13:08:07+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50677925/broncos-sign-cb-mcmillian-new-4-year-deal-52m-deal",
-   "headline": "Broncos agree to $52M, four-year extension with Ja'Quan McMillian",
-   "claim": "C",
-   "text": "Broncos agree to $52M extension with Ja'Quan McMillian",
-   "why": "drops 'four-year' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T21:50:16+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
-   "claim": "C",
-   "text": "Ethiopia approves changes for Abiy to become president",
-   "why": "drops 'constitutional' from 'changes'",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "headline": "Canada's Carney drops 2030 climate target",
-   "claim": "C",
-   "text": "Carney drops 2030 climate target as Commons passes bill",
-   "why": "adds 'as Commons passes bill', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-   "headline": "Mississippi Republicans pass new state Supreme Court districts",
-   "claim": "C",
-   "text": "Mississippi Republicans pass new state court districts",
-   "why": "drops 'Supreme', so it reads as any state court",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6063601/report-congress-blocks-navy-investigations-into-congressional-doctors",
-   "headline": "Congress blocked a Navy probe of doctors who serve lawmakers, report says",
-   "claim": "C",
-   "text": "Report says Congress blocked Navy probe of doctors",
-   "why": "drops 'who serve lawmakers' qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6063601/report-congress-blocks-navy-investigations-into-congressional-doctors",
-   "headline": "Congress blocked a Navy probe of doctors who serve lawmakers, report says",
-   "claim": "S1",
-   "text": "NPR's Juana Summers spoke with Washington Sun reporter Joe Gould about the reporting.",
-   "why": "describes NPR interview, not the blocked probe",
-   "verdict": "line dropped",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
-   "headline": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
-   "claim": "C",
-   "text": "Mercedes-Benz, UAW back revised Chinese vehicle ban",
-   "why": "says they back the ban, not the bill",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-   "headline": "Supreme Court denies Maine parent's religious vaccine exemption",
-   "claim": "C",
-   "text": "Supreme Court denies Maine parent's vaccine exemption",
-   "why": "drops 'religious' qualifier the sources state",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
-   "claim": "H",
-   "text": "Ethiopia approves constitutional changes for Abiy Ahmed to become president",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "headline": "Canada's Carney drops 2030 climate target",
-   "claim": "H",
-   "text": "Canada's Carney drops 2030 climate target",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-   "headline": "Mississippi Republicans pass new state Supreme Court districts",
-   "claim": "H",
-   "text": "Mississippi Republicans pass new state Supreme Court districts",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T22:26:15+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/mercedes-benz-uaw-back-revised-legislation-ban-chinese-vehicles-in-us-6603516",
    "headline": "Mercedes-Benz, UAW back revised bill to ban Chinese vehicles",
@@ -3773,6 +3677,100 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-07T12:28:31+00:00"
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
+   "headline": "Transnet begins phased restart of port terminals after cyberattack",
+   "claim": "C",
+   "text": "Transnet begins port restoration after cyberattack",
+   "why": "drops 'phased' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12",
+   "headline": "Accenture fires John Walsh",
+   "claim": "C",
+   "text": "Accenture fires Walsh over undisclosed relationship",
+   "why": "adds cause not in headline: 'over undisclosed relationship'",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://businessday.ng/politics/article/inec-trains-political-party-officials-ahead-of-2027-elections/",
+   "headline": "Nigeria's electoral commission begins training party officials for 2027 vote",
+   "claim": "C",
+   "text": "Nigeria's electoral commission trains party officials",
+   "why": "drops 'begins' and '2027' qualifiers",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
+   "headline": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
+   "claim": "C",
+   "text": "Iranian attacks target Fujairah ship-transfer hub",
+   "why": "drops 'over the weekend' timing qualifier",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
+   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
+   "claim": "C",
+   "text": "Tata Sons explores stake sales before possible IPO",
+   "why": "drops 'by group firms', implying Tata Sons sells its own stake",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
+   "headline": "Canada's Competition Bureau gets court order to question GFL CEO under oath",
+   "claim": "C",
+   "text": "Competition Bureau gets order to question GFL CEO",
+   "why": "drops 'under oath' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-ai-market-selloff-healthy-development-bank-for-international/",
+   "headline": "Bank for International Settlements says AI market selloff is healthy",
+   "claim": "H",
+   "text": "Bank for International Settlements says AI market selloff is healthy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html",
+   "headline": "SpiceJet auditor resigns after going-concern warning",
+   "claim": "H",
+   "text": "SpiceJet auditor resigns after going-concern warning",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
+   "headline": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
+   "claim": "H",
+   "text": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+   "headline": "Vietnam favors a $919 million Trump Tower project in Hanoi",
+   "claim": "H",
+   "text": "Vietnam favors a $919 million Trump Tower project in Hanoi",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:06:22+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
+   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
+   "claim": "H",
+   "text": "Tata Sons explores stake sales by group firms before a possible IPO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T13:06:22+00:00"
   }
  ]
 }

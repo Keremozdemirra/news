@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-07-1309-1",
+ "batch": "2026-12-07-1309",
+ "n": 1,
+ "created": "2026-12-07T13:09:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Anfield, Liverpool (12969114725).jpg",
+   "credit": "Photo: Daniel from Melrose, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Melrose, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "Anfield, Liverpool (12969114725).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Anfield%2C_Liverpool_%2812969114725%29.jpg",
+    "title": "Anfield, Liverpool (12969114725)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Regulators approve purchase of 38% of Liverpool by group including Jeff Bezos\n\nLiverpool, Jeff Bezos · Sport\n\nLiverpool say the consortium including Amazon founder Jeff Bezos can now complete its 38% purchase after regulatory approval. Facebook co-founder Eduardo Saverin is part of the consortium that includes Bezos.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-07-1309-1\n\nSend this on if you support Liverpool.\n\n#liverpool #jeffbezos #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos"
+ ],
+ "headlines": [
+  "Regulators approve purchase of 38% of Liverpool by group including Jeff Bezos"
+ ],
+ "cover": "Regulators approve Bezos group's 38% Liverpool purchase",
+ "share_for": "if you support Liverpool",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Anfield, Liverpool (12969114725).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Anfield, Liverpool (12969114725).jpg",
+ "score": 8.132,
+ "figure": "38%",
+ "company": "Liverpool",
+ "ticker": null,
+ "person": "Jeff Bezos",
+ "person_role": "American businessman, Amazon founder",
+ "image_query": "Anfield",
+ "orgs": [],
+ "venue": "Anfield",
+ "logo_names": [],
+ "dek": "Liverpool say the consortium including Amazon founder Jeff Bezos can now complete its 38% purchase after regulatory approval.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Facebook co-founder Eduardo Saverin is part of the consortium that includes Bezos.",
+ "supported": "6f32e1badfbc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-07T11:09:03+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-07T11:46:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 31,
+    "s": "38%",
+    "quote": "… founder Jeff Bezos to complete its purchase of 38% of the club.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 86,
+    "s": "38%",
+    "quote": "… founder Jeff Bezos to complete its purchase of 38% of the club.",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+  "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Daniel from Melrose, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Anfield, Liverpool (12969114725).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Melrose, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Anfield, Liverpool (12969114725).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Anfield%2C_Liverpool_%2812969114725%29.jpg",
+  "title": "Anfield, Liverpool (12969114725)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T13:09:15+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

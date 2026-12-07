@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-07-1307-1",
+ "batch": "2026-12-07-1307",
+ "n": 1,
+ "created": "2026-12-07T13:07:06+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Transnet begins phased restart of port terminals after cyberattack\n\nTransnet · Business\n\nTransnet detected the cyber incident on Friday, Dec. 4, after malicious software was found in a system used to manage container operations. Phased restoration starts with Durban Container Terminal Pier 1.\n\nReported by Africanews; AllAfrica.\nFull article and sources: boardread.news/s/2026-12-07-1307-1\n\nSend this to a colleague who follows this sector.\n\n#transnet #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/"
+ ],
+ "links": [
+  "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
+  "https://allafrica.com/stories/202612070252.html"
+ ],
+ "headlines": [
+  "Transnet begins phased restart of port terminals after cyberattack"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.998,
+ "figure": "",
+ "company": "Transnet",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Durban Container Terminal",
+ "orgs": [
+  "Transnet",
+  "Transnet Port Terminals",
+  "NAVIS"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Transnet Port Terminals has recovered its NAVIS terminal operating system and restores terminals in phases.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Transnet detected the cyber incident on Friday, Dec. 4, after malicious software was found in a system used to manage container operations. Phased restoration starts with Durban Container Terminal Pier 1.",
+ "supported": "6fca0e5306ae",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Africanews",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-07T11:37:54+00:00"
+  ],
+  [
+   "Africanews",
+   "2026-12-07T11:57:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
+  "https://allafrica.com/stories/202612070252.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T13:07:06+00:00",
+ "story": ""
+}

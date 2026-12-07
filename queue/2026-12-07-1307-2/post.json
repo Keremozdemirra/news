@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-07-1307-2",
+ "batch": "2026-12-07-1307",
+ "n": 2,
+ "created": "2026-12-07T13:07:10+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Accenture building Reston.jpg",
+   "credit": "Photo: BLM Platinum, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "BLM Platinum",
+    "licence": "Public domain",
+    "file": "Accenture building Reston.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Accenture_building_Reston.jpg",
+    "title": "Accenture building Reston",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Accenture fires John Walsh\n\nAccenture (NYSE: ACN), John Walsh · Business\n\nWalsh took the role in 2025, Business Insider says. Walsh was forced out after a 40-year career at the group.\n\nReported by Business Insider; Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1307-2\n\nSend this on if you work at or with Accenture.\n\n#accenture #johnwalsh #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/accenture-terminates-americas-ceo-over-personal-relationship",
+  "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12",
+  "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Accenture fires John Walsh"
+ ],
+ "share_for": "if you work at or with Accenture",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Accenture building Reston.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Accenture building Reston.jpg",
+ "score": 8.963,
+ "figure": "",
+ "company": "Accenture",
+ "ticker": {
+  "exchange": "NYSE",
+  "symbol": "ACN"
+ },
+ "person": "John Walsh",
+ "person_role": "American business executive, Accenture US chief executive",
+ "image_query": "Accenture office",
+ "orgs": [
+  "Accenture"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Accenture"
+ ],
+ "dek": "John Walsh, described as US CEO by Business Insider and as Americas CEO by Bloomberg, leaves Accenture effective immediately.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Accenture announced on Monday that it found John Walsh violated company policy. Walsh took the role in 2025, Business Insider says. Walsh was forced out after a 40-year career at the group.",
+ "supported": "10bc11449fdc",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-07T11:35:08+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-07T11:36:30+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-07T12:48:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 161,
+    "s": "40",
+    "quote": "John Walsh forced out after 40-year career at IT consulting group",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12",
+  "https://www.bloomberg.com/news/articles/2026-12-07/accenture-terminates-americas-ceo-over-personal-relationship",
+  "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: BLM Platinum, Public domain, via Wikimedia Commons",
+ "credit_file": "Accenture building Reston.jpg",
+ "logo_meta": [
+  {
+   "name": "Accenture",
+   "file": "Accenture.svg",
+   "licence": "Public domain",
+   "creator": "Accenture",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Accenture.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "photo_meta": {
+  "creator": "BLM Platinum",
+  "licence": "Public domain",
+  "file": "Accenture building Reston.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Accenture_building_Reston.jpg",
+  "title": "Accenture building Reston",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T13:07:10+00:00",
+ "story": ""
+}
