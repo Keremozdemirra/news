@@ -12,7 +12,7 @@ import subprocess
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import entities, photofit, photometa, relevance, scenes
+from . import cutout, entities, photofit, photometa, relevance, scenes
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&"
          "family=Newsreader:opsz,wght@6..72,400..700&display=swap")
@@ -230,6 +230,9 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                 of = entities.photo_is_of(file_, story["person"])
                 if of is False or (of is None and entities.surname_named(story["person"], subject[0]) is False):
                     why = f"photo is not of {story['person']}"
+            # a portrait of an earlier office carries that office's seal and flag: only with the subject cut out on a dark field (cards)
+            if not why and file_ in entities.FORMER_OFFICE and not cutout.make(ph):
+                why = "a former-office portrait needs a cut-out of its subject"
             if not why:
                 break
             rejected.add(file_)

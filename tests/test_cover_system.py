@@ -250,7 +250,7 @@ class SceneLogo(unittest.TestCase):
     def test_every_logo_carries_its_credit(self):
         meta = lambda lic: {"logo_meta": [{"name": "Nvidia", "licence": lic, "creator": "Nvidia"}]}  # noqa: E731
         self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia"), "Logo: Nvidia, Apache 2.0")
-        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia", True), "Logo: Nvidia, Apache 2.0, Edited")
+        self.assertEqual(cards._logo_credit(meta("Apache License 2.0"), "Nvidia", True), "Logo: Nvidia, Apache 2.0, edited")
         self.assertEqual(cards._logo_credit(meta("Public domain"), "Nvidia"), "Logo: Nvidia, public domain")   # every logo is credited
         self.assertEqual(cards._logo_credit({"logo_meta": [{"name": "TikTok", "licence": "Public domain", "creator": "ByteDance Ltd"}]}, "TikTok"), "Logo: TikTok, public domain")
 
@@ -439,27 +439,17 @@ class CurrentRolePortrait(unittest.TestCase):
         with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}), mock.patch.object(entities, "_commons_info", side_effect=info):
             return entities.official_files("John Ratcliffe", "American CIA director")
 
-    def test_a_photoshopped_composite_and_a_former_office_portrait_are_never_offered(self):
-        # the CIA's "official portrait" is the 2020 DNI photo with the CIA flag edited in; the 2020 headshot has the ODNI seal behind it
-        self.assertEqual(self.offered(self.HITS[:3]), [])
+    def test_a_photoshopped_composite_is_never_offered_and_a_former_office_portrait_only_for_a_cut_out(self):
+        from aidaily import entities
+        entities.FORMER_OFFICE.clear()
+        # the CIA's "official portrait" is the 2020 DNI photo with the CIA flag edited in; the 2020 headshot has the ODNI seal behind it:
+        # the picker offers the headshot last and marks it, so the cover stands it cut out on a dark field (and the picker refuses it
+        # where no cut-out exists)
+        self.assertEqual(self.offered(self.HITS[:3]), ["John Ratcliffe official photo.jpg", "John Ratcliffe Portrait 114thCong2.jpg"])
+        self.assertEqual(entities.FORMER_OFFICE, {"John Ratcliffe official photo.jpg", "John Ratcliffe Portrait 114thCong2.jpg"})
 
     def test_a_genuine_portrait_of_the_current_office_is_the_only_one_offered(self):
         self.assertEqual(self.offered(self.HITS), ["Official portrait of CIA Director John Ratcliffe (2026).jpg"])
-
-    def test_without_a_portrait_a_genuine_recent_photo_led_by_the_person_in_office_is_offered(self):
-        from aidaily import entities
-        hits = [{"title": "File:" + n} for n in ("John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp",
-                                                 "CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room (1).jpg",
-                                                 "CIA Director John Ratcliffe and Secretary of State Marco Rubio walk on the West Colonnade (2).jpg",
-                                                 "CIA Director John Ratcliffe at an old briefing (3).jpg")]
-        meta = dict(self.META)
-        meta["CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room (1).jpg"] = {"ImageDescription": "CIA Director John Ratcliffe listens", "DateTimeOriginal": "2025-06-21"}
-        meta["CIA Director John Ratcliffe at an old briefing (3).jpg"] = {"ImageDescription": "briefing", "DateTimeOriginal": "2019-03-01"}
-        info = lambda name, **kw: {"extmetadata": {k: {"value": v} for k, v in meta.get(name, {}).items()}}   # noqa: E731
-        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}), mock.patch.object(entities, "_commons_info", side_effect=info), \
-                mock.patch.object(entities, "_depicted_humans", return_value=["John Ratcliffe", "Donald Trump"]):
-            got = entities.official_files("John Ratcliffe", "American CIA director")
-        self.assertEqual(got, ["CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room (1).jpg"])
 
     def test_the_picker_refuses_a_file_whose_description_says_insignia_were_edited_in(self):
         from aidaily import entities
@@ -501,15 +491,28 @@ class WordmarkAndFraming(unittest.TestCase):
                 self.assertIsNotNone(cards._head("file:///x/p.jpg"))
 
 
-class CrowdFade(unittest.TestCase):
-    def test_a_wide_photo_of_several_people_dims_the_side_the_subject_is_not_on_and_a_portrait_is_left_alone(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            s = story(tmp, person="John Ratcliffe")
-            s["_assets"].update(kind="person", file="CIA Director John Ratcliffe listens during a meeting (1).jpg")
-            html = cards.cover(s, "photo")
-            self.assertRegex(html, r"linear-gradient\(to (?:right|left),rgba\(0,0,0,\.97\) 0%")
-            s["_assets"]["file"] = "John Ratcliffe official photo.jpg"
-            self.assertNotIn("rgba(0,0,0,.97) 0%", cards.cover(s, "photo"))
+class DerivativeLicence(unittest.TestCase):
+    def info(self, lic):
+        return {"extmetadata": {"LicenseShortName": {"value": lic}, "Artist": {"value": "Gage Skidmore"}, "ImageDescription": {"value": "Donald Trump speaking"}}}
+
+    def test_a_crop_of_a_sharealike_file_is_refused_whatever_it_says_itself(self):
+        from aidaily import entities
+        crop, parent = "Donald Trump (29273256122) - Cropped.jpg", "Donald Trump (29273256122).jpg"
+        self.assertEqual(entities.parent_files(crop, self.info("CC BY 2.5")), [parent])
+        infos = {crop: self.info("CC BY 2.5"), parent: self.info("CC BY-SA 2.0")}
+        with mock.patch.object(entities, "_commons_info", side_effect=lambda f, **k: infos[f]):
+            self.assertTrue(entities.derivative_blocked(crop, infos[crop]))
+        infos[parent] = self.info("CC BY 2.0")
+        with mock.patch.object(entities, "_commons_info", side_effect=lambda f, **k: infos[f]):
+            self.assertFalse(entities.derivative_blocked(crop, infos[crop]))      # a free parent: the crop stands
+        self.assertEqual(entities.parent_files("Carson Schwesinger 2025 Browns Camp (cropped).jpg", {}), ["Carson Schwesinger 2025 Browns Camp.jpg"])
+        self.assertEqual(entities.parent_files("Donald Trump official portrait.jpg", {}), [])
+
+    def test_the_isolation_helper_names_a_crowd_by_its_title_and_shape(self):
+        from aidaily import cutout
+        self.assertTrue(cutout.is_crowd("CIA Director John Ratcliffe listens during a meeting (1).jpg", (3000, 2000)))
+        self.assertFalse(cutout.is_crowd("John Ratcliffe official photo.jpg", (1440, 1800)))
+        self.assertFalse(cutout.is_crowd("Official portrait of a minister.jpg", (3000, 2000)))
 
 
 if __name__ == "__main__":

@@ -41,12 +41,22 @@ def _tool():
     return tool
 
 
-def name_for(photo):
-    """The cache file a photo's cut-out lives in: named by the photo's own bytes, so a runner that holds the same file finds it."""
-    return _cache() / f"cut-{hashlib.sha1(Path(photo).read_bytes()).hexdigest()[:16]}.png"
+def name_for(photo, primary=False):
+    """The cache file a photo's cut-out lives in: named by the photo's own bytes, so a runner that holds the same file finds it.
+    `primary`: the one person nearest the camera, not everyone in the frame."""
+    return _cache() / f"cut-{hashlib.sha1(Path(photo).read_bytes()).hexdigest()[:16]}{'p' if primary else ''}.png"
 
 
-def available(photo=None):
+PORTRAIT_TITLE = re.compile(r"\b(official|portrait|headshot)\b", re.I)
+
+
+def is_crowd(file_name, dims):
+    """True for a wide photo that is not a portrait by its title: a meeting, an event, several people in the frame. Its subject can
+    only stand alone on a dark field (cut out as the primary person); nothing else keeps the others' faces out of the cover."""
+    return bool(dims) and dims[0] > 1.2 * dims[1] and not PORTRAIT_TITLE.search(file_name or "")
+
+
+def available(photo=None, primary=False):
     """The switch is on and a cut-out can be had for THIS photo: it is in the cache (a runner far from a Mac was handed it), or a
     tool here makes it. With no photo: the switch is on and a tool runs here."""
     from . import desk
@@ -55,7 +65,7 @@ def available(photo=None):
     if photo is None:
         return _tool() is not None
     try:
-        return name_for(photo).exists() or _tool() is not None
+        return name_for(photo, primary).exists() or _tool() is not None
     except OSError:
         return False
 
@@ -86,7 +96,7 @@ def bbox(png):
     return (min(xs) / n, min(ys) / n, (max(xs) + 1) / n, (max(ys) + 1) / n) if xs else None
 
 
-def row_extent(png, y1, y2, n=96):
+def row_extent(png, y1, y2, n=96, thresh=127):
     """(left, right) of the opaque pixels in the rows y1 to y2 (shares of the frame's height) as shares of its width, or
     None when the rows hold none. The cover reads the room left and right of a head from the rows the head covers."""
     try:
@@ -97,7 +107,7 @@ def row_extent(png, y1, y2, n=96):
     if len(raw) < n * n:
         return None
     rows = range(max(0, int(y1 * n)), min(n, int(y2 * n) + 1))
-    xs = [x for y in rows for x in range(n) if raw[y * n + x] > 127]
+    xs = [x for y in rows for x in range(n) if raw[y * n + x] > thresh]
     return (min(xs) / n, (max(xs) + 1) / n) if xs else None
 
 
@@ -136,20 +146,20 @@ def head_box(png, n=96):
     return top / n, shoulder / n, min(h[0] for h in head) / n, max(h[1] for h in head) / n
 
 
-def make(photo):
+def make(photo, primary=False):
     """Path of the photo's subject as a PNG with alpha (the photo's own pixel size), or None: the switch is off, this photo's
     cut-out is not in the cache and no tool runs here, the tool found no subject, or what it found is a speck or the whole frame."""
     photo = Path(photo)
-    if not photo.exists() or not available(photo):
+    if not photo.exists() or not available(photo, primary):
         return None
-    out = name_for(photo)
+    out = name_for(photo, primary)
     share = None
     if not out.exists():
         tool = _tool()
         if tool is None:
             return None
         try:
-            done = subprocess.run([str(tool), str(photo), str(out)], check=True, capture_output=True, timeout=120, text=True)
+            done = subprocess.run([str(tool), str(photo), str(out)] + (["primary"] if primary else []), check=True, capture_output=True, timeout=120, text=True)
         except (OSError, subprocess.SubprocessError):
             out.unlink(missing_ok=True)
             return None

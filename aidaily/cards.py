@@ -578,7 +578,7 @@ def _subject_logo(story, a, title):
 
 def _logo_credit(a, name, edited=False):
     """The logo's credit, always: "Logo: TikTok, public domain", "Logo: Nvidia, Apache 2.0", "Logo: Acme, press kit"; "Edited" after
-    it, in the photo credit's casing, when the mark was recoloured for its wall."""
+    it ("edited" after a comma, never a capital mid-line) when the mark was recoloured for its wall."""
     from . import entities
     metas = {m.get("name"): m for m in a.get("logo_meta") or [] if isinstance(m, dict)}
     m = metas.get(name) or {}
@@ -591,7 +591,7 @@ def _logo_credit(a, name, edited=False):
         lic = "press kit"
     else:
         lic = re.sub(r"(?i)^Apache(?:[- ]License)?[- ]2\.0$", "Apache 2.0", lic)
-    return f"Logo: {name}, {lic}" + (", Edited" if edited else "")
+    return f"Logo: {name}, {lic}" + (", edited" if edited else "")
 
 
 def logo_ok(uri):
@@ -616,6 +616,7 @@ def _luma_under(path, box, scale, py, px, dims, top=0):
         return 0.5
 
 
+HAIR_ALPHA, HAIR_GAP = 6, 28   # a stray hair is a few percent of a 192 px cell: any alpha above this counts; the logo stands this far from it
 LOGO_W_MAX, LOGO_H_MAX, LOGO_W_MIN = 330, 150, 220   # a scene logo: as large as the room beside the head allows (the approved samples: 285 and 330 px)
 STAGE_SCALE, STAGE_SHIFT_Y = 0.82, 40   # a subject too wide for any room beside it stands this much smaller on a dark field
 # the stage's dark ground is an image (an svg in a data uri), so the gate counts it as running to the card's edge like a photo
@@ -699,7 +700,7 @@ def _scene_logo(story, a, title, pos, cutting, xf=None, top=0):
             head_top, head_bot = fy - fh / 2 - 0.35 * fh, fy + fh / 2
             head_l, head_r = fx - fw / 2 - 0.33 * fw, fx + fw / 2 + 0.33 * fw
         cy = head_top + 0.17 * H * k + LOGO_H_MAX * 0.2   # at the upper head and eyes, as in the approved samples (a logo 290 to 300 px down)
-        gap = 14 if tucked else 24                     # a cut-out's edge is exact: the logo stands right against it
+        gap = HAIR_GAP if tucked else 24               # clear of the silhouette, hairs included (the cut-out's faint alpha counts)
         edge = MX if xf else MX * 0.4                  # on the stage the logo is no photo's ink: it keeps the gate's 72 px margin
 
         def room(y1, y2):
@@ -707,7 +708,7 @@ def _scene_logo(story, a, title, pos, cutting, xf=None, top=0):
             l_edge, r_edge = head_l, head_r
             if tucked:
                 from . import cutout
-                ext = cutout.row_extent(cutting, max(0.0, src_row(y1)), min(1.0, src_row(y2)))
+                ext = cutout.row_extent(cutting, max(0.0, src_row(y1)), min(1.0, src_row(y2)), thresh=HAIR_ALPHA)
                 if ext:
                     l_edge, r_edge = to_x(ext[0]), to_x(ext[1])
             return (l_edge - gap - edge, W - edge - (r_edge + gap)), l_edge, r_edge
@@ -887,6 +888,16 @@ def plate_cover(story, layout, a, title, dark):
         head_pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
         lowered = 0 if top else _headroom(a["photo"], a.get("kind", ""), head_pos)
         pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear, lowered)
+        from . import entities as _E
+        if a.get("file") in _E.FORMER_OFFICE and a.get("kind") == "person":
+            # a portrait of an earlier office stands alone on a dark field: its seal and flag are cut away with the background
+            from . import cutout as _C
+            iso = _C.make(_path(a["photo"]))
+            if iso is not None:
+                pics = (f'<div style="position:absolute;inset:0;background:{STAGE_FIELD} 0 0/100% 100%"></div>'
+                        f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none"><img data-cutout data-kind="person" '
+                        f'src="{iso.as_uri()}" style="object-position:{head_pos}"></div>')
+                lowered = 0
         credit = T.credit_line(story)
         who = _named(story, title) if a.get("kind") == "person" else ""
         if not dark and not top:
@@ -924,17 +935,7 @@ def plate_cover(story, layout, a, title, dark):
              + ('<div style="flex:1;min-height:0"></div>' if top else '')
              + f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
     mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
-    # a wide photo of several people (a Situation Room meeting) shows the person the story is about at one side: the other side goes
-    # under a black fade, so the others do not read as the subject (the owner's rule: crop them out or skip the photo)
-    crowd = ""
-    if single and a.get("kind") == "person" and not dark and not top:
-        dims_ = focus.jpeg_size(_path(a["photo"])) if _path(a["photo"]) else None
-        if dims_ and dims_[0] > 1.2 * dims_[1] and not re.search(r"\b(official|portrait|headshot)\b", a.get("file", ""), re.I):
-            at = float(head_pos.split()[0].rstrip("%")) if head_pos else 50.0
-            to = "to right" if at >= 50 else "to left"
-            crowd = (f'<div style="position:absolute;top:0;bottom:0;left:0;right:0;background:linear-gradient({to},rgba(0,0,0,.97) 0%,'
-                     f'rgba(0,0,0,.92) 32%,rgba(0,0,0,.7) 43%,rgba(0,0,0,0) 54%)"></div>')
-    washes = (crowd + f'<div style="position:absolute;left:0;right:0;{edge}"></div>'
+    washes = (f'<div style="position:absolute;left:0;right:0;{edge}"></div>'
               f'<div style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
     return page(pics + scene + cut + washes + mark + block, H, INK, cls=" sol" if dark else "")
 

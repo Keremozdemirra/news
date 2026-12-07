@@ -1214,12 +1214,56 @@ def photo_evidence(info):
                     ("ImageDescription", "ObjectName", "Artist", "Credit", "Attribution", "Copyright"))
 
 
+# a crop or edit of another Commons file: "- Cropped", "(cropped)", "(cropped 3)", "(crop)", "(edit)" in the title
+CROP_TITLE = re.compile(r"\s*(?:[-\u2013]\s*)?\(?\b(?:cropped|crop|edit|edited|restored|retouched)\b(?:\s*\d+)?\)?(?=(?:\s*\(|\.[A-Za-z0-9]+$|$))", re.I)
+
+
+def parent_files(filename, info):
+    """The Commons files a crop or edit comes from: its title without the "- Cropped" mark, and any file its description links
+    ("cropped from [[File:...]]"). Empty for a file that is not marked as one."""
+    out = []
+    base, dot, ext = filename.rpartition(".")
+    stripped = CROP_TITLE.sub("", base).strip(" -\u2013") if base else ""
+    if stripped and stripped != base:
+        out.append(stripped + dot + ext)
+    desc = (info.get("extmetadata", {}).get("ImageDescription") or {}).get("value", "")
+    for m in re.finditer(r"(?:wiki/|\[\[)File:([^\"'<>\]|]+\.(?:jpe?g|png|webp|tif+))", desc, re.I):
+        name = urllib.parse.unquote(m.group(1)).replace("_", " ")
+        if name != filename:
+            out.append(name)
+    return list(dict.fromkeys(out))
+
+
+def derivative_blocked(filename, info, depth=0):
+    """True when the file is a crop or edit of another whose licence we do not take. A crop carries its own label ("CC BY 2.5") but
+    the picture is the parent's, and the parent's terms bind it: "Donald Trump (29273256122) - Cropped.jpg" says CC BY 2.5, its
+    parent is CC BY-SA 2.0, so the cover would be bound by ShareAlike. The stricter licence of the chain decides; a parent that
+    cannot be read is no evidence either way. photo_verdict (the video code's) is called, not changed."""
+    if depth > 3:
+        return False
+    for parent in parent_files(filename, info):
+        try:
+            pinfo = _commons_info(parent)
+        except Exception:  # noqa: BLE001
+            continue
+        ok, _, why, _, _ = photo_verdict(pinfo)
+        if not ok and why.startswith("licence"):
+            return True
+        if derivative_blocked(parent, pinfo, depth + 1):
+            return True
+    return False
+
+
 def edited_composite(info):
     """True when the file's own description says insignia or setting were edited in. Such a picture shows a place or an office the
     person was never photographed in: the CIA's "official portrait" of John Ratcliffe is his 2020 DNI photo with the CIA's flag
     photoshopped in (its description says so). Refused wherever a photo is picked (fresh_photo, official_files); photo_verdict,
     which the video code owns, is left alone."""
     return bool(COMPOSITE_EDIT.search(photo_evidence(info)))
+
+
+# portraits of an earlier office the picker offered: the cover may use one only with its subject cut out on a dark field
+FORMER_OFFICE = set()
 
 
 def _current_role_words(role):
@@ -1243,7 +1287,7 @@ def official_files(name, role=None):
 
     def current(f):   # the title names the current office: "Official Portrait of CIA Director John Ratcliffe"
         return bool(want) and want <= _role_words(re.sub(r"[_.]", " ", f))
-    ok = []
+    ok, former = [], []
     for f in keep[:8]:
         try:
             info = _commons_info(f)
@@ -1255,44 +1299,17 @@ def official_files(name, role=None):
         # "CIA's Ratcliffe") unless the title names the current office; with no such portrait the person has no photo, and the story's
         # own organisation or a scene stands in
         if want and not current(f) and PREVIOUS_OFFICE.search(f + " " + photo_evidence(info)):
+            former.append(f)
             continue
         ok.append(f)
     now = [f for f in ok if current(f)]
     if now or ok:
         return sorted(now or ok, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
-    return current_role_photos(name, want, files, role)
-
-
-def current_role_photos(name, want, files, role=""):
-    """Genuine photos of the person in the current office when no portrait of it exists: a title that leads with the office and
-    the full name and is about them alone ("CIA Director John Ratcliffe listens during a meeting ..."; not "... and Secretary of
-    State Marco Rubio walk ..."), a White House or agency source from 2025 on, no edit in the description, not a crowd (Commons
-    "depicts" names at most three humans). Newest first. Empty without a role."""
-    if not want:
-        return []
-    q = urllib.parse.quote(f'"{_flat(name)}" ' + " ".join(w for w in (role or "").split() if w.lower() not in DEMONYMS) + " filetype:bitmap")
-    try:
-        more = [m["title"][5:] for m in _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
-                                              f"&srnamespace=6&srlimit=30&srsearch={q}")["query"]["search"]]
-    except Exception:  # noqa: BLE001
-        more = []
-    out = []
-    for f in dict.fromkeys(list(files) + more):
-        title = re.sub(r"[_.]", " ", f)
-        lead = re.match(rf"^\W*((?:[A-Za-z]+\W+){{0,4}}?){re.escape(name)}\b(.*)", title)
-        if not (phrase_in(name, f) and lead and want <= _role_words(lead.group(1)) and not re.match(r"^\s*(?:and|&)\s", lead.group(2))):
-            continue
-        try:
-            info = _commons_info(f)
-        except Exception:  # noqa: BLE001
-            continue
-        year = re.search(r"\b(20\d\d)\b", re.sub(r"<[^>]+>", "", (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")))
-        if edited_composite(info) or not year or int(year.group(1)) < 2025 or len(_depicted_humans(f)) > 3:
-            continue
-        out.append((year.group(1), f))
-        if len(out) >= 4:
-            break
-    return [f for _, f in sorted(out, reverse=True)]
+    # no portrait of the current office: a portrait of an earlier one, which the cover may use only with its subject cut out on a dark
+    # field (the earlier office's seal and flag stay out of the picture); the picker refuses it without a cut-out (FORMER_OFFICE).
+    # Photos of several people are never offered: fading the others left ghosts, and a crop cannot keep them out
+    FORMER_OFFICE.update(former)
+    return sorted(former, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
 
 
 # agencies Commons authors spell wrongly or loosely: what the credit prints
@@ -1501,7 +1518,7 @@ def stored_photo(filename):
     try:
         info = _commons_info(filename, width=1600)
         ok, credit = photo_ok(info)
-        if not ok:
+        if not ok or derivative_blocked(filename, info):
             return None, ""
         CACHE.mkdir(parents=True, exist_ok=True)
         p = CACHE / cache_name(filename)
@@ -1605,8 +1622,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             except Exception:  # noqa: BLE001
                 continue
             ok, credit = photo_ok(info)
-            if ok and edited_composite(info):
-                continue   # insignia or setting edited in (the CIA's flag photoshopped behind a 2020 DNI portrait)
+            if ok and (edited_composite(info) or derivative_blocked(f, info)):
+                continue   # insignia or setting edited in (the CIA's flag photoshopped behind a 2020 DNI portrait); a crop of a ShareAlike file
             desc = re.sub(r"<[^>]+>", " ", (info.get("extmetadata", {}).get("ImageDescription") or {}).get("value", ""))
             # the title says what is shown; a description is often a caption about something else, so it
             # is checked for brands only, and only when the file is not a photo of the story's own subject

@@ -13,7 +13,22 @@ let req = VNGenerateForegroundInstanceMaskRequest()
 do {
     try handler.perform([req])
     guard let obs = req.results?.first else { fputs("no subject\n", stderr); exit(3) }
-    let buf = try obs.generateMaskedImage(ofInstances: obs.allInstances, from: handler, croppedToInstancesExtent: false)
+    // "primary": of several people only the one with the most pixels (the one nearest the camera) is cut out; the others stay out of
+    // the picture, so a meeting photo can stand a single person on a dark field
+    var instances = obs.allInstances
+    if args.count >= 4 && args[3] == "primary" && instances.count > 1 {
+        let mask = obs.instanceMask
+        CVPixelBufferLockBaseAddress(mask, .readOnly)
+        let w = CVPixelBufferGetWidth(mask), h = CVPixelBufferGetHeight(mask), rb = CVPixelBufferGetBytesPerRow(mask)
+        var counts = [Int: Int]()
+        if let base = CVPixelBufferGetBaseAddress(mask) {
+            let p = base.assumingMemoryBound(to: UInt8.self)
+            for y in 0..<h { for x in 0..<w { let label = Int(p[y * rb + x]); if label != 0 { counts[label, default: 0] += 1 } } }
+        }
+        CVPixelBufferUnlockBaseAddress(mask, .readOnly)
+        if let best = counts.max(by: { $0.value < $1.value })?.key { instances = IndexSet(integer: best) }
+    }
+    let buf = try obs.generateMaskedImage(ofInstances: instances, from: handler, croppedToInstancesExtent: false)
     let out = CIImage(cvPixelBuffer: buf)
     let ctx = CIContext()
     let cs = CGColorSpace(name: CGColorSpace.sRGB)!
@@ -25,5 +40,5 @@ do {
     ctx.render(small, toBitmap: &px, rowBytes: n * 4, bounds: CGRect(x: 0, y: 0, width: n, height: n), format: .RGBA8, colorSpace: cs)
     var opaque = 0
     for i in stride(from: 3, to: px.count, by: 4) where px[i] > 127 { opaque += 1 }
-    print("ok \(Int(out.extent.width))x\(Int(out.extent.height)) instances=\(obs.allInstances.count) coverage=\(Double(opaque) / Double(n * n))")
+    print("ok \(Int(out.extent.width))x\(Int(out.extent.height)) instances=\(obs.allInstances.count) kept=\(instances.count) coverage=\(Double(opaque) / Double(n * n))")
 } catch { fputs("error: \(error)\n", stderr); exit(1) }
