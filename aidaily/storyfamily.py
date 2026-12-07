@@ -80,30 +80,32 @@ def _rows(items, size, num_size, gap, fill=False):
     return out
 
 
-def story_list(title, headlines, label, foot=T.CTA_ARTICLES, lead_photo="", lead_credit="", kicker="Briefing"):
-    """A numbered list. With a lead photo it is the front page: the photo full bleed at the top, the lead big, the rest under it,
-    never over a face (a portrait is set smaller, from y 330, and the rows start below the chin). Without a photo the title is set
-    large and the rows share the frame."""
+def story_list(title, headlines, label, foot=T.CTA_ARTICLES, lead_photo="", lead_credit="", kicker="Briefing", lead_kind=""):
+    """A numbered list. With a lead photo it is the front page: the photo full bleed at the top, the lead big, the rest under it.
+    lead_kind "person" says the photo is of a person (the post's photo_kind): a portrait is then set smaller, from y 330, so its face
+    ends above the rows. Any other photo, tall or not, covers the frame and the rows lie on its fade. Without a photo the title is
+    set large and the rows share the frame."""
     n = len(headlines)
     if lead_photo and n >= 3:
         lead, rest = headlines[0], list(enumerate(headlines[1:], 2))
-        tall = storycover._tall(lead_photo)
-        # a portrait is set smaller and from y 330, so its face ends above the rows; a scene covers the frame and the rows lie on its fade
-        size = (34 if n >= 5 else 38) if tall else (40 if n >= 5 else 44)
-        lead_px = _fit(lead, ((50, 62), (75, 56), (999, 50))) if tall else _fit(lead, ((50, 78), (75, 68), (999, 60)))
+        person = lead_kind == "person"
+        small = person and storycover._tall(lead_photo)
+        size = (34 if n >= 5 else 38) if small else (40 if n >= 5 else 44)
+        lead_px = _fit(lead, ((50, 62), (75, 56), (999, 50))) if small else _fit(lead, ((50, 78), (75, 68), (999, 60)))
         body = (_kicker(kicker)
-                + f'<div style="display:grid;grid-template-columns:{70 if tall else 84}px minmax(0,1fr);column-gap:16px;align-items:baseline">'
-                f'<span style="font-size:{62 if tall else 76}px;font-weight:800;letter-spacing:-0.03em;line-height:1">1</span>'
+                + f'<div style="display:grid;grid-template-columns:{70 if small else 84}px minmax(0,1fr);column-gap:16px;align-items:baseline">'
+                f'<span style="font-size:{62 if small else 76}px;font-weight:800;letter-spacing:-0.03em;line-height:1">1</span>'
                 f'{_head(t(lead), lead_px, lh=1.04, track=-0.025)}</div>'
-                f'<div style="margin-top:{22 if tall else 34}px">{_rows(rest, size, 36 if tall else 40, 12 if tall else 17)}</div>')
-        return stage(body, label=label, foot=foot, photo=lead_photo, credit=lead_credit, top=330, scale=0.66, kind="person" if tall else None)
+                f'<div style="margin-top:{22 if small else 34}px">{_rows(rest, size, 36 if small else 40, 12 if small else 17)}</div>')
+        return stage(body, label=label, foot=foot, photo=lead_photo, credit=lead_credit, top=330 if small else 120,
+                     scale=0.66 if small else 1.0, kind="person" if person else None)
     size = 66 if n <= 3 else 54 if n == 4 else 46
     body = (_head(title, 132 if n <= 3 else 124, lh=0.98) + f'<div style="margin-top:40px;flex:1;display:flex;flex-direction:column">'
             f'{_rows(list(enumerate(headlines, 1)), size, 62, 0, fill=True)}</div>')
     return stage(body, label=label, foot=foot, align="flex-start")
 
 
-def story_number(figure, headline, label, unit="", qualifier="", photo="", credit=""):
+def story_number(figure, headline, label, unit="", qualifier="", photo="", credit="", photo_kind=""):
     """One figure from a published post and its headline. A quantity carries its unit; a qualifier the headline puts before
     it ("Up to") stays, so the figure is never stated more firmly than the post stated it."""
     run = max((sum(0.6 if c.islower() else 0.75 for c in w) for w in figure.split()), default=0.75)
@@ -111,10 +113,12 @@ def story_number(figure, headline, label, unit="", qualifier="", photo="", credi
     pre = f'<div style="font-size:72px;font-weight:600;color:{DIM};line-height:1">{e(qualifier)}</div>' if qualifier else ""
     unit_html = f'<div style="font-size:110px;font-weight:800;line-height:1;margin-top:10px;letter-spacing:-0.03em">{e(unit)}</div>' if unit else ""
     fig = (pre + f'<div class="num" style="font-size:{size}px;font-weight:800;line-height:.86;letter-spacing:-0.055em;margin-top:{8 if qualifier else 0}px">{e(figure)}</div>' + unit_html)
+    if photo and photo_kind == "person" and storycover._tall(photo):
+        photo = ""  # the figure and the headline would lie over a face: a portrait never carries this frame
     head_size = _fit(headline, ((50, 72), (75, 64), (999, 56))) if photo else _fit(headline, ((50, 104), (75, 92), (999, 80)))
     if photo:
         body = _kicker("The number") + fig + _head(t(headline), head_size, top=48, weight=700, lh=1.08, track=-0.02)
-        return stage(body, label=label, foot=T.CTA_ARTICLE, photo=photo, credit=credit)
+        return stage(body, label=label, foot=T.CTA_ARTICLE, photo=photo, credit=credit, kind="person" if photo_kind == "person" else None)
     # no photo: the figure stands at the top of the column and the headline at its foot, so the frame is the figure
     return stage(f'{_kicker("The number")}{fig}<div style="flex:1"></div>{_head(t(headline), head_size, weight=700, lh=1.08, track=-0.02)}',
                  label=label, foot=T.CTA_ARTICLE, align="flex-start")
@@ -136,20 +140,23 @@ def story_numbers(rows, label):
     return stage(body, label=label, foot=T.CTA_ARTICLES, align="flex-start")
 
 
-def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit=""):
+def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit="", photo_kind=""):
     """Company file: the company's last headlines with their dates. On a photo the kicker and the white logo stand together high in the
     frame (so neither lies on a sign or a face lower down) and the rows lie on the fade; the logo's credit has its own line."""
+    small = bool(photo) and photo_kind == "person" and storycover._tall(photo)  # a portrait: set smaller, rows below the chin, type a step down
+    steps = ((55, 44), (80, 40), (999, 38)) if small else ((55, 58), (80, 52), (999, 46))
     items = "".join(f'<div style="{"flex:1;" if not photo else ""}margin-top:{30 if photo and i else 0}px;padding-top:22px;border-top:1px solid {HAIR};'
                     f'display:flex;flex-direction:column;justify-content:center">'
-                    f'<div class="num" style="font-size:32px;font-weight:700;color:{DIM}">{e(d)}</div>'
-                    f'<div style="margin-top:8px;font-size:{_fit(h, ((55, 58), (80, 52), (999, 46)))}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
+                    f'<div class="num" style="font-size:{28 if small else 32}px;font-weight:700;color:{DIM}">{e(d)}</div>'
+                    f'<div style="margin-top:8px;font-size:{_fit(h, steps)}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
     logo = _logo_white(logo_uri, 130)
     mark = logo or _head(t(name), 120, lh=1.0)
     credits = [c for c in (credit, logo_credit if logo else "") if c]
     if photo:
         extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{_kicker("Company file")}{mark}</div>'
-        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra)
+        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra, top=330 if small else 120,
+                     scale=0.56 if small else 1.0, kind="person" if photo_kind == "person" else None)
     body = (_kicker("Company file") + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
     return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, align="flex-start")
 

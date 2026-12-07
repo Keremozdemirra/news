@@ -100,7 +100,9 @@ class EveryLayout(unittest.TestCase):
                 f = Path(tmp) / f"{abs(hash(label))}.png"
                 w, h = gate.size(fmt)
                 render.shoot(html, f, w, h)
-                return label, gate.edge_ink(f, fmt)
+                # a photo that runs to the edge is allowed in the margins (the gate's own check passes its bleed boxes); the crop of a photo
+                # decides which of its pixels lie there, so the page's measured bleed is passed as gate.check does
+                return label, gate.edge_ink(f, fmt, gate.measure(html, fmt).get("bleed") or [])
 
             with ThreadPoolExecutor(4) as ex:
                 results = list(ex.map(one, pages))

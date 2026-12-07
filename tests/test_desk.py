@@ -1147,6 +1147,57 @@ class Formats(Tmp):
         with mock.patch.object(desk, "now", return_value=w):
             self.assertEqual(desk._photo(json.loads((desk.QUEUE / "2026-11-2x-b" / "post.json").read_text())), ("", ""))
 
+    def test_a_lead_photo_must_name_its_subject_or_the_next_rows_photo_leads(self):
+        """A blue sky under "Blue Origin raises $10 billion" said nothing about the story: the photo is refused and the next row's photo,
+        which names its subject, leads with its own headline."""
+        w = _at(1, 6, 20)
+        cr = "Photo: A, CC BY 4.0, via Wikimedia Commons"
+        self.pub("a", "Blue Origin raises more than $10 billion", w, 2, score=12, photo=True, credit=cr, company="Blue Origin",
+                 photo_kind="company", photo_file="Blue sky and clouds.jpg")
+        self.pub("b", "Nvidia halts chip shipments", w, 3, score=9, photo=True, credit=cr, company="Nvidia", photo_kind="company",
+                 photo_file="NVIDIA Headquarters.jpg")
+        self.pub("c", "ECB picks president", w, 4, score=8)
+        out = self.run_at(w, "last12")["last12"]
+        self.assertLess(out.index("Nvidia halts"), out.index("Blue Origin raises"))  # the photo's post leads
+        self.assertIn("data-photo", out)
+        # none qualifies: type
+        for pid in ("a", "b"):
+            path = desk.QUEUE / f"2026-11-2x-{pid}" / "post.json"
+            d = json.loads(path.read_text())
+            d["photo_file"] = "Blue sky and clouds.jpg"
+            path.write_text(json.dumps(d))
+        (desk.QUEUE / "2026-11-24-last12").rename(desk.QUEUE / "2026-11-24-last12-gone")
+        shutil_rm = __import__("shutil").rmtree
+        shutil_rm(desk.QUEUE / "2026-11-24-last12-gone")
+        out = self.run_at(w.replace(hour=6, minute=30), "last12")["last12"]
+        self.assertNotIn("data-photo", out)
+
+    def test_subject_named_by_the_commons_title_not_by_the_picture_s_shape(self):
+        named = lambda **k: desk._subject_named({"headlines": ["Blue Origin raises more than $10 billion"], **k})  # noqa: E731
+        self.assertTrue(named(photo_kind="company", company="Blue Origin", photo_file="Lunar Plant 1, Blue Origin, Merritt Island (55608506062).jpg"))
+        self.assertFalse(named(photo_kind="company", company="Blue Origin", photo_file="Blue sky with clouds.jpg"))
+        self.assertTrue(named(photo_kind="person", person="Chuck Schumer", photo_file="Chuck Schumer January 2016.jpg"))
+        self.assertFalse(named(photo_kind="person", person="Chuck Schumer", photo_file="A crowd.jpg"))
+        self.assertTrue(named(photo_kind="scene", photo_file="A harbour.jpg"))  # a vetted archive scene: photo_fit judges it
+
+    def test_a_photo_is_tagged_person_by_the_post_not_by_its_aspect(self):
+        import tempfile
+        from PIL import Image
+        from aidaily import storycover
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "tall.jpg"
+            Image.new("RGB", (900, 1400), (120, 90, 60)).save(f)
+            uri = f.as_uri()
+            self.assertIn('data-kind="scene"', storycover.photo_layer(uri))
+            self.assertIn('data-kind="person"', storycover.photo_layer(uri, kind="person"))
+            from aidaily import storyfamily as SF
+            heads = ["Senate leader will not run", "Doj says no evidence", "Tesla ends merger talks"]
+            self.assertIn('data-kind="scene"', SF.story_list("T", heads, "7 Dec", lead_photo=uri, lead_credit="Photo: A, CC0"))
+            small = SF.story_list("T", heads, "7 Dec", lead_photo=uri, lead_credit="Photo: A, CC0", lead_kind="person")
+            self.assertIn('data-kind="person"', small)
+            self.assertIn("width:713px", small)  # a portrait is set smaller (0.66 of the frame) so its face ends above the rows
+            self.assertNotIn("data-photo", SF.story_number("$1B", "Chief says", "7 Dec", photo=uri, credit="Photo: A", photo_kind="person"))
+
     def test_person_story_needs_a_portrait_named_after_the_person(self):
         w = _at(1, 13, 40)
         self.pub("a", "Thariq Shihipar joins OpenAI", w, 2, person="Thariq Shihipar", photo=True,
@@ -1936,7 +1987,7 @@ class Formats(Tmp):
 
         def web(n, head, hours_ago, photo=True, **kw):
             pid = f"2026-11-2x-{n}"
-            kw = {"score": 8.2, "layout": "type", "credit": credit, "photo_file": f"{n}.jpg", "photo_kind": "place", **kw}
+            kw = {"score": 8.2, "layout": "type", "credit": credit, "photo_file": f"{head}.jpg", "photo_kind": "place", **kw}  # a photo named for its subject
             self.write_post(pid, status="web", tier="web", headlines=[head],
                             published=(w - timedelta(hours=hours_ago)).isoformat(), **kw)
             (desk.MEDIA / pid).mkdir(parents=True, exist_ok=True)

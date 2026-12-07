@@ -28,15 +28,46 @@ def _tall(uri):
     return bool(dims) and dims[1] / dims[0] > 1.15
 
 
+def scene_crop(uri):
+    """(object-position, zoom) for a scene photo covering a 9:16 frame. Height is fitted, so x is the only free axis: the window with the
+    most detail (edges) keeps the building or the machine in frame and not the sky beside it. When the upper part is smooth next to the
+    lower (a sky over the subject), the photo is also drawn larger from its bottom edge, which drops the empty top."""
+    path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
+    dims = focus.jpeg_size(path) if path and Path(path).exists() else None
+    if not dims:
+        return "50% 50%", 1.0
+    w, h = dims
+    W = 96
+    H = max(8, round(W * h / w))
+    raw = focus._decode(path, W, H)
+    if raw is None:
+        return "50% 50%", 1.0
+    y = [[0.299 * raw[(r * W + c) * 3] + 0.587 * raw[(r * W + c) * 3 + 1] + 0.114 * raw[(r * W + c) * 3 + 2] for c in range(W)] for r in range(H)]
+    edge = [[abs(y[r][c] - y[r][c - 1]) + abs(y[r][c] - y[r - 1][c]) if r and c else 0.0 for c in range(W)] for r in range(H)]
+    frac = min(1.0, (1080 / 1920) / (w / h))  # the share of the photo's width a 9:16 frame shows
+    cols = [sum(edge[r][c] for r in range(H)) for c in range(W)]
+    win = max(1, round(frac * W))
+    best = max(range(W - win + 1), key=lambda i: sum(cols[i:i + win])) if frac < 0.98 else 0
+    room = W - win
+    x = round(100 * best / room) if room else 50
+    rows = [sum(edge[r][best:best + win]) for r in range(H)]
+    cut = int(H * 0.45)
+    top, bottom = sum(rows[:cut]) / max(cut, 1), sum(rows[cut:]) / max(H - cut, 1)
+    return (f"{x}% 100%", 1.55) if top < 0.7 * bottom else (f"{x}% 50%", 1.0)
+
+
 def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
     """The photo as the bottom layer of a 1080x1920 story. A landscape or square photo covers all 1920 px, scaled up and
     cropped. A portrait would show a face the size of the screen, so it is set the frame's width from `top` down, and its own
     blurred, darkened enlargement fills the rest: the picture still runs edge to edge, with no band of black."""
+    kind = kind or "scene"  # "person" only when the caller knows the photo is of a person (the post's photo_kind), never from its shape
+    if pos is None and kind != "person":
+        pos, auto = scene_crop(photo_uri)
+        zoom = zoom if zoom != 1.0 else auto
     pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
     box = (f"inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos};"
            f"transform:scale({zoom});transform-origin:{pos}")
     mask = "-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%);"
-    kind = kind or ("person" if _tall(photo_uri) else "scene")
     if _tall(photo_uri) and scale != 1.0:  # a tight crop drawn smaller: its sides are feathered into the enlargement behind it
         w = round(1080 * scale)
         mask = ("-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%),"
@@ -60,7 +91,7 @@ def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", lo
     # a landscape or square photo covers all 1920 px, scaled up and cropped. A portrait would show a face the size of the screen,
     # so it is set the frame's width from `top` down, and its own blurred, darkened enlargement fills the rest: the picture
     # still runs edge to edge, with no band of black, and the fade carries the lower part into the type
-    under = photo_layer(photo_uri, pos, top, zoom)
+    under = photo_layer(photo_uri, pos, top, zoom, "person")
     credit = re.sub(r"\s+https?://[^\s,]+", "", credit or "")  # a source address inside a credit is not read aloud on a story
     line = " · ".join(x for x in (entities.edited(entities.clean_credit(credit)), logo_credit) if x)
     logo = (f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse 420px 240px at {shade},rgba(0,0,0,.6),rgba(0,0,0,0) 100%)"></div>'
