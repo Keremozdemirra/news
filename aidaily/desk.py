@@ -2288,6 +2288,23 @@ def _subject_named(p):
     return any(len(flat(n)) >= 4 and flat(n) in hay for n in needles if n)
 
 
+def _verdict_ok(p):
+    """False when the post's photo fails entities.photo_verdict: by the answer stored on the post (photo_truth, written at build and
+    before publishing), or, in a live run, by Commons' answer now for the file (photometa.truth, one lookup per file and run). A
+    verdict that cannot be had (offline, Commons unreachable) is not a refusal. Cards already drop such a photo at build; a story
+    reads the stored post, which can be older than the rule (the quotecatalog Bitcoin photo asks for a credit with a live link)."""
+    f = p.get("photo_file")
+    if not f:
+        return True
+    stored = ((p.get("photo_truth") or {}).get("files") or {}).get(f)
+    if stored is not None and not stored.get("ok", True):
+        return False
+    if photometa.live():
+        t = photometa.truth(f)
+        return t is None or bool(t.get("ok"))
+    return True
+
+
 def _photo(p, fresh=False):
     """(uri, credit) of the post's licensed photo, or ("", ""): a photo goes on a story only with its credit.
     fresh: not when another story showed that photo today."""
@@ -2296,6 +2313,8 @@ def _photo(p, fresh=False):
     from . import feedlayouts
     if p and feedlayouts.photo_fit(p) == "low":
         return ("", "")  # a generic archive scene says nothing about the story; the frame goes without a photo
+    if p and not _verdict_ok(p):
+        return ("", "")  # Commons' verdict (photo_verdict) is read for the stored photo too, so an old post cannot carry a refused file onto a story
     if p and not _subject_named(p):
         return ("", "")  # a photo that does not name the story's subject says nothing about it: the next row's photo, or type
     uri = _media(p, "photo.jpg") if p else ""
@@ -2770,7 +2789,10 @@ def _market_source(keys, short=False):
 CLOSE_MAX_DAYS = 4
 
 
-def _market_rows(m, keys, today, every=False, max_days=10):
+STORY_CLOSE_TRADING_DAYS = 1  # the story close shows the last trading day's print; a Treasury print trails by one day, anything older is left out
+
+
+def _market_rows(m, keys, today, every=False, max_days=10, max_trading=None):
     """(name, value, move, date) per fresh series: the move against the previous print, the date only when the print
     is not today's (EIA spot prices lag by days, a Treasury print can trail by one), or on every row with `every`
     (a feed post outlives its day). A stale series is left out."""
@@ -2779,6 +2801,8 @@ def _market_rows(m, keys, today, every=False, max_days=10):
     for k in keys:
         st = markets.stat(m, k)
         if not st or st[3] is None or (today - date.fromisoformat(st[2])).days > max_days or not markets.is_fresh(k, st[2], today):
+            continue
+        if max_trading is not None and markets.business_days_old(st[2], today) > max_trading:
             continue
         name, v, d, ch, pct, _ = st
         nd = markets.SERIES[k][2]
@@ -2804,11 +2828,11 @@ def _close_asof(m, keys):
     return out
 
 
-def _close_rows(m, today, every=False, max_days=10):
+def _close_rows(m, today, every=False, max_days=10, max_trading=None):
     """(fx rows, fx keys, rates-and-energy rows, keys) of the close. The ECB deposit rate leads the second group as a
     standing row; its date cell reads "since 16 Sep", the day the rate took effect."""
-    fx, fx_keys = _market_rows(m, FX_KEYS, today, every, max_days)
-    re_rows, re_keys = _market_rows(m, RATES_ENERGY_KEYS, today, every, max_days)
+    fx, fx_keys = _market_rows(m, FX_KEYS, today, every, max_days, max_trading)
+    re_rows, re_keys = _market_rows(m, RATES_ENERGY_KEYS, today, every, max_days, max_trading)
     dfr = (m or {}).get("dfr") or {}
     if dfr.get("value") is not None and dfr.get("since"):
         since = date.fromisoformat(dfr["since"])
@@ -2829,7 +2853,7 @@ def _s_markets(day, label):
     fix = markets.stat(m, "eurusd")
     if not fix or fix[2] != today.isoformat():  # no ECB fix today (weekend, TARGET holiday, not in yet): no close to show
         return []
-    fx, fx_keys, re_rows, re_keys = _close_rows(m, today, max_days=CLOSE_MAX_DAYS)
+    fx, fx_keys, re_rows, re_keys = _close_rows(m, today, max_days=CLOSE_MAX_DAYS, max_trading=STORY_CLOSE_TRADING_DAYS)
     if len(fx) < 4:
         return []
     if re_keys and re_keys[0] == "dfr":  # the story has no date cell: "unchanged since 16 Sep" goes in the move line
@@ -2837,11 +2861,12 @@ def _s_markets(day, label):
         re_rows[0] = (n, v, f"{c} {d}", "")
     energy = any(markets.SERIES[k][3] == "eia" for k in re_keys if k in markets.SERIES)
     more = len(re_rows) >= 3
-    first = _queue_story(f"{day}-markets", R.T.story_markets("Currencies.", fx, label, _market_source(fx_keys, short=True), more=more),
-                         "Markets close: currencies")
+    title, what = ("Rates and energy.", "rates and energy") if energy else ("Rates.", "rates")
+    # the first frame names what the second really shows, never energy it does not have
+    first = _queue_story(f"{day}-markets", R.T.story_markets("Currencies.", fx, label, _market_source(fx_keys, short=True),
+                                                             more=title[:-1] if more else ""), "Markets close: currencies")
     if not more:  # no second frame: the first does not promise one
         return [first]
-    title, what = ("Rates and energy.", "rates and energy") if energy else ("Rates.", "rates")
     second = _queue_story(f"{day}-markets-b", R.T.story_markets(title, re_rows, label, _market_source(re_keys, short=True)),
                           f"Markets close: {what}", delay=1, after=f"{day}-markets")
     return [first, second]

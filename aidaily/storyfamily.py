@@ -345,7 +345,8 @@ def _move_color(move):
 
 
 def story_markets(title, rows, label, source, more=False):
-    """Markets close: official prints only, one row each (name, value, move, date). The rows share the frame."""
+    """Markets close: official prints only, one row each (name, value, move, date). The rows share the frame. more: the name of the
+    next frame ("Rates", "Rates and energy"), which the foot promises; False when there is none."""
     items = "".join(f'<div style="flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;align-items:center;border-top:1px solid {HAIR}">'
                     f'<div><div style="font-size:54px;font-weight:800;letter-spacing:-0.03em;line-height:1.05">{e(n)}</div>'
                     + (f'<div class="num" style="margin-top:4px;font-size:32px;font-weight:500;color:{MUTE}">{e(d)}</div>' if d else "")
@@ -354,7 +355,7 @@ def story_markets(title, rows, label, source, more=False):
                     for n, v, c, d in rows)
     body = (_head(e(title), 112, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:flex;flex-direction:column">{items}</div>'
             f'<div data-credit style="margin-top:24px;font-size:26px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
-    return stage(body, label=label, foot="Rates and energy next" if more else "Every rate: link in bio", align="flex-start")
+    return stage(body, label=label, foot=f"{more} next" if isinstance(more, str) and more else "Rates and energy next" if more else "Every rate: link in bio", align="flex-start")
 
 
 def story_chart(name, pts, first, last, move, span, label, source):
