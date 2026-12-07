@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T12:35:17+00:00",
-   "checked": 9,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T12:37:18+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,42 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T15:23:01+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351",
-   "headline": "Cognition raises more than $3 billion at a $78 billion valuation",
-   "claim": "H",
-   "text": "The AI coding company, based in San Francisco, counts the new money in its valuation, with Avenir, Founders Fund, General Catalyst, Khosla and Lightspeed leading.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T00:45:14+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
-   "headline": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
-   "claim": "H",
-   "text": "Ethiopia approves constitutional changes letting Abiy Ahmed become president",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T00:45:14+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "headline": "Amazon launches its first open-weight AI model",
-   "claim": "H",
-   "text": "Amazon launches its first open-weight AI model",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T00:45:14+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/faxes-and-analogue-phones-europes-largest-fund-manager-readies-for-cyberrisks",
-   "headline": "Amundi says cyberthreats are among the biggest tail risks for markets",
-   "claim": "H",
-   "text": "Amundi says cyberthreats are among the biggest tail risks for markets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T00:45:14+00:00"
-  },
   {
    "url": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html",
    "headline": "Generali Central CEO says 12-15% medical inflation pressures health premiums",
@@ -3773,6 +3740,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-07T14:49:38+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p42#a261207p42",
+   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "claim": "S1",
+   "text": "Fidium Holdings is owned by private equity, and the deal is a move that will expand Verizon's broadband business.",
+   "why": "source cuts off before naming what the move expands",
+   "verdict": "line dropped",
+   "at": "2026-12-07T15:23:01+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
+   "headline": "Supreme Court rejects Intel and Google challenge to patent-review policy",
+   "claim": "C",
+   "text": "Supreme Court rejects Intel and Google patent challenge",
+   "why": "'patent challenge' suggests attacking patents, not the review policy",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T15:23:01+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p42#a261207p42",
+   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "claim": "H",
+   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T15:23:01+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
+   "headline": "Supreme Court rejects Intel and Google challenge to patent-review policy",
+   "claim": "H",
+   "text": "Supreme Court rejects Intel and Google challenge to patent-review policy",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T15:23:01+00:00"
   }
  ]
 }
