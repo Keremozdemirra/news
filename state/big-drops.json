@@ -10,28 +10,6 @@
   "person": "",
   "company": ""
  },
- "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1": {
-  "at": "2026-12-05T21:11:19+00:00",
-  "first": "2026-12-05T21:11:19+00:00",
-  "headline": "US military executes Fort Hood murderer by firing squad",
-  "why": "select: skip topic 'murderer'",
-  "newsrooms": 7,
-  "score": 10.99,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
- "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack": {
-  "at": "2026-12-05T21:45:52+00:00",
-  "first": "2026-12-05T21:45:52+00:00",
-  "headline": "One Australian hostage killed by militants in Pakistan mine attack",
-  "why": "select: skip topic 'killed'",
-  "newsrooms": 7,
-  "score": 10.95,
-  "dek": "",
-  "person": "",
-  "company": ""
- },
  "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-06T18:50:50+00:00",
   "first": "2026-12-06T12:40:53+00:00",
@@ -72,6 +50,17 @@
   "why": "select: skip topic 'killed'",
   "newsrooms": 4,
   "score": 9.47,
+  "dek": "",
+  "person": "",
+  "company": ""
+ },
+ "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss": {
+  "at": "2026-12-07T01:05:49+00:00",
+  "first": "2026-12-07T01:05:49+00:00",
+  "headline": "US military launches another boat strike in Caribbean Sea, killing two",
+  "why": "select: skip topic 'killing two'",
+  "newsrooms": 3,
+  "score": 10.23,
   "dek": "",
   "person": "",
   "company": ""
