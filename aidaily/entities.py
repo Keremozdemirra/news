@@ -315,6 +315,13 @@ def archive_label(kind, topic=""):
     return "Archive photo, not from this event."
 
 
+# A public-domain original can still reach Commons as a wire copy (a handout "via REUTERS", an "AP Photo"): the agency is named in the
+# description or credit rather than the author field. Such a file is not used; the original from its own source is.
+WIRE_COPY = re.compile(r"(?i)\b(reuters|ap photo|associated press|getty|afp|epa-efe|handout via|via (?:reuters|ap|afp|getty)|"
+                       r"agence france|shutterstock|alamy|pool photo|bloomberg via)\b")
+NON_COMMERCIAL = re.compile(r"(?i)non-?\s?commercial|not for commercial|no commercial use")
+
+
 def photo_verdict(info):
     """(ok, credit, why, creator, licence) for one Commons imageinfo: reuse needs a free licence and no agency in author,
     credit, attribution or EXIF copyright. `why` names the rule that failed (empty when ok); creator and licence are what
@@ -335,6 +342,10 @@ def photo_verdict(info):
         why = f"licence {lic!r} is not CC0, public domain or CC BY"
     elif US_ONLY.search(terms) or US_ONLY_CAT.search(cats):
         why = "public domain in the United States only"
+    elif NON_COMMERCIAL.search(" ".join((terms, re.sub(r"<[^>]+>", " ", meta.get("ImageDescription", {}).get("value", ""))))):
+        why = "a non-commercial use note"
+    elif WIRE_COPY.search(" ".join(re.sub(r"<[^>]+>", " ", meta.get(k, {}).get("value", "")) for k in ("ImageDescription", "Credit", "Attribution", "ObjectName"))):
+        why = "wire copy (an agency is named in the description or credit)"
     elif AGENCIES.search(" ".join((artist, exif, credit_line, attribution))):
         why = "agency photo"
     else:
