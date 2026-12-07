@@ -46,5 +46,20 @@
   "time": "2026-12-02T14:05:00+00:00",
   "wrong": "The article gave growth of 1.9% without saying it was the annual rate.",
   "right": "GDP grew 1.9% from a year earlier in the July to September quarter, according to the Australian Bureau of Statistics. The headline and text now say so. Nothing else in the article changes."
+ },
+ {
+  "id": "2026-12-07-0821-3",
+  "time": "2026-12-07T21:25:35+00:00",
+  "wrong": "The summary said: \"The money went to projects including the stalled arch and the White House ballroom.\" The headline said the settlement \"funded\" the projects. The sources report that the payment went to a National Park Service donations account that can support those projects.",
+  "right": "The summary now says the money went to a National Park Service donations account that can support projects including the stalled arch and the White House ballroom, and the headline says the settlement \"was used for\" Trump's D.C. projects.",
+  "checked": {
+   "sources": [
+    "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+    "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+   ],
+   "latest": "CNBC, 7 Dec 2026, reporting the NYT: TikTok agreed to direct the payment to a National Park Service account used to collect donations that can support Trump's projects, including a proposed White House ballroom and a triumphal arch, a Justice Department spokesperson told the Times.",
+   "refute": "Searched for reporting that the $300 million was paid straight to the arch or ballroom: the NYT headline says the settlement was used to fund the D.C. makeover, but no source says it was paid to the projects directly; CNBC adds that the filed settlement only says the payment is wired to the Treasurer of the United States.",
+   "at": "2026-12-07T21:25:35+00:00"
+  }
  }
 ]
