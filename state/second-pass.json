@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T13:41:43+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T14:10:09+00:00",
    "checked": 5,
    "held": 0,
@@ -1199,52 +1193,15 @@
    "checked": 5,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T18:23:08+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981",
-   "headline": "US administration officials meet AI accord signers on Thursday",
-   "claim": "C",
-   "text": "US officials meet AI accord signers on Thursday",
-   "why": "'US officials' broader than 'administration officials'.",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100 after a volatile start",
-   "claim": "H",
-   "text": "Anthropic joins the Nasdaq 100 after a volatile start",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
-   "headline": "Foreign ownership of TSMC falls to about 68%, the lowest since 2005",
-   "claim": "H",
-   "text": "Foreign ownership of TSMC falls to about 68%, the lowest since 2005",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
-   "headline": "South Korea's won rises to its strongest against the dollar in 26 months",
-   "claim": "H",
-   "text": "The won strengthened to 1,321.3 per dollar as chipmakers sold foreign currency earnings and overseas investors bought local stocks.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/foreign-banks-ease-lending-rules/",
-   "headline": "Japan's FSA panel backs draft easing lending rules for foreign banks and funds",
-   "claim": "H",
-   "text": "Japan's FSA panel endorsed looser lending rules for foreign banks and funds as rising corporate borrowing may outstrip domestic lenders.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981",
    "headline": "US administration officials meet AI accord signers on Thursday",
@@ -3765,6 +3722,48 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-07T17:48:46+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
+   "headline": "Meta makes its Muse AI assistant available in the European Union",
+   "claim": "H",
+   "text": "The rollout extends Meta's competition with OpenAI and Google outside the US, and the European Commission says Meta told it beforehand.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T18:23:08+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs",
+   "headline": "Nvidia investor sues board over reinstating Jensen Huang as CEO",
+   "claim": "H",
+   "text": "Nvidia investor sues board over reinstating Jensen Huang as CEO",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T18:23:08+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "headline": "Kalshi asks Supreme Court to let lower courts revisit sports markets case",
+   "claim": "H",
+   "text": "Kalshi asks Supreme Court to let lower courts revisit sports markets case",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T18:23:08+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p42#a261207p42",
+   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "claim": "H",
+   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T18:23:08+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-news-reports-6618316",
+   "headline": "Nvidia, Microsoft and OpenAI are forming an AI agent consortium",
+   "claim": "H",
+   "text": "The group aims to let users exchange data between different AI agents, which could make the technology easier to adopt and manage.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T18:23:08+00:00"
   }
  ]
 }
