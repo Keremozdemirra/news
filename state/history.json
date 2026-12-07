@@ -840,5 +840,27 @@
    "body": "Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.",
    "numbers": ""
   }
+ ],
+ "2026-12-07-1150-1": [
+  {
+   "at": "2026-12-07T11:50:12+00:00",
+   "sha": "772c44a10fc8eb7b3b7106aafbca6e0a8af3383f",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "EU adopts looser merger rules for company deals",
+   "dek": "The European Commission's overhaul loosens longstanding restrictions on mergers in a push to compete with American and Chinese rivals.",
+   "body": "Brussels aims to build European global champions. The Commission announced the easing for the start of the new year, Le Monde in English reported.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-07T23:12:54+00:00",
+   "sha": "143b4c2dc24759c4501c72e868f0d34093a9560a",
+   "kind": "correction",
+   "reason": "Correction: The headline now says the EU adopted looser merger guidelines. The guidelines apply to mergers notified to the Commission from 1 January 2027.",
+   "headline": "EU adopts looser merger guidelines for company deals",
+   "dek": "The European Commission's overhaul loosens longstanding restrictions on mergers in a push to compete with American and Chinese rivals.",
+   "body": "Brussels aims to build European global champions. The Commission announced the easing for the start of the new year, Le Monde in English reported.",
+   "numbers": ""
+  }
  ]
 }
