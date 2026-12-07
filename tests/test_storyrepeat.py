@@ -161,6 +161,35 @@ class StoryRepeat(unittest.TestCase):
         self.assertIn(a["id"], [p["id"] for p in picked])  # the top story is still in the frame
         self.assertLessEqual(len({p["id"] for p in picked} & {a["id"], b["id"], c["id"]}), 2)
 
+    def test_a_number_about_a_post_a_list_showed_as_a_row_is_refused(self):
+        # 7 Dec 08:40: TikTok was row 3 of Last 12 hours and then the Number
+        tik = post("2026-12-07-0800-1", "2026-12-07T08:00:00+00:00", "NYT says TikTok's $300 million settlement funded D.C. projects", company="TikTok")
+        last12 = story("2026-12-07-last12", "2026-12-07T08:40:00+00:00", ["2026-12-07-0700-1", "2026-12-07-0710-1", tik["id"]])
+        everything = rows(tik, last12)
+        why = SR.repeat_of(SR.index(everything), "number", [tik], at=at("2026-12-07T08:41:00"))
+        self.assertIn("was a row there", why)
+        self.assertEqual(SR.repeat_of(SR.index(everything), "number", [tik], at=at("2026-12-08T09:00:00")), "")
+
+    def test_a_post_is_in_at_most_two_stories_a_day_in_every_format_and_row(self):
+        a = post("2026-12-07-0100-1", "2026-12-07T01:00:00+00:00", "Schumer will not seek re-election", "Chuck Schumer", company="")
+        b = post("2026-12-07-0200-1", "2026-12-07T02:00:00+00:00", "A second post", company="")
+        c = post("2026-12-07-0300-1", "2026-12-07T03:00:00+00:00", "A third post", company="")
+        s1 = story("2026-12-07-last12", "2026-12-07T08:40:00+00:00", [a["id"], b["id"]])
+        s2 = story("2026-12-07-today", "2026-12-07T16:00:00+00:00", [b["id"], a["id"], c["id"]])
+        ev = rows(a, b, c, s1, s2)
+        idx = SR.index(ev)
+        now = at("2026-12-07T19:40:00")
+        self.assertEqual(SR.capped(idx, now), {a["id"], b["id"]})
+        self.assertIn("already in 2 stories", SR.list_repeat(idx, [a["id"], c["id"]], pid="2026-12-07-top5", at=now))
+        self.assertEqual([p["id"] for p in SR.pick_list(idx, [a, b, c], 3, at=now)], [c["id"]])
+        self.assertIn("already in 2 stories", SR.repeat_of(idx, "number", [b], at=now))
+        self.assertIn(c["id"], SR.capped(SR.index(rows(a, b, c, s1, s2, story("2026-12-07-top5", "2026-12-07T19:40:00+00:00", [c["id"], a["id"]]))), at("2026-12-07T20:00:00")))
+        # the answer frame of a question is one story with it, and the day ends
+        ans = story("2026-12-07-quiz-a", "2026-12-07T10:00:00+00:00", [c["id"]], after="2026-12-07-quiz")
+        self.assertNotIn(c["id"], SR.capped(SR.index(rows(a, b, c, s1, s2, ans)), now))
+        self.assertEqual(SR.capped(idx, at("2026-12-08T23:00:00")), set())
+
+
     def test_replaying_the_real_queue_blocks_the_two_deleted_stories(self):
         """The records of 30 Nov to 7 Dec as they stand in queue/: every "Who is this?" after the first is refused."""
         import json

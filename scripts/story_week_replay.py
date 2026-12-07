@@ -3,8 +3,10 @@
 (aidaily/storyrepeat.py) off and once on, and counts which slots filled each day. The stories it builds are its own (a temporary
 queue, marked sent as each tick passes); nothing is drawn, written to queue/ or sent.
     python3 scripts/story_week_replay.py [MEDIA_DIR]
+STORY_POST_CAP=99 switches the daily per-post cap off (the cap is 2 stories per post per 24 hours).
 The photos must be in MEDIA_DIR (scripts/story_formats_round4.py fetches them)."""
 import json
+import os
 import sys
 import tempfile
 from datetime import datetime, timedelta, timezone
@@ -83,7 +85,7 @@ def replay(enabled, feed, media):
                mock.patch.object(desk, "posts", sim_posts), mock.patch.object(R, "shoot", fake_shoot), mock.patch.object(R, "jpeg", lambda *a, **k: None),
                mock.patch.object(desk, "_gate", lambda *a, **k: []), mock.patch.object(desk, "paused", lambda: False),
                mock.patch.object(desk, "cooldown_until", lambda: None), mock.patch.object(desk, "_over_story_quota", lambda extra=0: False),
-               mock.patch.object(desk, "fb_stories_on", lambda: True), mock.patch.dict(desk.CONFIG, {"story_concepts": True, "story_jitter_minutes": 0}),
+               mock.patch.object(desk, "fb_stories_on", lambda: True), mock.patch.dict(desk.CONFIG, {"story_concepts": True, "story_jitter_minutes": 0, **({"story_post_cap": int(os.environ["STORY_POST_CAP"])} if os.environ.get("STORY_POST_CAP") else {})}),
                mock.patch.object(storyrepeat, "repeat_of", tallied(storyrepeat.repeat_of, "repeat_of")),
                mock.patch.object(storyrepeat, "list_repeat", tallied(storyrepeat.list_repeat, "list_repeat"))]
     for p in patches:

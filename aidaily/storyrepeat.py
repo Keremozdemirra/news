@@ -24,6 +24,9 @@ the stories already queued, sent or deleted (a story the Page took after Instagr
                 "Guess the company" a company that a list row named: the answer would be on screen (a company file
                 about a company a list named gives nothing away)
 
+  daily cap     a post is in at most story_post_cap (2) stories in 24 hours, every format and every row counted (7 Dec: Schumer in
+                three, Blanche and Huang in three); the pickers leave a capped post out, the queue guard refuses a frame that has one
+
 A story that was deleted in the app still counts: it went out, and it was deleted because it was a repeat or a miss.
 Held, expired-unsent, skipped and failed-before-send stories never reached a reader and do not count. A record with no
 timestamp is dated by its queue id, and an unreadable one is old: it never blocks for good.
@@ -40,12 +43,12 @@ SPOTLIGHT = {"whois": "person", "person": "person", "quiz": "company", "company"
              "number": None, "fill": None, "complete": None, "bigger": None}
 # formats built on one post: a post a list or another spotlight carried within the day is not theirs
 ONE_POST = ("whois", "person", "quiz", "number", "fill", "complete", "bigger")
-GUESS = ("quiz", "fill", "bigger", "complete")  # formats whose answer is a name or a number a list row may already show
+GUESS = ("quiz", "fill", "bigger", "complete", "number")  # formats whose answer is a name or a number a list row may already show
 LISTS = ("last12", "top5", "today", "board", "week", "shared", "saved", "numbers", "sofar")
 NICKNAMES = {"chuck": "charles", "bob": "robert", "bill": "william", "jim": "james", "mike": "michael", "dick": "richard",
              "tom": "thomas", "tim": "timothy", "ted": "edward", "liz": "elizabeth", "bernie": "bernard", "jen hsun": "jensen", "jenhsun": "jensen", "andy": "andrew", "dan": "daniel", "joe": "joseph"}
 
-SUBJECT_DAYS, EVENT_DAYS, REF_HOURS, LIST_OVERLAP = 14, 7, 24, 2
+SUBJECT_DAYS, EVENT_DAYS, REF_HOURS, LIST_OVERLAP, POST_CAP = 14, 7, 24, 2, 2
 
 
 def spotlight_kind(story_id):
@@ -172,6 +175,27 @@ def _age(at, q):
     return (at - q["at"]).total_seconds() / 3600 if q["at"] else 1e9
 
 
+def appearances(idx, at=None):
+    """{post id: number of Instagram stories that showed it in the last story_ref_hours}, every format and every row counted. A question
+    frame and its answer frame are one story, so an answer frame (it names the question in `after`) adds nothing."""
+    from . import desk
+    at = at or desk.now()
+    hours = _cfg("story_ref_hours", REF_HOURS)
+    n = {}
+    for q in idx:
+        if q.get("after") or _age(at, q) >= hours:
+            continue
+        for r in q["refs"]:
+            n[r] = n.get(r, 0) + 1
+    return n
+
+
+def capped(idx, at=None):
+    """Post ids already in story_post_cap stories (2) in the last 24 hours: no further story may show them."""
+    cap = _cfg("story_post_cap", POST_CAP)
+    return {r for r, k in appearances(idx, at).items() if k >= cap} if ENABLED else set()
+
+
 def repeat_of(idx, kind, posts, pid="", person="", company="", after="", at=None):
     """Why a `kind` story about these posts repeats an earlier one: "<story id>: <reason>", or "" when it is new.
     `pid` and `after` name the story itself and the question frame it answers, which are the same story."""
@@ -185,6 +209,9 @@ def repeat_of(idx, kind, posts, pid="", person="", company="", after="", at=None
     mine_c = set().union(set(), *(_keys(p, "company") for p in posts), {company.lower()} if company else set())
     ref_hours, subject_days, event_days = _cfg("story_ref_hours", REF_HOURS), _cfg("story_subject_days", SUBJECT_DAYS), \
         _cfg("story_event_days", EVENT_DAYS)
+    full = capped([q for q in idx if q["id"] != pid and q["id"] != after and q.get("after") != pid], at) & ids
+    if full:
+        return f"{sorted(full)[0]} is already in {_cfg('story_post_cap', POST_CAP)} stories today"
     for q in idx:
         if q["id"] == pid or q["id"] == after or q.get("after") == pid:
             continue
@@ -225,6 +252,9 @@ def list_repeat(idx, refs, pid="", at=None):
         return ""
     at = at or desk.now()
     hours, most = _cfg("story_ref_hours", REF_HOURS), _cfg("story_list_overlap", LIST_OVERLAP)
+    full = capped([q for q in idx if q["id"] != pid], at) & set(refs)
+    if full:
+        return f"{sorted(full)[0]} is already in {_cfg('story_post_cap', POST_CAP)} stories today"
     for q in idx:
         if q["id"] == pid or not q["list"] or _age(at, q) >= hours:
             continue
@@ -246,6 +276,7 @@ def pick_list(idx, rows, n, at=None):
         return rows[:n]
     at = at or desk.now()
     hours, most = _cfg("story_ref_hours", REF_HOURS), _cfg("story_list_overlap", LIST_OVERLAP)
+    rows = [p for p in rows if p["id"] not in capped(idx, at)]
     prior = [q for q in idx if q["list"] and _age(at, q) < hours]
     leads = {q["lead"] for q in prior}
     ok = lambda chosen, p: not any(len(({p["id"]} | {c["id"] for c in chosen}) & q["refs"]) > most for q in prior)  # noqa: E731
@@ -268,4 +299,4 @@ def carried(idx, hours=None):
     if not ENABLED:
         return set()
     cut = desk.now() - timedelta(hours=hours or _cfg("story_ref_hours", REF_HOURS))
-    return {r for q in idx if q["at"] and q["at"] > cut and q["kind"] in ONE_POST for r in q["refs"]}
+    return {r for q in idx if q["at"] and q["at"] > cut and q["kind"] in ONE_POST for r in q["refs"]} | capped(idx)

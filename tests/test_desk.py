@@ -1180,6 +1180,31 @@ class Formats(Tmp):
         self.assertFalse(named(photo_kind="person", person="Chuck Schumer", photo_file="A crowd.jpg"))
         self.assertTrue(named(photo_kind="scene", photo_file="A harbour.jpg"))  # a vetted archive scene: photo_fit judges it
 
+    def test_a_story_photo_is_refused_when_its_verdict_is_a_no_even_on_an_old_post(self):
+        """The quotecatalog Bitcoin photo asks for a credit with a live link: cards drop it at build, a story reads the stored post."""
+        from aidaily import photometa
+        cr = "Photo: A, CC BY 4.0, via Wikimedia Commons"
+        p = {"id": "2026-12-01-0849-1", "headlines": ["Bitcoin slides"], "credit": cr, "photo_file": "Bitcoin and cryptocurrency.jpg",
+             "photo_kind": "scene"}
+        old = (photometa.LIVE, photometa.LOOKUP)
+        self.addCleanup(lambda: (setattr(photometa, "LIVE", old[0]), setattr(photometa, "LOOKUP", old[1]), photometa.reset_truth()))
+        photometa.LIVE = False
+        self.assertTrue(desk._verdict_ok(p))  # offline and nothing stored: no verdict, no refusal
+        refused = dict(p, photo_truth={"at": "2026-12-01T09:00:00", "files": {p["photo_file"]: {"ok": False, "why": "agency photo"}}})
+        self.assertFalse(desk._verdict_ok(refused))  # the answer stored on the post
+        self.assertEqual(desk._photo(refused), ("", ""))
+        photometa.LIVE = True  # Commons' answer now
+        agency = {"extmetadata": {"LicenseShortName": {"value": "CC BY 4.0"}, "Artist": {"value": "A"}, "Credit": {"value": "AP Photo"}}, "sha1": "x"}
+        photometa.LOOKUP = lambda f: agency
+        photometa.reset_truth()
+        self.assertFalse(desk._verdict_ok(p))
+        photometa.LOOKUP = lambda f: {"extmetadata": {"LicenseShortName": {"value": "CC BY 4.0"}, "Artist": {"value": "A"}}, "sha1": "x"}
+        photometa.reset_truth()
+        self.assertTrue(desk._verdict_ok(p))
+        photometa.LOOKUP = lambda f: (_ for _ in ()).throw(OSError("offline"))
+        photometa.reset_truth()
+        self.assertTrue(desk._verdict_ok(p))  # unreachable: unknown, not a refusal
+
     def test_a_photo_is_tagged_person_by_the_post_not_by_its_aspect(self):
         import tempfile
         from PIL import Image
@@ -1275,6 +1300,37 @@ class Formats(Tmp):
         self.assertEqual({c for c, _ in moves}, {SF.UP, SF.DOWN, SF.MUTE})
         second = json.loads((desk.QUEUE / "2026-11-23-markets-b" / "post.json").read_text())
         self.assertEqual(second["after"], "2026-11-23-markets")  # never shown without the first frame
+
+    def test_markets_close_drops_prints_older_than_the_last_trading_day_and_the_foot_names_the_next_frame(self):
+        """7 Dec: the Rates frame still showed US yields dated 3 Dec, and the Currencies foot promised "Rates and energy" over a
+        frame with no energy."""
+        from aidaily import markets
+        m = self._close()  # Monday 23 Nov: Treasury of the 23rd, EIA of Friday the 20th (one trading day old)
+        m["dfr"] = {"value": 2.5, "since": "2026-09-16"}
+        stale = {k: [[d, v] for d, v in m["series"][k]] for k in m["series"]}
+        for k in ("brent", "wti", "henryhub"):
+            stale[k] = [["2026-11-18", 91.2], ["2026-11-19", 91.8]]  # two trading days old on the Monday
+        with mock.patch.object(markets, "load", return_value=dict(m, series=stale)):
+            out = self.run_at(_at(0, 22, 10), "markets")
+        self.assertEqual(sorted(out), ["markets", "markets-b"])
+        self.assertIn("Rates next", out["markets"])
+        self.assertNotIn("energy", out["markets"].lower())
+        for text in ("Brent", "WTI", "Natural gas", "energy", "19 Nov"):
+            self.assertNotIn(text, out["markets-b"])
+        self.assertIn("US 10-year", out["markets-b"])
+
+    def test_markets_close_without_fresh_yields_or_energy_has_no_second_frame_and_no_promise_of_one(self):
+        from aidaily import markets
+        m = self._close()
+        m["dfr"] = {"value": 2.5, "since": "2026-09-16"}
+        old = {k: list(v) for k, v in m["series"].items()}
+        for k in ("ust2", "ust10", "brent", "wti", "henryhub"):
+            old[k] = [["2026-11-18", 4.6], ["2026-11-19", 4.7]]  # two trading days old on Monday the 23rd
+        with mock.patch.object(markets, "load", return_value=dict(m, series=old)):
+            out = self.run_at(_at(0, 22, 10), "markets")
+        self.assertEqual(sorted(out), ["markets"])
+        self.assertIn("Every rate: link in bio", out["markets"])
+        self.assertNotIn(" next", re.sub(r"<[^>]+>", " ", out["markets"]))
 
     def test_markets_close_waits_for_the_ecb_fix_and_skips_weekends(self):
         from aidaily import markets
@@ -2008,10 +2064,12 @@ class Formats(Tmp):
         for head in ("Share-alike", "No photo", "Doncic", "Yesterday"):
             self.assertNotIn(head, out["last12"])
         self.assertIn(credit, out["last12"])  # the lead photo goes out with its credit
-        # the frame's lead is Xpeng (a); the number story may take a row of it (the China post) but never the lead
+        # a row of the list is not the Number as well (7 Dec: TikTok was row 3 of Last 12 hours and the Number): no figure left, no frame
+        self.assertEqual(self.run_at(w.replace(hour=8, minute=40), "number"), {})
+        web("d", "Vietnam signs a $4.1 billion rail deal with Japan", 4, figure="$4.1 billion")  # not a row of the list
         out = self.run_at(w.replace(hour=8, minute=40), "number")
         self.assertEqual(list(out), ["number"])
-        self.assertIn("$2.5 billion", out["number"])
+        self.assertIn("$4.1 billion", out["number"])
 
     def test_copy_rules_hold_in_every_format(self):
         """Nothing a reader sees says story, AI, or a stock phrase; question slides end on the same footer."""
