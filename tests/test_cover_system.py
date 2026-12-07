@@ -515,5 +515,32 @@ class DerivativeLicence(unittest.TestCase):
         self.assertFalse(cutout.is_crowd("Official portrait of a minister.jpg", (3000, 2000)))
 
 
+class EditedCredit(unittest.TestCase):
+    """A photo set on a dark field with its subject cut out, or let down under the wordmark, is edited: the credit says ", edited"."""
+
+    def credit(self, tmp, **patches):
+        s = story(tmp, person="John Ratcliffe")
+        s["_assets"].update(kind="person", file="John Ratcliffe official photo.jpg", credit="Photo: ODNI, Public domain, via Wikimedia Commons")
+        from aidaily import entities
+        with mock.patch.object(cards, "_headroom", return_value=patches.get("lowered", 0)), mock.patch.object(entities, "FORMER_OFFICE", patches.get("former", set())):
+            html = cards.cover(s, "photo")
+        return re.search(r"data-credit>(.*?)</div>", html).group(1)
+
+    def test_a_plain_photo_carries_no_edit_note_and_a_lowered_one_does(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertNotIn("edited", self.credit(tmp).lower())
+            self.assertTrue(self.credit(tmp, lowered=112).endswith("via Wikimedia Commons, edited"))
+
+    def test_a_cut_out_on_a_dark_field_says_edited_once(self):
+        from aidaily import cutout, entities
+        with tempfile.TemporaryDirectory() as tmp:
+            cut = Path(tmp) / "cut.png"
+            cut.write_bytes(b"png")
+            with mock.patch.object(cutout, "make", return_value=cut):
+                got = self.credit(tmp, former={"John Ratcliffe official photo.jpg"})
+            self.assertTrue(got.endswith("via Wikimedia Commons, edited"), got)
+            self.assertEqual(got.lower().count("edited"), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
