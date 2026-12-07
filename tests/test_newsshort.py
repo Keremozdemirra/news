@@ -168,6 +168,94 @@ class Labels(unittest.TestCase):
             self.assertNotEqual(text.split()[0], "Service")
 
 
+class HeadFrame(unittest.TestCase):
+    def test_a_head_with_room_above_is_kept_whole_with_headroom_and_pulls_out(self):
+        head = (.45, .3, .65, .7)  # plenty of picture above it
+        z0, z1, (cx, cy), _ = N.head_move(head, (3000, 2000))
+        self.assertGreaterEqual(N.head_headroom(head, (3000, 2000)), N.HEAD_TOP - 0.005)
+        self.assertGreater(z0, z1)
+        self.assertGreaterEqual(z1, 1.0)
+
+    def test_a_head_under_the_top_edge_needs_the_ground_extended(self):
+        head = (.45, .05, .65, .46)
+        self.assertLess(N.head_headroom(head, (3000, 2000)), N.HEAD_TOP)
+
+    def test_a_tall_head_zooms_out_to_fit(self):
+        z0, _, _, _ = N.head_move((.3, .0, .7, .8), (2000, 3000))
+        self.assertEqual(z0, 1.0)
+
+
+class OtherFaces(unittest.TestCase):
+    def test_a_window_is_shifted_sideways_until_no_other_face_is_in_it(self):
+        size = (3000, 2000)
+        head = (.50, .20, .62, .55)
+        mv = N.head_move(head, size)
+        other = (.30, .15, .49, .45)  # a face just left of the head
+        self.assertFalse(N.clear_of_others(mv, [other], size))
+        shifted = N.shift_clear(mv, head, [other], size)
+        self.assertIsNotNone(shifted)
+        wx0, _, wx1, _ = N.window_box(shifted, size)
+        self.assertLessEqual(wx0, head[0])
+        self.assertGreaterEqual(wx1, head[2])
+        self.assertTrue(N.clear_of_others(shifted, [other], size))
+
+    def test_when_no_window_can_hold_the_whole_head_without_the_other_face_the_rule_says_so(self):
+        size = (3000, 2000)
+        head = (.50, .20, .62, .55)
+        mv = N.head_move(head, size)
+        self.assertIsNone(N.shift_clear(mv, head, [(.45, .15, .53, .45)], size))  # the other face overlaps the head itself
+
+    def test_a_picture_with_no_other_face_is_left_alone(self):
+        mv = N.head_move((.3, .2, .5, .5), (3000, 2000))
+        self.assertEqual(N.shift_clear(mv, (.3, .2, .5, .5), [], (3000, 2000)), mv)
+
+
+class NeverStops(unittest.TestCase):
+    def _spec(self, tmp):
+        import subprocess
+        paths = []
+        for i, c in enumerate(("red", "green", "blue")):
+            f = Path(tmp) / f"p{i}.jpg"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c={c}:s=3000x2000", "-frames:v", "1", str(f)], check=True)
+            paths.append(f)
+        pics = [{"path": paths[0], "credit": "c", "fx": .5, "fy": .4, "who": "A", "head": (.50, .20, .62, .55), "others": [(.45, .15, .53, .45)]},
+                {"path": paths[1], "credit": "c", "fx": .5, "fy": .5, "who": "B"},
+                {"path": paths[2], "credit": "c", "fx": .5, "fy": .5, "place": "A place", "face": False}]
+        return {"id": "x", "headline": "h", "topic": "t", "pics": pics, "sentences": [
+            {"text": "Hook line.", "shots": [{"pic": 0}]}, {"text": "More words here now.", "shots": [{"pic": 1}]}]}
+
+    def _build(self, spec, tmp):
+        seen = {}
+
+        def fake_beat(t, name, ph, move, seconds, timed):
+            seen[name] = (ph["canvas"].name, seconds)
+            return Path(t) / f"{name}.mp4"
+        spoken = [(Path("a.mp3"), words("Hook line."), 2.0), (Path("b.mp3"), words("More words here now.", 0.5), 3.0)]
+        with mock.patch.object(N, "speak_all", return_value=spoken), mock.patch.object(N, "mix"), \
+                mock.patch.object(N, "shoot_all", side_effect=lambda t, jobs: {n: Path(n) for n, _ in jobs}), \
+                mock.patch.object(N.BM, "canvas", side_effect=lambda src, out, wh, ww=1080: (2160, 2880)), \
+                mock.patch.object(N, "beat_video", fake_beat), mock.patch.object(N, "caption_stream"), mock.patch.object(N, "assemble"), \
+                mock.patch.object(N, "cached_cutout", return_value=None):
+            return N.build(spec, Path(tmp) / "o.mp4", "k", tmp=Path(tmp) / "w", keep=True), seen
+
+    def test_no_clear_window_and_no_cutout_still_ends_in_a_finished_render_with_the_next_picture(self):
+        import tempfile
+        tmp = tempfile.mkdtemp()
+        spec = self._spec(tmp)
+        info, seen = self._build(spec, tmp)
+        self.assertEqual(len(seen), len(info["beats"]))        # every shot was built: the render finished
+        self.assertNotEqual(info["beats"][0][2], 0)             # the unclear picture was dropped from the hook
+
+    def test_with_no_spare_picture_a_place_picture_is_used(self):
+        import tempfile
+        tmp = tempfile.mkdtemp()
+        spec = self._spec(tmp)
+        spec["pics"].pop(1)  # the next eligible picture is gone; the story's place picture remains
+        spec["sentences"][1]["shots"][0]["pic"] = 1
+        info, _ = self._build(spec, tmp)
+        self.assertEqual(info["beats"][0][2], 1)               # the place picture, never the unclear face
+
+
 class Credits(unittest.TestCase):
     def test_an_extended_or_composited_picture_is_credited_as_edited(self):
         self.assertEqual(N.credit_with_edit("Photo: X, Public domain, via Wikimedia Commons", True), "Photo: X, Public domain, via Wikimedia Commons. Edited")
