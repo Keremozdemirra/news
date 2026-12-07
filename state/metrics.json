@@ -1065,17 +1065,17 @@
    "alarms": []
   },
   "2026-12-07": {
-   "attempted": 108,
-   "rejected": 56,
-   "voice_rejected": 3,
-   "copied_cut": 58,
+   "attempted": 121,
+   "rejected": 67,
+   "voice_rejected": 5,
+   "copied_cut": 63,
    "rejected_by": {
-    "other": 51,
-    "fact_mismatch": 2,
-    "voice_tells": 3
+    "other": 59,
+    "fact_mismatch": 3,
+    "voice_tells": 5
    },
    "models": {
-    "claude-sonnet-5-5": 108
+    "claude-sonnet-5-5": 121
    }
   }
  },

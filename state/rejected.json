@@ -58,5 +58,15 @@
   "at": "2026-12-07T10:41:13+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.lemonde.fr/en/economy/article/2026/12/07/eu-eases-merger-rules-in-strategic-shift-to-help-firms-take-on-us-chinese-rivals_6797221_19.html": {
+  "at": "2026-12-07T11:13:50+00:00",
+  "n": 1,
+  "why": "same event as story 0"
+ },
+ "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/": {
+  "at": "2026-12-07T11:14:30+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

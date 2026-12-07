@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T07:15:23+00:00",
-   "checked": 8,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T07:50:19+00:00",
-   "checked": 7,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T08:25:05+00:00",
    "checked": 5,
    "held": 0,
@@ -1199,68 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T11:13:44+00:00",
+   "checked": 6,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T11:14:30+00:00",
+   "checked": 2,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
-   "headline": "Lamine Yamal out until January with hamstring injury",
-   "claim": "H",
-   "text": "Lamine Yamal out until January with hamstring injury",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T19:26:00+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
-   "headline": "Cable One prepares for possible Chapter 11 filing, Bloomberg says",
-   "claim": "H",
-   "text": "Cable One prepares for possible Chapter 11 filing, Bloomberg says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T19:29:28+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/c120a3d0-6169-48c9-bdf6-5ac195c2a5b5?syn-25a6b1a6=1",
-   "headline": "Mexico arrests a mayor in an extortion probe",
-   "claim": "H",
-   "text": "Mexico arrests a mayor in an extortion probe",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T19:29:28+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
-   "headline": "Giants' Kayvon Thibodeaux says 49ers' Kyle Juszczyk broke a code",
-   "claim": "H",
-   "text": "Thibodeaux says Juszczyk's public complaint about end-of-game trash talk in the Seahawks-49ers game made him a target for opponents.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T19:30:27+00:00"
-  },
-  {
-   "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
-   "headline": "Lamine Yamal out until January with hamstring injury",
-   "claim": "H",
-   "text": "Lamine Yamal out until January with hamstring injury",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T19:30:27+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Russian strikes on Kyiv kill five on third consecutive day",
-   "claim": "C",
-   "text": "Russian strikes on Kyiv kill five on third day",
-   "why": "drops 'consecutive' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Russian strikes on Kyiv kill five on third consecutive day",
-   "claim": "S3",
-   "text": "Attacks on Wednesday killed at least a dozen people across Ukraine, authorities said.",
-   "why": "source doesn't attribute the dozen deaths to authorities",
-   "verdict": "line dropped",
-   "at": "2026-12-03T20:04:24+00:00"
-  },
   {
    "url": "https://businessday.ng/climate-and-environment/article/strongest-el-nino-on-record-to-peak-in-january-wmo-warns/",
    "headline": "WMO expects strongest El Niño on record to peak by January",
@@ -3771,6 +3712,63 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-07T10:39:32+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+   "headline": "Fed Chairman Kevin Warsh has not shared policy preferences, NYT says",
+   "claim": "H",
+   "text": "Fed Chairman Kevin Warsh has not shared policy preferences, NYT says",
+   "why": "source says averse to sharing, not that he has not shared",
+   "at": "2026-12-07T11:13:44+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
+   "headline": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
+   "claim": "C",
+   "text": "Competition Bureau gets order to question GFL CEO",
+   "why": "drops 'under oath' from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T11:13:44+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
+   "headline": "European Commission adopts new merger guidelines",
+   "claim": "H",
+   "text": "European Commission adopts new merger guidelines",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:13:44+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+   "headline": "Zelenskyy says Russia wants to destroy Britain's financial markets",
+   "claim": "H",
+   "text": "Zelenskyy says Russia wants to destroy Britain's financial markets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:13:44+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
+   "headline": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
+   "claim": "H",
+   "text": "Competition Bureau gets order to question GFL CEO Patrick Dovigi under oath",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:13:44+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Jersey beat Kuwait by six wickets for first World Cup Qualifier win",
+   "claim": "H",
+   "text": "Jersey beat Kuwait by six wickets for first World Cup Qualifier win",
+   "why": "source says first win in play-offs, not first qualifier win",
+   "at": "2026-12-07T11:14:30+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/golf/videos/crn4k30e9ge9o?at_medium=RSS&at_campaign=rss",
+   "headline": "Scottie Scheffler wins Hero World Challenge by two shots",
+   "claim": "H",
+   "text": "Scottie Scheffler wins Hero World Challenge by two shots",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T11:14:30+00:00"
   }
  ]
 }

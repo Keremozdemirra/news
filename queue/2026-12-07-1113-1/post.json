@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-07-1113-1",
+ "batch": "2026-12-07-1113",
+ "n": 1,
+ "created": "2026-12-07T11:13:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+   "credit": "Photo: Charles & Maggie Boyer, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Charles & Maggie Boyer",
+    "licence": "CC BY 4.0",
+    "file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lunar_Plant_1%2C_Blue_Origin%2C_Space_Commerce_Way%2C_Merritt_Island%2C_FL_%2855608506062%29.jpg",
+    "title": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Blue Origin raises more than $10 billion in first external round\n\nBlue Origin · Business\n\nThe round values Blue Origin at more than $140 billion, and sources say founder Jeff Bezos invested $2 billion. Amazon, Coatue, Accel, OpenAI and Nvidia took part in the round, the first Blue Origin has raised from outside investors.\n\nReported by Financial Times.\nFull article and sources: boardread.news/s/2026-12-07-1113-1\n\nSend this on if you invest in space or compete with SpaceX.\n\n#blueorigin #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261207/p25#a261207p25"
+ ],
+ "links": [
+  "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261207/p25#a261207p25"
+ ],
+ "headlines": [
+  "Blue Origin raises more than $10 billion in first external round"
+ ],
+ "share_for": "if you invest in space or compete with SpaceX",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Business",
+ "photo_file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+ "score": 8.585,
+ "figure": "",
+ "company": "Blue Origin",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Blue Origin rocket",
+ "orgs": [
+  "Blue Origin",
+  "Amazon",
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Blue Origin"
+ ],
+ "dek": "The round values Blue Origin at more than $140 billion, and sources say founder Jeff Bezos invested $2 billion.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Amazon, Coatue, Accel, OpenAI and Nvidia took part in the round, the first Blue Origin has raised from outside investors. The rocket company is raising the money in a push to challenge SpaceX's dominance of the launch market.",
+ "supported": "3188406a4892",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-07T10:30:04+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-07T10:40:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Charles & Maggie Boyer, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+ "logo_meta": [
+  {
+   "name": "Blue Origin",
+   "file": "Blue Origin new logo.svg",
+   "licence": "Public domain",
+   "creator": "Blue Origin",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Origin_new_logo.svg",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Charles & Maggie Boyer",
+  "licence": "CC BY 4.0",
+  "file": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lunar_Plant_1%2C_Blue_Origin%2C_Space_Commerce_Way%2C_Merritt_Island%2C_FL_%2855608506062%29.jpg",
+  "title": "Lunar Plant 1, Blue Origin, Space Commerce Way, Merritt Island, FL (55608506062)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T11:13:57+00:00",
+ "story": ""
+}
