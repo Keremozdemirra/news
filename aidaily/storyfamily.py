@@ -32,8 +32,8 @@ def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zo
     layer = storycover.photo_layer(photo, pos, top, zoom, kind, scale) if photo else ""
     washes = ('<div style="position:absolute;left:0;right:0;top:0;height:700px;background:linear-gradient(to bottom,rgba(0,0,0,.84) 0%,'
               'rgba(0,0,0,.62) 40%,rgba(0,0,0,0) 100%)"></div>'
-              '<div style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,'
-              'rgba(0,0,0,.92) 30%,rgba(0,0,0,.84) 48%,rgba(0,0,0,.6) 66%,rgba(0,0,0,.2) 84%,rgba(0,0,0,0) 100%)"></div>') if photo else ""
+              '<div style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,'
+              'rgba(0,0,0,.94) 30%,rgba(0,0,0,.88) 48%,rgba(0,0,0,.68) 66%,rgba(0,0,0,.24) 84%,rgba(0,0,0,0) 100%)"></div>') if photo else ""
     date = (f'<div class="num" data-text style="position:absolute;right:{SIDE}px;top:{storycover.WORDMARK_TOP + 14}px;font-size:34px;font-weight:600;'
             f'color:{WHITE};text-shadow:0 2px 14px rgba(0,0,0,.6)">{e(label)}</div>') if label else ""
     cred = re.sub(r"\s+https?://[^\s,]+", "", credit or "")
