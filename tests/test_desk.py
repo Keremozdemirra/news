@@ -1017,6 +1017,7 @@ class Formats(Tmp):
     def pub(self, n, head, when, hours_ago=1, logo=False, photo=False, **kw):
         pid = f"2026-11-2x-{n}"
         kw.setdefault("score", 10)
+        kw.setdefault("urls", [f"https://x/{n}"])  # two posts are two reports: a shared link would make them one event
         self.write_post(pid, status="published", published=(when - timedelta(hours=hours_ago)).isoformat(), headlines=[head], **kw)
         (desk.MEDIA / pid).mkdir(parents=True, exist_ok=True)
         if logo:
@@ -1544,6 +1545,69 @@ class Formats(Tmp):
         self.assertEqual(self.run_at(_at(0, 16), "person", "whois"), {})  # once a day
         self.assertEqual(self.run_at(_at(6, 13), "person"), {})  # not on Sunday
 
+    def people_again(self, w, names=("Jensen Huang", "Donald Trump", "Kathy Hochul", "Pablo Hernández de Cos", "Sam Altman")):
+        """The same names in the news again on a later day, as new posts with their own links; the first scores highest."""
+        for i, name in enumerate(names):
+            self.pub(f"q{i}", f"{name} is in the news again", w, 2 + i, person=name, photo=True, score=12 - i,
+                     photo_file=f"{name.split()[-1]} portrait 2026.jpg", credit="Photo: Someone, CC BY 4.0, via Wikimedia Commons")
+
+    def test_whois_never_asks_about_a_person_again_within_two_weeks(self):
+        """30 Nov and 3 Dec 2026: "Who is this?" asked about Jensen Huang twice, built on two different posts."""
+        self.people(_at(0, 11), 5)
+        first = self.run_at(_at(0, 11), "whois")
+        self.assertEqual(answer_of(first["whois-a"])[1], "Jensen Huang")
+        # Thursday: Huang is in the news again with a new report that still scores highest
+        self.people_again(_at(3, 11))
+        second = self.run_at(_at(3, 11), "whois")
+        self.assertEqual(sorted(second), ["whois", "whois-a"])
+        self.assertNotEqual(answer_of(second["whois-a"])[1], "Jensen Huang")
+        # nobody else to ask about: no question, rather than the same person
+        for sid in ("2026-11-26-whois", "2026-11-26-whois-a"):
+            (desk.QUEUE / sid).rename(desk.QUEUE / (sid + "-old"))
+        for pid in list(desk.QUEUE.iterdir()):
+            d = json.loads((pid / "post.json").read_text())
+            if d.get("person") not in ("Jensen Huang", None) and d.get("kind") != "story":
+                (pid / "post.json").write_text(json.dumps({**d, "status": "deleted"}))
+        self.assertEqual(self.run_at(_at(3, 12), "whois"), {})
+
+    def test_a_story_deleted_in_the_app_still_counts_but_a_held_one_does_not(self):
+        self.people(_at(0, 11), 5)
+        self.run_at(_at(0, 11), "whois")
+        for sid in ("2026-11-23-whois", "2026-11-23-whois-a"):
+            path = desk.QUEUE / sid / "post.json"
+            path.write_text(json.dumps({**json.loads(path.read_text()), "status": "deleted", "media_id": "ig-" + sid}))
+        self.people_again(_at(3, 11))
+        self.assertNotEqual(answer_of(self.run_at(_at(3, 11), "whois")["whois-a"])[1], "Jensen Huang")
+        # a held story never reached a reader: it blocks nothing
+        for sid in ("2026-11-23-whois", "2026-11-23-whois-a"):
+            path = desk.QUEUE / sid / "post.json"
+            path.write_text(json.dumps({**json.loads(path.read_text()), "status": "held", "media_id": ""}))
+        for sid in ("2026-11-26-whois", "2026-11-26-whois-a"):
+            (desk.QUEUE / sid).rename(desk.QUEUE / (sid + "-old"))
+        self.assertEqual(answer_of(self.run_at(_at(3, 12), "whois")["whois-a"])[1], "Jensen Huang")
+
+    def test_a_post_a_one_post_story_showed_leaves_the_next_list_frame_that_day(self):
+        w = _at(0, 11)
+        self.people(w, 5)
+        self.run_at(w, "whois")
+        with mock.patch.object(desk, "now", return_value=_at(0, 16)):
+            left = {p["id"] for p in desk._listable(desk._published(24))}
+        self.assertNotIn("2026-11-2x-p0", left)  # the quiz showed Huang's post a few hours ago
+        self.assertIn("2026-11-2x-p1", left)
+
+    def test_the_story_gate_refuses_a_repeat_whatever_picker_built_it(self):
+        self.people(_at(0, 11), 5)
+        self.run_at(_at(0, 11), "whois")
+        with mock.patch.object(desk, "now", return_value=_at(3, 11)), mock.patch.object(desk.R, "shoot") as shot:
+            got = desk._queue_story("2026-11-26-whois", "<p>x</p>", "Who is this", refs=["2026-11-2x-p0"], person="Jensen Huang")
+        self.assertIsNone(got)
+        shot.assert_not_called()
+        self.assertFalse((desk.QUEUE / "2026-11-26-whois").exists())
+        # the answer frame of a story is the same story: it is not a repeat of its own question
+        with mock.patch.object(desk, "now", return_value=_at(0, 12)), mock.patch.object(desk.R, "shoot"), mock.patch.object(desk.R, "jpeg"), \
+             mock.patch.object(Path, "unlink"), mock.patch.object(desk, "_gate", return_value=[]):
+            self.assertIsNotNone(desk._queue_story("2026-11-23-other-a", "<p>x</p>", "x", refs=["2026-11-2x-p4"], after="2026-11-23-whois"))
+
     def test_bigger_compares_two_companies_valuations_and_shows_no_figure(self):
         w = _at(5, 11)  # Saturday
         self.pub("a", "ElevenLabs in talks to raise at a $33B valuation", w, 3, figure="$33B", company="ElevenLabs", logo=True, score=9)
@@ -1883,9 +1947,12 @@ class Formats(Tmp):
         for head in ("Share-alike", "No photo", "Doncic", "Yesterday"):
             self.assertNotIn(head, out["last12"])
         self.assertIn(credit, out["last12"])  # the lead photo goes out with its credit
+        # the number story is never about a post the last-12-hours frame showed an hour ago: it takes one the frame did not
+        self.assertEqual(self.run_at(w.replace(hour=8, minute=40), "number"), {})
+        web("d", "Samsung to invest $4 billion in memory chips", 4, figure="$4 billion", score=7.0)
         out = self.run_at(w.replace(hour=8, minute=40), "number")
         self.assertEqual(list(out), ["number"])
-        self.assertIn("$2.5 billion", out["number"])
+        self.assertIn("$4 billion", out["number"])
 
     def test_copy_rules_hold_in_every_format(self):
         """Nothing a reader sees says story, AI, or a stock phrase; question slides end on the same footer."""
@@ -1893,7 +1960,7 @@ class Formats(Tmp):
         self.pub("a", "Tech giant is fined since 1997 by regulators", w, 3, figure="1997", company="Tech giant")
         out = self.run_at(w)
         for html in out.values():
-            text = re.sub(r"<[^>]+>", " ", html).lower()
+            text = re.sub(r"file://\S+", " ", re.sub(r"<[^>]+>", " ", html)).lower()  # a checkout path may say "stories"
             self.assertNotIn("stories", text)
             self.assertNotRegex(text, r"\bai\b|as it breaks|right here|all day")
         self.assertIn("Answer in the next story", out["fill"])

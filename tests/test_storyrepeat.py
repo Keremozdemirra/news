@@ -1,0 +1,111 @@
+"""Stories never repeat an earlier story: the 30 Nov and 3 Dec 2026 "Who is this?" about Jensen Huang, from the records
+the desk really wrote (the fields storyrepeat reads, copied from queue/)."""
+import unittest
+from datetime import datetime, timezone
+
+from aidaily import desk, storyrepeat as SR
+
+NV = "Nvidia"
+
+
+def post(pid, created, head, person="", company=NV, **kw):
+    return {"id": pid, "status": kw.pop("status", "published"), "created": created, "person": person, "company": company,
+            "headlines": [head], "urls": kw.pop("urls", [f"https://x/{pid}"]), **kw}
+
+
+def story(pid, created, refs, status="published", **kw):
+    return {"id": pid, "kind": "story", "status": status, "created": created, "refs": refs, "headlines": ["Who is this"], "urls": [],
+            "media_id": "m" + pid if status in ("published", "deleted") else "", **kw}
+
+
+HUANG_30 = post("2026-11-30-0007-1", "2026-11-30T00:08:39+00:00", "Nvidia CEO Jensen Huang is due to testify before Congress this week",
+                "Jensen Huang", urls=["https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week"])
+HUANG_1 = post("2026-12-01-1216-1", "2026-12-01T12:16:23+00:00", "Nvidia's Huang is due before House committees in closed-door sessions",
+               "Jensen Huang", urls=["https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-house-committees"])
+HUANG_3 = post("2026-12-03-0127-1", "2026-12-03T01:27:44+00:00", "Jensen Huang jokes on stage at GTC DC after testifying to Congress",
+               "Jensen Huang", urls=["https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"], status="web")
+ALICE = post("2026-12-03-0300-1", "2026-12-03T03:00:00+00:00", "Filings show 400 Nvidia servers at firms tied to Alice Huang", "Alice Huang")
+TRUMP = post("2026-12-03-0400-1", "2026-12-03T04:00:00+00:00", "Trump signs an order on chips", "Donald Trump", company="")
+WHOIS_30 = story("2026-11-30-whois", "2026-11-30T11:02:15+00:00", [HUANG_30["id"]], person="Jensen Huang")
+LAST12_30 = story("2026-11-30-last12", "2026-11-30T06:56:38+00:00", [HUANG_30["id"], "2026-11-30-0227-1"])
+
+
+def rows(*items):
+    return [(dict(p), None) for p in items]
+
+
+def at(text):
+    return datetime.fromisoformat(text).replace(tzinfo=timezone.utc)
+
+
+class StoryRepeat(unittest.TestCase):
+    def check(self, kind, cand, prior, when, **kw):
+        everything = rows(HUANG_30, HUANG_1, HUANG_3, ALICE, TRUMP, *prior)
+        by_id = {p["id"]: p for p, _ in everything}
+        return SR.repeat_of(SR.index(everything), kind, [by_id[r] for r in cand], at=at(when), **kw)
+
+    def test_the_3_dec_whois_on_jensen_huang_is_a_repeat_of_30_nov(self):
+        why = self.check("whois", [HUANG_3["id"]], [WHOIS_30], "2026-12-03T11:01:58", person="Jensen Huang")
+        self.assertIn("2026-11-30-whois: same person", why)
+
+    def test_a_different_person_or_a_namesake_is_not(self):
+        self.assertEqual(self.check("whois", [ALICE["id"]], [WHOIS_30], "2026-12-03T11:01:58", person="Alice Huang"), "")
+        self.assertEqual(self.check("whois", [TRUMP["id"]], [WHOIS_30], "2026-12-03T11:01:58"), "")
+
+    def test_the_person_comes_back_after_the_window(self):
+        self.assertEqual(self.check("whois", [HUANG_3["id"]], [WHOIS_30], "2026-12-20T11:00:00", person="Jensen Huang"), "")
+
+    def test_the_same_post_is_a_spotlight_once_and_a_list_frame_keeps_it_for_a_day(self):
+        self.assertIn("already showed", self.check("number", [HUANG_30["id"]], [WHOIS_30], "2026-12-20T11:00:00"))
+        self.assertIn("in the last 24 hours", self.check("whois", [HUANG_30["id"]], [LAST12_30], "2026-11-30T11:02:15"))
+        self.assertEqual(self.check("whois", [HUANG_30["id"]], [LAST12_30], "2026-12-02T11:02:15", person="Jensen Huang"), "")
+
+    def test_the_same_event_under_another_post_is_a_repeat(self):
+        # two reports of one event under two links, about the same person: half the headline's words are shared
+        again = post("2026-11-30-1214-9", "2026-11-30T12:14:00+00:00", "Jensen Huang is due to testify before Congress this week",
+                     "Jensen Huang")
+        everything = rows(HUANG_30, again, story("2026-11-30-fill", "2026-11-30T09:00:00+00:00", [HUANG_30["id"]]))
+        why = SR.repeat_of(SR.index(everything), "fill", [again], at=at("2026-11-30T13:00:00"))
+        self.assertIn("same event", why)
+        # the same words about two different people are not
+        alice = dict(again, person="Alice Huang", id="2026-11-30-1214-8")
+        self.assertEqual(SR.repeat_of(SR.index(everything), "fill", [alice], at=at("2026-11-30T13:00:00")), "")
+
+    def test_a_deleted_story_counts_and_a_held_or_expired_one_does_not(self):
+        deleted = story("2026-11-30-whois", "2026-11-30T11:02:15+00:00", [HUANG_30["id"]], status="deleted", person="Jensen Huang")
+        self.assertIn("same person", self.check("whois", [HUANG_3["id"]], [deleted], "2026-12-03T11:00:00", person="Jensen Huang"))
+        for status in ("held", "expired", "skipped"):
+            held = story("2026-11-30-whois", "2026-11-30T11:02:15+00:00", [HUANG_30["id"]], status=status, person="Jensen Huang")
+            self.assertEqual(self.check("whois", [HUANG_3["id"]], [held], "2026-12-03T11:00:00", person="Jensen Huang"), "")
+
+    def test_the_answer_frame_is_not_a_repeat_of_its_question(self):
+        q = story("2026-12-03-whois", "2026-12-03T11:01:58+00:00", [ALICE["id"]], person="Alice Huang")
+        self.assertEqual(self.check("whois", [ALICE["id"]], [q], "2026-12-03T11:02:58", pid="2026-12-03-whois-a",
+                                    after="2026-12-03-whois", person="Alice Huang"), "")
+
+    def test_replaying_the_real_queue_blocks_the_two_deleted_stories(self):
+        """The records of 30 Nov to 7 Dec as they stand in queue/: every "Who is this?" after the first is refused."""
+        import json
+        by_id = {}
+        for f in desk.QUEUE.glob("*/post.json"):
+            p = json.loads(f.read_text())
+            by_id[p["id"]] = p
+        if "2026-12-03-whois" not in by_id:
+            self.skipTest("queue/ no longer holds the 30 Nov to 3 Dec stories")
+        everything = [(p, None) for p in by_id.values()]
+        idx = SR.index(everything)
+        refused = {}
+        for s in sorted((p for p in by_id.values() if p.get("kind") == "story" and SR.spotlight_kind(p["id"]) and p.get("refs")),
+                        key=lambda p: p["created"]):
+            when = at(s["created"][:19])
+            why = SR.repeat_of([q for q in idx if q["at"] < when], SR.spotlight_kind(s["id"]), [by_id[r] for r in s["refs"] if r in by_id],
+                               pid=s["id"], person=s.get("person", ""), company=s.get("company", ""), after=s.get("after", ""), at=when)
+            if why:
+                refused[s["id"]] = why
+        self.assertIn("same person", refused["2026-12-03-whois"])
+        self.assertIn("same person", refused["2026-12-03-whois-a"])
+        self.assertNotIn("2026-12-04-person", refused)
+
+
+if __name__ == "__main__":
+    unittest.main()
