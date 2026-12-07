@@ -26,6 +26,7 @@
   "silent-threads",
   "step-instagram-account-read",
   "strong-story-held",
+  "stuck",
   "token-instagram-insights",
   "wf-webcheck"
  ],
@@ -37,12 +38,12 @@
   "ig-failed": "1 Instagram post(s) failed in 24 hours: 2026-12-06-week (HTTP 400 · code 200/5258005 · permission missing).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47739320346)).",
   "silent-instagram": "Instagram has sent nothing for 54 hours (last at 03 Dec 12:31 UTC).",
-  "silent-threads": "Threads has sent nothing for 52 hours (last at 03 Dec 14:11 UTC).",
-  "big-story-dropped": "Big story dropped and nothing on it is out: US military strike on a boat in Caribbean kills two people, described as 'narco-terrorists (4 newsrooms, dropped as: select: skip topic 'kills two'); Barrick halts operations at mine in Pakistan after eight employees killed in attack (4 newsrooms, dropped as: select: skip topic 'killed').",
-  "strong-story-held": "3 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; 2026-12-07-0748-7 (8.7) \"Adama Barrow wins a third term as Gambia's president\": site page held back: empty body.",
-  "silent-ig-stories": "No story went out on Instagram for 92 hours (last 03 Dec 14:10 UTC).",
-  "silent-fb-stories": "No story went out on the Page for 92 hours (last 03 Dec 14:10 UTC).",
+  "silent-threads": "Threads has sent nothing for 53 hours (last at 03 Dec 14:11 UTC).",
+  "big-story-dropped": "Big story dropped and nothing on it is out: US military strike on a boat in Caribbean kills two people, described as 'narco-terrorists (4 newsrooms, dropped as: select: skip topic 'kills two').",
+  "strong-story-held": "4 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; 2026-12-07-0928-1 (8.9) 'Malaysia starts second repatriation round of Myanmar nationals': site page held back: empty body; and 1 more.",
+  "silent-ig-stories": "No story went out on Instagram for 93 hours (last 03 Dec 14:10 UTC).",
+  "silent-fb-stories": "No story went out on the Page for 93 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 136 runs in a row, last at 2026-12-07 10:30 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"APHCbn. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 137 runs in a row, last at 2026-12-07 10:41 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ABSPlE. Trace: state/step-failures.json."
  }
 }
