@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-07-1719-3",
+ "batch": "2026-12-07-1719",
+ "n": 3,
+ "created": "2026-12-07T17:19:49+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "ECB's next president says he will act on inflation\n\nPablo Hernández de Cos · Economy\n\nPablo Hernández de Cos, due to lead the European Central Bank early next year, says he will act resolutely to return inflation to 2%. Pablo Hernández de Cos, the incoming European Central Bank president, says financing needs of heavily indebted governments must not weaken the bank's inflation fight.\n\nBoardRead check: The ECB deposit rate has been 2.50% since 16 Sep 2026.\n\nReported by Financial Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1719-3\n\nSend this on if you hold bonds of heavily indebted governments.\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-says-he-s-ready-to-act-decisively-on-inflation-at-ecb",
+  "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "ECB's next president says he will act on inflation"
+ ],
+ "share_for": "if you hold bonds of heavily indebted governments",
+ "categories": [
+  "funding"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.53,
+ "figure": "2%",
+ "company": "",
+ "ticker": null,
+ "person": "Pablo Hernández de Cos",
+ "person_role": "Spanish economist, incoming European Central Bank president",
+ "image_query": "European Central Bank headquarters",
+ "orgs": [
+  "European Central Bank"
+ ],
+ "venue": "European Central Bank",
+ "logo_names": [],
+ "dek": "Pablo Hernández de Cos, due to lead the European Central Bank early next year, says he will act resolutely to return inflation to 2%.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Pablo Hernández de Cos, the incoming European Central Bank president, says financing needs of heavily indebted governments must not weaken the bank's inflation fight. He says the ECB would act decisively if bond markets turn turbulent.",
+ "supported": "b5ea89f36a10",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T14:07:15+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-07T16:20:11+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "source": "ECB",
+  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+  "text": "The ECB deposit rate has been 2.50% since 16 Sep 2026."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 130,
+    "s": "2%",
+    "quote": "… prepared to take resolute action as needed to return inflation to 2%.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-says-he-s-ready-to-act-decisively-on-inflation-at-ecb",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-says-he-s-ready-to-act-decisively-on-inflation-at-ecb"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T17:19:49+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "European Central Bank building, Frankfurt.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Frankfurt, which the story does not name"
+  ],
+  "at": "2026-12-07T17:19:51+00:00"
+ }
+}

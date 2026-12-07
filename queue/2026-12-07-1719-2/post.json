@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-07-1719-2",
+ "batch": "2026-12-07-1719",
+ "n": 2,
+ "created": "2026-12-07T17:19:45+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia shares fall 5% in early trading on report delay\n\nNvidia · Markets\n\nThe drop, which pressured tech stocks, follows a late quarterly report; Nvidia tied weaknesses to Huang's affair and policy breaches.\n\nReported by BBC; Financial Times.\nFull article and sources: boardread.news/s/2026-12-07-1719-2\n\nSend this on if you hold Nvidia or other tech stocks.\n\n#nvidia #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Nvidia shares fall 5% in early trading on report delay"
+ ],
+ "share_for": "if you hold Nvidia or other tech stocks",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Nvidia sign.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Nvidia sign.jpg",
+ "score": 8.401,
+ "figure": "5%",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "American businessman, Nvidia co-founder and CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The drop, which pressured tech stocks, follows a late quarterly report; Nvidia tied weaknesses to Huang's affair and policy breaches.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "e256f3b52a6f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-07T16:00:23+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-07T16:46:39+00:00"
+  ]
+ ],
+ "consequence": "Nvidia shareholders wait longer for quarterly results while the stock falls.",
+ "so_what_pass": "yes",
+ "context": [
+  {
+   "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 19,
+    "s": "5%",
+    "quote": "Nvidia shares fall 5% after delay to quarterly report.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Will Buckner, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Nvidia sign.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Will Buckner",
+  "licence": "CC BY 2.0",
+  "file": "Nvidia sign.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nvidia_sign.jpg",
+  "title": "Nvidia sign",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

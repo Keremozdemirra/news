@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-07-1719-4",
+ "batch": "2026-12-07-1719",
+ "n": 4,
+ "created": "2026-12-07T17:19:55+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Federal Reserve Bank of New York Building - Full (48126619942).jpg",
+   "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Ajay Suresh from New York, NY, USA",
+    "licence": "CC BY 2.0",
+    "file": "Federal Reserve Bank of New York Building - Full (48126619942).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_Building_-_Full_%2848126619942%29.jpg",
+    "title": "Federal Reserve Bank of New York Building - Full (48126619942)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Americans' inflation expectations ease in New York Fed survey\n\nInflation expectations dipped and views of personal finances improved last month, but fear of job loss worsened, the New York Fed found. The Federal Reserve Bank of New York released the survey on Monday.\n\nOfficial figure: The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above its September 2026 level of 336.940. Source: U.S. Bureau of Labor Statistics.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1719-4\n\nSend this to a colleague who tracks the economy.\n\n#inflation #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
+ ],
+ "headlines": [
+  "Americans' inflation expectations ease in New York Fed survey"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "Federal Reserve Bank of New York Building - Full (48126619942).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Federal Reserve Bank of New York Building - Full (48126619942).jpg",
+ "score": 8.107,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Federal Reserve Bank of New York building",
+ "orgs": [
+  "Federal Reserve Bank of New York"
+ ],
+ "venue": "Federal Reserve Bank of New York",
+ "logo_names": [],
+ "dek": "Inflation expectations dipped and views of personal finances improved last month, but fear of job loss worsened, the New York Fed found.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Federal Reserve Bank of New York released the survey on Monday.",
+ "supported": "c7d352251edd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T16:00:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above its September 2026 level of 336.940.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-07 3.75; DFEDTARU 2026-12-07 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-10"
+  },
+  {
+   "text": "The consumer price index was 3.7% above its level a year earlier in September 2026.",
+   "label": "U.S. Bureau of Labor Statistics",
+   "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-07 3.75; DFEDTARU 2026-12-07 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "bls",
+   "period": "2026-09"
+  },
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, up from 3.50% to 3.75% on Sep 17, 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940. BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2% The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800. BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7% The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-07 3.75; DFEDTARU 2026-12-07 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-07"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above its September 2026 level of 336.940.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://data.bls.gov/timeseries/CUUR0000SA0"
+ },
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
+ ],
+ "credit": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Federal Reserve Bank of New York Building - Full (48126619942).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Ajay Suresh from New York, NY, USA",
+  "licence": "CC BY 2.0",
+  "file": "Federal Reserve Bank of New York Building - Full (48126619942).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_Building_-_Full_%2848126619942%29.jpg",
+  "title": "Federal Reserve Bank of New York Building - Full (48126619942)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T17:19:55+00:00",
+ "story": ""
+}

@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T13:14:04+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T13:39:46+00:00",
    "checked": 7,
    "held": 0,
@@ -1199,79 +1193,15 @@
    "checked": 14,
    "held": 12,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T17:17:11+00:00",
+   "checked": 12,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "C",
-   "text": "Anthropic joins Nasdaq 100 after volatile IPO trading",
-   "why": "adds 'after volatile IPO trading', which the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T03:05:48+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "H",
-   "text": "Anthropic joins the Nasdaq 100",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T03:05:48+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
-   "headline": "Foreign ownership of TSMC shares drops to around 68%, lowest since 2005",
-   "claim": "H",
-   "text": "Foreign ownership of TSMC shares drops to around 68%, lowest since 2005",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T03:05:48+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
-   "headline": "South Korean won hits 26-month high against dollar",
-   "claim": "H",
-   "text": "The won climbed to 1,321.3 per dollar, a 26-month high, as exporters sold dollars and foreign investors bought local shares.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T03:05:48+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors",
-   "headline": "Trump administration and six AI firms agree Dec. 31 deadline for auditors",
-   "claim": "H",
-   "text": "Under voluntary standards, the White House and six AI firms set Dec. 31 for labs to hire outside auditors and form safety teams.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T03:05:48+00:00"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win",
-   "headline": "Luka Doncic records 45-point triple-double in Lakers comeback win",
-   "claim": "C",
-   "text": "Luka Doncic posts 45-point triple-double in Lakers win",
-   "why": "drops 'comeback' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T03:07:25+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows",
-   "headline": "Australia's fiscal authorities expect A$14 billion less revenue over four years",
-   "claim": "C",
-   "text": "Australia sees A$14 billion less revenue in four years",
-   "why": "Says 'Australia sees', not fiscal authorities; 'in' not 'over' four years.",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100 after a volatile start",
-   "claim": "C",
-   "text": "Anthropic joins Nasdaq 100 after volatile IPO start",
-   "why": "Adds 'IPO', which the headline doesn't say.",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T03:39:33+00:00"
-  },
   {
    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
    "headline": "Philippine VP Sara Duterte testifies at her Senate impeachment trial",
@@ -3766,6 +3696,76 @@
    "text": "US Supreme Court turns away Intel, Google challenge to patent policy",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T16:40:26+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p42#a261207p42",
+   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
+   "claim": "S1",
+   "text": "Verizon pays about $6.5 billion for Fidium Holdings, a broadband operator owned by private equity.",
+   "why": "source says agreed to acquire; copy says pays, implying completion",
+   "verdict": "line dropped",
+   "at": "2026-12-07T17:17:11+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+   "headline": "Nigeria says it is Ebola-free after 42 days without a new case",
+   "claim": "C",
+   "text": "Nigeria says it is Ebola-free after 42 days",
+   "why": "drops 'without a new case' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T17:17:11+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Nvidia shares fall 5% in early trading on report delay",
+   "claim": "H",
+   "text": "The drop, which pressured tech stocks, follows a late quarterly report; Nvidia tied weaknesses to Huang's affair and policy breaches.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T17:17:11+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+   "headline": "UK pledges more Storm Shadow missiles to Ukraine as Zelenskyy visits",
+   "claim": "H",
+   "text": "UK pledges more Storm Shadow missiles to Ukraine as Zelenskyy visits",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T17:17:11+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds",
+   "headline": "Americans' inflation expectations ease in New York Fed survey",
+   "claim": "H",
+   "text": "Inflation expectations dipped and views of personal finances improved last month, but fear of job loss worsened, the New York Fed found.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T17:17:11+00:00"
+  },
+  {
+   "url": "https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Meta releases Muse AI assistant in the EU",
+   "claim": "H",
+   "text": "Meta launched Muse in the EU after telling the European Commission beforehand, the Commission said.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T17:17:11+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+   "headline": "Nigeria says it is Ebola-free after 42 days without a new case",
+   "claim": "H",
+   "text": "Nigeria says it is Ebola-free after 42 days without a new case",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T17:17:11+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "headline": "Trump exempts a Texas plant from pollution rules",
+   "claim": "H",
+   "text": "Chemical makers have urged the administration to excuse many polluters from new rules, and the Texas plant now emits carcinogens.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T17:17:11+00:00"
   }
  ]
 }

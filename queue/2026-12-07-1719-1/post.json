@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-07-1719-1",
+ "batch": "2026-12-07-1719",
+ "n": 1,
+ "created": "2026-12-07T17:19:45+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Uncle Nearest founders charged with making up revenue\n\nUncle Nearest, Fawn Weaver · Business\n\nNew York federal prosecutors say co-founders Fawn Weaver and Keith Weaver raised more than $250 million on invented revenue. Prosecutors say Fawn Weaver and Keith Weaver, co-founders of Uncle Nearest, were by 2023 \"simply making up revenue to hit their forecasts.\"\n\nReported by CNBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-07-1719-1\n\nSend this on if you back private companies on their revenue claims.\n\n#unclenearest #fawnweaver #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-07/founders-of-uncle-nearest-whiskey-brand-charged-with-fraud",
+  "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html"
+ ],
+ "headlines": [
+  "Uncle Nearest founders charged with making up revenue"
+ ],
+ "share_for": "if you back private companies on their revenue claims",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.443,
+ "figure": "",
+ "company": "Uncle Nearest",
+ "ticker": null,
+ "person": "Fawn Weaver",
+ "person_role": "American businesswoman, Uncle Nearest co-founder",
+ "image_query": "whiskey bottles",
+ "orgs": [
+  "Uncle Nearest"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "New York federal prosecutors say co-founders Fawn Weaver and Keith Weaver raised more than $250 million on invented revenue.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Prosecutors say Fawn Weaver and Keith Weaver, co-founders of Uncle Nearest, were by 2023 \"simply making up revenue to hit their forecasts.\" Prosecutors say the founders invented triple-digit revenue growth to raise the money. Uncle Nearest is a Tennessee whiskey brand that attracted investors such as Jay-Z.",
+ "supported": "c1673122c235",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T16:56:34+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-07T17:01:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 91,
+    "s": "$250 million",
+    "quote": "… triple-digit revenue growth to raise more than $250 million, federal prosecutors said.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/founders-of-uncle-nearest-whiskey-brand-charged-with-fraud",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+  "https://www.bloomberg.com/news/articles/2026-12-07/founders-of-uncle-nearest-whiskey-brand-charged-with-fraud"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T17:19:45+00:00",
+ "story": ""
+}
