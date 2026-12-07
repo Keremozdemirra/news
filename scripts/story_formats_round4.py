@@ -25,8 +25,11 @@ from aidaily import render as R  # noqa: E402
 # posts whose headline the check against the latest reporting did not hold: left out of the samples
 EXCLUDE = {"2026-12-03-0205-3": "Bennett: he ruled out a minority government that relies on the Joint List, not one led by Eisenkot; Eisenkot has since said he formed a government",
            "2026-12-01-2011-1": "FAA chief: officials say the root cause of the 13 Nov ground stop is still under investigation"}
-# a photo whose Commons page asks for more credit than a story can carry ("Credit www.quotecatalog.com with an active link"): swapped
-PHOTO_SWAP = {"2026-12-03-2039-1": ("Holding Bitcoin cryptocurrency coin.jpg", "Photo: Satheesh Sankaran, CC BY 2.0, via Wikimedia Commons")}
+# a stand-in photo for the catalog: the desk picked the New York Stock Exchange for "Asian tech stocks rise as investors return to AI shares"
+# (a photo the headline does not describe); the catalog shows an Asian exchange instead. Nothing else is swapped: the Bitcoin lead of Most
+# saved and Most shared carries a photo whose Commons page asks for "Credit www.quotecatalog.com with an active link", and those two
+# frames wait for the video branch's photo_verdict rule.
+PHOTO_SWAP = {"2026-12-01-0849-1": ("The Entrance of Tokyo Stock Exchange Main Building 20240329.jpg", "Photo: Suicasmo, CC0, via Wikimedia Commons")}
 NOW = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)  # a Monday noon: the morning's posts are in, the evening slots are not
 UA = "boardread-desk/1.0 (story preview)"
 

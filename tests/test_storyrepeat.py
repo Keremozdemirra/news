@@ -149,7 +149,7 @@ class StoryRepeat(unittest.TestCase):
         # the company named in a row, from another post of the same company, is the same giveaway
         other = post("2026-12-07-0900-1", "2026-12-07T09:00:00+00:00", "TikTok sells its US arm", company="TikTok")
         self.assertIn("was named there", SR.repeat_of(idx, "quiz", [other], at=at("2026-12-07T20:00:00")))
-        self.assertIn("was named there", SR.repeat_of(idx, "company", [other], at=at("2026-12-07T20:00:00")))
+        self.assertEqual(SR.repeat_of(idx, "company", [other], at=at("2026-12-07T20:00:00")), "")  # a company file gives nothing away
 
     def test_the_days_top_story_may_be_a_lower_row_of_a_later_list_but_not_its_lead(self):
         a, b, c, d, e_ = (post(f"2026-12-07-000{i}-1", f"2026-12-07T0{i}:00:00+00:00", f"Story {i}", person=f"Person {i}", company="")

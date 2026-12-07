@@ -2634,7 +2634,7 @@ def _s_today(day, label):
         from . import storyfamily
         when = datetime.fromisoformat(f"{day}T12:00:00+00:00").strftime("%A %-d %B")
         return [_queue_story(f"{day}-today", storyfamily.today_card([p["headlines"][0] for p in top], when, "story"),
-                             "Today on BoardRead: " + "; ".join(p["headlines"][0] for p in top))]
+                             "Today on BoardRead: " + "; ".join(p["headlines"][0] for p in top), refs=[p["id"] for p in top])]
     seen, cand = set(), []
     for p in sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):
         key = ((p.get("logo_names") or [p.get("company")])[0] or "").lower()

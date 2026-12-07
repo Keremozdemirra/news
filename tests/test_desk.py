@@ -1759,7 +1759,8 @@ class Formats(Tmp):
             self.pub(f"c{i}", f"Company {i} news", w, 1 + i % 3, company=f"Co{i}", logo=True)
         out = self.run_at(w, "today")
         self.assertEqual(out["today"].count("<img"), 4)  # five logos: the full 2x2 rows, never a lone tile
-        (desk.QUEUE / "2026-11-26-today").rename(desk.QUEUE / "2026-11-26-today-old")
+        import shutil
+        shutil.rmtree(desk.QUEUE / "2026-11-26-today")  # a second grid would share its rows with the first: that is the list rule's case
         self.pub("c5", "Company 5 news", w, 1, company="Co5", logo=True)
         self.pub("dup", "Co5 again", w, 1, company="Co5", logo=True)
         self.pub("nologo", "No logo news", w, 1, company="CoX")

@@ -21,7 +21,8 @@ the stories already queued, sent or deleted (a story the Page took after Instagr
   lists         no two list frames in 24 hours lead with the same post (it may be a lower row), and any two share at
                 most story_list_overlap (2) rows
   answers       a quiz, a fill or a bigger refuses a post that was a row of any list in the last 24 hours, and a
-                quiz or company file a company that a list row named: the answer would be on screen
+                "Guess the company" a company that a list row named: the answer would be on screen (a company file
+                about a company a list named gives nothing away)
 
 A story that was deleted in the app still counts: it went out, and it was deleted because it was a repeat or a miss.
 Held, expired-unsent, skipped and failed-before-send stories never reached a reader and do not count. A record with no
@@ -198,7 +199,7 @@ def repeat_of(idx, kind, posts, pid="", person="", company="", after="", at=None
         if q["list"] and age < ref_hours:
             if kind in GUESS and shared:
                 return f"{q['id']}: {shared[0]} was a row there in the last {ref_hours} hours, the answer was on screen"
-            if role == "company" and mine_c and desk._same_subject(mine_c, q["companies"]):
+            if kind == "quiz" and mine_c and desk._same_subject(mine_c, q["companies"]):
                 return f"{q['id']}: {sorted(mine_c)[0]} was named there in the last {ref_hours} hours"
         # the same person, whatever the role of the earlier story: a list row or a quiz a day ago is a mention
         if kind in ("whois", "person") and age < ref_hours and any_person(mine_p, q["persons"]):

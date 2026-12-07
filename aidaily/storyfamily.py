@@ -36,10 +36,10 @@ def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zo
               'rgba(0,0,0,.94) 30%,rgba(0,0,0,.88) 48%,rgba(0,0,0,.68) 66%,rgba(0,0,0,.24) 84%,rgba(0,0,0,0) 100%)"></div>') if photo else ""
     date = (f'<div class="num" data-text style="position:absolute;right:{SIDE}px;top:{storycover.WORDMARK_TOP + 14}px;font-size:34px;font-weight:600;'
             f'color:{WHITE};text-shadow:0 2px 14px rgba(0,0,0,.6)">{e(label)}</div>') if label else ""
-    cred = re.sub(r"\s+https?://[^\s,]+", "", credit or "")
-    cred = T.entities.edited(T.entities.clean_credit(cred)) if cred else ""
+    lines = [credit] if isinstance(credit, str) else list(credit or [])  # one line per credit: a photo's and a logo's are never run together
+    creds = [T.entities.edited(T.entities.clean_credit(re.sub(r"\s+https?://[^\s,]+", "", c))) for c in lines if c]
     foot_row = (f'<div style="margin-top:30px">'
-                + (f'<div data-credit style="font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px">{e(cred)}</div>' if cred else "")
+                + "".join(f'<div data-credit style="font-size:22px;line-height:1.3;color:{MUTE};margin-bottom:12px;text-wrap:balance">{e(c)}</div>' for c in creds)
                 + f'<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:40px">'
                 f'<div style="font-size:30px;font-weight:700;color:{DIM}">{e(foot)}</div>'
                 f'<div style="font-size:26px;font-weight:600;color:{DIM};white-space:nowrap">boardread.news</div></div></div>')
@@ -137,20 +137,21 @@ def story_numbers(rows, label):
 
 
 def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit=""):
-    """Company file: the company's last headlines with their dates, under its logo (white, on the picture, high in the frame so it
-    never crowds a sign or a face lower down). logo_credit is the logo's own credit line, set with the photo's."""
+    """Company file: the company's last headlines with their dates. On a photo the kicker and the white logo stand together high in the
+    frame (so neither lies on a sign or a face lower down) and the rows lie on the fade; the logo's credit has its own line."""
     items = "".join(f'<div style="{"flex:1;" if not photo else ""}margin-top:{30 if photo and i else 0}px;padding-top:22px;border-top:1px solid {HAIR};'
                     f'display:flex;flex-direction:column;justify-content:center">'
                     f'<div class="num" style="font-size:32px;font-weight:700;color:{DIM}">{e(d)}</div>'
                     f'<div style="margin-top:8px;font-size:{_fit(h, ((55, 58), (80, 52), (999, 46)))}px;font-weight:700;line-height:1.1;letter-spacing:-0.02em">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
-    mark = _logo_white(logo_uri, 130) or _head(t(name), 120, lh=1.0)
-    credit = " · ".join(x for x in (credit, logo_credit if _logo_white(logo_uri, 130) else "") if x)
+    logo = _logo_white(logo_uri, 130)
+    mark = logo or _head(t(name), 120, lh=1.0)
+    credits = [c for c in (credit, logo_credit if logo else "") if c]
     if photo:
-        extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{mark}</div>'
-        return stage(_kicker("Company file") + items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credit, extra=extra)
+        extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{_kicker("Company file")}{mark}</div>'
+        return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra)
     body = (_kicker("Company file") + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
-    return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credit, align="flex-start")
+    return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, align="flex-start")
 
 
 def story_person(photo_uri, name, headline, credit, label):

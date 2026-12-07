@@ -22,9 +22,10 @@ EXCLUDE = {"2026-12-03-0205-3", "2026-12-01-2011-1"}
 def feed_posts():
     rows = []
     for p, _ in desk.posts():
-        if p.get("kind") or p.get("status") not in ("published", "web") or p["id"] < "2026-11-24" or p["id"] in EXCLUDE:
+        if p.get("kind") or p.get("status") not in ("published", "web", "queued") or p["id"] < "2026-11-24" or p["id"] in EXCLUDE:
             continue
-        rows.append(dict(p, status="published", published=p.get("published") or p.get("created")))
+        # a post still queued at the snapshot goes out at its publish_after
+        rows.append(dict(p, status="published", published=p.get("published") or p.get("publish_after") or p.get("created")))
     return rows
 
 
