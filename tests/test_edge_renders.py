@@ -22,7 +22,7 @@ class Sizes(unittest.TestCase):
     # gone: v3 sets a cover figure only when the headline states it and it fits (feedlayouts._figure, at most 9 characters),
     # and its size is capped by the card's width (test_cover_system: the figure never touches the right margin).
     def test_the_story_number_over_a_photo_is_capped_by_its_longest_run(self):
-        size = lambda page: int(re.findall(r'class="serif" style="margin-top:0px;font-size:(\d+)px', page)[0])  # noqa: E731
+        size = lambda page: int(re.findall(r'class="num" style="font-size:(\d+)px;font-weight:800', page)[0])  # noqa: E731
         short = size(T.story_number("2.5 billion won", H90, "1 Dec", photo="file:///p.jpg", credit=CREDIT))
         long = size(T.story_number("$1,234,567,890", H90, "1 Dec", photo="file:///p.jpg", credit=CREDIT))
         self.assertLessEqual(long * 0.75 * 14, 936)

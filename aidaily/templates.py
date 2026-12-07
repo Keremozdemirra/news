@@ -1390,3 +1390,11 @@ def reel_end(url=None, line="Sources for every story"):
         f'<span class="tab">{e(BRAND["name"])}</span>'
         f'<div class="serif" style="margin-top:36px;font-size:96px;font-weight:600;letter-spacing:-0.02em;line-height:1.05">{e(url)}</div>'
         f'<div style="margin-top:32px;font-size:56px;font-weight:500;color:{GREY};letter-spacing:-0.01em">{e(line)}</div></div>')
+
+
+# Every story format is drawn in the look the owner approved on 7 Dec 2026 (aidaily/storyfamily.py); the names stay here so the
+# desk, the quiz pairs and the tests call them as before.
+from . import storyfamily as _storyfamily  # noqa: E402
+
+for _name in _storyfamily.EXPORTS:
+    globals()[_name] = getattr(_storyfamily, _name)

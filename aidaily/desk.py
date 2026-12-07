@@ -2606,9 +2606,9 @@ def _s_today(day, label):
     top = [p for p in sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p))
            if social_allowed(p)][:4]
     if len(top) == 4 and growth("today_card"):
-        from . import covers
+        from . import storyfamily
         when = datetime.fromisoformat(f"{day}T12:00:00+00:00").strftime("%A %-d %B")
-        return [_queue_story(f"{day}-today", covers.today_card([p["headlines"][0] for p in top], when, "story"),
+        return [_queue_story(f"{day}-today", storyfamily.today_card([p["headlines"][0] for p in top], when, "story"),
                              "Today on BoardRead: " + "; ".join(p["headlines"][0] for p in top))]
     seen, tiles = set(), []
     for p in sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):

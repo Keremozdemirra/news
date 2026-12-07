@@ -1215,8 +1215,9 @@ class Formats(Tmp):
         moves = re.findall(r'data-move style="[^"]*color:(#[0-9A-Fa-f]+)">([^<]*)<', fx + rates)
         self.assertEqual(len(moves), 11)
         for color, text in moves:  # green up, red down, grey unchanged: arrow and number in one coloured span
-            self.assertEqual(color, T.UP if text.startswith("▲") else T.DOWN if text.startswith("▼") else T.FLAT, text)
-        self.assertEqual({c for c, _ in moves}, {T.UP, T.DOWN, T.FLAT})
+            from aidaily import storyfamily as SF
+            self.assertEqual(color, SF.UP if text.startswith("▲") else SF.DOWN if text.startswith("▼") else SF.MUTE, text)
+        self.assertEqual({c for c, _ in moves}, {SF.UP, SF.DOWN, SF.MUTE})
         second = json.loads((desk.QUEUE / "2026-11-23-markets-b" / "post.json").read_text())
         self.assertEqual(second["after"], "2026-11-23-markets")  # never shown without the first frame
 
@@ -1401,8 +1402,8 @@ class Formats(Tmp):
             out = self.run_at(_at(6, 15, 10), "chart")
         self.assertIn("Brent", out["chart"])
         self.assertIn("Up ", out["chart"])
-        from aidaily import templates as T
-        self.assertIn(f"color:{T.UP}", out["chart"])
+        from aidaily import storyfamily as SF  # the stories set a move in the lighter green and red that read on the dark field
+        self.assertIn(f"color:{SF.UP}", out["chart"])
         self.assertIn("<polyline", out["chart"])
         flat = self._markets(move=0.0)
         flat["series"] = {k: [[d, 1.0] for d, _ in v] for k, v in flat["series"].items()}
@@ -1706,7 +1707,7 @@ class Formats(Tmp):
         self.pub("x", "Other news", w, 3, company="Altria")
         out = self.run_at(w, "company", "board")
         self.assertEqual(list(out), ["company"])
-        self.assertIn("Company<br>file.", out["company"])
+        self.assertIn("Company file", out["company"])
         for h in range(3):
             self.assertIn(f"Nvidia headline {h}", out["company"])
         self.assertIn("22 Nov", out["company"])  # 30 hours before Monday 13:40
