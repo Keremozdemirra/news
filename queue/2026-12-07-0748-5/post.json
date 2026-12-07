@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-07-0748-5",
+ "batch": "2026-12-07-0748",
+ "n": 5,
+ "created": "2026-12-07T07:49:15+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Malaysia resumes search for missing flight MH370\n\nMalaysia Airlines · World\n\nMalaysia's Transport Ministry says the search will run intermittently over a cumulative 60 days. Malaysia Airlines Flight MH370, a Boeing 777, vanished more than 12 years ago in one of aviation's biggest mysteries.\n\nReported by BBC; The Straits Times; Al Jazeera; Bloomberg and 2 more.\nFull article and sources: boardread.news/s/2026-12-07-0748-5\n\nSend this on if you follow aviation safety or Malaysia Airlines.\n\n#malaysiaairlines #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+  "https://www.straitstimes.com/asia/se-asia/search-for-missing-mh370-plane-resumes-families-say",
+  "https://www.channelnewsasia.com/asia/search-missing-malaysia-airlines-mh370-plane-resumes-6607581",
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377065/deep-sea-search-resumes-malaysia-airlines-flight-mh370",
+  "https://www.straitstimes.com/asia/se-asia/malaysia-confirms-search-for-missing-flight-mh370-under-way"
+ ],
+ "headlines": [
+  "Malaysia resumes search for missing flight MH370"
+ ],
+ "share_for": "if you follow aviation safety or Malaysia Airlines",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.639,
+ "figure": "",
+ "company": "Malaysia Airlines",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Malaysia Airlines Boeing 777",
+ "orgs": [
+  "Malaysia Airlines",
+  "Malaysia's Transport Ministry"
+ ],
+ "venue": "Ministry of Transport (Malaysia)",
+ "logo_names": [],
+ "dek": "Malaysia's Transport Ministry says the search will run intermittently over a cumulative 60 days.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Malaysia Airlines Flight MH370, a Boeing 777, vanished more than 12 years ago in one of aviation's biggest mysteries.",
+ "supported": "21967f7dd33d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Straits Times",
+  "Al Jazeera",
+  "Bloomberg",
+  "CNA",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-06T06:28:08+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-07T03:15:58+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-07T03:20:56+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-07T07:39:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 88,
+    "s": "60",
+    "quote": "… search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 65,
+    "s": "12",
+    "quote": "… Malaysia Airlines Flight MH370, more than 12 years after the aircraft vanished …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+  "https://www.straitstimes.com/asia/se-asia/search-for-missing-mh370-plane-resumes-families-say",
+  "https://www.channelnewsasia.com/asia/search-missing-malaysia-airlines-mh370-plane-resumes-6607581"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T07:49:15+00:00",
+ "story": ""
+}

@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-07-0748-7",
+ "batch": "2026-12-07-0748",
+ "n": 7,
+ "created": "2026-12-07T07:49:20+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Adama Barrow wins a third term as Gambia's president\n\nAdama Barrow · Politics\n\nBarrow narrowly beat his main rival, Ousainu Darboe, a former vice-president, according to the results.\n\nReported by The New York Times; DW; BBC.\nFull article and sources: boardread.news/s/2026-12-07-0748-7\n\nSend this on if you follow West African politics.\n\n#adamabarrow #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+  "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+  "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
+ ],
+ "headlines": [
+  "Adama Barrow wins a third term as Gambia's president"
+ ],
+ "share_for": "if you follow West African politics",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "Adama Barrow at the 15th OIC Summit.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Adama Barrow at the 15th OIC Summit.jpg",
+ "score": 8.682,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Adama Barrow",
+ "person_role": "Gambian president, head of state of Gambia",
+ "image_query": "Banjul Gambia",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Barrow narrowly beat his main rival, Ousainu Darboe, a former vice-president, according to the results.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "b2af3e63971c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "DW",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "DW",
+   "2026-12-06T05:56:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-06T18:53:33+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-06T21:15:58+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+  "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+  "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf"
+ ],
+ "credit": "Photo: Марсель Бадышкин, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Adama Barrow at the 15th OIC Summit.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Марсель Бадышкин",
+  "licence": "CC BY 4.0",
+  "file": "Adama Barrow at the 15th OIC Summit.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Adama_Barrow_at_the_15th_OIC_Summit.jpg",
+  "title": "Adama Barrow at the 15th OIC Summit",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

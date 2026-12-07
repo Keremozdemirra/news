@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-07-0748-3",
+ "batch": "2026-12-07-0748",
+ "n": 3,
+ "created": "2026-12-07T07:48:59+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Chuck Schumer January 2016.jpg",
+   "credit": "Photo: Senate Democrats https://www.flickr.com/photos/sdmc/, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Senate Democrats https://www.flickr.com/photos/sdmc/",
+    "licence": "CC BY 2.0",
+    "file": "Chuck Schumer January 2016.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_January_2016.jpg",
+    "title": "Chuck Schumer January 2016",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Senate Democratic leader Chuck Schumer won't seek re-election in 2028\n\nChuck Schumer · Politics\n\nNew York Sen. Chuck Schumer, 76, will retire at the end of 2028 after first winning office in 1974. Senate Democratic Leader Chuck Schumer said in a New York Times interview published early Sunday: \"It's time to pass the torch.\"\n\nReported by The New York Times; NPR; The Guardian; CNBC and 2 more.\nFull article and sources: boardread.news/s/2026-12-07-0748-3\n\nSend this to a colleague who follows policy.\n\n#schumer #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+  "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+  "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+  "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+  "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+ ],
+ "headlines": [
+  "Senate Democratic leader Chuck Schumer won't seek re-election in 2028"
+ ],
+ "cover": "Chuck Schumer won't seek re-election in 2028",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Chuck Schumer January 2016.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Chuck Schumer January 2016.jpg",
+ "score": 10.734,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Chuck Schumer",
+ "person_role": "American politician, U.S. senator from New York",
+ "image_query": "United States Capitol",
+ "orgs": [
+  "The New York Times"
+ ],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "New York Sen. Chuck Schumer, 76, will retire at the end of 2028 after first winning office in 1974.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Senate Democratic Leader Chuck Schumer said in a New York Times interview published early Sunday: \"It's time to pass the torch.\" Schumer's office confirmed the plans. Schumer fended off a bid to oust him as Democratic leader before announcing the decision.",
+ "supported": "748b095b4d03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times",
+  "NPR",
+  "The Guardian",
+  "CNBC",
+  "BBC",
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "NPR",
+   "2026-12-06T12:25:35+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-06T15:34:04+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-06T17:21:36+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-06T18:02:44+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-06T18:08:12+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-06T20:34:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+  "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+  "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+  "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+ ],
+ "credit": "Photo: Senate Democrats https://www.flickr.com/photos/sdmc/, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Chuck Schumer January 2016.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Senate Democrats https://www.flickr.com/photos/sdmc/",
+  "licence": "CC BY 2.0",
+  "file": "Chuck Schumer January 2016.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_January_2016.jpg",
+  "title": "Chuck Schumer January 2016",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-07T07:48:59+00:00",
+ "story": ""
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T02:40:16+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T03:17:12+00:00",
-   "checked": 9,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T03:46:48+00:00",
    "checked": 6,
    "held": 0,
@@ -1199,138 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 3
+  },
+  {
+   "at": "2026-12-07T07:47:54+00:00",
+   "checked": 16,
+   "held": 9,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T07:50:13+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
-   "headline": "International Trade Center turns to AI to track regulatory changes",
-   "claim": "C",
-   "text": "International Trade Center turns to AI to track rules",
-   "why": "'track rules' broadens headline's 'track regulatory changes'",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
-   "headline": "International Trade Center turns to AI to track regulatory changes",
-   "claim": "S1",
-   "text": "Women in Somalia can now use their jewelry as collateral to secure business loans.",
-   "why": "Somalia jewellery loans is a separate item, not the headline event",
-   "verdict": "line dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
-   "headline": "US Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
-   "claim": "C",
-   "text": "US Supreme Court hears AR-15 ban challenges",
-   "why": "drops Connecticut and Illinois qualifiers, widening the claim",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
-   "headline": "US Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
-   "claim": "H",
-   "text": "US Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
-   "why": "Report says a county measure, not a statewide Illinois ban",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
-   "headline": "NASA's Europa Clipper passes Earth on Thursday for a speed boost",
-   "claim": "C",
-   "text": "NASA's Europa Clipper passes Earth for speed boost",
-   "why": "drops 'on Thursday' timing qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-   "headline": "Apple names Not Boring's camera app its 2026 iPhone App of the Year",
-   "claim": "C",
-   "text": "Not Boring's camera app wins Apple's iPhone App award",
-   "why": "drops '2026' and 'of the Year' from the award name",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
-   "headline": "BRP raises full-year revenue outlook",
-   "claim": "C",
-   "text": "BRP raises full-year revenue outlook after profit falls",
-   "why": "adds 'after profit falls', which the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
-   "headline": "TD raises dividend as fourth-quarter net income rises 28%",
-   "claim": "C",
-   "text": "TD raises dividend as net income rises 28%",
-   "why": "drops 'fourth-quarter' qualifier, leaving the 28% figure unplaced",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
-   "headline": "NASA's Europa Clipper passes Earth on Thursday for a speed boost",
-   "claim": "H",
-   "text": "NASA's Europa Clipper passes Earth on Thursday for a speed boost",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/03/citigroup-sp-500-2027-target.html",
-   "headline": "Citigroup forecasts S&P 500 at 8,300 by end of 2027",
-   "claim": "H",
-   "text": "Citi strategist Scott Chronert expects the benchmark index to climb despite worries that AI is weighing on earnings expectations and valuations.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-   "headline": "Apple names Not Boring's camera app its 2026 iPhone App of the Year",
-   "claim": "H",
-   "text": "Apple names Not Boring's camera app its 2026 iPhone App of the Year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/libyas-eastern-based-government-bans-entry-of-bangladeshi-nationals",
-   "headline": "Libya's Benghazi-based government bans entry of Bangladeshi nationals",
-   "claim": "H",
-   "text": "Libya's Benghazi-based government bans entry of Bangladeshi nationals",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-brp-reports-drop-in-third-quarter-profit-higher-revenue/",
-   "headline": "BRP raises full-year revenue outlook",
-   "claim": "H",
-   "text": "BRP raises full-year revenue outlook",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
-   "headline": "TD raises dividend as fourth-quarter net income rises 28%",
-   "claim": "H",
-   "text": "TD raises dividend as fourth-quarter net income rises 28%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T15:50:38+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Kyiv shopping center strike kills four, police say",
-   "claim": "S3",
-   "text": "Attacks the day before killed at least a dozen people across Ukraine, authorities said.",
-   "why": "Source attributes 'authorities said' to the four deaths, not the dozen.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T16:25:01+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
    "headline": "Supreme Court hears challenges to AR-15 bans in Connecticut and Illinois",
@@ -3770,6 +3641,131 @@
    "verdict": "error",
    "why": "claude exited 1: ",
    "at": "2026-12-04T20:35:38+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
+   "headline": "SoftBank's credit risk rises to its highest level since 2009",
+   "claim": "W",
+   "text": "Lenders and bondholders of SoftBank Group carry more default risk than at any time since 2009.",
+   "why": "Source says credit risk only; no lenders, bondholders or default.",
+   "verdict": "line dropped",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+   "headline": "Adama Barrow wins a third term as Gambia's president",
+   "claim": "S1",
+   "text": "Barrow once said he would serve only as a transitional leader.",
+   "why": "Source says he would be transitional leader; copy adds 'only'.",
+   "verdict": "line dropped",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "Hackers offer Woolworths customer data for sale on dark web",
+   "claim": "C",
+   "text": "Hackers offer Woolworths customer data on dark web",
+   "why": "Drops 'for sale', a qualifier the headline states.",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/spicejet-s-future-in-doubt-as-auditor-flags-funding-uncertainty",
+   "headline": "SpiceJet's auditor doubts the airline can stay in business",
+   "claim": "W",
+   "text": "SpiceJet's lenders and investors get no audit opinion on the airline's accounts.",
+   "why": "Sources don't name lenders or investors as recipients.",
+   "verdict": "line dropped",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+   "headline": "NSA considers limits on AI cryptography research",
+   "claim": "H",
+   "text": "NSA considers limits on AI cryptography research",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
+   "headline": "Israel's Gadi Eisenkot says he is ready to form a government",
+   "claim": "H",
+   "text": "Israel's Gadi Eisenkot says he is ready to form a government",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
+   "headline": "SoftBank's credit risk rises to its highest level since 2009",
+   "claim": "H",
+   "text": "SoftBank's credit risk rises to its highest level since 2009",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+   "headline": "Malaysia repatriates Myanmar nationals in second round",
+   "claim": "H",
+   "text": "Malaysia repatriates Myanmar nationals in second round",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video",
+   "headline": "Blanche says DOJ has no evidence Nvidia or Huang committed a crime",
+   "claim": "H",
+   "text": "Blanche says DOJ has no evidence Nvidia or Huang committed a crime",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans",
+   "headline": "Cyberattacks hit Asian companies from factories to finance",
+   "claim": "H",
+   "text": "Cyberattacks hit Asian companies from factories to finance",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+   "headline": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
+   "claim": "H",
+   "text": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+   "headline": "Hezbollah supporters start leaving Beirut airport road",
+   "claim": "H",
+   "text": "Hezbollah supporters start leaving Beirut airport road",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/spicejet-s-future-in-doubt-as-auditor-flags-funding-uncertainty",
+   "headline": "SpiceJet's auditor doubts the airline can stay in business",
+   "claim": "H",
+   "text": "SpiceJet's auditor doubts the airline can stay in business",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:47:54+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/netball/articles/cmgj30ye3j09o?at_medium=RSS&at_campaign=rss",
+   "headline": "England face Northern Ireland in 2027 Netball World Cup group stage",
+   "claim": "H",
+   "text": "The two-time runners-up meet Northern Ireland in the pool stage of the tournament, which will be hosted in Australia.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T07:50:13+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss",
+   "headline": "49ers win again to stand alone atop the NFL in week 13",
+   "claim": "H",
+   "text": "49ers win again to stand alone atop the NFL in week 13",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T07:50:13+00:00"
   }
  ]
 }

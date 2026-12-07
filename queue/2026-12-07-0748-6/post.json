@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-07-0748-6",
+ "batch": "2026-12-07-0748",
+ "n": 6,
+ "created": "2026-12-07T07:49:20+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Houthis strike Faisaliah Tower in Riyadh, officials say\n\nHouthis · World\n\nA drone strike on the 267-meter (875-foot) tower caused a blast that rang out around Riyadh's city center. Houthis struck another Riyadh high-rise days earlier and have attacked Saudi Arabia repeatedly in recent weeks.\n\nReported by South China Morning Post; The New York Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-0748-6\n\nSend this to a colleague who tracks global risk.\n\n#houthis #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+  "https://www.scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates",
+  "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+ ],
+ "headlines": [
+  "Houthis strike Faisaliah Tower in Riyadh, officials say"
+ ],
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.095,
+ "figure": "",
+ "company": "Houthis",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Faisaliah Tower",
+ "orgs": [
+  "Houthis"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Iran-backed group struck its fifth office tower in the Saudi capital, and a power plant on Farasan Island, officials say.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A drone strike on the 267-meter (875-foot) tower caused a blast that rang out around Riyadh's city center. Police cordoned off the area and allowed only ambulances near the tower. Houthis struck another Riyadh high-rise days earlier and have attacked Saudi Arabia repeatedly in recent weeks.",
+ "supported": "ca2f30c7cd7e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The New York Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-06T23:01:32+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-07T01:05:11+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-07T01:13:09+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 22,
+    "s": "267",
+    "quote": "Police cordoned off an area around the 267-metre …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 33,
+    "s": "875",
+    "quote": "… 875-foot …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates",
+  "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+  "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T07:49:20+00:00",
+ "story": ""
+}

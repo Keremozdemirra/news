@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-07-0748-4",
+ "batch": "2026-12-07-0748",
+ "n": 4,
+ "created": "2026-12-07T07:49:05+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Woolworths Johannesburg.jpg",
+   "credit": "Photo: Jeff Attaway, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jeff Attaway",
+    "licence": "CC BY 2.0",
+    "file": "Woolworths Johannesburg.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_Johannesburg.jpg",
+    "title": "Woolworths Johannesburg",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hackers offer Woolworths customer data for sale on dark web\n\nWoolworths · Business\n\nPolice have launched a criminal investigation into the breach of Woolworths customer records. The hackers accessed the data on Friday, and a dark web listing prices it between $US100,000 and $US200,000.\n\nReported by The Sydney Morning Herald; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-07-0748-4\n\nSend this on if you shop at Woolworths.\n\n#woolworths #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+  "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "headlines": [
+  "Hackers offer Woolworths customer data for sale on dark web"
+ ],
+ "share_for": "if you shop at Woolworths",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Woolworths Johannesburg.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Woolworths Johannesburg.jpg",
+ "score": 8.651,
+ "figure": "",
+ "company": "Woolworths",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket store",
+ "orgs": [
+  "Woolworths"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Police have launched a criminal investigation into the breach of Woolworths customer records.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The hackers accessed the data on Friday, and a dark web listing prices it between $US100,000 and $US200,000.",
+ "supported": "a67a56a3e1f6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Sydney Morning Herald",
+  "ABC News Australia"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-06T23:49:34+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-07T01:56:29+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+ ],
+ "credit": "Photo: Jeff Attaway, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Woolworths Johannesburg.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jeff Attaway",
+  "licence": "CC BY 2.0",
+  "file": "Woolworths Johannesburg.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Woolworths_Johannesburg.jpg",
+  "title": "Woolworths Johannesburg",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Woolworths Johannesburg.jpg' names ['south_africa'], which the story does not",
+  "photo 'Woolworths Johannesburg.jpg' shows something of Woolworths's, not its premises",
+  "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 18% of the canvas deep)"
+ ]
+}
