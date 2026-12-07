@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 from aidaily import cards
@@ -262,6 +263,69 @@ class SceneLogo(unittest.TestCase):
         self.assertEqual(photometa.logo_problems(good), [])
         bad = dict(good, logo_meta=[dict(good["logo_meta"][0], licence="CC BY-SA 4.0")])
         self.assertTrue(photometa.logo_problems(bad))
+
+
+
+class PhotoOfThePerson(unittest.TestCase):
+    """A post keeps its stored photo, and a person-kind photo must show the post's person (2026-12-07-1005-2 carried Putin's)."""
+
+    def test_the_title_or_the_depicts_statement_decides_who_a_photo_shows(self):
+        from aidaily import entities
+        with mock.patch.object(entities, "_depicted_humans", return_value=[]):
+            self.assertTrue(entities.photo_is_of("Official Portrait of CIA Director John Ratcliffe.webp", "John Ratcliffe"))
+            self.assertIsNone(entities.photo_is_of("IMG_1234.jpg", "John Ratcliffe"))
+        with mock.patch.object(entities, "_depicted_humans", return_value=["Vladimir Putin"]):
+            self.assertFalse(entities.photo_is_of("Vladimir Putin (08-03-2024).jpg", "John Ratcliffe"))
+            self.assertTrue(entities.photo_is_of("Vladimir Putin (08-03-2024).jpg", "Vladimir Putin"))
+        with mock.patch.object(entities, "_depicted_humans", return_value=["John Ratcliffe"]):
+            self.assertTrue(entities.photo_is_of("IMG_1234.jpg", "John Ratcliffe"))
+
+    def test_a_post_keeps_its_stored_photo_and_never_asks_the_picker(self):
+        from aidaily import entities
+        s = {"headline": "CIA's Ratcliffe says Putin unlikely to consider peace", "person": "John Ratcliffe", "photo_kind": "person",
+             "photo_file": "Official Portrait of CIA Director John Ratcliffe.webp"}
+        with mock.patch.object(entities, "stored_photo", return_value=(Path("/x/p.jpg"), "Photo: CIA, Public domain")), \
+                mock.patch.object(T, "pick_photo", side_effect=AssertionError("the picker was asked")), \
+                mock.patch.object(entities, "logo", return_value=None), mock.patch.object(entities, "_depicted_humans", return_value=[]):
+            a = T.assets(s)
+        self.assertEqual((a["file"], a["kind"]), (s["photo_file"], "person"))
+
+    def test_a_stored_photo_of_someone_else_is_refused_and_the_picker_takes_over(self):
+        from aidaily import entities
+        s = {"headline": "CIA's Ratcliffe says Putin unlikely to consider peace", "person": "John Ratcliffe", "photo_kind": "person",
+             "photo_file": "Vladimir Putin (08-03-2024).jpg"}
+        picked = (Path("/x/q.jpg"), "Photo: CIA, Public domain", "Official Portrait of CIA Director John Ratcliffe.webp", "person", "")
+        with mock.patch.object(entities, "stored_photo", side_effect=AssertionError("Putin's photo was fetched")), \
+                mock.patch.object(T, "pick_photo", return_value=picked), \
+                mock.patch.object(entities, "logo", return_value=None), mock.patch.object(entities, "_depicted_humans", return_value=["Vladimir Putin"]):
+            a = T.assets(s)
+        self.assertEqual(a["file"], picked[2])
+
+
+class WhiteVariant(unittest.TestCase):
+    def test_the_root_fill_goes_white_and_the_colours_a_mark_names_stay(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            svg = Path(tmp) / "logo.svg"
+            svg.write_text('<svg xmlns="http://www.w3.org/2000/svg" fill="#000" viewBox="0 0 10 10"><path d="M0 0h5v5z"/><path fill="#FF004F" d="M5 5h5v5z"/></svg>')
+            out = Path(cards._white_variant(svg.as_uri()).removeprefix("file://"))
+            text = out.read_text()
+            self.assertIn('<svg fill="#ffffff"', text)
+            self.assertNotIn('fill="#000"', text)
+            self.assertIn('fill="#FF004F"', text)
+            png = Path(tmp) / "logo.png"
+            png.write_bytes(b"x")
+            self.assertEqual(cards._white_variant(png.as_uri()), png.as_uri())   # a raster is whitened by a filter instead
+
+
+class CutoutProvider(unittest.TestCase):
+    def test_without_the_pinned_model_there_is_no_provider_and_nothing_is_downloaded(self):
+        from aidaily import cutout
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(cutout, "_cache", return_value=Path(tmp)):
+            self.assertIsNone(cutout._model())
+            (Path(tmp) / "models").mkdir()
+            (Path(tmp) / "models" / cutout.MODEL).write_bytes(b"not the model")
+            cutout._VERIFIED.clear()
+            self.assertIsNone(cutout._model())                     # a file whose hash is not the pinned one is not used
 
 
 

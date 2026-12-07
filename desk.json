@@ -246,6 +246,7 @@
   },
   "labels": {},
   "growth": {
+    "cutouts": true,
     "fulltext": false,
     "adsense": false,
     "second_pass": true,
