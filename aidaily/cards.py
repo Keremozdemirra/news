@@ -464,7 +464,7 @@ def _subject_logo(story, a, title):
     picture is its own: a person of the story, or premises whose file name carries the company's name. Two logos over one
     building said the building was both companies' (Tencent's towers under Tencent and Alibaba, 2 Dec 2026); a photo of the
     company's sign needs none. A logo that brings its own pale box is left off; a pale or dark mark is kept, since the
-    scene's pool under it (_scene_logo) makes it readable on the photo."""
+    scene's drop shadow (_scene_logo) makes it readable on the photo."""
     from . import entities, gate
     file_ = a.get("file", "") or ""
     if gate.LETTERING.search(file_):
@@ -625,21 +625,18 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
     box = (x1, y1, x1 + w, y1 + h)
     lum = _luma_under(path, (box[0] - 30, box[1] - 30, box[2] + 30, box[3] + 30), scale, py_, px_, dims) if dims and not xf else (0.05 if xf else 0.5)
     tone = _logo_tone(uri)
-    # a pale mark on a light wall gets a soft dark pool under it; a dark mark on a light wall (Nvidia on grey) needs none; a
-    # dark mark on a dark wall is not readable and a light pool under it reads as a smudge: its dark parts go white (the
+    # a dark mark on a light wall (Nvidia on grey) needs nothing; a dark mark on a dark wall is not readable: its dark parts go white (the
     # owner's samples of 7 Dec show the marks white, with the colours the mark names kept), and the credit says it was edited
     knockout = tone < 0.6 and lum < 0.4
-    col = "0,0,0" if (tone > 0.6 and lum > 0.45) else ""
-    pool = ""
-    if col:
-        pool = (f'<div style="position:absolute;left:{x1 - w * 0.3:.0f}px;top:{y1 - h * 0.8:.0f}px;width:{w * 1.6:.0f}px;height:{h * 2.6:.0f}px;'
-                f'background:radial-gradient(ellipse at 50% 50%,rgba({col},.6) 0%,rgba({col},.3) 40%,rgba({col},0) 70%)"></div>')
-    shown, css = uri, ""
+    # a pale mark on a light wall gets a shadow that hugs its letters (35 percent, 8 px blur), never a pool: a pool read as a
+    # grey stain on the video's Huang hook
+    shadow = tone > 0.6 and lum > 0.45
+    shown, css = uri, ";filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))" if shadow else ""
     if knockout:
         shown = _white_variant(uri)
         css = "" if shown != uri else ";filter:brightness(0) invert(1)"
     img = (f'<img data-logo src="{shown}" style="position:absolute;left:{x1:.0f}px;top:{y1:.0f}px;width:{w:.0f}px;height:{h:.0f}px{css}">')
-    return pool + img, cut_html, _logo_credit(a, name, knockout), base
+    return img, cut_html, _logo_credit(a, name, knockout), base
 
 
 def _white_variant(uri):

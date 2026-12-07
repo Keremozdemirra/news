@@ -331,5 +331,20 @@ class CutoutProvider(unittest.TestCase):
 
 
 
+class LogoShadow(unittest.TestCase):
+    def test_a_pale_logo_on_a_light_wall_gets_a_tight_shadow_and_no_pool(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            logo = Path(tmp) / "pale.svg"
+            logo.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40"><rect width="200" height="40" fill="#fff"/></svg>')
+            ph = photo(1400, 900, tmp)
+            a = {"photo": ph.as_uri(), "file": "Acme plant.jpg", "kind": "company", "credit": "Photo: x, CC0", "logos": [logo.as_uri()],
+                 "logo_names": ["Acme"], "logo_meta": [{"name": "Acme", "licence": "Public domain"}]}
+            s = {"headline": "Acme opens a plant", "company": "Acme", "topic": "Business", "_assets": a}
+            with mock.patch.object(cards, "_luma_under", return_value=0.9):
+                html = cards._scene_logo(s, a, "Acme opens a plant", "50% 50%", None)[0]
+            self.assertIn("drop-shadow(0 2px 8px rgba(0,0,0,.35))", html)
+            self.assertNotIn("radial-gradient", html)
+
+
 if __name__ == "__main__":
     unittest.main()

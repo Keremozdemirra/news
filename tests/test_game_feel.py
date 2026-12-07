@@ -128,7 +128,7 @@ class ShareDate(unittest.TestCase):
         self.assertIn("--require-hashes -r requirements-build.txt", site)
         self.assertNotRegex(site, r"requirements-build\.txt\s*\|\|")  # fail closed: a failed install fails the build
         users = [p.name for p in (ROOT / "aidaily").glob("*.py") if re.search(r"^\s*(from PIL|import PIL)", p.read_text(), re.M)]
-        self.assertEqual(sorted(users), ["play.py", "site.py"])  # the second: the photos' WebP copies (webp_set)
+        self.assertEqual(sorted(users), ["cutout.py", "play.py", "site.py"])  # site: the photos' WebP copies (webp_set); cutout: the Linux cut-out provider (requirements-cutout.txt)
         for name in users:
             src = (ROOT / "aidaily" / name).read_text()
             self.assertNotRegex(src, r"(?m)^(from PIL|import PIL)")      # inside a function: a machine without it still builds
