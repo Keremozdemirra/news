@@ -128,9 +128,9 @@
    "format": "photo"
   },
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A-vEtcV1PpkeSuKt5SrOOIU\"}}",
-   "checked": "2026-12-07T09:10:31+00:00",
-   "checks": 1
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A2jc4lxwcZO7t_2vt2ckLko\"}}",
+   "checked": "2026-12-07T09:20:27+00:00",
+   "checks": 2
   }
  }
 }
