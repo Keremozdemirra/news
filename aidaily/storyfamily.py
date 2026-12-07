@@ -14,7 +14,28 @@ import re
 from . import storycover
 from . import templates as T
 
-e, t = T.e, T.t
+e = T.e
+_CAP = re.compile(r"^[A-Z][\w.\u2019'&-]*$")
+
+
+def names_together(text):
+    """A proper name never splits over two lines ("Washington" over "State youth policy", "John" over "Walsh"): runs of capitalised
+    words (up to three words and 24 characters, the length of a long name) are joined with no-break spaces. A headline's own
+    entities are what it capitalises; a lower-case word ends the run."""
+    words, out, i = (text or "").split(" "), [], 0
+    while i < len(words):
+        j = i
+        while j + 1 < len(words) and j - i < 2 and _CAP.match(words[j]) and _CAP.match(words[j + 1]) \
+                and len(" ".join(words[i:j + 2])) <= 24:
+            j += 1
+        out.append("\u00a0".join(words[i:j + 1]))
+        i = j + 1
+    return " ".join(out)
+
+
+def t(s):
+    """T.t with proper names kept on one line."""
+    return T.t(names_together(s))
 FIELD, WHITE = "#0a0a0b", "#ffffff"
 DIM, MUTE, HAIR = "#d6d6d6", "#a9a9a9", "rgba(255,255,255,.26)"
 UP, DOWN = "#7be0a4", "#ff9b92"  # a market move is the one place green and red appear (brand rule); the arrow carries it too
@@ -58,7 +79,13 @@ def _head(text, size, color=WHITE, top=0, weight=800, lh=1.02, track=-0.03):
 
 
 def _kicker(text):
-    return f'<div style="font-size:30px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#f2f2f2;margin-bottom:22px;text-shadow:0 2px 12px rgba(0,0,0,.5)">{e(text)}</div>'
+    """A label over a photo carries its own soft shade (pixels, so the contrast gate reads it): a bright patch of the picture at that
+    height (pink blossoms under "Top 5", 7 Dec: 3.2:1) must never hold a frame for a label. The shade is a dark pad whose edges fade
+    out with a mask, so it reads as a darker patch of the photo, not as a box."""
+    return (f'<div style="font-size:30px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#f2f2f2;align-self:flex-start;'
+            f'padding:26px 110px 26px 60px;margin:-26px 0 -4px -60px;background:rgba(0,0,0,.82);'
+            f'-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)">'
+            f'<span style="text-shadow:0 2px 12px rgba(0,0,0,.5)">{e(text)}</span></div>')
 
 
 def _logo_white(uri, h=120):
