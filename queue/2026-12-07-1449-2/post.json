@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-07-1449-2",
+ "batch": "2026-12-07-1449",
+ "n": 2,
+ "created": "2026-12-07T14:49:59+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manchester United believe shorter warm-up contributed to Leny Yoro injury\n\nManchester United, Leny Yoro · Sport\n\nThe club is upset the league turned down its request for extra time before the delayed Coventry game, and Yoro suffered a muscle injury.\n\nEarlier on BoardRead: BoardRead's 5th report on Manchester United in seven days. On 3 Dec: Pochettino says he will tell Man United they must be clinical in January.\n\nReported by ESPN; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-07-1449-2\n\nSend this on if you follow Manchester United.\n\n#manchesterunited #lenyyoro #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+  "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury"
+ ],
+ "headlines": [
+  "Manchester United believe shorter warm-up contributed to Leny Yoro injury"
+ ],
+ "share_for": "if you follow Manchester United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "RC Lens - Lille OSC (08-10-2023) 12.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "RC Lens - Lille OSC (08-10-2023) 12.jpg",
+ "score": 9.613,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "Leny Yoro",
+ "person_role": "French footballer, Manchester United defender",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The club is upset the league turned down its request for extra time before the delayed Coventry game, and Yoro suffered a muscle injury.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "d970241f0859",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-07T12:55:40+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-07T14:26:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-03-0207-1/",
+  "ref": "2026-12-03-0207-1",
+  "text": "BoardRead's 5th report on Manchester United in seven days. On 3 Dec: Pochettino says he will tell Man United they must be clinical in January."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
+  "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Supporterhéninois, CC0, via Wikimedia Commons",
+ "credit_file": "RC Lens - Lille OSC (08-10-2023) 12.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Supporterhéninois",
+  "licence": "CC0",
+  "file": "RC Lens - Lille OSC (08-10-2023) 12.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_Lille_OSC_%2808-10-2023%29_12.jpg",
+  "title": "RC Lens - Lille OSC (08-10-2023) 12",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

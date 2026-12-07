@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-07-1448-1",
+ "batch": "2026-12-07-1448",
+ "n": 1,
+ "created": "2026-12-07T14:48:59+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU approves €490 million Greek aid for Hellenic Post service\n\nHellenic Post · Politics\n\nThe European Commission approved Greek compensation of roughly €490 million for ELTA's universal postal service from 2021 to 2028.\n\nFrom the release: Greece notified the Commission of the compensation for ELTA's net cost of universal postal service. Source: European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-07-1448-1\n\nSend this on if you work in postal services or EU State aid.\n\n#hellenicpost #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646"
+ ],
+ "headlines": [
+  "EU approves €490 million Greek aid for Hellenic Post service"
+ ],
+ "share_for": "if you work in postal services or EU State aid",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "Hellenic Post Office in Kissamos - panoramio.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Hellenic Post Office in Kissamos - panoramio.jpg",
+ "score": 8.249,
+ "figure": "",
+ "company": "Hellenic Post",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "post office Greece",
+ "orgs": [
+  "Hellenic Post",
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission approved Greek compensation of roughly €490 million for ELTA's universal postal service from 2021 to 2028.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "38169c3fb40f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-06T23:00:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Greece notified the Commission of the compensation for ELTA's net cost of universal postal service.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
+   "evidence": "Greece notified the Commission of compensation for ELTA's net cost of universal postal service, totaling roughly €490 million over the years 2021 to 2028. Greece notified the Commission of its plans to compensate ELTA for the net cost of providing the universal postal service over the period 2021–2028, for a total amount of around €490 million. Compensation follows a net avoided cost method, comparing ELTA's finances with and without the obligation, counting avoided costs, forgone revenues and commercial and intangible benefits. The compensation methodology is based on the ‘net avoided cost' of the universal service obligation. It compares ELTA's financial position when providing the universal service with a scenario in which it would operate without the obligation, taking into account the avoided costs, forgone revenues and relevant commercial and intangible benefits. ELTA's designation",
+   "kind": "release"
+  },
+  {
+   "text": "The method counts avoided costs, forgone revenues and commercial and intangible benefits.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
+   "evidence": "Greece notified the Commission of compensation for ELTA's net cost of universal postal service, totaling roughly €490 million over the years 2021 to 2028. Greece notified the Commission of its plans to compensate ELTA for the net cost of providing the universal postal service over the period 2021–2028, for a total amount of around €490 million. Compensation follows a net avoided cost method, comparing ELTA's finances with and without the obligation, counting avoided costs, forgone revenues and commercial and intangible benefits. The compensation methodology is based on the ‘net avoided cost' of the universal service obligation. It compares ELTA's financial position when providing the universal service with a scenario in which it would operate without the obligation, taking into account the avoided costs, forgone revenues and relevant commercial and intangible benefits. ELTA's designation",
+   "kind": "release"
+  },
+  {
+   "text": "The decision will appear in the State aid register under case number SA.124950.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
+   "evidence": "Greece notified the Commission of compensation for ELTA's net cost of universal postal service, totaling roughly €490 million over the years 2021 to 2028. Greece notified the Commission of its plans to compensate ELTA for the net cost of providing the universal postal service over the period 2021–2028, for a total amount of around €490 million. Compensation follows a net avoided cost method, comparing ELTA's finances with and without the obligation, counting avoided costs, forgone revenues and commercial and intangible benefits. The compensation methodology is based on the ‘net avoided cost' of the universal service obligation. It compares ELTA's financial position when providing the universal service with a scenario in which it would operate without the obligation, taking into account the avoided costs, forgone revenues and relevant commercial and intangible benefits. ELTA's designation",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "Greece notified the Commission of the compensation for ELTA's net cost of universal postal service.",
+  "source": "European Commission",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646"
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "€490 million",
+    "quote": "Commission clears €490 million Greek State aid for Hellenic Post's universal postal …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 63,
+    "s": "€490 million",
+    "quote": "Commission clears €490 million Greek State aid for Hellenic Post's universal postal …",
+    "outlet": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646"
+ ],
+ "credit": "Photo: We_have_been_there_i…, CC BY 3.0, via Wikimedia Commons",
+ "credit_file": "Hellenic Post Office in Kissamos - panoramio.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "We_have_been_there_i…",
+  "licence": "CC BY 3.0",
+  "file": "Hellenic Post Office in Kissamos - panoramio.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hellenic_Post_Office_in_Kissamos_-_panoramio.jpg",
+  "title": "Hellenic Post Office in Kissamos - panoramio",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

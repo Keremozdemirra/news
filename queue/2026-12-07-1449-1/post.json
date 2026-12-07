@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-07-1449-1",
+ "batch": "2026-12-07-1449",
+ "n": 1,
+ "created": "2026-12-07T14:49:59+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jontay Porter says he bet roughly $500 million\n\nNBA, Jontay Porter · Sport\n\nThe former Raptors player told 60 Minutes the league knew of his gambling before he signed; he was banned for life and awaits sentencing.\n\nEarlier on BoardRead: BoardRead's 6th report on NBA in seven days. On 1 Dec: Adam Silver says he is open-minded about shorter NBA games.\n\nReported by ESPN; The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-1449-1\n\nSend this on if you follow the NBA or sports betting.\n\n#nba #porter #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing"
+ ],
+ "links": [
+  "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing",
+  "https://www.theguardian.com/sport/2026/dec/07/jontay-porter-gambling-nba"
+ ],
+ "headlines": [
+  "Jontay Porter says he bet roughly $500 million"
+ ],
+ "cover": "Jontay Porter says he bet roughly $500 million",
+ "share_for": "if you follow the NBA or sports betting",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.652,
+ "figure": "",
+ "company": "NBA",
+ "ticker": null,
+ "person": "Jontay Porter",
+ "person_role": "American basketball player, former Toronto Raptors center",
+ "image_query": "Scotiabank Arena",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The former Raptors player told 60 Minutes the league knew of his gambling before he signed; he was banned for life and awaits sentencing.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "84b7851660f7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ESPN",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-07T12:46:29+00:00"
+  ],
+  [
+   "ESPN",
+   "2026-12-07T13:49:19+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-0027-1/",
+  "ref": "2026-12-01-0027-1",
+  "text": "BoardRead's 6th report on NBA in seven days. On 1 Dec: Adam Silver says he is open-minded about shorter NBA games."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "$500 million",
+    "quote": "… told \"60 Minutes\" he wagered roughly $500 million over three years and …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 31,
+    "s": "60",
+    "quote": "… an interview that aired Sunday, told \"60 Minutes\" he wagered roughly $500 …",
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Jontay Porter says he bet roughly $500 million",
+  "figure": "$500 million",
+  "rows": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing",
+    "span": "told \"60 Minutes\" he wagered roughly $500 million over three years and",
+    "figure": "$500 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/07/jontay-porter-gambling-nba",
+    "span": "Banned NBA player Jontay Porter said he bet $500m and league knew",
+    "figure": "$500 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing",
+  "https://www.theguardian.com/sport/2026/dec/07/jontay-porter-gambling-nba"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
