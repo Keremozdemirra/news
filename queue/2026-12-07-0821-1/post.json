@@ -128,9 +128,15 @@
    "format": "photo"
   },
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Auv2cf0FZt_dQobyKQrXnnQ\"}}",
-   "checked": "2026-12-07T09:50:26+00:00",
-   "checks": 5
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AyBcjlm0R2HkJE0ETiwBEBn\"}}",
+   "checked": "2026-12-07T11:20:25+00:00",
+   "checks": 6,
+   "skipped": "account could not be checked 6 times"
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AiTLHehiRi9Txtw0_A1nDJy\"}}",
+   "checked": "2026-12-07T11:20:31+00:00",
+   "checks": 1
   }
  }
 }
