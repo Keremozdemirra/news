@@ -57,9 +57,9 @@ STORIES = {
         checked="ABC News on This Week (6 Dec): no evidence of a crime by Nvidia or Huang, 'absolutely not'; multiple export-law investigations; Nvidia and Huang 'not the targets'; 'could change tomorrow'. 'Good corporate citizen' is attributed only as 'has called' (said at the 24 Nov briefing and repeated)",
         pics=[P(STAN % "2026-04-30 008", .46, .21, who="Jensen Huang"), P(STAN % "2026-04-30 036", .45, .25, who="Jensen Huang"),
               P(STAN % "2026-04-09 033", .45, .22, "pull", who="Jensen Huang"), P(STAN % "2026-04-30 009", .47, .22, "push", True, 1.0, .06, who="Jensen Huang"),
-              P("2025 Todd Blanche official portrait (cropped).jpg", .5, .5, "push", False, 1.0, .03, who="Todd Blanche", inset="tr"),
-              P(OVAL % 3, .27, .4, "drift_r", who="Todd Blanche", role="US attorney general"),
-              P(OVAL % 2, .2, .45, "drift_r", who="Todd Blanche", role="US attorney general"),
+              P("2025 Todd Blanche official portrait (cropped).jpg", .5, .5, "push", True, 1.0, .03, who="Todd Blanche", headroom=.28),
+              P(OVAL % 3, .22, .4, "push", True, 1.0, .05, who="Todd Blanche", role="US attorney general"),
+              P(OVAL % 2, .2, .45, "push", True, 1.0, .05, who="Todd Blanche", role="US attorney general"),
               P("US Department of Justice building with road.jpg", .4, .5, "drift_l", False, place="Justice Department, Washington"),
               P("DOJ building corner Washington DC 2025-02-07 13-25-05 1.jpg", .6, .45, "drift_r", False, place="Justice Department, Washington")],
         sentences=[
@@ -92,7 +92,7 @@ STORIES = {
         id="2026-12-07-1005-2", topic="World", headline="CIA's Ratcliffe says Putin unlikely to consider peace before spring",
         sources=["CNBC"], read=["CNBC (7 Dec), Reagan National Defense Forum remarks of 5 Dec"],
         checked="CNBC 7 Dec: Ratcliffe at the Reagan National Defense Forum on 5 Dec; 'I think even he will be in a position to have to consider' diplomacy; Putin betting winter weakens Kyiv; Ukraine seen holding through winter; long-range strikes could bring Putin to the table; 'Putin was getting rosier assessments'. 'Unlikely before spring' is CNBC's paraphrase",
-        pics=[P("Official Portrait of CIA Director John Ratcliffe.webp", .5, .3, "push", True, 1.0, .05, who="John Ratcliffe", role="CIA director"),
+        pics=[P("CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room of the White House (54607926252).jpg", .62, .3, "push", True, 1.0, .05, who="John Ratcliffe", role="CIA director"),
               P(CYR + "(08-12-2025).jpg", .55, .25, "push", True, 1.0, .08, who="Vladimir Putin", role="Russian president"),
               P("Moscow - 2026-3 - Kremlin at spring.jpg", .45, .5, "drift_r", False, place="The Kremlin, Moscow"),
               P("Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia - Corrected and Cropped.jpg", .45, .5, "drift_r", False, place="CIA headquarters, Langley"),
@@ -118,10 +118,10 @@ STORIES = {
               P("ISS-46 Gulf of Oman with Strait of Hormuz at night.jpg", .35, .45, "drift_r", False, place="Strait of Hormuz, from orbit"),
               P("STS004-37-716 - Strait of Hormuz.jpg", .5, .5, "push", False, 1.0, .1, place="Strait of Hormuz, from orbit"),
               P("F-16 (USAF) banking with minor condensation clouds.jpg", .5, .5, "push", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True),
-              P("F-16 (USAF) rolling upside-down.jpg", .5, .5, "pull", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True),
+              P("F-16 Demo 2016-4.jpg", .5, .5, "pull", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True),
               P("Aerial photograph of the Pentagon.jpg", .55, .5, "drift_r", False, place="The Pentagon"),
               P("Pentagon aerial 8a6cebe87b85fdcc9796dcff6146d6d8.jpg", .45, .6, "push", False, 1.0, .1, place="The Pentagon"),
-              P("USAF F-16 Demonstration Team at Oshkosh 2024.jpg", .5, .5, "push", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True)],
+              P("F-16 Demo 2016-14.jpg", .5, .5, "push", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True)],
         sentences=[
             ("Central Command says another US aircraft incorrectly targeted an F-16.", [S(0)]),
             ("The jet went down near the Strait of Hormuz on Friday, and the pilot is in good condition.", [S(1), S(2)]),
@@ -130,7 +130,7 @@ STORIES = {
             ("The Pentagon says it is dropping the term friendly fire, and will say incorrect targeting instead.", [S(6), S(7)]),
             ("Fox News reported the story.", [S(8)])]),
     "5-tiktok-trump": dict(
-        id="2026-12-07-0821-3", topic="Politics", headline="NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
+        id="2026-12-07-0821-3", topic="Politics", headline="NYT says TikTok's $300 million settlement was used for Trump's D.C. projects",
         sources=["CNBC"], read=["CNBC (7 Dec) on the New York Times report", "ABC News on the arch injunction (4 Dec)"],
         logo=("tiktok-white.svg", "Logo: TikTok, public domain", "left:64px;top:300px;width:330px", (64, 300, 330, 95), "TikTok logo.svg"), inset=0,
         checked="CNBC 7 Dec on the NYT report: TikTok agreed to direct $300 million to a National Park Service account used to collect donations for Trump's projects (DOJ spokesperson), linked to a proposed ballroom and triumphal arch; settlement of a children's-privacy lawsuit; Democrats ask about $345 million deposited in September. ABC News: Judge Chutkan's preliminary injunction against the arch",
@@ -147,10 +147,10 @@ STORIES = {
             ("TikTok's $300 million settlement was reportedly used for Trump's D.C. projects, the Times says.", [S(0)]),
             ("A Justice Department spokesperson told the Times TikTok agreed to direct the money to a National Park Service donations account.", [S(5), S(6)]),
             ("The money is linked to the White House ballroom and a triumphal arch.", [S(2), S(1)]),
-            ("A federal judge has blocked the arch with a preliminary injunction.", [S(1, None, move="pull", z=1.0, amt=0.1)]),
+            ("Two federal judges have blocked the arch.", [S(1, None, move="pull", z=1.0, amt=0.1)]),
             ("TikTok agreed to pay in a settlement of a federal lawsuit over children's privacy.", [S(3), S(3, None, move="pull", z=1.0, amt=0.1)]),
             ("Democratic lawmakers are pressing for answers over $345 million in donations to that account.",
-             [S(4, ("$345M", "In donations to the National Park Service")), S(7)]),
+             [S(6, ("$345M", "In donations to the National Park Service")), S(7)]),
             ("CNBC reported the story, citing the New York Times.", [S(8)])]),
 }
 
@@ -164,15 +164,17 @@ def spec_of(slug, folder):
     for i, d in enumerate(s["pics"]):
         path, credit = N.fetch_photo(d["name"], Path(folder) / f"{slug}-p{i}.jpg")
         meta = E._commons_info(d["name"]).get("extmetadata", {})
-        credit = CREDITS.get(d["name"], re.sub(r"\s?https?://\S+", "", credit.replace("Unknown authorUnknown author", "Unknown author")))
+        credit = CREDITS.get(d["name"], re.sub(r"\s?https?://[^\s,]+", "", credit.replace("Unknown authorUnknown author", "Unknown author")))
         credit = credit.replace(" Marketing Communications Photography", "")
         if "\u041f\u0440\u0435\u0441\u0441-\u0441\u043b\u0443\u0436\u0431\u0430" in credit:  # the author field is Russian; the English name of the same office
             credit = "Photo: Presidential Press Service of Russia, CC BY 4.0, via Wikimedia Commons. Edited"
-        pic = {k: v for k, v in d.items() if k not in ("name", "fit", "inset")}
+        pic = {k: v for k, v in d.items() if k not in ("name", "fit", "inset", "headroom")}
         pic.update(path=path, credit=credit, file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), STORY_DATE))
         if d.get("fit"):
             pic["path"] = N.fit_on_blur(path, Path(folder) / f"{slug}-fit{i}.jpg")
             pic.update(fx=.5, fy=.5, face=False)
+        if d.get("headroom"):
+            pic["path"] = N.extend_top(path, Path(folder) / f"{slug}-head{i}.png", d["headroom"])
         if d.get("inset"):
             pic["path"] = N.inset_on_dark(path, Path(folder) / f"{slug}-inset{i}.png", ground_at=d["inset"] if d["inset"] in ("tl", "tr") else "tl")
         pics.append(pic)

@@ -163,11 +163,14 @@ def file_label(date_text, story_date="2026-12-06"):
     return f"File photo, {year}"
 
 
-def shot_strap(pic, hook=False):
+def shot_strap(pic, callout=False):
     """The name line a shot carries, from its picture alone, so it survives every cut and split: the person's name only when that
-    person's face is in the picture, otherwise the place; the file-photo label whenever the picture is older than the story."""
-    name = pic.get("who") or pic.get("place")
+    person's face is in the picture, otherwise the place; the file-photo label whenever the picture is older than the story. Under a
+    large figure a place is not named (a figure over "White House ballroom" reads as the ballroom's cost): the label alone."""
+    name = pic.get("who") or (None if callout else pic.get("place"))
     role = " \u00b7 ".join(x for x in (pic.get("role"), pic.get("file")) if x)
+    if not name and role:
+        return (role, "")
     return (name, role) if (name or role) else None
 
 
@@ -227,6 +230,17 @@ def inset_on_dark(path, dest, width=1000, right=-90, top=210, ground_at="tl"):
          "-filter_complex", f"[0:v]scale={width}:{height}:flags=lanczos,format=rgba[p];[2:v]format=gray[m];[p][m]alphamerge[pa];"
                             f"[1:v][pa]overlay=x={W - width - right}:y={top}:format=auto,format=rgb24[o]",
          "-map", "[o]", "-frames:v", "1", str(dest)])
+    return Path(dest)
+
+
+def extend_top(path, dest, frac=0.28):
+    """A tight portrait whose head meets the top edge: the ground above it is extended (the top row smeared upward and softened), so a
+    full-bleed 9:16 crop puts the head lower and the wordmark clear of it, with no inset and no visible edge."""
+    sw, sh = CV.probe_size(path)
+    pad = round(sh * frac)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-vf",
+         f"pad=iw:ih+{pad}:0:{pad}:color=black,fillborders=top={pad}:mode=smear,split[a][b];"
+         f"[b]gblur=sigma=25,crop=iw:{pad + 80}:0:0[bt];[a][bt]overlay=0:0,format=rgb24", "-frames:v", "1", str(dest)])
     return Path(dest)
 
 
@@ -617,7 +631,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     jobs = []
     for k, sh in enumerate(plan):
         pic = spec["pics"][sh["pic"]]
-        strap = shot_strap(pic)
+        strap = shot_strap(pic, bool(sh.get('callout')))
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
         jobs.append((f"base{k}", base_layer(label + on_screen_credit(pic["credit"]) + logo_note + " \u00b7 Voice: AI")))
@@ -660,7 +674,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:
                 timed.append((layers["logo"], 0.0, min(seconds, 3.6), 0))
-        if shot_strap(pic) and k > 0:
+        if shot_strap(pic, bool(sh.get('callout'))) and k > 0:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if sh.get("callout"):
             timed.append((layers[f"call{k}"], 0.1, seconds - 0.1, 30))

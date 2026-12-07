@@ -143,6 +143,11 @@ class Labels(unittest.TestCase):
         pic = {"who": "Todd Blanche", "role": "US attorney general", "file": "File photo, Mar 2025"}
         self.assertEqual(N.shot_strap(pic), ("Todd Blanche", "US attorney general \u00b7 File photo, Mar 2025"))
 
+    def test_under_a_figure_the_place_is_not_named_only_the_file_label(self):
+        pic = {"place": "White House ballroom construction", "file": "File photo, Jun 2026"}
+        self.assertEqual(N.shot_strap(pic, callout=True), ("File photo, Jun 2026", ""))
+        self.assertEqual(N.shot_strap(pic)[0], "White House ballroom construction")
+
     def test_a_place_picture_names_the_place_and_never_a_person(self):
         self.assertEqual(N.shot_strap({"place": "Memorial Circle", "file": "File photo, Sep 2026"}), ("Memorial Circle", "File photo, Sep 2026"))
         self.assertIsNone(N.shot_strap({}))

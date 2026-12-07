@@ -21,6 +21,14 @@ class WireCopy(unittest.TestCase):
     def test_a_non_commercial_note_is_refused(self):
         self.assertFalse(E.photo_verdict(info(terms="free for non-commercial use"))[0])
 
+    def test_a_composite_that_changes_insignia_is_refused(self):
+        ok, _, why, _, _ = E.photo_verdict(info("The CIA published his official portrait using his old portrait as DNI in 2020, then photoshopping the CIA's flag in the background"))
+        self.assertFalse(ok)
+        self.assertIn("composite", why)
+
+    def test_a_plain_crop_note_is_not_a_composite(self):
+        self.assertTrue(E.photo_verdict(info("Official portrait of the director, cropped from the original"))[0])
+
     def test_an_ordinary_government_photo_passes(self):
         self.assertTrue(E.photo_verdict(info("Official portrait of the director"))[0])
 

@@ -319,6 +319,11 @@ def archive_label(kind, topic=""):
 # description or credit rather than the author field. Such a file is not used; the original from its own source is.
 WIRE_COPY = re.compile(r"(?i)\b(reuters|ap photo|associated press|getty|afp|epa-efe|handout via|via (?:reuters|ap|afp|getty)|"
                        r"agence france|shutterstock|alamy|pool photo|bloomberg via)\b")
+# A file whose own description says the picture was edited or composited to change insignia, flag or setting (a 2020 headshot with a
+# different agency's flag photoshopped in) is not a photograph of the person in that role.
+EDITED_COMPOSITE = re.compile(r"(?i)photoshop|composit(?:e|ed|ing)\b|digitally (?:altered|edited|manipulated|added|inserted)|"
+                              r"(?:flag|seal|insignia|background|uniform) (?:was |were )?(?:added|edited|replaced|inserted|changed)|"
+                              r"(?:added|inserted|replaced|swapped) (?:the |a )?(?:flag|seal|insignia|background)")
 NON_COMMERCIAL = re.compile(r"(?i)non-?\s?commercial|not for commercial|no commercial use")
 
 
@@ -344,6 +349,8 @@ def photo_verdict(info):
         why = "public domain in the United States only"
     elif NON_COMMERCIAL.search(" ".join((terms, re.sub(r"<[^>]+>", " ", meta.get("ImageDescription", {}).get("value", ""))))):
         why = "a non-commercial use note"
+    elif EDITED_COMPOSITE.search(re.sub(r"<[^>]+>", " ", meta.get("ImageDescription", {}).get("value", ""))):
+        why = "an edited composite (its description says insignia or setting was changed)"
     elif WIRE_COPY.search(" ".join(re.sub(r"<[^>]+>", " ", meta.get(k, {}).get("value", "")) for k in ("ImageDescription", "Credit", "Attribution", "ObjectName"))):
         why = "wire copy (an agency is named in the description or credit)"
     elif AGENCIES.search(" ".join((artist, exif, credit_line, attribution))):
