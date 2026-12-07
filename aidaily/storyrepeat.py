@@ -18,8 +18,10 @@ the stories already queued, sent or deleted (a story the Page took after Instagr
                 names are matched as people.norm and the nickname table say (Jen-Hsun is Jensen, Chuck is Charles)
   same company  a company that had a company file or a "Guess the company" in 14 days, or any spotlight in 24 hours
   same event    a post that tells the same event as a spotlight's post of the last story_event_days (7)
-  lists         no two list frames in 24 hours lead with the same post, and any two share at most
-                story_list_overlap (2) rows
+  lists         no two list frames in 24 hours lead with the same post (it may be a lower row), and any two share at
+                most story_list_overlap (2) rows
+  answers       a quiz, a fill or a bigger refuses a post that was a row of any list in the last 24 hours, and a
+                quiz or company file a company that a list row named: the answer would be on screen
 
 A story that was deleted in the app still counts: it went out, and it was deleted because it was a repeat or a miss.
 Held, expired-unsent, skipped and failed-before-send stories never reached a reader and do not count. A record with no
@@ -31,13 +33,13 @@ from datetime import datetime, timedelta, timezone
 
 ENABLED = True  # the week replay switches it off to count what the desk built before these rules
 
-from datetime import timedelta
 
 # story id (after the date) -> which subject the format spotlights; None: the format has no named subject
 SPOTLIGHT = {"whois": "person", "person": "person", "quiz": "company", "company": "company",
              "number": None, "fill": None, "complete": None, "bigger": None}
 # formats built on one post: a post a list or another spotlight carried within the day is not theirs
 ONE_POST = ("whois", "person", "quiz", "number", "fill", "complete", "bigger")
+GUESS = ("quiz", "fill", "bigger", "complete")  # formats whose answer is a name or a number a list row may already show
 LISTS = ("last12", "top5", "today", "board", "week", "shared", "saved", "numbers", "sofar")
 NICKNAMES = {"chuck": "charles", "bob": "robert", "bill": "william", "jim": "james", "mike": "michael", "dick": "richard",
              "tom": "thomas", "tim": "timothy", "ted": "edward", "liz": "elizabeth", "bernie": "bernard", "jen hsun": "jensen", "jenhsun": "jensen", "andy": "andrew", "dan": "daniel", "joe": "joseph"}
@@ -192,6 +194,12 @@ def repeat_of(idx, kind, posts, pid="", person="", company="", after="", at=None
                 return f"{q['id']}: it already showed {shared[0]}"
             if q["list"] and q["lead"] in ids and age < ref_hours:
                 return f"{q['id']}: it led with {q['lead']} in the last {ref_hours} hours"
+        # a quiz whose answer a list already printed: the post as a row, or the company named in a row, in the last 24 hours
+        if q["list"] and age < ref_hours:
+            if kind in GUESS and shared:
+                return f"{q['id']}: {shared[0]} was a row there in the last {ref_hours} hours, the answer was on screen"
+            if role == "company" and mine_c and desk._same_subject(mine_c, q["companies"]):
+                return f"{q['id']}: {sorted(mine_c)[0]} was named there in the last {ref_hours} hours"
         # the same person, whatever the role of the earlier story: a list row or a quiz a day ago is a mention
         if kind in ("whois", "person") and age < ref_hours and any_person(mine_p, q["persons"]):
             return f"{q['id']}: same person ({sorted(mine_p)[0]}) in the last {ref_hours} hours"
@@ -227,25 +235,28 @@ def list_repeat(idx, refs, pid="", at=None):
 
 
 def pick_list(idx, rows, n, at=None):
-    """The first n of `rows` (best first) that make a list frame no earlier list frame of the day repeats: the lead is not a
-    lead of the last 24 hours, and no earlier list shares more than the allowed rows. A post a spotlight carried is left to the
+    """The first n of `rows` (best first) that make a list frame no earlier list frame of the day repeats. The lead is the best row
+    that did not lead a list in the last 24 hours; a row that did lead one stays a candidate for a lower row, so the day's top story
+    is not dropped. No earlier list may share more than the allowed rows with the result. A post a spotlight carried is left to the
     caller (carried)."""
     from . import desk
+    rows = list(rows)
     if not ENABLED:
-        return list(rows)[:n]
+        return rows[:n]
     at = at or desk.now()
     hours, most = _cfg("story_ref_hours", REF_HOURS), _cfg("story_list_overlap", LIST_OVERLAP)
     prior = [q for q in idx if q["list"] and _age(at, q) < hours]
     leads = {q["lead"] for q in prior}
-    chosen = []
+    ok = lambda chosen, p: not any(len(({p["id"]} | {c["id"] for c in chosen}) & q["refs"]) > most for q in prior)  # noqa: E731
+    lead = next((p for p in rows if p["id"] not in leads and ok([], p)), None)
+    if lead is None:
+        return []
+    chosen = [lead]
     for p in rows:
-        if not chosen and p["id"] in leads:
-            continue
-        if any(len(({p["id"]} | {c["id"] for c in chosen}) & q["refs"]) > most for q in prior):
-            continue
-        chosen.append(p)
         if len(chosen) == n:
             break
+        if p is not lead and ok(chosen, p):
+            chosen.append(p)
     return chosen
 
 

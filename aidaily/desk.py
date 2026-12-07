@@ -2635,14 +2635,17 @@ def _s_today(day, label):
         when = datetime.fromisoformat(f"{day}T12:00:00+00:00").strftime("%A %-d %B")
         return [_queue_story(f"{day}-today", storyfamily.today_card([p["headlines"][0] for p in top], when, "story"),
                              "Today on BoardRead: " + "; ".join(p["headlines"][0] for p in top))]
-    seen, tiles = set(), []
-    for p in sorted([p for p in _published(24) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):
+    seen, cand = set(), []
+    for p in sorted([p for p in _listable(_published(24)) if p.get("published", "")[:10] == day], key=lambda p: -_score(p)):
         key = ((p.get("logo_names") or [p.get("company")])[0] or "").lower()
         if key and key not in seen and _logo(p):
             seen.add(key)
-            tiles.append(_logo(p))
-    if len(tiles) >= 4:  # the grid takes 4, 6 or 9 tiles (templates.story_today)
-        return [_queue_story(f"{day}-today", R.T.story_today(tiles[:9], label), "In the news today")]
+            cand.append(p)
+    cand = _pick(cand, 9)  # no earlier list frame of the day repeats its lead or more than two of its rows
+    if len(cand) >= 4:  # the grid takes 4, 6 or 9 tiles (templates.story_today); the rows it shows are its refs
+        cand = cand[:9] if len(cand) >= 9 else cand[:6] if len(cand) >= 6 else cand[:4]
+        return [_queue_story(f"{day}-today", R.T.story_today([_logo(p) for p in cand], label), "In the news today",
+                             refs=[p["id"] for p in cand])]
     # too few logos (many of the day's posts name no company): the afternoon slot carries the last 12 hours instead,
     # without the stories the morning frame already showed. On 2026-11-27 this slot found 3 logos and the Friday
     # timetable had nothing else between 16:00 and 19:30, so Instagram went without a story all afternoon.

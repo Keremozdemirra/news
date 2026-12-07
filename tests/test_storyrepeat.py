@@ -135,6 +135,32 @@ class StoryRepeat(unittest.TestCase):
         self.assertIsNone(SR._when(nameless))
         self.assertEqual(self.check("whois", [HUANG_3["id"]], [nameless], "2026-12-03T11:00:00", person="Jensen Huang"), "")
 
+    def test_a_quiz_whose_answer_a_list_row_printed_is_refused(self):
+        """7 Dec 2026: Top 5 row 4 said "NYT says TikTok's $300 million settlement...", then Guess the company asked which company."""
+        tiktok = post("2026-12-07-0821-3", "2026-12-07T08:21:00+00:00", "NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
+                      company="TikTok")
+        rows_ = rows(HUANG_30, tiktok)
+        top5 = story("2026-12-07-top5", "2026-12-07T19:30:00+00:00", ["2026-12-07-x1", "2026-12-07-x2", "2026-12-07-x3", tiktok["id"]])
+        idx = SR.index(rows_ + [(top5, None)])
+        for kind in ("quiz", "fill", "bigger"):
+            why = SR.repeat_of(idx, kind, [tiktok], at=at("2026-12-08T09:00:00"))
+            self.assertIn("the answer was on screen", why, kind)
+        self.assertEqual(SR.repeat_of(idx, "quiz", [tiktok], at=at("2026-12-08T20:00:00")), "")  # a day later
+        # the company named in a row, from another post of the same company, is the same giveaway
+        other = post("2026-12-07-0900-1", "2026-12-07T09:00:00+00:00", "TikTok sells its US arm", company="TikTok")
+        self.assertIn("was named there", SR.repeat_of(idx, "quiz", [other], at=at("2026-12-07T20:00:00")))
+        self.assertIn("was named there", SR.repeat_of(idx, "company", [other], at=at("2026-12-07T20:00:00")))
+
+    def test_the_days_top_story_may_be_a_lower_row_of_a_later_list_but_not_its_lead(self):
+        a, b, c, d, e_ = (post(f"2026-12-07-000{i}-1", f"2026-12-07T0{i}:00:00+00:00", f"Story {i}", person=f"Person {i}", company="")
+                          for i in range(5))
+        last12 = story("2026-12-07-last12", "2026-12-07T06:15:00+00:00", [a["id"], b["id"], c["id"]])
+        idx = SR.index(rows(a, b, c, d, e_, last12))
+        picked = SR.pick_list(idx, [a, b, c, d, e_], 4, at=at("2026-12-07T16:00:00"))
+        self.assertNotEqual(picked[0]["id"], a["id"])
+        self.assertIn(a["id"], [p["id"] for p in picked])  # the top story is still in the frame
+        self.assertLessEqual(len({p["id"] for p in picked} & {a["id"], b["id"], c["id"]}), 2)
+
     def test_replaying_the_real_queue_blocks_the_two_deleted_stories(self):
         """The records of 30 Nov to 7 Dec as they stand in queue/: every "Who is this?" after the first is refused."""
         import json
