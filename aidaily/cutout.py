@@ -146,6 +146,25 @@ def head_box(png, n=96):
     return top / n, shoulder / n, min(h[0] for h in head) / n, max(h[1] for h in head) / n
 
 
+def touches_edge(png, n=96, run=2):
+    """True when the subject of a cut-out meets the top of its source or a side of it above the shoulders: the photo was cropped
+    through the head ("(2025) (3x4).jpg" removes Trump's crown), and on a dark field that edge shows as a flat cut. Read from the
+    alpha at n x n. The shoulders may reach the sides; the head may not."""
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(png), "-vf", f"alphaextract,scale={n}:{n}:flags=area",
+                              "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True, timeout=60, check=True).stdout
+    except (OSError, subprocess.SubprocessError):
+        return False
+    if len(raw) < n * n:
+        return False
+    on = lambda x, y: raw[y * n + x] > 127   # noqa: E731
+    if sum(on(x, 0) for x in range(n)) >= run:
+        return True
+    box = head_box(png)
+    rows = range(int(box[0] * n), max(int(box[1] * n), int(box[0] * n) + 1)) if box else range(0, n // 3)
+    return sum(on(0, y) for y in rows) >= run or sum(on(n - 1, y) for y in rows) >= run
+
+
 def make(photo, primary=False):
     """Path of the photo's subject as a PNG with alpha (the photo's own pixel size), or None: the switch is off, this photo's
     cut-out is not in the cache and no tool runs here, the tool found no subject, or what it found is a speck or the whole frame."""

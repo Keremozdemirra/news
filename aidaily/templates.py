@@ -211,6 +211,24 @@ def _reusable():
     return {f for f in USED if LAST.get(f) and LAST[f] < cut and f not in BATCH}
 
 
+def prefer_parent(ph, credit, file_, person):
+    """(path, credit, file) with a crop swapped for its uncropped parent when a cut-out of it can be had and the parent is allowed
+    (licence, derivative and face/name checks as for any photo): a crop that removes the crown leaves the cut-out's top flat
+    ("(2025) (3x4).jpg" under Trump, 7 Dec 2026). The crop stays when the parent is not allowed."""
+    if not file_ or not entities.is_crop(file_) or not cutout.available(ph):
+        return ph, credit, file_
+    # only a crop that cut into the head: a portrait-ratio crop ("3x4", "close cropped") that removes the crown, or one whose cut-out meets
+    # the top of the frame or a side above the shoulders; a plain "(cropped)" photo (a player's helmet, a speaker) keeps its framing
+    cut = cutout.make(ph)
+    if not (re.search(r"\d+x\d+|close\s+cropped", file_, re.I) or (cut and cutout.touches_edge(cut))):
+        return ph, credit, file_
+    for parent in entities.parent_files(file_, {}):
+        got, pcredit = entities.stored_photo(parent)
+        if got and (not person or entities.photo_is_of(parent, person) is not False):
+            return got, pcredit, parent
+    return ph, credit, file_
+
+
 def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
     """(path, credit, file, kind, alt) of the first subject in `chances` with a photo not in `used` that passes the
     relevance and fit checks, else (None, "", "", "", "")."""
@@ -239,14 +257,18 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                 if of is False or (of is None and entities.surname_named(story["person"], subject[0]) is False):
                     why = f"photo is not of {story['person']}"
             # a portrait of an earlier office carries that office's seal and flag: only with the subject cut out on a dark field (cards)
-            if not why and file_ in entities.FORMER_OFFICE and not cutout.make(ph):
-                why = "a former-office portrait needs a cut-out of its subject"
+            if not why and file_ in entities.FORMER_OFFICE:
+                iso = cutout.make(ph)
+                if not iso or cutout.touches_edge(iso):   # no cut-out, or one that meets the frame: the earlier office's seal would show
+                    why = "a former-office portrait needs a clean cut-out of its subject"
             if not why:
                 break
             rejected.add(file_)
             ph, credit, file_ = None, "", ""
         if file_:
             kind = tag
+            if tag == "person":
+                ph, credit, file_ = prefer_parent(ph, credit, file_, story.get("person", ""))
             if leader:
                 story["_leader"] = {"name": leader[0], "company": leader[1]}
                 alt = leaders.alt_text(*leader)
@@ -311,6 +333,8 @@ def assets(story, fetch=True):
             of = entities.photo_is_of(pin, story.get("person", "")) if pin_kind == "person" and story.get("person") else True
             got, pin_credit = entities.stored_photo(pin) if of is not False else (None, "")
             if got:
+                if pin_kind == "person":
+                    got, pin_credit, pin = prefer_parent(got, pin_credit, pin, story.get("person", ""))
                 ph, credit, file_, kind, alt = got, pin_credit, pin, pin_kind or "scene", story.get("photo_alt", "")
                 USED.add(file_)
         if not file_:
