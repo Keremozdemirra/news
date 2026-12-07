@@ -400,5 +400,24 @@ class CreditsAndPortraits(unittest.TestCase):
         self.assertNotIn("John Ratcliffe observing strikes (cropped).jpg", got)  # not a portrait
 
 
+class CoverLineKeepsMeaning(unittest.TestCase):
+    HEAD = "NYT says TikTok's $300 million settlement funded Trump's D.C. projects"
+    COVER = "NYT says TikTok's $300 million funded D.C. projects"
+
+    def test_a_cover_line_that_drops_the_person_or_the_nature_of_the_money_gives_way_to_the_full_headline(self):
+        story = {"headline": self.HEAD, "cover": self.COVER, "person": "Donald Trump"}
+        self.assertEqual(T.cover_title(story), self.HEAD)
+        self.assertEqual(T.cover_title(dict(story, person="")), self.HEAD)          # "settlement" alone is enough
+        only_person = {"headline": "Trump's team met Putin in Geneva", "cover": "Team met Putin in Geneva", "person": "Donald Trump"}
+        self.assertEqual(T.cover_title(only_person), only_person["headline"])
+
+    def test_a_cover_line_that_keeps_both_stands(self):
+        story = {"headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+                 "cover": "Blanche says no evidence Nvidia or Huang broke law", "person": "Jensen Huang"}
+        self.assertEqual(T.cover_title(story), story["cover"])
+        kept = {"headline": self.HEAD, "cover": "NYT: TikTok's $300 million settlement funded Trump's D.C. projects", "person": "Donald Trump"}
+        self.assertEqual(T.cover_title(kept), kept["cover"])
+
+
 if __name__ == "__main__":
     unittest.main()

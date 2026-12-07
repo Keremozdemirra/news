@@ -36,10 +36,32 @@ LABEL = {"funding": "Funding", "launch": "Launch", "research": "Research", "poli
 FIGURE = re.compile(r"(?:(?<![A-Za-z])(?:[A-Z]{1,2})?[$€£]\s?\d[\d,.]*\s?(?:[BMK]\b|billion|million|trillion|bn)?|\b\d[\d,.]*\s?(?:%|percent))", re.I)
 
 
+# the nature of a sum of money: a short line that drops it makes TikTok the payer ("TikTok's $300 million funded D.C. projects" for a
+# settlement the government took from TikTok)
+MONEY_NATURE = re.compile(r"\b(settlements?|fines?|fined|penalt(?:y|ies)|bail-?outs?|loans?|grants?|bribes?|donations?|payments?|"
+                          r"tariffs?|taxes|levy|damages|compensation|subsid(?:y|ies)|bonus(?:es)?|ransom|seized|forfeit\w*)\b", re.I)
+
+
+def cover_drops_meaning(headline, cover, person=""):
+    """True when the short cover line drops what the headline is about: the story's person (named in the headline) or the nature
+    of the money in it. 2026-12-07-0821-3: "NYT says TikTok's $300 million settlement funded Trump's D.C. projects" became
+    "NYT says TikTok's $300 million funded D.C. projects", which says TikTok paid for them."""
+    if not headline or not cover or headline.strip() == cover.strip():
+        return False
+    low = cover.lower()
+    if person and entities.surname_named(person, headline) and not entities.surname_named(person, cover):
+        return True
+    return any(m.group(0).lower() not in low for m in MONEY_NATURE.finditer(headline))
+
+
 def cover_title(story):
-    """What the cover sets: the writer's 6-to-9 word cover headline when it passed its checks, else the full headline.
-    Everywhere else (site, slide 2, alt text, Bluesky) the full headline stays."""
-    return story.get("cover") or story.get("headline") or story.get("title") or ""
+    """What the cover sets: the writer's 6-to-9 word cover headline when it passed its checks and keeps what the headline is about
+    (cover_drops_meaning), else the full headline. Everywhere else (site, slide 2, alt text, Bluesky) the full headline stays."""
+    full = story.get("headline") or story.get("title") or ""
+    cover = story.get("cover") or ""
+    if cover and cover_drops_meaning(full, cover, story.get("person", "")):
+        return full
+    return cover or full
 
 
 def e(s):
