@@ -592,6 +592,7 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
             head_top, head_bot, head_l, head_r = fy - fh / 2, fy + fh / 2, fx - fw / 2, fx + fw / 2
         cy = head_top + 0.17 * H * k + LOGO_H_MAX * 0.2   # at the upper head and eyes, as in the approved samples (a logo 290 to 300 px down)
         gap = 14 if tucked else 24                     # a cut-out's edge is exact: the logo stands right against it
+        edge = MX if xf else MX * 0.4                  # on the stage the logo is no photo's ink: it keeps the gate's 72 px margin
 
         def room(y1, y2):
             """(left free, right free) over the card rows y1..y2: the silhouette's own edge there, else the head's box."""
@@ -601,7 +602,7 @@ def _scene_logo(story, a, title, pos, cutting, xf=None):
                 ext = cutout.row_extent(cutting, max(0.0, src_row(y1)), min(1.0, src_row(y2)))
                 if ext:
                     l_edge, r_edge = to_x(ext[0]), to_x(ext[1])
-            return (l_edge - gap - MX * 0.4, W - MX * 0.4 - (r_edge + gap)), l_edge, r_edge
+            return (l_edge - gap - edge, W - edge - (r_edge + gap)), l_edge, r_edge
 
         h = LOGO_H_MAX
         for _ in range(4):   # the logo's height sets its rows, its rows set the room, the room sets its size
