@@ -30,10 +30,26 @@ def stale(post):
     if post.get("media_id") or post.get("permalink") or (post.get("published") and not post.get("slot_fill")) or post.get("attempted"):
         return "already sent or being sent"  # `attempted` is written to disk before the Instagram call: mid-publish
     if int(post.get("render_version") or 1) >= T.RENDER_VERSION:
-        return "current"
+        # a card drawn before its cut-out reached this runner (the macOS job's artifact, scripts/make_cutouts.py) is drawn once more
+        return "" if _cutout_due(post) else "current"
     if int(post.get("restyle_tries") or 0) >= MAX_TRIES:
         return "gave up after repeated failures"
     return ""
+
+
+def _cutout_due(post):
+    """True when the post's person photo now has a cut-out in the cache and its card was not drawn with it: the logo edit
+    stands between the photo and the person, which needs one."""
+    from . import cutout, desk
+    if post.get("cutout_drawn") or int(post.get("restyle_tries") or 0) >= MAX_TRIES:
+        return False
+    if post.get("photo_kind") != "person" or (post.get("layout") or "photo") not in ("photo", "number") or not post.get("logo_names"):
+        return False
+    photo = desk.MEDIA / post.get("id", "") / "photo.jpg"
+    try:
+        return photo.exists() and cutout.make(photo) is not None
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def _story(post, photo, logos, names):
@@ -145,6 +161,8 @@ def run(limit=6, desk=None, R=None):
         if ok:
             fresh.update(render_version=T.RENDER_VERSION, gate_version=desk.gate_version(),
                          restyled=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+            if _cutout_due(dict(post, cutout_drawn=False, restyle_tries=0)):
+                fresh["cutout_drawn"] = True   # drawn with its cut-out: not again
             fresh.pop("restyle_tries", None)
             fresh.pop("restyle_note", None)
             done += 1
