@@ -1215,7 +1215,7 @@ def photo_evidence(info):
 
 
 # a crop or edit of another Commons file: "- Cropped", "(cropped)", "(cropped 3)", "(crop)", "(edit)" in the title
-CROP_TITLE = re.compile(r"\s*(?:[-\u2013]\s*)?\(?\b(?:cropped|crop|edit|edited|restored|retouched)\b(?:\s*\d+)?\)?(?=(?:\s*\(|\.[A-Za-z0-9]+$|$))", re.I)
+CROP_TITLE = re.compile(r"\s*(?:[-\u2013]\s*)?\(?\b(?:\d+x\d+(?:\s+(?:close\s+)?cropped)?|(?:close\s+)?cropped|crop|edit|edited|restored|retouched)\b(?:\s*\d+)?\)?(?=(?:\s*\(|\.[A-Za-z0-9]+$|$))", re.I)
 
 
 def parent_files(filename, info):
@@ -1232,6 +1232,11 @@ def parent_files(filename, info):
         if name != filename:
             out.append(name)
     return list(dict.fromkeys(out))
+
+
+def is_crop(filename):
+    """True when the file's title says it is a crop or edit of another file ("(cropped)", "- Cropped", "(3x4)" crops carry the word)."""
+    return bool(parent_files(filename, {}))
 
 
 def derivative_blocked(filename, info, depth=0):

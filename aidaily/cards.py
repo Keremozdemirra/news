@@ -853,6 +853,11 @@ def fade_room(story, a, title):
     return clear, _fill_pos(a.get("photo", ""), "person", story.get("person", ""), clear)[2]
 
 
+def _E_is_crop(file_):
+    from . import entities
+    return entities.is_crop(file_)
+
+
 def _former_office():
     from . import entities
     return entities.FORMER_OFFICE
@@ -899,7 +904,7 @@ def plate_cover(story, layout, a, title, dark):
             # a portrait of an earlier office stands alone on a dark field: its seal and flag are cut away with the background
             from . import cutout as _C
             iso = _C.make(_path(a["photo"]))
-            if iso is not None:
+            if iso is not None and not _C.touches_edge(iso):
                 pics = (f'<div style="position:absolute;inset:0;background:{STAGE_FIELD} 0 0/100% 100%"></div>'
                         f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none"><img data-cutout data-kind="person" '
                         f'src="{iso.as_uri()}" style="object-position:{head_pos}"></div>')
@@ -913,8 +918,10 @@ def plate_cover(story, layout, a, title, dark):
             if person:
                 from . import cutout
                 cutting = cutout.make(_path(a["photo"])) if _subject_logo(story, a, title) else None
+                if cutting is not None and cutout.touches_edge(cutting):
+                    cutting = None   # cropped through the head: no staging on a dark field, the plain full-bleed photo instead
             stages = [None]
-            if cutting is not None and _edges_dark(a, pos, lowered):   # no room beside a head that fills the card: stand it smaller on its dark ground
+            if cutting is not None and _edges_dark(a, pos, lowered) and not _E_is_crop(a.get("file", "")):   # no room beside a head that fills the card: stand it smaller on its dark ground
                 stages += [(STAGE_SCALE, W * (1 - STAGE_SCALE) + 60, STAGE_SHIFT_Y), (STAGE_SCALE, -60.0, STAGE_SHIFT_Y)]
             for xf in stages:
                 scene, cut, logo_credit, base = _scene_logo(story, a, title, pos, cutting, xf, lowered)
@@ -923,6 +930,7 @@ def plate_cover(story, layout, a, title, dark):
             if scene and base:
                 pics = base
     # a photo set on a dark field with its subject cut out, scaled, or let down under the wordmark is edited: the credit says so, once
+    credit = re.sub(r"\.\s*Edited\b", ", edited", credit)   # one form everywhere on a cover: ", edited" after the licence
     changed = bool(lowered) or bool(cut and base) or (bool(single and a.get("file") in _former_office() and "data-cutout" in pics))
     if changed and credit and not re.search(r"\bedited\b", credit, re.I):
         credit = credit.rstrip(".") + ", edited"

@@ -17,7 +17,10 @@ from unittest import mock
 from aidaily import desk, entities, gate, leaders, photometa
 from aidaily import templates as T
 
-from test_desk import Tmp
+try:
+    from test_desk import Tmp          # unittest discovery and scripts/run_tests.py run with tests/ on the path
+except ImportError:
+    from tests.test_desk import Tmp    # python -m unittest tests.test_photo_gates from the repository root
 
 PHOTOS = os.path.join(os.path.dirname(__file__), "fixtures", "photos")
 PD = "Photo: U.S. Air Force / Trevor Cokley, Public domain, via Wikimedia Commons"

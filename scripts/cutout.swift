@@ -29,7 +29,10 @@ do {
         if let best = counts.max(by: { $0.value < $1.value })?.key { instances = IndexSet(integer: best) }
     }
     let buf = try obs.generateMaskedImage(ofInstances: instances, from: handler, croppedToInstancesExtent: false)
-    let out = CIImage(cvPixelBuffer: buf)
+    // the matte's edge is cleaned for every cut-out: the background's colour (a flag's red along a shoulder) sits in the outermost
+    // pixels. The frame is eroded by 2.5 px (alpha and colour, so the contaminated rim goes) and softened by a 0.8 px blur
+    let raw = CIImage(cvPixelBuffer: buf)
+    let out = raw.applyingFilter("CIMorphologyMinimum", parameters: ["inputRadius": 2.5]).applyingGaussianBlur(sigma: 0.8).cropped(to: raw.extent)
     let ctx = CIContext()
     let cs = CGColorSpace(name: CGColorSpace.sRGB)!
     try ctx.writePNGRepresentation(of: out, to: outURL, format: .RGBA8, colorSpace: cs)

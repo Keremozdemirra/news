@@ -542,5 +542,33 @@ class EditedCredit(unittest.TestCase):
             self.assertEqual(got.lower().count("edited"), 1)
 
 
+@unittest.skipUnless(shutil.which("ffmpeg"), "needs ffmpeg")
+class CropsAndEdges(unittest.TestCase):
+    def test_a_silhouette_that_meets_the_top_or_the_head_rows_of_a_side_is_a_cropped_head(self):
+        from aidaily import cutout
+        with tempfile.TemporaryDirectory() as tmp:
+            whole, topped, sided = (Path(tmp) / n for n in ("whole.png", "topped.png", "sided.png"))
+            head = [(33, 63)] * 34
+            _alpha_png(whole, [None] * 6 + head + [(8, 88)] * 56)             # a head with room above, shoulders to the sides
+            _alpha_png(topped, [(33, 63)] * 40 + [(8, 88)] * 56)              # the crown runs off the top
+            _alpha_png(sided, [None] * 6 + [(0, 63)] * 34 + [(8, 88)] * 56)   # the head meets the left edge
+            self.assertFalse(cutout.touches_edge(whole))
+            self.assertTrue(cutout.touches_edge(topped))
+            self.assertTrue(cutout.touches_edge(sided))
+
+    def test_a_crop_gives_way_to_its_allowed_parent_when_a_cut_out_can_be_had(self):
+        from aidaily import cutout, entities
+        crop, parent = "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg", "Official Presidential Portrait of President Donald J. Trump (2025).jpg"
+        self.assertTrue(entities.is_crop(crop))
+        self.assertFalse(entities.is_crop(parent))
+        with mock.patch.object(cutout, "available", return_value=True), \
+                mock.patch.object(entities, "stored_photo", return_value=(Path("/x/parent.jpg"), "Photo: Torok, Public domain")):
+            self.assertEqual(T.prefer_parent(Path("/x/crop.jpg"), "c", crop, "Donald Trump"), (Path("/x/parent.jpg"), "Photo: Torok, Public domain", parent))
+        with mock.patch.object(cutout, "available", return_value=True), mock.patch.object(entities, "stored_photo", return_value=(None, "")):
+            self.assertEqual(T.prefer_parent(Path("/x/crop.jpg"), "c", crop, "Donald Trump")[2], crop)       # the parent is not allowed: the crop stays
+        with mock.patch.object(cutout, "available", return_value=False):
+            self.assertEqual(T.prefer_parent(Path("/x/crop.jpg"), "c", crop, "Donald Trump")[2], crop)       # no cut-out to be had: nothing to fix
+
+
 if __name__ == "__main__":
     unittest.main()
