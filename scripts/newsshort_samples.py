@@ -21,146 +21,166 @@ from aidaily import voice as VO  # noqa: E402
 
 # Brand marks made for a dark ground (Nvidia: Apache 2.0; TikTok: public domain from Commons "TikTok logo.svg"), kept with the covers.
 LOGO_DIR = Path.home() / "Desktop/Everything/boardread/previews/covers-1207/src"
-FILE = ("File photo", "")
+STORY_DATE = "2026-12-06"  # the day the stories broke: any older picture is a file photo (newsshort.file_label)
 
 
-def S(pic, strap=None, callout=None, **override):
-    """One shot: a picture (by index), an optional name line or "File photo" label, an optional large figure, and framing overrides
-    for a second look at the same picture."""
-    return dict(pic=pic, strap=strap, callout=callout, **override)
+def S(pic, callout=None, **override):
+    """One shot: a picture (by index), an optional large figure, and framing overrides for a second look at the same picture. The
+    name line and the "File photo" label come from the picture itself (newsshort.shot_strap), so every shot carries them."""
+    return dict(pic=pic, callout=callout, **override)
 
 
-def P(name, fx, fy, move="push", face=True, z=1.0, amt=0.12):
-    return (name, fx, fy, move, face, z, amt)
+def P(name, fx, fy, move="push", face=True, z=1.0, amt=0.12, **extra):
+    """A picture: Commons file, focal point, camera; extras: who (the person whose face is in it) or place, role, fit, inset."""
+    return dict(name=name, fx=fx, fy=fy, move=move, face=face, z=z, amt=amt, **extra)
 
 
 OVAL = "Swearing-in ceremony for U.S. Attorney General Todd Blanche in the Oval Office, Monday, August 10, 2026 -%d.jpg"
 STAN = "Jensen huang stanford %s.jpg"
 SAVE = "Chuck Schumer at Stop the SAVE Act rally Washington DC 2026-03-18 %s.jpg"
+CYR = "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u041f\u0443\u0442\u0438\u043d "
+# Commons' author or credit field does not name the institution the picture came from; the on-screen credit does (checker, 7 Dec).
+CREDITS = {
+    "2025 Todd Blanche official portrait (cropped).jpg": "Photo: US Department of Justice, Public domain, via Wikimedia Commons",
+    "Flickr - USCapitol - Capitol Dome (1).jpg": "Photo: Architect of the Capitol, Public domain, via Wikimedia Commons",
+    "John Ratcliffe official photo.jpg": "Photo: Office of the Director of National Intelligence, Public domain, via Wikimedia Commons",
+}
 
-# Each story: pictures (Commons file, focal point, camera), then sentences with one to three shots each. The hook is about three
-# seconds; after it a picture or a different framing changes every two to four seconds, on a word of the voice.
+# Each story: pictures (Commons file, focal point, camera, who/place), then sentences with one to three shots each. The hook is about
+# three seconds; after it a picture or a different framing changes every two to four seconds, on a word of the voice. `read` lists
+# the articles actually read for the script; the outro names only those outlets.
 STORIES = {
     "1-huang-blanche": dict(
         id="2026-12-07-0821-1", topic="Business", headline="Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
-        sources=["Bloomberg", "CNBC", "TechCrunch"], logo=("nvidia-white.svg", "Logo: Nvidia, Apache 2.0", "right:50px;top:470px;width:300px", (730, 470, 300, 55), "NVIDIA logo.svg"),
-        checked="ABC This Week (6 Dec): no evidence of a crime by Nvidia or Huang, 'absolutely not'; multiple export-law investigations; Nvidia and Huang 'not the targets'; 'good corporate citizen up to this point'; 'could change tomorrow'",
-        pics=[P(STAN % "2026-04-30 008", .46, .21), P(STAN % "2026-04-30 011", .47, .22, "drift_r"),
-              P(STAN % "2026-04-30 036", .45, .25), P(STAN % "2026-04-09 033", .45, .22, "pull"),
-              P(STAN % "2026-04-30 009", .47, .22, "push", True, 1.0, .06),
-              P("2025 Todd Blanche official portrait (cropped).jpg", .5, .34, "push", True, 1.0, .05),
-              P(OVAL % 3, .27, .4, "drift_r"), P(OVAL % 2, .2, .45, "drift_r"),
-              P("US Department of Justice building with road.jpg", .4, .5, "drift_l", False),
-              P("DOJ building corner Washington DC 2025-02-07 13-25-05 1.jpg", .6, .45, "drift_r", False)],
+        sources=["ABC News"], read=["ABC News, This Week interview (6 Dec)"],
+        logo=("nvidia-white.svg", "Logo: Nvidia, Apache 2.0", "right:50px;top:470px;width:300px", (730, 470, 300, 55), "NVIDIA logo.svg"),
+        checked="ABC News on This Week (6 Dec): no evidence of a crime by Nvidia or Huang, 'absolutely not'; multiple export-law investigations; Nvidia and Huang 'not the targets'; 'could change tomorrow'. 'Good corporate citizen' is attributed only as 'has called' (said at the 24 Nov briefing and repeated)",
+        pics=[P(STAN % "2026-04-30 008", .46, .21, who="Jensen Huang"), P(STAN % "2026-04-30 036", .45, .25, who="Jensen Huang"),
+              P(STAN % "2026-04-09 033", .45, .22, "pull", who="Jensen Huang"), P(STAN % "2026-04-30 009", .47, .22, "push", True, 1.0, .06, who="Jensen Huang"),
+              P("2025 Todd Blanche official portrait (cropped).jpg", .5, .5, "push", False, 1.0, .03, who="Todd Blanche", inset="tr"),
+              P(OVAL % 3, .27, .4, "drift_r", who="Todd Blanche", role="US attorney general"),
+              P(OVAL % 2, .2, .45, "drift_r", who="Todd Blanche", role="US attorney general"),
+              P("US Department of Justice building with road.jpg", .4, .5, "drift_l", False, place="Justice Department, Washington"),
+              P("DOJ building corner Washington DC 2025-02-07 13-25-05 1.jpg", .6, .45, "drift_r", False, place="Justice Department, Washington")],
         sentences=[
             ("No evidence Nvidia or Huang broke the law, Blanche says.", [S(0)]),
-            ("Todd Blanche said so on ABC's This Week on Sunday.", [S(5, ("Todd Blanche", "US attorney general"))]),
-            ("He called Nvidia a good corporate citizen up to this point.", [S(6, ("Todd Blanche", "Oval Office, August")), S(1)]),
-            ("Investigations into possible export violations are still open, and he said Nvidia and Huang are not the targets.",
-             [S(8, ("Justice Department", "Washington")), S(9), S(2)]),
-            ("He added that the conclusion rests on current evidence, and that it could change tomorrow.", [S(7, ("Todd Blanche", "Oval Office, August")), S(3)]),
-            ("Bloomberg, CNBC and TechCrunch reported the story.", [S(4)])]),
+            ("Todd Blanche said so on ABC's This Week on Sunday.", [S(4)]),
+            ("He has called Nvidia a good corporate citizen.", [S(5)]),
+            ("Investigations into possible export violations are still open, and he said Nvidia and Huang are not the targets.", [S(7), S(8), S(1)]),
+            ("He added that the conclusion rests on current evidence, and that it could change tomorrow.", [S(6), S(2)]),
+            ("ABC News reported the story.", [S(3)])]),
     "2-schumer-retire": dict(
         id="2026-12-07-0748-3", topic="Politics", headline="Senate Democratic leader Chuck Schumer won't seek re-election in 2028",
-        sources=["The New York Times", "NPR", "The Guardian"],
-        checked="NYT interview of 6 Dec as reported by The Hill, UPI, Times of Israel: 'It's time to pass the torch'; record: 76, first won office 1974, office confirmed, fended off a bid to oust him",
-        pics=[P("Senator Chuck Schumer (cropped 4x5).jpg", .5, .17, "push", True, 1.0, .06), P("Chuck Schumer January 2016.jpg", .5, .2, "push", True, 1.0, .04),
-              P("Flickr - USCapitol - Capitol Dome (1).jpg", .7, .3, "drift_l", False), P("U.S. Capitol east front in 2020.jpg", .5, .45, "drift_r", False),
-              P("Senate Democratic Leader Chuck Schumer (50519807298).jpg", .45, .5, "push", True, 1.0, .1),
-              P(SAVE % "11-22-23 1", .53, .42, "push", True, 1.0, .2), P(SAVE % "11-18-52 1", .7, .45, "drift_l", False),
-              P("Senate Majority Leader Chuck Schumer (D-NY) (50932452778).jpg", .4, .3, "push", True, 1.0, .06)],
+        sources=["UPI"], read=["UPI (6 Dec), quoting the New York Times interview"],
+        checked="UPI 6 Dec: announced he will retire in 2028, 'It's time to pass the torch' to the Times, 76, Senate Democrats re-elected him leader less than a week earlier after a challenge from Chris Van Hollen, New York State Assembly 1975-1980 (elected 1974, record)",
+        pics=[P("Senator Chuck Schumer (cropped 4x5).jpg", .5, .17, "push", True, 1.0, .06, who="Chuck Schumer"),
+              P("Chuck Schumer January 2016.jpg", .5, .2, "push", True, 1.0, .04, who="Chuck Schumer"),
+              P("New York State Capitol Building.jpg", .5, .45, "push", False, place="New York State Capitol, Albany"),
+              P("U.S. Capitol east front in 2020.jpg", .5, .45, "drift_r", False, place="U.S. Capitol"),
+              P("Senate Democratic Leader Chuck Schumer (50519807298).jpg", .45, .5, "push", True, 1.0, .1, who="Chuck Schumer"),
+              P(SAVE % "11-22-23 1", .53, .42, "push", True, 1.0, .2, who="Chuck Schumer"),
+              P(SAVE % "11-18-52 1", .7, .45, "drift_l", False, place="Stop the SAVE Act rally, Washington"),
+              P("Senate Majority Leader Chuck Schumer (D-NY) (50932452778).jpg", .4, .3, "push", True, 1.0, .06, who="Chuck Schumer")],
         sentences=[
             ("Chuck Schumer won't seek re-election in 2028.", [S(0)]),
             ("It's time to pass the torch, he told The New York Times.", [S(1)]),
-            ("Schumer is 76 and first won office in 1974.", [S(2, FILE, ("1974", "First won office"))]),
-            ("His office confirmed the plans.", [S(3, FILE)]),
-            ("He had fended off a bid to oust him as Democratic leader before announcing the decision.",
-             [S(4, ("Chuck Schumer", "File photo, 2020")), S(5, ("Chuck Schumer", "Stop the SAVE Act rally, March"))]),
-            ("The New York Times, NPR and The Guardian reported it, among others.",
-             [S(6, ("Stop the SAVE Act rally", "Washington, March")), S(7, ("Chuck Schumer", "File photo, 2021"))])]),
+            ("Schumer is 76. He first won office in 1974, to the New York State Assembly.", [S(2, ("1974", "New York State Assembly seat"))]),
+            ("Senate Democrats re-elected him as their leader less than a week earlier.", [S(3), S(4)]),
+            ("He faced a challenge from Senator Chris Van Hollen in that vote.", [S(5), S(6)]),
+            ("UPI reported the story, citing the Times interview.", [S(7)])]),
     "3-ratcliffe-putin": dict(
         id="2026-12-07-1005-2", topic="World", headline="CIA's Ratcliffe says Putin unlikely to consider peace before spring",
-        sources=["CNBC", "The Guardian"],
-        checked="CNBC 7 Dec: Putin unlikely to consider a peace deal before spring, betting winter pressure weakens Kyiv; Ukraine expected to hold; long-range strikes could bring Putin to the table; record: Kremlin view rosier than US intelligence",
-        pics=[P("John Ratcliffe observing the United States strikes on Iranian nuclear sites, June 2025.jpg", .43, .33, "push", True, 1.0, .1),
-              P("\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u041f\u0443\u0442\u0438\u043d (08-03-2024) (cropped) (higher res) 2.jpg", .5, .2, "push", True, 1.0, .05),
-              P("Moscow - 2026-3 - Kremlin at spring.jpg", .45, .5, "drift_r", False),
-              P("Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia - Corrected and Cropped.jpg", .45, .5, "drift_r", False),
-              P("\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u041f\u0443\u0442\u0438\u043d (08-12-2025).jpg", .55, .25, "push", True, 1.0, .08),
-              P("John Ratcliffe official photo.jpg", .45, .2, "push", True, 1.0, .05),
-              P("\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u041f\u0443\u0442\u0438\u043d (19-12-2025) (cropped 2).jpg", .5, .25, "push", True, 1.0, .05),
-              P("John Ratcliffe at KETR (16593339912).jpg", .5, .3, "push", True, 1.0, .06),
-              P("John Ratcliffe at KETR (16406958990).jpg", .5, .35, "push", True, 1.0, .06)],
+        sources=["CNBC"], read=["CNBC (7 Dec), Reagan National Defense Forum remarks of 5 Dec"],
+        checked="CNBC 7 Dec: Ratcliffe at the Reagan National Defense Forum on 5 Dec; 'I think even he will be in a position to have to consider' diplomacy; Putin betting winter weakens Kyiv; Ukraine seen holding through winter; long-range strikes could bring Putin to the table; 'Putin was getting rosier assessments'. 'Unlikely before spring' is CNBC's paraphrase",
+        pics=[P("John Ratcliffe official photo.jpg", .45, .2, "push", True, 1.0, .05, who="John Ratcliffe", role="CIA director"),
+              P(CYR + "(08-12-2025).jpg", .55, .25, "push", True, 1.0, .08, who="Vladimir Putin", role="Russian president"),
+              P("Moscow - 2026-3 - Kremlin at spring.jpg", .45, .5, "drift_r", False, place="The Kremlin, Moscow"),
+              P("Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia - Corrected and Cropped.jpg", .45, .5, "drift_r", False, place="CIA headquarters, Langley"),
+              P(CYR + "(19-12-2025) (cropped 2).jpg", .5, .25, "push", True, 1.0, .05, who="Vladimir Putin", role="Russian president"),
+              P("John Ratcliffe at KETR (16593339912).jpg", .5, .3, "push", True, 1.0, .06, who="John Ratcliffe"),
+              P("John Ratcliffe at KETR (16406958990).jpg", .5, .35, "push", True, 1.0, .06, who="John Ratcliffe"),
+              P("Vice President JD Vance swears in John Ratcliffe.jpg", .5, .35, "drift_r", True, who="John Ratcliffe", role="Sworn in as CIA director"),
+              P(CYR + "(2025-05-22) cropped.jpg", .5, .25, "push", True, 1.0, .05, who="Vladimir Putin", role="Russian president")],
         sentences=[
-            ("Putin unlikely to consider peace before spring, the CIA says.", [S(0, ("File photo, June 2025", ""))]),
-            ("He says Putin is betting that winter pressure will weaken Kyiv.", [S(1, ("Vladimir Putin", "Russian president")), S(2, ("The Kremlin", "Moscow, file photo"))]),
-            ("Ratcliffe expects Ukraine to hold through the winter.", [S(3, ("CIA headquarters", "Langley, file photo"))]),
-            ("If it does, he says, Putin may have to consider diplomacy.", [S(4, ("Vladimir Putin", "Russian president"))]),
-            ("He said Ukraine's long-range strikes on Russian cities could help bring Putin to the table.",
-             [S(5, ("John Ratcliffe", "File photo, 2020")), S(6, ("Vladimir Putin", "Russian president"))]),
-            ("He also says the Kremlin's view of the war is rosier than that of US intelligence.",
-             [S(7, ("John Ratcliffe", "File photo, 2015")), S(8, ("John Ratcliffe", "File photo, 2015"))]),
-            ("CNBC and The Guardian reported his remarks.", [S(8, None, None, move="pull", z=1.0, amt=0.08)])]),
+            ("Ratcliffe thinks Putin is unlikely to consider peace before spring.", [S(0)]),
+            ("Ratcliffe says Putin is betting that winter pressure will weaken Kyiv.", [S(1), S(2)]),
+            ("He expects Ukraine to hold through the winter.", [S(3)]),
+            ("If it does, he thinks Putin will have to consider diplomacy.", [S(4)]),
+            ("He said Ukraine's long-range strikes on Russian cities could help bring Putin to the table.", [S(7), S(8)]),
+            ("He also said Putin was getting rosier assessments than US intelligence reflected.", [S(5), S(6)]),
+            ("CNBC reported his remarks at the Reagan National Defense Forum.", [S(6, None, move="pull", z=1.0, amt=0.08)])]),
     "4-f16-hormuz": dict(
         id="2026-12-07-1005-1", topic="World", headline="US says its own aircraft incorrectly targeted F-16 near Hormuz",
-        sources=["Le Monde in English", "CNBC", "The New York Times", "The Guardian"],
-        checked="CENTCOM preliminary assessment (6 Dec): loss due to incorrect targeting by another US aircraft; pilot rescued after emergency ejection, good condition; IRGC drone and missile threats; Pentagon retiring 'friendly fire'",
-        pics=[P("F-16 Demo 2016-2.jpg", .5, .45, "push", False, 1.0, .1), P("F-16 (USAF) taking off at Ohakea.jpg", .4, .4, "drift_r", False),
-              P("ISS-46 Gulf of Oman with Strait of Hormuz at night.jpg", .35, .45, "drift_r", False), P("STS004-37-716 - Strait of Hormuz.jpg", .5, .5, "push", False, 1.0, .1),
-              P("F-16 (USAF) banking with minor condensation clouds.jpg", .5, .45, "push", False, 1.0, .1), P("F-16 (USAF) rolling upside-down.jpg", .5, .45, "drift_l", False),
-              P("Aerial photograph of the Pentagon.jpg", .55, .5, "drift_r", False),
-              P("Pentagon aerial 8a6cebe87b85fdcc9796dcff6146d6d8.jpg", .45, .6, "push", False, 1.0, .1),
-              P("USAF F-16 Demonstration Team at Oshkosh 2024.jpg", .5, .45, "drift_l", False)],
+        sources=["Fox News"], read=["Fox News (6 Dec), CENTCOM statement"],
+        checked="Fox News 6 Dec on CENTCOM's preliminary assessment: another US aircraft mistakenly targeted an F-16 near the Strait of Hormuz, pilot ejected Friday and is in good condition, IRGC drone and missile threats, investigation ongoing, Pentagon spokesman Parnell: 'friendly fire' retired for 'incorrect targeting'",
+        pics=[P("F-16 Demo 2016-2.jpg", .5, .45, "push", False, 1.0, .1, place="F-16 Fighting Falcon"),
+              P("F-16 (USAF) taking off at Ohakea.jpg", .4, .4, "drift_r", False, place="F-16 Fighting Falcon"),
+              P("ISS-46 Gulf of Oman with Strait of Hormuz at night.jpg", .35, .45, "drift_r", False, place="Strait of Hormuz, from orbit"),
+              P("STS004-37-716 - Strait of Hormuz.jpg", .5, .5, "push", False, 1.0, .1, place="Strait of Hormuz, from orbit"),
+              P("F-16 (USAF) banking with minor condensation clouds.jpg", .5, .5, "push", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True),
+              P("F-16 (USAF) rolling upside-down.jpg", .5, .5, "pull", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True),
+              P("Aerial photograph of the Pentagon.jpg", .55, .5, "drift_r", False, place="The Pentagon"),
+              P("Pentagon aerial 8a6cebe87b85fdcc9796dcff6146d6d8.jpg", .45, .6, "push", False, 1.0, .1, place="The Pentagon"),
+              P("USAF F-16 Demonstration Team at Oshkosh 2024.jpg", .5, .5, "push", False, 1.0, .05, place="F-16 Fighting Falcon", fit=True)],
         sentences=[
-            ("Central Command says another US aircraft incorrectly targeted an F-16.", [S(0, FILE)]),
-            ("The jet went down near the Strait of Hormuz on Friday, and the pilot is in good condition.", [S(1, FILE), S(2, ("Strait of Hormuz", "From orbit, file photo"))]),
-            ("Central Command said the downing followed drone and missile threats against commercial shipping and American forces.",
-             [S(3, ("Strait of Hormuz", "From orbit, file photo")), S(4, FILE), S(5, FILE)]),
-            ("It said those threats came from Iran's Revolutionary Guard.", [S(2, ("Strait of Hormuz", "From orbit, file photo"), None, move="push", z=1.1, amt=0.1)]),
-            ("The Pentagon says it is dropping the term friendly fire, and will say incorrect targeting instead.", [S(6, ("The Pentagon", "File photo")), S(7, ("The Pentagon", "Archive photo"))]),
-            ("Le Monde, CNBC, The New York Times and The Guardian reported the story.", [S(8, FILE)])]),
+            ("Central Command says another US aircraft incorrectly targeted an F-16.", [S(0)]),
+            ("The jet went down near the Strait of Hormuz on Friday, and the pilot is in good condition.", [S(1), S(2)]),
+            ("Central Command said the incident followed drone and missile threats from Iran's Revolutionary Guard toward commercial shipping and American forces.",
+             [S(3), S(4), S(5)]),
+            ("The Pentagon says it is dropping the term friendly fire, and will say incorrect targeting instead.", [S(6), S(7)]),
+            ("Fox News reported the story.", [S(8)])]),
     "5-tiktok-trump": dict(
         id="2026-12-07-0821-3", topic="Politics", headline="NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
-        sources=["The New York Times", "The Verge", "CNBC"], logo=("tiktok-white.svg", "Logo: TikTok", "left:64px;top:300px;width:330px", (64, 300, 330, 95), "TikTok logo.svg"), inset=0,
-        checked="CNBC 7 Dec on the NYT report: $300 million routed to a National Park Service donations account per a DOJ spokesperson; ballroom and triumphal arch; settlement of a children's-privacy lawsuit; Democrats ask about $345 million in donations to the National Park Service",
-        pics=[P("Official Presidential Portrait of President Donald J. Trump (2025).jpg", .5, .5, "push", False, 1.0, .03),
-              P("Memorial Circle from Memorial Bridge Washington DC 2026-09-07 09-24-41.jpg", .3, .5, "drift_r", False),
-              P("P20260519JB-0353 President Donald Trump visits Ballroom and East Wing construction.jpg", .65, .45, "drift_l"),
-              P("TikTok Headquarters.jpg", .45, .4, "push", False),
-              P("2026-06-08 White House ballroom construction Washington DC 13-27-09.jpg", .5, .5, "push", False, 1.0, .15),
-              P("2026-01-14 White House and Ballroom Construction Washington DC 13-20-50.jpg", .4, .6, "drift_r", False),
-              P("2026-06-08 Ballroom construction and UFC arena White House Washington DC 13-23-11.jpg", .4, .5, "drift_l", False),
-              P("2025-12-17 White House Ballroom construction Washington DC 11-27-41.jpg", .4, .5, "push", False),
-              P("January 2025 Official Presidential Portrait of Donald J. Trump.jpg", .5, .3, "push", True, 1.0, .04)],
+        sources=["CNBC"], read=["CNBC (7 Dec) on the New York Times report", "ABC News on the arch injunction (4 Dec)"],
+        logo=("tiktok-white.svg", "Logo: TikTok, public domain", "left:64px;top:300px;width:330px", (64, 300, 330, 95), "TikTok logo.svg"), inset=0,
+        checked="CNBC 7 Dec on the NYT report: TikTok agreed to direct $300 million to a National Park Service account used to collect donations for Trump's projects (DOJ spokesperson), linked to a proposed ballroom and triumphal arch; settlement of a children's-privacy lawsuit; Democrats ask about $345 million deposited in September. ABC News: Judge Chutkan's preliminary injunction against the arch",
+        pics=[P("Official Presidential Portrait of President Donald J. Trump (2025).jpg", .5, .5, "push", False, 1.0, .03, who="Donald Trump"),
+              P("Memorial Circle from Memorial Bridge Washington DC 2026-09-07 09-24-41.jpg", .3, .5, "drift_r", False, place="Memorial Circle, Washington", role="Planned arch site"),
+              P("P20260519JB-0353 President Donald Trump visits Ballroom and East Wing construction.jpg", .39, .55, "drift_r", True, who="Donald Trump", role="At the ballroom site"),
+              P("TikTok Headquarters.jpg", .45, .4, "push", False, place="TikTok headquarters"),
+              P("2026-06-08 White House ballroom construction Washington DC 13-27-09.jpg", .5, .5, "push", False, 1.0, .15, place="White House ballroom construction"),
+              P("2026-01-14 White House and Ballroom Construction Washington DC 13-20-50.jpg", .4, .6, "drift_r", False, place="The White House"),
+              P("2026-06-08 Ballroom construction and UFC arena White House Washington DC 13-23-11.jpg", .4, .5, "drift_l", False, place="White House grounds"),
+              P("2025-12-17 White House Ballroom construction Washington DC 11-27-41.jpg", .4, .5, "push", False, place="White House ballroom construction"),
+              P("January 2025 Official Presidential Portrait of Donald J. Trump.jpg", .5, .3, "push", True, 1.0, .04, who="Donald Trump")],
         sentences=[
-            ("TikTok's $300 million settlement paid for Trump's projects, the Times says.", [S(0)]),
-            ("The money went to projects including the stalled triumphal arch.", [S(1, ("Memorial Circle", "Planned arch site"))]),
-            ("And the White House ballroom.", [S(2, ("Donald Trump", "Ballroom site, May"))]),
-            ("TikTok agreed to pay it to settle a federal lawsuit over children's privacy.", [S(3, ("TikTok headquarters", "")), S(3, None, None, move="pull", z=1.0, amt=0.1)]),
-            ("A Justice Department spokesperson told the Times the money went to a National Park Service donations account.",
-             [S(4, ("White House ballroom", "Construction site, June")), S(5, ("The White House", "File photo, January"))]),
-            ("Democratic lawmakers are pressing for answers over $345 million deposited in that account.",
-             [S(6, None, ("$345M", "In donations to the National Park Service")), S(7, ("White House ballroom", "Construction site, December"))]),
-            ("The New York Times, The Verge and CNBC reported the story.", [S(8, ("Donald Trump", "File photo"))])]),
+            ("TikTok's $300 million settlement was reportedly used for Trump's D.C. projects, the Times says.", [S(0)]),
+            ("A Justice Department spokesperson told the Times TikTok agreed to direct the money to a National Park Service donations account.", [S(5), S(6)]),
+            ("The money is linked to the White House ballroom and a triumphal arch.", [S(2), S(1)]),
+            ("A federal judge has blocked the arch with a preliminary injunction.", [S(1, None, move="pull", z=1.0, amt=0.1)]),
+            ("TikTok agreed to pay in a settlement of a federal lawsuit over children's privacy.", [S(3), S(3, None, move="pull", z=1.0, amt=0.1)]),
+            ("Democratic lawmakers are pressing for answers over $345 million in donations to that account.",
+             [S(4, ("$345M", "In donations to the National Park Service")), S(7)]),
+            ("CNBC reported the story, citing the New York Times.", [S(8)])]),
 }
 
 
 def spec_of(slug, folder):
-    """The build spec: pictures fetched with their licences read again, the credit text kept for the description."""
+    """The build spec: pictures fetched with their licences read again (wire copies and non-commercial notes are refused there), the
+    file-photo label worked out from each picture's Commons date, credits matched to the institution the picture came from."""
+    from aidaily import entities as E
     s = STORIES[slug]
     pics = []
-    for i, (name, fx, fy, move, face, z, amt) in enumerate(s["pics"]):
-        path, credit = N.fetch_photo(name, Path(folder) / f"{slug}-p{i}.jpg")
-        credit = re.sub(r"\s?https?://\S+", "", credit.replace("Unknown authorUnknown author", "Unknown author"))
+    for i, d in enumerate(s["pics"]):
+        path, credit = N.fetch_photo(d["name"], Path(folder) / f"{slug}-p{i}.jpg")
+        meta = E._commons_info(d["name"]).get("extmetadata", {})
+        credit = CREDITS.get(d["name"], re.sub(r"\s?https?://\S+", "", credit.replace("Unknown authorUnknown author", "Unknown author")))
         credit = credit.replace(" Marketing Communications Photography", "")
         if "\u041f\u0440\u0435\u0441\u0441-\u0441\u043b\u0443\u0436\u0431\u0430" in credit:  # the author field is Russian; the English name of the same office
             credit = "Photo: Presidential Press Service of Russia, CC BY 4.0, via Wikimedia Commons. Edited"
-        pics.append(dict(path=path, credit=credit, fx=fx, fy=fy, move=move, face=face, z=z, amt=amt))
+        pic = {k: v for k, v in d.items() if k not in ("name", "fit", "inset")}
+        pic.update(path=path, credit=credit, file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), STORY_DATE))
+        if d.get("fit"):
+            pic["path"] = N.fit_on_blur(path, Path(folder) / f"{slug}-fit{i}.jpg")
+            pic.update(fx=.5, fy=.5, face=False)
+        if d.get("inset"):
+            pic["path"] = N.inset_on_dark(path, Path(folder) / f"{slug}-inset{i}.png", ground_at=d["inset"] if d["inset"] in ("tl", "tr") else "tl")
+        pics.append(pic)
     spec = dict(id=s["id"], headline=s["headline"], topic=s["topic"], sources=s["sources"], pics=pics,
                 sentences=[dict(text=t, shots=shots) for t, shots in s["sentences"]])
     if s.get("inset") is not None:  # the hook portrait is set smaller on a dark field, as on the covers
         i = s["inset"]
-        pics[i]["path"] = N.inset_on_dark(pics[i]["path"], Path(folder) / f"{slug}-inset.png")
+        pics[i]["path"] = N.inset_on_dark(Path(folder) / f"{slug}-p{i}.jpg", Path(folder) / f"{slug}-inset.png")
     if s.get("logo"):
         name, credit, css, box, on_light = s["logo"]
         on_dark = LOGO_DIR / name
@@ -183,8 +203,8 @@ def main(argv):
     for slug in (argv[1:] or STORIES):
         spec = spec_of(slug, work)
         info = N.build(spec, out / f"{slug}.mp4", key, tmp=work / slug, keep=False)
-        credits = [p["credit"] for p in spec["pics"]]
-        (out / f"{slug}.json").write_text(json.dumps(dict(id=spec["id"], seconds=info["seconds"], credits=credits, logo=info.get("logo"), checked=STORIES[slug]["checked"],
+        credits = [f"{p['credit']} ({p['file'] or 'event photo'})" for p in spec["pics"]]
+        (out / f"{slug}.json").write_text(json.dumps(dict(id=spec["id"], seconds=info["seconds"], credits=credits, logo=info.get("logo"), checked=STORIES[slug]["checked"], read=STORIES[slug]["read"],
                                                            sentences=[s["text"] for s in spec["sentences"]], beats=info["beats"]), indent=1))
         print(slug, info["seconds"], "s")
 
