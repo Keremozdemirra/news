@@ -202,42 +202,47 @@ def pick_logo(luma, on_dark, on_light):
     return on_light if on_light and luma > LIGHT_WALL else on_dark
 
 
+def _mean_rgb(path, box):
+    """Mean colour of a (x, y, w, h) patch of a picture, as hex, read with ffmpeg."""
+    x, y, w, h = box
+    raw = run_bytes(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vf", f"crop={w}:{h}:{x}:{y},scale=1:1,format=rgb24", "-f", "rawvideo", "-"])
+    return "0x%02x%02x%02x" % tuple(raw[:3])
+
+
+def _feather(w, h, inset_xy, inset_bottom, sigma):
+    """A black ground with a white rectangle blurred into a soft mask, as a filter-graph source."""
+    return (f"color=c=black:s={w}x{h},drawbox=x={inset_xy}:y={inset_xy}:w={w - 2 * inset_xy}:h={h - inset_xy - inset_bottom}:color=white:t=fill,"
+            f"gblur=sigma={sigma},format=gray")
+
+
 def inset_on_dark(path, dest, width=1000, right=-90, top=210, ground_at="tl"):
     """A studio portrait set smaller on a dark field (the covers' treatment), as a 1080 x 1920 picture: the field takes the colour of
     the photo's own ground (read at a corner: "tl" or "tr") and the photo melts into it through a feathered edge, which frees room
-    above and beside the head for the wordmark and a logo."""
-    from PIL import Image, ImageDraw, ImageFilter, ImageStat
-    photo = Image.open(path).convert("RGB")
-    box = (0, 0, 60, 60) if ground_at == "tl" else (photo.width - 60, 0, photo.width, 60)
-    ground = tuple(round(v) for v in ImageStat.Stat(photo.crop(box)).mean)
-    field = Image.new("RGB", (W, H), ground)
-    photo = photo.resize((width, round(photo.height * width / photo.width)), Image.LANCZOS)
-    mask = Image.new("L", photo.size, 0)
-    ImageDraw.Draw(mask).rectangle((110, 110, photo.width - 110, photo.height - 160), fill=255)
-    field.paste(photo, (W - width - right, top), mask.filter(ImageFilter.GaussianBlur(70)))
-    field.save(dest, quality=95)
+    above and beside the head for the wordmark and a logo. ffmpeg only: the desk takes no imaging library at run time."""
+    sw, sh = CV.probe_size(path)
+    height = round(sh * width / sw)
+    ground = _mean_rgb(path, (0, 0, 60, 60) if ground_at == "tl" else (sw - 60, 0, 60, 60))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-f", "lavfi", "-i", f"color=c={ground}:s={W}x{H}",
+         "-f", "lavfi", "-i", _feather(width, height, 110, 160, 70),
+         "-filter_complex", f"[0:v]scale={width}:{height}:flags=lanczos,format=rgba[p];[2:v]format=gray[m];[p][m]alphamerge[pa];"
+                            f"[1:v][pa]overlay=x={W - width - right}:y={top}:format=auto,format=rgb24[o]",
+         "-map", "[o]", "-frames:v", "1", str(dest)])
     return Path(dest)
 
 
 def fit_on_blur(path, dest, top=330):
     """A wide picture whose subject would be cut by a 9:16 crop (a jet seen from above): the whole picture fitted to the frame's width,
-    over a blurred, darkened copy of itself that fills the rest (the stills treatment of CNBC and Barron's, benchmark note 2)."""
-    from PIL import Image, ImageEnhance, ImageFilter
-    photo = Image.open(path).convert("RGB")
-    ground = photo.copy()
-    scale = max(W / ground.width, H / ground.height)
-    ground = ground.resize((round(ground.width * scale), round(ground.height * scale)), Image.LANCZOS)
-    left, upper = (ground.width - W) // 2, (ground.height - H) // 2
-    ground = ground.crop((left, upper, left + W, upper + H)).filter(ImageFilter.GaussianBlur(40))
-    ground = ImageEnhance.Brightness(ground).enhance(0.55)
-    fitted = photo.resize((W, round(photo.height * W / photo.width)), Image.LANCZOS)
-    from PIL import ImageDraw
-    mask = Image.new("L", fitted.size, 255)
-    ImageDraw.Draw(mask).rectangle((0, 0, fitted.width, fitted.height), outline=0, width=2)
-    fade = Image.new("L", fitted.size, 0)
-    ImageDraw.Draw(fade).rectangle((0, 70, fitted.width, fitted.height - 70), fill=255)  # the top and bottom edges melt into the blur
-    ground.paste(fitted, (0, top), fade.filter(ImageFilter.GaussianBlur(45)))
-    ground.save(dest, quality=95)
+    over a blurred, darkened copy of itself that fills the rest and melts into the picture's top and bottom edges (the stills
+    treatment of CNBC and Barron's, benchmark note 2)."""
+    sw, sh = CV.probe_size(path)
+    height = round(sh * W / sw)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-f", "lavfi",
+         "-i", f"color=c=black:s={W}x{height},drawbox=x=0:y=70:w={W}:h={height - 140}:color=white:t=fill",
+         "-filter_complex", f"[0:v]split[a][b];[a]crop=iw:ih*0.1:0:0,scale={W}:{H // 2}[t];[b]crop=iw:ih*0.1:0:ih*0.9,scale={W}:{H // 2}[u];"
+                            f"[t][u]vstack,gblur=sigma=60,eq=brightness=-0.1[g];"
+                            f"[0:v]scale={W}:{height}:flags=lanczos,format=rgba[f];[1:v]gblur=sigma=45,format=gray[m];[f][m]alphamerge[fa];"
+                            f"[g][fa]overlay=x=0:y={top}:format=auto,format=rgb24[o]",
+         "-map", "[o]", "-frames:v", "1", str(dest)])
     return Path(dest)
 
 
