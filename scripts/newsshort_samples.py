@@ -92,7 +92,7 @@ STORIES = {
         id="2026-12-07-1005-2", topic="World", headline="CIA's Ratcliffe says Putin unlikely to consider peace before spring",
         sources=["CNBC"], read=["CNBC (7 Dec), Reagan National Defense Forum remarks of 5 Dec"],
         checked="CNBC 7 Dec: Ratcliffe at the Reagan National Defense Forum on 5 Dec; 'I think even he will be in a position to have to consider' diplomacy; Putin betting winter weakens Kyiv; Ukraine seen holding through winter; long-range strikes could bring Putin to the table; 'Putin was getting rosier assessments'. 'Unlikely before spring' is CNBC's paraphrase",
-        pics=[P("CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room of the White House (54607926252).jpg", .62, .3, "push", True, 1.0, .05, who="John Ratcliffe", role="CIA director"),
+        pics=[P("CIA Director John Ratcliffe listens during a meeting with President Donald Trump in the Situation Room of the White House (54607926252).jpg", .64, .3, "push", True, 1.3, .04, who="John Ratcliffe", role="CIA director"),
               P(CYR + "(08-12-2025).jpg", .55, .25, "push", True, 1.0, .08, who="Vladimir Putin", role="Russian president"),
               P("Moscow - 2026-3 - Kremlin at spring.jpg", .45, .5, "drift_r", False, place="The Kremlin, Moscow"),
               P("Aerial view of the Central Intelligence Agency headquarters, Langley, Virginia - Corrected and Cropped.jpg", .45, .5, "drift_r", False, place="CIA headquarters, Langley"),
@@ -169,6 +169,7 @@ def spec_of(slug, folder):
         if "\u041f\u0440\u0435\u0441\u0441-\u0441\u043b\u0443\u0436\u0431\u0430" in credit:  # the author field is Russian; the English name of the same office
             credit = "Photo: Presidential Press Service of Russia, CC BY 4.0, via Wikimedia Commons. Edited"
         pic = {k: v for k, v in d.items() if k not in ("name", "fit", "inset", "headroom")}
+        pic["edited"] = bool(d.get("fit") or d.get("inset") or d.get("headroom"))  # extended or composited: credited as edited
         pic.update(path=path, credit=credit, file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), STORY_DATE))
         if d.get("fit"):
             pic["path"] = N.fit_on_blur(path, Path(folder) / f"{slug}-fit{i}.jpg")

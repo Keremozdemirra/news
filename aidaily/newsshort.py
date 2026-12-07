@@ -109,6 +109,11 @@ def on_screen_credit(credit):
     return re.sub(r",? via Wikimedia Commons", "", credit)
 
 
+def credit_with_edit(credit, edited):
+    """A picture the renderer extended, fitted on a blurred ground or set on a field has been edited: its credit says so."""
+    return credit if not edited or re.search(r"(?i)\bedited\b", credit) else credit.rstrip(". ") + ". Edited"
+
+
 def base_layer(credit, site=False):
     """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark, the credit."""
     body = (f'<div class=a style="left:0;top:0;width:{W}px;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))"></div>'
@@ -634,7 +639,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         strap = shot_strap(pic, bool(sh.get('callout')))
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
-        jobs.append((f"base{k}", base_layer(label + on_screen_credit(pic["credit"]) + logo_note + " \u00b7 Voice: AI")))
+        jobs.append((f"base{k}", base_layer(label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + " \u00b7 Voice: AI")))
         if strap and k > 0:
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if sh.get("callout"):

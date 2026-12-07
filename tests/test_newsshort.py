@@ -168,6 +168,13 @@ class Labels(unittest.TestCase):
             self.assertNotEqual(text.split()[0], "Service")
 
 
+class Credits(unittest.TestCase):
+    def test_an_extended_or_composited_picture_is_credited_as_edited(self):
+        self.assertEqual(N.credit_with_edit("Photo: X, Public domain, via Wikimedia Commons", True), "Photo: X, Public domain, via Wikimedia Commons. Edited")
+        self.assertEqual(N.credit_with_edit("Photo: X, CC BY 4.0. Edited", True), "Photo: X, CC BY 4.0. Edited")
+        self.assertEqual(N.credit_with_edit("Photo: X", False), "Photo: X")
+
+
 class Voice(unittest.TestCase):
     def test_acronyms_are_spelled_for_the_voice_and_folded_back_for_the_screen(self):
         voiced, counts = N.respell("CNBC and The Guardian reported.")
