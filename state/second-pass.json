@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T04:21:14+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T04:54:43+00:00",
-   "checked": 4,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T04:55:32+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,171 +1187,21 @@
    "checked": 4,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T08:56:45+00:00",
+   "checked": 15,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-07T08:59:42+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-   "headline": "More than 100 feared dead as migrant boat runs aground",
-   "claim": "H",
-   "text": "More than 100 feared dead as migrant boat runs aground",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.batimes.com.ar/news/economy/argentina-dusts-off-old-tool-kit-to-stem-month-long-drop-in-peso.phtml",
-   "headline": "Argentina's central bank steps up defense of the peso",
-   "claim": "H",
-   "text": "Argentina's central bank steps up defense of the peso",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-   "headline": "French bonds rally as David Lisnard gains support in presidential race",
-   "claim": "H",
-   "text": "French bonds rally as David Lisnard gains support in presidential race",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
-   "headline": "Lawsuit seeks about $31 billion in refunds of expired Trump tariffs",
-   "claim": "H",
-   "text": "The suit aims to force customs authorities to repay what businesses paid in global tariffs over a five-month period this year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016",
-   "headline": "Anthropic shares reach record high",
-   "claim": "H",
-   "text": "Anthropic shares reach record high",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/scottish-government-confirms-plans-for-debut-bond-sale-by-april",
-   "headline": "Scottish government plans first bond sale before April",
-   "claim": "H",
-   "text": "Scottish government plans first bond sale before April",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
-   "headline": "SAP survey finds AI has changed jobs for 88% of staff",
-   "claim": "H",
-   "text": "The survey of 4,016 workers and managers found half of staff have received no guidance from superiors on using AI.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T17:06:03+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-   "headline": "HHS and USDA propose first federal definition of ultraprocessed food",
-   "claim": "C",
-   "text": "HHS, USDA propose first ultraprocessed food definition",
-   "why": "drops 'federal' from the headline's qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/03/us-supreme-court-weighs-current-ban-on-ar-15-rifles-used-in-several-mass-shootings_6794053_4.html",
-   "headline": "US Supreme Court hears arguments on AR-15 bans in Connecticut, Illinois county",
-   "claim": "C",
-   "text": "US Supreme Court hears arguments on AR-15 bans",
-   "why": "drops the Connecticut and Illinois scope the headline states",
-   "verdict": "cover dropped",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
-   "headline": "WEF says employers expect 217 million new jobs by 2032",
-   "claim": "W",
-   "text": "Workers in displaced roles face rising demand for new skills.",
-   "why": "Sources say skill demand rises generally, not for displaced workers.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-   "headline": "HHS and USDA propose first federal definition of ultraprocessed food",
-   "claim": "H",
-   "text": "HHS and USDA propose first federal definition of ultraprocessed food",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/1872be17-9d64-4937-bb82-a73832eebf01?syn-25a6b1a6=1",
-   "headline": "Ofsted says criminal gangs are trying to run children's homes",
-   "claim": "H",
-   "text": "Ofsted found hundreds of children still living in illegal, unregistered homes lacking safeguards and independent oversight.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
-   "headline": "NASA's Europa Clipper flies past Earth for a course change",
-   "claim": "H",
-   "text": "The gravity assist, passing Earth Thursday afternoon, saves fuel and tests instruments on the way to Jupiter's icy moon.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
-   "headline": "WEF says employers expect 217 million new jobs by 2032",
-   "claim": "H",
-   "text": "The WEF expects 128 million jobs to be displaced over the same period, with AI a leading driver of the change.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261203/p44#a261203p44",
-   "headline": "DeepSeek says it may withhold top AI models over safety concerns",
-   "claim": "H",
-   "text": "DeepSeek says it may withhold top AI models over safety concerns",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/anthropic-hits-record-high-post-ipo-slump-fades-6603016",
-   "headline": "Anthropic shares hit a record high",
-   "claim": "H",
-   "text": "Anthropic shares hit a record high",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:40:33+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
-   "headline": "Kings fire head coach Doug Christie after 2-19 start",
-   "claim": "H",
-   "text": "Kings fire head coach Doug Christie after 2-19 start",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-03T17:41:52+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Russia strikes a Kyiv shopping center, killing four",
-   "claim": "S2",
-   "text": "Police say no air-raid warning preceded the strike.",
-   "why": "Source gives no-warning fact without attributing it to police.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T18:14:01+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "headline": "Russia strikes a Kyiv shopping center, killing four",
-   "claim": "S3",
-   "text": "Attacks the day before killed at least a dozen people across Ukraine, authorities said.",
-   "why": "Source doesn't attribute the dozen deaths to authorities.",
-   "verdict": "line dropped",
-   "at": "2026-12-03T18:14:01+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
    "headline": "HHS and USDA propose first federal definition of ultraprocessed food",
@@ -3764,6 +3602,172 @@
    "text": "India's market regulator says AI threat to markets is growing more immediate",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-07T08:20:55+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+   "headline": "Hezbollah supporters begin leaving Beirut airport road after group's call",
+   "claim": "C",
+   "text": "Hezbollah supporters leave Beirut airport road",
+   "why": "drops 'begin'; sources say withdrawal only began",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage",
+   "headline": "Standard Chartered restores mobile banking",
+   "claim": "C",
+   "text": "Standard Chartered restores mobile banking after outage",
+   "why": "adds 'after outage', which H does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+   "headline": "China's CSRC drafts rule listing quant models as protected non-public data",
+   "claim": "C",
+   "text": "CSRC drafts rule listing quant models as protected data",
+   "why": "drops 'non-public' qualifier from H",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+   "headline": "China's CSRC drafts rule listing quant models as protected non-public data",
+   "claim": "S1",
+   "text": "The China Securities Regulatory Commission is widening Beijing's crackdown on trading with confidential data.",
+   "why": "source says Beijing widens crackdown, not CSRC",
+   "verdict": "line dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p7#a261207p7",
+   "headline": "FT says Greg Brockman is OpenAI's de facto number two",
+   "claim": "S1",
+   "text": "Brockman is said to oversee more than half of the company.",
+   "why": "source states it flatly; copy adds 'is said to'",
+   "verdict": "line dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html",
+   "headline": "Meta says Australia's under-16 ban hit 1.5 million teen accounts",
+   "claim": "C",
+   "text": "Meta says Australia ban hit 1.5 million teen accounts",
+   "why": "drops 'under-16' qualifier from H",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10961482",
+   "headline": "South Korea's trade minister plans US trip to keep 15% tariff rate",
+   "claim": "C",
+   "text": "Korean trade minister plans US trip over 15% tariff",
+   "why": "'over 15% tariff' implies dispute; H says keep 15%",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+   "headline": "Bank of England and FCA outline plan to tokenize UK wholesale markets",
+   "claim": "C",
+   "text": "Bank of England and FCA outline tokenization plan",
+   "why": "drops 'UK wholesale markets' scope from H",
+   "verdict": "cover dropped",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+   "headline": "NSA weighs limits on AI-powered cryptography research",
+   "claim": "H",
+   "text": "Google, OpenAI and Anthropic have already halted such research after the U.S. agency asked them to, Reuters reported.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
+   "headline": "Israel's Eisenkot says he has formed a government to replace Netanyahu",
+   "claim": "H",
+   "text": "Opposition leader Gadi Eisenkot plans a confidence vote within days, and his coalition may lean on outside backing from Arab-led parties.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+   "headline": "Malaysia begins second repatriation of Myanmar nationals",
+   "claim": "H",
+   "text": "Malaysia begins second repatriation of Myanmar nationals",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage",
+   "headline": "Standard Chartered restores mobile banking",
+   "claim": "H",
+   "text": "The outage ran more than a day in some key markets, and Singapore and Hong Kong, home to its biggest businesses, came back first.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p7#a261207p7",
+   "headline": "FT says Greg Brockman is OpenAI's de facto number two",
+   "claim": "H",
+   "text": "FT says Greg Brockman is OpenAI's de facto number two",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10961482",
+   "headline": "South Korea's trade minister plans US trip to keep 15% tariff rate",
+   "claim": "H",
+   "text": "Park Jung-sung says the trip, planned by year-end or early next year, would address a US overcapacity probe and digital-discrimination concerns.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+   "headline": "India's market regulator says AI threat to markets is rising",
+   "claim": "H",
+   "text": "India's market regulator says AI threat to markets is rising",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612070183.html",
+   "headline": "Nigeria's government says it is stepping up efforts to revive oil palm",
+   "claim": "H",
+   "text": "Nigeria's government says it is stepping up efforts to revive oil palm",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:56:45+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/",
+   "headline": "Chargers, Dolphins eliminated from NFL playoffs",
+   "claim": "H",
+   "text": "Chargers, Dolphins eliminated from NFL playoffs",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-07T08:59:42+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-13-winners-and-losers-cam-ward-titans-bright-jaguars/",
+   "headline": "Titans' offense surges in NFL Week 13 Sunday slate",
+   "claim": "H",
+   "text": "Cam Ward points Tennessee toward a brighter future, while Jacksonville piles up injuries and losses.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T08:59:42+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/nfl/live-blog/12040/13620759/nfl-2026-results-and-highlights-cleveland-browns-beat-cincinnati-bengals-in-key-afc-north-clash",
+   "headline": "Browns beat Bengals in NFL round of games",
+   "claim": "H",
+   "text": "Sanders' Browns shocked Cincinnati, while Allen's Bills were beaten in the same round of games.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-07T08:59:42+00:00"
   }
  ]
 }

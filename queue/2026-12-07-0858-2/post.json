@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-07-0858-2",
+ "batch": "2026-12-07-0858",
+ "n": 2,
+ "created": "2026-12-07T08:58:55+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel's Eisenkot says he has formed a government to replace Netanyahu\n\nGadi Eisenkot · Politics\n\nOpposition leader Gadi Eisenkot plans a confidence vote within days, and his coalition may lean on outside backing from Arab-led parties. CNBC reported that his language suggested the government would rely in part on outside support from Arab-led parties.\n\nOfficial figure: The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. Source: Federal Reserve Board via FRED.\n\nReported by Financial Times; The New York Times; Axios; CNBC and 3 more.\nFull article and sources: boardread.news/s/2026-12-07-0858-2\n\nSend this to a colleague who follows policy.\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+  "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+  "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html",
+  "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
+  "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+  "https://www.bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government",
+  "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu",
+  "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israel-eisenkot-coalition-netanyahu/"
+ ],
+ "headlines": [
+  "Israel's Eisenkot says he has formed a government to replace Netanyahu"
+ ],
+ "cover": "Eisenkot says he has formed Israeli government",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.67,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli politician, opposition leader, former military chief of staff",
+ "image_query": "Knesset building",
+ "orgs": [],
+ "venue": "Knesset",
+ "logo_names": [],
+ "dek": "Opposition leader Gadi Eisenkot plans a confidence vote within days, and his coalition may lean on outside backing from Arab-led parties.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "CNBC reported that his language suggested the government would rely in part on outside support from Arab-led parties.",
+ "supported": "5f76c20982e0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The New York Times",
+  "Axios",
+  "CNBC",
+  "Al Jazeera",
+  "Bloomberg",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-06T15:05:08+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-06T19:54:48+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-06T21:19:11+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-07T01:22:26+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-07T05:34:29+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-06"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+  "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+  "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html",
+  "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-07T08:58:55+00:00",
+ "story": ""
+}

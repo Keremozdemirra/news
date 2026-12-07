@@ -66,12 +66,12 @@
   "company": ""
  },
  "https://www.lemonde.fr/en/international/article/2026/12/07/us-military-strike-on-a-boat-in-caribbean-kills-two-people-described-as-drug-traffickers_6797056_4.html": {
-  "at": "2026-12-07T08:15:58+00:00",
+  "at": "2026-12-07T08:51:57+00:00",
   "first": "2026-12-07T07:41:06+00:00",
   "headline": "US military strike on a boat in Caribbean kills two people, described as 'narco-terrorists'",
   "why": "select: skip topic 'kills two'",
   "newsrooms": 4,
-  "score": 10.52,
+  "score": 10.43,
   "dek": "",
   "person": "",
   "company": ""
