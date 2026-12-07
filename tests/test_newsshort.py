@@ -180,6 +180,10 @@ class HeadFrame(unittest.TestCase):
         head = (.45, .05, .65, .46)
         self.assertLess(N.head_headroom(head, (3000, 2000)), N.HEAD_TOP)
 
+    def test_a_small_head_is_not_blown_up_past_the_picture_s_resolution(self):
+        z0, _, _, _ = N.head_move((.45, .30, .53, .47), (2048, 1366))
+        self.assertLessEqual(z0, 2048 * 0.375 / N.MIN_WINDOW_PX * 1.01)
+
     def test_a_tall_head_zooms_out_to_fit(self):
         z0, _, _, _ = N.head_move((.3, .0, .7, .8), (2000, 3000))
         self.assertEqual(z0, 1.0)
@@ -254,6 +258,29 @@ class NeverStops(unittest.TestCase):
         spec["sentences"][1]["shots"][0]["pic"] = 1
         info, _ = self._build(spec, tmp)
         self.assertEqual(info["beats"][0][2], 1)               # the place picture, never the unclear face
+
+
+class FlickrOwner(unittest.TestCase):
+    WT = "{{FlickreviewR|status=pass|author=Senate Democrats|sourceurl=https://www.flickr.com/photos/sdmc/27720474940/|reviewdate=2016-07-01|reviewlicense=cc-by-2.0|reviewer=X}}"
+
+    def test_the_reviewed_flickr_owner_is_read_from_the_licence_review(self):
+        self.assertEqual(N.flickr_owner(self.WT), "Senate Democrats")
+        self.assertEqual(N.flickr_owner("no review here"), "")
+
+    def test_the_credit_prefers_the_reviewed_owner_over_the_author_field(self):
+        self.assertEqual(N.reviewed_credit("Photo: United States Senate, CC BY 2.0, via Wikimedia Commons", self.WT),
+                         "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons")
+        self.assertEqual(N.reviewed_credit("Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons", self.WT),
+                         "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons")
+        self.assertEqual(N.reviewed_credit("Photo: X, Public domain", ""), "Photo: X, Public domain")
+
+    def test_a_group_picture_without_marked_faces_is_treated_as_unclear(self):
+        import tempfile
+        spec = {"pics": [{"path": "a", "group": True, "who": "A"}, {"path": "b", "who": "B"}]}
+        plan = [{"pic": 0, "t0": 0, "t1": 3}]
+        with mock.patch.object(N, "cached_cutout", return_value=None):
+            N.resolve_unclear(plan, spec, tempfile.mkdtemp())
+        self.assertEqual(plan[0]["pic"], 1)
 
 
 class Credits(unittest.TestCase):

@@ -62,18 +62,54 @@ def run_bytes(cmd, timeout=900):
 
 # ---- pictures ---------------------------------------------------------------------------------------------------------
 
+def flickr_owner(wikitext):
+    """The Flickr owner Commons' licence review recorded ({{FlickreviewR|...|author=Senate Democrats|...}}), or the owner a "Files from the
+    X Flickr stream" category names, or "". Commons' author field can name the institution the picture is about ("United States
+    Senate") where the reviewed account is the one that published it."""
+    m = re.search(r"(?is)\{\{\s*flickreview[^{}]*?\bauthor\s*=\s*([^|}\n]+)", wikitext or "")
+    if m:
+        return m.group(1).strip()
+    c = re.search(r"\[\[Category:Files from the (.+?) Flickr stream\]\]", wikitext or "")
+    return c.group(1).strip() if c else ""
+
+
+def reviewed_credit(credit, wikitext):
+    """The credit with the author replaced by the reviewed Flickr owner when there is one and it differs."""
+    owner = flickr_owner(wikitext)
+    m = re.match(r"^(Photo: )(.+?)(, (?:CC|Public|Apache)[^,]*.*)$", credit)
+    if owner and m and owner.lower() not in m.group(2).lower() and m.group(2).lower() not in owner.lower():
+        return f"{m.group(1)}{owner}{m.group(3)}"
+    return credit
+
+
+def _wikitext(E, name):
+    import urllib.parse
+    try:
+        return E._get("https://commons.wikimedia.org/w/api.php?action=parse&format=json&prop=wikitext&page=" + urllib.parse.quote("File:" + name))["parse"]["wikitext"]["*"]
+    except (OSError, KeyError, ValueError):
+        return ""
+
+
 def fetch_photo(name, dest, width=2400):
-    """(path, credit) of a Commons file with its licence read again now: CC0, CC BY or public domain, no agency."""
+    """(path, credit) of a Commons file with its licence read again now: CC0, CC BY or public domain, no agency. The credit names the
+    Flickr owner from the licence review (this file's, or its parent's for a crop) when Commons recorded one."""
     from . import entities as E
     info = E._commons_info(name, width=width)
     ok, credit = E.photo_ok(info)
     if not ok:
         raise ValueError(f"{name}: licence does not allow reuse")
+    wt = _wikitext(E, name)
+    if not flickr_owner(wt):
+        parent = re.search(r"(?is)\{\{\s*(?:extracted from|image extracted)\s*\|\s*(?:1=)?([^|}]+)", wt)
+        if parent:
+            wt += "\n" + _wikitext(E, parent.group(1).strip())
+    credit = reviewed_credit(credit, wt)
     Path(dest).write_bytes(E._get(info.get("thumburl") or info["url"], raw=True))
     shown = E.clean_credit(credit) + (". Edited" if re.search(r"\bCC BY\b", credit) else "")
     return Path(dest), shown
 
 
+MIN_WINDOW_PX = 720  # a window narrower than this many source pixels would be blown up past 1.5x: not used
 HEAD_TOP = 0.13  # a head's top sits this far (of the window's height) below the window's top: clear of the wordmark
 
 
@@ -87,7 +123,7 @@ def head_move(head, src_size, amt=0.04):
     k = max(W * ZM / sw, H * ZM / sh)  # the canvas is the picture scaled to cover a window ZM times the output
     cw, ch = sw * k, sh * k
     vw1, vh1 = W * ZM / cw, H * ZM / ch  # the window's size as fractions of the picture at zoom 1
-    z = max(1.0, min(0.75 * vw1 / max(x1 - x0, 1e-6), 0.5 * vh1 / max(y1 - y0, 1e-6)))
+    z = max(1.0, min(0.75 * vw1 / max(x1 - x0, 1e-6), 0.5 * vh1 / max(y1 - y0, 1e-6), sw * vw1 / MIN_WINDOW_PX))
     vh = vh1 / z
     cy = min(1 - vh / 2, max(vh / 2, y0 + (0.5 - HEAD_TOP) * vh))
     cx = (x0 + x1) / 2
@@ -192,12 +228,15 @@ def resolve_unclear(plan, spec, tmp):
 
     def clear(pic):
         head, others = pic.get("head"), pic.get("others", ())
+        if pic.get("group") and not (head and others):
+            return False
         return not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None
 
     for sh in plan:
         pic = spec["pics"][sh["pic"]]
         head, others = sh.get("head", pic.get("head")), sh.get("others", pic.get("others", ()))
-        if not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None:
+        unverified = pic.get("group") and not (head and others)  # a picture of several people whose other faces nobody marked
+        if not unverified and (not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None):
             continue
         cut = cached_cutout(pic["path"])
         if cut:
