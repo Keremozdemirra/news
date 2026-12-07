@@ -245,7 +245,7 @@ def _qa(options, label, *, title, prompt="", prompt_size=60, kind="text", photo=
     cred = re.sub(r"\s+https?://[^\s,]+", "", credit or "")
     cred = T.entities.edited(T.entities.clean_credit(cred)) if cred else ""
     prompt_html = (f'<div data-slot="prompt" style="position:absolute;left:{SIDE}px;right:{SIDE}px;top:{p_top}px;height:{opt_top - 44 - p_top}px;'
-                   f'display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden">'
+                   f'display:flex;flex-direction:column;justify-content:flex-end">'
                    f'<div style="font-size:{prompt_size}px;font-weight:700;line-height:1.16;letter-spacing:-0.02em;color:{WHITE if right is None else DIM};'
                    f'text-wrap:balance">{prompt}</div>'
                    + (f'<div data-credit style="margin-top:14px;font-size:22px;line-height:1.3;color:{MUTE}">{e(cred)}</div>' if cred else "") + '</div>')
@@ -279,6 +279,7 @@ def quiz_pair(title, options, right, label, *, hint="", headline="", mark="", ki
     room = opt_top - 44 - T.QA_PROMPT_GAP - T.QA_TITLE_H - T.QA_TITLE_TOP
     size = (44 if photo else FL.fill_size(max(hint, headline, key=len), 936, room, lh=1.16, top=104, floor=52)) if (hint or headline) else 60
     px = T._fit_px(options, (936 - (cols - 1) * 20) // cols - 64 - 90, 92 if kind == "bigger" else 58 if cols == 1 else 56)
+    size = int(size * 0.9) if not photo else size  # the prompt sits in a slot a line shorter than the old one
     common = dict(prompt_size=size, kind=kind, photo=photo, figs=figs, subs=subs, kinds=kinds, text_px=px)
     q = _qa(options, label, title=title, prompt=e(hint).replace("___", BLANK), credit=q_credit, **common)
     chip = _logo_white(logo_uri, 64) if logo_uri else ""
