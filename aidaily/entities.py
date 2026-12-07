@@ -301,6 +301,8 @@ def clean_credit(credit):
         return credit or ""
     rest = strip_label(m.group(2))
     rest = re.sub(r"^https?://(?:www\.)?([^/\s,]+)[^\s,]*,?", r"\1,", rest)
+    # a name followed by its address ("Senate Democrats https://www.flickr.com/photos/sdmc/") prints the name only
+    rest = re.sub(r"\s*\(?https?://[^\s,)]+\)?", "", rest).strip()
     return f"{m.group(1)}: {rest}"
 
 
@@ -1189,6 +1191,20 @@ def _category(cat):
             [m["title"][9:] for m in got if m["title"].startswith("Category:")])
 
 
+def official_files(name):
+    """Commons files that may show a person when no Wikidata entity fits the role the copy gave (Ratcliffe: "American
+    attorney and politician" against "CIA director"): a search by the full name, keeping only titles that carry the whole name
+    and say "official portrait", "official photo", "portrait" or "headshot", official ones first. Each still goes through
+    fresh_photo's checks, the licence gate and the face/name check (templates._look). 2026-12-07-1005-2 had no face of its own
+    once Putin's photo was refused."""
+    q = urllib.parse.quote(f'"{_flat(name)}" filetype:bitmap')
+    got = _get(f"https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=50&srsearch={q}")["query"]["search"]
+    files = [m["title"][5:] for m in got]
+    keep = [f for f in files if phrase_in(name, f) and re.search(r"\b(official|portrait|headshot)\b", f, re.I)
+            and not GROUP.search(re.sub(re.escape(name), " ", f, flags=re.I)) and not PEOPLE_ART.search(f) and not OLD_TITLE.search(f)]
+    return sorted(keep, key=lambda f: (not re.search(r"\bofficial (portrait|photo)", f, re.I), f.lower().endswith(".webp")))
+
+
 def candidates(subject, person=False, company=False, role=None, venue=False):
     """Commons JPEG names that may show the subject: a person's Wikidata image and category, or a search
     whose hits must name the subject in their own title and must not be photos of people or events.
@@ -1212,7 +1228,7 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
     elif person:
         label, claims = _entity(subject) if role is None else person_entity(subject, role)
         if role is not None and not claims:
-            return []
+            return official_files(subject)
         # the name as the person's Wikidata label spells it ("Kim Jong-un") beside the one the story used ("Kim Jong Un")
         forms = [subject] + ([label] if label and _flat(label) != _flat(subject) else [])
         lead = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]

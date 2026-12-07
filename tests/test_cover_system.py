@@ -379,5 +379,26 @@ class LogoVariant(unittest.TestCase):
         self.assertIn("fill:black", svg)
 
 
+class CreditsAndPortraits(unittest.TestCase):
+    def test_an_address_after_the_author_is_not_printed(self):
+        from aidaily import entities
+        self.assertEqual(entities.clean_credit("Photo: Senate Democrats https://www.flickr.com/photos/sdmc/, CC BY 2.0, via Wikimedia Commons"),
+                         "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons")
+        self.assertEqual(entities.clean_credit("Photo: Jane Doe (https://example.org/jane), CC BY 4.0"), "Photo: Jane Doe, CC BY 4.0")
+        # an address alone is still named by its site
+        self.assertEqual(entities.clean_credit("Photo: http://www.president.gov.ua/, CC BY 4.0"), "Photo: president.gov.ua, CC BY 4.0")
+
+    def test_without_a_role_entity_the_full_name_finds_official_portraits_first(self):
+        from aidaily import entities
+        hits = [{"title": "File:" + n} for n in ("John Ratcliffe observing strikes (cropped).jpg", "John Ratcliffe Portrait 114thCong2.jpg",
+                                                 "Official Portrait of CIA Director John Ratcliffe.webp", "John Ratcliffe official photo.jpg",
+                                                 "Vladimir Putin official portrait.jpg", "John Ratcliffe with Putin portrait.jpg")]
+        with mock.patch.object(entities, "_get", return_value={"query": {"search": hits}}):
+            got = entities.official_files("John Ratcliffe")
+        self.assertEqual(got[:2], ["John Ratcliffe official photo.jpg", "Official Portrait of CIA Director John Ratcliffe.webp"])
+        self.assertNotIn("Vladimir Putin official portrait.jpg", got)           # the whole name must be in the title
+        self.assertNotIn("John Ratcliffe observing strikes (cropped).jpg", got)  # not a portrait
+
+
 if __name__ == "__main__":
     unittest.main()
