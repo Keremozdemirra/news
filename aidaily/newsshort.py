@@ -280,7 +280,15 @@ def resolve_unclear(plan, spec, tmp):
                     sh["pic"] = fresh[0]
                 used.add(fresh[0])
                 pic = fresh[0]
-        seen.append(pic)
+            elif k > 0:  # nothing unused is left: the picture on screen stays, in a different framing, and the old one does not return
+                pic = plan[k - 1]["pic"]
+                for n in range(k, j + 1):
+                    plan[n]["pic"] = pic
+                    prev_move = plan[n - 1].get("move", spec["pics"][pic].get("move", "push"))
+                    plan[n]["move"] = OTHER_MOVE.get(prev_move, "push")
+                    plan[n]["z"] = spec["pics"][pic].get("z", 1.0) + 0.12
+        if not seen or seen[-1] != pic:
+            seen.append(pic)
         k = j + 1
     return plan
 
@@ -412,6 +420,17 @@ def shot_strap(pic, callout=False):
     if not name and role:
         return (role, "")
     return (name, role) if (name or role) else None
+
+
+def callout_start(sh, words):
+    """Seconds into the shot at which its large figure appears: on the spoken number it belongs to ("1974", "$345M" -> the word "$345"),
+    so a stat card never sits over words that come before it. A figure with no digit match, or no match inside the shot, starts with the shot."""
+    digits = re.sub(r"\D", "", sh["callout"][0])
+    if digits:
+        for w, a, _ in words:
+            if sh["t0"] - 0.1 <= a < sh["t1"] - 0.3 and re.sub(r"\D", "", w) == digits:
+                return max(0.1, a - sh["t0"] - 0.1)
+    return 0.1
 
 
 def callout_layer(big, small):
@@ -931,7 +950,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if shot_strap(pic, bool(sh.get('callout'))) and k > 0:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if sh.get("callout"):
-            timed.append((layers[f"call{k}"], 0.1, seconds - 0.1, 30))
+            timed.append((layers[f"call{k}"], min(callout_start(sh, words), seconds - 0.5), seconds - 0.1, 30))
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
 
     cap_from = plan[0]["t1"] - 0.05  # captions take over where the headline leaves

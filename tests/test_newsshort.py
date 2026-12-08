@@ -307,9 +307,48 @@ class NamedShots(unittest.TestCase):
         pics = [{"path": "k", "place": "Kremlin"}, {"path": "c", "place": "CIA"}]
         self.assertEqual(self._resolve(pics, [0, 0, 1]), [0, 0, 1])
 
-    def test_with_every_picture_spent_the_repeat_stays(self):
+    def test_with_every_picture_spent_the_picture_on_screen_stays_and_the_old_one_does_not_return(self):
         pics = [{"path": "k", "place": "Kremlin"}, {"path": "c", "place": "CIA"}]
-        self.assertEqual(self._resolve(pics, [0, 1, 0]), [0, 1, 0])
+        self.assertEqual(self._resolve(pics, [0, 1, 0]), [0, 1, 1])
+
+    def test_schumer_like_run_each_picture_is_one_contiguous_run(self):
+        pics = [{"path": "a", "who": "S", "solo": True}, {"path": "b", "place": "Albany"}, {"path": "c", "place": "Capitol"}]
+        out = self._resolve(pics, [0, 1, 1, 1, 2, 1, 1, 0, 2])
+        runs = [out[0]] + [x for p, x in zip(out, out[1:]) if x != p]
+        self.assertEqual(len(runs), len(set(runs)), out)
+
+    def test_ratcliffe_like_run_the_kremlin_does_not_come_back(self):
+        pics = [{"path": "r", "who": "R", "solo": True}, {"path": "p", "who": "P", "solo": True}, {"path": "k", "place": "Kremlin"},
+                {"path": "c", "place": "CIA"}, {"path": "q", "who": "P", "solo": True}]
+        out = self._resolve(pics, [0, 1, 2, 3, 4, 2, 4])
+        runs = [out[0]] + [x for p, x in zip(out, out[1:]) if x != p]
+        self.assertEqual(len(runs), len(set(runs)), out)
+
+    def test_a_returning_shot_gets_another_framing_than_the_shot_before(self):
+        import tempfile
+        pics = [{"path": "k", "place": "K", "move": "push"}, {"path": "c", "place": "C", "move": "drift_r"}]
+        plan = [{"pic": i, "t0": n, "t1": n + 1, "sentence": n, "first": True} for n, i in enumerate([0, 1, 0])]
+        with mock.patch.object(N, "cached_cutout", return_value=None):
+            N.resolve_unclear(plan, {"pics": pics}, tempfile.mkdtemp())
+        self.assertEqual(plan[2]["pic"], 1)
+        self.assertEqual(plan[2]["move"], "push")             # the shot before drifts; the extension pushes
+        self.assertGreater(plan[2]["z"], 1.0)
+
+
+class CalloutTiming(unittest.TestCase):
+    WORDS = [("Schumer", 0.0, .4), ("is", .4, .5), ("76.", .5, 1.0), ("He", 1.2, 1.3), ("first", 1.3, 1.6), ("won", 1.6, 1.8), ("office", 1.8, 2.2), ("in", 2.2, 2.3), ("1974,", 2.3, 2.9)]
+
+    def test_the_figure_lands_on_the_spoken_number_not_on_the_words_before_it(self):
+        sh = {"callout": ("1974", "Assembly seat"), "t0": 0.0, "t1": 4.0}
+        self.assertAlmostEqual(N.callout_start(sh, self.WORDS), 2.2)
+
+    def test_a_dollar_figure_matches_its_digits(self):
+        sh = {"callout": ("$345M", "In donations"), "t0": 10.0, "t1": 14.0}
+        self.assertAlmostEqual(N.callout_start(sh, [("over", 10.5, 10.7), ("$345", 11.0, 11.5), ("million", 11.5, 12.0)]), 0.9)
+
+    def test_no_matching_word_starts_with_the_shot(self):
+        sh = {"callout": ("1974", "x"), "t0": 0.0, "t1": 4.0}
+        self.assertEqual(N.callout_start(sh, [("hello", 1.0, 1.5)]), 0.1)
 
 
 class Credits(unittest.TestCase):
