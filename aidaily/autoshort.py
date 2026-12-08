@@ -24,7 +24,7 @@ from . import focus as FO
 from . import newsshort as N
 from . import voicedbrief as VB
 
-MAX_PICTURES = 8
+MAX_PICTURES = 10
 DECODE_W = 128  # wide enough for the small faces of a group photo (measured on the 7 Dec pictures: 64 px saw none of the ballroom's)
 HEAD_MIN_AREA, OTHER_MIN_AREA = 0.012, 0.0015  # blob area as a share of the decode: the main head, and any other head-like blob
 NUMBER = re.compile(r"(\$|€|£)?\s?(\d[\d,]*(?:\.\d+)?)\s?(thousand|million|billion|trillion|percent|%)?", re.I)
@@ -304,45 +304,57 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
     taken, pics = set(), []
     # every person the script or the dek names in full gets their own licensed portrait (the desk's picker: current role, the face of that
     # name, no wire copy), and the company or institution named gets its premises; then the story's own subject lookups fill what is left
-    wanted = [("person", (n, True, r or None), n) for n, r in named_people(" ".join([*texts, post.get("dek") or ""]))]
+    people = named_people(" ".join([*texts, post.get("dek") or ""]))
+    wanted = [("person", (n, True, r or None), n, 1) for n, r in people]
     if post.get("person") and post["person"].lower() not in {w[2].lower() for w in wanted}:
-        wanted.insert(0, ("person", (post["person"], True, post.get("person_role") or None), post["person"]))
+        wanted.insert(0, ("person", (post["person"], True, post.get("person_role") or None), post["person"], 1))
     for org in dict.fromkeys([post.get("company") or "", *(post.get("orgs") or []), post.get("venue") or ""]):
         if org and org.lower() not in {w[2].lower() for w in wanted}:
-            wanted.append(("company", (org, False, None), org))
+            wanted.append(("company", (org, False, None), org, 2))   # the first and the second-best picture of the company or place
+    # the other named entities (the city, the institution, the regulator): a picture each before any code-drawn card
+    from . import entities as E2
+    have = {w[2].lower() for w in wanted} | {n.lower() for n, _ in people}
+    for line in [*texts, post.get("dek") or ""]:
+        for nm in E2.headline_names(line, skip=have):
+            if nm.lower() not in have and not any(nm.lower() in h or h in nm.lower() for h in have) and len(wanted) < 12:
+                wanted.append(("company", (nm, False, None, "venue"), nm, 1))
+                have.add(nm.lower())
     head_text = post["headlines"][0] + " " + (post.get("company") or "")
-    for kind, subject, label in wanted:
-        if len(pics) >= MAX_PICTURES:
-            break
-        try:
-            found = E.fresh_photo([subject], set(taken), fetch=fetch, allow=head_text + " " + " ".join(texts))
-        except Exception as e:  # noqa: BLE001
-            print(f"autoshort: {label}: {str(e)[:100]}")
-            continue
-        if not found or not found[2]:
-            continue
-        file_ = found[2]
-        taken.add(file_)
-        try:
-            path, credit = N.fetch_photo(file_, tmp / f"pic{len(pics)}.jpg")
-        except Exception as e:  # noqa: BLE001
-            print(f"autoshort: {file_}: {str(e)[:100]}")
-            continue
-        if kind != "person" and (PERSON_FILE.search(file_) or prominent_face(path)):
-            print(f"autoshort: {file_}: a photograph of a person under a place or company subject, left out")
-            continue
-        meta = E._commons_info(file_).get("extmetadata", {})
-        fx, fy = FO.for_post(dict(post, person=label if kind == "person" else ""), path)[0]
-        pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
-                   file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind, anchor_name=label)
-        if kind == "person":
-            pic["who"] = label
-            if subject[2]:
-                pic["role"] = subject[2]
-            mark_faces(pic, True)
-        else:
-            pic.update(place=label)
-        pics.append(pic)
+    for kind, subject, label, count in wanted:
+        got_n = 0
+        for _try in range(count + 2):
+            if len(pics) >= MAX_PICTURES or got_n >= count:
+                break
+            try:
+                found = E.fresh_photo([subject], set(taken), fetch=fetch, allow=head_text + " " + " ".join(texts))
+            except Exception as e:  # noqa: BLE001
+                print(f"autoshort: {label}: {str(e)[:100]}")
+                break
+            if not found or not found[2]:
+                break
+            file_ = found[2]
+            taken.add(file_)
+            try:
+                path, credit = N.fetch_photo(file_, tmp / f"pic{len(pics)}.jpg")
+            except Exception as e:  # noqa: BLE001
+                print(f"autoshort: {file_}: {str(e)[:100]}")
+                continue
+            if kind != "person" and (PERSON_FILE.search(file_) or prominent_face(path)):
+                print(f"autoshort: {file_}: a photograph of a person under a place or company subject, left out")
+                continue
+            meta = E._commons_info(file_).get("extmetadata", {})
+            fx, fy = FO.for_post(dict(post, person=label if kind == "person" else ""), path)[0]
+            pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
+                       file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind, anchor_name=label)
+            if kind == "person":
+                pic["who"] = label
+                if subject[2]:
+                    pic["role"] = subject[2]
+                mark_faces(pic, True)
+            else:
+                pic.update(place=label)
+            pics.append(pic)
+            got_n += 1
     for _ in range(MAX_PICTURES + 4):
         try:
             got = covers.cover_photo(post, None, fetch=fetch, avoid=set(taken))
@@ -467,7 +479,7 @@ def plan_beats(sentences, post, pics):
     if deficit:
         seen_kind = set()
         for cand in sorted(card_candidates(sentences, post), key=lambda c: ({"figure": 0, "quote": 1, "keypoint": 2}[c[1]], c[0])):
-            if len(chosen) < min(deficit, 6):
+            if len(chosen) < min(deficit, 6, max(1, int(total * 0.3))):
                 chosen.append(cand)
     cards = [(k, big, small) for _, k, big, small in chosen]
     anchors = [(anchor_of(pic, sentences), i) for i, pic in enumerate(pics)]
@@ -526,6 +538,22 @@ def spec_for(post, pics, sentences, plan=None):
                 sentences=[dict(text=t, shots=sh) for t, sh in shots])
 
 
+def make_card(tmp, kind, big, small, who=""):
+    """A picture-slot dict for a code-drawn beat. figure: the number counts up (newsshort.figure_beat); keypoint and quote: designed type on the
+    charcoal ground (newsshort.type_layer) with a kicker. The ground is drawn once per Short."""
+    bg = Path(tmp) / "cardbg.png"
+    if not bg.exists():
+        N.card_background(tmp)
+    pic = dict(path=bg, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.1, card=True, kind="card", solo=True)
+    if kind == "figure":
+        pic.update(figure=big, small=small)
+    elif kind == "quote":
+        pic.update(type_text="\u201c" + big + "\u201d", kicker="THE QUOTE" + (f" \u00b7 {who.upper()}" if who else ""))
+    else:
+        pic.update(type_text=big, kicker="THE DETAIL")
+    return pic
+
+
 def silent_beats(post, pics, sentences, tmp):
     """The reading-first silent design (owner, 8 Dec 2026): the headline card, 3-5 text beats (one complete sentence or fact each, set large to be read),
     a figure and a quote card where the story has them, and the end card. Appends the cards it draws to `pics`. Returns the beat list for
@@ -535,11 +563,10 @@ def silent_beats(post, pics, sentences, tmp):
     used = set()
 
     def add_card(kind, big, small, name):
-        png = N.draw_card(tmp, kind, big, small, name)
-        pics.append(dict(path=png, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.05, card=True, kind="card", solo=True))
+        pics.append(make_card(tmp, kind, big, small, post.get("person") or ""))
         return len(pics) - 1
 
-    black = add_card("figure", "", "", "black")
+    black = add_card("keypoint", "", "", "ground")
     hero = next((i for i in real if anchors[i] == 0), real[0])
     used.add(hero)
     beats = [dict(kind="headline", pic=hero)]
@@ -564,7 +591,8 @@ def silent_beats(post, pics, sentences, tmp):
             pick = next(iter(spare), None)
         if pick is not None:
             used.add(pick)
-        beats.append(dict(kind="text", pic=pick if pick is not None else black, text=text, step=f"{n} / {len(facts)}"))
+        beats.append(dict(kind="text", pic=pick if pick is not None else black, text=text, step=f"{n} / {len(facts)}",
+                          kicker="WHAT HAPPENED" if n == 1 else "THE DETAIL"))
         for kind in ("figure", "quote"):
             c = cards.get(kind)
             if c and c[0] == i:
@@ -610,13 +638,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         else:
             shots, card_list = plan_beats(sentences, post, pics)
             for j, (kind, big, small) in enumerate(card_list):
-                try:
-                    png = N.draw_card(tmp, kind, big, small, f"card{j}")
-                except Exception as e:  # noqa: BLE001  a card that cannot be drawn is a beat the picture before it holds
-                    print(f"autoshort: card not drawn: {str(e)[:120]}")
-                    png = None
-                pics.append(dict(path=png, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.05, card=True, kind="card", solo=True) if png else
-                            dict(path=pics[0]["path"], credit="", fx=.5, fy=.5, face=False, card=True, kind="card", solo=True))
+                pics.append(make_card(tmp, kind, big, small, post.get("person") or ""))
             spec = spec_for(post, pics, sentences, shots)
             spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
             try:

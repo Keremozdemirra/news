@@ -55,7 +55,8 @@ STORY = ["UK Conservatives pledge to end stamp duty on shares of most companies.
 STORY_POST = {"id": "2026-12-08-2000-2", "headlines": [STORY[0][:-1]], "dek": "The plan won backing from the London Stock Exchange, though it would not at first apply to the largest companies.",
               "body": "Shares would be exempt from the 0.5 percent charge. The Treasury has not said how much revenue it would lose.", "person": "", "topic": "Politics"}
 STORY_PICS = [{"anchor_name": "Kemi Badenoch", "kind": "person"}, {"anchor_name": "Andrew Griffith", "kind": "person"},
-              {"anchor_name": "London Stock Exchange", "kind": "place"}]
+              {"anchor_name": "London Stock Exchange", "kind": "place"}, {"anchor_name": "London Stock Exchange", "kind": "place"},
+              {"anchor_name": "City of London", "kind": "place"}, {"anchor_name": "Treasury", "kind": "place"}]
 
 
 class Shots(unittest.TestCase):
@@ -72,7 +73,7 @@ class Shots(unittest.TestCase):
         self.assertGreaterEqual(total, 18)
         for text, line in shots:
             self.assertLessEqual(A.est_seconds(text) / len(line), 5.0, text)   # no beat over 5 seconds
-        self.assertTrue(all(c[0] == "keypoint" for c in cards))
+        self.assertLessEqual(len(cards), max(1, int(len(seq) * 0.3)))        # cards are the last resort: about 30% at most
 
     def test_the_hook_changes_picture_inside_its_first_two_seconds(self):
         shots, _ = A.plan_beats(STORY, STORY_POST, STORY_PICS)
@@ -89,6 +90,11 @@ class Shots(unittest.TestCase):
     def test_with_more_pictures_than_beats_no_card_is_drawn(self):
         pics = STORY_PICS + [{"anchor_name": "", "kind": "place"}] * 5
         self.assertEqual(A.plan_beats(STORY, STORY_POST, pics)[1], [])
+
+    def test_few_pictures_use_few_cards_and_the_rest_hold(self):
+        shots, cards = A.plan_beats(STORY, STORY_POST, STORY_PICS[:3])
+        n_beats = sum(len(line) for _, line in shots)
+        self.assertLessEqual(len(cards), max(1, int(n_beats * 0.3)))
 
     def test_a_number_becomes_a_figure_card_and_a_quotation_a_quote_card_before_key_points(self):
         sents = ["Rates held steady.", "It cost $300 million for the bank this year alone.",
@@ -290,7 +296,7 @@ class Silent(unittest.TestCase):
             return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
         pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
         with mock.patch.object(A, "voice_for", return_value=(False, {"voiced": False})), mock.patch.object(A, "gather", return_value=pics), \
-                mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "draw_card", return_value=Path("c.png")), \
+                mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
                 mock.patch.object(N, "end_card", return_value=Path("e.png")):
             info = {}
             A.build(STORY_POST, "/tmp/never-written.mp4", info=info, script=" ".join(STORY))
@@ -320,7 +326,7 @@ class Silent(unittest.TestCase):
             return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
         pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
         with mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=pics), \
-                mock.patch.object(N, "build", fake_voiced), mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "draw_card", return_value=Path("c.png")), \
+                mock.patch.object(N, "build", fake_voiced), mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
                 mock.patch.object(N, "end_card", return_value=Path("e.png")), mock.patch("aidaily.voice.api_key", return_value="k"):
             info = {}
             A.build(STORY_POST, "/tmp/never-written.mp4", info=info, script=" ".join(STORY))
