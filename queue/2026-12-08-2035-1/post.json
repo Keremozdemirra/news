@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-08-2035-1",
+ "batch": "2026-12-08-2035",
+ "n": 1,
+ "created": "2026-12-08T20:35:57+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "ink within 72 px of the left edge: 46 px at x 67 to 69, y 826 to 841",
+  "empty band 30% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Steven Cheung to leave White House communications job\n\nSteven Cheung · Politics\n\nCheung, who has been with Trump since 2016, says he will take up private sector work, leaving another gap in the press team after the Waltz pick. Trump recently named UN Ambassador Mike Waltz as press secretary.\n\nReported by Axios; Bloomberg; CNBC; The New York Times and 1 more.\nFull article and sources: boardread.news/s/2026-12-08-2035-1\n\nSend this on if you track Trump administration staffing.\n\n#cheung #whitehouse #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
+  "https://www.bloomberg.com/news/articles/2026-12-08/steven-cheung-says-he-is-leaving-white-house-for-private-sector",
+  "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+  "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+  "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
+ ],
+ "headlines": [
+  "Steven Cheung to leave White House communications job"
+ ],
+ "share_for": "if you track Trump administration staffing",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Marine One on the South Lawn of the White House.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Marine One on the South Lawn of the White House.jpg",
+ "score": 10.606,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Steven Cheung",
+ "person_role": "American White House communications director, Trump aide",
+ "image_query": "White House",
+ "orgs": [
+  "White House"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "Cheung, who has been with Trump since 2016, says he will take up private sector work, leaving another gap in the press team after the Waltz pick.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Trump recently named UN Ambassador Mike Waltz as press secretary.",
+ "supported": "18e6c9d1508b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Bloomberg",
+  "CNBC",
+  "The New York Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T19:46:47+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-08T19:52:18+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-08T19:53:17+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-08T20:02:49+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-08T20:07:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
+  "https://www.bloomberg.com/news/articles/2026-12-08/steven-cheung-says-he-is-leaving-white-house-for-private-sector",
+  "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+  "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+  "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
+ ],
+ "credit": "Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Marine One on the South Lawn of the White House.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Dan McCue",
+  "licence": "CC BY 4.0",
+  "file": "Marine One on the South Lawn of the White House.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Marine_One_on_the_South_Lawn_of_the_White_House.jpg",
+  "title": "Marine One on the South Lawn of the White House",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: ink within 72 px of the left edge: 46 px at x 67 to 69, y 826 to 841",
+  "visual gate: empty band 30% of the canvas deep"
+ ]
+}
