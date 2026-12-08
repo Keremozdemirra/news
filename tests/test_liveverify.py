@@ -143,7 +143,7 @@ class Judge(unittest.TestCase):
     def test_the_8_dec_incident_a_stamped_5_post_served_as_the_old_cover(self):
         got, _ = self.judge(old_card(1), new_card(1))
         codes = {f["code"] for f in got if f["severity"] == "flaw"}
-        self.assertEqual(codes - {"dead_space"}, {"mismatch", "old_design"})  # dead_space: the synthetic card has a flat band; the real gate may say so
+        self.assertEqual(codes - {"dead_space", "qa"}, {"mismatch", "old_design"})  # qa: the QA gate's pixel checks may add their own finding  # dead_space: the synthetic card has a flat band; the real gate may say so
         self.assertIn("the rendered file does not have it", [f for f in got if f["code"] == "old_design"][0]["detail"])
 
     def test_the_render_itself_old_is_named_as_the_renders_fault(self):
