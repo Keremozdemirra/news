@@ -178,5 +178,20 @@
   "at": "2026-12-07T20:43:07+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "https://www.businessinsider.com/trump-nato-asia-pull-troops-shut-down-government-congress-2026-12": {
+  "at": "2026-12-08T07:07:19+00:00",
+  "n": 6,
+  "why": "repeats recent headline R1"
+ },
+ "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html": {
+  "at": "2026-12-08T07:07:19+00:00",
+  "n": 4,
+  "why": "same event as story 11"
+ },
+ "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1": {
+  "at": "2026-12-08T07:07:19+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

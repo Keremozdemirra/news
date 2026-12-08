@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-08-0707-3",
+ "batch": "2026-12-08-0707",
+ "n": 3,
+ "created": "2026-12-08T07:07:42+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "The New York Times Building at sunset, 2021-09-30.jpg",
+   "credit": "Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jdforrester",
+    "licence": "CC BY 4.0",
+    "file": "The New York Times Building at sunset, 2021-09-30.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_New_York_Times_Building_at_sunset%2C_2021-09-30.jpg",
+    "title": "The New York Times Building at sunset, 2021-09-30",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "New York Times sues SpaceXSI, alleging unauthorized use of its articles\n\nSpaceX · AI\n\nThe New York Times alleges copyright infringement in the complaint. The case is the newspaper's latest legal challenge over the use of its news articles in generative AI.\n\nReported by The New York Times.\nFull article and sources: boardread.news/s/2026-12-08-0707-3\n\nSend this on if you follow AI copyright cases.\n\n#spacex #spacexsi #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261208/p6#a261208p6"
+ ],
+ "links": [
+  "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+  "https://www.techmeme.com/261208/p6#a261208p6"
+ ],
+ "headlines": [
+  "New York Times sues SpaceXSI, alleging unauthorized use of its articles"
+ ],
+ "share_for": "if you follow AI copyright cases",
+ "categories": [
+  "policy"
+ ],
+ "topic": "AI",
+ "photo_file": "The New York Times Building at sunset, 2021-09-30.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "The New York Times Building at sunset, 2021-09-30.jpg",
+ "score": 8.654,
+ "figure": "",
+ "company": "SpaceX",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Grok chatbot",
+ "orgs": [
+  "The New York Times",
+  "SpaceXSI",
+  "SpaceX"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The New York Times alleges copyright infringement in the complaint.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The case is the newspaper's latest legal challenge over the use of its news articles in generative AI.",
+ "supported": "e03cd19ee00c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-08T06:32:19+00:00"
+  ],
+  [
+   "New York Times",
+   "2026-12-08T06:55:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+ ],
+ "credit": "Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "The New York Times Building at sunset, 2021-09-30.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jdforrester",
+  "licence": "CC BY 4.0",
+  "file": "The New York Times Building at sunset, 2021-09-30.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:The_New_York_Times_Building_at_sunset%2C_2021-09-30.jpg",
+  "title": "The New York Times Building at sunset, 2021-09-30",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "risk class legal case needs two newsrooms",
+  "photo 'The New York Times Building at sunset, 2021-09-30.jpg' does not name the company the story is about"
+ ]
+}

@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T03:11:25+00:00",
-   "url": "https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html",
-   "urls": [
-    "https://www.businessinsider.com/bumble-sale-whitney-wolfe-herd-exit-package-board-advisor-2026-12",
-    "https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html"
-   ],
-   "facts": 0
-  },
-  {
    "at": "2026-12-06T14:30:58+00:00",
    "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
    "urls": [
@@ -60,8 +51,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
     "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-07T01:05:49+00:00",
@@ -69,39 +59,7 @@
    "urls": [
     "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video"
    ],
-   "facts": 3,
-   "kept": [
-    {
-     "text": "The U.S. unemployment rate was 4.0% in November 2026, against 4.1% in October 2026.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/LNS14000000",
-     "evidence": "BLS LNS14000000: 2026 M10 4.1; 2026 M11 4.0",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-11"
-    },
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-06"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 3
   },
   {
    "at": "2026-12-07T02:15:52+00:00",
@@ -110,29 +68,7 @@
     "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511",
     "https://www.straitstimes.com/business/asia-shares-edge-down-with-wary-eye-on-nvidia"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T03:26:14+00:00",
@@ -141,8 +77,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
     "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-07T06:26:32+00:00",
@@ -155,29 +90,7 @@
     "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
     "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-06"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T10:01:42+00:00",
@@ -824,6 +737,48 @@
      "kind": "release"
     }
    ]
+  },
+  {
+   "at": "2026-12-08T07:00:52+00:00",
+   "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+    "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+    "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-08T07:00:52+00:00",
+   "url": "https://www.techmeme.com/261208/p6#a261208p6",
+   "urls": [
+    "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+    "https://www.techmeme.com/261208/p6#a261208p6"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

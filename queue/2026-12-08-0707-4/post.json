@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-08-0707-4",
+ "batch": "2026-12-08-0707",
+ "n": 4,
+ "created": "2026-12-08T07:07:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Reserve Bank of Australia keeps cash rate at 4.85% in unanimous vote\n\nMichele Bullock · Economy\n\nThe board voted unanimously on Tuesday, and Governor Michele Bullock warned that rates would have to stay high. Bullock called 2027 a difficult year for many Australians.\n\nReported by The Guardian; The Sydney Morning Herald; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-08-0707-4\n\nSend this on if you have an Australian mortgage.\n\n#bullock #centralbanks #economy\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+  "https://www.smh.com.au/business/markets/asx-set-to-rise-wall-street-hit-by-tech-turmoil-20261208-p61kk1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026"
+ ],
+ "headlines": [
+  "Reserve Bank of Australia keeps cash rate at 4.85% in unanimous vote"
+ ],
+ "share_for": "if you have an Australian mortgage",
+ "categories": [
+  "news"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.496,
+ "figure": "4.85%",
+ "company": "",
+ "ticker": null,
+ "person": "Michele Bullock",
+ "person_role": "Australian economist, Reserve Bank of Australia governor",
+ "image_query": "Australian banknotes",
+ "orgs": [
+  "Reserve Bank of Australia"
+ ],
+ "venue": "Reserve Bank of Australia",
+ "logo_names": [],
+ "dek": "The board voted unanimously on Tuesday, and Governor Michele Bullock warned that rates would have to stay high.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Reserve Bank of Australia board left the official cash rate at 4.85% at its final meeting of 2026, as markets expected. Reserve Bank Governor Michele Bullock said, \"Inflation remains too high and financial conditions will need to remain restrictive.\" Bullock called 2027 a difficult year for many Australians. The board next meets in February. The Australian sharemarket was flat afterward, and Bullock's cautious comments left markets guessing whether the central bank has finished raising rates, the Sydney Morning Herald reported.",
+ "supported": "14cc866170b0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "The Sydney Morning Herald",
+  "ABC News Australia"
+ ],
+ "coverage": [
+  [
+   "The Sydney Morning Herald",
+   "2026-12-08T00:10:27+00:00"
+  ],
+  [
+   "ABC News Australia",
+   "2026-12-08T03:36:14+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-08T03:42:16+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 45,
+    "s": "4.85%",
+    "quote": "… Reserve Bank of Australia board held its official cash rate at 4.85% …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 67,
+    "s": "4.85%",
+    "quote": "… Reserve Bank of Australia board held its official cash rate at 4.85% …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Reserve Bank of Australia keeps cash rate at 4.85% in unanimous vote",
+  "figure": "4.85%",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+    "span": "held its official cash rate at 4.85%",
+    "figure": "4.85%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+    "span": "The RBA has held interest rates steady as expected at 4.85 per",
+    "figure": "4.85%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Sydney Morning Herald",
+    "url": "https://www.smh.com.au/business/markets/asx-set-to-rise-wall-street-hit-by-tech-turmoil-20261208-p61kk1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+    "span": "",
+    "figure": "",
+    "verdict": "silent"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+  "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+  "https://www.smh.com.au/business/markets/asx-set-to-rise-wall-street-hit-by-tech-turmoil-20261208-p61kk1.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T07:07:46+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Michele Bullock portrait wide.jpg",
+  "kind": "person",
+  "why": [
+   "photo of Michele Bullock, whom the cover headline does not name"
+  ],
+  "at": "2026-12-08T07:07:50+00:00"
+ }
+}
