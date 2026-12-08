@@ -53,7 +53,7 @@ def fetch(post, media):
     out = d / "photo.jpg"
     if out.exists() or not post.get("photo_file"):
         return
-    url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(post["photo_file"]) + "?width=1400"
+    url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(post["photo_file"]) + "?width=3840"
     for attempt in range(4):
         _once(url, out)
         if out.exists():
