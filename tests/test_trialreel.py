@@ -167,6 +167,17 @@ class WebOnlyStories(Env):
         self.assertEqual([(j["structure"], j["key"]) for j in jobs], [("story", "top")])   # a score under the breaking bar no longer blocks it
 
 
+class CaptionRules(Env):
+    def test_a_foreign_closing_ask_is_cut_and_the_caption_then_passes(self):
+        cap = ("Headline\n\nA body sentence.\n\nReported by BBC.\nFull article and sources: boardread.news/s/x\n\n"
+               "Send this to a colleague who follows policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.")
+        p = dict(post("x"), caption=cap, headlines=["Headline"])
+        out = TR.caption_for(p)
+        self.assertNotIn("Send this to a colleague", out)
+        self.assertIn("A body sentence.", out)
+        self.assertTrue(out.rstrip().endswith("Written by AI from named newsrooms."))
+
+
 class ShortsFirst(Env):
     def test_every_uploaded_short_is_a_trial_reel_before_any_new_video_and_counts_in_the_day(self):
         from aidaily import autoshort
