@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-08-board",
+ "kind": "story",
+ "created": "2026-12-08T13:57:06+00:00",
+ "publish_after": "2026-12-08T13:57:06+00:00",
+ "status": "published",
+ "story": "story.jpg",
+ "render_version": 5,
+ "urls": [],
+ "headlines": [
+  "Politics this week"
+ ],
+ "refs": [
+  "2026-12-07-0748-3",
+  "2026-12-03-1220-1",
+  "2026-12-07-1606-1",
+  "2026-12-03-0205-3"
+ ],
+ "topic": "Politics",
+ "photo_of": "2026-12-07-0748-3",
+ "attempted": "2026-12-08T14:02:26+00:00",
+ "published": "2026-12-08T14:02:26+00:00",
+ "media_id": "18003253283826516",
+ "fb_story": {
+  "id": "1502031565357901",
+  "url": "https://www.facebook.com/1502031565357901",
+  "at": "2026-12-08T14:02:42+00:00"
+ }
+}

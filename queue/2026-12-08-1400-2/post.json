@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-08-1400-2",
+ "batch": "2026-12-08-1400",
+ "n": 2,
+ "created": "2026-12-08T14:01:00+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Atomberg enters public markets with ₹1,330-crore IPO\n\nAtomberg · Business\n\nAtomberg is betting on water purifiers and regional expansion. Atomberg's B2B business is growing.\n\nReported by Mint.\nFull article and sources: boardread.news/s/2026-12-08-1400-2\n\nSend this to a colleague who follows this sector.\n\n#atomberg #ipo #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html"
+ ],
+ "links": [
+  "https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html"
+ ],
+ "headlines": [
+  "Atomberg enters public markets with ₹1,330-crore IPO"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.213,
+ "figure": "₹1,330 crore",
+ "company": "Atomberg",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "ceiling fan",
+ "orgs": [
+  "Atomberg"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ₹1,330-crore IPO takes Atomberg into public markets while it seeks less dependence on fans and mixer-grinders.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Atomberg is betting on water purifiers and regional expansion. Atomberg's B2B business is growing.",
+ "supported": "64aa62e372be",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Mint"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-08T13:24:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 37,
+    "s": "1,330",
+    "quote": "Atomberg bets beyond fans as it heads into ₹1,330-crore IPO.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 5,
+    "s": "1,330",
+    "quote": "Atomberg bets beyond fans as it heads into ₹1,330-crore IPO.",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T14:01:00+00:00",
+ "story": ""
+}

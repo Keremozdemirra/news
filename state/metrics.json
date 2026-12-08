@@ -1115,18 +1115,18 @@
    "alarms": []
   },
   "2026-12-08": {
-   "attempted": 165,
-   "rejected": 80,
+   "attempted": 178,
+   "rejected": 88,
    "voice_rejected": 3,
-   "copied_cut": 72,
+   "copied_cut": 78,
    "rejected_by": {
-    "other": 67,
+    "other": 74,
     "headline_copy": 3,
     "voice_tells": 3,
-    "fact_mismatch": 7
+    "fact_mismatch": 8
    },
    "models": {
-    "claude-sonnet-5-5": 165
+    "claude-sonnet-5-5": 178
    }
   }
  },
