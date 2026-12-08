@@ -138,7 +138,7 @@ STORIES = {
         pics=[P("Official Presidential Portrait of President Donald J. Trump (2025).jpg", .5, .5, "push", False, 1.0, .03, who="Donald Trump", solo=True),
               P("Memorial Circle from Memorial Bridge Washington DC 2026-09-07 09-24-41.jpg", .3, .5, "drift_r", False, place="Memorial Circle, Washington", role="Planned arch site"),
               P("P20260519JB-0353 President Donald Trump visits Ballroom and East Wing construction.jpg", .39, .55, "drift_r", True, who="Donald Trump", role="At the ballroom site", group=True,
-                head=(.335,.415,.405,.515), others=[(.10,.40,.275,.56)])  # the Secret Service agent and the press at the left,
+                head=(.335,.415,.405,.515), others=[(.10,.40,.275,.56)]),  # the Secret Service agent and the press at the left
               P("TikTok Headquarters.jpg", .45, .4, "push", False, place="TikTok headquarters"),
               P("2026-06-08 White House ballroom construction Washington DC 13-27-09.jpg", .5, .5, "push", False, 1.0, .15, place="White House ballroom construction"),
               P("2026-01-14 White House and Ballroom Construction Washington DC 13-20-50.jpg", .4, .6, "drift_r", False, place="The White House"),
