@@ -1,14 +1,16 @@
 {
- "date": "2026-12-07",
- "attempted": "2026-12-07T17:30:25+00:00",
- "subject": "BoardRead, Mon 7 Dec: US stock exchanges start 23-hour trading; Supreme Court hears parents' Washington State challenge",
+ "date": "2026-12-08",
+ "attempted": "2026-12-08T17:30:29+00:00",
+ "subject": "Tue 8 Dec: Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
  "posts": [
-  "2026-12-07-1641-1",
-  "2026-12-07-1606-1",
-  "2026-12-07-0858-2",
-  "2026-12-07-1227-1",
-  "2026-12-07-0748-5",
-  "2026-12-07-0748-6"
+  "2026-12-08-1400-1",
+  "2026-12-08-1216-1",
+  "2026-12-08-1103-2",
+  "2026-12-08-0707-4",
+  "2026-12-08-1440-1",
+  "2026-12-08-1440-2",
+  "2026-12-08-1400-3",
+  "2026-12-08-0915-3"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -58,6 +60,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-07",
+   "id": "em_5xe5w9gqsc8a2vfzr24rnchwx6",
+   "status": "sent",
+   "confirmed": "2026-12-07T17:31:26+00:00",
+   "at": "2026-12-07T17:30:25+00:00",
+   "attempted": "2026-12-07T17:30:25+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -86,8 +100,8 @@
    "pending": 0
   }
  },
- "id": "em_5xe5w9gqsc8a2vfzr24rnchwx6",
+ "id": "em_658aken9yd8wybkt6h8dyp26f0",
  "status": "sent",
- "at": "2026-12-07T17:30:25+00:00",
- "confirmed": "2026-12-07T17:31:26+00:00"
+ "at": "2026-12-08T17:30:29+00:00",
+ "confirmed": "2026-12-08T17:31:09+00:00"
 }
