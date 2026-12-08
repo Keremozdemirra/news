@@ -179,8 +179,9 @@ def choose_voice(post, last=None):
 
 
 def credits_ok(key, need=700, get=None):
-    """True when the plan has at least CREDIT_FLOOR of its monthly characters left and room for this script. Any
-    failure reading it counts as no: the Short then goes out silent, never held."""
+    """True when the plan has at least CREDIT_FLOOR of its monthly characters left and room for this script. A plan that cannot
+    be read counts as yes: the voice request itself then decides, and a failed request still falls back to a silent video
+    (8 Dec 2026: a read failure on a local run was taken for "credits used up" and silenced the day's Shorts)."""
     try:
         if get is None:
             req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": key})
@@ -191,8 +192,8 @@ def credits_ok(key, need=700, get=None):
             sub = get()
         limit, used = int(sub["character_limit"]), int(sub["character_count"])
     except Exception as e:  # noqa: BLE001
-        print(f"voice: plan not readable ({type(e).__name__}); silent Short")
-        return False
+        print(f"voice: plan not readable ({type(e).__name__}); trying the voice")
+        return True
     left = limit - used
     ok = limit > 0 and left / limit >= CREDIT_FLOOR and left >= need
     if not ok:
