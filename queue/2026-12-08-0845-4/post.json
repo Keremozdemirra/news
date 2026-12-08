@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-08-0845-4",
+ "batch": "2026-12-08-0845",
+ "n": 4,
+ "created": "2026-12-08T08:45:54+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hanwha Aerospace signs MoU with Safran and MBDA on precision strike systems\n\nHanwha Aerospace (KRX: 012450) · Business\n\nHanwha Aerospace signed the memorandum at K-DEX 2026, a defense exhibition at KINTEX in Goyang, northwest of Seoul, it said Tuesday. Safran Electronics & Defense and MBDA, both French defense companies, join the agreement.\n\nReported by The Korea Herald.\nFull article and sources: boardread.news/s/2026-12-08-0845-4\n\nSend this on if you work in defense contracting.\n\n#hanwhaaerospace #mbda #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10963017"
+ ],
+ "links": [
+  "https://www.koreaherald.com/article/10963017"
+ ],
+ "headlines": [
+  "Hanwha Aerospace signs MoU with Safran and MBDA on precision strike systems"
+ ],
+ "cover": "Hanwha Aerospace signs MoU with Safran and MBDA",
+ "share_for": "if you work in defense contracting",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.0,
+ "figure": "",
+ "company": "Hanwha Aerospace",
+ "ticker": {
+  "exchange": "KRX",
+  "symbol": "012450"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "KINTEX",
+ "orgs": [
+  "Hanwha Aerospace",
+  "Safran Electronics & Defense",
+  "MBDA"
+ ],
+ "venue": "KINTEX",
+ "logo_names": [
+  "Hanwha Aerospace",
+  "MBDA"
+ ],
+ "dek": "Hanwha Aerospace signed the memorandum at K-DEX 2026, a defense exhibition at KINTEX in Goyang, northwest of Seoul, it said Tuesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Safran Electronics & Defense and MBDA, both French defense companies, join the agreement.",
+ "supported": "3101607816bb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald"
+ ],
+ "coverage": [
+  [
+   "The Korea Herald",
+   "2026-12-08T17:27:14+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.koreaherald.com/article/10963017"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Hanwha Aerospace",
+   "file": "Hanwha Aerospace Logo.svg",
+   "licence": "Public domain",
+   "creator": "Hanwha Aerospace",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hanwha_Aerospace_Logo.svg",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "name": "MBDA",
+   "file": "MBDA-Logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:MBDA-Logo.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-08T08:45:54+00:00",
+ "story": ""
+}

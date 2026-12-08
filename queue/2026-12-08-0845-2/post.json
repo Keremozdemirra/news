@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-08-0845-2",
+ "batch": "2026-12-08-0845",
+ "n": 2,
+ "created": "2026-12-08T08:45:45+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nigeria starts six-month pilot of petrol with 10% ethanol\n\nNNPC Retail · Business\n\nNNPC Retail will test the blend at four outlets in Abuja and Lagos as Nigeria seeks to diversify its fuel supply. Nigeria's biofuel policy dates to 2007.\n\nReported by BusinessDay Nigeria; AllAfrica.\nFull article and sources: boardread.news/s/2026-12-08-0845-2\n\nSend this on if you buy or sell petrol in Nigeria.\n\n#nnpcretail #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://businessday.ng/energy/oilandgas/article/nigeria-unveils-e10-biofuel-pilot-to-boost-access-to-clean-energy/"
+ ],
+ "links": [
+  "https://allafrica.com/stories/202612080097.html",
+  "https://businessday.ng/energy/oilandgas/article/nigeria-unveils-e10-biofuel-pilot-to-boost-access-to-clean-energy/"
+ ],
+ "headlines": [
+  "Nigeria starts six-month pilot of petrol with 10% ethanol"
+ ],
+ "cover": "Nigeria starts six-month pilot of 10% ethanol petrol",
+ "share_for": "if you buy or sell petrol in Nigeria",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.335,
+ "figure": "10%",
+ "company": "NNPC Retail",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "filling station",
+ "orgs": [
+  "NNPC Retail",
+  "NMDPRA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "NNPC Retail will test the blend at four outlets in Abuja and Lagos as Nigeria seeks to diversify its fuel supply.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "NMDPRA and NNPC Retail launched the pilot in Abuja, BusinessDay reports. Nigeria's biofuel policy dates to 2007.",
+ "supported": "1c64ba7c8077",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BusinessDay Nigeria",
+  "AllAfrica"
+ ],
+ "coverage": [
+  [
+   "AllAfrica",
+   "2026-12-08T05:47:20+00:00"
+  ],
+  [
+   "BusinessDay Nigeria",
+   "2026-12-08T07:46:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 46,
+    "s": "10%",
+    "quote": "Nigeria unveils E10 biofuel pilot to boost access to clean energy. …NMDPRA …",
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/energy/oilandgas/article/nigeria-unveils-e10-biofuel-pilot-to-boost-access-to-clean-energy/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Nigeria starts six-month pilot of petrol with 10% ethanol",
+  "figure": "10%",
+  "rows": [
+   {
+    "outlet": "BusinessDay Nigeria",
+    "url": "https://businessday.ng/energy/oilandgas/article/nigeria-unveils-e10-biofuel-pilot-to-boost-access-to-clean-energy/",
+    "span": "Nigeria unveils E10 biofuel pilot to boost access to clean energy.",
+    "figure": "10%",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "AllAfrica",
+    "url": "https://allafrica.com/stories/202612080097.html",
+    "span": "Nigeria",
+    "figure": "10%",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://businessday.ng/energy/oilandgas/article/nigeria-unveils-e10-biofuel-pilot-to-boost-access-to-clean-energy/",
+  "https://allafrica.com/stories/202612080097.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T08:45:45+00:00",
+ "story": ""
+}

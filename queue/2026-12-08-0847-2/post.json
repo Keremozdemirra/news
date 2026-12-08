@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-08-0847-2",
+ "batch": "2026-12-08-0847",
+ "n": 2,
+ "created": "2026-12-08T08:47:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Heather Knight retires from all cricket at 35\n\nSydney Thunder, Heather Knight · Sport\n\nFormer England captain Heather Knight announced the decision on Instagram after 320 England appearances. Her last match was a defeat for Sydney Thunder against Sydney Sixers in the Women's Big Bash League on November 28.\n\nReported by The Guardian; Sky Sports; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-08-0847-2\n\nSend this on if you follow England women's cricket.\n\n#sydneythunder #knight #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/cricket/news/12040/13621358/heather-knight-former-england-womens-captain-retires-from-all-forms-of-cricket",
+  "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket"
+ ],
+ "headlines": [
+  "Heather Knight retires from all cricket at 35"
+ ],
+ "share_for": "if you follow England women's cricket",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.242,
+ "figure": "",
+ "company": "Sydney Thunder",
+ "ticker": null,
+ "person": "Heather Knight",
+ "person_role": "English cricketer, former England women's captain",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Former England captain Heather Knight announced the decision on Instagram after 320 England appearances.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Knight quit international cricket in July. Her last match was a defeat for Sydney Thunder against Sydney Sixers in the Women's Big Bash League on November 28. The Sixers gave her a guard of honor and teammates embraced her. On Instagram she wrote, \"Boots officially hung up, on to the next chapter.\"",
+ "supported": "a183941eba61",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Sky Sports",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-07T22:03:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-07T22:09:33+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-07T22:49:38+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 43,
+    "s": "35",
+    "quote": "… aged 35.",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/cricket/news/12040/13621358/heather-knight-former-england-womens-captain-retires-from-all-forms-of-cricket",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 80,
+    "s": "320",
+    "quote": "… of fun,’ she wrote Knight made 320 international appearances for England The …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket",
+  "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/cricket/news/12040/13621358/heather-knight-former-england-womens-captain-retires-from-all-forms-of-cricket"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T08:47:26+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

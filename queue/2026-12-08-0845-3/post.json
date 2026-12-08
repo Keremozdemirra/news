@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-08-0845-3",
+ "batch": "2026-12-08-0845",
+ "n": 3,
+ "created": "2026-12-08T08:45:48+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "TransNusa plans five weekly Bali-Darwin flights on China-built C909 jet\n\nTransNusa · Business\n\nFlights are scheduled from March 2027 with tickets on sale, potentially marking the Chinese regional jet's debut in Australia. TransNusa plans five flights a week between Bali and Darwin, according to a statement it issued on Thursday.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-08-0845-3\n\nSend this on if you fly or sell tickets between Australia and Bali.\n\n#transnusa #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route"
+ ],
+ "links": [
+  "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
+  "https://www.straitstimes.com/asia/australianz/china-built-c909-jet-set-for-first-scheduled-flights-on-bali-darwin-route"
+ ],
+ "headlines": [
+  "TransNusa plans five weekly Bali-Darwin flights on China-built C909 jet"
+ ],
+ "cover": "TransNusa plans five weekly Bali-Darwin C909 flights",
+ "share_for": "if you fly or sell tickets between Australia and Bali",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.323,
+ "figure": "",
+ "company": "TransNusa",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "COMAC ARJ21",
+ "orgs": [
+  "TransNusa",
+  "Darwin International Airport"
+ ],
+ "venue": "Darwin International Airport",
+ "logo_names": [],
+ "dek": "Flights are scheduled from March 2027 with tickets on sale, potentially marking the Chinese regional jet's debut in Australia.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "TransNusa plans five flights a week between Bali and Darwin, according to a statement it issued on Thursday.",
+ "supported": "4a153749ab67",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-07T09:36:19+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-08T07:42:02+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
+  "https://www.straitstimes.com/asia/australianz/china-built-c909-jet-set-for-first-scheduled-flights-on-bali-darwin-route"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T08:45:48+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "RAAF Darwin control tower.jpg",
+  "kind": "place",
+  "why": [
+   "photo 'RAAF Darwin control tower.jpg' shows nothing the headline or dek names"
+  ],
+  "at": "2026-12-08T08:45:51+00:00"
+ }
+}
