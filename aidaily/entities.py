@@ -1609,6 +1609,14 @@ PANORAMA = 2.4  # width over height past which a photo cannot fill a 4:5 card or
 SMALL_PORTRAIT = (720, 900)  # the least an upright portrait may measure to stand in when no full-size photo of the person passes
 
 
+TRACE = None  # a list while scripts/photo_coverage.py measures: (subject, file, why a candidate was passed over)
+
+
+def _skip(why, filename, subject):
+    if TRACE is not None:
+        TRACE.append((subject, filename, why))
+
+
 def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False):
     """(path, credit, file) for the first reusable photo, across the subjects in order, that is not in `used`.
 
@@ -1635,6 +1643,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
         looked = 0
         for f in names:
             if f in used or f in never_use():
+                _skip("used or retired", f, text)
                 continue
             # the cap is on Commons lookups, not on the list: the first 30 titles of a person with a dozen portraits
             # already on recent posts were all "used", and the 31st, a fresh one, was never asked about
@@ -1644,14 +1653,17 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # doing things, and no longer gets the benefit of the doubt for naming other places or brands
             if strict and (not re.match(r"^[\W\d_]*" + re.escape(text.strip()), f, re.I) or STRICT_NOT.search(f)
                            or PEOPLE.search(f) or CROWD.search(f) or PEOPLE_ART.search(f)):
+                _skip("strict title", f, text)
                 continue
             looked += 1
             try:
                 info = _commons_info(f, width=1600)
             except Exception:  # noqa: BLE001
+                _skip("lookup failed", f, text)
                 continue
             ok, credit = photo_ok(info)
             if ok and (edited_composite(info) or derivative_blocked(f, info)):
+                _skip("composite or derivative", f, text)
                 continue   # insignia or setting edited in (the CIA's flag photoshopped behind a 2020 DNI portrait); a crop of a ShareAlike file
             desc = re.sub(r"<[^>]+>", " ", (info.get("extmetadata", {}).get("ImageDescription") or {}).get("value", ""))
             # the title says what is shown; a description is often a caption about something else, so it
@@ -1661,14 +1673,17 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if foreign_brand(f, allow + " " + text, own="" if (strict or is_person) else text) or (
                     not is_person and foreign_names(f, allow + " " + text)) or (
                     not is_person and foreign_brand(desc_brands, allow + " " + text, own=f)):
+                _skip("other brand or place named", f, text)
                 continue
             raw_cats = (info.get("extmetadata", {}).get("Categories") or {}).get("value", "")
             cats = raw_cats.replace("|", " ")
             if graphic(raw_cats):
+                _skip("map, flag or logo category", f, text)
                 continue
             # a concert, rally or ceremony at the place is not the place: the title alone let "One Direction - Lincoln
             # Financial Field" through; the categories and description say what the picture shows
             if not is_person and EVENT.search(f"{desc} {cats}"):
+                _skip("event photo", f, text)
                 continue
             # a file found by name alone may show a namesake: it is filed under the person's own category (a namesake's
             # has another), or its description or categories carry the role. The role words alone threw out the
@@ -1676,6 +1691,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if is_person and role is not None and f in SEARCHED:
                 if not _filed_under(raw_cats, PERSON_CATS.get((text.lower(), role))) \
                         and not _role_words(role) & _role_words(desc + " " + cats):
+                    _skip("namesake (role does not fit)", f, text)
                     continue
             # a file kept on its name and a date alone must not show anyone else: Commons lists who a photo depicts
             if is_person and f in RELAXED:
@@ -1683,25 +1699,30 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 # Commons must say the person is shown, and nobody else, and the title must not date it as a scan
                 humans = [h for h in _depicted_humans(f) if h and _flat(h).split()]
                 if not humans or any(_flat(h).split()[-1] not in _flat(text).split() for h in humans) or OLD_TITLE.search(f):
+                    _skip("snapshot not shown to be the person", f, text)
                     continue
             if teams:
                 if foreign_team(f"{f} {desc} {cats}", allow + " " + text):
+                    _skip("other team", f, text)
                     continue
                 # a club or country name searched alone finds a cathedral, a signpost, a street: for a sport story
                 # a photo found by that name is accepted only when the file itself names a ground (craft review
                 # 2026-11-30: a "Public Right of Way" sign for England's cricket win, a Barcelona cathedral statue
                 # for a match report). A venue lookup is already resolved by its Wikidata class.
                 if not is_person and not place and not GROUND.search(f):
+                    _skip("not a ground", f, text)
                     continue
             # an archive scan from 1920 is free to use and wrong for today's news
             when = (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")
             year = re.search(r"\b(1[89]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))
             if not is_person and OLD_TITLE.search(re.sub(r"\(\d{6,}\)", "", f)):
+                _skip("archive scan", f, text)
                 continue
             old_photo = bool(year) and int(year.group(1)) < 2008
             # ...but a person is recognisable across the years and a street is not: when nothing newer passes, a portrait
             # of this very person from 2000 on stands in (Thaksin Shinawatra: every file on Commons was 2006 or earlier)
             if old_photo and not (is_person and int(year.group(1)) >= OLD_PORTRAIT_FROM):
+                _skip("too old", f, text)
                 continue
             # a small or thin image looks broken across a full card; so does a panorama, whose 1600 px download is a
             # strip a few hundred pixels tall, blown up five times to fill a 4:5 card (edge-case renders 2026-12-01)
@@ -1713,6 +1734,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 if (ok and is_person and not old_photo and small is None
                         and w_ >= SMALL_PORTRAIT[0] and h_ >= SMALL_PORTRAIT[1] and h_ >= w_):
                     small = (info, credit, f)
+                else:
+                    _skip("refused for licence, agency or AI" if not ok else "too small or panorama", f, text)
                 continue
             # a person the headline does not name, in a photo of a company or a place: kept back as a last resort for
             # this subject, used only when it was taken at the subject's own event (its name is in the title) and the
@@ -1720,6 +1743,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if not is_person and shows_person(f, raw_cats, allow + " " + text):
                 if deferred is None and phrase_in(text, f) and not NEGATIVE.search(allow):
                     deferred = (info, credit, f)
+                else:
+                    _skip("shows an unnamed person", f, text)
                 continue
             if old_photo:
                 if aged is None:
