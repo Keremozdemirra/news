@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-08-0950-1",
+ "batch": "2026-12-08-0950",
+ "n": 1,
+ "created": "2026-12-08T09:50:34+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Jalen Hurts shows fewer blood clots in tests, agent Nicole Lynn says\n\nPhiladelphia Eagles, Jalen Hurts · Sport\n\nAgent Nicole Lynn said on social media on Monday that he has made \"positive progress in his recovery.\" Hurts last played in Week 5 against the Jaguars.\n\nReported by The Guardian; CBS Sports; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-08-0950-1\n\nSend this on if you follow the Eagles or NFL player health.\n\n#jalenhurts #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles"
+ ],
+ "links": [
+  "https://www.cbssports.com/nfl/news/jalen-hurts-health-update-eagles-decrease-blood-clots-independent-review-underway/",
+  "https://www.skysports.com/nfl/news/12040/13621370/jalen-hurts-making-positive-progress-in-blood-clots-recovery-according-to-agent-of-philadelphia-eagles-quarterback",
+  "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles"
+ ],
+ "headlines": [
+  "Jalen Hurts shows fewer blood clots in tests, agent Nicole Lynn says"
+ ],
+ "share_for": "if you follow the Eagles or NFL player health",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.699,
+ "figure": "",
+ "company": "Philadelphia Eagles",
+ "ticker": null,
+ "person": "Jalen Hurts",
+ "person_role": "American NFL quarterback, Philadelphia Eagles",
+ "image_query": "Lincoln Financial Field",
+ "orgs": [],
+ "venue": "Lincoln Financial Field",
+ "logo_names": [],
+ "dek": "Tests last week showed a lower number of clots for Philadelphia Eagles quarterback Jalen Hurts, who has no return timeline.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Agent Nicole Lynn said on social media on Monday that he has made \"positive progress in his recovery.\" Hurts last played in Week 5 against the Jaguars.",
+ "supported": "aabaab8f79e3",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "CBS Sports",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-07T22:28:42+00:00"
+  ],
+  [
+   "Sky Sports",
+   "2026-12-07T22:43:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-07T23:32:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles",
+  "https://www.cbssports.com/nfl/news/jalen-hurts-health-update-eagles-decrease-blood-clots-independent-review-underway/",
+  "https://www.skysports.com/nfl/news/12040/13621370/jalen-hurts-making-positive-progress-in-blood-clots-recovery-according-to-agent-of-philadelphia-eagles-quarterback"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T09:50:34+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Lincoln Financial Field (Aerial view).jpg",
+  "kind": "place",
+  "why": [
+   "photo 'Lincoln Financial Field (Aerial view).jpg' is not a news photo of the subject"
+  ],
+  "at": "2026-12-08T09:50:37+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

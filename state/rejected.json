@@ -4,16 +4,6 @@
   "n": 2,
   "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
  },
- "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": {
-  "at": "2026-12-07T09:28:52+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more": {
-  "at": "2026-12-07T09:30:00+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.theguardian.com/sport/2026/dec/07/how-hyrox-is-breaking-down-athletics-barriers-olympics": {
   "at": "2026-12-07T10:06:52+00:00",
   "n": 1,
@@ -188,5 +178,10 @@
   "at": "2026-12-08T09:15:50+00:00",
   "n": 6,
   "why": "repeats recent headline R14"
+ },
+ "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win": {
+  "at": "2026-12-08T09:50:28+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
