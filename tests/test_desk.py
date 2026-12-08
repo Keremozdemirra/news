@@ -1529,8 +1529,9 @@ class Formats(Tmp):
         # the style sheet of a plate cover names [data-breaking], so the label itself is what is looked for
         below = T.card(dict(s, score=desk.CONFIG["breaking_score"] - 1))
         self.assertNotIn("<span data-breaking", below)
-        self.assertNotIn(">Breaking<", below)
-        self.assertIn(">Breaking<", T.card(dict(s, score=desk.CONFIG["breaking_score"])))
+        self.assertNotIn(">Breaking", below)
+        # the full-bleed cover prints it in the label line ("Breaking · Economy")
+        self.assertIn(">Breaking", T.card(dict(s, score=desk.CONFIG["breaking_score"])))
 
     def test_sport_reaches_no_story_format(self):
         w = _at(1, 19)  # Tuesday evening: last12, board, top5 and the quiz pools all see these posts
