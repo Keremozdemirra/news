@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-08-2000-2",
+ "batch": "2026-12-08-2000",
+ "n": 2,
+ "created": "2026-12-08T20:00:48+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Corner of the London Stock Exchange (28061584473).jpg",
+   "credit": "Photo: Paul Trafford, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Paul Trafford",
+    "licence": "CC BY 2.0",
+    "file": "Corner of the London Stock Exchange (28061584473).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Corner_of_the_London_Stock_Exchange_%2828061584473%29.jpg",
+    "title": "Corner of the London Stock Exchange (28061584473)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK Conservatives pledge to end stamp duty on shares of most companies\n\nThe plan won backing from the London Stock Exchange, though it would not at first apply to the largest companies. Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are seeking to regain support in the City of London.\n\nReported by BBC; Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-08-2000-2\n\nSend this to a colleague who follows policy.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it"
+ ],
+ "headlines": [
+  "UK Conservatives pledge to end stamp duty on shares of most companies"
+ ],
+ "categories": [
+  "markets"
+ ],
+ "topic": "Politics",
+ "photo_file": "Corner of the London Stock Exchange (28061584473).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Corner of the London Stock Exchange (28061584473).jpg",
+ "score": 9.047,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "British politician, Conservative Party leader",
+ "image_query": "share certificate",
+ "orgs": [
+  "London Stock Exchange"
+ ],
+ "venue": "London Stock Exchange",
+ "logo_names": [],
+ "dek": "The plan won backing from the London Stock Exchange, though it would not at first apply to the largest companies.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are seeking to regain support in the City of London.",
+ "supported": "e6cd06cda4cd",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-07T22:00:05+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-08T12:40:14+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-08T18:20:37+00:00"
+  ]
+ ],
+ "consequence": "Investors in the biggest companies stay outside the proposed stamp duty cut at first.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it"
+ ],
+ "credit": "Photo: Paul Trafford, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Corner of the London Stock Exchange (28061584473).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Paul Trafford",
+  "licence": "CC BY 2.0",
+  "file": "Corner of the London Stock Exchange (28061584473).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Corner_of_the_London_Stock_Exchange_%2828061584473%29.jpg",
+  "title": "Corner of the London Stock Exchange (28061584473)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T20:00:48+00:00",
+ "story": ""
+}
