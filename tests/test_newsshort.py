@@ -103,6 +103,19 @@ class Pace(unittest.TestCase):
         self.assertEqual(out[1]["callout"], ("$300M", ""))             # the figure stays, and finds its number inside the longer beat
 
 
+class StatCard(unittest.TestCase):
+    def test_the_card_stays_a_few_seconds_after_its_number_not_for_the_rest_of_a_long_beat(self):
+        w = [("The", 5.0, 5.2), ("flights", 5.2, 5.6), ("2027", 8.0, 8.5), ("start", 8.5, 8.9)]
+        c0, c1 = N.callout_window({"callout": ("2027", ""), "t0": 3.0, "t1": 25.0}, w, 22.0)
+        self.assertAlmostEqual(c0, 4.9)
+        self.assertAlmostEqual(c1 - c0, N.CALLOUT_SECONDS)
+        self.assertLessEqual(c1, 21.9)
+
+    def test_a_card_near_the_end_of_a_beat_never_runs_past_it(self):
+        c0, c1 = N.callout_window({"callout": ("5%", ""), "t0": 0.0, "t1": 4.0}, [("5%", 3.5, 3.8)], 4.0)
+        self.assertLessEqual(c1, 3.9)
+
+
 class NoRepeats(unittest.TestCase):
     """The owner's rule (8 Dec 2026): the same picture is never in two beats running, and its label shows once per run."""
 

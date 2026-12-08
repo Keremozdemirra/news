@@ -354,12 +354,14 @@ def credit_with_edit(credit, edited):
     return credit if not edited or re.search(r"(?i)\bedited\b", credit) else credit.rstrip(". ") + ". Edited"
 
 
-def base_layer(credit, site=False):
-    """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark, the credit."""
-    body = (f'<div class=a style="left:0;top:0;width:{W}px;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))"></div>'
-            f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.9) 17%,rgba(0,0,0,.8) 28%,'
-            f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>'
-            f'<div class=a style="left:{LEFT}px;top:112px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+def base_layer(credit, site=False, fade=True):
+    """The part every frame shares: the fade up from the bottom, a light fade under the wordmark, the wordmark, the credit. `fade` false (a
+    code-drawn card on black) leaves the black as it is: a fade would grey the white figure."""
+    shade = (f'<div class=a style="left:0;top:0;width:{W}px;height:360px;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))"></div>'
+             f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.9) 17%,rgba(0,0,0,.8) 28%,'
+             f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>') if fade else ""
+    body = (shade
+            + f'<div class=a style="left:{LEFT}px;top:112px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
             f'<div class=a style="left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
             f'color:rgba(255,255,255,.78);line-height:1.25">{T.e(credit)}</div>'
             + (f'<div class=a style="right:{W - 900}px;bottom:{H - 1560}px;font-size:26px;font-weight:600;color:#fff">boardread.news</div>' if site else ""))
@@ -434,6 +436,15 @@ def callout_start(sh, words):
     that come before it. A figure with no digit match inside the shot starts with the shot."""
     a = callout_word(sh["callout"], words, sh["t0"], sh["t1"])
     return 0.1 if a is None else max(0.1, a - sh["t0"] - 0.1)
+
+
+CALLOUT_SECONDS = 3.6  # a stat card stays this long after its number is spoken, not for the rest of a long beat
+
+
+def callout_window(sh, words, seconds):
+    """(start, end) of the stat card inside its beat: from its spoken number for CALLOUT_SECONDS, never past the beat."""
+    start = min(callout_start(sh, words), max(seconds - 0.5, 0.1))
+    return start, min(seconds - 0.1, start + CALLOUT_SECONDS)
 
 
 def callout_layer(big, small):
@@ -929,7 +940,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
         credit_line = label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + ("" if spec.get("voiced") is False else " \u00b7 Voice: AI")
-        jobs.append((f"base{k}", base_layer(credit_line.lstrip(" \u00b7"))))
+        jobs.append((f"base{k}", base_layer(credit_line.lstrip(" \u00b7"), fade=not pic.get("card"))))
         if strap and k > 0:
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if sh.get("callout"):
@@ -981,7 +992,8 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if shot_strap(pic, bool(sh.get('callout'))) and k > 0:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if sh.get("callout"):
-            timed.append((layers[f"call{k}"], min(callout_start(sh, words), seconds - 0.5), seconds - 0.1, 30))
+            c0, c1 = callout_window(sh, words, seconds)
+            timed.append((layers[f"call{k}"], c0, c1, 30))
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
 
     cap_from = hook_end - 0.05  # captions take over where the headline leaves
