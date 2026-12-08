@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T00:51:17+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T01:26:42+00:00",
-   "checked": 10,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T01:28:16+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:19:40+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:20:58+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
-   "headline": "SoftBank's credit risk rises to its highest level since 2009",
-   "claim": "W",
-   "text": "Lenders and bondholders of SoftBank Group carry more default risk than at any time since 2009.",
-   "why": "Source says credit risk only; no lenders, bondholders or default.",
-   "verdict": "line dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-   "headline": "Adama Barrow wins a third term as Gambia's president",
-   "claim": "S1",
-   "text": "Barrow once said he would serve only as a transitional leader.",
-   "why": "Source says he would be transitional leader; copy adds 'only'.",
-   "verdict": "line dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Hackers offer Woolworths customer data for sale on dark web",
@@ -3769,6 +3751,22 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-08T18:47:55+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Tories pledge to scrap share stamp duty for most firms",
+   "claim": "H",
+   "text": "Tories pledge to scrap share stamp duty for most firms",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:19:40+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
+   "headline": "Commissioner Dombrovskis says Europe needs to sharpen its competitive edge",
+   "claim": "H",
+   "text": "Commissioner Dombrovskis says Europe needs to sharpen its competitive edge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:19:40+00:00"
   }
  ]
 }

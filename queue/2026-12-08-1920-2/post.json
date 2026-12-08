@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-08-1920-2",
+ "batch": "2026-12-08-1920",
+ "n": 2,
+ "created": "2026-12-08T19:20:19+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SEC charges 26 individuals and 8 entities in cross-border fraud actions\n\nThe SEC said the charges belong to a series of cross-border enforcement actions to protect American investors and markets. The SEC said the 8 entities charged are foreign and U.S.-based, alongside 26 individuals.\n\nReported by US SEC.\nFull article and sources: boardread.news/s/2026-12-08-1920-2\n\nSend this to a colleague who follows markets.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
+ ],
+ "headlines": [
+  "SEC charges 26 individuals and 8 entities in cross-border fraud actions"
+ ],
+ "cover": "SEC charges 26 people, 8 entities in cross-border fraud",
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.021,
+ "figure": "26",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Securities and Exchange Commission building",
+ "orgs": [],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [],
+ "dek": "The SEC said the charges belong to a series of cross-border enforcement actions to protect American investors and markets.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The SEC said the 8 entities charged are foreign and U.S.-based, alongside 26 individuals.",
+ "supported": "806fa5da574c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-08T12:10:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 12,
+    "s": "26",
+    "quote": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing …",
+    "outlet": "US SEC",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 74,
+    "s": "26",
+    "quote": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing …",
+    "outlet": "US SEC",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T19:20:19+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "US Security and Exchange Commission Office photo Don Ramey Logan.jpg",
+  "kind": "place",
+  "why": [
+   "photo file names Exchange Commission Office, which the story does not name",
+   "photo 'US Security and Exchange Commission Office photo Don Ramey Logan.jpg' shows nothing the headline or dek names",
+   "photo 'US Security and Exchange Commission Office photo Don Ramey Logan.jpg' is of a person the story does not name"
+  ],
+  "at": "2026-12-08T19:20:22+00:00"
+ }
+}
