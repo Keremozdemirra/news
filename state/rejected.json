@@ -9,11 +9,6 @@
   "n": 1,
   "why": "repeats recent headline R23"
  },
- "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/": {
-  "at": "2026-12-07T14:16:44+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://businessday.ng/news/article/eirs-arrests-two-over-illegal-revenue-collection-in-edo/": {
   "at": "2026-12-07T15:23:23+00:00",
   "n": 1,
@@ -228,5 +223,20 @@
   "at": "2026-12-08T14:01:50+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742": {
+  "at": "2026-12-08T14:40:51+00:00",
+  "n": 1,
+  "why": "linkedin_post: numbers not in source ['8'], headline: states an allegation as fact; say who alleges it: 'Virkkunen, McGr"
+ },
+ "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules": {
+  "at": "2026-12-08T14:40:51+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss": {
+  "at": "2026-12-08T14:40:51+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
  }
 }

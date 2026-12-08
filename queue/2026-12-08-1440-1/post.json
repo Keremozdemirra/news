@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-08-1440-1",
+ "batch": "2026-12-08-1440",
+ "n": 1,
+ "created": "2026-12-08T14:40:59+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australia Post says hackers accessed 5 million customer records\n\nAustralia Post · Business\n\nAustralia Post says the exposed data held no banking or credit card details and no identification documents. Unknown criminals broke into the website of Australia Post on Friday and accessed 5 million customer records.\n\nReported by The Straits Times; The Sydney Morning Herald; CNA.\nFull article and sources: boardread.news/s/2026-12-08-1440-1\n\nSend this on if you are an Australia Post customer.\n\n#australiapost #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/australia-post-says-hack-exposes-data-of-5-million-customers"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/australia-post-says-hack-exposes-data-5-million-customers-6635811",
+  "https://www.smh.com.au/business/companies/australia-post-confirms-hackers-accessed-5-million-customer-records-20261208-p61kvg.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.straitstimes.com/asia/australianz/australia-post-says-hack-exposes-data-of-5-million-customers"
+ ],
+ "headlines": [
+  "Australia Post says hackers accessed 5 million customer records"
+ ],
+ "cover": "Australia Post says hackers accessed 5 million records",
+ "share_for": "if you are an Australia Post customer",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.937,
+ "figure": "5 million",
+ "company": "Australia Post",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Australia Post van",
+ "orgs": [
+  "Australia Post"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Australia Post says the exposed data held no banking or credit card details and no identification documents.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Unknown criminals broke into the website of Australia Post on Friday and accessed 5 million customer records.",
+ "supported": "99549528a7ec",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The Sydney Morning Herald",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Sydney Morning Herald",
+   "2026-12-08T09:47:02+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T10:20:45+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-08T14:13:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 37,
+    "s": "5 million",
+    "quote": "Australia Post says hack exposes data of 5 million customers.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-post-says-hack-exposes-data-of-5-million-customers",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 82,
+    "s": "5 million",
+    "quote": "Australia Post says hack exposes data of 5 million customers.",
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-post-says-hack-exposes-data-of-5-million-customers",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Australia Post says hackers accessed 5 million customer records",
+  "figure": "5 million",
+  "rows": [
+   {
+    "outlet": "The Straits Times",
+    "url": "https://www.straitstimes.com/asia/australianz/australia-post-says-hack-exposes-data-of-5-million-customers",
+    "span": "Australia Post says hack exposes data of 5 million customers.",
+    "figure": "5 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Sydney Morning Herald",
+    "url": "https://www.smh.com.au/business/companies/australia-post-confirms-hackers-accessed-5-million-customer-records-20261208-p61kvg.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+    "span": "Australia Post confirms hackers accessed 5 million customer records.",
+    "figure": "5 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/australia-post-says-hack-exposes-data-of-5-million-customers",
+  "https://www.channelnewsasia.com/business/australia-post-says-hack-exposes-data-5-million-customers-6635811",
+  "https://www.smh.com.au/business/companies/australia-post-confirms-hackers-accessed-5-million-customer-records-20261208-p61kvg.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T14:40:59+00:00",
+ "story": ""
+}

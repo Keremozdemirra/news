@@ -1,23 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-06T14:30:58+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-06T14:30:58+00:00",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
-    "https://www.techmeme.com/261206/p5#a261206p5"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-06T16:50:53+00:00",
    "url": "https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike",
    "urls": [
@@ -203,29 +186,7 @@
     "https://www.techmeme.com/261207/p38#a261207p38",
     "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Alphabet reported revenue of $127.58 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $102.35 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001652044 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 127577000000; year earlier 2025-07-01 to 2025-09-30 val 102346000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "Alphabet reported net income of $26.47 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $34.98 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001652044 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 26468000000; year earlier 2025-07-01 to 2025-09-30 val 34979000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T14:46:42+00:00",
@@ -884,6 +845,47 @@
      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
      "evidence": "Without admitting the findings, WWC and Wong agreed to civil penalties of $200,000 and $20,000, respectively, and additional sanctions and remedial measures. Wong also agreed to a prohibition on appearing or practicing before the SEC as an accountant, with the right to apply for reinstatement after five years; and CreateAI Holdings Inc.",
      "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-08T14:36:42+00:00",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
+   "urls": [
+    "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-08T14:36:42+00:00",
+   "url": "https://www.techmeme.com/261208/p19#a261208p19",
+   "urls": [
+    "https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/",
+    "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+    "https://www.techmeme.com/261208/p19#a261208p19"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
     }
    ]
   }
