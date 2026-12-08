@@ -104,10 +104,30 @@
   "title": "BRS2 Amazon fulfilment centre in Swindon 2025 01",
   "source": "wikimedia-commons"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-08T08:42:38+00:00",
  "story": "",
  "issue": 73,
  "restyle_tries": 2,
- "restyle_note": "no card.jpg to replace"
+ "restyle_note": "no card.jpg to replace",
+ "photo_truth": {
+  "at": "2026-12-08T11:06:52+00:00",
+  "files": {
+   "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg": {
+    "file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Auledas",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+    "sha1": "464c3060eb41b467001c3be62245f2d172aff8ce",
+    "checked_at": "2026-12-08T11:06:52+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-08T11:06:52+00:00",
+ "published": "2026-12-08T11:07:17+00:00",
+ "media_id": "17945852841387614",
+ "permalink": "https://www.instagram.com/p/Dgr2_FnDoCb/"
 }
