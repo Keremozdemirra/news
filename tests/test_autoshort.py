@@ -148,6 +148,24 @@ class Labels(unittest.TestCase):
         self.assertEqual(A.label_for("company", post, "The New York Times Building at sunset.jpg"), {})
 
 
+class ProminentFaces(unittest.TestCase):
+    def test_a_face_sized_subject_in_a_place_picture_is_found_and_small_ones_are_not(self):
+        with tempfile.TemporaryDirectory() as t:
+            big, small, none = Path(t) / "a.jpg", Path(t) / "b.jpg", Path(t) / "c.jpg"
+            skin_image(big, [(220, 90, 150, 190)])
+            skin_image(small, [(300, 200, 40, 50)])
+            skin_image(none, [])
+            self.assertTrue(A.prominent_face(big))
+            self.assertFalse(A.prominent_face(small))
+            self.assertFalse(A.prominent_face(none))
+
+    def test_a_backdrop_sized_warm_area_is_not_a_face(self):
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "d.jpg"
+            skin_image(f, [(0, 0, 640, 400)])
+            self.assertFalse(A.prominent_face(f))
+
+
 class Voice(unittest.TestCase):
     def test_the_voice_is_the_newsreader_unless_the_desk_names_another(self):
         with mock.patch.object(A, "cfg", return_value=""):

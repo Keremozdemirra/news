@@ -201,6 +201,26 @@ def head_boxes(path):
     return main, rest
 
 
+def prominent_face(path):
+    """True when a picture that is not of a person nevertheless shows a face at a size that reads as its subject (two women at a stock exchange in
+    2014 under "London Stock Exchange"): a skin-toned blob of face proportions that takes 3-12% of the picture. Warm backdrops (a shop front, a
+    trolley screen) make blobs that are too big or the wrong shape, and small crowds fall under the size: neither counts."""
+    size = FO.jpeg_size(path)
+    if not size:
+        return False
+    w = DECODE_W
+    h = max(8, round(w * size[1] / size[0]))
+    raw = FO._decode(path, w, h)
+    if raw is None:
+        return False
+    for pts in FO.blobs(FO.skin_mask(raw, w, h)):
+        xs, ys = [q[0] for q in pts], [q[1] for q in pts]
+        bw, bh = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
+        if 0.03 <= len(pts) / (w * h) <= 0.12 and 0.12 <= bw / w <= 0.6 and 0.8 <= bh / bw <= 1.6 and len(pts) / (bw * bh) >= 0.5:
+            return True
+    return False
+
+
 def mark_faces(pic, named):
     """Fill head/others/solo/group on a picture of a named person. Returns the picture."""
     if not named:
@@ -265,8 +285,8 @@ def gather(post, tmp, fetch=True, story_day=None):
             pic["role"] = post["person_role"]
         if kind == "person":
             mark_faces(pic, True)
-        elif PERSON_FILE.search(file_):  # a photograph of a person filed for a place or company (a namesake: "Dr Nancy Grace Roman with ...")
-            print(f"autoshort: {file_}: a photograph of a person under a place subject, left out")
+        elif PERSON_FILE.search(file_) or prominent_face(path):  # a photograph of a person filed for a place or company (a namesake: "Dr Nancy Grace Roman with ...")
+            print(f"autoshort: {file_}: a photograph of a person under a place or company subject, left out")
             continue
         pics.append(pic)
         if len(pics) >= MAX_PICTURES:

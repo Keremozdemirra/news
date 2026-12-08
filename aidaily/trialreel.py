@@ -169,7 +169,7 @@ def candidates(st, now):
     out = list(first)
     rest = []
     for p in by_id.values():
-        if p in first or p.get("status") != "published" or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
+        if p in first or p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
             continue
         if p.get("topic") == "Sport" or p["id"] in used or p["id"] in aside:
             continue
@@ -184,7 +184,11 @@ def candidates(st, now):
 def caption_for(post):
     """The feed post's own caption through the desk's rules (no #news, the AI line last, the lint)."""
     from . import captionlint
-    cap = desk.with_ai_line(desk.drop_news_tag(post.get("caption") or post["headlines"][0]))
+    cap = post.get("caption") or post["headlines"][0]
+    for line in captionlint.ask_lines(cap):  # a closing ask that is not this story's own is cut, not a reason to drop the story
+        if not captionlint.ask_ok(post, line):
+            cap = re.sub(r"\n*" + re.escape(line) + r"\n*", "\n\n", cap, count=1)
+    cap = desk.with_ai_line(desk.drop_news_tag(cap.strip()))
     late = captionlint.problems(dict(post, caption=cap))
     if late:
         raise ValueError("caption lint: " + "; ".join(late))

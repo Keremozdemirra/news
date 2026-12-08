@@ -714,8 +714,10 @@ def plan_jobs(st=None):
         job = replay.plan(st)
         if job:
             jobs.insert(0, job)
-    if cands and not any(j.get("post") for j in jobs) and not structure_blocked(st, "story") and plain_ok(cands[0]):
-        # the last resort: the plain single-story Short of the top candidate, which the gate then sets on black
+    if cands and not any(j.get("post") for j in jobs) and not structure_blocked(st, "story"):
+        # the single-story Short of the top candidate: autoshort (the newsshort look) finds its own pictures and sets the story aside when it
+        # finds none, so no old-look structure has to approve it. (Until 8 Dec 2026 this needed a breaking score, and since every structure of the
+        # old look wanted a photo and facts the posts no longer carry, no Short went out from 14:56 to 22:00 UTC.)
         jobs.append({"structure": "story", "key": cands[0]["id"], "post": cands[0]})
     return jobs
 
