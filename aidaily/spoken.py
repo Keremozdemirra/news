@@ -310,7 +310,7 @@ WHY = ("Each sentence must either add a fact or say why the previous fact matter
        "not say why it matters, say nothing about significance.")
 
 
-def write(post, ask=None, tries=3, variant=None):
+def write(post, ask=None, tries=5, variant=None):
     """(script, problems). The model writes, the gate checks; up to two retries with the gate's findings. problems empty: voice it.
     variant: the story's place in the brief; it picks the structure the script follows and asks for the why-it-matters facts."""
     if ask is None:
@@ -332,4 +332,16 @@ def write(post, ask=None, tries=3, variant=None):
         if not problems:
             return script, []
         prompt += "\nYour last draft failed these checks; write it again:\n- " + "\n- ".join(problems) + "\n"
+    if script and all(_near_miss(p) for p in problems):
+        # a script a few words long or with one long sentence still reads fine aloud; a near miss costs the voice
+        # on every Short of the day otherwise (8 Dec: 63 words against 62). Accuracy findings are never waived.
+        return script, []
     return script, problems
+
+
+def _near_miss(problem):
+    m = re.match(r"(\d+) words, not", problem)
+    if m:
+        return MIN_WORDS - 6 <= int(m.group(1)) <= MAX_WORDS + 6
+    m = re.match(r"long sentence \((\d+) words\)", problem)
+    return bool(m) and int(m.group(1)) <= 32

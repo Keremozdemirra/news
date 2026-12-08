@@ -1,5 +1,6 @@
 """The narration script gate: spoken rhythm, no stock AI phrasing, numbers as words, nothing beyond the copy."""
 import unittest
+from unittest import mock
 
 from aidaily import spoken
 
@@ -45,7 +46,7 @@ class Gate(unittest.TestCase):
         self.assertTrue(any("not quoted" in p for p in spoken.gate(GOOD, ["France left the euro."], PUB)))
         self.assertTrue(any("no facts" in p for p in spoken.gate(GOOD, [], PUB)))
 
-    def test_two_retries_with_the_findings_then_give_up(self):
+    def test_four_retries_with_the_findings_then_give_up(self):
         prompts = []
 
         def ask(p):
@@ -54,8 +55,8 @@ class Gate(unittest.TestCase):
         post = {"headlines": ["France enters recession"], "dek": "", "body": "", "sources": ["Le Monde"]}
         script, probs = spoken.write(post, ask=ask)
         self.assertTrue(probs)
-        self.assertEqual(len(prompts), 3)
-        self.assertIn("failed these checks", prompts[2])
+        self.assertEqual(len(prompts), 5)
+        self.assertIn("failed these checks", prompts[4])
 
 
 class Stiff(unittest.TestCase):
@@ -88,3 +89,14 @@ class Narration(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NearMiss(unittest.TestCase):
+    def test_a_near_miss_on_length_still_voices_but_accuracy_never_does(self):
+        post = {"headlines": ["France enters recession"], "dek": "", "body": "", "sources": ["Le Monde"]}
+        with mock.patch.object(spoken, "gate", return_value=["63 words, not 45-62", "long sentence (27 words): But"]):
+            self.assertEqual(spoken.write(post, ask=lambda p: '{"script": "A script.", "facts": []}')[1], [])
+        with mock.patch.object(spoken, "gate", return_value=["63 words, not 45-62", "fact not quoted from the published copy: x"]):
+            self.assertTrue(spoken.write(post, ask=lambda p: '{"script": "A script.", "facts": []}')[1])
+        with mock.patch.object(spoken, "gate", return_value=["90 words, not 45-62"]):
+            self.assertTrue(spoken.write(post, ask=lambda p: '{"script": "A script.", "facts": []}')[1])
