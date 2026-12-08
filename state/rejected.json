@@ -4,11 +4,6 @@
   "n": 2,
   "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
  },
- "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-07T11:50:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710": {
   "at": "2026-12-07T19:06:20+00:00",
   "n": 1,
@@ -192,6 +187,36 @@
  "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly": {
   "at": "2026-12-08T11:42:18+00:00",
   "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.channelnewsasia.com/asia/indonesia-papua-riots-survivors-6637346": {
+  "at": "2026-12-08T12:16:30+00:00",
+  "n": 2,
+  "why": "repeats recent headline R12"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2741": {
+  "at": "2026-12-08T12:16:30+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['8'], x_post: numbers not in source ['8'], not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2740": {
+  "at": "2026-12-08T12:16:30+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['8'], x_post: numbers not in source ['8'], not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2737": {
+  "at": "2026-12-08T12:16:30+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['8'], x_post: numbers not in source ['8'], not relevant to the audience"
+ },
+ "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026": {
+  "at": "2026-12-08T12:16:58+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/": {
+  "at": "2026-12-08T12:16:58+00:00",
+  "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
 }
