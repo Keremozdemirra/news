@@ -361,7 +361,7 @@ def base_layer(credit, site=False, fade=True):
              f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.9) 17%,rgba(0,0,0,.8) 28%,'
              f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>') if fade else ""
     body = (shade
-            + f'<div class=a style="left:{LEFT}px;top:112px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+            + f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
             f'<div class=a style="left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
             f'color:rgba(255,255,255,.78);line-height:1.25">{T.e(credit)}</div>'
             + (f'<div class=a style="right:{W - 900}px;bottom:{H - 1560}px;font-size:26px;font-weight:600;color:#fff">boardread.news</div>' if site else ""))
@@ -438,6 +438,7 @@ def callout_start(sh, words):
     return 0.1 if a is None else max(0.1, a - sh["t0"] - 0.1)
 
 
+WORDMARK_TOP = 360  # below Instagram's own header (account name, "Original audio") and YouTube Shorts' top bar, which cover about the first 330 px of a 1920 px frame
 CALLOUT_SECONDS = 3.6  # a stat card stays this long after its number is spoken, not for the rest of a long beat
 
 
@@ -819,17 +820,116 @@ def beat_video(tmp, name, ph, move, seconds, layers):
     return out
 
 
-def assemble(tmp, beats, captions, wav, total, out_mp4):
+def assemble(tmp, beats, captions, wav, total, out_mp4, hidden=()):
     tmp = Path(tmp)
     lst = tmp / "beats.txt"
     lst.write_text("\n".join(f"file '{b}'" for b in beats))
     y = CAP_BOTTOM - CAP_BAND
     chain = (f"[0:v]fps={FPS},setsar=1[b];[1:v]fps={FPS},format=rgba[c];"
-             f"[b][c]overlay=x=0:y={y}:format=auto:eval=frame:shortest=0,trim=duration={total:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]")
+             f"[b][c]overlay=x=0:y={y}:format=auto:eval=frame:shortest=0" + (":enable='" + "*".join(f"not(between(t,{a:.3f},{b:.3f}))" for a, b in hidden) + "'" if hidden else "")
+             + f",trim=duration={total:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]")
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "concat", "-safe", "0",
          "-i", str(captions), "-i", str(wav), "-filter_complex", chain, "-map", "[v]", "-map", "2:a", "-t", f"{total:.3f}",
          "-r", str(FPS)] + ENC + [str(out_mp4)])
     return out_mp4
+
+
+READ_PER_WORD = 0.25   # about 1 second per 4 words, the owner's rule for a text beat
+MIN_READ = 2.5         # and never shorter than this
+HEAD_SECONDS, END_SECONDS = 3.0, 2.6
+
+
+def read_seconds(text):
+    return max(MIN_READ, len(text.split()) * READ_PER_WORD)
+
+
+def read_layer(text, step="", label=""):
+    """A complete sentence or fact, set large in white Libre Franklin on the bottom fade, to be read (the silent design: no word-by-word captions).
+    `step` ("2 / 4") is the quiet cue that this is a short read; `label` (the name or "File photo" line of a picture's first appearance) sits above it,
+    so no second layer competes for the same lines."""
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - 1490}px">'
+            + (f'<div style="font-size:26px;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:6px">{T.e(label)}</div>' if label else "")
+            + (f'<div style="font-size:24px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.7);margin-bottom:16px">{T.e(step)}</div>' if step else "")
+            + f'<div id=h data-max=76 data-min=46 data-lines=6 style="font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
+    return page(body).replace("</body>", FIT_JS + "</body>")
+
+
+def end_card(tmp, name="end"):
+    """The closing card: the site address large, the pointer to the full story under it. boardread.news stays on the end card only."""
+    body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+            f'<div class=a style="left:{LEFT}px;top:760px;width:{TEXT_W}px;font-size:96px;font-weight:800;letter-spacing:-0.035em">boardread.news</div>'
+            f'<div class=a style="left:{LEFT}px;top:900px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.85)">Full story and sources</div>')
+    png = Path(tmp) / f"{name}.png"
+    CV.shoot_layer(page(body), png, W, H)
+    return png
+
+
+def build_silent(spec, out_mp4, tmp=None):
+    """The reading-first silent Short. spec = the build() spec plus spec["beats"]: [{kind: "headline"|"text"|"card"|"end", pic, text, step}].
+    The headline card first, then text beats (each held for read_seconds), figure and quote cards, the end card; a different picture per beat,
+    a label once when its picture first appears, no captions and no audio. Returns {"seconds", "beats"}."""
+    tmp = Path(tmp or tempfile.mkdtemp(prefix="newsshort-silent-"))
+    tmp.mkdir(parents=True, exist_ok=True)
+    plan, t = [], 0.0
+    for b in spec["beats"]:
+        secs = HEAD_SECONDS if b["kind"] == "headline" else END_SECONDS if b["kind"] == "end" else (read_seconds(b["text"]) if b.get("text") else 2.8)
+        plan.append(dict(b, t0=t, t1=t + secs))
+        t += secs
+    total = t
+    jobs, seen = [], set()
+    for k, b in enumerate(plan):
+        pic = spec["pics"][b["pic"]]
+        first = b["pic"] not in seen
+        seen.add(b["pic"])
+        strap = shot_strap(pic) if first and b["kind"] != "headline" else None
+        label = " \u00b7 ".join(x for x in (strap or ()) if x)
+        credit = " \u00b7 ".join(x for x in (shot_strap(pic) or ()) if x) + " \u00b7 " if b["kind"] == "headline" and shot_strap(pic) else ""
+        line = (credit + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited")))).lstrip(" \u00b7")
+        jobs.append((f"base{k}", base_layer(line, fade=b["kind"] not in ("end",) and not pic.get("card"))))
+        if strap and b["kind"] != "text":
+            jobs.append((f"strap{k}", strap_layer(*strap)))
+        if b["kind"] == "text" and pic.get("card"):  # no picture left for this beat: designed type on the charcoal ground, not a small line in black
+            jobs.append((f"type{k}", type_layer(b["text"], b.get("kicker", "THE DETAIL"))))
+        elif b["kind"] == "text":
+            jobs.append((f"read{k}", read_layer(b["text"], b.get("step", ""), label)))
+        elif pic.get("type_text"):
+            jobs.append((f"type{k}", type_layer(pic["type_text"], pic.get("kicker", ""))))
+        if b["kind"] == "headline":
+            jobs.append((f"head{k}", headline_layer(spec["headline"], spec["topic"])))
+    layers = shoot_all(tmp, jobs)
+    beats = []
+    for k, b in enumerate(plan):
+        pic = spec["pics"][b["pic"]]
+        cv = tmp / f"scanvas{b['pic']}_{k}.png"
+        cw, ch = BM.canvas(pic["path"], cv, H, W)
+        seconds = b["t1"] - b["t0"]
+        if pic.get("head"):
+            hp, move, ext = head_plan(pic["path"], pic["head"], tmp / f"shead{b['pic']}_{k}.png", pic.get("amt", 0.04), pic.get("others", ()))
+            if move is None:
+                move = move_for(pic.get("move", "push"), pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0), pic.get("amt", 0.12))
+            elif ext and hp != pic["path"]:
+                cv = tmp / f"scanvasH{b['pic']}_{k}.png"
+                cw, ch = BM.canvas(hp, cv, H, W)
+        else:
+            move = move_for(pic.get("move", "push"), pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0), pic.get("amt", 0.12))
+        timed = []
+        if pic.get("figure"):
+            beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"sfig{k}"))
+            continue
+        if f"type{k}" in layers:
+            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
+        if b["kind"] == "headline":
+            timed.append((layers[f"head{k}"], 0.0, seconds - 0.05, 0))
+        if f"strap{k}" in layers:
+            timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
+        if f"read{k}" in layers:
+            timed.append((layers[f"read{k}"], 0.0, seconds - 0.1, 24))
+        beats.append(beat_video(tmp, f"sbeat{k}", {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}, move, seconds, timed))
+    wav = tmp / "silence.wav"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{total:.3f}", str(wav)])
+    captions = caption_stream(tmp, [], total)
+    assemble(tmp, beats, captions, wav, total, out_mp4)
+    return {"seconds": round(total, 2), "beats": [(round(b["t0"], 2), round(b["t1"], 2), b["pic"]) for b in plan]}
 
 
 def fetch_logo(name, dest):
@@ -891,20 +991,67 @@ def merge_runs(plan):
     return out
 
 
-def draw_card(tmp, kind, big, small, name):
-    """A code-drawn beat in the approved style: white Libre Franklin on black, no accent colour, sharp. kind: "figure" (a large number) or
-    "quote" (a statement with who said it). Returns a 1080x1920 PNG for a beat's picture slot."""
-    if kind == "figure":
-        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:#000"></div>'
-                f'<div class=a style="left:{LEFT}px;top:640px;width:{TEXT_W}px;font-size:300px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
-                + (f'<div class=a style="left:{LEFT}px;top:1000px;width:{TEXT_W}px;font-size:48px;font-weight:600;color:rgba(255,255,255,.9);line-height:1.15">{T.e(curly(small))}</div>' if small else ""))
-    else:
-        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:#000"></div>'
-                f'<div class=a style="left:{LEFT}px;top:560px;width:{TEXT_W}px;font-size:78px;font-weight:700;letter-spacing:-0.02em;line-height:1.12;text-wrap:balance">{T.e(curly(big))}</div>'
-                + (f'<div class=a style="left:{LEFT}px;top:1200px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.8)">{T.e(curly(small))}</div>' if small else ""))
+CARD_BG = "radial-gradient(ellipse at 50% 58%,#25272c 0%,#101114 52%,#000 100%)"
+
+
+def card_background(tmp, name="cardbg"):
+    """The ground of a code-drawn beat: a dark charcoal vignette that is never flat black (a frame is never empty or fully black), under the same fades
+    as a picture. White Libre Franklin on it, no accent colour."""
+    body = f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
     png = Path(tmp) / f"{name}.png"
     CV.shoot_layer(page(body), png, W, H)
     return png
+
+
+def type_layer(text, kicker=""):
+    """The text of a code-drawn beat: a small kicker, then the words at headline scale (90-112 px), set in the lower middle of the frame."""
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;top:640px">'
+            + (f'<div style="font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7);margin-bottom:26px">{T.e(kicker)}</div>' if kicker else "")
+            + f'<div id=h data-max=112 data-min=64 data-lines=7 style="font-weight:800;letter-spacing:-0.03em;line-height:1.05;font-size:112px">{T.e(curly(text))}</div></div>')
+    return page(body).replace("</body>", FIT_JS + "</body>")
+
+
+FIGURE = re.compile(r"^([^\d]*)(\d[\d,]*(?:\.\d+)?)(.*)$")
+
+
+def figure_beat(tmp, big, small, seconds, name):
+    """A figure card as motion: the number counts up from zero (eased, about a second), then holds; the wordmark and a kicker and one line under it.
+    Returns an MP4 of exactly `seconds`. A figure that is not a plain number is shown whole."""
+    m = FIGURE.match(big)
+    steps = 14
+    count = min(1.2, max(seconds - 0.8, 0.4))
+    values = []
+    for i in range(steps):
+        if m:
+            target = float(m.group(2).replace(",", ""))
+            dec = len(m.group(2).split(".")[1]) if "." in m.group(2) else 0
+            v = target * (1 - (1 - (i + 1) / steps) ** 3)
+            shown = f"{v:,.{dec}f}" if "," in m.group(2) else f"{v:.{dec}f}"
+            values.append(f"{m.group(1)}{shown}{m.group(3)}")
+        else:
+            values.append(big)
+
+    def frame(j):
+        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+                f'<div class=a style="left:{LEFT}px;top:700px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE NUMBER</div>'
+                f'<div class=a style="left:{LEFT}px;top:760px;width:{TEXT_W}px;font-size:290px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(values[j]))}</div>'
+                + (f'<div class=a style="left:{LEFT}px;top:1110px;width:{TEXT_W}px;font-size:48px;font-weight:600;color:rgba(255,255,255,.9);line-height:1.15">{T.e(curly(small))}</div>' if small else ""))
+        png = Path(tmp) / f"{name}-f{j}.png"
+        CV.shoot_layer(page(body), png, W, H)
+        return png
+    pngs = BM.pmap(frame, list(range(steps)))
+    each = count / steps
+    lines = []
+    for j, png in enumerate(pngs):
+        lines += [f"file '{png}'", f"duration {each:.4f}"]
+    lines += [f"file '{pngs[-1]}'", f"duration {max(seconds - count, 0.2):.4f}", f"file '{pngs[-1]}'"]
+    lst = Path(tmp) / f"{name}-list.txt"
+    lst.write_text("\n".join(lines))
+    out = Path(tmp) / f"{name}.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-vf", f"fps={FPS},scale={W}:{H},setsar=1,trim=duration={seconds:.3f},setpts=PTS-STARTPTS,format=yuv420p",
+         "-t", f"{seconds:.3f}"] + BM.BEAT_ENC + [str(out)])
+    return out
 
 
 def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
@@ -945,6 +1092,8 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if sh.get("callout"):
             jobs.append((f"call{k}", callout_layer(*sh["callout"])))
+        if pic.get("type_text"):
+            jobs.append((f"type{k}", type_layer(pic["type_text"], pic.get("kicker", ""))))
     jobs.append(("headline", headline_layer(spec["headline"], spec["topic"])))
     layers = shoot_all(tmp, jobs)
 
@@ -985,6 +1134,11 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         else:
             move = move_for(g("move", "push"), g("fx"), g("fy"), g("face", True), g("z", 1.0), g("amt", 0.12))
         timed = []
+        if pic.get("figure"):  # a figure card is its own motion: the number counts up (the wordmark is drawn in it)
+            beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"fig{k}"))
+            continue
+        if pic.get("type_text"):
+            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
         if k == 0:
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:
@@ -997,8 +1151,9 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
 
     cap_from = hook_end - 0.05  # captions take over where the headline leaves
-    captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from], total)
-    assemble(tmp, beats, captions, wav, total, out_mp4)
+    hidden = [(sh["t0"], sh["t1"]) for sh in plan if spec["pics"][sh["pic"]].get("type_text")]  # a text card IS the text: no captions over it
+    captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from and not any(a - 0.05 <= w[1] < b for a, b in hidden)], total)
+    assemble(tmp, beats, captions, wav, total, out_mp4, hidden)
     info = {"logo": spec.get("logo_chosen"), "seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],
             "words": [(w, round(a, 2), round(b, 2)) for w, a, b in words], "starts": [round(x, 2) for x in starts]}
     if not keep:

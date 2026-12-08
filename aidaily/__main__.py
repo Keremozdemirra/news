@@ -246,6 +246,7 @@ def main(argv=None):
     tr.add_argument("stage", choices=["due", "build", "send", "render"])
     tr.add_argument("post", nargs="?", help="render: the queue id")
     tr.add_argument("out", nargs="?", help="render: the MP4 to write")
+    tr.add_argument("--voice", choices=["on", "off"], default=None, help="render: force the voiced or the silent design (default: the voice selector decides)")
     vb = sub.add_parser("voiced-brief", help="the voiced 60-90 s brief (switch growth.voiced_video): pick the stories, or render a preview; never uploads")
     vb.add_argument("stage", choices=["pick", "preview"])
     vb.add_argument("ids", nargs="*", help="preview: queue ids, best first (default: the picked stories)")
@@ -438,7 +439,7 @@ def main(argv=None):
             import json as _json
             from . import desk as _desk
             post = _json.loads((_desk.QUEUE / args.post / "post.json").read_text())
-            rec = trialreel.build(out=args.out or f"{args.post}-trial.mp4", post=post)
+            rec = trialreel.build(out=args.out or f"{args.post}-trial.mp4", post=post, narrate=None if args.voice is None else args.voice == "on")
             print(args.out or f"{args.post}-trial.mp4", rec["caption"][:80] if rec else "")
             return 0 if rec else 1
         trialreel.send()

@@ -49,38 +49,96 @@ class Cards(unittest.TestCase):
         self.assertIsNone(spec[0][1][0]["callout"])
 
 
+STORY = ["UK Conservatives pledge to end stamp duty on shares of most companies.",
+         "The plan won backing from the London Stock Exchange, though it would not at first apply to the largest companies.",
+         "Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are seeking to regain support in the City of London."]
+STORY_POST = {"id": "2026-12-08-2000-2", "headlines": [STORY[0][:-1]], "dek": "The plan won backing from the London Stock Exchange, though it would not at first apply to the largest companies.",
+              "body": "Shares would be exempt from the 0.5 percent charge. The Treasury has not said how much revenue it would lose.", "person": "", "topic": "Politics"}
+STORY_PICS = [{"anchor_name": "Kemi Badenoch", "kind": "person"}, {"anchor_name": "Andrew Griffith", "kind": "person"},
+              {"anchor_name": "London Stock Exchange", "kind": "place"}, {"anchor_name": "London Stock Exchange", "kind": "place"},
+              {"anchor_name": "City of London", "kind": "place"}, {"anchor_name": "Treasury", "kind": "place"}]
+
+
 class Shots(unittest.TestCase):
-    def test_pictures_run_in_order_and_the_last_is_held_when_they_run_out(self):
-        spec = A.shots_for(["One two three.", "Four five six seven eight nine ten eleven twelve.", "Thirteen fourteen fifteen."], 2)
-        order = [sh["pic"] for _, shots in spec for sh in shots]
-        self.assertEqual(order, sorted(order))                 # never back to an earlier picture
-        self.assertEqual(max(order), 1)                        # two pictures only: the second is held
+    def test_this_story_has_four_distinct_visuals_in_20_seconds_with_both_portraits_and_no_beat_over_5_seconds(self):
+        shots, cards = A.plan_beats(STORY, STORY_POST, STORY_PICS)
+        seq = [sh["pic"] for _, line in shots for sh in line]
+        self.assertGreaterEqual(len(set(seq)), 4)
+        self.assertIn(0, seq)                                   # the Badenoch portrait
+        self.assertIn(1, seq)                                   # the Griffith portrait
+        for a, b in zip(seq, seq[1:]):
+            self.assertNotEqual(a, b)                           # never the same picture twice in a row
+        self.assertEqual(len(seq), len(set(seq)))               # and never repeated at all
+        total = sum(A.est_seconds(t) for t in STORY)
+        self.assertGreaterEqual(total, 18)
+        for text, line in shots:
+            self.assertLessEqual(A.est_seconds(text) / len(line), 5.0, text)   # no beat over 5 seconds
+        self.assertLessEqual(len(cards), max(1, int(len(seq) * 0.3)))        # cards are the last resort: about 30% at most
 
-    def test_a_held_picture_is_the_same_shot_with_no_framing_tricks(self):
-        spec = A.shots_for(["One two three.", "Four five six.", "Seven eight nine."], 1)
-        shots = [sh for _, shots in spec for sh in shots]
-        self.assertEqual({sh["pic"] for sh in shots}, {0})
-        self.assertTrue(all("move" not in sh and "z" not in sh for sh in shots))   # newsshort.merge_runs makes it one beat
+    def test_the_hook_changes_picture_inside_its_first_two_seconds(self):
+        shots, _ = A.plan_beats(STORY, STORY_POST, STORY_PICS)
+        hook = shots[0][1]
+        self.assertGreaterEqual(len(hook), 2)
+        self.assertLessEqual(A.est_seconds(STORY[0]) / len(hook), 3.0)
 
-    def test_cards_stand_in_when_pictures_are_few_and_pictures_are_never_revisited(self):
-        sents = ["Rates held steady.", "It cost $300 million.", "The bank said \"inflation remains too high for comfort\" on Tuesday.", "More words here now."]
-        cards = A.card_plan(sents, 2, "Michele Bullock")
-        self.assertEqual({i: v[0] for i, v in cards.items()}, {1: "figure", 2: "quote"})
-        spec = A.shots_for(sents, 1, {1: 1, 2: 2})
-        order = [sh["pic"] for _, shots in spec for sh in shots]
-        self.assertEqual(order, [0, 1, 2, 2])                  # photo, figure card, quote card, held
+    def test_a_portrait_is_set_where_the_script_says_the_name(self):
+        shots, _ = A.plan_beats(STORY, STORY_POST, STORY_PICS)
+        self.assertEqual(shots[2][1][0]["pic"], 1)              # Griffith, in the line that names him
+        self.assertEqual(A.anchor_of({"anchor_name": "Andrew Griffith", "kind": "person"}, STORY), 2)
+        self.assertEqual(A.anchor_of({"anchor_name": "London Stock Exchange", "kind": "place"}, STORY), 1)
 
-    def test_a_card_with_no_picture_left_after_it_is_not_drawn_early_in_the_story(self):
-        sents = ["Hook line here.", "Flights start in 2027.", "More words here.", "More words again.", "More.", "Last line."]
-        self.assertEqual(A.card_plan(sents, 1), {})            # one picture: the card would hold to the end, so the photo holds instead
-        self.assertEqual(set(A.card_plan(["Hook.", "Two.", "Three.", "Four.", "It rose 5% in 2026."], 1)), {4})   # near the end it may stand in
+    def test_with_more_pictures_than_beats_no_card_is_drawn(self):
+        pics = STORY_PICS + [{"anchor_name": "", "kind": "place"}] * 5
+        self.assertEqual(A.plan_beats(STORY, STORY_POST, pics)[1], [])
 
-    def test_enough_pictures_need_no_cards(self):
-        self.assertEqual(A.card_plan(["One.", "Two $3 million."], 4), {})
+    def test_with_two_pictures_a_card_takes_one_beat_between_them_and_never_holds_to_the_end(self):
+        post = {"headlines": ["Rates held"], "dek": "", "person": "", "topic": "Economy"}
+        sents = ["Rates held at 4.85 percent on Tuesday.", "The board voted unanimously on the decision this week.", "Inflation remains too high for comfort now.",
+                 "The governor said conditions will stay restrictive.", "The board next meets in February."]
+        shots, cards = A.plan_beats(sents, post, [{"anchor_name": "", "kind": "place"}, {"anchor_name": "", "kind": "place"}])
+        seq = [sh["pic"] for _, line in shots for sh in line]
+        card_idx = [i for i in set(seq) if i >= 2]
+        for c in card_idx:
+            self.assertEqual(seq.count(c), 1)                          # a card occupies one beat only
+            at_ = seq.index(c)
+            self.assertTrue(0 < at_ < len(seq) - 1)                    # a picture before it and one after
+        self.assertLess(seq[-1], 2)                                    # the last item is a picture
 
-    def test_a_short_sentence_gets_one_shot_and_a_long_one_three(self):
-        self.assertEqual(A.shot_count("Rates held."), 1)
-        self.assertEqual(A.shot_count(" ".join(["word"] * 20)), 3)
+    def test_few_pictures_use_few_cards_and_the_rest_hold(self):
+        shots, cards = A.plan_beats(STORY, STORY_POST, STORY_PICS[:3])
+        n_beats = sum(len(line) for _, line in shots)
+        self.assertLessEqual(len(cards), max(1, int(n_beats * 0.3)))
+
+    def test_a_number_becomes_a_figure_card_and_a_quotation_a_quote_card_before_key_points(self):
+        sents = ["Rates held steady.", "It cost $300 million for the bank this year alone.",
+                 "The governor said \"inflation remains too high for comfort\" on Tuesday, and she added more words to this line."]
+        cards = [c[0:2] for c in A.card_candidates(sents, {"headlines": ["x"], "dek": "", "person": "Michele Bullock"})]
+        self.assertIn((1, "figure"), cards)
+        self.assertIn((2, "quote"), cards)
+
+    def test_a_key_point_fits_a_card(self):
+        self.assertEqual(A._short("Short point"), "Short point")
+        long = A._short("a " * 80)
+        self.assertLessEqual(len(long), 73)
+        self.assertTrue(long.endswith("\u2026"))
+
+    def test_beats_needed_keeps_every_beat_under_the_limit(self):
+        self.assertEqual(A.beats_needed(1, " ".join(["w"] * 8)), 1)
+        self.assertEqual(A.beats_needed(1, " ".join(["w"] * 20)), 2)
+        self.assertEqual(A.beats_needed(0, " ".join(["w"] * 8)), 2)       # a hook of two seconds or more is two beats
+        self.assertEqual(A.beats_needed(0, "Short hook"), 1)
+
+    def test_names_in_full_are_found_with_their_roles(self):
+        from aidaily import entities as E
+        with mock.patch.object(E, "is_human", return_value=True):
+            got = A.named_people(STORY[2] + " The plan won backing from the London Stock Exchange.")
+        self.assertEqual([n for n, _ in got], ["Kemi Badenoch", "Andrew Griffith"])
+        self.assertEqual(dict(got)["Andrew Griffith"], "shadow chancellor")
+
+    def test_an_organisation_is_not_a_person(self):
+        from aidaily import entities as E
+        with mock.patch.object(E, "is_human", return_value=True):
+            self.assertEqual(A.named_people("It won backing from the London Stock Exchange and Reserve Bank."), [])
 
 
 class Faces(unittest.TestCase):
@@ -242,39 +300,50 @@ class Silent(unittest.TestCase):
         self.assertEqual([w for w, _, _ in words], "The bank held rates on Tuesday.".split())
         self.assertTrue(all(b > a for _, a, b in words))
 
-    def test_with_no_voice_the_short_is_built_in_the_same_look_silent(self):
+    def test_with_no_voice_the_short_is_the_reading_first_design(self):
         from aidaily import newsshort as N
         seen = {}
 
-        def fake_build(spec, out, key, tmp=None, speak_fn=None, keep=False):
-            seen["speak"], seen["spec"] = speak_fn, spec
-            return {"seconds": 20.0, "beats": [(0.0, 20.0, 0)]}
-        pic = {"path": Path("p.jpg"), "credit": "Photo: X, CC0", "kind": "place", "name": "a.jpg"}
-        with mock.patch.object(A, "voice_wanted", return_value=False), mock.patch.object(A, "gather", return_value=[pic]), \
-                mock.patch.object(N, "build", fake_build):
+        def fake_silent(spec, out, tmp=None):
+            seen["spec"] = spec
+            return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
+        pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
+        with mock.patch.object(A, "voice_for", return_value=(False, {"voiced": False})), mock.patch.object(A, "gather", return_value=pics), \
+                mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
+                mock.patch.object(N, "end_card", return_value=Path("e.png")):
             info = {}
-            A.build(POST, "/tmp/never-written.mp4", info=info, script="One sentence here. Another sentence here.")
-        self.assertIs(seen["speak"], N.silent_speak)
-        self.assertFalse(seen["spec"]["voiced"])                # no "Voice: AI" credit on a silent Short
+            A.build(STORY_POST, "/tmp/never-written.mp4", info=info, script=" ".join(STORY))
+        spec = seen["spec"]
+        self.assertFalse(spec["voiced"])
+        kinds = [b["kind"] for b in spec["beats"]]
+        self.assertEqual(kinds[0], "headline")
+        self.assertEqual(kinds[-1], "end")
+        self.assertTrue(3 <= kinds.count("text") <= 5)
+        used = [b["pic"] for b in spec["beats"] if b["kind"] != "end"]
+        picture_beats = [p for p in used if not spec["pics"][p].get("card")]
+        self.assertEqual(len(picture_beats), len(set(picture_beats)))      # a different picture per beat
+        for b in spec["beats"]:
+            if b["kind"] == "text":
+                self.assertTrue(b["text"].endswith(".") and len(b["text"].split()) >= 4)   # a complete sentence, not word-by-word captions
         self.assertFalse(info["narrated"])
-        self.assertNotIn("voice", info)
 
-    def test_a_failed_voice_falls_back_to_the_same_look_silent(self):
+    def test_a_failed_voice_falls_back_to_the_silent_design(self):
         from aidaily import newsshort as N
         calls = []
 
-        def fake_build(spec, out, key, tmp=None, speak_fn=None, keep=False):
-            calls.append(speak_fn)
-            if speak_fn is not silent:
-                raise RuntimeError("text-to-speech refused (401)")
-            return {"seconds": 20.0, "beats": [(0.0, 20.0, 0)]}
-        silent = N.silent_speak
-        pic = {"path": Path("p.jpg"), "credit": "Photo: X, CC0", "kind": "place", "name": "a.jpg"}
-        with mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=[pic]), \
-                mock.patch.object(N, "build", fake_build), mock.patch("aidaily.voice.api_key", return_value="k"):
+        def fake_voiced(*a, **k):
+            raise RuntimeError("text-to-speech refused (401)")
+
+        def fake_silent(spec, out, tmp=None):
+            calls.append("silent")
+            return {"seconds": 20.0, "beats": [(0.0, 3.0, 0)]}
+        pics = [{"path": Path("p%d.jpg" % i), "credit": "Photo: X, CC0", "kind": "place", "name": "a%d.jpg" % i, "anchor_name": ""} for i in range(3)]
+        with mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=pics), \
+                mock.patch.object(N, "build", fake_voiced), mock.patch.object(N, "build_silent", fake_silent), mock.patch.object(N, "card_background", return_value=Path("c.png")), \
+                mock.patch.object(N, "end_card", return_value=Path("e.png")), mock.patch("aidaily.voice.api_key", return_value="k"):
             info = {}
-            A.build(POST, "/tmp/never-written.mp4", info=info, script="One sentence here. Another sentence here.")
-        self.assertEqual(len(calls), 2)
+            A.build(STORY_POST, "/tmp/never-written.mp4", info=info, script=" ".join(STORY))
+        self.assertEqual(calls, ["silent"])
         self.assertFalse(info["narrated"])
 
 
