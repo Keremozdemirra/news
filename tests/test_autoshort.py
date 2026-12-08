@@ -1,0 +1,142 @@
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from aidaily import autoshort as A
+from aidaily import shorts
+
+POST = {"id": "2026-12-08-0707-4", "headlines": ["Reserve Bank keeps cash rate at 4.85%"], "dek": "The board voted unanimously on Tuesday.",
+        "body": "Governor Michele Bullock said inflation remains too high. Financial conditions will need to remain restrictive.",
+        "sources": ["The Guardian"], "topic": "Economy", "person": "Michele Bullock", "created": "2026-12-08T07:07:00+00:00"}
+
+
+def skin_image(path, boxes, size="640x480"):
+    """A grey picture with skin-toned rectangles (x, y, w, h): stand-ins for heads."""
+    vf = ",".join(f"drawbox=x={x}:y={y}:w={w}:h={h}:color=0xdcaa8c:t=fill" for x, y, w, h in boxes) or "null"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c=0x404850:s={size}", "-vf", vf, "-frames:v", "1", str(path)], check=True)
+
+
+class Script(unittest.TestCase):
+    def test_the_post_s_published_copy_is_the_script_when_no_spoken_script_is_written(self):
+        out = A.script_for(POST, write=lambda post: ("", ["not written"]))
+        self.assertEqual(out[0], "Reserve Bank keeps cash rate at 4.85%.")
+        self.assertGreaterEqual(len(out), 3)                   # the hook, at least one published sentence, the outlet
+        self.assertEqual(out[-1], "The Guardian reported the story.")
+
+    def test_a_script_that_passed_the_gate_is_used_as_written(self):
+        out = A.script_for(POST, write=lambda post: ("The bank held rates. The Guardian reported it.", []))
+        self.assertEqual(out, ["The bank held rates.", "The Guardian reported it."])
+
+    def test_a_model_that_cannot_be_reached_falls_back_to_the_published_copy(self):
+        def boom(post):
+            raise RuntimeError("claude exited 1")
+        self.assertGreater(len(A.script_for(POST, write=boom)), 1)
+
+
+class Cards(unittest.TestCase):
+    def test_a_spoken_number_becomes_the_stat_card(self):
+        self.assertEqual(A.callout_for("TikTok's $300 million settlement was used."), ("$300M", ""))
+        self.assertEqual(A.callout_for("Rates held at 4.85 percent."), ("4.85%", ""))
+        self.assertEqual(A.callout_for("He won in 1974."), ("1974", ""))
+        self.assertIsNone(A.callout_for("Two federal judges blocked it on Friday."))
+
+    def test_one_card_per_short_and_never_on_the_hook(self):
+        spec = A.shots_for(["Rates held at 4.85 percent.", "It cost $300 million.", "And 5% more."], 3)
+        cards = [sh["callout"] for _, shots in spec for sh in shots if sh["callout"]]
+        self.assertEqual(cards, [("$300M", "")])
+        self.assertIsNone(spec[0][1][0]["callout"])
+
+
+class Shots(unittest.TestCase):
+    def test_pictures_run_in_order_and_the_last_is_held_when_they_run_out(self):
+        spec = A.shots_for(["One two three.", "Four five six seven eight nine ten eleven twelve.", "Thirteen fourteen fifteen."], 2)
+        order = [sh["pic"] for _, shots in spec for sh in shots]
+        self.assertEqual(order, sorted(order))                 # never back to an earlier picture
+        self.assertEqual(max(order), 1)                        # two pictures only: the second is held
+
+    def test_a_short_sentence_gets_one_shot_and_a_long_one_three(self):
+        self.assertEqual(A.shot_count("Rates held."), 1)
+        self.assertEqual(A.shot_count(" ".join(["word"] * 20)), 3)
+
+
+class Faces(unittest.TestCase):
+    def test_a_lone_head_is_found_with_no_other(self):
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t) / "a.jpg"
+            skin_image(p, [(240, 80, 150, 190)])
+            main, others = A.head_boxes(p)
+        self.assertIsNotNone(main)
+        self.assertEqual(others, [])
+
+    def test_a_second_head_in_the_frame_is_reported_as_another_face(self):
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t) / "b.jpg"
+            skin_image(p, [(100, 80, 150, 190), (430, 120, 90, 110)])
+            main, others = A.head_boxes(p)
+        self.assertIsNotNone(main)
+        self.assertEqual(len(others), 1)
+
+    def test_a_picture_with_another_face_is_a_group_picture_with_its_boxes(self):
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t) / "c.jpg"
+            skin_image(p, [(100, 80, 150, 190), (430, 120, 90, 110)])
+            pic = A.mark_faces({"path": p, "name": "Someone at a meeting.jpg"}, True)
+        self.assertTrue(pic["group"])
+        self.assertTrue(pic["head"] and pic["others"])
+        self.assertFalse(pic.get("solo"))
+
+    def test_a_picture_with_no_head_found_is_left_unverified_unless_its_name_says_portrait(self):
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t) / "d.jpg"
+            skin_image(p, [])
+            plain = A.mark_faces({"path": p, "name": "Event.jpg"}, True)
+            official = A.mark_faces({"path": p, "name": "Official portrait.jpg"}, True)
+        self.assertFalse(plain.get("solo"))
+        self.assertTrue(official.get("solo"))
+
+
+class Voice(unittest.TestCase):
+    def test_the_voice_is_the_newsreader_unless_the_desk_names_another(self):
+        with mock.patch.object(A, "cfg", return_value=""):
+            self.assertEqual(A.voice_id(), "CpGtoGY8SdJ5zkY4HAjX")
+        with mock.patch.object(A, "cfg", return_value=" abc123 "):
+            self.assertEqual(A.voice_id(), "abc123")
+
+    def test_narration_needs_the_switch_a_key_and_room_in_the_day_s_plan(self):
+        from aidaily import voice
+        with mock.patch.object(voice, "on", return_value=False):
+            self.assertFalse(A.voice_wanted())
+        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value=""):
+            self.assertFalse(A.voice_wanted())
+        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+                mock.patch.object(A, "cfg", return_value=2), mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
+            self.assertTrue(A.voice_wanted())
+
+    def test_the_plan_s_daily_cap_stops_the_new_look(self):
+        from aidaily import desk, voice
+        today = f"{desk.now():%Y-%m-%d}T09:00:00"
+        state = {"attempted": {"a": {"narrated": True, "at": today}, "b": {"narrated": True, "at": today}}}
+        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+                mock.patch.object(A, "cfg", return_value=2), mock.patch.object(shorts, "_state", return_value=state):
+            self.assertFalse(A.voice_wanted())
+
+
+class RunPath(unittest.TestCase):
+    def test_a_single_story_takes_the_new_look_and_the_brief_keeps_its_own_builder(self):
+        with mock.patch.object(A, "voice_wanted", return_value=True):
+            self.assertTrue(shorts.autoshort_wanted({"structure": "story"}))
+            self.assertFalse(shorts.autoshort_wanted({"structure": "brief"}))
+            self.assertFalse(shorts.autoshort_wanted({"structure": "data"}))
+        with mock.patch.object(A, "voice_wanted", return_value=False):
+            self.assertFalse(shorts.autoshort_wanted({"structure": "story"}))
+
+    def test_a_post_with_no_usable_picture_is_set_aside_not_a_crash(self):
+        with mock.patch.object(A, "gather", return_value=[]), mock.patch.object(A.voice if hasattr(A, "voice") else __import__("aidaily.voice", fromlist=["x"]), "api_key", return_value="k"):
+            with self.assertRaises(shorts.PostRefused):
+                A.build(POST, "/tmp/never.mp4", script="One sentence here. Another sentence here.")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -890,6 +890,15 @@ def keep_copy(mp4, key):
         return ""
 
 
+def autoshort_wanted(job):
+    """A single-story Short takes the autoshort look when narration is on, a key is set and today's narrated count is under the plan;
+    the brief, the number of the day, the replay and a silent Short keep their own builders."""
+    if job.get("structure") in ("brief", "data", "replay", "lasttime"):
+        return False
+    from . import autoshort
+    return autoshort.voice_wanted()
+
+
 def run(http=_http, render=build):
     """Make and upload one Short when due. Returns the video id or None. Never raises: a failed Short is logged and
     counted, never fatal to the publish run."""
@@ -927,6 +936,10 @@ def run(http=_http, render=build):
                 elif job["structure"] == "replay":
                     from . import replay
                     mp4, credit = replay.build(job, out, info=info)
+                elif render is build and autoshort_wanted(job):
+                    # the owner-approved look (8 Dec 2026): voiced, picture-led, built from the post alone (autoshort.py)
+                    from . import autoshort
+                    mp4, credit = autoshort.build(post, out, structure=job["structure"], avoid=last_layout, info=info)
                 elif render is build:
                     from . import shortforms as SF
                     clip = choose_footage(post, SF.MAX_SECONDS)

@@ -677,6 +677,9 @@ def to_display(words, text, counts):
     return out
 
 
+VOICE_ID = None  # a voice id for this run (autoshort.voice_id: growth.shorts_voice_id, else voicedbrief.VOICE_ID)
+
+
 def speak(text, out_mp3, key, post=_post):
     """(path, words) for one sentence, words as the script spells them. The cache (BOARDREAD_TTS_CACHE, a local preview setting)
     is keyed on the voiced text, voice, model and settings, so an unchanged sentence costs no characters on a re-render."""
@@ -686,13 +689,13 @@ def speak(text, out_mp3, key, post=_post):
     from . import voice as VO
     voiced, counts = respell(text)
     cache = os.environ.get("BOARDREAD_TTS_CACHE")
-    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
+    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VOICE_ID or VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
     hit = (Path(cache) / f"ns-{h}.mp3", Path(cache) / f"ns-{h}.json") if cache else None
     if hit and hit[0].exists() and hit[1].exists():
         shutil.copy(hit[0], out_mp3)
         return Path(out_mp3), to_display([tuple(w) for w in json.loads(hit[1].read_text())], text, counts)
     body = json.dumps({"text": VO.spoken(voiced), "model_id": VB.MODEL, "voice_settings": SETTINGS}).encode()
-    code, raw = post(VO.TIMED.format(voice=VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
+    code, raw = post(VO.TIMED.format(voice=VOICE_ID or VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
     try:
         got = json.loads(raw or b"{}")
     except ValueError:
