@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-08-1251-1",
+ "batch": "2026-12-08-1251",
+ "n": 1,
+ "created": "2026-12-08T12:51:14+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Microsoft asks governments to ban AI that could break encryption\n\nMicrosoft · AI\n\nMicrosoft says governments should control development of frontier AI models, joining a growing chorus calling for stronger regulation.\n\nReported by Bloomberg; The New York Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-08-1251-1\n\nSend this on if you build or deploy advanced AI models.\n\n#microsoft #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUW4xTl9WRzZ0dGRtTGpZLUNyS2xQTjdkbGo2VjhVZ3p3TWQxR1NBb1dRSTEzZXh0VkZuNlRMdk9zQzM3LS1KNVdYbXBCdGVBOC15NFQ3Q1VGMHpYalpwYjMzWjkwalo2ZnlXeklUc0p2LWJMTy1VeVgyamhFQkJNTi1QMmlmaFZLSXRNSnpmZlBGcjdXVGI5a2RIMDNnM01BUWJMblJ6WGU3eVRzUjdKTFlIaDZhLWhMVEd5S2J1MUJGM3FsNWFHeFdUdHBfRXBOeFZqd1FGVkJMYTFQ?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
+  "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFdsVU1FMjZ5Q01hUERqTEh4eXJXanNPSTZ2U1JYSF9vbUFWM3MtUFliNERiZ0s3VEFINFhxdjhabjdwQ2Y3UHB3cG0teGw5ZTViclZtQXRRX2V0MlpKVC1nek9xWVZFcUQ3V1hhdFJpdkhTZEpnU19xR0hpTjNOQ2Q4WFRRcm5tMmF5Rm1XUnVaYmVmdWphWg?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
+  "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+ ],
+ "headlines": [
+  "Microsoft asks governments to ban AI that could break encryption"
+ ],
+ "cover": "Microsoft wants ban on AI that could break encryption",
+ "share_for": "if you build or deploy advanced AI models",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "Aerial Microsoft West Campus August 2009.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Aerial Microsoft West Campus August 2009.jpg",
+ "score": 8.947,
+ "figure": "",
+ "company": "Microsoft",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Microsoft Redmond campus",
+ "orgs": [
+  "Microsoft"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Microsoft"
+ ],
+ "dek": "Microsoft says governments should control development of frontier AI models, joining a growing chorus calling for stronger regulation.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "c3f458e3382f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The New York Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-08T10:02:32+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-08T12:17:43+00:00"
+  ],
+  [
+   "The Washington Post",
+   "2026-12-08T12:26:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
+  "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+  "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+ ],
+ "credit": "Photo: Jelson25, Public domain, via Wikimedia Commons",
+ "credit_file": "Aerial Microsoft West Campus August 2009.jpg",
+ "logo_meta": [
+  {
+   "name": "Microsoft",
+   "file": "Microsoft logo (2012).svg",
+   "licence": "Public domain",
+   "creator": "Microsoft Corporation — Jason Wells",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_%282012%29.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Jelson25",
+  "licence": "Public domain",
+  "file": "Aerial Microsoft West Campus August 2009.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg",
+  "title": "Aerial Microsoft West Campus August 2009",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
