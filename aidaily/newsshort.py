@@ -361,7 +361,7 @@ def base_layer(credit, site=False, fade=True):
              f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.9) 17%,rgba(0,0,0,.8) 28%,'
              f'rgba(0,0,0,.5) 42%,rgba(0,0,0,.16) 56%,rgba(0,0,0,0) 66%)"></div>') if fade else ""
     body = (shade
-            + f'<div class=a style="left:{LEFT}px;top:112px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+            + f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
             f'<div class=a style="left:{LEFT}px;bottom:{H - 1560}px;width:{640 if site else TEXT_W + 40}px;font-size:{22 if site else 24}px;font-weight:500;'
             f'color:rgba(255,255,255,.78);line-height:1.25">{T.e(credit)}</div>'
             + (f'<div class=a style="right:{W - 900}px;bottom:{H - 1560}px;font-size:26px;font-weight:600;color:#fff">boardread.news</div>' if site else ""))
@@ -438,6 +438,7 @@ def callout_start(sh, words):
     return 0.1 if a is None else max(0.1, a - sh["t0"] - 0.1)
 
 
+WORDMARK_TOP = 360  # below Instagram's own header (account name, "Original audio") and YouTube Shorts' top bar, which cover about the first 330 px of a 1920 px frame
 CALLOUT_SECONDS = 3.6  # a stat card stays this long after its number is spoken, not for the rest of a long beat
 
 
@@ -830,6 +831,92 @@ def assemble(tmp, beats, captions, wav, total, out_mp4):
          "-i", str(captions), "-i", str(wav), "-filter_complex", chain, "-map", "[v]", "-map", "2:a", "-t", f"{total:.3f}",
          "-r", str(FPS)] + ENC + [str(out_mp4)])
     return out_mp4
+
+
+READ_PER_WORD = 0.25   # about 1 second per 4 words, the owner's rule for a text beat
+MIN_READ = 2.5         # and never shorter than this
+HEAD_SECONDS, END_SECONDS = 3.0, 2.6
+
+
+def read_seconds(text):
+    return max(MIN_READ, len(text.split()) * READ_PER_WORD)
+
+
+def read_layer(text, step=""):
+    """A complete sentence or fact, set large in white Libre Franklin on the bottom fade, to be read (the silent design: no word-by-word captions).
+    `step` ("2 / 4") is the quiet cue that this is a short read."""
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM - 200}px">'
+            + (f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.75);margin-bottom:18px">{T.e(step)}</div>' if step else "")
+            + f'<div id=h data-max=76 data-min=46 data-lines=7 style="font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
+    return page(body).replace("</body>", FIT_JS + "</body>")
+
+
+def end_card(tmp, name="end"):
+    """The closing card: the site address large, the pointer to the full story under it. boardread.news stays on the end card only."""
+    body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:#000"></div>'
+            f'<div class=a style="left:{LEFT}px;top:760px;width:{TEXT_W}px;font-size:96px;font-weight:800;letter-spacing:-0.035em">boardread.news</div>'
+            f'<div class=a style="left:{LEFT}px;top:900px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.85)">Full story and sources</div>')
+    png = Path(tmp) / f"{name}.png"
+    CV.shoot_layer(page(body), png, W, H)
+    return png
+
+
+def build_silent(spec, out_mp4, tmp=None):
+    """The reading-first silent Short. spec = the build() spec plus spec["beats"]: [{kind: "headline"|"text"|"card"|"end", pic, text, step}].
+    The headline card first, then text beats (each held for read_seconds), figure and quote cards, the end card; a different picture per beat,
+    a label once when its picture first appears, no captions and no audio. Returns {"seconds", "beats"}."""
+    tmp = Path(tmp or tempfile.mkdtemp(prefix="newsshort-silent-"))
+    tmp.mkdir(parents=True, exist_ok=True)
+    plan, t = [], 0.0
+    for b in spec["beats"]:
+        secs = HEAD_SECONDS if b["kind"] == "headline" else END_SECONDS if b["kind"] == "end" else (read_seconds(b["text"]) if b.get("text") else 2.8)
+        plan.append(dict(b, t0=t, t1=t + secs))
+        t += secs
+    total = t
+    jobs, seen = [], set()
+    for k, b in enumerate(plan):
+        pic = spec["pics"][b["pic"]]
+        first = b["pic"] not in seen
+        seen.add(b["pic"])
+        strap = shot_strap(pic) if first and b["kind"] != "headline" else None
+        credit = " \u00b7 ".join(x for x in (shot_strap(pic) or ()) if x) + " \u00b7 " if b["kind"] == "headline" and shot_strap(pic) else ""
+        line = (credit + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited")))).lstrip(" \u00b7")
+        jobs.append((f"base{k}", base_layer(line, fade=b["kind"] not in ("end",) and not pic.get("card"))))
+        if strap:
+            jobs.append((f"strap{k}", strap_layer(*strap)))
+        if b["kind"] == "text":
+            jobs.append((f"read{k}", read_layer(b["text"], b.get("step", ""))))
+        if b["kind"] == "headline":
+            jobs.append((f"head{k}", headline_layer(spec["headline"], spec["topic"])))
+    layers = shoot_all(tmp, jobs)
+    beats = []
+    for k, b in enumerate(plan):
+        pic = spec["pics"][b["pic"]]
+        cv = tmp / f"scanvas{b['pic']}_{k}.png"
+        cw, ch = BM.canvas(pic["path"], cv, H, W)
+        seconds = b["t1"] - b["t0"]
+        if pic.get("head"):
+            hp, move, ext = head_plan(pic["path"], pic["head"], tmp / f"shead{b['pic']}_{k}.png", pic.get("amt", 0.04), pic.get("others", ()))
+            if move is None:
+                move = move_for(pic.get("move", "push"), pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0), pic.get("amt", 0.12))
+            elif ext and hp != pic["path"]:
+                cv = tmp / f"scanvasH{b['pic']}_{k}.png"
+                cw, ch = BM.canvas(hp, cv, H, W)
+        else:
+            move = move_for(pic.get("move", "push"), pic.get("fx"), pic.get("fy"), pic.get("face", True), pic.get("z", 1.0), pic.get("amt", 0.12))
+        timed = []
+        if b["kind"] == "headline":
+            timed.append((layers[f"head{k}"], 0.0, seconds - 0.05, 0))
+        if f"strap{k}" in layers:
+            timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
+        if b["kind"] == "text":
+            timed.append((layers[f"read{k}"], 0.15, seconds - 0.1, 24))
+        beats.append(beat_video(tmp, f"sbeat{k}", {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}, move, seconds, timed))
+    wav = tmp / "silence.wav"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{total:.3f}", str(wav)])
+    captions = caption_stream(tmp, [], total)
+    assemble(tmp, beats, captions, wav, total, out_mp4)
+    return {"seconds": round(total, 2), "beats": [(round(b["t0"], 2), round(b["t1"], 2), b["pic"]) for b in plan]}
 
 
 def fetch_logo(name, dest):

@@ -6164,6 +6164,15 @@ def _publish(client, dry):
             continue
         if old_card_kept_home(post, path):
             continue
+        from . import trialreel as _trial
+        if not post.get("kind") and post["id"] in _trial.taken_ids():
+            # one story, one Instagram format (owner, 8 Dec 2026): the Reel lane took this story, so the feed does not post it as a photo as well
+            if not dry:
+                post.update(status="web", tier="web", published=post.get("published") or post["created"], slot_fill=False, story="",
+                            web_at=now().isoformat(timespec="seconds"), web_reason="its Reel took the story's Instagram slot")
+                _save(path, post)
+            print(f"{post['id']}: its Reel took the Instagram slot, the feed skips it")
+            continue
         photometa.refresh_truth(post, MEDIA / post["id"])  # Commons again, at the moment of publishing
         from . import captionlint
         mended, fixes = captionlint.repair(post)

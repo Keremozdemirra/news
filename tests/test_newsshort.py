@@ -103,6 +103,22 @@ class Pace(unittest.TestCase):
         self.assertEqual(out[1]["callout"], ("$300M", ""))             # the figure stays, and finds its number inside the longer beat
 
 
+class SilentDesign(unittest.TestCase):
+    def test_a_text_beat_is_held_one_second_per_four_words_and_never_under_two_and_a_half(self):
+        self.assertEqual(N.read_seconds(" ".join(["w"] * 16)), 4.0)
+        self.assertEqual(N.read_seconds("Three short words"), N.MIN_READ)
+        self.assertEqual(N.read_seconds(" ".join(["w"] * 24)), 6.0)
+
+    def test_the_wordmark_sits_below_the_players_own_header(self):
+        html = N.base_layer("Photo: X")
+        self.assertIn(f"top:{N.WORDMARK_TOP}px", html)
+        self.assertGreaterEqual(N.WORDMARK_TOP, 330)             # Instagram's account name and "Original audio", YouTube Shorts' top bar
+        self.assertNotIn("top:112px", html)
+
+    def test_a_code_drawn_card_has_no_fade_to_grey_the_figure(self):
+        self.assertNotIn("linear-gradient", N.base_layer("", fade=False))
+
+
 class StatCard(unittest.TestCase):
     def test_the_card_stays_a_few_seconds_after_its_number_not_for_the_rest_of_a_long_beat(self):
         w = [("The", 5.0, 5.2), ("flights", 5.2, 5.6), ("2027", 8.0, 8.5), ("start", 8.5, 8.9)]

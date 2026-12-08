@@ -134,7 +134,12 @@ def script_for(post, script=None, write=None):
     if not sents:
         head = post["headlines"][0].strip()
         sents = [head if head[-1] in ".!?" else head + "."]
-        sents += [s if s[-1] in ".!?" else s + "." for s in spoken.sentences(" ".join(shorts.facts(post, 3)))] if shorts.facts(post, 3) else []
+        for sent in spoken.sentences(" ".join([post.get("dek") or "", post.get("body") or ""])):
+            sent = sent.strip()
+            if 4 <= len(sent.split()) and len(sent) <= 220 and _overlap(sent, head) < 0.8 and all(_overlap(sent, x) < 0.8 for x in sents):
+                sents.append(sent if sent[-1] in ".!?" else sent + ".")
+            if len(sents) >= 5:
+                break
     outlets = shorts.outlets_line(post)
     if outlets and not any(o.lower() in " ".join(sents).lower() for o in (post.get("sources") or [])[:1]) and len(post.get("sources") or []) <= 2:
         sents.append(f"{outlets} reported the story.")
@@ -250,7 +255,45 @@ def label_for(kind, post, file_name):
     return {}
 
 
-def gather(post, tmp, fetch=True, story_day=None):
+NAME = re.compile(r"((?:[a-z]+ ){0,3})([A-Z][a-z]+(?:[-'][A-Z][a-z]+)? (?:[A-Z][a-z]+(?:[-'][A-Z][a-z]+)?)(?: [A-Z][a-z]+)?)")
+NOT_PERSON = re.compile(r"\b(?:Stock|Exchange|Bank|Party|Court|Council|Commission|Union|Street|House|Office|Department|Ministry|Times|Post|Journal|News|Group|"
+                        r"Holdings|Capital|Fund|Treasury|Parliament|Senate|Congress|Reserve|Airlines?|Airways|Motors|Systems|Technologies)\b")
+ROLE_WORDS = {"party", "shadow", "prime", "minister", "chancellor", "president", "senator", "governor", "secretary", "chief", "executive", "chair", "chairman",
+              "leader", "mayor", "judge", "justice", "director", "ceo", "attorney", "general", "treasurer", "premier", "speaker"}
+
+
+def named_people(text, limit=4):
+    """[(name, role)] of the people a text names in full ("Kemi Badenoch", "Andrew Griffith"), with the role words just before the name
+    ("shadow chancellor"): the picker's current-role rule reads them. Organisations and places are dropped by shape and by Wikidata (is_human)."""
+    from . import entities as E
+    out, seen = [], set()
+    for m in NAME.finditer(text or ""):
+        name, before = m.group(2).strip(), m.group(1).strip().split()
+        if NOT_PERSON.search(name) or name.lower() in seen or len(name.split()) > 3:
+            continue
+        if not E.is_human(name):
+            continue
+        seen.add(name.lower())
+        role = " ".join(w for w in before[-3:] if w.lower() in ROLE_WORDS)
+        out.append((name, role))
+        if len(out) >= limit:
+            break
+    return out
+
+
+def anchor_of(pic, sentences):
+    """The first sentence that says the picture's subject (a person's surname, a company or institution's name), or None."""
+    key = pic.get("anchor_name") or ""
+    if not key:
+        return None
+    needle = key.split()[-1].lower() if pic.get("kind") == "person" else key.lower()
+    for i, text in enumerate(sentences):
+        if needle in text.lower():
+            return i
+    return None
+
+
+def gather(post, tmp, fetch=True, story_day=None, texts=()):
     """Up to MAX_PICTURES picture dicts for newsshort, in the order they should be shown: the named person first, then places, then more
     of the person. Every one passed newsshort.fetch_photo's licence read; none is a repeat."""
     from . import covers
@@ -259,6 +302,47 @@ def gather(post, tmp, fetch=True, story_day=None):
     tmp = Path(tmp)
     story_day = story_day or (post.get("created") or desk.now().isoformat())[:10]
     taken, pics = set(), []
+    # every person the script or the dek names in full gets their own licensed portrait (the desk's picker: current role, the face of that
+    # name, no wire copy), and the company or institution named gets its premises; then the story's own subject lookups fill what is left
+    wanted = [("person", (n, True, r or None), n) for n, r in named_people(" ".join([*texts, post.get("dek") or ""]))]
+    if post.get("person") and post["person"].lower() not in {w[2].lower() for w in wanted}:
+        wanted.insert(0, ("person", (post["person"], True, post.get("person_role") or None), post["person"]))
+    for org in dict.fromkeys([post.get("company") or "", *(post.get("orgs") or []), post.get("venue") or ""]):
+        if org and org.lower() not in {w[2].lower() for w in wanted}:
+            wanted.append(("company", (org, False, None), org))
+    head_text = post["headlines"][0] + " " + (post.get("company") or "")
+    for kind, subject, label in wanted:
+        if len(pics) >= MAX_PICTURES:
+            break
+        try:
+            found = E.fresh_photo([subject], set(taken), fetch=fetch, allow=head_text + " " + " ".join(texts))
+        except Exception as e:  # noqa: BLE001
+            print(f"autoshort: {label}: {str(e)[:100]}")
+            continue
+        if not found or not found[2]:
+            continue
+        file_ = found[2]
+        taken.add(file_)
+        try:
+            path, credit = N.fetch_photo(file_, tmp / f"pic{len(pics)}.jpg")
+        except Exception as e:  # noqa: BLE001
+            print(f"autoshort: {file_}: {str(e)[:100]}")
+            continue
+        if kind != "person" and (PERSON_FILE.search(file_) or prominent_face(path)):
+            print(f"autoshort: {file_}: a photograph of a person under a place or company subject, left out")
+            continue
+        meta = E._commons_info(file_).get("extmetadata", {})
+        fx, fy = FO.for_post(dict(post, person=label if kind == "person" else ""), path)[0]
+        pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
+                   file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind, anchor_name=label)
+        if kind == "person":
+            pic["who"] = label
+            if subject[2]:
+                pic["role"] = subject[2]
+            mark_faces(pic, True)
+        else:
+            pic.update(place=label)
+        pics.append(pic)
     for _ in range(MAX_PICTURES + 4):
         try:
             got = covers.cover_photo(post, None, fetch=fetch, avoid=set(taken))
@@ -281,6 +365,7 @@ def gather(post, tmp, fetch=True, story_day=None):
         pic = dict(path=path, credit=credit, fx=fx, fy=fy, face=kind == "person", move=MOVES[len(pics) % 4], z=1.0, amt=0.1 if kind == "person" else 0.12,
                    file=N.file_label(meta.get("DateTimeOriginal", {}).get("value", ""), story_day), name=file_, kind=kind)
         pic.update(label_for(kind, post, file_))
+        pic.setdefault("anchor_name", post.get("person") or post.get("company") or "")
         if kind == "person" and post.get("person_role"):
             pic["role"] = post["person_role"]
         if kind == "person":
@@ -304,69 +389,190 @@ def gather(post, tmp, fetch=True, story_day=None):
 
 
 QUOTED = re.compile(r"[\"\u201c]([^\"\u201d]{20,140})[\"\u201d]")
+SECONDS_PER_WORD = 0.4  # reading pace of the voice and of the silent captions (about 2.5 words a second)
+MAX_BEAT = 4.2          # seconds: no picture is held longer than about this (owner, 8 Dec 2026)
+HOOK_SPLIT = 2.4        # a hook sentence longer than this is two beats: the picture changes inside its first two seconds
 
 
-def card_plan(sentences, n_pics, who=""):
-    """{sentence index: ("figure"|"quote", big, small)}: code-drawn beats for a story with fewer pictures than lines to cover. A sentence that
-    speaks a number gets a figure card (never the hook); a sentence that holds a quotation gets a quote card. Each at most once."""
-    if n_pics >= len(sentences):
-        return {}
-    out, fig = {}, False
+def est_seconds(text):
+    return len(text.split()) * SECONDS_PER_WORD + 0.3
+
+
+def beats_needed(i, text):
+    """How many beats a line needs so that none runs past MAX_BEAT; a hook of two seconds or more is always two."""
+    n = max(1, -(-int(est_seconds(text) * 100) // int(MAX_BEAT * 100)))
+    return max(n, 2) if i == 0 and est_seconds(text) >= HOOK_SPLIT else n
+
+
+def _overlap(a, b):
+    wa, wb = set(re.findall(r"[a-z0-9$%]+", a.lower())), set(re.findall(r"[a-z0-9$%]+", b.lower()))
+    return len(wa & wb) / max(1, min(len(wa), len(wb)))
+
+
+def _short(text, limit=72):
+    """A key point fits a card: whole words up to `limit` characters, then an ellipsis."""
+    text = text.strip().rstrip(".")
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:. ") + "\u2026"
+
+
+def card_candidates(sentences, post):
+    """[(anchor sentence, kind, big, small)]: the code-drawn beats this story can have. A figure card for a number a line speaks (never the hook),
+    a quote card for a quotation, and key-point cards: the dek's own sentences, cut to their first clause, set where the script says them."""
+    who = post.get("person") or ""
+    out, fig, quote = [], False, False
     for i, text in enumerate(sentences):
         if i == 0:
             continue
-        if n_pics < 2 and i < len(sentences) - 2:   # a card with no picture left after it would hold for the rest of the Short: the photo holds instead
-            continue
         q = QUOTED.search(text)
-        if q and "quote" not in {v[0] for v in out.values()}:
-            out[i] = ("quote", q.group(1).strip(), f"\u2014 {who}" if who else "")
+        if q and not quote:
+            out.append((i, "quote", q.group(1).strip(), f"\u2014 {who}" if who else ""))
+            quote = True
         elif not fig and callout_for(text):
-            out[i] = ("figure", callout_for(text)[0], "")
+            out.append((i, "figure", callout_for(text)[0], ""))
             fig = True
+    from . import spoken
+    for sent in spoken.sentences(post.get("dek") or ""):
+        point = re.split(r"[,;:]| \u2014 | - ", sent)[0].strip().rstrip(".")
+        point = _short(point)
+        best = max(range(len(sentences)), key=lambda i: _overlap(point, sentences[i])) if sentences else None
+        if best is not None and _overlap(point, sentences[best]) >= 0.5 and best != 0:
+            out.append((best, "keypoint", point, ""))
+    have = {c[0] for c in out if c[1] == "keypoint"}
+    for i, sent in enumerate(sentences):  # every other line can carry a key-point card too, when the dek gave too few
+        if i == 0 or i in have or len(sent.split()) < 6:
+            continue
+        point = re.split(r"[,;:]| \u2014 | - ", sent)[0].strip().rstrip(".")
+        point = _short(point)
+        out.append((i, "keypoint", point, ""))
+    for i, sent in enumerate(sentences):  # a long line gets a second key point: what follows its first clause
+        parts = re.split(r"[,;:]| \u2014 | - ", sent, maxsplit=1)
+        rest_ = parts[1].strip().rstrip(".") if len(parts) > 1 else ""
+        if i and len(sent.split()) >= 14 and 4 <= len(rest_.split()) and len(rest_) <= 90:
+            out.append((i, "keypoint", _short(rest_[0].upper() + rest_[1:]), ""))
     return out
 
 
-def shots_for(sentences, n_pics, cards=None):
-    """sentences -> newsshort's [(text, [shot, ...])]. `cards` {sentence: picture index}: code-drawn beats at those lines. Pictures go in order, one
-    beat each, and are never revisited: with spare pictures the longer lines get a second or third beat; with too few, one picture simply holds
-    across the next lines (newsshort.merge_runs makes that one beat with a slow move, never a re-cut and never a second framing). A number a
-    sentence speaks becomes the stat card on its first shot when no figure card carries it (one per Short, never the hook)."""
-    cards = cards or {}
-    n_lines = len(sentences)
-    spare = n_pics - (n_lines - len(cards))
-    extra = {}
-    for i in sorted((i for i in range(n_lines) if i not in cards), key=lambda i: -len(sentences[i].split())):
-        if spare <= 0:
-            break
-        add = min(shot_count(sentences[i]) - 1, spare)
-        extra[i] = add
-        spare -= add
-    out, nxt, cur, card = [], 0, None, bool(cards)
+def plan_beats(sentences, post, pics):
+    """(shots, cards): newsshort's [(text, [shot, ...])] and the [(kind, big, small)] cards to draw (their picture indices follow the pictures').
+    Every line gets as many beats as keep each under MAX_BEAT (the hook at least two). A picture goes at the line that says its subject (a person's
+    surname, an institution's name); the hero picture opens; the rest go in order, then code-drawn cards where pictures run out; a picture is
+    never used twice, and only when cards run out too does the last item hold (newsshort.merge_runs makes that one beat)."""
+    n = len(pics)
+    need = [beats_needed(i, t) for i, t in enumerate(sentences)]
+    total = sum(need)
+    deficit = max(0, total - n)
+    chosen = []
+    if deficit:
+        seen_kind = set()
+        for cand in sorted(card_candidates(sentences, post), key=lambda c: ({"figure": 0, "quote": 1, "keypoint": 2}[c[1]], c[0])):
+            if len(chosen) < min(deficit, 6):
+                chosen.append(cand)
+    cards = [(k, big, small) for _, k, big, small in chosen]
+    anchors = [(anchor_of(pic, sentences), i) for i, pic in enumerate(pics)]
+    items = [{"pic": i, "anchor": a} for a, i in anchors] + [{"pic": n + j, "anchor": c[0], "card": True} for j, c in enumerate(chosen)]
+    slots = [(i, k) for i, nb in enumerate(need) for k in range(nb)]
+    first_of = {}
+    for idx, (i, k) in enumerate(slots):
+        first_of.setdefault(i, idx)
+    taken = [None] * len(slots)
+    # the hero opens the Short: a picture anchored at the hook, else the first picture
+    hero = next((it for it in items if not it.get("card") and it["anchor"] == 0), None) or next((it for it in items if not it.get("card")), None)
+    if hero is not None and slots:
+        taken[0] = hero
+    if need[0] >= 2 and len(slots) > 1:  # the hook changes picture inside its first two seconds: its second beat is the next picture, even if it is
+        second = next((x for x in sorted((x for x in items if not x.get("card") and x is not hero), key=lambda x: (x["anchor"] is None, x["anchor"] or 0))), None)
+        if second is not None:  # anchored later: the name is then said over a card or another picture, not over this one a second time
+            taken[1] = second
+    for it in sorted((x for x in items if x["anchor"] is not None and x is not hero and x is not taken[1]), key=lambda x: x["anchor"]):
+        for idx in range(first_of[it["anchor"]], len(slots)):
+            if taken[idx] is None:
+                taken[idx] = it
+                break
+    placed = {id(x) for x in taken if x}
+    rest = [x for x in items if id(x) not in placed]
+    rest.sort(key=lambda x: (bool(x.get("card")), x["pic"]))      # pictures first, cards after
+    for idx in range(len(slots)):
+        if taken[idx] is None and rest:
+            taken[idx] = rest.pop(0)
+    last = None
+    for idx in range(len(slots)):
+        if taken[idx] is None:
+            taken[idx] = last or {"pic": 0}                          # nothing left: the picture on screen holds
+        last = taken[idx]
+    out, figure_done = [], any(c[0] == "figure" for c in cards)
     for i, text in enumerate(sentences):
-        shots = []
-        if i in cards:
-            cur = cards[i]
-            shots.append(dict(pic=cur, callout=None))
-        else:
-            for _ in range(1 + extra.get(i, 0)):
-                if nxt < n_pics:
-                    cur = nxt
-                    nxt += 1
-                    shots.append(dict(pic=cur, callout=None))
-            if not shots:
-                shots.append(dict(pic=cur if cur is not None else 0, callout=None))   # held: the same picture, one beat
-        if i > 0 and not card and not shots[0].get("callout"):
+        shots = [dict(pic=taken[idx]["pic"], callout=None) for idx, (si, _) in enumerate(slots) if si == i]
+        if i > 0 and not figure_done and not any(taken[idx].get("card") for idx, (si, _) in enumerate(slots) if si == i):
             c = callout_for(text)
             if c:
                 shots[0]["callout"] = c
-                card = True
+                figure_done = True
         out.append((text, shots))
-    return out
+    return out, cards
 
 
-def spec_for(post, pics, sentences, cards=None):
+def shots_for(sentences, n_pics, cards=None):
+    """Kept for tests of the simple case: no anchors and no cards beyond `cards` {sentence: picture index}."""
+    pics = [{"anchor_name": ""} for _ in range(n_pics)]
+    shots, _ = plan_beats(sentences, {"headlines": [""], "dek": ""}, pics)
+    return shots
+
+
+def spec_for(post, pics, sentences, plan=None):
+    shots = plan if plan is not None else plan_beats(sentences, post, [p for p in pics if not p.get("card")])[0]
     return dict(id=post["id"], headline=post["headlines"][0], topic=post.get("topic", ""), sources=post.get("sources") or [], pics=pics,
-                sentences=[dict(text=t, shots=sh) for t, sh in shots_for(sentences, len([p for p in pics if not p.get("card")]), cards)])
+                sentences=[dict(text=t, shots=sh) for t, sh in shots])
+
+
+def silent_beats(post, pics, sentences, tmp):
+    """The reading-first silent design (owner, 8 Dec 2026): the headline card, 3-5 text beats (one complete sentence or fact each, set large to be read),
+    a figure and a quote card where the story has them, and the end card. Appends the cards it draws to `pics`. Returns the beat list for
+    newsshort.build_silent. A different picture per beat; a beat with no picture left is type on black."""
+    real = [i for i, pc in enumerate(pics) if not pc.get("card")]
+    anchors = {i: anchor_of(pics[i], sentences) for i in real}
+    used = set()
+
+    def add_card(kind, big, small, name):
+        png = N.draw_card(tmp, kind, big, small, name)
+        pics.append(dict(path=png, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.05, card=True, kind="card", solo=True))
+        return len(pics) - 1
+
+    black = add_card("figure", "", "", "black")
+    hero = next((i for i in real if anchors[i] == 0), real[0])
+    used.add(hero)
+    beats = [dict(kind="headline", pic=hero)]
+    facts = [(i, t) for i, t in enumerate(sentences) if i > 0 and "reported the story" not in t and len(t.split()) >= 4][:5]
+    if len(facts) < 3:  # a short script: the dek's and the report's other sentences make up the reading beats (never the same fact twice)
+        from . import spoken
+        have = [t for _, t in facts] + [sentences[0]]
+        for sent in spoken.sentences(" ".join([post.get("dek") or "", post.get("body") or ""])):
+            sent = sent.strip()
+            if len(sent.split()) >= 4 and len(sent) <= 220 and all(_overlap(sent, h) < 0.7 for h in have):
+                facts.append((max([i for i, _ in facts] + [0]), sent if sent[-1] in ".!?" else sent + "."))
+                have.append(sent)
+            if len(facts) >= 4:
+                break
+    cards = {c[1]: c for c in card_candidates(sentences, post) if c[1] in ("figure", "quote")}
+    for n, (i, text) in enumerate(facts, start=1):
+        spare = [j for j in real if j not in used]
+        pick = next((j for j in spare if anchors[j] == i), None)
+        if pick is None:
+            pick = next((j for j in spare if anchors[j] is None or anchors[j] > i), None)
+        if pick is None:
+            pick = next(iter(spare), None)
+        if pick is not None:
+            used.add(pick)
+        beats.append(dict(kind="text", pic=pick if pick is not None else black, text=text, step=f"{n} / {len(facts)}"))
+        for kind in ("figure", "quote"):
+            c = cards.get(kind)
+            if c and c[0] == i:
+                beats.append(dict(kind="card", pic=add_card(kind, c[2], c[3], f"scard-{kind}")))
+    end = N.end_card(tmp)
+    pics.append(dict(path=end, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.03, card=True, kind="card", solo=True))
+    beats.append(dict(kind="end", pic=len(pics) - 1))
+    return beats
 
 
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
@@ -384,7 +590,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         raise shorts.PostRefused("not enough published copy for a Short")
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        pics = gather(post, tmp, fetch)
+        pics = gather(post, tmp, fetch, texts=sentences)
         if not pics:
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
         plan = {}
@@ -395,26 +601,35 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         else:
             voiced, plan = voice_for(post, len(pics))
         key = voice.api_key() if voiced else ""
-        cards = {}
-        for i, (kind, big, small) in card_plan(sentences, len(pics), post.get("person") or "").items():
-            try:
-                png = N.draw_card(tmp, kind, big, small, f"card{i}")
-            except Exception as e:  # noqa: BLE001  a card that cannot be drawn is a line the picture simply holds
-                print(f"autoshort: card not drawn: {str(e)[:120]}")
-                continue
-            pics.append(dict(path=png, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.05, card=True, kind="card", solo=True))
-            cards[i] = len(pics) - 1
-        spec = spec_for(post, pics, sentences, cards)
-        spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
         N.VOICE_ID = voice_id_ or voice_id()
-        try:
-            built = N.build(spec, out_mp4, key, tmp=tmp / "work", speak_fn=speak_fn or (N.speak if voiced else N.silent_speak))
-        except Exception as e:  # noqa: BLE001  a refused or failed voice never costs the Short: the same look, silent
-            if not voiced:
-                raise
-            print(f"autoshort: voice failed, silent Short: {str(e)[:160]}")
-            voiced = spec["voiced"] = False
-            built = N.build(spec, out_mp4, "", tmp=tmp / "work2", speak_fn=N.silent_speak)
+        if not voiced and speak_fn is None:
+            spec = spec_for(post, pics, sentences, [(t, []) for t in sentences])
+            spec["voiced"] = False
+            spec["beats"] = silent_beats(post, spec["pics"], sentences, tmp)
+            built = N.build_silent(spec, out_mp4, tmp / "silent")
+        else:
+            shots, card_list = plan_beats(sentences, post, pics)
+            for j, (kind, big, small) in enumerate(card_list):
+                try:
+                    png = N.draw_card(tmp, kind, big, small, f"card{j}")
+                except Exception as e:  # noqa: BLE001  a card that cannot be drawn is a beat the picture before it holds
+                    print(f"autoshort: card not drawn: {str(e)[:120]}")
+                    png = None
+                pics.append(dict(path=png, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.05, card=True, kind="card", solo=True) if png else
+                            dict(path=pics[0]["path"], credit="", fx=.5, fy=.5, face=False, card=True, kind="card", solo=True))
+            spec = spec_for(post, pics, sentences, shots)
+            spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
+            try:
+                built = N.build(spec, out_mp4, key, tmp=tmp / "work", speak_fn=speak_fn or N.speak)
+            except Exception as e:  # noqa: BLE001  a refused or failed voice never costs the Short: the silent design
+                if not voiced:
+                    raise
+                print(f"autoshort: voice failed, silent Short: {str(e)[:160]}")
+                voiced = False
+                spec = spec_for(post, [p for p in pics if not p.get("card")], sentences, [(t, []) for t in sentences])
+                spec["voiced"] = False
+                spec["beats"] = silent_beats(post, spec["pics"], sentences, tmp)
+                built = N.build_silent(spec, out_mp4, tmp / "silent")
     used = [spec["pics"][b[2]] for b in built["beats"]]
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used if p.get("credit")))
     if info is not None:
