@@ -43,6 +43,8 @@ class Fake:
         self.waiting, self.fail_list, self.fail_start, self.fail_all = list(waiting), set(fail_list), set(fail_start), fail_all
         self.started = []
         self.calls = 0
+        self.now = utc("2026-12-02 11:05")
+        self.cancelled, self.forced, self.cancel_error = [], [], ""
 
     def __call__(self, *a):
         self.calls += 1
@@ -56,7 +58,19 @@ class Fake:
                 raise T.GhError("rate limited")
             # a hundred ordinary runs, plus whatever waits: the real list is mostly publish, engage and ci
             rows = [{"workflowName": "ci", "status": "completed"} for _ in range(100)]
-            return json.dumps([{"workflowName": w, "status": "queued"} for w in self.waiting] + rows)
+            # a waiting entry is (workflow, minutes old) or just a workflow name (five minutes old)
+            ws = [w if isinstance(w, tuple) else (w, 5) for w in self.waiting]
+            return json.dumps([{"databaseId": 1000 + i, "workflowName": w, "status": "queued",
+                                "createdAt": (self.now - timedelta(minutes=age)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+                               for i, (w, age) in enumerate(ws)] + rows)
+        if a[:2] == ("run", "cancel"):
+            self.cancelled.append(a[2])
+            if self.cancel_error:
+                raise T.GhError(self.cancel_error)
+            return ""
+        if a[0] == "api":
+            self.forced.append(a[-1])
+            return ""
         if a[:2] == ("workflow", "run"):
             name = a[2][:-4]
             if name in self.fail_start:
@@ -71,6 +85,7 @@ def at(when, fake, **kw):
     """One pass at `when`; returns (exit code, [started names], log lines)."""
     lines = []
     fake.started = []
+    fake.now = utc(when)
     code = T.Tick(utc(when), call=fake, say=lines.append).step()
     return code, [s[0] for s in fake.started], lines
 
@@ -163,6 +178,52 @@ class OneDeskRunAtATime(unittest.TestCase):
         """The old check named only publish, engage, daily and weekly: a waiting delete was replaced by the next publish."""
         for waiting in ("delete", "withdraw", "crosspost", "story-now", "feeds", "sourcewatch", "benchmark", "corrections"):
             self.assertEqual(desk_started(at("2026-12-02 11:05", Fake(waiting=[waiting]))[1]), [], waiting)
+
+    def test_a_ghost_queued_run_does_not_stop_the_clock(self):
+        """7 Dec 2026: a startup_failure left publish, site and fixer queued for 22 h and the desk started nothing for 10 h."""
+        fake = Fake(waiting=[("publish", 600), ("site", 600), ("fixer", 600)])
+        code, started, lines = at("2026-12-02 11:05", fake)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(desk_started(started)), 1)
+        self.assertEqual(sorted(fake.cancelled), ["1000", "1001", "1002"])
+        self.assertTrue(any("ghost run" in l for l in lines))
+
+    def test_a_run_waiting_26_minutes_is_ignored_but_not_yet_cancelled(self):
+        fake = Fake(waiting=[("publish", 26)])
+        code, started, _ = at("2026-12-02 11:05", fake)
+        self.assertEqual(len(desk_started(started)), 1)
+        self.assertEqual(fake.cancelled, [])
+
+    def test_a_young_queued_run_still_blocks(self):
+        fake = Fake(waiting=[("publish", 24)])
+        code, started, _ = at("2026-12-02 11:05", fake)
+        self.assertEqual((code, desk_started(started), fake.cancelled), (10, [], []))
+
+    def test_a_run_with_no_date_still_blocks(self):
+        fake = Fake(waiting=["publish"])
+        orig = fake.__call__
+        def nodate(*a):
+            out = orig(*a)
+            return out.replace('"createdAt"', '"x"') if a[:2] == ("run", "list") and "--workflow" not in a else out
+        code, started, _ = at("2026-12-02 11:05", nodate)
+        self.assertEqual((code, desk_started(started)), (10, []))
+
+    def test_cancelling_a_completed_ghost_is_not_an_error(self):
+        fake = Fake(waiting=[("publish", 600)])
+        fake.cancel_error = "Cannot cancel a workflow run that is completed"
+        code, started, lines = at("2026-12-02 11:05", fake)
+        self.assertEqual(code, 0)
+        self.assertEqual(fake.forced, [])
+        self.assertTrue(any("already completed" in l for l in lines))
+        self.assertEqual(len(desk_started(started)), 1)
+
+    def test_a_ghost_that_refuses_cancel_is_force_cancelled(self):
+        fake = Fake(waiting=[("publish", 600)])
+        fake.cancel_error = "HTTP 409"
+        code, started, _ = at("2026-12-02 11:05", fake)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(fake.forced), 1)
+        self.assertIn("force-cancel", fake.forced[0])
 
     def test_a_waiting_run_of_another_group_does_not_block(self):
         fake = Fake({k: [run("2026-12-02T10:55:00Z")] for k in ("daily", "corrections", "feeds", "sourcewatch")}, waiting=["newsletter", "site", "ci"])

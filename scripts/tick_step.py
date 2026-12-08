@@ -30,6 +30,12 @@ WAITING = ("queued", "pending", "waiting")
 # GitHub reports a job that hit its timeout, or one superseded in a concurrency group, as "cancelled". They do not count
 # as "ran today", except that this many of them do: a job that always times out is not restarted every five minutes.
 CANCELLED_LIMIT = 3
+# A run that has been waiting longer than this is not waiting for a runner, it is stuck: on 7 Dec 2026 an `engage` run ended in
+# startup_failure and the four desk-group runs behind it (publish, site x2, fixer) stayed "queued" for 22 h, and the clock
+# started nothing for 10 h because pick() saw them in the last 100 runs.
+GHOST_AFTER = timedelta(minutes=25)    # older than this: no longer counts as "a desk run is waiting"
+CANCEL_AFTER = timedelta(minutes=30)   # older than this: cancelled so it stops filling the 100-run window
+GHOST_WORKFLOWS = DESK + ("site", "fixer")
 FMT = "%Y-%m-%dT%H:%M:%SZ"
 
 
@@ -95,15 +101,45 @@ class Tick:
             return False
         return True
 
+    def age(self, run):
+        """How long a run has existed. A run with no readable date counts as brand new: unknown must not start a second dispatch."""
+        try:
+            return self.now - datetime.strptime(run.get("createdAt") or "", FMT).replace(tzinfo=timezone.utc)
+        except ValueError:
+            return timedelta(0)
+
+    def cancel_ghosts(self, ghosts):
+        """Log and cancel runs stuck in a waiting state. A run that is already completed cannot be cancelled: that is the
+        goal reached, not an error (and `site`/`fixer` ghosts only cost the watchdog a wrong message, so they go too)."""
+        for r in ghosts:
+            rid, name = r.get("databaseId"), r.get("workflowName")
+            mins = int(self.age(r).total_seconds() // 60)
+            self.log(f"ghost run: {name} {rid} has been {r.get('status')} for {mins} min; ignored, cancelling")
+            if not rid:
+                continue
+            try:
+                self.call("run", "cancel", str(rid))
+            except GhError as e:
+                if "completed" in str(e).lower():
+                    self.log(f"ghost run {rid} is already completed")
+                    continue
+                try:   # a run stuck before its first job does not always answer a plain cancel
+                    self.call("api", "-X", "POST", f"repos/{{owner}}/{{repo}}/actions/runs/{rid}/force-cancel")
+                except GhError as e2:
+                    self.log(f"ghost run {rid} could not be cancelled ({e}; {e2})")
+
     # ------------------------------------------------------------------ the desk group: one pick per pass
     def pick(self):
         """(workflow or None, ok). None with ok: a desk run is waiting. ok False: the run list could not be read."""
         try:
-            all_runs = json.loads(self.call("run", "list", "--limit", "100", "--json", "workflowName,status") or "[]")
+            all_runs = json.loads(self.call("run", "list", "--limit", "100", "--json",
+                                            "databaseId,workflowName,status,createdAt") or "[]")
         except (GhError, ValueError) as e:
             self.log(f"could not read the run list ({e})")
             return None, False
-        if any(r.get("workflowName") in DESK and r.get("status") in WAITING for r in all_runs):
+        waiting = [r for r in all_runs if r.get("workflowName") in GHOST_WORKFLOWS and r.get("status") in WAITING]
+        self.cancel_ghosts([r for r in waiting if self.age(r) > CANCEL_AFTER])
+        if any(r.get("workflowName") in DESK and self.age(r) <= GHOST_AFTER for r in waiting):
             return None, True
         h, m, dow = self.now.hour, self.now.minute, self.dow
         monday = dow == 1
