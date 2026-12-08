@@ -142,8 +142,28 @@
   ],
   "seconds": 8.0
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-08T14:09:19+00:00",
  "story": "",
- "issue": 74
+ "issue": 74,
+ "photo_truth": {
+  "at": "2026-12-08T14:50:27+00:00",
+  "files": {
+   "Clouds over the Capitol (13982902993).jpg": {
+    "file": "Clouds over the Capitol (13982902993).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+    "sha1": "f348508243a9913bc321c06d829bf494a3104913",
+    "checked_at": "2026-12-08T14:50:27+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-08T14:50:27+00:00",
+ "published": "2026-12-08T14:52:40+00:00",
+ "media_id": "18147728278588080",
+ "permalink": "https://www.instagram.com/p/DgsQsWxm6rA/"
 }
