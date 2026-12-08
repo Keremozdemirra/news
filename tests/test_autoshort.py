@@ -146,9 +146,9 @@ class Voice(unittest.TestCase):
             self.assertFalse(A.voice_wanted())
         with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value=""):
             self.assertFalse(A.voice_wanted())
-        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
                 mock.patch.object(voice, "credits_ok", return_value=False), mock.patch.object(A, "cfg", return_value=2), \
-                mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
+                mock.patch.object(shorts, "_state", return_value={"attempted": {}}), mock.patch.object(A.desk, "STATE", Path(t)):
             self.assertFalse(A.voice_wanted())
         with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
                 mock.patch.object(voice, "credits_ok", return_value=True), mock.patch.object(A, "cfg", return_value=2), \
