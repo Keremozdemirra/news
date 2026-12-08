@@ -284,7 +284,7 @@
     "reel_trial": "",
     "utm": false,
     "tg_preview_test": false,
-    "shorts": false,
+    "shorts": true,
     "shorts_per_day": 4,
     "shorts_windows": [[9, 12], [13, 16], [17, 20], [21, 24]],
     "shorts_spacing_minutes": 180,
@@ -312,11 +312,11 @@
     "newsletter_referral": false,
     "fixer": true,
     "require_contribution": false,
-  "format_ranking": false,
+  "format_ranking": true,
   "format_quote": false,
-  "format_numbers": false,
-  "format_explainer": false,
-  "format_guide": false
+  "format_numbers": true,
+  "format_explainer": true,
+  "format_guide": true
   },
   "send_prompts": [
     {

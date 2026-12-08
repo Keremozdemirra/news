@@ -79,13 +79,11 @@ def _head(text, size, color=WHITE, top=0, weight=800, lh=1.02, track=-0.03):
 
 
 def _kicker(text):
-    """A label over a photo carries its own soft shade (pixels, so the contrast gate reads it): a bright patch of the picture at that
-    height (pink blossoms under "Top 5", 7 Dec: 3.2:1) must never hold a frame for a label. The shade is a dark pad whose edges fade
-    out with a mask, so it reads as a darker patch of the photo, not as a box."""
+    """A label over a photo darkens only the picture right around its letters (layered text shadows, pixels the contrast gate
+    reads), so a bright patch at that height (pink blossoms under "Top 5", 7 Dec: 3.2:1) cannot hold a frame. No pad behind it:
+    the owner called the dark patch around "The number" bad (8 Dec)."""
     return (f'<div style="font-size:30px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#f2f2f2;align-self:flex-start;'
-            f'padding:26px 110px 26px 60px;margin:-26px 0 -4px -60px;background:rgba(0,0,0,.82);'
-            f'-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)">'
-            f'<span style="text-shadow:0 2px 12px rgba(0,0,0,.5)">{e(text)}</span></div>')
+            f'margin:0 0 22px 0;text-shadow:0 0 6px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.75),0 2px 28px rgba(0,0,0,.6)">{e(text)}</div>')
 
 
 def _logo_white(uri, h=120):
