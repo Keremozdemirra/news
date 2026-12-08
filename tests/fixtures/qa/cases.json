@@ -1,0 +1,855 @@
+[
+ {
+  "id": "good-cover-huang",
+  "kind": "feed",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/covers/cut/1-huang-nvidia.png",
+  "why": "approved 7 Dec final, cut-out version",
+  "frames": [
+   "good-cover-huang.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+  "dek": "Attorney General Todd Blanche says prosecutors are still investigating Nvidia, and he calls it a good corporate citizen so far.",
+  "caption": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law\n\nNvidia, Jensen Huang \u00b7 Business\n\nBlanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.\n\nReported by Bloomberg; CNBC; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-07-0821-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+  "body": "Blanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.",
+  "sources": [
+   "Bloomberg",
+   "CNBC",
+   "TechCrunch"
+  ],
+  "photo_title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Jensen Huang",
+  "categories": []
+ },
+ {
+  "id": "good-cover-trump-tiktok",
+  "kind": "feed",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/covers/cut/2-trump-tiktok.png",
+  "why": "approved 7 Dec final, cut-out version",
+  "frames": [
+   "good-cover-trump-tiktok.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "NYT says TikTok's $300 million settlement was used for Trump's D.C. projects",
+  "dek": "TikTok's $300 million settlement went to a National Park Service donations account that can support projects including the stalled arch and the White House ballroom.",
+  "caption": "NYT says TikTok's $300 million settlement was used for Trump's D.C. projects\n\nTikTok, Donald Trump \u00b7 Politics\n\nTikTok's $300 million settlement went to a National Park Service donations account that can support projects including the stalled arch and the White House ballroom. Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.\n\nEarlier on BoardRead: BoardRead's 16th report on Donald Trump in seven days. On 3 Dec: Azerbaijan's Aliyev gives Trump a rug bearing his face.\n\nReported by The New York Times; The Verge; CNBC.\nFull article and sources: boardread.news/s/2026-12-07-0821-3\n\nSend this on if you follow US government spending or TikTok.\n\n#tiktok #donaldtrump #politics\n\nWritten by AI from named newsrooms.",
+  "body": "Lawmakers are pressing for answers over hundreds of millions of dollars in undisclosed donations.",
+  "sources": [
+   "The New York Times",
+   "The Verge",
+   "CNBC"
+  ],
+  "photo_title": "TikTok Headquarters",
+  "photo_file": "TikTok Headquarters.jpg",
+  "credit": "Photo: Coolcaesar, CC BY 4.0, via Wikimedia Commons",
+  "company": "TikTok",
+  "person": "Donald Trump",
+  "categories": []
+ },
+ {
+  "id": "good-cover-ratcliffe",
+  "kind": "feed",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/covers/cut/4-ratcliffe-cia.png",
+  "why": "approved 7 Dec final, cut-out version",
+  "frames": [
+   "good-cover-ratcliffe.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "CIA's Ratcliffe says Putin unlikely to consider peace before spring",
+  "dek": "Ratcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg.",
+  "caption": "CIA's Ratcliffe says Putin unlikely to consider peace before spring\n\nCIA, John Ratcliffe \u00b7 World\n\nRatcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg. Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it.\n\nReported by CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-1005-2\n\nSend this on if you track the Ukraine war and peace talks.\n\n#cia #ratcliffe #worldnews\n\nWritten by AI from named newsrooms.",
+  "body": "Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it. Ratcliffe says the Kremlin's view of the war is rosier than that of U.S. intelligence.",
+  "sources": [
+   "CNBC",
+   "The Guardian"
+  ],
+  "photo_title": "John Ratcliffe official photo",
+  "photo_file": "John Ratcliffe official photo.jpg",
+  "credit": "Photo: Office of the Director of National Intelligence, Public domain, via Wikimedia Commons",
+  "company": "CIA",
+  "person": "John Ratcliffe",
+  "categories": [
+   "John Ratcliffe"
+  ]
+ },
+ {
+  "id": "good-cover-schumer",
+  "kind": "feed",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/covers/cut/5-schumer.png",
+  "why": "approved 7 Dec final, cut-out version",
+  "frames": [
+   "good-cover-schumer.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Senate Democratic leader Chuck Schumer won't seek re-election in 2028",
+  "dek": "New York Sen. Chuck Schumer, 76, will retire at the end of 2028 after first winning office in 1974.",
+  "caption": "Senate Democratic leader Chuck Schumer won't seek re-election in 2028\n\nChuck Schumer \u00b7 Politics\n\nNew York Sen. Chuck Schumer, 76, will retire at the end of 2028 after first winning office in 1974. Senate Democratic Leader Chuck Schumer said in a New York Times interview published early Sunday: \"It's time to pass the torch.\"\n\nReported by The New York Times; NPR; The Guardian; CNBC and 2 more.\nFull article and sources: boardread.news/s/2026-12-07-0748-3\n\nSend this to a colleague who follows policy.\n\n#schumer #politics #government\n\nWritten by AI from named newsrooms.",
+  "body": "Senate Democratic Leader Chuck Schumer said in a New York Times interview published early Sunday: \"It's time to pass the torch.\" Schumer's office confirmed the plans. Schumer fended off a bid to oust him as Democratic leader before announcing the decision.",
+  "sources": [
+   "The New York Times",
+   "NPR",
+   "The Guardian",
+   "CNBC",
+   "BBC",
+   "Axios"
+  ],
+  "photo_title": "Chuck Schumer January 2016",
+  "photo_file": "Chuck Schumer January 2016.jpg",
+  "credit": "Photo: Senate Democrats https://www.flickr.com/photos/sdmc/, CC BY 2.0, via Wikimedia Commons",
+  "company": "",
+  "person": "Chuck Schumer",
+  "categories": []
+ },
+ {
+  "id": "good-cover-schwesinger",
+  "kind": "feed",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/covers/cut/extra-schwesinger-browns.png",
+  "why": "approved 7 Dec final, cut-out version",
+  "frames": [
+   "good-cover-schwesinger.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Browns linebacker Carson Schwesinger fractures leg, out for the season",
+  "dek": "Linebacker Carson Schwesinger, the reigning Defensive Rookie of the Year, broke his tibia and fibula in a win over the Bengals.",
+  "caption": "Browns linebacker Carson Schwesinger fractures leg, out for the season\n\nCarson Schwesinger \u00b7 Sport\n\nLinebacker Carson Schwesinger, the reigning Defensive Rookie of the Year, broke his tibia and fibula in a win over the Bengals. Schwesinger will miss the rest of the season and was to have surgery Sunday night.\n\nReported by ESPN; CBS Sports.\nFull article and sources: boardread.news/s/2026-12-07-0930-2\n\nSend this on if you follow the Browns.\n\n#schwesinger #sport #sports\n\nWritten by AI from named newsrooms.",
+  "body": "Schwesinger will miss the rest of the season and was to have surgery Sunday night.",
+  "sources": [
+   "ESPN",
+   "CBS Sports"
+  ],
+  "photo_title": "Carson Schwesinger 2025 Browns Camp (cropped)",
+  "photo_file": "Carson Schwesinger 2025 Browns Camp (cropped).jpg",
+  "credit": "Photo: Erik Drost, CC BY 4.0, via Wikimedia Commons",
+  "company": "",
+  "person": "Carson Schwesinger",
+  "categories": []
+ },
+ {
+  "id": "good-cover-trump-nvidia",
+  "kind": "feed",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/covers/cut/3-trump-nvidia.png",
+  "why": "approved 7 Dec final, cut-out version",
+  "frames": [
+   "good-cover-trump-nvidia.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Filings show nearly a dozen ties between Trump family and Nvidia",
+  "dek": "The ties include Trump's own Nvidia stock, according to the filings.",
+  "caption": "Filings show nearly a dozen ties between Trump family and Nvidia\n\nDonald Trump \u00b7 Politics\n\nThe ties include Trump's own Nvidia stock, according to the filings. The family holds stakes in data center and AI companies that work with Nvidia. The New York Times says the ties create new concerns about conflicts of interest.\n\nReported by The New York Times.\n\nSend this to a colleague who follows policy.\n\n#politics #nvidia\n\nWritten by AI from named newsrooms.",
+  "body": "The family holds stakes in data center and AI companies that work with Nvidia. The New York Times says the ties create new concerns about conflicts of interest.",
+  "sources": [
+   "New York Times",
+   "The New York Times"
+  ],
+  "photo_title": "Donald Trump official portrait",
+  "photo_file": "Donald Trump official portrait.jpg",
+  "credit": "Photo: Shealeah Craighead, Public domain, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Donald Trump",
+  "categories": []
+ },
+ {
+  "id": "good-cover-huang-nocut",
+  "kind": "feed",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/covers/nocut/1-huang-nvidia.png",
+  "why": "approved fallback (no cut-out)",
+  "frames": [
+   "good-cover-huang-nocut.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+  "dek": "Attorney General Todd Blanche says prosecutors are still investigating Nvidia, and he calls it a good corporate citizen so far.",
+  "caption": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law\n\nNvidia, Jensen Huang \u00b7 Business\n\nBlanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.\n\nReported by Bloomberg; CNBC; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-07-0821-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+  "body": "Blanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.",
+  "sources": [
+   "Bloomberg",
+   "CNBC",
+   "TechCrunch"
+  ],
+  "photo_title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Jensen Huang",
+  "categories": []
+ },
+ {
+  "id": "good-story-last12",
+  "kind": "story",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/stories/day-1207/0840-last12.png",
+  "why": "approved 7 Dec story frame",
+  "frames": [
+   "good-story-last12.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Today on BoardRead: the stories of 7 December",
+  "dek": "",
+  "caption": "",
+  "body": "",
+  "sources": [],
+  "photo_title": "",
+  "photo_file": "",
+  "credit": "",
+  "company": "",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "good-story-company",
+  "kind": "story",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/stories/day-1207/1340-company.png",
+  "why": "approved 7 Dec story frame",
+  "frames": [
+   "good-story-company.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Today on BoardRead: the stories of 7 December",
+  "dek": "",
+  "caption": "",
+  "body": "",
+  "sources": [],
+  "photo_title": "",
+  "photo_file": "",
+  "credit": "",
+  "company": "",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "good-story-today",
+  "kind": "story",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/stories/day-1207/1600-today.png",
+  "why": "approved 7 Dec story frame",
+  "frames": [
+   "good-story-today.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Today on BoardRead: the stories of 7 December",
+  "dek": "",
+  "caption": "",
+  "body": "",
+  "sources": [],
+  "photo_title": "",
+  "photo_file": "",
+  "credit": "",
+  "company": "",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "good-story-rates",
+  "kind": "story",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/stories/day-1207/2200-markets-b.png",
+  "why": "approved 7 Dec story frame",
+  "frames": [
+   "good-story-rates.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Today on BoardRead: the stories of 7 December",
+  "dek": "",
+  "caption": "",
+  "body": "",
+  "sources": [],
+  "photo_title": "",
+  "photo_file": "",
+  "credit": "",
+  "company": "",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "good-short-huang",
+  "kind": "short",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/video-r2/1-huang-blanche.mp4",
+  "why": "approved r2 Short, key frames",
+  "frames": [
+   "good-short-huang-1.jpg",
+   "good-short-huang-2.jpg"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+  "dek": "Attorney General Todd Blanche says prosecutors are still investigating Nvidia, and he calls it a good corporate citizen so far.",
+  "caption": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law\n\nNvidia, Jensen Huang \u00b7 Business\n\nBlanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.\n\nReported by Bloomberg; CNBC; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-07-0821-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+  "body": "Blanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.",
+  "sources": [
+   "Bloomberg",
+   "CNBC",
+   "TechCrunch"
+  ],
+  "photo_title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Jensen Huang",
+  "categories": []
+ },
+ {
+  "id": "good-short-schumer",
+  "kind": "short",
+  "expect": "pass",
+  "expect_codes": [],
+  "origin": "final-1207/video-r2/2-schumer-retire.mp4",
+  "why": "approved r2 Short, key frames",
+  "frames": [
+   "good-short-schumer-1.jpg",
+   "good-short-schumer-2.jpg"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "headline": "Senate Democratic leader Chuck Schumer won't seek re-election in 2028",
+  "dek": "New York Sen. Chuck Schumer, 76, will retire at the end of 2028 after first winning office in 1974.",
+  "caption": "Senate Democratic leader Chuck Schumer won't seek re-election in 2028\n\nChuck Schumer \u00b7 Politics\n\nNew York Sen. Chuck Schumer, 76, will retire at the end of 2028 after first winning office in 1974. Senate Democratic Leader Chuck Schumer said in a New York Times interview published early Sunday: \"It's time to pass the torch.\"\n\nReported by The New York Times; NPR; The Guardian; CNBC and 2 more.\nFull article and sources: boardread.news/s/2026-12-07-0748-3\n\nSend this to a colleague who follows policy.\n\n#schumer #politics #government\n\nWritten by AI from named newsrooms.",
+  "body": "Senate Democratic Leader Chuck Schumer said in a New York Times interview published early Sunday: \"It's time to pass the torch.\" Schumer's office confirmed the plans. Schumer fended off a bid to oust him as Democratic leader before announcing the decision.",
+  "sources": [
+   "The New York Times",
+   "NPR",
+   "The Guardian",
+   "CNBC",
+   "BBC",
+   "Axios"
+  ],
+  "photo_title": "Chuck Schumer January 2016",
+  "photo_file": "Chuck Schumer January 2016.jpg",
+  "credit": "Photo: Senate Democrats https://www.flickr.com/photos/sdmc/, CC BY 2.0, via Wikimedia Commons",
+  "company": "",
+  "person": "Chuck Schumer",
+  "categories": []
+ },
+ {
+  "id": "bad-v4-card-0845-5",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "old_design"
+  ],
+  "origin": "media branch 2026-12-08-0845-5",
+  "why": "live 8 Dec on Instagram, Threads, Bluesky: boxed plate, serif headline, tab box",
+  "frames": [
+   "bad-v4-card-0845-5.jpg",
+   "bad-v4-detail-0845-5.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "EU puts Azure and Amazon Web Services under Big Tech rules",
+  "dek": "Microsoft's Azure and Amazon Web Services must now comply with the European Union's gatekeeper rules, against their will.",
+  "caption": "EU puts Azure and Amazon Web Services under Big Tech rules\n\nAmazon \u00b7 Politics\n\nMicrosoft's Azure and Amazon Web Services must now comply with the European Union's gatekeeper rules, against their will. The rulebook is designed to stop large technology companies from abusing their power.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-0845-5\n\nSend this on if you use Microsoft Azure or Amazon Web Services.\n\n#amazon #politics #government\n\nWritten by AI from named newsrooms.",
+  "body": "The rulebook is designed to stop large technology companies from abusing their power.",
+  "sources": [
+   "CNA",
+   "Bloomberg"
+  ],
+  "photo_title": "BRS2 Amazon fulfilment centre in Swindon 2025 01",
+  "photo_file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+  "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+  "company": "Amazon",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "bad-v4-woolworths-za-0748-4",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "old_design",
+   "wrong_subject"
+  ],
+  "origin": "media branch 2026-12-07-0748-4",
+  "why": "live 7 Dec: paper field, serif, and a South African Woolworths shop on an Australian story",
+  "frames": [
+   "bad-v4-woolworths-za-0748-4.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Hackers offer Woolworths customer data for sale on dark web",
+  "dek": "Police have launched a criminal investigation into the breach of Woolworths customer records.",
+  "caption": "Hackers offer Woolworths customer data for sale on dark web\n\nWoolworths \u00b7 Business\n\nPolice have launched a criminal investigation into the breach of Woolworths customer records. The hackers accessed the data on Friday, and a dark web listing prices it between $US100,000 and $US200,000.\n\nReported by The Sydney Morning Herald; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-07-0748-4\n\nSend this on if you shop at Woolworths.\n\n#woolworths #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+  "body": "The hackers accessed the data on Friday, and a dark web listing prices it between $US100,000 and $US200,000.",
+  "sources": [
+   "The Sydney Morning Herald",
+   "ABC News Australia"
+  ],
+  "photo_title": "Woolworths Johannesburg",
+  "photo_file": "Woolworths Johannesburg.jpg",
+  "credit": "Photo: Jeff Attaway, CC BY 2.0, via Wikimedia Commons",
+  "company": "Woolworths",
+  "person": "",
+  "categories": [
+   "Interiors of shopping malls in South Africa",
+   "Shopping malls in Johannesburg",
+   "Woolworths (South Africa)"
+  ]
+ },
+ {
+  "id": "bad-v5-woolworths-za",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "wrong_subject"
+  ],
+  "origin": "approved cover html with the 0748-4 photo",
+  "why": "the approved look carrying the same wrong photo: only the subject is wrong (rand price, Johannesburg title and categories)",
+  "frames": [
+   "bad-v5-woolworths-za.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Hackers offer Woolworths customer data for sale on dark web",
+  "dek": "Police have launched a criminal investigation into the breach of Woolworths customer records.",
+  "caption": "Hackers offer Woolworths customer data for sale on dark web\n\nWoolworths \u00b7 Business\n\nPolice have launched a criminal investigation into the breach of Woolworths customer records. The hackers accessed the data on Friday, and a dark web listing prices it between $US100,000 and $US200,000.\n\nReported by The Sydney Morning Herald; ABC News Australia.\nFull article and sources: boardread.news/s/2026-12-07-0748-4\n\nSend this on if you shop at Woolworths.\n\n#woolworths #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+  "body": "The hackers accessed the data on Friday, and a dark web listing prices it between $US100,000 and $US200,000.",
+  "sources": [
+   "The Sydney Morning Herald",
+   "ABC News Australia"
+  ],
+  "photo_title": "Woolworths Johannesburg",
+  "photo_file": "Woolworths Johannesburg.jpg",
+  "credit": "Photo: Jeff Attaway, CC BY 2.0, via Wikimedia Commons",
+  "company": "Woolworths",
+  "person": "",
+  "categories": [
+   "Interiors of shopping malls in South Africa",
+   "Shopping malls in Johannesburg",
+   "Woolworths (South Africa)"
+  ]
+ },
+ {
+  "id": "bad-short-woolworths-za",
+  "kind": "short",
+  "expect": "fail",
+  "expect_codes": [
+   "wrong_subject"
+  ],
+  "origin": "next-short-1208/woolworths.mp4",
+  "why": "the Woolworths Short: hook frame is the Johannesburg shop, the Australian story is about Woolworths Group",
+  "frames": [
+   "bad-short-woolworths-za-1.jpg",
+   "bad-short-woolworths-za-2.jpg"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "headline": "Woolworths shuts online shopping after second cyberattack in days",
+  "dek": "The second attack came four days after hackers accessed a database of customer records, and physical stores are still operating.",
+  "caption": "Woolworths shuts online shopping after second cyberattack in days\n\nWoolworths \u00b7 Business\n\nWoolworths' website showed a message on Tuesday afternoon saying the company is fixing the issue and will restore the site as soon as possible. The shutdown covers online sales at Woolworths, Milkrun and Big W, and temporarily closes Everyday Rewards.\n\nReported by The Straits Times; The Guardian; The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-08-0707-1\n\nSend this on if you shop at Woolworths or use Everyday Rewards.\n\n#woolworths #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+  "body": "Woolworths' website showed a message on Tuesday afternoon saying the company is fixing the issue and will restore the site as soon as possible. Customers cannot reach either the app or the website. The shutdown covers online sales at Woolworths, Milkrun and Big W, and temporarily closes Everyday Rewards.",
+  "sources": [
+   "The Straits Times",
+   "The Guardian",
+   "The Sydney Morning Herald"
+  ],
+  "photo_title": "Woolworths Johannesburg",
+  "photo_file": "Woolworths Johannesburg.jpg",
+  "credit": "Photo: Jeff Attaway, CC BY 2.0, via Wikimedia Commons. Edited",
+  "company": "Woolworths",
+  "person": "",
+  "categories": [
+   "Interiors of shopping malls in South Africa",
+   "Shopping malls in Johannesburg",
+   "Woolworths (South Africa)"
+  ]
+ },
+ {
+  "id": "bad-short-old-look-1208",
+  "kind": "short",
+  "expect": "fail",
+  "expect_codes": [
+   "old_design"
+  ],
+  "origin": "media branch 2026-12-08-1456-short",
+  "why": "live 8 Dec: the old-look Short, paper field, serif, tab box",
+  "frames": [
+   "bad-short-old-look-1208-1.jpg",
+   "bad-short-old-look-1208-3.jpg"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "headline": "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
+  "dek": "",
+  "caption": "",
+  "body": "",
+  "sources": [],
+  "photo_title": "",
+  "photo_file": "",
+  "credit": "",
+  "company": "",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "bad-short-old-look-1130",
+  "kind": "short",
+  "expect": "fail",
+  "expect_codes": [
+   "old_design"
+  ],
+  "origin": "media branch 2026-11-30-1945-short",
+  "why": "30 Nov Short: 'Reported by 6 newsrooms', photo band on a dark panel",
+  "frames": [
+   "bad-short-old-look-1130-1.jpg"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "headline": "Nvidia creates three compliance roles ahead of Huang's congressional hearings",
+  "dek": "",
+  "caption": "",
+  "body": "",
+  "sources": [],
+  "photo_title": "",
+  "photo_file": "",
+  "credit": "",
+  "company": "",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "bad-story-shorts-label",
+  "kind": "story",
+  "expect": "fail",
+  "expect_codes": [
+   "platform_term"
+  ],
+  "origin": "drawn from day-1207/0840-last12.png",
+  "why": "synthetic: the approved story frame with 'Shorts' where the date stands",
+  "frames": [
+   "bad-story-shorts-label.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "headline": "Today on BoardRead: the stories of 7 December",
+  "dek": "",
+  "caption": "",
+  "body": "",
+  "sources": [],
+  "photo_title": "",
+  "photo_file": "",
+  "credit": "",
+  "company": "",
+  "person": "",
+  "categories": []
+ },
+ {
+  "id": "bad-text-over-face",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "text_on_face"
+  ],
+  "origin": "drawn from covers/cut/1-huang-nvidia.png",
+  "why": "synthetic: the approved Huang cover with the headline drawn across his face",
+  "frames": [
+   "bad-text-over-face.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+  "dek": "Attorney General Todd Blanche says prosecutors are still investigating Nvidia, and he calls it a good corporate citizen so far.",
+  "caption": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law\n\nNvidia, Jensen Huang \u00b7 Business\n\nBlanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.\n\nReported by Bloomberg; CNBC; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-07-0821-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+  "body": "Blanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.",
+  "sources": [
+   "Bloomberg",
+   "CNBC",
+   "TechCrunch"
+  ],
+  "photo_title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Jensen Huang",
+  "categories": []
+ },
+ {
+  "id": "bad-cut-off-text",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "cut_text"
+  ],
+  "origin": "drawn from covers/cut/4-ratcliffe-cia.png",
+  "why": "synthetic: the headline runs off the right edge",
+  "frames": [
+   "bad-cut-off-text.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "CIA's Ratcliffe says Putin unlikely to consider peace before spring",
+  "dek": "Ratcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg.",
+  "caption": "CIA's Ratcliffe says Putin unlikely to consider peace before spring\n\nCIA, John Ratcliffe \u00b7 World\n\nRatcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg. Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it.\n\nReported by CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-1005-2\n\nSend this on if you track the Ukraine war and peace talks.\n\n#cia #ratcliffe #worldnews\n\nWritten by AI from named newsrooms.",
+  "body": "Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it. Ratcliffe says the Kremlin's view of the war is rosier than that of U.S. intelligence.",
+  "sources": [
+   "CNBC",
+   "The Guardian"
+  ],
+  "photo_title": "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u041f\u0443\u0442\u0438\u043d (08-03-2024) (cropped) (higher res) 2",
+  "photo_file": "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u041f\u0443\u0442\u0438\u043d (08-03-2024) (cropped) (higher res) 2.jpg",
+  "credit": "Photo: \u041f\u0440\u0435\u0441\u0441-\u0441\u043b\u0443\u0436\u0431\u0430 \u041f\u0440\u0435\u0437\u0438\u0434\u0435\u043d\u0442\u0430 \u0420\u0424, CC BY 4.0, via Wikimedia Commons",
+  "company": "CIA",
+  "person": "John Ratcliffe",
+  "categories": []
+ },
+ {
+  "id": "bad-caption-shorts-term",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "platform_term"
+  ],
+  "origin": "covers/cut/1-huang-nvidia.png",
+  "why": "approved cover with 'YouTube Shorts' in an Instagram caption",
+  "frames": [
+   "bad-caption-shorts-term.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+  "dek": "Attorney General Todd Blanche says prosecutors are still investigating Nvidia, and he calls it a good corporate citizen so far.",
+  "caption": "Watch the full Short on YouTube Shorts\n\nNvidia, Jensen Huang \u00b7 Business\n\nBlanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.\n\nReported by Bloomberg; CNBC; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-07-0821-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+  "body": "Blanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.",
+  "sources": [
+   "Bloomberg",
+   "CNBC",
+   "TechCrunch"
+  ],
+  "photo_title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Jensen Huang",
+  "categories": []
+ },
+ {
+  "id": "bad-slop-caption",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "slop"
+  ],
+  "origin": "covers/cut/1-huang-nvidia.png",
+  "why": "approved cover with AI-slop caption and dek",
+  "frames": [
+   "bad-slop-caption.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+  "dek": "In today's fast-paced world, Nvidia's game-changing chips are reshaping the landscape.",
+  "caption": "In today's fast-paced world, this game-changer is reshaping the AI landscape. Stay tuned!\n\nNvidia, Jensen Huang \u00b7 Business\n\nBlanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.\n\nReported by Bloomberg; CNBC; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-07-0821-1\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #jensenhuang #business\n\nWritten by AI from named newsrooms.",
+  "body": "Blanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.",
+  "sources": [
+   "Bloomberg",
+   "CNBC",
+   "TechCrunch"
+  ],
+  "photo_title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Jensen Huang",
+  "categories": []
+ },
+ {
+  "id": "bad-unsupported-claim",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "unsupported_claim"
+  ],
+  "origin": "covers/cut/1-huang-nvidia.png",
+  "why": "approved cover, caption invents 4,000 job cuts that the headline and dek never state",
+  "frames": [
+   "bad-unsupported-claim.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke law",
+  "dek": "Attorney General Todd Blanche says prosecutors are still investigating Nvidia, and he calls it a good corporate citizen so far.",
+  "caption": "Nvidia will cut 4,000 jobs after the DOJ probe, CEO Jensen Huang confirmed on Monday.\n\n#nvidia #business #ai\n\nWritten by AI from named newsrooms.",
+  "body": "Blanche told ABC's This Week that the Justice Department has found no evidence of crimes by Nvidia or its chief executive, Jensen Huang. Bloomberg's Kevin Whitelaw says bipartisan concerns over Huang's actions remain.",
+  "sources": [
+   "Bloomberg",
+   "CNBC",
+   "TechCrunch"
+  ],
+  "photo_title": "Jensen huang stanford 2026-04-30 008 (cropped)",
+  "photo_file": "Jensen huang stanford 2026-04-30 008 (cropped).jpg",
+  "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+  "company": "Nvidia",
+  "person": "Jensen Huang",
+  "categories": []
+ },
+ {
+  "id": "bad-wrong-person",
+  "kind": "feed",
+  "expect": "fail",
+  "expect_codes": [
+   "wrong_subject"
+  ],
+  "origin": "covers/cut/5-schumer.png (photo_title Chuck Schumer January 2016)",
+  "why": "Schumer's approved cover under the Ratcliffe story: the Commons title names Schumer",
+  "frames": [
+   "bad-wrong-person.jpg"
+  ],
+  "platforms": [
+   "instagram",
+   "facebook",
+   "threads",
+   "bluesky",
+   "telegram"
+  ],
+  "headline": "CIA's Ratcliffe says Putin unlikely to consider peace before spring",
+  "dek": "Ratcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg.",
+  "caption": "CIA's Ratcliffe says Putin unlikely to consider peace before spring\n\nCIA, John Ratcliffe \u00b7 World\n\nRatcliffe expects Ukraine to hold through the winter, and says Putin may be pushed to negotiate as Ukrainian long-range strikes hit Moscow and St Petersburg. Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it.\n\nReported by CNBC; The Guardian.\nFull article and sources: boardread.news/s/2026-12-07-1005-2\n\nSend this on if you track the Ukraine war and peace talks.\n\n#cia #ratcliffe #worldnews\n\nWritten by AI from named newsrooms.",
+  "body": "Ratcliffe says Russian President Vladimir Putin plans to break Kyiv this winter and the Kremlin is poised to fight through it. Ratcliffe says the Kremlin's view of the war is rosier than that of U.S. intelligence.",
+  "sources": [
+   "CNBC",
+   "The Guardian"
+  ],
+  "photo_title": "Chuck Schumer January 2016",
+  "photo_file": "Chuck Schumer January 2016.jpg",
+  "credit": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons",
+  "company": "CIA",
+  "person": "John Ratcliffe",
+  "categories": [
+   "Chuck Schumer"
+  ]
+ }
+]

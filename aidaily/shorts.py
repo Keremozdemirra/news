@@ -906,6 +906,39 @@ def autoshort_wanted(job):
     return job.get("structure") not in ("brief", "data", "replay", "lasttime")
 
 
+QA_FAILS = {"n": 0}
+
+
+def qa_gate(job, post, mp4):
+    """The pre-publish QA gate for a built Short (qa.py): "" when it may go up, else the reasons. Dry-run and the switch off let the run
+    go on as before. A fail moves this run to the next structure and a second one stops the run (a bad day costs two calls, not six);
+    a judge that could not look is no pass, so the Short waits for the next run."""
+    from . import qa
+    if not qa.enabled():
+        return ""
+    if QA_FAILS["n"] >= qa.ATTEMPTS and not qa.dry():
+        return "the gate already failed two Shorts in this run; nothing more is built or judged"
+    try:
+        with tempfile.TemporaryDirectory() as work:
+            meta = metadata_job(job)
+            sn = meta.get("snippet", {})
+            p = post or {}
+            v = qa.gate_files(job["key"], [(f"short {q.stem}", q) for q in qa.video_frames(mp4, work)], caption=sn.get("description", ""),
+                              headline=(p.get("headlines") or [sn.get("title", "")])[0], dek=p.get("dek", ""), post_id=p.get("id", job["key"]),
+                              photo_file=p.get("photo_file", ""), credit=p.get("credit", ""), sources=p.get("sources") or [], body=p.get("body", ""),
+                              categories=qa.commons_categories(p.get("photo_file", "")) if p.get("photo_file") else [])
+    except Exception as e:  # noqa: BLE001
+        print(f"shorts: qa gate could not look: {type(e).__name__}: {str(e)[:160]}")
+        return "" if qa.dry() else f"the gate could not look ({type(e).__name__})"
+    if qa.dry():
+        return ""
+    if v["verdict"] == "fail":
+        QA_FAILS["n"] += 1
+        return "; ".join(qa.r_text(r) for r in v["reasons"])[:300]
+    # no verdict is not a pass: with the gate enforcing, a Short the judge could not look at waits for the next run
+    return f"the judge could not look: {v.get('error', '')[:120]}" if v["verdict"] == "error" else ""
+
+
 def run(http=_http, render=build):
     """Make and upload one Short when due. Returns the video id or None. Never raises: a failed Short is logged and
     counted, never fatal to the publish run."""
@@ -913,6 +946,7 @@ def run(http=_http, render=build):
     if not ok:
         print(f"shorts: not now ({why})")
         return None
+    QA_FAILS["n"] = 0
     st = _state()
     jobs = plan_jobs(st)
     day = f"{desk.now():%Y-%m-%d}"
@@ -954,6 +988,9 @@ def run(http=_http, render=build):
                 spec = CV.audit_file(mp4, "reel") if Path(mp4).stat().st_size else ["empty file"]
                 if spec:
                     raise ValueError("; ".join(spec))
+                gate = qa_gate(job, post, mp4)
+                if gate:
+                    raise ValueError("qa gate: " + gate)
                 if post:
                     from . import covers as CO
                     job["claim"] = info.get("claim") or (CO.CLAIM[0] if info.get("hook_cover") else "")

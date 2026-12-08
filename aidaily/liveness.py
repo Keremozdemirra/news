@@ -434,9 +434,18 @@ def step_failures(t):
     return out
 
 
+def qa_alarms(rows, t):
+    """The QA gate's two alarms (qa.alarms): posts it kept off social, and a judge that cannot run. Never raises."""
+    try:
+        from . import qa
+        return qa.alarms(rows, t)
+    except Exception:  # noqa: BLE001  an extra alarm never costs the others
+        return []
+
+
 def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
     return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date())
-            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t))
+            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t) + qa_alarms(rows, t))

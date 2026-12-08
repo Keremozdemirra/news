@@ -34,6 +34,23 @@ jobs:
         run: |
           id=$(gh run list --workflow cutouts.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId')
           [ -z "$id" ] || gh run download "$id" -n cutouts -D assets/cache
+      # The pre-publish QA gate (growth.qa_gate): a vision judge looks once at every queued post that would go to a platform and
+      # stores its verdict on the record; the Publish step below sends only what has passed. It has the model's credential and no
+      # platform token, the same split as the YouTube Short step. A failure here leaves the posts unsent, never the run red.
+      - name: QA gate
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          # nothing waiting (most runs): no tool install, no model
+          if python3 -m aidaily qa --due; then
+            scripts/ensure-tools.sh claude
+            export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
+            python3 -m aidaily qa
+          fi
       - name: Publish
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}  # public view counts only; empty = YouTube numbers skipped
