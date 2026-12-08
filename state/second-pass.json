@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T15:50:13+00:00",
-   "checked": 10,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T15:52:11+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,70 +1193,15 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T09:15:10+00:00",
+   "checked": 9,
+   "held": 2,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
-   "headline": "AirAsia adds a carbon surcharge on international flights from Jan 15",
-   "claim": "H",
-   "text": "AirAsia adds a carbon surcharge on international flights from Jan 15",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T08:23:28+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
-   "headline": "Swiss Re sets a lower profit target for next year, blaming margins",
-   "claim": "H",
-   "text": "Chief executive Andreas Berger announced the disappointing target, saying pressure on margins is weighing on next year's profit outlook.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T08:23:28+00:00"
-  },
-  {
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "headline": "Boris Vujčić gives ECB speech on AI opportunity for euro area",
-   "claim": "H",
-   "text": "Boris Vujčić gives ECB speech on AI opportunity for euro area",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T09:02:38+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round",
-   "headline": "McIlroy trails Niemann by six shots at Australian Open",
-   "claim": "S1",
-   "text": "Rory McIlroy was much happier with his game after the round than before it.",
-   "why": "source says much happier after the round; no comparison to before",
-   "verdict": "line dropped",
-   "at": "2026-12-04T09:03:13+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round",
-   "headline": "McIlroy trails Niemann by six shots at Australian Open",
-   "claim": "H",
-   "text": "Rory McIlroy shot a two-under 69 on Friday, a much-improved round, but sits six behind halfway leader Joaquin Niemann.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T09:03:13+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Woolworths says hackers breached its database of 14 million customers",
-   "claim": "C",
-   "text": "Woolworths says hackers breached 14 million customers",
-   "why": "says customers breached, not the database holding them",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T09:39:27+00:00"
-  },
-  {
-   "url": "https://www.bangkokpost.com/business/general/3366420/malaysias-airasia-thai-airasia-thai-airasia-x-to-add-carbon-surcharge-on-international-routes",
-   "headline": "AirAsia adds carbon surcharge on all international flights from Jan 15",
-   "claim": "C",
-   "text": "AirAsia adds international carbon surcharge from Jan 15",
-   "why": "drops 'all' scope qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T09:39:27+00:00"
-  },
   {
    "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
    "headline": "Woolworths says hackers breached its database of 14 million customers",
@@ -3760,6 +3699,67 @@
    "text": "US lifts sanctions on tankers linked to Iran",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+   "headline": "Australian police arrest 40-year-old man on suspicion of spying for China",
+   "claim": "C",
+   "text": "Australia arrests man on suspicion of spying for China",
+   "why": "Says Australia arrests; sources say Australian police did.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T09:15:10+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/start-ups/firstclub-in-early-talks-to-raise-100-mn-at-700-mn-valuation-appoints-avendus-11796714253515.html",
+   "headline": "FirstClub explores $100 million raise at $700 million valuation",
+   "claim": "C",
+   "text": "FirstClub explores $100 million raise at $700 million",
+   "why": "Drops 'valuation', so $700 million reads as the raise amount.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T09:15:10+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261208/p2#a261208p2",
+   "headline": "State Department shuts down SHIFTS payment system after breach, sources say",
+   "claim": "H",
+   "text": "The intrusion, found about two weeks earlier, hit an unclassified system US embassies worldwide use for payments and may affect other federal agencies.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T09:15:10+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users",
+   "headline": "NHN Payco says breach exposed personal data of about 6 million users",
+   "claim": "H",
+   "text": "The South Korean payments firm says login IDs, passwords, payment passwords and card details were not compromised in the incident.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T09:15:10+00:00"
+  },
+  {
+   "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+   "headline": "Suno plans to label AI music by human effort",
+   "claim": "H",
+   "text": "Suno plans to label AI music by human effort",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T09:15:10+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+   "headline": "Australian police arrest 40-year-old man on suspicion of spying for China",
+   "claim": "H",
+   "text": "Australian police arrest 40-year-old man on suspicion of spying for China",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T09:15:10+00:00"
+  },
+  {
+   "url": "https://www.livemint.com/companies/start-ups/firstclub-in-early-talks-to-raise-100-mn-at-700-mn-valuation-appoints-avendus-11796714253515.html",
+   "headline": "FirstClub explores $100 million raise at $700 million valuation",
+   "claim": "H",
+   "text": "The quick-commerce startup has hired Avendus Capital to advise, and the figure would nearly triple its June valuation as it moves beyond premium groceries.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T09:15:10+00:00"
   }
  ]
 }

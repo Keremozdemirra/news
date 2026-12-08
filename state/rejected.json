@@ -4,16 +4,6 @@
   "n": 2,
   "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
  },
- "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu": {
-  "at": "2026-12-07T08:58:41+00:00",
-  "n": 2,
-  "why": "same event as story 1"
- },
- "https://businessday.ng/world/article/world-in-brief-iran-allows-women-motorcycle-licences-botswana-diamond-heads-to-auction-eisenkot-claims-netanyahus-government-is-set-to-fall-and-other-stories/": {
-  "at": "2026-12-07T08:58:41+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": {
   "at": "2026-12-07T09:28:52+00:00",
   "n": 2,
@@ -193,5 +183,10 @@
   "at": "2026-12-08T08:45:35+00:00",
   "n": 3,
   "why": "not relevant to the audience"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/": {
+  "at": "2026-12-08T09:15:50+00:00",
+  "n": 6,
+  "why": "repeats recent headline R14"
  }
 }

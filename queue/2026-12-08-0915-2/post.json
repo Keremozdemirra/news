@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-08-0915-2",
+ "batch": "2026-12-08-0915",
+ "n": 2,
+ "created": "2026-12-08T09:15:58+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Some Nvidia directors weigh another filing delay, sources say\n\nNvidia · Business\n\nSome board members are wary of racing a regulatory deadline, while the finance team expects to finish the delayed filing on December 9.\n\nReported by Semafor; CNA.\nFull article and sources: boardread.news/s/2026-12-08-0915-2\n\nSend this on if you hold Nvidia shares.\n\n#nvidia #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261207/p66#a261207p66"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/nvidia-directors-mull-further-delay-in-filing-earnings-report-semafor-says-6620661",
+  "https://www.techmeme.com/261207/p66#a261207p66"
+ ],
+ "headlines": [
+  "Some Nvidia directors weigh another filing delay, sources say"
+ ],
+ "cover": "Some Nvidia directors weigh another delay, sources say",
+ "share_for": "if you hold Nvidia shares",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.627,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Nvidia"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Some board members are wary of racing a regulatory deadline, while the finance team expects to finish the delayed filing on December 9.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "9e27437718b7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Semafor",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-08T02:37:38+00:00"
+  ],
+  [
+   "Semafor",
+   "2026-12-08T03:15:00+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/nvidia-directors-mull-further-delay-in-filing-earnings-report-semafor-says-6620661"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

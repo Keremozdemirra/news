@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-08-0915-1",
+ "batch": "2026-12-08-0915",
+ "n": 1,
+ "created": "2026-12-08T09:15:58+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "State Department shuts down SHIFTS payment system after breach, sources say\n\nThe intrusion, found about two weeks earlier, hit an unclassified system US embassies worldwide use for payments and may affect other federal agencies. The FT said several US government networks have been compromised over recent weeks.\n\nReported by NBC; CNA; Financial Times; CNBC.\nFull article and sources: boardread.news/s/2026-12-08-0915-1\n\nSend this on if you work with US embassies or federal agencies.\n\n#statedepartment #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261208/p2#a261208p2"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/us-state-department-payment-tool-shifts-breached-in-hack-nbc-news-reports-6618691",
+  "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+  "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261208/p2#a261208p2"
+ ],
+ "headlines": [
+  "State Department shuts down SHIFTS payment system after breach, sources say"
+ ],
+ "cover": "State Department shuts payment system, sources say",
+ "share_for": "if you work with US embassies or federal agencies",
+ "categories": [
+  "news"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.11,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "State Department"
+ ],
+ "venue": "United States Department of State",
+ "logo_names": [],
+ "dek": "The intrusion, found about two weeks earlier, hit an unclassified system US embassies worldwide use for payments and may affect other federal agencies.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The FT said several US government networks have been compromised over recent weeks.",
+ "supported": "a0621894aff5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "NBC",
+  "CNA",
+  "Financial Times",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-07T22:16:15+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-08T00:53:40+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-08T02:33:29+00:00"
+  ],
+  [
+   "NBC News",
+   "2026-12-08T05:40:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/us-state-department-payment-tool-shifts-breached-in-hack-nbc-news-reports-6618691",
+  "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+  "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T09:15:58+00:00",
+ "story": ""
+}
