@@ -11,7 +11,7 @@ import re
 
 from .. import templates as T
 from . import sourcing as S
-from . import style as ST
+from . import fullbleed as FB
 
 QUOTE = re.compile(r'[“"]([^“”"\n]{25,300}?)[”"]')
 
@@ -51,46 +51,35 @@ def make(post, text, url=None, publisher=None):
         raise S.Unsourced(f"no quote by {person} passes the source check")
     quote, para = found[0]
     return {"quote": quote, "person": person, "role": role, "publisher": publisher, "url": url, "date": day, "paragraph": para,
-            "headline": (post.get("headlines") or [""])[0], "post": post.get("id", "")}
-
-
-def _size(q):
-    n = len(q)
-    return 96 if n < 70 else 84 if n < 100 else 74 if n < 150 else 62 if n < 210 else 54
+            "headline": (post.get("headlines") or [""])[0], "post": post.get("id", ""),
+            "subject": dict(FB.spec_of(post), headline=f"{person}: {quote}")}
 
 
 def _day(d):
     return f"{int(d[8:10])} {S.iso(d):%b %Y}"
 
 
-def card(c):
-    inner = (f'<div>{ST.kicker("Quote", _day(c["date"]))}</div>'
-             # the quote grows in the browser until the slide is full (to one and a half times its starting size at most):
-             # centred at a fixed size, a short quote left a sixth of the slide empty
-             f'<div class="serif" data-text data-fill data-max="{round(_size(c["quote"]) * 1.5)}" style="margin-top:36px;font-size:{_size(c["quote"])}px;'
-             f'font-weight:600;line-height:1.14;letter-spacing:-0.012em;text-wrap:pretty">\u201c{T.t(c["quote"])}\u201d</div>{ST.MID}'
-             f'<div><div style="padding-top:30px;border-top:2px solid {ST.RULE}">'
-             f'<div class="serif" style="font-size:52px;font-weight:600;letter-spacing:-0.012em">{T.t(c["person"])}</div>'
-             f'<div style="margin-top:6px;font-size:34px;color:{ST.MUTED};font-weight:500">{T.t(c["role"])}</div></div>'
-             + ST.credit(f'Source: {c["publisher"]}, {_day(c["date"])}', margin=24) + "</div>")
-    return ST.shell(inner, foot="Word for word from the source", spread=True)
+def card(c, pic):
+    return FB.cover(pic[0], pic[1], f"\u201c{c['quote']}\u201d", f"Quote \u00b7 {_day(c['date'])}")
 
 
-def context(c):
+def context(c, pic):
     para = c["paragraph"]
     shown = para[:520] + ("\u2026" if len(para) > 520 else "")
-    inner = (f'<div>{ST.kicker("In context", _day(c["date"]))}{ST.headline(c["headline"], size=64, margin=22)}</div>'
-             f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center">'
-             f'<div class="serif" style="padding:30px 0;border-top:1px solid {ST.RULE};border-bottom:1px solid {ST.RULE};font-size:{54 if len(shown) < 260 else 46}px;font-weight:500;line-height:1.34;color:{ST.TEXT}">{T.t(shown)}</div>'
-             + ST.small("The paragraph above is the source's own text, unchanged.", 28, margin=22) + "</div>"
-             + f'<div>{ST.credit(f"{c['publisher']}, {_day(c['date'])}: {S.short_url(c['url'], 60)}", margin=0)}</div>')
-    return ST.shell(inner, foot="Read the full story at the source", spread=True)
+    size = 44 if len(shown) < 260 else 38 if len(shown) < 400 else 34
+    body = (FB.head(c["headline"], FB.scale(c["headline"], ((60, 56), (90, 50), (999, 46))))
+            + '<div style="flex:1;min-height:20px"></div>'
+            + f'<div data-text style="padding:26px 0;border-top:1px solid {FB.HAIR};border-bottom:1px solid {FB.HAIR};font-size:{size}px;font-weight:500;line-height:1.3;color:{FB.WHITE};text-wrap:pretty">{T.t(shown)}</div>'
+            + FB.note("The paragraph above is the source's own text, unchanged.", 26, FB.DIM, 20)
+            + FB.credit(f"{c['publisher']}, {_day(c['date'])}: {S.short_url(c['url'], 60)}", top=14))
+    return FB.stage(pic[0], pic[1], body, "In context", clear=380, spread=True)
 
 
 def build(c):
     cap = [f'“{c["quote"]}”', f'{c["person"]}, {c["role"]}', "", c["headline"], "",
            f'Source: {c["publisher"]}, {_day(c["date"])}, {c["url"]}', "The quote is word for word from the source article.", "",
            "Written by AI from named sources."]
-    return {"slides": [("quote", card(c)), ("context", context(c))], "caption": "\n".join(cap), "headline": f'{c["person"]}: {c["quote"][:70]}',
+    pic = FB.pick(c["subject"], c["headline"], "Quote")
+    return {"slides": [("quote", card(c, pic)), ("context", context(c, pic))], "caption": "\n".join(cap), "headline": f'{c["person"]}: {c["quote"][:70]}',
             "alts": [f'Quote card: “{c["quote"]}”, {c["person"]}, {c["role"]}.', f'The paragraph the quote comes from, in {c["publisher"]}.'],
             "sources": [{"publisher": c["publisher"], "url": c["url"], "date": c["date"]}], "topic": "Quote"}

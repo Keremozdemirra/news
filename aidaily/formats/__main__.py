@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .. import desk, markets
 from . import lesson, numbers, quote, ranking, sourcetext
+from . import sourcing as S
 from . import render as FR
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
@@ -33,20 +34,23 @@ def main(argv):
         return 1 if bad else 0
     out = Path(argv[1])
     label = f"{today.day} {today:%b %Y}"
-    jobs = {"ranking-valuations": ranking.build(ranking.valuations(), label),
-            "ranking-moves": ranking.build(ranking.moves(markets.load(live=False), today), label)}
+    jobs = {"ranking-valuations": lambda: ranking.build(ranking.valuations(), label),
+            "ranking-moves": lambda: ranking.build(ranking.moves(markets.load(live=False), today), label)}
     for n, pid in enumerate(QUOTES, 1):
-        p = post(pid)
-        jobs[f"quote-{n}"] = quote.build(quote.make(p, sourcetext.fetch(p["urls"][0], UA)))
+        jobs[f"quote-{n}"] = lambda pid=pid: (lambda p: quote.build(quote.make(p, sourcetext.fetch(p["urls"][0], UA))))(post(pid))
     for n, pid in enumerate(NUMBERS, 1):
-        p = post(pid)
-        jobs[f"numbers-{n}"] = numbers.build(numbers.make(p, sourcetext.fetch(p["urls"][0], UA)))
+        jobs[f"numbers-{n}"] = lambda pid=pid: (lambda p: numbers.build(numbers.make(p, sourcetext.fetch(p["urls"][0], UA))))(post(pid))
     for kind in ("explainer", "guide"):
         for n, l in enumerate([l for l in lesson.load() if l["kind"] == kind], 1):
-            jobs[f"{kind}-{n}"] = lesson.build(l, today, lambda u: sourcetext.fetch(u, UA))
+            jobs[f"{kind}-{n}"] = lambda l=l: lesson.build(l, today, lambda u: sourcetext.fetch(u, UA))
     only = argv[2:3] and argv[2] not in ("--today",) and argv[2]
-    for name, built in jobs.items():
+    for name, make in jobs.items():
         if only and not name.startswith(only):
+            continue
+        try:
+            built = make()
+        except S.Unsourced as e:   # the desk holds a format with no source or no photo; the preview says so
+            print(name, "NOT RENDERED:", e, flush=True)
             continue
         files, held = FR.render(built, out / name)
         (out / name / "caption.txt").write_text(built["caption"] + "\n")

@@ -10,7 +10,7 @@ import re
 
 from .. import templates as T
 from . import sourcing as S
-from . import style as ST
+from . import fullbleed as FB
 
 AMOUNT = r"(?:[A-Z]{0,2}[$€£]\s?\d[\d,]*(?:\.\d+)?(?:[\s-]?(?:trillion|billion|million|thousand|[TBMK]\b|bn|m\b))?)"
 PERCENT = r"(?:\d[\d,]*(?:\.\d+)?\s?(?:%|per cent|percent))"
@@ -72,7 +72,7 @@ def make(post, text, url=None, publisher=None):
     if len(top) < 3:
         raise S.Unsourced(f"the source prints {len(found)} usable figures, three are needed")
     return {"figures": [{"figure": f, "clause": c} for f, c, _ in top], "publisher": publisher, "url": url, "date": day,
-            "headline": (post.get("headlines") or [""])[0], "post": post.get("id", "")}
+            "headline": (post.get("headlines") or [""])[0], "post": post.get("id", ""), "subject": FB.spec_of(post)}
 
 
 def _day(d):
@@ -81,41 +81,41 @@ def _day(d):
 
 def _clause_html(c, f):
     i = c.find(f)
-    return T.t(c[:i]) + f'<span style="color:{ST.TEXT};font-weight:700">{T.t(f)}</span>' + T.t(c[i + len(f):])
+    return T.t(c[:i]) + f'<span style="color:{FB.WHITE};font-weight:800">{T.t(f)}</span>' + T.t(c[i + len(f):])
 
 
-def cover(d):
-    row = "".join(f'<span class="num serif" style="font-size:{72 if len(x["figure"]) < 9 else 54}px;font-weight:600;letter-spacing:-0.03em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</span>'
-                  for i, x in enumerate(d["figures"]))
-    inner = (f'<div>{ST.kicker("By the numbers", _day(d["date"]))}{ST.headline(d["headline"], size=80, margin=30)}'
-             f'{ST.small("Three figures from the reporting, each as the source prints it.", 36, margin=34)}</div>' + ST.ghost("3") +
-             f'<div style="padding-top:30px;border-top:2px solid {ST.RULE};display:flex;flex-wrap:wrap;gap:12px 40px;align-items:baseline">{row}</div>')
-    return ST.shell(inner, foot="3 figures, sourced", spread=True)
+def label(d):
+    return f"By the numbers \u00b7 {_day(d['date'])}"
 
 
-def figures(d):
+def cover(d, pic):
+    return FB.cover(pic[0], pic[1], d["headline"], label(d))
+
+
+def figures(d, pic):
     rows = "".join(
-        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid {ST.RULE}">'
-        f'<div class="num serif" style="font-size:112px;font-weight:600;line-height:1;letter-spacing:-0.04em;color:{ST.ACCENT if i == 0 else ST.TEXT}">{T.t(x["figure"])}</div>'
-        f'<div style="margin-top:14px;font-size:34px;line-height:1.35;color:{ST.MUTED}">{_clause_html(x["clause"], x["figure"])}</div></div>'
-        for i, x in enumerate(d["figures"]))
-    inner = (ST.kicker("By the numbers", _day(d["date"])) + f'<div style="margin-top:14px;border-top:2px solid {ST.RULE};flex:1;display:flex;flex-direction:column">{rows}</div>')
-    return ST.shell(inner, foot="Lines are the source's own words", spread=True)
+        f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;border-top:1px solid {FB.HAIR}">'
+        f'<div class="num" data-text style="font-size:{110 if len(x["figure"]) < 9 else 84}px;font-weight:800;line-height:1;letter-spacing:-0.04em">{T.t(x["figure"])}</div>'
+        f'<div data-text style="margin-top:10px;font-size:30px;line-height:1.3;color:{FB.DIM};font-weight:500;padding-right:8px">{_clause_html(x["clause"], x["figure"])}</div></div>'
+        for x in d["figures"])
+    return FB.stage(pic[0], pic[1], rows, label(d), clear=380, spread=True)
 
 
-def source(d):
-    inner = (f'<div>{ST.kicker("Source", _day(d["date"]))}{ST.headline(d["headline"], size=58, margin=24)}'
-             + ST.small(f'Every figure and line on the last slide is printed in this {d["publisher"]} article of {_day(d["date"])}. '
-                        "Lines are cut from the article's sentences without changing a word.", 38, margin=34) + "</div>" + ST.ghost("\u2713")
-             + f'<div style="padding-top:26px;border-top:2px solid {ST.RULE}">{ST.credit(f"{d['publisher']}, {_day(d['date'])}: {S.short_url(d['url'], 64)}", margin=0)}</div>')
-    return ST.shell(inner, foot="Read the full story at the source", spread=True)
+def source(d, pic):
+    body = (FB.head(d["headline"], FB.scale(d["headline"], ((60, 64), (90, 58), (999, 52))))
+            + '<div style="flex:1;min-height:20px"></div>'
+            + FB.note(f'Every figure and line on the last slide is printed in this {d["publisher"]} article of {_day(d["date"])}. '
+                      "Lines are cut from the article's sentences without changing a word.", 32, FB.DIM, 0)
+            + FB.rule(30, 0) + FB.credit(f"{d['publisher']}, {_day(d['date'])}: {S.short_url(d['url'], 64)}", top=18))
+    return FB.stage(pic[0], pic[1], body, f"Source \u00b7 {_day(d['date'])}", clear=380, spread=True)
 
 
 def build(d):
     cap = [d["headline"], "", "By the numbers:"] + [f'{x["figure"]}: {x["clause"]}' for x in d["figures"]]
     cap += ["", f'Source: {d["publisher"]}, {_day(d["date"])}, {d["url"]}', "Figures and lines are printed in the source article.", "",
             "Written by AI from named sources."]
-    return {"slides": [("cover", cover(d)), ("figures", figures(d)), ("source", source(d))], "caption": "\n".join(cap),
+    pic = FB.pick(d["subject"], d["headline"], label(d))
+    return {"slides": [("cover", cover(d, pic)), ("figures", figures(d, pic)), ("source", source(d, pic))], "caption": "\n".join(cap),
             "headline": f'By the numbers: {d["headline"]}', "alts": [f'By the numbers: {", ".join(x["figure"] for x in d["figures"])}.',
             "; ".join(f'{x["figure"]}: {x["clause"]}' for x in d["figures"]), f'Source: {d["publisher"]}, {_day(d["date"])}.'],
             "sources": [{"publisher": d["publisher"], "url": d["url"], "date": d["date"]}], "topic": "By the numbers"}

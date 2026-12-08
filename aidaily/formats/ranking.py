@@ -17,7 +17,7 @@ from pathlib import Path
 from .. import explainers, markets
 from .. import templates as T
 from . import sourcing as S
-from . import style as ST
+from . import fullbleed as FB
 
 MIN_ROWS = 4
 DATA = Path(__file__).with_name("content")
@@ -100,56 +100,61 @@ def _shown(r, ds):
     return _delta(r) if ds.get("lead") == "move" else r["value_text"]
 
 
-def cover(ds, rows, label):
-    first = rows[0]
-    hero = _shown(first, ds)
-    inner = (f'<div>{ST.kicker(ds["kicker"], label)}{ST.headline(ds["title"], size=84, margin=30)}</div>'
-             + f'<div style="padding-top:34px;border-top:2px solid {ST.RULE}">'
-               f'<div style="font-size:30px;color:{ST.MUTED};font-weight:500">{T.t("Number one" if ds.get("lead") != "move" else "Biggest move")}</div>'
-               f'<div style="display:flex;align-items:baseline;gap:28px;margin-top:6px"><span class="num serif" style="font-size:170px;font-weight:600;line-height:1;'
-               f'letter-spacing:-0.04em;color:{ST.ACCENT}">{T.t(hero)}</span>'
-               f'<span style="font-size:48px;font-weight:700">{T.t(first["name"])}</span></div>'
-             + ST.small(f"{len(rows)} entries, each with its source and date. Swipe.", 32, margin=34) + "</div>")
-    names = [f"{r['name']} {_shown(r, ds)}" for r in rows[1:4]]
-    also = "  \u00b7  ".join(names if sum(map(len, names)) <= 40 else names[:2])   # one line at this size
-    inner = inner.replace(f'</div><div style="padding-top:34px;border-top', f'</div>{ST.MID}<div style="font-size:36px;line-height:1.4;color:{ST.MUTED};font-weight:500"><span style="color:{ST.TEXT};font-weight:700">Also in the list</span><br>{T.t(also)}</div>{ST.MID}<div style="padding-top:34px;border-top', 1)
-    return ST.shell(inner, foot=f"{len(rows)} rows, sourced", spread=True)
+VENUES = {"ecb": {"venue": "European Central Bank", "topic": "Markets"},
+          "energy": {"venue": "Forrestal Building", "topic": "Markets"}}
+SAND_HILL = {"venue": "Sand Hill Road", "topic": "Tech"}
 
 
-def listing(ds, rows, label):
+def subjects(ds, rows):
+    """The photo subjects of a ranking, in order of preference: the dataset's own, else the institution that published the
+    leading row (the ECB's building for a euro rate, the Department of Energy's for an EIA price), else the street of
+    venture funding for a list of priced rounds."""
+    if ds.get("subject"):
+        return ds["subject"]
+    out = []
+    for r in rows:
+        pub = r["source"]["publisher"]
+        key = "ecb" if "ECB" in pub or "European Central Bank" in pub else "energy" if "Energy Information" in pub else ""
+        if key and VENUES[key] not in out:
+            out.append(VENUES[key])
+    return out or [SAND_HILL]
+
+
+def cover(ds, rows, label, pic):
+    return FB.cover(pic[0], pic[1], ds["title"], f"{ds['kicker']} \u00b7 {label}")
+
+
+def listing(ds, rows, label, pic):
     reported = ds.get("lead") != "move"
+    size = 44 if len(rows) <= 5 else 38
     body = ""
     for i, r in enumerate(rows, 1):
-        up = r.get("delta", 0) > 0
-        flag = ' <span style="color:%s;font-weight:600">reported</span>' % ST.ACCENT if r.get("reported") else ""
-        figure = _shown(r, ds)
-        tone = ST.ACCENT if i == 1 else ST.TEXT
-        body += (f'<div style="flex:1;display:grid;grid-template-columns:64px 1fr auto;column-gap:20px;align-items:center;padding:12px 0;border-bottom:1px solid {ST.RULE}">'
-                 f'<span class="num" style="font-size:40px;font-weight:700;color:{ST.MUTED}">{i}</span>'
-                 f'<div><div style="font-size:44px;font-weight:700;letter-spacing:-0.02em;line-height:1.1">{T.t(r["name"])}</div>'
-                 f'<div style="margin-top:6px;font-size:26px;line-height:1.3;color:{ST.MUTED}">{T.t(r["note"])}{flag}</div></div>'
-                 f'<span class="num serif" style="font-size:58px;font-weight:600;letter-spacing:-0.03em;color:{tone}">{T.t(figure)}</span></div>')
-    head_ = "Latest priced round" if reported else "Change over 30 days"
-    inner = (ST.kicker(ds["kicker"], label) + f'<div style="margin-top:22px;font-size:40px;font-weight:700;color:{ST.TEXT}">{T.t(head_)}</div>'
-             f'<div style="margin-top:14px;border-top:2px solid {ST.RULE};flex:1;display:flex;flex-direction:column">{body}</div>')
-    return ST.shell(inner, foot=label, spread=True)
+        flag = " \u00b7 reported" if r.get("reported") else ""
+        big = i == 1
+        body += (f'<div style="display:grid;grid-template-columns:56px minmax(0,1fr) auto;column-gap:18px;align-items:center;flex:1;padding:6px 0;'
+                 f'border-top:1px solid {FB.HAIR}">'
+                 f'<span class="num" data-text style="font-size:{size}px;font-weight:800;color:{FB.MUTE}">{i}</span>'
+                 f'<div><div data-text style="font-size:{size + (8 if big else 0)}px;font-weight:800;letter-spacing:-0.025em;line-height:1.08">{T.t(r["name"])}</div>'
+                 f'<div data-text style="margin-top:4px;font-size:24px;line-height:1.3;color:{FB.DIM};font-weight:500">{T.t(r["note"] + flag)}</div></div>'
+                 f'<span class="num" data-text style="font-size:{size + (14 if big else 6)}px;font-weight:800;letter-spacing:-0.03em">{T.t(_shown(r, ds))}</span></div>')
+    return FB.stage(pic[0], pic[1], body, "Latest priced round" if reported else "Change over 30 days", clear=400, spread=True)
 
 
-def sources(ds, rows, label):
+def sources(ds, rows, label, pic):
     lines = ""
     for r in rows:
         s = r["source"]
-        lines += (f'<div style="padding:18px 0;border-bottom:1px solid {ST.RULE}">'
-                  f'<div style="font-size:30px;font-weight:700">{T.t(r["name"])} <span style="font-weight:500;color:{ST.MUTED}">'
-                  f'· {T.t(s["publisher"])}, {T.t(_dm(s["date"]) + " " + s["date"][:4])}</span></div>'
-                  f'<div data-credit style="margin-top:4px;font-size:23px;line-height:1.3;color:{ST.MUTED}">{T.t(S.short_url(s["url"], 62))}</div></div>')
+        lines += (f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:6px 0;border-top:1px solid {FB.HAIR}">'
+                  f'<div data-text style="font-size:30px;font-weight:800;line-height:1.2">{T.t(r["name"])} <span style="font-weight:500;color:{FB.DIM}">'
+                  f'\u00b7 {T.t(s["publisher"])}, {T.t(_dm(s["date"]) + " " + s["date"][:4])}</span></div>'
+                  f'<div data-credit style="margin-top:2px;font-size:22px;line-height:1.3;color:{FB.MUTE}">{T.t(S.short_url(s["url"], 62))}</div></div>')
     if ds.get("excluded"):
         x = ds["excluded"][0]
         s = x["source"]
-        lines += (f'<div style="padding:18px 0"><div style="font-size:26px;line-height:1.35;color:{ST.MUTED}">Left out: {T.t(x["name"])}, {T.t(x["why"])} '
+        lines += (f'<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:6px 0;border-top:1px solid {FB.HAIR}"><div data-text style="font-size:24px;line-height:1.3;color:{FB.DIM}">Left out: {T.t(x["name"])}, {T.t(x["why"])} '
                   f'({T.t(s["publisher"])}, {T.t(_dm(s["date"]) + " " + s["date"][:4])}).</div></div>')
-    inner = (ST.kicker("Sources", label) + f'<div style="margin-top:20px">{lines}</div>' + ST.credit(ds["foot"], margin=18))
-    return ST.shell(inner, foot=f"Read {_dm(ds['read'])} {ds['read'][:4]}")
+    lines += f'<div style="flex:1.3;display:flex;flex-direction:column;justify-content:center;border-top:1px solid {FB.HAIR}">' + FB.note(ds["foot"], 26, FB.DIM, 0) + '</div>'
+    return FB.stage(pic[0], pic[1], lines, f"Sources \u00b7 read {_dm(ds['read'])} {ds['read'][:4]}", clear=380, spread=True)
 
 
 def caption(ds, rows, label):
@@ -166,7 +171,8 @@ def build(ds, label=None):
     """{'slides': [(name, html)], 'caption', 'headline', 'alts', 'sources'} or raises Unsourced."""
     rows = rows_of(ds)
     label = label or f"{_dm(ds['read'])} {ds['read'][:4]}"
-    slides = [("cover", cover(ds, rows, label)), ("list", listing(ds, rows, label)), ("sources", sources(ds, rows, label))]
+    pic = FB.pick(subjects(ds, rows), ds["title"], f"{ds['kicker']} \u00b7 {label}")
+    slides = [("cover", cover(ds, rows, label, pic)), ("list", listing(ds, rows, label, pic)), ("sources", sources(ds, rows, label, pic))]
     alts = [f"{ds['title']}. Number one: {rows[0]['name']}, {_shown(rows[0], ds)}.",
             "; ".join(f"{i}. {r['name']} {_shown(r, ds)}" for i, r in enumerate(rows, 1)) + ".",
             "Sources: " + "; ".join(f"{r['name']}, {r['source']['publisher']} {r['source']['date']}" for r in rows) + "."]
