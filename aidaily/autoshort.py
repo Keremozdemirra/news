@@ -425,6 +425,42 @@ def _overlap(a, b):
     return len(wa & wb) / max(1, min(len(wa), len(wb)))
 
 
+CHANGE = re.compile(r"from\s+((?:[$\u20ac\u00a3])?\d[\d,.]*\s?(?:%|percent|million|billion|trillion|bn|m)?)\s+to\s+((?:[$\u20ac\u00a3])?\d[\d,.]*\s?(?:%|percent|million|billion|trillion|bn|m)?)", re.I)
+CHANGE_UP = re.compile(r"\bto\s+((?:[$\u20ac\u00a3])?\d[\d,.]*\s?(?:%|percent|million|billion|trillion|bn|m)?)\s+from\s+((?:[$\u20ac\u00a3])?\d[\d,.]*\s?(?:%|percent|million|billion|trillion|bn|m)?)", re.I)
+
+
+def change_of(sentence):
+    """(before, after) as the sentence writes them when it states a change between two numbers ("from 4.6% to 4.85%", "to 4.85% from 4.6%"), or
+    None. A bar is drawn only where the story carries both numbers."""
+    m = CHANGE.search(sentence)
+    a, b = (m.group(1), m.group(2)) if m else (None, None)
+    if not m:
+        m = CHANGE_UP.search(sentence)
+        a, b = (m.group(2), m.group(1)) if m else (None, None)
+    if not m:
+        return None
+    a, b = a.strip().rstrip(".,").replace("percent", "%").replace(" %", "%"), b.strip().rstrip(".,").replace("percent", "%").replace(" %", "%")
+    na, nb = N._number(a), N._number(b)
+    return (a, b) if na and nb and na != nb else None
+
+
+GEO_CLASSES = {"Q486972", "Q56061", "Q6256", "Q3624078", "Q82794", "Q515", "Q1549591"}  # settlement, administrative entity, country, sovereign state, region, city
+
+
+def place_coords(name):
+    """(lat, lon, label) of a named city, region or country from Wikidata (P625), or None: a map pin only where the story names a real place with
+    coordinates. An institution or company named after a place is not one."""
+    from . import entities as E
+    try:
+        label, claims = E._entity(name)
+        pos = [c["mainsnak"]["datavalue"]["value"] for c in claims.get("P625", []) if "datavalue" in c.get("mainsnak", {})]
+        if not pos or not (set(E._claim_ids(claims, "P31")) | E._ancestors(E._claim_ids(claims, "P31"))) & GEO_CLASSES:
+            return None
+        return float(pos[0]["latitude"]), float(pos[0]["longitude"]), label or name
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def _short(text, limit=72):
     """A key point fits a card: whole words up to `limit` characters, then an ellipsis."""
     text = text.strip().rstrip(".")
@@ -441,6 +477,11 @@ def card_candidates(sentences, post):
     for i, text in enumerate(sentences):
         if i == 0:
             continue
+        ch = change_of(text)
+        if ch and not fig:  # a bar for a number change, in place of the plain figure of the same line
+            out.append((i, "bars", (*ch, *(("PREVIOUS", "REVISED") if re.search(r"revis", text, re.I) else ("BEFORE", "NOW"))), ""))
+            fig = True
+            continue
         q = QUOTED.search(text)
         if q and not quote:
             out.append((i, "quote", q.group(1).strip(), f"\u2014 {who}" if who else ""))
@@ -455,6 +496,9 @@ def card_candidates(sentences, post):
         best = max(range(len(sentences)), key=lambda i: _overlap(point, sentences[i])) if sentences else None
         if best is not None and _overlap(point, sentences[best]) >= 0.5 and best != 0:
             out.append((best, "keypoint", point, ""))
+    mp = post.get("_map")
+    if mp:
+        out.append((mp[3], "map", mp[:3], ""))
     have = {c[0] for c in out if c[1] == "keypoint"}
     for i, sent in enumerate(sentences):  # every other line can carry a key-point card too, when the dek gave too few
         if i == 0 or i in have or len(sent.split()) < 6:
@@ -479,7 +523,7 @@ def plan_beats(sentences, post, pics):
     need = [beats_needed(i, t) for i, t in enumerate(sentences)]
     total = sum(need)
     secs = [est_seconds(t) for t in sentences]
-    candidates = sorted(card_candidates(sentences, post), key=lambda c: ({"figure": 0, "quote": 1, "keypoint": 2}[c[1]], c[0]))
+    candidates = sorted(card_candidates(sentences, post), key=lambda c: ({"bars": 0, "figure": 0, "map": 1, "quote": 1, "keypoint": 2}[c[1]], c[0]))
     deficit = max(0, total - n)
     # cards are the last resort: at most about 30% of the beats. With too few pictures the beats are not made shorter than the pictures can fill:
     # the available visuals are spread over the whole running time, each picture holding longer under its slow camera move.
@@ -583,6 +627,23 @@ def spec_for(post, pics, sentences, plan=None):
                 sentences=[dict(text=t, shots=sh) for t, sh in shots])
 
 
+def map_for(post, sentences):
+    """(lat, lon, label, sentence index) for the first real place the script names, or None."""
+    from . import entities as E
+    seen = set()
+    for i, line in enumerate(sentences):
+        for nm in E.headline_names(line):   # (no skip list: it would hide "London" behind "London Stock Exchange")
+            if nm in seen:
+                continue
+            seen.add(nm)
+            got = place_coords(nm)
+            if got:
+                return (*got, i)
+            if len(seen) >= 8:
+                return None
+    return None
+
+
 def make_card(tmp, kind, big, small, who=""):
     """A picture-slot dict for a code-drawn beat. figure: the number counts up (newsshort.figure_beat); keypoint and quote: designed type on the
     charcoal ground (newsshort.type_layer) with a kicker. The ground is drawn once per Short."""
@@ -592,6 +653,10 @@ def make_card(tmp, kind, big, small, who=""):
     pic = dict(path=bg, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.1, card=True, kind="card", solo=True)
     if kind == "figure":
         pic.update(figure=big, small=small)
+    elif kind == "bars":
+        pic.update(bars=big)
+    elif kind == "map":
+        pic.update(map=big, credit=N.MAP_CREDIT)
     elif kind == "quote":
         pic.update(type_text="\u201c" + big + "\u201d", kicker="THE QUOTE" + (f" \u00b7 {who.upper()}" if who else ""))
     else:
@@ -626,7 +691,7 @@ def silent_beats(post, pics, sentences, tmp):
                 have.append(sent)
             if len(facts) >= 4:
                 break
-    cards = {c[1]: c for c in card_candidates(sentences, post) if c[1] in ("figure", "quote")}
+    cards = {c[1]: c for c in card_candidates(sentences, post) if c[1] in ("bars", "figure", "map", "quote")}
     for n, (i, text) in enumerate(facts, start=1):
         spare = [j for j in real if j not in used]
         pick = next((j for j in spare if anchors[j] == i), None)
@@ -638,7 +703,7 @@ def silent_beats(post, pics, sentences, tmp):
             used.add(pick)
         beats.append(dict(kind="text", pic=pick if pick is not None else black, text=text, step=f"{n} / {len(facts)}",
                           kicker="WHAT HAPPENED" if n == 1 else "THE DETAIL"))
-        for kind in ("figure", "quote"):
+        for kind in ("bars", "figure", "map", "quote"):
             c = cards.get(kind)
             if c and c[0] == i:
                 beats.append(dict(kind="card", pic=add_card(kind, c[2], c[3], f"scard-{kind}")))
@@ -675,6 +740,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             voiced, plan = voice_for(post, len(pics))
         key = voice.api_key() if voiced else ""
         N.VOICE_ID = voice_id_ or voice_id()
+        post = dict(post, _map=map_for(post, sentences))
         if not voiced and speak_fn is None:
             spec = spec_for(post, pics, sentences, [(t, []) for t in sentences])
             spec["voiced"] = False

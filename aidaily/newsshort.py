@@ -916,14 +916,19 @@ def build_silent(spec, out_mp4, tmp=None):
         if pic.get("figure"):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"sfig{k}"))
             continue
+        if pic.get("bars") or pic.get("map"):
+            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"sbars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"smap{k}")
+            if vid:
+                beats.append(vid)
+                continue
         if f"type{k}" in layers:
-            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
+            timed.append((layers[f"type{k}"], 0.0, seconds + 0.3, 30))   # on to the cut: a fade-out inside the beat left it empty for 0.1 s
         if b["kind"] == "headline":
             timed.append((layers[f"head{k}"], 0.0, seconds - 0.05, 0))
         if f"strap{k}" in layers:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if f"read{k}" in layers:
-            timed.append((layers[f"read{k}"], 0.0, seconds - 0.1, 24))
+            timed.append((layers[f"read{k}"], 0.0, seconds + 0.3, 24))
         beats.append(beat_video(tmp, f"sbeat{k}", {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}, move, seconds, timed))
     wav = tmp / "silence.wav"
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{total:.3f}", str(wav)])
@@ -1012,6 +1017,141 @@ def type_layer(text, kicker=""):
 
 
 FIGURE = re.compile(r"^([^\d]*)(\d[\d,]*(?:\.\d+)?)(.*)$")
+
+
+def _sequence_video(tmp, pngs, count, seconds, name):
+    """An MP4 of exactly `seconds` from frame PNGs: the frames play over `count` seconds, the last holds."""
+    each = count / len(pngs)
+    lines = []
+    for png in pngs:
+        lines += [f"file '{png}'", f"duration {each:.4f}"]
+    lines += [f"file '{pngs[-1]}'", f"duration {max(seconds - count, 0.2):.4f}", f"file '{pngs[-1]}'"]
+    lst = Path(tmp) / f"{name}-list.txt"
+    lst.write_text("\n".join(lines))
+    out = Path(tmp) / f"{name}.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-vf", f"fps={FPS},scale={W}:{H},setsar=1,trim=duration={seconds:.3f},setpts=PTS-STARTPTS,format=yuv420p",
+         "-t", f"{seconds:.3f}"] + BM.BEAT_ENC + [str(out)])
+    return out
+
+
+def _ease(i, n):
+    return 1 - (1 - (i + 1) / n) ** 3
+
+
+def _number(text):
+    m = re.search(r"\d[\d,]*(?:\.\d+)?", text or "")
+    return float(m.group(0).replace(",", "")) if m else None
+
+
+def _scaled(text, g):
+    """`text` ("3,000", "$3.2bn", "4.85%") with its number scaled by g (0..1), keeping the prefix, the suffix, the comma style and the decimals."""
+    m = FIGURE.match(text)
+    if not m:
+        return text
+    val = float(m.group(2).replace(",", "")) * g
+    dec = len(m.group(2).split(".")[1]) if "." in m.group(2) else 0
+    shown = f"{val:,.{dec}f}" if "," in m.group(2) else f"{val:.{dec}f}"
+    return f"{m.group(1)}{shown}{m.group(3)}"
+
+
+def change_line(a, b):
+    """The change between two figures in large type: a percentage ("\u221295%"), or points when both are percentages ("+0.25 pts")."""
+    na, nb = _number(a), _number(b)
+    if not na or not nb:
+        return ""
+    if "%" in a and "%" in b:
+        d = nb - na
+        return f"{'+' if d > 0 else chr(0x2212)}{abs(d):.2f}".rstrip("0").rstrip(".") + " pts"
+    pct = (nb - na) / na * 100
+    body = f"{abs(pct):.0f}" if abs(pct) >= 10 else f"{abs(pct):.1f}"
+    return f"{'+' if pct > 0 else chr(0x2212)}{body}%"
+
+
+BAR_TOP, BAR_BASE, BAR_W, BAR_GAP, BAR_MIN = 820, 1440, 300, 80, 76   # the bars stand on a shared baseline in the lower third, inside the safe zone
+
+
+def bars_beat(tmp, a, b, seconds, name, labels=("BEFORE", "NOW"), kicker="THE CHANGE"):
+    """A number change as a full-frame motion graphic: two vertical bars side by side on a shared baseline, the earlier one dim and the new one
+    white, growing together while their numbers count up (headline scale); a label under each, the change in large type above. The smaller bar
+    never drops below BAR_MIN px, so an extreme ratio (60,000 against 3,000) keeps both visible. Inside the 9:16 safe zone. Returns an MP4 of
+    `seconds`, or None when either figure is not a number."""
+    na, nb = _number(a), _number(b)
+    if not na or not nb or max(na, nb) <= 0:
+        return None
+    steps, count = 14, min(1.4, max(seconds - 0.8, 0.5))
+    x0 = LEFT + (TEXT_W - (2 * BAR_W + BAR_GAP)) // 2
+    top_h = BAR_BASE - BAR_TOP
+    change = change_line(a, b)
+
+    def frame(j):
+        g = _ease(j, steps)
+        ha, hb = max(BAR_MIN * g, top_h * na / max(na, nb) * g), max(BAR_MIN * g, top_h * nb / max(na, nb) * g)
+        xa, xb = x0, x0 + BAR_W + BAR_GAP
+        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+                f'<div class=a style="left:{LEFT}px;top:450px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">{T.e(kicker)}</div>'
+                + (f'<div class=a style="left:{LEFT}px;top:490px;width:{TEXT_W}px;font-size:128px;font-weight:800;letter-spacing:-0.04em;line-height:1">{T.e(change)}</div>' if change else "")
+                + f'<div class=a style="left:{xa}px;top:{BAR_BASE - ha:.0f}px;width:{BAR_W}px;height:{ha:.0f}px;background:rgba(255,255,255,.32)"></div>'
+                f'<div class=a style="left:{xb}px;top:{BAR_BASE - hb:.0f}px;width:{BAR_W}px;height:{hb:.0f}px;background:#fff"></div>'
+                f'<div class=a style="left:{xa}px;top:{BAR_BASE - ha - 150:.0f}px;width:{BAR_W}px;font-size:{128 if len(a) <= 7 else 100}px;font-weight:800;letter-spacing:-0.04em;color:rgba(255,255,255,.72);white-space:nowrap">{T.e(_scaled(a, g))}</div>'
+                f'<div class=a style="left:{xb}px;top:{BAR_BASE - hb - 170:.0f}px;width:{BAR_W}px;font-size:{160 if len(b) <= 6 else 120}px;font-weight:800;letter-spacing:-0.04em;white-space:nowrap">{T.e(_scaled(b, g))}</div>'
+                f'<div class=a style="left:{xa}px;top:{BAR_BASE + 28}px;width:{BAR_W}px;font-size:32px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.65)">{T.e(labels[0].upper())}</div>'
+                f'<div class=a style="left:{xb}px;top:{BAR_BASE + 28}px;width:{BAR_W}px;font-size:32px;font-weight:700;letter-spacing:.1em">{T.e(labels[1].upper())}</div>'
+                f'<div class=a style="left:{x0 - 20}px;top:{BAR_BASE}px;width:{2 * BAR_W + BAR_GAP + 40}px;height:3px;background:rgba(255,255,255,.4)"></div>')
+        png = Path(tmp) / f"{name}-f{j}.png"
+        CV.shoot_layer(page(body), png, W, H)
+        return png
+    return _sequence_video(tmp, BM.pmap(frame, list(range(steps))), count, seconds, name)
+
+
+LAND_URL = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson"
+MAP_CREDIT = "Map: Natural Earth, public domain"
+
+
+def land_rings():
+    """Polygon rings [[(lon, lat), ...], ...] of Natural Earth's 110 m land (public domain), cached with the desk's other downloads."""
+    from . import entities as E
+    cache = E.CACHE / "ne_110m_land.geojson"
+    if not cache.exists():
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_bytes(E._get(LAND_URL, raw=True))
+    rings = []
+    for f in json.loads(cache.read_text())["features"]:
+        g = f["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        for poly in polys:
+            rings.append([(x, y) for x, y in poly[0]])
+    return rings
+
+
+def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
+    """A map pin for a named place as motion: the land slowly closes in on the place (about 150 degrees wide to 40), the pin lands with a ring, the
+    name under it. Natural Earth land, white Libre Franklin on the charcoal ground. Returns an MP4 of `seconds`."""
+    import math
+    rings = rings or land_rings()
+    steps, count = 14, min(2.0, max(seconds - 0.8, 0.6))
+    cy = 860
+
+    def frame(j):
+        span = 150 - (150 - 40) * _ease(j, steps)
+        k = W / span
+        cx = math.cos(math.radians(min(max(lat, -70), 70)))
+
+        def pt(x, y):
+            return f"{W / 2 + (x - lon) * k * cx:.1f},{cy + (lat - y) * k:.1f}"
+        paths = "".join("M" + "L".join(pt(x, y) for x, y in r) + "Z" for r in rings)
+        ring = 16 + 70 * (1 - _ease(j, steps))
+        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+                f'<svg class=a style="left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><path d="{paths}" fill="#4b4f59" stroke="#7a808c" stroke-width="1.2" stroke-opacity=".7"/>'
+                f'<circle cx="{W / 2}" cy="{cy}" r="{ring:.1f}" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/><circle cx="{W / 2}" cy="{cy}" r="16" fill="#fff"/></svg>'
+                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+                f'<div class=a style="left:{LEFT}px;top:1210px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE PLACE</div>'
+                f'<div class=a style="left:{LEFT}px;top:1262px;width:{TEXT_W}px;font-size:104px;font-weight:800;letter-spacing:-0.035em;line-height:1.02">{T.e(curly(label))}</div>'
+                f'<div class=a style="left:{LEFT}px;top:1560px;font-size:22px;font-weight:500;color:rgba(255,255,255,.6)">{MAP_CREDIT}</div>')
+        png = Path(tmp) / f"{name}-f{j}.png"
+        CV.shoot_layer(page(body), png, W, H)
+        return png
+    return _sequence_video(tmp, BM.pmap(frame, list(range(steps))), count, seconds, name)
 
 
 def figure_beat(tmp, big, small, seconds, name):
@@ -1137,8 +1277,13 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if pic.get("figure"):  # a figure card is its own motion: the number counts up (the wordmark is drawn in it)
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"fig{k}"))
             continue
+        if pic.get("bars") or pic.get("map"):  # a bar for a change, a pin for a place: their own motion too
+            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"bars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"map{k}")
+            if vid:
+                beats.append(vid)
+                continue
         if pic.get("type_text"):
-            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
+            timed.append((layers[f"type{k}"], 0.0, seconds + 0.3, 30))   # on to the cut: a fade-out inside the beat left it empty for 0.1 s
         if k == 0:
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:

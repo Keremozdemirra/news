@@ -157,6 +157,100 @@ class CodeDrawnBeats(unittest.TestCase):
             self.assertGreater(ground["YAVG"], 8)              # even with no type the ground is not black
 
 
+class MotionGraphics(unittest.TestCase):
+    @staticmethod
+    def _frames(path, fps=10, crop=None):
+        import re
+        import subprocess
+        vf = (f"crop={crop}," if crop else "") + f"fps={fps},signalstats,metadata=print:file=-"
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vf", vf, "-f", "null", "-"], capture_output=True, text=True)
+        out = []
+        for b in (r.stdout + r.stderr).split("frame:")[1:]:
+            out.append((float(re.search(r"pts_time:([\d.]+)", b).group(1)), float(re.search(r"YAVG=([\d.]+)", b).group(1)), float(re.search(r"YMAX=([\d.]+)", b).group(1))))
+        return out
+
+    def test_a_bar_for_a_change_grows_and_is_never_empty(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            mp4 = N.bars_beat(t, "4.6%", "4.85%", 3.5, "bars")
+            fr = self._frames(mp4)
+            self.assertGreater(len(fr), 30)
+            for at_, ya, ym in fr:
+                self.assertGreater(ya, 8, at_)
+                self.assertGreater(ym, 200, at_)             # the wordmark and the figures are on every frame
+            self.assertLess(fr[0][1], fr[-1][1])             # the bars grow: the frame gets brighter
+
+    def test_the_bars_fill_the_lower_frame_and_the_small_one_stays_visible_with_an_extreme_ratio(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            mp4 = N.bars_beat(t, "60,000", "3,000", 4.0, "bars", labels=("PREVIOUS", "REVISED"))
+            # the lower two thirds are not empty: white bars and the numbers stand in them
+            low = self._frames(mp4, fps=4, crop="1080:960:0:960")
+            for at_, ya, ym in low[4:]:
+                self.assertGreater(ym, 200, at_)
+            last = Path(t) / "last.png"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.2", "-i", str(mp4), "-frames:v", "1", str(last)], check=True)
+            x0 = N.LEFT + (N.TEXT_W - (2 * N.BAR_W + N.BAR_GAP)) // 2
+            import re
+            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(last), "-vf", f"crop={N.BAR_W - 40}:30:{x0 + N.BAR_W + N.BAR_GAP + 20}:{N.BAR_BASE - 36},signalstats,metadata=print:file=-",
+                                "-frames:v", "1", "-f", "null", "-"], capture_output=True, text=True)
+            ymin = float(re.search(r"YMIN=([\d.]+)", r.stdout + r.stderr).group(1))
+            self.assertGreater(ymin, 200)                        # the whole patch inside the small bar is white: a bar, not a sliver
+            self.assertGreaterEqual(N.BAR_MIN, 60)
+
+    def test_the_change_line(self):
+        self.assertEqual(N.change_line("60,000", "3,000"), "\u221295%")
+        self.assertEqual(N.change_line("2.9%", "3.2%"), "+0.3 pts")
+        self.assertEqual(N.change_line("100", "107"), "+7.0%")
+        self.assertEqual(N.change_line("up", "3"), "")
+
+    def test_the_numbers_count_up_with_their_format(self):
+        self.assertEqual(N._scaled("60,000", 0.5), "30,000")
+        self.assertEqual(N._scaled("$3.2bn", 1.0), "$3.2bn")
+        self.assertEqual(N._scaled("4.85%", 0.0), "0.00%")
+
+    def test_a_bar_needs_two_numbers(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            self.assertIsNone(N.bars_beat(t, "up", "4.85%", 3.0, "x"))
+
+    def test_a_map_pin_closes_in_on_the_place_and_is_never_empty(self):
+        import tempfile
+        ring = [(-10, 45), (5, 45), (5, 58), (-10, 58), (-10, 45)]
+        with tempfile.TemporaryDirectory() as t:
+            mp4 = N.map_beat(t, 51.5, -0.1, "London", 3.5, "map", rings=[ring])
+            for at_, ya, ym in self._frames(mp4):
+                self.assertGreater(ya, 8, at_)
+                self.assertGreater(ym, 200, at_)
+
+    def test_no_frame_of_the_silent_design_is_empty_at_any_beat_change(self):
+        """Sampled every 0.1 s, so a gap of a tenth of a second at a cut (a text layer faded out before its beat ended) would show."""
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            tmp = Path(t)
+            gray = tmp / "g.jpg"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=0x606870:s=3000x2000", "-frames:v", "1", str(gray)], check=True)
+            ground = N.card_background(tmp)
+            end = N.end_card(tmp)
+            pics = [{"path": gray, "credit": "Photo: X, CC0", "fx": .5, "fy": .5, "face": False, "place": "Place"},
+                    {"path": ground, "credit": "", "fx": .5, "fy": .5, "face": False, "card": True, "kind": "card"},
+                    {"path": end, "credit": "", "fx": .5, "fy": .5, "face": False, "card": True, "kind": "card"}]
+            spec = {"headline": "A headline for the card", "topic": "Business", "pics": pics, "beats": [
+                {"kind": "headline", "pic": 0},
+                {"kind": "text", "pic": 1, "text": "First complete sentence that sits on the type card.", "kicker": "WHAT HAPPENED"},
+                {"kind": "text", "pic": 1, "text": "Second complete sentence follows straight after it.", "kicker": "THE DETAIL"},
+                {"kind": "end", "pic": 2}]}
+            info = N.build_silent(spec, tmp / "o.mp4", tmp / "w")
+            frames = self._frames(tmp / "o.mp4", fps=10, crop="1080:860:0:640")   # the middle of the frame, where the type is: the wordmark alone does not count
+            self.assertGreater(len(frames), 60)
+            start = info["beats"][1][0] + 0.1                                # from the first type card on (the headline card ends in a short fade over its photo)
+            for at_, ya, ym in frames:
+                if at_ >= start:
+                    self.assertGreater(ym, 200, (at_, info["beats"]))    # white type in the type zone on every frame, at every cut
+
+
 class StatCard(unittest.TestCase):
     def test_the_card_stays_a_few_seconds_after_its_number_not_for_the_rest_of_a_long_beat(self):
         w = [("The", 5.0, 5.2), ("flights", 5.2, 5.6), ("2027", 8.0, 8.5), ("start", 8.5, 8.9)]

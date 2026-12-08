@@ -141,6 +141,46 @@ class Shots(unittest.TestCase):
             self.assertEqual(A.named_people("It won backing from the London Stock Exchange and Reserve Bank."), [])
 
 
+class DataBeats(unittest.TestCase):
+    def test_a_stated_change_between_two_numbers_is_found(self):
+        self.assertEqual(A.change_of("The rate rose from 4.6% to 4.85% in a year."), ("4.6%", "4.85%"))
+        self.assertEqual(A.change_of("Inflation rose to 3.2 percent from 2.8 percent."), ("2.8%", "3.2%"))
+        self.assertIsNone(A.change_of("It held at 4.85%."))
+        self.assertIsNone(A.change_of("It went from 5% to 5%."))          # no change, no bar
+
+    def test_a_bar_is_offered_only_where_the_story_has_both_numbers(self):
+        sents = ["Rates moved.", "The rate rose from 4.6% to 4.85% over the year."]
+        kinds = [c[1] for c in A.card_candidates(sents, {"headlines": ["x"], "dek": "", "person": ""})]
+        self.assertIn("bars", kinds)
+        self.assertNotIn("figure", kinds)                                # the bar takes the line's figure
+        self.assertNotIn("bars", [c[1] for c in A.card_candidates(["Rates moved.", "Rates held at 4.85%."], {"headlines": ["x"], "dek": "", "person": ""})])
+
+    def test_a_map_pin_is_offered_only_for_a_real_place_with_coordinates(self):
+        post = {"headlines": ["x"], "dek": "", "person": "", "_map": (51.5, -0.1, "London", 1)}
+        c = [x for x in A.card_candidates(["Hook line here.", "The plan was backed in London on Tuesday."], post) if x[1] == "map"]
+        self.assertEqual(c[0][0], 1)
+        self.assertEqual(c[0][2], (51.5, -0.1, "London"))
+        self.assertFalse([x for x in A.card_candidates(["Hook line here.", "Second line goes here."], {"headlines": ["x"], "dek": "", "person": ""}) if x[1] == "map"])
+
+    def test_a_city_named_inside_a_longer_name_is_still_found_for_the_map(self):
+        from aidaily import entities as E
+        sents = ["The plan won backing from the London Stock Exchange.", "Leaders want support in the City of London."]
+
+        def fake(name):
+            return (51.5, -0.12, "London") if name == "London" else None
+        with mock.patch.object(A, "place_coords", side_effect=fake), mock.patch.object(E, "headline_names", side_effect=lambda line, skip=(): ["London Stock Exchange"] if "Exchange" in line else ["City", "London"]):
+            self.assertEqual(A.map_for({"headlines": ["x"]}, sents), (51.5, -0.12, "London", 1))
+
+    def test_place_coordinates_come_from_wikidata_for_settlements_only(self):
+        from aidaily import entities as E
+        claims = {"P625": [{"mainsnak": {"datavalue": {"value": {"latitude": 51.5, "longitude": -0.12}}}}], "P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q515"}}}}]}
+        with mock.patch.object(E, "_entity", return_value=("London", claims)), mock.patch.object(E, "_ancestors", return_value=set()):
+            self.assertEqual(A.place_coords("London"), (51.5, -0.12, "London"))
+        bad = dict(claims, P31=[{"mainsnak": {"datavalue": {"value": {"id": "Q4830453"}}}}])      # a business
+        with mock.patch.object(E, "_entity", return_value=("London Stock Exchange", bad)), mock.patch.object(E, "_ancestors", return_value={"Q43229"}):
+            self.assertIsNone(A.place_coords("London Stock Exchange"))
+
+
 class Faces(unittest.TestCase):
     def test_a_lone_head_is_found_with_no_other(self):
         with tempfile.TemporaryDirectory() as t:
