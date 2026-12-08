@@ -27,7 +27,7 @@ class Label(unittest.TestCase):
         self.assertEqual(entities.clean_credit(good), good)
         self.assertIn(good, T._credit(bad))
         self.assertNotIn("Foto:", T._credit(bad))
-        self.assertEqual(site.credit_line({"credit": bad}), "Archive photo, not from this event. " + good)
+        self.assertEqual(site.credit_line({"credit": bad}), "Archive photo from before this event. " + good)
 
 
 class Licence(unittest.TestCase):
@@ -63,13 +63,13 @@ class Licence(unittest.TestCase):
 
     def test_every_kind_is_labelled_and_the_licence_and_file_are_linked(self):
         p = {"credit": "Photo: Shinuinu, CC BY 4.0, via Wikimedia Commons", "photo_kind": "company", "photo_file": "Macy's store.jpg"}
-        self.assertTrue(site.credit_line(p).startswith("Archive photo, not from this event."))
+        self.assertTrue(site.credit_line(p).startswith("Archive photo from before this event."))
         h = site.credit_html(p)
         self.assertIn('href="https://creativecommons.org/licenses/by/4.0/"', h)
         self.assertIn('href="https://commons.wikimedia.org/wiki/File:Macy%27s_store.jpg"', h)
         story = {"headline": "Macy's postpones parade", "_assets": {"credit": p["credit"], "kind": "company", "photo": "file:///tmp/x.jpg",
                                                                       "file": "x", "logos": [], "logo_names": []}}
-        self.assertIn("Archive photo, not from this event.", T.credit_line(story))
+        self.assertIn("Archive photo from before this event.", T.credit_line(story))
 
 
 class GasScene(unittest.TestCase):

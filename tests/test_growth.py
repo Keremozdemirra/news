@@ -38,7 +38,7 @@ ST = {"title": "Norse Atlantic suspends all flights and seeks urgent funding",
 ROW = {"headline": "Norse Atlantic suspends all flights and seeks urgent funding",
        "dek": "The carrier seeks urgent funding and will file for bankruptcy without it.",
        "linkedin_post": "Norse Atlantic has suspended all flights. The carrier is looking for "
-                        "urgent funding. It will file for bankruptcy without it.\n\nSource: BBC"}
+                        "urgent funding. Norse Atlantic will file for bankruptcy without it.\n\nSource: BBC"}
 GOOD = "Passengers booked with the carrier cannot fly while all of its flights are suspended."
 
 
@@ -49,7 +49,7 @@ class Defaults(unittest.TestCase):
         cfg = json.loads((desk.HERE / "desk.json").read_text())["growth"]
         for name in ("daily_reel",):
             self.assertIs(cfg[name], False, name)
-        for name in ("alt_text", "keyword_caption", "send_prompt", "so_what"):
+        for name in ("alt_text", "keyword_caption", "so_what"):
             self.assertIs(cfg[name], True, name)
         self.assertEqual(cfg["reel_trial"], "SS_PERFORMANCE")  # every Reel is a trial first (owner, 8 Dec 2026)
 
@@ -134,32 +134,14 @@ class SoWhat(unittest.TestCase):
 
 
 class SendPrompt(unittest.TestCase):
-    def test_off_keeps_the_old_line(self):
-        self.assertEqual(desk.send_line({"headline": "h"}, {"topic": "Markets"}), desk.CONFIG["send_line"])
-
-    def test_on_picks_an_approved_line_for_the_topic_and_is_stable(self):
-        approved = {r["line"]: r["topics"] for r in desk.CONFIG["send_prompts"]}
-        self.assertEqual(len(approved), 8)
-        with on(send_prompt=True):
-            for topic in ("AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "Culture"):
-                seen = set()
-                for i in range(40):
-                    line = desk.send_line({"headline": f"headline {i}"}, {"topic": topic})
-                    seen.add(line)
-                    self.assertIn(topic, approved[line])
-                    self.assertEqual(line, desk.send_line({"headline": f"headline {i}"}, {"topic": topic}))
-                self.assertTrue(seen, topic)
-            # one line per beat now, so the variety is across topics, not within one
-        with on(send_prompt=True):
-            self.assertEqual(len({desk.send_line({"headline": "h"}, {"topic": t}) for t in ("AI", "Markets", "World")}), 3)
-
-    def test_lines_are_plain(self):
-        for r in desk.CONFIG["send_prompts"]:
-            self.assertTrue(r["line"].startswith("Send this to"), r)
-            self.assertFalse(desk.SLOP.search(r["line"]))
-            self.assertNotRegex(r["line"], r"[^\x00-\x7f]|[?!]")
-            self.assertLess(len(r["line"]), 60)
-
+    def test_no_generic_ask_is_left(self):
+        """8 Dec 2026: "Send this to a colleague who follows policy" under unrelated stories read as a stamp. A story has a closing
+        ask only when the writer's own reason for it passes; otherwise there is none."""
+        cfg = json.loads((desk.HERE / "desk.json").read_text())
+        self.assertNotIn("send_prompts", cfg)
+        self.assertNotIn("send_line", cfg)
+        for topic in ("AI", "Tech", "Business", "Markets", "Economy", "Politics", "World", "Culture", "Sport"):
+            self.assertEqual(desk.send_line({"headline": "h"}, {"topic": topic}), "")
 
 class KeywordCaption(unittest.TestCase):
     S = {"topic": "Tech", "company": "Anthropic", "person": "Dario Amodei", "linkedin_post": "The lab shipped an agent.\n\nSource: X",
@@ -217,11 +199,11 @@ class Alt(Tmp):
             def post_carousel(self, urls, caption, alt_texts=None):
                 self.alts = alt_texts
                 return super().post_carousel(urls, caption)
-        self.write_post("a", cards=["card.jpg", "detail.jpg"], dek="It runs faster.")
+        self.write_post("a", cards=["card.jpg", "detail.jpg"], dek="The model runs faster.")
         ig = Spy()
         self.assertEqual(desk.publish(client=ig), 1)
         self.assertIsNone(ig.alts)
-        self.write_post("b", cards=["card.jpg", "detail.jpg"], dek="It runs faster.", headlines=["Other lab ships"])
+        self.write_post("b", cards=["card.jpg", "detail.jpg"], dek="The model runs faster.", headlines=["Other lab ships"])
         ig = Spy()
         with on(alt_text=True), mock.patch.object(desk, "published_last_24h", return_value=0), \
                 mock.patch.object(desk, "last_published", return_value=None):
@@ -418,11 +400,8 @@ class Assemble(unittest.TestCase):
 class CompanySendLine(unittest.TestCase):
     def test_a_named_company_no_longer_makes_a_covers_line(self):
         """"Send this to a colleague who covers Hyundai" read as a template filled in (content audit 2026-12-01)."""
-        with mock.patch.dict(desk.CONFIG["growth"], {"send_prompt": True}):
-            line = desk.send_line({"headline": "Nvidia halts chip shipments"}, {"company": "Nvidia", "topic": "Tech"})
-            self.assertEqual(line, "Send this to a colleague who follows tech.")
-            line = desk.send_line({"headline": "Chip shipments halted"}, {"company": "Nvidia", "topic": "Tech"})
-            self.assertEqual(line, "Send this to a colleague who follows tech.")
+        line = desk.send_line({"headline": "Nvidia halts chip shipments"}, {"company": "Nvidia", "topic": "Tech"})
+        self.assertEqual(line, "")
 
 
 if __name__ == "__main__":

@@ -167,7 +167,7 @@ def body(rows, day, m=None):
         out.append(f"{d:%A} {d.day} {d:%B}.")
     nums = numbers(day, m) if rows else []
     if nums:
-        out += ["", "## By the numbers", ""] + [f"- {_md(n)}" for n in nums] + ["", "Official daily series, not live quotes."]
+        out += ["", "## By the numbers", ""] + [f"- {_md(n)}" for n in nums] + ["", "Official daily series. Live quotes are not shown."]
     for name, group in sections(rows):
         out += ["", f"## {_md(name)}"]
         for p in group:
@@ -179,7 +179,7 @@ def body(rows, day, m=None):
                 out.append(f"Sources: {_md(sources(p))}")
     out += ["", "---", "", f"Today's brief on the site: {desk.utm_tag(desk.CONFIG['site_url'] + '/brief/' + day + '/', 'newsletter')}"]
     if desk.growth("newsletter_referral"):
-        out += ["", f"Know someone who would read this? Send them this signup link: {REFERRAL}"]
+        out += ["", f"Signup link to forward: {REFERRAL}"]
     if desk.ai_line():
         out += ["", desk.ai_line()]
     return "\n".join(out) + "\n"

@@ -1036,7 +1036,7 @@ class Formats(Tmp):
         self.pub("old", "Too old to count", w, 13, score=20)
         out = self.run_at(w, "last12")
         self.assertEqual(list(out), ["last12"])
-        self.assertIn("Last 12<br>hours.", out["last12"])
+        self.assertIn("Last 12<br>hours", out["last12"])
         self.assertLess(out["last12"].index("Nvidia halts"), out["last12"].index("Fed holds"))
         self.assertNotIn("Too old", out["last12"])
 
@@ -1242,10 +1242,10 @@ class Formats(Tmp):
             self.skipTest("no Chrome")
         js = ("JSON.stringify([...document.querySelectorAll('[data-box],[data-slot]')].map(e=>{const r=e.getBoundingClientRect();"
               "return [e.dataset.opt||e.dataset.slot,Math.round(r.x),Math.round(r.y),Math.round(r.width),Math.round(r.height)]}))")
-        pairs = [T.quiz_pair("Guess the<br>company.", ["SAP", "Oracle", "Workday", "Salesforce"], 3, "l",
+        pairs = [T.quiz_pair("Guess the<br>company", ["SAP", "Oracle", "Workday", "Salesforce"], 3, "l",
                              hint="___ explores at least 10,000 job cuts", headline="Salesforce explores at least 10,000 job cuts in a long restructuring",
                              mark="Salesforce", logo_uri="file:///nonexistent.svg"),
-                 T.quiz_pair("Fill the<br>number.", ["20%", "40%", "60%", "80%"], 1, "l", hint="Astra limits hit ___ faster", headline="Astra limits hit 40% faster", mark="40%"),
+                 T.quiz_pair("Fill the<br>number", ["20%", "40%", "60%", "80%"], 1, "l", hint="Astra limits hit ___ faster", headline="Astra limits hit 40% faster", mark="40%"),
                  T.quiz_pair("Which is<br>bigger?", ["ElevenLabs", "Mistral"], 0, "l", kind="bigger", kinds=["valuation"] * 2,
                              figs=["$33B", "$12B"], subs=["ElevenLabs in talks to raise at a $33B valuation", "Mistral valued at $12B"]),
                  T.quiz_pair("Who is this?", ["Kathy Hochul", "Jared Kushner", "Thariq Shihipar", "Donald Trump"], 0, "l", kind="photo",
@@ -1330,7 +1330,7 @@ class Formats(Tmp):
         with mock.patch.object(markets, "load", return_value=dict(m, series=old)):
             out = self.run_at(_at(0, 22, 10), "markets")
         self.assertEqual(sorted(out), ["markets"])
-        self.assertIn("Every rate: link in bio", out["markets"])
+        self.assertIn("More numbers: link in bio", out["markets"])
         self.assertNotIn(" next", re.sub(r"<[^>]+>", " ", out["markets"]))
 
     def test_markets_close_waits_for_the_ecb_fix_and_skips_weekends(self):
@@ -1558,7 +1558,7 @@ class Formats(Tmp):
         self.assertEqual(value, "1997")
         self.assertEqual(dict(OPT.findall(out["fill"]))[letter], "1997")
         self.assertEqual(len({v for _, v in OPT.findall(out["fill"])}), 4)
-        self.assertIn("Fill the<br>number.", out["fill"])
+        self.assertIn("Fill the<br>number", out["fill"])
 
     def test_fill_the_number_only_when_the_figure_is_in_the_headline_and_on_its_days(self):
         self.pub("a", "Stocks climb after the report", _at(2, 11), 3, figure="40%")
@@ -1839,11 +1839,11 @@ class Formats(Tmp):
             self.pub(f"t{i}", f"Tech headline {i}", _at(1, 13), 5 + i, topic="Tech", score=3)
         out = self.run_at(_at(1, 13), "board")
         self.assertEqual(list(out), ["board"])
-        self.assertIn("Markets<br>this week.", out["board"])
+        self.assertIn("Markets<br>this week", out["board"])
         self.assertEqual(out["board"].count("Markets headline"), 4)
         self.assertNotIn("Tech headline", out["board"])
         out = self.run_at(_at(3, 13), "board")  # Thursday: the other topic
-        self.assertIn("Tech<br>this week.", out["board"])
+        self.assertIn("Tech<br>this week", out["board"])
 
     def test_topic_board_skips_with_three(self):
         for i in range(3):
@@ -1859,7 +1859,7 @@ class Formats(Tmp):
         self.pub("old", "Yesterday headline", w, 20, score=30)
         out = self.run_at(w, "top5")
         self.assertEqual(list(out), ["top5"])
-        self.assertIn("Today's<br>top 3.", out["top5"])
+        self.assertIn("Today's<br>top 3", out["top5"])
         self.assertNotIn("Yesterday headline", out["top5"])
 
     def test_in_the_news_today_is_a_grid_of_four_six_or_nine_logos(self):
@@ -1876,7 +1876,7 @@ class Formats(Tmp):
         out = self.run_at(w, "today")
         self.assertEqual(list(out), ["today"])
         self.assertEqual(out["today"].count("<img"), 6)
-        self.assertIn("In the news<br>today.", out["today"])
+        self.assertIn("In the news<br>today", out["today"])
 
     def test_the_afternoon_slot_still_carries_a_story_when_few_posts_have_logos(self):
         """2026-11-27: 3 of the day's posts had a logo, "today" built nothing, and nothing else was due
@@ -1891,7 +1891,7 @@ class Formats(Tmp):
                         refs=["2026-11-2x-m0", "2026-11-2x-m1", "2026-11-2x-m2"], created=(w - timedelta(hours=9)).isoformat())
         out = self.run_at(w, "today")
         self.assertEqual(list(out), ["today"])
-        self.assertIn("Last 12<br>hours.", out["today"])
+        self.assertIn("Last 12<br>hours", out["today"])
         self.assertIn("Afternoon story 0", out["today"])
         self.assertNotIn("Morning story", out["today"])
 
@@ -1901,7 +1901,7 @@ class Formats(Tmp):
             self.pub(f"i{i}", f"Insight headline {i}", w, 24 * (i + 1), insights={"shares": 5 - i, "saved": 0})
         out = self.run_at(w, "shared", "saved")
         self.assertEqual(list(out), ["shared"])  # saved is all zero
-        self.assertIn("Most shared<br>this week.", out["shared"])
+        self.assertIn("Most shared<br>this week", out["shared"])
         self.assertLess(out["shared"].index("Insight headline 0"), out["shared"].index("Insight headline 2"))
         self.assertEqual(self.run_at(_at(6, 17), "shared", "saved"), {})
         for i in range(3):
@@ -1916,7 +1916,7 @@ class Formats(Tmp):
         out = self.run_at(_at(6, 17), "shared", "saved")
         self.assertEqual(list(out), ["saved"])
         self.assertLess(out["saved"].index("Other headline 0"), out["saved"].index("Other headline 2"))
-        self.assertIn("Most saved<br>this week.", out["saved"])
+        self.assertIn("Most saved<br>this week", out["saved"])
 
     def test_most_shared_skips_when_two_posts_have_numbers(self):
         w = _at(6, 13)
@@ -1930,7 +1930,7 @@ class Formats(Tmp):
             self.pub(f"f{i}", f"Headline with {f} inside", _at(4, 16), 30 + i, figure=f, score=9 - i)
         out = self.run_at(_at(4, 16), "numbers")
         self.assertEqual(list(out), ["numbers"])
-        self.assertIn("The week<br>in numbers.", out["numbers"])
+        self.assertIn("The week<br>in numbers", out["numbers"])
         self.assertIn("Week 48", out["numbers"])
         self.assertEqual(self.run_at(_at(6, 16), "numbers"), {})
 
@@ -1943,7 +1943,7 @@ class Formats(Tmp):
         with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
             out = self.run_at(w, "bigger")  # no two companies to compare
             self.assertEqual(list(out), ["bigger-sofar"])
-            self.assertIn("So far<br>today.", out["bigger-sofar"])
+            self.assertIn("So far<br>today", out["bigger-sofar"])
             with mock.patch.object(desk, "_gate", return_value=["empty band 18% of the canvas deep"]):
                 held = self.run_at(_at(5, 13, 40), "person")  # the frame and its fallback both fail: nothing queued
             self.assertNotIn("person", [k for k, v in held.items()])
@@ -1963,10 +1963,10 @@ class Formats(Tmp):
         with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
             first = self.run_at(w, "bigger")
             self.assertEqual(list(first), ["bigger-sofar"])
-            self.assertIn("So far<br>today.", first["bigger-sofar"])
+            self.assertIn("So far<br>today", first["bigger-sofar"])
             second = self.run_at(_at(5, 13, 45), "person")  # 2 h 25 min later
             self.assertEqual(list(second), ["person-sofar"])
-            self.assertIn("Also<br>today.", second["person-sofar"])
+            self.assertIn("Also<br>today", second["person-sofar"])
             self.assertNotIn("So far", second["person-sofar"])
             rows = lambda n: json.loads((desk.QUEUE / n / "post.json").read_text())["refs"]  # noqa: E731
             self.assertFalse(set(rows("2026-11-28-bigger-sofar")) & set(rows("2026-11-28-person-sofar")))
@@ -2009,7 +2009,7 @@ class Formats(Tmp):
             self.pub(f"w{i}", f"Week story {i}", w, 20 + i * 10, score=12 - i)
         out = self.run_at(w, "week")
         self.assertEqual(list(out), ["week"])
-        self.assertIn("Top of<br>the week.", out["week"])
+        self.assertIn("Top of<br>the week", out["week"])
         self.assertIn("Week 48", out["week"])
         (desk.QUEUE / "2026-11-29-week").rename(desk.QUEUE / "2026-11-29-week-old")
         self.write_post("2026-11-29-saved", kind="story", status="queued", story="story.jpg", urls=[])
@@ -2019,7 +2019,7 @@ class Formats(Tmp):
         out = self.run_at(_at(5, 18), "follow")  # Saturday
         self.assertEqual(list(out), ["follow"])
         self.assertIn("@boardread", out["follow"])
-        self.assertIn("Business and world news.", out["follow"])
+        self.assertIn("Business and world news", out["follow"])
         post = json.loads((desk.QUEUE / "2026-11-28-follow" / "post.json").read_text())
         self.assertEqual(post["user_tags"], [{"username": "boardread", "x": 0.5, "y": 0.5}])
 

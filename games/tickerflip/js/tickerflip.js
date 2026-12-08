@@ -388,7 +388,7 @@ async function boot() {
     const streak = st.lastWin === y || st.lastWin === data.date ? st.streak : 0;
     $("intro-fine").textContent = `Played ${st.played}. Streak ${streak}. Best streak ${st.best}.`;
   }
-  if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
+  if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics and adds nothing to a streak.";
   if (GONE) $("intro-fine").textContent = "That day's puzzle is no longer on file (a week is kept). This is today's.";
   if (behind(data.date, LATE)) $("intro-fine").textContent = behind(data.date, LATE);
 

@@ -35,7 +35,7 @@ PATTERNS = (
     ("gaps", re.compile(r"word is missing|leaning on a sentence that is not there", re.I)),
     ("voice_tells", re.compile(r"^voice:|stock phrase|hype|not X but Y|em or en dash|stock verb|stock opener|drama word|"
                                r"faces \+ hedge|role cliche|quotable closer|throat-clearing|staged opener|stacked hedges|"
-                               r"exclamation mark|row of fragments|title case headline|advice or speculation", re.I)),
+                               r"exclamation mark|row of fragments|title case headline|advice or speculation|contrast frame|each \.\.\. each|points back", re.I)),
 )
 
 BASE_DAYS = 7

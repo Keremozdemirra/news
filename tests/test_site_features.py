@@ -360,8 +360,8 @@ class FrontPage(unittest.TestCase):
         self.assertTrue(views.photo_ok(stock))
         self.assertIn("<img", site.pic(stock, thumb=True))
         self.assertIn("<img", site.pic(portrait, thumb=True))
-        self.assertIn("Archive photo, not from this event.", views.photo_cap(portrait))
-        self.assertIn("Archive photo of the sport, not from this event.", views.photo_cap(sport))
+        self.assertIn("Archive photo from before this event.", views.photo_cap(portrait))
+        self.assertIn("Archive photo of the sport from before this event.", views.photo_cap(sport))
 
     def test_a_photo_runs_on_the_front_only_when_it_shows_the_named_subject(self):
         self.assertTrue(views.photo_ok(fake("Trump signals tariffs", "Economy", 4, 9, photo_file="Official Presidential Portrait of Donald Trump.jpg")))

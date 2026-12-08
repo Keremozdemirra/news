@@ -68,13 +68,13 @@ def moves(m, today=None):
     return {"key": "moves-30d", "title": f"The biggest 30-day moves in the markets we track, as of {today_l}", "kicker": "Markets",
             "rows": rows[:6], "lead": "move", "read": today.isoformat(),
             "foot": "Moves are the change between two readings of the same series, as published. Prices are spot prices or "
-                    "reference rates, not forecasts."}
+                    "reference rates, and none is a forecast."}
 
 
 def valuations(path=None):
     d = json.loads(Path(path or DATA / "valuations.json").read_text())
     d = {**d, "kicker": "Ranking", "lead": "first",
-         "foot": "A valuation is the price of the latest round, not a market price. Reported figures come from press reports "
+         "foot": "A valuation is the price set in the latest funding round. Reported figures come from press reports "
                  "the company has not confirmed. Euro figures are not converted."}
     return d
 

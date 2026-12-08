@@ -106,7 +106,7 @@ def signup_form(where):
             f'<p class="signup-note">Weekdays at 17:30 UTC. <a href="{BASE}/privacy/#email-signup">Privacy</a></p></form>')
 
 NAME = "BoardRead"
-TAGLINE = "The news that moves business"
+TAGLINE = "BoardRead: business and world news"
 ASSETS = Path(__file__).resolve().parent.parent / "assets-site"
 OG_W, OG_H = 1200, 630
 PER = 20  # articles on one listing page
@@ -766,7 +766,7 @@ def photo_img(p, thumb=True, ratio="3/2", alt="", load="lazy", box=True, fixed=F
 def generic_photo(p):
     """True when the picture is a stand-in for the subject (a cash register under an inflation story, an office block under a
     whistleblower), not a picture of the person or company the article names. The desk marks those photo_kind "scene". Cards and the
-    article carry it with its "Archive photo, not from this event." caption; only the search crops (structured data) leave it out."""
+    article carry it with its "Archive photo from before this event." caption; only the search crops (structured data) leave it out."""
     return p.get("photo_kind") == "scene" and topic(p) != "Sport"
 
 
@@ -881,12 +881,12 @@ def topic_block(t, rows, used=()):
 # /follow/: why a reader would pick each channel, one line each, saying only what the desk does there. A channel in desk.json
 # accounts without a line here still gets its row, without the reason.
 FOLLOW_WHY = {
-    "Telegram": "Every top report as it lands. Routine posts are silent, breaking news notifies, and a digest comes each evening.",
-    "Instagram": "The day's main stories as picture cards, and a daily reel.",
+    "Telegram": "Every top report as it lands, silent unless it is breaking news. A digest follows each evening.",
+    "Instagram": "The day's main stories as picture cards and Reels, with Stories through the day.",
     "Threads": "Short text posts, with the sources in a reply.",
     "Bluesky": "Short posts that link the full article.",
     "Facebook": "The day's stories on the BoardRead page.",
-    "YouTube": "Short videos on the day's main stories.",
+    "YouTube": "Shorts on the day's main stories.",
 }
 
 
@@ -909,7 +909,7 @@ def follow_page():
     # that form instead of leaving the channel out. The line is the form's own ("Weekdays at 17:30 UTC"); the row said "weekly"
     # while the email goes out every weekday.
     rows += row("Email", nl or "#em-foot", "The daily email, weekdays at 17:30 UTC.", me=False)
-    return (pagehead("Follow BoardRead", "The same stories, on the channel you already use.")
+    return (pagehead("Follow BoardRead", "Where BoardRead posts.")
             + f'<ul class="follow-list">{rows}</ul>'
             + f'<p class="follow-more">Sections and companies have their own feeds; see <a href="{BASE}/about/">About</a>.</p>')
 
@@ -1182,7 +1182,7 @@ def article_ld(p, image):
           "publisher": seo.organization(SITE, NAME, accounts())}
     rooms = outlets.newsrooms(p)
     if rooms:  # the same facts as the visible line under the sources (process_line)
-        ld["backstory"] = (f"Written by an AI model, not a person, from the reporting of {', '.join(rooms)}. "
+        ld["backstory"] = (f"Written by an AI model from the reporting of {', '.join(rooms)}. "
                            "Code checked every number against the source.")
     fixes = [{"@type": "CorrectionComment", "text": correction_text(c), "datePublished": iso(c["time"])} for c in CORRECTIONS.get(p["id"], [])]
     if fixes:
@@ -1494,7 +1494,7 @@ def process_line(p):
     n = len(outlets.newsrooms(p))
     if not n:
         return ""
-    return (f'<p class="process"><b>Written by an AI model, not a person,</b> from the reporting of the {"newsroom" if n == 1 else f"{n} newsrooms"} '
+    return (f'<p class="process"><b>Written by an AI model</b> from the reporting of the {"newsroom" if n == 1 else f"{n} newsrooms"} '
             f'named above. Code checked every number against the source. '
             f'<a href="{BASE}/about/">About</a> · <a href="{BASE}/standards/">Editorial standards</a> · '
             f'<a href="{BASE}/corrections/">Corrections</a></p>')
@@ -1680,7 +1680,7 @@ def about_page():
 <h2>Limits</h2>
 <p>BoardRead does no original reporting. It summarises named newsrooms and says which. Opinion and speculation are not published.</p>
 <h2>Follow</h2>
-<p>BoardRead is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. <a href="{BASE}/follow/">Which channel suits you</a>.</p>
+<p>BoardRead is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. The <a href="{BASE}/follow/">Follow page</a> says what each channel sends.</p>
 {PREFERRED}<h2>Daily email</h2>
 {signup_form("about")}
 <p>BoardRead is run by {OPERATOR["name"]}.</p>
@@ -1693,7 +1693,7 @@ def standards_page():
 <h2>Standards</h2>
 <ul>
 <li><b>Sources are named and linked.</b> Every article lists its newsrooms and links to each original.</li>
-<li><b>AI writes, code checks.</b> An AI model writes each article from the source text. Every number must appear in the source. Commentary is rejected before publishing. Every article says "Written by AI from the sources listed".</li>
+<li><b>AI writes each article.</b> An AI model writes it from the source text. Code checks it before publishing: every number must appear in the source, and commentary is rejected. Each article says it was written by an AI model.</li>
 <li><b>No original reporting.</b> BoardRead summarises named reporting and has no anonymous sources of its own.</li>
 <li><b>Photos are credited.</b> Images are licensed and credited under the picture. A photo shows the topic. It may not show the event.</li>
 <li><b>Logos are their owners' marks.</b> A company logo is used only from a public-domain source or the company's own press kit, with the source kept on record, and never on a story about a lawsuit, a death, fraud or layoffs. BoardRead is not affiliated with, endorsed by or sponsored by any company whose name or logo appears here.</li>
@@ -1817,7 +1817,7 @@ def privacy_page():
 
 
 def contact_page():
-    return pagehead("Contact", "Corrections, tips and questions.") + f"""<div class="prose">
+    return pagehead("Contact", "Corrections and tips.") + f"""<div class="prose">
 <p>Send the link to the article. Corrections are read first.</p>
 <ul>{contact_lines()}</ul>
 <p>The operator's details are in the <a href="{BASE}{LEGAL['impressum']}">Impressum</a>.</p>
@@ -1825,7 +1825,7 @@ def contact_page():
 
 
 def search_page():
-    return pagehead("Search", "Every article, by headline, company or topic.") + f"""<div class="searchwrap">
+    return pagehead("Search", "Search every article.") + f"""<div class="searchwrap">
 <form class="sbox" role="search" action="{BASE}/search/" method="get" data-index="{BASE}/search.json">
 <input type="search" name="q" id="q" placeholder="Search the news" aria-label="Search the news" autocomplete="off" autofocus>
 <button type="submit">Search</button></form>
@@ -2034,12 +2034,12 @@ def build(out=desk.HERE / "_site"):
     if news:
         site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "inLanguage": "en",
                    "publisher": seo.organization(SITE, NAME, accounts())}
-        put(out, "/", page(f"BoardRead · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
+        put(out, "/", page(TAGLINE, views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
                            image=card_img, ads=True))
     else:
         # a site with no news yet (a new brand's first build, a week of sport only) has a front page nobody should land on from
         # search: noindex, no ad, no sitemap entry
-        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True, noindex=True))
+        put(out, "/", page(TAGLINE, '<div class="empty">No articles yet.</div>', desc, "/", front=True, noindex=True))
     sm.append((SITE + "/", iso(shown[0]["published"]) if news else None))
     top5 = lambda rows: ranked(by_score(window(rows))[:5], 5)  # noqa: E731
     aside = lambda rows: (sec_head("Most important", level=2) + top5(rows)) if len(rows) > 3 else ""  # noqa: E731
@@ -2102,7 +2102,7 @@ def build(out=desk.HERE / "_site"):
     for key, title, fn, d in (("about", "About", about_page, "What BoardRead is and how the desk works."),
                               ("standards", "Editorial standards and corrections", standards_page, "What a BoardRead article promises and how corrections work."),
                               ("contact", "Contact", contact_page, "Corrections, tips and questions."),
-                              ("follow", "Follow BoardRead", follow_page, "Every channel BoardRead is on, and what each one sends."),
+                              ("follow", "Follow BoardRead", follow_page, "The channels BoardRead is on and what they send."),
                               ("impressum", "Impressum", impressum_page, "Legal notice for boardread.news."),
                               ("privacy", "Privacy", privacy_page, "What BoardRead collects, what your browser stores and what happens to a SOURCE comment.")):
         about_ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": title, "url": f"{SITE}/{key}/", "inLanguage": "en",

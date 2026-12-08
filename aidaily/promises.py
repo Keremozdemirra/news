@@ -743,7 +743,7 @@ def _how():
             'statements that a company or central bank made about itself. Code keeps a claim only when its quote is a verbatim stretch of '
             'our article, the number is in the quote, and the quote carries a time we can turn into a date. Analyst forecasts, hedged '
             'wording and anything without a number are dropped. The quote is from our own report, not a transcript.</p>'
-            f'<h2>How a due date is set</h2><ul>{rules}</ul><p>Dates follow the calendar year and quarters, not a company\'s fiscal calendar.</p>'
+            f'<h2>How a due date is set</h2><ul>{rules}</ul><p>Dates use calendar years and quarters, whatever a company\'s fiscal calendar says.</p>'
             f'<h2>How a claim is scored</h2><ul>{scoring}</ul><p>Evidence comes from SEC filings, FRED and the ECB data portal, linked on each scored claim. '
             'A wrong score is a correction: <a href="{base}/contact/">tell us</a>.</p></div>')
 

@@ -39,7 +39,7 @@ def _figure(r, ds):
 
 def _row(r, ds, i):
     s = r["source"]
-    flag = " <em>reported, not confirmed by the company</em>" if r.get("reported") else ""
+    flag = " <em>reported; the company has not confirmed it</em>" if r.get("reported") else ""
     return (f'<li><span class="rk-name">{E(r["name"])}</span> <b class="rk-fig">{E(_figure(r, ds))}</b>{flag}'
             f'<span class="rk-note">{E(r["note"])}</span>'
             f'<span class="rk-src">Source: <a href="{E(s["url"])}" rel="noopener">{E(s["publisher"])}</a>, {E(_day(s["date"]))}</span></li>')

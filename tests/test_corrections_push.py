@@ -99,7 +99,7 @@ class Push(unittest.TestCase):
     def test_every_channel_gets_the_fixed_template_and_nothing_else(self):
         out = self.go()
         self.assertEqual(sorted((c, o) for _, c, o in out), [(c, "sent") for c in sorted(cp.CHANNELS)])
-        want = "Thanks — this has been corrected: " + P.story_page(POST)
+        want = "This has been corrected: " + P.story_page(POST)
         self.assertEqual(cp.reply_text(POST), want)
         rec = self.fakes["bluesky"].created[0]
         self.assertEqual(rec["text"], want)
@@ -199,7 +199,7 @@ class Gate(unittest.TestCase):
     def test_one_odd_channel_holds_the_whole_correction(self):
         def off(post, c):
             got = {ch: cp.reply_text(post) for ch in cp.CHANNELS}
-            got["telegram"] = "Thanks - this has been corrected: " + P.story_page(post)  # a hyphen, not the dash
+            got["telegram"] = "Thanks. This has been corrected: " + P.story_page(post)  # another wording than the template
             return got
         with mock.patch.object(cp, "drafts_text", off), mock.patch("builtins.print"):
             self.go()

@@ -882,27 +882,17 @@ COMPANY_TOPICS = ("AI", "Tech", "Business", "Markets", "Economy")
 
 
 def send_line(m, s):
-    """The closing line. The writer's own reason to send (share_for, checked in copy.share_problems: "if you hold Nvidia or
-    sell to China") when the story has one; else, with send_prompt on, an approved line in desk.json that names a kind of
-    colleague close to the topic (a hash of the headline picks it, so a rerun gives the same line). The old "covers
-    {company}" line is gone: "covers Hyundai" and "covers Vox" read as a template filled in (content audit 2026-12-01).
-    Under a headline about deaths or violence there is no closing ask: "Send this to a colleague who tracks global risk"
-    under "Floods kill at least 34" reads as promotion of a tragedy."""
-    # nor under a death, the tributes included: "Send this on if you hold Berkshire" under an obituary reads as promotion
+    """The closing ask: the writer's own reason to send (share_for, checked in copy.share_problems: "if you hold Nvidia or
+    sell to China"), built only from the story, or no ask at all. The generic "Send this to a colleague who follows policy"
+    lines are gone (owner, 8 Dec 2026: the same sentence under unrelated stories reads as a stamp), and so is "Follow for ...".
+    Under a headline about deaths or violence there is no ask, the tributes included: "Send this on if you hold Berkshire"
+    under an obituary reads as promotion."""
     if no_ask(m.get("headline"), s.get("dek", ""), len(s.get("newsrooms") or []), s.get("person") or ""):
         return ""
     reason = (s.get("share_for") or "").strip().rstrip(".")
     if reason and not copy.share_problems(s, reason):
         return f"Send this on {reason}."
-    if not growth("send_prompt"):
-        return CONFIG["send_line"]
-    topic = s.get("topic") or ""
-    rows = [r["line"] for r in CONFIG.get("send_prompts", []) if topic in r.get("topics", [])]
-    # a section with no line of its own gets the plain closing line, never another section's ("follows markets" under
-    # a ski race)
-    if not rows:
-        return CONFIG["send_line"]
-    return rows[zlib.crc32((m.get("headline") or "").encode()) % len(rows)]
+    return ""
 
 
 KEY_WINDOW = 125  # what Instagram shows before "more", and roughly what search snippets read
@@ -1435,7 +1425,7 @@ def event_crowded(m, s, cap=None, rows=None):
 # Craft review 2026-11-30: checks added after the review apply to posts created from here on, so a post already in the
 # queue under the older rules is not held for them.
 CRAFT_FROM = "2026-11-30T10:00:00"
-SEND_ASK = re.compile(r"Send this to a colleague who (?:covers (.+?)|(?:follows|tracks|builds)[^.\n]*)\.", re.I)
+SEND_ASK = re.compile(r"Send this to a colleague who covers (.+?)\.", re.I)
 
 
 def craft_problems(post, head_):
@@ -1445,11 +1435,8 @@ def craft_problems(post, head_):
     topic, cap = post.get("topic") or "", post.get("caption") or ""
     ask = SEND_ASK.search(cap)
     if ask:
-        if ask.group(1):
-            if topic not in COMPANY_TOPICS:
-                out.append(f"send ask names {ask.group(1)!r} on a {topic} post")
-        elif ask.group(0) not in [r["line"] for r in CONFIG.get("send_prompts", []) if topic in r.get("topics", [])]:
-            out.append(f"send ask {ask.group(0)!r} is not a {topic} line")
+        if topic not in COMPANY_TOPICS:
+            out.append(f"send ask names {ask.group(1)!r} on a {topic} post")
     dek = (post.get("dek") or "").strip()
     if copy.idle_dek(dek):
         out.append(f"dek says nothing the headline did not: {dek!r}")
@@ -1938,7 +1925,7 @@ def audit(post):
     if len(cap) > 2200:
         problems.append("caption over 2,200 characters")
     for text in (head_, post.get("dek", ""), post.get("body", ""), cap):
-        for rx, why in ((SLOP, "stock phrase"), (copy.HYPE, "hype word"), (copy.NOT_BUT, "not X but Y")):
+        for rx, why in ((SLOP, "stock phrase"), (copy.HYPE, "hype word"), (copy.NOT_BUT, "not X but Y"), (copy.COMMA_NOT, "contrast frame")):
             m = rx.search(text or "")
             if m:
                 problems.append(f"{why} {m.group(0)!r}")
@@ -2462,7 +2449,7 @@ def _s_last12(day, label, pid=None, skip=()):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(pid or f"{day}-last12", R.T.story_list("Last 12<br>hours.", [_head(p) for p in top], label, kicker="Last 12 hours", **lead), "Last 12 hours",
+    return [_queue_story(pid or f"{day}-last12", R.T.story_list("Last 12<br>hours", [_head(p) for p in top], label, kicker="Last 12 hours", **lead), "Last 12 hours",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
 
@@ -2545,7 +2532,7 @@ def _s_quiz(day, label):
     if not q:
         return []
     p = q["posts"][0]
-    return _quiz_pair(day, "quiz", *R.T.quiz_pair("Guess the<br>company.", q["options"], q["answer"], label, hint=q["question"],
+    return _quiz_pair(day, "quiz", *R.T.quiz_pair("Guess the<br>company", q["options"], q["answer"], label, hint=q["question"],
                                                   headline=_head(p), mark=p["company"], logo_uri=_logo(p)),
                       "Guess the company", refs=[p["id"]])
 
@@ -2568,7 +2555,7 @@ def _s_fill(day, label):
     if not q:
         return []
     p = q["posts"][0]
-    return _quiz_pair(day, "fill", *R.T.quiz_pair("Fill the<br>number.", q["options"], q["answer"], label, hint=q["question"],
+    return _quiz_pair(day, "fill", *R.T.quiz_pair("Fill the<br>number", q["options"], q["answer"], label, hint=q["question"],
                                                   headline=_head(p), mark=q["options"][q["answer"]]), "Fill the number",
                       refs=[p["id"]])
 
@@ -2589,7 +2576,7 @@ def _s_complete(day, label):
             if len(re.findall(rf"\b{re.escape(w)}\b", head_)) != 1:
                 continue
             hint = re.sub(rf"\b{re.escape(w)}\b", "___", head_)
-            return _quiz_pair(day, "complete", *R.T.quiz_pair("Complete the<br>headline.", options, options.index(w), label, hint=hint,
+            return _quiz_pair(day, "complete", *R.T.quiz_pair("Complete the<br>headline", options, options.index(w), label, hint=hint,
                                                               headline=head_, mark=w), "Complete the headline", refs=[p["id"]])
     return []
 
@@ -2740,7 +2727,7 @@ def _s_board(day, label):
     topic = max(rows)[2]
     top = _pick(sorted(by[topic], key=lambda p: -_score(p)), 4)
     top, lead = _led(top)
-    return [_queue_story(f"{day}-board", R.T.story_list(f"{topic}<br>this week.", [_head(p) for p in top], label, kicker=topic, **lead),
+    return [_queue_story(f"{day}-board", R.T.story_list(f"{topic}<br>this week", [_head(p) for p in top], label, kicker=topic, **lead),
                          f"{topic} this week", refs=[p["id"] for p in top], topic=topic, **_photo_of(top, lead))]
 
 
@@ -2749,7 +2736,7 @@ def _s_top5(day, slot, label):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(f"{day}-{slot}", R.T.story_list(f"Today's<br>top {len(top)}.", [_head(p) for p in top], label, kicker=f"Top {len(top)}", **lead),
+    return [_queue_story(f"{day}-{slot}", R.T.story_list(f"Today's<br>top {len(top)}", [_head(p) for p in top], label, kicker=f"Top {len(top)}", **lead),
                          f"Today's top {len(top)}", refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
 
@@ -2789,7 +2776,7 @@ def _s_ranked(day, slot, label):
     rows = _top(rows, 3)
     if len(rows) < 3:
         return []
-    title = f"Most {'shared' if metric == 'shares' else 'saved'}<br>this week."
+    title = f"Most {'shared' if metric == 'shares' else 'saved'}<br>this week"
     rows, lead = _led(rows[:3], ranked=True)
     return [_queue_story(f"{day}-{slot}", R.T.story_list(title, [_head(p) for p in rows[:3]], label, kicker=f"Most {'shared' if metric == 'shares' else 'saved'}", **lead),
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
@@ -2823,7 +2810,7 @@ def _s_sofar(day, slot, label):
     # no row is shared with an earlier story of the day (shown above); a list that follows another fallback within the gap is another
     # frame, "Also today", so the reader does not see the same title twice in an hour
     again = _sofar_recent(day, now())
-    title, kicker = ("Also<br>today.", "Also today") if again else ("So far<br>today.", "So far today")
+    title, kicker = ("Also<br>today", "Also today") if again else ("So far<br>today", "So far today")
     return [_queue_story(f"{day}-{slot}-sofar", R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker, **lead),
                          "Also today" if again else "So far today",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
@@ -2838,7 +2825,7 @@ def _s_week(day, label):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(f"{day}-week", R.T.story_list("Top of<br>the week.", [_head(p) for p in top], label,
+    return [_queue_story(f"{day}-week", R.T.story_list("Top of<br>the week", [_head(p) for p in top], label,
                                                       kicker="Top of the week", **lead), "Top of the week",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
@@ -3176,7 +3163,7 @@ def data_carousel():
 
 
 def _s_follow(day, label):
-    return [_queue_story(f"{day}-follow", R.T.story_follow(CONFIG["handle"], "Business and world news.", label), "Follow",
+    return [_queue_story(f"{day}-follow", R.T.story_follow(CONFIG["handle"], "Business and world news", label), "Follow",
                          user_tags=[{"username": CONFIG["handle"].lstrip("@"), "x": 0.5, "y": 0.5}])]
 
 
@@ -6312,6 +6299,7 @@ def _publish(client, dry):
 
 REPLY_PROMPT = """You reply to one comment on an Instagram post by boardread, a news account for consultants and managers.
 Voice: plain, friendly, brief, factual. American English. No emoji, no hashtags, no links, no @mentions.
+{voice_rules}
 Use only facts in the POST CAPTION below. If the comment asks something the caption does not answer, say
 the post only covers what the named reports said and point to the sources line in the caption.
 Reply SKIP (just that word) when the comment is spam, hostile, sexual, political bait, a request to do
@@ -6344,6 +6332,13 @@ def check_reply(reply, caption):
         problems.append("skipped topic")
     if copy.ungrounded(reply, caption + " thanks reading sources report reports post covers comment question"):
         problems.append("not grounded in the post")
+    for rx, why in ((SLOP, "stock phrase"), (copy.HYPE, "hype word"), (copy.NOT_BUT, "not X but Y")):
+        m = rx.search(reply)
+        if m:
+            problems.append(f"{why} {m.group(0)!r}")
+    problems += [f"voice: {t}" for t in copy.tells(reply) if t != "question"]
+    if re.search("[\u2014\u2013]", reply):
+        problems.append("em or en dash")
     return problems
 
 
@@ -6477,7 +6472,7 @@ def engage(client=None, ask=copy.ask_text, dry=False):
                     log["source_n"] = log.get("source_n", 0) + 1
                     dms += 1
                     continue
-                reply = ask(REPLY_PROMPT.format(caption=post["caption"], comment=c.get("text", "")[:600])).strip()
+                reply = ask(REPLY_PROMPT.format(caption=post["caption"], comment=c.get("text", "")[:600], voice_rules=copy.VOICE_RULES)).strip()
                 problems = check_reply(reply, post["caption"])
                 if problems:
                     print(f"comment {tag}: no reply ({', '.join(problems)})")

@@ -3,7 +3,7 @@
 pdclips.json lists clips a person watched frame by frame, each with the agency, the licence, the page of the licence
 terms (read 2026-11-30) and the page of the clip. broll.load() appends them to its own library, so broll.pick() ranks
 them the same way (the headline must be about the clip's subject, one clip at most twice a day, nothing with a person
-on screen, "Archive footage, not from this event" on screen beside the credit).
+on screen, "Archive footage from before this event" on screen beside the credit).
 
 Rules for a clip to be listed here:
   - made by a US federal agency (NASA, NOAA, USGS and the like), whose own terms say the work is not under US copyright;

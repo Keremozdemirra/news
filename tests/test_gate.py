@@ -235,7 +235,7 @@ class ListStory(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             for name, heads in cases.items():
                 for k in (3, 5):
-                    html = T.story_list("Last 12<br>hours.", (heads * 2)[:k], "29 Nov", kicker="Last 12 hours")
+                    html = T.story_list("Last 12<br>hours", (heads * 2)[:k], "29 Nov", kicker="Last 12 hours")
                     png = Path(tmp) / f"{name}{k}.png"
                     render.shoot(html, png, 1080, 1920)
                     with self.subTest(case=name, rows=k):

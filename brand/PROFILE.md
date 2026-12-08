@@ -9,7 +9,7 @@ Set by hand on each platform. Handle availability is checked by typing it into t
 - Bio (118 characters; fits Instagram, Threads and Facebook's 150):
 
 ```
-Business and world news.
+BoardRead: business and world news.
 Markets, politics, tech, AI. As it breaks.
 Sources in every post.
 ```

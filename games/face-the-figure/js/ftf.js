@@ -371,7 +371,7 @@ async function boot() {
 
   $("issue").textContent = `No. ${data.no} · ${new Date(data.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })}`;
   if (stats.streak && stats.last) $("intro-fine").textContent = `Day streak ${stats.streak}. Best score ${stats.best}.`;
-  if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics, not for a streak.";
+  if (LATE) $("intro-fine").textContent = "A catch-up play. It counts for your statistics and adds nothing to a streak.";
   if (GONE) $("intro-fine").textContent = "That day's puzzle is no longer on file (a week is kept). This is today's.";
   if (behind(data.date, LATE)) $("intro-fine").textContent = behind(data.date, LATE);
 

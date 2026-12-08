@@ -291,7 +291,7 @@ class Gate(unittest.TestCase):
         p = dict(id="x", headlines=["Global stocks rally"], dek="", topic="Markets", sources=["A", "B"], score=9, _thumb=True,
                  published="2026-11-26T12:00:00+00:00", photo_file="HH Hafen Kontainerbruecken.JPG", photo_kind="scene")
         self.assertTrue(views.photo_ok(p))
-        self.assertIn("Archive photo, not from this event.", views.photo_cap(p))
+        self.assertIn("Archive photo from before this event.", views.photo_cap(p))
         sport = {**p, "topic": "Sport", "headlines": ["Cricket Australia widens probe"], "photo_file": "Adelaide Oval.jpg"}
         self.assertTrue(views.photo_ok(sport))
         self.assertFalse(views.photo_ok({**p, "photo_file": "", "_thumb": False}))

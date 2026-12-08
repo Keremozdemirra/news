@@ -51,10 +51,10 @@ class Covers(unittest.TestCase):
     def test_cover_credit_reads_as_on_every_other_frame(self):
         # ZbncuosURdw (2026-11-30): frame 0 had the bare credit, every card after it the archive label and "Edited"
         self.assertEqual(CO.credit_line("Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons"),
-                         "Archive photo, not from this event. Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited")
+                         "Archive photo from before this event. Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons. Edited")
         self.assertEqual(CO.credit_line("Photo: X, CC BY 4.0, via Wikimedia Commons. Edited"),
-                         "Archive photo, not from this event. Photo: X, CC BY 4.0, via Wikimedia Commons. Edited")
-        self.assertEqual(CO.credit_line("Photo: NASA, public domain"), "Archive photo, not from this event. Photo: NASA, public domain")
+                         "Archive photo from before this event. Photo: X, CC BY 4.0, via Wikimedia Commons. Edited")
+        self.assertEqual(CO.credit_line("Photo: NASA, public domain"), "Archive photo from before this event. Photo: NASA, public domain")
         self.assertEqual(CO.credit_line(""), "")
 
     def test_a_long_credit_cover_passes_the_gate(self):
@@ -122,7 +122,7 @@ class CoverOrder(unittest.TestCase):
         from pathlib import Path
         html, kind = self.make(found=(Path("/tmp/b.jpg"), "Photo: someone, CC BY 4.0", "Someone.jpg", "person"))
         self.assertEqual(kind, "photo-claim")
-        self.assertIn("Archive photo, not from this event. Photo: someone, CC BY 4.0, edited", html)
+        self.assertIn("Archive photo from before this event. Photo: someone, CC BY 4.0, edited", html)
 
     def test_frame_0_is_never_a_number_or_type_card(self):
         # 2026-11-30: every video's first frame is a licensed photo; with none there is no cover

@@ -279,7 +279,7 @@ def send_bluesky(c, nos, day, pics=None):
                   "embed": {"$type": "app.bsky.embed.images", "images": images}}
         got = c.xrpc("com.atproto.repo.createRecord", {"repo": did, "collection": "app.bsky.feed.post", "record": record}, jwt)
         return {"id": got["uri"], "url": f"https://bsky.app/profile/{c.env['BSKY_HANDLE']}/post/{got['uri'].rsplit('/', 1)[-1]}"}
-    card = {"uri": link("bluesky"), "title": "BoardRead games", "description": "Topfloor, Tickerflip, Face the Figure. New every day."}
+    card = {"uri": link("bluesky"), "title": "BoardRead games", "description": "Topfloor, Tickerflip and Face the Figure. Updated daily."}
     pic = image(nos, day)
     if pic:
         try:

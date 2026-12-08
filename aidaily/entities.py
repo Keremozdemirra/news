@@ -467,8 +467,8 @@ def edited(credit):
 def archive_label(kind, topic=""):
     """Every photo the desk can find is an archive photo: Commons holds no picture of today's event."""
     if kind == "scene" and topic == "Sport":
-        return "Archive photo of the sport, not from this event."
-    return "Archive photo, not from this event."
+        return "Archive photo of the sport from before this event."
+    return "Archive photo from before this event."
 
 
 # A public-domain original can still reach Commons as a wire copy (a handout "via REUTERS", an "AP Photo"): the agency is named in the

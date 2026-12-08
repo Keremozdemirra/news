@@ -144,10 +144,10 @@ class Cover(unittest.TestCase):
 
     def test_the_credit_keeps_every_licence_part_and_the_archive_wording(self):
         line = FL.compact_credit([("", {"credit": "Photo: Almondox, CC BY 3.0, via Wikimedia Commons"})])
-        self.assertEqual(line, "Archive photo, not from this event. Almondox, CC BY 3.0, Wikimedia Commons. Edited")
+        self.assertEqual(line, "Archive photo from before this event. Almondox, CC BY 3.0, Wikimedia Commons. Edited")
         self.assertLessEqual(len(line), 90)
         pd = FL.compact_credit([("", {"credit": "Photo: US Navy, Public domain, via Wikimedia Commons"})])
-        self.assertTrue(pd.startswith("Archive photo, not from this event."))
+        self.assertTrue(pd.startswith("Archive photo from before this event."))
         self.assertNotIn("Edited", pd)                          # only a CC BY credit says it (entities.edited)
 
     def test_the_photo_free_cover_is_type_on_the_same_field(self):

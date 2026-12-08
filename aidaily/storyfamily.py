@@ -166,7 +166,7 @@ def story_numbers(rows, label):
                   + (f'<span style="font-size:{fig * 4 // 10}px;color:{DIM};letter-spacing:-0.02em">{e(q)} </span>' if q else "")
                   + e(f) + (f'<span style="font-size:{fig // 2}px;letter-spacing:-0.03em"> {e(u)}</span>' if u else "")
                   + f'</div><div style="margin-top:10px;font-size:{txt}px;font-weight:600;line-height:1.18;color:{DIM}">{t(h)}</div></div>')
-    body = _head("The week<br>in numbers.", 120, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:flex;flex-direction:column">{items}</div>'
+    body = _head("The week<br>in numbers", 120, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:flex;flex-direction:column">{items}</div>'
     return stage(body, label=label, foot=T.CTA_ARTICLES, align="flex-start")
 
 
@@ -210,7 +210,7 @@ def story_today(logo_uris, label):
     cells = "".join(f'<div style="display:flex;align-items:center;justify-content:center;border-top:1px solid {HAIR};padding:20px">'
                     f'<img data-logo src="{u}" style="max-width:74%;max-height:58%;object-fit:contain;filter:brightness(0) invert(1)"></div>'
                     for u in logo_uris)
-    body = (_head("In the news<br>today.", 132, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));'
+    body = (_head("In the news<br>today", 132, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:grid;grid-template-columns:repeat({cols},minmax(0,1fr));'
             f'grid-template-rows:repeat({rows},1fr)">{cells}</div>')
     return stage(body, label=label, foot=T.CTA_ARTICLES, align="flex-start")
 
@@ -347,7 +347,7 @@ def quiz_pair(title, options, right, label, *, hint="", headline="", mark="", ki
     return q, a
 
 
-def story_quiz(hint, label, options=(), title="Guess the<br>company."):
+def story_quiz(hint, label, options=(), title="Guess the<br>company"):
     return quiz_pair(title, list(options), 0, label, hint=hint)[0]
 
 
@@ -385,7 +385,7 @@ def story_markets(title, rows, label, source, more=False):
                     for n, v, c, d in rows)
     body = (_head(e(title), 112, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:flex;flex-direction:column">{items}</div>'
             f'<div data-credit style="margin-top:24px;font-size:26px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
-    return stage(body, label=label, foot=f"{more} next" if isinstance(more, str) and more else "Rates and energy next" if more else "Every rate: link in bio", align="flex-start")
+    return stage(body, label=label, foot=f"{more} next" if isinstance(more, str) and more else "Rates and energy next" if more else "More numbers: link in bio", align="flex-start")
 
 
 def story_chart(name, pts, first, last, move, span, label, source):
@@ -402,7 +402,7 @@ def story_chart(name, pts, first, last, move, span, label, source):
 def story_follow(handle, line, label):
     body = (_head(e(handle), 150, lh=1.0)
             + _head(e(line), 112, color=DIM, top=56, weight=600, lh=1.04, track=-0.025)
-            + f'<div style="margin-top:72px;font-size:54px;font-weight:500;line-height:1.24;color:{MUTE}">Business, markets, tech and world news from named newsrooms, every day.</div>')
+            + f'<div style="margin-top:72px;font-size:54px;font-weight:500;line-height:1.24;color:{MUTE}">Written with AI from the reports of named newsrooms, with a link to each one.</div>')
     return stage(body, label=label, foot="Tap the name above to follow", align="center")
 
 
@@ -411,9 +411,9 @@ def story_games(rows, label, link):
     items = "".join(f'<div style="flex:1;display:flex;justify-content:space-between;align-items:center;border-top:1px solid {HAIR}">'
                     f'<span style="font-size:92px;font-weight:800;letter-spacing:-0.035em">{e(n)}</span>'
                     f'<span class="num" style="font-size:56px;font-weight:600;color:{MUTE}">{e(no)}</span></div>' for n, no in rows)
-    body = (_head("Today&rsquo;s<br>games.", 164, lh=0.96) + f'<div style="margin-top:44px;flex:1;display:flex;flex-direction:column">{items}</div>'
+    body = (_head("Today&rsquo;s<br>games", 164, lh=0.96) + f'<div style="margin-top:44px;flex:1;display:flex;flex-direction:column">{items}</div>'
             f'<div style="margin-top:30px;font-size:56px;font-weight:700;letter-spacing:-0.02em;color:{DIM}">{e(link)}</div>')
-    return stage(body, label=label, foot="New puzzles every day", align="flex-start")
+    return stage(body, label=label, foot="Updated daily", align="flex-start")
 
 
 EXPORTS = ("story_list", "story_number", "story_numbers", "story_company", "story_person", "story_today", "story_markets",

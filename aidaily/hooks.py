@@ -12,7 +12,7 @@ Its highlighted word must be in it.
 import json
 import re
 
-from . import spoken
+from . import copy, spoken
 
 HYPE = {"shocking", "insane", "exposed", "secret", "secrets", "unbelievable", "you", "your", "must", "huge", "massive",
         "chaos", "destroyed", "slams", "epic", "crazy", "breaking", "omg", "wow", "nobody", "everyone", "truth"}
@@ -23,7 +23,7 @@ PROMPT = """You write the first frame of a short news video. Use ONLY the words 
    30 to 95 characters (best 30 to 50: then it is also the video's title), 4 to 14 words, taken from the headline,
    the summary and WHAT IT MEANS. When WHAT IT MEANS
    names an effect on prices, costs, jobs, customers or a market, the claim says that effect. True and plain: no hype, no question,
-   no exclamation mark. Example: "Thailand bans chemical exports to Myanmar's rare earth mines".
+   no exclamation mark, no "not X but Y" and no "X, not Y". Example: "Thailand bans chemical exports to Myanmar's rare earth mines".
 2. KEY: the one word of the CLAIM to highlight: its number, or the name it is about.
 3. SHORT: the same claim as a complete sentence of 3 to 6 words and at most 45 characters, with the KEY in it.
 
@@ -68,6 +68,8 @@ def gate(claim, key, published, headline=""):
         problems.append(f"claim has {len(claim)} characters, not {CLAIM_CHARS[0]}-{CLAIM_CHARS[1]}")
     if re.search(r"[!?]", claim):
         problems.append("claim has a question or an exclamation")
+    if copy.NOT_BUT.search(claim) or copy.COMMA_NOT.search(claim):
+        problems.append("claim is a contrast frame (not X but Y)")
     pub = published.lower()
     pub_stems = {_stem(w) for w in re.findall(r"[a-z0-9'%$.,-]+", pub)}
     for w in words:

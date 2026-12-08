@@ -159,7 +159,7 @@ class Credit(unittest.TestCase):
         self.assertIn("A. Person", RC._credit_text(story))
         from aidaily import broll, cardvideo
         clip = next(c for c in broll.load()["clips"] if c["id"] == "gpm-hurricane-season")
-        self.assertIn("Archive footage, not from this event", RC._credit_text(cardvideo.with_footage(story, clip)))
+        self.assertIn("Archive footage from before this event", RC._credit_text(cardvideo.with_footage(story, clip)))
 
 
 
