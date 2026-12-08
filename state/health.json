@@ -24,9 +24,9 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-site": "The site workflow failed 23 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48002055162)).",
+  "wf-site": "The site workflow failed 24 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48016255144)).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47975287634)).",
-  "silent-instagram": "Instagram has sent nothing for 65 hours (last at 03 Dec 12:31 UTC); cooling down until 00:00 UTC.",
+  "silent-instagram": "Instagram has sent nothing for 66 hours (last at 03 Dec 12:31 UTC); cooling down until 00:00 UTC.",
   "silent-threads": "Threads has sent nothing for 64 hours (last at 03 Dec 14:11 UTC); cooling down until 00:00 UTC.",
   "silent-bluesky": "Bluesky has sent nothing for 10 hours (last at 07 Dec 12:00 UTC); cooling down until 00:00 UTC.",
   "silent-telegram": "Telegram has sent nothing for 10 hours (last at 07 Dec 12:00 UTC); cooling down until 00:00 UTC.",
