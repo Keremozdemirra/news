@@ -1617,6 +1617,18 @@ def _skip(why, filename, subject):
         TRACE.append((subject, filename, why))
 
 
+def _refusal(info):
+    """The class of rule that refused a Commons file, for the coverage measurement."""
+    why = photo_verdict(info)[2]
+    for key, label in (("ShareAlike", "licence ShareAlike/NC/ND"), ("is not CC0", "licence not CC0, PD or CC BY"),
+                       ("United States only", "public domain in the US only"), ("agency", "agency or wire"),
+                       ("wire", "agency or wire"), ("composite", "edited composite"), ("AI", "made by AI"),
+                       ("credit with a live link", "credit needs a live link"), ("non-commercial", "non-commercial note")):
+        if key in why:
+            return label
+    return why[:40] or "other"
+
+
 def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False):
     """(path, credit, file) for the first reusable photo, across the subjects in order, that is not in `used`.
 
@@ -1735,7 +1747,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                         and w_ >= SMALL_PORTRAIT[0] and h_ >= SMALL_PORTRAIT[1] and h_ >= w_):
                     small = (info, credit, f)
                 else:
-                    _skip("refused for licence, agency or AI" if not ok else "too small or panorama", f, text)
+                    _skip("too small or panorama" if ok else "refused: " + _refusal(info), f, text)
                 continue
             # a person the headline does not name, in a photo of a company or a place: kept back as a last resort for
             # this subject, used only when it was taken at the subject's own event (its name is in the title) and the
