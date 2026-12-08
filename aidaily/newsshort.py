@@ -916,14 +916,19 @@ def build_silent(spec, out_mp4, tmp=None):
         if pic.get("figure"):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"sfig{k}"))
             continue
+        if pic.get("bars") or pic.get("map"):
+            vid = bars_beat(tmp, *pic["bars"], seconds, f"sbars{k}") if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"smap{k}")
+            if vid:
+                beats.append(vid)
+                continue
         if f"type{k}" in layers:
-            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
+            timed.append((layers[f"type{k}"], 0.0, seconds + 0.3, 30))   # on to the cut: a fade-out inside the beat left it empty for 0.1 s
         if b["kind"] == "headline":
             timed.append((layers[f"head{k}"], 0.0, seconds - 0.05, 0))
         if f"strap{k}" in layers:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if f"read{k}" in layers:
-            timed.append((layers[f"read{k}"], 0.0, seconds - 0.1, 24))
+            timed.append((layers[f"read{k}"], 0.0, seconds + 0.3, 24))
         beats.append(beat_video(tmp, f"sbeat{k}", {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}, move, seconds, timed))
     wav = tmp / "silence.wav"
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{total:.3f}", str(wav)])
@@ -1012,6 +1017,108 @@ def type_layer(text, kicker=""):
 
 
 FIGURE = re.compile(r"^([^\d]*)(\d[\d,]*(?:\.\d+)?)(.*)$")
+
+
+def _sequence_video(tmp, pngs, count, seconds, name):
+    """An MP4 of exactly `seconds` from frame PNGs: the frames play over `count` seconds, the last holds."""
+    each = count / len(pngs)
+    lines = []
+    for png in pngs:
+        lines += [f"file '{png}'", f"duration {each:.4f}"]
+    lines += [f"file '{pngs[-1]}'", f"duration {max(seconds - count, 0.2):.4f}", f"file '{pngs[-1]}'"]
+    lst = Path(tmp) / f"{name}-list.txt"
+    lst.write_text("\n".join(lines))
+    out = Path(tmp) / f"{name}.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-vf", f"fps={FPS},scale={W}:{H},setsar=1,trim=duration={seconds:.3f},setpts=PTS-STARTPTS,format=yuv420p",
+         "-t", f"{seconds:.3f}"] + BM.BEAT_ENC + [str(out)])
+    return out
+
+
+def _ease(i, n):
+    return 1 - (1 - (i + 1) / n) ** 3
+
+
+def _number(text):
+    m = re.search(r"\d[\d,]*(?:\.\d+)?", text or "")
+    return float(m.group(0).replace(",", "")) if m else None
+
+
+def bars_beat(tmp, a, b, seconds, name, kicker="THE CHANGE"):
+    """A bar for a number change as motion: two horizontal bars grow from zero to scale, the earlier value dim and the new one white, each with its
+    value at the end. a and b are the figures as the story writes them ("4.6%", "$3.2 billion"). Returns an MP4 of `seconds`, or None when either
+    is not a number."""
+    na, nb = _number(a), _number(b)
+    if not na or not nb or max(na, nb) <= 0:
+        return None
+    steps, count = 14, min(1.3, max(seconds - 0.8, 0.5))
+    full = TEXT_W - 40
+
+    def frame(j):
+        g = _ease(j, steps)
+        wa, wb = max(8, int(full * na / max(na, nb) * g)), max(8, int(full * nb / max(na, nb) * g))
+        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+                f'<div class=a style="left:{LEFT}px;top:620px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">{T.e(kicker)}</div>'
+                f'<div class=a style="left:{LEFT}px;top:700px;font-size:34px;font-weight:700;letter-spacing:.12em;color:rgba(255,255,255,.6)">BEFORE</div>'
+                f'<div class=a style="left:{LEFT}px;top:750px;width:{wa}px;height:96px;background:rgba(255,255,255,.35)"></div>'
+                f'<div class=a style="left:{LEFT}px;top:866px;font-size:84px;font-weight:800;letter-spacing:-0.03em;color:rgba(255,255,255,.7)">{T.e(a)}</div>'
+                f'<div class=a style="left:{LEFT}px;top:1040px;font-size:34px;font-weight:700;letter-spacing:.12em;color:rgba(255,255,255,.9)">NOW</div>'
+                f'<div class=a style="left:{LEFT}px;top:1090px;width:{wb}px;height:96px;background:#fff"></div>'
+                f'<div class=a style="left:{LEFT}px;top:1206px;font-size:112px;font-weight:800;letter-spacing:-0.04em">{T.e(b)}</div>')
+        png = Path(tmp) / f"{name}-f{j}.png"
+        CV.shoot_layer(page(body), png, W, H)
+        return png
+    return _sequence_video(tmp, BM.pmap(frame, list(range(steps))), count, seconds, name)
+
+
+LAND_URL = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson"
+MAP_CREDIT = "Map: Natural Earth, public domain"
+
+
+def land_rings():
+    """Polygon rings [[(lon, lat), ...], ...] of Natural Earth's 110 m land (public domain), cached with the desk's other downloads."""
+    from . import entities as E
+    cache = E.CACHE / "ne_110m_land.geojson"
+    if not cache.exists():
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_bytes(E._get(LAND_URL, raw=True))
+    rings = []
+    for f in json.loads(cache.read_text())["features"]:
+        g = f["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        for poly in polys:
+            rings.append([(x, y) for x, y in poly[0]])
+    return rings
+
+
+def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
+    """A map pin for a named place as motion: the land slowly closes in on the place (about 150 degrees wide to 40), the pin lands with a ring, the
+    name under it. Natural Earth land, white Libre Franklin on the charcoal ground. Returns an MP4 of `seconds`."""
+    import math
+    rings = rings or land_rings()
+    steps, count = 14, min(2.0, max(seconds - 0.8, 0.6))
+    cy = 860
+
+    def frame(j):
+        span = 150 - (150 - 40) * _ease(j, steps)
+        k = W / span
+        cx = math.cos(math.radians(min(max(lat, -70), 70)))
+
+        def pt(x, y):
+            return f"{W / 2 + (x - lon) * k * cx:.1f},{cy + (lat - y) * k:.1f}"
+        paths = "".join("M" + "L".join(pt(x, y) for x, y in r) + "Z" for r in rings)
+        ring = 16 + 70 * (1 - _ease(j, steps))
+        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
+                f'<svg class=a style="left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><path d="{paths}" fill="#2b2d33" stroke="#3a3d45" stroke-width="1.5"/>'
+                f'<circle cx="{W / 2}" cy="{cy}" r="{ring:.1f}" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/><circle cx="{W / 2}" cy="{cy}" r="16" fill="#fff"/></svg>'
+                f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
+                f'<div class=a style="left:{LEFT}px;top:1210px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE PLACE</div>'
+                f'<div class=a style="left:{LEFT}px;top:1262px;width:{TEXT_W}px;font-size:104px;font-weight:800;letter-spacing:-0.035em;line-height:1.02">{T.e(curly(label))}</div>'
+                f'<div class=a style="left:{LEFT}px;top:1560px;font-size:22px;font-weight:500;color:rgba(255,255,255,.6)">{MAP_CREDIT}</div>')
+        png = Path(tmp) / f"{name}-f{j}.png"
+        CV.shoot_layer(page(body), png, W, H)
+        return png
+    return _sequence_video(tmp, BM.pmap(frame, list(range(steps))), count, seconds, name)
 
 
 def figure_beat(tmp, big, small, seconds, name):
@@ -1137,8 +1244,13 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if pic.get("figure"):  # a figure card is its own motion: the number counts up (the wordmark is drawn in it)
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"fig{k}"))
             continue
+        if pic.get("bars") or pic.get("map"):  # a bar for a change, a pin for a place: their own motion too
+            vid = bars_beat(tmp, *pic["bars"], seconds, f"bars{k}") if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"map{k}")
+            if vid:
+                beats.append(vid)
+                continue
         if pic.get("type_text"):
-            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
+            timed.append((layers[f"type{k}"], 0.0, seconds + 0.3, 30))   # on to the cut: a fade-out inside the beat left it empty for 0.1 s
         if k == 0:
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:
