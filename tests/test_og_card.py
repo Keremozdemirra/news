@@ -52,5 +52,18 @@ class AddedLine(unittest.TestCase):
         self.assertIn(f'href="{url}"', unknown)
 
 
+class SlogansAndSmallItems(unittest.TestCase):
+    def test_the_slogan_is_gone_from_the_site_strings(self):
+        self.assertEqual(site.TAGLINE, "BoardRead: business and world news")
+        src = (Path(site.__file__).parent / "site.py").read_text()
+        self.assertNotIn("moves business", src)
+        self.assertNotIn("moves business", (Path(site.__file__).parent / "distribution.py").read_text())
+
+    def test_the_play_footer_has_no_separator_dots_and_sources_have_a_tap_height(self):
+        root = Path(site.__file__).resolve().parent.parent
+        self.assertNotIn("</a> · <a", (root / "aidaily" / "play.py").read_text().split("playmore")[1].split("script")[0])
+        self.assertIn("min-height:24px", (root / "assets-site" / "views.css").read_text())
+
+
 if __name__ == "__main__":
     unittest.main()

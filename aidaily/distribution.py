@@ -78,7 +78,7 @@ def pin_text():
     others = [a for a in desk.CONFIG.get("accounts", []) if a.get("url") and a["name"] != "Telegram"]
     tags = " ".join(dict.fromkeys(desk.CONFIG["topic_tags"].values()))
     lines = [
-        "BoardRead: the news that moves business.",
+        "BoardRead: business and world news.",
         "",
         "Markets, economy, policy, world, tech and AI, as it happens. Routine posts arrive silently; only breaking "
         "stories notify. One digest of the day's top stories every evening.",
@@ -100,7 +100,7 @@ def short_pin_text():
     """The same post for Bluesky (300 characters) and Threads (500): what it is, sources, corrections, games, follow."""
     site = desk.CONFIG["site_url"]
     host = site.split("://")[-1]
-    return (f"BoardRead: the news that moves business, written by AI from named newsrooms. Every article links its "
+    return (f"BoardRead: business and world news, written by AI from named newsrooms. Every article links its "
             f"sources and every number is checked against them.\n\nCorrections: {host}/corrections/\n"
             f"Daily games: {host}/play/\nAll channels: {host}/follow/")
 

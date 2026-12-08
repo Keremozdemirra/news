@@ -71,7 +71,7 @@ def explain(post, at, since, corrections):
             continue
         if since - SLACK < t <= at + SLACK:
             c["_used"] = True
-            return "correction", "Correction: " + ((c.get("right") or "").strip() or "a correction was applied.")
+            return "correction", (c.get("right") or "").strip() or "A correction was applied."
     for r in post.get("rewritten") or []:
         try:
             t = _utc(r["at"])
@@ -101,6 +101,11 @@ def derive(snapshots, corrections=()):
             continue
         at = _utc(when_)
         kind, reason = explain(post, at, _utc(out[-1]["at"]), corrections)
+        if kind == "correction":
+            # the Corrections page dates a fix by corrections.json; this page uses the same time, not the later commit's
+            hit = next(c for c in corrections if c.get("_used") and not c.get("_dated"))
+            hit["_dated"] = True
+            at = max(_utc(hit["time"]), _utc(out[-1]["at"]))
         if kind == "revision":
             note = subject.strip()
             note = note if len(note) <= 100 else note[:100].rsplit(" ", 1)[0] + "…"
@@ -248,7 +253,7 @@ def history_page(p, base, v):
                        for k, name in FIELDS if old[k] != new[k])
         link = f' See <a href="{base}/corrections/">Corrections</a>.' if kind == "correction" else ""
         items.append(f'<li class="dver"><h2><time datetime="{e(new["at"])}">{_when(new["at"])}</time> <span class="dkind">{label}</span></h2>'
-                     f'<p class="dwhy"><b>Why:</b> {e(new["reason"])}{link} <span class="dsrc">Source: {commit_link(new["sha"])} in the public repository.</span></p>'
+                     f'<p class="dwhy"><b>Why:</b> {e(re.sub(r"^Correction: ", "", new["reason"]))}{link} <span class="dsrc">Source: {commit_link(new["sha"])} in the public repository.</span></p>'
                      f'{rows}</li>')
     first = v[0]
     legend = ('<p class="dlegend">How to read the changes: <del><span class="dmk" aria-hidden="true">{-</span><span class="sr">Deleted: </span>'

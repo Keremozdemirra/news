@@ -106,7 +106,7 @@ def signup_form(where):
             f'<p class="signup-note">Weekdays at 17:30 UTC. <a href="{BASE}/privacy/#email-signup">Privacy</a></p></form>')
 
 NAME = "BoardRead"
-TAGLINE = "The news that moves business"
+TAGLINE = "BoardRead: business and world news"
 ASSETS = Path(__file__).resolve().parent.parent / "assets-site"
 OG_W, OG_H = 1200, 630
 PER = 20  # articles on one listing page
@@ -2038,12 +2038,12 @@ def build(out=desk.HERE / "_site"):
     if news:
         site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "inLanguage": "en",
                    "publisher": seo.organization(SITE, NAME, accounts())}
-        put(out, "/", page(f"BoardRead · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
+        put(out, "/", page(TAGLINE, views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
                            image=card_img, ads=True))
     else:
         # a site with no news yet (a new brand's first build, a week of sport only) has a front page nobody should land on from
         # search: noindex, no ad, no sitemap entry
-        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True, noindex=True))
+        put(out, "/", page(TAGLINE, '<div class="empty">No articles yet.</div>', desc, "/", front=True, noindex=True))
     sm.append((SITE + "/", iso(shown[0]["published"]) if news else None))
     top5 = lambda rows: ranked(by_score(window(rows))[:5], 5)  # noqa: E731
     aside = lambda rows: (sec_head("Most important", level=2) + top5(rows)) if len(rows) > 3 else ""  # noqa: E731

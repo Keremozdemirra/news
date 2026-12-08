@@ -2018,7 +2018,7 @@ class Formats(Tmp):
         out = self.run_at(_at(5, 18), "follow")  # Saturday
         self.assertEqual(list(out), ["follow"])
         self.assertIn("@boardread", out["follow"])
-        self.assertIn("The news that moves business.", out["follow"])
+        self.assertIn("Business and world news.", out["follow"])
         post = json.loads((desk.QUEUE / "2026-11-28-follow" / "post.json").read_text())
         self.assertEqual(post["user_tags"], [{"username": "boardread", "x": 0.5, "y": 0.5}])
 
