@@ -114,18 +114,26 @@ def redraw(post, path, desk=None, R=None):
             if fig:
                 text = " ".join(text.replace(fig, "").split())
             note_label, note, note_src = desk.detail_note(story)
-            pages["detail"] = T.detail(story, text, desk.outlets(m, story), so_what=note, label=note_label, source=note_src,
-                                       end=not extras, info=desk.detail_info(story), figure_line=fig)
+            detail_args = dict(so_what=note, label=note_label, source=note_src, end=not extras, info=desk.detail_info(story), figure_line=fig)
+            pages["detail"] = T.detail(story, text, desk.outlets(m, story), **detail_args)
+            pages["_detail_args"] = (text, detail_args)
         if "number" in extras:
             pages["number"] = T.number_slide(story)
         if "sources" in extras:
             pages["sources"] = T.sources_slide(story, desk.outlets(m, story), cta=bool(post.get("source_cta")))
+        detail_text_args = pages.pop("_detail_args", None)
         if not all(pages.values()):
             return False, "a slide the record cannot rebuild"
         for name, page in pages.items():
             png = tmp / f"{name}.png"
             R.shoot(page, png, 1080, 1350)
             problems = desk._gate(page, png, story if name == "card" else None, layout if name == "card" else "", "")
+            if name == "detail" and detail_text_args and any(x.startswith("empty band") for x in problems):
+                # a short report leaves the slide half white: it is set again, grown until the slide is full, as the queue step does
+                # (a post whose photo was dropped was held for this: "visual gate on detail: empty band 18%", 8 Dec 2026)
+                page = T.detail(story, detail_text_args[0], desk.outlets(m, story), fill=True, **detail_text_args[1])
+                R.shoot(page, png, 1080, 1350)
+                problems = desk._gate(page, png, None, "", "")
             if problems:
                 return False, f"visual gate on {name}: {'; '.join(problems)[:200]}"
             R.jpeg(png)

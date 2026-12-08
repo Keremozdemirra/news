@@ -1962,6 +1962,62 @@ def audit(post):
 PHOTO_FIELDS = ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file")
 
 
+def swap_photo(post, path):
+    """True when the post's refused photo was replaced: covers.cover_photo (the picker's own rules: wire and handout files, edited
+    composites, namesakes, other faces, licences, relevance) finds another picture of the story's subject, never the refused file;
+    the post with that picture passes the whole audit; its card images are drawn again with it (restyle.redraw). The post is
+    changed in place and "photo_swapped" records what went. False, with every file and the record as they were, when there is no
+    other picture, the layout cannot be redrawn from the record (split, place), or anything in the new card fails."""
+    from . import covers, photometa, restyle
+    img = MEDIA / post["id"]
+    old = post.get("photo_file", "")
+    if not old or (post.get("layout") or "photo") in restyle.NOT_REDRAWABLE:
+        return False
+    ask = {"headlines": post["headlines"], "dek": post.get("dek", ""), "company": post.get("company", ""), "person": post.get("person", ""),
+           "person_role": post.get("person_role", ""), "venue": post.get("venue", ""), "topic": post.get("topic", ""),
+           "orgs": post.get("orgs", []), "image_query": post.get("image_query", "")}
+    try:
+        found = covers.cover_photo(ask, avoid={old})
+    except Exception as e:  # noqa: BLE001  a failed search keeps the old way (the typographic cover)
+        print(f"{post['id']}: no other photo: {str(e)[:120]}")
+        return False
+    if not found or found[2] == old:
+        return False
+    ph, credit, file_, kind = found
+    meta = photometa.build(file_, credit)
+    if not meta or not credit:
+        return False
+    trial = json.loads(json.dumps(post))
+    trial.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta, photos=[])
+    for k in ("leader", "video", "ig_stills", "video_error", "video_shape_tried"):
+        trial.pop(k, None)
+    if ask.get("_leader"):
+        trial["leader"] = ask["_leader"]
+    if audit(trial):
+        return False
+    kept = (img / "photo.jpg").read_bytes() if (img / "photo.jpg").exists() else None
+    try:
+        R.thumb(Path(ph), img / "photo.jpg", 1400)
+        from . import restyle as RS
+        ok, why = RS.redraw(trial, path)
+        if not ok and "logos are not in the cache" in why:
+            trial.update(logo_names=[], logo_meta=[])
+            ok, why = RS.redraw(trial, path)
+    except Exception as e:  # noqa: BLE001
+        ok, why = False, f"{type(e).__name__}: {str(e)[:120]}"
+    if not ok or audit(trial):
+        if kept is not None:
+            (img / "photo.jpg").write_bytes(kept)
+        print(f"{post['id']}: the other photo {file_!r} was not used ({why or 'audit'})")
+        return False
+    trial["render_version"] = R.T.RENDER_VERSION
+    trial["photo_swapped"] = {"was": old, "now": file_, "at": now().isoformat(timespec="seconds")}
+    post.clear()
+    post.update(trial)
+    print(f"{post['id']}: photo swapped: {old!r} -> {file_!r}")
+    return True
+
+
 def without_photo(post, path, problems, images=True, dry=False):
     """The problems that remain once the photo is let go. A strong story is never held for its photo (owner, 2026-12-01):
     when every problem is the photo's (PhotoProblem), the post is audited again as a typographic cover for the site, and
@@ -1973,6 +2029,10 @@ def without_photo(post, path, problems, images=True, dry=False):
     job has no media checkout or Chrome, so the daily job's re-audit (reaudit_held) draws it. `dry` changes nothing."""
     if not photo_only(problems) or post.get("media_id") or post.get("permalink") or post.get("attempted"):
         return problems
+    # the picker's next candidate, or a place picture, before the cover goes without one (owner, 8 Dec 2026: a post whose photo
+    # the relevance check refuses is redrawn with another picture, not held and not sent to the site)
+    if images and not dry and (MEDIA / post["id"] / "card.jpg").exists() and swap_photo(post, path):
+        return []
     trial = json.loads(json.dumps(post))
     for k in PHOTO_FIELDS:
         trial[k] = ""

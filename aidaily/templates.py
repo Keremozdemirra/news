@@ -778,7 +778,7 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
     # still sees a size that is too large
     spread = "flex:1;display:flex;flex-direction:column;justify-content:space-evenly;" if fill else ""
     inner = (f'{headline_h2}{label_div}{where}'
-             f'<div data-fill data-max="{size}" class="serif" style="{spread}margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;'
+             f'<div data-fill data-max="{size}" data-floor="24" class="serif" style="{spread}margin-top:{28 if new_path else 40}px;font-size:{size}px;font-weight:500;'
              f'line-height:1.26;letter-spacing:-0.006em">{paras}</div>{figure}{meaning}{"" if fill else "<div style=flex:1></div>"}'
              f'{rule()}<div style="padding-top:24px;font-size:24px;color:{GREY};line-height:1.4">Reported by {e(src)}</div>')
     return _page(topic_label(story), day(story), inner, brand, end, _detail_logo(story))
