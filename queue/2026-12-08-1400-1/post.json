@@ -180,6 +180,16 @@
    "at": "2026-12-08T15:20:34+00:00",
    "video": true,
    "format": "video"
+  },
+  "threads": {
+   "id": "18112269791249727",
+   "url": "https://www.threads.com/@boardread/post/DgsYkRBBobe",
+   "at": "2026-12-08T16:01:42+00:00",
+   "reply": {
+    "id": "18116421803234000"
+   },
+   "video": true,
+   "format": "video"
   }
  }
 }
