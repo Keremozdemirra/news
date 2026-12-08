@@ -1,0 +1,29 @@
+{
+ "buc": {
+  "1438204532703867": [
+   {
+    "type": "instagram",
+    "call_count": 1,
+    "total_cputime": 1,
+    "total_time": 1,
+    "estimated_time_to_regain_access": 0
+   }
+  ]
+ },
+ "updated": "2026-12-08T20:07:56+00:00",
+ "max_pct": 1,
+ "history": [
+  [
+   "2026-12-08T20:07+00:00",
+   1
+  ]
+ ],
+ "ig_publishing_limit": {
+  "at": "2026-12-08T20:07:56+00:00",
+  "quota_usage": 9,
+  "config": {
+   "quota_total": 100,
+   "quota_duration": 86400
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "reels": [
+  {
+   "id": "2026-12-08-2008-trial-2026-12-08-0845-5",
+   "post": "2026-12-08-0845-5",
+   "built": "2026-12-08T20:08:50+00:00",
+   "narrated": true,
+   "voice_plan": {
+    "score": 4.72,
+    "parts": {
+     "importance": 2.32,
+     "audience": 2.4
+    },
+    "threshold": 3.5,
+    "left": 1,
+    "late": true,
+    "rank": 21,
+    "voiced": true,
+    "why": "late in the day, the next good story"
+   },
+   "caption": "EU puts Azure and Amazon Web Services under Big Tech rules\n\nAmazon · Politics\n\nMicrosoft's Azure and Amazon Web Services must now comply with the European Union's gatekeeper rules, against their will. The rulebook is designed to stop large technology companies from abusing their power.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-0845-5\n\nSend this on if you use Microsoft Azure or Amazon Web Services.\n\n#amazon #politics #government\n\nWritten by AI from named newsrooms.",
+   "seconds": 20.92,
+   "attempted": "2026-12-08T20:14:02+00:00",
+   "graduated": null,
+   "strategy": "SS_PERFORMANCE",
+   "error": "trial refused: POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error",
+   "refused": true
+  }
+ ],
+ "set_aside": {
+  "2026-12-08-1400-1": "2026-12-08T20:08:50+00:00"
+ },
+ "pending": null,
+ "refused": {
+  "at": "2026-12-08T20:14:02+00:00",
+  "last": "2026-12-08T20:14:02+00:00",
+  "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial ",
+  "retry_after": "2026-12-09T20:14:02+00:00"
+ },
+ "ramp": {
+  "level": 2,
+  "day": "2026-12-08",
+  "error_days": [
+   "2026-12-08"
+  ],
+  "reset_at": "2026-12-08T20:14:02+00:00",
+  "reset_why": "trial refused: POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcepti"
+ }
+}
