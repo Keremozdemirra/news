@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: Jadon Barnes xjadonx, CC0, via Wikimedia Commons",
  "credit_file": "Lone office worker (Unsplash).jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T06:41:53+00:00",
  "story": "",
  "held": [
@@ -75,5 +75,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

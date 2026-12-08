@@ -44,7 +44,7 @@
  ],
  "credit": "Photo: Steve Jurvetson, CC BY 4.0, via Wikimedia Commons",
  "credit_file": "GPU blade with glycol cooling (54685994424).jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T08:27:38+00:00",
  "story": "",
  "held": [
@@ -58,5 +58,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:GPU_blade_with_glycol_cooling_%2854685994424%29.jpg",
   "title": "GPU blade with glycol cooling (54685994424)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

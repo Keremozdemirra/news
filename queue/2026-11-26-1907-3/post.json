@@ -39,9 +39,10 @@
   "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1"
  ],
  "credit": "",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo without a credit line"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

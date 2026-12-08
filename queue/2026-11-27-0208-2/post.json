@@ -54,7 +54,7 @@
  ],
  "credit": "Photo: João Silas joaosilas, CC0, via Wikimedia Commons",
  "credit_file": "João Silas 2015 (Unsplash).jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T02:08:06+00:00",
  "story": "",
  "platforms": {
@@ -106,5 +106,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

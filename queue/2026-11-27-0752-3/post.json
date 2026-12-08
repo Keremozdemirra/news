@@ -48,7 +48,7 @@
  ],
  "credit": "Photo: Foto: Nebojša Tejić/STA, Public domain, via Wikimedia Commons",
  "credit_file": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped).jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T07:52:04+00:00",
  "story": "",
  "held": [
@@ -62,5 +62,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Obisk_%C5%A1panskega_predsednika_vlade_v_Sloveniji_%2853658605930%29_%28cropped%29.jpg",
   "title": "Obisk španskega predsednika vlade v Sloveniji (53658605930) (cropped)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

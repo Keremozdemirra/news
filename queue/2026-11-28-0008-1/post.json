@@ -56,7 +56,7 @@
  ],
  "credit": "Photo: Photo2023, CC0, via Wikimedia Commons",
  "credit_file": "Emirates Stadium 2016 2.jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo file names Emirates, which the story does not name"
@@ -83,5 +83,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

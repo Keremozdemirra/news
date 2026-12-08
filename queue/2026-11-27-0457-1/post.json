@@ -44,7 +44,7 @@
  ],
  "credit": "Photo: DmitTrix, CC BY 4.0, via Wikimedia Commons",
  "credit_file": "Cement carrier 'Blue Ciment 2' (IMO 9577264), container ship 'Uni-Phoenix' (IMO 9202170), tanker 'Trans Chemica' (IMO 9314715) in Haifa Bay - 2023-11-28 (DSC4651-DSC4684; Hugin align & de-vignette 34 photos; G'MIC Median Blend).guetzli.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T04:57:01+00:00",
  "story": "",
  "held": [
@@ -58,5 +58,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Cement_carrier_%27Blue_Ciment_2%27_%28IMO_9577264%29%2C_container_ship_%27Uni-Phoenix%27_%28IMO_9202170%29%2C_tanker_%27Trans_Chemica%27_%28IMO_9314715%29_in_Haifa_Bay_-_2023-11-28_%28DSC4651-DSC4684%3B_Hugin_align_%26_de-vignette_34_photos%3B_G%27MIC_Median_Blend%29.guetzli.jpg",
   "title": "Cement carrier 'Blue Ciment 2' (IMO 9577264), container ship 'Uni-Phoenix' (IMO 9202170), tanker 'Trans Chemica' (IMO 9314715) in Haifa Bay - 2023-11-28 (DSC4651-DSC4684; Hugin align & de-vignette 34 photos; G'MIC Median Blend).guetzli",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

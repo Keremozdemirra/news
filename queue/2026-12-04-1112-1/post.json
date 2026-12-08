@@ -91,10 +91,11 @@
   "title": "Por do sol no circuito Yas Marina - Sunset at Yas Marina circuit - Abu Dhabi (17173577080)",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "unrendered": true,
  "held": [
   "site page held back: empty body"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

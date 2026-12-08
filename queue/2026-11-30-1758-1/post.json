@@ -154,11 +154,12 @@
   "title": "New York Stock Exchange Flag",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo 'New York Stock Exchange Flag.jpg' is not a news photo of the subject"
  ],
  "reaudits": 3,
- "reaudit_gate": 6
+ "reaudit_gate": 6,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -175,7 +175,7 @@
   "title": "Ford World Headquarters from sidewalk, against sun",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "visual gate: detail slide: text within 72 px of the edge: 'Follow @boardread' (x 72 to 371, bottom 1279 of 1350)",
@@ -199,5 +199,6 @@
   },
   "drawn_sha256": ""
  },
- "reaudits": 3
+ "reaudits": 3,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

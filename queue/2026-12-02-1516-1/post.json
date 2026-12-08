@@ -99,7 +99,7 @@
   "title": "European Central Bank building, Frankfurt",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "publish_after": "2026-12-02T15:24:03+00:00",
  "story": "",
  "held": [
@@ -124,5 +124,6 @@
    }
   },
   "drawn_sha256": ""
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

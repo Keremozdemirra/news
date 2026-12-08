@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: http://www.president.gov.ua/, CC BY 4.0, via Wikimedia Commons",
  "credit_file": "Volodymyr Zelensky Official portrait.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T10:06:54+00:00",
  "story": "",
  "held": [
@@ -75,5 +75,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -101,7 +101,7 @@
   "title": "The New York Times Building at sunset, 2021-09-30",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "risk class legal case needs two newsrooms",
@@ -123,5 +123,6 @@
   },
   "drawn_sha256": ""
  },
- "reaudits": 3
+ "reaudits": 3,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

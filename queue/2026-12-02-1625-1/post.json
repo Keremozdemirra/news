@@ -116,12 +116,13 @@
   "title": "Facebook Headquarters 1 Hacker Way Menlo Park",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo file names Facebook, which the story does not name",
   "photo 'Facebook Headquarters 1 Hacker Way Menlo Park.jpg' does not name the company the story is about"
  ],
  "reaudits": 3,
- "reaudit_gate": 6
+ "reaudit_gate": 6,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

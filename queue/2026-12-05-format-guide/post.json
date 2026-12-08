@@ -6,7 +6,7 @@
  "n": 1,
  "created": "2026-12-05T10:22:59+00:00",
  "tier": "instagram",
- "status": "held",
+ "status": "expired",
  "publish_after": "2026-12-05T10:22:59+00:00",
  "cards": [
   "cover.jpg",
@@ -66,5 +66,6 @@
   "visual gate, step4 slide: ink within 72 px of the bottom edge: 30 px at x 122 to 134, y 1280 to 1283",
   "visual gate, sources slide: text within 72 px of the edge: 'Sources' (x 72 to 164, bottom 1286 of 1350)",
   "visual gate, sources slide: text within 72 px of the edge: 'boardread.news' (x 829 to 1008, bottom 1286 of 1350)"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -78,10 +78,11 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "report opens leaning on a sentence that is not there: 'The change would protect 1.5 million hectares of bushland.'"
  ],
- "reaudits": 3
+ "reaudits": 3,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

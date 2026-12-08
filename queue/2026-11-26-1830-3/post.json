@@ -40,7 +40,7 @@
   "https://www.businessinsider.com/ai-changing-engineering-promotions-anthropic-2026-11"
  ],
  "credit": "Photo: Mvolz, CC0, via Wikimedia Commons",
- "status": "held",
+ "status": "expired",
  "story": "",
  "note": "wrong photo (fan / unrelated wall / museum textile); held by hand 2026-11-26",
  "photo_meta": {
@@ -50,5 +50,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Fragment_of_an_Egyptian_Textile%2C_circa_700-1000_CE%2C_depicting_the_anthropic_figure_of_Anthousa%2C_a_rarely_depicted_divinity%2C_considered_to_be_the_deity_of_blossoming_plants._Fitzwilliam_Museum%2C_Cambridge.jpg",
   "title": "Fragment of an Egyptian Textile, circa 700-1000 CE, depicting the anthropic figure of Anthousa, a rarely depicted divinity, considered to be the deity of blossoming plants. Fitzwilliam Museum, Cambridge",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -51,7 +51,7 @@
   "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb"
  ],
  "credit": "Photo: Official GDC, CC BY 2.0, via Wikimedia Commons",
- "status": "held",
+ "status": "expired",
  "story": "",
  "note": "wrong photo (fan / unrelated wall / museum textile); held by hand 2026-11-26",
  "photo_meta": {
@@ -84,5 +84,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

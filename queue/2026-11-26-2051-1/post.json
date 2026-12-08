@@ -46,7 +46,7 @@
   "https://www.dw.com/en/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-coast/a-80059054?maca=en-rss-en-world-4025-rdf"
  ],
  "credit": "Photo: Expedition 35 crew, Public domain, via Wikimedia Commons",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-26T20:51:37+00:00",
  "story": "",
  "photo_kind": "name",
@@ -77,5 +77,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -4,7 +4,7 @@
  "n": 2,
  "created": "2026-11-26T16:13:41+00:00",
  "publish_after": "2026-11-26T16:26:35+00:00",
- "status": "held",
+ "status": "expired",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -83,5 +83,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Antelope_Air_Defense_System_in_CCK_Air_Force_Base_20111112.jpg",
   "title": "Antelope Air Defense System in CCK Air Force Base 20111112",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

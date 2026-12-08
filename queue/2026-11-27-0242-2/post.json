@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: Kenneth C. Zirkel, CC0, via Wikimedia Commons",
  "credit_file": "Example voting booth.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T02:42:41+00:00",
  "story": "",
  "held": [
@@ -60,5 +60,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Example_voting_booth.jpg",
   "title": "Example voting booth",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

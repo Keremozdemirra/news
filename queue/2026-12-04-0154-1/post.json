@@ -95,10 +95,11 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "visual gate: ink within 72 px of the left edge: 8 px at x 67 to 69, y 569 to 571"
  ],
- "reaudits": 3
+ "reaudits": 3,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

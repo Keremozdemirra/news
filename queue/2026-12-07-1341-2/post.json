@@ -122,10 +122,11 @@
   "title": "Dario Amodei in 2023 (cropped)",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo of Dario Amodei, whom the cover headline does not name",
   "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 16% of the canvas deep)"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

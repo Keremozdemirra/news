@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-11-29T06:11:08+00:00",
  "publish_after": "2026-11-29T06:11:08+00:00",
- "status": "held",
+ "status": "expired",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
@@ -17,5 +17,6 @@
  "held": [
   "visual gate: text in the app's zone (0, 0, 1080, 249): 'Last 12hours.'",
   "visual gate: text overlaps: 'Last 12 hours' and 'Last 12hours.'"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

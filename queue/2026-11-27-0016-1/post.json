@@ -45,7 +45,7 @@
   "https://www.skysports.com/football/crystal-palace-vs-real-sociedad/report/577815"
  ],
  "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T00:17:06+00:00",
  "story": "",
  "rewritten": {
@@ -80,5 +80,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

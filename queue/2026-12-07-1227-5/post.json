@@ -77,10 +77,11 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "expired",
  "story": "",
  "unrendered": true,
  "held": [
   "site page held back: empty body"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

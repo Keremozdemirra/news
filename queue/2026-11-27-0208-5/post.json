@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: Milad Mosapoor, Public domain, via Wikimedia Commons",
  "credit_file": "US Dollar banknotes II.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T02:08:09+00:00",
  "story": "",
  "held": [
@@ -60,5 +60,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_II.jpg",
   "title": "US Dollar banknotes II",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

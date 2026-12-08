@@ -43,7 +43,7 @@
  ],
  "credit": "Photo: AhmadArdity, CC0, via Wikimedia Commons",
  "credit_file": "Stockmarket.jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "the source line ran into the report"
@@ -55,5 +55,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Stockmarket.jpg",
   "title": "Stockmarket",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

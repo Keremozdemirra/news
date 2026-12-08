@@ -94,11 +94,12 @@
   "title": "European Commission Sofia Bulgaria 1",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo file names Bulgaria, which the story does not name"
  ],
  "reaudits": 3,
- "reaudit_gate": 6
+ "reaudit_gate": 6,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -98,7 +98,7 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "expired",
  "publish_after": "2026-12-02T07:59:37+00:00",
  "story": "",
  "held": [
@@ -106,5 +106,6 @@
   "site page held back: empty body"
  ],
  "reaudits": 3,
- "reaudit_gate": 9
+ "reaudit_gate": 9,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

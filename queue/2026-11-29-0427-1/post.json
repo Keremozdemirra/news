@@ -79,7 +79,7 @@
  ],
  "credit": "Photo: dierk schaefer, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Den Haag Peace Palace (1).jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "scene 'Den Haag Peace Palace (1).jpg' does not fit the article (place or subject)",
@@ -129,5 +129,6 @@
    }
   },
   "drawn_sha256": ""
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

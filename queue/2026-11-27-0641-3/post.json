@@ -43,7 +43,7 @@
  ],
  "credit": "Photo: Office of the Vice President of the Philippines, Public domain, via Wikimedia Commons",
  "credit_file": "VPSD Official Photo (cropped).jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T06:41:52+00:00",
  "story": "",
  "held": [
@@ -57,5 +57,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:VPSD_Official_Photo_%28cropped%29.jpg",
   "title": "VPSD Official Photo (cropped)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

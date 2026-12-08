@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: Images Money, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Pile of Euro Notes (5856649637).jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "scene 'Pile of Euro Notes (5856649637).jpg' does not fit the article (place or subject)"
@@ -58,5 +58,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Pile_of_Euro_Notes_%285856649637%29.jpg",
   "title": "Pile of Euro Notes (5856649637)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

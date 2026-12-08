@@ -84,7 +84,7 @@
  ],
  "credit": "Photo: almathias, CC0, via Wikimedia Commons",
  "credit_file": "Berlaymont building in Brussels.jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "logo 'Meta' has no stored source"
@@ -129,5 +129,6 @@
    }
   },
   "drawn_sha256": ""
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

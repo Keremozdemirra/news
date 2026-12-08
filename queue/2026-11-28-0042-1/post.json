@@ -62,7 +62,7 @@
  ],
  "credit": "Photo: Tinux, CC0, via Wikimedia Commons",
  "credit_file": "Alley of flags UNO Geneva.jpg",
- "status": "held",
+ "status": "expired",
  "publish_after": "2026-11-28T00:48:05+00:00",
  "story": "",
  "held": [
@@ -75,5 +75,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Alley_of_flags_UNO_Geneva.jpg",
   "title": "Alley of flags UNO Geneva",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

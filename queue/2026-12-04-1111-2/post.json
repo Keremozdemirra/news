@@ -122,10 +122,11 @@
   "title": "Flickr - USCapitol - Old Senate Chamber",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo 'Flickr - USCapitol - Old Senate Chamber.jpg' shows nothing the headline or dek names",
   "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 22% of the canvas deep)"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

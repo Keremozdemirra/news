@@ -4,7 +4,7 @@
  "n": 1,
  "created": "2026-11-26T16:13:35+00:00",
  "publish_after": "2026-11-26T16:21:35+00:00",
- "status": "held",
+ "status": "expired",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -80,5 +80,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Video_game_collection_%287951179954%29.jpg",
   "title": "Video game collection (7951179954)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

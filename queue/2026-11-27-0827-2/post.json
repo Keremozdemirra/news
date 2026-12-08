@@ -43,7 +43,7 @@
  ],
  "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
  "credit_file": "Oil pumpjack in the Permian Basin.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T08:27:38+00:00",
  "story": "",
  "held": [
@@ -57,5 +57,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
   "title": "Oil pumpjack in the Permian Basin",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

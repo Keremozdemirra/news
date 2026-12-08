@@ -44,7 +44,7 @@
  ],
  "credit": "Photo: Syced, CC0, via Wikimedia Commons",
  "credit_file": "Robots at Tepia (83269).jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T03:47:47+00:00",
  "story": "",
  "held": [
@@ -58,5 +58,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Robots_at_Tepia_%2883269%29.jpg",
   "title": "Robots at Tepia (83269)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

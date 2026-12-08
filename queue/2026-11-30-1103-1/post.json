@@ -63,12 +63,13 @@
  ],
  "credit": "",
  "credit_file": "",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "headline claims an approval the dek and report do not state",
   "logo 'Tata Sons' has no stored source"
  ],
  "reaudits": 3,
- "reaudit_gate": 9
+ "reaudit_gate": 9,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

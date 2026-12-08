@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
  "credit_file": "Cranes at the Port of Halifax (Nova Scotia).jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T06:41:50+00:00",
  "story": "",
  "platforms": {
@@ -75,5 +75,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Cranes_at_the_Port_of_Halifax_%28Nova_Scotia%29.jpg",
   "title": "Cranes at the Port of Halifax (Nova Scotia)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

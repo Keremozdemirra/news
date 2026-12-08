@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
  "credit_file": "Bulk carrier at Halifax Grain Elevator.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T08:58:04+00:00",
  "story": "",
  "platforms": {
@@ -67,5 +67,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Bulk_carrier_at_Halifax_Grain_Elevator.jpg",
   "title": "Bulk carrier at Halifax Grain Elevator",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

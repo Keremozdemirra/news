@@ -56,7 +56,7 @@
  ],
  "credit": "",
  "credit_file": "",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "no photo"
@@ -75,5 +75,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

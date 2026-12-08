@@ -128,7 +128,7 @@
   "title": "Artefacts at Tokyo Stock Exchange (13864)",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "report too thin (0 sentences, 0 words beyond the dek)"
@@ -150,5 +150,6 @@
    }
   },
   "drawn_sha256": ""
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

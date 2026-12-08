@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-01T13:22:05+00:00",
  "publish_after": "2026-12-01T13:22:05+00:00",
- "status": "held",
+ "status": "expired",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
@@ -14,5 +14,6 @@
  ],
  "held": [
   "visual gate: empty band 23% of the canvas deep"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

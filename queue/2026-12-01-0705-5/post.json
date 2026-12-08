@@ -168,7 +168,7 @@
   "title": "Caja registradora - Cash Register (17012506459)",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "report opens leaning on a sentence that is not there: 'That left a trade surplus of $48.61 billion in November.'"
@@ -190,5 +190,6 @@
    }
   },
   "drawn_sha256": ""
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

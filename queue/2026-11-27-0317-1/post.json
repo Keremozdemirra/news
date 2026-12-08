@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: Lars Christopher  Nøttaasen, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Colorful Old Oil Barrels.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T03:17:14+00:00",
  "story": "",
  "platforms": {
@@ -100,5 +100,6 @@
     "20%"
    ]
   }
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

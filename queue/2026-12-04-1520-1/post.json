@@ -138,10 +138,11 @@
   "title": "US Security and Exchange Commission Office photo Don Ramey Logan",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "unrendered": true,
  "held": [
   "site page held back: empty body"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

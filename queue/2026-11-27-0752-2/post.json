@@ -48,7 +48,7 @@
  ],
  "credit": "Photo: Rsparks3, CC0, via Wikimedia Commons",
  "credit_file": "Data center roof.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T07:52:03+00:00",
  "story": "",
  "platforms": {
@@ -84,5 +84,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

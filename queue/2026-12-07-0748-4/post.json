@@ -101,11 +101,12 @@
   "title": "Woolworths Johannesburg",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo 'Woolworths Johannesburg.jpg' names ['south_africa'], which the story does not",
   "photo 'Woolworths Johannesburg.jpg' shows something of Woolworths's, not its premises",
   "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 18% of the canvas deep)"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

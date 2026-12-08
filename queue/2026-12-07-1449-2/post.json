@@ -92,10 +92,11 @@
   "title": "RC Lens - Lille OSC (08-10-2023) 12",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "unrendered": true,
  "held": [
   "site page held back: empty body"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

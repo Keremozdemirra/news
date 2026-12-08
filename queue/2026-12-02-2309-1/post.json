@@ -105,11 +105,12 @@
   "title": "Erling Haaland June 2025",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "web_reason": "Sport is a website-only topic and may not enter a social queue",
  "held": [
   "photo of Erling Haaland, whom the cover headline does not name",
   "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 18% of the canvas deep)"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

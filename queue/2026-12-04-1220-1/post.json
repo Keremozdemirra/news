@@ -118,10 +118,11 @@
   "title": "European Commission Sofia Bulgaria 4",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "unrendered": true,
  "held": [
   "site page held back: headline: headline figure 1.79 billion contradicts the 1.8 billion and 90 billion the dek and report state"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

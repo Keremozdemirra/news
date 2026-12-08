@@ -43,7 +43,7 @@
  ],
  "credit": "Photo: Thank You (21 Millions+) views, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "SoFi Stadium (51126606022).jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo 'SoFi Stadium (51126606022).jpg' does not name the company the story is about"
@@ -55,5 +55,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:SoFi_Stadium_%2851126606022%29.jpg",
   "title": "SoFi Stadium (51126606022)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

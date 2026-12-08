@@ -104,10 +104,11 @@
   "title": "2025 construction Eccles Federal Reserve Building Washington DC 2025-02-10 12-05-42",
   "source": "wikimedia-commons"
  },
- "status": "held",
+ "status": "expired",
  "story": "",
  "unrendered": true,
  "held": [
   "site page held back: empty body"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -72,7 +72,7 @@
  "credit": "Photo: Partido Popular PP, CC0, via Wikimedia Commons",
  "credit_file": "Alberto Núñez Feijóo 2025a (cropped).jpg",
  "event_capped": true,
- "status": "held",
+ "status": "expired",
  "published": "2026-11-30T13:45:08+00:00",
  "story": "",
  "photo_meta": {
@@ -86,5 +86,6 @@
  "held_from": "web",
  "held": [
   "two stories in one headline (Sánchez concedes; US Congress shutdown): copy.two_stories"
- ]
+ ],
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

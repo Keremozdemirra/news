@@ -41,7 +41,7 @@
   "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/"
  ],
  "credit": "Photo: Ana Las Heras, CC BY-SA 4.0, via Wikimedia Commons",
- "status": "held",
+ "status": "expired",
  "story": "",
  "note": "wrong photo (fan / unrelated wall / museum textile); held by hand 2026-11-26",
  "photo_meta": {
@@ -51,5 +51,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Data_Center_3_%28UNC%29.jpg",
   "title": "Data Center 3 (UNC)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

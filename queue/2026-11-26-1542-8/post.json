@@ -4,7 +4,7 @@
  "n": 8,
  "created": "2026-11-26T15:42:18+00:00",
  "publish_after": "2026-11-26T16:21:35+00:00",
- "status": "held",
+ "status": "expired",
  "cards": [
   "card.jpg",
   "detail.jpg"
@@ -49,5 +49,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:2021-11-19_Damaged_container_ship%2C_MV_ZIM_KINGSTON_-_IMO_9389693.jpg",
   "title": "2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

@@ -71,7 +71,7 @@
  ],
  "credit": "Photo: John Fielding from Norwich, UK, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Portman Road aerial.jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo 'Portman Road aerial.jpg' does not name the company the story is about"
@@ -83,5 +83,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Portman_Road_aerial.jpg",
   "title": "Portman Road aerial",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

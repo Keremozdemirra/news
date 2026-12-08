@@ -85,10 +85,11 @@
  "credit": "",
  "credit_file": "",
  "logo_meta": [],
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "Culture label on a story with no culture in it"
  ],
- "reaudits": 3
+ "reaudits": 3,
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

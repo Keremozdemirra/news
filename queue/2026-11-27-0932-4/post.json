@@ -49,7 +49,7 @@
  ],
  "credit": "Photo: Winnebaggo, CC0, via Wikimedia Commons",
  "credit_file": "Target store in Stuart, FL.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T09:32:38+00:00",
  "story": "",
  "held": [
@@ -63,5 +63,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Target_store_in_Stuart%2C_FL.jpg",
   "title": "Target store in Stuart, FL",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

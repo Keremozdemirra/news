@@ -57,7 +57,7 @@
  ],
  "credit": "Photo: Christopher Elkins from Bristol, United Kingdom, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Liberty Stadium interior - 3.jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo 'Liberty Stadium interior - 3.jpg' does not name the company the story is about"
@@ -94,5 +94,6 @@
     "3-0"
    ]
   }
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

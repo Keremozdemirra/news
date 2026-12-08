@@ -38,7 +38,7 @@
   "https://www.theguardian.com/politics/live/2026/nov/26/uk-eu-food-deal-farage-penalty-compensation-reform-net-migration-latest-news-updates"
  ],
  "credit": "Photo: Wilfredor, CC0, via Wikimedia Commons",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-26T18:35:28+00:00",
  "story": "",
  "photo_kind": "scene",
@@ -55,5 +55,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below%2C_S%C3%A3o_Paulo.jpg",
   "title": "Glass office tower seen from below, São Paulo",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

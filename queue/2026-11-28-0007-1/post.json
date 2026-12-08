@@ -82,7 +82,7 @@
  ],
  "credit": "Photo: sylvar, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Allstate Insurance Building, Vero Beach (3142344359).jpg",
- "status": "held",
+ "status": "expired",
  "publish_after": "2026-11-28T00:17:45+00:00",
  "story": "",
  "held": [
@@ -96,5 +96,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Allstate_Insurance_Building%2C_Vero_Beach_%283142344359%29.jpg",
   "title": "Allstate Insurance Building, Vero Beach (3142344359)",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

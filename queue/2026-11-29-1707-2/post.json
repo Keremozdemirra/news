@@ -72,7 +72,7 @@
  ],
  "credit": "Photo: M. Mouchoir, Public domain, via Wikimedia Commons",
  "credit_file": "Stade Jean Bouin Angers 2.JPG",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "report opens leaning on a sentence that is not there: 'No player in those leagues had scored five in any game since 2018.'"
@@ -110,5 +110,6 @@
     "38 minutes"
    ]
   }
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

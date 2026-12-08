@@ -74,7 +74,7 @@
  ],
  "credit": "Photo: Ed Watts, CC BY 2.0, via Wikimedia Commons",
  "credit_file": "Twickenham Stadium 2010.jpg",
- "status": "held",
+ "status": "expired",
  "story": "",
  "held": [
   "photo 'Twickenham Stadium 2010.jpg' does not name the company the story is about"
@@ -105,5 +105,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

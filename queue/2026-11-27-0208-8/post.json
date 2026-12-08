@@ -45,7 +45,7 @@
  ],
  "credit": "Photo: Dogad75, CC0, via Wikimedia Commons",
  "credit_file": "Caspian Sea nefteplatforma.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T02:08:11+00:00",
  "story": "",
  "held": [
@@ -59,5 +59,6 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_nefteplatforma.jpg",
   "title": "Caspian Sea nefteplatforma",
   "source": "wikimedia-commons"
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

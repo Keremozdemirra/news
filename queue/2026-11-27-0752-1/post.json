@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: The National Archives (UK), CC BY 3.0, via Wikimedia Commons",
  "credit_file": "A view of the server room at The National Archives.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T07:52:02+00:00",
  "story": "",
  "platforms": {
@@ -90,5 +90,6 @@
    }
   ],
   "differences": []
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }

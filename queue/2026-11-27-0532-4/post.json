@@ -46,7 +46,7 @@
  ],
  "credit": "Photo: NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA's Goddard Space Flight Center, Public domain, via Wikimedia Commons",
  "credit_file": "BlackMarble20161km.jpg",
- "status": "held",
+ "status": "expired",
  "published": "2026-11-27T05:32:26+00:00",
  "story": "",
  "rewritten": {
@@ -91,5 +91,6 @@
     "six North"
    ]
   }
- }
+ },
+ "error": "owner, 8 Dec: old-style cards cleared from the queue (render version below 5)"
 }
