@@ -2,6 +2,7 @@
  "since": {
   "errors-threads": "2026-12-08T10:40:52+00:00",
   "errors-facebook": "2026-12-08T10:40:52+00:00",
+  "stuck": "2026-12-08T10:50:54+00:00",
   "wf-site": "2026-12-08T05:13:17+00:00",
   "wf-webcheck": "2026-12-07T03:10:31+00:00",
   "silent-instagram": "2026-12-03T15:40:39+00:00",
@@ -27,15 +28,16 @@
  "active": {
   "errors-threads": "Threads: 5 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
   "errors-facebook": "Facebook: 4 failed sends in 24 hours (latest: duplicate check failed, not sent · HTTP 400 · code 200/5258005 · permission missing).",
-  "wf-site": "The site workflow failed 14 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48041211209)).",
+  "stuck": "2 post(s) due for 2h but not published, and Instagram is not cooling down.",
+  "wf-site": "The site workflow failed 14 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48042901837)).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48038327222)).",
   "silent-instagram": "Instagram has sent nothing for 68 hours (last at 03 Dec 12:31 UTC).",
-  "silent-threads": "Threads has sent nothing for 66 hours (last at 03 Dec 14:11 UTC).",
+  "silent-threads": "Threads has sent nothing for 67 hours (last at 03 Dec 14:11 UTC).",
   "missed-instagram-slot": "Instagram feed slot 07:00 UTC passed with no feed post.",
   "strong-story-held": "14 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 11 more.",
   "silent-ig-stories": "No story went out on Instagram for 117 hours (last 03 Dec 14:10 UTC).",
   "silent-fb-stories": "No story went out on the Page for 117 hours (last 03 Dec 14:10 UTC).",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
-  "step-instagram-account-read": "The step 'instagram account read' failed in 146 runs in a row, last at 2026-12-08 10:40 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"APFvzc. Trace: state/step-failures.json."
+  "step-instagram-account-read": "The step 'instagram account read' failed in 147 runs in a row, last at 2026-12-08 10:50 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A8AyK8. Trace: state/step-failures.json."
  }
 }
