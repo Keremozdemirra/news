@@ -1013,7 +1013,7 @@ def run(http=_http, render=build):
             rec["media"] = keep_copy(mp4, job["key"])
             if post and rec["media"]:
                 from . import autoshort
-                autoshort.register(post["id"], f"{rec['media']}/short.mp4", dict(info, credit=credit))
+                autoshort.register(post["id"], f"{rec['media']}/short.mp4", dict(info, credit=credit), lane="short")
         except Exception as e:  # noqa: BLE001
             rec["error"] = str(e)[:300]
             _save(st)

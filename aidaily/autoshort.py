@@ -66,13 +66,22 @@ def voice_wanted():
 
 # ---- one video for both lanes ---------------------------------------------------------------------------------------------------
 
-def register(post_id, relpath, info):
+def register(post_id, relpath, info, lane="trial"):
     """Record a built video of a story (a path under media/) so the other lane posts it instead of rendering again."""
     reg = desk._load(desk.STATE / "built-videos.json", {})
-    reg[post_id] = {"file": relpath, "at": desk.now().isoformat(timespec="seconds"),
+    reg[post_id] = {"file": relpath, "lane": lane, "at": desk.now().isoformat(timespec="seconds"),
                     "info": {k: info.get(k) for k in ("structure", "layout", "seconds", "narrated", "voice", "credits", "credit") if info.get(k) is not None}}
     cutoff = (desk.now() - timedelta(days=3)).isoformat(timespec="seconds")
     desk._save(desk.STATE / "built-videos.json", {k: v for k, v in reg.items() if v.get("at", "") >= cutoff})
+
+
+def uploaded_shorts(max_age_hours=36):
+    """[post id] of the stories whose video went to YouTube as a Short (newest first) and whose file is still on disk: the trial lane posts
+    each of these as a trial Reel first, the same mp4, with no second render or voice."""
+    reg = desk._load(desk.STATE / "built-videos.json", {})
+    rows = [(r["at"], pid) for pid, r in reg.items() if r.get("lane") == "short" and (desk.MEDIA / r["file"]).exists()
+            and desk.now() - datetime.fromisoformat(r["at"]) <= timedelta(hours=max_age_hours)]
+    return [pid for _, pid in sorted(rows, reverse=True)]
 
 
 def shared(post_id, max_age_hours=36):

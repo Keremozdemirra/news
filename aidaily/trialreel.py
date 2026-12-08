@@ -1,6 +1,6 @@
 """Instagram Trial Reels: one voiced Reel per tick of the day, shown to non-followers first (growth.trial_reels).
 
-A trial Reel is the same video as the YouTube Short of its story (autoshort.py: full-bleed pictures, the voice, captions), built once and posted
+Every Short that goes to YouTube is also posted as a trial Reel, first in line and counted in the day's number. A trial Reel is the same video as the YouTube Short of its story (autoshort.py: full-bleed pictures, the voice, captions), built once and posted
 to both: when the Short lane has built a story's video the trial lane posts that file, and the other way round (autoshort.shared). The lane
 posts with trial_params graduation_strategy SS_PERFORMANCE and never without: when Meta refuses the parameter the lane posts nothing, logs it
 once, and the health check says so (state/trial-reels.json "refused"); one probe a day finds out when the account becomes eligible.
@@ -110,23 +110,28 @@ def due(now=None):
 
 
 def candidates(st, now):
-    """Stories for the next Reel, best first: published on the feed within FRESH_HOURS, social-eligible, not Sport, not a trial Reel in the last 24 h,
-    not set aside in the last 24 h. A story that already has a built video comes first (one build, two posts)."""
+    """Stories for the next Reel, in order. First every story whose video went to YouTube as a Short and is not yet a trial Reel (the owner's rule,
+    8 Dec 2026: every Short is also a trial Reel, the same mp4; these take slots of the day's count before any new video is built). Then new
+    stories: published on the feed within FRESH_HOURS, social-eligible, not Sport, best score first. None repeats a trial Reel of the last 24 h
+    or a story set aside in the last 24 h."""
     from . import autoshort
     used = {r["post"] for r in st["reels"] if r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)}
     aside = {p for p, at in (st.get("set_aside") or {}).items() if now - _t(at) < timedelta(hours=SET_ASIDE_HOURS)}
-    out = []
-    for p, _ in desk.posts():
-        if p.get("status") != "published" or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
+    by_id = {p["id"]: p for p, _ in desk.posts()}
+    first = [by_id[i] for i in autoshort.uploaded_shorts() if i in by_id and i not in used and i not in aside and by_id[i].get("headlines")]
+    out = list(first)
+    rest = []
+    for p in by_id.values():
+        if p in first or p.get("status") != "published" or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
             continue
         if p.get("topic") == "Sport" or p["id"] in used or p["id"] in aside:
             continue
         pub = _t(p.get("published") or "")
         if not pub or now - pub > timedelta(hours=FRESH_HOURS):
             continue
-        out.append(p)
-    out.sort(key=lambda p: (bool(autoshort.shared(p["id"])), p.get("score") or 0, p.get("published", "")), reverse=True)
-    return out
+        rest.append(p)
+    rest.sort(key=lambda p: (bool(autoshort.shared(p["id"])), p.get("score") or 0, p.get("published", "")), reverse=True)
+    return out + rest
 
 
 def caption_for(post):

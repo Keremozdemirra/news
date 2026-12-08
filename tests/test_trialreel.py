@@ -94,6 +94,38 @@ class Candidates(Env):
         self.assertEqual([p["id"] for p in got], ["best", "good"])
 
 
+class ShortsFirst(Env):
+    def test_every_uploaded_short_is_a_trial_reel_before_any_new_video_and_counts_in_the_day(self):
+        from aidaily import autoshort
+        self.state()
+        rows = [post("new", score=9), post("short-a", score=1), post("short-b", score=2)]
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True), \
+                mock.patch.object(autoshort, "uploaded_shorts", return_value=["short-b", "short-a"]), mock.patch.object(autoshort, "shared", return_value=None):
+            got = TR.candidates(TR._state(), at(12))
+        self.assertEqual([p["id"] for p in got], ["short-b", "short-a", "new"])
+
+    def test_a_short_already_posted_as_a_trial_reel_is_not_posted_again(self):
+        from aidaily import autoshort
+        self.state(reels=[reel(at(9, 0), post="short-a")])
+        rows = [post("short-a"), post("short-b")]
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True), \
+                mock.patch.object(autoshort, "uploaded_shorts", return_value=["short-a", "short-b"]), mock.patch.object(autoshort, "shared", return_value=None):
+            got = TR.candidates(TR._state(), at(12))
+        self.assertEqual([p["id"] for p in got], ["short-b"])
+
+    def test_the_short_s_video_is_registered_for_the_trial_lane_and_found(self):
+        from aidaily import autoshort
+        with tempfile.TemporaryDirectory() as t:
+            media, state = Path(t) / "media", Path(t) / "state"
+            (media / "x").mkdir(parents=True)
+            state.mkdir()
+            (media / "x" / "short.mp4").write_bytes(b"v")
+            with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state):
+                autoshort.register("p1", "x/short.mp4", {"narrated": True}, lane="short")
+                autoshort.register("p2", "x/short.mp4", {"narrated": True})            # a trial-built video is not a Short
+                self.assertEqual(autoshort.uploaded_shorts(), ["p1"])
+
+
 class Building(Env):
     def _posts(self, *rows):
         return mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows])
