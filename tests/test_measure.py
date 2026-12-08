@@ -134,6 +134,14 @@ class Refusal(Tmp):
         self.assertNotIn("newsletter", day)  # no key: not measured, and not an error either
         self.assertNotIn("newsletter", day["errors"])
 
+    def test_the_alarm_is_off_by_default_the_owner_does_not_need_insights(self):
+        path = desk.STATE / "insights" / "checkpoints.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"posts": {}, "refused": {"at": "2026-12-02T06:46:54+00:00", "why": "x"}}))
+        self.assertEqual(liveness.instagram_insights_refused(NOW), [])
+        self.assertNotIn("token-instagram-insights", [k for k, _ in liveness.problems(NOW, [])])
+
+    @mock.patch.dict(desk.CONFIG, {"instagram_insights_alarm": True})
     def test_the_alarm_is_one_line_naming_the_scope_until_a_read_succeeds(self):
         path = desk.STATE / "insights" / "checkpoints.json"
         self.assertEqual(liveness.instagram_insights_refused(NOW), [])

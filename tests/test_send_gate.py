@@ -183,18 +183,36 @@ class Queue(Tmp):
                  outlets=["Wall Street Journal", "Bloomberg"])
         return m, s
 
-    def test_a_story_without_a_report_is_held_with_its_real_reason_and_takes_no_slot(self):
+    def test_a_strong_story_without_a_report_gets_its_page_on_the_web_tier_and_takes_no_slot(self):
+        """The batch's probe carries the story's urls, so site.dek_is_report sees what the saved record shows (2026-12-08-2035-4 was held
+        "empty body" after the fix landed). The copy check still keeps every platform off it."""
         blocked, ok = self.gold(1, 9.9), story(2)
         ok[0]["score"] = ok[1]["score"] = 9.0
         ok[1]["topic"] = "Tech"
         made = [json.loads(p.read_text()) for p in desk.queue(self.day([blocked, ok]), batch="b", render=False)]
         by = {p["headlines"][0]: p for p in made}
         gold = by[GOLD]
+        self.assertEqual((gold["status"], gold["tier"]), ("web", "web"))
+        self.assertFalse(gold.get("held"))
+        self.assertFalse(gold.get("unrendered"))
+        self.assertIn("no report under the dek", gold.get("web_reason", ""))
+        self.assertNotIn("publish_after", gold)  # it took no Instagram slot: the next story kept the first one
+        self.assertEqual(by[story(2)[0]["headline"]]["tier"], "instagram")
+
+    def test_a_story_whose_page_the_site_would_hold_back_is_held_with_its_real_reason_and_takes_no_slot(self):
+        blocked, ok = self.gold(1, 9.9), story(2)
+        ok[0]["score"] = ok[1]["score"] = 9.0
+        ok[1]["topic"] = "Tech"
+        real = desk.site_holds
+        with mock.patch.object(desk, "site_holds", side_effect=lambda p: ["empty body"] if p["headlines"][0] == GOLD else real(p)):
+            made = [json.loads(p.read_text()) for p in desk.queue(self.day([blocked, ok]), batch="b", render=False)]
+        by = {p["headlines"][0]: p for p in made}
+        gold = by[GOLD]
         self.assertEqual((gold["status"], gold["tier"]), ("held", "web"))
         self.assertEqual(gold["held"], ["site page held back: empty body"])
         self.assertTrue(gold["unrendered"])
         self.assertFalse([x for x in gold["held"] if "website-only" in x])
-        self.assertNotIn("publish_after", gold)  # it took no Instagram slot: the next story kept the first one
+        self.assertNotIn("publish_after", gold)
         self.assertEqual(by[story(2)[0]["headline"]]["tier"], "instagram")
 
     def test_no_card_is_drawn_for_a_post_that_cannot_go_anywhere(self):
@@ -202,14 +220,16 @@ class Queue(Tmp):
         m, s = self.gold()
         with mock.patch.object(desk, "_card", side_effect=lambda *a, **k: drawn.append("card") or ("photo", [])), \
                 mock.patch.object(desk, "ensure_visual", return_value="photo"), mock.patch.object(desk.R, "shoot", side_effect=lambda *a, **k: drawn.append("shot")), \
-                mock.patch.object(desk.R, "jpeg", side_effect=lambda *a, **k: drawn.append("jpeg")), mock.patch.object(desk.R, "thumb"):
+                mock.patch.object(desk.R, "jpeg", side_effect=lambda *a, **k: drawn.append("jpeg")), mock.patch.object(desk.R, "thumb"), \
+                mock.patch.object(desk, "site_holds", return_value=["empty body"]):
             (path,) = desk.queue(self.day([(m, s)]), batch="b", render=True)
         self.assertEqual(drawn, [])
         self.assertEqual(json.loads(path.read_text())["status"], "held")
 
     def test_a_held_unrendered_post_is_not_queued_again_by_the_reaudit(self):
         m, s = self.gold()
-        (path,) = desk.queue(self.day([(m, s)]), batch="b", render=False)
+        with mock.patch.object(desk, "site_holds", return_value=["empty body"]):
+            (path,) = desk.queue(self.day([(m, s)]), batch="b", render=False)
         self.assertEqual(desk.reaudit_held(), [])
         self.assertEqual(json.loads(path.read_text())["status"], "held")
 
