@@ -240,8 +240,11 @@ def main():
     if a.limit:
         posts = posts[-a.limit:]
     jobs = [(p, used_before(p), not a.no_fallbacks, str(a.cache)) for p in posts]
+    results = []
     with ProcessPoolExecutor(a.workers) as ex:
-        results = list(ex.map(measure, jobs))
+        for i, r in enumerate(ex.map(measure, jobs), 1):
+            results.append(r)
+            print(f"{i}/{len(jobs)} {r['id']} {r['file'] or '-'}", file=sys.stderr, flush=True)
     text = report(results, a.days, not a.no_fallbacks)
     if a.json:
         a.json.parent.mkdir(parents=True, exist_ok=True)
