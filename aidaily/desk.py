@@ -5669,6 +5669,11 @@ def fill_feed_slot(dry=False, strict_subject=True):
     if any(p.get("status") == "queued" and p.get("kind") != "story" for p, _ in posts()):
         return ""
     rows = feed_fill_candidates(strict_subject)
+    # the publish job starts with no media/ folder, and _redrawable needs the post's card.jpg there: every pre-render-6 post was then "not
+    # redrawable", the slot found no candidate and stayed empty (publish 21:50 UTC 8 Dec: "no candidate passed the photo, licence and audit
+    # gates"). The media branch is pulled once, only when the slot would otherwise stay empty.
+    if not rows and os.environ.get("DESK_PUBLISH") == "1" and not (MEDIA.exists() and any(MEDIA.iterdir())) and ensure_media():
+        rows = feed_fill_candidates(strict_subject)
     if not strict_subject:
         rows = [(p, path) for p, path in rows if not audit(p)]  # the relaxed pick queues only what the publish audit passes
     if not rows:

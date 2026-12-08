@@ -55,6 +55,21 @@ jobs:
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             python3 -m aidaily qa
           fi
+      - name: Tool cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/apt-archives
+            ~/ffmpeg-static
+            ~/.npm
+          key: tools-${{ runner.os }}-ffmpeg-claude-v2
+      # restyle (inside Publish) draws a queued card again in the current cover system and converts the PNG with ffmpeg (render.jpeg; this
+      # runner has no sips). Without it every redraw failed with FileNotFoundError 'ffmpeg' and the post went back to the site
+      # (2026-12-08-1806-1, the 20:00 Instagram slot). The cache above makes this a few seconds after the first run.
+      - name: ffmpeg for the card redraw
+        continue-on-error: true
+        timeout-minutes: 4
+        run: scripts/ensure-tools.sh ffmpeg
       - name: Publish
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}  # public view counts only; empty = YouTube numbers skipped
@@ -75,14 +90,6 @@ jobs:
           export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
           python3 -m aidaily publish
       # Off unless desk.json growth.daily_reel is true: `reel due` then exits 1 and nothing below runs.
-      - name: Tool cache
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: |
-            ~/apt-archives
-            ~/ffmpeg-static
-            ~/.npm
-          key: tools-${{ runner.os }}-ffmpeg-claude-v2
       - name: Daily reel
         if: always()
         env:

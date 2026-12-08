@@ -2,6 +2,7 @@
 Threads 5 a day by score, Telegram 6 at fixed UTC slots, one post per story per platform a day, one Instagram feed
 post a day inside its cap, finance lanes on Bluesky and Telegram, and reach per post compared either side."""
 import json
+import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
@@ -339,6 +340,24 @@ class SlotFill(Pacing):
             got = json.loads((desk.QUEUE / "w1" / "post.json").read_text())
             self.assertEqual((got["tier"], got["status"]), ("instagram", "queued"))
             self.assertEqual(desk.fill_feed_slot(), "")  # the slot is held by the queued post
+
+    def test_the_publish_job_pulls_the_media_branch_when_the_slot_would_stay_empty(self):
+        """A card drawn before the current render is a candidate only while restyle can draw over its card.jpg; the publish job starts with no
+        media/ folder, so the slot stayed empty with a 9.05 JPMorgan story on the site (8 Dec 2026, 20:00 to 22:00 UTC)."""
+        base = desk.now().replace(hour=10, minute=20, second=0, microsecond=0)
+        pulled = []
+
+        def pull():
+            (desk.MEDIA / "old5").mkdir(parents=True, exist_ok=True)
+            (desk.MEDIA / "old5" / "card.jpg").write_bytes(b"x")
+            pulled.append(1)
+            return True
+        with mock.patch.object(desk, "now", return_value=base), mock.patch.object(desk, "cooldown_until", return_value=None), \
+                mock.patch.dict(os.environ, {"DESK_PUBLISH": "1"}), mock.patch.object(desk, "ensure_media", side_effect=pull):
+            self.web("old5", "JPMorgan says it finds no evidence of data breach", score=9.0, render_version=desk.R.T.RENDER_VERSION - 1,
+                     photos=[{"file": "old5.jpg", "credit": "Photo: A, CC0, via Wikimedia Commons"}])
+            self.assertEqual(desk.fill_feed_slot(), "old5")
+        self.assertEqual(pulled, [1])
 
     def test_a_place_photo_fills_a_slot_only_when_the_headline_names_that_place(self):
         """At 07:05 on 29 Nov, 30 Nov and 1 Dec no site story had a photo of its own person or company, so the first slot
