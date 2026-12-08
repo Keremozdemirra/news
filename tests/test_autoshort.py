@@ -56,12 +56,22 @@ class Shots(unittest.TestCase):
         self.assertEqual(order, sorted(order))                 # never back to an earlier picture
         self.assertEqual(max(order), 1)                        # two pictures only: the second is held
 
-    def test_a_held_picture_changes_framing_at_every_cut(self):
+    def test_a_held_picture_is_the_same_shot_with_no_framing_tricks(self):
         spec = A.shots_for(["One two three.", "Four five six.", "Seven eight nine."], 1)
         shots = [sh for _, shots in spec for sh in shots]
-        self.assertNotIn("move", shots[0])                     # its first showing is the picture's own framing
-        self.assertEqual([sh["move"] for sh in shots[1:]], ["pull", "push"])
-        self.assertTrue(all(sh["z"] > 1.0 for sh in shots[1:]))
+        self.assertEqual({sh["pic"] for sh in shots}, {0})
+        self.assertTrue(all("move" not in sh and "z" not in sh for sh in shots))   # newsshort.merge_runs makes it one beat
+
+    def test_cards_stand_in_when_pictures_are_few_and_pictures_are_never_revisited(self):
+        sents = ["Rates held steady.", "It cost $300 million.", "The bank said \"inflation remains too high for comfort\" on Tuesday.", "More words here now."]
+        cards = A.card_plan(sents, 1, "Michele Bullock")
+        self.assertEqual({i: v[0] for i, v in cards.items()}, {1: "figure", 2: "quote"})
+        spec = A.shots_for(sents, 1, {1: 1, 2: 2})
+        order = [sh["pic"] for _, shots in spec for sh in shots]
+        self.assertEqual(order, [0, 1, 2, 2])                  # photo, figure card, quote card, held
+
+    def test_enough_pictures_need_no_cards(self):
+        self.assertEqual(A.card_plan(["One.", "Two $3 million."], 4), {})
 
     def test_a_short_sentence_gets_one_shot_and_a_long_one_three(self):
         self.assertEqual(A.shot_count("Rates held."), 1)

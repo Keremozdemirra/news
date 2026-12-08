@@ -280,13 +280,10 @@ def resolve_unclear(plan, spec, tmp):
                     sh["pic"] = fresh[0]
                 used.add(fresh[0])
                 pic = fresh[0]
-            elif k > 0:  # nothing unused is left: the picture on screen stays, in a different framing, and the old one does not return
+            elif k > 0:  # nothing unused is left: the picture on screen continues (merge_runs makes it one beat), the old one does not return
                 pic = plan[k - 1]["pic"]
                 for n in range(k, j + 1):
                     plan[n]["pic"] = pic
-                    prev_move = plan[n - 1].get("move", spec["pics"][pic].get("move", "push"))
-                    plan[n]["move"] = OTHER_MOVE.get(prev_move, "push")
-                    plan[n]["z"] = spec["pics"][pic].get("z", 1.0) + 0.12
         if not seen or seen[-1] != pic:
             seen.append(pic)
         k = j + 1
@@ -863,39 +860,40 @@ def shot_plan(sentences, starts, spoken, total):
 
 
 def split_long(plan, pics, words):
-    """The hook hands over to captions on a second framing of its picture when it runs past HOOK_MAX (cut early enough that the
-    second framing lasts at least a second and a half, else the hook stays whole). Any other shot longer than MAX_SHOT becomes two
-    framings of its picture, cut on the word nearest its middle; a shot beside another framing of the same picture is left whole."""
+    """Kept for its callers: a shot is never split into two framings of its picture (owner, 8 Dec 2026: the same picture is never in two
+    beats running). A picture that holds across several lines is one beat (merge_runs) with one slow move."""
+    return plan
+
+
+def merge_runs(plan):
+    """Consecutive shots of the same picture become one beat: first start to last end, one slow move, no re-cut. The first stat card in the run
+    stays (it finds its spoken number inside the longer beat); a stat card is never two overlays."""
     out = []
-    for k, sh in enumerate(plan):
-        dur = sh["t1"] - sh["t0"]
-        base_move = sh.get("move", pics[sh["pic"]].get("move", "push"))
-        if k == 0 and dur > HOOK_MAX + 0.3:
-            inside = [a for _, a, _ in words if 2.4 < a < sh["t1"] - 0.8]
-            cut = (min(inside, key=lambda a: abs(a - HOOK_MAX + 0.2)) - 0.05) if inside else HOOK_MAX
-            if sh["t1"] - cut < 1.5:
-                early = [a for a in inside if sh["t1"] - a + 0.05 >= 1.5]
-                if not early:
-                    out.append(sh)
-                    continue
-                cut = max(early) - 0.05
-            out += [dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))]
+    for sh in plan:
+        if out and out[-1]["pic"] == sh["pic"]:
+            prev = out[-1]
+            prev["t1"] = sh["t1"]
+            if not prev.get("callout") and sh.get("callout"):
+                prev["callout"] = sh["callout"]
             continue
-        same_as_prev = k > 0 and plan[k - 1]["pic"] == sh["pic"]
-        same_as_next = k + 1 < len(plan) and plan[k + 1]["pic"] == sh["pic"]
-        if k > 0 and dur > MAX_SHOT and not same_as_prev and not same_as_next:
-            mid = sh["t0"] + dur / 2
-            inside = [a for _, a, _ in words if sh["t0"] + 1.8 < a < sh["t1"] - 1.8]
-            cut = (min(inside, key=lambda a: abs(a - mid)) - 0.05) if inside else mid
-            first, second = dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))
-            if sh.get("callout"):  # the figure rides with the part that speaks its number
-                at = callout_word(sh["callout"], words, sh["t0"], sh["t1"])
-                if at is not None and at >= cut - 0.05:
-                    first["callout"], second["callout"] = None, sh["callout"]
-            out += [first, second]
-        else:
-            out.append(sh)
+        out.append(dict(sh))
     return out
+
+
+def draw_card(tmp, kind, big, small, name):
+    """A code-drawn beat in the approved style: white Libre Franklin on black, no accent colour, sharp. kind: "figure" (a large number) or
+    "quote" (a statement with who said it). Returns a 1080x1920 PNG for a beat's picture slot."""
+    if kind == "figure":
+        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:#000"></div>'
+                f'<div class=a style="left:{LEFT}px;top:520px;width:{TEXT_W}px;font-size:300px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
+                + (f'<div class=a style="left:{LEFT}px;top:880px;width:{TEXT_W}px;font-size:48px;font-weight:600;color:rgba(255,255,255,.9);line-height:1.15">{T.e(curly(small))}</div>' if small else ""))
+    else:
+        body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:#000"></div>'
+                f'<div class=a style="left:{LEFT}px;top:460px;width:{TEXT_W}px;font-size:78px;font-weight:700;letter-spacing:-0.02em;line-height:1.12;text-wrap:balance">{T.e(curly(big))}</div>'
+                + (f'<div class=a style="left:{LEFT}px;top:1120px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.8)">{T.e(curly(small))}</div>' if small else ""))
+    png = Path(tmp) / f"{name}.png"
+    CV.shoot_layer(page(body), png, W, H)
+    return png
 
 
 def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
@@ -916,7 +914,9 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     starts, words, total = timeline(spoken)
     wav = mix(tmp, spoken, starts, total)
     plan = split_long(shot_plan(sentences, starts, spoken, total), spec["pics"], words)
+    hook_end = plan[0]["t1"]  # the headline leaves and the captions take over here, whatever the beats do after
     plan = resolve_unclear(plan, spec, tmp)
+    plan = merge_runs(plan)
 
     for sh in plan:  # a head that needs ground added above it makes its picture an edited one: the credit says so first
         pic = spec["pics"][sh["pic"]]
@@ -928,7 +928,8 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         strap = shot_strap(pic, bool(sh.get('callout')))
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
-        jobs.append((f"base{k}", base_layer(label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + ("" if spec.get("voiced") is False else " \u00b7 Voice: AI"))))
+        credit_line = label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + ("" if spec.get("voiced") is False else " \u00b7 Voice: AI")
+        jobs.append((f"base{k}", base_layer(credit_line.lstrip(" \u00b7"))))
         if strap and k > 0:
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if sh.get("callout"):
@@ -983,7 +984,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             timed.append((layers[f"call{k}"], min(callout_start(sh, words), seconds - 0.5), seconds - 0.1, 30))
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
 
-    cap_from = plan[0]["t1"] - 0.05  # captions take over where the headline leaves
+    cap_from = hook_end - 0.05  # captions take over where the headline leaves
     captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from], total)
     assemble(tmp, beats, captions, wav, total, out_mp4)
     info = {"logo": spec.get("logo_chosen"), "seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],

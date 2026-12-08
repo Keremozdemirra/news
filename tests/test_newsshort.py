@@ -91,25 +91,66 @@ class Layers(unittest.TestCase):
 
 
 class Pace(unittest.TestCase):
-    def test_a_long_shot_becomes_two_framings_and_a_long_hook_hands_over_to_captions(self):
-        pics = [{"move": "push"}, {"move": "drift_r"}]
+    def test_a_shot_is_never_split_into_two_framings_of_its_picture(self):
         plan = [{"pic": 0, "t0": 0.0, "t1": 6.0, "first": True}, {"pic": 1, "t0": 6.0, "t1": 12.0, "first": True}]
-        words_ = [("w", t, t + 0.2) for t in range(0, 12)]
-        out = N.split_long(plan, pics, words_)
-        self.assertEqual([p["pic"] for p in out], [0, 0, 1, 1])
-        self.assertLessEqual(out[0]["t1"], N.HOOK_MAX + 0.1)
-        self.assertEqual(out[0]["t1"], out[1]["t0"])
-        self.assertEqual(out[3]["move"], "push")
-        self.assertEqual(len(N.split_long([{"pic": 0, "t0": 0.0, "t1": 3.0, "first": True}], pics, words_)), 1)
+        self.assertEqual([p["pic"] for p in N.split_long(plan, [{}, {}], [("w", t, t + 0.2) for t in range(12)])], [0, 1])
 
-    def test_a_hook_that_would_leave_a_flicker_is_cut_earlier_or_kept_whole(self):
-        pics = [{"move": "push"}]
-        ws = [("w", 2.5, 2.7), ("w", 3.2, 3.4), ("w", 3.9, 4.1)]
-        out = N.split_long([{"pic": 0, "t0": 0.0, "t1": 4.4, "first": True}], pics, ws)
-        self.assertEqual(len(out), 2)
-        self.assertGreaterEqual(out[1]["t1"] - out[1]["t0"], 1.5)
-        out = N.split_long([{"pic": 0, "t0": 0.0, "t1": 3.9, "first": True}], pics, [("w", 2.5, 2.7), ("w", 3.2, 3.4)])
-        self.assertEqual(len(out), 1)
+    def test_lines_that_share_a_picture_are_one_beat_with_no_re_cut(self):
+        plan = [{"pic": 0, "t0": 0.0, "t1": 3.0, "first": True}, {"pic": 1, "t0": 3.0, "t1": 6.0}, {"pic": 1, "t0": 6.0, "t1": 9.0},
+                {"pic": 1, "t0": 9.0, "t1": 12.0, "callout": ("$300M", "")}, {"pic": 2, "t0": 12.0, "t1": 15.0}]
+        out = N.merge_runs(plan)
+        self.assertEqual([(p["pic"], p["t0"], p["t1"]) for p in out], [(0, 0.0, 3.0), (1, 3.0, 12.0), (2, 12.0, 15.0)])
+        self.assertEqual(out[1]["callout"], ("$300M", ""))             # the figure stays, and finds its number inside the longer beat
+
+
+class NoRepeats(unittest.TestCase):
+    """The owner's rule (8 Dec 2026): the same picture is never in two beats running, and its label shows once per run."""
+
+    def _render(self, n_pics, lines):
+        import subprocess
+        import tempfile
+        tmp = tempfile.mkdtemp()
+        pics = []
+        for i in range(n_pics):
+            f = Path(tmp) / f"p{i}.jpg"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c=0x40{i}050:s=3000x2000", "-frames:v", "1", str(f)], check=True)
+            pics.append({"path": f, "credit": "Photo: X, CC0", "fx": .5, "fy": .5, "place": f"Place {i}", "file": "File photo, 2023", "face": False})
+        texts = [f"Sentence number {i} has some words in it." for i in range(lines)]
+        spec = {"id": "x", "headline": "h", "topic": "t", "pics": pics, "sentences": [{"text": t, "shots": [{"pic": min(i, n_pics - 1)}]} for i, t in enumerate(texts)]}
+        beats, jobs = [], []
+        spoken = [(Path("a.mp3"), words(t, 0.3, 0.0), 3.0) for t in texts]
+
+        def fake_beat(t, name, ph, move, seconds, timed):
+            beats.append(Path(ph["canvas"]).name)
+            return Path(t) / f"{name}.mp4"
+
+        def fake_shoot(t, js):
+            jobs.extend(n for n, _ in js)
+            return {n: Path(n) for n, _ in js}
+        with mock.patch.object(N, "speak_all", return_value=spoken), mock.patch.object(N, "mix"), mock.patch.object(N, "shoot_all", side_effect=fake_shoot), \
+                mock.patch.object(N.BM, "canvas", side_effect=lambda src, out, wh, ww=1080: (2160, 2880)), mock.patch.object(N, "beat_video", fake_beat), \
+                mock.patch.object(N, "caption_stream"), mock.patch.object(N, "assemble"), mock.patch.object(N, "cached_cutout", return_value=None):
+            info = N.build(spec, Path(tmp) / "o.mp4", "k", tmp=Path(tmp) / "w", keep=True)
+        return info, beats, jobs
+
+    def test_no_two_consecutive_beats_share_a_picture_file(self):
+        for n_pics, lines in ((1, 5), (2, 6), (3, 6), (6, 6)):
+            _, beats, _ = self._render(n_pics, lines)
+            self.assertGreaterEqual(len(beats), 1)
+            for a, b in zip(beats, beats[1:]):
+                self.assertNotEqual(a, b, (n_pics, lines, beats))
+
+    def test_a_story_with_one_picture_is_one_long_beat(self):
+        info, beats, _ = self._render(1, 5)
+        self.assertEqual(len(beats), 1)
+        self.assertEqual(info["beats"][0][1], info["seconds"])
+
+    def test_the_label_shows_once_per_picture_run(self):
+        info, beats, jobs = self._render(2, 6)
+        straps = [j for j in jobs if j.startswith("strap")]
+        self.assertEqual(len(info["beats"]), 2)
+        self.assertEqual(len(straps), len(info["beats"]) - 1)         # the hook's label is in its credit line; every later run has one strap
+        self.assertEqual(len([j for j in jobs if j.startswith("base")]), len(info["beats"]))
 
 
 class Logos(unittest.TestCase):
@@ -324,15 +365,14 @@ class NamedShots(unittest.TestCase):
         runs = [out[0]] + [x for p, x in zip(out, out[1:]) if x != p]
         self.assertEqual(len(runs), len(set(runs)), out)
 
-    def test_a_returning_shot_gets_another_framing_than_the_shot_before(self):
+    def test_a_returning_picture_is_replaced_by_the_one_on_screen_with_no_second_framing(self):
         import tempfile
         pics = [{"path": "k", "place": "K", "move": "push"}, {"path": "c", "place": "C", "move": "drift_r"}]
         plan = [{"pic": i, "t0": n, "t1": n + 1, "sentence": n, "first": True} for n, i in enumerate([0, 1, 0])]
         with mock.patch.object(N, "cached_cutout", return_value=None):
             N.resolve_unclear(plan, {"pics": pics}, tempfile.mkdtemp())
-        self.assertEqual(plan[2]["pic"], 1)
-        self.assertEqual(plan[2]["move"], "push")             # the shot before drifts; the extension pushes
-        self.assertGreater(plan[2]["z"], 1.0)
+        self.assertEqual([sh["pic"] for sh in plan], [0, 1, 1])
+        self.assertNotIn("z", plan[2])                         # no "same picture, new framing"
 
 
 class CalloutTiming(unittest.TestCase):
@@ -345,15 +385,6 @@ class CalloutTiming(unittest.TestCase):
     def test_a_dollar_figure_matches_its_digits(self):
         sh = {"callout": ("$345M", "In donations"), "t0": 10.0, "t1": 14.0}
         self.assertAlmostEqual(N.callout_start(sh, [("over", 10.5, 10.7), ("$345", 11.0, 11.5), ("million", 11.5, 12.0)]), 0.9)
-
-    def test_a_split_shot_keeps_the_figure_on_the_part_that_speaks_its_number(self):
-        words = [("Schumer", 5.0, 5.4), ("is", 5.4, 5.5), ("76.", 5.5, 6.0), ("He", 6.2, 6.3), ("first", 6.3, 6.6), ("won", 6.6, 6.8),
-                 ("office", 6.8, 7.2), ("in", 7.2, 7.3), ("1974,", 8.3, 8.9), ("to", 9.0, 9.1), ("the", 9.1, 9.2), ("Assembly.", 9.2, 9.8)]
-        plan = [{"pic": 0, "t0": 0.0, "t1": 3.0, "sentence": 0}, {"pic": 1, "t0": 3.0, "t1": 10.0, "sentence": 1, "callout": ("1974", "Assembly seat")}]
-        out = N.split_long(plan, [{"move": "push"}, {"move": "push"}], words)
-        self.assertEqual(len(out), 3)
-        self.assertIsNone(out[1].get("callout"))
-        self.assertEqual(out[2]["callout"], ("1974", "Assembly seat"))
 
     def test_no_matching_word_starts_with_the_shot(self):
         sh = {"callout": ("1974", "x"), "t0": 0.0, "t1": 4.0}
