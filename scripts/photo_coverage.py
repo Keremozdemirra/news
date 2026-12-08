@@ -66,7 +66,8 @@ def story_of(post):
             "person_role": post.get("person_role", ""), "company": post.get("company", ""),
             "image_query": post.get("image_query", ""), "orgs": list(post.get("orgs") or []),
             "venue": post.get("venue", ""), "topic": post.get("topic", ""), "figure": post.get("figure", ""),
-            "category": (post.get("categories") or [""])[0]}
+            "category": (post.get("categories") or [""])[0],
+            "sources": list(post.get("sources") or []), "links": list(post.get("links") or post.get("urls") or [])}
 
 
 def disk_cached_get(real_get, cache):

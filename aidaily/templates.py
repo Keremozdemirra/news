@@ -13,7 +13,7 @@ import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import cutout, entities, focus, photofit, photometa, relevance, scenes
+from . import cutout, entities, focus, homeland, photofit, photometa, relevance, scenes
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&"
          "family=Newsreader:opsz,wght@6..72,400..700&display=swap")
@@ -262,6 +262,8 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
             pass
     story.pop("_leader", None)
     chances += fallback_chances(story, head_, co, sport)
+    home = homeland.story_home(story)
+    entities.HOME["groups"] = frozenset(home)
     _FB_UNTIL[0] = time.monotonic() + FALLBACK_SECONDS
     # first a photo no recent post carries; when no subject has one, the named subject's photo that last ran more than
     # two days ago (the desk's own repeat gate is 48 h, desk.REPEAT_HOURS) before any generic scene: Chuck Schumer has
@@ -316,10 +318,25 @@ def prefer_parent(ph, credit, file_, person):
     return ph, credit, file_
 
 
+_COMPANY_HOME = {}
+
+
+def _company_home(name, home):
+    """The country groups of the company the story means by `name` (entities.company_for_story), or an empty set."""
+    key = (name, frozenset(home))
+    if key not in _COMPANY_HOME:
+        try:
+            _COMPANY_HOME[key] = frozenset(entities.company_for_story(name, home)[2])
+        except Exception:  # noqa: BLE001
+            _COMPANY_HOME[key] = frozenset()
+    return _COMPANY_HOME[key]
+
+
 def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
     """(path, credit, file, kind, alt) of the first subject in `chances` with a photo not in `used` that passes the
     relevance and fit checks, else (None, "", "", "", "")."""
     from . import leaders
+    home = homeland.story_home(story)
     ph, credit, file_, kind, alt = None, "", "", "", ""
     for tag, subject, leader in chances:
         fallback = len(subject) > 3 and subject[3] in entities.FALLBACK_MODES
@@ -341,13 +358,19 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                                                 or file_ in entities.PROVEN)
             if not why and tag != "person" and not named_place and not photofit.depicts(file_, named, known):
                 why = "photo shows nothing the headline or dek names"
-            # a place picture found by a fallback must be of the story's own country or city: Commons' categories say where
-            # it was taken ("Trump Tower (Manhattan)" under a Hanoi story)
-            if not why and fallback:
-                have = relevance.countries(re.sub(r"\.\w+$", "", file_) + " " + relevance.categories(file_))
-                want = relevance.countries(title + " " + (story.get("summary") or story.get("dek") or ""))
-                if have and want and not have & want:
-                    why = f"photo was taken in {sorted(have)}, the story is about {sorted(want)}"
+            # a premises or place picture must be of the company's country and the story's: Commons' categories and GPS point say
+            # where it was taken ("Woolworths Johannesburg" under an Australian Woolworths story, "Trump Tower (Manhattan)"
+            # under a Hanoi story). The company's country is the one the story's home picks among entities of its name.
+            if not why and tag != "person":
+                try:
+                    want = set(home)
+                    if tag == "company" and subject[0]:
+                        want = set(_company_home(subject[0], home)) or want
+                    elif story.get("company"):   # a place picture of a company's story may be of its country as well
+                        want |= set(_company_home(story["company"], home))
+                    why = homeland.wrong_country(file_, relevance.categories(file_), entities._commons_info(file_), want)
+                except Exception:  # noqa: BLE001  no answer from Commons or Wikidata is no evidence either way
+                    why = ""
             # a face is the person the words name: a person-kind photo must show the post's own person (the file's title or
             # its Commons "depicts"); a file that says nothing passes only for the subject searched by that name
             if not why and tag == "person" and story.get("person"):
