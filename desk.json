@@ -47,7 +47,7 @@
   "max_age_hours": 24,
   "max_publish_age_hours": 12,
   "site_url": "https://boardread.news",
-  "site_crop_days": 21,
+  "site_crop_days": 14,
   "site_warn_mb": 600,
   "brand_domain": "boardread.news",
   "contact_email": "",
