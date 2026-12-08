@@ -91,6 +91,10 @@ class Lookups(unittest.TestCase):
                                              "Dumfries House from the south.jpg"]
         self.assertEqual(E.fallback_files("Dumfries House", "search"), ["Dumfries House from the south.jpg"])
 
+    def test_a_name_with_a_capital_inside_matches_only_its_own_spelling(self):
+        self.net.search["minimax"] = ["Art Deco Entrance of the Minimax Factory.jpg", "MiniMax office Shanghai.jpg"]
+        self.assertEqual(E.fallback_files("MiniMax", "search"), ["MiniMax office Shanghai.jpg"])
+
     def test_only_jpegs_that_are_photos(self):
         self.net.search["acme tower"] = ["Acme Tower.svg", "Acme Tower map.jpg", "Acme Tower dusk.jpg"]
         self.assertEqual(E.fallback_files("Acme Tower", "search"), ["Acme Tower dusk.jpg"])

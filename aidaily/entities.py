@@ -1558,6 +1558,10 @@ def fallback_files(subject, mode):
                 files = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]
                 PROVEN.update(files)
                 break
+    # a name written with a capital inside ("MiniMax", "iPhone") is spelled so in its own files: "Minimax Factory" is a
+    # fire-protection company's
+    if re.search(r"[a-z][A-Z]", subject):
+        files = [f for f in files if subject in f]
     seen, out = set(), []
     for f in files:
         if f not in seen and f.lower().endswith((".jpg", ".jpeg")) and not NOT_PHOTO.search(f):
