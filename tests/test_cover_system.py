@@ -574,10 +574,6 @@ class CropsAndEdges(unittest.TestCase):
             self.assertEqual(T.prefer_parent(Path("/x/c.jpg"), "c", plain, "Carson Schwesinger")[2], plain)    # a plain crop keeps its framing
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class MatteEdgeIsDecontaminated(unittest.TestCase):
     """The cut-out's rim must not carry the background's colour: Ratcliffe's jacket edge had a red fringe from the flag behind him
     in the source photo. Checked on the real cut-out (made by the macOS tool, so absent, and skipped, where no Mac made it)."""
@@ -620,3 +616,6 @@ class MatteEdgeIsDecontaminated(unittest.TestCase):
                 a = cutout.name_for(f)
                 with mock.patch.object(cutout, "MATTE", "edge-old"):
                     self.assertNotEqual(a, cutout.name_for(f))
+
+if __name__ == "__main__":
+    unittest.main()
