@@ -83,8 +83,7 @@ def _src_line(src):
 
 
 SUBJECTS = (("ECB", {"venue": "European Central Bank", "topic": "Economy"}),
-            ("10-K", [{"venue": "Securities and Exchange Commission", "topic": "Business"}, {"venue": "New York Stock Exchange", "topic": "Business"},
-                     {"venue": "Securities and Exchange Commission Headquarters", "topic": "Business"}]),
+            ("10-K", [{"venue": "Securities and Exchange Commission", "topic": "Business"}]),   # no fallback: NYSE found a CIA coin in an exchange box
             ("", {"venue": "Sand Hill Road", "topic": "Tech"}))   # the institution the lesson explains, else the street of venture funding
 
 
