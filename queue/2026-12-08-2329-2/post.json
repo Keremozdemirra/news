@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-08-2329-2",
+ "batch": "2026-12-08-2329",
+ "n": 2,
+ "created": "2026-12-08T23:30:01+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "PIF nears deal to fold EA into Savvy Games, FT says\n\nEA · Business\n\nEA CEO Andrew Wilson would run the combined company, and a deal could come within weeks, sources told the Financial Times. Saudi Arabia's Public Investment Fund completed its $55 billion takeover of EA this year.\n\nReported by Financial Times; CNA.\nFull article and sources: boardread.news/s/2026-12-08-2329-2\n\nSend this on if you invest in or work with EA.\n\n#savvygames #dealmaking #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261208/p55#a261208p55"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/saudi-arabia-nears-deal-merge-ea-savvy-games-ft-reports-6641986",
+  "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c?syn-25a6b1a6=1",
+  "https://www.techmeme.com/261208/p55#a261208p55"
+ ],
+ "headlines": [
+  "PIF nears deal to fold EA into Savvy Games, FT says"
+ ],
+ "share_for": "if you invest in or work with EA",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.932,
+ "figure": "",
+ "company": "EA",
+ "ticker": null,
+ "person": "",
+ "person_role": "American businessman, EA chief executive",
+ "image_query": "",
+ "orgs": [
+  "Public Investment Fund",
+  "Savvy Games",
+  "EA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "EA CEO Andrew Wilson would run the combined company, and a deal could come within weeks, sources told the Financial Times.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Saudi Arabia's Public Investment Fund completed its $55 billion takeover of EA this year. The reorganization would bring the assets together under one company.",
+ "supported": "2db98cad6451",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-08T21:41:31+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T22:48:26+00:00"
+  ],
+  [
+   "Financial Times",
+   "2026-12-08T23:01:35+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/saudi-arabia-nears-deal-merge-ea-savvy-games-ft-reports-6641986",
+  "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T23:30:01+00:00",
+ "story": ""
+}

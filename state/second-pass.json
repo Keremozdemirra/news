@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T07:25:37+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T08:04:44+00:00",
-   "checked": 7,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T08:05:27+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,69 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T23:28:56+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T23:30:22+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.koreaherald.com/article/10961482",
-   "headline": "South Korea's trade minister plans US trip to keep 15% tariff rate",
-   "claim": "H",
-   "text": "Park Jung-sung says the trip, planned by year-end or early next year, would address a US overcapacity probe and digital-discrimination concerns.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
-   "headline": "India's market regulator says AI threat to markets is rising",
-   "claim": "H",
-   "text": "India's market regulator says AI threat to markets is rising",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612070183.html",
-   "headline": "Nigeria's government says it is stepping up efforts to revive oil palm",
-   "claim": "H",
-   "text": "Nigeria's government says it is stepping up efforts to revive oil palm",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/",
-   "headline": "Chargers, Dolphins eliminated from NFL playoffs",
-   "claim": "H",
-   "text": "Chargers, Dolphins eliminated from NFL playoffs",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:59:42+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-13-winners-and-losers-cam-ward-titans-bright-jaguars/",
-   "headline": "Titans' offense surges in NFL Week 13 Sunday slate",
-   "claim": "H",
-   "text": "Cam Ward points Tennessee toward a brighter future, while Jacksonville piles up injuries and losses.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T08:59:42+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/nfl/live-blog/12040/13620759/nfl-2026-results-and-highlights-cleveland-browns-beat-cincinnati-bengals-in-key-afc-north-clash",
-   "headline": "Browns beat Bengals in NFL round of games",
-   "claim": "H",
-   "text": "Sanders' Browns shocked Cincinnati, while Allen's Bills were beaten in the same round of games.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T08:59:42+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/ntt-data-overseas-data-center-financing/",
-   "headline": "NTT seeks investors for overseas data centers, targets 3 gigawatts",
-   "claim": "C",
-   "text": "NTT seeks investors for data centers, 3-gigawatt target",
-   "why": "drops 'overseas' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
    "headline": "Malaysia starts second repatriation round of Myanmar nationals",
@@ -3769,6 +3709,66 @@
    "text": "S&P 500 falls 1% Monday, its second straight decline",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T22:53:32+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bars Claude use for research into breaking encryption",
+   "claim": "C",
+   "text": "Anthropic bars Claude use in breaking encryption",
+   "why": "Drops 'research' qualifier, broadening the ban's scope.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
+   "headline": "Afghanistan says air strikes in Pakistan kill or wound 24 personnel",
+   "claim": "C",
+   "text": "Afghanistan says strikes kill or wound 24 in Pakistan",
+   "why": "Drops 'personnel', broadening 24 casualties to anyone.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
+   "headline": "Afghanistan says air strikes in Pakistan kill or wound 24 personnel",
+   "claim": "S1",
+   "text": "Kabul says the mine assault killed three security personnel.",
+   "why": "Mine attack is a different event from the air strikes.",
+   "verdict": "line dropped",
+   "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
+   "headline": "Mirendil CEO says one researcher built the lab's first model",
+   "claim": "S1",
+   "text": "A separate arXiv paper introduces RSI4S-Bench, a benchmark that tests recursive self-improvement across 48 research projects.",
+   "why": "Describes an arXiv benchmark, a different event from the headline.",
+   "verdict": "line dropped",
+   "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
+   "headline": "Afghanistan says air strikes in Pakistan kill or wound 24 personnel",
+   "claim": "H",
+   "text": "Afghanistan says air strikes in Pakistan kill or wound 24 personnel",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
+   "headline": "Mirendil CEO says one researcher built the lab's first model",
+   "claim": "H",
+   "text": "Mirendil CEO says one researcher built the lab's first model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "S&P 500 falls 1% Monday for a second straight decline",
+   "claim": "H",
+   "text": "S&P 500 falls 1% Monday for a second straight decline",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T23:28:56+00:00"
   }
  ]
 }
