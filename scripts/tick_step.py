@@ -30,6 +30,12 @@ WAITING = ("queued", "pending", "waiting")
 # GitHub reports a job that hit its timeout, or one superseded in a concurrency group, as "cancelled". They do not count
 # as "ran today", except that this many of them do: a job that always times out is not restarted every five minutes.
 CANCELLED_LIMIT = 3
+# A desk run that has waited this long never started: 2026-12-08 00:25 to 05:12 UTC the tick logged "a desk run is already
+# queued" 68 passes in a row and nothing was published for 9 hours; the site workflow's alive check went red every ten minutes.
+# The tick cancels such a run (the next pass starts a fresh one). A manual delete, withdraw or story-now is never cancelled:
+# those are the owner's own requests and are only reported.
+STALE_QUEUE_MINUTES = 45
+KEEP_WAITING = ("delete", "withdraw", "story-now")
 FMT = "%Y-%m-%dT%H:%M:%SZ"
 
 
@@ -99,11 +105,26 @@ class Tick:
     def pick(self):
         """(workflow or None, ok). None with ok: a desk run is waiting. ok False: the run list could not be read."""
         try:
-            all_runs = json.loads(self.call("run", "list", "--limit", "100", "--json", "workflowName,status") or "[]")
+            all_runs = json.loads(self.call("run", "list", "--limit", "100", "--json", "workflowName,status,createdAt,databaseId") or "[]")
         except (GhError, ValueError) as e:
             self.log(f"could not read the run list ({e})")
             return None, False
-        if any(r.get("workflowName") in DESK and r.get("status") in WAITING for r in all_runs):
+        waiting = [r for r in all_runs if r.get("workflowName") in DESK and r.get("status") in WAITING]
+        for r in list(waiting):
+            made = r.get("createdAt") or ""
+            if not made or not r.get("databaseId") or self.now - datetime.strptime(made, FMT).replace(tzinfo=timezone.utc) < timedelta(minutes=STALE_QUEUE_MINUTES):
+                continue
+            if r["workflowName"] in KEEP_WAITING:
+                self.log(f"{r['workflowName']}.yml has waited since {made}; left alone (a manual request)")
+                continue
+            try:
+                self.call("run", "cancel", str(r["databaseId"]))
+            except GhError as e:
+                self.log(f"could not cancel the stale {r['workflowName']}.yml run {r['databaseId']} ({e})")
+                continue
+            self.log(f"cancelled {r['workflowName']}.yml run {r['databaseId']}, queued since {made}")
+            waiting.remove(r)
+        if waiting:
             return None, True
         h, m, dow = self.now.hour, self.now.minute, self.dow
         monday = dow == 1

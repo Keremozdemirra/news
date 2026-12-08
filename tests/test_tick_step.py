@@ -56,7 +56,10 @@ class Fake:
                 raise T.GhError("rate limited")
             # a hundred ordinary runs, plus whatever waits: the real list is mostly publish, engage and ci
             rows = [{"workflowName": "ci", "status": "completed"} for _ in range(100)]
-            return json.dumps([{"workflowName": w, "status": "queued"} for w in self.waiting] + rows)
+            return json.dumps([({"workflowName": w, "status": "queued"} if isinstance(w, str) else {"status": "queued", **w}) for w in self.waiting] + rows)
+        if a[:2] == ("run", "cancel"):
+            self.cancelled = getattr(self, "cancelled", []) + [a[2]]
+            return ""
         if a[:2] == ("workflow", "run"):
             name = a[2][:-4]
             if name in self.fail_start:
@@ -163,6 +166,21 @@ class OneDeskRunAtATime(unittest.TestCase):
         """The old check named only publish, engage, daily and weekly: a waiting delete was replaced by the next publish."""
         for waiting in ("delete", "withdraw", "crosspost", "story-now", "feeds", "sourcewatch", "benchmark", "corrections"):
             self.assertEqual(desk_started(at("2026-12-02 11:05", Fake(waiting=[waiting]))[1]), [], waiting)
+
+    def test_a_desk_run_queued_for_45_minutes_is_cancelled_and_the_clock_goes_on(self):
+        """2026-12-08 00:25 to 05:12: 68 passes in a row said "already queued" and nothing was published for 9 hours."""
+        fake = Fake(waiting=[{"workflowName": "publish", "createdAt": "2026-12-08T00:20:00Z", "databaseId": 7}])
+        code, started, lines = at("2026-12-08 01:30", fake)
+        self.assertEqual(fake.cancelled, ["7"])
+        self.assertEqual(len(desk_started(started)), 1)
+        self.assertTrue(any("cancelled publish.yml run 7" in l for l in lines))
+
+    def test_a_young_queued_run_and_a_manual_withdraw_are_not_cancelled(self):
+        young = Fake(waiting=[{"workflowName": "publish", "createdAt": "2026-12-08T01:20:00Z", "databaseId": 8}])
+        self.assertEqual((at("2026-12-08 01:30", young)[0], getattr(young, "cancelled", [])), (10, []))
+        old_withdraw = Fake(waiting=[{"workflowName": "withdraw", "createdAt": "2026-12-08T00:00:00Z", "databaseId": 9}])
+        code, started, _ = at("2026-12-08 01:30", old_withdraw)
+        self.assertEqual((code, desk_started(started), getattr(old_withdraw, "cancelled", [])), (10, [], []))
 
     def test_a_waiting_run_of_another_group_does_not_block(self):
         fake = Fake({k: [run("2026-12-02T10:55:00Z")] for k in ("daily", "corrections", "feeds", "sourcewatch")}, waiting=["newsletter", "site", "ci"])
