@@ -224,8 +224,8 @@
     "telegram": true
   },
   "video": {
-    "on": false,
-    "instagram": false,
+    "on": true,
+    "instagram": true,
     "per_day": 5,
     "format": "alternate",
     "trial": "SS_PERFORMANCE",
@@ -285,7 +285,7 @@
     "reel_trial": "",
     "utm": false,
     "tg_preview_test": false,
-    "shorts": false,
+    "shorts": true,
     "shorts_per_day": 4,
     "shorts_windows": [[9, 12], [13, 16], [17, 20], [21, 24]],
     "shorts_spacing_minutes": 180,
