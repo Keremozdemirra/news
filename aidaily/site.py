@@ -1056,7 +1056,7 @@ def og_image(photo, dest, at=None, size=None):
 
 # the three shapes Google asks the article's image in (structured data), cut from the same photo as the preview
 LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
-CROP_DAYS = 21   # desk.json site_crop_days: structured-data crops only for stories this young (see wants_crops)
+CROP_DAYS = 14   # desk.json site_crop_days: structured-data crops only for stories this young (see wants_crops)
 
 
 def wants_crops(p, t=None):
