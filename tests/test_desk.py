@@ -1953,6 +1953,23 @@ class Formats(Tmp):
             self.write_post("2026-11-28-whois-sofar", kind="story", status="published", story="story.jpg", urls=[])
             self.assertEqual(self.run_at(_at(5, 11, 30), "bigger"), {})  # two So far today already: no third
 
+    def test_a_second_fallback_inside_the_gap_is_also_today_with_other_rows_not_an_empty_slot(self):
+        """7 Dec: the number slot fell back to So far today at 11:20 and the whois slot again at 12:40: one frame twice. The slot is not
+        left empty (the desk is not filtered to death): the second list shares no row with the first and is "Also today"."""
+        w = _at(5, 11, 20)
+        for i in range(8):
+            self.pub(f"g{i}", f"Saturday gap story {i}", w, 1 + i % 3, score=12 - i)
+        with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
+            first = self.run_at(w, "bigger")
+            self.assertEqual(list(first), ["bigger-sofar"])
+            self.assertIn("So far<br>today.", first["bigger-sofar"])
+            second = self.run_at(_at(5, 13, 45), "person")  # 2 h 25 min later
+            self.assertEqual(list(second), ["person-sofar"])
+            self.assertIn("Also<br>today.", second["person-sofar"])
+            self.assertNotIn("So far", second["person-sofar"])
+            rows = lambda n: json.loads((desk.QUEUE / n / "post.json").read_text())["refs"]  # noqa: E731
+            self.assertFalse(set(rows("2026-11-28-bigger-sofar")) & set(rows("2026-11-28-person-sofar")))
+
     def test_saturday_asks_guess_the_company_when_no_two_figures_compare(self):
         """pick_bigger has found no pair since the slot began (no "bigger" story in the queue from 26 Nov to 1 Dec), so
         Saturday's quiz hour fell to "So far today" every week."""

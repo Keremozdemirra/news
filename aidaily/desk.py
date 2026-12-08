@@ -2724,6 +2724,22 @@ def _s_ranked(day, slot, label):
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
 
 
+SOFAR_GAP_HOURS = 4  # a second fallback list closer than this to the last one is set as "Also today", not as "So far today" again
+
+
+def _sofar_recent(day, t):
+    """True when a "So far today" frame was built in the last story_sofar_gap_hours (7 Dec: 11:20 and 12:40, one frame twice)."""
+    gap = timedelta(hours=CONFIG.get("story_sofar_gap_hours", SOFAR_GAP_HOURS))
+    for q in QUEUE.glob(f"{day}-*-sofar"):
+        made = _load(q / "post.json", {}).get("created", "")
+        try:
+            if t - datetime.fromisoformat(made) < gap:
+                return True
+        except ValueError:
+            continue
+    return False
+
+
 def _s_sofar(day, slot, label):
     """So far today: up to five of today's posts that no story showed today, best first, in the slot that built
     nothing. Needs three; otherwise the slot stays empty."""
@@ -2733,8 +2749,12 @@ def _s_sofar(day, slot, label):
     if len(top) < 3:
         return []
     top, lead = _led(top)
-    return [_queue_story(f"{day}-{slot}-sofar", R.T.story_list("So far<br>today.", [_head(p) for p in top], label,
-                                                              kicker="So far today", **lead), "So far today",
+    # no row is shared with an earlier story of the day (shown above); a list that follows another fallback within the gap is another
+    # frame, "Also today", so the reader does not see the same title twice in an hour
+    again = _sofar_recent(day, now())
+    title, kicker = ("Also<br>today.", "Also today") if again else ("So far<br>today.", "So far today")
+    return [_queue_story(f"{day}-{slot}-sofar", R.T.story_list(title, [_head(p) for p in top], label, kicker=kicker, **lead),
+                         "Also today" if again else "So far today",
                          refs=[p["id"] for p in top], **_photo_of(top, lead))]
 
 
