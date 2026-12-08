@@ -391,6 +391,34 @@ class Album(Telegram):
         self.calls.append((method, params))
         return [{"message_id": 42}, {"message_id": 43}, {"message_id": 44}] if method == "sendMediaGroup" else {"message_id": 42}
 
+    def upload_group(self, method, params, files):
+        self.files = files
+        return self.call(method, params)
+
+
+class RealUpload(unittest.TestCase):
+    def test_the_real_client_sends_every_teaser_as_a_multipart_file(self):
+        from aidaily import platforms
+        seen = []
+
+        def opener(req, timeout=None, context=None):
+            seen.append(req)
+            return Resp(json.dumps({"ok": True, "result": [{"message_id": 9}]}))
+        with mock.patch.dict("os.environ", {"TG_BOT_TOKEN": "tok-1234", "TG_CHANNEL": "@boardread"}):
+            tg = platforms.Telegram(opener=opener)
+            pics = [(s, f"https://x/{s}.jpg", b"\xff\xd8\xff" + s.encode()) for s in games_post.LINES]
+            with on():
+                games_post.send_telegram(tg, {s: 1 for s in games_post.LINES}, DAY, pics)
+        req = seen[0]
+        self.assertTrue(req.full_url.endswith("/sendMediaGroup"))
+        self.assertIn("multipart/form-data", req.get_header("Content-type"))
+        body = req.data
+        for i, (slug, _, data) in enumerate(pics):
+            self.assertIn(f'name="photo{i}"; filename="{slug}.jpg"'.encode(), body)
+            self.assertIn(data, body)
+        self.assertEqual(body.count(b"attach://photo"), 3)
+        self.assertNotIn(b"https://x/", body)  # no picture by URL
+
 
 class Teasers(unittest.TestCase):
     """E112, 30 Nov: one numbered teaser picture per game, each game's line linking to its own page."""
@@ -401,7 +429,10 @@ class Teasers(unittest.TestCase):
         self.assertEqual(list(sent), ["telegram"])
         method, params = tg.calls[-1]
         self.assertEqual(method, "sendMediaGroup")
-        self.assertEqual([m["media"] for m in params["media"]], [f"https://boardread.news/play/{s}/assets/teaser.jpg?d={DAY.isoformat()}" for s in games_post.LINES])
+        # uploaded, not passed by URL: Telegram could not fetch the third one (WEBPAGE_CURL_FAILED, 8 Dec 2026)
+        self.assertEqual([m["media"] for m in params["media"]], ["attach://photo0", "attach://photo1", "attach://photo2"])
+        self.assertEqual(sorted(tg.files), ["photo0", "photo1", "photo2"])
+        self.assertTrue(all(data[:3] == b"\xff\xd8\xff" for _, data in tg.files.values()))
         cap = params["media"][0]["caption"]
         self.assertTrue(cap.startswith("<b>" + TITLE.replace("'", "&#x27;") + "</b>") or cap.startswith("<b>" + TITLE + "</b>"), cap)
         for slug, name in games_post.LINES.items():

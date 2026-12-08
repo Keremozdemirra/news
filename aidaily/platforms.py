@@ -1228,12 +1228,19 @@ class Telegram(Client):
 
     def upload(self, method, params, field, data, filename="card.jpg"):
         """The same call with one file sent as multipart/form-data ("Sending files": upload, up to 10 MB for photos)."""
+        return self.upload_group(method, params, {field: (filename, data)})
+
+    def upload_group(self, method, params, files):
+        """The same call with several files sent as multipart/form-data, `files` {field: (filename, bytes)}. A sendMediaGroup
+        item then names its file as "attach://<field>". Telegram's own server fetching a picture by URL failed on the third
+        image of the games album (WEBPAGE_CURL_FAILED, 8 Dec 2026), so what the desk already holds goes up as bytes."""
         import uuid
         edge = uuid.uuid4().hex
         parts = [f'--{edge}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n'
                  f'{json.dumps(v) if isinstance(v, (dict, list, bool)) else v}\r\n'.encode() for k, v in params.items()]
-        parts.append(f'--{edge}\r\nContent-Disposition: form-data; name="{field}"; filename="{filename}"\r\n'
-                     f'Content-Type: image/jpeg\r\n\r\n'.encode() + data + b"\r\n")
+        for field, (filename, data) in files.items():
+            parts.append(f'--{edge}\r\nContent-Disposition: form-data; name="{field}"; filename="{filename}"\r\n'
+                         f'Content-Type: image/jpeg\r\n\r\n'.encode() + data + b"\r\n")
         req = urllib.request.Request(f"{self.host}/bot{self.env['TG_BOT_TOKEN']}/{method}",
                                      data=b"".join(parts) + f"--{edge}--\r\n".encode(), method="POST",
                                      headers={"Content-Type": f"multipart/form-data; boundary={edge}"})
