@@ -445,7 +445,9 @@ def main(argv=None):
             post = _json.loads((_desk.QUEUE / args.post / "post.json").read_text())
             if args.auto or shorts.autoshort_wanted({"structure": "story"}):
                 from . import autoshort
-                out, credit = autoshort.build(post, args.out or f"{args.post}-short.mp4")
+                info = {}
+                out, credit = autoshort.build(post, args.out or f"{args.post}-short.mp4", info=info)
+                _json.dump(dict(info, id=args.post, headline=post["headlines"][0]), open(str(out) + ".json", "w"), indent=1)
                 print(out, credit)
                 return 0
             out, _ = shorts.build(post, args.out or f"{args.post}-short.mp4")

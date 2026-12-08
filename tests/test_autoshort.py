@@ -56,6 +56,13 @@ class Shots(unittest.TestCase):
         self.assertEqual(order, sorted(order))                 # never back to an earlier picture
         self.assertEqual(max(order), 1)                        # two pictures only: the second is held
 
+    def test_a_held_picture_changes_framing_at_every_cut(self):
+        spec = A.shots_for(["One two three.", "Four five six.", "Seven eight nine."], 1)
+        shots = [sh for _, shots in spec for sh in shots]
+        self.assertNotIn("move", shots[0])                     # its first showing is the picture's own framing
+        self.assertEqual([sh["move"] for sh in shots[1:]], ["pull", "push"])
+        self.assertTrue(all(sh["z"] > 1.0 for sh in shots[1:]))
+
     def test_a_short_sentence_gets_one_shot_and_a_long_one_three(self):
         self.assertEqual(A.shot_count("Rates held."), 1)
         self.assertEqual(A.shot_count(" ".join(["word"] * 20)), 3)
@@ -95,6 +102,19 @@ class Faces(unittest.TestCase):
             official = A.mark_faces({"path": p, "name": "Official portrait.jpg"}, True)
         self.assertFalse(plain.get("solo"))
         self.assertTrue(official.get("solo"))
+
+
+class PlacePictures(unittest.TestCase):
+    def test_a_face_in_a_place_picture_is_left_out_not_labelled_as_the_place(self):
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "src.jpg"
+            skin_image(f, [(240, 80, 150, 190)])
+            post = dict(POST, person="")
+            from aidaily import covers, entities, newsshort
+            with mock.patch.object(covers, "cover_photo", side_effect=[(f, "c", "Roman portrait.jpg", "company"), None]), \
+                    mock.patch.object(newsshort, "fetch_photo", return_value=(f, "Photo: X, CC0")), \
+                    mock.patch.object(entities, "_commons_info", return_value={}):
+                self.assertEqual(A.gather(post, t), [])
 
 
 class Voice(unittest.TestCase):

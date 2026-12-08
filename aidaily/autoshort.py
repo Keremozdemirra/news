@@ -197,7 +197,11 @@ def gather(post, tmp, fetch=True, story_day=None):
         pic.update(label_for(kind, post, file_))
         if kind == "person" and post.get("person_role"):
             pic["role"] = post["person_role"]
-        mark_faces(pic, kind == "person")
+        if kind == "person":
+            mark_faces(pic, True)
+        elif head_boxes(path)[0]:  # a face in a picture of a place or company is someone nobody names (and a label would mislabel it)
+            print(f"autoshort: {file_}: a face in a place picture, left out")
+            continue
         pics.append(pic)
         if len(pics) >= MAX_PICTURES:
             break
@@ -216,13 +220,19 @@ def gather(post, tmp, fetch=True, story_day=None):
 def shots_for(sentences, n_pics):
     """sentences -> newsshort's [(text, [shot, ...])]: pictures in order, one each; once they run out the last one is held (the
     renderer gives it another framing). A number a sentence speaks becomes the stat card of its first shot (one per Short, never the hook)."""
-    out, nxt, card = [], 0, False
+    out, nxt, card, last, held = [], 0, False, None, 0
     for i, text in enumerate(sentences):
         shots = []
         for j in range(shot_count(text)):
             pic = min(nxt, n_pics - 1)
+            if pic == last:  # a held picture changes framing at every cut: push, pull, closer
+                held += 1
+                shots.append(dict(pic=pic, callout=None, move="pull" if held % 2 else "push", z=1.0 + 0.1 * (held % 3 + 1), amt=0.08))
+            else:
+                held = 0
+                shots.append(dict(pic=pic, callout=None))
+            last = pic
             nxt += 1
-            shots.append(dict(pic=pic, callout=None))
         if i > 0 and not card:
             c = callout_for(text)
             if c:
@@ -265,5 +275,6 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used))
     if info is not None:
         info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=True, voice=N.VOICE_ID,
-                    pictures=len({b[2] for b in built["beats"]}), beats=built["beats"])
+                    pictures=len({b[2] for b in built["beats"]}), beats=built["beats"], sentences=sentences, credits=credits,
+                    files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)
