@@ -318,7 +318,7 @@ class Today(unittest.TestCase):
         line, warn = status.photo_coverage_line(self.rows(2, 10), "2026-12-08")
         self.assertEqual(line, "photo coverage: 2 of 12 posts today (16%)")
         self.assertIn("under", warn)
-        self.assertEqual(status.photo_coverage_line(self.rows(5, 5), "2026-12-08")[1], "")
+        self.assertEqual(status.photo_coverage_line(self.rows(4, 6), "2026-12-08")[1], "")
         self.assertEqual(status.photo_coverage_line(self.rows(0, 4), "2026-12-08")[1], "")   # four posts say nothing
         self.assertEqual(status.photo_coverage_line([], "2026-12-08"), ("photo coverage: 0 of 0 posts today", ""))
 

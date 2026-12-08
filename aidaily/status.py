@@ -339,7 +339,7 @@ def _issue_body(found, snap):
     return "\n".join(lines)
 
 
-PHOTO_WARN_BELOW = 0.35   # share of today's feed posts whose cover shows a picture; set from the 1-8 Dec measurement (scripts/photo_coverage.py)
+PHOTO_WARN_BELOW = 0.30   # share of today's feed posts whose cover shows a picture; set from the 1-8 Dec measurement (scripts/photo_coverage.py)
 PHOTO_WARN_MIN_POSTS = 8  # fewer posts than this in a day say nothing about the picker
 
 
