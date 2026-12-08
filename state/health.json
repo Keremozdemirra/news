@@ -24,10 +24,10 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-site": "The site workflow failed 22 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48019380983)).",
+  "wf-site": "The site workflow failed 20 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48022552575)).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47975287634)).",
   "silent-instagram": "Instagram has sent nothing for 66 hours (last at 03 Dec 12:31 UTC); cooling down until 00:00 UTC.",
-  "silent-threads": "Threads has sent nothing for 64 hours (last at 03 Dec 14:11 UTC); cooling down until 00:00 UTC.",
+  "silent-threads": "Threads has sent nothing for 65 hours (last at 03 Dec 14:11 UTC); cooling down until 00:00 UTC.",
   "silent-bluesky": "Bluesky has sent nothing for 11 hours (last at 07 Dec 12:00 UTC); cooling down until 00:00 UTC.",
   "silent-telegram": "Telegram has sent nothing for 11 hours (last at 07 Dec 12:00 UTC); cooling down until 00:00 UTC.",
   "strong-story-held": "13 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 10 more.",
