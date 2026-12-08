@@ -70,8 +70,9 @@ one the source makes. No question, no exclamation mark, no sentence of fragments
 the headline again in other words: every sentence adds a fact the ones before it lack. No filler links ("also",
 "additionally", "separately", "meanwhile") and no sentence that only points back ("The move ...", "The decision
 ...", "It ..."). Name the actor each time, not "the company" or "the chip giant". A person is introduced on first mention in the dek
-and in the report with the full name and the role the source gives ("Estonian Prime Minister Kristen Michal"); the report
-never leans on a name only the headline introduced, and a surname alone comes only after the full name. Under 25 words a sentence.
+with the full name and the role the source gives ("Estonian Prime Minister Kristen Michal"). The report then says "Michal" or
+"the prime minister", never the full name and role again; a report with no dek introduces the person in full. The report never
+leans on a name only the headline introduced, and a surname alone comes only after the full name. Under 25 words a sentence.
 The page lists its sources, so no sentence opens with a newsroom's name ("Bloomberg reports that ...") for a fact
 several newsrooms give, and a report names a newsroom at most once, only for a claim that newsroom alone makes or that
 the source hedges ("Reuters reported the revival, citing people familiar with the matter"). A hedged claim ("in talks",
@@ -368,6 +369,29 @@ def drop_idle_dek(c):
         c["dek"] = ""
         return True
     return False
+
+
+def repeated_name(c):
+    """The person's full name when the dek already gave it and the report says it in full again, else "". The dek
+    introduces a person in full; the report then refers to them by surname or role (8 Dec 2026: "Pablo Hernandez de Cos, due to
+    lead the ECB ..." in the dek and "Pablo Hernandez de Cos, the incoming ECB president ..." in the report)."""
+    person = " ".join((c.get("person") or "").split())
+    if len(person.split()) < 2 or person not in (c.get("dek") or ""):
+        return ""
+    body = "\n".join(l for l in (c.get("linkedin_post") or "").splitlines() if not l.startswith("Source:"))
+    return person if person in body else ""
+
+
+def shorten_repeated_name(c):
+    """The report's second full naming of a person the dek introduced becomes the name without the first given name
+    ("Jensen Huang" -> "Huang"), the form the prompt allows. Returns the full name it shortened, or ""."""
+    person = repeated_name(c)
+    if not person:
+        return ""
+    short = person.split(" ", 1)[1]
+    lines = [l if l.startswith("Source:") else l.replace(person, short) for l in c["linkedin_post"].split("\n")]
+    c["linkedin_post"] = "\n".join(lines)
+    return person
 
 
 def plain(text):
@@ -2324,6 +2348,7 @@ def apply(stories, reply_rows):
             for f in ("dek", "linkedin_post"):
                 if s.get(f):
                     s[f] = capitalise_starts(s[f])
+            shorten_repeated_name(s)
             if holed(s["headline"]):
                 rejected.append((s["title"], [f"headline has a hole: {s['headline']!r}"]))
                 fall_back(s)

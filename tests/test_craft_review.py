@@ -30,10 +30,9 @@ class Hashtags(unittest.TestCase):
 
 
 class SendAsk(unittest.TestCase):
-    def test_a_ski_race_is_not_sent_to_someone_who_follows_markets(self):
-        with on(send_prompt=True):
-            line = desk.send_line({"headline": "Camille Rast wins Killington World Cup slalom"}, {"topic": "Sport"})
-        self.assertEqual(line, "Send this to a colleague who follows sport.")
+    def test_a_story_without_a_reason_to_send_gets_no_ask(self):
+        line = desk.send_line({"headline": "Camille Rast wins Killington World Cup slalom"}, {"topic": "Sport"})
+        self.assertEqual(line, "")
 
     def test_a_club_or_party_is_not_a_company_to_cover(self):
         with on(send_prompt=True):
@@ -51,10 +50,10 @@ class SendAsk(unittest.TestCase):
         self.assertNotIn("covers", line)  # the company line is gone (content audit 2026-12-01)
 
     def test_the_audit_holds_a_foreign_ask_on_a_new_post(self):
-        for ask in ("Send this to a colleague who follows markets.", "Send this to a colleague who covers England."):
+        for ask in ("Send this to a colleague who covers England.",):
             post = dict(BASE, caption=f"Rast wins\n\n{ask}\n\n#sport")
             self.assertTrue(any("send ask" in p for p in desk.craft_problems(post, post["headlines"][0])), ask)
-        ok = dict(BASE, caption="Rast wins\n\nSend this to a colleague who follows sport.\n\n#sport")
+        ok = dict(BASE, caption="Rast wins\n\nSend this on if you follow the World Cup.\n\n#sport")
         self.assertEqual(desk.craft_problems(ok, ok["headlines"][0]), [])
 
     def test_posts_queued_before_the_review_are_not_held_for_it(self):

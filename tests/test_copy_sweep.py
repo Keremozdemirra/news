@@ -92,23 +92,19 @@ class FixedTextOfTheDesk(unittest.TestCase):
                 "correction template": cp.TEMPLATE.format(url="https://boardread.news/s/x/"),
                 "archive photo": entities.archive_label("scene", ""), "archive sport": entities.archive_label("scene", "Sport"),
                 "archive footage": broll.LABEL, "bluesky pin": distribution.short_pin_text(), "feed description": distribution.FEED_DESC,
-                "source_line": desk_json["source_line"], "send_line": desk_json["send_line"]}
+                "source_line": desk_json["source_line"]}
         for i, t in enumerate(desk_json["source_replies"]):
             rows[f"source_replies[{i}]"] = t
         for k, t in desk_json["threads_questions"].items():
             rows[f"threads_questions.{k}"] = t
-        for i, r in enumerate(desk_json["send_prompts"]):
-            rows[f"send_prompts[{i}]"] = r["line"]
         for k, t in site.FOLLOW_WHY.items():
             rows[f"FOLLOW_WHY.{k}"] = t
         for slug, title, line, _live in __import__("aidaily.play", fromlist=["GAMES"]).GAMES:
             rows[f"game line {slug}"] = line
-        # the send prompts are one template ("Send this to a colleague who ...") that the owner has not asked to change, and the
-        # CTA "Comment SOURCE ..." lines are an instruction the reader acts on: neither is a slogan, but both are kept in the notes
-        skip = {k for k in rows if k.startswith("send_prompts")}
+        self.assertNotIn("send_prompts", desk_json)  # the generic "Send this to a colleague who ..." asks are gone
+        self.assertNotIn("send_line", desk_json)
         for where, text in rows.items():
-            if where not in skip:
-                self.clean(text, where)
+            self.clean(text, where)
 
     def test_no_dash_in_a_string_the_desk_prints(self):
         # the dash a writer reply is cleaned of (copy.DASHES) is the only one allowed: its table and the regexes that find a dash
@@ -139,6 +135,7 @@ class FixedTextOfTheDesk(unittest.TestCase):
         text = re.sub(r"<[^>]+>", " ", html)
         self.assertNotIn("every day", text)
         self.assertNotIn("moves business", text)
+        self.assertNotIn("moves business", site.TAGLINE)
         self.assertIn("Tap the name above to follow", text)
         self.assertIn("Updated daily", re.sub(r"<[^>]+>", " ", storyfamily.story_games([("Topfloor", "No. 1"), ("Tickerflip", "No. 2")], "1 Dec", "boardread.news/play")))
 
@@ -161,6 +158,29 @@ class FixedTextOfTheDesk(unittest.TestCase):
         if process:
             self.assertIn("Written by an AI model", process)
             self.assertNotIn("not a person", process)
+
+
+class PersonIntroducedOnce(unittest.TestCase):
+    """2026-12-07-1719-3: the dek and the report both opened with the full name and role."""
+    C = {"person": "Pablo Hern\u00e1ndez de Cos",
+         "dek": "Pablo Hern\u00e1ndez de Cos, due to lead the European Central Bank early next year, says he will act on inflation.",
+         "linkedin_post": "Pablo Hern\u00e1ndez de Cos, the incoming president, says debt must not weaken the bank. He says it would act.\n\nSource: CNBC"}
+
+    def test_the_check_names_the_repeat_and_the_repair_shortens_it(self):
+        c = dict(self.C)
+        self.assertEqual(copy.repeated_name(c), "Pablo Hern\u00e1ndez de Cos")
+        copy.shorten_repeated_name(c)
+        self.assertTrue(c["linkedin_post"].startswith("Hern\u00e1ndez de Cos, the incoming president"))
+        self.assertEqual(copy.repeated_name(c), "")
+        self.assertIn("Source: CNBC", c["linkedin_post"])
+
+    def test_a_report_with_no_dek_name_keeps_the_full_name(self):
+        c = dict(self.C, dek="The bank will act on inflation, its next president says.")
+        self.assertEqual(copy.repeated_name(c), "")
+        self.assertEqual(copy.shorten_repeated_name(c), "")
+
+    def test_the_prompt_says_so(self):
+        self.assertIn("never the full name and role again", copy.PROMPT)
 
 
 class CorrectionLine(unittest.TestCase):

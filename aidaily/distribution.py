@@ -77,7 +77,7 @@ def pin_text():
     others = [a for a in desk.CONFIG.get("accounts", []) if a.get("url") and a["name"] != "Telegram"]
     tags = " ".join(dict.fromkeys(desk.CONFIG["topic_tags"].values()))
     lines = [
-        "BoardRead: the news that moves business.",
+        "BoardRead: business and world news.",
         "",
         "Markets, economy, policy, world, tech and AI, as it happens. Routine posts arrive silently; only breaking "
         "stories notify. One digest of the day's top stories every evening.",

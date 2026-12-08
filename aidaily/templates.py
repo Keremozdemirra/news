@@ -1047,7 +1047,7 @@ def _credit(text, size=28):
 
 
 def _story_head(text, size=150, top=0):
-    """The big line a typographic story opens with. Markup is passed, so a <br> can place the break."""
+    """The big line a typographic story opens with. Markup is passed, so a <br> can place the break"""
     return _h(text, size, top=top, lh=1.0, track=-0.02)
 
 
@@ -1148,7 +1148,7 @@ def story_company(logo_uri, name, rows, label, photo="", credit=""):
                     f'<div class="serif" style="margin-top:10px;font-size:{_scale(h, ((55, 56), (80, 50), (999, 46)))}px;font-weight:600;line-height:1.1;letter-spacing:{HEAD_TRACK}">{t(h)}</div></div>'
                     for i, (d, h) in enumerate(rows))
     top = _logo_chip(logo_uri) or _h(t(name), 120, lh=1.0)
-    body = (f'{"" if photo else _story_head("Company<br>file.")}<div style="flex:1;min-height:40px"></div>{top}'
+    body = (f'{"" if photo else _story_head("Company<br>file")}<div style="flex:1;min-height:40px"></div>{top}'
             f'<div style="margin-top:64px">{items}</div>{_credit(credit)}')
     return _frame(body, "Company file", label, CTA_ARTICLES, photo, depth=860)
 
@@ -1321,7 +1321,7 @@ def bigger_result(options, right, figs, kinds):
     return f"{e(options[win])}&rsquo;s {e(kind)} is {gap + ' ' if gap else ''}bigger."
 
 
-def story_quiz(hint, label, options=(), title="Guess the<br>company."):
+def story_quiz(hint, label, options=(), title="Guess the<br>company"):
     """The question side of a quiz pair (Guess the company, Fill the number)."""
     return quiz_pair(title, list(options), 0, label, hint=hint)[0]
 
@@ -1359,7 +1359,7 @@ def story_numbers(rows, label):
                   + (f'<span style="font-size:{fig * 4 // 10}px;letter-spacing:-0.02em;color:{DIM}">{e(q)} </span>' if q else "")
                   + e(f) + (f'<span style="font-size:{fig // 2}px;letter-spacing:-0.03em"> {e(u)}</span>' if u else "") + '</div>'
                   f'<div style="margin-top:8px;font-size:{txt}px;font-weight:600;line-height:1.2;color:{DIM}">{t(h)}</div></div>')
-    body = f'{_story_head("The week<br>in numbers.", 120)}<div style="flex:1;min-height:40px"></div>{items}'
+    body = f'{_story_head("The week<br>in numbers", 120)}<div style="flex:1;min-height:40px"></div>{items}'
     return _frame(body, "Week in numbers", label, CTA_ARTICLES)
 
 
@@ -1373,7 +1373,7 @@ def story_today(logo_uris, label):
     tiles = "".join(f'<div style="width:{side}px;height:{side}px;background:#fff;border:2px solid {RULE};'
                     f'display:flex;align-items:center;justify-content:center"><img src="{u}" style="max-width:72%;max-height:56%;object-fit:contain"></div>'
                     for u in logo_uris)
-    body = (f'{_story_head("In the news<br>today.", 140)}<div style="flex:1;min-height:40px"></div>'
+    body = (f'{_story_head("In the news<br>today", 140)}<div style="flex:1;min-height:40px"></div>'
             f'<div style="display:flex;flex-wrap:wrap;gap:24px;width:936px">{tiles}</div>')
     return _frame(body, "Today", label, CTA_ARTICLES)
 
@@ -1477,7 +1477,7 @@ def feed_close(groups, label, source):
     blocks = "".join(f'<div style="margin-top:{34 if i else 26}px;padding-bottom:8px;border-bottom:2px solid {BLACK};font-size:26px;'
                      f'font-weight:700;color:{GREY}">{e(h)}</div>' + "".join(row(*r) for r in rows)
                      for i, (h, rows) in enumerate(groups))
-    inner = (f'<h2 class="serif" style="margin:36px 0 0;font-size:80px;font-weight:600;line-height:1;letter-spacing:-0.02em">Markets close.</h2>'
+    inner = (f'<h2 class="serif" style="margin:36px 0 0;font-size:80px;font-weight:600;line-height:1;letter-spacing:-0.02em">Markets close</h2>'
              f'<div style="flex:1;display:flex;flex-direction:column">{blocks}</div>'
              f'<div data-credit style="margin-top:24px;font-size:26px;line-height:1.35;color:{GREY}">{e(source)}</div>')
     return _page("Markets close", label, inner)
@@ -1498,7 +1498,7 @@ def story_games(rows, label, link):
                     f'border-top:{"2px solid " + INK if not i else "1px solid " + RULE}"><span class="serif" style="font-size:92px;font-weight:600;letter-spacing:-0.02em">{e(n)}</span>'
                     f'<span class="num" style="font-size:56px;font-weight:600;color:{MUTE}">{e(no)}</span></div>' for i, (n, no) in enumerate(rows))
     # the title under the kicker and the rows grown to fill the frame (gate.py measured a sixth of it empty)
-    body = (_h("Today&rsquo;s<br>games.", 164, lh=1.0, track=-0.02)
+    body = (_h("Today&rsquo;s<br>games", 164, lh=1.0, track=-0.02)
             + f'<div style="flex:1;min-height:56px"></div><div>{items}</div>'
             + f'<div style="margin-top:48px;font-size:60px;font-weight:600;letter-spacing:-0.01em;color:{DIM}">{e(link)}</div>')
     return _frame(body, "Play", label, "Updated daily", align="space-between")

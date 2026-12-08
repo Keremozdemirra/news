@@ -660,7 +660,7 @@ class Margins(unittest.TestCase):
         self.scan("feed_chart", slides()["feed_chart"])
 
     def test_a_story_frame(self):
-        html = T.story_list("Last 12<br>hours.", ["Fed holds rates", "ECB picks president", "Nvidia halts chips"], "29 Nov",
+        html = T.story_list("Last 12<br>hours", ["Fed holds rates", "ECB picks president", "Nvidia halts chips"], "29 Nov",
                             lead_photo=FIX["std"], lead_credit=CREDIT, kicker="Last 12 hours")
         # a photo with too few pixels is drawn at its own size: the rest of the side margin is the story's black
         self.scan("frame_list", html, ground="#000000", fmt="story")

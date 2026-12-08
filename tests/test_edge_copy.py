@@ -63,7 +63,8 @@ class GraveStories(unittest.TestCase):
     def test_no_send_ask_under_a_death_story(self):
         with mock.patch.dict(desk.CONFIG["growth"], {"send_prompt": True}):
             self.assertEqual(desk.send_line({"headline": "Floods kill at least 34 people in Ecuador"}, {"topic": "World"}), "")
-            self.assertTrue(desk.send_line({"headline": "Ecuador raises fuel prices"}, {"topic": "World"}))
+            self.assertTrue(desk.send_line({"headline": "Ecuador raises fuel prices"}, {"topic": "World", "title": "Ecuador raises fuel prices for drivers",
+                                           "summary": "Ecuador raises fuel prices for drivers.", "share_for": "if you drive in Ecuador"}))
 
 
 class Sources(unittest.TestCase):

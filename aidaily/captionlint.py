@@ -86,6 +86,7 @@ def ask_lines(text):
 # not rewritten, but only under the section it was written for ("Send this to a colleague who follows markets" under a
 # ski race, 2026-11-28: three Sport posts). The "whoever on your team covers {company}" template is not here: it named
 # Hyundai on a port story and Vox on an election survey.
+# the closing line of captions posted before 8 Dec 2026 is still recognised; nothing writes it any more
 LEGACY_ASKS = {None: ("Follow for the news that moves business.",),
                "AI": ("Send this to whoever on your team builds with AI.",),
                "Politics": ("Send this to whoever on your team follows policy.",),
@@ -100,11 +101,7 @@ def ask_ok(post, line):
     head = (post.get("headlines") or [""])[0]
     if desk.no_ask(head, post.get("dek", ""), len(post.get("sources") or []), post.get("person") or ""):
         return False
-    if line == desk.CONFIG.get("send_line"):
-        return True
     topic = post.get("topic") or ""
-    if line in [r["line"] for r in desk.CONFIG.get("send_prompts", []) if topic in r.get("topics", [])]:
-        return True
     if line in LEGACY_ASKS[None] or line in LEGACY_ASKS.get(topic, ()):
         return True
     reason = (post.get("share_for") or "").strip().rstrip(".")

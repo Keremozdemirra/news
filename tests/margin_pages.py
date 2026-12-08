@@ -105,7 +105,7 @@ def pages(tmp, quick=False):
         out.append(("story chart", T.story_chart("Natural gas", pts, "$2.70 · 25 Aug 2026", "$3.30 · 24 Nov 2026", "Up 22.2% since 25 Aug 2026", "3 months",
                                                 "1 Dec", "Source: U.S. Energy Information Administration."), "story"))
         out.append(("story number", T.story_number("$1,234,567,890,123", CASES[8][0], "1 Dec", photo=land, credit=CREDIT), "story"))
-        out.append(("story follow", T.story_follow("@boardread", "The news that moves business.", "1 Dec"), "story"))
+        out.append(("story follow", T.story_follow("@boardread", "Business and world news", "1 Dec"), "story"))
         for head, fig, _ in (CASES[:1] + CASES[8:]) if quick else (CASES[:5] + CASES[8:]):
             hook = head.upper()[:48]
             s = story(head, fig, land)

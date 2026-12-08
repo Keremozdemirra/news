@@ -106,7 +106,7 @@ def signup_form(where):
             f'<p class="signup-note">Weekdays at 17:30 UTC. <a href="{BASE}/privacy/#email-signup">Privacy</a></p></form>')
 
 NAME = "BoardRead"
-TAGLINE = "The news that moves business"
+TAGLINE = "Business and world news"
 ASSETS = Path(__file__).resolve().parent.parent / "assets-site"
 OG_W, OG_H = 1200, 630
 PER = 20  # articles on one listing page

@@ -40,7 +40,7 @@ class Audit(unittest.TestCase):
         self.put("s/a/index.html", html("/s/a/", ARTICLE))
         self.put("sitemap.xml", f"<urlset><url><loc>{SITE}/</loc></url><url><loc>{SITE}/s/a/</loc></url></urlset>")
         self.put("robots.txt", f"Sitemap: {SITE}/sitemap.xml\n")
-        self.put("llms.txt", "# BoardRead\n\n> The news that moves business.\n")
+        self.put("llms.txt", "# BoardRead\n\n> Business and world news.\n")
         self.assertEqual(self.found(), [])
         self.assertEqual(self.found("warn"), [])
 

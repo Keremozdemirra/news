@@ -158,13 +158,14 @@ class Asks(unittest.TestCase):
         self.assertEqual(CL.problems(p), [])
 
     def test_a_section_line_belongs_to_its_own_section(self):
-        # three Sport posts carried "Send this to a colleague who follows markets" (2026-11-28)
-        for line, topic, ok in (("Send this to a colleague who follows markets.", "Markets", True),
+        # three Sport posts carried "Send this to a colleague who follows markets" (2026-11-28); since 8 Dec 2026 no generic ask is
+        # written at all, only the old team lines under their own section and the old closing line stay recognised
+        for line, topic, ok in (("Send this to a colleague who follows markets.", "Markets", False),
                                 ("Send this to a colleague who follows markets.", "Sport", False),
                                 ("Send this to whoever on your team watches the markets.", "Markets", True),
                                 ("Send this to whoever on your team watches the markets.", "Sport", False),
                                 ("Follow for the news that moves business.", "Sport", True),
-                                ("Follow for business news.", "Sport", True),
+                                ("Follow for business news.", "Sport", False),
                                 ("Send this to a colleague who tracks the economy.", "Sport", False)):
             self.assertEqual(CL.ask_ok(post(topic=topic, headlines=["Stocks edge higher"]), line), ok, (line, topic))
 

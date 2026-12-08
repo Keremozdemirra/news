@@ -98,10 +98,8 @@ class ShareLine(unittest.TestCase):
     def test_send_line_uses_it_and_never_prints_covers(self):
         m, s = {"headline": "Apple sues OpenAI"}, dict(STORY, topic="Business", company="Apple", share_for="if you follow the Apple and OpenAI dispute")
         self.assertEqual(desk.send_line(m, s), "Send this on if you follow the Apple and OpenAI dispute.")
-        s["share_for"] = "if you hold Tesla"   # fails the name check: the topic line stands
-        line = desk.send_line(m, s)
-        self.assertNotIn("covers", line)
-        self.assertTrue(line.startswith("Send this to a colleague who"))
+        s["share_for"] = "if you hold Tesla"   # fails the name check: no ask at all
+        self.assertEqual(desk.send_line(m, s), "")
 
     def test_none_on_a_grave_story(self):
         self.assertEqual(desk.send_line({"headline": "Floods kill at least 34"}, dict(STORY, share_for="if you follow Apple")), "")
