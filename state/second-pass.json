@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T05:38:36+00:00",
-   "checked": 7,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T06:14:39+00:00",
-   "checked": 9,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T06:15:44+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,63 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T21:45:02+00:00",
+   "checked": 9,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T21:47:39+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage",
-   "headline": "Standard Chartered restores mobile banking",
-   "claim": "C",
-   "text": "Standard Chartered restores mobile banking after outage",
-   "why": "adds 'after outage', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
-   "headline": "China's CSRC drafts rule listing quant models as protected non-public data",
-   "claim": "C",
-   "text": "CSRC drafts rule listing quant models as protected data",
-   "why": "drops 'non-public' qualifier from H",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
-   "headline": "China's CSRC drafts rule listing quant models as protected non-public data",
-   "claim": "S1",
-   "text": "The China Securities Regulatory Commission is widening Beijing's crackdown on trading with confidential data.",
-   "why": "source says Beijing widens crackdown, not CSRC",
-   "verdict": "line dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p7#a261207p7",
-   "headline": "FT says Greg Brockman is OpenAI's de facto number two",
-   "claim": "S1",
-   "text": "Brockman is said to oversee more than half of the company.",
-   "why": "source states it flatly; copy adds 'is said to'",
-   "verdict": "line dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html",
-   "headline": "Meta says Australia's under-16 ban hit 1.5 million teen accounts",
-   "claim": "C",
-   "text": "Meta says Australia ban hit 1.5 million teen accounts",
-   "why": "drops 'under-16' qualifier from H",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10961482",
-   "headline": "South Korea's trade minister plans US trip to keep 15% tariff rate",
-   "claim": "C",
-   "text": "Korean trade minister plans US trip over 15% tariff",
-   "why": "'over 15% tariff' implies dispute; H says keep 15%",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
   {
    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
    "headline": "Bank of England and FCA outline plan to tokenize UK wholesale markets",
@@ -3776,6 +3722,56 @@
    "text": "McLaren view Dries van Langendonck, 16",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T21:12:05+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/08/kevin-warsh-raise-rates-fed-models-hikes-inflation/",
+   "headline": "St. Louis and San Francisco Feds split on inflation's cause",
+   "claim": "C",
+   "text": "St. Louis and San Francisco Feds split on inflation",
+   "why": "drops 'cause', implying dispute over inflation itself",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T21:45:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
+   "headline": "Wells Fargo Investment Institute sees earnings driving 2027 stock gains",
+   "claim": "C",
+   "text": "Wells Fargo sees earnings driving 2027 stock gains",
+   "why": "Broadens attribution from the institute to all of Wells Fargo",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T21:45:02+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
+   "headline": "Wells Fargo Investment Institute sees earnings driving 2027 stock gains",
+   "claim": "H",
+   "text": "Wells Fargo Investment Institute sees earnings driving 2027 stock gains",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T21:45:02+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "headline": "S&P reviews Nvidia's AA credit rating",
+   "claim": "H",
+   "text": "S&P reviews Nvidia's AA credit rating",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T21:45:02+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748",
+   "headline": "EU's Roswall welcomes Water for Prosperity dialogue in Abu Dhabi",
+   "claim": "H",
+   "text": "EU's Roswall welcomes Water for Prosperity dialogue in Abu Dhabi",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T21:45:02+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/bill-belichick-nfl-north-carolina-bowl/",
+   "headline": "Belichick brushes off NFL speculation before Mayo Bowl",
+   "claim": "H",
+   "text": "Belichick brushes off NFL speculation before Mayo Bowl",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T21:47:39+00:00"
   }
  ]
 }

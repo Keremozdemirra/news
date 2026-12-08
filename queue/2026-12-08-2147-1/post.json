@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-08-2147-1",
+ "batch": "2026-12-08-2147",
+ "n": 1,
+ "created": "2026-12-08T21:47:58+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Lando Norris Formula 1 Driver (49379469418) (cropped).jpg",
+   "credit": "Photo: David Merrett from Daventry, England, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "David Merrett from Daventry, England",
+    "licence": "CC BY 2.0",
+    "file": "Lando Norris Formula 1 Driver (49379469418) (cropped).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lando_Norris_Formula_1_Driver_%2849379469418%29_%28cropped%29.jpg",
+    "title": "Lando Norris Formula 1 Driver (49379469418) (cropped)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "McLaren file review of Norris penalty that cost team £7.7m\n\nMcLaren, Lando Norris · Sport\n\nMcLaren submitted a right of review of driver Lando Norris' time penalty in Sunday's Abu Dhabi Grand Prix, which cost £7.7m ($10m). The penalty cost McLaren third place in this year's Constructors' Championship, which went to Red Bull.\n\nEarlier on BoardRead: On 30 Nov: Piastri finishes third at Qatar Grand Prix for a second straight podium.\n\nReported by BBC Sport; Sky Sports.\nFull article and sources: boardread.news/s/2026-12-08-2147-1\n\n#mclaren #landonorris #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+ ],
+ "headlines": [
+  "McLaren file review of Norris penalty that cost team £7.7m"
+ ],
+ "cover": "McLaren seek review of Norris penalty costing £7.7m",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Lando Norris Formula 1 Driver (49379469418) (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Lando Norris Formula 1 Driver (49379469418) (cropped).jpg",
+ "score": 8.04,
+ "figure": "£7.7m",
+ "company": "McLaren",
+ "ticker": null,
+ "person": "Lando Norris",
+ "person_role": "British racing driver, McLaren Formula 1 team",
+ "image_query": "Yas Marina Circuit",
+ "orgs": [],
+ "venue": "Yas Marina Circuit",
+ "logo_names": [],
+ "dek": "McLaren submitted a right of review of driver Lando Norris' time penalty in Sunday's Abu Dhabi Grand Prix, which cost £7.7m ($10m).",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The penalty cost McLaren third place in this year's Constructors' Championship, which went to Red Bull.",
+ "supported": "09363b7c3443",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "Sky Sports"
+ ],
+ "coverage": [
+  [
+   "Sky Sports",
+   "2026-12-08T20:11:00+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-08T20:53:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-0622-1/",
+  "ref": "2026-11-30-0622-1",
+  "text": "On 30 Nov: Piastri finishes third at Qatar Grand Prix for a second straight podium."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 53,
+    "s": "£7.7m",
+    "quote": "McLaren seek to overturn Norris penalty which cost team £7.7m.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 118,
+    "s": "£7.7m",
+    "quote": "McLaren seek to overturn Norris penalty which cost team £7.7m.",
+    "outlet": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 125,
+    "s": "$10m",
+    "quote": "McLaren launch bid to overturn Norris penalty that cost them $10m.",
+    "outlet": "Sky Sports",
+    "url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+  "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+ ],
+ "credit": "Photo: David Merrett from Daventry, England, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Lando Norris Formula 1 Driver (49379469418) (cropped).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "David Merrett from Daventry, England",
+  "licence": "CC BY 2.0",
+  "file": "Lando Norris Formula 1 Driver (49379469418) (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lando_Norris_Formula_1_Driver_%2849379469418%29_%28cropped%29.jpg",
+  "title": "Lando Norris Formula 1 Driver (49379469418) (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T21:47:58+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

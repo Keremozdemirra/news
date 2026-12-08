@@ -1,14 +1,4 @@
 {
- "https://www.theguardian.com/us-news/2026/dec/07/aoc-2028-campaign-plan-president-senate": {
-  "at": "2026-12-07T20:43:07+00:00",
-  "n": 4,
-  "why": "repeats recent headline R46"
- },
- "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries": {
-  "at": "2026-12-07T20:43:07+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.businessinsider.com/trump-nato-asia-pull-troops-shut-down-government-congress-2026-12": {
   "at": "2026-12-08T07:07:19+00:00",
   "n": 6,
@@ -288,5 +278,10 @@
   "at": "2026-12-08T20:35:28+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440": {
+  "at": "2026-12-08T21:46:31+00:00",
+  "n": 1,
+  "why": "repeats recent headline R22"
  }
 }

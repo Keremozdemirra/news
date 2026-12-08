@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-08-2146-1",
+ "batch": "2026-12-08-2146",
+ "n": 1,
+ "created": "2026-12-08T21:46:50+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "French Prime Minister Lecornu pushes part of 2027 budget without vote\n\nSébastien Lecornu · Politics\n\nPrime Minister Sébastien Lecornu used a constitutional power to adopt part of the 2027 budget without a parliamentary vote. No-confidence motions from the left will be held in the coming days.\n\nReported by Al Jazeera; Bloomberg; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-08-2146-1\n\nSend this on if you track French budget politics.\n\n#lecornu #frenchgovernment #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster",
+  "https://www.lemonde.fr/en/france/article/2026/12/08/french-government-pushes-part-of-2027-budget-through-parliament-without-vote_6798774_7.html"
+ ],
+ "headlines": [
+  "French Prime Minister Lecornu pushes part of 2027 budget without vote"
+ ],
+ "cover": "Lecornu pushes part of 2027 budget without vote",
+ "share_for": "if you track French budget politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.898,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Sébastien Lecornu",
+ "person_role": "French politician, Prime Minister of France",
+ "image_query": "Palais Bourbon",
+ "orgs": [
+  "French government",
+  "Parliament"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Prime Minister Sébastien Lecornu used a constitutional power to adopt part of the 2027 budget without a parliamentary vote.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "No-confidence motions from the left will be held in the coming days.",
+ "supported": "14c7ecadc6ce",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Bloomberg",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T15:52:05+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-08T16:41:51+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-08T21:03:36+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster",
+  "https://www.lemonde.fr/en/france/article/2026/12/08/french-government-pushes-part-of-2027-budget-through-parliament-without-vote_6798774_7.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again",
+ "held": [
+  "visual gate: empty band 16% of the canvas deep"
+ ]
+}
