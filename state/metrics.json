@@ -775,6 +775,89 @@
      "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
     }
    }
+  },
+  "2026-12-08": {
+   "at": "2026-12-08T23:01:28+00:00",
+   "platforms": {
+    "instagram": {
+     "posts": 4,
+     "followers": 17,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "threads": {
+     "posts": 7,
+     "followers": 2,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 26,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0
+    },
+    "facebook": {
+     "posts": 3,
+     "followers": null,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": 0
+    },
+    "bluesky": {
+     "posts": 7,
+     "followers": 9,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": null,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0
+    },
+    "telegram": {
+     "posts": 8,
+     "followers": 3,
+     "photo_less": 0,
+     "photo_less_share": 0.0,
+     "views": 9,
+     "likes": null,
+     "comments": null,
+     "shares": null
+    },
+    "youtube": {
+     "posts": 3,
+     "narrated": 1,
+     "views": null,
+     "likes": null,
+     "comments": null,
+     "shares": null,
+     "followers": null
+    }
+   },
+   "photo_repeat_share": 0.0,
+   "errors": {
+    "instagram": {
+     "count": 1,
+     "first": "instagram insights refused on https://graph.facebook.com: the token needs instagram_manage_insights (Instagram API with Unified/Facebook Login, graph.facebook.com), and the Instagram account must be a",
+     "refused": true
+    },
+    "facebook": {
+     "count": 1,
+     "first": "facebook followers: Meta answered {\"followers_count\": 0, \"fan_count\": 0} for the Page, which cannot be right for a Page that posts; the Page token may lack pages_read_engagement"
+    },
+    "youtube": {
+     "count": 2,
+     "first": "youtube videos: HTTP 400 · code 400 · API key not valid. Please pass a valid API key."
+    }
+   },
+   "notes": {
+    "instagram": "the token needs the instagram_manage_insights permission (Business Suite system user: Generate token with it ticked)"
+   }
   }
  },
  "writer": {

@@ -118,5 +118,18 @@
    "format": "image",
    "alt": "Japan's third-quarter contraction is deeper in revised GDP data"
   }
+ },
+ "metrics": {
+  "bluesky": {
+   "likes": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "at": "2026-12-08T23:01:25+00:00"
+  },
+  "telegram": {
+   "views": 1,
+   "at": "2026-12-08T23:01:27+00:00"
+  }
  }
 }
