@@ -1198,18 +1198,18 @@
    "alarms": []
   },
   "2026-12-08": {
-   "attempted": 384,
-   "rejected": 211,
-   "voice_rejected": 6,
-   "copied_cut": 185,
+   "attempted": 393,
+   "rejected": 216,
+   "voice_rejected": 7,
+   "copied_cut": 190,
    "rejected_by": {
-    "other": 178,
+    "other": 182,
     "headline_copy": 4,
-    "voice_tells": 6,
+    "voice_tells": 7,
     "fact_mismatch": 23
    },
    "models": {
-    "claude-sonnet-5-5": 384
+    "claude-sonnet-5-5": 393
    }
   }
  },
