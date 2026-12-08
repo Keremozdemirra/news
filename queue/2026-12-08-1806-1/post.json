@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-08-1806-1",
+ "batch": "2026-12-08-1806",
+ "n": 1,
+ "created": "2026-12-08T18:06:19+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "JPMorgan Chase Tower 0.jpg",
+   "credit": "Photo: WhisperToMe, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "WhisperToMe",
+    "licence": "CC0",
+    "file": "JPMorgan Chase Tower 0.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JPMorgan_Chase_Tower_0.jpg",
+    "title": "JPMorgan Chase Tower 0",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "JPMorgan says it finds no evidence of data breach\n\nJPMorgan · Business\n\nShares of JPMorgan Chase pared earlier losses after the bank found no signs of a breach rumored on social media. JPMorgan Chase is investigating the alleged breach, CNA reports.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-1806-1\n\nSend this on if you hold JPMorgan shares or bank with it.\n\n#jpmorgan #jpmorganchase #cybersecurity\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-6641571"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
+  "https://www.channelnewsasia.com/business/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-6641571"
+ ],
+ "headlines": [
+  "JPMorgan says it finds no evidence of data breach"
+ ],
+ "share_for": "if you hold JPMorgan shares or bank with it",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "JPMorgan Chase Tower 0.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "JPMorgan Chase Tower 0.jpg",
+ "score": 9.053,
+ "figure": "",
+ "company": "JPMorgan",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "JPMorgan Chase headquarters",
+ "orgs": [
+  "JPMorgan",
+  "JPMorgan Chase"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Shares of JPMorgan Chase pared earlier losses after the bank found no signs of a breach rumored on social media.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "JPMorgan Chase is investigating the alleged breach, CNA reports. Its shares had dropped before the bank gave its finding.",
+ "supported": "dad0f0fd43b1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T16:07:35+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T17:18:35+00:00"
+  ]
+ ],
+ "consequence": "JPMorgan shareholders see the earlier share drop shrink once the bank reports no sign of a leak.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-6641571",
+  "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower"
+ ],
+ "credit": "Photo: WhisperToMe, CC0, via Wikimedia Commons",
+ "credit_file": "JPMorgan Chase Tower 0.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "WhisperToMe",
+  "licence": "CC0",
+  "file": "JPMorgan Chase Tower 0.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:JPMorgan_Chase_Tower_0.jpg",
+  "title": "JPMorgan Chase Tower 0",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T18:06:19+00:00",
+ "story": ""
+}
