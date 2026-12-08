@@ -513,8 +513,23 @@ def plan_beats(sentences, post, pics):
             last_pic = max((i for i, x in enumerate(seq) if not x.get("card")), default=None)
             if last_pic is not None:
                 seq[-1], seq[last_pic] = seq[last_pic], seq[-1]
-        for k, it in enumerate(seq):
-            taken[min(len(slots) - 1, k * len(slots) // max(1, len(seq)))] = it
+        cards_ = [x for x in seq if x.get("card")]
+        pics_ = [x for x in seq if not x.get("card")]
+        n_slots = len(slots)
+        card_slots = []
+        for c in cards_:   # a card takes exactly one slot, never the first or last: a picture comes before and after it
+            want = first_of.get(c["anchor"], n_slots // 2) if c.get("anchor") is not None else n_slots // 2
+            want = max(1, min(n_slots - 2, want)) if n_slots >= 3 else 0
+            while want in card_slots or (want - 1) in card_slots or (want + 1) in card_slots:
+                want += 1
+                if want > n_slots - 2:
+                    break
+            if want <= n_slots - 2 and want not in card_slots and n_slots >= 3:
+                card_slots.append(want)
+                taken[want] = c
+        free = [i for i in range(n_slots) if i not in card_slots]
+        for k, it in enumerate(pics_):
+            taken[free[min(len(free) - 1, k * len(free) // max(1, len(pics_)))]] = it
         items = []   # all placed; the remaining slots hold the previous item
     else:
         if hero is not None and slots:
@@ -537,7 +552,11 @@ def plan_beats(sentences, post, pics):
     last = None
     for idx in range(len(slots)):
         if taken[idx] is None:
-            taken[idx] = last or {"pic": 0}                          # nothing left: the picture on screen holds
+            if last is not None and last.get("card"):   # after a card the next picture arrives at once: a card is never what holds
+                nxt = next((taken[j] for j in range(idx + 1, len(slots)) if taken[j] is not None and not taken[j].get("card")), None)
+                taken[idx] = nxt or last
+            else:
+                taken[idx] = last or {"pic": 0}                      # nothing left: the picture on screen holds
         last = taken[idx]
     out, figure_done = [], any(c[0] == "figure" for c in cards)
     for i, text in enumerate(sentences):

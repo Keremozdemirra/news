@@ -91,6 +91,19 @@ class Shots(unittest.TestCase):
         pics = STORY_PICS + [{"anchor_name": "", "kind": "place"}] * 5
         self.assertEqual(A.plan_beats(STORY, STORY_POST, pics)[1], [])
 
+    def test_with_two_pictures_a_card_takes_one_beat_between_them_and_never_holds_to_the_end(self):
+        post = {"headlines": ["Rates held"], "dek": "", "person": "", "topic": "Economy"}
+        sents = ["Rates held at 4.85 percent on Tuesday.", "The board voted unanimously on the decision this week.", "Inflation remains too high for comfort now.",
+                 "The governor said conditions will stay restrictive.", "The board next meets in February."]
+        shots, cards = A.plan_beats(sents, post, [{"anchor_name": "", "kind": "place"}, {"anchor_name": "", "kind": "place"}])
+        seq = [sh["pic"] for _, line in shots for sh in line]
+        card_idx = [i for i in set(seq) if i >= 2]
+        for c in card_idx:
+            self.assertEqual(seq.count(c), 1)                          # a card occupies one beat only
+            at_ = seq.index(c)
+            self.assertTrue(0 < at_ < len(seq) - 1)                    # a picture before it and one after
+        self.assertLess(seq[-1], 2)                                    # the last item is a picture
+
     def test_few_pictures_use_few_cards_and_the_rest_hold(self):
         shots, cards = A.plan_beats(STORY, STORY_POST, STORY_PICS[:3])
         n_beats = sum(len(line) for _, line in shots)
