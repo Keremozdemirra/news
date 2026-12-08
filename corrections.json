@@ -76,5 +76,21 @@
    "refute": "Searched for a change to the EU Merger Regulation itself adopted in December 2026: none found; the Commission page and law-firm notes describe guidelines replacing the 2004 Horizontal and 2008 Non-Horizontal Merger Guidelines.",
    "at": "2026-12-07T23:00:46+00:00"
   }
+ },
+ {
+  "id": "2026-12-03-0205-3",
+  "time": "2026-12-08T14:34:49+00:00",
+  "wrong": "The headline said Bennett ruled out joining a minority government led by Eisenkot. He ruled out backing a minority government that relies on the Joint List; he supports Eisenkot as prime minister.",
+  "right": "The headline now says Bennett ruled out backing an Eisenkot minority government that relies on the Joint List.",
+  "checked": {
+   "sources": [
+    "https://www.timesofisrael.com/bennetts-full-statement-we-will-not-abandon-our-soldiers-will-not-back-a-government-dependent-on-the-joint-list/",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
+    "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkots-bid-to-oust-netanyahu/a-80124488"
+   ],
+   "latest": "Bennett, 2 Dec 2026 statement: 'We will not back a 48-seat government dependent on the Joint Arab List'; he also said he was the first to announce unconditional support for Eisenkot for prime minister.",
+   "refute": "Searched for Bennett ruling out any Eisenkot-led government: none found; Times of Israel notes his statement did not mention Ra'am.",
+   "at": "2026-12-08T14:34:49+00:00"
+  }
  }
 ]
