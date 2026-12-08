@@ -5808,6 +5808,52 @@ def reaudit_held(t=None, dry=False):
     return done
 
 
+def old_card_kept_home(post, path):
+    """True when the queued post's card is from an older render than the current cover system: it is never sent (owner, 8 Dec 2026:
+    2026-12-08-0845-5, render 4, went to every platform in the v3 plate). The restyle step before the send drew it again in the current
+    system or it did not; it did not, so the post is filed on the site and the platforms never see its card."""
+    if post.get("kind") or int(post.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION:
+        return False
+    post.update(tier="web", status="web", published=now().isoformat(timespec="seconds"), story="")
+    post.pop("publish_after", None)
+    post["restyle_note"] = post.get("restyle_note") or "not redrawn in the current covers"
+    _save(path, post)
+    print(f"{post['id']}: not sent: its card is from render {post.get('render_version')}, not {R.T.RENDER_VERSION}; the site only")
+    return True
+
+
+def _media_script(arg):
+    """scripts/media.sh pull or push; True when it succeeded."""
+    import subprocess
+    try:
+        subprocess.run(["bash", str(HERE / "scripts" / "media.sh"), arg], cwd=HERE, check=True, capture_output=True, timeout=600)
+        return True
+    except (OSError, subprocess.SubprocessError) as e:
+        print(f"media {arg} failed: {str(e)[:200]}")
+        return False
+
+
+def ensure_media():
+    """The media branch checked out into media/ when the job has none. The publish job did not pull it, so restyle found no card.jpg to
+    replace and the old card went out (2026-12-08-0845-5): a redraw needs the post's images where it can write them."""
+    if MEDIA.exists() and any(MEDIA.iterdir()):
+        return True
+    return _media_script("pull")
+
+
+def push_media():
+    """The redrawn images to the media branch, and the ref the platforms fetch them from moved to the new commit."""
+    import subprocess
+    if not _media_script("push"):
+        return False
+    try:
+        ref = subprocess.run(["git", "ls-remote", "origin", "refs/heads/media"], cwd=HERE, capture_output=True, text=True, timeout=60).stdout.split()[0]
+        os.environ["DESK_MEDIA_REF"] = ref
+    except (OSError, subprocess.SubprocessError, IndexError):
+        pass
+    return True
+
+
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
     Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down.
@@ -5825,7 +5871,12 @@ def publish(client=None, dry=False):
 
         def _restyle():
             from . import restyle
-            restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
+            due = [p for p, _ in posts() if restyle.stale(p) == ""]
+            if due and os.environ.get("DESK_PUBLISH") == "1":
+                ensure_media()
+            done = restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
+            if done and os.environ.get("DESK_PUBLISH") == "1":
+                push_media()   # Instagram fetches the images from the media branch: the redrawn ones must be there before the send
         step("restyle", _restyle)  # a failed redraw keeps the old images and never stops the publish step
     sent = _publish(client, dry)
     if dry and not paused():
@@ -6073,6 +6124,8 @@ def _publish(client, dry):
             _save(path, post)
         if post.get("slot_fill") and int(post.get("render_version") or 0) < R.T.RENDER_VERSION:
             print(f"{post['id']}: not sent: taken from the site and not yet redrawn in the current covers")
+            continue
+        if old_card_kept_home(post, path):
             continue
         photometa.refresh_truth(post, MEDIA / post["id"])  # Commons again, at the moment of publishing
         from . import captionlint
