@@ -101,13 +101,13 @@ def _shown(r, ds):
 
 
 VENUES = {"ecb": {"venue": "European Central Bank", "topic": "Markets"},
-          "energy": {"venue": "Forrestal Building", "topic": "Markets"}}
+          "energy": [{"venue": "New York Mercantile Exchange", "topic": "Markets"}, {"venue": "Forrestal Building", "topic": "Markets"}]}
 SAND_HILL = {"venue": "Sand Hill Road", "topic": "Tech"}
 
 
 def subjects(ds, rows):
     """The photo subjects of a ranking, in order of preference: the dataset's own, else the institution that published the
-    leading row (the ECB's building for a euro rate, the Department of Energy's for an EIA price), else the street of
+    leading row (the ECB's building for a euro rate; for an EIA price the exchange where the benchmark trades, WTI and Henry Hub being NYMEX contracts, then the Department of Energy's building), else the street of
     venture funding for a list of priced rounds."""
     if ds.get("subject"):
         return ds["subject"]
@@ -115,8 +115,9 @@ def subjects(ds, rows):
     for r in rows:
         pub = r["source"]["publisher"]
         key = "ecb" if "ECB" in pub or "European Central Bank" in pub else "energy" if "Energy Information" in pub else ""
-        if key and VENUES[key] not in out:
-            out.append(VENUES[key])
+        for spec in ([VENUES[key]] if isinstance(VENUES[key], dict) else VENUES[key]) if key else []:
+            if spec not in out:
+                out.append(spec)
     return out or [SAND_HILL]
 
 

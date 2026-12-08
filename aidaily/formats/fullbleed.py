@@ -66,7 +66,9 @@ def pick(specs, headline, label, avoid=()):
 def cover(story, a, title, label=None):
     """The format's cover: the feed cover of the desk, with `label` in place of the topic."""
     story = dict(story, cover_label=label or story.get("cover_label", ""))
-    return cards.plate_cover(story, "photo", a, title, False)
+    html = cards.plate_cover(story, "photo", a, title, False)
+    # a pale sky behind the wordmark (the SEC building, a hazy ECB tower) leaves it under 3:1: the format's covers darken the top wash
+    return html.replace("rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0)", "rgba(0,0,0,.8),rgba(0,0,0,.45) 45%,rgba(0,0,0,0)", 1)
 
 
 def credit_text(story, a):

@@ -427,6 +427,15 @@ class FullBleed(unittest.TestCase):
         self.assertEqual(lesson.subject({"title": "How an ECB rate decision reaches you"})["venue"], "European Central Bank")
         self.assertIn("Securities", lesson.subject({"title": "How to read a 10-K"})[0]["venue"])
 
+    def test_the_sec_building_photo_is_not_taken_for_a_portrait(self):
+        from aidaily import relevance
+        self.assertFalse(relevance._person_title("United States Securities and Exchange Commission (SEC) (55266859043).jpg"))
+
+    def test_the_moves_ranking_shows_the_exchange_where_the_benchmark_trades_before_the_department_of_energy(self):
+        rows = [{"source": {"publisher": "U.S. Energy Information Administration"}}]
+        venues = [x["venue"] for x in ranking.subjects({"rows": []}, rows)]
+        self.assertEqual(venues, ["New York Mercantile Exchange", "Forrestal Building"])
+
     def test_the_slides_pass_the_visual_gate(self):
         """Needs Chrome: the foot is measured at 72 px from the edge and no text lies on a face or runs into the margin."""
         from aidaily import render as R
