@@ -281,11 +281,11 @@ class Tokens(Base):
         self.assertIn("8 days", got["token-threads"])
         self.assertIn("expired", got["token-x"])
 
-    def test_instagram_warns_ten_days_ahead_and_never_is_silent(self):
+    def test_instagram_warns_fourteen_days_ahead_and_never_is_silent(self):
         day = lambda n: f"{T.date() + desk.timedelta(days=n):%Y-%m-%d}"  # noqa: E731
-        with mock.patch.dict(desk.CONFIG, {"token_expiry": {"instagram": day(11)}}):
+        with mock.patch.dict(desk.CONFIG, {"token_expiry": {"instagram": day(15)}}):
             self.assertEqual(liveness.token_dates(T.date()), [])
-        with mock.patch.dict(desk.CONFIG, {"token_expiry": {"instagram": day(10)}}):
+        with mock.patch.dict(desk.CONFIG, {"token_expiry": {"instagram": day(14)}}):
             self.assertEqual([k for k, _ in liveness.token_dates(T.date())], ["token-instagram"])
         with mock.patch.dict(desk.CONFIG, {"token_expiry": {"instagram": "never"}}):
             self.assertEqual(liveness.token_dates(T.date()), [])

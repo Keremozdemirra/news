@@ -186,6 +186,7 @@ def snapshot(runs=None):
         "workflows": workflows(runs) if runs is not None else {},
         "quarantined": list(_quarantined()),
         "indexing": _indexing(t),
+        "digest": desk._load(desk.STATE / "digest.json", {}),   # the weekly dead-man summary (selfrun.py)
     }
     return snap
 
@@ -602,6 +603,8 @@ def render(snap, found):
             + "".join(f'<tr><td>{_ago(e["at"])}</td><td>{E(e["post"])}</td><td>{E(e["where"])}</td><td>{E(e["summary"])}</td></tr>'
                       for e in snap["errors"]) + "</tbody></table>") if snap["errors"] else "<p>None in the last 24 hours.</p>"
     held = ("<h2>Held back from the site</h2><ul>" + "".join(f'<li>{E(h["id"])}: {E(", ".join(h["reasons"]))}</li>' for h in snap["quarantined"]) + "</ul>") if snap.get("quarantined") else ""
+    from . import selfrun
+    digest = selfrun.render(snap.get("digest"))
     state = "Stopped" if any(k == "clock" for k, _ in found) else "Running"
     head = ("Paused by the owner." if snap["paused"] else
             (f"{state}, {len(found)} {'thing needs' if len(found) == 1 else 'things need'} the owner." if found else f"{state}, nothing needs the owner."))
@@ -621,7 +624,7 @@ def render(snap, found):
 <h2>Queue</h2><p>{q["queued"]} queued, {q["due"]} due now, {q["held"]} held for review, {q["failed"]} failed, {q["web"]} site-only.
 Replies today: {snap["today"]["replies"]}.</p>
 <h2>Workflows</h2><div class="wrap">{wf}</div>
-<h2>Errors, last 24 hours</h2><div class="wrap">{errs}</div>{held}
+<h2>Errors, last 24 hours</h2><div class="wrap">{errs}</div>{held}{digest}
 <p class="meta">Every figure comes from the public repository and its Actions runs. Errors are classified, never quoted.
 Machine-readable: <a href="status.json">status.json</a>.</p>
 </div>"""

@@ -2,6 +2,7 @@
 file, a missing SECRETS_PAT is a clean skip, and the Instagram token's end is recorded as Meta reports it."""
 import io
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -76,7 +77,11 @@ class Threads(unittest.TestCase):
         self.before = self.desk_json.read_text()
         cfg = {**desk.CONFIG, "token_expiry": {"threads": "2027-01-25", "facebook": "2027-01-25"}}
         env = {"THREADS_TOKEN": OLD, "SECRETS_PAT": PAT, "GITHUB_REPOSITORY": "owner/news"}
-        for p in (mock.patch.object(desk, "CONFIG", cfg), mock.patch.dict(os.environ, env), mock.patch.object(redact, "_DERIVED", set())):
+        # state/ is a temporary folder (the renewals write state/tokens.json and selfrun.json), and no call leaves the machine:
+        # a call to anything but the Threads opener below is Meta refusing it
+        refuse = lambda *a, **k: (400, {}, b'{"error": {"message": "refused by the test", "code": 190}}')  # noqa: E731
+        for p in (mock.patch.object(desk, "CONFIG", cfg), mock.patch.dict(os.environ, env), mock.patch.object(redact, "_DERIVED", set()),
+                  mock.patch.object(desk, "STATE", self.tmp / "state"), mock.patch.object(tokens, "_http", refuse)):
             p.start()
             self.addCleanup(p.stop)
 
@@ -234,8 +239,10 @@ class Workflow(unittest.TestCase):
         text = (ROOT / ".github" / "workflows" / "token-refresh.yml").read_text()
         steps = text.split("\n      - ")
         with_pat = [s for s in steps if "secrets.SECRETS_PAT" in s]
-        self.assertEqual(len(with_pat), 1)
-        self.assertIn("aidaily tokens threads", with_pat[0])
+        # the steps that store a secret, and the one that reads the key's own expiry; the YouTube step and the commit never see it
+        self.assertEqual(sorted(re.search(r"aidaily tokens (\w+)", s).group(1) for s in with_pat),
+                         ["facebook", "instagram", "pat", "threads"])
+        self.assertEqual([s for s in steps if "YT_REFRESH_TOKEN" in s and "SECRETS_PAT" in s], [])
         self.assertIn("workflow_dispatch:", text)
         self.assertIn("token-refresh", (ROOT / "scripts" / "tick_step.py").read_text())  # the tick's rules moved from tick.yml (2 Dec 2026)
 

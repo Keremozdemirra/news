@@ -290,11 +290,18 @@ class SideJobs(unittest.TestCase):
             self.assertNotIn("webcheck", at(f"2026-12-02 {t}", Fake())[1], t)
 
     def test_monday_jobs_one_slot_each_once(self):
-        for name, minute in (("quality-eval", "07:00"), ("audit", "07:05"), ("token-refresh", "07:10")):
+        for name, minute in (("quality-eval", "07:00"), ("audit", "07:05")):
             self.assertIn(name, at(f"2026-11-30 {minute}", Fake())[1], name)
             self.assertNotIn(name, at(f"2026-11-30 {minute}", Fake({name: [run("2026-11-30T07:00:30Z")]}))[1], name)
             self.assertNotIn(name, at(f"2026-12-01 {minute}", Fake())[1], name)   # Tuesday
             self.assertNotIn(name, at(f"2026-11-30 06:{minute[-2:]}", Fake())[1], name)   # before 07:00
+
+    def test_token_refresh_every_day_in_the_third_slot_after_07_00_once(self):
+        for day in ("2026-11-30", "2026-12-01", "2026-12-06"):
+            self.assertIn("token-refresh", at(f"{day} 07:10", Fake())[1], day)
+            self.assertNotIn("token-refresh", at(f"{day} 07:10", Fake({"token-refresh": [run(f"{day}T07:00:30Z")]}))[1], day)
+            self.assertNotIn("token-refresh", at(f"{day} 06:10", Fake())[1], day)
+        self.assertIn("token-refresh", at("2026-12-01 13:10", Fake())[1])   # the retry of a day that did not run in the first slot
 
     def test_fixer_every_two_hours_from_seven(self):
         self.assertNotIn("fixer", at("2026-12-02 06:55", Fake())[1])
@@ -339,8 +346,9 @@ class AWholeMonday(unittest.TestCase):
     def test_the_next_days_have_no_weekly_or_benchmark_and_one_feeds_run(self):
         total = self.replay("2026-12-07 00:00", 3)
         for day in ("2026-12-08", "2026-12-09"):
-            for name in ("weekly", "benchmark", "quality-eval", "audit", "token-refresh"):
+            for name in ("weekly", "benchmark", "quality-eval", "audit"):
                 self.assertEqual(total[(day, name)], 0, (day, name))
+            self.assertEqual(total[(day, "token-refresh")], 1, day)   # every day, so a failed renewal is tried again tomorrow
             self.assertEqual(total[(day, "feeds")], 1, day)
             self.assertEqual(total[(day, "sourcewatch")], 1, day)
 
@@ -556,8 +564,15 @@ class SchedulesAreDispatched(unittest.TestCase):
         src = (ROOT / "scripts" / "tick_step.py").read_text()
         started = set(re.findall(r'"([a-z][a-z-]+)"', src))
         for f in sorted(FLOWS.glob("*.yml")):
-            if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem != "tick":
+            if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem not in ("tick", "watchdog"):
                 self.assertIn(f.stem, started, f"{f.name} has a cron and no dispatch in scripts/tick_step.py")
+
+    def test_the_watchdog_is_not_started_by_the_tick(self):
+        """It watches the tick, so a trigger only the tick can pull would die with it: its own cron and the end of other workflows."""
+        self.assertNotIn('"watchdog"', (ROOT / "scripts" / "tick_step.py").read_text())
+        text = (FLOWS / "watchdog.yml").read_text()
+        self.assertRegex(text, r"(?m)^  schedule:")
+        self.assertRegex(text, r"(?m)^    workflows: \[site, tick-restart, webcheck, ci\]")
 
     def test_the_four_that_had_only_a_cron_have_none_now_except_the_harmless_hourly_retry(self):
         for name in ("weekly", "feeds", "benchmark", "sourcewatch"):

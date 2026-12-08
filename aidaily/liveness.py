@@ -11,7 +11,7 @@ the window's end stays named through the night (30 Nov 2026 22:42 the issue clos
 import re
 from datetime import timedelta
 
-from . import desk
+from . import desk, selfrun
 
 DAY = (8, 22)               # hours of the UTC day when every feed platform is expected to send
 STORY_FROM = 9              # stories are expected from this hour (the first slot is 06:15, then 08:30, 09:30)
@@ -32,7 +32,7 @@ DUP_HOURS = 48
 # minutes and daily runs come about 35 minutes apart. The gap limit could not see it: on 2 Dec the 07:00 slot stayed
 # empty and the day window, which opens at 08:00, would have named it only at 11:00
 FEED_SLOT_GRACE_MINUTES = 75
-EXPIRY_WARN_DAYS = 10
+EXPIRY_WARN_DAYS = 14   # tokens.EXPIRY_WARN says the same; a token the desk renews itself only gets near this when renewal is failing
 FEED_KINDS = (None, "", "news", "data")
 
 
@@ -272,7 +272,7 @@ def token_dates(today=None):
             continue
         if left <= EXPIRY_WARN_DAYS:
             out.append((f"token-{name}", f"The {name} token {'expired ' + day if left < 0 else 'expires ' + day + f' ({left} days)'}. "
-                        f"Make a new long-lived token, store it with `gh secret set`, and update token_expiry in desk.json."))
+                        f"The daily token-refresh run did not renew it, or cannot. Make a new long-lived token, store it with `gh secret set`, and update token_expiry in desk.json."))
     return out
 
 
@@ -453,5 +453,5 @@ def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date()) + meta_blocked(t)
+    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date()) + selfrun.problems(t) + meta_blocked(t)
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t))

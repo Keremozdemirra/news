@@ -172,13 +172,17 @@ class Tick:
         # (webcheck.yml, full), which no push exercises when nothing changed
         if h == 3 and slot12 == 0:
             self.start("webcheck", "full=yes")
-        # Monday after 07:00 UTC, one slot each: the golden-set eval (25 model calls), the dependency audit (one OSV query,
-        # no secrets), the token refresh (Threads renewed into its secret, the Instagram token's end recorded). Each has
-        # its own concurrency group, so none replaces a waiting desk run.
+        # Monday after 07:00 UTC, one slot each: the golden-set eval (25 model calls) and the dependency audit (one OSV query,
+        # no secrets). Each has its own concurrency group, so none replaces a waiting desk run.
         if dow == 1 and h >= 7:
-            for slot, name in ((0, "quality-eval"), (1, "audit"), (2, "token-refresh")):
+            for slot, name in ((0, "quality-eval"), (1, "audit")):
                 if slot12 == slot and self.unseen(name, self.today):
                     self.start(name)
+        # every day after 07:00 UTC, in the third slot of the hour: the token renewal (token-refresh.yml: Threads, Instagram, the
+        # Facebook Page token, the YouTube refresh token and SECRETS_PAT checked). Daily, not weekly: a renewal that failed
+        # (a Meta block, a network blip) is tried again the next day instead of the next week. It has its own cron as well.
+        if h >= 7 and slot12 == 2 and self.unseen("token-refresh", self.today):
+            self.start("token-refresh")
         # weekdays from 17:30 UTC: the daily email, until one run exists since 17:25 today. It waits in its own group: in
         # the desk group the next desk run this loop starts would replace it while it is pending. From 18:30 to 20:00 a second
         # run reads Buttondown's status for the email back into state/newsletter.json; it never sends twice.
