@@ -16,7 +16,7 @@
  "active": {
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48073361089)).",
   "missed-instagram-slot": "Instagram feed slots 07:00, 12:00 UTC passed with no feed post.",
-  "strong-story-held": "15 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 12 more.",
+  "strong-story-held": "16 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 13 more.",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data."
  }
 }

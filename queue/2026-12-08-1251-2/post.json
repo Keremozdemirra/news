@@ -134,6 +134,22 @@
    "url": "https://t.me/boardread/145",
    "at": "2026-12-08T13:02:02+00:00",
    "format": "photo"
+  },
+  "threads": {
+   "id": "18079845617583664",
+   "url": "https://www.threads.com/@boardread/post/DgsLFWWm1VX",
+   "at": "2026-12-08T14:03:57+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18012266087785524"
+   }
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n45zc7bwm52z",
+   "url": "https://bsky.app/profile/boardread.news/post/3n45zc7bwm52z",
+   "at": "2026-12-08T14:03:59+00:00",
+   "format": "image",
+   "alt": "US reportedly in talks with Glencore and First Quantum on copper smelter"
   }
  }
 }
