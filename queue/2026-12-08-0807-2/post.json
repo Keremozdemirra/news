@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-08-0807-2",
+ "batch": "2026-12-08-0807",
+ "n": 2,
+ "created": "2026-12-08T08:07:13+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "DBS begins selling tokenized physical gold in Singapore from 1g\n\nDBS Bank · Business\n\nCustomers can buy and sell DBS Physical Gold Tokens from a minimum of 1g, with additional amounts in increments of 0.01g. DBS says the tokens can be bought and sold from Dec 8 through its Digibank app.\n\nReported by CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-08-0807-2\n\nSend this on if you bank with DBS or buy gold.\n\n#dbsbank #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331",
+  "https://www.straitstimes.com/business/dbs-bank-launches-tokenised-physical-gold-in-singapore-starting-from-1g"
+ ],
+ "headlines": [
+  "DBS begins selling tokenized physical gold in Singapore from 1g"
+ ],
+ "cover": "DBS sells tokenized physical gold in Singapore from 1g",
+ "share_for": "if you bank with DBS or buy gold",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.02,
+ "figure": "1g",
+ "company": "DBS Bank",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "gold bars",
+ "orgs": [
+  "DBS Bank"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Customers can buy and sell DBS Physical Gold Tokens from a minimum of 1g, with additional amounts in increments of 0.01g.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "DBS says the tokens can be bought and sold from Dec 8 through its Digibank app.",
+ "supported": "dc83537395fb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-08T06:45:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T07:05:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331",
+  "https://www.straitstimes.com/business/dbs-bank-launches-tokenised-physical-gold-in-singapore-starting-from-1g"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T08:07:13+00:00",
+ "story": ""
+}

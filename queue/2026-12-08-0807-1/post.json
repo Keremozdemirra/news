@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-08-0807-1",
+ "batch": "2026-12-08-0807",
+ "n": 1,
+ "created": "2026-12-08T08:07:09+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Australian police arrest Sydney accountant\n\nPolice on Tuesday charged the man, who is accused of passing information to China's Ministry of State Security.\n\nReported by The Straits Times; Al Jazeera; Financial Times.\nFull article and sources: boardread.news/s/2026-12-08-0807-1\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/how-australias-investigation-into-an-accountant-accused-of-spying-for-china-unfolded"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+  "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
+  "https://www.straitstimes.com/asia/how-australias-investigation-into-an-accountant-accused-of-spying-for-china-unfolded"
+ ],
+ "headlines": [
+  "Australian police arrest Sydney accountant"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.972,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Sydney skyline",
+ "orgs": [
+  "Ministry of State Security"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Police on Tuesday charged the man, who is accused of passing information to China's Ministry of State Security.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "037dd1631b60",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "Al Jazeera",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-08T02:29:42+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-08T05:06:49+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-08T07:50:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/how-australias-investigation-into-an-accountant-accused-of-spying-for-china-unfolded",
+  "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+  "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
