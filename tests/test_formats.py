@@ -365,10 +365,6 @@ class Schedule(unittest.TestCase):
                 schedule._from_story(t, "quote", quote.make, fetch=lambda u: MARTIN)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class FullBleed(unittest.TestCase):
     """The weekly carousels are photo-led in the system of the feed covers and the stories: every slide carries its subject's
     photo, none is type on a flat ground, and the foot keeps the desk's 72 px margin."""
@@ -440,3 +436,7 @@ class FullBleed(unittest.TestCase):
         files, held = FR.render(ranking.build(DS), tempfile.mkdtemp())
         self.assertEqual(held, [])
         self.assertEqual(len(files), 3)
+
+
+if __name__ == "__main__":
+    unittest.main()
