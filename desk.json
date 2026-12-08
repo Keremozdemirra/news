@@ -325,8 +325,10 @@
   "format_quote": false,
   "format_numbers": true,
   "format_explainer": true,
-  "format_guide": true
+  "format_guide": true,
+  "live_verify": true
   },
+  "live_verify": {"report_hours": 24, "act": true, "max_actions": 4, "youtube_delete": false},
   "send_prompts": [
     {
       "line": "Send this to a colleague who follows markets.",

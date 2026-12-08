@@ -1,0 +1,3 @@
+{"posts": [{"uri": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n465l552xz23",
+  "embed": {"$type": "app.bsky.embed.external#view", "external": {"uri": "https://boardread.news/s/2026-12-08-1400-1/",
+  "title": "headline", "description": "d", "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rs25/og@jpeg"}}}]}
