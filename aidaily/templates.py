@@ -763,8 +763,10 @@ def detail(story, body, outlets, brand=BRAND, so_what="", label="What it means",
     fig = (short_figure(story["figure"]) if story.get("figure") else _headline_figure(story)) if figure_line else ""
     if figure_line and fig:
         size = max(size - 10, 34)
+        # with a labelled note under it the figure is set smaller: the two blocks do not shrink, and with both at full size
+        # the foot ran past the desk's 72 px margin (the heaviest slide, 8 Dec 2026)
         figure = (f'<div style="margin-top:28px;padding-top:28px;border-top:1px solid {LINE};display:flex;align-items:baseline;gap:32px">'
-                  f'<div class="num hd" style="font-size:{min(160, int(400 / (0.62 * max(len(fig), 1))))}px;font-weight:800;line-height:0.9;'
+                  f'<div class="num hd" style="font-size:{min(96 if so_what else 160, int(400 / (0.62 * max(len(fig), 1))))}px;font-weight:800;line-height:0.9;'
                   f'letter-spacing:-0.02em;flex:none">{e(fig)}</div><div><div style="font-size:30px;line-height:1.3;font-weight:500">{t(figure_line)}</div>'
                   f'<div style="margin-top:10px;font-size:22px;color:{GREY}">Source: {e(desk_reported(outlets, story))}</div></div></div>')
     new_path = bool(info or figure_line)

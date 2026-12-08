@@ -1,6 +1,6 @@
-"""The cover system (post design v3): the cover headline, a photo that fills the card under a plate (or, where it may not be
-covered, stands in its window on the line), a photo of a sign never cropped through its lettering, a credit that keeps
-every licence part on one line, one logo per company."""
+"""The cover system (full-bleed, no v3): the cover headline, a photo that fills the card under a black fade (a photo too small
+to fill it stands sharp on black, a photo of lettering is shown whole), a photo of a sign never cropped through its lettering,
+a credit that keeps every licence part on one line, one logo per company."""
 import re
 import shutil
 import subprocess
@@ -54,12 +54,15 @@ class Cover(unittest.TestCase):
         self.assertIn('Libre Franklin', html)
         self.assertNotIn('class="tab"', html)
 
-    def test_the_cover_sets_the_cover_headline_on_the_field_in_a_window(self):
+    def test_a_photo_too_small_to_fill_the_card_stands_sharp_on_the_field_with_the_cover_headline(self):
         s = story(self.tmp.name, _frame="window")
         html = FL.html(s, "photo")
         self.assertIn(COVER_LINE, html)
         self.assertIn(T.FIELD, html)
-        self.assertIn('class="win"', html)
+        self.assertIn("data-ground", html)                     # the photo's own blurred colours behind it, on the black field
+        self.assertIn("data-photo", html)
+        for old in ('class="win"', 'class="tab"', "data-plate"):
+            self.assertNotIn(old, html)
 
     def test_without_a_cover_field_the_full_headline_is_set(self):
         html = FL.html(story(self.tmp.name, cover=""), "photo")
@@ -67,15 +70,16 @@ class Cover(unittest.TestCase):
 
     def test_the_subjects_logo_stands_bare_unless_the_photo_shows_its_sign(self):
         # the Amazon and Morgan Stanley covers (2 Dec): a photo of the company's own sign says the name, so no logo repeats it.
-        # The window shows the logo with any other photo; the plate only with a photo that is the company's own (its name in
-        # the file's name), or a person's: two logos over one building said it was both companies' (Tencent, 2 Dec)
+        # Only a photo that fills the card carries the logo, and then only a photo that is the company's own (its name in the
+        # file's name), or a person's: two logos over one building said it was both companies' (Tencent, 2 Dec). A photo drawn
+        # small or whole has none
         logo = Path(self.tmp.name) / "logo-apple.svg"
         logo.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"><circle cx="20" cy="20" r="18" fill="#c8102e"/></svg>')
         s = story(self.tmp.name)
         s["_assets"].update(logos=[logo.as_uri()], logo_names=["Apple"], logo_meta=[{"name": "Apple"}])
-        for file_, plate, window in (("Cupertino campus.jpg", False, True), ("Apple Infinite Loop.jpg", True, True), ("Apple store sign.jpg", False, False)):
+        for file_, plate in (("Cupertino campus.jpg", False), ("Apple Infinite Loop.jpg", True), ("Apple store sign.jpg", False)):
             s["_assets"]["file"] = file_
-            for frame, want in (("plate", plate), ("window", window)):
+            for frame, want in (("plate", plate), ("window", False), ("whole", False)):
                 s["_frame"] = frame
                 html = FL.html(s, "photo")
                 self.assertEqual("data-logo" in html, want, (file_, frame))
@@ -111,31 +115,33 @@ class Cover(unittest.TestCase):
 
     def test_covers_and_slides_share_the_one_field(self):
         s = story(self.tmp.name)
-        # the cover with a window stands on the field like the slides; a plate cover is the photo itself
-        window = dict(s, _frame="window")
-        for page in (FL.html(window, "photo"), T.detail(s, "Apple filed on Monday.", ["Reuters"]), T.sources_slide(s, ["Reuters", "CNA"])):
+        # every card, the photo cover included, stands on the one black field with the same wordmark and no tab
+        for page in (FL.html(s, "photo"), FL.html(dict(s, _frame="window"), "photo"), T.detail(s, "Apple filed on Monday.", ["Reuters"]),
+                     T.sources_slide(s, ["Reuters", "CNA"])):
             self.assertIn(T.FIELD, page)
-            self.assertIn('class="tab"', page)
-            self.assertNotIn("gradient", page)
-        self.assertIn('class="fdmark', FL.html(s, "photo"))
+            self.assertIn("boardread.", page)
+            self.assertNotIn('class="tab"', page)
+            self.assertNotIn("border-radius", page)
 
     def test_a_wide_photo_of_a_company_sign_is_shown_whole_not_cropped_through_its_sign(self):
         s = story(self.tmp.name)
-        s["_assets"]["file"] = "Verizon store sign.jpg"          # a photo of lettering (gate.LETTERING): never a plate over it
-        self.assertEqual(cards.framing(s, "photo"), "window")
+        s["_assets"]["file"] = "Verizon store sign.jpg"          # a photo of lettering (gate.LETTERING): never a fade over it
+        self.assertEqual(cards.framing(s, "photo"), "whole")
         html = cards.cover(s, "photo")
-        win = re.search(r'<div class="win" style="left:(\d+)px;top:(\d+)px;width:(\d+)px;height:(\d+)px"><img data-photo[^>]*data-lettering', html)
-        self.assertIsNotNone(win, "a photo of lettering is marked for the gate")
-        w, h = int(win.group(3)), int(win.group(4))
-        self.assertEqual(h, round(w / (1400 / 900)))            # the window takes the photo's own shape: no side cut
-        self.assertEqual(int(win.group(2)), cards.TOP)          # it hangs under the tab, and the line runs under it
-        self.assertIn(f'<div class="rule" data-bleed style="top:{cards.TOP + h}px"></div>', html)
+        img = re.search(r'<img data-photo[^>]*data-lettering[^>]*style="position:absolute;left:(\d+)px;top:([\d.]+)px;width:(\d+)px;height:(\d+)px"', html)
+        self.assertIsNotNone(img, "a photo of lettering is marked for the gate")
+        w, h = int(img.group(3)), int(img.group(4))
+        self.assertEqual((int(img.group(1)), w), (0, cards.W))
+        self.assertEqual(h, round(w / (1400 / 900)))            # the photo keeps its own shape: no side cut
+        self.assertNotIn("object-fit", img.group(0))
+        self.assertNotIn("c-grad", html)                        # no fade over it
 
-    def test_a_photo_of_something_else_fills_the_zone(self):
+    def test_a_photo_too_small_to_fill_is_drawn_sharp_over_its_own_blurred_colours(self):
         s = story(self.tmp.name, _frame="window")
         html = cards.cover(s, "photo")       # "Apple Infinite Loop.jpg": no lettering
         self.assertNotIn("data-lettering", html)
-        self.assertIn(f"height:{cards.LINE_PIC - cards.TOP}px", html)
+        self.assertIn("data-ground", html)
+        self.assertIn(f"width:{cards.W}px;height:auto", html)
 
     def test_a_photo_of_something_else_fills_the_whole_card(self):
         html = cards.cover(story(self.tmp.name), "photo")
@@ -154,9 +160,10 @@ class Cover(unittest.TestCase):
         s = story(self.tmp.name)
         s["_assets"] = dict(s["_assets"], photo="", file="", kind="")
         html = cards.cover(s, "type")
-        for needle in (T.FIELD, COVER_LINE, 'class="tab"', "rule"):
+        for needle in (T.FIELD, COVER_LINE, "fdmark"):
             self.assertIn(needle, html)
-        self.assertNotIn("data-photo", html)
+        self.assertNotIn('class="tab"', html)
+        self.assertNotIn("<img data-photo", html)
         self.assertEqual(cards.visual(s, "type"), "")
 
     def test_the_figure_never_touches_the_right_margin(self):

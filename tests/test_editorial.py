@@ -441,24 +441,26 @@ class PostDesign(unittest.TestCase):
         s.update(kw)
         return s
 
-    def test_cards_and_slides_are_flat_and_carry_the_tab(self):
+    def test_cards_and_slides_are_flat_on_the_black_field_with_no_tab(self):
         s = self.story()
         slides = [T.detail(s, "Talks are at an early stage.", ["FT"]), T.sources_slide(s, ["FT", "CNA"]),
                   T.number_slide(self.story(headline="UK net migration falls sharply", figure="77,000",
                                             dek="Net migration fell to 77,000 in the year to June."))]
         for html in [T.card(s)] + slides:
-            for never in ("border-radius", "box-shadow", "gradient"):
+            for never in ("border-radius", "box-shadow"):
                 self.assertNotIn(never, html)
-            self.assertIn('class="tab"', html)
+            self.assertNotIn('class="tab"', html)               # no tab, no plate: the wordmark stands on the field
+            self.assertIn("boardread.", html)
             self.assertIn(T.FIELD, html)
         for html in slides:  # a cover prints no domain; the slides say where the article is
             self.assertIn("boardread.news", html)
 
-    def test_text_card_carries_the_dek_below_the_line(self):
+    def test_the_text_card_sets_the_headline_alone_on_the_field(self):
+        # the full-bleed cover prints the headline, the figure and the credit, never the dek (it is the second slide's)
         with_report = dict(linkedin_post="Talks are at an early stage.\n\nSource: FT")
         html = T.card(self.story(**with_report))
-        self.assertIn("latest to restructure", html)
-        self.assertLess(html.index('class="rule"'), html.index("latest to restructure"))   # the dek hangs from the line
+        self.assertIn("SAP explores at least", html)
+        self.assertNotIn("latest to restructure", html)
 
     # Regression (found 2 Dec 2026, fixed the same day): cards.cover for a story without a picture sets the dek under the line even when it only
     # repeats the headline ("SAP explores 10,000 job cuts, it says." under "SAP explores at least 10,000 job cuts"). The

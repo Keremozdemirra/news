@@ -142,25 +142,14 @@ class Frames(unittest.TestCase):
             pages[name] = [p for p in gate.check(page, "feed", png) if "a logo does not show on its ground" in p]
         return pages, covers
 
-    def test_a_light_logo_is_left_off_the_field(self):
-        # the window family stands the logo on the field (T.FIELD, white): a near-white mark would vanish there, and the gate
-        # would hold the card for it ("a logo does not show on its ground"). It is left off instead (cards.logo_ok)
-        pages, covers = self.light_and_dark("window", "Factory floor.jpg")
-        self.assertNotIn("data-logo", covers["light"])
-        self.assertIn("data-logo", covers["dark"])
-        self.assertEqual((pages["light"], pages["dark"]), ([], []))
-
-    def test_a_dark_logo_stands_on_the_label_of_a_plate_cover(self):
-        pages, covers = self.light_and_dark("plate", "Acme plant.jpg")
-        self.assertEqual(pages["dark"], [])
-        self.assertIn("data-logo", covers["dark"])
-
-    # render 5: a near-white mark stands on the photo itself, on a soft dark pool where the wall is light (cards._scene_logo),
-    # so it shows on its ground and the gate passes it
-    def test_a_light_logo_stands_on_the_photo_of_a_plate_cover(self):
-        pages, covers = self.light_and_dark("plate", "Acme plant.jpg")
-        self.assertIn("data-logo", covers["light"])
-        self.assertEqual(pages["light"], [])
+    def test_a_light_and_a_dark_logo_both_show_on_the_photo_of_a_cover(self):
+        """The full-bleed cover (no plate, no window) chooses the mark's variant from the wall behind it (cards._scene_logo): a
+        near-white mark stands on a dark wall as it is, a dark one has its dark parts turned white; neither is left off, and the gate
+        finds neither one lost on its ground."""
+        pages, covers = self.light_and_dark("photo", "Acme plant.jpg")
+        for name in ("light", "dark"):
+            self.assertIn("data-logo", covers[name], name)
+            self.assertEqual(pages[name], [], name)
 
 
 if __name__ == "__main__":

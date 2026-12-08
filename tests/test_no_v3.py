@@ -298,6 +298,7 @@ class Inventory(unittest.TestCase):
         "ownshort.py": "charts inside Short beats: reelcard.page, drawn above",
         "shortforms.py": "Short structures: reelcard.page, drawn above",
         "storyfamily.py": "story frames: the baseline's story-* pages",
+        "aboutstories.py": "the three About stories: storyfamily.stage frames, drawn once on a machine and committed as brand/about/*.jpg",
     }
 
     def test_every_module_that_shoots_pages_is_drawn_or_explained(self):

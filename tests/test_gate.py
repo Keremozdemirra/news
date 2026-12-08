@@ -55,13 +55,13 @@ class Gate(GateCase):
         self.assertTrue(any("overlaps" in p for p in problems))
 
     def test_a_logo_that_does_not_show_on_its_ground(self):
-        """v3 sets a logo bare on the field (no tile): a white mark from Commons leaves a hole there, a dark one shows."""
+        """The field is black and a logo is set bare on it (no tile): a light mark shows there, a dark one from Commons leaves a hole."""
         def svg(fill):
             f = tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False, dir=self.dir)
             f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 72"><rect x="60" y="10" width="150" height="52" fill="{fill}"/></svg>')
             f.close()
             return Path(f.name).as_uri()
-        for fill, shows in (("#e8e8e8", False), ("#121212", True)):
+        for fill, shows in (("#e8e8e8", True), ("#121212", False)):
             html = page(FILLED + f'<div style="position:absolute;left:72px;top:1248px">{T._logo_chip(svg(fill), 110)}</div>', bg=T.FIELD)
             problems = gate.check(html, "feed", self.shot(html))
             self.assertEqual("a logo does not show on its ground" not in problems, shows, (fill, problems))
