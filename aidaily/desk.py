@@ -399,9 +399,14 @@ def social_blocks(item):
             yield f"{item.get('topic')} is a website-only topic and may not enter a social queue"
 
 
-def social_block(item):
-    """The first reason social_blocks gives, or "" when the post may go out."""
-    return next(social_blocks(item), "")
+def social_block(item, qa=True):
+    """The first reason social_blocks gives, or "" when the post may go out. With `qa` the QA gate's stored verdict counts too
+    (qa.block: reads the record only, no model); the queue audit asks without it, since a post is judged after it is queued."""
+    first = next(social_blocks(item), "")
+    if first or not qa:
+        return first
+    from . import qa as QA
+    return QA.block(item)
 
 
 def social_allowed(item):
@@ -416,7 +421,7 @@ def social_allowed(item):
 
 def note_blocked(post, where):
     """Name in the log a post a send path skipped because social_allowed is False."""
-    print(f"{post.get('id')}: not sent ({where}): {'; '.join(social_blocks(post))}")
+    print(f"{post.get('id')}: not sent ({where}): {'; '.join(social_blocks(post)) or social_block(post)}")
 
 
 def _recent_posts(days):

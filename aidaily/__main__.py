@@ -253,6 +253,8 @@ def main(argv=None):
     vb.add_argument("--floor", type=float, default=None, help="score floor (default: social_min_score)")
     vb.add_argument("--scripts", default=None, help="preview: an earlier info.json whose scripts are reused (no new text to write)")
     vb.add_argument("--day", default=None, help="preview: the brief's date, YYYY-MM-DD (default: today)")
+    qg = sub.add_parser("qa", help="the pre-publish QA gate (growth.qa_gate): judge every queued post that would go to a platform and has no current verdict")
+    qg.add_argument("--due", action="store_true", help="only say whether a post waits for a verdict (exit 0) or none does (exit 1); no model, no network")
     sub.add_parser("insights", help="weekly numbers from every connected platform, weights and learned timing")
     so = sub.add_parser("seo", help="audit a built site directory for Google News, Discover and Search")
     so.add_argument("dir", nargs="?", default="_site")
@@ -616,6 +618,12 @@ def main(argv=None):
         print(f"corrections: {args.id} for {d['post']} {verb} by {args.by}"
               + ("; recorded, but only a draft whose text is the fixed template is ever sent" if verb == "approved" else "; it will not be sent"))
         return 0
+    if args.cmd == "qa":
+        from . import qa
+        if args.due:
+            return 0 if qa.pending() else 1
+        qa.run()  # never fails its run: a post the judge could not look at simply stays unsent
+        return 0
     if args.cmd == "tokens":
         from . import tokens
         run = {"threads": tokens.threads, "instagram": tokens.instagram, "facebook": tokens.facebook,
@@ -778,6 +786,11 @@ def daily(args):
         sport_lane(args, out, digest.get("sport", []))
     except Exception as e:  # noqa: BLE001  the sport section is an extra; it must never fail the business run
         print(f"sport lane failed: {e}")
+    try:
+        from . import qa
+        qa.run()  # the pre-publish QA gate: every post queued above is looked at once, while the cards and the model are here
+    except Exception as e:  # noqa: BLE001  the gate keeps a post unsent when it cannot look; it never stops the day
+        print(f"qa gate failed: {e}")
     return 0
 
 
