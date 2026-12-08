@@ -105,5 +105,20 @@
  },
  "status": "web",
  "published": "2026-12-08T18:06:19+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n46h2ykijh2v",
+   "url": "https://bsky.app/profile/boardread.news/post/3n46h2ykijh2v",
+   "at": "2026-12-08T18:10:30+00:00",
+   "format": "image",
+   "alt": "JPMorgan says it finds no evidence of data breach"
+  },
+  "telegram": {
+   "id": "149",
+   "url": "https://t.me/boardread/149",
+   "at": "2026-12-08T18:10:33+00:00",
+   "format": "photo"
+  }
+ }
 }
