@@ -83,7 +83,8 @@ def _src_line(src):
 
 
 SUBJECTS = (("ECB", {"venue": "European Central Bank", "topic": "Economy"}),
-            ("10-K", {"venue": "U.S. Securities and Exchange Commission", "topic": "Business"}),
+            ("10-K", [{"venue": "Securities and Exchange Commission", "topic": "Business"}, {"venue": "New York Stock Exchange", "topic": "Business"},
+                     {"venue": "Securities and Exchange Commission Headquarters", "topic": "Business"}]),
             ("", {"venue": "Sand Hill Road", "topic": "Tech"}))   # the institution the lesson explains, else the street of venture funding
 
 
@@ -108,13 +109,13 @@ def step(l, i, pic):
     ev = ev if len(ev) <= 330 else ev[:327].rsplit(" ", 1)[0] + "\u2026"
     what = "From the source table, one row" if sl["evidence"][-1].get("table") else "What the source says"
     body = (FB.head(sl["heading"], FB.scale(sl["heading"], ((40, 66), (70, 58), (999, 50))))
-            + FB.note(sl["body"], 36, FB.WHITE, 22, lh=1.32)
+            + FB.note(sl["body"], 42, FB.WHITE, 22, lh=1.3)
             + '<div style="flex:1;min-height:16px"></div>'
             + FB.rule(0, 0)
             + f'<div data-text style="margin-top:18px;font-size:22px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:{FB.DIM}">{T.e(what)}</div>'
-            + FB.note(f"\u201c{ev}\u201d", 27, FB.DIM, 10, lh=1.35)
+            + FB.note(f"\u201c{ev}\u201d", 29, FB.DIM, 10, lh=1.35)
             + FB.credit("Source: " + src, top=14))
-    return FB.stage(pic[0], pic[1], body, label(l, f"{i} of {n}"), clear=330, spread=True)
+    return FB.stage(pic[0], pic[1], body, label(l, f"{i} of {n}"), clear=520, spread=True)
 
 
 def sources(l, today, pic):

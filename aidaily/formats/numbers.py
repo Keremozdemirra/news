@@ -102,12 +102,12 @@ def figures(d, pic):
 
 
 def source(d, pic):
-    body = (FB.head(d["headline"], FB.scale(d["headline"], ((60, 64), (90, 58), (999, 52))))
+    body = (FB.head(d["headline"], FB.scale(d["headline"], ((60, 76), (90, 68), (999, 60))))
             + '<div style="flex:1;min-height:20px"></div>'
             + FB.note(f'Every figure and line on the last slide is printed in this {d["publisher"]} article of {_day(d["date"])}. '
                       "Lines are cut from the article's sentences without changing a word.", 32, FB.DIM, 0)
             + FB.rule(30, 0) + FB.credit(f"{d['publisher']}, {_day(d['date'])}: {S.short_url(d['url'], 64)}", top=18))
-    return FB.stage(pic[0], pic[1], body, f"Source \u00b7 {_day(d['date'])}", clear=380, spread=True)
+    return FB.stage(pic[0], pic[1], body, f"Source \u00b7 {_day(d['date'])}", clear=500, spread=True)
 
 
 def build(d):
@@ -115,7 +115,8 @@ def build(d):
     cap += ["", f'Source: {d["publisher"]}, {_day(d["date"])}, {d["url"]}', "Figures and lines are printed in the source article.", "",
             "Written by AI from named sources."]
     pic = FB.pick(d["subject"], d["headline"], label(d))
-    return {"slides": [("cover", cover(d, pic)), ("figures", figures(d, pic)), ("source", source(d, pic))], "caption": "\n".join(cap),
+    inner = FB.inner_pic(d["subject"], d["headline"], label(d), pic)
+    return {"slides": [("cover", cover(d, pic)), ("figures", figures(d, inner)), ("source", source(d, inner))], "caption": "\n".join(cap),
             "headline": f'By the numbers: {d["headline"]}', "alts": [f'By the numbers: {", ".join(x["figure"] for x in d["figures"])}.',
             "; ".join(f'{x["figure"]}: {x["clause"]}' for x in d["figures"]), f'Source: {d["publisher"]}, {_day(d["date"])}.'],
             "sources": [{"publisher": d["publisher"], "url": d["url"], "date": d["date"]}], "topic": "By the numbers"}

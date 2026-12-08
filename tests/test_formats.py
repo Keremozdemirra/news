@@ -9,8 +9,32 @@ from pathlib import Path
 from unittest import mock
 
 from aidaily import desk
+from aidaily import templates as T
+from aidaily.formats import fullbleed as FB
 from aidaily.formats import lesson, numbers, quote, ranking, schedule
 from aidaily.formats import sourcing as S
+
+PHOTOS = Path(__file__).parent / "fixtures" / "render_baseline" / "photos"
+ASSETS = {"logo": "", "backer": "", "ticker": None, "logos": [], "logo_names": [], "logo_meta": [], "kind": "scene",
+          "credit": "Photo: Test Author, CC BY 4.0, via Wikimedia Commons", "file": "Test building.jpg", "alt": "",
+          "photo": (PHOTOS / "wide.jpg").resolve().as_uri()}
+_real_story_of = FB.story_of
+
+
+def _with_photo(spec, headline):
+    """The picker needs the network; the tests give every subject a fixture photo, as the desk's own picker would return it."""
+    return dict(_real_story_of(spec, headline), _assets=dict(ASSETS))
+
+
+def setUpModule():
+    global _patch
+    _patch = mock.patch.object(FB, "story_of", _with_photo)
+    _patch.start()
+
+
+def tearDownModule():
+    _patch.stop()
+
 
 MARTIN = ("France threatens to block 'Made in Europe' if Korea and Japan are included\n"
           "PARIS — France is ready to rally allies, French Industry Minister Sébastien Martin said Tuesday.\n"
@@ -80,8 +104,10 @@ class Quote(unittest.TestCase):
         c = quote.make(POST, MARTIN)
         self.assertEqual((c["person"], c["role"], c["date"], c["publisher"]), ("Sébastien Martin", "French Industry Minister", "2026-12-01", "Politico Europe"))
         slides = dict(quote.build(c)["slides"])
-        for part in ("Sébastien Martin", "French Industry Minister", "Politico Europe", "1 Dec 2026"):
+        for part in ("Sébastien Martin", "French Industry Minister"):   # the cover names who said it
             self.assertIn(part, slides["quote"])
+        for part in ("Sébastien Martin", "French Industry Minister", "Politico Europe", "1 Dec 2026"):   # the second slide says where and when
+            self.assertIn(part, slides["context"])
 
     def test_a_story_without_a_person_gives_no_card(self):
         with self.assertRaises(S.Unsourced):
@@ -341,3 +367,76 @@ class Schedule(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FullBleed(unittest.TestCase):
+    """The weekly carousels are photo-led in the system of the feed covers and the stories: every slide carries its subject's
+    photo, none is type on a flat ground, and the foot keeps the desk's 72 px margin."""
+
+    def test_every_slide_of_a_ranking_carries_the_photo_and_its_credit(self):
+        for name, html in ranking.build(DS)["slides"]:
+            self.assertIn("data-photo", html, name)
+            self.assertIn("Archive photo, not from this event", html, name)
+            self.assertIn("Test Author", html, name)
+
+    def test_the_cover_is_the_feed_cover_with_the_format_in_its_label(self):
+        cover = dict(ranking.build(DS)["slides"])["cover"]
+        self.assertIn("data-lockup", cover)
+        self.assertIn("Ranking \u00b7 ", cover)
+        self.assertIn("boardread.", cover)
+        self.assertIn("boardread.news", cover)
+
+    def test_no_slide_is_text_on_a_flat_plate_and_none_carries_an_accent_or_a_newsroom_count(self):
+        for name, html in ranking.build(DS)["slides"]:
+            self.assertNotIn("Reported by", html, name)
+            self.assertNotRegex(html.lower(), r"#(?:ffc|fd0|f5c|ffb|e8b)", name)   # the yellows of the rejected posts
+            self.assertNotIn('class="tab"', html, name)                           # the wordmark's black tab of the old design
+
+    def test_the_foot_row_stands_72_px_from_the_bottom(self):
+        _, html = dict(ranking.build(DS)["slides"]).popitem()
+        self.assertIn(f"bottom:{FB.MB}px", html)
+        self.assertEqual(FB.MB, 72)
+        self.assertEqual(FB.MX, 72)
+
+    def test_a_subject_without_a_licensed_photo_is_not_rendered(self):
+        with mock.patch.object(FB, "story_of", lambda spec, headline: {"headline": headline, "_assets": {**ASSETS, "photo": "", "file": ""}}):
+            with self.assertRaises(S.Unsourced):
+                ranking.build(DS)
+            with self.assertRaises(FB.NoPhoto):
+                FB.pick({"venue": "Nowhere"}, "h", "l")
+
+    def test_a_photo_that_may_not_be_covered_is_not_used_full_bleed(self):
+        with mock.patch.object(FB.cards, "framing", return_value="window"):
+            with self.assertRaises(FB.NoPhoto):
+                FB.pick({"venue": "Somewhere"}, "h", "l")
+
+    def test_the_first_subject_with_a_photo_wins(self):
+        calls = []
+
+        def story_of(spec, headline):
+            calls.append(spec["venue"])
+            return dict(_real_story_of(spec, headline), _assets=dict(ASSETS, photo="" if spec["venue"] == "A" else ASSETS["photo"]))
+        with mock.patch.object(FB, "story_of", story_of):
+            story, a = FB.pick([{"venue": "A"}, {"venue": "B"}], "h", "Label")
+        self.assertEqual(calls, ["A", "B"])
+        self.assertEqual(story["cover_label"], "Label")
+
+    def test_a_portrait_cover_gives_way_to_a_place_on_the_inner_slides(self):
+        person = ({"headline": "h"}, dict(ASSETS, kind="person"))
+        got = FB.inner_pic({"person": "A B", "venue": "Parliament"}, "h", "Quote", person)
+        self.assertEqual(got[1]["kind"], "scene")
+        self.assertIs(FB.inner_pic({"person": "A B"}, "h", "Quote", person), person)
+
+    def test_lessons_name_the_institution_they_explain(self):
+        self.assertEqual(lesson.subject({"title": "How an ECB rate decision reaches you"})["venue"], "European Central Bank")
+        self.assertIn("Securities", lesson.subject({"title": "How to read a 10-K"})[0]["venue"])
+
+    def test_the_slides_pass_the_visual_gate(self):
+        """Needs Chrome: the foot is measured at 72 px from the edge and no text lies on a face or runs into the margin."""
+        from aidaily import render as R
+        from aidaily.formats import render as FR
+        if not Path(R.CHROME).exists() and not __import__("shutil").which("google-chrome"):
+            self.skipTest("no Chrome")
+        files, held = FR.render(ranking.build(DS), tempfile.mkdtemp())
+        self.assertEqual(held, [])
+        self.assertEqual(len(files), 3)

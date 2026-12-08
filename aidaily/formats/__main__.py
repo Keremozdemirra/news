@@ -7,6 +7,7 @@ from datetime import date
 from pathlib import Path
 
 from .. import desk, markets
+from .. import templates as T
 from . import lesson, numbers, quote, ranking, sourcetext
 from . import sourcing as S
 from . import render as FR
@@ -47,6 +48,8 @@ def main(argv):
     for name, make in jobs.items():
         if only and not name.startswith(only):
             continue
+        T.USED.clear()
+        T.BATCH.clear()   # each format is a different day's post: no photo of another preview counts as recently used
         try:
             built = make()
         except S.Unsourced as e:   # the desk holds a format with no source or no photo; the preview says so

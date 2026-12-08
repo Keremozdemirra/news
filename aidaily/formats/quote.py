@@ -60,14 +60,15 @@ def _day(d):
 
 
 def card(c, pic):
-    return FB.cover(pic[0], pic[1], f"\u201c{c['quote']}\u201d", f"Quote \u00b7 {_day(c['date'])}")
+    # a person's own photo names them in the cover's label (cards._named); with any other photo the label must
+    return FB.cover(pic[0], pic[1], f"\u201c{c['quote']}\u201d", f"Quote \u00b7 {c['role']}" if pic[1].get("kind") == "person" else f"Quote \u00b7 {c['person']}, {c['role']}")
 
 
 def context(c, pic):
     para = c["paragraph"]
     shown = para[:520] + ("\u2026" if len(para) > 520 else "")
-    size = 44 if len(shown) < 260 else 38 if len(shown) < 400 else 34
-    body = (FB.head(c["headline"], FB.scale(c["headline"], ((60, 56), (90, 50), (999, 46))))
+    size = 40 if len(shown) < 260 else 34 if len(shown) < 400 else 30
+    body = (FB.note(f"{c['person']}, {c['role']}", 28, FB.DIM, 0, 700) + FB.head(c["headline"], FB.scale(c["headline"], ((60, 40), (90, 38), (999, 36))), top=8)
             + '<div style="flex:1;min-height:20px"></div>'
             + f'<div data-text style="padding:26px 0;border-top:1px solid {FB.HAIR};border-bottom:1px solid {FB.HAIR};font-size:{size}px;font-weight:500;line-height:1.3;color:{FB.WHITE};text-wrap:pretty">{T.t(shown)}</div>'
             + FB.note("The paragraph above is the source's own text, unchanged.", 26, FB.DIM, 20)
@@ -80,6 +81,7 @@ def build(c):
            f'Source: {c["publisher"]}, {_day(c["date"])}, {c["url"]}', "The quote is word for word from the source article.", "",
            "Written by AI from named sources."]
     pic = FB.pick(c["subject"], c["headline"], "Quote")
-    return {"slides": [("quote", card(c, pic)), ("context", context(c, pic))], "caption": "\n".join(cap), "headline": f'{c["person"]}: {c["quote"][:70]}',
+    inner = FB.inner_pic(c["subject"], c["headline"], "Quote", pic)
+    return {"slides": [("quote", card(c, pic)), ("context", context(c, inner))], "caption": "\n".join(cap), "headline": f'{c["person"]}: {c["quote"][:70]}',
             "alts": [f'Quote card: “{c["quote"]}”, {c["person"]}, {c["role"]}.', f'The paragraph the quote comes from, in {c["publisher"]}.'],
             "sources": [{"publisher": c["publisher"], "url": c["url"], "date": c["date"]}], "topic": "Quote"}
