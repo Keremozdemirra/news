@@ -31,13 +31,13 @@ class SharpPhoto(unittest.TestCase):
     def test_a_small_photo_is_never_drawn_past_its_pixels_and_its_ground_is_black(self):
         html = layer((600, 400))
         self.assertIn("width:690px", html)  # 600 x 1.15
-        self.assertIn("brightness(.14)", html)
+        self.assertIn("brightness(.1)", html)
         self.assertNotIn("brightness(.55)", html)
 
-    def test_a_wide_enough_small_photo_runs_edge_to_edge_from_the_top_with_no_ground(self):
+    def test_a_wide_enough_small_photo_runs_edge_to_edge_from_the_top_over_the_dark_ground(self):
         html = layer((1200, 800))
         self.assertIn("width:1080px", html)
-        self.assertNotIn("blur", html)
+        self.assertIn("data-ground", html)
 
     def test_a_portrait_runs_the_frame_width_from_the_top_with_no_ground(self):
         html = layer((2000, 3000))
@@ -47,7 +47,7 @@ class SharpPhoto(unittest.TestCase):
     def test_a_tight_portrait_keeps_its_scale_and_its_sides_melt_into_black(self):
         html = layer((2000, 3000), kind="person", top=330, scale=0.66)
         self.assertIn("width:713px", html)
-        self.assertIn("brightness(.14)", html)
+        self.assertIn("brightness(.1)", html)
 
     def test_a_cached_copy_narrower_than_the_offered_one_is_fetched_again(self):
         from aidaily import entities

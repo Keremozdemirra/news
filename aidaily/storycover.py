@@ -58,10 +58,10 @@ def scene_crop(uri):
 
 MAX_UPSCALE = 1.15  # a photo is never drawn more than this many times its own pixels: beyond it the frame reads as soft
 FRAME_W, FRAME_H = 1080, 1920
-# the ground under a photo that does not reach every edge. It is the photo's own colour at 14% brightness, so it reads as black
+# the ground under a photo that does not reach every edge. It is the photo's own colour at 10% brightness, so it reads as black
 # and no soft enlargement shows (the owner called the old one, at 55%, "very blurry", 8 Dec 2026).
-GROUND = ('<img src="{uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
-          'object-fit:cover;object-position:{pos};filter:blur(60px) brightness(.14)">')
+GROUND = ('<img data-ground src="{uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
+          'object-fit:cover;object-position:{pos};filter:blur(60px) brightness(.1)">')
 
 
 def _dims(uri):
@@ -81,7 +81,7 @@ def sharp_cover(dims, zoom=1.0):
     return max(1.0, min(zoom, MAX_UPSCALE / cover))
 
 
-def _floating(uri, kind, pos, left, top, width, feather_sides, feather_top):
+def _floating(uri, kind, pos, left, top, width, feather_sides, feather_top, ground=None):
     """The photo at `width` px across, sharp, with its edges melting into the frame's black: no enlargement of it fills the
     rest, only the dark ground."""
     masks = []
@@ -92,8 +92,9 @@ def _floating(uri, kind, pos, left, top, width, feather_sides, feather_top):
     if feather_sides:
         masks.append("linear-gradient(to right,transparent 0,#000 110px,#000 calc(100% - 110px),transparent 100%)")
     mask = f"-webkit-mask-image:{','.join(masks)};" + ("-webkit-mask-composite:source-in;" if len(masks) > 1 else "")
-    ground = GROUND.format(uri=uri, pos=pos) if feather_sides or feather_top else ""  # edge to edge from the top: nothing shows round it
-    return (ground
+    if ground is None:
+        ground = feather_sides or feather_top  # edge to edge from the top and tall enough: nothing shows round it
+    return ((GROUND.format(uri=uri, pos=pos) if ground else "")
             + f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;top:{top}px;left:{left}px;width:{width}px;height:auto;{mask}">')
 
 
@@ -124,7 +125,7 @@ def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
         return f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;{box}">'
     # too few pixels for any of the above
     width = min(FRAME_W, round(dims[0] * MAX_UPSCALE)) if dims else FRAME_W
-    return _floating(photo_uri, kind, pos, (FRAME_W - width) // 2, 0, width, width < FRAME_W, False)
+    return _floating(photo_uri, kind, pos, (FRAME_W - width) // 2, 0, width, width < FRAME_W, False, ground=True)
 
 
 def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", logo_credit="", pos=None, shade="", zoom=1.0,
