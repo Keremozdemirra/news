@@ -42,7 +42,7 @@ def _tool():
 
 
 # bumped when the matte's edge treatment changes, so a cut-out made with the old one is not found and is made again
-MATTE = "edge-3"
+MATTE = "edge-4"
 
 
 def name_for(photo, primary=False, stage=False):

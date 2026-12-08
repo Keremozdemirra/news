@@ -688,6 +688,20 @@ class MatteOnItsOwnPhoto(unittest.TestCase):
         self.assertTrue(sizes)
         self.assertEqual([s for s in sizes if s < max(sizes) * 0.004], [], "a small island of alpha stands apart from the subject")
 
+    def test_background_patch_between_collar_and_neck_is_gone_on_the_stage_matte(self):
+        """A patch of the photo's grey wall was caught in the matte between Ratcliffe's collar and neck and showed as a light wedge on
+        the dark field. Box and levels are read off this cut-out: the jacket there is dark, the wall was light."""
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow is not installed")
+        _, cut = self._cut("img-john-ratcliffe-official-photo-jpg.jpg", stage=True)
+        im = Image.open(cut).convert("RGBA")
+        px = im.load()
+        light = sum(1 for y in range(934, 972) for x in range(882, 942)
+                    if px[x, y][3] > 40 and sum(px[x, y][:3]) / 3 > 125)
+        self.assertLess(light, 60, f"{light} light matte pixels (was 536) still stand where the wall was caught")
+
 
 if __name__ == "__main__":
     unittest.main()
