@@ -98,7 +98,7 @@ def measure(args):
         T.FALLBACKS = fallbacks
     story = story_of(post)
     sport = post.get("topic") == "Sport"
-    head_ = story["headline"]
+    head_ = story["headline"].lower()  # templates.assets passes the lowercased headline
     co = story["company"]
     log = {"tried": [], "rejected": []}
     phase = ["subjects"]  # "scene" while the vetted scene list is tried: its rejections are not a subject's
