@@ -82,7 +82,7 @@ STORIES = {
               P(SAVE % "11-22-23 1", .53, .42, "push", True, 1.0, .2, who="Chuck Schumer"),
               P(SAVE % "11-18-52 1", .7, .45, "drift_l", False, place="Stop the SAVE Act rally, Washington"),
               P("Senate Majority Leader Chuck Schumer (D-NY) (50932452778).jpg", .4, .3, "push", True, 1.0, .06, who="Chuck Schumer", solo=True),
-              P("Chuck Schumer official photo.jpg", .5, .25, "push", True, 1.0, .06, who="Chuck Schumer", solo=True),
+              P("Charles Schumer (37916556572).jpg", .37, .40, "push", True, 1.0, .06, who="Chuck Schumer", solo=True, role="At the Capitol"),
               P("The New York Times Building at sunset, 2021-09-30.jpg", .5, .5, "push", False, place="The New York Times building, New York"),
               P("Russell Senate Office Building (53830790092).jpg", .5, .5, "drift_r", False, place="Russell Senate Office Building, Washington")],
         sentences=[

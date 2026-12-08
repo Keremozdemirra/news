@@ -346,6 +346,15 @@ class CalloutTiming(unittest.TestCase):
         sh = {"callout": ("$345M", "In donations"), "t0": 10.0, "t1": 14.0}
         self.assertAlmostEqual(N.callout_start(sh, [("over", 10.5, 10.7), ("$345", 11.0, 11.5), ("million", 11.5, 12.0)]), 0.9)
 
+    def test_a_split_shot_keeps_the_figure_on_the_part_that_speaks_its_number(self):
+        words = [("Schumer", 5.0, 5.4), ("is", 5.4, 5.5), ("76.", 5.5, 6.0), ("He", 6.2, 6.3), ("first", 6.3, 6.6), ("won", 6.6, 6.8),
+                 ("office", 6.8, 7.2), ("in", 7.2, 7.3), ("1974,", 8.3, 8.9), ("to", 9.0, 9.1), ("the", 9.1, 9.2), ("Assembly.", 9.2, 9.8)]
+        plan = [{"pic": 0, "t0": 0.0, "t1": 3.0, "sentence": 0}, {"pic": 1, "t0": 3.0, "t1": 10.0, "sentence": 1, "callout": ("1974", "Assembly seat")}]
+        out = N.split_long(plan, [{"move": "push"}, {"move": "push"}], words)
+        self.assertEqual(len(out), 3)
+        self.assertIsNone(out[1].get("callout"))
+        self.assertEqual(out[2]["callout"], ("1974", "Assembly seat"))
+
     def test_no_matching_word_starts_with_the_shot(self):
         sh = {"callout": ("1974", "x"), "t0": 0.0, "t1": 4.0}
         self.assertEqual(N.callout_start(sh, [("hello", 1.0, 1.5)]), 0.1)

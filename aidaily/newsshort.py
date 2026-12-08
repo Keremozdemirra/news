@@ -422,15 +422,21 @@ def shot_strap(pic, callout=False):
     return (name, role) if (name or role) else None
 
 
-def callout_start(sh, words):
-    """Seconds into the shot at which its large figure appears: on the spoken number it belongs to ("1974", "$345M" -> the word "$345"),
-    so a stat card never sits over words that come before it. A figure with no digit match, or no match inside the shot, starts with the shot."""
-    digits = re.sub(r"\D", "", sh["callout"][0])
+def callout_word(callout, words, t0, t1):
+    """Start time of the spoken number a large figure belongs to ("1974", "$345M" -> the word "$345") inside [t0, t1), or None."""
+    digits = re.sub(r"\D", "", callout[0])
     if digits:
         for w, a, _ in words:
-            if sh["t0"] - 0.1 <= a < sh["t1"] - 0.3 and re.sub(r"\D", "", w) == digits:
-                return max(0.1, a - sh["t0"] - 0.1)
-    return 0.1
+            if t0 - 0.1 <= a < t1 - 0.3 and re.sub(r"\D", "", w) == digits:
+                return a
+    return None
+
+
+def callout_start(sh, words):
+    """Seconds into the shot at which its large figure appears: on the spoken number it belongs to, so a stat card never sits over words
+    that come before it. A figure with no digit match inside the shot starts with the shot."""
+    a = callout_word(sh["callout"], words, sh["t0"], sh["t1"])
+    return 0.1 if a is None else max(0.1, a - sh["t0"] - 0.1)
 
 
 def callout_layer(big, small):
@@ -862,7 +868,12 @@ def split_long(plan, pics, words):
             mid = sh["t0"] + dur / 2
             inside = [a for _, a, _ in words if sh["t0"] + 1.8 < a < sh["t1"] - 1.8]
             cut = (min(inside, key=lambda a: abs(a - mid)) - 0.05) if inside else mid
-            out += [dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))]
+            first, second = dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))
+            if sh.get("callout"):  # the figure rides with the part that speaks its number
+                at = callout_word(sh["callout"], words, sh["t0"], sh["t1"])
+                if at is not None and at >= cut - 0.05:
+                    first["callout"], second["callout"] = None, sh["callout"]
+            out += [first, second]
         else:
             out.append(sh)
     return out
