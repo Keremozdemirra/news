@@ -181,7 +181,7 @@ def build(now=None, out=None, post=None):
             st.setdefault("set_aside", {})[p["id"]] = now.isoformat(timespec="seconds")
             print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
             continue
-        rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "caption": cap,
+        rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "voice_plan": info.get("voice_plan"), "caption": cap,
                "seconds": info.get("seconds")}
         if post is not None:  # a local sample leaves no state
             return rec

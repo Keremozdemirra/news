@@ -170,8 +170,9 @@ class SharedAndCounted(unittest.TestCase):
         from aidaily import desk
         today = f"{desk.now():%Y-%m-%d}T09:00:00"
         with mock.patch.object(shorts, "_state", return_value={"attempted": {"a": {"narrated": True, "at": today}}}), \
-                mock.patch.object(desk, "_load", return_value={"reels": [{"narrated": True, "attempted": today}, {"narrated": False, "attempted": today}]}):
-            self.assertEqual(A.narrated_today(), 2)
+                mock.patch.object(desk, "_load", return_value={"reels": [{"post": "b", "narrated": True, "attempted": today}, {"post": "c", "narrated": False, "attempted": today},
+                                                                    {"post": "a", "narrated": True, "attempted": today}]}):
+            self.assertEqual(A.narrated_today(), 2)       # a and b: the Short and the trial Reel of story a share one voice
 
     def test_a_video_built_for_one_lane_is_found_for_the_other(self):
         from aidaily import desk
@@ -236,7 +237,7 @@ class Silent(unittest.TestCase):
             return {"seconds": 20.0, "beats": [(0.0, 20.0, 0)]}
         silent = N.silent_speak
         pic = {"path": Path("p.jpg"), "credit": "Photo: X, CC0", "kind": "place", "name": "a.jpg"}
-        with mock.patch.object(A, "voice_wanted", return_value=True), mock.patch.object(A, "gather", return_value=[pic]), \
+        with mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=[pic]), \
                 mock.patch.object(N, "build", fake_build), mock.patch("aidaily.voice.api_key", return_value="k"):
             info = {}
             A.build(POST, "/tmp/never-written.mp4", info=info, script="One sentence here. Another sentence here.")

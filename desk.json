@@ -299,7 +299,7 @@
     "today_card": true,
     "shorts_voice": true,
     "shorts_voice_id": "",
-    "shorts_voice_per_day": 12,
+    "shorts_voice_per_day": 2,
     "trial_reels": true,
     "trial_reels_per_day": 8,
     "shorts_voice_model": "eleven_v4",

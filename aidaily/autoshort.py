@@ -38,12 +38,22 @@ def cfg(name, default):
 
 
 def narrated_today():
-    """Narrated videos made today by either lane: the YouTube Shorts (state/shorts.json) and the trial Reels (state/trial-reels.json)."""
+    """Distinct stories with a voiced video made today. The Short and the trial Reel of a story share one video, so one voice counts once:
+    a Short's record is keyed by the story id, a trial Reel's names its story."""
     from . import shorts
     day = f"{desk.now():%Y-%m-%d}"
-    shorts_n = sum(1 for v in shorts._state().get("attempted", {}).values() if v.get("narrated") and (v.get("at") or "").startswith(day))
-    trial_n = sum(1 for r in desk._load(desk.STATE / "trial-reels.json", {}).get("reels", []) if r.get("narrated") and (r.get("attempted") or "").startswith(day))
-    return shorts_n + trial_n
+    ids = {k for k, v in shorts._state().get("attempted", {}).items() if v.get("narrated") and (v.get("at") or "").startswith(day)}
+    ids |= {r["post"] for r in desk._load(desk.STATE / "trial-reels.json", {}).get("reels", []) if r.get("narrated") and (r.get("attempted") or "").startswith(day)}
+    return len(ids)
+
+
+def voice_for(post, n_pics):
+    """(voiced, plan): the gate (switch, key, credits) first, then the selector (voiceplan.decide). The plan is the record kept with the video."""
+    from . import voiceplan
+    if not voice_wanted():
+        return False, {"voiced": False, "why": "voice gate: off, no key, the day's voices used or no credits"}
+    plan = voiceplan.decide(post, n_pics, narrated_today())
+    return plan["voiced"], plan
 
 
 def voice_wanted():
@@ -70,7 +80,7 @@ def register(post_id, relpath, info, lane="trial"):
     """Record a built video of a story (a path under media/) so the other lane posts it instead of rendering again."""
     reg = desk._load(desk.STATE / "built-videos.json", {})
     reg[post_id] = {"file": relpath, "lane": lane, "at": desk.now().isoformat(timespec="seconds"),
-                    "info": {k: info.get(k) for k in ("structure", "layout", "seconds", "narrated", "voice", "credits", "credit") if info.get(k) is not None}}
+                    "info": {k: info.get(k) for k in ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit") if info.get(k) is not None}}
     cutoff = (desk.now() - timedelta(days=3)).isoformat(timespec="seconds")
     desk._save(desk.STATE / "built-videos.json", {k: v for k, v in reg.items() if v.get("at", "") >= cutoff})
 
@@ -311,8 +321,6 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
     from . import voice
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg not found")
-    voiced = speak_fn is None and (narrate if narrate is not None else voice_wanted())
-    key = voice.api_key() if voiced else ""
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     sentences = script_for(post, script, write)
@@ -323,6 +331,14 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         pics = gather(post, tmp, fetch)
         if not pics:
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
+        plan = {}
+        if speak_fn is not None:
+            voiced = False
+        elif narrate is not None:
+            voiced = narrate
+        else:
+            voiced, plan = voice_for(post, len(pics))
+        key = voice.api_key() if voiced else ""
         spec = spec_for(post, pics, sentences)
         spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
         N.VOICE_ID = voice_id_ or voice_id()
@@ -338,6 +354,6 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used))
     if info is not None:
         info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": N.VOICE_ID} if voiced else {}),
-                    pictures=len({b[2] for b in built["beats"]}), beats=built["beats"], sentences=sentences, credits=credits,
+                    pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, beats=built["beats"], sentences=sentences, credits=credits,
                     files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)

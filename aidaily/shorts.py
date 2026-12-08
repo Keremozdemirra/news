@@ -987,6 +987,7 @@ def run(http=_http, render=build):
         headline = post["headlines"][0] if post else metadata_job(job)["snippet"]["title"]
         rec = {"at": desk.now().isoformat(timespec="seconds"), "headline": headline, "structure": info["structure"],
                **({"narrated": True, "voice": info.get("voice", "")} if info.get("narrated") else {}),
+               **({"voice_plan": info["voice_plan"]} if info.get("voice_plan") else {}),
                **({"hook_cover": info["hook_cover"]} if info.get("hook_cover") else {}),
                **({"layout": info["layout"]} if info.get("layout") else {}), **({"footage": clip["id"]} if clip else {}),
                **({"lane": desk.lane(post)} if post and desk.lane(post) else {}),
