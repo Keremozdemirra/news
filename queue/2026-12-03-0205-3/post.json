@@ -172,5 +172,30 @@
    "views": 1,
    "at": "2026-12-07T06:03:12+00:00"
   }
+ },
+ "corrections": {
+  "09a385530b": {
+   "bluesky": {
+    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n463gu76gl2i",
+    "at": "2026-12-08T14:42:21+00:00"
+   },
+   "threads": {
+    "id": "18115089890269438",
+    "at": "2026-12-08T14:42:21+00:00"
+   },
+   "facebook": {
+    "error": "FB_PAGE_TOKEN, FB_PAGE_ID",
+    "tries": 0
+   },
+   "telegram": {
+    "id": "147",
+    "mode": "reply",
+    "at": "2026-12-08T14:42:21+00:00"
+   },
+   "instagram": {
+    "id": "18120572000043644",
+    "at": "2026-12-08T14:42:21+00:00"
+   }
+  }
  }
 }

@@ -36,6 +36,20 @@
     "instagram": "Thanks — this has been corrected: https://boardread.news/s/2026-11-30-0007-1/"
    },
    "created": "2026-12-02T14:12:22+00:00"
+  },
+  "09a385530b": {
+   "post": "2026-12-03-0205-3",
+   "headline": "Bennett rules out backing an Eisenkot minority government that relies on the Joint List",
+   "right": "The headline now says Bennett ruled out backing an Eisenkot minority government that relies on the Joint List.",
+   "text": "d0a171560296",
+   "channels": {
+    "bluesky": "Thanks — this has been corrected: https://boardread.news/s/2026-12-03-0205-3/",
+    "threads": "Thanks — this has been corrected: https://boardread.news/s/2026-12-03-0205-3/",
+    "facebook": "Thanks — this has been corrected: https://boardread.news/s/2026-12-03-0205-3/",
+    "telegram": "Thanks — this has been corrected: https://boardread.news/s/2026-12-03-0205-3/",
+    "instagram": "Thanks — this has been corrected: https://boardread.news/s/2026-12-03-0205-3/"
+   },
+   "created": "2026-12-08T14:42:21+00:00"
   }
  },
  "approved": {
@@ -56,6 +70,12 @@
    "by": "template",
    "text": "02411e32996f",
    "post": "2026-11-30-0007-1"
+  },
+  "09a385530b": {
+   "at": "2026-12-08T14:42:21+00:00",
+   "by": "template",
+   "text": "d0a171560296",
+   "post": "2026-12-03-0205-3"
   }
  }
 }

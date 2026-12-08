@@ -809,6 +809,28 @@
    "numbers": ""
   }
  ],
+ "2026-12-03-0205-3": [
+  {
+   "at": "2026-12-03T02:05:54+00:00",
+   "sha": "0b155e835d988eedefaa416ccc580c874fd85fa6",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "Bennett rules out joining a minority government led by Eisenkot",
+   "dek": "Former Israeli Prime Minister Naftali Bennett rejects a government that relies on Arab party support, four days before Gadi Eisenkot's initial deadline.",
+   "body": "Gadi Eisenkot seeks to form a government that removes Benjamin Netanyahu from power. Bennett's refusal complicates that effort.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-08T14:35:22+00:00",
+   "sha": "9ec9b49e1d95564592b22ccbf83aeb671b2ef59d",
+   "kind": "correction",
+   "reason": "Correction: The headline now says Bennett ruled out backing an Eisenkot minority government that relies on the Joint List.",
+   "headline": "Bennett rules out backing an Eisenkot minority government that relies on the Joint List",
+   "dek": "Former Israeli Prime Minister Naftali Bennett says his party will not back a government dependent on the Arab-led Joint List, four days before Gadi Eisenkot's initial deadline.",
+   "body": "Gadi Eisenkot seeks to form a government that removes Benjamin Netanyahu from power. Bennett's refusal complicates that effort.",
+   "numbers": ""
+  }
+ ],
  "2026-12-07-0821-3": [
   {
    "at": "2026-12-07T08:21:53+00:00",
