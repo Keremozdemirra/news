@@ -122,6 +122,17 @@ class PlacePictures(unittest.TestCase):
         self.assertEqual(len(self._gather("RAAF Darwin control tower.jpg")), 1)
 
 
+class Labels(unittest.TestCase):
+    def test_a_person_picture_names_the_person_and_a_venue_picture_the_venue(self):
+        self.assertEqual(A.label_for("person", {"person": "Michele Bullock"}, "x.jpg"), {"who": "Michele Bullock"})
+        self.assertEqual(A.label_for("place", {"venue": "Federal Court of Australia"}, "x.jpg"), {"place": "Federal Court of Australia"})
+
+    def test_a_company_is_named_only_when_the_file_s_title_names_it(self):
+        post = {"company": "SpaceX", "image_query": "Grok chatbot"}
+        self.assertEqual(A.label_for("company", post, "SpaceX Headquarters, Hawthorne, CA.jpg"), {"place": "SpaceX"})
+        self.assertEqual(A.label_for("company", post, "The New York Times Building at sunset.jpg"), {})
+
+
 class Voice(unittest.TestCase):
     def test_the_voice_is_the_newsreader_unless_the_desk_names_another(self):
         with mock.patch.object(A, "cfg", return_value=""):

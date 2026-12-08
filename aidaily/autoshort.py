@@ -160,9 +160,17 @@ def mark_faces(pic, named):
 
 
 def label_for(kind, post, file_name):
+    """The name line a picture may carry: the named person for a person's picture; the venue the post names for a place picture; the company
+    only when the file's own title names it (a SpaceX building, not the Times building filed under the same story). Otherwise none: the shot
+    carries only its File photo label, never a name the picture does not show."""
     if kind == "person":
         return {"who": post.get("person", "")}
-    return {"place": (post.get("venue") or post.get("image_query") or post.get("company") or "").strip()} if (post.get("venue") or post.get("image_query") or post.get("company")) else {}
+    venue, company = (post.get("venue") or "").strip(), (post.get("company") or "").strip()
+    if kind == "place" and venue:
+        return {"place": venue}
+    if company and company.lower() in file_name.lower():
+        return {"place": company}
+    return {}
 
 
 def gather(post, tmp, fetch=True, story_day=None):
