@@ -265,20 +265,20 @@ class AdsTxt(unittest.TestCase):
 
 
 class ShareCardDark(unittest.TestCase):
-    """The link-preview image uses the social covers' field, tab and cover headline (post design v3)."""
+    """The link-preview image uses the social covers' look (full-bleed photo, black fade, white sans) and cover headline."""
     P = {"id": "x-1", "headlines": ["Full headline that runs long, with every qualifier the article carries"], "cover": "Short cover headline", "topic": "World",
          "sources": ["Reuters", "BBC"]}
 
-    def test_dark_ground_accent_and_the_cover_headline(self):
-        from aidaily import templates
+    def test_black_ground_fade_and_the_cover_headline(self):
         h = site.card_html(self.P)
-        self.assertIn(f"background:{templates.FIELD}", h)   # the v3 field, with the wordmark on its tab
-        self.assertIn('class="tab"', h)
-        self.assertNotIn("gradient", h)
-        self.assertNotIn("background:#fff", h)
+        self.assertIn("background:#000", h)                   # the approved cover look: black ground, no paper field
+        self.assertIn("linear-gradient(to top,#000", h)       # the fade that carries the headline
+        self.assertIn("boardread.</div>", h)
+        self.assertNotIn('class="tab"', h)
+        self.assertNotIn("Newsreader", h)
         self.assertIn("Short cover headline", h)
         self.assertNotIn("every qualifier", h)
-        self.assertNotIn("newsrooms", h)                      # v3: the card face carries no count of newsrooms
+        self.assertNotIn("newsrooms", h)                      # no count of newsrooms on a card face
 
     def test_a_story_without_a_cover_headline_sets_its_headline(self):
         h = site.card_html({k: v for k, v in self.P.items() if k != "cover"})

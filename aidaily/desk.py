@@ -3114,7 +3114,7 @@ def data_carousel():
 
 
 def _s_follow(day, label):
-    return [_queue_story(f"{day}-follow", R.T.story_follow(CONFIG["handle"], "The news that moves business.", label), "Follow",
+    return [_queue_story(f"{day}-follow", R.T.story_follow(CONFIG["handle"], "Business and world news.", label), "Follow",
                          user_tags=[{"username": CONFIG["handle"].lstrip("@"), "x": 0.5, "y": 0.5}])]
 
 
