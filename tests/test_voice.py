@@ -133,7 +133,6 @@ class FixedCopy(unittest.TestCase):
             text = html.replace("&middot;", " ")
             import re
             plain = re.sub(r"<[^>]+>", " ", text)
-            plain = plain.replace("Written by AI from the sources listed", "")
             self.assertEqual(copy.tells(plain), [], name)
             self.assertFalse(copy.NOT_BUT.search(plain), name)
             self.assertNotRegex(plain, "[—–]", name)
@@ -144,12 +143,12 @@ class FixedCopy(unittest.TestCase):
             self.assertEqual(copy.tells(intro), [], topic)
 
     def test_disclosure_survives(self):
-        self.assertIn("Written by AI from the sources listed", site.standards_page())
-        self.assertIn("Written by AI", site.about_page() + site.standards_page())
+        self.assertIn("Each article says it was written by an AI model.", site.standards_page())
+        self.assertIn("written by AI", site.about_page())
 
     def test_caption_lines_are_short_and_plain(self):
-        for line in (desk.CONFIG["send_line"], desk.CONFIG["source_line"], *desk.CONFIG["source_replies"],
-                     *(r["line"] for r in desk.CONFIG["send_prompts"])):
+        # the generic send_line and send_prompts are gone (owner, 8 Dec 2026); what is left are the SOURCE comment line and its replies
+        for line in (desk.CONFIG["source_line"], *desk.CONFIG["source_replies"]):
             self.assertLess(len(line), 60, line)
             self.assertEqual(copy.tells(line.replace("?", ".")), [], line)
         self.assertEqual(desk.CONFIG["source_keyword"], "SOURCE")

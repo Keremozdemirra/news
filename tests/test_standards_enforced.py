@@ -16,12 +16,12 @@ ENFORCED = {
         "test_site.SitePages.test_story_page_has_sources_share_links_related_and_neighbours",
         "test_standards_enforced.Standards.test_each_named_newsroom_has_its_own_link",
         "test_accuracy.Sources.test_apply_drops_them_before_the_post_is_built"],
-    "An AI model writes each article from the source text.": [
+    "An AI model writes it from the source text.": [
         "test_standards_enforced.Standards.test_the_model_that_wrote_a_story_is_kept_on_it"],
-    "Every number must appear in the source.": ["test_copy.Copy.test_invented_number_falls_back_to_source"],
-    "Commentary is rejected before publishing.": ["test_copy.Grounding.test_commentary_closers_are_caught",
-                                                  "test_desk.Replies.test_rejects_commentary"],
-    'Every article says "Written by AI from the sources listed".': [
+    "Code checks it before publishing: every number must appear in the source, and commentary is rejected.": [
+        "test_copy.Copy.test_invented_number_falls_back_to_source", "test_copy.Grounding.test_commentary_closers_are_caught",
+        "test_desk.Replies.test_rejects_commentary"],
+    "Each article says it was written by an AI model.": [
         "test_site.SiteMeta.test_story_page_structured_data_and_footer",
         "test_desk.Hashtags.test_caption_order_body_sources_send_tags_then_ai_note"],
     "Images are licensed and credited under the picture.": ["test_photo_meta.PhotoMeta.test_a_photo_without_meta_fails",
@@ -43,7 +43,7 @@ ENFORCED = {
 }
 NOT_A_RULE = {
     "Sources are named and linked.": "heading of the next sentence",
-    "AI writes, code checks.": "heading of the next four sentences",
+    "AI writes each article.": "heading of the next three sentences",
     "No original reporting.": "heading of the next sentence",
     "Photos are credited.": "heading of the next three sentences",
     "Logos are their owners' marks.": "heading of the next two sentences",
@@ -55,7 +55,7 @@ NOT_A_RULE = {
 UNENFORCED = {
     "BoardRead summarises named reporting and has no anonymous sources of its own.":
         "true by construction (the desk has no reporter), but no test can show a source is not anonymous",
-    "It may not show the event.": "what a photo shows of an event is a judgment; photofit and the scene gate test the topic, not the absence of the event",
+    "A photo may not show the event.": "what a photo shows of an event is a judgment; photofit and the scene gate test the topic, not the absence of the event",
 }
 
 

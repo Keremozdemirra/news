@@ -1698,12 +1698,12 @@ def about_page():
 <ol class="steps">
 <li><div><b>Read.</b> Every 30 minutes the desk fetches {feeds_scanned()} feeds from newsrooms and research labs.</div></li>
 <li><div><b>Rank.</b> Coverage of one event becomes one article. Only articles above a fixed importance bar and under a day old go on.</div></li>
-<li><div><b>Write.</b> An AI model writes a short report from the text of the sources. It has no other input and no tools.</div></li>
+<li><div><b>Write.</b> An AI model writes a short report from the text of the sources, with no other input and no tools.</div></li>
 <li><div><b>Check.</b> Code checks the text before anything is public. Every number must appear in the source. Commentary is rejected. Stories about violence, abuse and deaths from accidents or disasters are skipped.</div></li>
 <li><div><b>Publish.</b> Each article names its newsrooms and links to them. Photos are licensed and credited.</div></li>
 </ol>
 <h2>Limits</h2>
-<p>BoardRead does no original reporting. It summarises named newsrooms and says which. Opinion and speculation are not published.</p>
+<p>BoardRead does no original reporting. Its articles summarise named newsrooms and say which. Opinion and speculation are not published.</p>
 <h2>Follow</h2>
 <p>BoardRead is on <a href="{BASE}/feed.xml">RSS</a> (the latest 50, no Sport){follow}. Sport has <a href="{BASE}/sport/feed.xml">its own feed</a>, and so does every section and company. The <a href="{BASE}/follow/">Follow page</a> says what each channel sends.</p>
 {PREFERRED}<h2>Daily email</h2>
@@ -1720,7 +1720,7 @@ def standards_page():
 <li><b>Sources are named and linked.</b> Every article lists its newsrooms and links to each original.</li>
 <li><b>AI writes each article.</b> An AI model writes it from the source text. Code checks it before publishing: every number must appear in the source, and commentary is rejected. Each article says it was written by an AI model.</li>
 <li><b>No original reporting.</b> BoardRead summarises named reporting and has no anonymous sources of its own.</li>
-<li><b>Photos are credited.</b> Images are licensed and credited under the picture. A photo shows the topic. It may not show the event.</li>
+<li><b>Photos are credited.</b> Images are licensed and credited under the picture. A photo shows the topic. A photo may not show the event.</li>
 <li><b>Logos are their owners' marks.</b> A company logo is used only from a public-domain source or the company's own press kit, with the source kept on record, and never on a story about a lawsuit, a death, fraud or layoffs. BoardRead is not affiliated with, endorsed by or sponsored by any company whose name or logo appears here.</li>
 <li><b>Times are UTC.</b></li>
 <li><b>Topics we skip.</b> The desk does not cover violence, abuse or deaths from accidents and disasters. The death of a public figure is reported as news.</li>

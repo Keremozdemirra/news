@@ -22,7 +22,7 @@ class ArticleLines(unittest.TestCase):
 
     def test_the_authorship_line_is_visible_and_links_the_policy_pages(self):
         h = self.page(art())
-        self.assertIn('<p class="process"><b>Written by an AI model, not a person,</b>', h)
+        self.assertIn('<p class="process"><b>Written by an AI model</b>', h)
         for path in ("/about/", "/standards/", "/corrections/"):
             self.assertIn(f'href="{site.BASE}{path}"', h.split('class="process"')[1].split("</p>")[0])
         self.assertLess(h.index('class="process"'), h.index('class="art-body"'))
@@ -31,7 +31,7 @@ class ArticleLines(unittest.TestCase):
         ld = site.article_ld(art(), None)
         self.assertEqual(ld["author"]["name"], "BoardRead")
         self.assertEqual(ld["publisher"]["name"], "BoardRead")
-        self.assertIn("AI model, not a person", ld["backstory"])
+        self.assertIn("Written by an AI model", ld["backstory"])
         self.assertIn("reuters", ld["backstory"].lower())
 
     def test_added_line_only_when_the_desk_stored_a_contribution(self):
