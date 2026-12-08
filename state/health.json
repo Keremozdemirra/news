@@ -24,13 +24,13 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-site": "The site workflow failed 19 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48024156048)).",
+  "wf-site": "The site workflow failed 17 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48027479320)).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47975287634)).",
-  "silent-instagram": "Instagram has sent nothing for 66 hours (last at 03 Dec 12:31 UTC); cooling down until 00:00 UTC.",
+  "silent-instagram": "Instagram has sent nothing for 67 hours (last at 03 Dec 12:31 UTC); cooling down until 00:00 UTC.",
   "silent-threads": "Threads has sent nothing for 65 hours (last at 03 Dec 14:11 UTC); cooling down until 00:00 UTC.",
   "silent-bluesky": "Bluesky has sent nothing for 11 hours (last at 07 Dec 12:00 UTC); cooling down until 00:00 UTC.",
   "silent-telegram": "Telegram has sent nothing for 11 hours (last at 07 Dec 12:00 UTC); cooling down until 00:00 UTC.",
-  "strong-story-held": "13 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 10 more.",
+  "strong-story-held": "14 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 11 more.",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data.",
   "step-instagram-account-read": "The step 'instagram account read' failed in 145 runs in a row, last at 2026-12-07 12:10 UTC: IGError: GET 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Ao0nho. Trace: state/step-failures.json."
  }
