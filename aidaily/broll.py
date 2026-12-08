@@ -119,7 +119,23 @@ def fits(clip, headline, min_seconds=0):
         return False
     if clip.get("skip") and re.search(clip["skip"], headline or "", re.I):
         return False
-    return scenes.fits(clip, headline)
+    if not scenes.fits(clip, headline):
+        return False
+    return names_the_subject(clip, headline)
+
+
+def names_the_subject(clip, headline):
+    """The rule of the search (footage.relevance) applied to the library: the story's specific subject (the named person, company,
+    product, mission or place; not a country, an agency or a date) must appear in the clip's title or description, else there is
+    no clip. A regex on a kind of thing put a rice harvest under Declan Rice, a traffic timelapse under Trump's pardons, a rocket launch
+    under the Roman Space Telescope's first images and the ISS under an Nvidia story (owner, 8 Dec 2026)."""
+    from . import footage as F
+    named = [n for n in F.subjects({"headlines": [headline or ""]}) if n.lower() not in F.GENERIC]
+    if not named:
+        return False
+    squash = lambda t: re.sub(r"[\s\-_]+", "", str(t).lower().replace("\u2019", "'"))  # noqa: E731
+    text = squash(" ".join(str(clip.get(k, "")) for k in ("id", "file", "nasa_id", "alt", "title")))
+    return any(squash(n) in text for n in named)
 
 
 def best(post, used=(), min_seconds=0, seed="", search=True):

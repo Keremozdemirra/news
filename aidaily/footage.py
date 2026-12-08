@@ -75,7 +75,13 @@ def subjects(post):
     """Named subjects of the story: company, person, and the capitalised names in the headline."""
     head = post["headlines"][0]
     names = [post.get("company"), post.get("person")]
-    names += re.findall(r"(?<![.!?] )\b[A-Z][A-Za-z0-9\-]+(?: [A-Z0-9][A-Za-z0-9\-]*)*", head)
+    # a headline's first word is capitalised whatever it is: "Hurricane batters Jamaica" names no hurricane and "Documents say ..." no
+    # document. A single first word counts only as the story's own company or person (the record names it); a first word that
+    # opens a longer name ("Declan Rice", "Roman Space Telescope") counts as that name.
+    for m in re.finditer(r"(?<![.!?] )\b[A-Z][A-Za-z0-9\-]+(?: [A-Z0-9][A-Za-z0-9\-]*)*", head):
+        if m.start() == 0 and " " not in m.group(0) and m.group(0).lower() not in {(n or "").lower() for n in names}:
+            continue
+        names.append(m.group(0))
     out = []
     for n in names:
         n = (n or "").strip()
