@@ -36,6 +36,9 @@ STATE = HERE / "state"
 PAUSED = HERE / "PAUSED"
 # images live on the `media` branch, checked out here by scripts/media.sh, so main's history stays small
 MEDIA = HERE / "media"
+# the clean photo kept beside a post: a story draws a landscape photo 1920 px tall, so the longer side is kept up to 3200 px (never
+# enlarged) at JPEG quality 92; the site makes its own 960 and 480 px copies from it
+PHOTO_MAX = 3200
 
 
 def now():
@@ -3978,7 +3981,7 @@ def queue(day_dir, batch=None, render=True):
             # card and another on the site (0016-1: an author's portrait on the card, a stadium on the page)
             src = m.get("photo") or s.get("_assets", {}).get("photo", "")
             if src.startswith("file://"):
-                R.thumb(Path(urllib.parse.unquote(urllib.parse.urlparse(src).path)), img / "photo.jpg", 1400)
+                R.thumb(Path(urllib.parse.unquote(urllib.parse.urlparse(src).path)), img / "photo.jpg", PHOTO_MAX, quality=92)
             # A fitting archive clip replaces the still wherever the post goes, web tier included (Threads and
             # Bluesky carry web posts). Without a clip, the moving photo is the A/B test: Instagram-tier posts only,
             # per_day a day (videos_last_24h reads the queue on disk, this run's earlier posts included).

@@ -220,7 +220,7 @@ class Card(unittest.TestCase):
             self.assertNotIn(Path(f.name).resolve().as_uri(), html_)
             self.assertIn("Lab ships a model", html_)
             self.assertIn(".c-grad", html_)
-            self.assertIn("CC BY 4.0, via Wikimedia Commons. Edited", CV.layer_html(s, "card", "base"))
+            self.assertIn("CC BY 4.0, via Wikimedia Commons, edited", CV.layer_html(s, "card", "base"))
             self.assertIn("height:1920px", CV.layer_html(s, "reel", "base"))
             # the still card is unchanged: its photo is still in it
             self.assertIn(Path(f.name).resolve().as_uri(), render.T.card(s))

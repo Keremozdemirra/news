@@ -15,12 +15,18 @@ MAC_CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 CHROME = MAC_CHROME if Path(MAC_CHROME).exists() else (shutil.which("google-chrome") or shutil.which("chromium") or "google-chrome")
 
 
-def thumb(src, out, width):
-    """A smaller JPEG for the web pages, so a reader on a phone does not pull the 1080 px card."""
+def thumb(src, out, width, quality=80):
+    """A smaller JPEG for the web pages, so a reader on a phone does not pull the 1080 px card. `width` is a ceiling on the longer
+    side: a picture already smaller is only re-encoded, never enlarged (sips -Z and an ffmpeg scale both enlarge, which made a 800 px
+    photo a soft 1400 px one)."""
+    from . import focus
+    size = focus.jpeg_size(src)
+    if size and max(size) <= width:
+        width = max(size)
     if shutil.which("sips"):
-        cmd = ["sips", "-Z", str(width), "-s", "format", "jpeg", "-s", "formatOptions", "80", str(src), "--out", str(out)]
+        cmd = ["sips", "-Z", str(width), "-s", "format", "jpeg", "-s", "formatOptions", str(quality), str(src), "--out", str(out)]
     else:
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", f"scale={width}:-2", "-q:v", "4", str(out)]
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vf", f"scale='min({width},iw)':-2", "-q:v", str(2 if quality >= 90 else 4), str(out)]
     subprocess.run(cmd, check=True, capture_output=True, timeout=60)
     return out
 

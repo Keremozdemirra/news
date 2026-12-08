@@ -863,7 +863,7 @@ def _former_office():
     return entities.FORMER_OFFICE
 
 
-def plate_cover(story, layout, a, title, dark):
+def plate_cover(story, layout, a, title, dark, motion=False):
     """The cover whose photo fills the card (the owner's direction of 7 Dec 2026, from the Barron's grid and the first posts
     of 30 Nov to 1 Dec): the photo full bleed in its own colours, a soft black fade rising from the bottom that carries the
     headline in white Libre Franklin 800, a small grey label (the topic, and the person's name when the headline lacks it)
@@ -875,7 +875,8 @@ def plate_cover(story, layout, a, title, dark):
     from . import feedlayouts as FL
     x = story.get("_extras") or {}
     single = layout not in ("split", "place")
-    top = single and a.get("kind") not in ("person", "company") and not story.get("_text_low") and low_subject(a.get("photo", ""))
+    top = (single and a.get("kind") not in ("person", "company") and not story.get("_text_low") and not motion
+           and low_subject(a.get("photo", "")))
     clear = fade_room(story, a, title)[0] if single and not top else H
     who = ""
     lowered, base = 0, ""
@@ -897,10 +898,10 @@ def plate_cover(story, layout, a, title, dark):
         credit = FL.compact_credit([(person, x["portrait"]), ("Place", x["scene"])])
     else:
         head_pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
-        lowered = 0 if top else _headroom(a["photo"], a.get("kind", ""), head_pos)
+        lowered = 0 if (top or motion) else _headroom(a["photo"], a.get("kind", ""), head_pos)   # a video's photo fills the frame: no let-down
         pics = _filled(a["photo"], 0, W, a.get("kind", ""), a.get("file", ""), story.get("person", ""), clear, lowered)
         from . import entities as _E
-        if a.get("file") in _E.FORMER_OFFICE and a.get("kind") == "person":
+        if a.get("file") in _E.FORMER_OFFICE and a.get("kind") == "person" and not motion:
             # a portrait of an earlier office stands alone on a dark field: its seal and flag are cut away with the background
             from . import cutout as _C
             iso = _C.make(_path(a["photo"]), stage=True)
@@ -921,7 +922,7 @@ def plate_cover(story, layout, a, title, dark):
                 if cutting is not None and cutout.touches_edge(cutting):
                     cutting = None   # cropped through the head: no staging on a dark field, the plain full-bleed photo instead
             stages = [None]
-            if cutting is not None and _edges_dark(a, pos, lowered) and not _E_is_crop(a.get("file", "")):   # no room beside a head that fills the card: stand it smaller on its dark ground
+            if cutting is not None and not motion and _edges_dark(a, pos, lowered) and not _E_is_crop(a.get("file", "")):   # no room beside a head that fills the card: stand it smaller on its dark ground
                 stages += [(STAGE_SCALE, W * (1 - STAGE_SCALE) + 60, STAGE_SHIFT_Y), (STAGE_SCALE, -60.0, STAGE_SHIFT_Y)]
             on_stage = cutout.make(_path(a["photo"]), stage=True) if cutting is not None and len(stages) > 1 else None
             if on_stage is None:
@@ -958,8 +959,10 @@ def plate_cover(story, layout, a, title, dark):
              + ('<div style="flex:1;min-height:0"></div>' if top else '')
              + f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
     mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
-    washes = (f'<div style="position:absolute;left:0;right:0;{edge}"></div>'
-              f'<div style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
+    washes = (f'<div class="c-grad" style="position:absolute;left:0;right:0;{edge}"></div>'
+              f'<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
+    if motion:   # a video's overlay: the picture is the video, the logo stands in the scene (no cut-out over it), nothing else of the photo
+        return page(f'<div class="c-chips">{scene}</div>' + washes + mark + block, H, INK, motion=True)
     return page(pics + scene + cut + washes + mark + block, H, INK, cls=" sol" if dark else "")
 
 
@@ -970,13 +973,15 @@ def cover(story, layout="photo", height=H, motion=False):
     title = T.cover_title(story)
     dark = solemn(story)
     pictured = visual(story, layout) == "photo"
-    if motion or height > H:
-        credit = T.credit_line(story) if a.get("photo") else ""
-        name = _named(story, title) if a.get("kind") == "person" and a.get("photo") else ""
-        tall = height > H
-        left, bottom, width = (120, T.REEL_SAFE_BOTTOM, 760) if tall else (MX, MB, W - 2 * MX)
-        # a 9:16 frame is seen smaller: the tab is 64 px and the credit 26 px there (reelcard.CREDIT_PX)
-        return page(lockup(title, credit, name, dark, left, bottom, width, T._breaking(story)), height, INK, motion, " tall" if tall else "")
+    if height > H:   # the 9:16 frame of a Reel: the full-bleed overlay of reelcard (the safe band x 120-880, y 250-1500)
+        from . import reelcard as RC
+        return RC.overlay(story)
+    if motion:
+        if solemn(story) or not a.get("photo") or framing(story, layout) != "plate":   # no plate to lay over a moving photo
+            credit = T.credit_line(story) if a.get("photo") else ""
+            name = _named(story, title) if a.get("kind") == "person" and a.get("photo") else ""
+            return page(lockup(title, credit, name, dark, MX, MB, W - 2 * MX, T._breaking(story)), height, INK, motion, "")
+        return plate_cover(story, layout, a, title, dark, motion=True)
     if pictured and framing(story, layout) == "plate":
         return plate_cover(story, layout, a, title, dark)
     fig = FL._figure(story) if not dark and (layout == "number" or not pictured) else ""
@@ -1048,3 +1053,19 @@ def visual(story, layout):
     if a.get("photo") and layout in ("photo", "number", "type") and FL.photo_fit(story) == "high":
         return "photo"
     return "figure" if FL._figure(story) or T.card_logos(story, a) else ""
+
+
+def video_origin(story, layout="photo"):
+    """(x, y) shares of the free room the photo is cropped at in the card's frame (the object-position the still cover uses),
+    so a video card's camera starts on the same framing as the still: the head above the words. None without a photo."""
+    a = T.assets(story)
+    if not a.get("photo"):
+        return None
+    title = T.cover_title(story)
+    clear = fade_room(story, a, title)[0]
+    pos = _fill_pos(a["photo"], a.get("kind", ""), story.get("person", ""), clear)[0]
+    try:
+        x, y = (float(v) / 100 for v in pos.replace("%", "").split())
+    except ValueError:
+        return None
+    return x, y

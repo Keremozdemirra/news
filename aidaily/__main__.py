@@ -238,6 +238,7 @@ def main(argv=None):
     sh.add_argument("stage", choices=["due", "run", "render"])
     sh.add_argument("post", nargs="?", help="render: the queue id")
     sh.add_argument("out", nargs="?", help="render: the MP4 to write")
+    sh.add_argument("--auto", action="store_true", help="render: the autoshort look (voiced, picture-led) as `run` builds it when narration is on; never uploads")
     vb = sub.add_parser("voiced-brief", help="the voiced 60-90 s brief (switch growth.voiced_video): pick the stories, or render a preview; never uploads")
     vb.add_argument("stage", choices=["pick", "preview"])
     vb.add_argument("ids", nargs="*", help="preview: queue ids, best first (default: the picked stories)")
@@ -442,6 +443,13 @@ def main(argv=None):
             import json as _json
             from . import desk as _desk
             post = _json.loads((_desk.QUEUE / args.post / "post.json").read_text())
+            if True:  # the old reelcard look is never rendered for a story (8 Dec 2026)
+                from . import autoshort
+                info = {}
+                out, credit = autoshort.build(post, args.out or f"{args.post}-short.mp4", info=info)
+                _json.dump(dict(info, id=args.post, headline=post["headlines"][0]), open(str(out) + ".json", "w"), indent=1)
+                print(out, credit)
+                return 0
             out, _ = shorts.build(post, args.out or f"{args.post}-short.mp4")
             print(out)
             return 0

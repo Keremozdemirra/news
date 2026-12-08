@@ -45,7 +45,7 @@ FEED_SAFE_X, FEED_SAFE_Y = 72, 64  # the feed card's margins (feedlayouts.FEED_S
 AA, AA_LARGE, LARGE_PX, LARGE_BOLD_PX = 4.5, 3.0, 66, 52
 
 MEASURE = """<script>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(()=>{
-const out={text:[],chips:[],credits:[],clipped:[],photos:[],plates:[],bleeds:[],fonts:[],visuals:0,credit_text:[],bleed:[]};
+const out={text:[],chips:[],credits:[],clipped:[],photos:[],grounds:[],plates:[],bleeds:[],fonts:[],visuals:0,credit_text:[],bleed:[]};
 // a photo that touches an edge is the one thing allowed in the margins: its box is exempt from the ink scan
 const W=innerWidth,H=innerHeight,touch=(b,s)=>Math.max(b.width,b.height)>=300&&Math.min(b.width,b.height)>1&&s.visibility!=='hidden'&&+s.opacity>0&&(b.left<=1||b.right>=W-1||b.bottom>=H-1);
 document.querySelectorAll('img,video').forEach(i=>{const b=i.getBoundingClientRect();if(touch(b,getComputedStyle(i)))out.bleed.push([b.left,b.top,b.right,b.bottom]);});
@@ -96,6 +96,7 @@ out.all=document.body.innerText;
 document.querySelectorAll('[data-plate]').forEach(p=>out.plates.push(rect(p)));
 out.logos=[...document.querySelectorAll('img[data-logo]')].map(rect);
 document.querySelectorAll('[data-bleed]').forEach(p=>out.bleeds.push(rect(p)));
+document.querySelectorAll('[data-ground]').forEach(p=>out.grounds.push(rect(p)));
 out.visuals=document.querySelectorAll('[data-photo],[data-cutout],[data-chart],[data-art]').length;
 // a family that did not load is set in the fallback: its probe is then as wide as the fallback's own, in both fallbacks
 const generic=['serif','sans-serif','monospace','system-ui','cursive','fantasy'];
@@ -541,7 +542,8 @@ def check(html, fmt="feed", png=None, story=None, layout="", prev="", face=None,
     if png is not None:
         problems += edge_ink(png, fmt, m.get("bleed") or [])
         # rows a photo fills from side to side (a full-bleed cover) are picture, whatever is in them
-        wide = [(ph["y1"], ph["y2"]) for ph in m.get("photos") or [] if ph["x2"] - ph["x1"] >= 0.9 * 1080]
+        # a small photo drawn at its own size has the near-black ground of its own colours under the rest of the frame (data-ground)
+        wide = [(ph["y1"], ph["y2"]) for ph in (m.get("photos") or []) + (m.get("grounds") or []) if ph["x2"] - ph["x1"] >= 0.9 * 1080]
         d = dead_space(png, fmt, wide)
         if d > DEAD:
             problems.append(f"empty band {d:.0%} of the canvas deep")

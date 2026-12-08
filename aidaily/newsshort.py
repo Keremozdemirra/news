@@ -677,6 +677,9 @@ def to_display(words, text, counts):
     return out
 
 
+VOICE_ID = None  # a voice id for this run (autoshort.voice_id: growth.shorts_voice_id, else voicedbrief.VOICE_ID)
+
+
 def speak(text, out_mp3, key, post=_post):
     """(path, words) for one sentence, words as the script spells them. The cache (BOARDREAD_TTS_CACHE, a local preview setting)
     is keyed on the voiced text, voice, model and settings, so an unchanged sentence costs no characters on a re-render."""
@@ -686,13 +689,13 @@ def speak(text, out_mp3, key, post=_post):
     from . import voice as VO
     voiced, counts = respell(text)
     cache = os.environ.get("BOARDREAD_TTS_CACHE")
-    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
+    h = hashlib.sha1(json.dumps([VO.spoken(voiced), VOICE_ID or VB.VOICE_ID, VB.MODEL, SETTINGS], sort_keys=True).encode()).hexdigest()[:20]
     hit = (Path(cache) / f"ns-{h}.mp3", Path(cache) / f"ns-{h}.json") if cache else None
     if hit and hit[0].exists() and hit[1].exists():
         shutil.copy(hit[0], out_mp3)
         return Path(out_mp3), to_display([tuple(w) for w in json.loads(hit[1].read_text())], text, counts)
     body = json.dumps({"text": VO.spoken(voiced), "model_id": VB.MODEL, "voice_settings": SETTINGS}).encode()
-    code, raw = post(VO.TIMED.format(voice=VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
+    code, raw = post(VO.TIMED.format(voice=VOICE_ID or VB.VOICE_ID), {"xi-api-key": key, "Content-Type": "application/json"}, body, 120)
     try:
         got = json.loads(raw or b"{}")
     except ValueError:
@@ -712,6 +715,21 @@ def speak(text, out_mp3, key, post=_post):
 TEMPO = 1.1  # the voice reads about 2.4 words a second, slow for a Short; ffmpeg's atempo keeps the pitch at this size
 
 
+def silent_speak(text, out_mp3, key=None):
+    """The silent Short's stand-in for a voice: (path, words) with a reading pace (about 2.5 words a second, the voice's own) and an
+    mp3 of silence as long as the sentence. Every cut, caption and card follows these times exactly as it follows a voice's."""
+    words, t = [], 0.0
+    for w in text.split():
+        d = 0.16 + 0.04 * len(w.strip(".,;:!?\"'"))
+        words.append((w, round(t, 3), round(t + d, 3)))
+        t += d + 0.03
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", f"{t + 0.2:.3f}", "-q:a", "9", str(out_mp3)])
+    return Path(out_mp3), words
+
+
+silent_speak.silent = True
+
+
 def speak_all(tmp, sentences, key, speak_fn=speak):
     """[(mp3, words, seconds)] one per sentence, sped up by TEMPO with the word timings scaled to match. Each sentence is its
     own request, so the cuts follow the thought."""
@@ -719,9 +737,10 @@ def speak_all(tmp, sentences, key, speak_fn=speak):
     for i, text in enumerate(sentences):
         mp3, words = speak_fn(text, Path(tmp) / f"v{i}.mp3", key)
         fast = Path(tmp) / f"v{i}f.mp3"
-        # trailing silence is trimmed (the word timings do not move); the leading edge is left alone
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af",
-             f"atempo={TEMPO},areverse,silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB,areverse", str(fast)])
+        # trailing silence is trimmed (the word timings do not move); the leading edge is left alone. A silent Short keeps its silence:
+        # it is the time the captions need
+        trim = "" if getattr(speak_fn, "silent", False) else ",areverse,silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB,areverse"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-af", f"atempo={TEMPO}{trim}", str(fast)])
         out.append((fast, [(w, a / TEMPO, b / TEMPO) for w, a, b in words], mp3_seconds(fast)))
     return out
 
@@ -909,7 +928,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         strap = shot_strap(pic, bool(sh.get('callout')))
         label = " \u00b7 ".join(x for x in strap if x) + " \u00b7 " if k == 0 and strap else ""  # the headline owns the hook's lower third
         logo_note = f" \u00b7 {spec['logo']['credit']}" if k == 0 and spec.get("logo", {}).get("credit") else ""
-        jobs.append((f"base{k}", base_layer(label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + " \u00b7 Voice: AI")))
+        jobs.append((f"base{k}", base_layer(label + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited"))) + logo_note + ("" if spec.get("voiced") is False else " \u00b7 Voice: AI"))))
         if strap and k > 0:
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if sh.get("callout"):

@@ -56,30 +56,108 @@ def scene_crop(uri):
     return (f"{x}% 100%", 1.55) if top < 0.7 * bottom else (f"{x}% 50%", 1.0)
 
 
+MAX_UPSCALE = 1.15  # a photo is never drawn more than this many times its own pixels: beyond it the frame reads as soft
+FRAME_W, FRAME_H = 1080, 1920
+# the ground under a photo that does not reach every edge. It is the photo's own colour at 10% brightness, so it reads as black
+# and no soft enlargement shows (the owner called the old one, at 55%, "very blurry", 8 Dec 2026).
+GROUND = ('<img data-ground src="{uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
+          'object-fit:cover;object-position:{pos};filter:blur(60px) brightness(.1)">')
+
+
+def _dims(uri):
+    path = unquote(urlparse(uri).path) if uri.startswith("file:") else ""
+    return focus.jpeg_size(path) if path and Path(path).exists() else None
+
+
+def sharp_cover(dims, zoom=1.0):
+    """The zoom a photo of `dims` can be drawn at covering the whole 1080 x 1920 frame without enlarging it past MAX_UPSCALE, or
+    None when even zoom 1 would. A wanted zoom above what the pixels allow is lowered to it."""
+    if not dims:
+        return zoom
+    w, h = dims
+    cover = max(FRAME_W / w, FRAME_H / h)
+    if cover > MAX_UPSCALE:
+        return None
+    return max(1.0, min(zoom, MAX_UPSCALE / cover))
+
+
+def _floating(uri, kind, pos, left, top, width, feather_sides, feather_top, ground=None):
+    """The photo at `width` px across, sharp, with its edges melting into the frame's black: no enlargement of it fills the
+    rest, only the dark ground."""
+    masks = []
+    if feather_top:
+        masks.append("linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%)")
+    else:
+        masks.append("linear-gradient(to bottom,#000 0,#000 calc(100% - 260px),transparent 100%)")
+    if feather_sides:
+        masks.append("linear-gradient(to right,transparent 0,#000 110px,#000 calc(100% - 110px),transparent 100%)")
+    mask = f"-webkit-mask-image:{','.join(masks)};" + ("-webkit-mask-composite:source-in;" if len(masks) > 1 else "")
+    if ground is None:
+        ground = feather_sides or feather_top  # edge to edge from the top and tall enough: nothing shows round it
+    return ((GROUND.format(uri=uri, pos=pos) if ground else "")
+            + f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;top:{top}px;left:{left}px;width:{width}px;height:auto;{mask}">')
+
+
+def _portrait_cover(uri, dims, top, scale, kind):
+    """A tall portrait that is set smaller so its face ends above the rows can run full bleed instead, when its pixels cover the
+    frame within MAX_UPSCALE and the head, drawn that large, still lies between the wordmark and where the old, smaller setting
+    ended its chin. The head is the one the gate measures: the face's centre, 0.65 of its width above and below. None when it does not fit
+    (a tight head-and-shoulders portrait, whose head would be larger than the room), and the caller sets it smaller."""
+    if not dims or not uri.startswith("file:"):
+        return None
+    w, h = dims
+    k = max(FRAME_W / w, FRAME_H / h)
+    if k > MAX_UPSCALE:
+        return None
+    face = focus.detect_face(unquote(urlparse(uri).path), dims, widest=1.0)
+    if not face:
+        return None
+    fx, fy, hw = face
+    half = 0.65 * hw * w  # half the head's height in source pixels
+    old = FRAME_W * scale / w
+    chin_max = top + (fy * h + half) * old
+    head_min = min(top + (fy * h - half) * old, WORDMARK_TOP + 80)
+    drawn_h = h * k
+    oy = max(-(drawn_h - FRAME_H), min(0, head_min - (fy * h - half) * k))
+    chin, head = oy + (fy * h + half) * k, oy + (fy * h - half) * k
+    if chin > chin_max or head < head_min:
+        return None
+    ox = max(FRAME_W - w * k, min(0, FRAME_W / 2 - fx * w * k))
+    return (f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;left:{ox:.1f}px;top:{oy:.1f}px;'
+            f'width:{w * k:.1f}px;height:{drawn_h:.1f}px">')
+
+
 def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
-    """The photo as the bottom layer of a 1080x1920 story. A landscape or square photo covers all 1920 px, scaled up and
-    cropped. A portrait would show a face the size of the screen, so it is set the frame's width from `top` down, and its own
-    blurred, darkened enlargement fills the rest: the picture still runs edge to edge, with no band of black."""
+    """The photo as the bottom layer of a 1080x1920 story, sharp. A photo with enough pixels covers all 1920 px, cropped (the owner's
+    look: a full-bleed photo and a black fade). A portrait that would show a face the size of the screen is set at `scale` of
+    the frame's width from `top` down, its sides melting into black. A photo too small to cover the frame within MAX_UPSCALE is
+    drawn at the width its pixels allow, never enlarged to fill: the ground behind it is near black, not a blurred copy."""
     kind = kind or "scene"  # "person" only when the caller knows the photo is of a person (the post's photo_kind), never from its shape
+    dims = _dims(photo_uri)
     if pos is None and kind != "person":
         pos, auto = scene_crop(photo_uri)
         zoom = zoom if zoom != 1.0 else auto
     pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
-    box = (f"inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos};"
-           f"transform:scale({zoom});transform-origin:{pos}")
-    mask = "-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%);"
-    if _tall(photo_uri) and scale != 1.0:  # a tight crop drawn smaller: its sides are feathered into the enlargement behind it
-        w = round(1080 * scale)
-        mask = ("-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px,#000 calc(100% - 260px),transparent 100%),"
-                "linear-gradient(to right,transparent 0,#000 110px,#000 calc(100% - 110px),transparent 100%);-webkit-mask-composite:source-in;")
-        return (f'<img src="{photo_uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
-                f'object-fit:cover;object-position:{pos};filter:blur(46px) brightness(.55) saturate(1.1)">'
-                f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;top:{top}px;left:{(1080 - w) // 2}px;width:{w}px;height:auto;{mask}">')
-    if _tall(photo_uri):
-        return (f'<img src="{photo_uri}" style="position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);'
-                f'object-fit:cover;object-position:{pos};filter:blur(46px) brightness(.55) saturate(1.1)">'
-                f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;top:{top}px;left:0;width:1080px;height:auto;{mask}">')
-    return f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;{box}">'
+    tall = _tall(photo_uri)
+    if tall and scale != 1.0:  # a tight portrait: sized so the face ends above the rows
+        full = _portrait_cover(photo_uri, dims, top, scale, kind)
+        if full:
+            return full
+        width = round(FRAME_W * scale)
+        if dims:
+            width = min(width, round(dims[0] * MAX_UPSCALE))
+        return _floating(photo_uri, kind, pos, (FRAME_W - width) // 2, top, width, True, True)
+    allowed = sharp_cover(dims, zoom)
+    if tall and dims and dims[1] * FRAME_W / dims[0] < FRAME_H:  # a portrait set the frame's width, from the top edge, its foot melting into black
+        if FRAME_W / dims[0] <= MAX_UPSCALE:
+            return _floating(photo_uri, kind, pos, 0, 0, FRAME_W, False, False)
+    elif allowed is not None:
+        box = (f"inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos};"
+               f"transform:scale({allowed});transform-origin:{pos}")
+        return f'<img data-bleed data-photo data-kind="{kind}" src="{photo_uri}" style="position:absolute;{box}">'
+    # too few pixels for any of the above
+    width = min(FRAME_W, round(dims[0] * MAX_UPSCALE)) if dims else FRAME_W
+    return _floating(photo_uri, kind, pos, (FRAME_W - width) // 2, 0, width, width < FRAME_W, False, ground=True)
 
 
 def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", logo_credit="", pos=None, shade="", zoom=1.0,
@@ -88,9 +166,7 @@ def story_cover(photo_uri, headline, topic, credit, logo_uri="", logo_css="", lo
     logo_css: where it sits ("right:64px;top:560px;width:300px"), clear of the app's zones; shade: the centre of a soft dark
     pool under the logo ("85% 33%") when the wall behind it is light; pos: the photo's object-position; top: where a portrait set at the frame's width starts; zoom: a scene photo drawn larger from its focal point."""
     pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
-    # a landscape or square photo covers all 1920 px, scaled up and cropped. A portrait would show a face the size of the screen,
-    # so it is set the frame's width from `top` down, and its own blurred, darkened enlargement fills the rest: the picture
-    # still runs edge to edge, with no band of black, and the fade carries the lower part into the type
+    # sharp, full bleed where the photo has the pixels for it; see photo_layer
     under = photo_layer(photo_uri, pos, top, zoom, "person")
     credit = re.sub(r"\s+https?://[^\s,]+", "", credit or "")  # a source address inside a credit is not read aloud on a story
     line = " · ".join(x for x in (entities.edited(entities.clean_credit(credit)), logo_credit) if x)
