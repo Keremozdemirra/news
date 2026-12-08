@@ -718,6 +718,11 @@ def daily(args):
     except Exception as e:  # noqa: BLE001  the story slots are extras; the news below must still run
         print(f"scheduled stories failed: {e}")
     try:
+        from . import aboutstories
+        aboutstories.seed(desk.QUEUE, desk.MEDIA, desk.now, desk._save)  # one-off: the three About stories, queued once
+    except Exception as e:  # noqa: BLE001  an extra, never in the news's way
+        print(f"about stories failed: {e}")
+    try:
         desk.data_carousel()
     except Exception as e:  # noqa: BLE001  same: an extra, never in the news's way
         print(f"data carousel failed: {e}")
