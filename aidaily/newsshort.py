@@ -820,13 +820,14 @@ def beat_video(tmp, name, ph, move, seconds, layers):
     return out
 
 
-def assemble(tmp, beats, captions, wav, total, out_mp4):
+def assemble(tmp, beats, captions, wav, total, out_mp4, hidden=()):
     tmp = Path(tmp)
     lst = tmp / "beats.txt"
     lst.write_text("\n".join(f"file '{b}'" for b in beats))
     y = CAP_BOTTOM - CAP_BAND
     chain = (f"[0:v]fps={FPS},setsar=1[b];[1:v]fps={FPS},format=rgba[c];"
-             f"[b][c]overlay=x=0:y={y}:format=auto:eval=frame:shortest=0,trim=duration={total:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]")
+             f"[b][c]overlay=x=0:y={y}:format=auto:eval=frame:shortest=0" + (":enable='" + "*".join(f"not(between(t,{a:.3f},{b:.3f}))" for a, b in hidden) + "'" if hidden else "")
+             + f",trim=duration={total:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]")
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "concat", "-safe", "0",
          "-i", str(captions), "-i", str(wav), "-filter_complex", chain, "-map", "[v]", "-map", "2:a", "-t", f"{total:.3f}",
          "-r", str(FPS)] + ENC + [str(out_mp4)])
@@ -856,7 +857,6 @@ def read_layer(text, step="", label=""):
 def end_card(tmp, name="end"):
     """The closing card: the site address large, the pointer to the full story under it. boardread.news stays on the end card only."""
     body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
-            f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
             f'<div class=a style="left:{LEFT}px;top:760px;width:{TEXT_W}px;font-size:96px;font-weight:800;letter-spacing:-0.035em">boardread.news</div>'
             f'<div class=a style="left:{LEFT}px;top:900px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.85)">Full story and sources</div>')
     png = Path(tmp) / f"{name}.png"
@@ -1153,7 +1153,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
     cap_from = hook_end - 0.05  # captions take over where the headline leaves
     hidden = [(sh["t0"], sh["t1"]) for sh in plan if spec["pics"][sh["pic"]].get("type_text")]  # a text card IS the text: no captions over it
     captions = caption_stream(tmp, [w for w in words if w[1] >= cap_from and not any(a - 0.05 <= w[1] < b for a, b in hidden)], total)
-    assemble(tmp, beats, captions, wav, total, out_mp4)
+    assemble(tmp, beats, captions, wav, total, out_mp4, hidden)
     info = {"logo": spec.get("logo_chosen"), "seconds": round(total, 2), "beats": [(round(p["t0"], 2), round(p["t1"], 2), p["pic"]) for p in plan],
             "words": [(w, round(a, 2), round(b, 2)) for w, a, b in words], "starts": [round(x, 2) for x in starts]}
     if not keep:

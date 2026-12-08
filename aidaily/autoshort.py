@@ -320,7 +320,11 @@ def gather(post, tmp, fetch=True, story_day=None, texts=()):
                 wanted.append(("company", (nm, False, None, "venue"), nm, 1))
                 have.add(nm.lower())
     head_text = post["headlines"][0] + " " + (post.get("company") or "")
-    for kind, subject, label, count in wanted:
+    # scarce pictures: a second portrait of each named person (a different photograph) before any code-drawn card
+    plan_rounds = list(wanted) + [("person", sub, lab, 1) for k, sub, lab, c in wanted if k == "person"]
+    for kind, subject, label, count in plan_rounds:
+        if kind == "person" and (kind, subject, label, count) not in wanted and len(pics) >= 6:
+            continue
         got_n = 0
         for _try in range(count + 2):
             if len(pics) >= MAX_PICTURES or got_n >= count:
