@@ -110,6 +110,13 @@
    "url": "https://t.me/boardread/150",
    "at": "2026-12-08T19:01:17+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n46nf754au23",
+   "url": "https://bsky.app/profile/boardread.news/post/3n46nf754au23",
+   "at": "2026-12-08T20:03:34+00:00",
+   "format": "image",
+   "alt": "Japan's third-quarter contraction is deeper in revised GDP data"
   }
  }
 }
