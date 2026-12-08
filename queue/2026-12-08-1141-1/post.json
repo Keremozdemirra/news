@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-08-1141-1",
+ "batch": "2026-12-08-1141",
+ "n": 1,
+ "created": "2026-12-08T11:41:43+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "India orders conditional release of seized bulk Scotch whisky\n\nThe shipments were held in a dispute over whether bulk whisky imports face a higher tax rate than bottled whisky. Businesses raised concerns about the held-up shipments weeks before India ordered their release.\n\nReported by BBC; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-1141-1\n\nSend this on if you export Scotch whisky to India.\n\n#economy #macro #economics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-08/india-orders-release-of-seized-scotch-whisky-amid-uk-trade-row"
+ ],
+ "headlines": [
+  "India orders conditional release of seized bulk Scotch whisky"
+ ],
+ "share_for": "if you export Scotch whisky to India",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.406,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Scotch whisky bottles",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The shipments were held in a dispute over whether bulk whisky imports face a higher tax rate than bottled whisky.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Businesses raised concerns about the held-up shipments weeks before India ordered their release.",
+ "supported": "75db21fd1bb0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T06:57:13+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-08T11:13:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-08/india-orders-release-of-seized-scotch-whisky-amid-uk-trade-row"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T11:41:43+00:00",
+ "story": ""
+}

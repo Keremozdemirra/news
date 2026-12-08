@@ -4,16 +4,6 @@
   "n": 2,
   "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
  },
- "https://www.lemonde.fr/en/economy/article/2026/12/07/eu-eases-merger-rules-in-strategic-shift-to-help-firms-take-on-us-chinese-rivals_6797221_19.html": {
-  "at": "2026-12-07T11:13:50+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
- "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/": {
-  "at": "2026-12-07T11:14:30+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-07T11:50:58+00:00",
   "n": 1,
@@ -193,5 +183,15 @@
   "at": "2026-12-08T11:03:31+00:00",
   "n": 1,
   "why": "x_post: numbers not in source ['8'], not relevant to the audience"
+ },
+ "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates": {
+  "at": "2026-12-08T11:41:34+00:00",
+  "n": 2,
+  "why": "does not fit its slot"
+ },
+ "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly": {
+  "at": "2026-12-08T11:42:18+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

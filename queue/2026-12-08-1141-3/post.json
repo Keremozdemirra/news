@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-08-1141-3",
+ "batch": "2026-12-08-1141",
+ "n": 3,
+ "created": "2026-12-08T11:41:51+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old_Senate_Chamber.jpg",
+    "title": "Flickr - USCapitol - Old Senate Chamber",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US Supreme Court takes up Arizona laws on proof of voter citizenship\n\nA ruling for the Republican challengers could let states drop suspected non-citizens from voter rolls just before an election, a process prone to mistakes. The Guardian says states could carry out error-prone purges if the law takes effect.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-08-1141-3\n\nSend this on if you work in election law or voter registration.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
+ ],
+ "links": [
+  "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
+ ],
+ "headlines": [
+  "US Supreme Court takes up Arizona laws on proof of voter citizenship"
+ ],
+ "share_for": "if you work in election law or voter registration",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+ "score": 8.402,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Supreme Court building",
+ "orgs": [
+  "Republican National Committee",
+  "Democratic National Committee"
+ ],
+ "venue": "Supreme Court of the United States",
+ "logo_names": [],
+ "dek": "A ruling for the Republican challengers could let states drop suspected non-citizens from voter rolls just before an election, a process prone to mistakes.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Guardian says states could carry out error-prone purges if the law takes effect.",
+ "supported": "5e94f93da221",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-08T11:00:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Flickr - USCapitol - Old Senate Chamber.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Old_Senate_Chamber.jpg",
+  "title": "Flickr - USCapitol - Old Senate Chamber",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Flickr - USCapitol - Old Senate Chamber.jpg' shows nothing the headline or dek names",
+  "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 18% of the canvas deep)"
+ ]
+}

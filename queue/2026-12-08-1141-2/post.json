@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-08-1141-2",
+ "batch": "2026-12-08-1141",
+ "n": 2,
+ "created": "2026-12-08T11:41:46+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Airline fuel bills rise to a record $440bn in 2027, IATA says\n\nIATA · Business\n\nIATA puts the industry's 2027 fuel spending at a record $440bn. Return airfares are expected to average $499 next year, 4.6 percent higher than in 2026.\n\nReported by Financial Times; CNA.\nFull article and sources: boardread.news/s/2026-12-08-1141-2\n\nSend this on if you fly often or hold airline shares.\n\n#iata #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/world/iata-2027-higher-airfare-airline-profits-fall-record-jet-fuel-cost-6636341",
+  "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1"
+ ],
+ "headlines": [
+  "Airline fuel bills rise to a record $440bn in 2027, IATA says"
+ ],
+ "cover": "Airline fuel bills hit record $440bn in 2027, IATA says",
+ "share_for": "if you fly often or hold airline shares",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.135,
+ "figure": "$440bn",
+ "company": "IATA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "commercial airliner",
+ "orgs": [
+  "IATA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "IATA puts the industry's 2027 fuel spending at a record $440bn.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Return airfares are expected to average $499 next year, 4.6 percent higher than in 2026.",
+ "supported": "13f4880f301d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-08T11:21:00+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-08T11:23:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 36,
+    "s": "$440bn",
+    "quote": "Airline fuel bills to hit record $440bn in 2027.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 56,
+    "s": "$440bn",
+    "quote": "Airline fuel bills to hit record $440bn in 2027.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 40,
+    "s": "$499",
+    "quote": "Return airfares are expected to average US$499 next year …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/world/iata-2027-higher-airfare-airline-profits-fall-record-jet-fuel-cost-6636341",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 56,
+    "s": "4.6 percent",
+    "quote": "… 4.6 per cent higher than in 2026.",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/world/iata-2027-higher-airfare-airline-profits-fall-record-jet-fuel-cost-6636341",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+  "https://www.channelnewsasia.com/world/iata-2027-higher-airfare-airline-profits-fall-record-jet-fuel-cost-6636341"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T11:41:46+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

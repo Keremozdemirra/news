@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T17:37:11+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T17:50:55+00:00",
-   "checked": 5,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T17:52:37+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T11:40:05+00:00",
+   "checked": 9,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T11:42:17+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses/",
-   "headline": "Customs certifies $128.4 billion in tariff refunds",
-   "claim": "H",
-   "text": "The refunds cover tariffs the Supreme Court struck down, and shippers are passing money to customers while most retailers decide themselves.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
-  {
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "headline": "Boris Vujčić speaks on the AI opportunity for the euro area",
-   "claim": "H",
-   "text": "Boris Vujčić speaks on the AI opportunity for the euro area",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T11:43:53+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
-   "headline": "European Commission pays Ukraine €1.79 billion from €90 billion loan",
-   "claim": "H",
-   "text": "European Commission pays Ukraine €1.79 billion from €90 billion loan",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T11:43:53+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/cricket/news/12040/13619889/afghanistan-t20-league-ecb-could-block-english-cricketers-from-playing-including-moeen-ali",
-   "headline": "ECB could block eight English cricketers from Afghan league",
-   "claim": "C",
-   "text": "ECB could block eight players from Afghan league",
-   "why": "Drops 'English' qualifier; 'eight players' broader than 'eight English cricketers'",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T11:45:04+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
-   "headline": "Ukraine's SBU says it found at least 42 members of Russian sabotage network",
-   "claim": "C",
-   "text": "SBU says it found at least 42 network members",
-   "why": "drops 'Russian' qualifier on the network",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T12:19:39+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
    "headline": "Ukraine's SBU says it found at least 42 members of Russian sabotage network",
@@ -3762,6 +3719,50 @@
    "text": "Hakkinen enters F1 Academy for the 2027 season",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T11:04:36+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+   "headline": "US Supreme Court takes up Arizona laws on proof of voter citizenship",
+   "claim": "C",
+   "text": "Supreme Court takes up Arizona voter citizenship laws",
+   "why": "drops 'proof of', broadening what the laws cover",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T11:40:05+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+   "headline": "US Supreme Court takes up Arizona laws on proof of voter citizenship",
+   "claim": "S1",
+   "text": "The case is Republican National Committee v Mi Familia Vota, heard on Tuesday.",
+   "why": "source says hearing is Tuesday, upcoming; copy says already heard",
+   "verdict": "line dropped",
+   "at": "2026-12-08T11:40:05+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/uk-plans-extend-online-safety-law-standalone-ai-chatbots-6636396",
+   "headline": "UK plans to extend its online safety law to standalone AI chatbots",
+   "claim": "C",
+   "text": "UK plans online safety law for standalone AI chatbots",
+   "why": "drops 'extend'; implies a new law, not an extension",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T11:40:05+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+   "headline": "US Supreme Court takes up Arizona laws on proof of voter citizenship",
+   "claim": "H",
+   "text": "A ruling for the Republican challengers could let states drop suspected non-citizens from voter rolls just before an election, a process prone to mistakes.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T11:40:05+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/uk-plans-extend-online-safety-law-standalone-ai-chatbots-6636396",
+   "headline": "UK plans to extend its online safety law to standalone AI chatbots",
+   "claim": "H",
+   "text": "UK plans to extend its online safety law to standalone AI chatbots",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T11:40:05+00:00"
   }
  ]
 }
