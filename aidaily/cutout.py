@@ -42,14 +42,15 @@ def _tool():
 
 
 # bumped when the matte's edge treatment changes, so a cut-out made with the old one is not found and is made again
-MATTE = "edge-2"
+MATTE = "edge-3"
 
 
-def name_for(photo, primary=False):
+def name_for(photo, primary=False, stage=False):
     """The cache file a photo's cut-out lives in: named by the photo's own bytes, so a runner that holds the same file finds it.
-    `primary`: the one person nearest the camera, not everyone in the frame."""
+    `primary`: the one person nearest the camera, not everyone in the frame. `stage`: the matte for a subject set on a different
+    background (eroded and decontaminated); without it, the matte over the subject's own photo (Vision's soft edge, unchanged)."""
     key = Path(photo).read_bytes() + MATTE.encode()
-    return _cache() / f"cut-{hashlib.sha1(key).hexdigest()[:16]}{'p' if primary else ''}.png"
+    return _cache() / f"cut-{hashlib.sha1(key).hexdigest()[:16]}{'p' if primary else ''}{'s' if stage else ''}.png"
 
 
 PORTRAIT_TITLE = re.compile(r"\b(official|portrait|headshot)\b", re.I)
@@ -61,7 +62,7 @@ def is_crowd(file_name, dims):
     return bool(dims) and dims[0] > 1.2 * dims[1] and not PORTRAIT_TITLE.search(file_name or "")
 
 
-def available(photo=None, primary=False):
+def available(photo=None, primary=False, stage=False):
     """The switch is on and a cut-out can be had for THIS photo: it is in the cache (a runner far from a Mac was handed it), or a
     tool here makes it. With no photo: the switch is on and a tool runs here."""
     from . import desk
@@ -70,7 +71,7 @@ def available(photo=None, primary=False):
     if photo is None:
         return _tool() is not None
     try:
-        return name_for(photo, primary).exists() or _tool() is not None
+        return name_for(photo, primary, stage).exists() or _tool() is not None
     except OSError:
         return False
 
@@ -170,20 +171,20 @@ def touches_edge(png, n=96, run=2):
     return sum(on(0, y) for y in rows) >= run or sum(on(n - 1, y) for y in rows) >= run
 
 
-def make(photo, primary=False):
+def make(photo, primary=False, stage=False):
     """Path of the photo's subject as a PNG with alpha (the photo's own pixel size), or None: the switch is off, this photo's
     cut-out is not in the cache and no tool runs here, the tool found no subject, or what it found is a speck or the whole frame."""
     photo = Path(photo)
-    if not photo.exists() or not available(photo, primary):
+    if not photo.exists() or not available(photo, primary, stage):
         return None
-    out = name_for(photo, primary)
+    out = name_for(photo, primary, stage)
     share = None
     if not out.exists():
         tool = _tool()
         if tool is None:
             return None
         try:
-            done = subprocess.run([str(tool), str(photo), str(out)] + (["primary"] if primary else []), check=True, capture_output=True, timeout=120, text=True)
+            done = subprocess.run([str(tool), str(photo), str(out)] + (["primary"] if primary else []) + (["stage"] if stage else []), check=True, capture_output=True, timeout=120, text=True)
         except (OSError, subprocess.SubprocessError):
             out.unlink(missing_ok=True)
             return None

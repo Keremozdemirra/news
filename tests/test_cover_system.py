@@ -584,9 +584,9 @@ class MatteEdgeIsDecontaminated(unittest.TestCase):
         except ImportError:
             self.skipTest("Pillow is not installed")
         photo = Path(cutout.ROOT) / "assets" / "cache" / "img-john-ratcliffe-official-photo-jpg.jpg"
-        if not photo.exists() or not cutout.name_for(photo).exists():
+        if not photo.exists() or not cutout.name_for(photo, stage=True).exists():
             self.skipTest("the Ratcliffe cut-out is made on a Mac and is not in this cache")
-        im = Image.open(cutout.name_for(photo)).convert("RGBA")
+        im = Image.open(cutout.name_for(photo, stage=True)).convert("RGBA")   # the matte for a dark field: that is where the rim is cleaned
         w, h = im.size
         px = im.load()
         red_rim = rim = 0
@@ -616,6 +616,78 @@ class MatteEdgeIsDecontaminated(unittest.TestCase):
                 a = cutout.name_for(f)
                 with mock.patch.object(cutout, "MATTE", "edge-old"):
                     self.assertNotEqual(a, cutout.name_for(f))
+
+class MatteOnItsOwnPhoto(unittest.TestCase):
+    """Over its own photo, in the same place and scale, the cut-out is Vision's soft matte: its edge blends into the same background
+    and cannot be seen. (The eroded, decontaminated matte is for a subject set on a different background, and shows a rim over the
+    photo: Huang's ear and hair got a grey-blue outline when it was used everywhere.) Checked on real cut-outs, which a Mac makes."""
+
+    def _cut(self, name, stage=False):
+        from aidaily import cutout
+        photo = Path(cutout.ROOT) / "assets" / "cache" / name
+        if not photo.exists() or not cutout.name_for(photo, stage=stage).exists():
+            self.skipTest("this cut-out is made on a Mac and is not in this cache")
+        return photo, cutout.name_for(photo, stage=stage)
+
+    def test_same_photo_composite_has_no_visible_edge(self):
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow is not installed")
+        photo, cut = self._cut("img-jensen-huang-stanford-2026-04-30-008-cropped-jpg.jpg")
+        base = Image.open(photo).convert("RGBA")
+        top = Image.open(cut).convert("RGBA")
+        self.assertEqual(base.size, top.size)
+        comp = base.copy()
+        comp.alpha_composite(top)
+        w, h = base.size
+        bp, cp, tp = base.load(), comp.load(), top.load()
+        diff = n = 0
+        for y in range(2, h - 2, 2):
+            for x in range(2, w - 2, 2):
+                a = tp[x, y][3]
+                if 0 < a < 255 or (a in (0, 255) and any(0 < tp[x + dx, y + dy][3] < 255 for dx, dy in ((2, 0), (-2, 0), (0, 2), (0, -2)))):
+                    n += 1
+                    diff += sum(abs(bp[x, y][c] - cp[x, y][c]) for c in range(3)) / 3
+        self.assertGreater(n, 500, "no matte boundary was found")
+        self.assertLess(diff / n, 2.0, f"the soft matte over its own photo moves boundary pixels by {diff / n:.1f} levels on average")
+
+    def test_the_staged_matte_is_a_different_file_and_not_used_over_the_photo(self):
+        from aidaily import cutout
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.jpg"
+            f.write_bytes(b"abc")
+            with mock.patch.object(cutout, "_cache", return_value=Path(d)):
+                self.assertNotEqual(cutout.name_for(f), cutout.name_for(f, stage=True))
+
+    def test_no_isolated_speck_beside_the_subject(self):
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow is not installed")
+        _, cut = self._cut("img-john-ratcliffe-official-photo-jpg.jpg")
+        a = Image.open(cut).convert("RGBA").getchannel("A")
+        a = a.resize((a.width // 4, a.height // 4))
+        w, h = a.size
+        px = a.load()
+        seen, sizes = set(), []
+        for y0 in range(h):
+            for x0 in range(w):
+                if px[x0, y0] == 0 or (x0, y0) in seen:
+                    continue
+                stack, size = [(x0, y0)], 0
+                seen.add((x0, y0))
+                while stack:
+                    x, y = stack.pop()
+                    size += 1
+                    for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+                        if 0 <= nx < w and 0 <= ny < h and px[nx, ny] and (nx, ny) not in seen:
+                            seen.add((nx, ny))
+                            stack.append((nx, ny))
+                sizes.append(size)
+        self.assertTrue(sizes)
+        self.assertEqual([s for s in sizes if s < max(sizes) * 0.004], [], "a small island of alpha stands apart from the subject")
+
 
 if __name__ == "__main__":
     unittest.main()

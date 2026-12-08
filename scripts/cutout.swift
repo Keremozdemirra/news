@@ -5,9 +5,12 @@ import CoreImage
 import AppKit
 
 
+// `stage`: the subject will stand on a different background (a dark field), so the rim is decontaminated. Without it the matte is kept
+// as Vision made it: on its own photo, in the same place, its soft edge blends into the same background and cannot be seen.
+// Always: small isolated islands of alpha (a speck the matte left beside the subject) are dropped.
 // Erosion leaves a rim that is still tinted by the background (a flag's red along a shoulder). Every pixel near the edge whose
 // colour leans away from the nearest interior colour (a different hue, or more red) takes that interior colour instead; its alpha stays.
-func writeDecontaminated(_ img: CIImage, ctx: CIContext, cs: CGColorSpace, to url: URL) throws {
+func writeMatte(_ img: CIImage, ctx: CIContext, cs: CGColorSpace, to url: URL, stage: Bool) throws {
     let w = Int(img.extent.width), h = Int(img.extent.height), n = w * h
     var px = [UInt8](repeating: 0, count: n * 4)
     ctx.render(img, toBitmap: &px, rowBytes: w * 4, bounds: img.extent, format: .RGBA8, colorSpace: cs)
@@ -15,6 +18,24 @@ func writeDecontaminated(_ img: CIImage, ctx: CIContext, cs: CGColorSpace, to ur
     for i in 0..<n where px[i * 4 + 3] > 0 && px[i * 4 + 3] < 255 {
         let a = Float(px[i * 4 + 3]) / 255
         for c in 0..<3 { px[i * 4 + c] = UInt8(min(255, Float(px[i * 4 + c]) / a + 0.5)) }
+    }
+    // islands: 4-connected regions of alpha > 0 that are under 0.4% of the largest one are not the subject
+    var comp = [Int32](repeating: -1, count: n)
+    var sizes = [Int](), members = [[Int32]]()
+    for i0 in 0..<n where comp[i0] < 0 && px[i0 * 4 + 3] > 0 {
+        let id = Int32(sizes.count); var stack = [Int32(i0)]; comp[i0] = id; var mem = [Int32]()
+        while let t = stack.popLast() {
+            mem.append(t)
+            let x = Int(t) % w, y = Int(t) / w
+            if x > 0 && comp[Int(t) - 1] < 0 && px[(Int(t) - 1) * 4 + 3] > 0 { comp[Int(t) - 1] = id; stack.append(t - 1) }
+            if x < w - 1 && comp[Int(t) + 1] < 0 && px[(Int(t) + 1) * 4 + 3] > 0 { comp[Int(t) + 1] = id; stack.append(t + 1) }
+            if y > 0 && comp[Int(t) - w] < 0 && px[(Int(t) - w) * 4 + 3] > 0 { comp[Int(t) - w] = id; stack.append(t - Int32(w)) }
+            if y < h - 1 && comp[Int(t) + w] < 0 && px[(Int(t) + w) * 4 + 3] > 0 { comp[Int(t) + w] = id; stack.append(t + Int32(w)) }
+        }
+        sizes.append(mem.count); members.append(mem)
+    }
+    if let biggest = sizes.max() {
+        for (k, mem) in members.enumerated() where Double(sizes[k]) < Double(biggest) * 0.004 { for t in mem { px[Int(t) * 4 + 3] = 0 } }
     }
     let rim = 8
     var dist = [Int16](repeating: Int16.max, count: n)       // steps to the nearest transparent pixel (4-neighbour)
@@ -46,7 +67,7 @@ func writeDecontaminated(_ img: CIImage, ctx: CIContext, cs: CGColorSpace, to ur
         hh *= 60; if hh < 0 { hh += 360 }
         return (hh, mx == 0 ? 0 : d / mx)
     }
-    for i in 0..<n where src[i] >= 0 && Int(src[i]) != i && px[i * 4 + 3] > 0 {
+    for i in 0..<n where stage && src[i] >= 0 && Int(src[i]) != i && px[i * 4 + 3] > 0 {
         let s = Int(src[i]) * 4, o = i * 4
         let r = Float(px[o]), g = Float(px[o + 1]), b = Float(px[o + 2]), sr = Float(px[s]), sg = Float(px[s + 1]), sb = Float(px[s + 2])
         let (he, se) = hue(r, g, b), (hs, ss) = hue(sr, sg, sb)
@@ -77,7 +98,7 @@ do {
     // "primary": of several people only the one with the most pixels (the one nearest the camera) is cut out; the others stay out of
     // the picture, so a meeting photo can stand a single person on a dark field
     var instances = obs.allInstances
-    if args.count >= 4 && args[3] == "primary" && instances.count > 1 {
+    if args.contains("primary") && instances.count > 1 {
         let mask = obs.instanceMask
         CVPixelBufferLockBaseAddress(mask, .readOnly)
         let w = CVPixelBufferGetWidth(mask), h = CVPixelBufferGetHeight(mask), rb = CVPixelBufferGetBytesPerRow(mask)
@@ -90,13 +111,15 @@ do {
         if let best = counts.max(by: { $0.value < $1.value })?.key { instances = IndexSet(integer: best) }
     }
     let buf = try obs.generateMaskedImage(ofInstances: instances, from: handler, croppedToInstancesExtent: false)
-    // the matte's edge is cleaned for every cut-out: the background's colour (a flag's red along a shoulder) sits in the outermost
-    // pixels. The frame is eroded by 2.5 px (alpha and colour, so the contaminated rim goes) and softened by a 0.8 px blur
+    // "stage" (the subject will stand on a different background): the background's colour (a flag's red along a shoulder) sits in the
+    // outermost pixels, so the frame is eroded by 2.5 px (alpha and colour), softened by a 0.8 px blur and decontaminated (writeMatte).
+    // Without it the matte is Vision's own.
     let raw = CIImage(cvPixelBuffer: buf)
-    let out = raw.applyingFilter("CIMorphologyMinimum", parameters: ["inputRadius": 2.5]).applyingGaussianBlur(sigma: 0.8).cropped(to: raw.extent)
+    let stage = args.contains("stage")
+    let out = stage ? raw.applyingFilter("CIMorphologyMinimum", parameters: ["inputRadius": 2.5]).applyingGaussianBlur(sigma: 0.8).cropped(to: raw.extent) : raw
     let ctx = CIContext()
     let cs = CGColorSpace(name: CGColorSpace.sRGB)!
-    try writeDecontaminated(out, ctx: ctx, cs: cs, to: outURL)
+    try writeMatte(out, ctx: ctx, cs: cs, to: outURL, stage: stage)
     // the share of the frame the subject covers, read here so a runner without ffmpeg needs nothing else (cutout.make checks it)
     let n = 64
     var px = [UInt8](repeating: 0, count: n * n * 4)

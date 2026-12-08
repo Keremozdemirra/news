@@ -903,7 +903,7 @@ def plate_cover(story, layout, a, title, dark):
         if a.get("file") in _E.FORMER_OFFICE and a.get("kind") == "person":
             # a portrait of an earlier office stands alone on a dark field: its seal and flag are cut away with the background
             from . import cutout as _C
-            iso = _C.make(_path(a["photo"]))
+            iso = _C.make(_path(a["photo"]), stage=True)
             if iso is not None and not _C.touches_edge(iso):
                 pics = (f'<div style="position:absolute;inset:0;background:{STAGE_FIELD} 0 0/100% 100%"></div>'
                         f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px;background:none"><img data-cutout data-kind="person" '
@@ -923,8 +923,12 @@ def plate_cover(story, layout, a, title, dark):
             stages = [None]
             if cutting is not None and _edges_dark(a, pos, lowered) and not _E_is_crop(a.get("file", "")):   # no room beside a head that fills the card: stand it smaller on its dark ground
                 stages += [(STAGE_SCALE, W * (1 - STAGE_SCALE) + 60, STAGE_SHIFT_Y), (STAGE_SCALE, -60.0, STAGE_SHIFT_Y)]
+            on_stage = cutout.make(_path(a["photo"]), stage=True) if cutting is not None and len(stages) > 1 else None
+            if on_stage is None:
+                stages = stages[:1]   # no stage matte (none made yet where this runs): the subject is not set on a dark field
             for xf in stages:
-                scene, cut, logo_credit, base = _scene_logo(story, a, title, pos, cutting, xf, lowered)
+                # over its own photo the matte is Vision's soft edge; on the dark field it is the eroded, decontaminated one
+                scene, cut, logo_credit, base = _scene_logo(story, a, title, pos, on_stage if xf else cutting, xf, lowered)
                 if scene:
                     break
             if scene and base:
