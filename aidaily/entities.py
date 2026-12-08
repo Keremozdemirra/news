@@ -1499,6 +1499,10 @@ HQ_CAT = re.compile(r"\b(headquarters?|head ?offices?|campus|offices?|buildings?
 LIVE = re.compile(r"\b(cameramen|cameraman|camerawoman|journalists?|reporters?|lunch|dinner|awards?|ceremony|conference|summit|meeting|"
                   r"press|keynote|speaks?|speaking|panel|interview|rally|demonstrations?|honou?rees?|egg roll|rides?|riding|"
                   r"drivers?|passengers?|staff|employees?|workers?|students?|pupils?|team)\b", re.I)
+# a corner or a detail of a place: a sapling, a hedge, a mounting block, a window ("Mounting block at Dumfries House")
+DETAIL = re.compile(r"\b(sapling|hedge|hedges|branch|leaf|leaves|moss|bark|blossoms?|mounting block|plaque|doors?|gates?|fence|bench|"
+                    r"chimney|windows?|stairs?|staircase|fireplace|cellar|kitchen|toilets?|gardens?|lawn|bush|bushes|mushrooms?|"
+                    r"fung(?:us|i)|rubbish|bins?|ceiling|floor|walls?|tiles?|furniture|chairs?|table)\b", re.I)
 # a game's screenshot is the studio's artwork, whatever licence its uploader chose
 SCREENSHOT = re.compile(r"screenshots?|video games?|\bgameplay\b", re.I)
 
@@ -1514,7 +1518,7 @@ def _unpeopled(rest):
     """True when what is left of a title, once the subject's own name is taken out, shows no people, animals, art, crowds,
     events or money."""
     return not (PEOPLE.search(rest) or NATURE.search(rest) or ART.search(rest) or CROWD.search(rest) or EVENT.search(rest)
-                or PEOPLE_ART.search(rest) or STRICT_NOT.search(rest) or CURRENCY.search(rest) or LIVE.search(rest))
+                or PEOPLE_ART.search(rest) or STRICT_NOT.search(rest) or CURRENCY.search(rest) or LIVE.search(rest) or DETAIL.search(rest))
 
 
 def fallback_files(subject, mode):

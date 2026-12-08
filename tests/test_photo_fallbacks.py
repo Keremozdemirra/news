@@ -86,6 +86,11 @@ class Lookups(unittest.TestCase):
                                              "Kennedy Center from the Potomac.jpg", "Channel One cameraman outside Kennedy Center.jpg"]
         self.assertEqual(E.fallback_files("Kennedy Center", "search"), ["Kennedy Center from the Potomac.jpg"])
 
+    def test_a_corner_of_a_place_is_not_the_place(self):
+        self.net.search["dumfries house"] = ["Mounting block at Dumfries House.JPG", "Beech hedge, Dumfries House.jpg",
+                                             "Dumfries House from the south.jpg"]
+        self.assertEqual(E.fallback_files("Dumfries House", "search"), ["Dumfries House from the south.jpg"])
+
     def test_only_jpegs_that_are_photos(self):
         self.net.search["acme tower"] = ["Acme Tower.svg", "Acme Tower map.jpg", "Acme Tower dusk.jpg"]
         self.assertEqual(E.fallback_files("Acme Tower", "search"), ["Acme Tower dusk.jpg"])
@@ -123,7 +128,7 @@ class Checks(unittest.TestCase):
 
 
 class Chances(unittest.TestCase):
-    story = {"headline": "Xpeng CEO expects robot profit to top car profit", "dek": "The Xpeng P7 maker also named Indonesia Stock Exchange.",
+    story = {"headline": "Xpeng CEO expects robot profit to top car profit as Indonesia Stock Exchange watches", "dek": "The Xpeng P7 maker.",
              "company": "Xpeng", "orgs": ["Xpeng", "Indonesia Stock Exchange", "Nvidia"], "venue": "", "image_query": "Xpeng P7"}
 
     def modes(self, story=None, **kw):
@@ -149,7 +154,7 @@ class Chances(unittest.TestCase):
     def test_an_institution_is_searched_only_when_its_name_says_which_one(self):
         # a search for "Ministry of Education" found Palau's for a story about China's; a lone brand name found a Bogota ride
         story = dict(self.story, orgs=["Ministry of Education", "Uber", "Office for Students"],
-                     dek="Ministry of Education, Uber and Office for Students all named.")
+                     headline="Ministry of Education, Uber and Office for Students all named")
         got = self.modes(story)
         self.assertNotIn(("place", "Ministry of Education", "search"), got)
         self.assertNotIn(("place", "Uber", "search"), got)
@@ -158,10 +163,13 @@ class Chances(unittest.TestCase):
         self.assertTrue(T.distinctive("Federal Court of Australia"))
 
     def test_premises_only_for_the_own_company_or_one_the_headline_names(self):
-        story = dict(self.story, orgs=["Xpeng", "Google"], dek="Xpeng said Google also took part.")
+        story = dict(self.story, orgs=["Xpeng", "Google"], headline="Xpeng profit rises", dek="Xpeng said Google also took part.")
         got = self.modes(story)
         self.assertIn(("company", "Xpeng", "hq"), got)
         self.assertNotIn(("company", "Google", "hq"), got)   # in the dek only: a data centre under a story about someone else
+        story = dict(self.story, orgs=["Pentagon Press Office", "White House Briefing Room"], dek="", headline="Pentagon Press Office briefs")
+        got = self.modes(story)
+        self.assertNotIn(("place", "White House Briefing Room", "search"), got)   # a bystander the headline does not name
 
     def test_a_city_is_offered_only_when_the_text_names_it(self):
         story = dict(self.story, image_query="Jakarta skyline", dek="Jakarta stocks fall.")
