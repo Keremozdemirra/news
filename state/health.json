@@ -2,16 +2,13 @@
  "since": {
   "wf-site": "2026-12-08T05:13:17+00:00",
   "wf-webcheck": "2026-12-07T03:10:31+00:00",
-  "wf-ci": "2026-12-08T11:09:20+00:00",
   "missed-instagram-slot": "2026-12-08T10:40:52+00:00",
   "strong-story-held": "2026-12-07T09:10:55+00:00",
-  "silent-ig-stories": "2026-12-08T10:40:52+00:00",
   "token-instagram-insights": "2026-12-02T15:20:42+00:00"
  },
  "issue": 65,
  "reported": [
   "missed-instagram-slot",
-  "silent-ig-stories",
   "strong-story-held",
   "token-instagram-insights",
   "wf-site",
@@ -19,12 +16,10 @@
  ],
  "clear_since": null,
  "active": {
-  "wf-site": "The site workflow failed 11 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48047898272)).",
+  "wf-site": "The site workflow failed 9 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48051180638)).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48038327222)).",
-  "wf-ci": "The tests fail on main ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48048043888)). The desk keeps running that code.",
   "missed-instagram-slot": "Instagram feed slot 07:00 UTC passed with no feed post.",
-  "strong-story-held": "14 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 11 more.",
-  "silent-ig-stories": "No story went out on Instagram for 117 hours (last 03 Dec 14:10 UTC).",
+  "strong-story-held": "15 strong stories are held and nothing on the story is out: 2026-12-07-0858-1 (11.3) 'NSA weighs limits on AI-powered cryptography research': site page held back: empty body; 2026-12-07-1227-6 (10.4) 'China names Zhang Guoqing Shanghai party chief to replace Chen Jining': site page held back: empty body; 2026-12-07-0748-2 (10.1) \"WHI Holdings pulls Japan's biggest IPO after data leak\": site page held back: empty body; and 12 more.",
   "token-instagram-insights": "Instagram insights are refused since 3 Dec 11:50 UTC (a Meta permission error): IG_TOKEN needs instagram_manage_insights on a professional account. Until it is re-issued the desk records no Instagram reach, saves or shares, and no format decision has Instagram data."
  }
 }
