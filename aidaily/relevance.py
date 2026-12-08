@@ -179,18 +179,37 @@ def own_subject(title, venue=""):
     return bool(need) and all(w in words for w in need)
 
 
-INSTITUTION = re.compile(r"\b(?:commission|securities|administration|bureau|authority)\b", re.I)
+AGENCY = re.compile(r"\b(?:commission|securities|administration|bureau|authority)\b", re.I)
+PLACE_WORD = re.compile(r"\b(?:building|headquarters|hq|office|exterior|fa[cç]ade|station place|\d+ [A-Z] street)\b", re.I)
+PERSON_SIGNAL = re.compile(r"\b(?:portrait|official photo|chair(?:man|woman|person)?|commissioner|director|secretary|speaking|testif\w*)\b", re.I)
+# the words of an agency's own name and of a place: what is left capitalised after them can be a person ("Gary Gensler")
+AGENCY_NAME = re.compile(r"\b(?:United|States|U\.?S\.?|Securities|Exchange|Commission|Administration|Bureau|Authority|Federal|SEC|Washington|D\.?C\.?|"
+                         r"Station|Place|Building|Headquarters|Office|Exterior|Facade|Street|NE|Of|The|And)\b")
 
 
-def _person_title(title):
+def _names_a_person(title):
+    """A capitalised two-word personal name, or a person signal (portrait, chair, commissioner ...), in the title."""
+    rest = re.sub(r"\([^)]*\)", " ", AGENCY_NAME.sub(" ", title))
+    return bool(PERSON_SIGNAL.search(title) or re.search(r"\b[A-Z][a-z]+(?: [A-Z]\.)? [A-Z][a-z]+\b", rest))
+
+
+def _agency_file(title, kind="", place=False):
+    """True for a file named after an agency that shows no person: the agency word with a building or place word beside it
+    ("SEC headquarters, Station Place exterior"), or, for a photo the picker found in the category of a venue it resolved on
+    Wikidata (kind "place"), the agency's own name ("United States Securities and Exchange Commission (SEC) (55266859043).jpg").
+    A title that names a chair, a commissioner, a portrait or a two-word personal name stays a portrait."""
+    if not AGENCY.search(title) or _names_a_person(title):
+        return False
+    return bool(PLACE_WORD.search(title)) or kind == "place"
+
+
+def _person_title(title, kind=""):
     """PERSON_TITLE, unless the capitalised lead is an organisation or a building ("Google Headquarters in Ireland ..."
-    is no portrait: 2026-12-01-2339-4 was held as 'a person the story does not name')."""
+    is no portrait: 2026-12-01-2339-4 was held as 'a person the story does not name'), or an agency's building (_agency_file)."""
     m = PERSON_TITLE.match(title)
     if not m:
         return False
-    # a file named after a regulator or agency ("United States Securities and Exchange Commission (SEC) (55266859043).jpg", the SEC's
-    # Station Place building) is a building, not a portrait: the capitalised run is the institution's name
-    if INSTITUTION.search(title):
+    if _agency_file(title, kind):
         return False
     lead = [w for w in re.findall(r"[A-Za-z]+", title[:m.end()])[:-1]]
     return not any(w.lower() in entities.ORG_CUE or entities.CORP_WORDS.fullmatch(w) for w in lead)
@@ -216,7 +235,7 @@ def problem(file_, story_text, kind="", topic="", alt="", cats="", headline="", 
     # only has to be no other sport's ground
     if kind == "company" and s_sport and s_sport not in p_sport and not is_venue(title):
         return f"photo {file_!r} does not show {s_sport}"
-    if kind in ("company", "place") and _person_title(title) and not is_venue(title):
+    if kind in ("company", "place") and _person_title(title, kind) and not is_venue(title):
         return f"photo {file_!r} is of a person the story does not name"
     # a plant or mill that shares no word with the story and that the story never hints at is another company's picture;
     # a company's own premises found by its name (kind "company") are the subject, the rest are not
