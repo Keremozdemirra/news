@@ -10,5 +10,10 @@
  "headlines": [
   "Today's games"
  ],
- "only": "facebook"
+ "only": "facebook",
+ "fb_story": {
+  "id": "1729482605507186",
+  "url": "https://www.facebook.com/1729482605507186",
+  "at": "2026-12-08T11:50:28+00:00"
+ }
 }

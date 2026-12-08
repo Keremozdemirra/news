@@ -823,6 +823,37 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-08T12:11:59+00:00",
+   "url": "https://www.techmeme.com/261208/p15#a261208p15",
+   "urls": [
+    "https://fortune.com/2026/12/08/wall-street-2027-ipo-outlook-more-deals-no-boom/",
+    "https://www.techmeme.com/261208/p15#a261208p15"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Mobility Global reported revenue of $478.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 12, 2026, against $445.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2090312/000209031226000035/0002090312-26-000035-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0002090312 10-Q filed 2026-11-12: 2026-07-01 to 2026-09-30 val 478000000; year earlier 2025-07-01 to 2025-09-30 val 445000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0002090312/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Mobility Global reported net income of $42.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Nov 12, 2026, against $71.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2090312/000209031226000035/0002090312-26-000035-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0002090312 10-Q filed 2026-11-12: 2026-07-01 to 2026-09-30 val 42000000; year earlier 2025-07-01 to 2025-09-30 val 71000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0002090312/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
   }
  ]
 }

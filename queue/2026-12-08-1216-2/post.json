@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-08-1216-2",
+ "batch": "2026-12-08-1216",
+ "n": 2,
+ "created": "2026-12-08T12:16:38+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mobility Global says AI data center demand adds $300 to new car costs\n\nMobility Global · Business\n\nMobility Global puts the average increase at $300 per vehicle by 2027, driven by booming AI data center demand. Sources say GM has used a $4.5 billion safety fund to secure chips.\n\nReported by The Wall Street Journal.\nFull article and sources: boardread.news/s/2026-12-08-1216-2\n\nSend this on if you buy, build or supply cars.\n\n#mobility #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261208/p15#a261208p15"
+ ],
+ "links": [
+  "https://www.techmeme.com/261208/p15#a261208p15"
+ ],
+ "headlines": [
+  "Mobility Global says AI data center demand adds $300 to new car costs"
+ ],
+ "share_for": "if you buy, build or supply cars",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.073,
+ "figure": "$300",
+ "company": "Mobility Global",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "car assembly line",
+ "orgs": [
+  "Mobility Global",
+  "GM"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mobility Global puts the average increase at $300 per vehicle by 2027, driven by booming AI data center demand.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Sources say GM has used a $4.5 billion safety fund to secure chips. Many automakers still lack deep semiconductor supply chains following the pandemic-related crisis.",
+ "supported": "b35d54d47361",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal"
+ ],
+ "coverage": [
+  [
+   "Wall Street Journal",
+   "2026-12-08T11:35:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 48,
+    "s": "$300",
+    "quote": "… demand will add an average of $300 to new car costs by …",
+    "outlet": "Wall Street Journal",
+    "url": "https://www.techmeme.com/261208/p15#a261208p15",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 45,
+    "s": "$300",
+    "quote": "… demand will add an average of $300 to new car costs by …",
+    "outlet": "Wall Street Journal",
+    "url": "https://www.techmeme.com/261208/p15#a261208p15",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T12:16:38+00:00",
+ "story": ""
+}

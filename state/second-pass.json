@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T17:52:37+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T18:25:50+00:00",
-   "checked": 12,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T18:30:08+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,17 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T12:15:48+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T12:16:58+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
-   "headline": "Ukraine's SBU says it found at least 42 members of Russian sabotage network",
-   "claim": "H",
-   "text": "Ukraine's SBU says it found at least 42 members of Russian sabotage network",
-   "why": "DEK makes the members SBU's own, not the network's",
-   "at": "2026-12-04T12:19:39+00:00"
-  },
   {
    "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
    "headline": "Dangote group listed companies reach N95.02 trillion in market value",
@@ -3763,6 +3755,14 @@
    "text": "UK plans to extend its online safety law to standalone AI chatbots",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T11:40:05+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
+   "headline": "Congress pushes to ban Chinese cars",
+   "claim": "H",
+   "text": "Congress pushes to ban Chinese cars",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T12:15:48+00:00"
   }
  ]
 }

@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-08-1216-1",
+ "batch": "2026-12-08-1216",
+ "n": 1,
+ "created": "2026-12-08T12:16:35+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "UK sets May 2027 start for social media ban on under-16s\n\nThen Prime Minister Keir Starmer first announced the ban in June, following a national consultation. Downing Street says nearly nine in 10 responding parents backed the ban.\n\nReported by BBC; Bloomberg; Le Monde in English; DW.\nFull article and sources: boardread.news/s/2026-12-08-1216-1\n\nSend this on if you run or advertise on platforms used by teenagers.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may",
+  "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-world-4025-rdf",
+  "https://www.lemonde.fr/en/international/article/2026/12/08/the-uk-s-ban-on-social-media-for-children-under-16-will-take-effect-in-may-2027_6798277_4.html"
+ ],
+ "headlines": [
+  "UK sets May 2027 start for social media ban on under-16s"
+ ],
+ "share_for": "if you run or advertise on platforms used by teenagers",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.799,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "smartphone apps",
+ "orgs": [
+  "Downing Street"
+ ],
+ "venue": "10 Downing Street",
+ "logo_names": [],
+ "dek": "The ban bars children under 16 from platforms including YouTube and Instagram from May 2027, the government says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Then Prime Minister Keir Starmer first announced the ban in June, following a national consultation. Downing Street says nearly nine in 10 responding parents backed the ban. Many other countries have already enforced or are weighing similar bans.",
+ "supported": "f89afdac6b1f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg",
+  "Le Monde in English",
+  "DW"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-07T22:30:00+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-07T22:30:03+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-08T07:13:32+00:00"
+  ],
+  [
+   "DW",
+   "2026-12-08T08:04:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 28,
+    "s": "16",
+    "quote": "Under 16-year-olds in the UK will be banned from using several social …",
+    "outlet": "DW",
+    "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-world-4025-rdf",
+    "primary": null,
+    "n": 3
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may",
+  "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-world-4025-rdf",
+  "https://www.lemonde.fr/en/international/article/2026/12/08/the-uk-s-ban-on-social-media-for-children-under-16-will-take-effect-in-may-2027_6798277_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T12:16:35+00:00",
+ "story": ""
+}
