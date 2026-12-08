@@ -232,13 +232,23 @@ LEAK = re.compile(r"\{\{|\}\}|\{[a-z_]+\}|%\([a-z_]+\)s|\[\[|\bTODO\b|lorem ipsu
 QUARANTINE = []  # [{"id", "reasons"}] of the last build: articles held back from every page, sitemap and feed; the status page lists them
 
 
+def dek_is_report(p):
+    """True for a strong story whose writer gave a full dek and no report sentence: its page carries the dek alone. Two strong
+    stories a day (2026-12-08-1251-1, 1625-1: a 9 and an 11 on the score) sat held "empty body" with a checked dek, and the health
+    check kept calling it a held strong story. The page is no more than the sources say (the dek is checked like any other text, and
+    headline_claims_of reads it), it is marked noindex by indexable() (own words), and the social gate still sends it nowhere:
+    desk.social_blocks names "no report under the dek", which files it under the web tier. A weaker story with no report stays held."""
+    return (desk.strong_post(p) and len((p.get("dek") or "").split()) >= desk.copy.SHORT_WORDS
+            and bool(p.get("urls") or p.get("source_urls")))
+
+
 def content_problems(p):
     """Why an article is not fit to go on the site, as short reasons; [] when it is. Empty text and a template that leaked into it
     (26 of 91 empty-body articles once passed the audit and went live) are the cases."""
     out = []
     if not (p.get("headlines") or [""])[0].strip():
         out.append("empty headline")
-    if not (p.get("body") or "").strip():
+    if not (p.get("body") or "").strip() and not dek_is_report(p):
         out.append("empty body")
     if not (p.get("dek") or "").strip():
         out.append("empty dek")
@@ -1046,6 +1056,17 @@ def og_image(photo, dest, at=None, size=None):
 
 # the three shapes Google asks the article's image in (structured data), cut from the same photo as the preview
 LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
+CROP_DAYS = 21   # desk.json site_crop_days: structured-data crops only for stories this young (see wants_crops)
+
+
+def wants_crops(p, t=None):
+    """The three 1200 px structured-data crops are 520 KB of a photo story's 900 KB in the Pages artifact, and only the page's
+    JSON-LD points at them (8 Dec 2026: 77 of 194 MB, the artifact growing 1 MB an hour against Pages' 1 GB limit). A story
+    older than site_crop_days gets none, and its JSON-LD names the og card instead, which every story keeps. No visible
+    picture of an article depends on a crop."""
+    born = desk._stamp(p.get("published") or "")
+    days = desk.CONFIG.get("site_crop_days", CROP_DAYS)
+    return born is None or ((t or desk.now()) - born) <= timedelta(days=days)
 
 
 def card_html(p, photo=None):
@@ -1500,7 +1521,7 @@ def process_line(p):
             f'<a href="{BASE}/corrections/">Corrections</a></p>')
 
 
-def added_line(p):
+def added_line(p, rows=None):
     """What BoardRead added to the newsrooms' report, above the fold: the contribution the desk stored on the post (a figure
     from a primary source, the official series, an earlier BoardRead report, or the checked "why it matters" line), with
     its named source. Nothing when the post carries none: the line is never made up here."""
@@ -1508,7 +1529,11 @@ def added_line(p):
     c = contribution.stored(p)
     if not c:
         return ""
-    src = (f' <a href="{E(c["url"])}" rel="noopener" target="_blank">{E(c["source"])}</a>' if c.get("url") and c.get("source") else "")
+    # an earlier BoardRead report is linked only while its page is on this build: 2026-12-07-1227-7 linked /s/2026-12-02-1446-4/,
+    # which answered 404, and the nightly browser check was red four nights on it
+    own = re.fullmatch(re.escape(SITE) + r"/s/([^/]+)/?", c.get("url") or "")
+    gone = bool(own and rows is not None and own.group(1) not in {r["id"] for r in rows})
+    src = (f' <a href="{E(c["url"])}" rel="noopener" target="_blank">{E(c["source"])}</a>' if c.get("url") and c.get("source") and not gone else "")
     return f'<p class="added"><b>{E(c["label"])}.</b> {E(c["text"].strip())}{src}</p>'
 
 
@@ -1573,7 +1598,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
-<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{process_line(p)}{added_line(p)}{notes}{history.badge(p, BASE)}</header>
+<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{process_line(p)}{added_line(p, rows)}{notes}{history.badge(p, BASE)}</header>
 {fig}
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}{diff.box(p)}
 {how_made(p, counts)}
@@ -2004,7 +2029,7 @@ def build(out=desk.HERE / "_site"):
         m = PHOTOS.get(p["id"], {})
         ok = share_card(p, photo, dest) or bool(photo and og_image(photo, dest, m.get("focus"), m.get("dim")))
         src = desk.MEDIA / p["id"] / "photo.jpg"
-        if photo and src.exists() and not generic_photo(p):  # a stand-in photo is not offered to Google as the article's picture
+        if photo and src.exists() and not generic_photo(p) and wants_crops(p):  # a stand-in photo is not offered to Google as the article's picture
             p["_crops"] = [n for n, w, h in LD_CROPS if crop_image(src, out / "og" / f"{p['id']}-{n}.jpg", w, h, m.get("focus"), m.get("dim"))]
         return ok
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -2162,7 +2187,25 @@ def build(out=desk.HERE / "_site"):
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n")
     (out / ".nojekyll").write_text("")
     print(f"site: {len(shown)} articles, {len(weeks)} weeks -> {out}")
+    size_report(out)
     return out
+
+
+def size_report(out):
+    """The artifact's size in the run log, with a warning past desk.json site_warn_mb: Pages refuses a site over 1 GB, and the
+    only earlier sign was a failed deploy. Which folders weigh most is printed with it."""
+    sizes = {}
+    for f in Path(out).rglob("*"):
+        if f.is_file():
+            top = f.relative_to(out).parts[0]
+            sizes[top] = sizes.get(top, 0) + f.stat().st_size
+    total = sum(sizes.values()) / 1e6
+    biggest = ", ".join(f"{k} {v / 1e6:.0f}" for k, v in sorted(sizes.items(), key=lambda kv: -kv[1])[:4])
+    print(f"site: {total:.0f} MB built ({biggest} MB)")
+    limit = desk.CONFIG.get("site_warn_mb", 600)
+    if total > limit:
+        print(f"::warning::site is {total:.0f} MB, over site_warn_mb {limit}: GitHub Pages refuses a site over 1000 MB")
+    return total
 
 
 def redirects(out, old_base="/news"):

@@ -41,7 +41,7 @@ def story(i, cat="launch", status="ok", headline=None):
     # every post carries a photo (audit holds one without); a vetted scene stands in for the subject's own
     return ({"file": f"card-{i:02d}.png", "url": f"https://x/{i}", "headline": h, "category": cat, "source": f"Outlet {i}", "score": 9.0,
              "photo_file": "Harbour at dusk.jpg", "photo_kind": "scene"},
-            {"url": f"https://x/{i}", "title": h, "dek": f"It does thing {i}.", "copy_status": status, "outlets": [f"Outlet {i}"],
+            {"url": f"https://x/{i}", "title": h, "dek": f"Astra does thing {i}.", "copy_status": status, "outlets": [f"Outlet {i}"],
              # an article needs a report of two sentences beyond the dek (copy.thin)
              "linkedin_post": "The company said the change reaches every customer this week, a decision a court blocked once. Its rivals have not announced "
                               f"a matching plan so far.\n\nSource: Outlet {i}",
