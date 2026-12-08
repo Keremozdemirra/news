@@ -9,10 +9,11 @@ import functools
 import html
 import re
 import subprocess
+import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import cutout, entities, photofit, photometa, relevance, scenes
+from . import cutout, entities, focus, photofit, photometa, relevance, scenes
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&"
          "family=Newsreader:opsz,wght@6..72,400..700&display=swap")
@@ -131,6 +132,8 @@ AGENCY_VENUE = {"cia": "Central Intelligence Agency", "fbi": "Federal Bureau of 
                 "dhs": "United States Department of Homeland Security", "doj": "United States Department of Justice"}
 
 
+FALLBACK_SECONDS = 12   # the fallback lookups of one post stop starting new subjects after this long (a slow Wikimedia never stalls a run)
+_FB_UNTIL = [0.0]
 FALLBACKS = True   # the lookups of fallback_chances; scripts/photo_coverage.py turns them off to measure what they add
 
 
@@ -259,6 +262,7 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
             pass
     story.pop("_leader", None)
     chances += fallback_chances(story, head_, co, sport)
+    _FB_UNTIL[0] = time.monotonic() + FALLBACK_SECONDS
     # first a photo no recent post carries; when no subject has one, the named subject's photo that last ran more than
     # two days ago (the desk's own repeat gate is 48 h, desk.REPEAT_HOURS) before any generic scene: Chuck Schumer has
     # four official portraits on Commons, all on posts of the last 45 days, and his story ran with no photo at all
@@ -318,6 +322,9 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
     from . import leaders
     ph, credit, file_, kind, alt = None, "", "", "", ""
     for tag, subject, leader in chances:
+        fallback = len(subject) > 3 and subject[3] in entities.FALLBACK_MODES
+        if fallback and time.monotonic() > _FB_UNTIL[0]:
+            continue   # out of time for the extra lookups: the scene list and the type card are next
         rejected = set()
         for _ in range(4):
             ph, credit, file_ = entities.fresh_photo([subject], used | rejected, fetch=fetch, allow=allow, teams=sport)
@@ -334,12 +341,22 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                                                 or file_ in entities.PROVEN)
             if not why and tag != "person" and not named_place and not photofit.depicts(file_, named, known):
                 why = "photo shows nothing the headline or dek names"
+            # a place picture found by a fallback must be of the story's own country or city: Commons' categories say where
+            # it was taken ("Trump Tower (Manhattan)" under a Hanoi story)
+            if not why and fallback:
+                have = relevance.countries(re.sub(r"\.\w+$", "", file_) + " " + relevance.categories(file_))
+                want = relevance.countries(title + " " + (story.get("summary") or story.get("dek") or ""))
+                if have and want and not have & want:
+                    why = f"photo was taken in {sorted(have)}, the story is about {sorted(want)}"
             # a face is the person the words name: a person-kind photo must show the post's own person (the file's title or
             # its Commons "depicts"); a file that says nothing passes only for the subject searched by that name
             if not why and tag == "person" and story.get("person"):
                 of = entities.photo_is_of(file_, story["person"])
                 if of is False or (of is None and entities.surname_named(story["person"], subject[0]) is False):
                     why = f"photo is not of {story['person']}"
+            # a named person's frame holds no other face (the Shorts' rule, newsshort.shift_clear): the next candidate instead
+            if not why and tag == "person" and ph and focus.other_faces(ph) > 0:
+                why = "another face is in the frame"
             # a portrait of an earlier office carries that office's seal and flag: only with the subject cut out on a dark field (cards)
             if not why and file_ in entities.FORMER_OFFICE:
                 iso = cutout.make(ph)

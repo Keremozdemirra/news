@@ -66,7 +66,30 @@ def creator(artist):
     return m.group(1) if m else a
 
 
+FB_CACHE = {"on": False}   # while a fallback lookup runs, JSON answers are kept in assets/cache/fb-json for a week
+FB_DAYS = 7
+
+
 def _get(url, raw=False):
+    if FB_CACHE["on"] and not raw:
+        import hashlib
+        f = CACHE / "fb-json" / (hashlib.sha1(url.encode()).hexdigest() + ".json")  # noqa: S324 (a file name, not security)
+        try:
+            if f.exists() and time.time() - f.stat().st_mtime < FB_DAYS * 86400:
+                return json.loads(f.read_text())
+        except (OSError, ValueError):
+            pass
+        body = _get_live(url)
+        try:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(body))
+        except OSError:
+            pass
+        return body
+    return _get_live(url, raw)
+
+
+def _get_live(url, raw=False):
     # Wikimedia answers a burst with 429 ("Your bot is making too many requests") and the lookups above catch any error
     # as "no photo": a rate limit looked like a subject with nothing on Commons. Wait and ask again before giving up.
     for wait in (3, 8, 20, None):
@@ -1524,6 +1547,14 @@ def _unpeopled(rest):
 def fallback_files(subject, mode):
     """Commons JPEG names for a subject by one of FALLBACK_MODES; [] when Commons ties no file to it. Every file still goes
     through fresh_photo's licence, size, date, agency and people checks."""
+    FB_CACHE["on"] = True
+    try:
+        return _fallback_files(subject, mode)
+    finally:
+        FB_CACHE["on"] = False
+
+
+def _fallback_files(subject, mode):
     subject = (subject or "").strip()
     files = []
     if not subject or CURRENCY.search(subject):

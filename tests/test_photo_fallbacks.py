@@ -131,6 +131,43 @@ class Checks(unittest.TestCase):
         self.assertEqual(self.run_for(sa, ("Xpeng P7", False, None, "query")), "")
 
 
+class Cache(unittest.TestCase):
+    def test_a_fallback_answer_is_kept_and_read_again(self):
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(E, "CACHE", Path(d)), \
+                mock.patch.object(E, "_get_live", return_value={"query": {"search": [{"title": "File:Acme Tower dusk.jpg"}]}}) as live:
+            self.assertEqual(E.fallback_files("Acme Tower", "search"), ["Acme Tower dusk.jpg"])
+            self.assertEqual(E.fallback_files("Acme Tower", "search"), ["Acme Tower dusk.jpg"])
+            self.assertEqual(live.call_count, 1)
+            self.assertFalse(E.FB_CACHE["on"])
+        # outside a fallback lookup nothing is cached
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(E, "CACHE", Path(d)), mock.patch.object(E, "_get_live", return_value={}) as live:
+            E._get("https://x/y")
+            E._get("https://x/y")
+            self.assertEqual(live.call_count, 2)
+
+
+class FacesInFrame(unittest.TestCase):
+    def test_a_single_head_has_no_other(self):
+        from aidaily import focus
+        mask = [[0] * 40 for _ in range(40)]
+        for y in range(5, 20):
+            for x in range(10, 22):
+                mask[y][x] = 1
+        with mock.patch.object(focus, "skin_mask", return_value=mask), mock.patch.object(focus, "_decode", return_value=b"x"), \
+                mock.patch.object(focus, "jpeg_size", return_value=(400, 400)), mock.patch.object(focus, "DECODE_W", 40):
+            self.assertEqual(focus.other_faces("p.jpg"), 0)
+            for y in range(8, 21):
+                for x in range(28, 38):
+                    mask[y][x] = 1
+            self.assertEqual(focus.other_faces("p.jpg"), 1)
+            for y in range(30, 32):   # a long thin arm is no face
+                for x in range(0, 30):
+                    mask[y][x] = 1
+            self.assertEqual(focus.other_faces("p.jpg"), 1)
+
+
 class Chances(unittest.TestCase):
     story = {"headline": "Xpeng CEO expects robot profit to top car profit as Indonesia Stock Exchange watches", "dek": "The Xpeng P7 maker.",
              "company": "Xpeng", "orgs": ["Xpeng", "Indonesia Stock Exchange", "Nvidia"], "venue": "", "image_query": "Xpeng P7"}
@@ -190,8 +227,11 @@ class Chances(unittest.TestCase):
 class Picker(unittest.TestCase):
     """The picker takes a fallback's file only through the same checks: a title that names nothing in the story still fails."""
 
+    cats = ""
+
     def setUp(self):
         T.USED, T.LAST, T.BATCH = set(), {}, set()
+        T._FB_UNTIL[0] = 1e12
         self.addCleanup(E.PROVEN.clear)
 
     def pick(self, files, story, **kw):
@@ -201,6 +241,7 @@ class Picker(unittest.TestCase):
             return (("path/" + f, "Photo: A, CC BY 4.0, via Wikimedia Commons", f) if f and f not in used else (None, "", ""))
         with mock.patch.object(E, "fresh_photo", side_effect=fresh), mock.patch.object(T.relevance, "enabled", return_value=False), \
                 mock.patch.object(T.scenes, "photo", return_value=(None, "", "", "")), \
+                mock.patch.object(T.relevance, "categories", return_value=self.cats), \
                 mock.patch("aidaily.leaders.more_subjects", return_value=[]), mock.patch.object(T, "_reusable", return_value=set()):
             out = T.pick_photo(story, story["headline"].lower(), story.get("company", ""), True, **kw)
         return out
@@ -218,6 +259,43 @@ class Picker(unittest.TestCase):
         with mock.patch.object(E, "PROVEN", set()):
             got = self.pick({"search": "Random tower.jpg"}, dict(story, orgs=["Okta"]))
         self.assertEqual(got[2], "")
+
+    def test_a_picture_taken_in_another_country_than_the_story_is_refused(self):
+        # Trump Tower in Manhattan under a story about a tower in Hanoi
+        story = {"headline": "Vietnam plans $919 million Trump Tower in Hanoi", "dek": "", "company": "", "orgs": [],
+                 "image_query": "Trump Tower", "topic": "Politics"}
+        self.cats = "Trump Tower (Manhattan) New York City"
+        self.assertEqual(self.pick({"query": "Trump Tower December 2024.jpg"}, dict(story))[2], "")
+        self.cats = "Skyscrapers in Hanoi"
+        self.assertEqual(self.pick({"query": "Trump Tower December 2024.jpg"}, dict(story))[2], "Trump Tower December 2024.jpg")
+        self.cats = ""
+
+    def test_a_named_persons_frame_with_another_face_goes_to_the_next_candidate(self):
+        story = {"headline": "Michael Dell says accounts remain unclaimed", "dek": "", "company": "Dell", "orgs": [],
+                 "person": "Michael Dell", "person_role": "founder", "topic": "Business"}
+        seen = iter([1, 0])
+        with mock.patch("aidaily.focus.other_faces", side_effect=lambda p: next(seen)), \
+                mock.patch.object(E, "photo_is_of", return_value=True), \
+                mock.patch.object(E, "fresh_photo", side_effect=lambda subj, used, **kw: (("p/" + n, "Photo: A, CC BY 4.0", n) if (n := next((f for f in ("Dell group.jpg", "Dell portrait.jpg") if f not in used), "")) else (None, "", ""))), \
+                mock.patch.object(T.relevance, "enabled", return_value=False), mock.patch.object(T.scenes, "photo", return_value=(None, "", "", "")), \
+                mock.patch("aidaily.leaders.more_subjects", return_value=[]), mock.patch.object(T, "_reusable", return_value=set()):
+            got = T.pick_photo(dict(story), story["headline"].lower(), "Dell", True)
+        self.assertEqual(got[2], "Dell portrait.jpg")
+
+    def test_the_fallbacks_stop_when_their_time_is_up(self):
+        story = {"headline": "Xpeng CEO expects robot profit", "dek": "The Xpeng P7 maker.", "company": "", "orgs": [],
+                 "image_query": "Xpeng P7", "topic": "Business"}
+        T._FB_UNTIL[0] = 0.0
+        with mock.patch.object(T, "fallback_chances", wraps=T.fallback_chances):
+            pass
+        # pick_photo restarts the clock itself; an expired clock at _look time means no fallback subject is asked
+        calls = []
+        with mock.patch.object(T.time, "monotonic", side_effect=[0.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]), \
+                mock.patch.object(E, "fresh_photo", side_effect=lambda *a, **k: calls.append(a) or (None, "", "")), \
+                mock.patch.object(T.relevance, "enabled", return_value=False), mock.patch.object(T.scenes, "photo", return_value=(None, "", "", "")), \
+                mock.patch("aidaily.leaders.more_subjects", return_value=[]), mock.patch.object(T, "_reusable", return_value=set()):
+            T.pick_photo(dict(story), story["headline"].lower(), "", True)
+        self.assertFalse([c for c in calls if len(c[0][0]) > 3 and c[0][0][3] in E.FALLBACK_MODES])
 
     def test_the_old_lookups_come_first(self):
         story = {"headline": "Xpeng profit", "dek": "", "company": "Xpeng", "orgs": [], "image_query": "Xpeng P7", "topic": "Business"}
