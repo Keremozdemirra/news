@@ -207,6 +207,11 @@ class Build(unittest.TestCase):
 
 
 class Pages(unittest.TestCase):
+    def setUp(self):
+        # gather() reads state/tdm.json; the nightly sourcewatch rewrites it, so pin an empty record set here
+        from aidaily import tdm
+        self.enterContext(mock.patch.object(tdm, "load", return_value={}))
+
     PAGE = ("<html><head><title>Baylor hires Traylor</title></head><body><nav>menu 99-1</nav>"
             + "".join(f"<p>{s}</p>" for s in CBS.split(". ")) + "<p>" + " ".join(["More text about the coach and the school."] * 6) + "</p></body></html>")
 
@@ -290,6 +295,11 @@ class Site(unittest.TestCase):
 
 
 class Backfill(unittest.TestCase):
+    def setUp(self):
+        # gather() reads state/tdm.json; the nightly sourcewatch rewrites it, so pin an empty record set here
+        from aidaily import tdm
+        self.enterContext(mock.patch.object(tdm, "load", return_value={}))
+
     def test_fills_posts_that_lack_a_record_and_leaves_the_rest(self):
         pages = {"https://www.cbssports.com/a": Pages.PAGE,
                  "https://www.espn.com/b": "<html><head><title>Baylor expected to hire Traylor</title></head><body>"
