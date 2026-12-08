@@ -108,7 +108,7 @@
   "photo 'The New York Times Building at sunset, 2021-09-30.jpg' does not name the company the story is about"
  ],
  "photo_truth": {
-  "at": "2026-12-08T08:10:24+00:00",
+  "at": "2026-12-08T08:20:17+00:00",
   "files": {
    "The New York Times Building at sunset, 2021-09-30.jpg": {
     "file": "The New York Times Building at sunset, 2021-09-30.jpg",
@@ -118,10 +118,10 @@
     "licence": "CC BY 4.0",
     "credit": "Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons",
     "sha1": "956d0d53c48d3d41fb1c8b8cabae285981fbecf3",
-    "checked_at": "2026-12-08T08:10:24+00:00"
+    "checked_at": "2026-12-08T08:20:17+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }
