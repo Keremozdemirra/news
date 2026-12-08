@@ -38,9 +38,8 @@ PLACES = ("lower", "top")
 LEGACY = {"middle": "lower", "photo-top": "lower", "photo-bottom": "lower"}
 FACE_AT = 0.34   # where a face stands in the frame (a share of its height) when the photo is taller than the crop
 
-TAB_H, TAB_Y, LINE_Y = 64, 318, 960      # the tab's height; covers.TOP and covers.LINE_Y, so a band Reel opens on its cover
+TAB_Y, LINE_Y = 318, 960                 # where the wordmark and the line stand in the replay's band frame (covers.TOP, covers.LINE_Y)
 WIN = (LEFT, 396, W - 72, LINE_Y)        # the photo window of the band layout (covers.cover): x0, y0, x1, y1
-PAD = (28, 36, 34)                       # the plate's padding: top, sides, bottom
 CREDIT_Y = 1383                          # the credit's one place on every layout: its top; three lines end at the safe bottom
 PLAIN_LINE = 1408                        # the line above the closing row of a frame with no picture
 
@@ -234,10 +233,10 @@ document.fonts.ready.then(fit);
 
 
 def _fit(text, max_px, min_px, lines, room, lh, weight=800, track=T.HEAD_TRACK, extra="", wrap="balance"):
-    """Words the browser sizes to their room, in the serif: a weight of 700 or more is the headline's 600, anything
-    lighter the running text's 500 (the callers still name the weights of the old sans)."""
-    w = 600 if weight >= 700 else 500
-    return (f'<div class="serif" data-fit data-max="{max_px}" data-min="{min_px}" data-lines="{lines}" data-room="{room}" data-lh="{lh}" '
+    """Words the browser sizes to their room, in Franklin: a weight of 700 or more is the headline's 800, anything
+    lighter the running text's 500."""
+    w = 800 if weight >= 700 else 500
+    return (f'<div class="hd" data-fit data-max="{max_px}" data-min="{min_px}" data-lines="{lines}" data-room="{room}" data-lh="{lh}" '
             f'style="font-size:{max_px}px;font-weight:{w};line-height:{lh};letter-spacing:{track};text-wrap:{wrap};'
             f'max-width:100%;overflow-wrap:normal;{extra}">{T.t(text)}</div>')  # max-width: in a flex column the box shrinks to its text, and the width test never fires
 
@@ -248,15 +247,15 @@ def _credit_text(story):
 
 
 def _tabs(story=None, hidden=False):
-    """The wordmark's tab (ink, on a plate and on paper alike), and "Breaking" on a paper tab beside it for a story at
-    the desk's bar."""
-    more = T._breaking(story).replace('class="tab"', 'class="tab tall"') if story else ""
-    return (f'<div data-text style="display:flex;flex:none;gap:2px{";visibility:hidden" if hidden else ""}">'
-            f'<span class="tab tall">{T.e(T.BRAND["name"])}</span>{more}</div>')
+    """The wordmark in plain white type (it was a black tab until 8 Dec 2026), and "Breaking" beside it for a story at the
+    desk's bar."""
+    more = T._breaking(story).replace("font:700 26px", "font:700 34px") if story else ""
+    return (f'<div data-text style="display:flex;flex:none;align-items:baseline{";visibility:hidden" if hidden else ""}">'
+            f'<span class="mark tall">{T.e(T.BRAND["name"])}</span>{more}</div>')
 
 
 def _wordmark():
-    """The wordmark as every 9:16 frame carries it: the tab."""
+    """The wordmark as every 9:16 frame carries it."""
     return _tabs()
 
 
@@ -273,33 +272,28 @@ def _column(name, body):
 
 
 def _plate(inner, hidden=False, ink=False):
-    """The plate a beat stands on over a full picture. ink: the Reel's own beats (headline, fact, source), on the ink
-    plate of the feed covers, white type. The Short's structures bring their own ink type and rules and keep a paper
-    plate (they are switched off and their replacement is built from the same tokens)."""
-    look = f"background:{T.BLACK};color:{T.WHITE}" if ink else f"background:{T.WHITE}"
-    return (f'<div data-plate style="width:100%;flex:none;{look};padding:{PAD[0]}px {PAD[1]}px {PAD[2]}px'
-            f'{";visibility:hidden" if hidden else ""}">{inner}</div>')
+    """What a beat's words stand in over a full picture: nothing drawn, the fade of the base layer is under them (the plate was
+    a black or white box until 8 Dec 2026)."""
+    return (f'<div data-words style="width:100%;flex:none;color:{T.TEXT}{";visibility:hidden" if hidden else ""}">{inner}</div>')
 
 
 def _ground(name, story=None, credit=""):
-    """What stays on screen under every beat of layout `name`: over a full picture only the credit on its strip; for the
-    band layouts the field around the window, the line the picture stands on, the tab and the credit; with no picture
-    the field, the tab, the line and the way to the article."""
+    """What stays on screen under every beat of the structures that bring their own frame ("check", the replay's window band, and
+    "plain", no picture): the black field around the window, the wordmark, the line the picture stands on and the credit, or
+    for "plain" the field, the wordmark, the line and the way to the article. (The layouts that fill the frame with the picture
+    take their base layer from `layer`, the fade.)"""
     y0, y1 = GEO[name]["band"]
-    if framed(name):
-        return (f'<div data-credit style="position:absolute;left:{LEFT}px;top:{CREDIT_Y}px;max-width:{RIGHT - LEFT}px;background:{T.BLACK};'
-                f'padding:8px 14px;font-size:{CREDIT_PX}px;font-weight:500;line-height:1.3;color:{T.SOFT_ON_INK}">{credit}</div>' if credit else "")
     if name == "plain":
         return (f'<div style="position:absolute;inset:0;background:{T.FIELD}"></div>'
                 f'<div style="position:absolute;left:{LEFT}px;top:{SAFE_TOP}px">{_tabs(story)}</div>'
-                f'<div data-bleed style="position:absolute;left:{LEFT}px;right:72px;top:{PLAIN_LINE}px;height:3px;background:{T.BLACK}"></div>'
+                f'<div data-bleed style="position:absolute;left:{LEFT}px;right:72px;top:{PLAIN_LINE}px;height:2px;background:{T.HAIR_STRONG}"></div>'
                 f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{PLAIN_LINE + 26}px;font-size:34px;font-weight:500;'
                 f'color:{T.GREY}">{T.e((story or {}).get("end_line", "Full story:"))} '
-                f'<span style="color:{T.BLACK};font-weight:700">{T.e(T.domain())}</span></div>')
+                f'<span style="color:{T.TEXT};font-weight:700">{T.e(T.domain())}</span></div>')
     cy = GEO[name].get("credit", CREDIT_Y)
     return (f'<div style="position:absolute;left:{WIN[0]}px;top:{y0}px;width:{WIN[2] - WIN[0]}px;height:{y1 - y0}px;'
             f'box-shadow:0 0 0 {H}px {T.FIELD}"></div>'   # the field everywhere but the window, where the picture shows through
-            f'<div data-bleed style="position:absolute;left:{LEFT}px;right:72px;top:{y1}px;height:3px;background:{T.BLACK}"></div>'
+            f'<div data-bleed style="position:absolute;left:{LEFT}px;right:72px;top:{y1}px;height:2px;background:{T.HAIR_STRONG}"></div>'
             f'<div style="position:absolute;left:{LEFT}px;top:{TAB_Y}px">{_tabs(story)}</div>'
             + (f'<div data-credit style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{cy}px;font-size:{CREDIT_PX}px;'
                f'font-weight:500;line-height:1.3;color:{T.GREY}">{credit}</div>' if credit else ""))
@@ -513,13 +507,13 @@ def _legacy_layer(story, name, part):
     elif part == "source":
         inner = page_inner(name, _fit(source_line(story), 110 if name == "plain" else 76, 44, 5, txt, 1.1, weight=700, wrap="pretty"), story, ink=True)
     elif part == "end":
-        inner = (f'<div style="position:absolute;inset:0;background:{T.FIELD};color:{T.BLACK}">'
-                 f'<div class="tab tall" style="position:absolute;left:{LEFT}px;top:704px">{T.e(T.BRAND["name"])}</div>'
-                 f'<div style="position:absolute;left:{LEFT}px;right:72px;top:832px;height:3px;background:{T.BLACK}"></div>'
+        inner = (f'<div style="position:absolute;inset:0;background:{T.FIELD};color:{T.TEXT}">'
+                 f'<div class="mark tall" style="position:absolute;left:{LEFT}px;top:704px">{T.e(T.BRAND["name"])}</div>'
+                 f'<div style="position:absolute;left:{LEFT}px;right:72px;top:832px;height:2px;background:{T.HAIR_STRONG}"></div>'
                  f'<div style="position:absolute;left:{LEFT}px;right:{W - RIGHT}px;top:872px">'
-                 f'<div class="serif" style="font-size:60px;font-weight:500;line-height:1.1;letter-spacing:{T.HEAD_TRACK};color:{T.GREY}">'
+                 f'<div class="hd" style="font-size:60px;font-weight:500;line-height:1.1;letter-spacing:{T.HEAD_TRACK};color:{T.GREY}">'
                  f'{T.e(story.get("end_line", "Full story:"))}</div>'
-                 f'<div class="serif" style="margin-top:12px;font-size:112px;font-weight:600;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">'
+                 f'<div class="hd" style="margin-top:12px;font-size:92px;font-weight:800;line-height:1.05;letter-spacing:{T.HEAD_TRACK};white-space:nowrap">'
                  f'{T.e(T.domain())}</div></div></div>')
     else:
         raise ValueError(part)
@@ -528,14 +522,13 @@ def _legacy_layer(story, name, part):
 
 def _wrap(inner):
     return T.head().replace("<body>", '<body style="background:transparent">') + (
-        f'<div style="position:relative;width:{W}px;height:{H}px;color:{T.BLACK};font-family:\'Libre Franklin\',sans-serif;'
+        f'<div style="position:relative;width:{W}px;height:{H}px;color:{T.TEXT};font-family:\'Libre Franklin\',sans-serif;'
         f'overflow:hidden">{inner}</div>{FIT}</body></html>')
 
 
 def page_inner(name, inner, story=None, ink=False):
-    """`inner` as a beat of layout `name`: on a plate with the tab on its corner over a full picture, else straight on
-    the paper under the line."""
-    return _column(name, _tabs(story) + _plate(inner, ink=ink) if framed(name) else inner)
+    """`inner` as a beat of layout `name`: its words in the layout's box, over the fade of the base layer (or on the black field)."""
+    return _column(name, _plate(inner, ink=ink) if framed(name) else inner)
 
 
 def page(name, inner):
@@ -544,6 +537,6 @@ def page(name, inner):
 
 
 def room(name):
-    """The height the words of a beat may take: the box, less the tab and the plate's padding over a full picture."""
+    """The height the words of a beat may take: the box."""
     top, bottom, _ = GEO[name]["box"]
-    return bottom - top - (TAB_H + PAD[0] + PAD[2] if framed(name) else 0)
+    return bottom - top

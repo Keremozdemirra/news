@@ -106,7 +106,7 @@ def signup_form(where):
             f'<p class="signup-note">Weekdays at 17:30 UTC. <a href="{BASE}/privacy/#email-signup">Privacy</a></p></form>')
 
 NAME = "BoardRead"
-TAGLINE = "BoardRead: business and world news"
+TAGLINE = "The news that moves business"
 ASSETS = Path(__file__).resolve().parent.parent / "assets-site"
 OG_W, OG_H = 1200, 630
 PER = 20  # articles on one listing page
@@ -232,23 +232,13 @@ LEAK = re.compile(r"\{\{|\}\}|\{[a-z_]+\}|%\([a-z_]+\)s|\[\[|\bTODO\b|lorem ipsu
 QUARANTINE = []  # [{"id", "reasons"}] of the last build: articles held back from every page, sitemap and feed; the status page lists them
 
 
-def dek_is_report(p):
-    """True for a strong story whose writer gave a full dek and no report sentence: its page carries the dek alone. Two strong
-    stories a day (2026-12-08-1251-1, 1625-1: a 9 and an 11 on the score) sat held "empty body" with a checked dek, and the health
-    check kept calling it a held strong story. The page is no more than the sources say (the dek is checked like any other text, and
-    headline_claims_of reads it), it is marked noindex by indexable() (own words), and the social gate still sends it nowhere:
-    desk.social_blocks names "no report under the dek", which files it under the web tier. A weaker story with no report stays held."""
-    return (desk.strong_post(p) and len((p.get("dek") or "").split()) >= desk.copy.SHORT_WORDS
-            and bool(p.get("urls") or p.get("source_urls")))
-
-
 def content_problems(p):
     """Why an article is not fit to go on the site, as short reasons; [] when it is. Empty text and a template that leaked into it
     (26 of 91 empty-body articles once passed the audit and went live) are the cases."""
     out = []
     if not (p.get("headlines") or [""])[0].strip():
         out.append("empty headline")
-    if not (p.get("body") or "").strip() and not dek_is_report(p):
+    if not (p.get("body") or "").strip():
         out.append("empty body")
     if not (p.get("dek") or "").strip():
         out.append("empty dek")
@@ -1056,50 +1046,49 @@ def og_image(photo, dest, at=None, size=None):
 
 # the three shapes Google asks the article's image in (structured data), cut from the same photo as the preview
 LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
-CROP_DAYS = 21   # desk.json site_crop_days: structured-data crops only for stories this young (see wants_crops)
-
-
-def wants_crops(p, t=None):
-    """The three 1200 px structured-data crops are 520 KB of a photo story's 900 KB in the Pages artifact, and only the page's
-    JSON-LD points at them (8 Dec 2026: 77 of 194 MB, the artifact growing 1 MB an hour against Pages' 1 GB limit). A story
-    older than site_crop_days gets none, and its JSON-LD names the og card instead, which every story keeps. No visible
-    picture of an article depends on a crop."""
-    born = desk._stamp(p.get("published") or "")
-    days = desk.CONFIG.get("site_crop_days", CROP_DAYS)
-    return born is None or ((t or desk.now()) - born) <= timedelta(days=days)
 
 
 def card_html(p, photo=None):
-    """The share card (og:image, and the thumb of every Bluesky link card) in the approved cover look of 7 Dec 2026, the one
-    cards.plate_cover draws at 1080x1350: the photo fills the card in its own colours, a black fade rises from the bottom and
-    carries the cover headline in white Libre Franklin 800, "boardread." top left, the credit small at the foot with the domain
-    on the right. No white panel, no serif, no accent colour. (plate_cover is built on the feed card's pixel constants and its
-    photo-placement machinery, so this is the same design at 1200x630, not a call into it.) Without a photo the headline stands
-    on black. The fonts are read from the files, as this page is rendered from disk."""
+    """The share card (the og:image every link preview shows) in the cover system: the photo full bleed under a soft black fade,
+    the cover headline in white Libre Franklin 800 on it, "boardread." top left, the site bottom right, the credit small at the
+    foot. A photo too small to fill 1200x630 within 1.6 times its pixels is drawn smaller, sharp, on black (never past 1.15 times);
+    without a photo the headline stands on black. The fonts are read from the files, as this page is rendered from disk."""
     from . import entities
     from . import templates as T
     head = T.cover_title({"cover": p.get("cover"), "headline": p["headlines"][0]})
-    size = 72 if len(head) <= 40 else 64 if len(head) <= 60 else 54 if len(head) <= 85 else 46 if len(head) <= 110 else 40
-    if not photo:
-        size = round(size * 1.2)
+    size = 88 if len(head) <= 40 else 76 if len(head) <= 60 else 64 if len(head) <= 85 else 54 if len(head) <= 110 else 46
+    if not photo:   # the headline has the whole width: set it larger, so the card is not half empty
+        size = round(size * 1.25)
     fonts = ASSETS / "fonts"
-    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
+    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 500, 600, 800))
     m = PHOTOS.get(p.get("id"), {})
-    pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, m.get("dim") or focus.jpeg_size(photo) or (960, 640), OG_W / OG_H) if photo else ""
-    img = f'<img class="bg" src="file://{photo}" style="object-position:{pos}">' if photo else ""
-    # the preview shows the photo wherever the link is shared, so the credit travels with it (the article carries it in full)
-    credit = f'<div class="c" data-credit>{T.e(entities.edited(credit_line(p)))}</div>' if photo and p.get("credit") else "<div></div>"
+    dims = m.get("dim") or (focus.jpeg_size(photo) if photo else None) or (960, 640)
+    img = ""
+    if photo:
+        pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, dims, OG_W / OG_H)
+        k = max(OG_W / dims[0], OG_H / dims[1])
+        if k <= 1.6:
+            img = f'<img class="ph" src="file://{photo}" style="object-position:{pos}">'
+        else:
+            width = min(OG_W, round(dims[0] * 1.15))
+            mask = "linear-gradient(to right,transparent 0,#000 80px,#000 calc(100% - 80px),transparent 100%)" if width < OG_W - 1 else "none"
+            img = (f'<img class="gr" src="file://{photo}"><img class="sm" src="file://{photo}" style="left:{(OG_W - width) // 2}px;width:{width}px;'
+                   f'-webkit-mask-image:{mask}">')
+    # the credit travels with the photo (the article carries it in full)
+    credit = (f'<div class="c" data-credit>{T.e(entities.edited(credit_line(p)))}</div>' if photo and p.get("credit") else "")
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{OG_W}px;height:{OG_H}px;background:#000;color:#fff;overflow:hidden;font-family:{T.SANS}}}
-.bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}}
-.fade{{position:absolute;left:0;right:0;bottom:0;height:470px;background:linear-gradient(to top,#000 0%,#000 28%,rgba(0,0,0,.82) 52%,rgba(0,0,0,.4) 76%,rgba(0,0,0,0) 100%)}}
-.top{{position:absolute;left:0;right:0;top:0;height:170px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 45%,rgba(0,0,0,0))}}
-.w{{position:absolute;left:56px;top:40px;font:800 34px/1 {T.SANS};letter-spacing:-.01em}}
-.col{{position:absolute;left:56px;right:56px;bottom:40px;display:flex;flex-direction:column;justify-content:flex-end}}
-h1{{font:800 {size}px/1.06 {T.SANS};letter-spacing:-.02em;text-wrap:balance;margin-bottom:22px;max-height:330px;overflow:hidden}}
-.row{{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font:500 18px/1.3 {T.SANS};color:rgba(255,255,255,.72)}}
-.c{{max-width:820px}}.u{{font-weight:600;font-size:22px;color:#fff;white-space:nowrap}}</style>
-<body>{img}<div class="fade"></div><div class="top"></div><div class="w">boardread.</div><div class="col"><h1><span>{T.t(head)}</span></h1><div class="row">{credit}<div class="u">boardread.news</div></div></div></body>"""
+*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{OG_W}px;height:{OG_H}px;background:{T.FIELD};color:{T.TEXT};font-family:{T.SANS};overflow:hidden}}
+.ph{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.gr{{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(40px) brightness(.1)}}
+.sm{{position:absolute;top:0;height:auto}}
+.fade{{position:absolute;left:0;right:0;bottom:0;height:{OG_H * 0.8:.0f}px;background:linear-gradient(to top,#000 0%,#000 28%,rgba(0,0,0,.82) 50%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)}}
+.top{{position:absolute;left:0;right:0;top:0;height:170px;background:linear-gradient(to bottom,rgba(0,0,0,.6),rgba(0,0,0,0))}}
+.mark{{position:absolute;left:56px;top:40px;font:800 40px/1 {T.SANS};letter-spacing:{T.TRACK};text-shadow:0 2px 12px rgba(0,0,0,.45)}}
+h1{{position:absolute;left:56px;right:56px;bottom:{76 if credit else 72}px;font:800 {size}px/1.04 {T.SANS};letter-spacing:{T.HEAD_TRACK};text-wrap:balance;max-height:{OG_H - 190}px;
+display:flex;align-items:flex-end}}
+.u{{position:absolute;right:56px;bottom:26px;font:500 22px/1 {T.SANS};color:#d6d6d6}}
+.c{{position:absolute;left:56px;bottom:22px;width:820px;font:500 18px/1.3 {T.SANS};color:#a8a8a8}}</style>
+<body>{img}<div class="fade"></div><div class="top"></div><div class="mark">boardread.</div><h1><span>{T.t(head)}</span></h1><div class="u">boardread.news</div>{credit}</body>"""
 
 
 def share_card(p, photo, dest):
@@ -1511,7 +1500,7 @@ def process_line(p):
             f'<a href="{BASE}/corrections/">Corrections</a></p>')
 
 
-def added_line(p, rows=None):
+def added_line(p):
     """What BoardRead added to the newsrooms' report, above the fold: the contribution the desk stored on the post (a figure
     from a primary source, the official series, an earlier BoardRead report, or the checked "why it matters" line), with
     its named source. Nothing when the post carries none: the line is never made up here."""
@@ -1519,11 +1508,7 @@ def added_line(p, rows=None):
     c = contribution.stored(p)
     if not c:
         return ""
-    # an earlier BoardRead report is linked only while its page is on this build: 2026-12-07-1227-7 linked /s/2026-12-02-1446-4/,
-    # which answered 404, and the nightly browser check was red four nights on it
-    own = re.fullmatch(re.escape(SITE) + r"/s/([^/]+)/?", c.get("url") or "")
-    gone = bool(own and rows is not None and own.group(1) not in {r["id"] for r in rows})
-    src = (f' <a href="{E(c["url"])}" rel="noopener" target="_blank">{E(c["source"])}</a>' if c.get("url") and c.get("source") and not gone else "")
+    src = (f' <a href="{E(c["url"])}" rel="noopener" target="_blank">{E(c["source"])}</a>' if c.get("url") and c.get("source") else "")
     return f'<p class="added"><b>{E(c["label"])}.</b> {E(c["text"].strip())}{src}</p>'
 
 
@@ -1588,7 +1573,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
-<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{process_line(p)}{added_line(p, rows)}{notes}{history.badge(p, BASE)}</header>
+<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{process_line(p)}{added_line(p)}{notes}{history.badge(p, BASE)}</header>
 {fig}
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}{diff.box(p)}
 {how_made(p, counts)}
@@ -2019,7 +2004,7 @@ def build(out=desk.HERE / "_site"):
         m = PHOTOS.get(p["id"], {})
         ok = share_card(p, photo, dest) or bool(photo and og_image(photo, dest, m.get("focus"), m.get("dim")))
         src = desk.MEDIA / p["id"] / "photo.jpg"
-        if photo and src.exists() and not generic_photo(p) and wants_crops(p):  # a stand-in photo is not offered to Google as the article's picture
+        if photo and src.exists() and not generic_photo(p):  # a stand-in photo is not offered to Google as the article's picture
             p["_crops"] = [n for n, w, h in LD_CROPS if crop_image(src, out / "og" / f"{p['id']}-{n}.jpg", w, h, m.get("focus"), m.get("dim"))]
         return ok
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -2049,12 +2034,12 @@ def build(out=desk.HERE / "_site"):
     if news:
         site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "inLanguage": "en",
                    "publisher": seo.organization(SITE, NAME, accounts())}
-        put(out, "/", page(TAGLINE, views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
+        put(out, "/", page(f"BoardRead · {TAGLINE}", views.front(news, companies(news), MARKETS, sport), desc, "/", ld=site_ld, front=True,
                            image=card_img, ads=True))
     else:
         # a site with no news yet (a new brand's first build, a week of sport only) has a front page nobody should land on from
         # search: noindex, no ad, no sitemap entry
-        put(out, "/", page(TAGLINE, '<div class="empty">No articles yet.</div>', desc, "/", front=True, noindex=True))
+        put(out, "/", page(f"BoardRead · {TAGLINE}", '<div class="empty">No articles yet.</div>', desc, "/", front=True, noindex=True))
     sm.append((SITE + "/", iso(shown[0]["published"]) if news else None))
     top5 = lambda rows: ranked(by_score(window(rows))[:5], 5)  # noqa: E731
     aside = lambda rows: (sec_head("Most important", level=2) + top5(rows)) if len(rows) > 3 else ""  # noqa: E731
@@ -2177,25 +2162,7 @@ def build(out=desk.HERE / "_site"):
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n")
     (out / ".nojekyll").write_text("")
     print(f"site: {len(shown)} articles, {len(weeks)} weeks -> {out}")
-    size_report(out)
     return out
-
-
-def size_report(out):
-    """The artifact's size in the run log, with a warning past desk.json site_warn_mb: Pages refuses a site over 1 GB, and the
-    only earlier sign was a failed deploy. Which folders weigh most is printed with it."""
-    sizes = {}
-    for f in Path(out).rglob("*"):
-        if f.is_file():
-            top = f.relative_to(out).parts[0]
-            sizes[top] = sizes.get(top, 0) + f.stat().st_size
-    total = sum(sizes.values()) / 1e6
-    biggest = ", ".join(f"{k} {v / 1e6:.0f}" for k, v in sorted(sizes.items(), key=lambda kv: -kv[1])[:4])
-    print(f"site: {total:.0f} MB built ({biggest} MB)")
-    limit = desk.CONFIG.get("site_warn_mb", 600)
-    if total > limit:
-        print(f"::warning::site is {total:.0f} MB, over site_warn_mb {limit}: GitHub Pages refuses a site over 1000 MB")
-    return total
 
 
 def redirects(out, old_base="/news"):

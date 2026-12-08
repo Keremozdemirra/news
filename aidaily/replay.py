@@ -32,7 +32,7 @@ ITEM_SECONDS = (4.6, 6.5)  # a source holds this long, longer when few sources w
 TICK_AT = 1.9           # seconds into a source's beat when its tick lands
 TARGET_SECONDS = 31.5   # the Short runs 30 to 40 s
 MIN_AGREE = 3           # sources (the primary source counts) that must state the figure, unless they disagree
-INK, PAPER, GREY = T.BLACK, T.WHITE, T.GREY  # ink on the field, grey for what is still to check; no colour: a disagreement is an ink block
+INK, PAPER, GREY = T.TEXT, T.FIELD, T.GREY  # ink on the field, grey for what is still to check; no colour: a disagreement is an ink block
 ROOM = RC.room(LAYOUT)  # the box's height, whatever the geometry makes it
 LIST_Y = 62             # inside the box: the header, then the checklist
 CARD_H = 330
@@ -160,7 +160,7 @@ def _box(inner, top=0, h=None):
 
 def _label(text, right=""):
     return (f'<div style="display:flex;justify-content:space-between;font-size:34px;font-weight:700;letter-spacing:-0.005em;'
-            f'color:{T.BLACK}"><span>{T.e(text)}</span><span>{T.e(right)}</span></div>')
+            f'color:{T.TEXT}"><span>{T.e(text)}</span><span>{T.e(right)}</span></div>')
 
 
 def _row_h(n):
@@ -206,10 +206,10 @@ def claim_page(log, items):
     said = _mark_figure(claim, log["figure"])
     names = " · ".join(_name(it) for it in items)
     top = _label("Checked", f"{len(items)} to check")
-    body = (f'<div style="margin-top:34px"><div class="serif" data-fit data-max="112" data-min="64" data-lines="6" data-room="470" data-lh="1.07" '
+    body = (f'<div style="margin-top:34px"><div class="hd" data-fit data-max="112" data-min="64" data-lines="6" data-room="470" data-lh="1.07" '
             f'style="font-size:112px;font-weight:600;line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:balance">{said}</div></div>')
     foot = (f'<div style="position:absolute;left:0;right:0;top:570px"><div style="font-size:34px;font-weight:700;letter-spacing:-0.005em;'
-            f'color:{T.BLACK}">Checking against</div>'
+            f'color:{T.TEXT}">Checking against</div>'
             f'<div style="margin-top:12px;font-size:44px;font-weight:600;line-height:1.2;color:{INK}">{T.t(names)}</div></div>')
     return RC._wrap(_box(top + body + foot, h=ROOM))
 
@@ -226,9 +226,9 @@ def beat_page(log, items, k):
                  f'letter-spacing:-0.01em;white-space:nowrap;color:{color}">{T.t(_name(it))}</span></div>')
     it = items[k]
     card = (f'<div style="position:absolute;left:0;right:0;top:{_card_y(n)}px;height:{CARD_H}px;border-top:3px solid {INK};padding-top:22px">'
-            f'<div style="font-size:30px;font-weight:700;letter-spacing:-0.005em;color:{T.BLACK}">'
+            f'<div style="font-size:30px;font-weight:700;letter-spacing:-0.005em;color:{T.TEXT}">'
             f'{T.e("Primary source" if it["kind"] == "primary" else "Source")} {k + 1} of {n}</div>'
-            f'<div class="serif" data-fit data-max="48" data-min="32" data-lines="3" data-room="170" data-lh="1.14" style="margin-top:12px;'
+            f'<div class="hd" data-fit data-max="48" data-min="32" data-lines="3" data-room="170" data-lh="1.14" style="margin-top:12px;'
             f'font-size:48px;font-weight:500;line-height:1.14;letter-spacing:{T.HEAD_TRACK}">'
             f'&ldquo;{_mark_figure(shown(it["span"]), it.get("figure", ""), inverse=False)}&rdquo;</div></div>')
     return RC._wrap(_box(_label("Checked", f"{k + 1} / {n}") + rows + card, h=ROOM))
@@ -255,18 +255,18 @@ def result_page(log, items):
     if differ:
         agree = next((it for it in items if it["verdict"] == "agree"), None)
         pairs = ([(agree["outlet"], log["figure"])] if agree else []) + [(items[-1]["outlet"], items[-1]["figure"])]
-        lines = "".join(f'<div class="serif" style="margin-top:22px;font-size:54px;font-weight:600;line-height:1.1;letter-spacing:{T.HEAD_TRACK}">'
+        lines = "".join(f'<div class="hd" style="margin-top:22px;font-size:54px;font-weight:800;line-height:1.1;letter-spacing:{T.HEAD_TRACK}">'
                         f'{T.t(o)}<span style="font-weight:500;color:{GREY}"> says </span>{T.t(f)}</div>' for o, f in pairs)
-        block = (f'<div class="serif" style="margin-top:22px;background:{INK};color:{PAPER};padding:30px 36px 38px;font-size:150px;font-weight:600;'
+        block = (f'<div class="hd" style="margin-top:22px;background:{INK};color:{PAPER};padding:30px 36px 38px;font-size:150px;font-weight:800;'
                  f'line-height:.98;letter-spacing:-0.02em">Sources<br>differ</div>')
         return RC._wrap(_box(_label("Checked") + block + lines, h=ROOM)), "text"
     n = sum(it["verdict"] == "agree" for it in items)
     prim = next((it for it in items if it["kind"] == "primary"), None)
-    sub = (f'<div class="serif" style="margin-top:30px;font-size:46px;font-weight:500;line-height:1.2;letter-spacing:{T.HEAD_TRACK}">'
+    sub = (f'<div class="hd" style="margin-top:30px;font-size:46px;font-weight:500;line-height:1.2;letter-spacing:{T.HEAD_TRACK}">'
            f'<span style="color:{GREY}">Primary source:</span> {T.t(prim["outlet"])}</div>' if prim else "")
     inner = (_label("Result") +
-             f'<div class="serif num" style="margin-top:30px;font-size:250px;font-weight:600;line-height:.92;letter-spacing:-0.03em;white-space:nowrap">{n} of {len(items)}</div>'
-             f'<div class="serif" style="margin-top:34px;font-size:70px;font-weight:600;line-height:1.1;letter-spacing:{T.HEAD_TRACK}">state '
+             f'<div class="hd num" style="margin-top:30px;font-size:250px;font-weight:800;line-height:.92;letter-spacing:-0.03em;white-space:nowrap">{n} of {len(items)}</div>'
+             f'<div class="hd" style="margin-top:34px;font-size:70px;font-weight:800;line-height:1.1;letter-spacing:{T.HEAD_TRACK}">state '
              f'<span style="background:{INK};color:{PAPER};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone">'
              f'{T.t(log["figure"])}</span></div>{sub}')
     return RC._wrap(_box(inner, h=ROOM)), "text"
