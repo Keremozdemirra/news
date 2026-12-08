@@ -90,7 +90,7 @@ def disk_cached_get(real_get, cache):
 def measure(args):
     """One post through the picker; returns a dict of what happened. Runs in a worker process."""
     post, used, fallbacks, cache = args
-    from aidaily import entities, feedlayouts, photofit, relevance
+    from aidaily import entities, feedlayouts, photofit, relevance, scenes
     from aidaily import templates as T
     if cache:
         entities._get = disk_cached_get(entities._get, Path(cache) / "http")
@@ -101,11 +101,20 @@ def measure(args):
     head_ = story["headline"]
     co = story["company"]
     log = {"tried": [], "rejected": []}
+    phase = ["subjects"]  # "scene" while the vetted scene list is tried: its rejections are not a subject's
     entities.TRACE = trace = []
     T.USED, T.LAST, T.BATCH = set(used), {}, set()
 
     real_fresh, real_problem, real_depicts, real_of = (entities.fresh_photo, relevance.problem, photofit.depicts,
                                                        entities.photo_is_of)
+    real_scene = scenes.photo
+
+    def scene(*a, **kw):
+        phase[0] = "scene"
+        try:
+            return real_scene(*a, **kw)
+        finally:
+            phase[0] = "subjects"
 
     def fresh(subjects, used_, **kw):
         n0 = len(trace)
@@ -118,28 +127,30 @@ def measure(args):
     def problem(file_, *a, **kw):
         why = real_problem(file_, *a, **kw)
         if why:
-            log["rejected"].append({"file": file_, "why": "relevance: " + str(why)})
+            log["rejected"].append({"file": file_, "why": "relevance: " + str(why), "phase": phase[0]})
         return why
 
     def depicts(f, *a, **kw):
         ok = real_depicts(f, *a, **kw)
         if not ok:
-            log["rejected"].append({"file": f, "why": "the headline or dek names nothing the file shows"})
+            log["rejected"].append({"file": f, "why": "the headline or dek names nothing the file shows", "phase": phase[0]})
         return ok
 
     def photo_is_of(f, person):
         of = real_of(f, person)
         if of is False:
-            log["rejected"].append({"file": f, "why": f"face is not of {person}"})
+            log["rejected"].append({"file": f, "why": f"face is not of {person}", "phase": phase[0]})
         return of
 
     entities.fresh_photo, relevance.problem, photofit.depicts, entities.photo_is_of = fresh, problem, depicts, photo_is_of
+    scenes.photo = scene
     try:
         ph, credit, file_, kind, alt = T.pick_photo(story, head_, co, True, sport)
     except Exception as e:  # noqa: BLE001  a lookup that fails is a post without a picture, said so
         ph, credit, file_, kind, alt = None, "", "", "", ""
         log["error"] = f"{type(e).__name__}: {e}"[:200]
     finally:
+        scenes.photo = real_scene
         entities.fresh_photo, relevance.problem, photofit.depicts, entities.photo_is_of = (real_fresh, real_problem,
                                                                                            real_depicts, real_of)
     fit = "none"
@@ -163,9 +174,10 @@ def reason_of(r):
     tried = r["tried"]
     if not any(r["subjects"].values()):
         return "no entity: the record names no person, company, place or organisation"
-    if r["rejected"]:
+    found = [x for x in r["rejected"] if x.get("phase") != "scene"]
+    if found:
         why = collections.Counter(x["why"].split(":")[0] if x["why"].startswith("relevance") else x["why"].split(" is not of")[0]
-                                  for x in r["rejected"])
+                                  for x in found)
         w = why.most_common(1)[0][0]
         return {"relevance": "found, refused: wrong country or sport (relevance)",
                 "the headline or dek names nothing the file shows": "found, refused: file shows nothing the headline names",
@@ -210,6 +222,26 @@ def report(results, days, fallbacks):
     lines += ["## Why a post has no picture (picker now)", "",
               table([(w, c, f"{100 * c // max(n - len(got), 1)}%") for w, c in why.most_common()],
                     ["stage that stopped it", "posts", "share of the pictureless"]), ""]
+    per = collections.Counter()
+    for r in results:
+        if r["file"] and r["fit"] == "high":
+            continue
+        groups = collections.defaultdict(list)
+        for t in r["tried"]:
+            if t["subject"]:
+                groups[t["kind"], t["subject"]].append(t)
+        for (kind, _subject), ts in groups.items():
+            skips = collections.Counter(x for t in ts for x in t["skips"])
+            if any(t["found"] for t in ts):
+                out = "a candidate passed the lookup, then failed the relevance or name checks"
+            elif skips:
+                out = "every candidate refused, mostly: " + skips.most_common(1)[0][0]
+            else:
+                out = "no Commons candidate at all"
+            per[kind, out] += 1
+    lines += ["## Per subject of a pictureless post: how its Commons lookup ended", "",
+              table([(k, o, c) for (k, o), c in sorted(per.items(), key=lambda x: (x[0][0], -x[1]))],
+                    ["subject", "outcome", "subjects"]), ""]
     have = collections.Counter()
     for r in results:
         if not (r["file"] and r["fit"] == "high"):
