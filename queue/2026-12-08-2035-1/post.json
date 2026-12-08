@@ -118,7 +118,7 @@
   "visual gate: empty band 30% of the canvas deep"
  ],
  "photo_truth": {
-  "at": "2026-12-08T20:40:24+00:00",
+  "at": "2026-12-08T21:00:23+00:00",
   "files": {
    "Marine One on the South Lawn of the White House.jpg": {
     "file": "Marine One on the South Lawn of the White House.jpg",
@@ -128,10 +128,10 @@
     "licence": "CC BY 4.0",
     "credit": "Photo: Dan McCue, CC BY 4.0, via Wikimedia Commons",
     "sha1": "2d2c1c4c1f638c4de00e8486cd675c07c2c70988",
-    "checked_at": "2026-12-08T20:40:24+00:00"
+    "checked_at": "2026-12-08T21:00:23+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 2
 }

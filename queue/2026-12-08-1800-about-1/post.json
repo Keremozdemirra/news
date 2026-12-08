@@ -3,12 +3,15 @@
  "kind": "story",
  "created": "2026-12-08T20:31:27+00:00",
  "publish_after": "2026-12-08T20:31:27+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
   "About BoardRead"
  ],
  "only": "instagram",
- "about": 1
+ "about": 1,
+ "attempted": "2026-12-08T21:00:23+00:00",
+ "published": "2026-12-08T21:00:23+00:00",
+ "media_id": "17907394512611653"
 }
