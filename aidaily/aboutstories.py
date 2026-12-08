@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent.parent
 ABOUT = HERE / "brand" / "about"
 SRC = ABOUT / "src"
 IDS = [f"2026-12-08-1800-about-{n}" for n in (1, 2, 3)]
-TITLES = ["About BoardRead: what it is", "About BoardRead: what it posts", "About BoardRead: how it checks and corrects"]
+TITLES = ["About BoardRead", "What BoardRead posts", "Sources and corrections"]
 LABEL = "About"
 EDITED = {"cover": "Photo: Senate Democrats, CC BY 2.0, via Wikimedia Commons. Edited",
           "short": "Photo: Office of the Director of National Intelligence, Public domain, via Wikimedia Commons. Edited"}
@@ -41,10 +41,10 @@ def _para(text, size=44, color=F.DIM, top=34, weight=500):
 
 def slide_1():
     body = (F._kicker(LABEL)
-            + F._head("Business and<br>world news.", 124, lh=1.0)
-            + _para("Markets, the economy, politics, technology and AI.", 46, F.WHITE, 36, 600)
-            + _para("Each story is written from the reporting of the newsrooms it names, and links to each original.", 44)
-            + _para("Written by AI from the sources listed.", 36, F.MUTE, 40, 600))
+            + F._head("BoardRead", 124, lh=1.0)
+            + _para("Business and world news", 46, F.WHITE, 36, 600)
+            + _para("Written with AI from the reports of named newsrooms, with a link to each one.", 44)
+            )
     return F.stage(body, label="", foot="", photo=_uri("glass.jpg"), credit=_credit("glass"))
 
 
@@ -57,11 +57,11 @@ def _column(thumb, h, title, text):
 
 
 def slide_2():
-    cols = (_column("thumb-cover.jpg", 370, "Covers", "One photo and headline for each story.")
-            + _column("thumb-story.jpg", 526, "Stories", "The number, a quiz, who is this, markets, top 5.")
-            + _column("thumb-short.jpg", 526, "Shorts", "Videos of about 30 seconds.")
+    cols = (_column("thumb-cover.jpg", 370, "Covers", "The day's news")
+            + _column("thumb-story.jpg", 526, "Stories", "Quizzes and numbers")
+            + _column("thumb-short.jpg", 526, "Reels", "30-second videos")
             )
-    body = (F._head("What it<br>posts.", 124, lh=1.0)
+    body = (F._head("What we<br>post", 124, lh=1.0)
             + f'<div style="margin-top:56px;display:flex;justify-content:space-between;align-items:flex-end">{cols}</div>')
     return F.stage(body, label="", foot="", photo=_uri("street.jpg"), credit=[_credit("street"), EDITED["cover"], EDITED["short"]],
                    align="flex-start")
@@ -75,10 +75,10 @@ def _point(title, text):
 
 def slide_3():
     body = (F._kicker(LABEL)
-            + F._head("How it checks<br>and corrects.", 112, lh=1.0)
-            + _point("Sources", "Every article lists its newsrooms and links to each original.")
-            + _point("Checks", "Code checks the text before it goes out. Every number has to appear in the source.")
-            + _point("Corrections", "Every fix and withdrawal is public at <b style=\"color:#fff\">boardread.news/corrections</b>."))
+            + F._head("Sources and<br>corrections", 112, lh=1.0)
+            + _point("Sources", "Linked under each article")
+            + _point("Numbers", "Checked against the source before we post")
+            + _point("Corrections", "Listed at <b style=\"color:#fff\">boardread.news/corrections</b>"))
     return F.stage(body, label="", foot="", photo=_uri("facade.jpg"), credit=_credit("facade"))
 
 
