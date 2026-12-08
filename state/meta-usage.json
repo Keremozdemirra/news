@@ -1,5 +1,14 @@
 {
  "buc": {
+  "17841480765165673": [
+   {
+    "type": "instagram",
+    "call_count": 1,
+    "total_cputime": 1,
+    "total_time": 1,
+    "estimated_time_to_regain_access": 0
+   }
+  ],
   "1438204532703867": [
    {
     "type": "instagram",
@@ -10,11 +19,15 @@
    }
   ]
  },
- "updated": "2026-12-08T20:07:56+00:00",
+ "updated": "2026-12-08T20:45:23+00:00",
  "max_pct": 1,
  "history": [
   [
    "2026-12-08T20:07+00:00",
+   1
+  ],
+  [
+   "2026-12-08T20:45+00:00",
    1
   ]
  ],
