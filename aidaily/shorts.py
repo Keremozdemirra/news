@@ -282,7 +282,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             except Exception as e:  # noqa: BLE001
                 print(f"shorts: narration skipped, silent Short: {str(e)[:200]}")
                 nar = None
-        own_kind = None
+        own_kind, plain_plan = None, plan
         if cfg("shorts_own_element", True):
             plan, own_kind = ownshort.add(plan, post, layout)
         if layout == "plain":
@@ -303,8 +303,18 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         # empty), and every video carries a photo or footage (Kerem, 2026-11-29)
         if plan[1] > SF.MAX_SECONDS:  # under 45 s, always (algorithms-2026-11-30.md action 5)
             raise ValueError(f"Short would run {plan[1]:.1f} s, over {SF.MAX_SECONDS:.0f}")
-        CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html, plan[1]), plan[1], RC.GEO[layout]["band"], photo=photo,
-                          focus_xy=(fx, fy), footage=footage, voice=voice_cues)
+        try:
+            CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html, plan[1]), plan[1], RC.GEO[layout]["band"], photo=photo,
+                              focus_xy=(fx, fy), footage=footage, voice=voice_cues)
+        except CV.GateFail as e:
+            if not own_kind:
+                raise
+            # the added panel is an extra; when its beat fails the gate (8 Dec: the timeline's foot over the photo credit, every
+            # Short of the day refused) the Short goes out without it
+            print(f"shorts: {own_kind} panel dropped, it failed the gate: {str(e)[-160:]}")
+            plan, own_kind = plain_plan, None
+            CV.build_sequence(out_mp4, CV.with_cover(plan[0], cover_html, plan[1]), plan[1], RC.GEO[layout]["band"], photo=photo,
+                              focus_xy=(fx, fy), footage=footage, voice=voice_cues)
         total = plan[1]
     if info is not None:
         info.update(structure=structure, layout=layout, seconds=total, narrated=bool(nar), element=own_kind, hook_cover=(covers.LAST_KIND[0] or True) if cover_html else False,
