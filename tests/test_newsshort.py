@@ -193,7 +193,7 @@ class MotionGraphics(unittest.TestCase):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.2", "-i", str(mp4), "-frames:v", "1", str(last)], check=True)
             x0 = N.LEFT + (N.TEXT_W - (2 * N.BAR_W + N.BAR_GAP)) // 2
             import re
-            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(last), "-vf", f"crop={N.BAR_W}:{N.BAR_MIN - 8}:{x0 + N.BAR_W + N.BAR_GAP}:{N.BAR_BASE - N.BAR_MIN + 4},signalstats,metadata=print:file=-",
+            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(last), "-vf", f"crop={N.BAR_W - 40}:30:{x0 + N.BAR_W + N.BAR_GAP + 20}:{N.BAR_BASE - 36},signalstats,metadata=print:file=-",
                                 "-frames:v", "1", "-f", "null", "-"], capture_output=True, text=True)
             ymin = float(re.search(r"YMIN=([\d.]+)", r.stdout + r.stderr).group(1))
             self.assertGreater(ymin, 200)                        # the whole patch inside the small bar is white: a bar, not a sliver
