@@ -60,7 +60,7 @@ For each story below, return one JSON object. Use ONLY facts present in that sto
 the reports from other newsrooms listed under it ("also reported").
 Never add a number, name or claim that is not in them. Report; do not interpret. No sentence about what the
 news means, why it matters, what to watch, or what it signals: the reader decides that{so_what_exception}. No closing line
-that sounds quotable. American English. No em or en dashes. No hype words. No "not X but Y" constructions.
+that sounds quotable. American English. No em or en dashes. No hype words. {voice_rules}
 Write your own headline; never reuse a source headline.
 Voice: short, plain, confident. Say each fact once, with the plainest verb the source supports: "says", "cuts",
 "buys", "sues", "rises". Not "signals", "vows", "slams", "unveils", "faces", "eyes". No stock phrases: "amid", "comes
@@ -164,7 +164,7 @@ Fields:
   write only the Source line. End with the line "Source: <outlet>"
 - share_for: who this story matters to and why, the end of the sentence "Send this on ...": at most 10 words, one plain
   phrase that opens with "if you", built only from the story ("if you hold Nvidia or sell to China"), no number, no
-  advice, no "colleague", no question. "" when the story names no group that is affected
+  advice, no "colleague", no question, at most two things named (never "A, B or C"). "" when the story names no group that is affected
 - fits_category: false if the story does not match its slot, e.g. a profile or retrospective in a funding
   slot, an opinion piece in a breaking slot; true otherwise{extra_fields}
 
@@ -241,6 +241,20 @@ ADVICE = re.compile(r"\b(should|must|ought|need to|needs to|could|might|may|like
                     r"expected to|bullish|bearish|recommend\w*|advis\w*)\b", re.I)
 NOT_BUT = re.compile(r"\bnot\b[^.;]{0,50}\bbut\b|\bnot just\b|\bnot only\b|\bnot merely\b|\bnot simply\b|\bmore than just\b|"
                      r"\bisn['’]t\b[^.;]{0,50}\bit['’]s\b", re.I)
+# "X, not Y" is the same contrast frame NOT_BUT names in its long form (copy sweep 8 Dec 2026). A clause that only
+# negates ("..., not be reached before 2027") is left alone: the word after "not" must not be an auxiliary or a particle.
+COMMA_NOT = re.compile(r"(?:[\w%)\"'’-]+\s+){0,3}[\w%)\"'’-]+,\s+not\s+(?!(?:yet|all|be|to|have|has|had|do|does|did|been|being|for|until|before|after|"
+                       r"including|counting|least|long|even|every|one|a single|any|enough|available|known|immediately|"
+                       r"clear|sure|until|because|since|if|when|as)\b)\w+", re.I)
+# two "each" in one sentence ("each side blames the other, each ...") is a rhythm device, not a fact
+EACH_EACH = re.compile(r"\beach\b[^.!?]{0,160}\beach\b", re.I)
+# The rules every writer prompt carries, so that a model asked for copy of any kind is told the same house voice
+# (copy sweep 8 Dec 2026: only the main prompt and the spoken script said it; the reply, dek and report rewrites did not).
+VOICE_RULES = ("No contrast frame: never \"not X but Y\", \"X, not Y\", \"not just\", \"more than just\", \"isn't X, it's Y\". "
+               "No list of three used for rhythm: list only what the source lists. No \"each ... each\". "
+               "Sentences of different lengths, never two of the same length side by side. No em or en dash. "
+               "No slogan, no sales line, no stock AI word (\"landscape\", \"pivotal\", \"crucial\", \"delve\", \"testament\", "
+               "\"navigate\", \"leverage\", \"robust\", \"underscore\"). Plain, short American English.")
 HYPE = re.compile(r"\b(huge|massive|incredible|stunning|shocking|explosive|game[- ]changing|groundbreaking|"
                   r"seismic|earth-shattering|unprecedented)\b", re.I)
 GROUNDED = 0.6  # share of a sentence's content words that must come from the source
@@ -401,6 +415,10 @@ TELLS = (
         r"\bhere['’]s (?:the thing|why|what)\b|\bit turns out\b|\blet that sink in\b|\blet['’]s be clear\b|\bto be clear\b|"
         r"\bin other words\b|\bneedless to say\b|\bit goes without saying\b|\bit is worth (?:noting|mentioning|pointing out)\b", re.I)),
     ("staged opener", re.compile(r"(?:(?<=[.!?] )|^)(?:Breaking|Big news|Just in|Imagine|Picture this|Enter|Meet the|Here comes|Say hello to)\b[:,. !]?")),
+    # a sentence that only points back at the one before ("The decision ends speculation ...", 8 Dec 2026): the writer prompt bans it
+    ("points back", re.compile(r"(?:(?<=[.!?] )|^)(?:The (?:move|decision|step|announcement|development|news)|It|This|They|These)\b")),
+    ("contrast frame", COMMA_NOT),
+    ("each ... each", EACH_EACH),
 )
 HEDGES = re.compile(r"\b(?:could|may|might|potentially|possibly|reportedly|apparently|seemingly|appears? to|seems? to|likely|perhaps)\b", re.I)
 _QUOTED = re.compile(r"[\"“][^\"”]*[\"”]")
@@ -911,6 +929,11 @@ def cover_problems(story, c, cover):
 SHARE_WORDS = 10
 
 
+# "A, B or C": three things named in a row, which the closing ask uses as a rhythm and not as a fact ("if you work in
+# manufacturing, finance or entertainment", 7 Dec 2026)
+THREE_ITEMS = re.compile(r"(?<![\w'’-])(?:[\w'’&/-]+ )?[\w'’&/-]+, (?:[\w'’&/-]+ )?[\w'’&/-]+,? (?:and|or) [\w'’&/-]+", re.I)
+
+
 def share_problems(story, text):
     """Why a "who should send this" line may not be used; empty means it may. Built only from the story: no number, every
     name from the source, no advice, no question, no template filler."""
@@ -929,6 +952,8 @@ def share_problems(story, text):
         out.append("a number")
     if re.search(r"\bcolleague|\bcovers?\b|\bsend\b|\bshare\b", text, re.I):
         out.append("template wording")
+    if THREE_ITEMS.search(text):
+        out.append("a list of three")
     if article_copied(text, story):
         out.append("repeats the article text")
     src = _fold(source_text(story)).lower()
@@ -941,6 +966,36 @@ def share_problems(story, text):
         if m:
             out.append(f"{why}: {m.group(0)!r}")
     out += tells(text)
+    return out
+
+
+# Text the desk prints itself (a foot line, a label, a template, a page): none of it comes from a source, so the check is
+# stricter than for story copy. Contrast frames, "each ... each", a list of three, two sentences of one length in a row,
+# a dash, a slogan and the stock AI words are all out (owner, 8 Dec 2026). Returns short strings; empty means it may be printed.
+SLOGAN = re.compile(r"\b(?:never miss|stay (?:informed|ahead)|don.t miss|new (?:puzzles? )?every day|one click|in seconds|"
+                    r"at your fingertips|all in one place|the news that moves|join (?:us|the)|world-class|cutting-edge|next-level|"
+                    r"take your .{1,30} to the next|elevate|seamless\w*|supercharge)\b", re.I)
+STOCK_AI = re.compile(r"\b(?:delve|landscape|tapestry|testament|pivotal|crucial|robust|leverage[sd]?|navigate|underscore[sd]?|"
+                      r"showcase[sd]?|foster(?:s|ed|ing)?|vibrant|realm|journey|unlock\w*)\b", re.I)
+
+
+def fixed_problems(text):
+    """Habits of machine-written copy in a line the desk prints itself; empty means none."""
+    import html as _html
+    plain_ = _html.unescape(re.sub(r"<[^>]+>", " ", str(text or "")))
+    plain_ = re.sub(r"\s+", " ", plain_).strip()
+    out = []
+    for why, rx in (("contrast frame", NOT_BUT), ("contrast frame", COMMA_NOT), ("each ... each", EACH_EACH), ("slogan", SLOGAN),
+                    ("stock AI word", STOCK_AI), ("three in a row", THREE_ITEMS)):
+        m = rx.search(plain_)
+        if m:
+            out.append(f"{why}: {m.group(0).strip()!r}")
+    if re.search(r"[\u2014\u2013]", plain_):
+        out.append("em or en dash")
+    for a, b in zip(sentences(plain_), sentences(plain_)[1:]):
+        if len(a.split()) == len(b.split()) >= 4:
+            out.append(f"two sentences of {len(a.split())} words side by side: {b[:50]!r}")
+            break
     return out
 
 
@@ -1049,7 +1104,7 @@ def prompt(block, lane="news", recent=()):
                  if switch("so_what") or switch("so_what_for_shorts") else "")
     return PROMPT.format(stories=block, recent=tail, so_what_exception=exception, extra_fields=(SO_WHAT_FIELD if switch("so_what") or switch("so_what_for_shorts") else "") + (BY_SOURCE_FIELD if switch("by_source") else "")
                          + (CONTEXT_FIELD if switch("enrich") and "\nprimary facts:" in block else ""),
-                         audience=SPORT_AUDIENCE if sport else AUDIENCE, relevant=SPORT_RELEVANT if sport else RELEVANT,
+                         voice_rules=VOICE_RULES, audience=SPORT_AUDIENCE if sport else AUDIENCE, relevant=SPORT_RELEVANT if sport else RELEVANT,
                          topic_rule=SPORT_TOPIC_RULE if sport else TOPIC_RULE,
                          image_rule=SPORT_IMAGE if sport else IMAGE_RULE,
                          company_rule=SPORT_COMPANY if sport else 'the main company the story is about, as the company names itself ("" if none)')
@@ -1163,6 +1218,7 @@ For each story return a dek: one sentence, max 140 characters, that states the h
 result or figure it turns on) and adds a fact the headline does not state when the sources hold one. The headline is fixed.
 Say it in your own words: never copy a run of seven words or more from a source, no quote, no number or name that no source
 holds, no opinion, no "reportedly". When the sources hold nothing to say beyond the headline, return "".
+{voice_rules}
 Return a JSON array only: [{{"id": 0, "dek": "..."}}]
 
 {stories}"""
@@ -1271,7 +1327,7 @@ def carry_deks(stories, ask=None):
     import copy as _copy
     from . import desk  # desk imports this module; resolved at call time
     try:
-        rows = (ask or ask_claude)(CARRY_PROMPT.format(stories=brief_block(stories)))
+        rows = (ask or ask_claude)(CARRY_PROMPT.format(stories=brief_block(stories), voice_rules=VOICE_RULES))
     except Exception:  # noqa: BLE001  the extra call failing leaves the story held, as before
         return []
     by_id = {int(r["id"]) if str(r.get("id", "")).isdigit() else r.get("id"): r for r in rows if isinstance(r, dict)}
@@ -2021,7 +2077,8 @@ For each story return:
 The headline is fixed. Say each fact in your own words: never copy a run of seven words or more from a source, no quote,
 no number or name that no source holds, no opinion, no background of your own, no "reportedly". The first sentence names
 its subject: never open with "It", "This" or "They". When the sources hold no fact beyond the headline, return "" for
-both. Return a JSON array only: [{{"id": 0, "dek": "...", "report": "..."}}]
+both. {voice_rules}
+Return a JSON array only: [{{"id": 0, "dek": "...", "report": "..."}}]
 
 {stories}"""
 
@@ -2039,7 +2096,7 @@ def rewrite_thin(stories, ask=None):
     import copy as _copy
     if not stories:
         return []
-    rows = (ask or ask_claude)(BRIEF_PROMPT.format(stories=brief_block(stories)))
+    rows = (ask or ask_claude)(BRIEF_PROMPT.format(stories=brief_block(stories), voice_rules=VOICE_RULES))
     by_id = {int(r["id"]) if str(r.get("id", "")).isdigit() else r.get("id"): r for r in rows if isinstance(r, dict)}
     fixed = []
     for i, s in enumerate(stories):
@@ -2146,7 +2203,7 @@ def check_by_source(story, rows):
         if (len(sentences(line)) != 1 or len(line.split()) > BY_SOURCE_WORDS or not line.endswith((".", "!", "?"))
                 or _numbers(line) - _numbers(text) or ungrounded(line, f"{text} {name}") or copied_run(line, text) or article_copied(line, story)
                 or [q for q in QUOTE.findall(line) if len(q.split()) >= 4] or META.search(line) or OFFTOPIC.search(line)
-                or HYPE.search(line) or NOT_BUT.search(line) or desk.SLOP.search(line) or MALFORMED.search(line)
+                or HYPE.search(line) or NOT_BUT.search(line) or COMMA_NOT.search(line) or desk.SLOP.search(line) or MALFORMED.search(line)
                 or (others and re.search(r"\b" + _outlet_rx(others) + r"\b", line))
                 or re.search(rf"^(?:the )?{_outlet_rx(outlet_names({'source': name}))}\s+{SAYS}\b", line, re.I)):
             continue

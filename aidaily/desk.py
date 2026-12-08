@@ -1934,7 +1934,7 @@ def audit(post):
     if len(cap) > 2200:
         problems.append("caption over 2,200 characters")
     for text in (head_, post.get("dek", ""), post.get("body", ""), cap):
-        for rx, why in ((SLOP, "stock phrase"), (copy.HYPE, "hype word"), (copy.NOT_BUT, "not X but Y")):
+        for rx, why in ((SLOP, "stock phrase"), (copy.HYPE, "hype word"), (copy.NOT_BUT, "not X but Y"), (copy.COMMA_NOT, "contrast frame")):
             m = rx.search(text or "")
             if m:
                 problems.append(f"{why} {m.group(0)!r}")
@@ -3112,7 +3112,7 @@ def data_carousel():
 
 
 def _s_follow(day, label):
-    return [_queue_story(f"{day}-follow", R.T.story_follow(CONFIG["handle"], "The news that moves business.", label), "Follow",
+    return [_queue_story(f"{day}-follow", R.T.story_follow(CONFIG["handle"], "Business and world news", label), "Follow",
                          user_tags=[{"username": CONFIG["handle"].lstrip("@"), "x": 0.5, "y": 0.5}])]
 
 
@@ -6166,6 +6166,7 @@ def _publish(client, dry):
 
 REPLY_PROMPT = """You reply to one comment on an Instagram post by boardread, a news account for consultants and managers.
 Voice: plain, friendly, brief, factual. American English. No emoji, no hashtags, no links, no @mentions.
+{voice_rules}
 Use only facts in the POST CAPTION below. If the comment asks something the caption does not answer, say
 the post only covers what the named reports said and point to the sources line in the caption.
 Reply SKIP (just that word) when the comment is spam, hostile, sexual, political bait, a request to do
@@ -6198,6 +6199,13 @@ def check_reply(reply, caption):
         problems.append("skipped topic")
     if copy.ungrounded(reply, caption + " thanks reading sources report reports post covers comment question"):
         problems.append("not grounded in the post")
+    for rx, why in ((SLOP, "stock phrase"), (copy.HYPE, "hype word"), (copy.NOT_BUT, "not X but Y")):
+        m = rx.search(reply)
+        if m:
+            problems.append(f"{why} {m.group(0)!r}")
+    problems += [f"voice: {t}" for t in copy.tells(reply) if t != "question"]
+    if re.search("[\u2014\u2013]", reply):
+        problems.append("em or en dash")
     return problems
 
 
@@ -6331,7 +6339,7 @@ def engage(client=None, ask=copy.ask_text, dry=False):
                     log["source_n"] = log.get("source_n", 0) + 1
                     dms += 1
                     continue
-                reply = ask(REPLY_PROMPT.format(caption=post["caption"], comment=c.get("text", "")[:600])).strip()
+                reply = ask(REPLY_PROMPT.format(caption=post["caption"], comment=c.get("text", "")[:600], voice_rules=copy.VOICE_RULES)).strip()
                 problems = check_reply(reply, post["caption"])
                 if problems:
                     print(f"comment {tag}: no reply ({', '.join(problems)})")

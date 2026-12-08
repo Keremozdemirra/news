@@ -31,7 +31,8 @@ Words: plain, specific verbs ("shrank", "jumped", "cut"), not "made more profit"
 Numbers: as people say them, rounded where natural: "zero point two percent", "about twenty-one and a half
 trillion won", "nearly three percent". A sum in another currency gets its dollar amount when PUBLISHED gives one or
 CONVERSIONS below has it. No symbols, no digits except a year. Each number once.
-Contractions are good. Never: questions, lists of three, "not just X but Y", dashes, "earlier on", "this time",
+Contractions are good. Never: questions, lists of three, "not just X but Y", "X, not Y", "each ... each", two sentences of the
+same length side by side, slogans, dashes, "earlier on", "this time",
 "in money terms", "the numbers come from", "the data shows", "this comes as", "here's what you need to know",
 "it remains to be seen", "only time will tell", "so the new figure", "which means".
 
@@ -72,7 +73,10 @@ STOCK = ["in a significant development", "in a major development", "this comes a
          "reported the figure", "the figure was reported", "according to the report", "the data shows", "the figure shows",
          "the numbers show", "the data show", "made more profit", "saw growth", "so the new figure", "which means"]
 BANNED = HUMANIZER + SLOPCHECK + STOCK
-CONTRAST = re.compile(r"\bnot (?:just|only|merely)\b[^.]{1,60}\bbut\b|\bit'?s not [^.]{1,40}\. it'?s\b", re.I)
+CONTRAST = re.compile(r"\bnot (?:just|only|merely)\b[^.]{1,60}\bbut\b|\bit'?s not [^.]{1,40}\. it'?s\b|"
+                      r"[\w%)\"'],\s+not\s+(?!(?:yet|all|be|to|have|has|had|do|does|did|been|being|for|until|before|after|including|"
+                      r"counting|least|long|even|every|one|a single|any|enough|available|known|immediately|clear|sure|because|since|"
+                      r"if|when|as)\b)\w|\beach\b[^.!?]{0,160}\beach\b", re.I)
 WRITTEN_NUMBER = re.compile(r"[$€£¥₩%]|\b\d+[.,]\d+\b|\b\d+\s?(?:bn|m|k)\b|\b(?!(?:19|20)\d\d\b)\d{2,}\b", re.I)
 
 
@@ -223,8 +227,12 @@ def gate(script, facts, published, extra=""):
     if re.search(r"[—–]|\s-\s", script):
         problems.append("a dash")
     if CONTRAST.search(script):
-        problems.append("not X but Y")
+        problems.append("a contrast frame (not X but Y, X not Y, each ... each)")
     sents = sentences(script)
+    for a, b in zip(sents, sents[1:]):
+        if len(a.split()) == len(b.split()) >= 7:  # a flat run of equal sentences is the cadence of a template
+            problems.append(f"two sentences of {len(a.split())} words side by side: {b[:60]}")
+            break
     for i, sent in enumerate(sents[1:], start=1):
         w = content_words(sent)
         for prev in sents[:i]:

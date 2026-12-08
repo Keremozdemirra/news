@@ -332,8 +332,8 @@ def catch_up_body(kept):
         rows.append(f'<li><b>{day_title(day)}</b><br>{links}</li>')
     body = (f'<ul class="playdays">{"".join(rows)}</ul>' if rows
             else "<p>A day's puzzles can be played here for a week after the day is over. The first ones appear after today's close at midnight UTC.</p>")
-    return (S.pagehead("Catch up", "Missed a day? The last seven days of puzzles, free to play.")
-            + f'<div class="prose"><p>A catch-up play counts for your statistics in each game. It does not count for a streak.</p>{body}'
+    return (S.pagehead("Catch up", "The last seven days of puzzles.")
+            + f'<div class="prose"><p>A catch-up play counts for your statistics in every game and adds nothing to a streak.</p>{body}'
               f'<p class="playfoot"><a href="{S.BASE}/play/archive/">Answers of past days</a> · <a href="{S.BASE}/play/">Play today\'s</a></p></div>')
 
 
@@ -616,10 +616,10 @@ def hub_body():
         else:
             rows.append(f'<li><div class="game soon"><span class="gt">{S.E(title)}</span><span class="gm">Coming soon</span></div></li>')
     # Done, the day streak and the next game are filled in by assets/play.js from this device's own record (br:play)
-    return (S.pagehead("Play", "A new puzzle every day.")
+    return (S.pagehead("Play", "Daily puzzles.")
             + f'<p class="playline" data-play-line hidden></p><ul class="games">{"".join(rows)}</ul>'
             + f'<p class="playmore"><a href="{S.BASE}/quiz/">Today\'s quiz</a> · <a href="{S.BASE}/quiz/week/">The week quiz</a> · '
-              f'<a href="{S.BASE}/play/catch-up/">Missed a day? Catch up on the last seven</a> · '
+              f'<a href="{S.BASE}/play/catch-up/">Catch up on the last seven days</a> · '
               f'<a href="{S.BASE}/play/archive/">Past puzzles and their answers</a></p>'
             + f'<script defer src="{S.BASE}/assets/play.js?v={S.ASSET_V}"></script>')
 

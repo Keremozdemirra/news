@@ -385,7 +385,7 @@ def story_markets(title, rows, label, source, more=False):
                     for n, v, c, d in rows)
     body = (_head(e(title), 112, lh=0.98) + f'<div style="margin-top:36px;flex:1;display:flex;flex-direction:column">{items}</div>'
             f'<div data-credit style="margin-top:24px;font-size:26px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
-    return stage(body, label=label, foot=f"{more} next" if isinstance(more, str) and more else "Rates and energy next" if more else "Every rate: link in bio", align="flex-start")
+    return stage(body, label=label, foot=f"{more} next" if isinstance(more, str) and more else "Rates and energy next" if more else "More numbers: link in bio", align="flex-start")
 
 
 def story_chart(name, pts, first, last, move, span, label, source):
@@ -402,7 +402,7 @@ def story_chart(name, pts, first, last, move, span, label, source):
 def story_follow(handle, line, label):
     body = (_head(e(handle), 150, lh=1.0)
             + _head(e(line), 112, color=DIM, top=56, weight=600, lh=1.04, track=-0.025)
-            + f'<div style="margin-top:72px;font-size:54px;font-weight:500;line-height:1.24;color:{MUTE}">Business, markets, tech and world news from named newsrooms, every day.</div>')
+            + f'<div style="margin-top:72px;font-size:54px;font-weight:500;line-height:1.24;color:{MUTE}">Written with AI from the reports of named newsrooms, with a link to each one.</div>')
     return stage(body, label=label, foot="Tap the name above to follow", align="center")
 
 
@@ -413,7 +413,7 @@ def story_games(rows, label, link):
                     f'<span class="num" style="font-size:56px;font-weight:600;color:{MUTE}">{e(no)}</span></div>' for n, no in rows)
     body = (_head("Today&rsquo;s<br>games.", 164, lh=0.96) + f'<div style="margin-top:44px;flex:1;display:flex;flex-direction:column">{items}</div>'
             f'<div style="margin-top:30px;font-size:56px;font-weight:700;letter-spacing:-0.02em;color:{DIM}">{e(link)}</div>')
-    return stage(body, label=label, foot="New puzzles every day", align="flex-start")
+    return stage(body, label=label, foot="Updated daily", align="flex-start")
 
 
 EXPORTS = ("story_list", "story_number", "story_numbers", "story_company", "story_person", "story_today", "story_markets",

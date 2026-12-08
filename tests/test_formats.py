@@ -372,7 +372,7 @@ class FullBleed(unittest.TestCase):
     def test_every_slide_of_a_ranking_carries_the_photo_and_its_credit(self):
         for name, html in ranking.build(DS)["slides"]:
             self.assertIn("data-photo", html, name)
-            self.assertIn("Archive photo, not from this event", html, name)
+            self.assertIn("Archive photo from before this event", html, name)
             self.assertIn("Test Author", html, name)
 
     def test_the_cover_is_the_feed_cover_with_the_format_in_its_label(self):

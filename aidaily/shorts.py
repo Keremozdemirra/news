@@ -4,7 +4,7 @@ The Short is the video card's Reel shape carried further: the story's own licens
 the card text (cardvideo.py), then the same picture carries one or two sentences from the published dek and body,
 the outlets the story was reported from, and an end frame with the site. Every word on screen was already published
 and checked on the story page: the video adds no new claim. When a vetted archive clip fits the headline
-(broll.py), it plays behind the text instead, labelled "Archive footage, not from this event". No generated imagery,
+(broll.py), it plays behind the text instead, labelled "Archive footage from before this event". No generated imagery,
 the description carries "Written by AI from the sources listed" (growth.shorts_ai_line, Kerem 2026-11-27) and
 containsSyntheticMedia is set as the conservative disclosure; photo and footage are real.
 

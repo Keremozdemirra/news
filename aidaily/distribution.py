@@ -16,8 +16,7 @@ from . import desk
 
 FEED_RKEY = "boardread"
 FEED_NAME = "BoardRead: business news"  # lexicon app.bsky.feed.generator: displayName max 24 graphemes
-FEED_DESC = ("Every BoardRead story on Bluesky, newest first: markets, economy, policy, tech and AI, each with its "
-             "sources linked.")
+FEED_DESC = "BoardRead stories on Bluesky, newest first, with their sources linked."
 MAX_FEED = 100
 
 
@@ -83,7 +82,7 @@ def pin_text():
         "Markets, economy, policy, world, tech and AI, as it happens. Routine posts arrive silently; only breaking "
         "stories notify. One digest of the day's top stories every evening.",
         "",
-        f"Every post links its sources on {site.split('://')[-1]}. Every number is "
+        f"Posts link their sources on {site.split('://')[-1]}. Numbers are "
         "checked against the source text before anything is posted.",
         f"Corrections: {site}/corrections/ (standards: {site}/standards/)",
         f"Today's games: {site}/play/",
@@ -100,8 +99,8 @@ def short_pin_text():
     """The same post for Bluesky (300 characters) and Threads (500): what it is, sources, corrections, games, follow."""
     site = desk.CONFIG["site_url"]
     host = site.split("://")[-1]
-    return (f"BoardRead: the news that moves business, written by AI from named newsrooms. Every article links its "
-            f"sources and every number is checked against them.\n\nCorrections: {host}/corrections/\n"
+    return (f"BoardRead is business and world news, written with AI from the reports of named newsrooms. Each article "
+            f"links its sources, and numbers are checked against them.\n\nCorrections: {host}/corrections/\n"
             f"Daily games: {host}/play/\nAll channels: {host}/follow/")
 
 

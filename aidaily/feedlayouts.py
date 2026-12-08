@@ -406,7 +406,7 @@ def compact_credit(shots):
         c = entities.clean_credit(s["credit"]).removeprefix("Photo: ")
         c = re.sub(r",?\s+via Wikimedia Commons", ", Wikimedia Commons", c)
         parts.append(f"{label}: {c}" if label else c)
-    head_ = "Archive photos, not from this event." if len(parts) > 1 else entities.archive_label("", "")
+    head_ = "Archive photos from before this event." if len(parts) > 1 else entities.archive_label("", "")
     return entities.edited(f"{head_} " + "; ".join(parts))
 
 

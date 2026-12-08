@@ -11,7 +11,7 @@ allows edits and social posts, but its API needs a key and asks for a link back 
 
 The clip must fit the headline the way a scene photo must (a rule's `match`, then scenes.fits for place-named or
 one-subject clips), so a gas story never gets an oil field and a match report never gets a stadium concert. The
-video always says what it is: "Archive footage, not from this event" goes on screen beside the credit. When no
+video always says what it is: "Archive footage from before this event" goes on screen beside the credit. When no
 clip fits, the post keeps its photo and the photo moves instead.
 """
 import json
@@ -23,7 +23,7 @@ from pathlib import Path
 from . import scenes
 
 DATA = Path(__file__).with_name("broll.json")
-LABEL = "Archive footage, not from this event"
+LABEL = "Archive footage from before this event"
 UA = "boardread.news build (+https://boardread.news/about/)"
 
 

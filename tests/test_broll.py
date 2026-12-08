@@ -36,7 +36,7 @@ class Fit(unittest.TestCase):
         self.assertIsNone(broll.pick("Oil prices rise", data={"clips": [OIL]}, used=["pumpjack", "pumpjack"]))
 
     def test_credit_says_archive_and_names_the_licence(self):
-        self.assertEqual(broll.credit(OIL), "Archive footage, not from this event. Video: T. Farley, CC0, via Wikimedia Commons")
+        self.assertEqual(broll.credit(OIL), "Archive footage from before this event. Video: T. Farley, CC0, via Wikimedia Commons")
         self.assertTrue(broll.credit(PORT).endswith("CC BY 4.0, via Wikimedia Commons. Edited"))
 
     def test_transcode_url(self):

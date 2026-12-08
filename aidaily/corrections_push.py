@@ -1,7 +1,7 @@
 """Carry a correction to the social posts of the article it corrects (desk.json "propagate_corrections").
 
 corrections.json is the record; this puts one fixed line where the readers of the original post are, the TEMPLATE
-"Thanks — this has been corrected: <article url>" and nothing else (owner's rule 2026-12-01: no free text, no model text):
+"This has been corrected: <article url>" and nothing else (owner's rule 2026-12-01: no free text, no model text):
 
   Bluesky    a reply under the original post
   Threads    a reply under the original post (the same reply call the desk's first-comment line uses)
@@ -41,12 +41,19 @@ def key(c):
     return hashlib.sha1(f"{c.get('id')}|{c.get('time')}".encode()).hexdigest()[:10]
 
 
-TEMPLATE = "Thanks — this has been corrected: {url}"
+TEMPLATE = "This has been corrected: {url}"
+# the line before the copy sweep of 8 Dec 2026 (a thanks and an em dash); drafts saved with it stay valid and go out as the template
+LEGACY_TEMPLATES = ("Thanks \u2014 this has been corrected: {url}",)
 
 
 def reply_text(post):
     """The one line a correction may put on a channel: the template with the article's own page."""
     return TEMPLATE.format(url=P.story_page(post))
+
+
+def _accepted(post):
+    url = P.story_page(post)
+    return {reply_text(post), *(t.format(url=url) for t in LEGACY_TEMPLATES)}
 
 
 def drafts_text(post, c):
@@ -62,7 +69,7 @@ def drafts_text(post, c):
 
 def is_template(post, channels):
     """True when every text of a draft is the fixed template for this post, character for character."""
-    return bool(channels) and all(t == reply_text(post) for t in channels.values())
+    return bool(channels) and all(t in _accepted(post) for t in channels.values())
 
 
 def _fingerprint(c):
@@ -248,6 +255,8 @@ def run(now=None, factories=None, state_path=None, corrections_path=None):
                 if ch not in clients:
                     clients[ch] = (factories or {}).get(ch, lambda ch=ch: _client(ch))()
                 text = texts.get(ch, reply_text(post))
+                if text in _accepted(post):
+                    text = reply_text(post)  # a draft saved with the old wording goes out as the current line
                 if text != reply_text(post):  # the last guard: nothing but the template ever reaches a channel
                     raise ValueError("refused: the text is not the fixed correction template")
                 got = SEND[ch](clients[ch], post, text)

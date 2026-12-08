@@ -1403,7 +1403,7 @@ def story_markets(title, rows, label, source, more=False):
                     for i, (n, v, c, d) in enumerate(rows))
     body = (f'{_story_head(e(title), 112)}<div style="flex:1;min-height:40px"></div>{items}'
             f'<div data-credit style="margin-top:36px;font-size:28px;line-height:1.3;color:{MUTE}">{e(source)}</div>')
-    return _frame(body, "Markets close", label, "Rates and energy next" if more else "Every rate: link in bio")
+    return _frame(body, "Markets close", label, "Rates and energy next" if more else "More numbers: link in bio")
 
 
 def _chart_svg(pts, w=936, h=560, ink=INK, rule=MUTE, halo=WHITE):
@@ -1488,7 +1488,7 @@ def story_follow(handle, line, label):
     body = ('<div style="flex:1"></div>' + _h(e(handle), 168, lh=1.0, track=-0.02)
             + _h(e(line), 112, color=DIM, top=64, weight=500, lh=1.04, track=-0.016)
             + f'<div style="margin-top:80px;font-size:54px;font-weight:500;line-height:1.24;color:{MUTE}">'
-              'Business, markets, tech and world news from named newsrooms, every day.</div>')
+              'Written with AI from the reports of named newsrooms, with a link to each one.</div>')
     return _frame(body, "Follow", label, "Tap the name above to follow", align="center")
 
 
@@ -1501,7 +1501,7 @@ def story_games(rows, label, link):
     body = (_h("Today&rsquo;s<br>games.", 164, lh=1.0, track=-0.02)
             + f'<div style="flex:1;min-height:56px"></div><div>{items}</div>'
             + f'<div style="margin-top:48px;font-size:60px;font-weight:600;letter-spacing:-0.01em;color:{DIM}">{e(link)}</div>')
-    return _frame(body, "Play", label, "New puzzles every day", align="space-between")
+    return _frame(body, "Play", label, "Updated daily", align="space-between")
 
 
 def feed_card(story, brand=BRAND, tag=None):

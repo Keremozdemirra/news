@@ -380,7 +380,7 @@ class CatchUp(unittest.TestCase):
                 html = play.catch_up_body(kept)
                 for slug in play.WINDOW:
                     self.assertIn(f'/play/{slug}/?day={day}', html)
-                self.assertIn("does not count for a streak", html)
+                self.assertIn("adds nothing to a streak", html)
                 self.assertEqual(play.keep_days(out, day), {slug: [] for slug in play.WINDOW}, "today's puzzle is not a catch-up day")
                 late = (dt.date.fromisoformat(day) + dt.timedelta(days=play.CATCH_UP + 1)).isoformat()
                 self.assertEqual(play.keep_days(out, late), {slug: [] for slug in play.WINDOW}, "older than a week is gone")

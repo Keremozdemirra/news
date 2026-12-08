@@ -377,7 +377,7 @@ def end_frame(items, day_text, t):
         y += 205
     q = prog(t, 1.4, 0.6)
     out.append(f'<div class=a style="left:{MARGIN_X}px;top:1085px;width:{W - 2 * MARGIN_X - 100}px;height:2px;background:#2b2b2b;opacity:{q:.3f}"></div>'
-               f'<div class=a style="left:{MARGIN_X}px;top:1112px;font-size:40px;font-weight:700;color:#cfcfca;{fade(q, 12)}">Follow for the daily brief</div>'
+               f'<div class=a style="left:{MARGIN_X}px;top:1112px;font-size:40px;font-weight:700;color:#cfcfca;{fade(q, 12)}">Full stories and sources</div>'
                f'<div class=a style="left:{MARGIN_X}px;top:1172px;font-size:84px;font-weight:800;letter-spacing:-0.035em;{fade(q, 12)}">'
                f'{T.e(desk.brand_domain())}</div>')
     return out

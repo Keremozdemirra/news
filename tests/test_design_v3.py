@@ -232,18 +232,18 @@ class Contract(unittest.TestCase):
         std = FIX["std"]
         html = FL.html(story("Nvidia opens a plant in Arizona", std), "photo")
         credit = re.search(r'data-credit>(.*?)</div>', html).group(1)
-        self.assertTrue(credit.startswith("Archive photo, not from this event."), credit)
+        self.assertTrue(credit.startswith("Archive photo from before this event."), credit)
         self.assertTrue(credit.endswith(", edited"), credit)   # one form on a cover: ", edited" after the licence
         s = story("Nvidia opens a plant in Arizona", std)
         s["_assets"]["credit"] = PD
         credit = re.search(r'data-credit>(.*?)</div>', FL.html(s, "photo")).group(1)
-        self.assertTrue(credit.startswith("Archive photo, not from this event."))
+        self.assertTrue(credit.startswith("Archive photo from before this event."))
         self.assertNotIn("edited", credit.lower())
         # two photos: the archive line says so in the plural, and "Edited" stands once
         pair = [("Donald Trump", shot(std, "A.jpg")), ("Vladimir Putin", shot(std, "B.jpg"))]
         two = story("Trump says he asked Putin to pull back", std, "person", {"portrait": None, "scene": None, "pair": pair}, person="Donald Trump")
         credit = re.search(r'data-credit>(.*?)</div>', FL.html(two, "split")).group(1)
-        self.assertTrue(credit.startswith("Archive photos, not from this event."), credit)
+        self.assertTrue(credit.startswith("Archive photos from before this event."), credit)
         self.assertEqual(credit.lower().count("edited"), 1)
 
     def test_a_person_the_headline_does_not_name_is_named_on_a_label(self):

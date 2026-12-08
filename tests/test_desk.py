@@ -1330,7 +1330,7 @@ class Formats(Tmp):
         with mock.patch.object(markets, "load", return_value=dict(m, series=old)):
             out = self.run_at(_at(0, 22, 10), "markets")
         self.assertEqual(sorted(out), ["markets"])
-        self.assertIn("Every rate: link in bio", out["markets"])
+        self.assertIn("More numbers: link in bio", out["markets"])
         self.assertNotIn(" next", re.sub(r"<[^>]+>", " ", out["markets"]))
 
     def test_markets_close_waits_for_the_ecb_fix_and_skips_weekends(self):
@@ -2018,7 +2018,7 @@ class Formats(Tmp):
         out = self.run_at(_at(5, 18), "follow")  # Saturday
         self.assertEqual(list(out), ["follow"])
         self.assertIn("@boardread", out["follow"])
-        self.assertIn("The news that moves business.", out["follow"])
+        self.assertIn("Business and world news", out["follow"])
         post = json.loads((desk.QUEUE / "2026-11-28-follow" / "post.json").read_text())
         self.assertEqual(post["user_tags"], [{"username": "boardread", "x": 0.5, "y": 0.5}])
 
