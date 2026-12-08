@@ -4,6 +4,67 @@ import Vision
 import CoreImage
 import AppKit
 
+
+// Erosion leaves a rim that is still tinted by the background (a flag's red along a shoulder). Every pixel near the edge whose
+// colour leans away from the nearest interior colour (a different hue, or more red) takes that interior colour instead; its alpha stays.
+func writeDecontaminated(_ img: CIImage, ctx: CIContext, cs: CGColorSpace, to url: URL) throws {
+    let w = Int(img.extent.width), h = Int(img.extent.height), n = w * h
+    var px = [UInt8](repeating: 0, count: n * 4)
+    ctx.render(img, toBitmap: &px, rowBytes: w * 4, bounds: img.extent, format: .RGBA8, colorSpace: cs)
+    // straight (non-premultiplied) colour
+    for i in 0..<n where px[i * 4 + 3] > 0 && px[i * 4 + 3] < 255 {
+        let a = Float(px[i * 4 + 3]) / 255
+        for c in 0..<3 { px[i * 4 + c] = UInt8(min(255, Float(px[i * 4 + c]) / a + 0.5)) }
+    }
+    let rim = 8
+    var dist = [Int16](repeating: Int16.max, count: n)       // steps to the nearest transparent pixel (4-neighbour)
+    var queue = [Int32](); queue.reserveCapacity(n)
+    for i in 0..<n where px[i * 4 + 3] < 128 { dist[i] = 0; queue.append(Int32(i)) }
+    var head = 0
+    func neighbours(_ i: Int, _ f: (Int) -> Void) {
+        let x = i % w, y = i / w
+        if x > 0 { f(i - 1) }; if x < w - 1 { f(i + 1) }; if y > 0 { f(i - w) }; if y < h - 1 { f(i + w) }
+    }
+    while head < queue.count {
+        let i = Int(queue[head]); head += 1
+        if Int(dist[i]) >= rim + 1 { continue }
+        neighbours(i) { j in if dist[j] == Int16.max { dist[j] = dist[i] + 1; queue.append(Int32(j)) } }
+    }
+    // the nearest interior pixel (opaque, further than the rim from the edge) of every pixel the rim covers
+    var src = [Int32](repeating: -1, count: n)
+    var q2 = [Int32](); q2.reserveCapacity(n)
+    for i in 0..<n where px[i * 4 + 3] == 255 && dist[i] > Int16(rim) { src[i] = Int32(i); q2.append(Int32(i)) }
+    head = 0
+    while head < q2.count {
+        let i = Int(q2[head]); head += 1
+        neighbours(i) { j in if src[j] < 0 && px[j * 4 + 3] > 0 && dist[j] <= Int16(rim) { src[j] = src[i]; q2.append(Int32(j)) } }
+    }
+    func hue(_ r: Float, _ g: Float, _ b: Float) -> (Float, Float) {   // degrees, saturation
+        let mx = max(r, g, b), mn = min(r, g, b), d = mx - mn
+        if d == 0 { return (0, 0) }
+        var hh: Float = mx == r ? (g - b) / d : (mx == g ? 2 + (b - r) / d : 4 + (r - g) / d)
+        hh *= 60; if hh < 0 { hh += 360 }
+        return (hh, mx == 0 ? 0 : d / mx)
+    }
+    for i in 0..<n where src[i] >= 0 && Int(src[i]) != i && px[i * 4 + 3] > 0 {
+        let s = Int(src[i]) * 4, o = i * 4
+        let r = Float(px[o]), g = Float(px[o + 1]), b = Float(px[o + 2]), sr = Float(px[s]), sg = Float(px[s + 1]), sb = Float(px[s + 2])
+        let (he, se) = hue(r, g, b), (hs, ss) = hue(sr, sg, sb)
+        var dh = abs(he - hs); if dh > 180 { dh = 360 - dh }
+        let redder = (r - (g + b) / 2) - (sr - (sg + sb) / 2)
+        if (se > 0.15 && dh > 20 && ss > 0.05) || redder > 12 || (se > 0.15 && ss <= 0.05) {
+            px[o] = px[s]; px[o + 1] = px[s + 1]; px[o + 2] = px[s + 2]
+        }
+    }
+    let provider = CGDataProvider(data: Data(px) as CFData)!
+    guard let cg = CGImage(width: w, height: h, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: w * 4, space: cs,
+                           bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.last.rawValue), provider: provider, decode: nil,
+                           shouldInterpolate: false, intent: .defaultIntent),
+          let dest = CGImageDestinationCreateWithURL(url as CFURL, "public.png" as CFString, 1, nil) else { throw NSError(domain: "cutout", code: 4) }
+    CGImageDestinationAddImage(dest, cg, nil)
+    if !CGImageDestinationFinalize(dest) { throw NSError(domain: "cutout", code: 5) }
+}
+
 let args = CommandLine.arguments
 guard args.count >= 3 else { fputs("usage: cutout <in> <out.png>\n", stderr); exit(2) }
 let inURL = URL(fileURLWithPath: args[1]), outURL = URL(fileURLWithPath: args[2])
@@ -35,7 +96,7 @@ do {
     let out = raw.applyingFilter("CIMorphologyMinimum", parameters: ["inputRadius": 2.5]).applyingGaussianBlur(sigma: 0.8).cropped(to: raw.extent)
     let ctx = CIContext()
     let cs = CGColorSpace(name: CGColorSpace.sRGB)!
-    try ctx.writePNGRepresentation(of: out, to: outURL, format: .RGBA8, colorSpace: cs)
+    try writeDecontaminated(out, ctx: ctx, cs: cs, to: outURL)
     // the share of the frame the subject covers, read here so a runner without ffmpeg needs nothing else (cutout.make checks it)
     let n = 64
     var px = [UInt8](repeating: 0, count: n * n * 4)
