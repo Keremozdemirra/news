@@ -194,30 +194,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646"
    ],
-   "facts": 3,
-   "kept": [
-    {
-     "text": "Greece notified the Commission of compensation for ELTA's net cost of universal postal service, totaling roughly \u20ac490 million over the years 2021 to 2028.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
-     "evidence": "Greece notified the Commission of its plans to compensate ELTA for the net cost of providing the universal postal service over the period 2021\u20132028, for a total amount of around \u20ac490 million.",
-     "kind": "release"
-    },
-    {
-     "text": "Compensation follows a net avoided cost method, comparing ELTA's finances with and without the obligation, counting avoided costs, forgone revenues and commercial and intangible benefits.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
-     "evidence": "The compensation methodology is based on the \u2018net avoided cost' of the universal service obligation. It compares ELTA's financial position when providing the universal service with a scenario in which it would operate without the obligation, taking into account the avoided costs, forgone revenues and relevant commercial and intangible benefits.",
-     "kind": "release"
-    },
-    {
-     "text": "ELTA's designation as universal postal service provider runs until the end of 2028, and the decision will appear in the State aid register under case number SA.124950.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
-     "evidence": "ELTA is Greece's national postal operator and has been designated to provide the universal postal service until 31 December 2028. For more information The non-confidential version of the decision will be made available under the case number SA.124950 in the State aid register on the Commission's competition website once any confidentiality issues have been resolved.",
-     "kind": "release"
-    }
-   ]
+   "facts": 3
   },
   {
    "at": "2026-12-07T16:01:14+00:00",
@@ -888,6 +865,15 @@
      "period": "2026-09-30"
     }
    ]
+  },
+  {
+   "at": "2026-12-08T15:11:32+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

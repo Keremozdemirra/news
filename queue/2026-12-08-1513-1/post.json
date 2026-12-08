@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-08-1513-1",
+ "batch": "2026-12-08-1513",
+ "n": 1,
+ "created": "2026-12-08T15:14:04+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Inco AI raises $45 million seed round to speed up AI inference\n\nInco AI · AI\n\nThe startup, which processes 4T tokens per day, optimizes customers' AI workloads as a service. B Capital, E14 and Tectonic led the $45 million seed round, with additional angel investors joining.\n\nReported by TechCrunch; SiliconANGLE.\nFull article and sources: boardread.news/s/2026-12-08-1513-1\n\nSend this on if you run AI workloads or fund inference startups.\n\n#incoai #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261208/p22#a261208p22"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVNlUTZvUUlUemdZQWZabVJrQXI4cUdiVnZCWm5UZ2JNUG12ZWhmUC1yU3BPaHZNT000MXAzTVc4QWRTdzFVbl9jSWZQdnBrb2ZIMmdGMVFCZjFmcEFEd0p3bFpHc09uVTROa3E0N0YyYlRVbkk5d3lSWWVkeXJlM2J6Vk5VNDBncHRxd3VaWVJXYTQ1MmVpU2tPMVVrZTRHWU5XNw?oc=5",
+  "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+  "https://www.techmeme.com/261208/p22#a261208p22"
+ ],
+ "headlines": [
+  "Inco AI raises $45 million seed round to speed up AI inference"
+ ],
+ "share_for": "if you run AI workloads or fund inference startups",
+ "categories": [
+  "funding"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.615,
+ "figure": "$45M",
+ "company": "Inco AI",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Inco AI",
+  "B Capital",
+  "E14"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The startup, which processes 4T tokens per day, optimizes customers' AI workloads as a service.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "B Capital, E14 and Tectonic led the $45 million seed round, with additional angel investors joining. Inco AI launched with the funding and uses AI agents to optimize and speed up agentic AI execution.",
+ "supported": "6ea2e96a3a3f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "TechCrunch",
+  "SiliconANGLE"
+ ],
+ "coverage": [
+  [
+   "SiliconANGLE",
+   "2026-12-08T14:00:00+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-08T14:51:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 15,
+    "s": "$45 million",
+    "quote": "… Inco AI Inc. launched today with $45 million in seed funding to …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 36,
+    "s": "$45 million",
+    "quote": "… Inco AI Inc. launched today with $45 million in seed funding to …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Inco AI raises $45 million seed round to speed up AI inference",
+  "figure": "$45 million",
+  "rows": [
+   {
+    "outlet": "TechCrunch",
+    "url": "https://www.techmeme.com/261208/p22#a261208p22",
+    "span": "raised a $45M seed — Optimization is often likened to a rabbit",
+    "figure": "$45 million",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+    "span": "[…] The post Inco AI raises $45M seed round to automate AI",
+    "figure": "$45 million",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T15:14:04+00:00",
+ "story": ""
+}

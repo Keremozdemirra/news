@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T20:43:57+00:00",
-   "checked": 2,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T21:19:06+00:00",
-   "checked": 6,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T21:21:00+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,51 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T15:13:47+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T15:14:36+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
-   "headline": "Pentagon tells defense contractors it will waive Chinese minerals ban",
-   "claim": "H",
-   "text": "Pentagon tells defense contractors it will waive Chinese minerals ban",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T15:53:44+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
-   "headline": "Canada's jobless rate drops sharply",
-   "claim": "H",
-   "text": "Canada's jobless rate drops sharply",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T15:53:44+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/",
-   "headline": "Klay Thompson moves into third on NBA career 3-point list",
-   "claim": "C",
-   "text": "Klay Thompson moves to third on NBA 3-point list",
-   "why": "drops 'career' from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T15:55:53+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
-   "headline": "Pentagon says it will offer waivers to Chinese critical minerals ban",
-   "claim": "C",
-   "text": "Pentagon says it will offer minerals ban waivers",
-   "why": "drops 'Chinese', so the ban's scope is unspecified",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T16:35:10+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
-   "headline": "Hassett points to idea that Fed rate cuts could lower inflation",
-   "claim": "H",
-   "text": "Hassett points to idea that Fed rate cuts could lower inflation",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T16:35:10+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
    "headline": "Jefferies says buy Caterpillar after shares halve",
@@ -3769,6 +3727,49 @@
    "text": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T14:41:43+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud actions",
+   "claim": "C",
+   "text": "SEC charges 26 people and 8 entities over fraud",
+   "why": "drops 'cross-border' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T15:13:47+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/",
+   "headline": "Chinese experts install machinery at Iranian aerospace plant, sources say",
+   "claim": "H",
+   "text": "The project shows how far China is helping Iran rebuild its weapons stockpiles, and documents point to plans to bring in outside specialists.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T15:13:47+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud actions",
+   "claim": "H",
+   "text": "SEC charges 26 individuals and 8 entities in cross-border fraud actions",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:13:47+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe",
+   "headline": "Canadian regulator obtains order for GFL Environmental CEO to testify",
+   "claim": "H",
+   "text": "The court order requires Patrick Dovigi to answer questions under oath in a probe of the company's purchase of Secure Waste Infrastructure.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T15:13:47+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Ofcom says parcel firms may get stricter delivery rules",
+   "claim": "H",
+   "text": "Ofcom says parcel firms may get stricter delivery rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:13:47+00:00"
   }
  ]
 }

@@ -1,9 +1,4 @@
 {
- "https://www.koreaherald.com/article/10961408": {
-  "at": "2026-12-07T14:48:59+00:00",
-  "n": 2,
-  "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710": {
   "at": "2026-12-07T19:06:20+00:00",
   "n": 1,
@@ -120,7 +115,7 @@
   "why": "repeats recent headline R18"
  },
  "https://www.japantimes.co.jp/news/2026/12/08/japan/tokyo-rainfall-record/": {
-  "at": "2026-12-08T08:45:35+00:00",
+  "at": "2026-12-08T15:13:59+00:00",
   "n": 3,
   "why": "not relevant to the audience"
  },
@@ -238,5 +233,20 @@
   "at": "2026-12-08T14:40:51+00:00",
   "n": 1,
   "why": "repeats recent headline R3"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748": {
+  "at": "2026-12-08T15:13:59+00:00",
+  "n": 1,
+  "why": "linkedin_post: numbers not in source ['8'], not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-playoff-picture-ranking-nfc-wild-card-contenders-packers-rams-seahawks/": {
+  "at": "2026-12-08T15:14:37+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/soccer/news/serie-a-hot-takes-massimiliano-allegri-done-at-napoli-ac-milan-can-win-scudetto/": {
+  "at": "2026-12-08T15:14:37+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }
