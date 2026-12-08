@@ -51,7 +51,7 @@ class Defaults(unittest.TestCase):
             self.assertIs(cfg[name], False, name)
         for name in ("alt_text", "keyword_caption", "send_prompt", "so_what"):
             self.assertIs(cfg[name], True, name)
-        self.assertEqual(cfg["reel_trial"], "")
+        self.assertEqual(cfg["reel_trial"], "SS_PERFORMANCE")  # every Reel is a trial first (owner, 8 Dec 2026)
 
     def test_prompt_has_no_so_what_field_while_off(self):
         with mock.patch.object(copy, "switch", lambda n: False):

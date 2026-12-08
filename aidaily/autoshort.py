@@ -16,6 +16,7 @@ heuristic: it misses faces it cannot see as skin. Where it fails the picture is 
 import re
 import shutil
 import tempfile
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import desk
@@ -36,20 +37,72 @@ def cfg(name, default):
     return desk.CONFIG.get("growth", {}).get(name, default)
 
 
-def voice_wanted():
-    """Narration is on (growth.shorts_voice), the key is in the environment (or this Mac's keychain), today's narrated Shorts are under
-    growth.shorts_voice_per_day, and the month's characters have room (voice.credits_ok). The key is read, never written or logged.
-    When any of these fails the Short is made in the same look, silent."""
+def narrated_today():
+    """Distinct stories with a voiced video made today. The Short and the trial Reel of a story share one video, so one voice counts once:
+    a Short's record is keyed by the story id, a trial Reel's names its story."""
     from . import shorts
+    day = f"{desk.now():%Y-%m-%d}"
+    ids = {k for k, v in shorts._state().get("attempted", {}).items() if v.get("narrated") and (v.get("at") or "").startswith(day)}
+    ids |= {r["post"] for r in desk._load(desk.STATE / "trial-reels.json", {}).get("reels", []) if r.get("narrated") and (r.get("attempted") or "").startswith(day)}
+    return len(ids)
+
+
+def voice_for(post, n_pics):
+    """(voiced, plan): the gate (switch, key, credits) first, then the selector (voiceplan.decide). The plan is the record kept with the video."""
+    from . import voiceplan
+    if not voice_wanted():
+        return False, {"voiced": False, "why": "voice gate: off, no key, the day's voices used or no credits"}
+    plan = voiceplan.decide(post, n_pics, narrated_today())
+    return plan["voiced"], plan
+
+
+def voice_wanted():
+    """Narration is on (growth.shorts_voice), the key is in the environment (or this Mac's keychain), today's narrated videos are under
+    growth.shorts_voice_per_day, and the month's characters have room (voice.credits_ok). The key is read, never written or logged.
+    When the credits are what fails, state/voice.json says so (the health check reports it) and the video is made in the same look, silent."""
     from . import voice
     if not voice.on():
         return False
-    day = f"{desk.now():%Y-%m-%d}"
-    done = sum(1 for v in shorts._state().get("attempted", {}).values() if v.get("narrated") and (v.get("at") or "").startswith(day))
-    if done >= int(cfg("shorts_voice_per_day", 1)):
+    if narrated_today() >= int(cfg("shorts_voice_per_day", 1)):
         return False
     key = voice.api_key()
-    return bool(key) and bool(voice.credits_ok(key))
+    if not key:
+        return False
+    if voice.credits_ok(key):
+        return True
+    desk._save(desk.STATE / "voice.json", {"exhausted_at": desk.now().isoformat(timespec="seconds")})
+    return False
+
+
+# ---- one video for both lanes ---------------------------------------------------------------------------------------------------
+
+def register(post_id, relpath, info, lane="trial"):
+    """Record a built video of a story (a path under media/) so the other lane posts it instead of rendering again."""
+    reg = desk._load(desk.STATE / "built-videos.json", {})
+    reg[post_id] = {"file": relpath, "lane": lane, "at": desk.now().isoformat(timespec="seconds"),
+                    "info": {k: info.get(k) for k in ("structure", "layout", "seconds", "narrated", "voice", "voice_plan", "credits", "credit") if info.get(k) is not None}}
+    cutoff = (desk.now() - timedelta(days=3)).isoformat(timespec="seconds")
+    desk._save(desk.STATE / "built-videos.json", {k: v for k, v in reg.items() if v.get("at", "") >= cutoff})
+
+
+def uploaded_shorts(max_age_hours=36):
+    """[post id] of the stories whose video went to YouTube as a Short (newest first) and whose file is still on disk: the trial lane posts
+    each of these as a trial Reel first, the same mp4, with no second render or voice."""
+    reg = desk._load(desk.STATE / "built-videos.json", {})
+    rows = [(r["at"], pid) for pid, r in reg.items() if r.get("lane") == "short" and (desk.MEDIA / r["file"]).exists()
+            and desk.now() - datetime.fromisoformat(r["at"]) <= timedelta(hours=max_age_hours)]
+    return [pid for _, pid in sorted(rows, reverse=True)]
+
+
+def shared(post_id, max_age_hours=36):
+    """(path, info) of a video already built for this story that is still on disk and recent, or None."""
+    rec = desk._load(desk.STATE / "built-videos.json", {}).get(post_id)
+    if not rec:
+        return None
+    path = desk.MEDIA / rec["file"]
+    if not path.exists() or desk.now() - datetime.fromisoformat(rec["at"]) > timedelta(hours=max_age_hours):
+        return None
+    return path, dict(rec.get("info") or {})
 
 
 def voice_id():
@@ -268,8 +321,6 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
     from . import voice
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg not found")
-    voiced = speak_fn is None and (narrate if narrate is not None else voice_wanted())
-    key = voice.api_key() if voiced else ""
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     sentences = script_for(post, script, write)
@@ -280,6 +331,14 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         pics = gather(post, tmp, fetch)
         if not pics:
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
+        plan = {}
+        if speak_fn is not None:
+            voiced = False
+        elif narrate is not None:
+            voiced = narrate
+        else:
+            voiced, plan = voice_for(post, len(pics))
+        key = voice.api_key() if voiced else ""
         spec = spec_for(post, pics, sentences)
         spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
         N.VOICE_ID = voice_id_ or voice_id()
@@ -295,6 +354,6 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used))
     if info is not None:
         info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": N.VOICE_ID} if voiced else {}),
-                    pictures=len({b[2] for b in built["beats"]}), beats=built["beats"], sentences=sentences, credits=credits,
+                    pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, beats=built["beats"], sentences=sentences, credits=credits,
                     files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)

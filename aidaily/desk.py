@@ -1050,6 +1050,8 @@ def reel_trial(layout):
     from. Meta: trial_params.graduation_strategy MANUAL or SS_PERFORMANCE; graduation itself is in the app or automatic,
     not an API call (developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/content-publishing)."""
     strategy = video_cfg("trial", "")
+    if strategy and video_cfg("trial_all"):
+        return strategy  # every Reel is a trial first (owner, 8 Dec 2026): shown to non-followers before followers
     if not strategy or not layout:
         return ""
     if layout in (video_cfg("trial_layouts") or []):

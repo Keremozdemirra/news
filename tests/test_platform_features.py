@@ -237,12 +237,12 @@ class ReelTrial(Env):
         self.stored(post(id=f"r{i}", video={"shape": "reel", "layout": layout, "file": "v.mp4", "cover": "c.jpg"}))
 
     def test_named_layout_always_trial(self):
-        with mock.patch.dict(desk.CONFIG["video"], {"trial": "SS_PERFORMANCE", "trial_layouts": ["plain"], "trial_new_layout_runs": 0}):
+        with mock.patch.dict(desk.CONFIG["video"], {"trial": "SS_PERFORMANCE", "trial_all": False, "trial_layouts": ["plain"], "trial_new_layout_runs": 0}):
             self.assertEqual(desk.reel_trial("plain"), "SS_PERFORMANCE")
             self.assertEqual(desk.reel_trial("split"), "")
 
     def test_new_layout_is_tried_until_it_has_enough_runs(self):
-        with mock.patch.dict(desk.CONFIG["video"], {"trial": "SS_PERFORMANCE", "trial_layouts": [], "trial_new_layout_runs": 2}):
+        with mock.patch.dict(desk.CONFIG["video"], {"trial": "SS_PERFORMANCE", "trial_all": False, "trial_layouts": [], "trial_new_layout_runs": 2}):
             self.assertEqual(desk.reel_trial("split"), "SS_PERFORMANCE")
             self.reel(1, "split")
             self.assertEqual(desk.reel_trial("split"), "SS_PERFORMANCE")
@@ -251,9 +251,9 @@ class ReelTrial(Env):
             self.assertEqual(desk.reel_trial("photo"), "SS_PERFORMANCE")
 
     def test_no_strategy_or_no_layout_means_a_normal_reel(self):
-        with mock.patch.dict(desk.CONFIG["video"], {"trial": "", "trial_layouts": ["plain"], "trial_new_layout_runs": 3}):
+        with mock.patch.dict(desk.CONFIG["video"], {"trial": "", "trial_all": False, "trial_layouts": ["plain"], "trial_new_layout_runs": 3}):
             self.assertEqual(desk.reel_trial("plain"), "")
-        with mock.patch.dict(desk.CONFIG["video"], {"trial": "MANUAL", "trial_new_layout_runs": 3}):
+        with mock.patch.dict(desk.CONFIG["video"], {"trial": "MANUAL", "trial_all": False, "trial_new_layout_runs": 3}):
             self.assertEqual(desk.reel_trial(None), "")
 
 

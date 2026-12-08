@@ -146,9 +146,9 @@ class Voice(unittest.TestCase):
             self.assertFalse(A.voice_wanted())
         with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value=""):
             self.assertFalse(A.voice_wanted())
-        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
                 mock.patch.object(voice, "credits_ok", return_value=False), mock.patch.object(A, "cfg", return_value=2), \
-                mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
+                mock.patch.object(shorts, "_state", return_value={"attempted": {}}), mock.patch.object(A.desk, "STATE", Path(t)):
             self.assertFalse(A.voice_wanted())
         with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
                 mock.patch.object(voice, "credits_ok", return_value=True), mock.patch.object(A, "cfg", return_value=2), \
@@ -163,6 +163,39 @@ class Voice(unittest.TestCase):
                 mock.patch.object(voice, "credits_ok", return_value=True), mock.patch.object(A, "cfg", return_value=2), \
                 mock.patch.object(shorts, "_state", return_value=state):
             self.assertFalse(A.voice_wanted())
+
+
+class SharedAndCounted(unittest.TestCase):
+    def test_both_lanes_count_toward_the_day_s_narrated_videos(self):
+        from aidaily import desk
+        today = f"{desk.now():%Y-%m-%d}T09:00:00"
+        with mock.patch.object(shorts, "_state", return_value={"attempted": {"a": {"narrated": True, "at": today}}}), \
+                mock.patch.object(desk, "_load", return_value={"reels": [{"post": "b", "narrated": True, "attempted": today}, {"post": "c", "narrated": False, "attempted": today},
+                                                                    {"post": "a", "narrated": True, "attempted": today}]}):
+            self.assertEqual(A.narrated_today(), 2)       # a and b: the Short and the trial Reel of story a share one voice
+
+    def test_a_video_built_for_one_lane_is_found_for_the_other(self):
+        from aidaily import desk
+        with tempfile.TemporaryDirectory() as t:
+            media, state = Path(t) / "media", Path(t) / "state"
+            (media / "x").mkdir(parents=True)
+            state.mkdir()
+            (media / "x" / "short.mp4").write_bytes(b"v")
+            with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state):
+                A.register("p1", "x/short.mp4", {"narrated": True, "seconds": 20.0, "credit": "Photo: X"})
+                path, info = A.shared("p1")
+                self.assertEqual(path.read_bytes(), b"v")
+                self.assertTrue(info["narrated"])
+                self.assertIsNone(A.shared("other"))
+
+    def test_credits_that_run_out_are_written_for_the_health_check_and_the_video_goes_silent(self):
+        from aidaily import desk, voice
+        with tempfile.TemporaryDirectory() as t:
+            with mock.patch.object(desk, "STATE", Path(t)), mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+                    mock.patch.object(voice, "credits_ok", return_value=False), mock.patch.object(A, "narrated_today", return_value=0), \
+                    mock.patch.object(A, "cfg", return_value=12):
+                self.assertFalse(A.voice_wanted())
+                self.assertIn("exhausted_at", desk._load(Path(t) / "voice.json", {}))
 
 
 class Silent(unittest.TestCase):
@@ -204,7 +237,7 @@ class Silent(unittest.TestCase):
             return {"seconds": 20.0, "beats": [(0.0, 20.0, 0)]}
         silent = N.silent_speak
         pic = {"path": Path("p.jpg"), "credit": "Photo: X, CC0", "kind": "place", "name": "a.jpg"}
-        with mock.patch.object(A, "voice_wanted", return_value=True), mock.patch.object(A, "gather", return_value=[pic]), \
+        with mock.patch.object(A, "voice_for", return_value=(True, {"voiced": True})), mock.patch.object(A, "gather", return_value=[pic]), \
                 mock.patch.object(N, "build", fake_build), mock.patch("aidaily.voice.api_key", return_value="k"):
             info = {}
             A.build(POST, "/tmp/never-written.mp4", info=info, script="One sentence here. Another sentence here.")

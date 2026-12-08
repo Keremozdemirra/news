@@ -184,7 +184,8 @@ def credits_ok(key, need=700, get=None):
     try:
         if get is None:
             req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": key})
-            with urllib.request.urlopen(req, timeout=20) as r:
+            from . import entities
+            with urllib.request.urlopen(req, timeout=20, context=entities.CTX) as r:  # the desk's TLS context (Python 3.14 on a Mac has no default CA bundle)
                 sub = json.loads(r.read())
         else:
             sub = get()

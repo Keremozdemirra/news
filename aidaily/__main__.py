@@ -239,6 +239,10 @@ def main(argv=None):
     sh.add_argument("post", nargs="?", help="render: the queue id")
     sh.add_argument("out", nargs="?", help="render: the MP4 to write")
     sh.add_argument("--auto", action="store_true", help="render: the autoshort look (voiced, picture-led) as `run` builds it when narration is on; never uploads")
+    tr = sub.add_parser("trial", help="Instagram trial Reels (switch growth.trial_reels): stage due, build or send; render a sample locally")
+    tr.add_argument("stage", choices=["due", "build", "send", "render"])
+    tr.add_argument("post", nargs="?", help="render: the queue id")
+    tr.add_argument("out", nargs="?", help="render: the MP4 to write")
     vb = sub.add_parser("voiced-brief", help="the voiced 60-90 s brief (switch growth.voiced_video): pick the stories, or render a preview; never uploads")
     vb.add_argument("stage", choices=["pick", "preview"])
     vb.add_argument("ids", nargs="*", help="preview: queue ids, best first (default: the picked stories)")
@@ -413,6 +417,23 @@ def main(argv=None):
         if args.stage == "build":
             return 0 if reel.build() else 1
         reel.send()
+        return 0
+    if args.cmd == "trial":
+        from . import trialreel
+        if args.stage == "due":
+            ok, why = trialreel.due()
+            print("trial due" if ok else f"trial not due: {why}")
+            return 0 if ok else 1
+        if args.stage == "build":
+            return 0 if trialreel.build() else 1
+        if args.stage == "render":  # a local sample: builds the video and its caption, never posts
+            import json as _json
+            from . import desk as _desk
+            post = _json.loads((_desk.QUEUE / args.post / "post.json").read_text())
+            rec = trialreel.build(out=args.out or f"{args.post}-trial.mp4", post=post)
+            print(args.out or f"{args.post}-trial.mp4", rec["caption"][:80] if rec else "")
+            return 0 if rec else 1
+        trialreel.send()
         return 0
     if args.cmd == "withdraw":
         from . import withdraw

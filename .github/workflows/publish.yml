@@ -103,6 +103,30 @@ jobs:
             # the published Short and its key frames go to the media branch for the post review
             if ls -d media/*-short-* >/dev/null 2>&1; then scripts/media.sh push || echo "media push failed; the Short is up"; fi
           fi
+      # Instagram trial Reels (growth.trial_reels): the same voiced video as the Short of the story, built once for both lanes, posted with
+      # trial_params SS_PERFORMANCE (shown to non-followers first), up to growth.trial_reels_per_day a day and never above Meta's 240 a month.
+      # `trial due` exits 1 outside the day's slots, so most ticks cost nothing. Secrets: the Instagram pair, the voice and the script model;
+      # not the YouTube secrets.
+      - name: Trial Reel
+        if: always()
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          if python3 -m aidaily trial due; then
+            scripts/ensure-tools.sh ffmpeg claude
+            export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
+            [ -d media ] || scripts/media.sh pull
+            if python3 -m aidaily trial build; then
+              scripts/media.sh push
+              export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
+              python3 -m aidaily trial send
+            fi
+          fi
       # Off unless desk.json growth.games_post is true. One post a day per platform with the three puzzle numbers, sent
       # once the day's puzzles are on the site; each platform's feed is checked first, so a second run sends nothing.
       # The same eight secrets the Publish step above holds, and no others.
