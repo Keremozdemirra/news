@@ -842,12 +842,14 @@ def read_seconds(text):
     return max(MIN_READ, len(text.split()) * READ_PER_WORD)
 
 
-def read_layer(text, step=""):
+def read_layer(text, step="", label=""):
     """A complete sentence or fact, set large in white Libre Franklin on the bottom fade, to be read (the silent design: no word-by-word captions).
-    `step` ("2 / 4") is the quiet cue that this is a short read."""
-    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - CAP_BOTTOM - 200}px">'
-            + (f'<div style="font-size:26px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.75);margin-bottom:18px">{T.e(step)}</div>' if step else "")
-            + f'<div id=h data-max=76 data-min=46 data-lines=7 style="font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
+    `step` ("2 / 4") is the quiet cue that this is a short read; `label` (the name or "File photo" line of a picture's first appearance) sits above it,
+    so no second layer competes for the same lines."""
+    body = (f'<div class=a style="left:{LEFT}px;width:{TEXT_W}px;bottom:{H - 1490}px">'
+            + (f'<div style="font-size:26px;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:6px">{T.e(label)}</div>' if label else "")
+            + (f'<div style="font-size:24px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.7);margin-bottom:16px">{T.e(step)}</div>' if step else "")
+            + f'<div id=h data-max=76 data-min=46 data-lines=6 style="font-weight:700;letter-spacing:-0.02em;line-height:1.1;font-size:76px">{T.e(curly(text))}</div></div>')
     return page(body).replace("</body>", FIT_JS + "</body>")
 
 
@@ -879,13 +881,14 @@ def build_silent(spec, out_mp4, tmp=None):
         first = b["pic"] not in seen
         seen.add(b["pic"])
         strap = shot_strap(pic) if first and b["kind"] != "headline" else None
+        label = " \u00b7 ".join(x for x in (strap or ()) if x)
         credit = " \u00b7 ".join(x for x in (shot_strap(pic) or ()) if x) + " \u00b7 " if b["kind"] == "headline" and shot_strap(pic) else ""
         line = (credit + on_screen_credit(credit_with_edit(pic["credit"], pic.get("edited")))).lstrip(" \u00b7")
         jobs.append((f"base{k}", base_layer(line, fade=b["kind"] not in ("end",) and not pic.get("card"))))
-        if strap:
+        if strap and b["kind"] != "text":
             jobs.append((f"strap{k}", strap_layer(*strap)))
         if b["kind"] == "text":
-            jobs.append((f"read{k}", read_layer(b["text"], b.get("step", ""))))
+            jobs.append((f"read{k}", read_layer(b["text"], b.get("step", ""), label)))
         if b["kind"] == "headline":
             jobs.append((f"head{k}", headline_layer(spec["headline"], spec["topic"])))
     layers = shoot_all(tmp, jobs)
