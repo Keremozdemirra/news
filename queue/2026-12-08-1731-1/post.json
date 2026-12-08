@@ -138,7 +138,7 @@
   "visual gate: detail slide: ink within 72 px of the bottom edge: 610 px at x 815 to 1006, y 1280 to 1286"
  ],
  "photo_truth": {
-  "at": "2026-12-08T17:33:22+00:00",
+  "at": "2026-12-08T17:50:21+00:00",
   "files": {
    "Google Headquarters in Ireland Building Front Entrance.jpg": {
     "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
@@ -148,10 +148,10 @@
     "licence": "CC BY 2.0",
     "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
     "sha1": "03831e47ff017c661e81bdb7b3d0294f63394611",
-    "checked_at": "2026-12-08T17:33:22+00:00"
+    "checked_at": "2026-12-08T17:50:21+00:00"
    }
   },
   "drawn_sha256": ""
  },
- "reaudits": 1
+ "reaudits": 3
 }

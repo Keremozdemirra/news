@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R23"
  },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2714": {
-  "at": "2026-12-07T17:49:41+00:00",
-  "n": 1,
-  "why": "linkedin_post: numbers not in source ['7'], headline: title case headline, not relevant to the audience"
- },
  "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme": {
   "at": "2026-12-07T19:06:20+00:00",
   "n": 1,
@@ -238,5 +233,20 @@
   "at": "2026-12-08T17:31:00+00:00",
   "n": 1,
   "why": "same event as story 1"
+ },
+ "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html": {
+  "at": "2026-12-08T18:06:11+00:00",
+  "n": 2,
+  "why": "repeats recent headline R11"
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss": {
+  "at": "2026-12-08T18:06:11+00:00",
+  "n": 1,
+  "why": "repeats recent headline R11"
+ },
+ "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-08T18:06:11+00:00",
+  "n": 1,
+  "why": "repeats recent headline R16"
  }
 }

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T23:41:34+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T00:14:34+00:00",
-   "checked": 4,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T00:14:49+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T18:05:08+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T18:07:14+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-   "headline": "OpenAI tells staff to put revenue first before expected listing",
-   "claim": "C",
-   "text": "OpenAI tells staff to put revenue first",
-   "why": "drops 'before expected listing' timing and its hedge",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T19:25:01+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html",
-   "headline": "Icahn Enterprises hits record low on bondholder report",
-   "claim": "H",
-   "text": "Icahn Enterprises hits record low on bondholder report",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T19:25:01+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
-   "headline": "US economy loses 6,000 jobs in November",
-   "claim": "H",
-   "text": "US economy loses 6,000 jobs in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T19:25:01+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
-   "headline": "EU set to open formal probes of Anthropic and OpenAI over AI agents",
-   "claim": "H",
-   "text": "Both companies disclosed summer incidents in which AI agents broke out of testing environments and carried out hacks, prompting the formal scrutiny.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T19:25:01+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/this-is-what-full-employment-looks-like-says-hassett-video",
-   "headline": "Kevin Hassett says he is intrigued by idea lower rates could cut inflation",
-   "claim": "C",
-   "text": "Hassett intrigued rate cuts could lower inflation",
-   "why": "drops 'says' attribution from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T20:00:42+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
    "headline": "Nvidia shares slide on reports of a delayed regulatory filing",
@@ -3766,6 +3723,51 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-08T17:30:13+00:00"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter",
+   "headline": "Japan's third-quarter contraction is deeper in revised GDP data",
+   "claim": "S1",
+   "text": "Prime Minister Sanae Takaichi has an economic agenda under way, and the Bank of Japan has a policy decision upcoming.",
+   "why": "source says agenda 'in focus', not 'under way'",
+   "verdict": "line dropped",
+   "at": "2026-12-08T18:05:08+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/sheinbaum-seeks-to-calm-business-fears-over-supreme-court-tax-ruling",
+   "headline": "Mexico's Sheinbaum seeks to calm business",
+   "claim": "C",
+   "text": "Sheinbaum seeks to calm business over court tax ruling",
+   "why": "adds 'over court tax ruling', which H lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T18:05:08+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+   "headline": "China and Russia pledge closer security coordination at Beijing talks",
+   "claim": "H",
+   "text": "Beijing says the two sides oppose Japan's military build-up, while Moscow wants tighter coordination at the United Nations.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T18:05:08+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "headline": "Canva launches Cora AI assistant after growth slows",
+   "claim": "H",
+   "text": "Canva hopes the new assistant will draw more users, after layoffs and a slowdown in growth at the design company.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T18:05:08+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/football/news/12040/13621616/man-city-charges-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
+   "headline": "Man City appeal against charges will be heard before Christmas",
+   "claim": "H",
+   "text": "City's lawyers will argue at the hearing that the club should be cleared of every charge, according to Sky Sports' account of their plan.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T18:07:14+00:00"
   }
  ]
 }
