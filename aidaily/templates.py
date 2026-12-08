@@ -131,6 +131,68 @@ AGENCY_VENUE = {"cia": "Central Intelligence Agency", "fbi": "Federal Bureau of 
                 "dhs": "United States Department of Homeland Security", "doj": "United States Department of Justice"}
 
 
+FALLBACKS = True   # the lookups of fallback_chances; scripts/photo_coverage.py turns them off to measure what they add
+
+
+def _in_text(name, low):
+    """The organisation's name stands in the headline or dek (`low` is that text, folded and padded)."""
+    n = entities._flat(name)
+    return len(n) > 3 and f" {n} " in low
+
+
+GENERIC_PLACE = re.compile(r"\b(skyline|city|downtown|aerial|view|street|streets|building|buildings|office|offices)\b", re.I)
+
+
+def specific_query(query, text):
+    """True when the writer's picture query names one thing the story names too: a capitalised or numbered word ("Xpeng
+    P7", "Gaia spacecraft", "Fort Hood entrance") that is no country alone and no plain noun, found in the headline or dek.
+    "data center" or "semiconductor wafer" names nothing and stays with the vetted scenes; so does money."""
+    if not query or entities.CURRENCY.search(query):
+        return False
+    low = " " + entities._flat(text) + " "
+    for tok in re.findall(r"[A-Za-z0-9][\w'.&-]*", query):
+        flat = entities._flat(tok)
+        if (tok[0].isupper() or any(c.isdigit() for c in tok)) and flat and flat not in photofit.GENERIC \
+                and flat not in photofit.TOO_WIDE and f" {flat} " in low:
+            return True
+    return False
+
+
+def fallback_chances(story, head_, co, sport=False):
+    """[(tag, subject, None)] the picker tries after a story's own person, company, venue and picture query found nothing,
+    when FALLBACKS is on: each one is a way to a Commons file that Commons or Wikidata itself ties to a subject the story
+    names (entities.FALLBACK_MODES). Never for sport (its grounds have their own lookup) and never for a name the headline
+    and dek do not hold."""
+    if not FALLBACKS or sport:
+        return []
+    title = story.get("headline") or story.get("title") or ""
+    text = title + ". " + (story.get("dek") or story.get("summary") or "")
+    low = " " + entities._flat(text) + " "
+    iq = (story.get("image_query") or "").strip()
+    out, seen = [], set()
+
+    def add(tag, name, mode):
+        key = (mode, entities._flat(name))
+        if name and key not in seen:
+            seen.add(key)
+            out.append((tag, (name, False, None, mode), None))
+
+    if specific_query(iq, text):
+        add("place", iq, "query")
+    for name in [co] + list(story.get("orgs") or []):
+        if name and _in_text(name, low):
+            add("company", name, "hq")
+    # "Indonesia Stock Exchange building" asks for the premises of "Indonesia Stock Exchange": the name itself is searched
+    bare = re.sub(r"\s+(building|buildings|headquarters|hq|entrance|exterior|facade|offices?|skyline)$", "", iq, flags=re.I)
+    for name in [story.get("venue") or "", iq, bare] + list(story.get("orgs") or []):
+        if name and _in_text(name, low) and not GENERIC_PLACE.fullmatch(name.strip()) and name.lower() != (co or "").lower():
+            add("place", name, "search")
+    city = GENERIC_PLACE.sub(" ", iq).strip()
+    if city and len(city.split()) <= 2 and city[0].isupper() and _in_text(city, low):
+        add("place", city, "city")
+    return out
+
+
 def pick_photo(story, head_, co, fetch=True, sport=False):
     """(path, credit, Commons file, kind, alt) of the photo a story carries; kind is person, company or scene.
 
@@ -176,6 +238,7 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
         except Exception:  # noqa: BLE001  a lookup of the extra subjects never costs the card its own
             pass
     story.pop("_leader", None)
+    chances += fallback_chances(story, head_, co, sport)
     # first a photo no recent post carries; when no subject has one, the named subject's photo that last ran more than
     # two days ago (the desk's own repeat gate is 48 h, desk.REPEAT_HOURS) before any generic scene: Chuck Schumer has
     # four official portraits on Commons, all on posts of the last 45 days, and his story ran with no photo at all
@@ -247,7 +310,8 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
             # a company's or venue's photo must show it by name: the headline or dek names what the Commons title
             # shows (photofit; audit 2026-12-01: an Orlando stadium for the Browns, a Melbourne skyline for the RBA)
             # a place resolved on Wikidata (the venue) comes from that place's own images: its title naming the place is enough
-            named_place = len(subject) > 3 and subject[3] == "venue" and entities.phrase_in(subject[0], file_)
+            named_place = len(subject) > 3 and ((subject[3] in ("venue", "query", "search") and entities.phrase_in(subject[0], file_))
+                                                or file_ in entities.PROVEN)
             if not why and tag != "person" and not named_place and not photofit.depicts(file_, named, known):
                 why = "photo shows nothing the headline or dek names"
             # a face is the person the words name: a person-kind photo must show the post's own person (the file's title or
@@ -267,6 +331,7 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
             ph, credit, file_ = None, "", ""
         if file_:
             kind = tag
+            story["_via"] = subject[3] if len(subject) > 3 and subject[3] in entities.FALLBACK_MODES else ""
             if tag == "person":
                 ph, credit, file_ = prefer_parent(ph, credit, file_, story.get("person", ""))
             if leader:

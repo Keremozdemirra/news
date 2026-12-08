@@ -156,7 +156,7 @@ def measure(args):
     fit = "none"
     if file_:
         fit = feedlayouts.photo_fit({**story, "_assets": {"photo": ph.as_uri() if ph else "", "file": file_, "kind": kind}})
-    log.update({"id": post["id"], "file": file_, "kind": kind, "credit": credit, "fit": fit,
+    log.update({"id": post["id"], "file": file_, "kind": kind, "credit": credit, "fit": fit, "via": story.get("_via", ""),
                 "subjects": {k: bool(story[k]) for k in ("person", "company", "venue", "image_query")} | {"orgs": bool(story["orgs"])},
                 "recorded": bool(post.get("photos")), "recorded_kind": post.get("photo_kind", ""),
                 "dropped": (post.get("photo_dropped") or {}).get("why", [""])[0]})
@@ -215,7 +215,7 @@ def report(results, days, fallbacks):
     lines += ["## By day", "", table([(d, v[0], f"{v[1]} ({100 * v[1] // v[0]}%)", f"{v[2]} ({100 * v[2] // v[0]}%)")
                                     for d, v in sorted(by_day.items())],
                                    ["day", "posts", "recorded with picture", "picker now with picture"]), ""]
-    kinds = collections.Counter(r["kind"] or "-" for r in got)
+    kinds = collections.Counter((r["kind"] or "-") + (f" (fallback: {r['via']})" if r.get("via") else "") for r in got)
     lines += ["## Where the pictures come from (picker now)", "",
               table(sorted(kinds.items(), key=lambda x: -x[1]), ["source of the picture", "posts"]), ""]
     why = collections.Counter(reason_of(r) for r in results if not (r["file"] and r["fit"] == "high"))

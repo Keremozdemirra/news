@@ -134,6 +134,18 @@ def _generic_fits(description, role):
     return bool(desc) and desc <= GENERIC_ROLE and desc - {"born"} <= said and bool(desc & said - {"american", "british"})
 
 
+# the words a Wikidata description of a business leader uses where the copy step writes a title: Sam Altman is an
+# "entrepreneur and investor" there, never a "chief executive", so a leader's role found no entity and no photo
+BUSINESS_ROLE = frozenset({"ceo", "cfo", "coo", "cto", "chief", "executive", "founder", "cofounder", "chairman", "chair", "president",
+                           "director", "officer", "head", "boss", "owner"})
+BUSINESS_DESC = re.compile(r"\b(business\w*|entrepreneur|investor|executive|founder|co-?founder|ceo|cfo|chairman|chair|manager|banker)\b", re.I)
+
+
+def business_role(role):
+    """True when the role is a business title (chief executive, CFO, founder, chairman)."""
+    return bool(BUSINESS_ROLE & set(re.findall(r"[a-z]+", _fold(role or "").lower())))
+
+
 def person_entity(name, role):
     """(label, claims) of the person the story means, or (None, {}). Several people share a name: the top search
     hit for "Andrew Bailey" is an FBI deputy director, and his portrait once ran on a Bank of England governor's
@@ -148,7 +160,8 @@ def person_entity(name, role):
         label = h.get("label") or h.get("display", {}).get("label", {}).get("value", "")
         if not _role_words(name) <= _role_words(label):
             continue  # another name altogether
-        if want & _role_words(h.get("description", "")) or _generic_fits(h.get("description", ""), role):
+        said = _role_words(h.get("description", ""))
+        if want & said or _generic_fits(h.get("description", ""), role) or (business_role(role) and BUSINESS_DESC.search(h.get("description", ""))):
             qid = h["id"]
             ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")["entities"][qid]
             # a human (Q5), never a film, a band or a ship that carries the name
@@ -1351,6 +1364,8 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
     whose hits must name the subject in their own title and must not be photos of people or events.
     With `role`, the person is the Wikidata entity whose description matches it (see person_entity)."""
     files = []
+    if venue in FALLBACK_MODES:
+        return fallback_files(subject, venue)
     if venue:
         label, claims = venue_entity(subject, exact=venue == "exact")
         files = venue_files(claims, label) if claims else []
@@ -1460,6 +1475,79 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
                     and not ART.search(name) and not CROWD.search(name) and not EVENT.search(name) and not billed
                     and company_context(name, subject)):
                 files.append(name)
+    seen, out = set(), []
+    for f in files:
+        if f not in seen and f.lower().endswith((".jpg", ".jpeg")) and not NOT_PHOTO.search(f):
+            seen.add(f)
+            out.append(f)
+    return out
+
+
+# The lookups that run after a story's own subjects found nothing (templates.fallback_chances), each a way to a file that
+# Commons itself ties to the subject. FALLBACK_MODES are the fourth element of a subject tuple.
+#   query  the writer's picture query ("Xpeng P7", "Gaia spacecraft"): files whose title carries that phrase
+#   search an institution or place Wikidata holds no building for: files whose title carries its exact name
+#   hq     a company's premises: the Commons categories of its headquarters, offices, plants and stores
+#   city   a city or country the story names: the lead image Wikidata gives it
+FALLBACK_MODES = ("query", "search", "hq", "city")
+PROVEN = set()   # files a Wikidata or Commons-category link shows to be of the subject: their title need not name it
+# a banknote or coin is a copyrighted design in most countries whatever the photographer's licence says
+CURRENCY = re.compile(r"\b(banknotes?|bank notes?|coins?|currency|bills?|notes?)\b", re.I)
+HQ_CAT = re.compile(r"\b(headquarters?|head ?offices?|campus|offices?|buildings?|plants?|factor(?:y|ies)|stores?|premises|exterior|"
+                    r"facilit(?:y|ies)|showrooms?|towers?)\b", re.I)
+
+
+def _search_titles(query, limit=50):
+    q = urllib.parse.quote(query + " filetype:bitmap")
+    got = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
+               f"&srnamespace=6&srlimit={limit}&srsearch={q}")["query"]["search"]
+    return [m["title"][5:] for m in got]
+
+
+def _unpeopled(rest):
+    """True when what is left of a title, once the subject's own name is taken out, shows no people, animals, art, crowds,
+    events or money."""
+    return not (PEOPLE.search(rest) or NATURE.search(rest) or ART.search(rest) or CROWD.search(rest) or EVENT.search(rest)
+                or PEOPLE_ART.search(rest) or STRICT_NOT.search(rest) or CURRENCY.search(rest))
+
+
+def fallback_files(subject, mode):
+    """Commons JPEG names for a subject by one of FALLBACK_MODES; [] when Commons ties no file to it. Every file still goes
+    through fresh_photo's licence, size, date, agency and people checks."""
+    subject = (subject or "").strip()
+    files = []
+    if not subject or CURRENCY.search(subject):
+        return files
+    if mode in ("query", "search"):
+        phrase = re.compile(r"(?<![a-z0-9])" + re.escape(subject) + r"(?![a-z0-9])", re.I)
+        files = [n for n in _search_titles('"' + subject + '"') if phrase_in(subject, n) and _unpeopled(phrase.sub(" ", n))]
+    elif mode == "hq":
+        try:
+            _, claims = company_entity(subject)
+        except LookupError:
+            return files
+        cats = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P373", []) if "datavalue" in x["mainsnak"]]
+        if cats:
+            top, subs = _category(cats[0])
+            own = []
+            for c in [c for c in subs if HQ_CAT.search(c)][:3]:
+                own += _category(c)[0]
+            own += [f for f in top if PREMISES.search(f) and phrase_in(subject, f)]
+            files = [f for f in own if _unpeopled(f)]
+            PROVEN.update(f for f in files if f not in top)
+    elif mode == "city":
+        q = urllib.parse.quote(subject)
+        hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=5&search={q}")["search"]
+        for h in hits:
+            if _fold(h.get("label", "")).lower() != _fold(subject).lower():
+                continue
+            ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{h['id']}.json")["entities"][h["id"]]
+            claims = ent.get("claims", {})
+            # a place with a population or a capital is a city, a region or a country; its lead image is what Wikipedia shows
+            if "P1082" in claims or "P36" in claims:
+                files = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]
+                PROVEN.update(files)
+                break
     seen, out = set(), []
     for f in files:
         if f not in seen and f.lower().endswith((".jpg", ".jpeg")) and not NOT_PHOTO.search(f):
@@ -1641,7 +1729,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
     for subject in subjects:
         text, is_person = subject[0], subject[1]
         role = subject[2] if len(subject) > 2 else None
-        place = len(subject) > 3 and subject[3] in ("venue", "venue-exact")
+        mode = subject[3] if len(subject) > 3 else ""
+        place = mode in ("venue", "venue-exact") + FALLBACK_MODES
         if not text:
             continue
         deferred, aged, small, passed = None, None, None, []
@@ -1649,7 +1738,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # the premises rule is for a company's photos; a place named in the headline (strict) and a sport ground
             # (teams) have their own checks
             names = candidates(text, is_person, company=not (is_person or strict or teams or place), role=role,
-                              venue=("exact" if subject[3] == "venue-exact" else True) if place else False)
+                              venue=(mode if mode in FALLBACK_MODES else "exact" if mode == "venue-exact" else True) if place else False)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             continue
         looked = 0
