@@ -26,10 +26,11 @@ class Tier(unittest.TestCase):
     def test_the_library_gains_the_tier_and_a_storm_headline_gets_real_footage(self):
         ids = {c["id"] for c in broll.load()["clips"]}
         self.assertTrue({"iss-hurricane-erin", "gpm-hurricane-season"} <= ids)
-        clip = broll.pick("Hurricane batters Jamaica as flooding spreads", seed="x")
+        clip = broll.pick("Hurricane Erin batters the Carolinas as flooding spreads", seed="x")
         self.assertEqual(clip["source"], "nasa")
         self.assertRegex(broll.credit(clip), r"^Archive footage from before this event\. Video: NASA.*, public domain, via NASA$")
         self.assertIsNone(broll.pick("Stocks finish their strongest Thanksgiving week since 2008"))
+        self.assertIsNone(broll.pick("Hurricane batters Jamaica as flooding spreads"))   # a storm with no name the clip carries: no clip
 
     def test_a_headline_about_a_chinese_station_gets_no_nasa_footage(self):
         self.assertIsNone(broll.pick("Pakistan's astronaut returns to Earth from China's space station"))

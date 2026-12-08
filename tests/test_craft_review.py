@@ -160,9 +160,11 @@ class Footage(unittest.TestCase):
                      "Louisiana port authority resumes $400 million financing for Hyundai-Posco mill"):
             self.assertEqual([c["id"] for c in broll.load()["clips"] if broll.fits(c, head)], [], head)
 
-    def test_a_shipping_story_still_gets_the_ship(self):
+    def test_a_shipping_story_with_no_named_subject_gets_no_ship(self):
+        # the library's wide B-roll is matched on the story's specific subject now (owner, 8 Dec 2026): "Container shipping rates jump as
+        # ports clog" names nothing a clip's title could carry
         ids = [c["id"] for c in broll.load()["clips"] if broll.fits(c, "Container shipping rates jump as ports clog")]
-        self.assertIn("container-ship-at-sea", ids)
+        self.assertEqual(ids, [])
 
 
 class ShortSlide(unittest.TestCase):

@@ -7,11 +7,11 @@ from test_desk import Tmp
 
 OIL = {"id": "pumpjack", "file": "Pumpjack.webm", "path": "a/ab", "source": "commons", "licence": "CC0", "author": "T. Farley",
        "page": "https://commons.wikimedia.org/wiki/File:Pumpjack.webm", "start": 2, "seconds": 30, "people": False,
-       "match": r"\b(oil|crude|opec|drilling)\b", "skip": r"\b(gas|lng)\b"}
+       "match": r"\b(oil|crude|opec|drilling)\b", "skip": r"\b(gas|lng)\b", "alt": "A pumpjack at an OPEC member's oil field"}
 PORT = dict(OIL, id="terminal", licence="CC BY 4.0", author="R. Abrams", seconds=12,
-            match=r"\b(ports?|containers?|shipping|freight)\b", skip="")
+            match=r"\b(ports?|containers?|shipping|freight)\b", skip="", alt="Rotterdam container terminal")
 CROWD = dict(OIL, id="crowd", people=True, match=r"\boil\b")
-SKYLINE = dict(OIL, id="skyline", place=["Singapore"], match=r"\b(property|economy)\b", skip="")
+SKYLINE = dict(OIL, id="skyline", place=["Singapore"], match=r"\b(property|economy)\b", skip="", alt="The Marina Bay skyline")
 DATA = {"clips": [OIL, PORT, CROWD, SKYLINE]}
 
 
@@ -19,21 +19,22 @@ class Fit(unittest.TestCase):
     def test_the_clip_must_fit_the_headline(self):
         self.assertEqual(broll.pick("Oil prices rise as OPEC cuts output", data=DATA)["id"], "pumpjack")
         self.assertIsNone(broll.pick("Australia clears law requiring LNG exporters to keep 20% for domestic use", data=DATA))
-        self.assertIsNone(broll.pick("Oil and gas groups merge", data=DATA))  # an oil field is no picture of gas
+        self.assertIsNone(broll.pick("OPEC and gas groups merge", data=DATA))  # an oil field is no picture of gas
         self.assertIsNone(broll.pick("Eagles beat Cowboys on a late field goal", data=DATA))
 
     def test_people_place_and_length(self):
-        self.assertNotEqual(broll.pick("Oil prices rise", data=DATA, used=["pumpjack"])["id"], "crowd")
-        self.assertIsNone(broll.pick("Hong Kong economy grows", data=DATA))
-        self.assertEqual(broll.pick("Singapore economy grows", data=DATA)["id"], "skyline")
-        self.assertIsNone(broll.pick("Port strike halts container traffic", data=DATA, min_seconds=20))
-        self.assertEqual(broll.pick("Port strike halts container traffic", data=DATA, min_seconds=8)["id"], "terminal")
+        self.assertNotEqual(broll.pick("Oil prices rise as OPEC cuts output", data=DATA, used=["pumpjack"])["id"], "crowd")
+        self.assertIsNone(broll.pick("Hong Kong's Marina Bay economy grows", data=DATA))   # a place-named clip only on an article about that place
+        self.assertEqual(broll.pick("Singapore's Marina Bay economy grows", data=DATA)["id"], "skyline")
+        self.assertIsNone(broll.pick("Port strike at Rotterdam halts container traffic", data=DATA, min_seconds=20))
+        self.assertEqual(broll.pick("Port strike at Rotterdam halts container traffic", data=DATA, min_seconds=8)["id"], "terminal")
 
     def test_a_clip_is_not_reused_while_another_fits_and_never_more_than_twice_a_day(self):
         two = {"clips": [OIL, dict(OIL, id="pumpjack-2")]}
-        self.assertEqual(broll.pick("Oil prices rise", data=two, used=["pumpjack"])["id"], "pumpjack-2")
-        self.assertEqual(broll.pick("Oil prices rise", data={"clips": [OIL]}, used=["pumpjack"])["id"], "pumpjack")
-        self.assertIsNone(broll.pick("Oil prices rise", data={"clips": [OIL]}, used=["pumpjack", "pumpjack"]))
+        h = "Oil prices rise as OPEC cuts output"
+        self.assertEqual(broll.pick(h, data=two, used=["pumpjack"])["id"], "pumpjack-2")
+        self.assertEqual(broll.pick(h, data={"clips": [OIL]}, used=["pumpjack"])["id"], "pumpjack")
+        self.assertIsNone(broll.pick(h, data={"clips": [OIL]}, used=["pumpjack", "pumpjack"]))
 
     def test_credit_says_archive_and_names_the_licence(self):
         self.assertEqual(broll.credit(OIL), "Archive footage from before this event. Video: T. Farley, CC0, via Wikimedia Commons")
@@ -53,6 +54,40 @@ class Fit(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("CC BY-SA", why)
         self.assertFalse(broll.still_ok(OIL, lambda f: 1 / 0)[0])
+
+
+class WrongClipsNeverPublish(unittest.TestCase):
+    """The library's clips are matched on the story's specific subject, as the search is: the named person, company, product, mission or
+    place (not a country, an agency or a date) must be in the clip's title or description, else there is no clip (owner, 8 Dec 2026)."""
+
+    def test_the_four_wrong_pairs_of_the_1_8_dec_measurement_have_no_clip(self):
+        for head in ("Declan Rice signs new Arsenal contract to 2031",                                   # a rice harvest
+                     "Trump grants 63 pardons and commutations on Thursday",                             # a traffic timelapse
+                     "NASA releases first seven images from Roman Space Telescope",                      # an Artemis launch
+                     "Documents say Nvidia chips trained AI for Iranian-owned satellite",                # the ISS
+                     "Pentagon says China tested a new space weapon in orbit in October",                # the ISS
+                     "US trade deficit rises to $120.3 billion in October",                              # a container ship: no subject at all
+                     "Five carmakers recall 94,584 vehicles in South Korea"):                            # a traffic timelapse
+            self.assertIsNone(broll.pick(head), head)
+            self.assertEqual([c["id"] for c in broll.load()["clips"] if broll.fits(c, head)], [], head)
+
+    def test_the_whole_shipped_library_matches_no_headline_of_1_8_dec(self):
+        import glob
+        n = 0
+        for f in glob.glob(str(__import__("pathlib").Path(__file__).resolve().parent.parent / "queue" / "2026-12-0[1-8]-*" / "post.json")):
+            p = json.loads(open(f).read())
+            if p.get("kind") or not p.get("headlines"):
+                continue
+            n += 1
+            self.assertIsNone(broll.pick(p["headlines"][0]), p["headlines"][0])
+        if not n:
+            self.skipTest("no queue records here")
+
+    def test_a_clip_whose_own_title_names_the_subject_still_matches(self):
+        clip = dict(OIL, id="hurricane-erin", alt="Hurricane Erin seen from the space station", match=r"\bhurricanes?\b")
+        self.assertEqual(broll.pick("Hurricane Erin batters the Carolinas as flooding spreads", data={"clips": [clip]})["id"], "hurricane-erin")
+        self.assertIsNone(broll.pick("Hurricane Nora batters the coast as flooding spreads", data={"clips": [clip]}))   # another storm
+        self.assertIsNone(broll.pick("Hurricanes batter the coast as flooding spreads", data={"clips": [clip]}))        # no named subject
 
 
 class Library(unittest.TestCase):
