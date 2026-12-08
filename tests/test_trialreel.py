@@ -148,6 +148,27 @@ class Candidates(Env):
         self.assertEqual([p["id"] for p in got], ["best", "good"])
 
 
+class OneFormatPerStory(Env):
+    def test_a_story_on_the_instagram_feed_or_queued_for_it_gets_no_reel(self):
+        self.state()
+        rows = [dict(post("feed"), media_id="m1"), dict(post("queued"), status="queued", tier="instagram"), dict(post("web1"), status="web", tier="web")]
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True):
+            got = TR.candidates(TR._state(), at(12))
+        self.assertEqual([p["id"] for p in got], ["web1"])
+
+    def test_an_uploaded_short_of_a_feed_story_is_not_a_trial_reel_either(self):
+        from aidaily import autoshort
+        self.state()
+        rows = [dict(post("feed-short"), media_id="m1")]
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True), \
+                mock.patch.object(autoshort, "uploaded_shorts", return_value=["feed-short"]), mock.patch.object(autoshort, "shared", return_value=None):
+            self.assertEqual(TR.candidates(TR._state(), at(12)), [])
+
+    def test_the_stories_the_reel_lane_took_are_the_ones_the_feed_skips(self):
+        self.state(reels=[reel(at(9, 0), post="took")], pending={"id": "i", "post": "pending", "caption": "c"})
+        self.assertEqual(TR.taken_ids(), {"took", "pending"})
+
+
 class WebOnlyStories(Env):
     def test_most_of_a_day_s_stories_are_web_only_and_still_get_a_trial_reel(self):
         self.state()

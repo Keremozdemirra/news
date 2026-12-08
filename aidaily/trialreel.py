@@ -100,6 +100,17 @@ def per_day(st=None, now=None):
     return ramp_level(st if st is not None else _state(), now or desk.now())
 
 
+def taken_ids():
+    """Stories the Reel lane has posted or is posting: one story, one Instagram format, so the feed skips these."""
+    st = _state()
+    return {r["post"] for r in st["reels"] if r.get("attempted")} | ({st["pending"]["post"]} if st.get("pending") else set())
+
+
+def on_ig_feed(p):
+    """The story went to the Instagram feed, or waits in its queue: the Reel lane leaves it alone (a Short on YouTube is still fine)."""
+    return (p.get("status") == "published" and bool(p.get("media_id"))) or (p.get("status") == "queued" and p.get("tier", "instagram") == "instagram")
+
+
 def count_today(st, now):
     return sum(1 for r in st["reels"] if (r.get("attempted") or "").startswith(f"{now:%Y-%m-%d}"))
 
@@ -165,13 +176,14 @@ def candidates(st, now):
     used = {r["post"] for r in st["reels"] if r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)}
     aside = {p for p, at in (st.get("set_aside") or {}).items() if now - _t(at) < timedelta(hours=SET_ASIDE_HOURS)}
     by_id = {p["id"]: p for p, _ in desk.posts()}
-    first = [by_id[i] for i in autoshort.uploaded_shorts() if i in by_id and i not in used and i not in aside and by_id[i].get("headlines")]
+    first = [by_id[i] for i in autoshort.uploaded_shorts() if i in by_id and i not in used and i not in aside and by_id[i].get("headlines")
+             and not on_ig_feed(by_id[i])]
     out = list(first)
     rest = []
     for p in by_id.values():
         if p in first or p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
             continue
-        if p.get("topic") == "Sport" or p["id"] in used or p["id"] in aside:
+        if p.get("topic") == "Sport" or p["id"] in used or p["id"] in aside or on_ig_feed(p):
             continue
         pub = _t(p.get("published") or "")
         if not pub or now - pub > timedelta(hours=FRESH_HOURS):
@@ -195,7 +207,7 @@ def caption_for(post):
     return cap
 
 
-def build(now=None, out=None, post=None):
+def build(now=None, out=None, post=None, narrate=None):
     """Build the next story's video into media/<id>/reel.mp4 (or `out`) and record it as pending. Returns the pending record or None.
     `post` (a post dict) builds that story instead of picking one: the local samples."""
     from . import autoshort
@@ -222,7 +234,7 @@ def build(now=None, out=None, post=None):
                 print(f"trial: {p['id']}: the Short's video is posted as the trial Reel")
             else:
                 info = {}
-                _, credit = autoshort.build(p, dest, info=info)
+                _, credit = autoshort.build(p, dest, info=info, narrate=narrate)
                 info["credit"] = credit
                 if not out:
                     autoshort.register(p["id"], f"{rid}/reel.mp4", info)

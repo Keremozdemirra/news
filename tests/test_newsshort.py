@@ -103,6 +103,60 @@ class Pace(unittest.TestCase):
         self.assertEqual(out[1]["callout"], ("$300M", ""))             # the figure stays, and finds its number inside the longer beat
 
 
+class SilentDesign(unittest.TestCase):
+    def test_a_text_beat_is_held_one_second_per_four_words_and_never_under_two_and_a_half(self):
+        self.assertEqual(N.read_seconds(" ".join(["w"] * 16)), 4.0)
+        self.assertEqual(N.read_seconds("Three short words"), N.MIN_READ)
+        self.assertEqual(N.read_seconds(" ".join(["w"] * 24)), 6.0)
+
+    def test_the_wordmark_sits_below_the_players_own_header(self):
+        html = N.base_layer("Photo: X")
+        self.assertIn(f"top:{N.WORDMARK_TOP}px", html)
+        self.assertGreaterEqual(N.WORDMARK_TOP, 330)             # Instagram's account name and "Original audio", YouTube Shorts' top bar
+        self.assertNotIn("top:112px", html)
+
+    def test_a_code_drawn_card_has_no_fade_to_grey_the_figure(self):
+        self.assertNotIn("linear-gradient", N.base_layer("", fade=False))
+
+
+class CodeDrawnBeats(unittest.TestCase):
+    """A code-drawn beat is a designed frame: never empty, never fully black (except a fade shorter than 0.3 s), the type large."""
+
+    @staticmethod
+    def _stats(path, t):
+        import re
+        import subprocess
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t}", "-i", str(path), "-frames:v", "1", "-vf", "signalstats,metadata=print:file=-", "-f", "null", "-"],
+                           capture_output=True, text=True)
+        out = r.stdout + r.stderr
+        return {k: float(re.search(rf"lavfi\.signalstats\.{k}=([\d.]+)", out).group(1)) for k in ("YAVG", "YMAX")}
+
+    def test_a_figure_beat_is_never_empty_and_counts_up(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            mp4 = N.figure_beat(t, "$300M", "Settlement figure", 3.0, "fig")
+            for at_ in (0.4, 0.9, 1.5, 2.4):                 # every sampled frame outside the first fade has content
+                st = self._stats(mp4, at_)
+                self.assertGreater(st["YAVG"], 8, at_)        # not black
+                self.assertGreater(st["YMAX"], 200, at_)      # white type is on it
+            self.assertNotEqual(self._stats(mp4, 0.3)["YAVG"], self._stats(mp4, 2.4)["YAVG"])   # the number grows: the frame changes
+
+    def test_a_type_card_fills_the_frame_with_large_white_type_on_a_dark_ground(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            bg = N.card_background(t)
+            layer = Path(t) / "type.png"
+            N.CV.shoot_layer(N.type_layer("Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are seeking to regain support.", "THE DETAIL"), layer, N.W, N.H)
+            out = Path(t) / "card.png"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(bg), "-i", str(layer), "-filter_complex", "[0][1]overlay", str(out)], check=True)
+            st = self._stats(out, 0)
+            self.assertGreater(st["YAVG"], 12)                 # the charcoal ground and the type: not a near-empty black field
+            self.assertGreater(st["YMAX"], 220)
+            ground = self._stats(bg, 0)
+            self.assertGreater(ground["YAVG"], 8)              # even with no type the ground is not black
+
+
 class StatCard(unittest.TestCase):
     def test_the_card_stays_a_few_seconds_after_its_number_not_for_the_rest_of_a_long_beat(self):
         w = [("The", 5.0, 5.2), ("flights", 5.2, 5.6), ("2027", 8.0, 8.5), ("start", 8.5, 8.9)]
@@ -145,6 +199,34 @@ class NoRepeats(unittest.TestCase):
                 mock.patch.object(N, "caption_stream"), mock.patch.object(N, "assemble"), mock.patch.object(N, "cached_cutout", return_value=None):
             info = N.build(spec, Path(tmp) / "o.mp4", "k", tmp=Path(tmp) / "w", keep=True)
         return info, beats, jobs
+
+    def test_captions_are_hidden_while_a_text_card_is_on_screen(self):
+        import subprocess
+        import tempfile
+        tmp = tempfile.mkdtemp()
+        files = []
+        for i in range(3):
+            f = Path(tmp) / f"p{i}.jpg"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=0x405060:s=3000x2000", "-frames:v", "1", str(f)], check=True)
+            files.append(f)
+        pics = [{"path": files[0], "credit": "Photo: X, CC0", "fx": .5, "fy": .5, "place": "Place", "face": False},
+                {"path": files[1], "credit": "", "fx": .5, "fy": .5, "face": False, "card": True, "type_text": "The card text itself", "kicker": "THE DETAIL"},
+                {"path": files[2], "credit": "Photo: Y, CC0", "fx": .5, "fy": .5, "place": "Other", "face": False}]
+        texts = ["First sentence has words in it.", "Second sentence is on the card.", "Third sentence is back on the photo."]
+        spec = {"id": "x", "headline": "h", "topic": "t", "pics": pics, "sentences": [{"text": t_, "shots": [{"pic": i}]} for i, t_ in enumerate(texts)]}
+        spoken = [(Path("a.mp3"), words(t_, 0.3, 0.0), 3.0) for t_ in texts]
+        captured = {}
+        with mock.patch.object(N, "speak_all", return_value=spoken), mock.patch.object(N, "mix"), \
+                mock.patch.object(N, "shoot_all", side_effect=lambda t_, js: {n: Path(n) for n, _ in js}), \
+                mock.patch.object(N.BM, "canvas", side_effect=lambda src, out, wh, ww=1080: (2160, 2880)), \
+                mock.patch.object(N, "beat_video", lambda t_, name, ph, move, seconds, timed: Path(t_) / f"{name}.mp4"), \
+                mock.patch.object(N, "caption_stream", side_effect=lambda t_, w, total: captured.setdefault("w", w)), \
+                mock.patch.object(N, "assemble"), mock.patch.object(N, "cached_cutout", return_value=None):
+            info = N.build(spec, Path(tmp) / "o.mp4", "k", tmp=Path(tmp) / "w", keep=True)
+        card = next(b for b in info["beats"] if b[2] == 1)
+        for _, a, _ in captured["w"]:
+            self.assertFalse(card[0] <= a < card[1], (a, card))     # no caption word starts while the card is up
+        self.assertTrue(captured["w"])                              # and the photo's lines still have theirs
 
     def test_no_two_consecutive_beats_share_a_picture_file(self):
         for n_pics, lines in ((1, 5), (2, 6), (3, 6), (6, 6)):
