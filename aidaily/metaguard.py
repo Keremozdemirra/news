@@ -119,12 +119,16 @@ def ig_total_stop(t=None):
 
 
 def ig_total_24h():
-    """Instagram API publishes of the last 24 hours: feed and carousel posts and Reels in the queue, stories, and the daily recap Reel."""
+    """Instagram API publishes of the last 24 hours: feed and carousel posts and Reels in the queue, stories, the daily recap Reel and the trial-Reel lane's Reels."""
     d = _desk()
     n = d.published_last_24h() + d.stories_last_24h()
     from . import reel
     sent = _stamp(reel._state().get("published"))
-    return n + (1 if sent and d.now() - sent < timedelta(hours=24) else 0)
+    n += 1 if sent and d.now() - sent < timedelta(hours=24) else 0
+    # the trial-Reel lane's Reels (trial or normal): published through the same API, so they count against the same cap
+    lane = d._load(d.STATE / "trial-reels.json", {}).get("reels", [])
+    cut = d.now() - timedelta(hours=24)
+    return n + sum(1 for r in lane if r.get("media_id") and _stamp(r.get("published")) and _stamp(r["published"]) > cut)
 
 
 def ig_over_cap(extra=0, story=False):

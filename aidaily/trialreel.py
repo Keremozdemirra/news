@@ -2,8 +2,11 @@
 
 Every Short that goes to YouTube is also posted as a trial Reel, first in line and counted in the day's number. A trial Reel is the same video as the YouTube Short of its story (autoshort.py: full-bleed pictures, the voice, captions), built once and posted
 to both: when the Short lane has built a story's video the trial lane posts that file, and the other way round (autoshort.shared). The lane
-posts with trial_params graduation_strategy SS_PERFORMANCE and never without: when Meta refuses the parameter the lane posts nothing, logs it
-once, and the health check says so (state/trial-reels.json "refused"); one probe a day finds out when the account becomes eligible.
+posts with trial_params graduation_strategy SS_PERFORMANCE while Meta accepts it (st["mode"] "trial"). Meta refused it on this account on 8 Dec 2026
+("Application does not have permission for this action"; trial Reels need roughly 200 followers and the account has about 18): the lane then posts the
+same videos as normal Reels (mode "normal") on the same ramp, spacing and Meta guards, logs the refusal once, says so in the health line ("trial
+unavailable, posting normal Reels"), and probes trial_params again once a week (PROBE_DAYS) with one Reel; when it is accepted the lane is back in
+trial mode by itself.
 
 Limits: the daily number ramps from 2 up to growth.trial_reels_per_day (8): +1 after each clean day, back to 2 on any Meta error (ramp_level); spread
 over UTC 06-23 with at least 90 minutes between two; never more than 240 in a calendar month (the figure is unconfirmed by Meta, the ramp is the brake). Counted from state, from the attempt (written before the call, like every send here).
@@ -28,6 +31,7 @@ MONTH_CAP = 240  # the monthly cap checked here (no official Meta source found f
 START_PER_DAY = 2
 WINDOW = (6, 23)  # UTC hours the lane posts in
 MIN_GAP_MINUTES = 90
+PROBE_DAYS = 7  # in normal mode, one Reel a week is tried as a trial again
 MAX_BUILD_TRIES = 3  # stories tried in one tick
 MAX_FAILED_TICKS = 6  # builds that failed all their tries in a day before the lane rests until tomorrow
 SET_ASIDE_HOURS = 24
@@ -136,9 +140,11 @@ def due(now=None):
             mark_error(st, now, "Instagram cooldown")  # an Instagram block is a Meta error: the ramp starts over
             _save(st)
         return False, "Instagram cooldown"
-    ref = st.get("refused")
-    if ref and now < _t(ref["retry_after"]):
-        return False, "account not eligible for trial Reels (probe again " + ref["retry_after"][:16] + ")"
+    from . import metaguard
+    if metaguard.blocked_until():
+        return False, "Meta block"
+    if metaguard.ig_over_cap():
+        return False, "Instagram API publish cap"
     if count_month(st, now) >= min(MONTH_CAP, int(cfg("trial_reels_per_month", MONTH_CAP))):
         return False, "month's trial Reel limit reached"
     f = st.get("failed_ticks") or {}
@@ -237,8 +243,19 @@ def build(now=None, out=None, post=None):
     return None
 
 
+def mode(st=None):
+    """"trial" while Meta accepts trial_params, "normal" after it refused them (until the weekly probe is accepted)."""
+    return (st if st is not None else _state()).get("mode", "trial")
+
+
+def probe_due(st, now):
+    return mode(st) == "normal" and (not (st.get("trial_probe") or {}).get("next_at") or now >= _t(st["trial_probe"]["next_at"]))
+
+
 def send(client=None, now=None):
-    """Publish the pending Reel as a trial Reel. Returns the media id or None. Never retried; never a normal Reel."""
+    """Publish the pending Reel: as a trial Reel in trial mode, as a normal Reel in normal mode, and as a trial probe when the weekly probe is due.
+    A refusal of trial_params comes at container creation, before anything is published, so the same video goes out at once as a normal Reel
+    (one Reel, one count). Returns the media id or None. Never retried."""
     from .instagram import Client, TrialRefused
     now = now or desk.now()
     st = _state()
@@ -251,23 +268,35 @@ def send(client=None, now=None):
         return None
     client = client or Client()
     rec["attempted"] = now.isoformat(timespec="seconds")
-    rec.update(graduated=None, strategy=STRATEGY)
     st["reels"].append(rec)
     st["pending"] = None
     _save(st)  # on disk before the call: the month's count and the "never twice" both start here
+    url = desk.video_url(rec["id"], "reel.mp4")
     try:
-        media, link = client.reel(desk.video_url(rec["id"], "reel.mp4"), rec["caption"], share_to_feed=True, trial=STRATEGY, trial_only=True)
-    except TrialRefused as e:
-        first = not st.get("refused")
-        st["refused"] = {"at": (st.get("refused") or {}).get("at") or now.isoformat(timespec="seconds"), "last": now.isoformat(timespec="seconds"),
-                         "why": str(e)[:300], "retry_after": (now + timedelta(hours=24)).isoformat(timespec="seconds")}
-        rec["error"] = "trial refused: " + str(e)[:200]
-        rec["refused"] = True
-        mark_error(st, now, rec["error"])
-        _save(st)
-        if first:
-            print(f"trial: Meta refused trial_params; the lane posts nothing until it accepts them (next probe in 24 h): {str(e)[:200]}")
-        return None
+        media = link = None
+        if mode(st) == "trial" or probe_due(st, now):
+            probing = mode(st) == "normal"
+            try:
+                media, link = client.reel(url, rec["caption"], share_to_feed=True, trial=STRATEGY, trial_only=True)
+                rec.update(mode="trial", strategy=STRATEGY, graduated=None)
+                if probing:
+                    print("trial: Meta accepted trial_params again; the lane is back in trial mode")
+                st["mode"] = "trial"
+                st.pop("refused", None)
+                st.pop("trial_probe", None)
+            except TrialRefused as e:
+                first = mode(st) != "normal"
+                st["mode"] = "normal"
+                st["refused"] = {"at": (st.get("refused") or {}).get("at") or now.isoformat(timespec="seconds"), "last": now.isoformat(timespec="seconds"),
+                                 "why": str(e)[:300]}
+                st["trial_probe"] = {"last": now.isoformat(timespec="seconds"), "next_at": (now + timedelta(days=PROBE_DAYS)).isoformat(timespec="seconds")}
+                rec["trial_refused"] = str(e)[:200]
+                if first:
+                    print(f"trial: Meta refused trial_params ({str(e)[:160]}); trial unavailable, the lane posts normal Reels and tries trial again in {PROBE_DAYS} days")
+                _save(st)
+        if media is None:
+            media, link = client.reel(url, rec["caption"], share_to_feed=True, trial="")
+            rec["mode"] = "normal"
     except Exception as e:  # noqa: BLE001
         desk.note_block(e)
         rec["error"] = str(e)[:300]
@@ -276,9 +305,8 @@ def send(client=None, now=None):
         print(f"trial: failed, not retried: {rec['error'][:200]}")
         return None
     rec.update(media_id=media, permalink=link, published=now.isoformat(timespec="seconds"))
-    st.pop("refused", None)
     _save(st)
-    print(f"trial: published {link}")
+    print(f"trial: published {link} ({rec['mode']})")
     refresh_insights(client, now)
     return media
 
@@ -310,9 +338,10 @@ def health(now=None):
     out = []
     st = _state()
     ref = st.get("refused")
-    if ref:
-        out.append(("trial-refused", f"Meta refuses trial_params on Reels (since {ref['at'][:16]} UTC: {ref['why'][:120]}). The trial lane posts nothing; "
-                    "no normal Reel is posted in its place. Check that the account is eligible for trial Reels."))
+    if mode(st) == "normal":
+        nxt = (st.get("trial_probe") or {}).get("next_at", "")[:16]
+        out.append(("trial-unavailable", f"Trial unavailable, posting normal Reels: Meta refused trial_params since {(ref or {}).get('at', '')[:16]} UTC "
+                    f"({(ref or {}).get('why', '')[:100]}). Trial Reels need roughly 200 followers. The lane tries trial again on {nxt} UTC and returns to it when accepted."))
     v = desk._load(desk.STATE / "voice.json", {})
     if v.get("exhausted_at") and now - _t(v["exhausted_at"]) < timedelta(hours=24):
         out.append(("voice-credits", "The ElevenLabs credits are used up or unreadable: Shorts and trial Reels are posting silent, with captions, "

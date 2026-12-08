@@ -22,7 +22,9 @@ def reel(when, post="p", **kw):
 class Env(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
-        self.patches = [mock.patch.object(desk, "STATE", Path(self.tmp)), mock.patch.object(desk, "growth", return_value=True),
+        from aidaily import metaguard
+        self.patches = [mock.patch.object(metaguard, "blocked_until", return_value=None), mock.patch.object(metaguard, "ig_over_cap", return_value=False),
+                        mock.patch.object(desk, "STATE", Path(self.tmp)), mock.patch.object(desk, "growth", return_value=True),
                         mock.patch.object(desk, "paused", return_value=False), mock.patch.object(desk, "cooldown_until", return_value=None)]
         for p in self.patches:
             p.start()
@@ -249,35 +251,109 @@ class Sending(Env):
         r = TR._state()["reels"][0]
         self.assertEqual((r["media_id"], r["graduated"]), ("m1", None))
 
-    def test_a_refusal_posts_nothing_logs_once_and_rests_the_lane_until_the_probe(self):
+    def test_a_refusal_posts_the_same_video_as_a_normal_reel_and_switches_the_mode(self):
         self.state(pending=self.pending())
+        calls = []
 
         class Refusing:
-            calls = 0
+            def reel(self, url, cap, **k):
+                calls.append(k.get("trial"))
+                if k.get("trial"):
+                    raise IG.TrialRefused("(#10) Application does not have permission for this action")
+                return "m1", "https://instagram.com/reel/n"
 
-            def reel(self, *a, **k):
-                Refusing.calls += 1
-                raise IG.TrialRefused("(#100) trial_params not allowed")
+            def media_insights(self, *a, **k):
+                return {}
         with mock.patch("builtins.print") as pr:
-            self.assertIsNone(TR.send(Refusing(), at(8, 40)))
-        self.assertEqual(Refusing.calls, 1)
-        self.assertIn("refused", " ".join(str(c) for c in pr.call_args_list))
+            self.assertEqual(TR.send(Refusing(), at(8, 40)), "m1")
+        self.assertEqual(calls, ["SS_PERFORMANCE", ""])              # one refused container, then the same video as a normal Reel
         st = TR._state()
-        self.assertTrue(st["refused"]["why"])
-        self.assertFalse(TR.due(at(12, 0))[0])                        # the lane rests
-        self.assertIn(("trial-refused", mock.ANY), [(k, mock.ANY) for k, _ in TR.health(at(9, 0))])
+        self.assertEqual(st["mode"], "normal")
+        self.assertEqual(st["reels"][0]["mode"], "normal")
+        self.assertEqual(len(st["reels"]), 1)                         # one Reel, one count
+        self.assertIn("permission", st["refused"]["why"])
+        self.assertIn("trial unavailable", " ".join(str(c) for c in pr.call_args_list))
+        self.assertEqual(st["trial_probe"]["next_at"], (at(8, 40) + timedelta(days=7)).isoformat(timespec="seconds"))
+        self.assertTrue(TR.due(at(12, 0))[0])                         # the lane goes on, on the same ramp and spacing
 
-    def test_the_refusal_is_logged_once_and_a_later_probe_that_succeeds_clears_it(self):
-        self.state(pending=self.pending(), refused={"at": at(1).isoformat(), "last": at(1).isoformat(), "why": "x", "retry_after": at(2).isoformat()})
+    def test_in_normal_mode_the_reels_go_out_normal_with_no_trial_call_until_the_weekly_probe(self):
+        self.state(pending=self.pending(), mode="normal", refused={"at": at(1).isoformat(), "why": "x"},
+                   trial_probe={"next_at": (at(8, 40) + timedelta(days=3)).isoformat()})
+        calls = []
+
+        class C:
+            def reel(self, url, cap, **k):
+                calls.append(k.get("trial"))
+                return "m", ""
+
+            def media_insights(self, *a, **k):
+                return {}
+        TR.send(C(), at(8, 40))
+        self.assertEqual(calls, [""])
+        self.assertEqual(TR._state()["mode"], "normal")
+
+    def test_the_weekly_probe_goes_out_as_a_trial_and_an_accepted_one_switches_back_to_trial_mode(self):
+        self.state(pending=self.pending(), mode="normal", refused={"at": at(1).isoformat(), "why": "x"}, trial_probe={"next_at": at(8).isoformat()})
+        calls = []
 
         class Ok:
-            def reel(self, *a, **k):
+            def reel(self, url, cap, **k):
+                calls.append(k.get("trial"))
                 return "m2", ""
 
             def media_insights(self, *a, **k):
                 return {}
         TR.send(Ok(), at(9, 0))
-        self.assertNotIn("refused", TR._state())
+        self.assertEqual(calls, ["SS_PERFORMANCE"])
+        st = TR._state()
+        self.assertEqual((st["mode"], st["reels"][0]["mode"]), ("trial", "trial"))
+        self.assertNotIn("refused", st)
+        self.assertNotIn("trial_probe", st)
+
+    def test_a_refused_probe_stays_normal_posts_normal_and_waits_another_week(self):
+        self.state(pending=self.pending(), mode="normal", refused={"at": at(1).isoformat(), "why": "x"}, trial_probe={"next_at": at(8).isoformat()})
+        calls = []
+
+        class No:
+            def reel(self, url, cap, **k):
+                calls.append(k.get("trial"))
+                if k.get("trial"):
+                    raise IG.TrialRefused("no")
+                return "m3", ""
+
+            def media_insights(self, *a, **k):
+                return {}
+        TR.send(No(), at(9, 0))
+        self.assertEqual(calls, ["SS_PERFORMANCE", ""])
+        st = TR._state()
+        self.assertEqual(st["mode"], "normal")
+        self.assertEqual(st["trial_probe"]["next_at"], (at(9, 0) + timedelta(days=7)).isoformat(timespec="seconds"))
+        self.assertEqual(st["refused"]["at"], at(1).isoformat())      # the first refusal's time is kept
+
+    def test_health_says_trial_unavailable_posting_normal_reels(self):
+        self.state(mode="normal", refused={"at": at(1).isoformat(), "why": "Application does not have permission"}, trial_probe={"next_at": at(8, 30).isoformat()})
+        msg = dict(TR.health(at(9)))["trial-unavailable"]
+        self.assertIn("Trial unavailable, posting normal Reels", msg)
+        self.assertEqual(dict(TR.health(at(9))).get("trial-refused"), None)
+        self.state()
+        self.assertNotIn("trial-unavailable", dict(TR.health(at(9))))
+
+    def test_the_meta_block_and_the_instagram_api_cap_hold_the_lane(self):
+        from aidaily import metaguard
+        self.state()
+        with mock.patch.object(metaguard, "blocked_until", return_value=at(12)):
+            self.assertEqual(TR.due(at(8, 5)), (False, "Meta block"))
+        with mock.patch.object(metaguard, "ig_over_cap", return_value=True):
+            self.assertEqual(TR.due(at(8, 5)), (False, "Instagram API publish cap"))
+
+    def test_the_lane_s_reels_count_toward_the_instagram_api_cap(self):
+        from aidaily import metaguard
+        now = desk.now()
+        TR._save({"reels": [reel(now - timedelta(hours=2), media_id="m1"), reel(now - timedelta(hours=30), media_id="m2")]})
+        with mock.patch.object(desk, "published_last_24h", return_value=3), mock.patch.object(desk, "stories_last_24h", return_value=2):
+            from aidaily import reel as daily
+            with mock.patch.object(daily, "_state", return_value={}):
+                self.assertEqual(metaguard.ig_total_24h(), 6)             # 3 posts + 2 stories + the lane's one Reel in the last 24 h
 
     def test_the_client_never_falls_back_to_a_normal_reel_in_trial_only_mode(self):
         calls = []
