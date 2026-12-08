@@ -15,7 +15,7 @@ Instagram, docs read 2026-12-01: IG_TOKEN came from the app dashboard's "API set
   (developers.facebook.com/documentation/instagram-platform/reference/refresh_access_token) is for Instagram User tokens on
   graph.instagram.com, not this one. So the docs give no refresh this desk can call with the token alone, and no fixed
   lifetime: the token's own debug_token answer (expires_at 0 = never) decides, and a real date goes to desk.json
-  token_expiry.instagram, where liveness.token_dates() warns 14 days ahead.
+  token_expiry.instagram, where liveness.token_dates() warns 10 days ahead.
 
 The new secret is written with `gh secret set` (GitHub CLI, on every hosted runner): it reads the repository's public
 key and sends PUT /repos/{owner}/{repo}/actions/secrets/{name} with the value in a libsodium sealed box, the method
@@ -69,11 +69,18 @@ def threads_due(expiry_day, t):
 def refresh_threads(token, opener=urllib.request.urlopen):
     """(new token, seconds until it expires). Errors carry no token."""
     url = THREADS_REFRESH + "?" + urllib.parse.urlencode({"grant_type": "th_refresh_token", "access_token": token})
+    from . import metaguard
+    try:
+        metaguard.guard(url)
+    except metaguard.MetaBlocked as e:
+        raise TokenError(f"threads refresh: {e}") from None
     try:
         with opener(urllib.request.Request(url), timeout=30, context=CTX) as r:
             got = json.loads(r.read())
     except urllib.error.HTTPError as e:
-        raise TokenError(scrub(f"threads refresh: HTTP {e.code}: {e.read()[:300]!r}", token)) from None
+        body = e.read()[:300]
+        metaguard.note(body.decode("utf-8", "replace"))
+        raise TokenError(scrub(f"threads refresh: HTTP {e.code}: {body!r}", token)) from None
     except urllib.error.URLError as e:
         raise TokenError(scrub(f"threads refresh: {e.reason}", token)) from None
     new, secs = got.get("access_token"), got.get("expires_in")
@@ -144,8 +151,25 @@ def threads(t=None, opener=urllib.request.urlopen, runner=subprocess.run, path=N
     return 0
 
 
+def recorded(name, path=None):
+    """token_expiry.<name> as written in desk.json (the file, not the loaded config), or None."""
+    path = path or desk.HERE / "desk.json"
+    return (json.loads(path.read_text()).get("token_expiry") or {}).get(name)
+
+
+def _no_record_is_unknown(path):
+    """A token with no entry in token_expiry never warns. When the read fails (the 7 Dec Meta block) and nothing is
+    recorded, write "unknown", which the daily health check names, instead of leaving the gap silent."""
+    try:
+        if not recorded("instagram", path):
+            set_expiry("instagram", "unknown", path)
+    except (TokenError, OSError, ValueError):
+        pass
+
+
 def instagram(client=None, path=None):
-    """Record the Instagram token's end as Meta reports it (debug_token). Returns 0, or 1 when it cannot be read."""
+    """Record the Instagram token's end as Meta reports it (debug_token). Returns 0, or 1 when it cannot be read.
+    A token Meta says never expires is recorded as "never" (an entry that is absent cannot be told from one never read)."""
     app_id, app_secret = os.environ.get("IG_APP_ID", "").strip(), os.environ.get("IG_APP_SECRET", "").strip()
     secrets_ = (os.environ.get("IG_TOKEN", ""), app_secret)
     try:
@@ -167,17 +191,18 @@ def instagram(client=None, path=None):
             got = client.token_expiry(app_token=f"{app_id}|{app_secret}")
     except Exception as e:  # noqa: BLE001
         print(f"::warning::token-refresh: instagram expiry not read: {scrub(e, *secrets_)[:200]}")
+        _no_record_is_unknown(path)
         return 1
     exp, data = got.get("expires"), got.get("data_access")
     note = f"; data access until {data:%Y-%m-%d}" if data else ""
     try:
-        set_expiry("instagram", None if exp is None else f"{exp:%Y-%m-%d}", path)
+        set_expiry("instagram", "never" if exp is None else f"{exp:%Y-%m-%d}", path)
     except TokenError as e:
         print(f"::warning::token-refresh: instagram expiry read ({f'{exp:%Y-%m-%d}' if exp else 'none'}) but not recorded: {e}")
         return 1
     if exp is None:
-        print(f"token-refresh: instagram token has no expiry (debug_token expires_at 0, a system-user token); nothing to refresh{note}")
+        print(f"token-refresh: instagram token has no expiry (debug_token expires_at 0, a system-user token); recorded as never{note}")
     else:
         print(f"token-refresh: instagram token expires {exp:%Y-%m-%d}; the docs give no refresh for it, so the date is "
-              f"recorded in desk.json and the health check warns 14 days ahead{note}")
+              f"recorded in desk.json and the health check warns 10 days ahead{note}")
     return 0

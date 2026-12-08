@@ -61,11 +61,21 @@ class Source:
     def get(self, url, params=None, label=""):
         full = url + ("?" + urllib.parse.urlencode(params, doseq=True) if params else "")
         req = urllib.request.Request(full, headers={"User-Agent": UA})
+        from . import metaguard
+        try:
+            metaguard.guard(full)  # a read of Meta's numbers is as blocked as a post while the app is
+        except metaguard.MetaBlocked as e:
+            raise RuntimeError(f"{label or self.name}: {e}") from None
         try:
             with self.opener(req, timeout=30, context=CTX) as r:
-                return r.read()
+                data = r.read()
+                metaguard.record_usage(full, getattr(r, "headers", None))
+                return data
         except urllib.error.HTTPError as e:
-            raise RuntimeError(f"{label or self.name}: HTTP {e.code}{_meta_error(e)}") from None
+            detail = _meta_error(e)
+            if metaguard.is_meta(full):
+                metaguard.note(detail)
+            raise RuntimeError(f"{label or self.name}: HTTP {e.code}{detail}") from None
         except urllib.error.URLError as e:
             raise RuntimeError(f"{label or self.name}: {e.reason}") from None
 
