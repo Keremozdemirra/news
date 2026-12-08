@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-08-1731-3",
+ "batch": "2026-12-08-1731",
+ "n": 3,
+ "created": "2026-12-08T17:31:09+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Comic book writer Frank Miller dies at 69\n\nFrank Miller · Culture\n\nThe Sin City and 300 creator, who wrote Batman and Daredevil, died Dec. 6 of atherosclerotic cardiovascular disease, his family said.\n\nReported by BBC; Variety; Polygon.\nFull article and sources: boardread.news/s/2026-12-08-1731-3\n\n#frankmiller #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+  "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+  "https://www.polygon.com/frank-miller-dead-marvel-dc-300-sin-city-dark-knight-returns/"
+ ],
+ "headlines": [
+  "Comic book writer Frank Miller dies at 69"
+ ],
+ "share_for": "if you follow comics, Batman or Daredevil",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Culture",
+ "photo_file": "FrankMillerSanDiego crop.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "FrankMillerSanDiego crop.jpg",
+ "score": 8.921,
+ "figure": "69",
+ "company": "",
+ "ticker": null,
+ "person": "Frank Miller",
+ "person_role": "American comic book writer and artist, Sin City creator",
+ "image_query": "comic book",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Sin City and 300 creator, who wrote Batman and Daredevil, died Dec. 6 of atherosclerotic cardiovascular disease, his family said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "e8108a03e751",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Variety",
+  "Polygon"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-08T16:28:49+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-08T16:55:13+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-08T16:58:27+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 39,
+    "s": "69",
+    "quote": "Batman and Daredevil comic book author Frank Miller dies at 69.",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 3
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 17,
+    "s": "300",
+    "quote": "… best known for his works like Sin City and 300 …",
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+    "primary": null,
+    "n": 3
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+  "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+  "https://www.polygon.com/frank-miller-dead-marvel-dc-300-sin-city-dark-knight-returns/"
+ ],
+ "credit": "Photo: FrankMillerSanDiego.jpg: pinguino k from North Hollywood, USA\nderivative work: Beao, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "FrankMillerSanDiego crop.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "FrankMillerSanDiego.jpg: pinguino k from North Hollywood, USA\nderivative work: Beao",
+  "licence": "CC BY 2.0",
+  "file": "FrankMillerSanDiego crop.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:FrankMillerSanDiego_crop.jpg",
+  "title": "FrankMillerSanDiego crop",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

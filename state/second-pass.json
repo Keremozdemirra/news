@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T23:08:15+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T23:40:30+00:00",
-   "checked": 8,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T23:41:34+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,27 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T17:30:13+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T17:32:07+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
-   "headline": "US economy loses 6,000 jobs in November",
-   "claim": "C",
-   "text": "US loses 6,000 jobs in November, jobless rate falls",
-   "why": "adds jobless-rate fall the headline does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T19:25:01+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
-   "headline": "EU set to open formal probes of Anthropic and OpenAI over AI agents",
-   "claim": "C",
-   "text": "EU set to probe Anthropic and OpenAI over AI agents",
-   "why": "drops 'formal' qualifier from the probes",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T19:25:01+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
    "headline": "OpenAI tells staff to put revenue first before expected listing",
@@ -3766,6 +3748,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-08T16:58:35+00:00"
+  },
+  {
+   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "headline": "Google launches Nano Banana 3 image model with layer support",
+   "claim": "H",
+   "text": "The model can split a picture into separate layers for editing piece by piece, and Google is adding custom styles to the Gemini app.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T17:30:13+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "headline": "Comic book writer Frank Miller dies at 69",
+   "claim": "H",
+   "text": "The Sin City and 300 creator, who wrote Batman and Daredevil, died Dec. 6 of atherosclerotic cardiovascular disease, his family said.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T17:30:13+00:00"
   }
  ]
 }

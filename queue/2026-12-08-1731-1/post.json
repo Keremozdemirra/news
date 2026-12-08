@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-08-1731-1",
+ "batch": "2026-12-08-1731",
+ "n": 1,
+ "created": "2026-12-08T17:31:06+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+   "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "OutreachPete",
+    "licence": "CC BY 2.0",
+    "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+    "title": "Google Headquarters in Ireland Building Front Entrance",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1293 of 1350)",
+  "detail slide: ink within 72 px of the bottom edge: 610 px at x 815 to 1006, y 1280 to 1286"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google launches Nano Banana 3 image model with layer support\n\nGoogle · AI\n\nThe model can split a picture into separate layers for editing piece by piece, and Google is adding custom styles to the Gemini app. Users can make simple tweaks that sometimes call for editors such as Photoshop or Canva.\n\nWhy it matters: Gemini app users can make some edits without opening a separate editor such as Photoshop or Canva.\n\nReported by Ars Technica; The Verge; TechCrunch; ZDNet and 2 more.\nFull article and sources: boardread.news/s/2026-12-08-1731-1\n\nSend this on if you use Gemini to make or edit images.\n\n#google #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+ ],
+ "links": [
+  "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "https://www.techmeme.com/261208/p31#a261208p31"
+ ],
+ "headlines": [
+  "Google launches Nano Banana 3 image model with layer support"
+ ],
+ "cover": "Google launches Nano Banana 3 with layer support",
+ "share_for": "if you use Gemini to make or edit images",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "score": 9.908,
+ "figure": "",
+ "company": "Google",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Googleplex",
+ "orgs": [
+  "Google"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The model can split a picture into separate layers for editing piece by piece, and Google is adding custom styles to the Gemini app.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Gemini app users can build a custom style for their images. Users can make simple tweaks that sometimes call for editors such as Photoshop or Canva. Google says the model tells objects apart better than its predecessors.",
+ "supported": "25c10f805b60",
+ "by_source": [],
+ "so_what": "Gemini app users can make some edits without opening a separate editor such as Photoshop or Canva.",
+ "sources": [
+  "Ars Technica",
+  "The Verge",
+  "TechCrunch",
+  "ZDNet",
+  "Google DeepMind Blog",
+  "Google"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-07T22:45:39+00:00"
+  ],
+  [
+   "TechCrunch",
+   "2026-12-08T17:00:00+00:00"
+  ],
+  [
+   "ZDNet",
+   "2026-12-08T17:00:00+00:00"
+  ],
+  [
+   "Ars Technica",
+   "2026-12-08T17:14:00+00:00"
+  ]
+ ],
+ "consequence": "Gemini app users can make some edits without opening a separate editor such as Photoshop or Canva.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": {
+  "type": "why",
+  "label": "Why it matters",
+  "text": "Gemini app users can make some edits without opening a separate editor such as Photoshop or Canva.",
+  "source": "",
+  "url": ""
+ },
+ "source_urls": [
+  "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+ ],
+ "credit": "Photo: OutreachPete, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "OutreachPete",
+  "licence": "CC BY 2.0",
+  "file": "Google Headquarters in Ireland Building Front Entrance.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_in_Ireland_Building_Front_Entrance.jpg",
+  "title": "Google Headquarters in Ireland Building Front Entrance",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1293 of 1350)",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 610 px at x 815 to 1006, y 1280 to 1286"
+ ]
+}
