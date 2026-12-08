@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-08-1731-2",
+ "batch": "2026-12-08-1731",
+ "n": 2,
+ "created": "2026-12-08T17:31:09+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1289 of 1350)",
+  "detail slide: ink within 72 px of the bottom edge: 302 px at x 815 to 1006, y 1280 to 1282"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "OFSI fines Royal Russell school £140,000 over Russia sanctions breach\n\nThe Office of Financial Sanctions Implementation announced the penalty on Tuesday. Former pupils of Royal Russell include actor Martin Clunes and Conservative MP Mims Davies.\n\nReported by The Guardian; Financial Times; Politico Europe.\nFull article and sources: boardread.news/s/2026-12-08-1731-2\n\nSend this on if you handle UK sanctions compliance.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally"
+ ],
+ "links": [
+  "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
+  "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+  "https://www.politico.eu/article/uk-private-school-fined-nearly-150k-for-breaching-russia-sanctions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "headlines": [
+  "OFSI fines Royal Russell school £140,000 over Russia sanctions breach"
+ ],
+ "cover": "OFSI fines Royal Russell school £140,000 for sanctions",
+ "share_for": "if you handle UK sanctions compliance",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.613,
+ "figure": "£140,000",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Royal Russell School",
+ "orgs": [
+  "Royal Russell School",
+  "Office of Financial Sanctions Implementation"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "OFSI set the £140,000 penalty after the school took fees for the children of jailed Putin ally Dmitrii Ovsiannikov.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Office of Financial Sanctions Implementation announced the penalty on Tuesday. It says the Croydon school breached the UK's Russia sanctions after receiving 10 payments. A relative of Ovsiannikov paid the tuition costs. Former pupils of Royal Russell include actor Martin Clunes and Conservative MP Mims Davies.",
+ "supported": "8742e50df8b7",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "Financial Times",
+  "Politico Europe"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-08T14:11:01+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-08T17:06:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "£140,000",
+    "quote": "London private school fined £140,000 for taking fees for children of jailed …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 13,
+    "s": "£140,000",
+    "quote": "London private school fined £140,000 for taking fees for children of jailed …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "OFSI fines Royal Russell school £140,000 over Russia sanctions breach",
+  "figure": "£140,000",
+  "rows": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+    "span": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii",
+    "figure": "£140,000",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
+    "span": "Royal Russell School in Croydon hit with £140,000 penalty for breaching UK",
+    "figure": "£140,000",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+  "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
+  "https://www.politico.eu/article/uk-private-school-fined-nearly-150k-for-breaching-russia-sanctions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1289 of 1350)",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 302 px at x 815 to 1006, y 1280 to 1282"
+ ],
+ "reaudits": 1
+}
