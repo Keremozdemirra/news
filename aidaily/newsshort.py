@@ -218,31 +218,43 @@ def cutout_on_dark(path, dest):
     return stage_cutout(cut, dest)
 
 
+def name_unverified(pic, head, others):
+    """A shot's name line sits under the named face, so no other face may be in that frame, frontal or in profile. A picture of a person
+    is checked only when somebody has looked at it: `solo` (one face, seen) or a marked `head` with the other faces' boxes. Anything else
+    that names a person, and any `group` picture left unmarked, is unverified."""
+    if pic.get("solo"):
+        return False
+    if pic.get("group") and not (head and others):
+        return True
+    return bool(pic.get("who")) and not (head and others)
+
+
 def resolve_unclear(plan, spec, tmp):
-    """A render never stops for a head that no window shows without another person's face. For each such shot, in order: the cut-out of
-    that photograph when one is already cached (set on a dark field, credited as edited); else the next eligible picture of the story
-    that no shot uses yet; else a place picture (the story's place, never a face). The shot's picture index is replaced in the plan; labels
-    and credits follow the new picture."""
+    """A render never stops for a head that no window shows without another person's face, and no named shot is left unchecked. For each
+    such shot, in order: the cut-out of that photograph when one is already cached (set on a dark field, credited as edited); else the
+    next eligible picture of the story that no shot uses yet; else a place picture (the story's place, never a face). The shot's picture
+    index is replaced in the plan; labels and credits follow the new picture.
+    Afterwards a picture that comes back later in the video (not as the second framing of the shot just before it) is replaced by the next
+    eligible picture nobody uses; when every picture is spent it stays."""
     tmp = Path(tmp)
     used = {sh["pic"] for sh in plan}
 
     def clear(pic):
         head, others = pic.get("head"), pic.get("others", ())
-        if pic.get("group") and not (head and others):
+        if name_unverified(pic, head, others):
             return False
         return not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None
 
     for sh in plan:
         pic = spec["pics"][sh["pic"]]
         head, others = sh.get("head", pic.get("head")), sh.get("others", pic.get("others", ()))
-        unverified = pic.get("group") and not (head and others)  # a picture of several people whose other faces nobody marked
-        if not unverified and (not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None):
+        if not name_unverified(pic, head, others) and (not (head and others) or head_plan(pic["path"], head, tmp / "probe-clear.png", others=others)[1] is not None):
             continue
         cut = cached_cutout(pic["path"])
         if cut:
             try:
                 staged = stage_cutout(cut, tmp / f"cut{sh['pic']}.png")
-                spec["pics"].append(dict(pic, path=staged, fx=.5, fy=.5, face=False, edited=True, head=None, others=(), move="push", z=1.0, amt=0.04))
+                spec["pics"].append(dict(pic, path=staged, fx=.5, fy=.5, face=False, edited=True, head=None, others=(), solo=True, move="push", z=1.0, amt=0.04))
                 sh["pic"] = len(spec["pics"]) - 1
                 continue
             except (RuntimeError, OSError, subprocess.SubprocessError):
@@ -255,6 +267,21 @@ def resolve_unclear(plan, spec, tmp):
         if spare:
             sh["pic"] = spare[0]
             used.add(spare[0])
+    seen, k = [], 0
+    while k < len(plan):  # a run is one picture's consecutive shots (the hook's second framing, a long shot's two framings)
+        j = k
+        while j + 1 < len(plan) and plan[j + 1]["pic"] == plan[k]["pic"]:
+            j += 1
+        pic = plan[k]["pic"]
+        if pic in seen:
+            fresh = [i for i, p in enumerate(spec["pics"]) if i not in used and i not in seen and clear(p)]
+            if fresh:
+                for sh in plan[k:j + 1]:
+                    sh["pic"] = fresh[0]
+                used.add(fresh[0])
+                pic = fresh[0]
+        seen.append(pic)
+        k = j + 1
     return plan
 
 
