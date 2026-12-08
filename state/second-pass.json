@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T16:25:11+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T17:00:19+00:00",
-   "checked": 11,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T17:02:38+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,42 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T10:27:46+00:00",
+   "checked": 9,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T10:28:56+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "headline": "Boris Vujčić speaks about AI",
-   "claim": "H",
-   "text": "Boris Vujčić speaks about AI",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T10:34:36+00:00"
-  },
-  {
-   "url": "https://allafrica.com/stories/202612040223.html",
-   "headline": "Maraga-led coalition threatens to sue",
-   "claim": "H",
-   "text": "Maraga-led coalition threatens to sue",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T10:34:36+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses/",
-   "headline": "Customs certifies $128.4 billion in tariff refunds the Supreme Court struck down",
-   "claim": "H",
-   "text": "Customs certifies $128.4 billion in tariff refunds the Supreme Court struck down",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T10:34:36+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
-   "headline": "Google releases MedGemma 2, an open AI model for healthcare",
-   "claim": "W",
-   "text": "Healthcare developers get an open model that runs offline on phones.",
-   "why": "Sources never say developers are the audience",
-   "verdict": "line dropped",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/asia/east-asia/grand-theft-auto-vi-sparks-china-backlash-over-depiction-of-taiwan-flag",
    "headline": "Grand Theft Auto VI draws China backlash",
@@ -3761,6 +3728,40 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-08T09:50:20+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+   "headline": "UK says under-16 social media ban starts May 26, 2027",
+   "claim": "H",
+   "text": "Platforms including YouTube, TikTok and Instagram are covered, and those that don't comply risk fines of up to 10% of global revenue.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T10:27:46+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "headline": "Germany's far-right AfD fails in first vote for Saxony-Anhalt premier",
+   "claim": "H",
+   "text": "Germany's far-right AfD fails in first vote for Saxony-Anhalt premier",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T10:27:46+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+   "headline": "Wall Street futures point to modest tech rebound",
+   "claim": "H",
+   "text": "Wall Street futures point to modest tech rebound",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T10:27:46+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-seeks-to-build-up-corporate-bond-market-to-spur-investment",
+   "headline": "Japan wants a stronger corporate bond market",
+   "claim": "H",
+   "text": "Prime Minister Takaichi wants deeper debt markets to draw private capital into growth areas as part of her ambitious agenda.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T10:27:46+00:00"
   }
  ]
 }

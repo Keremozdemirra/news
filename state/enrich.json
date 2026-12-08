@@ -98,23 +98,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The new Guidelines replace the Commission's 2004 Horizontal Merger Guidelines and its 2008 Non-Horizontal Merger Guidelines.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
-     "evidence": "The new framework replaces the 2004 Horizontal Merger Guidelines and the 2008 Non-Horizontal Merger Guidelines , by providing increased predictability and legal certainty, including guidance on how scaling-up may be considered pro-competitive, and on how the Commission will take merger benefits (so-called 'efficiencies') into account in its merger assessment.",
-     "kind": "release"
-    },
-    {
-     "text": "The draft Guidelines were published April 30, 2026 for public consultation that ran until June 26, 2026 and drew over 200 replies.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
-     "evidence": "The input received during these and other engagement initiatives fed into the drafting of the new draft Merger Guidelines that was published on 30 April 2026 for public consultation, which then ran until 26 June 2026 and generated over 200 replies.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T10:01:42+00:00",
@@ -122,29 +106,7 @@
    "urls": [
     "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-bid-ask-spread-is-four-times-wider-in-overnight-session"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T10:36:35+00:00",
@@ -857,6 +819,37 @@
    "urls": [
     "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
     "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    },
+    {
+     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-08T10:22:12+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+    "https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html"
    ],
    "facts": 2,
    "kept": [

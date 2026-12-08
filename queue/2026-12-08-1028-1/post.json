@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-08-1028-1",
+ "batch": "2026-12-08-1028",
+ "n": 1,
+ "created": "2026-12-08T10:28:35+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [
+  "detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1293 of 1350)",
+  "detail slide: ink within 72 px of the bottom edge: 610 px at x 815 to 1006, y 1280 to 1286"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Nvidia says it agreed not to move Mellanox tech to US\n\nNvidia (NASDAQ: NVDA), Tim Teter · Business\n\nNvidia General Counsel Tim Teter told Congress the agreement was made to win China's 2020 approval of the $6.9 billion Mellanox deal. Lawmakers questioned Nvidia General Counsel Tim Teter about the terms Nvidia accepted when it bought Israeli firm Mellanox in 2020.\n\nEarlier on BoardRead: BoardRead's 17th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions.\n\nReported by BBC; Mint; Bloomberg; CNBC.\nFull article and sources: boardread.news/s/2026-12-08-1028-1\n\nSend this on if you hold Nvidia or follow its China dealings.\n\n#nvidia #timteter #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+  "https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html",
+  "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+  "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+  "https://www.techmeme.com/261208/p9#a261208p9"
+ ],
+ "headlines": [
+  "Nvidia says it agreed not to move Mellanox tech to US"
+ ],
+ "share_for": "if you hold Nvidia or follow its China dealings",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.659,
+ "figure": "$6.9B",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "Tim Teter",
+ "person_role": "American lawyer, Nvidia general counsel",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "Mellanox"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "Nvidia General Counsel Tim Teter told Congress the agreement was made to win China's 2020 approval of the $6.9 billion Mellanox deal.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Lawmakers questioned Nvidia General Counsel Tim Teter about the terms Nvidia accepted when it bought Israeli firm Mellanox in 2020. China imposed undisclosed conditions on its approval, and they stay binding unless formally lifted.",
+ "supported": "43cb646f866c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Mint",
+  "Bloomberg",
+  "CNBC"
+ ],
+ "coverage": [
+  [
+   "Mint",
+   "2026-12-08T01:33:17+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-08T10:17:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-1446-4/",
+  "ref": "2026-12-02-1446-4",
+  "text": "BoardRead's 17th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 106,
+    "s": "$6.9 billion",
+    "quote": "… to 'non-public’ deal with China for $6.9 billion acquisition of Israeli firm …",
+    "outlet": "Mint",
+    "url": "https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+  "https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html",
+  "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+  "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: detail slide: text within 72 px of the edge: 'boardread.news' (x 814 to 1008, bottom 1293 of 1350)",
+  "visual gate: detail slide: ink within 72 px of the bottom edge: 610 px at x 815 to 1006, y 1280 to 1286"
+ ]
+}

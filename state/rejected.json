@@ -4,16 +4,6 @@
   "n": 2,
   "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
  },
- "https://www.theguardian.com/sport/2026/dec/07/how-hyrox-is-breaking-down-athletics-barriers-olympics": {
-  "at": "2026-12-07T10:06:52+00:00",
-  "n": 1,
-  "why": "headline: drops the source's hedge ('Experienced triathletes are concerned Hyrox boom could cannibalise their programme'"
- },
- "https://www.espn.com/mlb/story/_/id/50710001/bruce-bochy-dusty-baker-elected-baseball-hall-fame": {
-  "at": "2026-12-07T10:06:52+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid": {
   "at": "2026-12-07T10:41:13+00:00",
   "n": 1,
@@ -181,6 +171,16 @@
  },
  "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win": {
   "at": "2026-12-08T09:50:28+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.techmeme.com/261208/p9#a261208p9": {
+  "at": "2026-12-08T10:28:29+00:00",
+  "n": 3,
+  "why": "same event as story 2"
+ },
+ "https://www.skysports.com/nfl/news/12040/13621317/san-francisco-49ers-are-team-on-a-mission-as-nfls-best-target-super-bowl-lxi-in-los-angeles": {
+  "at": "2026-12-08T10:29:05+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
