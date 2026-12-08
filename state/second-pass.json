@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T01:28:16+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T02:04:54+00:00",
-   "checked": 10,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T02:06:43+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:27:52+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:28:19+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Hackers offer Woolworths customer data for sale on dark web",
-   "claim": "C",
-   "text": "Hackers offer Woolworths customer data on dark web",
-   "why": "Drops 'for sale', a qualifier the headline states.",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/spicejet-s-future-in-doubt-as-auditor-flags-funding-uncertainty",
-   "headline": "SpiceJet's auditor doubts the airline can stay in business",
-   "claim": "W",
-   "text": "SpiceJet's lenders and investors get no audit opinion on the airline's accounts.",
-   "why": "Sources don't name lenders or investors as recipients.",
-   "verdict": "line dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
-   "headline": "NSA considers limits on AI cryptography research",
-   "claim": "H",
-   "text": "NSA considers limits on AI cryptography research",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
   {
    "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
    "headline": "Israel's Gadi Eisenkot says he is ready to form a government",
@@ -3767,6 +3741,30 @@
    "text": "Commissioner Dombrovskis says Europe needs to sharpen its competitive edge",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T19:19:40+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
+   "headline": "Mamdani's tax plan lifts muni bond yields to 11% for rich New Yorkers",
+   "claim": "H",
+   "text": "Mamdani's tax plan lifts muni bond yields to 11% for rich New Yorkers",
+   "why": "source says only a subset of munis hit 11%",
+   "at": "2026-12-08T19:27:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "headline": "UK Conservatives pledge to scrap share stamp duty for most companies",
+   "claim": "H",
+   "text": "UK Conservatives pledge to scrap share stamp duty for most companies",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:27:52+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/aquarian-founder-faces-reckoning-from-failed-brighthouse-bid",
+   "headline": "Aquarian Holdings founder Rudy Sahay's Brighthouse bid fails",
+   "claim": "H",
+   "text": "Aquarian Holdings founder Rudy Sahay's Brighthouse bid fails",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:27:52+00:00"
   }
  ]
 }
