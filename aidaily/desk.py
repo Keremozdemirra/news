@@ -2724,6 +2724,23 @@ def _s_ranked(day, slot, label):
                          f"Most {metric if metric == 'saved' else 'shared'} this week", refs=[p["id"] for p in rows[:3]], **_photo_of(rows[:3], lead))]
 
 
+SOFAR_GAP_HOURS = 4  # two "So far today" lists are one format twice: not closer than this (7 Dec: 11:20 and 12:40)
+
+
+def _sofar_gap_ok(day, t):
+    """True when no "So far today" frame was built in the last story_sofar_gap_hours: a slot that would fall back inside that gap
+    stays empty instead of repeating the format."""
+    gap = timedelta(hours=CONFIG.get("story_sofar_gap_hours", SOFAR_GAP_HOURS))
+    for q in QUEUE.glob(f"{day}-*-sofar"):
+        made = _load(q / "post.json", {}).get("created", "")
+        try:
+            if t - datetime.fromisoformat(made) < gap:
+                return False
+        except ValueError:
+            continue
+    return True
+
+
 def _s_sofar(day, slot, label):
     """So far today: up to five of today's posts that no story showed today, best first, in the slot that built
     nothing. Needs three; otherwise the slot stays empty."""
@@ -3196,7 +3213,7 @@ def scheduled_stories():
             # Most shared and Most saved have Top of the week as their own fallback, and two lists of "so far today" are
             # enough in one day: Sunday 2026-11-29 carried three look-alike lists
             if CONFIG.get("story_fallback") and slot not in FB_ONLY_SLOTS + ("shared", "saved") \
-                    and sum(1 for q in QUEUE.glob(f"{day}-*-sofar")) < 2 \
+                    and sum(1 for q in QUEUE.glob(f"{day}-*-sofar")) < 2 and _sofar_gap_ok(day, t) \
                     and not any(_load(Path(g), {}).get("status") == "queued" for g in got):
                 got += _s_sofar(day, slot, _story_label(slot, t))
             # said in the run log: a slot that builds nothing used to leave no trace, and a day without stories

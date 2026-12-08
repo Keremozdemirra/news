@@ -1953,6 +1953,17 @@ class Formats(Tmp):
             self.write_post("2026-11-28-whois-sofar", kind="story", status="published", story="story.jpg", urls=[])
             self.assertEqual(self.run_at(_at(5, 11, 30), "bigger"), {})  # two So far today already: no third
 
+    def test_two_so_far_today_frames_are_at_least_four_hours_apart(self):
+        """7 Dec: the number slot fell back to So far today at 11:20 and the whois slot again at 12:40. A slot that would fall back
+        inside the gap stays empty, and falls back once the gap has passed."""
+        w = _at(5, 11, 20)
+        for i in range(8):
+            self.pub(f"g{i}", f"Saturday gap story {i}", w, 1 + i % 3, score=12 - i)
+        with mock.patch.dict(desk.CONFIG, {"story_fallback": True}):
+            self.assertEqual(list(self.run_at(w, "bigger")), ["bigger-sofar"])
+            self.assertEqual(self.run_at(_at(5, 13, 45), "person"), {})  # 2 h 25 min later: the format is not repeated
+            self.assertEqual(list(self.run_at(_at(5, 15, 45), "person")), ["person-sofar"])  # 4 h 25 min later
+
     def test_saturday_asks_guess_the_company_when_no_two_figures_compare(self):
         """pick_bigger has found no pair since the slot began (no "bigger" story in the queue from 26 Nov to 1 Dec), so
         Saturday's quiz hour fell to "So far today" every week."""
