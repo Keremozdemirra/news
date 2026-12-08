@@ -108,6 +108,65 @@ def _slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+# A story frame is 1080 x 1920 and a landscape photo covers all of it: a 3:2 photo is drawn 1920 px tall. 2560 px across covers
+# that from a 4:3 or 3:2 photo within 1.15x enlargement (1600 px was a 1.8x enlargement, soft, owner 8 Dec 2026). Commons rounds a
+# thumbnail width up to a standard step and never above the original. 3840 px was throttled (HTTP 429) in a burst, so it is not asked.
+PHOTO_WIDTH = 2560
+FALLBACK_WIDTH = 1920
+
+
+def stale_cache(path, info):
+    """True when the cached download is narrower than what Commons offers for this file: a copy fetched at the old 1600 px is
+    fetched again once, so the stories drawn from it are sharp."""
+    from . import focus
+    have = (focus.jpeg_size(path) or (0, 0))[0]
+    offered = info.get("thumbwidth") or info.get("width") or 0
+    return bool(have and offered and have < offered * 0.95)
+
+
+def _refetch_due(name):
+    """True once per file per day: a narrower cached copy is fetched again at most that often, and the attempt is written down
+    before it is made, so a run Commons throttles does not ask again on every tick."""
+    log = CACHE / "refetch-log.json"
+    today = datetime.now(timezone.utc).date().isoformat()
+    try:
+        seen = json.loads(log.read_text())
+    except (OSError, ValueError):
+        seen = {}
+    if seen.get(name) == today:
+        return False
+    seen = {k: v for k, v in seen.items() if v == today}
+    seen[name] = today
+    try:
+        log.write_text(json.dumps(seen))
+    except OSError:
+        pass
+    return True
+
+
+def download_photo(p, info, name):
+    """Writes the Commons file to `p`. A throttle (429), a server error or a timeout never costs the photo: the thumbnail is asked
+    again at FALLBACK_WIDTH, and a copy already cached stays as it is. Raises only when there is no copy at all."""
+    have = p.exists()
+    if have and not (stale_cache(p, info) and _refetch_due(name)):
+        return
+    urls = [info.get("thumburl") or info["url"]]
+    if info.get("thumburl") and re.search(r"/\d+px-", info["thumburl"]):
+        urls.append(re.sub(r"/\d+px-", f"/{FALLBACK_WIDTH}px-", info["thumburl"]))
+    last = None
+    for u in urls:
+        try:
+            data = _get(u, raw=True)
+        except Exception as e:  # noqa: BLE001  429, 5xx, timeout, connection reset: the next width, then the cached copy
+            last = e
+            continue
+        if data[:2] == b"\xff\xd8" or not have:
+            p.write_bytes(data)
+            return
+    if not have:
+        raise last or OSError("no photo")
+
+
 def cache_name(filename):
     """The cache file a Commons file is downloaded to. Two long titles sharing their first 80 letters used to share one
     file, so the second card would have drawn the first's picture under its own credit; a name that is cut carries a
@@ -690,10 +749,10 @@ def photo(person, fetch=True):
                            f"&cmtitle={t}&cmtype=file&cmlimit=30")["query"]["categorymembers"]
             files += [m["title"][5:] for m in members if m["title"].lower().endswith((".jpg", ".jpeg", ".png"))]
         for f in files[:25]:
-            info = _commons_info(f, width=2000)
+            info = _commons_info(f, width=PHOTO_WIDTH)
             ok, credit = photo_ok(info)
             if ok:
-                p.write_bytes(_get(info.get("thumburl") or info["url"], raw=True))
+                download_photo(p, info, f)
                 c.write_text(credit)
                 return p, credit
         raise LookupError("no reusable photo")
@@ -1678,14 +1737,13 @@ def stored_photo(filename):
     """(path, credit) of the Commons file a post already carries, through the same licence gate as any photo, or (None, "").
     A post keeps its photo: picking again gave a different one on each run."""
     try:
-        info = _commons_info(filename, width=1600)
+        info = _commons_info(filename, width=PHOTO_WIDTH)
         ok, credit = photo_ok(info)
         if not ok or derivative_blocked(filename, info):
             return None, ""
         CACHE.mkdir(parents=True, exist_ok=True)
         p = CACHE / cache_name(filename)
-        if not p.exists():
-            p.write_bytes(_get(info.get("thumburl") or info["url"], raw=True))
+        download_photo(p, info, filename)
         return p, credit
     except Exception:  # noqa: BLE001  no answer: the picker looks again
         return None, ""
@@ -1803,7 +1861,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             looked += 1
             try:
-                info = _commons_info(f, width=1600)
+                info = _commons_info(f, width=PHOTO_WIDTH)
             except Exception:  # noqa: BLE001
                 _skip("lookup failed", f, text)
                 continue
@@ -1934,6 +1992,5 @@ def _strongest(passed):
 
 def _fetched(info, credit, f):
     p = CACHE / cache_name(f)
-    if not p.exists():
-        p.write_bytes(_get(info.get("thumburl") or info["url"], raw=True))
+    download_photo(p, info, f)
     return p, credit, f
