@@ -165,6 +165,38 @@ class Voice(unittest.TestCase):
             self.assertFalse(A.voice_wanted())
 
 
+class SharedAndCounted(unittest.TestCase):
+    def test_both_lanes_count_toward_the_day_s_narrated_videos(self):
+        from aidaily import desk
+        today = f"{desk.now():%Y-%m-%d}T09:00:00"
+        with mock.patch.object(shorts, "_state", return_value={"attempted": {"a": {"narrated": True, "at": today}}}), \
+                mock.patch.object(desk, "_load", return_value={"reels": [{"narrated": True, "attempted": today}, {"narrated": False, "attempted": today}]}):
+            self.assertEqual(A.narrated_today(), 2)
+
+    def test_a_video_built_for_one_lane_is_found_for_the_other(self):
+        from aidaily import desk
+        with tempfile.TemporaryDirectory() as t:
+            media, state = Path(t) / "media", Path(t) / "state"
+            (media / "x").mkdir(parents=True)
+            state.mkdir()
+            (media / "x" / "short.mp4").write_bytes(b"v")
+            with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state):
+                A.register("p1", "x/short.mp4", {"narrated": True, "seconds": 20.0, "credit": "Photo: X"})
+                path, info = A.shared("p1")
+                self.assertEqual(path.read_bytes(), b"v")
+                self.assertTrue(info["narrated"])
+                self.assertIsNone(A.shared("other"))
+
+    def test_credits_that_run_out_are_written_for_the_health_check_and_the_video_goes_silent(self):
+        from aidaily import desk, voice
+        with tempfile.TemporaryDirectory() as t:
+            with mock.patch.object(desk, "STATE", Path(t)), mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+                    mock.patch.object(voice, "credits_ok", return_value=False), mock.patch.object(A, "narrated_today", return_value=0), \
+                    mock.patch.object(A, "cfg", return_value=12):
+                self.assertFalse(A.voice_wanted())
+                self.assertIn("exhausted_at", desk._load(Path(t) / "voice.json", {}))
+
+
 class Silent(unittest.TestCase):
     def test_a_silent_sentence_keeps_its_reading_time_through_the_pipeline(self):
         from aidaily import newsshort as N

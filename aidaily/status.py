@@ -276,6 +276,11 @@ def problems(snap, live_site=None):
     if failed:
         out.append(("ig-failed", f"{len(failed)} Instagram post(s) failed in 24 hours: "
                     + ", ".join(f"{e['post']} ({e['summary']})" for e in failed[:5]) + "."))
+    try:  # the trial-Reel lane refused by Meta, the voice credits used up (state/trial-reels.json, state/voice.json)
+        from . import trialreel
+        out += trialreel.health(t)
+    except Exception as e:  # noqa: BLE001  a missing state file is no problem
+        print(f"health: trial lane not read: {str(e)[:100]}")
     for name, w in snap["workflows"].items():
         # two in a row: a workflow runs every five or ten minutes, so two reds in a row is already ten minutes of nothing
         # a run older than two days is history for the jobs the tick starts (benchmark runs once a week)

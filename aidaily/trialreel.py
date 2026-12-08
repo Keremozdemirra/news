@@ -1,0 +1,272 @@
+"""Instagram Trial Reels: one voiced Reel per tick of the day, shown to non-followers first (growth.trial_reels).
+
+A trial Reel is the same video as the YouTube Short of its story (autoshort.py: full-bleed pictures, the voice, captions), built once and posted
+to both: when the Short lane has built a story's video the trial lane posts that file, and the other way round (autoshort.shared). The lane
+posts with trial_params graduation_strategy SS_PERFORMANCE and never without: when Meta refuses the parameter the lane posts nothing, logs it
+once, and the health check says so (state/trial-reels.json "refused"); one probe a day finds out when the account becomes eligible.
+
+Limits: growth.trial_reels_per_day (default 8, spread over UTC 06-23 with at least 90 minutes between two), and never more than 240 in a
+calendar month (Meta's limit for trial Reels). Counted from state, from the attempt (written before the call, like every send here).
+
+Stages, so the workflow can push the video to the media branch between build and send (the daily reel's shape):
+  due()    the switch is on, a slot is open, the month has room, the account is not marked refused
+  build()  the next story's video into media/<id>/reel.mp4; a story whose build fails is set aside for 24 h and the next is tried
+  send()   publish from the media branch's public URL; record it; read views and reach of the earlier ones
+
+State: state/trial-reels.json {"reels": [{id, post, built, attempted, published, media_id, permalink, narrated, graduated: null, metrics}],
+"pending", "set_aside": {post: at}, "refused", "build_failures"}.
+"""
+import re
+import shutil
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from . import desk
+
+STRATEGY = "SS_PERFORMANCE"
+MONTH_CAP = 240  # Meta: trial Reels a month per account
+WINDOW = (6, 23)  # UTC hours the lane posts in
+MIN_GAP_MINUTES = 90
+MAX_BUILD_TRIES = 3  # stories tried in one tick
+MAX_FAILED_TICKS = 6  # builds that failed all their tries in a day before the lane rests until tomorrow
+SET_ASIDE_HOURS = 24
+FRESH_HOURS = 18  # candidates were published within this long
+INSIGHT_EVERY_HOURS = 6
+INSIGHT_DAYS = 7
+INSIGHT_PER_TICK = 4
+
+
+def cfg(name, default):
+    return desk.CONFIG.get("growth", {}).get(name, default)
+
+
+def _state():
+    st = desk._load(desk.STATE / "trial-reels.json", {})
+    st.setdefault("reels", [])
+    return st
+
+
+def _save(st):
+    desk._save(desk.STATE / "trial-reels.json", st)
+
+
+def _t(s):
+    return datetime.fromisoformat(s) if s else None
+
+
+def per_day():
+    return max(0, min(int(cfg("trial_reels_per_day", 8)), 24))
+
+
+def count_today(st, now):
+    return sum(1 for r in st["reels"] if (r.get("attempted") or "").startswith(f"{now:%Y-%m-%d}"))
+
+
+def count_month(st, now):
+    return sum(1 for r in st["reels"] if (r.get("attempted") or "").startswith(f"{now:%Y-%m}"))
+
+
+def slot_open(st, now):
+    """The k-th Reel of the day is not before the k-th of per_day even slots across the window, and two are never closer than MIN_GAP_MINUTES."""
+    n, k = per_day(), count_today(st, now)
+    if n <= 0 or k >= n:
+        return False, "today's trial Reels are done"
+    start = now.replace(hour=WINDOW[0], minute=0, second=0, microsecond=0)
+    slot = start + timedelta(hours=(WINDOW[1] - WINDOW[0]) * k / n)
+    if now < slot:
+        return False, f"next slot {slot:%H:%M} UTC"
+    last = max((_t(r["attempted"]) for r in st["reels"] if r.get("attempted")), default=None)
+    if last and now - last < timedelta(minutes=MIN_GAP_MINUTES):
+        return False, f"spacing, next after {last + timedelta(minutes=MIN_GAP_MINUTES):%H:%M} UTC"
+    return True, ""
+
+
+def due(now=None):
+    """(True, "") when a trial Reel should be built now, else (False, why)."""
+    now = now or desk.now()
+    if not desk.growth("trial_reels"):
+        return False, "switch off"
+    if desk.paused():
+        return False, "paused"
+    st = _state()
+    if st.get("pending") and not st["pending"].get("attempted"):
+        return True, ""  # a built Reel waits for its send
+    if not (WINDOW[0] <= now.hour < WINDOW[1]):
+        return False, "outside the posting hours"
+    if desk.cooldown_until():
+        return False, "Instagram cooldown"
+    ref = st.get("refused")
+    if ref and now < _t(ref["retry_after"]):
+        return False, "account not eligible for trial Reels (probe again " + ref["retry_after"][:16] + ")"
+    if count_month(st, now) >= min(MONTH_CAP, int(cfg("trial_reels_per_month", MONTH_CAP))):
+        return False, "month's trial Reel limit reached"
+    f = st.get("failed_ticks") or {}
+    if f.get("day") == f"{now:%Y-%m-%d}" and f.get("n", 0) >= MAX_FAILED_TICKS:
+        return False, "builds failed repeatedly today"
+    ok, why = slot_open(st, now)
+    if not ok:
+        return False, why
+    return True, ""
+
+
+def candidates(st, now):
+    """Stories for the next Reel, best first: published on the feed within FRESH_HOURS, social-eligible, not Sport, not a trial Reel in the last 24 h,
+    not set aside in the last 24 h. A story that already has a built video comes first (one build, two posts)."""
+    from . import autoshort
+    used = {r["post"] for r in st["reels"] if r.get("attempted") and now - _t(r["attempted"]) < timedelta(hours=24)}
+    aside = {p for p, at in (st.get("set_aside") or {}).items() if now - _t(at) < timedelta(hours=SET_ASIDE_HOURS)}
+    out = []
+    for p, _ in desk.posts():
+        if p.get("status") != "published" or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
+            continue
+        if p.get("topic") == "Sport" or p["id"] in used or p["id"] in aside:
+            continue
+        pub = _t(p.get("published") or "")
+        if not pub or now - pub > timedelta(hours=FRESH_HOURS):
+            continue
+        out.append(p)
+    out.sort(key=lambda p: (bool(autoshort.shared(p["id"])), p.get("score") or 0, p.get("published", "")), reverse=True)
+    return out
+
+
+def caption_for(post):
+    """The feed post's own caption through the desk's rules (no #news, the AI line last, the lint)."""
+    from . import captionlint
+    cap = desk.with_ai_line(desk.drop_news_tag(post.get("caption") or post["headlines"][0]))
+    late = captionlint.problems(dict(post, caption=cap))
+    if late:
+        raise ValueError("caption lint: " + "; ".join(late))
+    return cap
+
+
+def build(now=None, out=None, post=None):
+    """Build the next story's video into media/<id>/reel.mp4 (or `out`) and record it as pending. Returns the pending record or None.
+    `post` (a post dict) builds that story instead of picking one: the local samples."""
+    from . import autoshort
+    now = now or desk.now()
+    st = _state()
+    if st.get("pending") and not st["pending"].get("attempted"):
+        return st["pending"]
+    if post is None:
+        ok, why = due(now)
+        if not ok:
+            print(f"trial: not building ({why})")
+            return None
+    tried = [post] if post else candidates(st, now)[:MAX_BUILD_TRIES]
+    for p in tried:
+        rid = f"{now:%Y-%m-%d-%H%M}-trial-{p['id']}"
+        dest = Path(out) if out else desk.MEDIA / rid / "reel.mp4"
+        try:
+            cap = caption_for(p)
+            have = autoshort.shared(p["id"])
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            if have:
+                shutil.copy(have[0], dest)
+                info = dict(have[1])
+                print(f"trial: {p['id']}: the Short's video is posted as the trial Reel")
+            else:
+                info = {}
+                _, credit = autoshort.build(p, dest, info=info)
+                info["credit"] = credit
+                if not out:
+                    autoshort.register(p["id"], f"{rid}/reel.mp4", info)
+        except Exception as e:  # noqa: BLE001  one story failing never stops the lane: set aside, the next is tried
+            if post is not None:
+                raise
+            st.setdefault("set_aside", {})[p["id"]] = now.isoformat(timespec="seconds")
+            print(f"trial: {p['id']} set aside: {str(e)[-200:]}")
+            continue
+        rec = {"id": rid, "post": p["id"], "built": now.isoformat(timespec="seconds"), "narrated": bool(info.get("narrated")), "caption": cap,
+               "seconds": info.get("seconds")}
+        if post is not None:  # a local sample leaves no state
+            return rec
+        st["pending"] = rec
+        _save(st)
+        print(f"trial: built {rid} ({'voiced' if rec['narrated'] else 'silent'})")
+        return rec
+    f = st.get("failed_ticks") or {}
+    st["failed_ticks"] = {"day": f"{now:%Y-%m-%d}", "n": (f.get("n", 0) if f.get("day") == f"{now:%Y-%m-%d}" else 0) + 1}
+    _save(st)
+    print("trial: no story built this tick")
+    return None
+
+
+def send(client=None, now=None):
+    """Publish the pending Reel as a trial Reel. Returns the media id or None. Never retried; never a normal Reel."""
+    from .instagram import Client, TrialRefused
+    now = now or desk.now()
+    st = _state()
+    rec = st.get("pending")
+    if not desk.growth("trial_reels") or desk.paused() or not rec or rec.get("attempted"):
+        print("trial: nothing to send")
+        return None
+    if desk.cooldown_until():
+        print("trial: Instagram cooldown, not sent")
+        return None
+    client = client or Client()
+    rec["attempted"] = now.isoformat(timespec="seconds")
+    rec.update(graduated=None, strategy=STRATEGY)
+    st["reels"].append(rec)
+    st["pending"] = None
+    _save(st)  # on disk before the call: the month's count and the "never twice" both start here
+    try:
+        media, link = client.reel(desk.video_url(rec["id"], "reel.mp4"), rec["caption"], share_to_feed=True, trial=STRATEGY, trial_only=True)
+    except TrialRefused as e:
+        first = not st.get("refused")
+        st["refused"] = {"at": (st.get("refused") or {}).get("at") or now.isoformat(timespec="seconds"), "last": now.isoformat(timespec="seconds"),
+                         "why": str(e)[:300], "retry_after": (now + timedelta(hours=24)).isoformat(timespec="seconds")}
+        rec["error"] = "trial refused: " + str(e)[:200]
+        rec["refused"] = True
+        _save(st)
+        if first:
+            print(f"trial: Meta refused trial_params; the lane posts nothing until it accepts them (next probe in 24 h): {str(e)[:200]}")
+        return None
+    except Exception as e:  # noqa: BLE001
+        desk.note_block(e)
+        rec["error"] = str(e)[:300]
+        _save(st)
+        print(f"trial: failed, not retried: {rec['error'][:200]}")
+        return None
+    rec.update(media_id=media, permalink=link, published=now.isoformat(timespec="seconds"))
+    st.pop("refused", None)
+    _save(st)
+    print(f"trial: published {link}")
+    refresh_insights(client, now)
+    return media
+
+
+def refresh_insights(client, now=None, limit=INSIGHT_PER_TICK):
+    """Views, reach, shares, saves, likes and comments of the lane's Reels from the Graph API, where it returns them. Meta shows a trial Reel's
+    graduation only in the app, so `graduated` stays null (unknown); these numbers are what tells the working ones apart."""
+    now = now or desk.now()
+    st = _state()
+    due_ = [r for r in st["reels"] if r.get("media_id") and now - _t(r["published"]) < timedelta(days=INSIGHT_DAYS)
+            and now - _t(r["published"]) > timedelta(hours=1)
+            and (not r.get("metrics_at") or now - _t(r["metrics_at"]) >= timedelta(hours=INSIGHT_EVERY_HOURS))]
+    due_.sort(key=lambda r: r.get("metrics_at") or "")
+    for r in due_[:limit]:
+        try:
+            got = client.media_insights(r["media_id"], metrics=("views", "reach", "shares", "saved", "likes", "comments"))
+        except Exception as e:  # noqa: BLE001  numbers are an extra; the lane goes on
+            print(f"trial: insights for {r['media_id']}: {str(e)[:120]}")
+            continue
+        r["metrics"] = {k: v for k, v in got.items() if k != "_errors"}
+        r["metrics_at"] = now.isoformat(timespec="seconds")
+    _save(st)
+    return [r for r in due_[:limit]]
+
+
+def health(now=None):
+    """[(key, message)] for the health check: the account refusing trial Reels, and the voice credits having run out (the lane then posts silent)."""
+    now = now or desk.now()
+    out = []
+    st = _state()
+    ref = st.get("refused")
+    if ref:
+        out.append(("trial-refused", f"Meta refuses trial_params on Reels (since {ref['at'][:16]} UTC: {ref['why'][:120]}). The trial lane posts nothing; "
+                    "no normal Reel is posted in its place. Check that the account is eligible for trial Reels."))
+    v = desk._load(desk.STATE / "voice.json", {})
+    if v.get("exhausted_at") and now - _t(v["exhausted_at"]) < timedelta(hours=24):
+        out.append(("voice-credits", "The ElevenLabs credits are used up or unreadable: Shorts and trial Reels are posting silent, with captions, "
+                    "until the plan resets or is raised."))
+    return out

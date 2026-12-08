@@ -30,6 +30,11 @@ class IGError(RuntimeError):
     pass
 
 
+class TrialRefused(IGError):
+    """Meta refused the trial_params of a Reel container (the account is not eligible, or the parameter is not accepted). Raised only by
+    reel(trial_only=True): the trial lane posts nothing then, and never a normal Reel in its place."""
+
+
 class VideoRejected(IGError):
     """A video container failed (ERROR, EXPIRED or never ready) before anything was published, so the post can
     still go out as stills in the same attempt."""
@@ -149,7 +154,7 @@ class Client:
         rows = self.call("GET", f"{self.user_id}/content_publishing_limit", {"fields": "quota_usage,config"}).get("data", [])
         return rows[0] if rows else {}
 
-    def reel(self, video_url, caption, share_to_feed=True, trial="", sleep=time.sleep, cover_url=None):
+    def reel(self, video_url, caption, share_to_feed=True, trial="", sleep=time.sleep, cover_url=None, trial_only=False):
         """A Reel from a public MP4. Returns (media_id, permalink). share_to_feed true shows it on the grid and
         in Feed as well as the Reels tab. trial ("MANUAL" or "SS_PERFORMANCE", the graduation_strategy) makes it a
         trial Reel shown to non-followers first; an account that cannot post trial Reels gets a normal one, since the
@@ -170,6 +175,8 @@ class Client:
             # of a trial container earns one try as a normal Reel
             if not trial:
                 raise VideoRejected(str(e)) from None
+            if trial_only:  # the trial lane: no fallback to a normal Reel, ever
+                raise TrialRefused(str(e)) from None
             try:
                 c = self.call("POST", f"{self.user_id}/media", params)["id"]
             except IGError as e2:

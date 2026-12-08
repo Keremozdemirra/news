@@ -16,6 +16,7 @@ heuristic: it misses faces it cannot see as skin. Where it fails the picture is 
 import re
 import shutil
 import tempfile
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import desk
@@ -36,20 +37,53 @@ def cfg(name, default):
     return desk.CONFIG.get("growth", {}).get(name, default)
 
 
-def voice_wanted():
-    """Narration is on (growth.shorts_voice), the key is in the environment (or this Mac's keychain), today's narrated Shorts are under
-    growth.shorts_voice_per_day, and the month's characters have room (voice.credits_ok). The key is read, never written or logged.
-    When any of these fails the Short is made in the same look, silent."""
+def narrated_today():
+    """Narrated videos made today by either lane: the YouTube Shorts (state/shorts.json) and the trial Reels (state/trial-reels.json)."""
     from . import shorts
+    day = f"{desk.now():%Y-%m-%d}"
+    shorts_n = sum(1 for v in shorts._state().get("attempted", {}).values() if v.get("narrated") and (v.get("at") or "").startswith(day))
+    trial_n = sum(1 for r in desk._load(desk.STATE / "trial-reels.json", {}).get("reels", []) if r.get("narrated") and (r.get("attempted") or "").startswith(day))
+    return shorts_n + trial_n
+
+
+def voice_wanted():
+    """Narration is on (growth.shorts_voice), the key is in the environment (or this Mac's keychain), today's narrated videos are under
+    growth.shorts_voice_per_day, and the month's characters have room (voice.credits_ok). The key is read, never written or logged.
+    When the credits are what fails, state/voice.json says so (the health check reports it) and the video is made in the same look, silent."""
     from . import voice
     if not voice.on():
         return False
-    day = f"{desk.now():%Y-%m-%d}"
-    done = sum(1 for v in shorts._state().get("attempted", {}).values() if v.get("narrated") and (v.get("at") or "").startswith(day))
-    if done >= int(cfg("shorts_voice_per_day", 1)):
+    if narrated_today() >= int(cfg("shorts_voice_per_day", 1)):
         return False
     key = voice.api_key()
-    return bool(key) and bool(voice.credits_ok(key))
+    if not key:
+        return False
+    if voice.credits_ok(key):
+        return True
+    desk._save(desk.STATE / "voice.json", {"exhausted_at": desk.now().isoformat(timespec="seconds")})
+    return False
+
+
+# ---- one video for both lanes ---------------------------------------------------------------------------------------------------
+
+def register(post_id, relpath, info):
+    """Record a built video of a story (a path under media/) so the other lane posts it instead of rendering again."""
+    reg = desk._load(desk.STATE / "built-videos.json", {})
+    reg[post_id] = {"file": relpath, "at": desk.now().isoformat(timespec="seconds"),
+                    "info": {k: info.get(k) for k in ("structure", "layout", "seconds", "narrated", "voice", "credits", "credit") if info.get(k) is not None}}
+    cutoff = (desk.now() - timedelta(days=3)).isoformat(timespec="seconds")
+    desk._save(desk.STATE / "built-videos.json", {k: v for k, v in reg.items() if v.get("at", "") >= cutoff})
+
+
+def shared(post_id, max_age_hours=36):
+    """(path, info) of a video already built for this story that is still on disk and recent, or None."""
+    rec = desk._load(desk.STATE / "built-videos.json", {}).get(post_id)
+    if not rec:
+        return None
+    path = desk.MEDIA / rec["file"]
+    if not path.exists() or desk.now() - datetime.fromisoformat(rec["at"]) > timedelta(hours=max_age_hours):
+        return None
+    return path, dict(rec.get("info") or {})
 
 
 def voice_id():

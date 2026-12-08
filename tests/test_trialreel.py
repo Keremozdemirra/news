@@ -1,0 +1,258 @@
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+from aidaily import desk
+from aidaily import instagram as IG
+from aidaily import trialreel as TR
+
+UTC = timezone.utc
+
+
+def at(h, m=0, day=8, month=12):
+    return datetime(2026, month, day, h, m, tzinfo=UTC)
+
+
+def reel(when, post="p", **kw):
+    return dict({"id": f"r-{post}", "post": post, "attempted": when.isoformat(timespec="seconds"), "published": when.isoformat(timespec="seconds"), "narrated": True}, **kw)
+
+
+class Env(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.patches = [mock.patch.object(desk, "STATE", Path(self.tmp)), mock.patch.object(desk, "growth", return_value=True),
+                        mock.patch.object(desk, "paused", return_value=False), mock.patch.object(desk, "cooldown_until", return_value=None)]
+        for p in self.patches:
+            p.start()
+        self.addCleanup(lambda: [p.stop() for p in self.patches])
+
+    def state(self, **kw):
+        st = {"reels": []}
+        st.update(kw)
+        TR._save(st)
+        return st
+
+
+class Limits(Env):
+    def test_the_first_slot_opens_at_the_start_of_the_window_and_the_next_one_two_hours_on(self):
+        self.state()
+        self.assertTrue(TR.due(at(6, 5))[0])
+        self.state(reels=[reel(at(6, 10))])
+        self.assertFalse(TR.due(at(7, 0))[0])                         # slot 2 of 8 opens at 08:07, and the gap is under 90 minutes
+        self.assertTrue(TR.due(at(8, 30))[0])
+
+    def test_never_more_than_the_day_s_number(self):
+        self.state(reels=[reel(at(6 + 2 * i, 10), post=f"p{i}") for i in range(8)])
+        ok, why = TR.due(at(22, 50))
+        self.assertFalse(ok)
+        self.assertIn("done", why)
+
+    def test_the_number_a_day_follows_the_setting(self):
+        self.state(reels=[reel(at(6, 10))])
+        with mock.patch.object(TR, "cfg", side_effect=lambda n, d: 1 if n == "trial_reels_per_day" else d):
+            self.assertFalse(TR.due(at(12, 0))[0])
+
+    def test_never_more_than_240_in_a_calendar_month(self):
+        rows = [reel(at(6, 10, day=1 + i // 8), post=f"p{i}") for i in range(240)]
+        self.state(reels=rows)
+        ok, why = TR.due(at(12, 0, day=31))
+        self.assertFalse(ok)
+        self.assertIn("limit", why)
+        self.assertTrue(TR.due(at(12, 0, day=2, month=1).replace(year=2027))[0])   # a new month counts from zero
+
+    def test_nothing_outside_the_posting_hours(self):
+        self.state()
+        self.assertFalse(TR.due(at(3, 0))[0])
+        self.assertFalse(TR.due(at(23, 30))[0])
+
+    def test_two_are_never_closer_than_ninety_minutes(self):
+        self.state(reels=[reel(at(10, 0), post="a"), reel(at(12, 0), post="b")])
+        self.assertFalse(TR.due(at(13, 0))[0])
+        self.assertTrue(TR.due(at(13, 31))[0])
+
+    def test_the_switch_off_or_a_paused_desk_builds_nothing(self):
+        self.state()
+        with mock.patch.object(desk, "growth", return_value=False):
+            self.assertFalse(TR.due(at(8, 0))[0])
+        with mock.patch.object(desk, "paused", return_value=True):
+            self.assertFalse(TR.due(at(8, 0))[0])
+
+
+def post(pid, topic="Business", hours_ago=2, score=5, **kw):
+    return dict({"id": pid, "status": "published", "topic": topic, "headlines": [f"Headline {pid}"], "caption": f"Caption {pid} #a #b #c",
+                 "published": (at(12) - timedelta(hours=hours_ago)).isoformat(timespec="seconds"), "score": score}, **kw)
+
+
+class Candidates(Env):
+    def test_recent_non_sport_stories_not_repeated_and_not_set_aside(self):
+        self.state(reels=[reel(at(9, 0), post="used")], set_aside={"aside": at(10, 0).isoformat()})
+        rows = [post("good"), post("used"), post("aside"), post("sport", topic="Sport"), post("old", hours_ago=40), post("best", score=9)]
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True):
+            got = TR.candidates(TR._state(), at(12))
+        self.assertEqual([p["id"] for p in got], ["best", "good"])
+
+
+class Building(Env):
+    def _posts(self, *rows):
+        return mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows])
+
+    def test_a_story_whose_build_fails_is_set_aside_and_the_next_is_built(self):
+        self.state()
+        from aidaily import autoshort
+        calls = []
+
+        def fake_build(p, dest, info=None, **kw):
+            calls.append(p["id"])
+            if p["id"] == "bad":
+                raise RuntimeError("no picture")
+            Path(dest).write_bytes(b"x")
+            info.update(narrated=True, seconds=20.0)
+            return Path(dest), "Photo: X"
+        with self._posts(post("bad", score=9), post("good", score=5)), mock.patch.object(desk, "social_allowed", return_value=True), \
+                mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"), mock.patch.object(autoshort, "build", fake_build), \
+                mock.patch.object(autoshort, "shared", return_value=None), mock.patch.object(autoshort, "register"), \
+                mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"):
+            rec = TR.build(at(8, 30))
+        self.assertEqual(calls, ["bad", "good"])
+        self.assertEqual(rec["post"], "good")
+        self.assertIn("bad", TR._state()["set_aside"])
+        self.assertEqual(TR._state()["pending"]["post"], "good")
+
+    def test_when_every_story_fails_the_lane_counts_it_and_goes_on_next_tick(self):
+        self.state()
+        from aidaily import autoshort
+        with self._posts(post("a")), mock.patch.object(desk, "social_allowed", return_value=True), \
+                mock.patch.object(autoshort, "build", side_effect=RuntimeError("no")), mock.patch.object(autoshort, "shared", return_value=None), \
+                mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "m"):
+            self.assertIsNone(TR.build(at(8, 30)))
+        self.assertEqual(TR._state()["failed_ticks"]["n"], 1)
+
+    def test_the_video_already_built_for_the_short_is_posted_not_rendered_again(self):
+        self.state()
+        from aidaily import autoshort
+        src = Path(self.tmp) / "short.mp4"
+        src.write_bytes(b"video")
+        with self._posts(post("a")), mock.patch.object(desk, "social_allowed", return_value=True), \
+                mock.patch.object(autoshort, "shared", return_value=(src, {"narrated": True, "seconds": 22.0})), \
+                mock.patch.object(autoshort, "build", side_effect=AssertionError("rendered twice")), \
+                mock.patch.object(TR, "caption_for", side_effect=lambda p: "cap"), mock.patch.object(desk, "MEDIA", Path(self.tmp) / "media"):
+            rec = TR.build(at(8, 30))
+        self.assertTrue(rec["narrated"])
+        self.assertEqual((Path(self.tmp) / "media" / rec["id"] / "reel.mp4").read_bytes(), b"video")
+
+
+class Sending(Env):
+    def pending(self):
+        return {"id": "2026-12-08-0830-trial-p", "post": "p", "built": at(8, 30).isoformat(), "narrated": True, "caption": "cap"}
+
+    def test_a_reel_is_recorded_before_the_call_and_goes_out_as_a_trial(self):
+        self.state(pending=self.pending())
+        seen = {}
+
+        class Client:
+            def reel(self, url, caption, **kw):
+                seen.update(kw, url=url, on_disk=len(TR._state()["reels"]))
+                return "m1", "https://instagram.com/reel/x"
+
+            def media_insights(self, *a, **k):
+                return {}
+        self.assertEqual(TR.send(Client(), at(8, 40)), "m1")
+        self.assertEqual(seen["trial"], "SS_PERFORMANCE")
+        self.assertTrue(seen["trial_only"])
+        self.assertEqual(seen["on_disk"], 1)                          # the attempt was already in the state: the count and "never twice"
+        r = TR._state()["reels"][0]
+        self.assertEqual((r["media_id"], r["graduated"]), ("m1", None))
+
+    def test_a_refusal_posts_nothing_logs_once_and_rests_the_lane_until_the_probe(self):
+        self.state(pending=self.pending())
+
+        class Refusing:
+            calls = 0
+
+            def reel(self, *a, **k):
+                Refusing.calls += 1
+                raise IG.TrialRefused("(#100) trial_params not allowed")
+        with mock.patch("builtins.print") as pr:
+            self.assertIsNone(TR.send(Refusing(), at(8, 40)))
+        self.assertEqual(Refusing.calls, 1)
+        self.assertIn("refused", " ".join(str(c) for c in pr.call_args_list))
+        st = TR._state()
+        self.assertTrue(st["refused"]["why"])
+        self.assertFalse(TR.due(at(12, 0))[0])                        # the lane rests
+        self.assertIn(("trial-refused", mock.ANY), [(k, mock.ANY) for k, _ in TR.health(at(9, 0))])
+
+    def test_the_refusal_is_logged_once_and_a_later_probe_that_succeeds_clears_it(self):
+        self.state(pending=self.pending(), refused={"at": at(1).isoformat(), "last": at(1).isoformat(), "why": "x", "retry_after": at(2).isoformat()})
+
+        class Ok:
+            def reel(self, *a, **k):
+                return "m2", ""
+
+            def media_insights(self, *a, **k):
+                return {}
+        TR.send(Ok(), at(9, 0))
+        self.assertNotIn("refused", TR._state())
+
+    def test_the_client_never_falls_back_to_a_normal_reel_in_trial_only_mode(self):
+        calls = []
+
+        class C(IG.Client):
+            def __init__(self):
+                self.user_id = "1"
+
+            def call(self, method, path, params=None):
+                calls.append(dict(params or {}))
+                raise IG.IGError("no trial")
+        with self.assertRaises(IG.TrialRefused):
+            C().reel("https://x/v.mp4", "cap", trial="SS_PERFORMANCE", trial_only=True)
+        self.assertEqual(len(calls), 1)                               # one container attempt, no second without trial_params
+
+    def test_the_old_behaviour_for_feed_reels_is_unchanged(self):
+        calls = []
+
+        class C(IG.Client):
+            def __init__(self):
+                self.user_id = "1"
+
+            def call(self, method, path, params=None):
+                calls.append(dict(params or {}))
+                if len(calls) == 1:
+                    raise IG.IGError("no trial")
+                raise IG.IGError("stop")
+        with self.assertRaises(IG.VideoRejected):
+            C().reel("https://x/v.mp4", "cap", trial="SS_PERFORMANCE")
+        self.assertEqual(len(calls), 2)
+
+    def test_insights_are_read_for_published_reels_and_stored(self):
+        self.state(reels=[reel(at(6, 0), media_id="m1")])
+
+        class C:
+            def media_insights(self, mid, metrics=()):
+                return {"views": 120, "reach": 90}
+        got = TR.refresh_insights(C(), at(9, 0))
+        self.assertEqual(len(got), 1)
+        self.assertEqual(TR._state()["reels"][0]["metrics"], {"views": 120, "reach": 90})
+        self.assertEqual(TR.refresh_insights(C(), at(9, 30)), [])      # not again for six hours
+
+
+class Health(Env):
+    def test_used_up_voice_credits_are_reported(self):
+        self.state()
+        desk._save(desk.STATE / "voice.json", {"exhausted_at": at(8).isoformat()})
+        self.assertIn("voice-credits", [k for k, _ in TR.health(at(9))])
+        self.assertNotIn("voice-credits", [k for k, _ in TR.health(at(9) + timedelta(days=2))])
+
+
+class EveryReelIsATrial(unittest.TestCase):
+    def test_every_layout_gets_the_trial_when_video_trial_all_is_on(self):
+        with mock.patch.object(desk, "video_cfg", side_effect=lambda n, d=None: {"trial": "SS_PERFORMANCE", "trial_all": True}.get(n, d)):
+            self.assertEqual(desk.reel_trial("anything"), "SS_PERFORMANCE")
+            self.assertEqual(desk.reel_trial(None), "SS_PERFORMANCE")
+        with mock.patch.object(desk, "video_cfg", side_effect=lambda n, d=None: {"trial": "SS_PERFORMANCE", "trial_layouts": ["plain"]}.get(n, d)):
+            self.assertEqual(desk.reel_trial("photo"), "")
+
+
+if __name__ == "__main__":
+    unittest.main()
