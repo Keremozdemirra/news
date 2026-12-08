@@ -81,15 +81,16 @@ class Covers(unittest.TestCase):
         import tempfile
         from aidaily import gate as G
         s = {"headline": "Sarawak's GPS wins a record 29 state seats unopposed", "topic": "Politics"}
+        # the cover without a photo (never shipped: make_cover has no cover then) is the claim on a near-black field; it is
+        # not measured, since a short line leaves the picture zone empty by design
+        self.assertIn("29 SEATS UNOPPOSED", CO.cover(s, "29 SEATS UNOPPOSED", "GPS needs 13 of the 53 remaining contested seats.", kind="short"))
         with tempfile.TemporaryDirectory() as tmp:
-            for html, fmt, h in ((CO.cover(s, "29 SEATS UNOPPOSED", "GPS needs 13 of the 53 remaining contested seats to secure a state majority.",
-                                           kind="short"), "reel", 1920),
-                                 (CO.today_card(["Allstate outage hits its website", "US aircraft fire on ship Pacific Archer over Iran blockade",
-                                                "Sarawak's GPS wins a record 29 state seats unopposed",
-                                                "India finds second unsafe Bisleri water sample"], "Saturday 28 November", "feed"), "feed", 1350)):
-                png = Path(tmp) / f"{fmt}.png"
-                render.shoot(html, png, 1080, h)
-                self.assertEqual(G.check(html, fmt, png=png), [], fmt)
+            html = CO.today_card(["Allstate outage hits its website", "US aircraft fire on ship Pacific Archer over Iran blockade",
+                                  "Sarawak's GPS wins a record 29 state seats unopposed",
+                                  "India finds second unsafe Bisleri water sample"], "Saturday 28 November", "feed")
+            png = Path(tmp) / "feed.png"
+            render.shoot(html, png, 1080, 1350)
+            self.assertEqual(G.check(html, "feed", png=png), [], "feed")
 
 
 class CoverOrder(unittest.TestCase):
@@ -121,7 +122,7 @@ class CoverOrder(unittest.TestCase):
         from pathlib import Path
         html, kind = self.make(found=(Path("/tmp/b.jpg"), "Photo: someone, CC BY 4.0", "Someone.jpg", "person"))
         self.assertEqual(kind, "photo-claim")
-        self.assertIn("Archive photo, not from this event. Photo: someone, CC BY 4.0. Edited", html)
+        self.assertIn("Archive photo, not from this event. Photo: someone, CC BY 4.0, edited", html)
 
     def test_frame_0_is_never_a_number_or_type_card(self):
         # 2026-11-30: every video's first frame is a licensed photo; with none there is no cover

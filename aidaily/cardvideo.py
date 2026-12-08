@@ -82,7 +82,7 @@ def probe_size(path):
     return int(s["width"]), int(s["height"])
 
 
-def camera(src_w, src_h, h, fx, fy, seconds=SECONDS, push=PUSH):
+def camera(src_w, src_h, h, fx, fy, seconds=SECONDS, push=PUSH, origin=None):
     """The ffmpeg filter chain that turns the still into the moving background, on input 0.
 
     The photo is cropped to the canvas aspect around the focal point (as the still card crops it) and scaled to a
@@ -97,6 +97,8 @@ def camera(src_w, src_h, h, fx, fy, seconds=SECONDS, push=PUSH):
     ah = aw * ch / cw
     ax = min(max(fx * src_w - aw / 2, 0), src_w - aw)
     ay = min(max(fy * src_h - ah / 2, 0), src_h - ah)
+    if origin:   # the framing of the still cover (object-position shares): the head stands where the words leave room for it
+        ax, ay = (src_w - aw) * origin[0], (src_h - ah) * origin[1]
     r = cw / aw
     # the focal point in canvas coordinates, and where the window's centre ends: a third of the way to it
     dx = ((fx * src_w - ax) * r - cw / 2) / 3
@@ -150,7 +152,7 @@ def with_footage(story, clip):
     on screen, so its credit would name the wrong work)."""
     from . import broll
     a = dict(story.get("_assets") or {}, credit=broll.credit(clip))
-    return dict(story, _assets=a)
+    return dict(story, _assets=a, _footage=True)   # no logo is drawn beside a person who is not in the clip
 
 
 def reel_focus(story):
@@ -230,6 +232,15 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
     src = photo_path(story)
     sw, sh = probe_size(src)
     fx, fy = focus(story)
+    origin = None
+    if not footage:
+        if shape == "card":
+            from . import cards
+            origin = cards.video_origin(story)
+        else:
+            from . import reelcard as RC
+            rfx, rfy, rface, _ = reel_focus(story)
+            origin = RC.origin_share(sw, sh, rfx, rfy, rface)
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
@@ -249,7 +260,7 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
             from . import broll
             chain = [broll.background(*probe_size(footage), W, h, seconds, FPS)]
         else:
-            chain = [camera(sw, sh, h, fx, fy, seconds)]
+            chain = [camera(sw, sh, h, fx, fy, seconds, origin=origin)]
         chain.append("[1:v]format=rgba[l1];[bg][l1]overlay=0:0:format=auto[v1]")
         last = "v1"
         for i, name in enumerate(LAYERS[1:], start=2):
@@ -280,12 +291,21 @@ def with_cover(pages, cover_html, total=None):
 def build_gated(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=None, cover_html=None):
     """build(), and for a Reel whose frames fail the visual gate, the same Reel set on black ("plain"); a Reel that
     fails that too raises GateFail and the post goes out as stills. Returns (path, layout used)."""
+    from . import reelcard as RC
     try:
         return build(story, out_mp4, shape, seconds=seconds, footage=footage, layout=layout, cover_html=cover_html), layout
     except GateFail as e:
         if shape != "reel" or not layout or layout == "plain":
             raise
-        print(f"reel gate failed in {layout} ({str(e)[:160]}); set on black instead")
+        # the other place for the words first (the fade falls from the top when it rose from the bottom), then no Reel
+        other = next((p for p in RC.PLACES if p != RC.LEGACY.get(layout, layout)), None)
+        if other:
+            print(f"reel gate failed in {layout} ({str(e)[:160]}); words set {other} instead")
+            try:
+                return build(story, out_mp4, shape, seconds=seconds, footage=footage, layout=other, cover_html=cover_html), other
+            except GateFail as e2:
+                e = e2
+        print(f"reel gate failed in {other or layout} ({str(e)[:160]}); no picture-led layout passes")
         return build(story, out_mp4, shape, seconds=seconds, footage=footage, layout="plain", cover_html=cover_html), "plain"
 
 
@@ -296,9 +316,9 @@ def build_reel(story, out_mp4, layout, footage=None, cover_html=None):
     parts, total = RC.plan(story)
     pages = [(RC.layer(story, layout, name), t_in, t_out, "base" if name == "base" else "end" if name == "end" else "text")
              for name, t_in, t_out in parts]
-    fx, fy, _, _ = reel_focus(story) if not footage else (0.5, 0.5, False, None)
+    fx, fy, face, _ = reel_focus(story) if not footage else (0.5, 0.5, False, None)
     return build_sequence(out_mp4, with_cover(pages, cover_html, total), total, RC.GEO[layout]["band"], photo=photo_path(story),
-                          focus_xy=(fx, fy), footage=footage)
+                          focus_xy=(fx, fy), footage=footage, face=face)
 
 
 class GateFail(ValueError):
@@ -340,7 +360,7 @@ def gate_frame(mp4, at=1.6):
         raise GateFail(f"empty band {d:.0%} of the frame deep")
 
 
-def build_sequence(out_mp4, pages, total, band, photo=None, focus_xy=(0.5, 0.5), footage=None, voice=None, gate=True):
+def build_sequence(out_mp4, pages, total, band, photo=None, focus_xy=(0.5, 0.5), footage=None, voice=None, gate=True, face=False):
     """A 1080x1920 video of transparent pages over a picture: footage (a clip, held on its last frame when short), else
     the photo with the camera move, else plain black. The picture fills `band` (y0, y1), black around it.
     pages: (html, t_in, t_out, kind); kind "base" is on screen throughout, "text" fades in rising and fades out,
@@ -381,7 +401,9 @@ def build_sequence(out_mp4, pages, total, band, photo=None, focus_xy=(0.5, 0.5),
             chain = [broll.background(*probe_size(footage), W, bh, total, FPS, out="[clip]"),
                      f"[clip]tpad=stop_mode=clone:stop_duration={total},trim=duration={total},setpts=PTS-STARTPTS[cam]"]
         elif photo and bh > 0:
-            chain = [camera(*probe_size(photo), bh, *focus_xy, total).replace("[bg]", "[cam]")]
+            sw_, sh_ = probe_size(photo)
+            origin = RC.origin_share(sw_, sh_, *focus_xy, face, band_h=bh) if bh == h else None
+            chain = [camera(sw_, sh_, bh, *focus_xy, total, origin=origin).replace("[bg]", "[cam]")]
         else:
             chain, bh = ["[0:v]format=rgba[cam]"], h
             y0 = 0
