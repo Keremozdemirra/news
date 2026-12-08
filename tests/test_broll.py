@@ -199,7 +199,7 @@ class Found(unittest.TestCase):
 
     def test_the_credit_names_the_internet_archive_and_the_url_is_used_as_it_is(self):
         arc = dict(OIL, id="archive-x", source="archive", licence="public domain", author="NOAA", url="https://archive.org/download/x/x.mp4")
-        self.assertEqual(broll.credit(arc), "Archive footage, not from this event. Video: NOAA, public domain, via the Internet Archive")
+        self.assertEqual(broll.credit(arc), "Archive footage from before this event. Video: NOAA, public domain, via the Internet Archive")
         self.assertEqual(broll.source_url(arc), "https://archive.org/download/x/x.mp4")
 
     def test_a_story_that_names_a_specific_subject_takes_a_found_clip_before_the_librarys_b_roll(self):
@@ -271,7 +271,7 @@ class FootagePost(unittest.TestCase):
         body = html.split("</style>", 1)[1]
         for bad in ("data-plate", 'class="tab', 'class="serif', "#FFD"):
             self.assertNotIn(bad, body)
-        self.assertIn("Archive footage, not from this event", html)
+        self.assertIn("Archive footage from before this event", html)
         self.assertIn("boardread.", html)
         self.assertIn("c-grad", html)
 

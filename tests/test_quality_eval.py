@@ -41,8 +41,10 @@ class Pin(unittest.TestCase):
         calls = []
         for f in list((ROOT / "aidaily").glob("*.py")) + list((ROOT / "scripts").glob("*.py")):
             calls += [f.name for _ in re.finditer(r'\["claude"', f.read_text())]
-        self.assertEqual(calls, ["copy.py"])
-        self.assertIn('"--model", model', (ROOT / "aidaily" / "copy.py").read_text())
+        # copy.py for text; qa.py for the QA gate's picture judge (stream-json on stdin), which names the same pinned model
+        self.assertEqual(calls, ["copy.py", "qa.py"])
+        for name in ("copy.py", "qa.py"):
+            self.assertIn('"--model", model', (ROOT / "aidaily" / name).read_text())
 
     def test_every_call_names_the_pinned_model_and_logs_what_served_it(self):
         seen = []

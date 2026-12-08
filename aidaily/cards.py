@@ -968,4 +968,4 @@ def footage_overlay(story, title):
              f'<h1 class="c-head fdh" data-text data-fill data-even data-steps="{steps}" data-max="{last}" data-lines="5" style="font-size:{first}px">{T.t(glue(title))}</h1>'
              f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
     mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
-    return page(washes + mark + block, H, INK, motion=True)
+    return page(washes + mark + block, H, GROUND, motion=True)

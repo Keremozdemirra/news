@@ -47,6 +47,8 @@ jobs:
         run: |
           # nothing waiting (most runs): no tool install, no model
           if python3 -m aidaily qa --due; then
+            # Pillow shrinks the frames the judge looks at (aidaily/qa.py small); hash-pinned like every other build install
+            python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
             scripts/ensure-tools.sh claude
             export PATH="$PWD/tools/claude-cli/node_modules/.bin:$PATH"
             python3 -m aidaily qa

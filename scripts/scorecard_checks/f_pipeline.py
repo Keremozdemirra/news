@@ -104,7 +104,10 @@ def check_6a(ctx):
 
 # ---------------------------------------------------------------------------------------------------------------- 6b
 def check_6b(ctx):
-    scheduled = [f.stem for f in _flows(ctx) if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem != "tick"]
+    # not started by the tick on purpose: the tick itself, the watchdog that watches it, and liveverify (a read-back every ten
+    # minutes that publishes nothing: a skipped cron costs one later look, and a tick start would queue it in the desk group)
+    own_cron = ("tick", "watchdog", "liveverify")
+    scheduled = [f.stem for f in _flows(ctx) if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem not in own_cron]
     mod = _tick_module(ctx)
     if mod is None:
         return False, "scripts/tick_step.py is missing: the tick has no dispatch rules to measure"

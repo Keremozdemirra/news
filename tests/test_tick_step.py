@@ -542,7 +542,7 @@ class DeskGroupHold(unittest.TestCase):
     def test_every_desk_group_job_has_a_timeout_of_at_most_15_minutes(self):
         jobs = self.jobs()
         self.assertEqual(set(jobs), {"benchmark", "corrections", "crosspost", "daily", "delete", "engage", "feeds", "publish",
-                                     "sourcewatch", "story-now", "weekly", "withdraw"})
+                                     "liveverify", "sourcewatch", "story-now", "weekly", "withdraw"})
         for name, t in jobs.items():
             self.assertLessEqual(t, 15, name)
 
@@ -564,7 +564,7 @@ class SchedulesAreDispatched(unittest.TestCase):
         src = (ROOT / "scripts" / "tick_step.py").read_text()
         started = set(re.findall(r'"([a-z][a-z-]+)"', src))
         for f in sorted(FLOWS.glob("*.yml")):
-            if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem not in ("tick", "watchdog"):
+            if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem not in ("tick", "watchdog", "liveverify"):
                 self.assertIn(f.stem, started, f"{f.name} has a cron and no dispatch in scripts/tick_step.py")
 
     def test_the_watchdog_is_not_started_by_the_tick(self):
