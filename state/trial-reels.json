@@ -25,6 +25,24 @@
    "strategy": "SS_PERFORMANCE",
    "error": "trial refused: POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error",
    "refused": true
+  },
+  {
+   "id": "2026-12-08-2221-trial-2026-12-08-1806-1",
+   "post": "2026-12-08-1806-1",
+   "built": "2026-12-08T22:21:52+00:00",
+   "narrated": false,
+   "voice_plan": {
+    "voiced": false,
+    "why": "voice gate: off, no key, the day's voices used or no credits"
+   },
+   "caption": "JPMorgan says it finds no evidence of data breach\n\nJPMorgan · Business\n\nShares of JPMorgan Chase pared earlier losses after the bank found no signs of a breach rumored on social media. JPMorgan Chase is investigating the alleged breach, CNA reports.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-1806-1\n\nSend this on if you hold JPMorgan shares or bank with it.\n\n#jpmorgan #jpmorganchase #cybersecurity\n\nWritten by AI from named newsrooms.",
+   "seconds": 18.29,
+   "attempted": "2026-12-08T22:25:17+00:00",
+   "trial_refused": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error",
+   "mode": "normal",
+   "media_id": "18135144079772992",
+   "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
+   "published": "2026-12-08T22:25:17+00:00"
   }
  ],
  "set_aside": {
@@ -33,9 +51,8 @@
  "pending": null,
  "refused": {
   "at": "2026-12-08T20:14:02+00:00",
-  "last": "2026-12-08T20:14:02+00:00",
-  "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial ",
-  "retry_after": "2026-12-09T20:14:02+00:00"
+  "last": "2026-12-08T22:25:17+00:00",
+  "why": "POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"The Instagram account does not meet the trial reel follower requirement to create trial "
  },
  "ramp": {
   "level": 2,
@@ -49,5 +66,10 @@
  "failed_ticks": {
   "day": "2026-12-08",
   "n": 3
+ },
+ "mode": "normal",
+ "trial_probe": {
+  "last": "2026-12-08T22:25:17+00:00",
+  "next_at": "2026-12-15T22:25:17+00:00"
  }
 }

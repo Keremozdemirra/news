@@ -103,8 +103,8 @@
   "title": "JPMorgan Chase Tower 0",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-08T18:06:19+00:00",
+ "status": "published",
+ "published": "2026-12-08T22:21:28+00:00",
  "story": "",
  "platforms": {
   "bluesky": {
@@ -132,5 +132,25 @@
  },
  "publish_after": "2026-12-08T22:11:13+00:00",
  "slot_fill": true,
- "restyled": "2026-12-08T22:11:25+00:00"
+ "restyled": "2026-12-08T22:11:25+00:00",
+ "issue": 76,
+ "photo_truth": {
+  "at": "2026-12-08T22:21:10+00:00",
+  "files": {
+   "JPMorgan Chase Tower 0.jpg": {
+    "file": "JPMorgan Chase Tower 0.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "WhisperToMe",
+    "licence": "CC0",
+    "credit": "Photo: WhisperToMe, CC0, via Wikimedia Commons",
+    "sha1": "9417247d2e343bd8aa27a2903a55a6452a35e3e4",
+    "checked_at": "2026-12-08T22:21:10+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-08T22:21:10+00:00",
+ "media_id": "18155875660553937",
+ "permalink": "https://www.instagram.com/p/DgtEJLJGjCR/"
 }

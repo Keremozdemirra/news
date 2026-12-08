@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T06:15:44+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T06:47:59+00:00",
-   "checked": 5,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T06:48:18+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,36 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T22:19:32+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T22:19:58+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-   "headline": "Bank of England and FCA outline plan to tokenize UK wholesale markets",
-   "claim": "C",
-   "text": "Bank of England and FCA outline tokenization plan",
-   "why": "drops 'UK wholesale markets' scope from H",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
-   "headline": "NSA weighs limits on AI-powered cryptography research",
-   "claim": "H",
-   "text": "Google, OpenAI and Anthropic have already halted such research after the U.S. agency asked them to, Reuters reported.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
-   "headline": "Israel's Eisenkot says he has formed a government to replace Netanyahu",
-   "claim": "H",
-   "text": "Opposition leader Gadi Eisenkot plans a confidence vote within days, and his coalition may lean on outside backing from Arab-led parties.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
   {
    "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
    "headline": "Malaysia begins second repatriation of Myanmar nationals",
@@ -3772,6 +3745,30 @@
    "text": "Belichick brushes off NFL speculation before Mayo Bowl",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T21:47:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-08/congress-works-on-plans-to-avoid-shutdown-by-the-weekend-video",
+   "headline": "House and Senate offer competing plans to avoid Saturday shutdown",
+   "claim": "H",
+   "text": "House and Senate offer competing plans to avoid Saturday shutdown",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T22:19:32+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "S&P 500 drops 1% Monday, its second straight decline",
+   "claim": "H",
+   "text": "S&P 500 drops 1% Monday, its second straight decline",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T22:19:32+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+   "headline": "US brings charges against Chinese businessman in Nvidia chip probe",
+   "claim": "H",
+   "text": "US brings charges against Chinese businessman in Nvidia chip probe",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T22:19:32+00:00"
   }
  ]
 }

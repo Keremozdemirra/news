@@ -283,5 +283,15 @@
   "at": "2026-12-08T21:46:31+00:00",
   "n": 1,
   "why": "repeats recent headline R22"
+ },
+ "https://www.businessinsider.com/aoc-senate-bid-offers-career-lesson-2026-12": {
+  "at": "2026-12-08T22:19:42+00:00",
+  "n": 2,
+  "why": "repeats recent headline R24"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/": {
+  "at": "2026-12-08T22:19:42+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
