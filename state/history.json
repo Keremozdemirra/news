@@ -862,5 +862,27 @@
    "body": "Brussels aims to build European global champions. The Commission announced the easing for the start of the new year, Le Monde in English reported.",
    "numbers": ""
   }
+ ],
+ "2026-12-07-1416-1": [
+  {
+   "at": "2026-12-07T14:16:05+00:00",
+   "sha": "b7545073241c964a62fc7b21343d7d0e5c8a0fbd",
+   "kind": "published",
+   "reason": "Published.",
+   "headline": "New York Times buys film platform Letterboxd for $330 million",
+   "dek": "Letterboxd projects about $15 million in 2026 earnings and will keep running as a standalone platform.",
+   "body": "The New York Times agrees to pay $330 million for Letterboxd, with the deal set to close in early 2027. The Times says Letterboxd stays free to access, keeps its subscription options and retains the same leadership team. Letterboxd adds 35 million monthly users to the Times' products. The purchase expands the Times' portfolio of non-news operations and moves its business into film fandom. Print advertisers tied to film fans have found other channels to reach them besides newspapers and news sites.",
+   "numbers": ""
+  },
+  {
+   "at": "2026-12-08T10:56:18+00:00",
+   "sha": "bcdc77a8164c580f4c7ed8948587e491b6d6c939",
+   "kind": "revision",
+   "reason": "Revised by the desk. No reason was recorded; the commit says: Letterboxd headline: the New York Times agreed to buy it; the deal closes in Q1 2027 (NYT Co.…",
+   "headline": "New York Times agrees to buy film platform Letterboxd for $330 million",
+   "dek": "Letterboxd projects about $15 million in 2026 earnings and will keep running as a standalone platform.",
+   "body": "The New York Times agrees to pay $330 million for Letterboxd, with the deal set to close in early 2027. The Times says Letterboxd stays free to access, keeps its subscription options and retains the same leadership team. Letterboxd adds 35 million monthly users to the Times' products. The purchase expands the Times' portfolio of non-news operations and moves its business into film fandom. Print advertisers tied to film fans have found other channels to reach them besides newspapers and news sites.",
+   "numbers": ""
+  }
  ]
 }
