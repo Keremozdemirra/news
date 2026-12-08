@@ -4,21 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R23"
  },
- "https://businessday.ng/sports/article/jeff-bezos-consortium-cleared-to-acquire-38-liverpool-stake/": {
-  "at": "2026-12-07T16:41:16+00:00",
-  "n": 1,
-  "why": "repeats recent headline R9"
- },
- "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/": {
-  "at": "2026-12-07T16:41:16+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/": {
-  "at": "2026-12-07T16:41:16+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/videos/2026-12-07/crossmark-s-doll-expects-fed-rate-hike-year-end-rally-video": {
   "at": "2026-12-07T17:19:37+00:00",
   "n": 1,
@@ -251,6 +236,16 @@
  },
  "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-celtics-hawks-alabama-houston-nba-college-basketball/": {
   "at": "2026-12-08T16:25:54+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-celtics-hawks-spurs-grizzlies-nba-cup-tuesday/": {
+  "at": "2026-12-08T17:00:24+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-pretenders-contenders-week-13-playoff-picture-vikings-giants-steelers/": {
+  "at": "2026-12-08T17:00:24+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }
