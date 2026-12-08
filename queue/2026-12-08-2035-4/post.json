@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-08-2035-4",
+ "batch": "2026-12-08-2035",
+ "n": 4,
+ "created": "2026-12-08T20:36:10+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "House of Commons approves £3bn plan for first phase of Westminster restoration\n\nThe Commons backed the plan by a majority of 212, covering seven years of preparatory work on the Palace of Westminster.\n\nReported by Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-08-2035-4\n\nSend this on if you follow UK politics or public spending.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+  "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates"
+ ],
+ "headlines": [
+  "House of Commons approves £3bn plan for first phase of Westminster restoration"
+ ],
+ "share_for": "if you follow UK politics or public spending",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "Palace of Westminster 2012-09-01.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Palace of Westminster 2012-09-01.jpg",
+ "score": 9.108,
+ "figure": "£3bn",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Palace of Westminster",
+ "orgs": [],
+ "venue": "Palace of Westminster",
+ "logo_names": [],
+ "dek": "The Commons backed the plan by a majority of 212, covering seven years of preparatory work on the Palace of Westminster.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "acfc68dd0585",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-08T19:56:15+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-08T20:08:17+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "£3bn",
+    "quote": "MPs approve £3bn plan for first phase of Westminster restoration.",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 45,
+    "s": "212",
+    "quote": "Commons votes by majority of 212 to back seven years of preparatory …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "House of Commons approves £3bn plan for first phase of Westminster restoration",
+  "figure": "£3bn",
+  "rows": [
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+    "span": "MPs approve £3bn plan for first phase of Westminster restoration.",
+    "figure": "£3bn",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+    "span": "MPs approve £3bn plan to begin restoration of Houses of Parliament –",
+    "figure": "£3bn",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+  "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates"
+ ],
+ "credit": "Photo: ale, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Palace of Westminster 2012-09-01.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ale",
+  "licence": "CC BY 2.0",
+  "file": "Palace of Westminster 2012-09-01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_2012-09-01.jpg",
+  "title": "Palace of Westminster 2012-09-01",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-08-2035-3",
+ "batch": "2026-12-08-2035",
+ "n": 3,
+ "created": "2026-12-08T20:36:10+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Syrians mark two years since Assad's ouster\n\nSyria's parliament is tasked with reforming the legislative framework the country inherited from Bashar al-Assad's dictatorship. MPs have been stymied by limited powers and a lack of resources.\n\nReported by Al Jazeera; Le Monde in English.\nFull article and sources: boardread.news/s/2026-12-08-2035-3\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/08/syrian-parliament-s-ambitions-left-dashed-two-years-after-assad-s-ouster_6798211_4.html"
+ ],
+ "headlines": [
+  "Syrians mark two years since Assad's ouster"
+ ],
+ "categories": [
+  "funding"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.45,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Damascus",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Two years on, Syrians face poverty as promised foreign investment has not arrived, and the new parliament lacks the powers to reform old laws.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Syria's parliament is tasked with reforming the legislative framework the country inherited from Bashar al-Assad's dictatorship. MPs have been stymied by limited powers and a lack of resources. Power is concentrated in the president's hands.",
+ "supported": "638200ee9e8b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Le Monde in English"
+ ],
+ "coverage": [
+  [
+   "Le Monde in English",
+   "2026-12-08T04:45:01+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-08T19:08:48+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/08/syrian-parliament-s-ambitions-left-dashed-two-years-after-assad-s-ouster_6798211_4.html"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T20:36:10+00:00",
+ "story": ""
+}
