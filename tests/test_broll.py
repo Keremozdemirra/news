@@ -194,6 +194,13 @@ class Sources(unittest.TestCase):
         ok, _ = F.relevance({"headlines": ["Roman Space Telescope sends first seven images"]}, "Roman Space Telescope first images arrive", "seven new images")
         self.assertTrue(ok)
 
+    def test_a_country_is_no_subject_for_footage(self):
+        from aidaily import footage as F
+        ok, why = F.relevance({"headlines": ["Australia's fiscal authorities expect A$14 billion less revenue over four years"]},
+                              "Documentary: Australian outback and the search for life on Mars", "revenue authorities expect")
+        self.assertFalse(ok)
+        self.assertIn("no specific subject", why)
+
     def test_an_internet_archive_item_needs_a_public_domain_mark_and_a_federal_author(self):
         from aidaily import footage as F
         good = {"licence": "http://creativecommons.org/publicdomain/mark/1.0/", "creator": "NOAA", "title": "Hurricane flight", "desc": "NOAA hurricane hunters"}

@@ -89,7 +89,16 @@ def subjects(post):
 GENERIC = {"nasa", "noaa", "us", "u.s", "u.s.", "usa", "eu", "uk", "un", "white house", "congress", "senate", "house", "pentagon", "washington",
            "america", "american", "united states", "europe", "european union", "china", "russia", "india", "japan", "germany", "france",
            "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december",
-           "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "the", "first", "new", "report", "says"}
+           "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "the", "first", "new", "report", "says",
+           # a country or a nationality is no subject for footage: it is in the title of every documentary about the place, whatever the
+           # story is (a fiscal story matched an outback documentary on "Australia")
+           "australia", "australian", "australia's", "britain", "british", "england", "english", "scotland", "wales", "ireland", "irish",
+           "france", "french", "spain", "spanish", "italy", "italian", "poland", "polish", "ukraine", "ukrainian", "turkey", "turkish",
+           "korea", "korean", "south korea", "north korea", "taiwan", "hong kong", "singapore", "indonesia", "indonesian", "pakistan",
+           "bangladesh", "iran", "iranian", "israel", "israeli", "saudi arabia", "egypt", "nigeria", "south africa", "kenya", "brazil",
+           "brazilian", "argentina", "mexico", "mexican", "canada", "canadian", "venezuela", "cuba", "vietnam", "thailand", "malaysia",
+           "philippines", "netherlands", "dutch", "belgium", "sweden", "swedish", "norway", "norwegian", "denmark", "finland", "greece",
+           "switzerland", "swiss", "austria", "portugal", "hungary", "romania", "czech", "african", "asian", "arab", "gulf", "middle east"}
 
 
 def relevance(post, title, desc):
