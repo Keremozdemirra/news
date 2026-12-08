@@ -875,7 +875,7 @@ def plate_cover(story, layout, a, title, dark):
     from . import feedlayouts as FL
     x = story.get("_extras") or {}
     single = layout not in ("split", "place")
-    top = single and a.get("kind") not in ("person", "company") and low_subject(a.get("photo", ""))
+    top = single and a.get("kind") not in ("person", "company") and not story.get("_text_low") and low_subject(a.get("photo", ""))
     clear = fade_room(story, a, title)[0] if single and not top else H
     who = ""
     lowered, base = 0, ""
@@ -941,8 +941,9 @@ def plate_cover(story, layout, a, title, dark):
     if logo_credit:
         credit = f"{credit} · {logo_credit}"
     # "Breaking" (a story at the desk's bar) leads the grey label, in the same type: the second tab beside the wordmark is gone
+    # a weekly format names itself in the label ("Ranking", "Quote"): cover_label, set by formats/fullbleed.py
     label = " · ".join(t for t in ("Breaking" if T.breaking(story) and not dark else "",
-                                   story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News"), who) if t)
+                                   story.get("cover_label") or (story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News")), who) if t)
     cr = f'<div class="cr c-foot fdcr" data-credit>{T.e(credit)}</div>' if credit else ""
     steps = FADE_STEPS
     last = steps.split(",")[-1].split(":")[0]

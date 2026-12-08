@@ -179,11 +179,18 @@ def own_subject(title, venue=""):
     return bool(need) and all(w in words for w in need)
 
 
+INSTITUTION = re.compile(r"\b(?:commission|securities|administration|bureau|authority)\b", re.I)
+
+
 def _person_title(title):
     """PERSON_TITLE, unless the capitalised lead is an organisation or a building ("Google Headquarters in Ireland ..."
     is no portrait: 2026-12-01-2339-4 was held as 'a person the story does not name')."""
     m = PERSON_TITLE.match(title)
     if not m:
+        return False
+    # a file named after a regulator or agency ("United States Securities and Exchange Commission (SEC) (55266859043).jpg", the SEC's
+    # Station Place building) is a building, not a portrait: the capitalised run is the institution's name
+    if INSTITUTION.search(title):
         return False
     lead = [w for w in re.findall(r"[A-Za-z]+", title[:m.end()])[:-1]]
     return not any(w.lower() in entities.ORG_CUE or entities.CORP_WORDS.fullmatch(w) for w in lead)
