@@ -30,14 +30,71 @@ UA = "boardread.news build (+https://boardread.news/about/)"
 def load():
     data = json.loads(DATA.read_text())
     from . import pdclips  # the public-domain federal tier (E046): the same fields, so pick() ranks it with the rest
-    return {**data, "clips": data["clips"] + pdclips.clips()}
+    return {**data, "clips": data["clips"] + pdclips.clips() + found()}
+
+
+def _found_path():
+    from . import desk
+    return desk.STATE / "footage_found.json"
+
+
+def found():
+    """Clips discover() found and checked for a story, kept so the audit and the later renders read the same clip again."""
+    try:
+        return json.loads(_found_path().read_text()).get("clips", [])
+    except (OSError, ValueError):
+        return []
+
+
+def record(clip):
+    clips = [c for c in found() if c["id"] != clip["id"]]
+    prior = next((c for c in found() if c["id"] == clip["id"]), None)
+    if prior:
+        clip = dict(clip, **{"for": list(dict.fromkeys(prior.get("for", []) + clip.get("for", [])))})
+    path = _found_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"clips": (clips + [clip])[-300:]}, indent=1) + "\n")
+
+
+def discover(post, now=None, log=None):
+    """A licensed clip found by search for this story (footage.match: the NASA library, Wikimedia Commons under CC0, CC BY or
+    federal public domain, and the Internet Archive's federal public-domain items), checked on the file itself (readable,
+    long enough, 720 p, no face in the stills, not a slate), recorded and returned in the library's shape; None when the
+    library has no clip for it and nothing found passes. The agency, wire and company refusals are footage.match's."""
+    from . import footage as F
+    try:
+        c, _ = F.match(post, now, log=log)
+        if not c:
+            return None
+        url = {"nasa": lambda: F.nasa_files(c)[0][0], "commons": lambda: c["url"], "archive": lambda: F.archive_file(c)}[c["source"]]()
+        if not url:
+            return None
+        dur, height = F.probe(url)
+        if not F.MIN_SECONDS + 2 <= dur <= F.MAX_SECONDS or height < 720:
+            return None
+        start = F.pick_start(url) if c["source"] == "nasa" else 0.0
+        seconds = int(min(dur, start + 90))
+        if seconds - start < 8 or F.shows_people(url, start, min(seconds - start, 30)):
+            return None
+    except Exception as e:  # noqa: BLE001  no footage is a normal outcome: the photo moves instead
+        if log is not None:
+            log.append(("discover", f"failed: {str(e)[:80]}"))
+        return None
+    who = re.sub(r"\s+", " ", c["creator"]).strip() if c["source"] != "nasa" else (c["creator"] if c["creator"].startswith("NASA") else "NASA")
+    clip = {"id": f"{c['source']}-{re.sub(r'[^a-z0-9]+', '-', c['id'].lower()).strip('-')[:60]}", "source": c["source"], "url": url,
+            "file": c["id"].removeprefix("File:"), "licence": c["licence"] if c["source"] != "archive" else "public domain",
+            "author": who, "page": c["page"], "date": c["date"].date().isoformat(), "start": start, "seconds": seconds, "people": False,
+            "match": ".", "dynamic": True, "for": [post["headlines"][0]], "age": c.get("age", ""), "audio": False,
+            "alt": c["title"], "checked": (now or __import__("datetime").datetime.now()).date().isoformat()}
+    record(clip)
+    return clip
 
 
 def credit(clip):
     """What the licence needs, after the label. CC BY: creator, licence, source, and that it was changed."""
     who = clip.get("author") or "unknown author"
     lic = clip["licence"]
-    src = "NASA" if clip["source"] == "nasa" else "Wikimedia Commons"
+    src = {"nasa": "NASA", "archive": "the Internet Archive"}.get(clip["source"], "Wikimedia Commons")
     if lic.startswith("CC0"):
         tail = f"Video: {who}, CC0, via {src}"
     elif lic.startswith("CC BY"):
@@ -49,7 +106,9 @@ def credit(clip):
 
 def fits(clip, headline, min_seconds=0):
     if clip.get("people"):
-        return False  # identifiable people stay out unless a clip is the story's own subject, which this library never is
+        return False
+    if clip.get("dynamic"):   # found for these headlines by discover(): the search was the fit
+        return headline in clip.get("for", []) and (not min_seconds or clip.get("seconds", 0) - clip.get("start", 0) >= min_seconds)  # identifiable people stay out unless a clip is the story's own subject, which this library never is
     if min_seconds and clip.get("seconds", 0) - clip.get("start", 0) < min_seconds:
         return False
     if not re.search(clip["match"], headline or "", re.I):
@@ -61,6 +120,19 @@ def fits(clip, headline, min_seconds=0):
     if clip.get("skip") and re.search(clip["skip"], headline or "", re.I):
         return False
     return scenes.fits(clip, headline)
+
+
+def best(post, used=(), min_seconds=0, seed="", search=True):
+    """The clip for a story: when it names a specific subject (a telescope, a ship, a company: footage.GENERIC lists the names that
+    are no subject) a clip found for that subject comes first, since the library's regex clips are wide B-roll of a kind of thing
+    (a rocket launch under a story about a telescope's images); else, or when the search finds none, the library's clip."""
+    from . import footage as F
+    head = post["headlines"][0]
+    if search and any(x.lower() not in F.GENERIC for x in F.subjects(post)):
+        found_ = discover(post)
+        if found_ and (not min_seconds or usable(found_) >= min_seconds):
+            return found_
+    return pick(head, used=used, min_seconds=min_seconds, seed=seed)
 
 
 MAX_SAME_DAY = 2  # one clip at most twice in 24 hours, even when nothing else fits: after that the photo moves
@@ -84,7 +156,7 @@ def pick(headline, used=(), min_seconds=0, data=None, seed=""):
 def source_url(clip, size="1080p"):
     """Commons serves VP9 transcodes beside the original; a 1080p one is far smaller than a 4K original and is what
     the card needs. NASA clips carry their MP4 URL."""
-    if clip["source"] != "commons":
+    if clip["source"] != "commons" or clip.get("url"):
         return clip["url"]
     name = clip["file"].replace(" ", "_")
     path = clip["path"]  # "c/c8": the two hash folders Commons files sit in

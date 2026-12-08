@@ -48,9 +48,12 @@ def photo_path(story):
     return p if p.exists() else None
 
 
-def eligible(story):
+def eligible(story, footage=False):
     """Why this story cannot be a video card, or "" when it can. A video needs the photo layout, a local photo file
-    and a licence that allows an adaptation the platform can sublicense."""
+    and a licence that allows an adaptation the platform can sublicense. footage: a licensed clip is the picture (broll), so
+    the story needs no photo of its own: the clip's licence was read when it was picked (broll.still_ok)."""
+    if footage:
+        return ""
     if T.layout(story) != "photo":
         return "no photo layout"
     if not photo_path(story):
@@ -221,7 +224,7 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
     """Render one video card. Returns the output path; raises when ffmpeg or Chrome fail. footage: a local clip file
     (broll.fetch) that replaces the moving photo; the story must already carry its credit (with_footage).
     A reel with a `layout` is the sequenced 9:16 card (build_reel); its length comes from its plan, not `seconds`."""
-    why = eligible(story)
+    why = eligible(story, footage=bool(footage))
     if why:
         raise ValueError(why)
     if not shutil.which("ffmpeg"):
@@ -230,7 +233,7 @@ def build(story, out_mp4, shape="card", seconds=SECONDS, footage=None, layout=No
         return build_reel(story, out_mp4, layout, footage, cover_html)
     h = HEIGHT[shape]
     src = photo_path(story)
-    sw, sh = probe_size(src)
+    sw, sh = probe_size(src) if src else (None, None)   # a clip is the picture: the story may have no photo
     fx, fy = focus(story)
     origin = None
     if not footage:

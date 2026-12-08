@@ -73,9 +73,42 @@ def _story(post, photo, logos, names):
     return story
 
 
-def redraw(post, path, desk=None, R=None):
+def _fetch_photo(post, dest, R):
+    """The post's photo into `dest` (a 1400 px JPEG): the Commons file its record names, else another picture of its subject
+    from the picker, which the record then takes (photo_file, credit, kind, alt, photo_meta). False when there is none."""
+    from . import entities as E, photometa
+    from . import render as R_
+    R = R or R_
+    path, credit = E.stored_photo(post["photo_file"])
+    if path and credit:
+        R.thumb(path, dest, 1400)
+        return True
+    from . import covers
+    ask = {"headlines": post["headlines"], "dek": post.get("dek", ""), "company": post.get("company", ""), "person": post.get("person", ""),
+           "person_role": post.get("person_role", ""), "venue": post.get("venue", ""), "topic": post.get("topic", ""),
+           "orgs": post.get("orgs", []), "image_query": post.get("image_query", "")}
+    try:
+        found = covers.cover_photo(ask, avoid={post["photo_file"]})
+    except Exception:  # noqa: BLE001
+        return False
+    if not found:
+        return False
+    ph, credit, file_, kind = found
+    meta = photometa.build(file_, credit)
+    if not meta or not credit:
+        return False
+    R.thumb(Path(ph), dest, 1400)
+    post.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta)
+    return True
+
+
+def redraw(post, path, desk=None, R=None, scratch=False):
     """Draw the post's images again. Returns (True, "") when they were replaced, else (False, why); on False the old
-    images and the old record are as they were (the failure count aside)."""
+    images and the old record are as they were (the failure count aside).
+    scratch: draw them from the record alone, with no card.jpg to replace and no stored photo (the publish job has neither,
+    8 Dec 2026: "no card.jpg to replace" left a render-4 card to go out). The post's own photo is fetched again from Commons
+    through the licence gate (entities.stored_photo); when that fails, the picker looks for another (covers.cover_photo) and
+    the record takes it; with none, the post is not redrawn."""
     from . import desk as D, entities as E, feedlayouts as FL, render as R_
     desk, R = desk or D, R or R_
     pid = post["id"]
@@ -83,9 +116,15 @@ def redraw(post, path, desk=None, R=None):
     layout = post.get("layout") or "photo"
     if layout in NOT_REDRAWABLE:
         return False, f"layout {layout} needs more than the record keeps"
-    if not (img / "card.jpg").exists():
+    if scratch:
+        img.mkdir(parents=True, exist_ok=True)
+    elif not (img / "card.jpg").exists():
         return False, "no card.jpg to replace"
     photo = img / "photo.jpg"
+    if scratch and post.get("photo_file") and not photo.exists():
+        got = _fetch_photo(post, photo, R)
+        if not got:
+            return False, "its photo and the picker's other photos could not be fetched"
     if post.get("photo_file") and layout in ("photo", "number") and not photo.exists():
         return False, "its stored photo is not in the cache"  # the photo, credit and headline stay as they were drawn
     if post.get("photo_file") and not post.get("credit"):
@@ -114,18 +153,26 @@ def redraw(post, path, desk=None, R=None):
             if fig:
                 text = " ".join(text.replace(fig, "").split())
             note_label, note, note_src = desk.detail_note(story)
-            pages["detail"] = T.detail(story, text, desk.outlets(m, story), so_what=note, label=note_label, source=note_src,
-                                       end=not extras, info=desk.detail_info(story), figure_line=fig)
+            detail_args = dict(so_what=note, label=note_label, source=note_src, end=not extras, info=desk.detail_info(story), figure_line=fig)
+            pages["detail"] = T.detail(story, text, desk.outlets(m, story), **detail_args)
+            pages["_detail_args"] = (text, detail_args)
         if "number" in extras:
             pages["number"] = T.number_slide(story)
         if "sources" in extras:
             pages["sources"] = T.sources_slide(story, desk.outlets(m, story), cta=bool(post.get("source_cta")))
+        detail_text_args = pages.pop("_detail_args", None)
         if not all(pages.values()):
             return False, "a slide the record cannot rebuild"
         for name, page in pages.items():
             png = tmp / f"{name}.png"
             R.shoot(page, png, 1080, 1350)
             problems = desk._gate(page, png, story if name == "card" else None, layout if name == "card" else "", "")
+            if name == "detail" and detail_text_args and any(x.startswith("empty band") for x in problems):
+                # a short report leaves the slide half white: it is set again, grown until the slide is full, as the queue step does
+                # (a post whose photo was dropped was held for this: "visual gate on detail: empty band 18%", 8 Dec 2026)
+                page = T.detail(story, detail_text_args[0], desk.outlets(m, story), fill=True, **detail_text_args[1])
+                R.shoot(page, png, 1080, 1350)
+                problems = desk._gate(page, png, None, "", "")
             if problems:
                 return False, f"visual gate on {name}: {'; '.join(problems)[:200]}"
             R.jpeg(png)
@@ -152,9 +199,15 @@ def run(limit=6, desk=None, R=None):
         pid = post["id"]
         try:
             ok, why = redraw(post, path, desk, R)
+            if not ok:   # no card or photo to draw over: draw from the record with the current renderer
+                ok, why2 = redraw(post, path, desk, R, scratch=True)
+                why = why if ok else f"{why}; from scratch: {why2}"
         except Exception as e:  # noqa: BLE001  a redraw never costs a post: the old images stay
             ok, why = False, f"{type(e).__name__}: {str(e)[:160]}"
-        fresh = json.loads(Path(path).read_text())          # read again: nothing else may have moved it meanwhile
+        fresh = json.loads(Path(path).read_text())
+        for k in ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file", "photo_meta"):
+            if ok and k in post:   # a scratch redraw may have taken another photo: the record follows the picture drawn
+                fresh[k] = post[k]          # read again: nothing else may have moved it meanwhile
         if fresh.get("status") != "queued" or fresh.get("attempted") or fresh.get("media_id"):
             print(f"restyle: {pid}: sent or being sent while redrawn; record untouched")
             continue

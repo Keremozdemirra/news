@@ -592,7 +592,7 @@ def due(now=None, path=None):
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880
 BG = T.FIELD
-HILITE = T.BLACK      # the one highlighted phrase on frame 0: the system has no accent, so it is underlined in ink
+HILITE = T.TEXT      # the one highlighted phrase on frame 0: the system has no accent, so it is underlined in ink
 GREY_ON_DARK = T.GREY  # the name is from the dark Short; the ground is the field now and this is the secondary text on it
 
 
@@ -625,7 +625,7 @@ def marker_label(card):
     return card["earlier_label"] if card["freq"] in ("daily", "weekly") else card["earlier_label"]
 
 
-def chart_parts(card, pw, ph, ink=T.BLACK, grid=T.LINE, muted=GREY_ON_DARK, accent=HILITE, line_w=7, font=26, ring=BG):
+def chart_parts(card, pw, ph, ink=T.TEXT, grid=T.LINE, muted=GREY_ON_DARK, accent=HILITE, line_w=7, font=26, ring=BG):
     """{"line", "marker", "level"}: three SVGs of the same pw x ph box. line: three hairlines and the series with a dot on
     the newest reading. marker: the vertical line, a ring on the earlier reading, its date and value above the plot.
     level: the dashed line from the earlier reading across to the newest."""
@@ -683,14 +683,14 @@ def base_html(card):
     from . import reelcard as RC
     px, py, pw, ph = PLOT
     first = day_label(d_(card["points"][0][0])) if card["freq"] in ("daily", "weekly") else month_year(d_(card["points"][0][0]), card["freq"])
-    claim_html = (f'<div class="serif" data-fit data-max="100" data-min="58" data-lines="5" data-room="440" data-lh="1.07" style="font-size:100px;font-weight:600;'
+    claim_html = (f'<div class="hd" data-fit data-max="100" data-min="58" data-lines="5" data-room="440" data-lh="1.07" style="font-size:100px;font-weight:800;'
                   f'line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:pretty;overflow-wrap:normal">{_hl(card["claim"], earlier_phrase(card))}</div>')
     inner = (f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:250px">{RC._wordmark()}</div>'
              f'<div style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:330px;height:440px;display:flex;'
              f'flex-direction:column;justify-content:flex-start">{claim_html}</div>'
              f'<div class="num" style="position:absolute;left:{px}px;width:{pw}px;top:{py + ph + 14}px;display:flex;justify-content:space-between;'
-             f'font-size:26px;font-weight:700;color:{GREY_ON_DARK}"><span>{T.e(first)}</span><span style="color:{T.BLACK}">{T.e(card["obs_label"])}</span></div>'
-             f'<div data-bleed style="position:absolute;left:0;right:0;top:{CHIP_Y + CHIP_H + 4}px;height:3px;background:{T.BLACK}"></div>'
+             f'font-size:26px;font-weight:700;color:{GREY_ON_DARK}"><span>{T.e(first)}</span><span style="color:{T.TEXT}">{T.e(card["obs_label"])}</span></div>'
+             f'<div data-bleed style="position:absolute;left:0;right:0;top:{CHIP_Y + CHIP_H + 4}px;height:3px;background:{T.TEXT}"></div>'
              f'<div data-credit style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{CHIP_Y + CHIP_H + 22}px;font-size:22px;'
              f'font-weight:500;line-height:1.3;color:{GREY_ON_DARK}">{T.e(short_source(card))}</div>')
     return _wrap_page(inner)
@@ -828,7 +828,7 @@ def cover_words(card):
 
 def paper_chart(card, pw, ph):
     """The three chart SVGs stacked in one box, in ink on paper; room above for the marker's label."""
-    parts = chart_parts(card, pw, ph, ink=T.BLACK, grid=T.LINE, muted=T.GREY, accent=T.BLACK, line_w=7, font=30, ring=T.WHITE)
+    parts = chart_parts(card, pw, ph, ink=T.TEXT, grid=T.LINE, muted=T.GREY, accent=T.TEXT, line_w=7, font=30, ring=T.FIELD)
     return (f'<div style="position:relative;width:{pw}px;height:{ph}px;margin-top:100px;flex:none">{parts["line"]}{parts["level"]}{parts["marker"]}</div>')
 
 
@@ -836,7 +836,7 @@ def axis_row(card):
     first = card["points"][0][0]
     f = day_label(d_(first)) if card["freq"] in ("daily", "weekly") else month_year(d_(first), card["freq"])
     return (f'<div class="num" style="margin-top:22px;display:flex;justify-content:space-between;font-size:28px;font-weight:700;color:{T.GREY}">'
-            f'<span>{T.e(f)}</span><span style="color:{T.BLACK}">{T.e(card["obs_label"])}</span></div>')
+            f'<span>{T.e(f)}</span><span style="color:{T.TEXT}">{T.e(card["obs_label"])}</span></div>')
 
 
 def credit(card, size=24):
@@ -853,7 +853,7 @@ def slide_cover(card):
     inner = (f'<div style="margin-top:40px;font-size:40px;font-weight:700;line-height:1.15;color:{T.GREY}">{T.t(card["name"])}</div>'
              # the two cover lines are one headline the browser sizes to the slide (templates._page runs the fit): at fixed
              # sizes a long month pushed the foot off the card
-             f'<h1 class="serif" data-text data-fill data-max="150" data-lines="3" style="margin:14px 0 0;font-size:112px;font-weight:600;'
+             f'<h1 class="hd" data-text data-fill data-max="150" data-lines="3" style="margin:14px 0 0;font-size:112px;font-weight:800;'
              f'line-height:1;letter-spacing:{T.HEAD_TRACK}">{T.t(l1)}<br>{T.t(l2)}</h1>'
              f'<div class="num serif" style="margin-top:28px;font-size:66px;font-weight:600;letter-spacing:-0.02em">{T.t(card["value_text"])}'
              f'<span style="font-family:{T.SANS};font-size:34px;font-weight:600;color:{T.GREY};letter-spacing:0"> {T.t(card["obs_label"])}</span></div>'
@@ -862,8 +862,8 @@ def slide_cover(card):
 
 
 def slide_chart(card):
-    inner = (f'<div class="serif" style="margin-top:40px;font-size:68px;font-weight:600;line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:pretty">'
-             f'{_hl(card["claim"], earlier_phrase(card), T.BLACK)}</div>'
+    inner = (f'<div class="hd" style="margin-top:40px;font-size:68px;font-weight:800;line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:pretty">'
+             f'{_hl(card["claim"], earlier_phrase(card), T.TEXT)}</div>'
              + paper_chart(card, 936, 560) + axis_row(card) + credit(card, 24))
     return T._paper(kicker(card), inner)
 
@@ -888,7 +888,7 @@ def slide_context(card):
     how.append(f"Latest vintage, fetched {day_label(d_(card['fetched']))}: earlier readings may have been revised since first published.")
     if card.get("note"):
         how.append(card["note"])
-    inner = (f'<div class="serif" style="margin-top:48px;font-size:80px;font-weight:600;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">{T.t(head)}</div>'
+    inner = (f'<div class="hd" style="margin-top:48px;font-size:80px;font-weight:800;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">{T.t(head)}</div>'
              f'<div style="margin-top:30px">{rows}</div>'
              f'<div style="margin-top:52px;font-size:{38 if big else 34}px;line-height:1.38;color:{T.GREY}">{T.t(" ".join(how))}</div>' + credit(card, 26))
     return T._paper(kicker(card), inner)

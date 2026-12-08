@@ -2,6 +2,7 @@
 file, a missing SECRETS_PAT is a clean skip, and the Instagram token's end is recorded as Meta reports it."""
 import io
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -76,7 +77,11 @@ class Threads(unittest.TestCase):
         self.before = self.desk_json.read_text()
         cfg = {**desk.CONFIG, "token_expiry": {"threads": "2027-01-25", "facebook": "2027-01-25"}}
         env = {"THREADS_TOKEN": OLD, "SECRETS_PAT": PAT, "GITHUB_REPOSITORY": "owner/news"}
-        for p in (mock.patch.object(desk, "CONFIG", cfg), mock.patch.dict(os.environ, env), mock.patch.object(redact, "_DERIVED", set())):
+        # state/ is a temporary folder (the renewals write state/tokens.json and selfrun.json), and no call leaves the machine:
+        # a call to anything but the Threads opener below is Meta refusing it
+        refuse = lambda *a, **k: (400, {}, b'{"error": {"message": "refused by the test", "code": 190}}')  # noqa: E731
+        for p in (mock.patch.object(desk, "CONFIG", cfg), mock.patch.dict(os.environ, env), mock.patch.object(redact, "_DERIVED", set()),
+                  mock.patch.object(desk, "STATE", self.tmp / "state"), mock.patch.object(tokens, "_http", refuse)):
             p.start()
             self.addCleanup(p.stop)
 
@@ -152,7 +157,7 @@ class Threads(unittest.TestCase):
         self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "2027-01-30")
         with redirect_stdout(io.StringIO()) as out:
             self.assertEqual(tokens.instagram(IG(None), self.desk_json), 0)
-        self.assertNotIn("instagram", json.loads(self.desk_json.read_text())["token_expiry"])
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "never")
         self.assertIn("has no expiry", out.getvalue())
 
     def test_a_hand_written_one_line_block_is_updated_in_place_and_a_missing_one_is_an_error(self):
@@ -176,6 +181,20 @@ class Threads(unittest.TestCase):
         with mock.patch.dict(os.environ, {"IG_TOKEN": OLD}), redirect_stdout(io.StringIO()) as out:
             self.assertEqual(tokens.instagram(Bad(), self.desk_json), 1)
         self.assertNotIn(OLD, out.getvalue())
+
+    def test_instagram_unreadable_with_no_record_is_recorded_unknown_but_a_real_date_is_kept(self):
+        """8 Dec 2026: no token_expiry.instagram existed, so no warning could ever fire; the 7 Dec read was refused by Meta."""
+        class Bad:
+            def token_expiry(self):
+                raise RuntimeError("GET debug_token: HTTP 400: API access blocked, error_subcode 5258005")
+        self.assertNotIn("instagram", json.loads(self.desk_json.read_text())["token_expiry"])
+        with redirect_stdout(io.StringIO()):
+            self.assertEqual(tokens.instagram(Bad(), self.desk_json), 1)
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "unknown")
+        tokens.set_expiry("instagram", "2027-01-30", self.desk_json)
+        with redirect_stdout(io.StringIO()):
+            tokens.instagram(Bad(), self.desk_json)
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "2027-01-30")
 
     def test_instagram_needing_an_app_token_uses_one_or_records_the_end_as_unknown(self):
         """1 Dec 2026 13:43 (ping): "(#100) You must provide an app access token, or a user access token that is an owner
@@ -220,8 +239,10 @@ class Workflow(unittest.TestCase):
         text = (ROOT / ".github" / "workflows" / "token-refresh.yml").read_text()
         steps = text.split("\n      - ")
         with_pat = [s for s in steps if "secrets.SECRETS_PAT" in s]
-        self.assertEqual(len(with_pat), 1)
-        self.assertIn("aidaily tokens threads", with_pat[0])
+        # the steps that store a secret, and the one that reads the key's own expiry; the YouTube step and the commit never see it
+        self.assertEqual(sorted(re.search(r"aidaily tokens (\w+)", s).group(1) for s in with_pat),
+                         ["facebook", "instagram", "pat", "threads"])
+        self.assertEqual([s for s in steps if "YT_REFRESH_TOKEN" in s and "SECRETS_PAT" in s], [])
         self.assertIn("workflow_dispatch:", text)
         self.assertIn("token-refresh", (ROOT / "scripts" / "tick_step.py").read_text())  # the tick's rules moved from tick.yml (2 Dec 2026)
 

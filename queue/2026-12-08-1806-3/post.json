@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-08-1806-3",
+ "batch": "2026-12-08-1806",
+ "n": 3,
+ "created": "2026-12-08T18:06:22+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China and Russia pledge closer security coordination at Beijing talks\n\nBeijing says the two sides oppose Japan's military build-up, while Moscow wants tighter coordination at the United Nations.\n\nReported by Al Jazeera; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-08-1806-3\n\nSend this to a colleague who tracks global risk.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/china-russia-closer-strategic-coordination-6635821",
+  "https://www.straitstimes.com/asia/china-russia-pledge-closer-strategic-coordination-at-security-talks-in-beijing"
+ ],
+ "headlines": [
+  "China and Russia pledge closer security coordination at Beijing talks"
+ ],
+ "cover": "China and Russia pledge closer security coordination",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.85,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "United Nations"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Beijing says the two sides oppose Japan's military build-up, while Moscow wants tighter coordination at the United Nations.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "3c37e814bea9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-08T10:32:55+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T14:04:08+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-08T17:06:10+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+  "https://www.channelnewsasia.com/east-asia/china-russia-closer-strategic-coordination-6635821",
+  "https://www.straitstimes.com/asia/china-russia-pledge-closer-strategic-coordination-at-security-talks-in-beijing"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

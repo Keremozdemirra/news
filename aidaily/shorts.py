@@ -144,13 +144,13 @@ def text_layer(story, text, weight=500, size=60):
 
 
 def end_frame(brand=T.BRAND):
-    """The v3 end frame: the tab, the ink line, the site in Newsreader and what is there, in the band no player UI covers."""
+    """The end frame: the wordmark, a grey line, the site in white Franklin and what is there, in the band no player UI covers."""
     return T._reel_shell(
         f'<div style="flex:1;background:{T.FIELD};position:relative;padding:0 150px 180px 120px;display:flex;flex-direction:column;justify-content:center">'
-        f'<span class="tab" style="align-self:flex-start;height:64px;padding:0 26px;font-size:34px;line-height:64px">{T.e(brand["name"])}</span>'
-        f'<div style="margin:64px -78px 0 0;height:3px;background:{T.BLACK}"></div>'
-        f'<div class="serif" style="margin-top:40px;font-size:112px;font-weight:600;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">{T.e(desk.brand_domain())}</div>'
-        f'<div class="serif" style="margin-top:20px;font-size:56px;font-weight:500;line-height:1.1;color:{T.GREY};letter-spacing:{T.HEAD_TRACK}">'
+        f'<span class="mark tall" style="align-self:flex-start">{T.e(brand["name"])}</span>'
+        f'<div style="margin:64px -78px 0 0;height:2px;background:{T.HAIR_STRONG}"></div>'
+        f'<div class="hd" style="margin-top:40px;font-size:92px;font-weight:800;line-height:1.05;letter-spacing:{T.HEAD_TRACK};white-space:nowrap">{T.e(desk.brand_domain())}</div>'
+        f'<div class="hd" style="margin-top:20px;font-size:56px;font-weight:500;line-height:1.1;color:{T.GREY};letter-spacing:{T.HEAD_TRACK}">'
         'Full story and sources</div></div>')
 
 
@@ -946,7 +946,14 @@ def run(http=_http, render=build):
                 elif render is build and autoshort_wanted(job):
                     # the owner-approved look (8 Dec 2026): voiced, picture-led, built from the post alone (autoshort.py)
                     from . import autoshort
-                    mp4, credit = autoshort.build(post, out, structure=job["structure"], avoid=last_layout, info=info)
+                    have = autoshort.shared(post["id"])  # the trial-Reel lane may have built this story's video already: one build, two posts
+                    if have:
+                        shutil.copy(have[0], out)
+                        mp4, credit = out, (have[1].get("credit") or " | ".join(have[1].get("credits") or []))
+                        info.update({k: v for k, v in have[1].items() if k not in ("credit", "credits")}, structure=job["structure"])
+                        print(f"shorts: {post['id']}: the video built for its trial Reel is posted")
+                    else:
+                        mp4, credit = autoshort.build(post, out, structure=job["structure"], avoid=last_layout, info=info)
                 elif render is build:
                     raise ValueError(f"no Short in the old look is uploaded (structure {job['structure']})")
                 else:
@@ -980,6 +987,7 @@ def run(http=_http, render=build):
         headline = post["headlines"][0] if post else metadata_job(job)["snippet"]["title"]
         rec = {"at": desk.now().isoformat(timespec="seconds"), "headline": headline, "structure": info["structure"],
                **({"narrated": True, "voice": info.get("voice", "")} if info.get("narrated") else {}),
+               **({"voice_plan": info["voice_plan"]} if info.get("voice_plan") else {}),
                **({"hook_cover": info["hook_cover"]} if info.get("hook_cover") else {}),
                **({"layout": info["layout"]} if info.get("layout") else {}), **({"footage": clip["id"]} if clip else {}),
                **({"lane": desk.lane(post)} if post and desk.lane(post) else {}),
@@ -1004,6 +1012,9 @@ def run(http=_http, render=build):
         try:
             vid = upload(mp4, metadata_job(job, credit), token, http)
             rec["media"] = keep_copy(mp4, job["key"])
+            if post and rec["media"]:
+                from . import autoshort
+                autoshort.register(post["id"], f"{rec['media']}/short.mp4", dict(info, credit=credit), lane="short")
         except Exception as e:  # noqa: BLE001
             rec["error"] = str(e)[:300]
             _save(st)

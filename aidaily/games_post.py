@@ -208,9 +208,12 @@ def send_telegram(c, nos, day, pics=None):
     if pics:        # an album: the caption of its first photo is the post, each game's line a link to that game
         cap = "\n".join([f"<b>{html.escape(title(day), quote=False)}</b>", ""]
                         + [f'<a href="{html.escape(game_link(slug, "telegram"))}">{html.escape(f"{LINES[slug]} No. {nos[slug]}", quote=False)}</a>' for slug, _, _ in pics])
-        media = [{"type": "photo", "media": url} for _, url, _ in pics]
+        # the bytes are already in hand (teasers()): upload them, since Telegram fetching the URL itself failed on the third
+        # image with WEBPAGE_CURL_FAILED (8 Dec 2026)
+        media = [{"type": "photo", "media": f"attach://photo{i}"} for i in range(len(pics))]
         media[0].update(caption=cap, parse_mode="HTML")
-        got = c.call("sendMediaGroup", {"chat_id": chat, "media": media, "disable_notification": True})[0]
+        files = {f"photo{i}": (f"{slug}.jpg", data) for i, (slug, _, data) in enumerate(pics)}
+        got = c.upload_group("sendMediaGroup", {"chat_id": chat, "media": media, "disable_notification": True}, files)[0]
     elif pic:
         got = c.call("sendPhoto", {**quiet, "photo": pic, "caption": telegram_html(nos, day)})
     else:

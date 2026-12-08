@@ -230,6 +230,9 @@ def main(argv=None):
     en.add_argument("--dry", action="store_true")
     rl = sub.add_parser("reel", help="the daily recap Reel (switch growth.daily_reel): stage due, build or send")
     rl.add_argument("stage", choices=["due", "build", "send"])
+    lv = sub.add_parser("live-verify", help="read back the media each platform serves for new posts and check it against the render (switch growth.live_verify)")
+    lv.add_argument("--dry", action="store_true", help="report only, whatever the age of the check")
+    lv.add_argument("--post", default="", help="only this post id")
     wd = sub.add_parser("withdraw", help="take a post down from the mirrored platforms (owner's request); dry run unless --delete")
     wd.add_argument("post")
     wd.add_argument("--delete", action="store_true")
@@ -239,6 +242,10 @@ def main(argv=None):
     sh.add_argument("post", nargs="?", help="render: the queue id")
     sh.add_argument("out", nargs="?", help="render: the MP4 to write")
     sh.add_argument("--auto", action="store_true", help="render: the autoshort look (voiced, picture-led) as `run` builds it when narration is on; never uploads")
+    tr = sub.add_parser("trial", help="Instagram trial Reels (switch growth.trial_reels): stage due, build or send; render a sample locally")
+    tr.add_argument("stage", choices=["due", "build", "send", "render"])
+    tr.add_argument("post", nargs="?", help="render: the queue id")
+    tr.add_argument("out", nargs="?", help="render: the MP4 to write")
     vb = sub.add_parser("voiced-brief", help="the voiced 60-90 s brief (switch growth.voiced_video): pick the stories, or render a preview; never uploads")
     vb.add_argument("stage", choices=["pick", "preview"])
     vb.add_argument("ids", nargs="*", help="preview: queue ids, best first (default: the picked stories)")
@@ -284,8 +291,11 @@ def main(argv=None):
     sd.add_argument("--id", action="append", help="only this post (repeatable)")
     sd.add_argument("--force", action="store_true", help="redo posts that already have a record")
     sd.add_argument("--cards", metavar="DIR", help="write each share card (diff.jpg) into DIR/<post id>/")
-    tk = sub.add_parser("tokens", help="token-refresh.yml: refresh THREADS_TOKEN into its secret, or record the Instagram token's end")
-    tk.add_argument("which", choices=["threads", "instagram"])
+    tk = sub.add_parser("tokens", help="token-refresh.yml: renew one token (Threads, Instagram, the Facebook Page token), check the YouTube refresh token and SECRETS_PAT")
+    tk.add_argument("which", choices=["threads", "instagram", "facebook", "youtube", "pat"])
+    sr = sub.add_parser("selfrun", help="the desk's own log: the weekly digest, or lines from a step that could not write state itself")
+    sr.add_argument("action", choices=["digest", "log"])
+    sr.add_argument("--events", default="", help="log: the JSON list of {kind, source, what}")
     sub.add_parser("corrections-push", help="carry new corrections to Bluesky, Threads, Telegram and Instagram (desk.json propagate_corrections)")
     co = sub.add_parser("corrections", help="the approval gate for correction replies: list the drafts, approve or reject one")
     co.add_argument("action", choices=["list", "approve", "reject"])
@@ -413,6 +423,29 @@ def main(argv=None):
         if args.stage == "build":
             return 0 if reel.build() else 1
         reel.send()
+        return 0
+    if args.cmd == "trial":
+        from . import trialreel
+        if args.stage == "due":
+            ok, why = trialreel.due()
+            print("trial due" if ok else f"trial not due: {why}")
+            return 0 if ok else 1
+        if args.stage == "build":
+            return 0 if trialreel.build() else 1
+        if args.stage == "render":  # a local sample: builds the video and its caption, never posts
+            import json as _json
+            from . import desk as _desk
+            post = _json.loads((_desk.QUEUE / args.post / "post.json").read_text())
+            rec = trialreel.build(out=args.out or f"{args.post}-trial.mp4", post=post)
+            print(args.out or f"{args.post}-trial.mp4", rec["caption"][:80] if rec else "")
+            return 0 if rec else 1
+        trialreel.send()
+        return 0
+    if args.cmd == "live-verify":
+        from . import desk, liveverify
+        got = desk.step("live verify", liveverify.run, dry=args.dry, only=args.post or None)
+        if got is None and not liveverify.enabled():
+            print("live verify: switched off (desk.json growth.live_verify)")
         return 0
     if args.cmd == "withdraw":
         from . import withdraw
@@ -585,7 +618,17 @@ def main(argv=None):
         return 0
     if args.cmd == "tokens":
         from . import tokens
-        return tokens.threads() if args.which == "threads" else tokens.instagram()
+        run = {"threads": tokens.threads, "instagram": tokens.instagram, "facebook": tokens.facebook,
+               "youtube": tokens.youtube, "pat": tokens.github_pat}[args.which]
+        return run()
+    if args.cmd == "selfrun":
+        from . import selfrun
+        if args.action == "log":
+            print(f"selfrun: {selfrun.add_json(args.events)} line(s) logged")
+        else:
+            d = selfrun.digest()
+            print(f"selfrun: digest {d['week_to']}: {len(d['self_healed'])} mended, {len(d['failed'])} failed, {len(d['open_now'])} open")
+        return 0
     if args.cmd == "corrections-push":
         from . import corrections_push
         corrections_push.run()  # a refusal is stored on the post and retried by the next run; it never turns the run red
@@ -717,6 +760,11 @@ def daily(args):
         desk.scheduled_stories()
     except Exception as e:  # noqa: BLE001  the story slots are extras; the news below must still run
         print(f"scheduled stories failed: {e}")
+    try:
+        from . import aboutstories
+        aboutstories.seed(desk.QUEUE, desk.MEDIA, desk.now, desk._save)  # one-off: the three About stories, queued once
+    except Exception as e:  # noqa: BLE001  an extra, never in the news's way
+        print(f"about stories failed: {e}")
     try:
         desk.data_carousel()
     except Exception as e:  # noqa: BLE001  same: an extra, never in the news's way

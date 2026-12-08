@@ -343,6 +343,8 @@ def _head():
 # A word too long for the column even at the floor (a German compound, a 13-digit figure) breaks inside itself instead,
 # at a size that splits it over two lines at most: it shrank the whole headline to 40 px and still ran off the card.
 # The floor never exceeds data-max (a 38 px report was set at 39).
+# data-floor: the smallest size the search may end on (40 unless a slide with fixed blocks around its report sets lower: the detail
+# slide's report, so its foot keeps the 72 px margin whatever the blocks around it add up to).
 # A headline with data-steps ("96:2,84:2,72:3") is set at the first of those sizes at which it takes no more than that
 # size's lines and its column holds, so the covers of a grid share three sizes instead of one fitted size each. When none
 # fits, a column with data-grow may become that deep at the last size; after that the search below steps down from it.
@@ -368,12 +370,12 @@ for(const[s,n]of steps){most=n;h.style.fontSize=Math.floor(s*0.985)+'px';if(fits
 most=+(h.dataset.lines||99);
 if(!ok&&col.dataset.grow){col.style.maxHeight=col.dataset.grow+'px';ok=fits()}
 if(ok){even();return}}
-const search=()=>{let lo=Math.min(40,+h.dataset.max),hi=+h.dataset.max;while(hi-lo>1){const m=(lo+hi)>>1;h.style.fontSize=m+'px';fits()?lo=m:hi=m}return lo};
+const search=()=>{let lo=Math.min(+(h.dataset.floor||40),+h.dataset.max),hi=+h.dataset.max;while(hi-lo>1){const m=(lo+hi)>>1;h.style.fontSize=m+'px';fits()?lo=m:hi=m}return lo};
 let lo=search();h.style.fontSize=lo+'px';
 if(!fits()){const w=h.textContent.split(/\\s+/).reduce((a,b)=>b.length>a.length?b:a,''),s=document.createElement('span');
 s.textContent=w;s.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font-size:100px';h.appendChild(s);
 const per=s.getBoundingClientRect().width/100;s.remove();h.style.overflowWrap='anywhere';
-h.dataset.max=Math.max(40,Math.min(+h.dataset.max,Math.floor(2*h.clientWidth/per)));lo=search()}
+h.dataset.max=Math.max(+(h.dataset.floor||40),Math.min(+h.dataset.max,Math.floor(2*h.clientWidth/per)));lo=search()}
 h.style.fontSize=Math.floor(lo*0.985)+'px';even()});document.body.setAttribute('data-fitted','1')})</script>"""
 
 

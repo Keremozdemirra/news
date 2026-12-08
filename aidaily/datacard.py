@@ -76,11 +76,11 @@ def image_html(c, day, fonts):
     chart = markets.chart(c["pts"][-30:], 1072, 210, 30)
     unit = f'<small>{E(c["unit"])}</small>' if c["unit"] not in ("", "%") else ""
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{width:{W}px;height:{H}px;background:#fff;color:#111;font-family:'Libre Franklin',Arial,sans-serif;padding:48px 64px 40px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
-.top{{display:flex;justify-content:space-between;align-items:baseline}}.w{{font-weight:800;font-size:36px;letter-spacing:-.055em}}.d{{font-weight:600;font-size:24px;color:#4d4d50}}
-.l{{font-weight:600;font-size:30px;color:#4d4d50;margin-top:22px}}.v{{font-weight:800;font-size:96px;letter-spacing:-.035em;line-height:1}}.v small{{font-size:30px;font-weight:600;margin-left:10px;color:#4d4d50}}
+*{{box-sizing:border-box;margin:0}}body{{width:{W}px;height:{H}px;background:#000;color:#fff;font-family:'Libre Franklin',Arial,sans-serif;padding:48px 64px 40px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
+.top{{display:flex;justify-content:space-between;align-items:baseline}}.w{{font-weight:800;font-size:36px;letter-spacing:-.055em}}.d{{font-weight:600;font-size:24px;color:#b4b4b4}}
+.l{{font-weight:600;font-size:30px;color:#b4b4b4;margin-top:22px}}.v{{font-weight:800;font-size:96px;letter-spacing:-.035em;line-height:1}}.v small{{font-size:30px;font-weight:600;margin-left:10px;color:#b4b4b4}}
 .c{{font-weight:700;font-size:34px;margin-top:6px}}svg{{display:block;width:1072px;height:210px}}
-.b{{display:flex;justify-content:space-between;font-size:20px;color:#5c5c5c;border-top:2px solid #0a0a0a;padding-top:14px}}.b b{{color:#0a0a0a}}</style>
+.b{{display:flex;justify-content:space-between;font-size:20px;color:#a8a8a8;border-top:2px solid #6a6a6a;padding-top:14px}}.b b{{color:#fff}}</style>
 <body><div class="top"><span class="w">boardread.</span><span class="d">The number of the day · {date.fromisoformat(day):%-d %b %Y}</span></div>
 <div><div class="l">{E(c["label"])}, {E(markets.dlabel(c["key"], c["d"]))}</div><div class="v">{E(markets.fmt(c["key"], c["v"]))}{unit}</div><div class="c">{E(change_text(c))}</div></div>
 {chart}<div class="b"><span>{E(source(c))} The most unusual move of the day among the official series.</span><b>boardread.news/card</b></div></body>"""

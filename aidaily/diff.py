@@ -427,7 +427,7 @@ def card_html(p):
     head_ = (p.get("headlines") or [p.get("headline", "")])[0]
     inner = (f'<div style="margin-top:44px;font-size:76px;font-weight:800;line-height:1.02;letter-spacing:-0.03em">Where the reports differ</div>'
              f'<div style="margin-top:20px;font-size:32px;line-height:1.25;color:{T.GREY}">{T.t(head_)}</div>'
-             f'<div style="margin-top:28px;border-top:3px solid {T.BLACK};flex:1;display:flex;flex-direction:column;justify-content:space-evenly">{body}</div>')
+             f'<div style="margin-top:28px;border-top:3px solid {T.TEXT};flex:1;display:flex;flex-direction:column;justify-content:space-evenly">{body}</div>')
     return T._slide({"topic": p.get("topic"), "published": p.get("published", ""), "category": (p.get("categories") or [""])[0]},
                     "Newsroom diff", inner)
 

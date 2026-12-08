@@ -185,7 +185,7 @@ class Features(Tmp):
 
     def test_share_card_page_has_headline_tab_and_address(self):
         h = site.card_html({"headlines": ["Headline here"], "sources": ["CNBC", "FT"], "topic": "Tech"})
-        for s in ("Headline here", "boardread.news", 'class="tab"'):
+        for s in ("Headline here", "boardread.news", "boardread.</div>"):
             self.assertIn(s, h)
         self.assertNotIn("newsrooms", h)  # v3: no count of newsrooms on a card face
         self.assertNotIn("<i class=on>", h)  # coverage is text, not boxes
@@ -369,6 +369,45 @@ class FrontPage(unittest.TestCase):
         self.assertFalse(views.photo_ok(fake("OpenAI corrects GPT-6.2 billing mistake", "AI", 1, 9, photo_file="Virginia Tech - data center.jpg")))
         self.assertFalse(views.photo_ok(fake("FCC clears SpaceX to deploy 1 million satellites", "Tech", 4, 9, photo_file="North America from low orbiting satellite.jpg")))
         self.assertFalse(views.photo_ok(fake("Trump signals tariffs", "Economy", 4, 9, photo_file="", _thumb=False)))
+
+
+class ArtifactSize(unittest.TestCase):
+    """8 Dec 2026: the Pages artifact was 168 MB and grew 1 MB an hour against a 1 GB limit; 77 MB of a 194 MB build were the
+    three structured-data crops of each photo story, which only the JSON-LD names."""
+    NOW = datetime(2026, 12, 8, 12, 0, tzinfo=timezone.utc)
+
+    def test_only_young_stories_get_structured_data_crops(self):
+        from unittest import mock
+        young = {"published": "2026-12-01T10:00:00+00:00"}
+        old = {"published": "2026-11-10T10:00:00+00:00"}
+        with mock.patch.dict(desk.CONFIG, {"site_crop_days": 21}):
+            self.assertTrue(site.wants_crops(young, self.NOW))
+            self.assertFalse(site.wants_crops(old, self.NOW))
+            self.assertTrue(site.wants_crops({"published": ""}, self.NOW))  # no date: keep, never drop on a guess
+        self.assertGreaterEqual(desk.CONFIG["site_crop_days"], 1)
+
+    def test_an_old_story_without_crops_names_its_og_card_in_json_ld(self):
+        p = fake("Old story", "Economy", 3, 9, id="2026-11-10-1000-1", published="2026-11-10T10:00:00+00:00")
+        p.pop("_crops", None)
+        ld = site.article_ld(p, "/news/og/2026-11-10-1000-1.jpg")
+        self.assertEqual(ld["image"], [site.ORIGIN + "/news/og/2026-11-10-1000-1.jpg"])
+
+    def test_the_size_report_names_the_heaviest_folders_and_warns_over_the_limit(self):
+        import io, tempfile
+        from contextlib import redirect_stdout
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "og").mkdir()
+            (Path(d) / "og" / "a.jpg").write_bytes(b"x" * 3_000_000)
+            (Path(d) / "index.html").write_text("x")
+            with mock.patch.dict(desk.CONFIG, {"site_warn_mb": 1}), redirect_stdout(io.StringIO()) as out:
+                self.assertGreater(site.size_report(d), 2)
+            self.assertIn("og 3", out.getvalue())
+            self.assertIn("::warning::site is", out.getvalue())
+            with mock.patch.dict(desk.CONFIG, {"site_warn_mb": 600}), redirect_stdout(io.StringIO()) as out:
+                site.size_report(d)
+            self.assertNotIn("::warning::", out.getvalue())
 
 
 class FrontPhotos(unittest.TestCase):

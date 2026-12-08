@@ -189,23 +189,6 @@ class SafeArea(unittest.TestCase):
 class EdgeCases(unittest.TestCase):
     """Edge-case renders of 2026-12-01: a name the serif subset lacks, a word wider than the column, a 13-digit figure."""
 
-    def test_the_serif_subset_never_draws_a_letter_it_lacks(self):
-        """"Đoković" came out as a c with a loose accent after it: the local Newsreader is Latin-1 only, holds the
-        combining acute, and Chrome decomposed the letter. Its face is limited to what it holds; the rest comes from
-        the full family."""
-        head_ = FL._head()
-        self.assertIn(T.FONTS, head_)                       # the full families, Newsreader among them
-        self.assertIn("family=Newsreader", T.FONTS)
-        self.assertIn(f"unicode-range:{T.NEWSREADER_RANGE}", head_)
-        ranges = []
-        for part in T.NEWSREADER_RANGE.split(","):
-            a, _, b = part.removeprefix("U+").partition("-")
-            ranges.append((int(a, 16), int(b or a, 16)))
-        for ch in "ćčšžđĐşŞğİłŁőű\u0301\u030c":
-            with self.subTest(ch=ch):
-                self.assertFalse(any(a <= ord(ch) <= b for a, b in ranges))
-        for ch in "aZéüøñ’—€":
-            self.assertTrue(any(a <= ord(ch) <= b for a, b in ranges), ch)
 
     def test_the_headline_sits_in_a_column_below_the_line_so_a_caron_has_room(self):
         """The caron of "Šefčovič" touched the meta line above it (2026-11-30-1609-1). v3 hangs the headline under the line in a
@@ -214,7 +197,6 @@ class EdgeCases(unittest.TestCase):
         window["_frame"] = "window"
         html = FL.html(window, "photo")
         self.assertIn("Šefčovič says EU trade ministers met", html)
-        self.assertIn('class="rule"', html)
         self.assertIn("data-fill", html)
         plate = FL.html(story("Šefčovič says EU trade ministers met", "file:///x.jpg", "company"), "photo")   # the plate has its own padding
         self.assertIn("Šefčovič says EU trade ministers met", plate)
@@ -239,6 +221,44 @@ class EdgeCases(unittest.TestCase):
                 with self.subTest(layout=name):
                     off = [p for p in gate.check(page, "feed") if "off the canvas" in p or "clipped" in p]
                     self.assertEqual(off, [])
+
+
+class DetailFoot(unittest.TestCase):
+    """Every slide of a news carousel keeps the desk's 72 px foot (2026-12-08-1028-1 was held with its foot at y 1293 of 1350)."""
+
+    SENT = ("Lawmakers questioned Nvidia General Counsel Tim Teter about the terms Nvidia accepted when it bought Israeli firm Mellanox in 2020. "
+            "China imposed undisclosed conditions on its approval, and they stay binding unless formally lifted. ")
+    STORY = {"title": "Nvidia says it agreed not to move Mellanox tech to US", "headline": "Nvidia says it agreed not to move Mellanox tech to US",
+             "topic": "Business", "company": "Nvidia", "published": "2026-12-08T10:28:35+00:00", "figure": "$6.9B", "source": "BBC"}
+
+    def edges(self, page):
+        import shutil
+        from aidaily import desk, render as R
+        if not (Path(R.CHROME).exists() or shutil.which("google-chrome")):
+            self.skipTest("no Chrome")
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "x.png"
+            R.shoot(page, png, 1080, 1350)
+            return [x for x in desk._gate(page, png, None, "", "") if "edge" in x or "clipped" in x or "overlap" in x]
+
+    def test_the_heaviest_detail_slide_keeps_its_foot_on_both_endings(self):
+        note = "BoardRead's 17th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions."
+        fig = "Nvidia General Counsel Tim Teter told Congress the agreement was made to win China's 2020 approval of the $6.9 billion Mellanox deal."
+        for end in (True, False):
+            page = T.detail(self.STORY, (self.SENT * 3)[:520], ["BBC", "Mint", "Bloomberg", "CNBC"], so_what=note, label="Earlier on BoardRead",
+                            source="BoardRead", end=end, info="Tuesday 8 December 2026 \u00b7 Washington", figure_line=fig)
+            self.assertEqual(self.edges(page), [], f"end={end}")
+
+    def test_the_sources_and_number_slides_keep_their_foot(self):
+        for k in (1, 3, 8):
+            page = T.sources_slide(self.STORY, ["Reuters", "Bloomberg", "Financial Times", "The Wall Street Journal", "Associated Press", "BBC", "CNBC", "Nikkei Asia"][:k], cta=True)
+            self.assertEqual(self.edges(page), [], f"sources k={k}")
+        page = T.number_slide(dict(self.STORY, outlets=["BBC", "Mint"]))
+        if page:
+            self.assertEqual(self.edges(page), [], "number")
+
+    def test_the_report_may_shrink_below_the_headline_floor(self):
+        self.assertIn('data-floor="24"', T.detail(self.STORY, "A report.", ["BBC"]))
 
 
 if __name__ == "__main__":

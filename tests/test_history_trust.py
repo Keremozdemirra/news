@@ -45,7 +45,13 @@ class Derive(unittest.TestCase):
         v = history.derive(self.snaps(("2026-11-26T09:00:00+00:00", "p", post()),
                                       ("2026-11-26T10:46:37+00:00", "fix", post(body="Acme will buy Beta for 5 billion."))), [fix])
         self.assertEqual(v[1]["kind"], "correction")
-        self.assertEqual(v[1]["reason"], "Correction: The sentence is removed.")
+        self.assertEqual(v[1]["reason"], "The sentence is removed.")
+
+    def test_a_correction_is_dated_as_the_corrections_page_dates_it(self):
+        fix = {"id": "x", "time": "2026-11-26T10:00:00+00:00", "right": "Fixed."}
+        v = history.derive(self.snaps(("2026-11-26T09:00:00+00:00", "p", post()),
+                                      ("2026-11-26T10:12:00+00:00", "fix", post(body="Acme will buy Beta for 5 billion."))), [fix])
+        self.assertEqual(v[1]["at"], "2026-11-26T10:00:00+00:00")
 
     def test_a_correction_explains_one_change_only(self):
         fix = {"id": "x", "time": "2026-11-26T10:46:37+00:00", "right": "Fixed."}
@@ -246,7 +252,8 @@ class Pages(Tmp):
         self.assertIn("/s/2026-11-26-0100-1/history/", art)
         hist = (out / "s/2026-11-26-0100-1/history/index.html").read_text()
         self.assertIn("Inserted: </span>Second", hist)
-        self.assertIn("Correction: Fixed text.", hist)
+        self.assertIn("Fixed text.", hist)
+        self.assertNotIn("Why:</b> Correction:", hist)  # the heading already says Correction
         self.assertIn("noindex", hist)
         self.assertNotIn("Changed 1 time", (out / "s/2026-11-26-0000-1/index.html").read_text())
         t = (out / "trust/index.html").read_text()
