@@ -102,6 +102,26 @@ class Frames(unittest.TestCase):
         page = T.story_list("Top five", [f"{WORD} rules on budget"] + [H90] * 4, "1 Dec", lead_photo=self.photo.as_uri(), lead_credit=CREDIT)
         self.assert_clean(page, "story")
 
+    def test_a_label_over_a_bright_photo_carries_its_own_shade_and_never_holds_the_frame(self):
+        """7 Dec 19:40: "TOP 5" over pink blossoms read 3.2:1 and the gate held the Top 5. The label now sits on a soft dark shade of its
+        own, so even a white picture at that height passes for the label."""
+        white = Path(self.tmp.name) / "white.jpg"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=0xffffff:s=1600x1200", "-frames:v", "1", str(white)], check=True)
+        page = T.story_list("Top 5", ["Court hears a challenge"] + [H90] * 4, "7 Dec", lead_photo=white.as_uri(), lead_credit=CREDIT, kicker="Top 5")
+        png = Path(self.tmp.name) / "bright.png"
+        render.shoot(page, png, 1080, 1920)
+        problems = gate.check(page, "story", png)
+        self.assertEqual([p for p in problems if "'Top 5'" in p], [])
+
+    def test_a_proper_name_never_splits_over_two_lines(self):
+        from aidaily import storyfamily as SF
+        got = SF.names_together("US Supreme Court hears parents' challenge to Washington State youth policy")
+        self.assertIn("Washington\u00a0State", got)
+        self.assertIn("Supreme\u00a0Court", got)
+        self.assertIn("John\u00a0Walsh", SF.names_together("Accenture fires John Walsh"))
+        self.assertNotIn("\u00a0", SF.names_together("Tesla ends merger talks with SpaceX"))  # one capitalised word is not a name
+        self.assertIn("Washington\u00a0State", T.story_list("T", ["US Supreme Court hears a Washington State case"] * 3, "7 Dec"))
+
     def light_and_dark(self, frame, file_):
         """The gate's "logo does not show" problems of a cover carrying a near-white and a near-black logo, in one frame."""
         svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100"><rect x="10" y="20" width="280" height="60" fill="{}"/></svg>'

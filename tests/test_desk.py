@@ -1007,7 +1007,8 @@ class Formats(Tmp):
             again = desk.scheduled_stories()
         self.assertEqual(again, [], "a slot must run once")
         self.assertEqual({Path(m).parent.name for m in made}, set(seen))
-        return {k[11:]: v for k, v in seen.items()}
+        # a proper name is set with no-break spaces so it never splits over two lines; a test reads it as the words it is
+        return {k[11:]: v.replace("\u00a0", " ") for k, v in seen.items()}
 
     def run_bigger(self, when):
         """The "Which is bigger?" builder alone: with no pair, the Saturday slot asks Guess the company instead."""
