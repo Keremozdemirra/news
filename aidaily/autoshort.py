@@ -28,6 +28,7 @@ DECODE_W = 128  # wide enough for the small faces of a group photo (measured on 
 HEAD_MIN_AREA, OTHER_MIN_AREA = 0.012, 0.0015  # blob area as a share of the decode: the main head, and any other head-like blob
 NUMBER = re.compile(r"(\$|€|£)?\s?(\d[\d,]*(?:\.\d+)?)\s?(thousand|million|billion|trillion|percent|%)?", re.I)
 SUFFIX = {"thousand": "K", "million": "M", "billion": "B", "trillion": "T"}
+PERSON_FILE = re.compile(r"\b(?:Dr|Mr|Mrs|Ms|Prof|Sen|Rep|Gen|Adm|Gov)\.?\s|portrait|headshot|official photo", re.I)
 MOVES = ["push", "drift_r", "pull", "drift_l"]
 
 
@@ -199,8 +200,8 @@ def gather(post, tmp, fetch=True, story_day=None):
             pic["role"] = post["person_role"]
         if kind == "person":
             mark_faces(pic, True)
-        elif head_boxes(path)[0]:  # a face in a picture of a place or company is someone nobody names (and a label would mislabel it)
-            print(f"autoshort: {file_}: a face in a place picture, left out")
+        elif PERSON_FILE.search(file_):  # a photograph of a person filed for a place or company (a namesake: "Dr Nancy Grace Roman with ...")
+            print(f"autoshort: {file_}: a photograph of a person under a place subject, left out")
             continue
         pics.append(pic)
         if len(pics) >= MAX_PICTURES:

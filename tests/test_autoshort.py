@@ -105,16 +105,21 @@ class Faces(unittest.TestCase):
 
 
 class PlacePictures(unittest.TestCase):
-    def test_a_face_in_a_place_picture_is_left_out_not_labelled_as_the_place(self):
+    def _gather(self, file_):
         with tempfile.TemporaryDirectory() as t:
             f = Path(t) / "src.jpg"
-            skin_image(f, [(240, 80, 150, 190)])
-            post = dict(POST, person="")
+            skin_image(f, [])
             from aidaily import covers, entities, newsshort
-            with mock.patch.object(covers, "cover_photo", side_effect=[(f, "c", "Roman portrait.jpg", "company"), None]), \
+            with mock.patch.object(covers, "cover_photo", side_effect=[(f, "c", file_, "company"), None]), \
                     mock.patch.object(newsshort, "fetch_photo", return_value=(f, "Photo: X, CC0")), \
                     mock.patch.object(entities, "_commons_info", return_value={}):
-                self.assertEqual(A.gather(post, t), [])
+                return A.gather(dict(POST, person=""), t)
+
+    def test_a_photograph_of_a_person_under_a_place_subject_is_left_out_not_labelled_as_the_place(self):
+        self.assertEqual(self._gather("Dr Nancy Grace Roman with Hubble Space Telescope Model (2020).jpg"), [])
+
+    def test_a_building_is_kept(self):
+        self.assertEqual(len(self._gather("RAAF Darwin control tower.jpg")), 1)
 
 
 class Voice(unittest.TestCase):
