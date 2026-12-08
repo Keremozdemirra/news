@@ -12,16 +12,19 @@
  },
  "issue": 65,
  "reported": [
+  "silent-bluesky",
   "silent-instagram",
+  "silent-telegram",
   "silent-threads",
   "step-instagram-account-read",
   "strong-story-held",
   "token-instagram-insights",
+  "wf-site",
   "wf-webcheck"
  ],
  "clear_since": null,
  "active": {
-  "wf-site": "The site workflow failed 30 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47991450299)).",
+  "wf-site": "The site workflow failed 23 times recently ([latest run](https://github.com/Keremozdemirra/news/actions/runs/48002055162)).",
   "wf-webcheck": "The browser checks on the site or the games failed ([latest run](https://github.com/Keremozdemirra/news/actions/runs/47975287634)).",
   "silent-instagram": "Instagram has sent nothing for 65 hours (last at 03 Dec 12:31 UTC); cooling down until 00:00 UTC.",
   "silent-threads": "Threads has sent nothing for 64 hours (last at 03 Dec 14:11 UTC); cooling down until 00:00 UTC.",
