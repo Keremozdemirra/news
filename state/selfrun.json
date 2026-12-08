@@ -1,0 +1,22 @@
+{
+ "events": [
+  {
+   "at": "2026-12-08T20:07:15+00:00",
+   "kind": "healed",
+   "source": "token:threads",
+   "what": "renewed, ends 2027-02-06"
+  },
+  {
+   "at": "2026-12-08T20:07:18+00:00",
+   "kind": "healed",
+   "source": "token:facebook",
+   "what": "stored the Page token in place of the user token; swapped the user token for the Page token, which does not expire"
+  },
+  {
+   "at": "2026-12-08T20:07:20+00:00",
+   "kind": "failed",
+   "source": "token:secrets_pat",
+   "what": "wider than the 1 Dec decision (this repository only): it reaches 39 repositories"
+  }
+ ]
+}
