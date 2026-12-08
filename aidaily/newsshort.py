@@ -917,13 +917,13 @@ def build_silent(spec, out_mp4, tmp=None):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"sfig{k}"))
             continue
         if f"type{k}" in layers:
-            timed.append((layers[f"type{k}"], 0.15, seconds - 0.1, 30))
+            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
         if b["kind"] == "headline":
             timed.append((layers[f"head{k}"], 0.0, seconds - 0.05, 0))
         if f"strap{k}" in layers:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if f"read{k}" in layers:
-            timed.append((layers[f"read{k}"], 0.15, seconds - 0.1, 24))
+            timed.append((layers[f"read{k}"], 0.0, seconds - 0.1, 24))
         beats.append(beat_video(tmp, f"sbeat{k}", {"canvas": cv, "cw": cw, "ch": ch, "base": layers[f"base{k}"]}, move, seconds, timed))
     wav = tmp / "silence.wav"
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{total:.3f}", str(wav)])
@@ -1138,7 +1138,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"fig{k}"))
             continue
         if pic.get("type_text"):
-            timed.append((layers[f"type{k}"], 0.15, seconds - 0.1, 30))
+            timed.append((layers[f"type{k}"], 0.0, seconds - 0.1, 30))
         if k == 0:
             timed.append((layers["headline"], 0.0, min(seconds - 0.05, starts[0] + spoken[0][2] + 0.35), 0))
             if "logo" in layers:

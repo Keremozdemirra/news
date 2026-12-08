@@ -478,13 +478,23 @@ def plan_beats(sentences, post, pics):
     n = len(pics)
     need = [beats_needed(i, t) for i, t in enumerate(sentences)]
     total = sum(need)
+    secs = [est_seconds(t) for t in sentences]
+    candidates = sorted(card_candidates(sentences, post), key=lambda c: ({"figure": 0, "quote": 1, "keypoint": 2}[c[1]], c[0]))
     deficit = max(0, total - n)
-    chosen = []
-    if deficit:
-        seen_kind = set()
-        for cand in sorted(card_candidates(sentences, post), key=lambda c: ({"figure": 0, "quote": 1, "keypoint": 2}[c[1]], c[0])):
-            if len(chosen) < min(deficit, 6, max(1, int(total * 0.3))):
-                chosen.append(cand)
+    # cards are the last resort: at most about 30% of the beats. With too few pictures the beats are not made shorter than the pictures can fill:
+    # the available visuals are spread over the whole running time, each picture holding longer under its slow camera move.
+    allowed = min(deficit, len(candidates), 6, int(total * 0.3))
+    beats = max(1, min(total, n + allowed))
+    if beats < total:
+        need = [1] * len(sentences)
+        extra = max(0, beats - len(sentences))
+        for _ in range(extra):
+            k = max(range(len(sentences)), key=lambda i: secs[i] / need[i])
+            need[k] += 1
+        total = sum(need)
+        deficit = max(0, total - n)
+        allowed = min(deficit, len(candidates), 6, int(total * 0.3))
+    chosen = candidates[:allowed]
     cards = [(k, big, small) for _, k, big, small in chosen]
     anchors = [(anchor_of(pic, sentences), i) for i, pic in enumerate(pics)]
     items = [{"pic": i, "anchor": a} for a, i in anchors] + [{"pic": n + j, "anchor": c[0], "card": True} for j, c in enumerate(chosen)]
