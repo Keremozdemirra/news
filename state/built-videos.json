@@ -49,5 +49,24 @@
    ],
    "credit": "Photo: Jim Porter from Houston, usa, CC BY 2.0, via Wikimedia Commons. Edited | Photo: WhisperToMe, CC0, via Wikimedia Commons"
   }
+ },
+ "2026-12-08-2000-2": {
+  "file": "2026-12-08-2232-short-2026-12-08-2000-2/short.mp4",
+  "lane": "short",
+  "at": "2026-12-08T22:32:33+00:00",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 20.78,
+   "narrated": false,
+   "voice_plan": {
+    "voiced": false,
+    "why": "voice gate: off, no key, the day's voices used or no credits"
+   },
+   "credits": [
+    "Photo: Paul Trafford, CC BY 2.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Paul Trafford, CC BY 2.0, via Wikimedia Commons. Edited"
+  }
  }
 }

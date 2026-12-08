@@ -95,6 +95,24 @@
    "media": "2026-12-08-1825-short-2026-12-08-1806-1",
    "video_id": "yj4eW10Ugcw",
    "url": "https://youtube.com/shorts/yj4eW10Ugcw"
+  },
+  "2026-12-08-2000-2": {
+   "at": "2026-12-08T22:32:31+00:00",
+   "headline": "UK Conservatives pledge to end stamp duty on shares of most companies",
+   "structure": "story",
+   "voice_plan": {
+    "voiced": false,
+    "why": "voice gate: off, no key, the day's voices used or no credits"
+   },
+   "layout": "newsshort",
+   "claim": "",
+   "claim_words": 0,
+   "title": "UK Conservatives pledge to end stamp duty",
+   "recognised": 0,
+   "consequence": true,
+   "media": "2026-12-08-2232-short-2026-12-08-2000-2",
+   "video_id": "AHbnkxmCUhw",
+   "url": "https://youtube.com/shorts/AHbnkxmCUhw"
   }
  },
  "build_date": "2026-11-28",
