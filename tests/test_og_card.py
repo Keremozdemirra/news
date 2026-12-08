@@ -1,0 +1,37 @@
+"""The article's share image (og:image, and the thumb of every Bluesky link card) is the approved full-bleed cover look at
+1200x630, not the white split panel of design v3 (owner, 2026-12-08, the EU/AWS article)."""
+import unittest
+from pathlib import Path
+
+from aidaily import site
+
+POST = {"id": "t-1", "headlines": ["EU puts Azure and Amazon Web Services under Big Tech rules"], "credit": "Photo: A, CC BY 4.0, via Wikimedia Commons",
+        "photo_kind": "company", "topic": "Tech"}
+
+
+class OgCard(unittest.TestCase):
+    def test_photo_fills_the_card_under_a_black_fade_with_white_sans_type(self):
+        html = site.card_html(POST, Path("/tmp/x.jpg"))
+        self.assertIn('class="bg"', html)                         # the photo is the background, full bleed
+        self.assertIn("linear-gradient(to top,#000", html)        # the black fade
+        self.assertIn("boardread.</div>", html)                   # the wordmark, top left
+        self.assertIn("boardread.news", html)
+        self.assertIn("data-credit", html)
+        self.assertIn(f"width:{site.OG_W}px;height:{site.OG_H}px", html)
+        self.assertEqual((site.OG_W, site.OG_H), (1200, 630))
+
+    def test_no_white_panel_no_serif_no_accent(self):
+        html = site.card_html(POST, Path("/tmp/x.jpg")) + site.card_html(POST, None)
+        for old in ("Newsreader", "#FFFFFF", "class=\"tab\"", "class=\"ln\"", "class=\"ph\""):
+            self.assertNotIn(old, html)
+        self.assertNotRegex(html, r"#(?!000\b|fff\b)[0-9a-fA-F]{6}\b")
+
+    def test_without_a_photo_the_headline_stands_on_black(self):
+        html = site.card_html(POST, None)
+        self.assertNotIn('class="bg"', html)
+        self.assertNotIn("data-credit", html)
+        self.assertIn("background:#000", html)
+
+
+if __name__ == "__main__":
+    unittest.main()
