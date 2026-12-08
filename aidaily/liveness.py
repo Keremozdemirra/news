@@ -389,6 +389,8 @@ def instagram_insights_refused(t):
     Before this the refusal was 11-40 error lines a day in the tables and no alarm: 0 of 92 posts had an Instagram
     reach number on 2 Dec 2026 and nobody was told the channel with the most followers was unmeasured. The key starts
     with "token-" so the fixer (fixer.HUMAN_ONLY) never sends a permission to grant to the model."""
+    if not desk.CONFIG.get("instagram_insights_alarm", False):
+        return []  # owner, 8 Dec 2026: Instagram insights are not needed; the refusal stays in checkpoints.json, no line in the health check
     got = (desk._load(desk.STATE / "insights" / "checkpoints.json", {}).get("refused") or {})
     since = desk._stamp(got.get("at", ""))
     if not got:

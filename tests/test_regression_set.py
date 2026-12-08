@@ -109,8 +109,7 @@ class PromptHash(unittest.TestCase):
             self.assertIn(f"known failures came back in the golden set on {report['at'][:10]}: k01", msgs)
             with mock.patch.object(copy, "PROMPT", copy.PROMPT + "\nOne more rule."):
                 self.assertFalse(quality.measured(path))
-                self.assertIn("the writer prompt or model changed since the last golden-set run: run quality-eval",
-                              quality.problems(T, path))
+                self.assertFalse([m for m in quality.problems(T, path) if "run quality-eval" in m])  # the push-triggered run owns it
 
     def test_full_needs_the_local_inputs_and_says_where_they_come_from(self):
         import subprocess

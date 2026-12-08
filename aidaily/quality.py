@@ -192,6 +192,7 @@ def problems(t=None, path=None):
             out.append(f"the golden-set eval has not run since {latest['at'][:10]}")
         if latest.get("known_failures_back"):
             out.append(f"known failures came back in the golden set on {latest['at'][:10]}: {', '.join(latest['known_failures_back'])}")
-        if latest.get("prompt_hash") and latest["prompt_hash"] != prompt_hash():
-            out.append("the writer prompt or model changed since the last golden-set run: run quality-eval")
+        # A changed prompt is no alarm: the quality-eval workflow runs itself on every push that touches copy.py (--if-changed,
+        # measured() above), so the line only stood in the minutes between the push and the run's own commit (20:14 to 20:34 on
+        # 8 Dec 2026, and the release's push is the same case). A run that never happens shows as "has not run since" above.
     return out
