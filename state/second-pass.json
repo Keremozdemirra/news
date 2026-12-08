@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T17:02:38+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T17:34:46+00:00",
-   "checked": 8,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T17:37:11+00:00",
    "checked": 3,
    "held": 0,
@@ -1199,71 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T11:01:56+00:00",
+   "checked": 7,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T11:04:36+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/grand-theft-auto-vi-sparks-china-backlash-over-depiction-of-taiwan-flag",
-   "headline": "Grand Theft Auto VI draws China backlash",
-   "claim": "C",
-   "text": "Grand Theft Auto VI's Taiwan flag draws China backlash",
-   "why": "adds 'Taiwan flag', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-   "headline": "UK foreign minister calls Russian claims",
-   "claim": "C",
-   "text": "UK foreign minister calls Russian claims nonsense",
-   "why": "adds 'nonsense', which H does not say",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2697",
-   "headline": "European Commission allocates €94 million in humanitarian aid to South Sudan",
-   "claim": "C",
-   "text": "EU allocates €94 million in aid to South Sudan",
-   "why": "drops 'humanitarian', broadening the aid described",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
-  {
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "headline": "ECB's Boris Vujčić speaks on the AI opportunity for the euro area",
-   "claim": "H",
-   "text": "ECB's Boris Vujčić speaks on the AI opportunity for the euro area",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
-  {
-   "url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
-   "headline": "Google releases MedGemma 2, an open AI model for healthcare",
-   "claim": "H",
-   "text": "Built on Gemma 4 and trained on medical data, the model's small version runs offline on phones while a larger one runs locally.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-   "headline": "UK foreign minister calls Russian claims",
-   "claim": "H",
-   "text": "Britain and France dismissed as fake a transcript claiming to show their leaders discussing aid plans for Ukraine.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2697",
-   "headline": "European Commission allocates €94 million in humanitarian aid to South Sudan",
-   "claim": "H",
-   "text": "The money, spread across 2026, responds to the humanitarian crisis unfolding in South Sudan.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T11:10:46+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses/",
    "headline": "Customs certifies $128.4 billion in tariff refunds",
@@ -3762,6 +3700,68 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-08T10:27:46+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10963099",
+   "headline": "Hyundai Card probes possible leak of 800,000 merchant records",
+   "claim": "C",
+   "text": "Hyundai Card probes possible leak of 800,000 records",
+   "why": "Drops 'merchant'; records' type no longer stated.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T11:01:56+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
+   "headline": "Germany's far-right AfD misses premier by one vote in first round",
+   "claim": "S2",
+   "text": "The Alternative for Germany won the Saxony-Anhalt state election three months ago but remains three seats short of a majority.",
+   "why": "'three seats' figure not in provided sources.",
+   "verdict": "line dropped",
+   "at": "2026-12-08T11:01:56+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028",
+   "headline": "Democratic donors discuss a White House run for El-Sayed, Axios says",
+   "claim": "C",
+   "text": "Donors discuss El-Sayed White House bid, Axios says",
+   "why": "Drops 'Democratic'; donors now unidentified as Democrats.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T11:01:56+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+   "headline": "US tech futures point to modest rebound",
+   "claim": "C",
+   "text": "US tech set for modest rebound after Nvidia sell-off",
+   "why": "Adds Nvidia sell-off; 'set for' drops futures-based hedge.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T11:01:56+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2719",
+   "headline": "European Commission allocates €167 million to promote EU agri-food in 2027",
+   "claim": "C",
+   "text": "EU allocates €167 million to promote agri-food in 2027",
+   "why": "Actor widened to 'EU'; 'EU agri-food' becomes generic 'agri-food'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T11:01:56+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2719",
+   "headline": "European Commission allocates €167 million to promote EU agri-food in 2027",
+   "claim": "H",
+   "text": "The money will co-fund measures for sustainable, high-quality farm and food products, both within the Union and in markets worldwide.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T11:01:56+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/f1/live-blog/12040/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
+   "headline": "Hakkinen enters F1 Academy for the 2027 season",
+   "claim": "H",
+   "text": "Hakkinen enters F1 Academy for the 2027 season",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T11:04:36+00:00"
   }
  ]
 }

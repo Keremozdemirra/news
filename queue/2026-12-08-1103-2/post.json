@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-08-1103-2",
+ "batch": "2026-12-08-1103",
+ "n": 2,
+ "created": "2026-12-08T11:03:47+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Germany's far-right AfD misses premier by one vote in first round\n\nUlrich Siegmund · Politics\n\nAfD candidate Ulrich Siegmund missed victory by one vote in the first round of voting in the Saxony-Anhalt parliament. A win for AfD candidate Ulrich Siegmund in later rounds would give the far-right party its first state government since World War II.\n\nReported by South China Morning Post; Bloomberg; BBC; The New York Times and 1 more.\nFull article and sources: boardread.news/s/2026-12-08-1103-2\n\nSend this on if you follow German politics.\n\n#siegmund #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-08/german-far-right-fails-in-first-vote-to-secure-state-premiership",
+  "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
+  "https://www.bloomberg.com/news/articles/2026-12-08/german-far-right-moves-to-take-state-power-in-historic-test",
+  "https://www.japantimes.co.jp/news/2026/12/08/world/politics/german-far-right-state-power/",
+  "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+ ],
+ "headlines": [
+  "Germany's far-right AfD misses premier by one vote in first round"
+ ],
+ "cover": "AfD misses premier by one vote in first round",
+ "share_for": "if you follow German politics",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.983,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Ulrich Siegmund",
+ "person_role": "German AfD politician, Saxony-Anhalt lead candidate",
+ "image_query": "Landtag Saxony-Anhalt",
+ "orgs": [
+  "Alternative for Germany",
+  "Saxony-Anhalt"
+ ],
+ "venue": "Landtag of Saxony-Anhalt",
+ "logo_names": [],
+ "dek": "AfD candidate Ulrich Siegmund missed victory by one vote in the first round of voting in the Saxony-Anhalt parliament.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "A win for AfD candidate Ulrich Siegmund in later rounds would give the far-right party its first state government since World War II. Other parties rejected the AfD's bid in the first ballot, and its opponents are working to block it.",
+ "supported": "6de5cf2f2b20",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg",
+  "BBC",
+  "The New York Times",
+  "The Japan Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T09:29:07+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-08T10:06:54+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-08T10:50:15+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
+  "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-08/german-far-right-fails-in-first-vote-to-secure-state-premiership",
+  "https://www.bloomberg.com/news/articles/2026-12-08/german-far-right-moves-to-take-state-power-in-historic-test",
+  "https://www.japantimes.co.jp/news/2026/12/08/world/politics/german-far-right-state-power/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T11:03:47+00:00",
+ "story": ""
+}

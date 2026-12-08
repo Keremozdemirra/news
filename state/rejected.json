@@ -4,16 +4,6 @@
   "n": 2,
   "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
  },
- "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid": {
-  "at": "2026-12-07T10:41:13+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year": {
-  "at": "2026-12-07T10:41:13+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.lemonde.fr/en/economy/article/2026/12/07/eu-eases-merger-rules-in-strategic-shift-to-help-firms-take-on-us-chinese-rivals_6797221_19.html": {
   "at": "2026-12-07T11:13:50+00:00",
   "n": 1,
@@ -155,9 +145,9 @@
   "why": "same event as story 4"
  },
  "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-08T08:45:35+00:00",
-  "n": 6,
-  "why": "repeats recent headline R6"
+  "at": "2026-12-08T11:03:31+00:00",
+  "n": 8,
+  "why": "repeats recent headline R18"
  },
  "https://www.japantimes.co.jp/news/2026/12/08/japan/tokyo-rainfall-record/": {
   "at": "2026-12-08T08:45:35+00:00",
@@ -183,5 +173,25 @@
   "at": "2026-12-08T10:29:05+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704": {
+  "at": "2026-12-08T11:03:31+00:00",
+  "n": 2,
+  "why": "repeats recent headline R8"
+ },
+ "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-08T11:03:31+00:00",
+  "n": 3,
+  "why": "headline: copies a source headline ('uk enforce under 16 social media ban may 2027'), does not fit its slot, not relevan"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/08/world/politics/german-far-right-state-power/": {
+  "at": "2026-12-08T11:03:31+00:00",
+  "n": 3,
+  "why": "same event as story 4"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2723": {
+  "at": "2026-12-08T11:03:31+00:00",
+  "n": 1,
+  "why": "x_post: numbers not in source ['8'], not relevant to the audience"
  }
 }

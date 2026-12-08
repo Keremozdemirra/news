@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-08-1103-3",
+ "batch": "2026-12-08-1103",
+ "n": 3,
+ "created": "2026-12-08T11:03:53+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Capitol Carillonneur (14115208616).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Capitol Carillonneur (14115208616).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
+    "title": "Capitol Carillonneur (14115208616)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Democratic donors discuss a White House run for El-Sayed, Axios says\n\nAbdul El-Sayed · Politics\n\nDonors and strategists discuss readying Michigan Democratic Sen.-elect Abdul El-Sayed, according to two people familiar with the talks. Senate Democratic leader Chuck Schumer's pending retirement gives Alexandria Ocasio-Cortez a clear route to the Senate.\n\nReported by Axios.\nFull article and sources: boardread.news/s/2026-12-08-1103-3\n\nSend this on if you follow Democratic presidential politics.\n\n#elsayed #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028"
+ ],
+ "headlines": [
+  "Democratic donors discuss a White House run for El-Sayed, Axios says"
+ ],
+ "share_for": "if you follow Democratic presidential politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Capitol Carillonneur (14115208616).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Capitol Carillonneur (14115208616).jpg",
+ "score": 8.428,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Abdul El-Sayed",
+ "person_role": "American physician, Michigan Democratic Senator-elect",
+ "image_query": "United States Capitol building",
+ "orgs": [],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "Donors and strategists discuss readying Michigan Democratic Sen.-elect Abdul El-Sayed, according to two people familiar with the talks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Senate Democratic leader Chuck Schumer's pending retirement gives Alexandria Ocasio-Cortez a clear route to the Senate.",
+ "supported": "d46fc0293cfb",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-08T10:30:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Capitol Carillonneur (14115208616).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Capitol Carillonneur (14115208616).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Capitol_Carillonneur_%2814115208616%29.jpg",
+  "title": "Capitol Carillonneur (14115208616)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "held": [
+  "photo 'Capitol Carillonneur (14115208616).jpg' shows nothing the headline or dek names",
+  "photo could not be dropped: its card was not redrawn (visual gate on detail: empty band 18% of the canvas deep)"
+ ]
+}
