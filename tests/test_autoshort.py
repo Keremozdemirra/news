@@ -162,6 +162,15 @@ class DataBeats(unittest.TestCase):
         self.assertEqual(c[0][2], (51.5, -0.1, "London"))
         self.assertFalse([x for x in A.card_candidates(["Hook line here.", "Second line goes here."], {"headlines": ["x"], "dek": "", "person": ""}) if x[1] == "map"])
 
+    def test_a_city_named_inside_a_longer_name_is_still_found_for_the_map(self):
+        from aidaily import entities as E
+        sents = ["The plan won backing from the London Stock Exchange.", "Leaders want support in the City of London."]
+
+        def fake(name):
+            return (51.5, -0.12, "London") if name == "London" else None
+        with mock.patch.object(A, "place_coords", side_effect=fake), mock.patch.object(E, "headline_names", side_effect=lambda line, skip=(): ["London Stock Exchange"] if "Exchange" in line else ["City", "London"]):
+            self.assertEqual(A.map_for({"headlines": ["x"]}, sents), (51.5, -0.12, "London", 1))
+
     def test_place_coordinates_come_from_wikidata_for_settlements_only(self):
         from aidaily import entities as E
         claims = {"P625": [{"mainsnak": {"datavalue": {"value": {"latitude": 51.5, "longitude": -0.12}}}}], "P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q515"}}}}]}

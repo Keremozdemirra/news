@@ -632,12 +632,14 @@ def map_for(post, sentences):
     from . import entities as E
     seen = set()
     for i, line in enumerate(sentences):
-        for nm in E.headline_names(line, skip=seen):
+        for nm in E.headline_names(line):   # (no skip list: it would hide "London" behind "London Stock Exchange")
+            if nm in seen:
+                continue
             seen.add(nm)
             got = place_coords(nm)
             if got:
                 return (*got, i)
-            if len(seen) >= 6:
+            if len(seen) >= 8:
                 return None
     return None
 
