@@ -35,3 +35,22 @@ class OgCard(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AddedLine(unittest.TestCase):
+    def post(self, url):
+        from aidaily import contribution
+        c = {"type": "earlier", "label": "Earlier on BoardRead", "text": "On 2 Dec: a report.", "source": "BoardRead", "url": url}
+        return {"id": "p", "contribution": c}
+
+    def test_a_link_to_an_earlier_page_the_build_lacks_is_dropped_but_the_text_stays(self):
+        from unittest import mock
+        url = f"{site.SITE}/s/2026-12-02-1446-4/"
+        with mock.patch("aidaily.contribution.stored", side_effect=lambda p: p["contribution"]):
+            gone = site.added_line(self.post(url), rows=[{"id": "other"}])
+            here = site.added_line(self.post(url), rows=[{"id": "2026-12-02-1446-4"}])
+            unknown = site.added_line(self.post(url))
+        self.assertNotIn("<a ", gone)
+        self.assertIn("On 2 Dec: a report.", gone)
+        self.assertIn(f'href="{url}"', here)
+        self.assertIn(f'href="{url}"', unknown)

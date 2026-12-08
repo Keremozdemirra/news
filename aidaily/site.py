@@ -1500,7 +1500,7 @@ def process_line(p):
             f'<a href="{BASE}/corrections/">Corrections</a></p>')
 
 
-def added_line(p):
+def added_line(p, rows=None):
     """What BoardRead added to the newsrooms' report, above the fold: the contribution the desk stored on the post (a figure
     from a primary source, the official series, an earlier BoardRead report, or the checked "why it matters" line), with
     its named source. Nothing when the post carries none: the line is never made up here."""
@@ -1508,7 +1508,11 @@ def added_line(p):
     c = contribution.stored(p)
     if not c:
         return ""
-    src = (f' <a href="{E(c["url"])}" rel="noopener" target="_blank">{E(c["source"])}</a>' if c.get("url") and c.get("source") else "")
+    # an earlier BoardRead report is linked only while its page is on this build: 2026-12-07-1227-7 linked /s/2026-12-02-1446-4/,
+    # which answered 404, and the nightly browser check was red four nights on it
+    own = re.fullmatch(re.escape(SITE) + r"/s/([^/]+)/?", c.get("url") or "")
+    gone = bool(own and rows is not None and own.group(1) not in {r["id"] for r in rows})
+    src = (f' <a href="{E(c["url"])}" rel="noopener" target="_blank">{E(c["source"])}</a>' if c.get("url") and c.get("source") and not gone else "")
     return f'<p class="added"><b>{E(c["label"])}.</b> {E(c["text"].strip())}{src}</p>'
 
 
@@ -1573,7 +1577,7 @@ def story(p, rows, cos=None, counts=None, ppl=None):
     body = f"""<article class="art">
 <header class="art-head"><a class="kick" href="{BASE}{topic_path(topic(p))}">{E(topic(p))}</a>
 <h1>{ph('h', 0, p['headlines'][0])}</h1>{f'<p class="dek">{ph("d", 0, p["dek"])}</p>' if (p.get("dek") or "").strip() else ""}
-<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{process_line(p)}{added_line(p)}{notes}{history.badge(p, BASE)}</header>
+<div class="mt art-meta"><span class="by">By <a href="{BASE}/about/">BoardRead</a></span><time datetime="{iso(p['published'])}">{when(p['published'])}</time><span>{cover(p)}</span>{company}</div>{sources}{primary}{process_line(p)}{added_line(p, rows)}{notes}{history.badge(p, BASE)}</header>
 {fig}
 <div class="art-body">{f'<section class="happened" aria-labelledby="wh"><h2 id="wh" class="lab">What happened</h2><div class="body">{paras}</div></section>' if paras else ""}{bynum}{prov.notes() if prov else ""}{diff.box(p)}
 {how_made(p, counts)}
