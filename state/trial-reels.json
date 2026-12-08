@@ -45,5 +45,9 @@
   ],
   "reset_at": "2026-12-08T20:14:02+00:00",
   "reset_why": "trial refused: POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthExcepti"
+ },
+ "failed_ticks": {
+  "day": "2026-12-08",
+  "n": 1
  }
 }
