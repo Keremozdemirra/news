@@ -39,6 +39,9 @@ def main(argv):
             continue
         if cut:
             shutil.copy(cut, out / cut.name)
+            on_stage = cutout.make(photo, stage=True)   # the matte for a subject staged on a dark field (cards._scene_logo)
+            if on_stage:
+                shutil.copy(on_stage, out / on_stage.name)
             made += 1
             print(f"cutouts: {post['id']}: {cut.name}")
         else:
