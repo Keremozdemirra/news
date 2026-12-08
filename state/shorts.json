@@ -78,6 +78,23 @@
    "media": "2026-12-08-1456-short-2026-12-08-1400-1",
    "video_id": "a_d8JD7EFAU",
    "url": "https://youtube.com/shorts/a_d8JD7EFAU"
+  },
+  "2026-12-08-1806-1": {
+   "at": "2026-12-08T18:25:08+00:00",
+   "headline": "JPMorgan says it finds no evidence of data breach",
+   "structure": "story",
+   "narrated": true,
+   "voice": "CpGtoGY8SdJ5zkY4HAjX",
+   "layout": "newsshort",
+   "lane": "Tech & security",
+   "claim": "",
+   "claim_words": 0,
+   "title": "JPMorgan says it finds no evidence of data breach",
+   "recognised": 2,
+   "consequence": true,
+   "media": "2026-12-08-1825-short-2026-12-08-1806-1",
+   "video_id": "yj4eW10Ugcw",
+   "url": "https://youtube.com/shorts/yj4eW10Ugcw"
   }
  },
  "build_date": "2026-11-28",
