@@ -479,7 +479,7 @@ def card_candidates(sentences, post):
             continue
         ch = change_of(text)
         if ch and not fig:  # a bar for a number change, in place of the plain figure of the same line
-            out.append((i, "bars", ch, ""))
+            out.append((i, "bars", (*ch, *(("PREVIOUS", "REVISED") if re.search(r"revis", text, re.I) else ("BEFORE", "NOW"))), ""))
             fig = True
             continue
         q = QUOTED.search(text)

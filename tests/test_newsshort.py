@@ -180,6 +180,36 @@ class MotionGraphics(unittest.TestCase):
                 self.assertGreater(ym, 200, at_)             # the wordmark and the figures are on every frame
             self.assertLess(fr[0][1], fr[-1][1])             # the bars grow: the frame gets brighter
 
+    def test_the_bars_fill_the_lower_frame_and_the_small_one_stays_visible_with_an_extreme_ratio(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            mp4 = N.bars_beat(t, "60,000", "3,000", 4.0, "bars", labels=("PREVIOUS", "REVISED"))
+            # the lower two thirds are not empty: white bars and the numbers stand in them
+            low = self._frames(mp4, fps=4, crop="1080:960:0:960")
+            for at_, ya, ym in low[4:]:
+                self.assertGreater(ym, 200, at_)
+            last = Path(t) / "last.png"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.2", "-i", str(mp4), "-frames:v", "1", str(last)], check=True)
+            x0 = N.LEFT + (N.TEXT_W - (2 * N.BAR_W + N.BAR_GAP)) // 2
+            import re
+            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(last), "-vf", f"crop={N.BAR_W}:{N.BAR_MIN - 8}:{x0 + N.BAR_W + N.BAR_GAP}:{N.BAR_BASE - N.BAR_MIN + 4},signalstats,metadata=print:file=-",
+                                "-frames:v", "1", "-f", "null", "-"], capture_output=True, text=True)
+            ymin = float(re.search(r"YMIN=([\d.]+)", r.stdout + r.stderr).group(1))
+            self.assertGreater(ymin, 200)                        # the whole patch inside the small bar is white: a bar, not a sliver
+            self.assertGreaterEqual(N.BAR_MIN, 60)
+
+    def test_the_change_line(self):
+        self.assertEqual(N.change_line("60,000", "3,000"), "\u221295%")
+        self.assertEqual(N.change_line("2.9%", "3.2%"), "+0.3 pts")
+        self.assertEqual(N.change_line("100", "107"), "+7.0%")
+        self.assertEqual(N.change_line("up", "3"), "")
+
+    def test_the_numbers_count_up_with_their_format(self):
+        self.assertEqual(N._scaled("60,000", 0.5), "30,000")
+        self.assertEqual(N._scaled("$3.2bn", 1.0), "$3.2bn")
+        self.assertEqual(N._scaled("4.85%", 0.0), "0.00%")
+
     def test_a_bar_needs_two_numbers(self):
         import tempfile
         with tempfile.TemporaryDirectory() as t:

@@ -917,7 +917,7 @@ def build_silent(spec, out_mp4, tmp=None):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"sfig{k}"))
             continue
         if pic.get("bars") or pic.get("map"):
-            vid = bars_beat(tmp, *pic["bars"], seconds, f"sbars{k}") if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"smap{k}")
+            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"sbars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"smap{k}")
             if vid:
                 beats.append(vid)
                 continue
@@ -1043,28 +1043,61 @@ def _number(text):
     return float(m.group(0).replace(",", "")) if m else None
 
 
-def bars_beat(tmp, a, b, seconds, name, kicker="THE CHANGE"):
-    """A bar for a number change as motion: two horizontal bars grow from zero to scale, the earlier value dim and the new one white, each with its
-    value at the end. a and b are the figures as the story writes them ("4.6%", "$3.2 billion"). Returns an MP4 of `seconds`, or None when either
-    is not a number."""
+def _scaled(text, g):
+    """`text` ("3,000", "$3.2bn", "4.85%") with its number scaled by g (0..1), keeping the prefix, the suffix, the comma style and the decimals."""
+    m = FIGURE.match(text)
+    if not m:
+        return text
+    val = float(m.group(2).replace(",", "")) * g
+    dec = len(m.group(2).split(".")[1]) if "." in m.group(2) else 0
+    shown = f"{val:,.{dec}f}" if "," in m.group(2) else f"{val:.{dec}f}"
+    return f"{m.group(1)}{shown}{m.group(3)}"
+
+
+def change_line(a, b):
+    """The change between two figures in large type: a percentage ("\u221295%"), or points when both are percentages ("+0.25 pts")."""
+    na, nb = _number(a), _number(b)
+    if not na or not nb:
+        return ""
+    if "%" in a and "%" in b:
+        d = nb - na
+        return f"{'+' if d > 0 else chr(0x2212)}{abs(d):.2f}".rstrip("0").rstrip(".") + " pts"
+    pct = (nb - na) / na * 100
+    body = f"{abs(pct):.0f}" if abs(pct) >= 10 else f"{abs(pct):.1f}"
+    return f"{'+' if pct > 0 else chr(0x2212)}{body}%"
+
+
+BAR_TOP, BAR_BASE, BAR_W, BAR_GAP, BAR_MIN = 820, 1440, 300, 80, 76   # the bars stand on a shared baseline in the lower third, inside the safe zone
+
+
+def bars_beat(tmp, a, b, seconds, name, labels=("BEFORE", "NOW"), kicker="THE CHANGE"):
+    """A number change as a full-frame motion graphic: two vertical bars side by side on a shared baseline, the earlier one dim and the new one
+    white, growing together while their numbers count up (headline scale); a label under each, the change in large type above. The smaller bar
+    never drops below BAR_MIN px, so an extreme ratio (60,000 against 3,000) keeps both visible. Inside the 9:16 safe zone. Returns an MP4 of
+    `seconds`, or None when either figure is not a number."""
     na, nb = _number(a), _number(b)
     if not na or not nb or max(na, nb) <= 0:
         return None
-    steps, count = 14, min(1.3, max(seconds - 0.8, 0.5))
-    full = TEXT_W - 40
+    steps, count = 14, min(1.4, max(seconds - 0.8, 0.5))
+    x0 = LEFT + (TEXT_W - (2 * BAR_W + BAR_GAP)) // 2
+    top_h = BAR_BASE - BAR_TOP
+    change = change_line(a, b)
 
     def frame(j):
         g = _ease(j, steps)
-        wa, wb = max(8, int(full * na / max(na, nb) * g)), max(8, int(full * nb / max(na, nb) * g))
+        ha, hb = max(BAR_MIN * g, top_h * na / max(na, nb) * g), max(BAR_MIN * g, top_h * nb / max(na, nb) * g)
+        xa, xb = x0, x0 + BAR_W + BAR_GAP
         body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
                 f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
-                f'<div class=a style="left:{LEFT}px;top:620px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">{T.e(kicker)}</div>'
-                f'<div class=a style="left:{LEFT}px;top:700px;font-size:34px;font-weight:700;letter-spacing:.12em;color:rgba(255,255,255,.6)">BEFORE</div>'
-                f'<div class=a style="left:{LEFT}px;top:750px;width:{wa}px;height:96px;background:rgba(255,255,255,.35)"></div>'
-                f'<div class=a style="left:{LEFT}px;top:866px;font-size:84px;font-weight:800;letter-spacing:-0.03em;color:rgba(255,255,255,.7)">{T.e(a)}</div>'
-                f'<div class=a style="left:{LEFT}px;top:1040px;font-size:34px;font-weight:700;letter-spacing:.12em;color:rgba(255,255,255,.9)">NOW</div>'
-                f'<div class=a style="left:{LEFT}px;top:1090px;width:{wb}px;height:96px;background:#fff"></div>'
-                f'<div class=a style="left:{LEFT}px;top:1206px;font-size:112px;font-weight:800;letter-spacing:-0.04em">{T.e(b)}</div>')
+                f'<div class=a style="left:{LEFT}px;top:450px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">{T.e(kicker)}</div>'
+                + (f'<div class=a style="left:{LEFT}px;top:490px;width:{TEXT_W}px;font-size:128px;font-weight:800;letter-spacing:-0.04em;line-height:1">{T.e(change)}</div>' if change else "")
+                + f'<div class=a style="left:{xa}px;top:{BAR_BASE - ha:.0f}px;width:{BAR_W}px;height:{ha:.0f}px;background:rgba(255,255,255,.32)"></div>'
+                f'<div class=a style="left:{xb}px;top:{BAR_BASE - hb:.0f}px;width:{BAR_W}px;height:{hb:.0f}px;background:#fff"></div>'
+                f'<div class=a style="left:{xa}px;top:{BAR_BASE - ha - 150:.0f}px;width:{BAR_W}px;font-size:{128 if len(a) <= 7 else 100}px;font-weight:800;letter-spacing:-0.04em;color:rgba(255,255,255,.72);white-space:nowrap">{T.e(_scaled(a, g))}</div>'
+                f'<div class=a style="left:{xb}px;top:{BAR_BASE - hb - 170:.0f}px;width:{BAR_W}px;font-size:{160 if len(b) <= 6 else 120}px;font-weight:800;letter-spacing:-0.04em;white-space:nowrap">{T.e(_scaled(b, g))}</div>'
+                f'<div class=a style="left:{xa}px;top:{BAR_BASE + 28}px;width:{BAR_W}px;font-size:32px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.65)">{T.e(labels[0].upper())}</div>'
+                f'<div class=a style="left:{xb}px;top:{BAR_BASE + 28}px;width:{BAR_W}px;font-size:32px;font-weight:700;letter-spacing:.1em">{T.e(labels[1].upper())}</div>'
+                f'<div class=a style="left:{x0 - 20}px;top:{BAR_BASE}px;width:{2 * BAR_W + BAR_GAP + 40}px;height:3px;background:rgba(255,255,255,.4)"></div>')
         png = Path(tmp) / f"{name}-f{j}.png"
         CV.shoot_layer(page(body), png, W, H)
         return png
@@ -1109,7 +1142,7 @@ def map_beat(tmp, lat, lon, label, seconds, name, rings=None):
         paths = "".join("M" + "L".join(pt(x, y) for x, y in r) + "Z" for r in rings)
         ring = 16 + 70 * (1 - _ease(j, steps))
         body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:{CARD_BG}"></div>'
-                f'<svg class=a style="left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><path d="{paths}" fill="#2b2d33" stroke="#3a3d45" stroke-width="1.5"/>'
+                f'<svg class=a style="left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><path d="{paths}" fill="#4b4f59" stroke="#7a808c" stroke-width="1.2" stroke-opacity=".7"/>'
                 f'<circle cx="{W / 2}" cy="{cy}" r="{ring:.1f}" fill="none" stroke="#fff" stroke-width="3" opacity=".55"/><circle cx="{W / 2}" cy="{cy}" r="16" fill="#fff"/></svg>'
                 f'<div class=a style="left:{LEFT}px;top:{WORDMARK_TOP}px;font-size:52px;font-weight:800;letter-spacing:-0.035em">boardread.</div>'
                 f'<div class=a style="left:{LEFT}px;top:1210px;width:{TEXT_W}px;font-size:30px;font-weight:700;letter-spacing:.18em;color:rgba(255,255,255,.7)">THE PLACE</div>'
@@ -1245,7 +1278,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
             beats.append(figure_beat(tmp, pic["figure"], pic.get("small", ""), seconds, f"fig{k}"))
             continue
         if pic.get("bars") or pic.get("map"):  # a bar for a change, a pin for a place: their own motion too
-            vid = bars_beat(tmp, *pic["bars"], seconds, f"bars{k}") if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"map{k}")
+            vid = bars_beat(tmp, pic["bars"][0], pic["bars"][1], seconds, f"bars{k}", labels=pic["bars"][2:4] or ("BEFORE", "NOW")) if pic.get("bars") else map_beat(tmp, *pic["map"], seconds, f"map{k}")
             if vid:
                 beats.append(vid)
                 continue
