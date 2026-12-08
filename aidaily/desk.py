@@ -5085,7 +5085,11 @@ def web_social(factories=None):
         ready = [(p, path) for p, path in web
                  if (p.get("score") or 0) >= social_floor(name) and (_stamp(p.get("published", "")) or cut) > cut
                  and not _slot_done(p, name) and not platform_skip(p, name)
-                 and not (name == "facebook" and platforms.facebook_skip(p))]
+                 and not (name == "facebook" and platforms.facebook_skip(p))
+                 # Telegram, Threads and Facebook carry the post's own card.jpg; a card drawn before the current cover system is the old look
+                 # (2026-12-08-2000-2, render 5, went to Telegram at 21:00 in the serif plate). Bluesky's image is the site's share card,
+                 # drawn by every site build in the current system.
+                 and (name == "bluesky" or int(p.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION)]
         # hours where web posts earned clearly less on Threads and Bluesky (weekly insights, at most six a day) wait,
         # except a breaking story
         if quiet and name in WEB_PLATFORMS:
