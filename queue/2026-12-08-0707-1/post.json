@@ -111,5 +111,29 @@
  },
  "status": "web",
  "published": "2026-12-08T07:07:32+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "threads": {
+   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ADq-rhiy9i3WHynsttRKZtj\"}}",
+   "checked": "2026-12-08T10:40:29+00:00",
+   "checks": 1
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n45nwfgvih24",
+   "url": "https://bsky.app/profile/boardread.news/post/3n45nwfgvih24",
+   "at": "2026-12-08T10:40:32+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "143",
+   "url": "https://t.me/boardread/143",
+   "at": "2026-12-08T10:40:33+00:00",
+   "format": "photo"
+  },
+  "facebook": {
+   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ACMq9fV3CCzYv8ufsE_fQ4E\"}}",
+   "checked": "2026-12-08T10:40:38+00:00",
+   "checks": 1
+  }
+ }
 }
