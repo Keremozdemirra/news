@@ -140,36 +140,88 @@ class Voice(unittest.TestCase):
         with mock.patch.object(A, "cfg", return_value=" abc123 "):
             self.assertEqual(A.voice_id(), "abc123")
 
-    def test_narration_needs_the_switch_a_key_and_room_in_the_day_s_plan(self):
+    def test_narration_needs_the_switch_a_key_room_in_the_plan_and_credit(self):
         from aidaily import voice
         with mock.patch.object(voice, "on", return_value=False):
             self.assertFalse(A.voice_wanted())
         with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value=""):
             self.assertFalse(A.voice_wanted())
         with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
-                mock.patch.object(A, "cfg", return_value=2), mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
+                mock.patch.object(voice, "credits_ok", return_value=False), mock.patch.object(A, "cfg", return_value=2), \
+                mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
+            self.assertFalse(A.voice_wanted())
+        with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
+                mock.patch.object(voice, "credits_ok", return_value=True), mock.patch.object(A, "cfg", return_value=2), \
+                mock.patch.object(shorts, "_state", return_value={"attempted": {}}):
             self.assertTrue(A.voice_wanted())
 
-    def test_the_plan_s_daily_cap_stops_the_new_look(self):
+    def test_the_plan_s_daily_cap_stops_the_voice_not_the_short(self):
         from aidaily import desk, voice
         today = f"{desk.now():%Y-%m-%d}T09:00:00"
         state = {"attempted": {"a": {"narrated": True, "at": today}, "b": {"narrated": True, "at": today}}}
         with mock.patch.object(voice, "on", return_value=True), mock.patch.object(voice, "api_key", return_value="k"), \
-                mock.patch.object(A, "cfg", return_value=2), mock.patch.object(shorts, "_state", return_value=state):
+                mock.patch.object(voice, "credits_ok", return_value=True), mock.patch.object(A, "cfg", return_value=2), \
+                mock.patch.object(shorts, "_state", return_value=state):
             self.assertFalse(A.voice_wanted())
 
 
+class Silent(unittest.TestCase):
+    def test_a_silent_sentence_keeps_its_reading_time_through_the_pipeline(self):
+        from aidaily import newsshort as N
+        with tempfile.TemporaryDirectory() as t:
+            out = N.speak_all(t, ["The bank held rates on Tuesday.", "Inflation remains too high."], "", N.silent_speak)
+        self.assertEqual(len(out), 2)
+        self.assertTrue(all(secs > 1.0 for _, _, secs in out))      # not trimmed away as silence
+        words = out[0][1]
+        self.assertEqual([w for w, _, _ in words], "The bank held rates on Tuesday.".split())
+        self.assertTrue(all(b > a for _, a, b in words))
+
+    def test_with_no_voice_the_short_is_built_in_the_same_look_silent(self):
+        from aidaily import newsshort as N
+        seen = {}
+
+        def fake_build(spec, out, key, tmp=None, speak_fn=None, keep=False):
+            seen["speak"], seen["spec"] = speak_fn, spec
+            return {"seconds": 20.0, "beats": [(0.0, 20.0, 0)]}
+        pic = {"path": Path("p.jpg"), "credit": "Photo: X, CC0", "kind": "place", "name": "a.jpg"}
+        with mock.patch.object(A, "voice_wanted", return_value=False), mock.patch.object(A, "gather", return_value=[pic]), \
+                mock.patch.object(N, "build", fake_build):
+            info = {}
+            A.build(POST, "/tmp/never-written.mp4", info=info, script="One sentence here. Another sentence here.")
+        self.assertIs(seen["speak"], N.silent_speak)
+        self.assertFalse(seen["spec"]["voiced"])                # no "Voice: AI" credit on a silent Short
+        self.assertFalse(info["narrated"])
+        self.assertNotIn("voice", info)
+
+    def test_a_failed_voice_falls_back_to_the_same_look_silent(self):
+        from aidaily import newsshort as N
+        calls = []
+
+        def fake_build(spec, out, key, tmp=None, speak_fn=None, keep=False):
+            calls.append(speak_fn)
+            if speak_fn is not silent:
+                raise RuntimeError("text-to-speech refused (401)")
+            return {"seconds": 20.0, "beats": [(0.0, 20.0, 0)]}
+        silent = N.silent_speak
+        pic = {"path": Path("p.jpg"), "credit": "Photo: X, CC0", "kind": "place", "name": "a.jpg"}
+        with mock.patch.object(A, "voice_wanted", return_value=True), mock.patch.object(A, "gather", return_value=[pic]), \
+                mock.patch.object(N, "build", fake_build), mock.patch("aidaily.voice.api_key", return_value="k"):
+            info = {}
+            A.build(POST, "/tmp/never-written.mp4", info=info, script="One sentence here. Another sentence here.")
+        self.assertEqual(len(calls), 2)
+        self.assertFalse(info["narrated"])
+
+
 class RunPath(unittest.TestCase):
-    def test_a_single_story_takes_the_new_look_and_the_brief_keeps_its_own_builder(self):
-        with mock.patch.object(A, "voice_wanted", return_value=True):
-            self.assertTrue(shorts.autoshort_wanted({"structure": "story"}))
-            self.assertFalse(shorts.autoshort_wanted({"structure": "brief"}))
-            self.assertFalse(shorts.autoshort_wanted({"structure": "data"}))
-        with mock.patch.object(A, "voice_wanted", return_value=False):
-            self.assertFalse(shorts.autoshort_wanted({"structure": "story"}))
+    def test_every_single_story_structure_takes_the_new_look_and_only_storyless_jobs_keep_theirs(self):
+        for structure in ("story", "quote", "explainer", "anything"):
+            self.assertTrue(shorts.autoshort_wanted({"structure": structure}))
+        for structure in ("brief", "data", "replay", "lasttime"):
+            self.assertFalse(shorts.autoshort_wanted({"structure": structure}))
 
     def test_a_post_with_no_usable_picture_is_set_aside_not_a_crash(self):
-        with mock.patch.object(A, "gather", return_value=[]), mock.patch.object(A.voice if hasattr(A, "voice") else __import__("aidaily.voice", fromlist=["x"]), "api_key", return_value="k"):
+        with mock.patch.object(A, "gather", return_value=[]), mock.patch("aidaily.voice.api_key", return_value="k"), \
+                mock.patch.object(A, "voice_wanted", return_value=False):
             with self.assertRaises(shorts.PostRefused):
                 A.build(POST, "/tmp/never.mp4", script="One sentence here. Another sentence here.")
 

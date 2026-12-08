@@ -891,12 +891,9 @@ def keep_copy(mp4, key):
 
 
 def autoshort_wanted(job):
-    """A single-story Short takes the autoshort look when narration is on, a key is set and today's narrated count is under the plan;
-    the brief, the number of the day, the replay and a silent Short keep their own builders."""
-    if job.get("structure") in ("brief", "data", "replay", "lasttime"):
-        return False
-    from . import autoshort
-    return autoshort.voice_wanted()
+    """Every single-story Short takes the newsshort look (autoshort.py), voiced or silent (8 Dec 2026: the owner wants no old look
+    uploaded). The brief, the number of the day and the last-time Short have no story of their own; the replay is rebuilt from a past Short."""
+    return job.get("structure") not in ("brief", "data", "replay", "lasttime")
 
 
 def run(http=_http, render=build):
@@ -941,9 +938,7 @@ def run(http=_http, render=build):
                     from . import autoshort
                     mp4, credit = autoshort.build(post, out, structure=job["structure"], avoid=last_layout, info=info)
                 elif render is build:
-                    from . import shortforms as SF
-                    clip = choose_footage(post, SF.MAX_SECONDS)
-                    mp4, credit = build(post, out, clip=clip, structure=job["structure"], avoid=last_layout, info=info)
+                    raise ValueError(f"no Short in the old look is uploaded (structure {job['structure']})")
                 else:
                     mp4, credit = render(post, out)
                 spec = CV.audit_file(mp4, "reel") if Path(mp4).stat().st_size else ["empty file"]

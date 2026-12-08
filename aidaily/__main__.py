@@ -443,7 +443,7 @@ def main(argv=None):
             import json as _json
             from . import desk as _desk
             post = _json.loads((_desk.QUEUE / args.post / "post.json").read_text())
-            if args.auto or shorts.autoshort_wanted({"structure": "story"}):
+            if True:  # the old reelcard look is never rendered for a story (8 Dec 2026)
                 from . import autoshort
                 info = {}
                 out, credit = autoshort.build(post, args.out or f"{args.post}-short.mp4", info=info)

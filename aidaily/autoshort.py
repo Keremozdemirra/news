@@ -37,15 +37,19 @@ def cfg(name, default):
 
 
 def voice_wanted():
-    """Narration is on (growth.shorts_voice), the key is in the environment (or this Mac's keychain), and today's narrated Shorts are
-    under growth.shorts_voice_per_day. The key is read, never written; nothing here stores or logs it."""
+    """Narration is on (growth.shorts_voice), the key is in the environment (or this Mac's keychain), today's narrated Shorts are under
+    growth.shorts_voice_per_day, and the month's characters have room (voice.credits_ok). The key is read, never written or logged.
+    When any of these fails the Short is made in the same look, silent."""
     from . import shorts
     from . import voice
     if not voice.on():
         return False
     day = f"{desk.now():%Y-%m-%d}"
     done = sum(1 for v in shorts._state().get("attempted", {}).values() if v.get("narrated") and (v.get("at") or "").startswith(day))
-    return done < int(cfg("shorts_voice_per_day", 1)) and bool(voice.api_key())
+    if done >= int(cfg("shorts_voice_per_day", 1)):
+        return False
+    key = voice.api_key()
+    return bool(key) and bool(voice.credits_ok(key))
 
 
 def voice_id():
@@ -259,14 +263,13 @@ def spec_for(post, pics, sentences):
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
           speak_fn=None, write=None):
     """Render a queued post as a newsshort Short. Returns (path, credit) like shorts.build; raises shorts.PostRefused when the post has
-    no usable picture at all or no copy. Narration is part of this look: the caller checks voice_wanted() first."""
+    no usable picture at all or no copy. Voiced when voice_wanted(), else the same look silent (captions from the script or the published copy)."""
     from . import shorts
     from . import voice
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg not found")
-    key = voice.api_key()
-    if not key and speak_fn is None:
-        raise RuntimeError("no ElevenLabs key")
+    voiced = speak_fn is None and (narrate if narrate is not None else voice_wanted())
+    key = voice.api_key() if voiced else ""
     out_mp4 = Path(out_mp4)
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     sentences = script_for(post, script, write)
@@ -278,12 +281,20 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         if not pics:
             raise shorts.PostRefused("no picture of the story's subject under CC0, CC BY or public domain")
         spec = spec_for(post, pics, sentences)
+        spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
         N.VOICE_ID = voice_id_ or voice_id()
-        built = N.build(spec, out_mp4, key, tmp=tmp / "work", speak_fn=speak_fn or N.speak)
+        try:
+            built = N.build(spec, out_mp4, key, tmp=tmp / "work", speak_fn=speak_fn or (N.speak if voiced else N.silent_speak))
+        except Exception as e:  # noqa: BLE001  a refused or failed voice never costs the Short: the same look, silent
+            if not voiced:
+                raise
+            print(f"autoshort: voice failed, silent Short: {str(e)[:160]}")
+            voiced = spec["voiced"] = False
+            built = N.build(spec, out_mp4, "", tmp=tmp / "work2", speak_fn=N.silent_speak)
     used = [spec["pics"][b[2]] for b in built["beats"]]
     credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used))
     if info is not None:
-        info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=True, voice=N.VOICE_ID,
+        info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": N.VOICE_ID} if voiced else {}),
                     pictures=len({b[2] for b in built["beats"]}), beats=built["beats"], sentences=sentences, credits=credits,
                     files=[{"file": p.get("name", ""), "kind": p.get("kind", ""), "solo": bool(p.get("solo")), "group": bool(p.get("group"))} for p in used])
     return out_mp4, " | ".join(credits)
