@@ -4,11 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R23"
  },
- "https://businessday.ng/news/article/eirs-arrests-two-over-illegal-revenue-collection-in-edo/": {
-  "at": "2026-12-07T15:23:23+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html": {
   "at": "2026-12-07T16:06:12+00:00",
   "n": 2,
@@ -248,5 +243,10 @@
   "at": "2026-12-08T15:14:37+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html": {
+  "at": "2026-12-08T15:49:38+00:00",
+  "n": 2,
+  "why": "headline honours or remembers someone and never says what happened, not relevant to the audience"
  }
 }

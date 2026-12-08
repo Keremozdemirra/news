@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-08-1551-2",
+ "batch": "2026-12-08-1551",
+ "n": 2,
+ "created": "2026-12-08T15:51:49+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Outside Old Trafford (1) (7712936654).jpg",
+   "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "file": "Outside Old Trafford (1) (7712936654).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Outside_Old_Trafford_%281%29_%287712936654%29.jpg",
+    "title": "Outside Old Trafford (1) (7712936654)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Manchester United fan group says no Carrington protest before Leipzig game\n\nManchester United · Sport\n\nRetroReds1878 says it will not protest Tuesday evening and will keep campaigning against the club's ownership peacefully. Police helped the team bus through, and the match against Coventry began 97 minutes late.\n\nEarlier on BoardRead: BoardRead's 4th report on Manchester United in seven days. On 3 Dec: Pochettino says he will tell Man United they must be clinical in January.\n\nReported by The Guardian; BBC Sport.\nFull article and sources: boardread.news/s/2026-12-08-1551-2\n\nSend this on if you follow Manchester United.\n\n#manchesterunited #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game"
+ ],
+ "headlines": [
+  "Manchester United fan group says no Carrington protest before Leipzig game"
+ ],
+ "share_for": "if you follow Manchester United",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Outside Old Trafford (1) (7712936654).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Outside Old Trafford (1) (7712936654).jpg",
+ "score": 8.12,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Old Trafford",
+ "orgs": [],
+ "venue": "Old Trafford",
+ "logo_names": [],
+ "dek": "RetroReds1878 says it will not protest Tuesday evening and will keep campaigning against the club's ownership peacefully.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Protesters blocked Manchester United's players and staff from leaving Carrington on Saturday. Police helped the team bus through, and the match against Coventry began 97 minutes late. United head coach Mauricio Pochettino said his team's preparations to face RB Leipzig in the Champions League would not change. Uefa rules require a team to arrive 75 minutes before a game.",
+ "supported": "0aaecb54ce03",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-08T13:07:35+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-08T15:28:39+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-03-0207-1/",
+  "ref": "2026-12-03-0207-1",
+  "text": "BoardRead's 4th report on Manchester United in seven days. On 3 Dec: Pochettino says he will tell Man United they must be clinical in January."
+ },
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 167,
+    "s": "97",
+    "quote": "… bus through for a match against Coventry that began 97 minutes late.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 348,
+    "s": "75",
+    "quote": "Uefa rules: team must arrive 75 minutes before game United face RB …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+  "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Daniel from Glasgow, United Kingdom, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Outside Old Trafford (1) (7712936654).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Daniel from Glasgow, United Kingdom",
+  "licence": "CC BY 2.0",
+  "file": "Outside Old Trafford (1) (7712936654).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Outside_Old_Trafford_%281%29_%287712936654%29.jpg",
+  "title": "Outside Old Trafford (1) (7712936654)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T15:51:49+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T21:21:00+00:00",
-   "checked": 3,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T21:54:30+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T21:55:01+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,85 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T15:49:13+00:00",
+   "checked": 8,
+   "held": 6,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T15:50:46+00:00",
+   "checked": 3,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
-   "headline": "Jefferies says buy Caterpillar after shares halve",
-   "claim": "H",
-   "text": "Jefferies says buy Caterpillar after shares halve",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T16:35:10+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Woolworths says cyber criminals breached its 14 million customer database",
-   "claim": "H",
-   "text": "Woolworths says cyber criminals breached its 14 million customer database",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T17:09:21+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/hassett-doesn-t-see-pressure-on-fed-to-raise-rates-video",
-   "headline": "Hassett says he sees no pressure on Fed to raise rates",
-   "claim": "H",
-   "text": "The White House economic chief is intrigued by the idea that lower short-term rates could dampen inflation, after November payrolls unexpectedly lost 6,000 jobs.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T17:09:21+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
-   "headline": "Jefferies says buy Caterpillar after shares halve",
-   "claim": "H",
-   "text": "Jefferies says buy Caterpillar after shares halve",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T17:09:21+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2701",
-   "headline": "France receives first €2.3 billion payment under SAFE defense instrument",
-   "claim": "H",
-   "text": "France receives first €2.3 billion payment under SAFE defense instrument",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T17:44:16+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
-   "headline": "Leaflets dropped over Havana call for free elections in Cuba",
-   "claim": "H",
-   "text": "Leaflets dropped over Havana call for free elections in Cuba",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T18:19:23+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-christine-lagarde-elected-as-next-world-economic-forum-chair/",
-   "headline": "World Economic Forum names Christine Lagarde chair",
-   "claim": "H",
-   "text": "The ex-ECB chief is expected to take up the Davos forum's top post in the second half of March, as it tries to move past Klaus Schwab's exit.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T18:19:23+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/prism-ipo-oyo-parent-company-to-raise-up-to-3-350-crore-eyes-december-launch-check-fy26-revenue-profit-key-details-11796404510201.html",
-   "headline": "OYO parent PRISM reportedly targets December IPO of up to ₹3,350 crore",
-   "claim": "H",
-   "text": "The all-fresh-share issue is about half the original plan and could fund debt repayment, following stronger FY26 revenue, EBITDA and profit.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T18:19:23+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html",
-   "headline": "Icahn Enterprises stock hits record low",
-   "claim": "C",
-   "text": "Icahn Enterprises hits record low as bonds sell off",
-   "why": "adds bond selloff causal claim the headline lacks",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
   {
    "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
    "headline": "US economy loses 6,000 jobs in November",
@@ -3770,6 +3694,81 @@
    "text": "Ofcom says parcel firms may get stricter delivery rules",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T15:13:47+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+   "headline": "Audi plans to cut 12,500 jobs as unions push back",
+   "claim": "H",
+   "text": "Audi plans to cut 12,500 jobs as unions push back",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:49:13+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
+   "claim": "H",
+   "text": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:49:13+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
+   "headline": "EU's Dombrovskis says Europe needs to sharpen its competitive edge",
+   "claim": "H",
+   "text": "EU's Dombrovskis says Europe needs to sharpen its competitive edge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:49:13+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2734",
+   "headline": "EIB commits €25 million in EU grants for civil protection shelters in Ukraine",
+   "claim": "H",
+   "text": "EIB commits €25 million in EU grants for civil protection shelters in Ukraine",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:49:13+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/brazil-proposes-5-tax-big-tech-revenue-in-fiscal-package-6641376",
+   "headline": "Brazil puts forward a 5% levy on big tech companies' revenue",
+   "claim": "H",
+   "text": "Brazil puts forward a 5% levy on big tech companies' revenue",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:49:13+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Ofcom says parcel delivery firms may face stricter rules",
+   "claim": "H",
+   "text": "Ofcom says parcel delivery firms may face stricter rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T15:49:13+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c3grep0z8y7wo?at_medium=RSS&at_campaign=rss",
+   "headline": "Billy Loughnane sets record with 270 Flat wins in a calendar year",
+   "claim": "C",
+   "text": "Billy Loughnane sets Flat record with 270 wins",
+   "why": "Drops 'in a calendar year', broadening the record claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T15:50:46+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+   "headline": "Manchester United fan group says no Carrington protest before Leipzig game",
+   "claim": "C",
+   "text": "Manchester United fan group says no Carrington protest",
+   "why": "Drops 'before Leipzig game', broadening the no-protest claim",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T15:50:46+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/f1/news/12040/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+   "headline": "Red Bull's Isack Hadjar is fastest in F1 post-season Test in Abu Dhabi",
+   "claim": "C",
+   "text": "Hadjar is fastest in F1 post-season Test",
+   "why": "Drops 'Abu Dhabi', broadening to any post-season Test",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T15:50:46+00:00"
   }
  ]
 }

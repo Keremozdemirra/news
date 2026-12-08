@@ -874,6 +874,56 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-08T15:46:56+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-08T15:46:56+00:00",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "urls": [
+    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "https://www.techmeme.com/261208/p18#a261208p18"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Roblox reported revenue of $1.57 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against $1.36 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/0001628280-26-068253-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001315098 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val 1572000000; year earlier 2025-07-01 to 2025-09-30 val 1360000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001315098/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Roblox reported net loss of $227.0 million for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 29, 2026, against a net loss of $256.0 million a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/0001628280-26-068253-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001315098 10-Q filed 2026-10-29: 2026-07-01 to 2026-09-30 val -227000000; year earlier 2025-07-01 to 2025-09-30 val -256000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001315098/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-08T15:46:56+00:00",
+   "url": "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
+   "urls": [
+    "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+    "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
