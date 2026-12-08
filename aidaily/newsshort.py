@@ -280,7 +280,15 @@ def resolve_unclear(plan, spec, tmp):
                     sh["pic"] = fresh[0]
                 used.add(fresh[0])
                 pic = fresh[0]
-        seen.append(pic)
+            elif k > 0:  # nothing unused is left: the picture on screen stays, in a different framing, and the old one does not return
+                pic = plan[k - 1]["pic"]
+                for n in range(k, j + 1):
+                    plan[n]["pic"] = pic
+                    prev_move = plan[n - 1].get("move", spec["pics"][pic].get("move", "push"))
+                    plan[n]["move"] = OTHER_MOVE.get(prev_move, "push")
+                    plan[n]["z"] = spec["pics"][pic].get("z", 1.0) + 0.12
+        if not seen or seen[-1] != pic:
+            seen.append(pic)
         k = j + 1
     return plan
 
@@ -412,6 +420,23 @@ def shot_strap(pic, callout=False):
     if not name and role:
         return (role, "")
     return (name, role) if (name or role) else None
+
+
+def callout_word(callout, words, t0, t1):
+    """Start time of the spoken number a large figure belongs to ("1974", "$345M" -> the word "$345") inside [t0, t1), or None."""
+    digits = re.sub(r"\D", "", callout[0])
+    if digits:
+        for w, a, _ in words:
+            if t0 - 0.1 <= a < t1 - 0.3 and re.sub(r"\D", "", w) == digits:
+                return a
+    return None
+
+
+def callout_start(sh, words):
+    """Seconds into the shot at which its large figure appears: on the spoken number it belongs to, so a stat card never sits over words
+    that come before it. A figure with no digit match inside the shot starts with the shot."""
+    a = callout_word(sh["callout"], words, sh["t0"], sh["t1"])
+    return 0.1 if a is None else max(0.1, a - sh["t0"] - 0.1)
 
 
 def callout_layer(big, small):
@@ -843,7 +868,12 @@ def split_long(plan, pics, words):
             mid = sh["t0"] + dur / 2
             inside = [a for _, a, _ in words if sh["t0"] + 1.8 < a < sh["t1"] - 1.8]
             cut = (min(inside, key=lambda a: abs(a - mid)) - 0.05) if inside else mid
-            out += [dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))]
+            first, second = dict(sh, t1=cut), dict(sh, t0=cut, first=False, strap=None, callout=None, move=OTHER_MOVE.get(base_move, "push"))
+            if sh.get("callout"):  # the figure rides with the part that speaks its number
+                at = callout_word(sh["callout"], words, sh["t0"], sh["t1"])
+                if at is not None and at >= cut - 0.05:
+                    first["callout"], second["callout"] = None, sh["callout"]
+            out += [first, second]
         else:
             out.append(sh)
     return out
@@ -931,7 +961,7 @@ def build(spec, out_mp4, key, tmp=None, speak_fn=speak, keep=False):
         if shot_strap(pic, bool(sh.get('callout'))) and k > 0:
             timed.append((layers[f"strap{k}"], 0.05, seconds - 0.05, 12))
         if sh.get("callout"):
-            timed.append((layers[f"call{k}"], 0.1, seconds - 0.1, 30))
+            timed.append((layers[f"call{k}"], min(callout_start(sh, words), seconds - 0.5), seconds - 0.1, 30))
         beats.append(beat_video(tmp, f"beat{k}", ph, move, seconds, timed))
 
     cap_from = plan[0]["t1"] - 0.05  # captions take over where the headline leaves
