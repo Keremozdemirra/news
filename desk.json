@@ -120,7 +120,7 @@
   "Sent to your DMs.",
   "Sent. It may be in message requests."
   ],
-  "stories": false,
+  "stories": true,
   "story_quota_stop": 90,
   "data_carousel_at": "16:30",
   "story_hours": {
