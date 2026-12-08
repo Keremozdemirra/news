@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-08-1847-1",
+ "batch": "2026-12-08-1847",
+ "n": 1,
+ "created": "2026-12-08T18:47:18+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Anthropic bans use of Claude to break widely used cryptography\n\nAnthropic (NASDAQ: ANT) · AI\n\nThe updated Usage Policy forbids using Claude to solve the math problems that underpin cryptographic security.\n\nEarlier on BoardRead: On 30 Nov: Anthropic plans to announce quantum algorithm that breaks ML-KEM.\n\nReported by CNBC; Claude; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-1847-1\n\nSend this on if you build on Claude or work in cybersecurity.\n\n#anthropic #ai #generativeai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+ ],
+ "links": [
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTA?oc=5",
+  "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
+  "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+  "https://www.techmeme.com/261208/p36#a261208p36"
+ ],
+ "headlines": [
+  "Anthropic bans use of Claude to break widely used cryptography"
+ ],
+ "share_for": "if you build on Claude or work in cybersecurity",
+ "categories": [
+  "news"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.988,
+ "figure": "",
+ "company": "Anthropic",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "ANT"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "padlock",
+ "orgs": [
+  "Anthropic"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Anthropic"
+ ],
+ "dek": "The updated Usage Policy forbids using Claude to solve the math problems that underpin cryptographic security.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "bb72e1404ed9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Claude",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Claude",
+   "2026-12-08T18:18:40+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-08T18:19:17+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-08T18:31:40+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-11-30-2205-2/",
+  "ref": "2026-11-30-2205-2",
+  "text": "On 30 Nov: Anthropic plans to announce quantum algorithm that breaks ML-KEM."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+  "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Anthropic",
+   "file": "Anthropic logo.svg",
+   "licence": "Public domain",
+   "creator": "Anthropic",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthropic_logo.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

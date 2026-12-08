@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T00:14:49+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T00:50:05+00:00",
-   "checked": 10,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T00:51:17+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,26 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T18:45:33+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T18:47:55+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
-   "headline": "Nvidia shares slide on reports of a delayed regulatory filing",
-   "claim": "H",
-   "text": "Nvidia shares slide on reports of a delayed regulatory filing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T20:00:42+00:00"
-  },
-  {
-   "url": "",
-   "headline": "",
-   "claim": "",
-   "text": "",
-   "verdict": "error",
-   "why": "claude exited 1: ",
-   "at": "2026-12-04T20:35:38+00:00"
-  },
   {
    "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
    "headline": "SoftBank's credit risk rises to its highest level since 2009",
@@ -3768,6 +3751,24 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-08T18:07:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "headline": "Kalshi tells Supreme Court lower courts must revisit sports contracts rulings",
+   "claim": "H",
+   "text": "In a Monday brief, the event contract platform argues that new regulator rules mean earlier lower-court decisions need fresh review.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T18:45:33+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event",
+   "headline": "Shane Lowry and Francesco Molinari name 2027 Team Cup squads",
+   "claim": "H",
+   "text": "Fleetwood, Hatton and Hovland, all European Ryder Cup stars, are set to play for the two playing captains' sides.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T18:47:55+00:00"
   }
  ]
 }

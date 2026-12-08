@@ -1,11 +1,7 @@
 {
- "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-news-reports-6618316": {
-  "at": "2026-12-07T18:23:26+00:00",
-  "n": 2
- },
  "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html": {
-  "at": "2026-12-07T19:06:20+00:00",
-  "n": 3
+  "at": "2026-12-08T18:47:16+00:00",
+  "n": 1
  },
  "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/": {
   "at": "2026-12-07T19:06:20+00:00",
@@ -302,5 +298,13 @@
  "https://www.skysports.com/football/news/12040/13621616/man-city-charges-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges": {
   "at": "2026-12-08T18:07:31+00:00",
   "n": 2
+ },
+ "https://www.lemonde.fr/en/economy/article/2026/12/08/macron-announces-france-will-build-eight-new-nuclear-reactors-accelerating-sector-s-revival_6798777_19.html": {
+  "at": "2026-12-08T18:47:16+00:00",
+  "n": 2
+ },
+ "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event": {
+  "at": "2026-12-08T18:47:59+00:00",
+  "n": 1
  }
 }

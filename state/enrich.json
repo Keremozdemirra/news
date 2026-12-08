@@ -245,23 +245,7 @@
    "urls": [
     "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Co-defendant Allen Giltman was ordered in September 2025 to pay over $31 million in disgorgement, deemed satisfied by criminal restitution, and is serving an 87-month federal prison sentence.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-     "evidence": "District Court for the District of New Jersey against Giltman in September 2025 ordered him to pay more than $31 million in disgorgement, with that amount deemed satisfied by restitution ordered as part of a parallel criminal case in which Giltman pleaded guilty and, as a result, is currently serving an 87-month sentence in federal prison.",
-     "kind": "release"
-    },
-    {
-     "text": "The U.S. Attorney's Office for the District of New Jersey announced parallel criminal charges against Slabenko the same day.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-     "evidence": "In a parallel action, the U.S. Attorney\u2019s Office for the District of New Jersey today announced its criminal charges against Slabenko. The final consent judgment entered by the U.S.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T18:21:04+00:00",
@@ -270,29 +254,7 @@
     "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
     "https://www.straitstimes.com/business/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T20:37:18+00:00",
