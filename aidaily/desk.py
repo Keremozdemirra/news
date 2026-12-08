@@ -1212,7 +1212,7 @@ def make_video(s, img, post_id, clip=None, shape=None):
     """Render the story's video card into the media folder. Returns the post's video record, or None (and why it
     was skipped is printed); a failed render never touches the still card."""
     from . import cardvideo as CV
-    why = CV.eligible(s)
+    why = CV.eligible(s, footage=bool(clip))
     if why:
         print(f"{post_id}: no video card: {why}")
         return None
@@ -1296,7 +1296,9 @@ def pick_footage(s, post_id, seconds):
     cut = now() - timedelta(hours=24)
     used = [p["video"]["footage"]["id"] for p, _ in posts()
             if (p.get("video") or {}).get("footage") and (_stamp(p.get("created", "")) or cut) > cut]
-    clip = broll.pick(s.get("headline") or s["title"], used=used, min_seconds=seconds, seed=post_id)
+    head_ = s.get("headline") or s["title"]
+    clip = broll.best({"headlines": [head_], "company": s.get("company", ""), "person": s.get("person", "")}, used=used,
+                      min_seconds=seconds, seed=post_id, search=video_cfg("footage_search", True))
     if not clip:
         return None
     ok, why = broll.still_ok(clip)
@@ -3680,7 +3682,7 @@ def photo_less_text(post):
 VISUAL_KINDS = ("person", "company", "place", "venue", "name")
 
 
-def visual_of(post):
+def visual_of(post, search=False):
     """How a post shows its story: "photo" (the subject, its company, its venue, or a vetted view of a place it names),
     "footage" (a vetted archive clip that fits), or "" (a stand-in scene or nothing)."""
     kind, pf = post.get("photo_kind") or "", post.get("photo_file") or ""
@@ -3700,7 +3702,9 @@ def visual_of(post):
     if video_cfg("footage"):
         try:
             from . import broll
-            if broll.pick(head_):
+            # a clip found for the story's own subject comes first (NASA, Commons CC0/CC BY/federal PD, the Internet Archive's federal
+            # PD; recorded, so the audit and the render read the same clip), else the library's wide B-roll
+            if broll.best(post if "headlines" in post else dict(post, headlines=[head_]), search=search and video_cfg("footage_search", True)):
                 return "footage"
         except Exception:  # noqa: BLE001
             pass
@@ -3750,7 +3754,8 @@ def ensure_visual(m, s, fetch=True):
     exempt (no visual, but at or above visual_exempt_score: its number or type card goes out), or none."""
     look = {"photo_kind": m.get("photo_kind") or (s.get("_assets") or {}).get("kind", ""),
             "photo_file": m.get("photo_file") or (s.get("_assets") or {}).get("file", ""),
-            "headlines": [m.get("headline") or s.get("headline", "")], "dek": s.get("dek", ""), "body": s.get("linkedin_post", "")}
+            "headlines": [m.get("headline") or s.get("headline", "")], "dek": s.get("dek", ""), "body": s.get("linkedin_post", ""),
+            "company": s.get("company", ""), "person": s.get("person", "")}
     recent = recent_photos()
     if look["photo_file"] in recent:
         # the same photo inside 48 hours reads as the desk running out of pictures: it does not count as a visual,
@@ -3759,7 +3764,7 @@ def ensure_visual(m, s, fetch=True):
         s["_no_photo"] = True
         got = ""
     else:
-        got = visual_of(look)
+        got = visual_of(look, search=fetch)
     if got:
         return got
     if fetch:
@@ -3988,13 +3993,18 @@ def queue(day_dir, batch=None, render=True):
             # While Instagram is blocked a video is rendered only when the lead path or a web post will carry it.
             # On Instagram the mix decides (plan_format): a post whose turn is a photo still renders its footage for
             # the other platforms, and Instagram gets the stills.
-            if video_cfg("on") and (web or not cooldown_until() or video_elsewhere()):
+            # a story whose visual is a licensed clip (ensure_visual: "footage") is a video post whatever the Instagram mix says: its still
+            # cover has no picture, so without the video it would stay on the site, and only one footage post ever went out
+            footage_post = m.get("_visual") == "footage"
+            if (video_cfg("on") or footage_post) and (web or not cooldown_until() or video_elsewhere()):
                 clip = pick_footage(s, out.name, float(video_cfg("seconds", 8)))
                 if web:
                     if clip:
                         video = make_video(s, img, out.name, clip=clip)
                 else:
                     fmt = plan_format(bool(clip) or videos_last_24h() < int(video_cfg("per_day", 0)))
+                    if footage_post and clip and fmt == "photo":
+                        fmt = video_shape()   # the clip is this post's picture: Instagram gets the video, not stills with no picture
                     if fmt != "photo" or clip:
                         video = make_video(s, img, out.name, clip=clip, shape=None if fmt == "photo" else fmt)
                         ig_stills = bool(video) and fmt == "photo"

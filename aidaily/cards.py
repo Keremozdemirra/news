@@ -976,6 +976,8 @@ def cover(story, layout="photo", height=H, motion=False):
     if height > H:   # the 9:16 frame of a Reel: the full-bleed overlay of reelcard (the safe band x 120-880, y 250-1500)
         from . import reelcard as RC
         return RC.overlay(story)
+    if motion and not a.get("photo") and story.get("_footage") and not solemn(story):
+        return footage_overlay(story, title)   # a clip is the picture: the same fade, no photo under it
     if motion:
         if solemn(story) or not a.get("photo") or framing(story, layout) != "plate":   # no plate to lay over a moving photo
             credit = T.credit_line(story) if a.get("photo") else ""
@@ -1069,3 +1071,23 @@ def video_origin(story, layout="photo"):
     except ValueError:
         return None
     return x, y
+
+
+def footage_overlay(story, title):
+    """The overlay of a video card whose picture is a licensed clip and whose story has no photo: the covers' fade rising from the
+    bottom, the headline in white Libre Franklin 800 on it under the topic label, "boardread." top left, the clip's credit at
+    the foot with the domain beside it. The same markup classes as plate_cover(motion=True), so cardvideo hides the parts by class."""
+    steps, last, first = FADE_STEPS, FADE_STEPS.split(",")[-1].split(":")[0], FADE_STEPS.split(",")[0].split(":")[0]
+    credit = re.sub(r"\.\s*Edited\b", ", edited", T.credit_line(story))
+    label = " \u00b7 ".join(t for t in ("Breaking" if T.breaking(story) else "",
+                                       story.get("topic") if story.get("topic") in T.TOPICS else T.LABEL.get(story.get("category"), "News")) if t)
+    cr = f'<div class="cr c-foot fdcr" data-credit>{T.e(credit)}</div>' if credit else ""
+    edge = f"bottom:0;height:{FADE_BOX + MB + 330}px;background:linear-gradient(to top,#000 0%,#000 30%,rgba(0,0,0,.82) 52%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)"
+    washes = (f'<div class="c-grad" style="position:absolute;left:0;right:0;{edge}"></div>'
+              f'<div class="c-grad" style="position:absolute;left:0;right:0;top:0;height:280px;background:linear-gradient(to bottom,rgba(0,0,0,.68),rgba(0,0,0,.34) 40%,rgba(0,0,0,0))"></div>')
+    block = (f'<div class="col fd c-head-wrap" data-lockup data-col style="left:{MX}px;right:{MX}px;bottom:{MB}px;height:{FADE_BOX}px">'
+             f'<div style="flex:1;min-height:0"></div><div class="fdtop c-meta" data-text>{T.e(label)}</div>'
+             f'<h1 class="c-head fdh" data-text data-fill data-even data-steps="{steps}" data-max="{last}" data-lines="5" style="font-size:{first}px">{T.t(glue(title))}</h1>'
+             f'<div class="fdrow">{cr}<span class="fdsite c-foot" data-text>{T.e(T.domain())}</span></div></div>')
+    mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{MY}px">{T.e(T.BRAND["name"])}</div>'
+    return page(washes + mark + block, H, INK, motion=True)

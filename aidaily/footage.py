@@ -84,12 +84,23 @@ def subjects(post):
     return out
 
 
+# a subject that names an agency, a country or a date names no footage: "NASA" is in every NASA title and "October" in every
+# monthly show. A story is matched on its specific subject (a telescope, a mission, a ship, a company); with none there is no clip.
+GENERIC = {"nasa", "noaa", "us", "u.s", "u.s.", "usa", "eu", "uk", "un", "white house", "congress", "senate", "house", "pentagon", "washington",
+           "america", "american", "united states", "europe", "european union", "china", "russia", "india", "japan", "germany", "france",
+           "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december",
+           "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "the", "first", "new", "report", "says"}
+
+
 def relevance(post, title, desc):
     """(ok, why). The named subject must be in the clip's title or description, and at least two of the headline's
     other key words must too: 'SpaceX' alone matches every Crew launch, which is not the story."""
     squash = lambda t: re.sub(r"[\s\-]+", "", t.lower().replace("’", "'"))  # noqa: E731  "Space X" meets "SpaceX"
     text = squash(f"{title} {desc}")
-    subs = [s for s in subjects(post) if squash(s) in text]
+    named = [s for s in subjects(post) if s.lower() not in GENERIC]
+    if not named:
+        return False, "the story names no specific subject (only an agency, a country or a date)"
+    subs = [s for s in named if squash(s) in text]
     if not subs:
         return False, "no named subject of the story appears in the clip's title or description"
     head_words = words(post["headlines"][0]) - words(" ".join(subjects(post)))
@@ -99,11 +110,11 @@ def relevance(post, title, desc):
     return True, f"subject {subs[0]!r}, words {hits}"
 
 
-def age_class(date, now):
+def age_class(date, now, max_days=ARCHIVE_DAYS):
     days = (now - date).days
     if days < -1:
         return None
-    return "event" if days <= EVENT_DAYS else "archive" if days <= ARCHIVE_DAYS else None
+    return "event" if days <= EVENT_DAYS else "archive" if days <= max_days else None
 
 
 def _dt(s):
@@ -220,15 +231,60 @@ def commons_check(c):
     return out
 
 
+# ---- Internet Archive: public-domain footage of US federal agencies -------------------------------------------------
+# The Archive's own licence field is the uploader's claim, as on Commons: an item counts only when it is marked public domain (or
+# CC0) AND its creator, title or description names a US federal author (US_GOV), and nothing in it says someone holds rights.
+# Federal footage may be old: it is labelled archive footage, and is allowed to be 25 years old (the NASA and NOAA catalogues are).
+ARCHIVE_API = "https://archive.org"
+ARCHIVE_FEDERAL_DAYS = 25 * 365
+PD_LICENCE = re.compile(r"publicdomain|/zero/1\.0|/mark/1\.0", re.I)
+
+
+def archive_candidates(post, now):
+    seen = set()
+    for q in queries(post)[:3]:
+        url = (f"{ARCHIVE_API}/advancedsearch.php?q={urllib.parse.quote('(' + q + ') AND mediatype:movies AND licenseurl:(*publicdomain* OR *zero*)')}"
+               "&fl[]=identifier&fl[]=title&fl[]=description&fl[]=creator&fl[]=date&fl[]=licenseurl&rows=12&output=json")
+        for d in (_json(url).get("response", {}).get("docs") or [])[:8]:
+            if d["identifier"] in seen:
+                continue
+            seen.add(d["identifier"])
+            desc = d.get("description") or ""
+            yield {"source": "archive", "id": d["identifier"], "title": d.get("title") or "", "desc": desc if isinstance(desc, str) else " ".join(desc),
+                   "date": _dt(d.get("date")), "creator": d.get("creator") if isinstance(d.get("creator"), str) else " ".join(d.get("creator") or []),
+                   "licence": d.get("licenseurl") or "", "max_days": ARCHIVE_FEDERAL_DAYS,
+                   "page": f"{ARCHIVE_API}/details/{urllib.parse.quote(d['identifier'])}"}
+
+
+def archive_check(c):
+    out = []
+    if not PD_LICENCE.search(c["licence"]):
+        out.append("not marked public domain or CC0 on the Internet Archive")
+    if not US_GOV.search(f"{c['creator']} {c['title']} {c['desc']}"):
+        out.append("no US federal author is named: 'public domain' on the Archive is the uploader's claim")
+    m = THIRD_PARTY_CREATOR.search(c["creator"]) or THIRD_PARTY_RIGHTS.search(f"{c['title']} {c['desc']}")
+    if m:
+        out.append(f"third-party marker {m.group(0)!r}")
+    return out
+
+
+def archive_file(c):
+    """The MP4 of an Archive item (the smallest derivative at 720 p or more, else the largest), or ''."""
+    files = _json(f"{ARCHIVE_API}/metadata/{urllib.parse.quote(c['id'])}").get("files") or []
+    mp4 = [f for f in files if str(f.get("name", "")).lower().endswith(".mp4") and f.get("source") in ("derivative", "original")]
+    mp4.sort(key=lambda f: -int(f.get("height") or 0))
+    return f"{ARCHIVE_API}/download/{urllib.parse.quote(c['id'])}/{urllib.parse.quote(mp4[0]['name'])}" if mp4 else ""
+
+
 # ---- the match -------------------------------------------------------------------------------------------------
 
-def match(post, now=None, sources=("nasa", "commons"), log=None):
+def match(post, now=None, sources=("nasa", "commons", "archive"), log=None):
     """The best clip for a post, or None. Returns (candidate, rejected) where rejected is a list of
     (title, reason) for the log. Never raises on a network failure: no footage is a normal outcome."""
     now = now or datetime.now(timezone.utc)
     log = log if log is not None else []
     found = []
-    gens = {"nasa": nasa_candidates, "commons": commons_candidates}
+    gens = {"nasa": nasa_candidates, "commons": commons_candidates, "archive": archive_candidates}
     for s in sources:
         try:
             cands = list(gens[s](post, now))
@@ -239,10 +295,10 @@ def match(post, now=None, sources=("nasa", "commons"), log=None):
             why = None
             if NOT_BROLL.search(c["title"]):
                 why = "press conference, briefing, live stream or promo, not footage of an event"
-            elif not c["date"] or not age_class(c["date"], now):
+            elif not c["date"] or not age_class(c["date"], now, c.get("max_days", ARCHIVE_DAYS)):
                 why = "undated, in the future or older than three years"
             else:
-                bad = nasa_check(c) if s == "nasa" else commons_check(c)
+                bad = {"nasa": nasa_check, "archive": archive_check}.get(s, commons_check)(c)
                 if bad:
                     why = "; ".join(bad)
                 else:
@@ -250,7 +306,7 @@ def match(post, now=None, sources=("nasa", "commons"), log=None):
                     if not ok:
                         why = r
                     else:
-                        c["why"], c["age"] = r, age_class(c["date"], now)
+                        c["why"], c["age"] = r, age_class(c["date"], now, c.get("max_days", ARCHIVE_DAYS))
                         found.append(c)
             if why:
                 log.append((c["title"][:70], why))
@@ -265,6 +321,8 @@ def credit(c):
     and a note that the work was changed; NASA asks to be named as the source."""
     if c["source"] == "nasa":
         return f"Video: {c['creator']}" if c["creator"].startswith("NASA") else "Video: NASA"
+    if c["source"] == "archive":
+        return f"Video: {re.sub(chr(32) + '+', chr(32), c['creator']).strip() or 'US federal agency'}, public domain, via the Internet Archive"
     who = re.sub(r"\s+", " ", c["creator"]).strip() or "unknown author"
     if c["licence"].startswith("CC0"):
         return "Video: Wikimedia Commons, CC0"
@@ -314,3 +372,31 @@ def overlay_meta(c):
     name = "NASA" if c["source"] == "nasa" else "Commons"
     tag = f"Video · {name} · {d:%-d %b}" if c["age"] == "event" else f"Archive video · {d:%b %Y}"
     return {"tag": tag, "credit": credit(c), "source": c["source"], "licence": c["licence"], "page": c["page"], "id": c["id"]}
+
+
+def probe(url):
+    """(duration s, height px) of a clip, read from its address."""
+    j = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(url)],
+                                  capture_output=True, text=True, timeout=120).stdout or "{}")
+    v = next((s for s in j.get("streams", []) if s.get("codec_type") == "video"), {})
+    return float((j.get("format") or {}).get("duration") or 0), int(v.get("height") or 0)
+
+
+def shows_people(url, start, seconds, frames=5):
+    """True when a face is found in any of `frames` stills spread over the segment (focus.detect_face, the finder the covers use).
+    A clip's metadata cannot say nobody is on screen; the library's rule is that no identifiable person is, so a clip that
+    cannot be read is treated as showing people."""
+    import tempfile
+    from pathlib import Path
+    from . import focus
+    with tempfile.TemporaryDirectory() as tmp:
+        for i in range(frames):
+            at = start + seconds * (i + 0.5) / frames
+            png = Path(tmp) / f"f{i}.jpg"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{at:.2f}", "-i", str(url), "-frames:v", "1", "-q:v", "3", str(png)],
+                           capture_output=True, timeout=120)
+            if not png.exists() or not png.stat().st_size:
+                return True
+            if focus.detect_face(png):
+                return True
+    return False
