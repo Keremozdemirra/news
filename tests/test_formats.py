@@ -427,9 +427,27 @@ class FullBleed(unittest.TestCase):
         self.assertEqual(lesson.subject({"title": "How an ECB rate decision reaches you"})["venue"], "European Central Bank")
         self.assertIn("Securities", lesson.subject({"title": "How to read a 10-K"})[0]["venue"])
 
-    def test_the_sec_building_photo_is_not_taken_for_a_portrait(self):
-        from aidaily import relevance
-        self.assertFalse(relevance._person_title("United States Securities and Exchange Commission (SEC) (55266859043).jpg"))
+    def test_an_agencys_building_photo_is_not_taken_for_a_portrait(self):
+        from aidaily import relevance as R
+        for t in ("United States Securities and Exchange Commission headquarters and the Station Place building",
+                  "SEC Headquarters Station Place exterior in Washington",
+                  "Securities and Exchange Commission office building at 100 F Street"):
+            self.assertFalse(R._person_title(t, "place"), t)
+        # the picker's own place photo of the agency, filed under the venue's category, with no building word in its title
+        self.assertFalse(R._person_title("United States Securities and Exchange Commission (SEC) (55266859043)", "place"))
+        self.assertTrue(R._agency_file("United States Securities and Exchange Commission (SEC) (55266859043)", "place"))
+
+    def test_a_person_named_beside_an_agency_still_reads_as_a_portrait(self):
+        from aidaily import relevance as R
+        for t in ("Chair Gary Gensler at the Securities and Exchange Commission office building",
+                  "Commissioner Hester Peirce at the Securities and Exchange Commission headquarters",
+                  "SEC Commissioner Hester Peirce at the Commission headquarters",
+                  "Gary Gensler at the Securities and Exchange Commission headquarters"):
+            self.assertTrue(R._person_title(t, "place"), t)
+        self.assertFalse(R._agency_file("SEC Commissioner Hester Peirce official portrait", "place"))
+        self.assertFalse(R._agency_file("Securities and Exchange Commission headquarters Gary Gensler", "place"))
+        # without a venue resolution and without a place word an agency name alone is not enough
+        self.assertTrue(R._person_title("United States Securities and Exchange Commission (SEC) (55266859043)", "company"))
 
     def test_the_moves_ranking_shows_the_exchange_where_the_benchmark_trades_before_the_department_of_energy(self):
         rows = [{"source": {"publisher": "U.S. Energy Information Administration"}}]
