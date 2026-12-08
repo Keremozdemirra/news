@@ -1,10 +1,10 @@
 """Cover frames for Reels and Shorts, and the daily "Today" card. Kerem, 2026-11-28: "Ship all, fix type-only", then
 "with images as much as possible": a photo cover whenever a licensed photo of the subject exists (make_cover).
 
-Post design v3 (2 Dec 2026), the system of the feed covers (cards.py) on the 9:16 frame: the flat grey field, the tab
-with the wordmark, the photo in a hard-edged window standing on the line, the claim hanging from the line in Newsreader,
-the credit under it. Every word sits inside the band the Reels and Shorts players leave free (x 120 to 880, y 250 to
-1500); the picture may run wider, since the players only draw over its right edge.
+The system of the feed covers (cards.py) on the 9:16 frame: the photo full bleed under a soft black fade, the claim in white
+Libre Franklin 800, "boardread." in plain type, the credit under it; the Today card is white type on black. Every word sits
+inside the band the Reels and Shorts players leave free (x 120 to 880, y 250 to 1500); the picture may run wider, since the
+players only draw over its right edge.
   - the claim is eight words or fewer from the headline (hooks.py), one plain line under it; the full headline is frame 2;
   - where the photo shows the story's subject (cardvideo.photo_fits) it is cropped on its focal point, its credit on
     the frame; with a cut-out of the subject (cutout.py, off until a tool runs where the desk publishes) the subject
@@ -19,7 +19,7 @@ from . import focus as F
 
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880  # the Reels/Shorts safe width (reelcard.py)
-INK, PAPER, GREY = T.BLACK, T.WHITE, T.GREY
+INK, GREY = T.TEXT, T.GREY
 TOP, LINE_Y, BOTTOM = 318, 960, 1500  # the tab's top (inside the 4:5 crop the profile grid makes of a cover), the line, and
 # the lowest a word may stand (the players draw their caption and buttons below it)
 FIT = """<script>
@@ -141,14 +141,14 @@ def today_card(items, day_label, fmt="feed"):
     size = big if longest <= 60 else big - 8 if longest <= 85 else big - 14
     rows = "".join(
         f'<div style="display:flex;gap:30px;align-items:flex-start;padding:26px 0;border-top:1px solid {T.LINE}">'
-        f'<div class="serif num" style="font-size:{96 if fmt == "feed" else 112}px;font-weight:600;line-height:0.9;min-width:72px">{i}</div>'
-        f'<div class="serif" style="font-size:{size}px;font-weight:600;line-height:1.12;letter-spacing:{T.HEAD_TRACK}">{T.t(t)}</div></div>'
+        f'<div class="hd num" style="font-size:{96 if fmt == "feed" else 112}px;font-weight:800;line-height:0.9;min-width:72px">{i}</div>'
+        f'<div class="hd" style="font-size:{size}px;font-weight:800;line-height:1.12;letter-spacing:{T.HEAD_TRACK}">{T.t(t)}</div></div>'
         for i, t in enumerate(items[:4], start=1))
     return _head() + (
         f'<div style="position:relative;width:1080px;height:{h}px;overflow:hidden;background:{T.FIELD};color:{INK};padding:{pad_y}px {pad_x}px {max(pad_y, 72)}px;'
         f"box-sizing:border-box;font-family:{T.SANS};display:flex;flex-direction:column\">"
-        f'<div data-text><span class="tab">{T.e(T.BRAND["name"])}</span></div>'
-        f'<div class="serif" style="margin-top:26px;font-size:150px;font-weight:600;line-height:0.96;letter-spacing:-0.02em">Today</div>'
+        f'<div data-text><span class="mark" style="font-size:52px">{T.e(T.BRAND["name"])}</span></div>'
+        f'<div class="hd" style="margin-top:26px;font-size:150px;font-weight:800;line-height:0.96;letter-spacing:-0.025em">Today</div>'
         f'<div class="num" style="margin:10px 0 30px;font-size:38px;font-weight:500;color:{GREY}">{T.e(day_label)}</div>'
         f'{T.rule(pad_x)}<div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly">{rows}</div>'
         f'<div style="display:flex;justify-content:flex-end;align-items:baseline;border-top:1px solid {T.LINE};padding-top:22px">'

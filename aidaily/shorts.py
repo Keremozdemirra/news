@@ -144,13 +144,13 @@ def text_layer(story, text, weight=500, size=60):
 
 
 def end_frame(brand=T.BRAND):
-    """The v3 end frame: the tab, the ink line, the site in Newsreader and what is there, in the band no player UI covers."""
+    """The end frame: the wordmark, a grey line, the site in white Franklin and what is there, in the band no player UI covers."""
     return T._reel_shell(
         f'<div style="flex:1;background:{T.FIELD};position:relative;padding:0 150px 180px 120px;display:flex;flex-direction:column;justify-content:center">'
-        f'<span class="tab" style="align-self:flex-start;height:64px;padding:0 26px;font-size:34px;line-height:64px">{T.e(brand["name"])}</span>'
-        f'<div style="margin:64px -78px 0 0;height:3px;background:{T.BLACK}"></div>'
-        f'<div class="serif" style="margin-top:40px;font-size:112px;font-weight:600;line-height:1.05;letter-spacing:{T.HEAD_TRACK}">{T.e(desk.brand_domain())}</div>'
-        f'<div class="serif" style="margin-top:20px;font-size:56px;font-weight:500;line-height:1.1;color:{T.GREY};letter-spacing:{T.HEAD_TRACK}">'
+        f'<span class="mark tall" style="align-self:flex-start">{T.e(brand["name"])}</span>'
+        f'<div style="margin:64px -78px 0 0;height:2px;background:{T.HAIR_STRONG}"></div>'
+        f'<div class="hd" style="margin-top:40px;font-size:92px;font-weight:800;line-height:1.05;letter-spacing:{T.HEAD_TRACK};white-space:nowrap">{T.e(desk.brand_domain())}</div>'
+        f'<div class="hd" style="margin-top:20px;font-size:56px;font-weight:500;line-height:1.1;color:{T.GREY};letter-spacing:{T.HEAD_TRACK}">'
         'Full story and sources</div></div>')
 
 

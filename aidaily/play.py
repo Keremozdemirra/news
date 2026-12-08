@@ -625,48 +625,45 @@ def hub_body():
 
 
 def game_share_html(slug):
-    """The game's link-preview card (1200x630) in post design v3: the grey field, the wordmark's tab, the name and its line on
-    the left, one picture of the game on the right standing on the ink line. The puzzle's number and date are drawn under the
-    line later (dated_share) at 72,504, so the left column stays clear of that line. Never a word, figure or answer."""
+    """The game's link-preview card (1200x630): a black field, the wordmark in plain white type, the name and its line in white
+    Franklin on the left, one picture of the game on the right standing on a grey line. The puzzle's number and date are drawn
+    under the line later (dated_share) at 72,504, so the left column stays clear of that line. Never a word, figure or answer."""
     from . import templates as T
     fonts = S.ASSETS / "fonts"
     face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
-    face += (f"@font-face{{font-family:'Newsreader';font-weight:400 700;src:url('file://{fonts / 'Newsreader-var.woff2'}') format('woff2');"
-             f"unicode-range:{T.NEWSREADER_RANGE}}}")
     title, blurb = next((t, b) for s_, t, b, _ in GAMES if s_ == slug)
-    # the board in the system's own terms (no colour but a photo's, a logo's or a market move's): a right tile is ink, a
+    # the board in the system's own terms (no colour but a photo's, a logo's or a market move's): a right tile is white, a
     # near one mid grey, a wrong or empty one an outline
-    tile = {"g": T.BLACK, "a": "#8f8f8f", "x": "transparent", "r": "transparent"}
+    tile = {"g": T.TEXT, "a": "#8f8f8f", "x": "transparent", "r": "transparent"}
     if slug == "tickerflip":
         grid = ["xaxxg", "gxagx", "ggggg"]
         art = '<div class="art" style="left:728px;top:244px;display:grid;grid-template-columns:repeat(5,72px);gap:10px">' + "".join(
-            f'<i style="height:72px;background:{tile[c]};box-shadow:inset 0 0 0 2px {T.BLACK if c == "g" else "#8f8f8f"}"></i>' for row in grid for c in row) + "</div>"
+            f'<i style="height:72px;background:{tile[c]};box-shadow:inset 0 0 0 2px {T.TEXT if c == "g" else "#8f8f8f"}"></i>' for row in grid for c in row) + "</div>"
     elif slug == "face-the-figure":
-        art = (f'<div class="art" style="left:728px;top:200px"><div class="serif" style="font-size:190px;font-weight:600;letter-spacing:-.03em;line-height:1">7'
+        art = (f'<div class="art" style="left:728px;top:200px"><div style="font-size:190px;font-weight:800;letter-spacing:-.03em;line-height:1">7'
                f'<span style="font-size:64px;color:{T.GREY};letter-spacing:-.02em">/8</span></div>'
                f'<div style="display:flex;gap:8px;margin-top:40px">' + "".join(
-                   f'<i style="width:44px;height:44px;background:{tile["r" if i == 2 else "g"]};box-shadow:inset 0 0 0 2px {T.BLACK}"></i>' for i in range(8)) + "</div></div>")
+                   f'<i style="width:44px;height:44px;background:{tile["r" if i == 2 else "g"]};box-shadow:inset 0 0 0 2px {T.TEXT}"></i>' for i in range(8)) + "</div></div>")
     else:
-        # the lift's tower in line: floors of windows up to the helipad, cut off by the ink line as the game's own is by its foot
+        # the lift's tower in line: floors of windows up to the helipad, cut off by the line as the game's own is by its foot
         wins = "".join(f'<rect x="{x}" y="{y}" width="20" height="20"/>' for y in range(374, 640, 26) for x in (68, 96, 134, 162))
         art = (f'<svg class="art" style="left:790px;top:0;overflow:hidden" width="270" height="480" viewBox="-10 0 270 480" fill="none" '
-               f'stroke="{T.BLACK}" stroke-width="2">'
+               f'stroke="{T.TEXT}" stroke-width="2">'
                f'<line x1="168" y1="160" x2="168" y2="288"/><line x1="160" y1="178" x2="176" y2="178"/><line x1="160" y1="198" x2="176" y2="198"/>'
                f'<circle cx="86" cy="262" r="15"/><path d="M80 252v20M92 252v20M80 262h12" stroke-width="2"/>'
                f'<line x1="56" y1="288" x2="176" y2="288" stroke-width="4"/><path d="M78 288l10 24h60l10-24"/><rect x="90" y="312" width="68" height="24"/>'
                f'<rect x="76" y="336" width="96" height="24"/><rect x="58" y="360" width="132" height="280"/><line x1="124" y1="360" x2="124" y2="640"/>'
                f'<g stroke-width="1.5">{wins}</g>'
-               f'<text x="0" y="388" fill="{T.BLACK}" stroke="none" font-size="22" font-weight="800" font-family="Libre Franklin">100</text>'
+               f'<text x="0" y="388" fill="{T.TEXT}" stroke="none" font-size="22" font-weight="800" font-family="Libre Franklin">100</text>'
                f'<text x="-6" y="270" fill="{T.GREY}" stroke="none" font-size="20" font-family="Libre Franklin">Helipad</text></svg>')
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{S.OG_W}px;height:{S.OG_H}px;background:{T.FIELD};color:{T.BLACK};font-family:{T.SANS};overflow:hidden}}
-.tab{{position:absolute;left:72px;top:60px;height:44px;padding:0 18px;background:{T.BLACK};color:{T.WHITE};font:800 24px/44px {T.SANS};letter-spacing:{T.TRACK}}}
-.serif{{font-family:{T.SERIF}}}
-h1{{position:absolute;left:72px;top:136px;width:600px;font:600 {104 if len(title) < 12 else 96}px/1 {T.SERIF};letter-spacing:{T.HEAD_TRACK}}}
-.l{{position:absolute;left:72px;top:{352 if slug == "face-the-figure" else 272}px;width:540px;font:500 34px/1.25 {T.SERIF};color:{T.GREY};letter-spacing:{T.HEAD_TRACK}}}
-.ln{{position:absolute;left:0;right:0;top:480px;height:3px;background:{T.BLACK}}}
+*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{S.OG_W}px;height:{S.OG_H}px;background:{T.FIELD};color:{T.TEXT};font-family:{T.SANS};overflow:hidden}}
+.mark{{position:absolute;left:72px;top:56px;font:800 40px/1 {T.SANS};letter-spacing:{T.TRACK}}}
+h1{{position:absolute;left:72px;top:136px;width:600px;font:800 {104 if len(title) < 12 else 96}px/1 {T.SANS};letter-spacing:{T.HEAD_TRACK}}}
+.l{{position:absolute;left:72px;top:{352 if slug == "face-the-figure" else 272}px;width:540px;font:500 34px/1.25 {T.SANS};color:{T.GREY}}}
+.ln{{position:absolute;left:0;right:0;top:480px;height:2px;background:{T.HAIR_STRONG}}}
 .u{{position:absolute;left:72px;top:548px;font:600 24px/1 {T.SANS};color:{T.GREY}}}.art{{position:absolute}}</style>
-<body><div class="tab">boardread.</div><h1>{S.E(title)}</h1><p class="l">{T.t(blurb)}</p>{art}<div class="ln"></div><div class="u">boardread.news/play</div></body>"""
+<body><div class="mark">boardread.</div><h1>{S.E(title)}</h1><p class="l">{T.t(blurb)}</p>{art}<div class="ln"></div><div class="u">boardread.news/play</div></body>"""
 
 
 def game_share(slug, dest):
@@ -689,19 +686,17 @@ def hub_card_html(day, nos):
     from . import templates as T
     fonts = S.ASSETS / "fonts"
     face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
-    face += (f"@font-face{{font-family:'Newsreader';font-weight:400 700;src:url('file://{fonts / 'Newsreader-var.woff2'}') format('woff2');"
-             f"unicode-range:{T.NEWSREADER_RANGE}}}")
     rows = "".join(f'<div class="g"><span class="n">{S.E(t)}</span><span class="no">No. {nos[slug]}</span></div>'
                    for slug, t, _, _ in GAMES if slug in nos)
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{width:{S.OG_W}px;height:{S.OG_H}px;background:{T.FIELD};color:{T.BLACK};font-family:{T.SANS};padding:60px 72px 48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
-.tab{{display:inline-block;height:44px;padding:0 18px;background:{T.BLACK};color:{T.WHITE};font:800 24px/44px {T.SANS};letter-spacing:{T.TRACK}}}
-h1{{font:600 80px/1 {T.SERIF};letter-spacing:{T.HEAD_TRACK};margin-top:28px}}.d{{font-weight:600;font-size:26px;color:{T.GREY};margin-top:12px}}
-.top{{margin-bottom:-12px}}.rows{{margin:0 -72px;padding:0 72px;border-top:3px solid {T.BLACK}}}
-.g{{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid {T.LINE};padding:14px 0 10px;font:600 40px/1.1 {T.SERIF};letter-spacing:{T.HEAD_TRACK}}}
+*{{box-sizing:border-box;margin:0}}body{{width:{S.OG_W}px;height:{S.OG_H}px;background:{T.FIELD};color:{T.TEXT};font-family:{T.SANS};padding:60px 72px 48px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}}
+.mark{{display:inline-block;font:800 40px/1 {T.SANS};letter-spacing:{T.TRACK}}}
+h1{{font:800 80px/1 {T.SANS};letter-spacing:{T.HEAD_TRACK};margin-top:28px}}.d{{font-weight:600;font-size:26px;color:{T.GREY};margin-top:12px}}
+.top{{margin-bottom:-12px}}.rows{{margin:0 -72px;padding:0 72px;border-top:2px solid {T.HAIR_STRONG}}}
+.g{{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid {T.LINE};padding:14px 0 10px;font:800 40px/1.1 {T.SANS};letter-spacing:{T.HEAD_TRACK}}}
 .g:last-child{{border-bottom:0}}.no{{font:600 28px/1 {T.SANS};color:{T.GREY}}}
 .u{{font:600 24px/1 {T.SANS};color:{T.GREY};margin-top:10px}}</style>
-<body><div class="top"><div class="tab">boardread.</div><h1>{T.t("Today's games")}</h1><div class="d">{day:%A} {day.day} {day:%B %Y}</div></div><div class="rows">{rows}</div><div class="u">boardread.news/play</div></body>"""
+<body><div class="top"><div class="mark">boardread.</div><h1>{T.t("Today's games")}</h1><div class="d">{day:%A} {day.day} {day:%B %Y}</div></div><div class="rows">{rows}</div><div class="u">boardread.news/play</div></body>"""
 
 
 def hub_card(out):

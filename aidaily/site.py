@@ -1049,36 +1049,46 @@ LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
 
 
 def card_html(p, photo=None):
-    """The share card as a page in post design v3 (templates.py): white paper, the wordmark on its ink tab, one ink line
-    across the card with the article photo in a hard-edged window standing on it, the cover headline in Newsreader beside
-    the photo, the site under the line. Without a photo the headline takes the full width. The fonts are read from the
-    files, as this page is rendered from disk."""
+    """The share card (the og:image every link preview shows) in the cover system: the photo full bleed under a soft black fade,
+    the cover headline in white Libre Franklin 800 on it, "boardread." top left, the site bottom right, the credit small at the
+    foot. A photo too small to fill 1200x630 within 1.6 times its pixels is drawn smaller, sharp, on black (never past 1.15 times);
+    without a photo the headline stands on black. The fonts are read from the files, as this page is rendered from disk."""
     from . import entities
     from . import templates as T
     head = T.cover_title({"cover": p.get("cover"), "headline": p["headlines"][0]})
-    ph_w = 440 if photo else 0
-    size = 84 if len(head) <= 40 else 72 if len(head) <= 60 else 62 if len(head) <= 85 else 52 if len(head) <= 110 else 44
+    size = 88 if len(head) <= 40 else 76 if len(head) <= 60 else 64 if len(head) <= 85 else 54 if len(head) <= 110 else 46
     if not photo:   # the headline has the whole width: set it larger, so the card is not half empty
-        size = round(size * 1.3)
+        size = round(size * 1.25)
     fonts = ASSETS / "fonts"
-    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 600, 800))
-    face += (f"@font-face{{font-family:'Newsreader';font-weight:400 700;src:url('file://{fonts / 'Newsreader-var.woff2'}') format('woff2');"
-             f"unicode-range:{T.NEWSREADER_RANGE}}}")
+    face = "".join(f"@font-face{{font-family:'Libre Franklin';font-weight:{w};src:url('file://{fonts / f'LibreFranklin-{w}.woff2'}') format('woff2')}}" for w in (400, 500, 600, 800))
     m = PHOTOS.get(p.get("id"), {})
-    pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, m.get("dim") or focus.jpeg_size(photo) or (960, 640), ph_w / 400) if photo else ""
-    img = (f'<div class="ph"><img src="file://{photo}" style="object-position:{pos}"></div>' if photo else "")
-    # the preview shows the photo wherever the link is shared, so the credit travels with it (the article carries it in full)
-    credit = f'<div class="c" data-credit>{T.e(entities.edited(credit_line(p)))}</div>' if photo and p.get("credit") else ""
+    dims = m.get("dim") or (focus.jpeg_size(photo) if photo else None) or (960, 640)
+    img = ""
+    if photo:
+        pos = focus.object_position(m.get("focus") or focus.PRIOR_SCENE, dims, OG_W / OG_H)
+        k = max(OG_W / dims[0], OG_H / dims[1])
+        if k <= 1.6:
+            img = f'<img class="ph" src="file://{photo}" style="object-position:{pos}">'
+        else:
+            width = min(OG_W, round(dims[0] * 1.15))
+            mask = "linear-gradient(to right,transparent 0,#000 80px,#000 calc(100% - 80px),transparent 100%)" if width < OG_W - 1 else "none"
+            img = (f'<img class="gr" src="file://{photo}"><img class="sm" src="file://{photo}" style="left:{(OG_W - width) // 2}px;width:{width}px;'
+                   f'-webkit-mask-image:{mask}">')
+    # the credit travels with the photo (the article carries it in full)
+    credit = (f'<div class="c" data-credit>{T.e(entities.edited(credit_line(p)))}</div>' if photo and p.get("credit") else "")
     return f"""<!doctype html><meta charset="utf-8"><style>{face}
-*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{OG_W}px;height:{OG_H}px;background:{T.FIELD};color:{T.BLACK};overflow:hidden}}
-.tab{{position:absolute;left:56px;top:40px;height:44px;padding:0 18px;background:{T.BLACK};color:{T.WHITE};font:800 24px/44px {T.SANS};letter-spacing:{T.TRACK}}}
-h1{{position:absolute;left:56px;top:118px;width:{OG_W - 112 - (ph_w + 40 if photo else 0)}px;height:392px;display:flex;align-items:flex-end;
-font:600 {size}px/1.07 {T.SERIF};letter-spacing:{T.HEAD_TRACK};text-wrap:balance}}
-.ln{{position:absolute;left:0;right:0;top:536px;height:3px;background:{T.BLACK}}}
-.u{{position:absolute;left:56px;top:560px;font:600 24px/1 {T.SANS};color:{T.GREY}}}
-.ph{{position:absolute;right:56px;top:40px;width:{ph_w}px;height:496px}}.ph img{{width:100%;height:100%;object-fit:cover;display:block}}
-.c{{position:absolute;right:56px;top:554px;width:760px;text-align:right;font:500 18px/1.3 {T.SANS};color:{T.GREY}}}</style>
-<body><div class="tab">boardread.</div><h1><span>{T.t(head)}</span></h1>{img}<div class="ln"></div><div class="u">boardread.news</div>{credit}</body>"""
+*{{box-sizing:border-box;margin:0}}body{{position:relative;width:{OG_W}px;height:{OG_H}px;background:{T.FIELD};color:{T.TEXT};font-family:{T.SANS};overflow:hidden}}
+.ph{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.gr{{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(40px) brightness(.1)}}
+.sm{{position:absolute;top:0;height:auto}}
+.fade{{position:absolute;left:0;right:0;bottom:0;height:{OG_H * 0.8:.0f}px;background:linear-gradient(to top,#000 0%,#000 28%,rgba(0,0,0,.82) 50%,rgba(0,0,0,.4) 74%,rgba(0,0,0,0) 100%)}}
+.top{{position:absolute;left:0;right:0;top:0;height:170px;background:linear-gradient(to bottom,rgba(0,0,0,.6),rgba(0,0,0,0))}}
+.mark{{position:absolute;left:56px;top:40px;font:800 40px/1 {T.SANS};letter-spacing:{T.TRACK};text-shadow:0 2px 12px rgba(0,0,0,.45)}}
+h1{{position:absolute;left:56px;right:56px;bottom:{76 if credit else 72}px;font:800 {size}px/1.04 {T.SANS};letter-spacing:{T.HEAD_TRACK};text-wrap:balance;max-height:{OG_H - 190}px;
+display:flex;align-items:flex-end}}
+.u{{position:absolute;right:56px;bottom:26px;font:500 22px/1 {T.SANS};color:#d6d6d6}}
+.c{{position:absolute;left:56px;bottom:22px;width:820px;font:500 18px/1.3 {T.SANS};color:#a8a8a8}}</style>
+<body>{img}<div class="fade"></div><div class="top"></div><div class="mark">boardread.</div><h1><span>{T.t(head)}</span></h1><div class="u">boardread.news</div>{credit}</body>"""
 
 
 def share_card(p, photo, dest):

@@ -37,7 +37,7 @@ SAID = re.compile(r"\b(said|says|told|wrote|added|according to|warned|argued)\b"
 # beats: the inner HTML of one layer, set in a layout's text box
 
 def label(text):
-    return (f'<div style="font-size:34px;font-weight:700;letter-spacing:-0.005em;color:{T.BLACK};'
+    return (f'<div style="font-size:34px;font-weight:700;letter-spacing:-0.005em;color:{T.TEXT};'
             f'margin-bottom:28px">{T.e(text)}</div>')
 
 
@@ -49,7 +49,7 @@ def big(text, room=330):
     """A figure set large in Newsreader, sized from its length so it never runs past x 880 (a fitted "$3.642" did,
     under the Shorts buttons, gate 2026-11-28): lining figures are about 0.6 em wide, the text box 760 px."""
     px = max(72, min(240, int((RC.RIGHT - RC.LEFT) / (0.64 * max(len(text), 1)))))
-    return (f'<div class="serif num" style="font-size:{px}px;font-weight:600;line-height:0.98;letter-spacing:-0.025em;white-space:nowrap;'
+    return (f'<div class="hd num" style="font-size:{px}px;font-weight:800;line-height:0.98;letter-spacing:-0.025em;white-space:nowrap;'
             f'margin-bottom:24px">{T.t(text)}</div>')
 
 
@@ -326,8 +326,8 @@ def chart_svg(pts, w=760, h=520):
     lx, ly = xy[-1]
     return (f'<svg width="{w}" height="{h + 70}" viewBox="0 0 {w} {h + 70}" style="overflow:visible">'
             f'<line x1="0" y1="{h - 30}" x2="{w}" y2="{h - 30}" stroke="{T.LINE}" stroke-width="2"/>'
-            f'<polyline points="{poly}" fill="none" stroke="{T.BLACK}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>'
-            f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="14" fill="{T.BLACK}"/>'
+            f'<polyline points="{poly}" fill="none" stroke="{T.TEXT}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="14" fill="{T.TEXT}"/>'
             f'<text x="0" y="{h + 40}" fill="{T.GREY}" font-size="30" font-weight="600" font-family="Libre Franklin">{M.dmy(pts[0][0])}</text>'
             f'<text x="{w}" y="{h + 40}" fill="{T.GREY}" font-size="30" font-weight="600" font-family="Libre Franklin" text-anchor="end">{M.dmy(pts[-1][0])}</text>'
             f'</svg>')

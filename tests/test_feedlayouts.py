@@ -189,23 +189,6 @@ class SafeArea(unittest.TestCase):
 class EdgeCases(unittest.TestCase):
     """Edge-case renders of 2026-12-01: a name the serif subset lacks, a word wider than the column, a 13-digit figure."""
 
-    def test_the_serif_subset_never_draws_a_letter_it_lacks(self):
-        """"Đoković" came out as a c with a loose accent after it: the local Newsreader is Latin-1 only, holds the
-        combining acute, and Chrome decomposed the letter. Its face is limited to what it holds; the rest comes from
-        the full family."""
-        head_ = FL._head()
-        self.assertIn(T.FONTS, head_)                       # the full families, Newsreader among them
-        self.assertIn("family=Newsreader", T.FONTS)
-        self.assertIn(f"unicode-range:{T.NEWSREADER_RANGE}", head_)
-        ranges = []
-        for part in T.NEWSREADER_RANGE.split(","):
-            a, _, b = part.removeprefix("U+").partition("-")
-            ranges.append((int(a, 16), int(b or a, 16)))
-        for ch in "ćčšžđĐşŞğİłŁőű\u0301\u030c":
-            with self.subTest(ch=ch):
-                self.assertFalse(any(a <= ord(ch) <= b for a, b in ranges))
-        for ch in "aZéüøñ’—€":
-            self.assertTrue(any(a <= ord(ch) <= b for a, b in ranges), ch)
 
     def test_the_headline_sits_in_a_column_below_the_line_so_a_caron_has_room(self):
         """The caron of "Šefčovič" touched the meta line above it (2026-11-30-1609-1). v3 hangs the headline under the line in a
@@ -214,7 +197,6 @@ class EdgeCases(unittest.TestCase):
         window["_frame"] = "window"
         html = FL.html(window, "photo")
         self.assertIn("Šefčovič says EU trade ministers met", html)
-        self.assertIn('class="rule"', html)
         self.assertIn("data-fill", html)
         plate = FL.html(story("Šefčovič says EU trade ministers met", "file:///x.jpg", "company"), "photo")   # the plate has its own padding
         self.assertIn("Šefčovič says EU trade ministers met", plate)

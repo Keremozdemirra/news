@@ -29,7 +29,7 @@ MAX_ROWS = 4
 MIN_SPREAD = 10  # minutes between the first and last of two newsrooms
 HISTORY_POINTS = 90
 FRESH_DAYS = 6  # a series whose last reading is older than this says nothing about today's story
-INK, MUTED = T.BLACK, T.GREY  # the second series and secondary text are the one grey; the plate or the field is the ground
+INK, MUTED = T.TEXT, T.GREY  # the second series and secondary text are the one grey; the plate or the field is the ground
 
 # the story's own words that point at one of the desk's market series; headline and dek only (a passing mention in the
 # body is not the story). Monthly series (gold, silver) are left out: a month's average is not a day's move.
@@ -190,7 +190,7 @@ def _panel(title, inner, foot=""):
     its own."""
     foot = (f'<div style="margin-top:16px;font-size:30px;font-weight:600;color:{MUTED};line-height:1.25">{T.e(foot)}</div>' if foot else "")
     return (f'<div style="width:100%">'
-            f'<div style="font-size:30px;font-weight:700;letter-spacing:-0.005em;color:{T.BLACK};'
+            f'<div style="font-size:30px;font-weight:700;letter-spacing:-0.005em;color:{T.TEXT};'
             f'margin-bottom:20px">{T.e(title)}</div>{inner}{foot}</div>')
 
 
@@ -227,7 +227,7 @@ def bars_svg(rows, w=688, h=330):
         shown = T.short_figure(shown)
         room = 2 * min(x + bw / 2, w - (x + bw / 2)) - 8  # a centred text may grow to the nearer edge of the svg
         out.append(f'<text x="{x + bw / 2}" y="{base - bh - 12:.1f}" fill="{INK}" font-size="{_fit_px(shown, room, 56, 0.6)}" '
-                   f'font-weight="600" font-family="Newsreader" text-anchor="middle">{T.e(shown)}</text>')
+                   f'font-weight="800" font-family="Libre Franklin" text-anchor="middle">{T.e(shown)}</text>')
         size = _fit_px(max(parts, key=len), room, 30, 0.6)
         for j, part in enumerate(parts):
             out.append(f'<text x="{x + bw / 2}" y="{base + 6 + 36 * (j + 1)}" fill="{MUTED}" font-size="{size}" font-weight="600" '
@@ -285,7 +285,7 @@ def history_html(key, pts):
     src = M.SRC_OF.get(M.SERIES[key][3], "").replace("Source: ", "Data: ").rstrip(".")
     head = (f'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px">'
             f'<span style="font-size:40px;font-weight:700">{T.e(name)}</span>'
-            f'<span class="serif num" style="font-size:56px;font-weight:600;letter-spacing:-0.02em">{T.e(M.fmt(key, vals[-1]))}</span></div>')
+            f'<span class="hd num" style="font-size:56px;font-weight:800;letter-spacing:-0.02em">{T.e(M.fmt(key, vals[-1]))}</span></div>')
     chart = SF.chart_svg(pts, 688, 150)
     return _panel(f"Last {len(pts)} readings", head + chart,
                   f"Low {M.fmt(key, lo)} · High {M.fmt(key, hi)} · {src}")
@@ -297,7 +297,7 @@ def compare_html(rows, fact):
 
 def added_html(rows):
     items = "".join(f'<div style="margin-bottom:22px"><div style="font-size:30px;font-weight:700;letter-spacing:1px;color:{MUTED}">{T.e(o)}</div>'
-                    f'<div class="serif" style="margin-top:4px;font-size:42px;font-weight:500;line-height:1.14;letter-spacing:{T.HEAD_TRACK};'
+                    f'<div class="hd" style="margin-top:4px;font-size:42px;font-weight:500;line-height:1.14;letter-spacing:{T.HEAD_TRACK};'
                     f'color:{INK}">{T.e(line[:140])}</div></div>' for o, line in rows[:2])
     return _panel("What each newsroom added", items)
 
