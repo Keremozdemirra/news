@@ -1,54 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T00:14:49+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T00:50:05+00:00",
-   "checked": 10,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T00:51:17+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T01:26:42+00:00",
-   "checked": 10,
-   "held": 7,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T01:28:16+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T02:04:54+00:00",
-   "checked": 10,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T02:06:43+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T02:39:00+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T03:13:35+00:00",
    "checked": 5,
    "held": 0,
@@ -1199,110 +1151,57 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T18:45:33+00:00",
+   "checked": 5,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T18:47:55+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:19:40+00:00",
+   "checked": 4,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:20:58+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:27:52+00:00",
+   "checked": 3,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T19:28:19+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T20:00:09+00:00",
+   "checked": 6,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T20:01:10+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
-   "headline": "Nvidia shares slide on reports of a delayed regulatory filing",
-   "claim": "H",
-   "text": "Nvidia shares slide on reports of a delayed regulatory filing",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T20:00:42+00:00"
-  },
-  {
-   "url": "",
-   "headline": "",
-   "claim": "",
-   "text": "",
-   "verdict": "error",
-   "why": "claude exited 1: ",
-   "at": "2026-12-04T20:35:38+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
-   "headline": "SoftBank's credit risk rises to its highest level since 2009",
-   "claim": "W",
-   "text": "Lenders and bondholders of SoftBank Group carry more default risk than at any time since 2009.",
-   "why": "Source says credit risk only; no lenders, bondholders or default.",
-   "verdict": "line dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-   "headline": "Adama Barrow wins a third term as Gambia's president",
-   "claim": "S1",
-   "text": "Barrow once said he would serve only as a transitional leader.",
-   "why": "Source says he would be transitional leader; copy adds 'only'.",
-   "verdict": "line dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Hackers offer Woolworths customer data for sale on dark web",
-   "claim": "C",
-   "text": "Hackers offer Woolworths customer data on dark web",
-   "why": "Drops 'for sale', a qualifier the headline states.",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/spicejet-s-future-in-doubt-as-auditor-flags-funding-uncertainty",
-   "headline": "SpiceJet's auditor doubts the airline can stay in business",
-   "claim": "W",
-   "text": "SpiceJet's lenders and investors get no audit opinion on the airline's accounts.",
-   "why": "Sources don't name lenders or investors as recipients.",
-   "verdict": "line dropped",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
-   "headline": "NSA considers limits on AI cryptography research",
-   "claim": "H",
-   "text": "NSA considers limits on AI cryptography research",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
-   "headline": "Israel's Gadi Eisenkot says he is ready to form a government",
-   "claim": "H",
-   "text": "Israel's Gadi Eisenkot says he is ready to form a government",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
-   "headline": "SoftBank's credit risk rises to its highest level since 2009",
-   "claim": "H",
-   "text": "SoftBank's credit risk rises to its highest level since 2009",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-   "headline": "Malaysia repatriates Myanmar nationals in second round",
-   "claim": "H",
-   "text": "Malaysia repatriates Myanmar nationals in second round",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video",
-   "headline": "Blanche says DOJ has no evidence Nvidia or Huang committed a crime",
-   "claim": "H",
-   "text": "Blanche says DOJ has no evidence Nvidia or Huang committed a crime",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans",
-   "headline": "Cyberattacks hit Asian companies from factories to finance",
-   "claim": "H",
-   "text": "Cyberattacks hit Asian companies from factories to finance",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T07:47:54+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
    "headline": "NYT says TikTok's $300 million settlement funded Trump's D.C. projects",
@@ -3768,6 +3667,106 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-08T18:07:14+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "headline": "Kalshi tells Supreme Court lower courts must revisit sports contracts rulings",
+   "claim": "H",
+   "text": "In a Monday brief, the event contract platform argues that new regulator rules mean earlier lower-court decisions need fresh review.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T18:45:33+00:00"
+  },
+  {
+   "url": "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event",
+   "headline": "Shane Lowry and Francesco Molinari name 2027 Team Cup squads",
+   "claim": "H",
+   "text": "Fleetwood, Hatton and Hovland, all European Ryder Cup stars, are set to play for the two playing captains' sides.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T18:47:55+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Tories pledge to scrap share stamp duty for most firms",
+   "claim": "H",
+   "text": "Tories pledge to scrap share stamp duty for most firms",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:19:40+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
+   "headline": "Commissioner Dombrovskis says Europe needs to sharpen its competitive edge",
+   "claim": "H",
+   "text": "Commissioner Dombrovskis says Europe needs to sharpen its competitive edge",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:19:40+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
+   "headline": "Mamdani's tax plan lifts muni bond yields to 11% for rich New Yorkers",
+   "claim": "H",
+   "text": "Mamdani's tax plan lifts muni bond yields to 11% for rich New Yorkers",
+   "why": "source says only a subset of munis hit 11%",
+   "at": "2026-12-08T19:27:52+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "headline": "UK Conservatives pledge to scrap share stamp duty for most companies",
+   "claim": "H",
+   "text": "UK Conservatives pledge to scrap share stamp duty for most companies",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:27:52+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/aquarian-founder-faces-reckoning-from-failed-brighthouse-bid",
+   "headline": "Aquarian Holdings founder Rudy Sahay's Brighthouse bid fails",
+   "claim": "H",
+   "text": "Aquarian Holdings founder Rudy Sahay's Brighthouse bid fails",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T19:27:52+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "headline": "DOJ alleges Megaspeed link to Super Micro Nvidia chip case",
+   "claim": "S1",
+   "text": "Nvidia blocked several sales deals with Super Micro Computer over concerns about potential end users, Bloomberg reported, citing testimony from Nvidia's top lawyer.",
+   "why": "Blocked-sales testimony is a different event from the DOJ indictment.",
+   "verdict": "line dropped",
+   "at": "2026-12-08T20:00:09+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+   "headline": "Syrians mark two years since Assad's ouster",
+   "claim": "H",
+   "text": "Syrians mark two years since Assad's ouster",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T20:00:09+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "headline": "DOJ alleges Megaspeed link to Super Micro Nvidia chip case",
+   "claim": "H",
+   "text": "An updated indictment says a Chinese executive acted for Megaspeed to divert Nvidia's AI chips to China, building on a case against Super Micro's co-founder.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T20:00:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids",
+   "headline": "Bitcoin trims losses after Anthropic moves to restrict its AI models",
+   "claim": "H",
+   "text": "Bitcoin trims losses after Anthropic moves to restrict its AI models",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T20:00:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
+   "headline": "Mamdani tax plan lifts muni yields to 11% for the rich",
+   "claim": "H",
+   "text": "Mamdani tax plan lifts muni yields to 11% for the rich",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T20:00:09+00:00"
   }
  ]
 }

@@ -1,19 +1,4 @@
 {
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710": {
-  "at": "2026-12-07T19:06:20+00:00",
-  "n": 1,
-  "why": "repeats recent headline R23"
- },
- "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme": {
-  "at": "2026-12-07T19:06:20+00:00",
-  "n": 1,
-  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
- },
- "https://businessday.ng/politics/article/2027-court-voids-ndc-primary-orders-fresh-eti-osa-election-in-15-days/": {
-  "at": "2026-12-07T19:06:20+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/us-news/2026/dec/07/aoc-2028-campaign-plan-president-senate": {
   "at": "2026-12-07T20:43:07+00:00",
   "n": 4,
@@ -248,5 +233,50 @@
   "at": "2026-12-08T18:06:11+00:00",
   "n": 1,
   "why": "repeats recent headline R16"
+ },
+ "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html": {
+  "at": "2026-12-08T18:47:16+00:00",
+  "n": 2,
+  "why": "repeats recent headline R14"
+ },
+ "https://www.channelnewsasia.com/business/australias-canva-unveils-anti-slop-ai-model-eyes-return-growth-and-ipo-6641631": {
+  "at": "2026-12-08T18:47:16+00:00",
+  "n": 1,
+  "why": "same event as story 5"
+ },
+ "https://fortune.com/2026/12/08/nvidia-board-jensen-huang-reinstatement-governance-verdict-tonya-robinson/": {
+  "at": "2026-12-08T18:47:16+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": {
+  "at": "2026-12-08T18:47:16+00:00",
+  "n": 1,
+  "why": "same event as story 5"
+ },
+ "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live": {
+  "at": "2026-12-08T18:47:59+00:00",
+  "n": 2,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/prediction/news/where-rams-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/": {
+  "at": "2026-12-08T18:47:59+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html": {
+  "at": "2026-12-08T19:20:10+00:00",
+  "n": 2,
+  "why": "repeats recent headline R15"
+ },
+ "https://businessday.ng/education/article/nuc-approves-2077-new-academic-programs-in-two-years/": {
+  "at": "2026-12-08T19:20:10+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/": {
+  "at": "2026-12-08T19:27:52+00:00",
+  "n": 1,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }

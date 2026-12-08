@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-08-1920-1",
+ "batch": "2026-12-08-1920",
+ "n": 1,
+ "created": "2026-12-08T19:20:15+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Vevo says it will wind down after 17 years\n\nVevo · Business\n\nVevo's board of directors announced the wind-down in a press release on Dec. 8. Vevo, a provider of music videos to YouTube, will cease operations in 2027.\n\nReported by Music Business Worldwide; Variety.\nFull article and sources: boardread.news/s/2026-12-08-1920-1\n\nSend this on if you release or license music videos.\n\n#vevo #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261208/p39#a261208p39"
+ ],
+ "links": [
+  "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
+  "https://www.techmeme.com/261208/p39#a261208p39"
+ ],
+ "headlines": [
+  "Vevo says it will wind down after 17 years"
+ ],
+ "share_for": "if you release or license music videos",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.083,
+ "figure": "17",
+ "company": "Vevo",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "video camera",
+ "orgs": [
+  "Vevo",
+  "UMG",
+  "Sony Music"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Vevo"
+ ],
+ "dek": "Vevo's board of directors announced the wind-down in a press release on Dec. 8.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Artists' videos will stay on YouTube. Vevo, a provider of music videos to YouTube, will cease operations in 2027.",
+ "supported": "0e4d4333125d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Music Business Worldwide",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "Variety",
+   "2026-12-08T18:08:32+00:00"
+  ],
+  [
+   "Music Business Worldwide",
+   "2026-12-08T18:45:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 34,
+    "s": "17",
+    "quote": "Vevo will wind down after 17 years …",
+    "outlet": "Music Business Worldwide",
+    "url": "https://www.techmeme.com/261208/p39#a261208p39",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Vevo",
+   "file": "Vevo 2016 Logo.svg",
+   "licence": "Public domain",
+   "creator": "Universal Music Group, Sony Music Entertainment, Warner Music Group.",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vevo_2016_Logo.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-08T19:20:15+00:00",
+ "story": ""
+}
