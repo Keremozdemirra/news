@@ -5,14 +5,14 @@
  "n": 1,
  "created": "2026-12-08T17:27:39+00:00",
  "tier": "instagram",
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-08T17:27:39+00:00",
  "render_version": 5,
  "cards": [
   "chart.jpg",
   "close.jpg"
  ],
- "caption": "Markets close, 8 Dec 2026\n\nChart: USD/CNY, down 0.5% since 10 Sep 2026. 6.7063 on 10 Sep 2026, 6.6735 on 8 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0846 (8 Dec), ▼ 0.0019 (0.2%)\nUSD/JPY: 160.66 (8 Dec), ▲ 0.23 (0.1%)\nGBP/USD: 1.2991 (8 Dec), ▲ 0.0005 (0.04%)\nEUR/GBP: 0.8349 (8 Dec), ▼ 0.0018 (0.2%)\nEUR/TRY: 55.3539 (8 Dec), ▼ 0.0806 (0.1%)\n\nRates\nECB deposit rate: 2.50%, unchanged since 16 Sep\nUS 2-year: 4.79% (7 Dec), unchanged\nUS 10-year: 5.01% (7 Dec), unchanged\n\nSource: ECB, U.S. Treasury. USD/JPY, GBP/USD calculated from ECB reference rates.",
+ "caption": "Markets close, 8 Dec 2026\n\nChart: USD/CNY, down 0.5% since 10 Sep 2026. 6.7063 on 10 Sep 2026, 6.6735 on 8 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0846 (8 Dec), ▼ 0.0019 (0.2%)\nUSD/JPY: 160.66 (8 Dec), ▲ 0.23 (0.1%)\nGBP/USD: 1.2991 (8 Dec), ▲ 0.0005 (0.04%)\nEUR/GBP: 0.8349 (8 Dec), ▼ 0.0018 (0.2%)\nEUR/TRY: 55.3539 (8 Dec), ▼ 0.0806 (0.1%)\n\nRates\nECB deposit rate: 2.50%, unchanged since 16 Sep\nUS 2-year: 4.79% (7 Dec), unchanged\nUS 10-year: 5.01% (7 Dec), unchanged\n\nSource: ECB, U.S. Treasury. USD/JPY, GBP/USD calculated from ECB reference rates.\n\nWritten by AI from named newsrooms.",
  "urls": [],
  "headlines": [
   "Markets close, 8 Dec 2026"
@@ -38,5 +38,9 @@
   "Line chart of USD/CNY over three months: Down 0.5% since 10 Sep 2026, from 6.7063 · 10 Sep 2026 to 6.6735 · 8 Dec 2026.",
   "Markets close, 8 Dec 2026: EUR/USD 1.0846, ▼ 0.0019 (0.2%); USD/JPY 160.66, ▲ 0.23 (0.1%); GBP/USD 1.2991, ▲ 0.0005 (0.04%); EUR/GBP 0.8349, ▼ 0.0018 (0.2%); EUR/TRY 55.3539, ▼ 0.0806 (0.1%); ECB deposit rate 2.50%, unchanged; US 2-year 4.79%, unchanged; US 10-year 5.01%, unchanged."
  ],
- "issue": 75
+ "issue": 75,
+ "attempted": "2026-12-08T17:33:24+00:00",
+ "published": "2026-12-08T17:33:42+00:00",
+ "media_id": "18355536016267914",
+ "permalink": "https://www.instagram.com/p/DgsjNWdlwh7/"
 }
