@@ -22,8 +22,8 @@
  "gate": [],
  "gate_version": 4,
  "audit_version": 9,
- "render_version": 5,
- "tier": "web",
+ "render_version": 6,
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -103,7 +103,7 @@
   "title": "JPMorgan Chase Tower 0",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-08T18:06:19+00:00",
  "story": "",
  "platforms": {
@@ -130,6 +130,7 @@
    }
   }
  },
- "restyle_tries": 1,
- "restyle_note": "FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'"
+ "publish_after": "2026-12-08T22:11:13+00:00",
+ "slot_fill": true,
+ "restyled": "2026-12-08T22:11:25+00:00"
 }
