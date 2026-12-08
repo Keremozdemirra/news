@@ -312,11 +312,11 @@
     "newsletter_referral": false,
     "fixer": true,
     "require_contribution": false,
-  "format_ranking": true,
+  "format_ranking": false,
   "format_quote": false,
-  "format_numbers": true,
-  "format_explainer": true,
-  "format_guide": true
+  "format_numbers": false,
+  "format_explainer": false,
+  "format_guide": false
   },
   "send_prompts": [
     {
