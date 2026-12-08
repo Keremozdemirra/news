@@ -93,16 +93,18 @@ GENERIC = {"nasa", "noaa", "us", "u.s", "u.s.", "usa", "eu", "uk", "un", "white 
 
 
 def relevance(post, title, desc):
-    """(ok, why). The named subject must be in the clip's title or description, and at least two of the headline's
-    other key words must too: 'SpaceX' alone matches every Crew launch, which is not the story."""
+    """(ok, why). The named subject must be in the clip's title, and at least two of the headline's
+    other key words in its title or description: 'SpaceX' alone matches every Crew launch, which is not the story."""
     squash = lambda t: re.sub(r"[\s\-]+", "", t.lower().replace("’", "'"))  # noqa: E731  "Space X" meets "SpaceX"
     text = squash(f"{title} {desc}")
     named = [s for s in subjects(post) if s.lower() not in GENERIC]
     if not named:
         return False, "the story names no specific subject (only an agency, a country or a date)"
-    subs = [s for s in named if squash(s) in text]
+    # the subject must be in the clip's TITLE: a name that only turns up in a long description matched an actress's biography to a
+    # football headline and a lunar charter to a bond sale (the 1-8 Dec measurement, 8 Dec 2026)
+    subs = [s for s in named if squash(s) in squash(title)]
     if not subs:
-        return False, "no named subject of the story appears in the clip's title or description"
+        return False, "no named subject of the story appears in the clip's title"
     head_words = words(post["headlines"][0]) - words(" ".join(subjects(post)))
     hits = sorted(head_words & words(f"{title} {desc}"))
     if len(hits) < 2:

@@ -186,6 +186,13 @@ class Sources(unittest.TestCase):
         self.assertIn("no specific subject", why)
         ok, _ = F.relevance({"headlines": ["NASA releases first seven images from Roman Space Telescope"]}, "ART II SLS at Pad", "NASA rocket seven images release")
         self.assertFalse(ok)   # NASA alone is in every NASA title
+        # a name that is only in a long description is no match (an actress's biography under a football headline, 1-8 Dec measurement)
+        ok, why = F.relevance({"headlines": ["England play Ukraine in Spain in Women's World Cup playoff first leg"]}, "Tala Birell bio",
+                              "She played in England and Spain, a first leg of her career, a Ukraine native, playoff, world")
+        self.assertFalse(ok)
+        self.assertIn("title", why)
+        ok, _ = F.relevance({"headlines": ["Roman Space Telescope sends first seven images"]}, "Roman Space Telescope first images arrive", "seven new images")
+        self.assertTrue(ok)
 
     def test_an_internet_archive_item_needs_a_public_domain_mark_and_a_federal_author(self):
         from aidaily import footage as F
