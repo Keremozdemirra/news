@@ -505,17 +505,29 @@ def plan_beats(sentences, post, pics):
     taken = [None] * len(slots)
     # the hero opens the Short: a picture anchored at the hook, else the first picture
     hero = next((it for it in items if not it.get("card") and it["anchor"] == 0), None) or next((it for it in items if not it.get("card")), None)
-    if hero is not None and slots:
-        taken[0] = hero
-    if need[0] >= 2 and len(slots) > 1:  # the hook changes picture inside its first two seconds: its second beat is the next picture, even if it is
-        second = next((x for x in sorted((x for x in items if not x.get("card") and x is not hero), key=lambda x: (x["anchor"] is None, x["anchor"] or 0))), None)
-        if second is not None:  # anchored later: the name is then said over a card or another picture, not over this one a second time
-            taken[1] = second
-    for it in sorted((x for x in items if x["anchor"] is not None and x is not hero and x is not taken[1]), key=lambda x: x["anchor"]):
-        for idx in range(first_of[it["anchor"]], len(slots)):
-            if taken[idx] is None:
-                taken[idx] = it
-                break
+    if len(items) < len(slots):
+        # too few visuals for the lines (so few pictures that the beats were stretched): spread them evenly over the running time in the order the
+        # story names them, the hero first and a picture last (a card never holds to the end), each holding until the next arrives
+        seq = ([hero] if hero else []) + sorted((x for x in items if x is not hero), key=lambda x: (x["anchor"] is None, x["anchor"] or 0, bool(x.get("card"))))
+        if seq and seq[-1].get("card"):
+            last_pic = max((i for i, x in enumerate(seq) if not x.get("card")), default=None)
+            if last_pic is not None:
+                seq[-1], seq[last_pic] = seq[last_pic], seq[-1]
+        for k, it in enumerate(seq):
+            taken[min(len(slots) - 1, k * len(slots) // max(1, len(seq)))] = it
+        items = []   # all placed; the remaining slots hold the previous item
+    else:
+        if hero is not None and slots:
+            taken[0] = hero
+        if need[0] >= 2 and len(slots) > 1:  # the hook changes picture inside its first two seconds: its second beat is the next picture, even if it is
+            second = next((x for x in sorted((x for x in items if not x.get("card") and x is not hero), key=lambda x: (x["anchor"] is None, x["anchor"] or 0))), None)
+            if second is not None:  # anchored later: the name is then said over a card or another picture, not over this one a second time
+                taken[1] = second
+        for it in sorted((x for x in items if x["anchor"] is not None and x is not hero and x is not taken[1]), key=lambda x: x["anchor"]):
+            for idx in range(first_of[it["anchor"]], len(slots)):
+                if taken[idx] is None:
+                    taken[idx] = it
+                    break
     placed = {id(x) for x in taken if x}
     rest = [x for x in items if id(x) not in placed]
     rest.sort(key=lambda x: (bool(x.get("card")), x["pic"]))      # pictures first, cards after
