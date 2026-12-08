@@ -295,6 +295,8 @@ def card_plan(sentences, n_pics, who=""):
     for i, text in enumerate(sentences):
         if i == 0:
             continue
+        if n_pics < 2 and i < len(sentences) - 2:   # a card with no picture left after it would hold for the rest of the Short: the photo holds instead
+            continue
         q = QUOTED.search(text)
         if q and "quote" not in {v[0] for v in out.values()}:
             out[i] = ("quote", q.group(1).strip(), f"\u2014 {who}" if who else "")

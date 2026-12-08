@@ -64,11 +64,16 @@ class Shots(unittest.TestCase):
 
     def test_cards_stand_in_when_pictures_are_few_and_pictures_are_never_revisited(self):
         sents = ["Rates held steady.", "It cost $300 million.", "The bank said \"inflation remains too high for comfort\" on Tuesday.", "More words here now."]
-        cards = A.card_plan(sents, 1, "Michele Bullock")
+        cards = A.card_plan(sents, 2, "Michele Bullock")
         self.assertEqual({i: v[0] for i, v in cards.items()}, {1: "figure", 2: "quote"})
         spec = A.shots_for(sents, 1, {1: 1, 2: 2})
         order = [sh["pic"] for _, shots in spec for sh in shots]
         self.assertEqual(order, [0, 1, 2, 2])                  # photo, figure card, quote card, held
+
+    def test_a_card_with_no_picture_left_after_it_is_not_drawn_early_in_the_story(self):
+        sents = ["Hook line here.", "Flights start in 2027.", "More words here.", "More words again.", "More.", "Last line."]
+        self.assertEqual(A.card_plan(sents, 1), {})            # one picture: the card would hold to the end, so the photo holds instead
+        self.assertEqual(set(A.card_plan(["Hook.", "Two.", "Three.", "Four.", "It rose 5% in 2026."], 1)), {4})   # near the end it may stand in
 
     def test_enough_pictures_need_no_cards(self):
         self.assertEqual(A.card_plan(["One.", "Two $3 million."], 4), {})

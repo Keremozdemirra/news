@@ -885,12 +885,12 @@ def draw_card(tmp, kind, big, small, name):
     "quote" (a statement with who said it). Returns a 1080x1920 PNG for a beat's picture slot."""
     if kind == "figure":
         body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:#000"></div>'
-                f'<div class=a style="left:{LEFT}px;top:520px;width:{TEXT_W}px;font-size:300px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
-                + (f'<div class=a style="left:{LEFT}px;top:880px;width:{TEXT_W}px;font-size:48px;font-weight:600;color:rgba(255,255,255,.9);line-height:1.15">{T.e(curly(small))}</div>' if small else ""))
+                f'<div class=a style="left:{LEFT}px;top:640px;width:{TEXT_W}px;font-size:300px;font-weight:800;letter-spacing:-0.05em;line-height:.95">{T.e(curly(big))}</div>'
+                + (f'<div class=a style="left:{LEFT}px;top:1000px;width:{TEXT_W}px;font-size:48px;font-weight:600;color:rgba(255,255,255,.9);line-height:1.15">{T.e(curly(small))}</div>' if small else ""))
     else:
         body = (f'<div class=a style="left:0;top:0;width:{W}px;height:{H}px;background:#000"></div>'
-                f'<div class=a style="left:{LEFT}px;top:460px;width:{TEXT_W}px;font-size:78px;font-weight:700;letter-spacing:-0.02em;line-height:1.12;text-wrap:balance">{T.e(curly(big))}</div>'
-                + (f'<div class=a style="left:{LEFT}px;top:1120px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.8)">{T.e(curly(small))}</div>' if small else ""))
+                f'<div class=a style="left:{LEFT}px;top:560px;width:{TEXT_W}px;font-size:78px;font-weight:700;letter-spacing:-0.02em;line-height:1.12;text-wrap:balance">{T.e(curly(big))}</div>'
+                + (f'<div class=a style="left:{LEFT}px;top:1200px;width:{TEXT_W}px;font-size:44px;font-weight:600;color:rgba(255,255,255,.8)">{T.e(curly(small))}</div>' if small else ""))
     png = Path(tmp) / f"{name}.png"
     CV.shoot_layer(page(body), png, W, H)
     return png
