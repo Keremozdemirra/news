@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-08-0707-2",
+ "batch": "2026-12-08-0707",
+ "n": 2,
+ "created": "2026-12-08T07:07:36+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NASA releases first seven images from Roman Space Telescope\n\nNASA · Tech\n\nThe seven images include a 10-gigapixel view of the Milky Way's center, showing stars swirling around its central black hole. Project scientists say the images preview the telescope's capabilities and set the Carina Nebula's cosmic cliffs in a much broader context.\n\nReported by South China Morning Post; The Verge; Engadget; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-08-0707-2\n\nSend this on if you follow space science or NASA missions.\n\n#nasa #tech #technology\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+  "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope",
+  "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+ ],
+ "headlines": [
+  "NASA releases first seven images from Roman Space Telescope"
+ ],
+ "cover": "NASA releases first seven Roman telescope images",
+ "share_for": "if you follow space science or NASA missions",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Tech",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.235,
+ "figure": "",
+ "company": "NASA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Nancy Grace Roman Space Telescope",
+ "orgs": [
+  "NASA"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The seven images include a 10-gigapixel view of the Milky Way's center, showing stars swirling around its central black hole.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Project scientists say the images preview the telescope's capabilities and set the Carina Nebula's cosmic cliffs in a much broader context.",
+ "supported": "13fad0ffabb5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Verge",
+  "Engadget",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-07T23:46:01+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-08T00:01:40+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-08T00:26:24+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-08T02:09:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope",
+  "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+  "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+  "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T07:07:36+00:00",
+ "story": ""
+}

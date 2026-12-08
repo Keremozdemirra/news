@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-08-0707-1",
+ "batch": "2026-12-08-0707",
+ "n": 1,
+ "created": "2026-12-08T07:07:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+   "credit": "Photo: Maxim75, CC0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Maxim75",
+    "licence": "CC0",
+    "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2026-09-26_Scan%26Go_smart_trolley_at_Woolworths_store.jpg",
+    "title": "2026-09-26 Scan&Go smart trolley at Woolworths store",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Woolworths shuts online shopping after second cyberattack in days\n\nWoolworths · Business\n\nWoolworths' website showed a message on Tuesday afternoon saying the company is fixing the issue and will restore the site as soon as possible. The shutdown covers online sales at Woolworths, Milkrun and Big W, and temporarily closes Everyday Rewards.\n\nReported by The Straits Times; The Guardian; The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-08-0707-1\n\nSend this on if you shop at Woolworths or use Everyday Rewards.\n\n#woolworths #cybersecurity #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.straitstimes.com/asia/australianz/woolworths-shuts-online-shopping-after-second-cyberattack"
+ ],
+ "links": [
+  "https://www.smh.com.au/business/companies/woolworths-shuts-down-online-shopping-further-breach-suspected-20261208-p61kr1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.straitstimes.com/asia/australianz/woolworths-shuts-online-shopping-after-second-cyberattack",
+  "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+ ],
+ "headlines": [
+  "Woolworths shuts online shopping after second cyberattack in days"
+ ],
+ "share_for": "if you shop at Woolworths or use Everyday Rewards",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+ "score": 9.87,
+ "figure": "",
+ "company": "Woolworths",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Woolworths supermarket",
+ "orgs": [
+  "Woolworths",
+  "Milkrun",
+  "Big W"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The second attack came four days after hackers accessed a database of customer records, and physical stores are still operating.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Woolworths' website showed a message on Tuesday afternoon saying the company is fixing the issue and will restore the site as soon as possible. Customers cannot reach either the app or the website. The shutdown covers online sales at Woolworths, Milkrun and Big W, and temporarily closes Everyday Rewards.",
+ "supported": "46e6570dea5d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Straits Times",
+  "The Guardian",
+  "The Sydney Morning Herald"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-08T05:11:16+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-08T05:18:22+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-08T06:13:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.straitstimes.com/asia/australianz/woolworths-shuts-online-shopping-after-second-cyberattack",
+  "https://www.smh.com.au/business/companies/woolworths-shuts-down-online-shopping-further-breach-suspected-20261208-p61kr1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+ ],
+ "credit": "Photo: Maxim75, CC0, via Wikimedia Commons",
+ "credit_file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Maxim75",
+  "licence": "CC0",
+  "file": "2026-09-26 Scan&Go smart trolley at Woolworths store.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2026-09-26_Scan%26Go_smart_trolley_at_Woolworths_store.jpg",
+  "title": "2026-09-26 Scan&Go smart trolley at Woolworths store",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T07:07:32+00:00",
+ "story": ""
+}
