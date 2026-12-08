@@ -232,13 +232,23 @@ LEAK = re.compile(r"\{\{|\}\}|\{[a-z_]+\}|%\([a-z_]+\)s|\[\[|\bTODO\b|lorem ipsu
 QUARANTINE = []  # [{"id", "reasons"}] of the last build: articles held back from every page, sitemap and feed; the status page lists them
 
 
+def dek_is_report(p):
+    """True for a strong story whose writer gave a full dek and no report sentence: its page carries the dek alone. Two strong
+    stories a day (2026-12-08-1251-1, 1625-1: a 9 and an 11 on the score) sat held "empty body" with a checked dek, and the health
+    check kept calling it a held strong story. The page is no more than the sources say (the dek is checked like any other text, and
+    headline_claims_of reads it), it is marked noindex by indexable() (own words), and the social gate still sends it nowhere:
+    desk.social_blocks names "no report under the dek", which files it under the web tier. A weaker story with no report stays held."""
+    return (desk.strong_post(p) and len((p.get("dek") or "").split()) >= desk.copy.SHORT_WORDS
+            and bool(p.get("urls") or p.get("source_urls")))
+
+
 def content_problems(p):
     """Why an article is not fit to go on the site, as short reasons; [] when it is. Empty text and a template that leaked into it
     (26 of 91 empty-body articles once passed the audit and went live) are the cases."""
     out = []
     if not (p.get("headlines") or [""])[0].strip():
         out.append("empty headline")
-    if not (p.get("body") or "").strip():
+    if not (p.get("body") or "").strip() and not dek_is_report(p):
         out.append("empty body")
     if not (p.get("dek") or "").strip():
         out.append("empty dek")

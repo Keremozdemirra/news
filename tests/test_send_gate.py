@@ -47,6 +47,21 @@ class Holds(Tmp):
         got = list(desk.social_blocks(WILSON_POST))
         self.assertEqual(got, ["copy check: no report under the dek", "site page held back: empty body"])
 
+    def test_a_strong_story_with_a_dek_and_no_report_gets_its_page_and_still_goes_to_no_platform(self):
+        """2026-12-08-1251-1 (8.9) and 1625-1 (11.1) sat held "empty body" with a checked dek: the health check called them strong stories
+        held with nothing out. The page carries the dek; the copy check keeps every platform off it."""
+        strong = post("Strategists see a US stock rally", WILSON_POST["dek"], "", id="strong-1", score=9.7, urls=["https://example.com/a"])
+        self.assertEqual(desk.site_holds(strong), [])
+        self.assertEqual(site.quarantine([strong, OPENAI_POST])[1], [])  # noqa: E501
+        self.assertEqual(list(desk.social_blocks(strong)), ["copy check: no report under the dek"])
+        self.assertFalse(desk.social_allowed(strong))
+
+    def test_a_weak_story_or_a_short_dek_with_no_report_stays_held(self):
+        weak = dict(WILSON_POST, score=7.0, urls=["https://example.com/a"])
+        self.assertEqual(desk.site_holds(weak), ["empty body"])
+        self.assertEqual(desk.site_holds(dict(WILSON_POST, score=9.7, urls=["https://example.com/a"], dek="Wilson says buy.")), ["empty body"])
+        self.assertEqual(desk.site_holds(dict(WILSON_POST, score=9.7, urls=[], source_urls=[])), ["empty body"])
+
     def test_the_headline_claims_of_the_site_hold_a_post_on_every_platform(self):
         self.assertEqual(desk.site_holds(CHARACTER_POST), ["headline: headline claims a bankruptcy the dek and report do not state"])
         self.assertFalse(desk.social_allowed(CHARACTER_POST))
@@ -241,12 +256,13 @@ class Sends(Tmp):
                 return {"id": f"{self.name}-{post['id']}", "url": ""}
         self.fact = {n: (lambda n=n: Fake(n, self.sent)) for n in platforms.NAMES}
 
-    def put(self, p, pid):
-        self.write_post(pid, **{**{k: v for k, v in p.items() if k != "id"}, "score": desk.CONFIG["social_min_score"] + 1, "urls": [pid]})
+    def put(self, p, pid, score=None):
+        self.write_post(pid, **{**{k: v for k, v in p.items() if k != "id"}, "score": desk.CONFIG["social_min_score"] + 1 if score is None else score,
+                                "urls": [pid]})
 
     def test_the_web_path_sends_what_the_site_publishes_and_names_what_it_keeps_back(self):
         for p, pid in ((WILSON_POST, "wilson"), (CHARACTER_POST, "character"), (OPENAI_POST, "openai")):
-            self.put(p, pid)
+            self.put(p, pid, score=8.9 if pid == "wilson" else None)  # below desk.STRONG_SCORE: a weak story with no report stays held
         with mock.patch("builtins.print") as out:
             desk.web_social(self.fact)
         self.assertEqual({pid for _, pid in self.sent}, {"openai"})
@@ -266,7 +282,7 @@ class Sends(Tmp):
     def test_a_queued_post_the_site_would_hold_is_not_posted_to_instagram_and_named_in_the_log(self):
         from test_desk import FakeIG
         p = self.write_post("wilson", **{**{k: v for k, v in WILSON_POST.items() if k != "id"}, "status": "queued", "tier": "instagram",
-                                         "publish_after": stamp(minutes=1)})
+                                         "publish_after": stamp(minutes=1), "score": 8.9})
         ig = FakeIG()
         with mock.patch("builtins.print") as out:
             desk.publish(client=ig)
