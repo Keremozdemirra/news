@@ -177,6 +177,30 @@ def other_faces(path, size=None, share=0.35):
     return sum(1 for a in heads if a != main and a >= share * main) + (heads.count(main) - 1)
 
 
+def prominent_heads(path, size=None, share=0.025):
+    """How many head-like skin blobs in the photo have a box of at least `share` of the frame's area (about 3% once hair and ears
+    are counted). A place or premises picture with such a head is a picture of someone: under a headline it reads as the subject
+    (the Capitol Carillonneur's man at the foot of the tower, under an AOC headline, 8 Dec 2026). The autoshort lane refuses it;
+    so do the feed covers and story frames, which go to the next candidate. Skin blobs also fire on hands and warm walls, so
+    this errs towards refusing."""
+    size = size or jpeg_size(path)
+    if not size:
+        return 0
+    w = DECODE_W
+    h = max(8, round(w * size[1] / size[0]))
+    raw = _decode(path, w, h)
+    if raw is None:
+        return 0
+    n = 0
+    for pts in blobs(skin_mask(raw, w, h)):
+        xs, ys = [q[0] for q in pts], [q[1] for q in pts]
+        bw, bh = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
+        # a head: a quarter of the frame at most, about as tall as wide, and solid skin (a warm wall or a crowd is patchy)
+        if share * w * h <= bw * bh <= 0.2 * w * h and 0.6 <= bh / bw <= 1.8 and len(pts) / (bw * bh) >= 0.68:
+            n += 1
+    return n
+
+
 def detect_face(path, size=None, widest=0.6):
     """(fx, fy, head width as a share of the photo's width) of the head in the photo at `path`, or None. A blob wider than
     `widest` of the photo is taken for a backdrop, so a head cropped to eyes and nose is "no face" unless `widest` is 1.0."""

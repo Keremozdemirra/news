@@ -271,8 +271,8 @@ NOT_COMPANY = re.compile(r"\b(television channel|tv channel|youtube channel|tele
                          r"handheld|game console|competition|tournament)\b|\b\d{4} (?:video game|film|song)|video game for\b", re.I)
 
 
-def company_entity(name, domain=""):
-    """(label, claims) of the Wikidata entity for a company name, or LookupError when none of the top hits is it.
+def company_entity_id(name, domain=""):
+    """(entity id, label, claims) of the Wikidata entity for a company name, or LookupError when none of the top hits is it.
 
     The top search hit can be a neighbour of the company: "S&P" finds the S&P 500 index. Logos and tickers
     both come from this one lookup, so they can never disagree about which entity is the company. A hit counts only
@@ -301,7 +301,7 @@ def company_entity(name, domain=""):
         raise LookupError(f"Wikidata's {label!r} is not certainly {name!r}")
     if domain and _sites(claims) and not any(_host(u).endswith(_host(domain)) or _host(domain).endswith(_host(u)) for u in _sites(claims)):
         raise LookupError(f"Wikidata's {label!r} has another website than {domain!r}")
-    return label, claims
+    return hit["id"], label, claims
 
 
 HOME = {"groups": frozenset()}   # the story's home countries (homeland.story_home), set by templates.pick_photo
@@ -331,29 +331,50 @@ def home_groups(claims):
     return _country_groups(ids)
 
 
-def company_for_story(name, home):
-    """(label, claims, groups): the Wikidata company called `name` that the story's `home` countries pick out among the
-    entities of that name, with the countries it is of. "Woolworths" is Australia's Woolworths Group for a story from Sydney and
+ELIGIBLE = {}   # name -> how many live companies of that name Wikidata holds (company_for_story_id): more than one is a namesake
+
+
+def company_for_story_id(name, home, domain="", strict=False):
+    """(entity id, label, claims, groups): the Wikidata company called `name` that the story's `home` countries pick out among
+    the entities of that name, with the countries it is of. "Woolworths" is Australia's Woolworths Group for a story from Sydney and
     South Africa's Woolworths Holdings for one from Johannesburg; the exact label alone chose the second for both (8 Dec 2026).
     A dissolved company and a website of the name are not candidates. No candidate of the story's home: the lookup of
-    company_entity, as before. LookupError when there is no company of the name."""
+    company_entity, as before, or with `strict` (logo and ticker: a wrong mark is worse than none) a LookupError when the name
+    is shared by several companies. LookupError too when there is no company of the name."""
+    q = urllib.parse.quote(name)
+    hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=7&search={q}")["search"]
+    cands = []
+    for h in hits:
+        desc = h.get("description", "")
+        if not (_named(h.get("label", ""), name) and COMPANY_DESC.search(desc) and not NOT_COMPANY.search(desc)) \
+                or re.search(r"website|\b\d{4}\s*[–-]\s*\d{4}\b", desc):
+            continue
+        ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{h['id']}.json")["entities"][h["id"]]
+        claims = ent.get("claims", {})
+        if "P576" in claims:
+            continue
+        cands.append((h["id"], (ent.get("labels", {}).get("en", {}).get("value", name) or name), claims, home_groups(claims)))
+    ELIGIBLE[name] = len(cands)
     if home:
-        q = urllib.parse.quote(name)
-        hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=7&search={q}")["search"]
-        for h in hits:
-            desc = h.get("description", "")
-            if not (_named(h.get("label", ""), name) and COMPANY_DESC.search(desc) and not NOT_COMPANY.search(desc)) \
-                    or re.search(r"website|\b\d{4}\s*[–-]\s*\d{4}\b", desc):
-                continue
-            ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{h['id']}.json")["entities"][h["id"]]
-            claims = ent.get("claims", {})
-            if "P576" in claims:
-                continue
-            groups = home_groups(claims)
-            if groups & set(home):
-                return (ent.get("labels", {}).get("en", {}).get("value", name) or name), claims, groups
-    label, claims = company_entity(name)
-    return label, claims, home_groups(claims)
+        for c in cands:
+            if c[3] & set(home):
+                return c
+        if strict and len(cands) > 1:
+            raise LookupError(f"{name!r} is the name of {len(cands)} companies and none is of the story's country")
+    qid, label, claims = company_entity_id(name, domain)
+    return qid, label, claims, home_groups(claims)
+
+
+def company_for_story(name, home):
+    """(label, claims, groups) of company_for_story_id."""
+    _, label, claims, groups = company_for_story_id(name, home)
+    return label, claims, groups
+
+
+def company_entity(name, domain=""):
+    """(label, claims) of the Wikidata entity for a company name; see company_entity_id."""
+    _, label, claims = company_entity_id(name, domain)
+    return label, claims
 
 
 def _named(label, name):
@@ -551,21 +572,51 @@ def press_kit(name):
     return k if k and k.get("file") and str(k.get("url", "")).startswith("https://") and k.get("retrieved") else None
 
 
-def logo_meta(name):
+def _homekey(home):
+    return ",".join(sorted(home or ()))
+
+
+def _entity_base(name, home):
+    """The cache name of a company's logo and ticker: by name alone when the story has no home (as before), else by the id of the
+    Wikidata entity that the story's home picks among companies of the name ("woolworths~Q607272"), read from the index the
+    first lookup wrote. None when that lookup has not been made."""
+    if not home:
+        return _slug(name)
+    try:
+        qid = json.loads((CACHE / f"entity-{_slug(name)}.json").read_text()).get(_homekey(home))
+    except (OSError, ValueError):
+        return None
+    return f"{_slug(name)}~{qid}" if qid else None
+
+
+def _remember_entity(name, home, qid):
+    idx = CACHE / f"entity-{_slug(name)}.json"
+    try:
+        got = json.loads(idx.read_text())
+    except (OSError, ValueError):
+        got = {}
+    got[_homekey(home)] = qid
+    idx.write_text(json.dumps(got))
+
+
+def logo_meta(name, home=None):
     """The stored source of a company's logo: {name, file, licence, creator, source, source_url, retrieved}, or None.
-    A logo is drawn only when this exists (E028)."""
+    A logo is drawn only when this exists (E028). `home`: the story's country groups, which pick the company among namesakes."""
     k = press_kit(name) if name else None
     if k:
         return {"name": name, "file": k["file"], "licence": "press kit", "creator": name, "source": "press-kit",
                 "source_url": k["url"], "retrieved": k["retrieved"]}
-    side = CACHE / f"logo-{_slug(name)}.json"
+    base = _entity_base(name, home)
+    if not base:
+        return None
+    side = CACHE / f"logo-{base}.json"
     try:
         return json.loads(side.read_text())
     except (OSError, ValueError):
         return None
 
 
-def logo(name, domain="", fetch=True):
+def logo(name, domain="", fetch=True, home=None):
     """Path to a cached logo file, or None. A logo needs a stored source: a public-domain Commons file (its page and
     licence kept beside it) or a press-kit entry. A cached file with no stored source is not used."""
     if not name:
@@ -576,18 +627,27 @@ def logo(name, domain="", fetch=True):
         p = Path(__file__).resolve().parent.parent / kit["file"]
         if p.exists():
             return p
+    base = _entity_base(name, home)
     for ext in ("svg", "png", "jpg", "none"):
-        p = CACHE / f"logo-{_slug(name)}.{ext}"
-        if p.exists():
+        p = CACHE / f"logo-{base}.{ext}" if base else None
+        if p and p.exists():
             if ext == "none":
                 return None
-            if logo_meta(name):
+            if logo_meta(name, home):
                 return p
             break  # a logo cached before sources were stored: fetch it again, with its source, or go without
     if not fetch:
         return None
     try:
-        label, claims = company_entity(name, domain)
+        if home:   # the company of the story's country among the companies of the name; cached under its entity id
+            qid, label, claims, _ = company_for_story_id(name, home, domain, strict=True)
+            if domain and _sites(claims) and not any(_host(u).endswith(_host(domain)) or _host(domain).endswith(_host(u)) for u in _sites(claims)):
+                raise LookupError(f"Wikidata's {label!r} has another website than {domain!r}")
+            _remember_entity(name, home, qid)
+            base = f"{_slug(name)}~{qid}"
+        else:
+            label, claims = company_entity(name, domain)
+            base = _slug(name)
         # a place has a population; its coat of arms is not a company logo ("Alberta", "New York" on 2026-11-27).
         # Wikidata then says nothing about the company; only the company's own site, if the copy gave it, may
         if "P1082" in claims:
@@ -613,14 +673,15 @@ def logo(name, domain="", fetch=True):
             s = data.decode("utf-8", "ignore")
             s = re.sub(r"<script.*?</script>", "", s, flags=re.S)
             data = s.encode()
-        p = CACHE / f"logo-{_slug(name)}.{ext}"
+        p = CACHE / f"logo-{base}.{ext}"
         p.write_bytes(data)
-        (CACHE / f"logo-{_slug(name)}.json").write_text(json.dumps(
+        (CACHE / f"logo-{base}.json").write_text(json.dumps(
             {"name": name, "file": f, "licence": lic, "creator": who,
              "source": "public-domain" if PD_LICENCE.match(lic) else "free-licence", "source_url": file_page(f), "retrieved": datetime.now(timezone.utc).date().isoformat()}))
         return p
     except LookupError:  # a real miss is recorded so the next run does not ask again
-        (CACHE / f"logo-{_slug(name)}.none").write_text("")
+        if base:
+            (CACHE / f"logo-{base}.none").write_text("")
         return None
     except Exception:  # noqa: BLE001  a network error is not an answer: no logo now, ask again next run
         return None
@@ -726,7 +787,7 @@ def pick_ticker(name, label, claims, directory=None):
     return {"exchange": exchange, "symbol": symbol}
 
 
-def ticker(name, fetch=True):
+def ticker(name, fetch=True, home=None):
     """{"exchange": "NASDAQ", "symbol": "NVDA"} for a listed company, else None.
 
     Uses the entity the logo lookup resolves, label check included. A private company, an ambiguous
@@ -737,7 +798,19 @@ def ticker(name, fetch=True):
     if not name:
         return None
     CACHE.mkdir(parents=True, exist_ok=True)
-    hit, miss = CACHE / f"ticker-{_slug(name)}.json", CACHE / f"ticker-{_slug(name)}.none"
+    base = _entity_base(name, home)
+    if base is None and home and fetch:   # the first lookup for this home: which company of the name is it
+        try:
+            qid, _, _, _ = company_for_story_id(name, home, strict=True)
+            _remember_entity(name, home, qid)
+            base = f"{_slug(name)}~{qid}"
+        except LookupError:
+            return None   # a name shared by several companies, none of the story's country: no ticker
+        except Exception:  # noqa: BLE001  network trouble is not an answer
+            return None
+    if base is None:
+        return None
+    hit, miss = CACHE / f"ticker-{base}.json", CACHE / f"ticker-{base}.none"
     week = datetime.now().timestamp() - 7 * 86400
     if hit.exists() and hit.stat().st_mtime > week:
         found = json.loads(hit.read_text())
@@ -748,7 +821,7 @@ def ticker(name, fetch=True):
     if (miss.exists() and miss.stat().st_mtime > week) or not fetch:
         return None
     try:
-        label, claims = company_entity(name)
+        label, claims = company_entity(name) if not home else company_for_story(name, home)[:2]
     except LookupError:
         miss.write_text("")
         return None
@@ -1625,6 +1698,8 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
 #   city   a city or country the story names: the lead image Wikidata gives it
 FALLBACK_MODES = ("query", "search", "hq", "city")
 PROVEN = set()   # files a Wikidata or Commons-category link shows to be of the subject: their title need not name it
+OWN = set()      # files in the own Commons category of a company that the story's country (or its being the only one of the name) verifies:
+                 # its offices abroad are its own, so the country gate leaves them alone
 # a banknote or coin is a copyrighted design in most countries whatever the photographer's licence says
 CURRENCY = re.compile(r"\b(banknotes?|bank notes?|coins?|currency|bills?|notes?)\b", re.I)
 HQ_CAT = re.compile(r"\b(headquarters?|head ?offices?|campus|offices?|buildings?|plants?|factor(?:y|ies)|stores?|premises|exterior|"
@@ -1675,9 +1750,10 @@ def _fallback_files(subject, mode):
         files = [n for n in _search_titles('"' + subject + '"') if phrase_in(subject, n) and _unpeopled(phrase.sub(" ", n))]
     elif mode == "hq":
         try:
-            _, claims, _ = company_for_story(subject, HOME["groups"])
+            _, _, claims, groups = company_for_story_id(subject, HOME["groups"])
         except LookupError:
             return files
+        verified = bool(groups & set(HOME["groups"])) or ELIGIBLE.get(subject, 0) <= 1
         cats = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P373", []) if "datavalue" in x["mainsnak"]]
         if cats:
             top, subs = _category(cats[0])
@@ -1687,6 +1763,8 @@ def _fallback_files(subject, mode):
             own += [f for f in top if PREMISES.search(f) and phrase_in(subject, f)]
             files = [f for f in own if _unpeopled(f)]
             PROVEN.update(f for f in files if f not in top)
+            if verified:
+                OWN.update(files)
     elif mode == "city":
         q = urllib.parse.quote(subject)
         hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=5&search={q}")["search"]

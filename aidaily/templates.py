@@ -361,7 +361,7 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
             # a premises or place picture must be of the company's country and the story's: Commons' categories and GPS point say
             # where it was taken ("Woolworths Johannesburg" under an Australian Woolworths story, "Trump Tower (Manhattan)"
             # under a Hanoi story). The company's country is the one the story's home picks among entities of its name.
-            if not why and tag != "person":
+            if not why and tag != "person" and file_ not in entities.OWN:
                 try:
                     want = set(home)
                     if tag == "company" and subject[0]:
@@ -377,6 +377,9 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
                 of = entities.photo_is_of(file_, story["person"])
                 if of is False or (of is None and entities.surname_named(story["person"], subject[0]) is False):
                     why = f"photo is not of {story['person']}"
+            # a place or premises picture with a prominent unnamed head is a picture of that person (the autoshort lane's rule)
+            if not why and tag != "person" and ph and focus.prominent_heads(ph) > 0:
+                why = "an unnamed face is prominent in the picture"
             # a named person's frame holds no other face (the Shorts' rule, newsshort.shift_clear): the next candidate instead
             if not why and tag == "person" and ph and focus.other_faces(ph) > 0:
                 why = "another face is in the frame"
@@ -423,10 +426,11 @@ def assets(story, fetch=True):
         # a lawsuit, a death, fraud or layoffs: the company is named in type and its mark stays off (E028)
         crit = bool(photometa.critical(head_)) and photometa.on("logo_gate")
         nologo = sport or crit
-        lg = None if nologo else entities.logo(co, story.get("company_domain", ""), fetch=fetch)
-        bk = entities.logo(story.get("backer", ""), fetch=fetch) if story.get("backer") and not nologo else None
-        lg = lg if lg and entities.logo_meta(co) else None
-        bk = bk if bk and entities.logo_meta(story.get("backer", "")) else None
+        home = frozenset(homeland.story_home(story))   # the story's countries pick the company among namesakes
+        lg = None if nologo else entities.logo(co, story.get("company_domain", ""), fetch=fetch, home=home)
+        bk = entities.logo(story.get("backer", ""), fetch=fetch, home=home) if story.get("backer") and not nologo else None
+        lg = lg if lg and entities.logo_meta(co, home) else None
+        bk = bk if bk and entities.logo_meta(story.get("backer", ""), home) else None
         # a logo says "this story is about us": only an organisation the headline names gets one. BCG was quoted
         # in an FCC/SpaceX story and its logo on the card read as if BCG were the news.
         names = []
@@ -438,8 +442,8 @@ def assets(story, fetch=True):
         if co and co in names and not lg:
             names = []
         for n in names[:3]:
-            f = lg if n == co else entities.logo(n, fetch=fetch)
-            meta = entities.logo_meta(n) if f else None
+            f = lg if n == co else entities.logo(n, fetch=fetch, home=home)
+            meta = entities.logo_meta(n, home) if f else None
             # "Samsung" and "Samsung Electronics" share one wordmark: one chip per logo file (1 Dec 2026, two Samsung chips)
             if f and logo_hash(f.as_uri()) in {logo_hash(x) for x in logos}:
                 continue
@@ -465,7 +469,7 @@ def assets(story, fetch=True):
         if not file_:
             ph, credit, file_, kind, alt = pick_photo(story, head_, co, fetch, sport)
         # a ticker names a listed company, so it follows the logo rule: the story's own company, named in the headline
-        tk = entities.ticker(co, fetch=fetch) if co and co in names else None
+        tk = entities.ticker(co, fetch=fetch, home=home) if co and co in names else None
         story["_assets"] = {"logo": lg.as_uri() if lg else "", "backer": bk.as_uri() if bk else "", "ticker": tk,
                             "logos": logos, "logo_names": logo_names, "logo_meta": logo_meta,
                             "photo": ph.as_uri() if ph else "",
