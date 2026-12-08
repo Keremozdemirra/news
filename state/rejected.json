@@ -4,11 +4,6 @@
   "n": 2,
   "why": "headline: drops the source's hedge (\"[Exclusive] Seoul's hard-to-find restrooms could soon be on Google Maps\"): 'Seoul t"
  },
- "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-teachers-plead-not-guilty-6608736": {
-  "at": "2026-12-07T08:21:26+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
  "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu": {
   "at": "2026-12-07T08:58:41+00:00",
   "n": 2,
@@ -188,5 +183,15 @@
   "at": "2026-12-08T08:07:07+00:00",
   "n": 1,
   "why": "same event as story 4"
+ },
+ "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss": {
+  "at": "2026-12-08T08:45:35+00:00",
+  "n": 6,
+  "why": "repeats recent headline R6"
+ },
+ "https://www.japantimes.co.jp/news/2026/12/08/japan/tokyo-rainfall-record/": {
+  "at": "2026-12-08T08:45:35+00:00",
+  "n": 3,
+  "why": "not relevant to the audience"
  }
 }

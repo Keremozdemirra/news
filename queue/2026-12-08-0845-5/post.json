@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-08-0845-5",
+ "batch": "2026-12-08-0845",
+ "n": 5,
+ "created": "2026-12-08T08:46:00+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+   "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Auledas",
+    "licence": "CC BY 4.0",
+    "file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_in_Swindon_2025_01.jpg",
+    "title": "BRS2 Amazon fulfilment centre in Swindon 2025 01",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "EU puts Azure and Amazon Web Services under Big Tech rules\n\nAmazon · Politics\n\nMicrosoft's Azure and Amazon Web Services must now comply with the European Union's gatekeeper rules, against their will. The rulebook is designed to stop large technology companies from abusing their power.\n\nReported by CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-0845-5\n\nSend this on if you use Microsoft Azure or Amazon Web Services.\n\n#amazon #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/business/amazon-microsoft-ordered-comply-eus-big-tech-gatekeeper-rules-6634091"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules",
+  "https://www.channelnewsasia.com/business/amazon-microsoft-ordered-comply-eus-big-tech-gatekeeper-rules-6634091"
+ ],
+ "headlines": [
+  "EU puts Azure and Amazon Web Services under Big Tech rules"
+ ],
+ "share_for": "if you use Microsoft Azure or Amazon Web Services",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+ "score": 9.087,
+ "figure": "",
+ "company": "Amazon",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "data center",
+ "orgs": [
+  "Amazon",
+  "Microsoft",
+  "Amazon Web Services"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Microsoft's Azure and Amazon Web Services must now comply with the European Union's gatekeeper rules, against their will.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The rulebook is designed to stop large technology companies from abusing their power.",
+ "supported": "9a95a8c9a9ee",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T08:00:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T08:06:08+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/amazon-microsoft-ordered-comply-eus-big-tech-gatekeeper-rules-6634091",
+  "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules"
+ ],
+ "credit": "Photo: Auledas, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Auledas",
+  "licence": "CC BY 4.0",
+  "file": "BRS2 Amazon fulfilment centre in Swindon 2025 01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_in_Swindon_2025_01.jpg",
+  "title": "BRS2 Amazon fulfilment centre in Swindon 2025 01",
+  "source": "wikimedia-commons"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-08T08:42:38+00:00",
+ "story": ""
+}

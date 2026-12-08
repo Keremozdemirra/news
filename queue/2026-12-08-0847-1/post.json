@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-08-0847-1",
+ "batch": "2026-12-08-0847",
+ "n": 1,
+ "created": "2026-12-08T08:47:23+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Madison Square Garden (6279248505).jpg",
+   "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Erik Drost",
+    "licence": "CC BY 2.0",
+    "file": "Madison Square Garden (6279248505).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_%286279248505%29.jpg",
+    "title": "Madison Square Garden (6279248505)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Knicks owner James Dolan gives Trump an NBA championship ring\n\nNew York Knicks, James Dolan · Sport\n\nDolan gave the president the ring and a jersey on Monday, marking the title the team won in June. The Knicks have no White House visit scheduled for next week.\n\nEarlier on BoardRead: On 1 Dec: Knicks reportedly will not visit Trump's White House.\n\nReported by BBC Sport; The Guardian.\nFull article and sources: boardread.news/s/2026-12-08-0847-1\n\nSend this on if you follow the Knicks.\n\n#newyorkknicks #jamesdolan #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan"
+ ],
+ "headlines": [
+  "Knicks owner James Dolan gives Trump an NBA championship ring"
+ ],
+ "cover": "Knicks owner Dolan gives Trump NBA championship ring",
+ "share_for": "if you follow the Knicks",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Madison Square Garden (6279248505).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Madison Square Garden (6279248505).jpg",
+ "score": 9.556,
+ "figure": "",
+ "company": "New York Knicks",
+ "ticker": null,
+ "person": "James Dolan",
+ "person_role": "American businessman, New York Knicks owner",
+ "image_query": "Madison Square Garden",
+ "orgs": [],
+ "venue": "Madison Square Garden",
+ "logo_names": [],
+ "dek": "Dolan gave the president the ring and a jersey on Monday, marking the title the team won in June.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The Knicks have no White House visit scheduled for next week.",
+ "supported": "fd8f89ca3642",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-07T23:44:46+00:00"
+  ],
+  [
+   "BBC Sport",
+   "2026-12-08T07:54:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-01-1035-2/",
+  "ref": "2026-12-01-1035-2",
+  "text": "On 1 Dec: Knicks reportedly will not visit Trump's White House."
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan"
+ ],
+ "credit": "Photo: Erik Drost, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Madison Square Garden (6279248505).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Erik Drost",
+  "licence": "CC BY 2.0",
+  "file": "Madison Square Garden (6279248505).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_%286279248505%29.jpg",
+  "title": "Madison Square Garden (6279248505)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T08:47:23+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

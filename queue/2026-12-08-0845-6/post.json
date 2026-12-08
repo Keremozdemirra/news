@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-08-0845-6",
+ "batch": "2026-12-08-0845",
+ "n": 6,
+ "created": "2026-12-08T08:46:04+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Indonesian military moves about 3,664 civilians out of Wamena\n\nAir force aircraft carried the evacuees to sites in Papua, Java and Sulawesi, a military air force spokesperson said. The unrest in Wamena followed student protests that turned violent last week, and more than 60 people died.\n\nReported by Al Jazeera; The Straits Times; CNA.\nFull article and sources: boardread.news/s/2026-12-08-0845-6\n\nSend this on if you have staff or operations in Papua.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946",
+  "https://www.straitstimes.com/asia/se-asia/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua-military-says"
+ ],
+ "headlines": [
+  "Indonesian military moves about 3,664 civilians out of Wamena"
+ ],
+ "share_for": "if you have staff or operations in Papua",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.878,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Wamena",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Air force aircraft carried the evacuees to sites in Papua, Java and Sulawesi, a military air force spokesperson said.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The unrest in Wamena followed student protests that turned violent last week, and more than 60 people died.",
+ "supported": "a1fa61e07660",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "The Straits Times",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-08T03:03:39+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T06:37:44+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-08T07:51:31+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 32,
+    "s": "3,664",
+    "quote": "About 3,664 civilians were evacuated from the Papuan city of Wamena using …",
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 92,
+    "s": "60",
+    "quote": "More than 60 people were killed when student protests turned violent last …",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+  "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946",
+  "https://www.straitstimes.com/asia/se-asia/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua-military-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T08:46:04+00:00",
+ "story": ""
+}

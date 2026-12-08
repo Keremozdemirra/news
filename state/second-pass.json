@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T15:15:36+00:00",
-   "checked": 10,
-   "held": 8,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T15:18:08+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T15:50:13+00:00",
    "checked": 10,
    "held": 0,
@@ -1199,87 +1187,21 @@
    "checked": 14,
    "held": 5,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T08:44:49+00:00",
+   "checked": 13,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T08:46:34+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "C",
-   "text": "Anthropic joins Nasdaq 100 after volatile post-IPO run",
-   "why": "adds 'after volatile post-IPO run', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T07:47:38+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/",
-   "headline": "Japan aims to dissolve the loss-making Cool Japan Fund quickly",
-   "claim": "C",
-   "text": "Japan aims to dissolve loss-making Cool Japan Fund",
-   "why": "drops 'quickly' qualifier present in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T07:47:38+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "H",
-   "text": "Anthropic joins the Nasdaq 100",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T07:47:38+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/us-forces-japan-tighter-rules/",
-   "headline": "U.S. forces in Japan ban off-base drinking after midnight",
-   "claim": "H",
-   "text": "Stricter rules aimed at growing misbehavior bar all U.S. military personnel in Japan from drinking at off-base venues after midnight.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T07:47:38+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Woolworths says hackers breached its database of 14 million customers",
-   "claim": "C",
-   "text": "Woolworths says hackers breached 14 million customers",
-   "why": "says customers breached, not the database of customers",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T08:23:28+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "C",
-   "text": "Anthropic joins Nasdaq 100 after a volatile IPO run",
-   "why": "adds 'after a volatile IPO run', not in headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T08:23:28+00:00"
-  },
-  {
-   "url": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-   "headline": "Woolworths says hackers breached its database of 14 million customers",
-   "claim": "H",
-   "text": "Woolworths says hackers breached its database of 14 million customers",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T08:23:28+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
-   "headline": "Oil dips as US supply growth offsets Hormuz disruption",
-   "claim": "H",
-   "text": "Oil dips as US supply growth offsets Hormuz disruption",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T08:23:28+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
-   "headline": "Anthropic joins the Nasdaq 100",
-   "claim": "H",
-   "text": "The inclusion in the index could give the stock a fresh boost after a volatile ride following its IPO.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T08:23:28+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421",
    "headline": "AirAsia adds a carbon surcharge on international flights from Jan 15",
@@ -3761,6 +3683,83 @@
    "text": "FirstClub explores $100 million raise at $700 million valuation",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T08:05:53+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/amazon-microsoft-ordered-comply-eus-big-tech-gatekeeper-rules-6634091",
+   "headline": "EU puts Azure and Amazon Web Services under Big Tech rules",
+   "claim": "C",
+   "text": "EU puts Azure, Amazon Web Services under tech rules",
+   "why": "drops 'Big', so 'tech rules' is broader than Big Tech rules",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users",
+   "headline": "NHN Payco says breach exposed personal data of about 6 million users",
+   "claim": "C",
+   "text": "NHN Payco says breach hit about 6 million users",
+   "why": "'hits users' replaces 'exposed personal data'; changes what was compromised",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
+   "headline": "TransNusa plans five weekly Bali-Darwin flights on China-built C909 jet",
+   "claim": "S2",
+   "text": "The direct route links the resort island with Darwin, capital of Australia's Northern Territory.",
+   "why": "source says route 'would connect' (planned); copy states it as existing",
+   "verdict": "line dropped",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond",
+   "headline": "Pakistan plans first overseas rupee bond sale to raise 130 billion rupees",
+   "claim": "C",
+   "text": "Pakistan plans 130 billion rupee overseas bond sale",
+   "why": "drops 'first', so the sale is no longer shown as first",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/modi-s-parliament-expansion-could-widen-election-funding-gap",
+   "headline": "Modi's expansion of India's parliament could raise opposition election costs",
+   "claim": "C",
+   "text": "Modi's parliament expansion could cost opposition more",
+   "why": "drops 'election', broadening the claim to any opposition cost",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261208/p2#a261208p2",
+   "headline": "State Department shuts payment system SHIFTS after breach, sources say",
+   "claim": "H",
+   "text": "State Department shuts payment system SHIFTS after breach, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users",
+   "headline": "NHN Payco says breach exposed personal data of about 6 million users",
+   "claim": "H",
+   "text": "NHN Payco says breach exposed personal data of about 6 million users",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261207/p66#a261207p66",
+   "headline": "Some Nvidia board members weigh further delay to quarterly filing, sources say",
+   "claim": "H",
+   "text": "Some Nvidia board members weigh further delay to quarterly filing, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T08:44:49+00:00"
+  },
+  {
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/08/us-removes-iran-linked-tankers-from-sanctions-list/",
+   "headline": "US lifts sanctions on tankers linked to Iran",
+   "claim": "H",
+   "text": "US lifts sanctions on tankers linked to Iran",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T08:44:49+00:00"
   }
  ]
 }

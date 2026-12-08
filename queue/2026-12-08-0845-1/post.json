@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-08-0845-1",
+ "batch": "2026-12-08-0845",
+ "n": 1,
+ "created": "2026-12-08T08:45:42+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 4,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Pakistan plans first overseas rupee bond sale to raise 130 billion rupees\n\nThe 130 billion rupees ($471 million) would be Pakistan's fifth international bond sale this year, an adviser to the finance minister says. Khurram Schehzad, adviser to the country's finance minister, gave the details in a post on X.\n\nReported by Bloomberg.\nFull article and sources: boardread.news/s/2026-12-08-0845-1\n\nSend this to a colleague who follows markets.\n\n#markets #investing #stockmarket\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond"
+ ],
+ "headlines": [
+  "Pakistan plans first overseas rupee bond sale to raise 130 billion rupees"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Markets",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.368,
+ "figure": "130 billion rupees",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Pakistani rupee banknotes",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The 130 billion rupees ($471 million) would be Pakistan's fifth international bond sale this year, an adviser to the finance minister says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Khurram Schehzad, adviser to the country's finance minister, gave the details in a post on X.",
+ "supported": "efc5b44c6f23",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T07:47:55+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 55,
+    "s": "130 billion",
+    "quote": "Pakistan is set to raise 130 billion rupees …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 4,
+    "s": "130 billion",
+    "quote": "Pakistan is set to raise 130 billion rupees …",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 24,
+    "s": "$471 million",
+    "quote": "Pakistan to Raise $471 Million From First Overseas Rupee Bond.",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T08:45:42+00:00",
+ "story": ""
+}

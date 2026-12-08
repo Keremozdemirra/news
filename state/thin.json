@@ -1,12 +1,4 @@
 {
- "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-07T08:24:18+00:00",
-  "n": 2
- },
- "https://www.bbc.co.uk/sport/football/articles/cjr4g166910yo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-07T08:24:18+00:00",
-  "n": 1
- },
  "https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage": {
   "at": "2026-12-07T08:58:41+00:00",
   "n": 2
@@ -229,6 +221,14 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-08/kenya-court-rules-trump-america-first-health-deal-violated-law": {
   "at": "2026-12-08T08:07:08+00:00",
+  "n": 1
+ },
+ "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall": {
+  "at": "2026-12-08T08:45:35+00:00",
+  "n": 2
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-08/modi-s-parliament-expansion-could-widen-election-funding-gap": {
+  "at": "2026-12-08T08:45:35+00:00",
   "n": 1
  }
 }
