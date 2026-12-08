@@ -152,7 +152,7 @@ class Threads(unittest.TestCase):
         self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "2027-01-30")
         with redirect_stdout(io.StringIO()) as out:
             self.assertEqual(tokens.instagram(IG(None), self.desk_json), 0)
-        self.assertNotIn("instagram", json.loads(self.desk_json.read_text())["token_expiry"])
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "never")
         self.assertIn("has no expiry", out.getvalue())
 
     def test_a_hand_written_one_line_block_is_updated_in_place_and_a_missing_one_is_an_error(self):
@@ -176,6 +176,20 @@ class Threads(unittest.TestCase):
         with mock.patch.dict(os.environ, {"IG_TOKEN": OLD}), redirect_stdout(io.StringIO()) as out:
             self.assertEqual(tokens.instagram(Bad(), self.desk_json), 1)
         self.assertNotIn(OLD, out.getvalue())
+
+    def test_instagram_unreadable_with_no_record_is_recorded_unknown_but_a_real_date_is_kept(self):
+        """8 Dec 2026: no token_expiry.instagram existed, so no warning could ever fire; the 7 Dec read was refused by Meta."""
+        class Bad:
+            def token_expiry(self):
+                raise RuntimeError("GET debug_token: HTTP 400: API access blocked, error_subcode 5258005")
+        self.assertNotIn("instagram", json.loads(self.desk_json.read_text())["token_expiry"])
+        with redirect_stdout(io.StringIO()):
+            self.assertEqual(tokens.instagram(Bad(), self.desk_json), 1)
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "unknown")
+        tokens.set_expiry("instagram", "2027-01-30", self.desk_json)
+        with redirect_stdout(io.StringIO()):
+            tokens.instagram(Bad(), self.desk_json)
+        self.assertEqual(json.loads(self.desk_json.read_text())["token_expiry"]["instagram"], "2027-01-30")
 
     def test_instagram_needing_an_app_token_uses_one_or_records_the_end_as_unknown(self):
         """1 Dec 2026 13:43 (ping): "(#100) You must provide an app access token, or a user access token that is an owner

@@ -32,7 +32,7 @@ DUP_HOURS = 48
 # minutes and daily runs come about 35 minutes apart. The gap limit could not see it: on 2 Dec the 07:00 slot stayed
 # empty and the day window, which opens at 08:00, would have named it only at 11:00
 FEED_SLOT_GRACE_MINUTES = 75
-EXPIRY_WARN_DAYS = 14
+EXPIRY_WARN_DAYS = 10
 FEED_KINDS = (None, "", "news", "data")
 
 
@@ -258,6 +258,8 @@ def token_dates(today=None):
     today = today or desk.now().date()
     out = []
     for name, day in (desk.CONFIG.get("token_expiry") or {}).items():
+        if day == "never":  # Meta's debug_token reported no end (tokens.instagram)
+            continue
         if day == "unknown":  # tokens.instagram: Meta would not say (the token cannot inspect itself)
             out.append((f"token-{name}", f"The {name} token's end is unknown: Meta's debug_token needs an app token for it. "
                         "Store IG_APP_ID and IG_APP_SECRET as secrets (token-refresh.yml then records the date), or put the "
