@@ -32,16 +32,16 @@ class Where(unittest.TestCase):
         low = RC.allowed(WIDE, (0.5, 0.8), face=True)
         self.assertIn("top", low)
         self.assertNotIn("lower", low)
-        for fy in (0.2, 0.5):   # a head in the upper or the middle part: only the band layout, text never on the photo
-            self.assertEqual(RC.allowed(WIDE, (0.5, fy), face=True), ["photo-top"], fy)
+        self.assertEqual(RC.allowed(WIDE, (0.5, 0.2), face=True), ["lower"])   # a head in the upper part leaves the lower fade
+        # a head in the middle of the frame leaves neither place free: the words stay on the lower fade, the darkest part
+        self.assertEqual(RC.allowed(WIDE, (0.5, 0.5), face=True), ["lower"])
 
     def test_the_face_margin_is_measured_on_the_frame(self):
-        for fy in (0.1, 0.2, 0.3, 0.42, 0.6, 0.8, 0.9):
+        for fy in (0.1, 0.2, 0.8, 0.9):   # a face with a free place: no place it is given has the face in its span
             y, m = RC.subject_y(*WIDE, 0.5, fy), RC.face_margin(WIDE, None)
             for name in RC.allowed(WIDE, (0.5, fy), face=True):
-                if name in RC.PLACES:
-                    a, b = RC.GEO[name]["span"]
-                    self.assertTrue(b < y - m or a > y + m, f"{name} at fy={fy}")
+                a, b = RC.GEO[name]["span"]
+                self.assertTrue(b < y - m or a > y + m, f"{name} at fy={fy}")
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "needs ffmpeg")
     def test_a_scene_puts_the_text_over_its_quieter_half(self):
@@ -56,7 +56,7 @@ class Where(unittest.TestCase):
 
     def test_a_close_up_head_keeps_the_text_off_its_chin(self):
         # a head 56% of the photo's height, centred at 36%: the chin reaches far below the point
-        self.assertNotIn("lower", RC.allowed((2211, 2929), (0.5, 0.36), face=True, head=0.56))
+        self.assertNotIn("top", RC.allowed((2211, 2929), (0.5, 0.36), face=True, head=0.56))
         self.assertIn("lower", RC.allowed((2211, 2929), (0.5, 0.15), face=True, head=0.28))
         self.assertGreater(RC.face_margin((2211, 2929), 0.56), RC.face_margin((2211, 2929), 0.28))
 
@@ -119,8 +119,8 @@ class SafeArea(unittest.TestCase):
                 for part in ("base", "meta", "head", "fact", "source"):
                     png = Path(tmp) / f"{name}-{part}.png"
                     page = RC.layer(s, name, part)
-                    if part == "base":  # the tab and credit only: the field around the window and the line run edge to edge
-                        page = page.replace("</body>", '<style>[style*="box-shadow"],[data-bleed]{visibility:hidden}</style></body>')
+                    if part == "base":  # the mark, the logo and the credit row only: the fades run edge to edge
+                        page = page.replace("</body>", '<style>.c-grad,[style*="box-shadow"],[data-bleed]{visibility:hidden}</style></body>')
                     CV.shoot_layer(page, png, CV.W, CV.HEIGHT["reel"])
                     try:
                         x1, y1, x2, y2 = bbox(png)
@@ -206,40 +206,92 @@ class Desk(Tmp):
 
 
 class V3Contract(unittest.TestCase):
-    def test_no_layer_of_any_layout_paints_the_old_dark_look(self):
-        for name in RC.LAYOUTS + ("check", "plain"):
+    ASSETS = {"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons", "file": "p.jpg", "kind": "photo", "logos": []}
+
+    def test_the_structures_that_keep_the_old_geometry_paint_no_dark_look(self):
+        for name in ("check", "plain"):
             for part in ("base", "meta", "head", "fact", "source", "end"):
-                html = RC.layer(dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons",
-                                                      "file": "p.jpg", "kind": "photo", "logos": []}), name, part)
+                html = RC.layer(dict(STORY, _assets=self.ASSETS), name, part)
                 for bad in ("rgba(", "border-radius", "linear-gradient", "#fff;", '"#fff"', "#c8102e", "#9aa0a8", "#3a3a3a"):
                     self.assertNotIn(bad, html, f"{name}/{part}")
 
-    def test_a_band_layout_is_the_fallback_when_a_face_fills_the_frame(self):
-        self.assertEqual(RC.allowed(WIDE, (0.5, 0.5), face=True), ["photo-top"])
+    def test_a_face_that_fills_the_frame_leaves_the_words_on_the_lower_fade(self):
+        self.assertEqual(RC.allowed(WIDE, (0.5, 0.5), face=True), ["lower"])
 
-    def test_a_plate_over_a_full_picture_is_ink_with_an_ink_tab_and_an_ink_credit_strip(self):
-        s = dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons", "file": "p.jpg",
-                                 "kind": "photo", "logos": []})
+    def test_the_older_layout_names_draw_as_lower(self):
+        s = dict(STORY, _assets=self.ASSETS)
+        for old in ("middle", "photo-top", "photo-bottom"):
+            self.assertEqual(RC.layer(s, old, "head"), RC.layer(s, "lower", "head"), old)
+        self.assertEqual(RC.pick("a", ["middle"]), "lower")
+
+    def test_a_reel_is_full_bleed_white_franklin_on_a_fade_with_no_plate_no_tab_no_serif(self):
+        s = dict(STORY, _assets=self.ASSETS)
         for name in RC.PLACES:
-            self.assertTrue(RC.framed(name), name)
-            for part in ("head", "fact", "source"):
+            self.assertEqual(RC.GEO[name]["band"], (0, RC.H), name)
+            for part in ("base", "meta", "head", "fact", "source", "end"):
                 html = RC.layer(s, name, part)
-                plate = re.search(r'<div data-plate style="[^"]*"', html).group(0)
-                self.assertIn(f"background:{T.BLACK};color:{T.WHITE}", plate, f"{name}/{part}")
-                self.assertIn('<span class="tab tall">', html, f"{name}/{part}")     # the wordmark's tab is the ink one: no inline paper look
-            self.assertIn(f"background:{T.BLACK}", re.search(r'<div data-credit style="[^"]*"', RC.layer(s, name, "base")).group(0), name)
+                for bad in ("data-plate", 'class="tab', 'class="serif', "box-shadow", "#FFD", "#ffd"):
+                    self.assertNotIn(bad, html, f"{name}/{part}")
+            self.assertIn("linear-gradient", RC.layer(s, name, "base"), name)               # the fade is on the base, under every beat
+            self.assertIn('class="c-head fdh"', RC.layer(s, name, "head"), name)             # the headline in Libre Franklin 800 (.fdh)
+            self.assertIn("boardread.", RC.layer(s, name, "base"), name)
+            self.assertIn("boardread.news", RC.layer(s, name, "base"), name)
 
-    def test_the_breaking_tab_of_a_reel_plate_is_paper(self):
-        s = dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "x", "file": "p.jpg", "kind": "photo", "logos": []})
+    def test_the_marks_stand_in_the_safe_band(self):
+        html = RC.layer(dict(STORY, _assets=self.ASSETS), "lower", "base")
+        self.assertIn(f"left:{RC.LEFT}px;top:{RC.MARK_Y}px", html)       # "boardread." top left, 262 px down
+        self.assertIn(f"bottom:{RC.H - RC.SAFE_BOTTOM}px", html)          # the foot row ends on the players' safe line, y 1500
+        self.assertGreaterEqual(RC.MARK_Y, RC.SAFE_TOP)
+
+    def test_the_end_frame_is_the_picture_under_a_darker_fade_not_a_flat_field(self):
+        html = RC.layer(dict(STORY, _assets=self.ASSETS), "lower", "end")
+        self.assertIn("rgba(0,0,0,.62)", html)
+        self.assertNotIn(f"background:{T.FIELD}", html.split("</style>", 1)[1])
+
+    def test_the_breaking_label_leads_the_headline_of_a_reel(self):
+        s = dict(STORY, _assets=self.ASSETS)
         with mock.patch.object(T, "breaking", return_value=True):
-            html = RC.layer(s, "lower", "head")
-        self.assertRegex(html, rf'data-breaking class="tab tall" style="background:{T.WHITE};color:{T.BLACK}')
+            self.assertIn("Breaking \u00b7 ", RC.layer(s, "lower", "meta"))
 
     def test_the_base_layer_carries_the_credit(self):
-        s = dict(STORY, _assets={"photo": "file:///p.jpg", "credit": "Photo: A. Roe, CC0, via Wikimedia Commons", "file": "p.jpg",
-                                 "kind": "photo", "logos": []})
+        s = dict(STORY, _assets=self.ASSETS)
         for name in ("lower", "photo-top"):
             self.assertIn("data-credit", RC.layer(s, name, "base"), name)
+
+    def test_the_logo_stands_beside_the_head_and_keeps_inside_the_safe_band(self):
+        from aidaily import cards, focus as F
+        s = dict(STORY, person="Jane Roe", company="Acme", _assets=dict(self.ASSETS, kind="person"))
+        with mock.patch.object(cards, "_subject_logo", return_value=("file:///l.svg", "Acme")), \
+                mock.patch.object(CV, "photo_path", return_value="p.jpg"), mock.patch.object(CV, "probe_size", return_value=(2000, 3000)), \
+                mock.patch.object(CV, "reel_focus", return_value=(0.3, 0.2, True, 0.25)), mock.patch.object(F, "detect_face", return_value=(0.3, 0.2, 0.18)), \
+                mock.patch.object(RC, "_tone_under", return_value=0.2), mock.patch.object(cards, "_logo_tone", side_effect=lambda u: 0.9 if "white" in u else 0.0), \
+                mock.patch.object(cards, "_white_variant", return_value="file:///l-white.svg"), mock.patch.object(T, "_aspect", return_value=2.5), \
+                mock.patch.object(cards, "_logo_credit", return_value="Logo: Acme, public domain"):
+            img, credit = RC.logo(s)
+        self.assertIn("data-logo", img)
+        self.assertIn("l-white.svg", img)                   # a dark wall: the white variant
+        x1 = float(re.search(r"left:(\d+)px", img).group(1))
+        w = float(re.search(r"width:(\d+)px", img).group(1))
+        self.assertGreaterEqual(x1, RC.LEFT)
+        self.assertLessEqual(x1 + w, RC.RIGHT + 1)
+        self.assertEqual(credit, "Logo: Acme, public domain")
+
+    def test_a_variant_that_still_does_not_contrast_is_not_drawn(self):
+        from aidaily import cards, focus as F
+        s = dict(STORY, person="Jane Roe", company="Acme", _assets=dict(self.ASSETS, kind="person"))
+        with mock.patch.object(cards, "_subject_logo", return_value=("file:///l.svg", "Acme")), \
+                mock.patch.object(CV, "photo_path", return_value="p.jpg"), mock.patch.object(CV, "probe_size", return_value=(2000, 3000)), \
+                mock.patch.object(CV, "reel_focus", return_value=(0.3, 0.2, True, 0.25)), mock.patch.object(F, "detect_face", return_value=(0.3, 0.2, 0.18)), \
+                mock.patch.object(RC, "_tone_under", return_value=0.2), mock.patch.object(cards, "_logo_tone", return_value=0.0), \
+                mock.patch.object(cards, "_white_variant", return_value="file:///l-black-parts.svg"), mock.patch.object(T, "_aspect", return_value=2.5):
+            self.assertEqual(RC.logo(s), ("", ""))   # the white variant is still dark on the dark wall: nothing unreadable is shown
+
+    def test_no_logo_for_footage_or_a_story_without_one(self):
+        from aidaily import cards
+        s = dict(STORY, _assets=dict(self.ASSETS, kind="person"))
+        self.assertEqual(RC.logo(dict(s, _footage=True)), ("", ""))
+        with mock.patch.object(cards, "_subject_logo", return_value=None), mock.patch.object(CV, "photo_path", return_value="p.jpg"):
+            self.assertEqual(RC.logo(s), ("", ""))
 
 
 class FaceAnywhere(unittest.TestCase):
@@ -270,7 +322,7 @@ class CardVideoFit(Tmp):
 
 
 class Gated(unittest.TestCase):
-    def test_a_reel_that_fails_the_gate_is_set_on_black_then_given_up(self):
+    def test_a_reel_that_fails_the_gate_tries_the_other_place_then_is_given_up(self):
         calls = []
 
         def build(story, out, shape="card", seconds=8, footage=None, layout=None, cover_html=None):
@@ -280,7 +332,7 @@ class Gated(unittest.TestCase):
             return Path(out)
         with mock.patch.object(CV, "build", side_effect=build):
             self.assertEqual(CV.build_gated({}, "x.mp4", "reel", layout="lower")[1], "plain")
-        self.assertEqual(calls, ["lower", "plain"])
+        self.assertEqual(calls, ["lower", "top", "plain"])
         with mock.patch.object(CV, "build", side_effect=CV.GateFail("still bad")), self.assertRaises(CV.GateFail):
             CV.build_gated({}, "x.mp4", "reel", layout="plain")
 

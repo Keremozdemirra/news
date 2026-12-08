@@ -15,6 +15,7 @@ import tempfile
 from pathlib import Path
 
 from . import templates as T
+from . import focus as F
 
 W, H = 1080, 1920
 LEFT, RIGHT = 120, 880  # the Reels/Shorts safe width (reelcard.py)
@@ -69,58 +70,64 @@ def key_number(hook, story):
 
 
 def cover(story, hook, line, photo_uri="", credit="", kind="reel", focus=(0.5, 0.35), cutout_uri="", when="", key="",
-          series=""):
-    """A 1080x1920 cover in the system of the feed covers:
-      - with a photo of the story's subject (cardvideo.photo_fits): the photo in a window standing on the line, cropped
-        on its focal point (cutout_uri: the subject cut out, standing on the line instead), the claim hanging from the
-        line, the plain line and the credit under it;
-      - without one: the key number set large above the line when there is one (29 for "29 SEATS UNOPPOSED"), the claim
-        below it. make_cover never ships this one: frame 0 of a video is a licensed photo.
-    series names a recurring format beside the tab. key: the claim's key word, marked for the video's title, set like
-    every other word (the system has no accent colour)."""
+          series="", logo_html=""):
+    """A 1080x1920 cover in the system of the feed covers (cards.plate_cover) on the 9:16 frame: the photo of the subject full
+    bleed, framed as the video's first frame is (reelcard.frame_origin), a soft black fade rising from the bottom, the claim in
+    white Libre Franklin 800 on it, a small grey label above it, "boardread." top left and boardread.news bottom right, the
+    credit at the foot, and the company's logo beside the person (logo_html, from reelcard.logo). Every word sits inside the
+    band the Reels and Shorts players leave free (x 120 to 880, y 250 to 1500); the picture runs wider.
+      - the claim is eight words or fewer from the headline (hooks.py), one plain line under it; the full headline is frame 2;
+      - without a photo (never shipped: make_cover has no cover then) the claim stands on a near-black field.
+    series names a recurring format in the label. key: the claim's key word, marked for the video's title, set like every
+    other word (the system has no accent colour). focus: the photo's focal point (fx, fy); cutout_uri is unused (no cut-outs)."""
+    from . import cards
+    from . import reelcard as RC
     said = T.e(hook)
     if key and key.lower() in hook.lower() and "\n" not in hook:
         i = hook.lower().index(key.lower())
         said = T.e(hook[:i]) + f'<span data-key>{T.e(hook[i:i + len(key)])}</span>' + T.e(hook[i + len(key):])
-    mark = (f'<div data-text style="position:absolute;left:{LEFT}px;top:{TOP}px;display:flex"><span class="tab tall">{T.e(T.BRAND["name"])}</span>'
-            + (f'<span class="tab tall" style="background:transparent;color:{INK};font-weight:700;letter-spacing:-0.01em">{T.e(series)}</span>' if series else "")
-            + '</div>')
-    pic_mode = bool(photo_uri or cutout_uri)
-    top = TOP + 64 + 14   # under the 64 px tab; reelcard.WIN is this window
-    art = ""
-    if cutout_uri:
-        art = (f'<img data-cutout data-kind="person" src="{cutout_uri}" style="position:absolute;left:{LEFT}px;width:{W - LEFT}px;top:{top}px;'
-               f'height:{LINE_Y - top}px;object-fit:contain;object-position:42% bottom">')
-    elif photo_uri:
-        art = (f'<div style="position:absolute;left:{LEFT}px;top:{top}px;width:{W - LEFT - 72}px;height:{LINE_Y - top}px;overflow:hidden;background:{T.LINE}">'
-               f'<img data-photo src="{photo_uri}" style="display:block;width:100%;height:100%;object-fit:cover;'
-               f'object-position:{focus[0] * 100:.0f}% {focus[1] * 100:.0f}%"></div>')
-    else:
-        big = key_number(hook, story)
-        if big:
-            art = (f'<div data-fit data-max="420" data-min="120" data-lines="1" data-lh="1" data-art class="serif num" style="position:absolute;left:{LEFT}px;'
-                   f'width:{RIGHT - LEFT}px;top:{top + 40}px;font-size:420px;font-weight:600;line-height:1;letter-spacing:-0.03em;white-space:nowrap">{T.e(big)}</div>')
+    pic = ""
+    if photo_uri:
+        pos, face_attr = f"{focus[0] * 100:.0f}% {focus[1] * 100:.0f}%", ""
+        path = cards._path(photo_uri)
+        dims = F.jpeg_size(path) if path else None
+        if dims:
+            ox, oy = RC.origin_share(dims[0], dims[1], focus[0], focus[1], kind_is_person(story, kind), 1920)
+            pos = f"{ox * 100:.1f}% {oy * 100:.1f}%"
+            face = cards._gate_face(path, dims) if kind_is_person(story, kind) else None
+            face_attr = f' data-face="{face[0]:.3f},{face[1]:.3f},{face[2]:.3f}"' if face else ""
+        pic = (f'<div class="fill" style="left:0;top:0;width:{W}px;height:{H}px"><img data-photo data-bleed data-kind="{T.e(kind_of(story, kind))}"{face_attr} '
+               f'src="{photo_uri}" style="object-position:{pos}"></div>')
+    label = " \u00b7 ".join(x for x in (series, story.get("topic") if story.get("topic") in T.TOPICS else "") if x)
     if "\n" in hook:
         # E124 variant B: the key word set large, the short claim under it
         big_word, rest = hook.split("\n", 1)
-        claim = (f'<div data-fit data-max="200" data-min="96" data-lines="1" data-lh="1.0" class="serif" style="font-size:200px;'
-                 f'font-weight:600;line-height:1;letter-spacing:-0.02em">{T.e(big_word)}</div>'
-                 f'<div data-fit data-max="84" data-min="56" data-lines="3" data-lh="1.08" class="serif" style="margin-top:14px;'
-                 f'font-size:84px;font-weight:600;line-height:1.08;letter-spacing:{T.HEAD_TRACK}">{T.e(rest)}</div>')
+        claim = (f'<h1 class="c-head fdh" data-text data-fill data-max="200" data-lines="1" style="font-size:200px;margin:0;white-space:nowrap">{T.e(big_word)}</h1>'
+                 f'<div class="fdh" data-text style="margin-top:14px;font-size:84px;line-height:1.06">{T.e(rest)}</div>')
     else:
-        claim = (f'<div data-fit data-max="{116 if len(hook) <= 40 else 96}" data-min="56" data-lines="{4 if line else 5}" data-lh="1.07" class="serif" '
-                 f'style="font-size:116px;font-weight:600;line-height:1.07;letter-spacing:{T.HEAD_TRACK};text-wrap:balance">{said}</div>')
-    line_html = (f'<div style="margin-top:22px;font-size:{42 if len(line) < 70 else 38}px;font-weight:500;line-height:1.2;color:{T.GREY}">{T.t(line)}</div>'
-                 if line else "")
-    cred = f'<div data-credit style="margin-top:18px;font-size:26px;line-height:1.3;color:{GREY}">{T.e(credit)}</div>' if credit else ""
-    more = (f'<div style="margin-top:14px;font-size:30px;font-weight:500;color:{GREY}">Full story: '
-            f'<span style="color:{INK};font-weight:700">{T.e(T.domain())}</span></div>')
-    date = f'<div class="num" style="margin-top:14px;font-size:30px;font-weight:600;color:{GREY}">{T.e(when)}</div>' if when and not pic_mode else ""
-    text = (f'<div data-text data-bottom="{BOTTOM}" style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;top:{LINE_Y + 30}px">'
-            f'{claim}{line_html}{cred}{date}{more}</div>')
-    return _head() + (f'<div style="position:relative;width:{W}px;height:{H}px;overflow:hidden;background:{T.FIELD};color:{INK};'
-                      f"font-family:{T.SANS}\">{mark}{art}<div data-bleed style=\"position:absolute;left:{LEFT}px;top:{LINE_Y}px;width:{W - LEFT - 72}px;"
-                      f'height:3px;background:{INK}"></div>{text}</div>{FIT}</body></html>')
+        claim = (f'<h1 class="c-head fdh" data-text data-fill data-even data-steps="{COVER_STEPS}" data-max="60" data-lines="{4 if line else 5}" '
+                 f'style="font-size:112px;margin:0">{said}</h1>')
+    line_html = (f'<div data-text style="margin-top:22px;font-size:{40 if len(line) < 70 else 36}px;font-weight:500;line-height:1.2;color:#d6d6d6">{T.t(line)}</div>' if line else "")
+    cr = re.sub(r"\.\s*Edited\b", ", edited", credit)   # one form on every frame: ", edited" after the licence
+    body = (f'<div class="fdtop c-meta" data-text>{T.e(label)}</div>' if label else "") + claim + line_html
+    # the credit as the caller built it (archive label, edited, logo credit), one row with the site
+    foot = (f'<div class="fdrow" style="position:absolute;left:{LEFT}px;width:{RIGHT - LEFT}px;bottom:{H - RC.ROW_BOTTOM}px;margin:0">'
+                + (f'<div class="cr fdcr" data-credit style="font-size:{RC.CREDIT_PX}px;line-height:1.3;max-width:560px">{T.e(cr)}</div>' if cr else "<div></div>")
+                + f'<span class="fdsite" data-text style="font-size:26px">{T.e(T.domain())}</span></div>')
+    inner = ((pic or f'<div style="position:absolute;inset:0;background:#0a0a0b"></div>') + RC._fade("lower") + logo_html + RC._mark()
+             + RC._col("lower", body) + foot)
+    return cards.page(inner, H, "#0a0a0b")
+
+
+COVER_STEPS = "116:2,104:3,92:3,84:4,72:4,60:5"   # the claim's sizes in the 760 px column (Libre Franklin 800), each with the lines it may take
+
+
+def kind_is_person(story, kind):
+    return (story.get("_assets") or {}).get("kind") == "person" if kind in ("reel", "photo") else kind == "person"
+
+
+def kind_of(story, kind):
+    return "person" if kind_is_person(story, kind) else "scene"
 
 
 def today_card(items, day_label, fmt="feed"):
@@ -268,6 +275,7 @@ def make_cover(post, story, photo_path=None, ask=None, fetch=True, variant="A", 
         fx, fy, _, _ = CV.reel_focus(story)
         photo, credit, focus = Path(photo_path).resolve().as_uri(), E.clean_credit((story.get("_assets") or {}).get("credit", "")), (fx, fy)
         photo_kind = (story.get("_assets") or {}).get("kind", "")
+        pstory = story
     else:
         got = cover_photo(post, story, fetch=fetch)
         if not got:
@@ -275,9 +283,24 @@ def make_cover(post, story, photo_path=None, ask=None, fetch=True, variant="A", 
             return None
         photo, credit = got[0].resolve().as_uri(), got[1]
         photo_kind = got[3]
+        pstory = dict(story, _assets=dict(story.get("_assets") or {}, photo=photo, credit=credit, file=got[2], kind=photo_kind))
+        try:
+            fx, fy, _, _ = CV.reel_focus(pstory)
+            focus = (fx, fy)
+        except Exception:  # noqa: BLE001  no readable photo geometry: the framing prior stands
+            pass
     kind = f"photo-{template}"
-    html = cover(story, hook, line, photo, credit_line(credit, photo_kind, story.get("topic", "")), "reel", focus,
-                 when=when, key=key, series=series)
+    # the logo beside the person, as on the feed covers; a failure costs the logo, never the cover
+    logo_html, logo_credit = "", ""
+    try:
+        from . import reelcard as RC
+        logo_html, logo_credit = RC.logo(pstory)
+    except Exception as e:  # noqa: BLE001
+        print(f"cover: no logo ({str(e)[:100]})")
+    line_credit = credit_line(credit, photo_kind, story.get("topic", ""))
+    if logo_credit:
+        line_credit = f"{line_credit} \u00b7 {logo_credit}"
+    html = cover(pstory, hook, line, photo, line_credit, "reel", focus, when=when, key=key, series=series, logo_html=logo_html)
     with tempfile.TemporaryDirectory() as tmp:
         png = Path(tmp) / "cover.png"
         R.shoot(html, png, W, H)
