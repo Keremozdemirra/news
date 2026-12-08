@@ -158,16 +158,32 @@ def specific_query(query, text):
     return False
 
 
+# words an institution's name is made of, none of which says which institution: "Ministry of Education" is any country's
+GENERIC_ORG = frozenset("""ministry department office agency commission committee council court bank board authority bureau
+administration of the for and national federal state public central general international republic united kingdom people's
+services service regulator regulatory government governmental education finance health trade defence defense justice interior
+foreign affairs treasury senate house parliament assembly congress supreme high appeals appeal district""".split())
+
+
+def distinctive(name):
+    """True when a word of the organisation's name says which one it is: "Office for Students", "Federal Court of Australia",
+    "Reserve Bank of Australia" do; "Ministry of Education" does not (a search for it found Palau's)."""
+    return any(w not in GENERIC_ORG for w in entities._flat(name).split())
+
+
 def fallback_chances(story, head_, co, sport=False):
     """[(tag, subject, None)] the picker tries after a story's own person, company, venue and picture query found nothing,
     when FALLBACKS is on: each one is a way to a Commons file that Commons or Wikidata itself ties to a subject the story
     names (entities.FALLBACK_MODES). Never for sport (its grounds have their own lookup) and never for a name the headline
-    and dek do not hold."""
+    and dek do not hold. A company's premises only for the story's own company or one the headline names; an institution
+    searched by name only when the name is two words or more and says which institution it is (a lone brand name finds
+    a ride-hailing photo from Bogota)."""
     if not FALLBACKS or sport:
         return []
     title = story.get("headline") or story.get("title") or ""
     text = title + ". " + (story.get("dek") or story.get("summary") or "")
     low = " " + entities._flat(text) + " "
+    lowh = " " + entities._flat(title) + " "
     iq = (story.get("image_query") or "").strip()
     out, seen = [], set()
 
@@ -177,15 +193,16 @@ def fallback_chances(story, head_, co, sport=False):
             seen.add(key)
             out.append((tag, (name, False, None, mode), None))
 
-    if specific_query(iq, text):
+    if specific_query(iq, text) and len(iq.split()) >= 2:
         add("place", iq, "query")
     for name in [co] + list(story.get("orgs") or []):
-        if name and _in_text(name, low):
+        if name and (_in_text(name, lowh) or (name == co and _in_text(name, low))):
             add("company", name, "hq")
     # "Indonesia Stock Exchange building" asks for the premises of "Indonesia Stock Exchange": the name itself is searched
     bare = re.sub(r"\s+(building|buildings|headquarters|hq|entrance|exterior|facade|offices?|skyline)$", "", iq, flags=re.I)
     for name in [story.get("venue") or "", iq, bare] + list(story.get("orgs") or []):
-        if name and _in_text(name, low) and not GENERIC_PLACE.fullmatch(name.strip()) and name.lower() != (co or "").lower():
+        if (name and len(name.split()) >= 2 and _in_text(name, low) and distinctive(name)
+                and not GENERIC_PLACE.fullmatch(name.strip()) and name.lower() != (co or "").lower()):
             add("place", name, "search")
     city = GENERIC_PLACE.sub(" ", iq).strip()
     if city and len(city.split()) <= 2 and city[0].isupper() and _in_text(city, low):

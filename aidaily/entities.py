@@ -1494,7 +1494,13 @@ PROVEN = set()   # files a Wikidata or Commons-category link shows to be of the 
 # a banknote or coin is a copyrighted design in most countries whatever the photographer's licence says
 CURRENCY = re.compile(r"\b(banknotes?|bank notes?|coins?|currency|bills?|notes?)\b", re.I)
 HQ_CAT = re.compile(r"\b(headquarters?|head ?offices?|campus|offices?|buildings?|plants?|factor(?:y|ies)|stores?|premises|exterior|"
-                    r"facilit(?:y|ies)|showrooms?|towers?)\b", re.I)
+                    r"showrooms?|towers?)\b", re.I)
+# people at work or at an event, which a place or a product is not: a lunch, a cameraman, an awards ceremony, a ride
+LIVE = re.compile(r"\b(cameramen|cameraman|camerawoman|journalists?|reporters?|lunch|dinner|awards?|ceremony|conference|summit|meeting|"
+                  r"press|keynote|speaks?|speaking|panel|interview|rally|demonstrations?|honou?rees?|egg roll|rides?|riding|"
+                  r"drivers?|passengers?|staff|employees?|workers?|students?|pupils?|team)\b", re.I)
+# a game's screenshot is the studio's artwork, whatever licence its uploader chose
+SCREENSHOT = re.compile(r"screenshots?|video games?|\bgameplay\b", re.I)
 
 
 def _search_titles(query, limit=50):
@@ -1508,7 +1514,7 @@ def _unpeopled(rest):
     """True when what is left of a title, once the subject's own name is taken out, shows no people, animals, art, crowds,
     events or money."""
     return not (PEOPLE.search(rest) or NATURE.search(rest) or ART.search(rest) or CROWD.search(rest) or EVENT.search(rest)
-                or PEOPLE_ART.search(rest) or STRICT_NOT.search(rest) or CURRENCY.search(rest))
+                or PEOPLE_ART.search(rest) or STRICT_NOT.search(rest) or CURRENCY.search(rest) or LIVE.search(rest))
 
 
 def fallback_files(subject, mode):
@@ -1778,8 +1784,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 continue
             raw_cats = (info.get("extmetadata", {}).get("Categories") or {}).get("value", "")
             cats = raw_cats.replace("|", " ")
-            if graphic(raw_cats):
-                _skip("map, flag or logo category", f, text)
+            if graphic(raw_cats) or (mode in FALLBACK_MODES and SCREENSHOT.search(raw_cats)):
+                _skip("map, flag, logo or screenshot category", f, text)
                 continue
             # a concert, rally or ceremony at the place is not the place: the title alone let "One Direction - Lincoln
             # Financial Field" through; the categories and description say what the picture shows

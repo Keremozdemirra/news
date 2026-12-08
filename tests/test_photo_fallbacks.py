@@ -81,9 +81,45 @@ class Lookups(unittest.TestCase):
         self.assertIn("Jakarta skyline.jpg", E.PROVEN)
         self.assertEqual(E.fallback_files("Jakarta Smith", "city"), [])
 
+    def test_people_at_work_and_events_are_not_a_place(self):
+        self.net.search["kennedy center"] = ["Obamas with 2012 Kennedy Center Honorees.jpg", "Kennedy Center awards ceremony.jpg",
+                                             "Kennedy Center from the Potomac.jpg", "Channel One cameraman outside Kennedy Center.jpg"]
+        self.assertEqual(E.fallback_files("Kennedy Center", "search"), ["Kennedy Center from the Potomac.jpg"])
+
     def test_only_jpegs_that_are_photos(self):
         self.net.search["acme tower"] = ["Acme Tower.svg", "Acme Tower map.jpg", "Acme Tower dusk.jpg"]
         self.assertEqual(E.fallback_files("Acme Tower", "search"), ["Acme Tower dusk.jpg"])
+
+
+class Checks(unittest.TestCase):
+    """A file a fallback finds meets fresh_photo's checks like any other, and one more: a game's screenshot is not a photo."""
+
+    def setUp(self):
+        self.net = Net()
+        for target, effect in ((E, "_get"), ):
+            p = mock.patch.object(target, effect, self.net)
+            p.start()
+            self.addCleanup(p.stop)
+        for name, fn in (("_fetched", lambda info, credit, f: ("path/" + f, credit, f)),
+                         ("_strongest", lambda passed: ("path/" + passed[0][2], passed[0][1], passed[0][2]))):
+            p = mock.patch.object(E, name, side_effect=fn)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def run_for(self, files, subject):
+        self.net.files.update(files)
+        with mock.patch.object(E, "candidates", return_value=list(files)):
+            return E.fresh_photo([subject], set(), allow="x")[2]
+
+    def test_a_screenshot_is_refused_for_a_picture_query_and_a_photo_is_not(self):
+        shot = {"The Witcher 3 fight.jpg": info(cats="Screenshots of The Witcher 3|Video game screenshots")}
+        photo = {"The Witcher 3 box.jpg": info(cats="The Witcher 3")}
+        self.assertEqual(self.run_for(shot, ("The Witcher 3", False, None, "query")), "")
+        self.assertEqual(self.run_for(photo, ("The Witcher 3", False, None, "query")), "The Witcher 3 box.jpg")
+
+    def test_the_licence_gate_is_the_same(self):
+        sa = {"Xpeng P7 front.jpg": info(lic="CC BY-SA 4.0")}
+        self.assertEqual(self.run_for(sa, ("Xpeng P7", False, None, "query")), "")
 
 
 class Chances(unittest.TestCase):
@@ -109,6 +145,23 @@ class Chances(unittest.TestCase):
         self.assertFalse(T.specific_query("Japanese yen banknotes", "Yen weakens past 160 per dollar"))
         self.assertFalse(T.specific_query("China", "China shuts golf courses"))
         self.assertTrue(T.specific_query("Gaia spacecraft", "ESA releases Gaia data on 2.8 billion stars"))
+
+    def test_an_institution_is_searched_only_when_its_name_says_which_one(self):
+        # a search for "Ministry of Education" found Palau's for a story about China's; a lone brand name found a Bogota ride
+        story = dict(self.story, orgs=["Ministry of Education", "Uber", "Office for Students"],
+                     dek="Ministry of Education, Uber and Office for Students all named.")
+        got = self.modes(story)
+        self.assertNotIn(("place", "Ministry of Education", "search"), got)
+        self.assertNotIn(("place", "Uber", "search"), got)
+        self.assertIn(("place", "Office for Students", "search"), got)
+        self.assertFalse(T.distinctive("Ministry of Education"))
+        self.assertTrue(T.distinctive("Federal Court of Australia"))
+
+    def test_premises_only_for_the_own_company_or_one_the_headline_names(self):
+        story = dict(self.story, orgs=["Xpeng", "Google"], dek="Xpeng said Google also took part.")
+        got = self.modes(story)
+        self.assertIn(("company", "Xpeng", "hq"), got)
+        self.assertNotIn(("company", "Google", "hq"), got)   # in the dek only: a data centre under a story about someone else
 
     def test_a_city_is_offered_only_when_the_text_names_it(self):
         story = dict(self.story, image_query="Jakarta skyline", dek="Jakarta stocks fall.")
