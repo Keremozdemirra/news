@@ -5,8 +5,8 @@ to both: when the Short lane has built a story's video the trial lane posts that
 posts with trial_params graduation_strategy SS_PERFORMANCE and never without: when Meta refuses the parameter the lane posts nothing, logs it
 once, and the health check says so (state/trial-reels.json "refused"); one probe a day finds out when the account becomes eligible.
 
-Limits: growth.trial_reels_per_day (default 8, spread over UTC 06-23 with at least 90 minutes between two), and never more than 240 in a
-calendar month (Meta's limit for trial Reels). Counted from state, from the attempt (written before the call, like every send here).
+Limits: the daily number ramps from 2 up to growth.trial_reels_per_day (8): +1 after each clean day, back to 2 on any Meta error (ramp_level); spread
+over UTC 06-23 with at least 90 minutes between two; never more than 240 in a calendar month (the figure is unconfirmed by Meta, the ramp is the brake). Counted from state, from the attempt (written before the call, like every send here).
 
 Stages, so the workflow can push the video to the media branch between build and send (the daily reel's shape):
   due()    the switch is on, a slot is open, the month has room, the account is not marked refused
@@ -24,7 +24,8 @@ from pathlib import Path
 from . import desk
 
 STRATEGY = "SS_PERFORMANCE"
-MONTH_CAP = 240  # Meta: trial Reels a month per account
+MONTH_CAP = 240  # the monthly cap checked here (no official Meta source found for it; the ramp below is the real brake)
+START_PER_DAY = 2
 WINDOW = (6, 23)  # UTC hours the lane posts in
 MIN_GAP_MINUTES = 90
 MAX_BUILD_TRIES = 3  # stories tried in one tick
@@ -54,8 +55,45 @@ def _t(s):
     return datetime.fromisoformat(s) if s else None
 
 
-def per_day():
-    return max(0, min(int(cfg("trial_reels_per_day", 8)), 24))
+def ceiling():
+    """growth.trial_reels_per_day: the most trial Reels a day (default 8)."""
+    return max(1, min(int(cfg("trial_reels_per_day", 8)), 24))
+
+
+def start_level():
+    return min(int(cfg("trial_reels_start", START_PER_DAY)), ceiling())
+
+
+def ramp_level(st, now):
+    """Trial Reels allowed today. No official Meta source gives the limit (the account was also API-blocked 3-8 Dec 2026), so the lane starts at
+    START_PER_DAY and adds one a day after each clean day (at least one trial Reel posted that day and no Meta error), up to the ceiling. Any Meta
+    error (a refused trial, a failed post, an Instagram cooldown) resets it to the start. Kept in st["ramp"] = {level, day, error_days}."""
+    r = st.setdefault("ramp", {"level": start_level(), "day": f"{now:%Y-%m-%d}", "error_days": []})
+    today = f"{now:%Y-%m-%d}"
+    d = datetime.fromisoformat(r["day"]).date()
+    while d.isoformat() < today:  # the days that have ended since the level was last set
+        day = d.isoformat()
+        if day in r["error_days"]:
+            r["level"] = start_level()
+        elif any((x.get("attempted") or "").startswith(day) and not x.get("error") for x in st["reels"]):
+            r["level"] = min(int(r["level"]) + 1, ceiling())
+        d += timedelta(days=1)
+    r["day"] = today
+    r["error_days"] = [x for x in r["error_days"] if x >= f"{now - timedelta(days=10):%Y-%m-%d}"]
+    return min(int(r["level"]), ceiling())
+
+
+def mark_error(st, now, why=""):
+    """A Meta error: today is not clean, and the level goes back to the start at once."""
+    r = st.setdefault("ramp", {"level": start_level(), "day": f"{now:%Y-%m-%d}", "error_days": []})
+    today = f"{now:%Y-%m-%d}"
+    if today not in r["error_days"]:
+        r["error_days"].append(today)
+    r["level"], r["reset_at"], r["reset_why"] = start_level(), now.isoformat(timespec="seconds"), why[:160]
+
+
+def per_day(st=None, now=None):
+    return ramp_level(st if st is not None else _state(), now or desk.now())
 
 
 def count_today(st, now):
@@ -68,7 +106,7 @@ def count_month(st, now):
 
 def slot_open(st, now):
     """The k-th Reel of the day is not before the k-th of per_day even slots across the window, and two are never closer than MIN_GAP_MINUTES."""
-    n, k = per_day(), count_today(st, now)
+    n, k = per_day(st, now), count_today(st, now)
     if n <= 0 or k >= n:
         return False, "today's trial Reels are done"
     start = now.replace(hour=WINDOW[0], minute=0, second=0, microsecond=0)
@@ -94,6 +132,9 @@ def due(now=None):
     if not (WINDOW[0] <= now.hour < WINDOW[1]):
         return False, "outside the posting hours"
     if desk.cooldown_until():
+        if f"{now:%Y-%m-%d}" not in (st.get("ramp") or {}).get("error_days", []):
+            mark_error(st, now, "Instagram cooldown")  # an Instagram block is a Meta error: the ramp starts over
+            _save(st)
         return False, "Instagram cooldown"
     ref = st.get("refused")
     if ref and now < _t(ref["retry_after"]):
@@ -222,6 +263,7 @@ def send(client=None, now=None):
                          "why": str(e)[:300], "retry_after": (now + timedelta(hours=24)).isoformat(timespec="seconds")}
         rec["error"] = "trial refused: " + str(e)[:200]
         rec["refused"] = True
+        mark_error(st, now, rec["error"])
         _save(st)
         if first:
             print(f"trial: Meta refused trial_params; the lane posts nothing until it accepts them (next probe in 24 h): {str(e)[:200]}")
@@ -229,6 +271,7 @@ def send(client=None, now=None):
     except Exception as e:  # noqa: BLE001
         desk.note_block(e)
         rec["error"] = str(e)[:300]
+        mark_error(st, now, rec["error"])
         _save(st)
         print(f"trial: failed, not retried: {rec['error'][:200]}")
         return None

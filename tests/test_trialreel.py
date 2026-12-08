@@ -29,7 +29,7 @@ class Env(unittest.TestCase):
         self.addCleanup(lambda: [p.stop() for p in self.patches])
 
     def state(self, **kw):
-        st = {"reels": []}
+        st = {"reels": [], "ramp": {"level": 8, "day": "2026-12-08", "error_days": []}}   # a lane already at its ceiling; the ramp has its own tests
         st.update(kw)
         TR._save(st)
         return st
@@ -83,6 +83,58 @@ class Limits(Env):
 def post(pid, topic="Business", hours_ago=2, score=5, **kw):
     return dict({"id": pid, "status": "published", "topic": topic, "headlines": [f"Headline {pid}"], "caption": f"Caption {pid} #a #b #c",
                  "published": (at(12) - timedelta(hours=hours_ago)).isoformat(timespec="seconds"), "score": score}, **kw)
+
+
+class Ramp(Env):
+    def test_the_lane_starts_at_two_a_day(self):
+        TR._save({"reels": []})
+        st = TR._state()
+        self.assertEqual(TR.ramp_level(st, at(10)), 2)
+        TR._save({"reels": [reel(at(6, 10), post="a"), reel(at(9, 0), post="b")]})
+        self.assertFalse(TR.due(at(12, 0))[0])                         # two done: the third waits for the ramp
+
+    def test_each_clean_day_adds_one_up_to_the_ceiling(self):
+        reels = [reel(at(8, day=d), post=f"p{d}") for d in range(1, 12)]       # a trial Reel and no error on each of 11 days
+        TR._save({"reels": reels, "ramp": {"level": 2, "day": "2026-12-01", "error_days": []}})
+        self.assertEqual(TR.ramp_level(TR._state(), at(10, day=2)), 3)
+        self.assertEqual(TR.ramp_level(TR._state(), at(10, day=4)), 5)
+        self.assertEqual(TR.ramp_level(TR._state(), at(10, day=12)), 8)        # the ceiling, growth.trial_reels_per_day
+
+    def test_a_day_with_no_trial_reel_adds_nothing(self):
+        TR._save({"reels": [reel(at(8, day=1), post="a")], "ramp": {"level": 2, "day": "2026-12-01", "error_days": []}})
+        self.assertEqual(TR.ramp_level(TR._state(), at(10, day=5)), 3)         # day 1 was clean; days 2-4 had none
+
+    def test_a_meta_error_resets_the_level_to_two(self):
+        TR._save({"reels": [reel(at(8, day=d), post=f"p{d}") for d in range(1, 6)], "ramp": {"level": 2, "day": "2026-12-01", "error_days": []}})
+        st = TR._state()
+        self.assertEqual(TR.ramp_level(st, at(10, day=6)), 7)
+        TR.mark_error(st, at(10, day=6), "trial refused")
+        self.assertEqual(TR.ramp_level(st, at(11, day=6)), 2)
+        self.assertEqual(TR.ramp_level(st, at(10, day=7)), 2)                  # an error day is not clean: no step up the next morning
+        self.assertEqual(TR.ramp_level(st, at(10, day=8)), 2)
+
+    def test_a_failed_send_or_a_refusal_marks_the_day_and_resets(self):
+        TR._save({"reels": [], "ramp": {"level": 6, "day": "2026-12-08", "error_days": []}, "pending": {"id": "i", "post": "p", "caption": "c", "built": at(8).isoformat()}})
+
+        class Boom:
+            def reel(self, *a, **k):
+                raise RuntimeError("(#4) rate limit")
+        with mock.patch.object(desk, "note_block", return_value=False):
+            TR.send(Boom(), at(9, 0))
+        st = TR._state()
+        self.assertEqual(st["ramp"]["level"], 2)
+        self.assertIn("2026-12-08", st["ramp"]["error_days"])
+
+    def test_an_instagram_cooldown_resets_the_ramp(self):
+        TR._save({"reels": [], "ramp": {"level": 6, "day": "2026-12-08", "error_days": []}})
+        with mock.patch.object(desk, "cooldown_until", return_value=at(23)):
+            self.assertFalse(TR.due(at(10, 0))[0])
+        self.assertEqual(TR._state()["ramp"]["level"], 2)
+
+    def test_the_ceiling_follows_the_setting(self):
+        TR._save({"reels": [], "ramp": {"level": 8, "day": "2026-12-08", "error_days": []}})
+        with mock.patch.object(TR, "cfg", side_effect=lambda n, d: 4 if n == "trial_reels_per_day" else d):
+            self.assertEqual(TR.ramp_level(TR._state(), at(10)), 4)
 
 
 class Candidates(Env):
