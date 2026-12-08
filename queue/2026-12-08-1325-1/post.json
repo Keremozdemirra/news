@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-08-1325-1",
+ "batch": "2026-12-08-1325",
+ "n": 1,
+ "created": "2026-12-08T13:25:35+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Aviva Stadium on a cloudy day.jpg",
+   "credit": "Photo: Alex Sirac, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Alex Sirac",
+    "licence": "CC BY 4.0",
+    "file": "Aviva Stadium on a cloudy day.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aviva_Stadium_on_a_cloudy_day.jpg",
+    "title": "Aviva Stadium on a cloudy day",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Republic of Ireland beat Poland to qualify for 2027 Women's World Cup\n\nRepublic of Ireland, Carla Ward · Sport\n\nHead coach Carla Ward's team won on Saturday at a sold-out Aviva Stadium in Dublin to confirm its place at the 2027 tournament. The win ended a 10-year journey for the team, with Irish greats Katie McCabe and Denise O'Sullivan helping Ward.\n\nReported by The Guardian.\nFull article and sources: boardread.news/s/2026-12-08-1325-1\n\nSend this on if you follow Irish women's football.\n\n#carlaward #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup"
+ ],
+ "links": [
+  "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup"
+ ],
+ "headlines": [
+  "Republic of Ireland beat Poland to qualify for 2027 Women's World Cup"
+ ],
+ "cover": "Ireland beat Poland to reach 2027 Women's World Cup",
+ "share_for": "if you follow Irish women's football",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Aviva Stadium on a cloudy day.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Aviva Stadium on a cloudy day.jpg",
+ "score": 8.317,
+ "figure": "",
+ "company": "Republic of Ireland",
+ "ticker": null,
+ "person": "Carla Ward",
+ "person_role": "English football manager, Republic of Ireland women's head coach",
+ "image_query": "Aviva Stadium",
+ "orgs": [],
+ "venue": "Aviva Stadium",
+ "logo_names": [],
+ "dek": "Head coach Carla Ward's team won on Saturday at a sold-out Aviva Stadium in Dublin to confirm its place at the 2027 tournament.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The crowd was the biggest for a women's football match in Ireland. The win ended a 10-year journey for the team, with Irish greats Katie McCabe and Denise O'Sullivan helping Ward.",
+ "supported": "8669f6cdd082",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-08T12:14:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup"
+ ],
+ "credit": "Photo: Alex Sirac, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Aviva Stadium on a cloudy day.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Alex Sirac",
+  "licence": "CC BY 4.0",
+  "file": "Aviva Stadium on a cloudy day.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Aviva_Stadium_on_a_cloudy_day.jpg",
+  "title": "Aviva Stadium on a cloudy day",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T13:25:35+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}
