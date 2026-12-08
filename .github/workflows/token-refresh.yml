@@ -1,13 +1,23 @@
 name: token-refresh
-# Weekly: renews THREADS_TOKEN (a 60-day token, refreshable once 24 hours old) and stores the new value back as the
-# secret, then records its new end in desk.json token_expiry; reads the Instagram token's end from Meta and records it
-# (a system-user token with no end is left out). aidaily/tokens.py holds the docs read and why Instagram is not refreshed.
-# The tick starts it on Mondays (GitHub does not fire this repo's cron schedules; the schedule below is a spare).
-# SECRETS_PAT: fine-grained, this repository only, Secrets read/write; it reaches only the step that writes the secret.
-# Without it the run logs one line and stays green.
+# Daily: every token that can expire is renewed before it does, and the ones the desk cannot renew are checked.
+#   Threads    renewed into THREADS_TOKEN (th_refresh_token), when 7 days old
+#   Instagram  its end read (debug_token) and, for an Instagram-Login token, renewed into IG_TOKEN; the Unified-login system-user
+#              token is refused by that endpoint, which is recorded once as "renewed by hand" (health warns 14 days before the end)
+#   Facebook   a long-lived user token is swapped for the Page token it manages, which does not expire; the Page token's data-access
+#              date is recorded
+#   YouTube    the OAuth refresh token is exchanged for an access token: proves it still lives (nothing to store, Google does not
+#              rotate it); invalid_grant names the Testing-mode 7-day rule
+#   SECRETS_PAT the expiry GitHub states for the key that does the storing, recorded so the 14-day warning covers it
+# Each step has only its own secrets; SECRETS_PAT reaches only the steps that store a secret or read its own expiry. A failed
+# renewal turns the step red (an e-mail) and is tried again the next day; two days in a row, or one for a refresh token Google
+# refused, open the token-refresh line of the health issue (aidaily/selfrun.py). Tokens are never printed or written to a file:
+# the new value goes to `gh secret set` on stdin (aidaily/tokens.py). Dates and tries go to desk.json token_expiry and
+# state/tokens.json; what was mended or failed goes to state/selfrun.json for the weekly digest.
+# The tick starts it every day after 07:00 UTC (scripts/tick_step.py); the cron below is the second trigger.
+# SECRETS_PAT: fine-grained, this repository only, Secrets read/write. Without it the run logs one line per step and stays green.
 on:
   schedule:
-    - cron: "23 7 * * 1"
+    - cron: "23 7 * * *"
   workflow_dispatch:
 permissions: {}  # none by default; each job states what it needs
 concurrency:
@@ -16,14 +26,16 @@ concurrency:
 jobs:
   refresh:
     permissions:
-      contents: write   # the commit of the new dates in desk.json
+      contents: write   # the commit of the new dates in desk.json and state/
+    if: vars.DESK_PAUSED != '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
-      - name: Instagram token end
+      - name: Instagram
+        id: ig
         continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -31,14 +43,51 @@ jobs:
           # the token cannot inspect itself; the app's own token can (empty until the owner stores them)
           IG_APP_ID: ${{ secrets.IG_APP_ID }}
           IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python3 -m aidaily tokens instagram
-      - name: Refresh the Threads token
+      - name: Threads
+        id: threads
+        continue-on-error: true
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python3 -m aidaily tokens threads
+      - name: Facebook Page
+        id: facebook
+        continue-on-error: true
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_APP_ID: ${{ secrets.IG_APP_ID }}
+          IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 -m aidaily tokens facebook
+      - name: YouTube refresh token
+        id: youtube
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 -m aidaily tokens youtube
+      - name: SECRETS_PAT
+        id: pat
+        continue-on-error: true
+        env:
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 -m aidaily tokens pat
       - name: Commit
         if: always()
         run: |
           git add desk.json
           scripts/commit.sh "desk: token dates $(date -u +%F-%H%M)"
+      # the steps above are continue-on-error so that one failing token does not skip the others; the run still has to turn red
+      - name: Fail the run when a renewal failed
+        if: contains(join(steps.*.outcome, ','), 'failure')
+        run: |
+          echo "::error::a token step failed: ig=${{ steps.ig.outcome }} threads=${{ steps.threads.outcome }} facebook=${{ steps.facebook.outcome }} youtube=${{ steps.youtube.outcome }} pat=${{ steps.pat.outcome }}"
+          exit 1

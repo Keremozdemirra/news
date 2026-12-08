@@ -1,0 +1,60 @@
+name: watchdog
+# Starts publish again when it has not completed for 20 minutes, and cancels the ghost runs that hold the desk group (a run queued
+# for more than 30 minutes). The rules are scripts/watchdog_step.py, which reuses the tick's own ghost rules (scripts/tick_step.py).
+#
+# Its triggers are independent of the tick on purpose: a watchdog only the tick can start dies with the tick. It has its own cron
+# (GitHub fires crons late and sometimes not at all, hence the rest), and it runs whenever site, tick-restart, webcheck or ci
+# finish: those are started by other things than the tick's dispatch loop (the site by workflow_run from publish, daily and weekly
+# as well, tick-restart by the end of a tick, ci by a push, webcheck at night). It never fails its run (a red run is an e-mail);
+# the clock's own alarm is the `alive` job in site.yml. What it did is logged to state/selfrun.json for the weekly digest.
+on:
+  schedule:
+    - cron: "4-59/10 * * * *"
+  workflow_run:
+    workflows: [site, tick-restart, webcheck, ci]
+    types: [completed]
+  workflow_dispatch:
+permissions: {}  # none by default; each job states what it needs
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+jobs:
+  watch:
+    permissions:
+      actions: write    # dispatch publish.yml, cancel a ghost run
+      contents: write   # state/selfrun.json, only when something was done
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # the two scripts only, from main: a pass takes seconds and costs no repository download
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts/watchdog_step.py
+            scripts/tick_step.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Watch
+        id: dog
+        run: |
+          rc=0; python3 scripts/watchdog_step.py || rc=$?
+          [ "$rc" = 0 ] || { echo "::warning::watchdog_step.py exited $rc"; echo "events=[]" >> "$GITHUB_OUTPUT"; }
+      - name: Full checkout, only to log what was done
+        if: steps.dog.outputs.events != '[]' && steps.dog.outputs.events != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: full
+      - name: Log
+        if: steps.dog.outputs.events != '[]' && steps.dog.outputs.events != ''
+        working-directory: full
+        env:
+          EVENTS: ${{ steps.dog.outputs.events }}
+        run: |
+          python3 -m aidaily selfrun log --events "$EVENTS"
+          scripts/commit.sh "desk: watchdog $(date -u +%F-%H%M)"

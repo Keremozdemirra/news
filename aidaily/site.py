@@ -1046,6 +1046,17 @@ def og_image(photo, dest, at=None, size=None):
 
 # the three shapes Google asks the article's image in (structured data), cut from the same photo as the preview
 LD_CROPS = (("16x9", 1200, 675), ("4x3", 1200, 900), ("1x1", 1200, 1200))
+CROP_DAYS = 21   # desk.json site_crop_days: structured-data crops only for stories this young (see wants_crops)
+
+
+def wants_crops(p, t=None):
+    """The three 1200 px structured-data crops are 520 KB of a photo story's 900 KB in the Pages artifact, and only the page's
+    JSON-LD points at them (8 Dec 2026: 77 of 194 MB, the artifact growing 1 MB an hour against Pages' 1 GB limit). A story
+    older than site_crop_days gets none, and its JSON-LD names the og card instead, which every story keeps. No visible
+    picture of an article depends on a crop."""
+    born = desk._stamp(p.get("published") or "")
+    days = desk.CONFIG.get("site_crop_days", CROP_DAYS)
+    return born is None or ((t or desk.now()) - born) <= timedelta(days=days)
 
 
 def card_html(p, photo=None):
@@ -1994,7 +2005,7 @@ def build(out=desk.HERE / "_site"):
         m = PHOTOS.get(p["id"], {})
         ok = share_card(p, photo, dest) or bool(photo and og_image(photo, dest, m.get("focus"), m.get("dim")))
         src = desk.MEDIA / p["id"] / "photo.jpg"
-        if photo and src.exists() and not generic_photo(p):  # a stand-in photo is not offered to Google as the article's picture
+        if photo and src.exists() and not generic_photo(p) and wants_crops(p):  # a stand-in photo is not offered to Google as the article's picture
             p["_crops"] = [n for n, w, h in LD_CROPS if crop_image(src, out / "og" / f"{p['id']}-{n}.jpg", w, h, m.get("focus"), m.get("dim"))]
         return ok
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -2152,7 +2163,25 @@ def build(out=desk.HERE / "_site"):
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n")
     (out / ".nojekyll").write_text("")
     print(f"site: {len(shown)} articles, {len(weeks)} weeks -> {out}")
+    size_report(out)
     return out
+
+
+def size_report(out):
+    """The artifact's size in the run log, with a warning past desk.json site_warn_mb: Pages refuses a site over 1 GB, and the
+    only earlier sign was a failed deploy. Which folders weigh most is printed with it."""
+    sizes = {}
+    for f in Path(out).rglob("*"):
+        if f.is_file():
+            top = f.relative_to(out).parts[0]
+            sizes[top] = sizes.get(top, 0) + f.stat().st_size
+    total = sum(sizes.values()) / 1e6
+    biggest = ", ".join(f"{k} {v / 1e6:.0f}" for k, v in sorted(sizes.items(), key=lambda kv: -kv[1])[:4])
+    print(f"site: {total:.0f} MB built ({biggest} MB)")
+    limit = desk.CONFIG.get("site_warn_mb", 600)
+    if total > limit:
+        print(f"::warning::site is {total:.0f} MB, over site_warn_mb {limit}: GitHub Pages refuses a site over 1000 MB")
+    return total
 
 
 def redirects(out, old_base="/news"):

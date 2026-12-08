@@ -43,6 +43,8 @@ class Fake:
         self.waiting, self.fail_list, self.fail_start, self.fail_all = list(waiting), set(fail_list), set(fail_start), fail_all
         self.started = []
         self.calls = 0
+        self.now = utc("2026-12-02 11:05")
+        self.cancelled, self.forced, self.cancel_error = [], [], ""
 
     def __call__(self, *a):
         self.calls += 1
@@ -56,7 +58,19 @@ class Fake:
                 raise T.GhError("rate limited")
             # a hundred ordinary runs, plus whatever waits: the real list is mostly publish, engage and ci
             rows = [{"workflowName": "ci", "status": "completed"} for _ in range(100)]
-            return json.dumps([{"workflowName": w, "status": "queued"} for w in self.waiting] + rows)
+            # a waiting entry is (workflow, minutes old) or just a workflow name (five minutes old)
+            ws = [w if isinstance(w, tuple) else (w, 5) for w in self.waiting]
+            return json.dumps([{"databaseId": 1000 + i, "workflowName": w, "status": "queued",
+                                "createdAt": (self.now - timedelta(minutes=age)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+                               for i, (w, age) in enumerate(ws)] + rows)
+        if a[:2] == ("run", "cancel"):
+            self.cancelled.append(a[2])
+            if self.cancel_error:
+                raise T.GhError(self.cancel_error)
+            return ""
+        if a[0] == "api":
+            self.forced.append(a[-1])
+            return ""
         if a[:2] == ("workflow", "run"):
             name = a[2][:-4]
             if name in self.fail_start:
@@ -71,6 +85,7 @@ def at(when, fake, **kw):
     """One pass at `when`; returns (exit code, [started names], log lines)."""
     lines = []
     fake.started = []
+    fake.now = utc(when)
     code = T.Tick(utc(when), call=fake, say=lines.append).step()
     return code, [s[0] for s in fake.started], lines
 
@@ -164,6 +179,52 @@ class OneDeskRunAtATime(unittest.TestCase):
         for waiting in ("delete", "withdraw", "crosspost", "story-now", "feeds", "sourcewatch", "benchmark", "corrections"):
             self.assertEqual(desk_started(at("2026-12-02 11:05", Fake(waiting=[waiting]))[1]), [], waiting)
 
+    def test_a_ghost_queued_run_does_not_stop_the_clock(self):
+        """7 Dec 2026: a startup_failure left publish, site and fixer queued for 22 h and the desk started nothing for 10 h."""
+        fake = Fake(waiting=[("publish", 600), ("site", 600), ("fixer", 600)])
+        code, started, lines = at("2026-12-02 11:05", fake)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(desk_started(started)), 1)
+        self.assertEqual(sorted(fake.cancelled), ["1000", "1001", "1002"])
+        self.assertTrue(any("ghost run" in l for l in lines))
+
+    def test_a_run_waiting_26_minutes_is_ignored_but_not_yet_cancelled(self):
+        fake = Fake(waiting=[("publish", 26)])
+        code, started, _ = at("2026-12-02 11:05", fake)
+        self.assertEqual(len(desk_started(started)), 1)
+        self.assertEqual(fake.cancelled, [])
+
+    def test_a_young_queued_run_still_blocks(self):
+        fake = Fake(waiting=[("publish", 24)])
+        code, started, _ = at("2026-12-02 11:05", fake)
+        self.assertEqual((code, desk_started(started), fake.cancelled), (10, [], []))
+
+    def test_a_run_with_no_date_still_blocks(self):
+        fake = Fake(waiting=["publish"])
+        orig = fake.__call__
+        def nodate(*a):
+            out = orig(*a)
+            return out.replace('"createdAt"', '"x"') if a[:2] == ("run", "list") and "--workflow" not in a else out
+        code, started, _ = at("2026-12-02 11:05", nodate)
+        self.assertEqual((code, desk_started(started)), (10, []))
+
+    def test_cancelling_a_completed_ghost_is_not_an_error(self):
+        fake = Fake(waiting=[("publish", 600)])
+        fake.cancel_error = "Cannot cancel a workflow run that is completed"
+        code, started, lines = at("2026-12-02 11:05", fake)
+        self.assertEqual(code, 0)
+        self.assertEqual(fake.forced, [])
+        self.assertTrue(any("already completed" in l for l in lines))
+        self.assertEqual(len(desk_started(started)), 1)
+
+    def test_a_ghost_that_refuses_cancel_is_force_cancelled(self):
+        fake = Fake(waiting=[("publish", 600)])
+        fake.cancel_error = "HTTP 409"
+        code, started, _ = at("2026-12-02 11:05", fake)
+        self.assertEqual(code, 0)
+        self.assertEqual(len(fake.forced), 1)
+        self.assertIn("force-cancel", fake.forced[0])
+
     def test_a_waiting_run_of_another_group_does_not_block(self):
         fake = Fake({k: [run("2026-12-02T10:55:00Z")] for k in ("daily", "corrections", "feeds", "sourcewatch")}, waiting=["newsletter", "site", "ci"])
         self.assertEqual(desk_started(at("2026-12-02 11:05", fake)[1]), ["engage" if utc("2026-12-02 11:05").timestamp() // 300 % 2 else "publish"])
@@ -229,11 +290,18 @@ class SideJobs(unittest.TestCase):
             self.assertNotIn("webcheck", at(f"2026-12-02 {t}", Fake())[1], t)
 
     def test_monday_jobs_one_slot_each_once(self):
-        for name, minute in (("quality-eval", "07:00"), ("audit", "07:05"), ("token-refresh", "07:10")):
+        for name, minute in (("quality-eval", "07:00"), ("audit", "07:05")):
             self.assertIn(name, at(f"2026-11-30 {minute}", Fake())[1], name)
             self.assertNotIn(name, at(f"2026-11-30 {minute}", Fake({name: [run("2026-11-30T07:00:30Z")]}))[1], name)
             self.assertNotIn(name, at(f"2026-12-01 {minute}", Fake())[1], name)   # Tuesday
             self.assertNotIn(name, at(f"2026-11-30 06:{minute[-2:]}", Fake())[1], name)   # before 07:00
+
+    def test_token_refresh_every_day_in_the_third_slot_after_07_00_once(self):
+        for day in ("2026-11-30", "2026-12-01", "2026-12-06"):
+            self.assertIn("token-refresh", at(f"{day} 07:10", Fake())[1], day)
+            self.assertNotIn("token-refresh", at(f"{day} 07:10", Fake({"token-refresh": [run(f"{day}T07:00:30Z")]}))[1], day)
+            self.assertNotIn("token-refresh", at(f"{day} 06:10", Fake())[1], day)
+        self.assertIn("token-refresh", at("2026-12-01 13:10", Fake())[1])   # the retry of a day that did not run in the first slot
 
     def test_fixer_every_two_hours_from_seven(self):
         self.assertNotIn("fixer", at("2026-12-02 06:55", Fake())[1])
@@ -278,8 +346,9 @@ class AWholeMonday(unittest.TestCase):
     def test_the_next_days_have_no_weekly_or_benchmark_and_one_feeds_run(self):
         total = self.replay("2026-12-07 00:00", 3)
         for day in ("2026-12-08", "2026-12-09"):
-            for name in ("weekly", "benchmark", "quality-eval", "audit", "token-refresh"):
+            for name in ("weekly", "benchmark", "quality-eval", "audit"):
                 self.assertEqual(total[(day, name)], 0, (day, name))
+            self.assertEqual(total[(day, "token-refresh")], 1, day)   # every day, so a failed renewal is tried again tomorrow
             self.assertEqual(total[(day, "feeds")], 1, day)
             self.assertEqual(total[(day, "sourcewatch")], 1, day)
 
@@ -495,8 +564,15 @@ class SchedulesAreDispatched(unittest.TestCase):
         src = (ROOT / "scripts" / "tick_step.py").read_text()
         started = set(re.findall(r'"([a-z][a-z-]+)"', src))
         for f in sorted(FLOWS.glob("*.yml")):
-            if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem != "tick":
+            if re.search(r"(?m)^  schedule:", f.read_text()) and f.stem not in ("tick", "watchdog"):
                 self.assertIn(f.stem, started, f"{f.name} has a cron and no dispatch in scripts/tick_step.py")
+
+    def test_the_watchdog_is_not_started_by_the_tick(self):
+        """It watches the tick, so a trigger only the tick can pull would die with it: its own cron and the end of other workflows."""
+        self.assertNotIn('"watchdog"', (ROOT / "scripts" / "tick_step.py").read_text())
+        text = (FLOWS / "watchdog.yml").read_text()
+        self.assertRegex(text, r"(?m)^  schedule:")
+        self.assertRegex(text, r"(?m)^    workflows: \[site, tick-restart, webcheck, ci\]")
 
     def test_the_four_that_had_only_a_cron_have_none_now_except_the_harmless_hourly_retry(self):
         for name in ("weekly", "feeds", "benchmark", "sourcewatch"):

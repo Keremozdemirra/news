@@ -3186,7 +3186,13 @@ def _story_label(slot, t):
 
 def _over_story_quota(extra=0):
     """Meta's 100-a-day limit counts stories too: stop short of story_quota_stop, with `extra` stories still to go."""
-    return published_last_24h() + stories_last_24h() + extra >= CONFIG["story_quota_stop"]
+    from . import metaguard  # the stop is ig_api_daily_cap (30) until 14 clean days, then story_quota_stop
+    return metaguard.ig_over_cap(extra, story=True)
+
+
+def ig_api_cap():
+    from . import metaguard
+    return metaguard.ig_total_stop()
 
 
 def scheduled_stories():
@@ -4142,9 +4148,9 @@ BLOCKED = re.compile(r"2207051|\"code\":\s*(4|32|613)\b|Action is blocked|Applic
 def cooldown_until():
     """When the Instagram block lifts, or None. Written by note_block, read before any call to Instagram."""
     until = _load(STATE / "cooldown.json", {}).get("until")
-    if until and datetime.fromisoformat(until) > now():
-        return datetime.fromisoformat(until)
-    return None
+    own = datetime.fromisoformat(until) if until and datetime.fromisoformat(until) > now() else None
+    from . import metaguard  # the app-level block (subcode 5258005) pauses Instagram too
+    return max((u for u in (own, metaguard.blocked_until()) if u), default=None)
 
 
 def pace():
@@ -4225,6 +4231,15 @@ def find_live(media, post):
 
 
 def platform_cooldown(name):
+    if name in ("facebook", "threads"):
+        from . import metaguard  # Meta's app-level block stops Facebook and Threads as well (see metaguard.py)
+        meta = metaguard.blocked_until()
+        if meta:
+            return max(meta, _own_cooldown(name) or meta)
+    return _own_cooldown(name)
+
+
+def _own_cooldown(name):
     got = _load(STATE / f"cooldown-{name}.json", {})
     until = got.get("until")
     if not until or datetime.fromisoformat(until) <= now():
@@ -5788,6 +5803,9 @@ def publish(client=None, dry=False):
         step("bluesky label", bluesky_bot_label)
         step("telegram invites", telegram_invites)
         step("daily metrics", daily_metrics)  # a counting failure never touches publishing
+        if os.environ.get("DESK_PUBLISH") == "1":
+            from . import metaguard
+            step("meta usage", metaguard.poll_publishing_limit)  # content_publishing_limit, hourly, into state/meta-usage.json
 
         def _checkpoints():
             from . import insights
@@ -6051,6 +6069,10 @@ def _publish(client, dry):
         if published_last_24h() >= daily_cap():
             print("daily post cap reached; waiting")
             return 0
+        from . import metaguard
+        if metaguard.ig_over_cap():
+            print(f"Instagram API publishes of the last 24 hours reached the cap ({ig_api_cap()}); waiting")
+            return 0
         if ig_gap_wait():
             print(f"{post['id']}: waits for the Instagram gap, until {ig_gap_wait():%H:%M} UTC")
             return 0
@@ -6142,10 +6164,9 @@ def _publish(client, dry):
             _close_if_done(post.get("issue"))
             continue
         post.update(status="published", published=now().isoformat(timespec="seconds"), media_id=media, permalink=link)
-        stories_24h = stories_last_24h()
         # Meta's 100-a-day limit counts stories too: near it, posts keep the room and stories wait
         if (post.get("story") and CONFIG.get("stories", True)
-                and published_last_24h() + stories_24h < CONFIG["story_quota_stop"]):
+                and not _over_story_quota()):
             # the story follows the post; a failed story never undoes a published post
             # marker on disk first: a run killed mid-send must never lead to a second story
             post["story_attempted"] = now().isoformat(timespec="seconds")

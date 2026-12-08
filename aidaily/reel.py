@@ -170,6 +170,10 @@ def send(client=None):
     if desk.cooldown_until():
         print("reel: Instagram cooldown, not sent")
         return None
+    from . import metaguard
+    if metaguard.ig_over_cap():
+        print(f"reel: Instagram API publishes of the last 24 hours are at the cap ({metaguard.ig_total_stop()}), not sent")
+        return None
     if client is None:
         from .instagram import Client
         client = Client()

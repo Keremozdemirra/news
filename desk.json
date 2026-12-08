@@ -47,6 +47,8 @@
   "max_age_hours": 24,
   "max_publish_age_hours": 12,
   "site_url": "https://boardread.news",
+  "site_crop_days": 21,
+  "site_warn_mb": 600,
   "brand_domain": "boardread.news",
   "contact_email": "",
   "source_keyword": "SOURCE",
@@ -122,6 +124,9 @@
   ],
   "stories": false,
   "story_quota_stop": 90,
+  "ig_api_daily_cap": 30,
+  "ig_api_clean_days": 14,
+  "ig_api_feed_reserve": 6,
   "data_carousel_at": "16:30",
   "story_hours": {
     "last12": "06:15",
@@ -378,7 +383,8 @@
   "source_cta_daily": 3,
   "token_expiry": {
     "threads": "2027-01-30",
-    "facebook": "2027-03-01"
+    "facebook": "2027-03-01",
+    "claude": "2027-11-26"
   },
   "weekly_reminders": [
     [

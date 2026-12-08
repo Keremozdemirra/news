@@ -16,7 +16,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from . import redact
+from . import metaguard, redact
 from .feeds import CTX
 
 # Meta's apps created after 2025 use "API setup with Unified login": a system-user token that never
@@ -64,10 +64,17 @@ class Client:
         req = urllib.request.Request(url, data=data, method=method,
                                      headers={"Authorization": f"Bearer {self.token}"})
         try:
+            metaguard.guard(url)
+        except metaguard.MetaBlocked as e:
+            raise IGError(f"{method} {path}: {e}") from None
+        try:
             with self.opener(req, timeout=60, context=CTX) as r:
-                return json.loads(r.read())
+                got = json.loads(r.read())
+                metaguard.record_usage(url, getattr(r, "headers", None))
+                return got
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "replace")
+            metaguard.note(body)
             raise IGError(self._scrub(f"{method} {path}: HTTP {e.code}: {body[:400]}")) from None
         except urllib.error.URLError as e:
             raise IGError(self._scrub(f"{method} {path}: {e.reason}")) from None
@@ -275,10 +282,16 @@ class Client:
         if app_token:
             url = f"{HOST}/{VERSION}/debug_token?" + urllib.parse.urlencode({"input_token": self.token, "access_token": app_token})
             try:
+                metaguard.guard(url)
+            except metaguard.MetaBlocked as e:
+                raise IGError(f"GET debug_token: {e}") from None
+            try:
                 with self.opener(urllib.request.Request(url), timeout=60, context=CTX) as r:
                     got = json.loads(r.read()).get("data", {})
             except urllib.error.HTTPError as e:
-                raise IGError(self._scrub(f"GET debug_token: HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:400]}")
+                body = e.read().decode("utf-8", "replace")
+                metaguard.note(body)
+                raise IGError(self._scrub(f"GET debug_token: HTTP {e.code}: {body[:400]}")
                               .replace(app_token, "<app token>")) from None
             except urllib.error.URLError as e:
                 raise IGError(f"GET debug_token: {e.reason}") from None
