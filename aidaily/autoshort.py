@@ -283,23 +283,59 @@ def gather(post, tmp, fetch=True, story_day=None):
     return order
 
 
-def shots_for(sentences, n_pics):
-    """sentences -> newsshort's [(text, [shot, ...])]: pictures in order, one each; once they run out the last one is held (the
-    renderer gives it another framing). A number a sentence speaks becomes the stat card of its first shot (one per Short, never the hook)."""
-    out, nxt, card, last, held = [], 0, False, None, 0
+QUOTED = re.compile(r"[\"\u201c]([^\"\u201d]{20,140})[\"\u201d]")
+
+
+def card_plan(sentences, n_pics, who=""):
+    """{sentence index: ("figure"|"quote", big, small)}: code-drawn beats for a story with fewer pictures than lines to cover. A sentence that
+    speaks a number gets a figure card (never the hook); a sentence that holds a quotation gets a quote card. Each at most once."""
+    if n_pics >= len(sentences):
+        return {}
+    out, fig = {}, False
+    for i, text in enumerate(sentences):
+        if i == 0:
+            continue
+        if n_pics < 2 and i < len(sentences) - 2:   # a card with no picture left after it would hold for the rest of the Short: the photo holds instead
+            continue
+        q = QUOTED.search(text)
+        if q and "quote" not in {v[0] for v in out.values()}:
+            out[i] = ("quote", q.group(1).strip(), f"\u2014 {who}" if who else "")
+        elif not fig and callout_for(text):
+            out[i] = ("figure", callout_for(text)[0], "")
+            fig = True
+    return out
+
+
+def shots_for(sentences, n_pics, cards=None):
+    """sentences -> newsshort's [(text, [shot, ...])]. `cards` {sentence: picture index}: code-drawn beats at those lines. Pictures go in order, one
+    beat each, and are never revisited: with spare pictures the longer lines get a second or third beat; with too few, one picture simply holds
+    across the next lines (newsshort.merge_runs makes that one beat with a slow move, never a re-cut and never a second framing). A number a
+    sentence speaks becomes the stat card on its first shot when no figure card carries it (one per Short, never the hook)."""
+    cards = cards or {}
+    n_lines = len(sentences)
+    spare = n_pics - (n_lines - len(cards))
+    extra = {}
+    for i in sorted((i for i in range(n_lines) if i not in cards), key=lambda i: -len(sentences[i].split())):
+        if spare <= 0:
+            break
+        add = min(shot_count(sentences[i]) - 1, spare)
+        extra[i] = add
+        spare -= add
+    out, nxt, cur, card = [], 0, None, bool(cards)
     for i, text in enumerate(sentences):
         shots = []
-        for j in range(shot_count(text)):
-            pic = min(nxt, n_pics - 1)
-            if pic == last:  # a held picture changes framing at every cut: push, pull, closer
-                held += 1
-                shots.append(dict(pic=pic, callout=None, move="pull" if held % 2 else "push", z=1.0 + 0.1 * (held % 3 + 1), amt=0.08))
-            else:
-                held = 0
-                shots.append(dict(pic=pic, callout=None))
-            last = pic
-            nxt += 1
-        if i > 0 and not card:
+        if i in cards:
+            cur = cards[i]
+            shots.append(dict(pic=cur, callout=None))
+        else:
+            for _ in range(1 + extra.get(i, 0)):
+                if nxt < n_pics:
+                    cur = nxt
+                    nxt += 1
+                    shots.append(dict(pic=cur, callout=None))
+            if not shots:
+                shots.append(dict(pic=cur if cur is not None else 0, callout=None))   # held: the same picture, one beat
+        if i > 0 and not card and not shots[0].get("callout"):
             c = callout_for(text)
             if c:
                 shots[0]["callout"] = c
@@ -308,9 +344,9 @@ def shots_for(sentences, n_pics):
     return out
 
 
-def spec_for(post, pics, sentences):
+def spec_for(post, pics, sentences, cards=None):
     return dict(id=post["id"], headline=post["headlines"][0], topic=post.get("topic", ""), sources=post.get("sources") or [], pics=pics,
-                sentences=[dict(text=t, shots=sh) for t, sh in shots_for(sentences, len(pics))])
+                sentences=[dict(text=t, shots=sh) for t, sh in shots_for(sentences, len([p for p in pics if not p.get("card")]), cards)])
 
 
 def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, info=None, narrate=None, voice_id_=None, script=None,
@@ -339,7 +375,16 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
         else:
             voiced, plan = voice_for(post, len(pics))
         key = voice.api_key() if voiced else ""
-        spec = spec_for(post, pics, sentences)
+        cards = {}
+        for i, (kind, big, small) in card_plan(sentences, len(pics), post.get("person") or "").items():
+            try:
+                png = N.draw_card(tmp, kind, big, small, f"card{i}")
+            except Exception as e:  # noqa: BLE001  a card that cannot be drawn is a line the picture simply holds
+                print(f"autoshort: card not drawn: {str(e)[:120]}")
+                continue
+            pics.append(dict(path=png, credit="", fx=.5, fy=.5, face=False, move="push", z=1.0, amt=0.05, card=True, kind="card", solo=True))
+            cards[i] = len(pics) - 1
+        spec = spec_for(post, pics, sentences, cards)
         spec["voiced"] = voiced  # a silent Short does not carry the "Voice: AI" credit
         N.VOICE_ID = voice_id_ or voice_id()
         try:
@@ -351,7 +396,7 @@ def build(post, out_mp4, fetch=True, clip=None, structure="story", avoid=None, i
             voiced = spec["voiced"] = False
             built = N.build(spec, out_mp4, "", tmp=tmp / "work2", speak_fn=N.silent_speak)
     used = [spec["pics"][b[2]] for b in built["beats"]]
-    credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used))
+    credits = list(dict.fromkeys(N.credit_with_edit(p["credit"], p.get("edited")) for p in used if p.get("credit")))
     if info is not None:
         info.update(structure=structure, layout="newsshort", seconds=built["seconds"], narrated=voiced, **({"voice": N.VOICE_ID} if voiced else {}),
                     pictures=len({b[2] for b in built["beats"]}), voice_plan=plan, beats=built["beats"], sentences=sentences, credits=credits,
