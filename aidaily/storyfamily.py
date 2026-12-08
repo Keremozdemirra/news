@@ -78,12 +78,17 @@ def _head(text, size, color=WHITE, top=0, weight=800, lh=1.02, track=-0.03):
             f'text-wrap:balance;padding-right:8px">{text}</div>')
 
 
-def _kicker(text):
-    """A label over a photo darkens only the picture right around its letters (layered text shadows, pixels the contrast gate
-    reads), so a bright patch at that height (pink blossoms under "Top 5", 7 Dec: 3.2:1) cannot hold a frame. No pad behind it:
-    the owner called the dark patch around "The number" bad (8 Dec)."""
-    return (f'<div style="font-size:30px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#f2f2f2;align-self:flex-start;'
-            f'margin:0 0 22px 0;text-shadow:0 0 6px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.75),0 2px 28px rgba(0,0,0,.6)">{e(text)}</div>')
+def _kicker(text, on_photo=True):
+    """A label over a photo needs contrast even on a bright patch (pink blossoms under "Top 5", 7 Dec: 3.2:1), but never a dark
+    pad around it: the owner called the patch around "The number" bad (8 Dec). So the picture darkens across the whole width,
+    from clear above the label to the fade below it: it reads as the frame's own bottom fade rising, not as a box."""
+    label = (f'<div style="font-size:30px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#f2f2f2;'
+             f'text-shadow:0 0 6px rgba(0,0,0,.8),0 2px 20px rgba(0,0,0,.6)">{e(text)}</div>')
+    if not on_photo:  # on the flat ground the darkening would show as a darker block
+        return f'<div style="align-self:flex-start;margin-bottom:22px">{label}</div>'
+    return (f'<div style="align-self:stretch;margin:-120px -300px -398px;padding:120px 300px 420px;'
+            f'background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.8) 120px,rgba(0,0,0,.8) 55%,rgba(0,0,0,0))">'
+            f'{label}</div>')
 
 
 def _logo_white(uri, h=120):
@@ -145,7 +150,7 @@ def story_number(figure, headline, label, unit="", qualifier="", photo="", credi
         body = _kicker("The number") + fig + _head(t(headline), head_size, top=48, weight=700, lh=1.08, track=-0.02)
         return stage(body, label=label, foot=T.CTA_ARTICLE, photo=photo, credit=credit, kind="person" if photo_kind == "person" else None)
     # no photo: the figure stands at the top of the column and the headline at its foot, so the frame is the figure
-    return stage(f'{_kicker("The number")}{fig}<div style="flex:1"></div>{_head(t(headline), head_size, weight=700, lh=1.08, track=-0.02)}',
+    return stage(f'{_kicker("The number", False)}{fig}<div style="flex:1"></div>{_head(t(headline), head_size, weight=700, lh=1.08, track=-0.02)}',
                  label=label, foot=T.CTA_ARTICLE, align="flex-start")
 
 
@@ -182,7 +187,7 @@ def story_company(logo_uri, name, rows, label, photo="", credit="", logo_credit=
         extra = f'<div style="position:absolute;left:{SIDE}px;top:{TOP}px">{_kicker("Company file")}{mark}</div>'
         return stage(items, label=label, foot=T.CTA_ARTICLES, photo=photo, credit=credits, extra=extra, top=330 if small else 120,
                      scale=0.56 if small else 1.0, kind="person" if photo_kind == "person" else None)
-    body = (_kicker("Company file") + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
+    body = (_kicker("Company file", False) + f'<div style="margin-bottom:34px">{mark}</div><div style="flex:1;display:flex;flex-direction:column">{items}</div>')
     return stage(body, label=label, foot=T.CTA_ARTICLES, credit=credits, align="flex-start")
 
 

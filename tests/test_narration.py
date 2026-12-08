@@ -28,8 +28,8 @@ class Switch(unittest.TestCase):
             self.assertFalse(VO.on())
         with mock.patch.dict(desk.CONFIG, {"growth": {"shorts_voice": True}}):
             self.assertTrue(VO.on())
-        # off again, Kerem 2026-11-29: "it sounds very AI"; the Shorts are silent with the clip's own sound
-        self.assertFalse(json.load(open(Path(desk.__file__).resolve().parent.parent / "desk.json"))["growth"].get("shorts_voice"))
+        # off 2026-11-29 ("it sounds very AI"); on again 2026-12-08, Kerem: "voiced Shorts are fine" (the per-day cap and credit check hold)
+        self.assertTrue(json.load(open(Path(desk.__file__).resolve().parent.parent / "desk.json"))["growth"].get("shorts_voice"))
 
     def test_key_from_the_environment_only_in_ci(self):
         self.assertEqual(VO.api_key({"ELEVENLABS_API_KEY": SECRET}, keychain=False), SECRET)
