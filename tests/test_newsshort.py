@@ -223,7 +223,7 @@ class NeverStops(unittest.TestCase):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=c={c}:s=3000x2000", "-frames:v", "1", str(f)], check=True)
             paths.append(f)
         pics = [{"path": paths[0], "credit": "c", "fx": .5, "fy": .4, "who": "A", "head": (.50, .20, .62, .55), "others": [(.45, .15, .53, .45)]},
-                {"path": paths[1], "credit": "c", "fx": .5, "fy": .5, "who": "B"},
+                {"path": paths[1], "credit": "c", "fx": .5, "fy": .5, "who": "B", "solo": True},
                 {"path": paths[2], "credit": "c", "fx": .5, "fy": .5, "place": "A place", "face": False}]
         return {"id": "x", "headline": "h", "topic": "t", "pics": pics, "sentences": [
             {"text": "Hook line.", "shots": [{"pic": 0}]}, {"text": "More words here now.", "shots": [{"pic": 1}]}]}
@@ -276,11 +276,40 @@ class FlickrOwner(unittest.TestCase):
 
     def test_a_group_picture_without_marked_faces_is_treated_as_unclear(self):
         import tempfile
-        spec = {"pics": [{"path": "a", "group": True, "who": "A"}, {"path": "b", "who": "B"}]}
+        spec = {"pics": [{"path": "a", "group": True, "who": "A"}, {"path": "b", "who": "B", "solo": True}]}
         plan = [{"pic": 0, "t0": 0, "t1": 3}]
         with mock.patch.object(N, "cached_cutout", return_value=None):
             N.resolve_unclear(plan, spec, tempfile.mkdtemp())
         self.assertEqual(plan[0]["pic"], 1)
+
+
+class NamedShots(unittest.TestCase):
+    def _resolve(self, pics, order):
+        import tempfile
+        plan = [{"pic": i, "t0": k, "t1": k + 1, "sentence": k, "first": True} for k, i in enumerate(order)]
+        with mock.patch.object(N, "cached_cutout", return_value=None), mock.patch.object(N, "head_plan", return_value=("p", (1, 1, (.5, .5), (.5, .5)), False)):
+            N.resolve_unclear(plan, {"pics": pics}, tempfile.mkdtemp())
+        return [sh["pic"] for sh in plan]
+
+    def test_a_named_picture_nobody_has_checked_for_other_faces_is_not_used(self):
+        pics = [{"path": "a", "who": "Trump"}, {"path": "b", "who": "Trump", "solo": True}]
+        self.assertEqual(self._resolve(pics, [0]), [1])
+
+    def test_a_named_picture_with_its_other_faces_marked_is_kept(self):
+        pics = [{"path": "a", "who": "Trump", "head": (.3, .4, .4, .5), "others": [(.1, .4, .27, .5)]}, {"path": "b", "who": "Trump", "solo": True}]
+        self.assertEqual(self._resolve(pics, [0]), [0])
+
+    def test_a_picture_is_not_shown_twice_when_another_eligible_one_is_unused(self):
+        pics = [{"path": "k", "place": "Kremlin"}, {"path": "c", "place": "CIA"}, {"path": "x", "place": "Elsewhere"}]
+        self.assertEqual(self._resolve(pics, [0, 1, 0]), [0, 1, 2])
+
+    def test_a_hook_framed_twice_in_a_row_is_one_use_and_stays(self):
+        pics = [{"path": "k", "place": "Kremlin"}, {"path": "c", "place": "CIA"}]
+        self.assertEqual(self._resolve(pics, [0, 0, 1]), [0, 0, 1])
+
+    def test_with_every_picture_spent_the_repeat_stays(self):
+        pics = [{"path": "k", "place": "Kremlin"}, {"path": "c", "place": "CIA"}]
+        self.assertEqual(self._resolve(pics, [0, 1, 0]), [0, 1, 0])
 
 
 class Credits(unittest.TestCase):
