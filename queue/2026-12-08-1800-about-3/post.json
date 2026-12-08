@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-08T20:31:27+00:00",
  "publish_after": "2026-12-08T20:31:27+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "urls": [],
  "headlines": [
@@ -11,5 +11,8 @@
  ],
  "only": "instagram",
  "about": 3,
- "after": "2026-12-08-1800-about-2"
+ "after": "2026-12-08-1800-about-2",
+ "attempted": "2026-12-08T22:00:32+00:00",
+ "published": "2026-12-08T22:00:32+00:00",
+ "media_id": "17942159316125500"
 }
