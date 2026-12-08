@@ -3896,7 +3896,10 @@ def queue(day_dir, batch=None, render=True):
         # the post as its page and the platforms will carry it. social_allowed reads the report and the site's own checks, and a
         # story dict has no body: Gold Fields (2026-12-02-0750-1) passed as a story, took an Instagram slot and four drawn
         # cards, and was held at the audit for a report it never had, under the wrong reason
+        # urls and source_urls: site.dek_is_report reads them, and a probe without them held every strong story with a dek and no
+        # report as "empty body" after the fix had landed (2026-12-08-2035-4, drawn 20:35 UTC, 9.1 on the score)
         probe = {**s, "headlines": [m["headline"]], "dek": s.get("dek", ""), "body": body(s), "so_what": so_what(s),
+                 "urls": [m["url"]], "source_urls": [u for u in [m["url"]] + list(s.get("links", [])) if u],
                  "topic": s.get("topic", ""), "supported": s.get("supported") or None, "score": m.get("score", 0),
                  "created": now().isoformat(timespec="seconds")}
         site_why = site_holds(probe)  # the page would not be built: nothing is drawn and nothing is sent

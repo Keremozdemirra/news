@@ -658,6 +658,21 @@ class Schedule(Tmp):
         horizon = desk.now() + timedelta(hours=desk.CONFIG["veto_hours"] + desk.CONFIG["max_hours_ahead"])
         self.assertLessEqual(last, horizon)
 
+    def test_a_strong_story_with_a_full_dek_and_no_report_is_not_held_for_an_empty_body(self):
+        """2026-12-08-2035-4 (9.1) was drawn after dek_is_report was restored and was held "empty body" all the same: the batch's probe of
+        the post had no urls, and the rule needs a source link. The record built from the same story passes the same check."""
+        d = self.root / "out"
+        (d / "pack").mkdir(parents=True)
+        m, s = story(1)
+        s.update(dek="The House of Commons approved a three billion pound plan for the first phase of the restoration of Westminster.",
+                 linkedin_post="")
+        (d / "pack" / "manifest.json").write_text(json.dumps([m]))
+        (d / "digest.json").write_text(json.dumps({"final": {"top": [s]}}))
+        (path,) = desk.queue(d, batch="b", render=False)
+        post = json.loads(path.read_text())
+        self.assertNotIn("site page held back: empty body", post.get("held") or [])
+        self.assertFalse(post.get("unrendered"))
+
     def day_dir_more(self):
         d = self.root / "out2"
         (d / "pack").mkdir(parents=True)
