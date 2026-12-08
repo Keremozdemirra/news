@@ -43,6 +43,7 @@ CYR = "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u041f\u0443\u0442\u0438
 CREDITS = {
     "2025 Todd Blanche official portrait (cropped).jpg": "Photo: US Department of Justice, Public domain, via Wikimedia Commons",
     "Flickr - USCapitol - Capitol Dome (1).jpg": "Photo: Architect of the Capitol, Public domain, via Wikimedia Commons",
+    "View of the Reagan Library from the south.jpg": "Photo: Ronald Reagan Presidential Library, Public domain, via Wikimedia Commons",
     "John Ratcliffe official photo.jpg": "Photo: Office of the Director of National Intelligence, Public domain, via Wikimedia Commons",
 }
 
@@ -80,13 +81,16 @@ STORIES = {
               P("Senate Democratic Leader Chuck Schumer (50519807298).jpg", .45, .5, "push", True, 1.0, .1, who="Chuck Schumer", group=True, head=(.44,.22,.60,.38), others=[(.60,.24,.73,.36),(.15,.40,.32,.52)]),
               P(SAVE % "11-22-23 1", .53, .42, "push", True, 1.0, .2, who="Chuck Schumer"),
               P(SAVE % "11-18-52 1", .7, .45, "drift_l", False, place="Stop the SAVE Act rally, Washington"),
-              P("Senate Majority Leader Chuck Schumer (D-NY) (50932452778).jpg", .4, .3, "push", True, 1.0, .06, who="Chuck Schumer", solo=True)],
+              P("Senate Majority Leader Chuck Schumer (D-NY) (50932452778).jpg", .4, .3, "push", True, 1.0, .06, who="Chuck Schumer", solo=True),
+              P("Chuck Schumer official photo.jpg", .5, .25, "push", True, 1.0, .06, who="Chuck Schumer", solo=True),
+              P("The New York Times Building at sunset, 2021-09-30.jpg", .5, .5, "push", False, place="The New York Times building, New York"),
+              P("Russell Senate Office Building (53830790092).jpg", .5, .5, "drift_r", False, place="Russell Senate Office Building, Washington")],
         sentences=[
             ("Chuck Schumer won't seek re-election in 2028.", [S(0)]),
-            ("It's time to pass the torch, he told The New York Times.", [S(1)]),
+            ("It's time to pass the torch, he told The New York Times.", [S(8), S(9)]),
             ("Schumer is 76. He first won office in 1974, to the New York State Assembly.", [S(2, ("1974", "New York State Assembly seat"))]),
-            ("Senate Democrats re-elected him as their leader less than a week earlier.", [S(3), S(4)]),
-            ("He faced a challenge from Senator Chris Van Hollen in that vote.", [S(5), S(6)]),
+            ("Senate Democrats re-elected him as their leader less than a week earlier.", [S(3), S(10)]),
+            ("He faced a challenge from Senator Chris Van Hollen in that vote.", [S(6)]),
             ("UPI reported the story, citing the Times interview.", [S(7)])]),
     "3-ratcliffe-putin": dict(
         id="2026-12-07-1005-2", topic="World", headline="CIA's Ratcliffe says Putin unlikely to consider peace before spring",
@@ -101,15 +105,17 @@ STORIES = {
               P("John Ratcliffe at KETR (16406958990).jpg", .5, .35, "push", True, 1.0, .06, who="John Ratcliffe", solo=True),
               P("Vice President JD Vance swears in John Ratcliffe.jpg", .49, .38, "push", True, 1.0, .03, who="John Ratcliffe", role="Sworn in as CIA director",
                 group=True, head=(.45, .30, .53, .47), others=[(.25, .24, .37, .48), (.645, .42, .76, .60)]),  # Vance in profile, the officiant's wife
-              P(CYR + "(2025-05-22) cropped.jpg", .5, .25, "push", True, 1.0, .05, who="Vladimir Putin", solo=True, role="Russian president")],
+              P(CYR + "(2025-05-22) cropped.jpg", .5, .25, "push", True, 1.0, .05, who="Vladimir Putin", solo=True, role="Russian president"),
+              P("Independence Square, Maidan Nezalezhnosti, Kiev (29826701728).jpg", .5, .5, "drift_l", False, place="Independence Square, Kyiv"),
+              P("View of the Reagan Library from the south.jpg", .5, .5, "push", False, place="Reagan Presidential Library, Simi Valley")],
         sentences=[
             ("Ratcliffe thinks Putin is unlikely to consider peace before spring.", [S(0)]),
             ("Ratcliffe says Putin is betting that winter pressure will weaken Kyiv.", [S(1), S(2)]),
             ("He expects Ukraine to hold through the winter.", [S(3)]),
             ("If it does, he thinks Putin will have to consider diplomacy.", [S(4)]),
-            ("He said Ukraine's long-range strikes on Russian cities could help bring Putin to the table.", [S(7), S(8)]),
+            ("He said Ukraine's long-range strikes on Russian cities could help bring Putin to the table.", [S(9), S(8)]),
             ("He also said Putin was getting rosier assessments than US intelligence reflected.", [S(5), S(6)]),
-            ("CNBC reported his remarks at the Reagan National Defense Forum.", [S(6, None, move="pull", z=1.0, amt=0.08)])]),
+            ("CNBC reported his remarks at the Reagan National Defense Forum.", [S(10)])]),
     "4-f16-hormuz": dict(
         id="2026-12-07-1005-1", topic="World", headline="US says its own aircraft incorrectly targeted F-16 near Hormuz",
         sources=["Fox News"], read=["Fox News (6 Dec), CENTCOM statement"],
