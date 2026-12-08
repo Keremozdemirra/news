@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-08-2109-1",
+ "batch": "2026-12-08-2109",
+ "n": 1,
+ "created": "2026-12-08T21:11:32+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Magic: The Gathering gets multiyear Star Wars deal, first set in 2027\n\nWizards of the Coast · Business\n\nWizards of the Coast and Lucasfilm announce the partnership, with the first crossover set due in 2027. Star Wars joins Universes Beyond, the Wizards of the Coast line that adapts third-party properties.\n\nReported by Engadget; IGN; Polygon; Variety.\nFull article and sources: boardread.news/s/2026-12-08-2109-1\n\nSend this on if you follow Magic: The Gathering or Star Wars.\n\nBoardRead · Big companies\n\n#dealmaking #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/"
+ ],
+ "links": [
+  "https://variety.com/2026/gaming/news/magic-the-gathering-star-wars-set-release-2027-1236969191/",
+  "https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/",
+  "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027",
+  "https://www.polygon.com/magic-the-gathering-star-trek-vs-star-wars/",
+  "https://www.polygon.com/magic-the-gathering-star-wars-2027/"
+ ],
+ "headlines": [
+  "Magic: The Gathering gets multiyear Star Wars deal, first set in 2027"
+ ],
+ "cover": "Magic: The Gathering gets multiyear Star Wars deal",
+ "share_for": "if you follow Magic: The Gathering or Star Wars",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.636,
+ "figure": "",
+ "company": "Wizards of the Coast",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Magic: The Gathering cards",
+ "orgs": [
+  "Wizards of the Coast",
+  "Lucasfilm"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Wizards of the Coast and Lucasfilm announce the partnership, with the first crossover set due in 2027.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Star Wars joins Universes Beyond, the Wizards of the Coast line that adapts third-party properties.",
+ "supported": "d9b264c72e44",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "IGN",
+  "Polygon",
+  "Variety"
+ ],
+ "coverage": [
+  [
+   "IGN",
+   "2026-12-08T17:33:30+00:00"
+  ],
+  [
+   "Polygon",
+   "2026-12-08T18:33:05+00:00"
+  ],
+  [
+   "Variety",
+   "2026-12-08T20:33:58+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-08T21:03:18+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/",
+  "https://variety.com/2026/gaming/news/magic-the-gathering-star-wars-set-release-2027-1236969191/",
+  "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027",
+  "https://www.polygon.com/magic-the-gathering-star-trek-vs-star-wars/",
+  "https://www.polygon.com/magic-the-gathering-star-wars-2027/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "lane": "Big companies",
+ "status": "web",
+ "story": "",
+ "published": "2026-12-08T21:11:35+00:00",
+ "photo_dropped": {
+  "file": "Me @ the Lucasfilm offices (4940361391).jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Me @ the Lucasfilm offices (4940361391).jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-08T21:11:39+00:00"
+ }
+}

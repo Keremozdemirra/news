@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T04:24:56+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T05:04:22+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T05:38:36+00:00",
    "checked": 7,
    "held": 4,
@@ -1199,82 +1187,21 @@
    "checked": 1,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T21:08:36+00:00",
+   "checked": 7,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T21:12:05+00:00",
+   "checked": 1,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
-   "headline": "SoftBank's credit risk climbs to its highest level since 2009",
-   "claim": "H",
-   "text": "SoftBank's credit risk climbs to its highest level since 2009",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-   "headline": "Malaysia repatriates Myanmar nationals in second round of returns",
-   "claim": "H",
-   "text": "Malaysia repatriates Myanmar nationals in second round of returns",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
-   "headline": "Hezbollah supporters withdraw from Beirut airport road after group's call",
-   "claim": "H",
-   "text": "Hezbollah supporters withdraw from Beirut airport road after group's call",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
-   "headline": "CSRC draft rule treats quant funds' model parameters as protected data",
-   "claim": "H",
-   "text": "CSRC draft rule treats quant funds' model parameters as protected data",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p7#a261207p7",
-   "headline": "Greg Brockman becomes OpenAI's de facto number two ahead of IPO",
-   "claim": "H",
-   "text": "Greg Brockman becomes OpenAI's de facto number two ahead of IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year-11796587416365.html",
-   "headline": "Meta says Australia's under-16 ban hit 1.5 million teen accounts in a year",
-   "claim": "H",
-   "text": "Meta says Australia's under-16 ban hit 1.5 million teen accounts in a year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/business/markets/article/3377098/chinese-apparel-brand-tanboer-seeks-us78-million-long-awaited-hong-kong-ipo",
-   "headline": "Tanboer opens books for Hong Kong IPO of up to HK$613.4 million",
-   "claim": "H",
-   "text": "Tanboer opens books for Hong Kong IPO of up to HK$613.4 million",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
-   "headline": "India's market regulator says AI threat to markets is growing more immediate",
-   "claim": "H",
-   "text": "India's market regulator says AI threat to markets is growing more immediate",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:20:55+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
-   "headline": "Hezbollah supporters begin leaving Beirut airport road after group's call",
-   "claim": "C",
-   "text": "Hezbollah supporters leave Beirut airport road",
-   "why": "drops 'begin'; sources say withdrawal only began",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
   {
    "url": "https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage",
    "headline": "Standard Chartered restores mobile banking",
@@ -3771,6 +3698,84 @@
    "text": "Belichick brushes off NFL speculation before North Carolina meets Illinois",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T20:36:39+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-nobel-laureates-dmitry-muratov-ai-lab-employees-red-lines/",
+   "headline": "Nobel laureates urge AI lab staff to define red lines for development",
+   "claim": "C",
+   "text": "Nobel laureates urge AI staff to define red lines",
+   "why": "Drops 'lab', broadening who is urged",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T21:08:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
+   "headline": "Wells Fargo Investment Institute expects earnings to drive 2027 stock gains",
+   "claim": "C",
+   "text": "Wells Fargo Institute sees earnings driving 2027 gains",
+   "why": "Drops 'Investment' from the firm's name",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T21:08:36+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-nobel-laureates-dmitry-muratov-ai-lab-employees-red-lines/",
+   "headline": "Nobel laureates urge AI lab staff to define red lines for development",
+   "claim": "H",
+   "text": "An open letter asks researchers and engineers to speak out, or quit their companies, if development crosses those limits.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T21:08:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
+   "headline": "Wells Fargo Investment Institute expects earnings to drive 2027 stock gains",
+   "claim": "H",
+   "text": "Wells Fargo Investment Institute expects earnings to drive 2027 stock gains",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T21:08:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-seeks-to-end-navarro-contempt-case-avoid-supreme-court-showdown",
+   "headline": "US moves to drop Peter Navarro contempt of Congress prosecution",
+   "claim": "H",
+   "text": "The Trump administration will not back the White House trade adviser's Supreme Court appeal, which could have made it harder to prosecute others who defy subpoenas.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T21:08:36+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+   "headline": "Hezbollah calls for nationwide strike in Lebanon",
+   "claim": "H",
+   "text": "The group urges protests Wednesday over an explosives case, after President Joseph Aoun said there is no going back on the court decision.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T21:08:36+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout",
+   "headline": "Argentina's Milei floats buyback of sovereign bonds",
+   "claim": "H",
+   "text": "Argentina's Milei floats buyback of sovereign bonds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T21:08:36+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+   "headline": "McLaren view Dries van Langendonck, 16",
+   "claim": "C",
+   "text": "McLaren see Van Langendonck, 16, as likely F1 candidate",
+   "why": "Adds 'F1 candidate', which the headline does not say",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T21:12:05+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+   "headline": "McLaren view Dries van Langendonck, 16",
+   "claim": "H",
+   "text": "McLaren view Dries van Langendonck, 16",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T21:12:05+00:00"
   }
  ]
 }
