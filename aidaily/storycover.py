@@ -98,6 +98,35 @@ def _floating(uri, kind, pos, left, top, width, feather_sides, feather_top, grou
             + f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;top:{top}px;left:{left}px;width:{width}px;height:auto;{mask}">')
 
 
+def _portrait_cover(uri, dims, top, scale, kind):
+    """A tall portrait that is set smaller so its face ends above the rows can run full bleed instead, when its pixels cover the
+    frame within MAX_UPSCALE and the head, drawn that large, still lies between the wordmark and where the old, smaller setting
+    ended its chin. The head is the one the gate measures: the face's centre, 0.65 of its width above and below. None when it does not fit
+    (a tight head-and-shoulders portrait, whose head would be larger than the room), and the caller sets it smaller."""
+    if not dims or not uri.startswith("file:"):
+        return None
+    w, h = dims
+    k = max(FRAME_W / w, FRAME_H / h)
+    if k > MAX_UPSCALE:
+        return None
+    face = focus.detect_face(unquote(urlparse(uri).path), dims, widest=1.0)
+    if not face:
+        return None
+    fx, fy, hw = face
+    half = 0.65 * hw * w  # half the head's height in source pixels
+    old = FRAME_W * scale / w
+    chin_max = top + (fy * h + half) * old
+    head_min = min(top + (fy * h - half) * old, WORDMARK_TOP + 80)
+    drawn_h = h * k
+    oy = max(-(drawn_h - FRAME_H), min(0, head_min - (fy * h - half) * k))
+    chin, head = oy + (fy * h + half) * k, oy + (fy * h - half) * k
+    if chin > chin_max or head < head_min:
+        return None
+    ox = max(FRAME_W - w * k, min(0, FRAME_W / 2 - fx * w * k))
+    return (f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;left:{ox:.1f}px;top:{oy:.1f}px;'
+            f'width:{w * k:.1f}px;height:{drawn_h:.1f}px">')
+
+
 def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
     """The photo as the bottom layer of a 1080x1920 story, sharp. A photo with enough pixels covers all 1920 px, cropped (the owner's
     look: a full-bleed photo and a black fade). A portrait that would show a face the size of the screen is set at `scale` of
@@ -111,6 +140,9 @@ def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
     pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
     tall = _tall(photo_uri)
     if tall and scale != 1.0:  # a tight portrait: sized so the face ends above the rows
+        full = _portrait_cover(photo_uri, dims, top, scale, kind)
+        if full:
+            return full
         width = round(FRAME_W * scale)
         if dims:
             width = min(width, round(dims[0] * MAX_UPSCALE))
