@@ -304,6 +304,58 @@ def company_entity(name, domain=""):
     return label, claims
 
 
+HOME = {"groups": frozenset()}   # the story's home countries (homeland.story_home), set by templates.pick_photo
+_GROUPS = {}
+
+
+def _country_groups(ids):
+    """The relevance country groups of Wikidata country items."""
+    from . import relevance
+    ids = [i for i in dict.fromkeys(ids) if i]
+    need = [i for i in ids if i not in _GROUPS]
+    if need:
+        ents = _get("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en"
+                    f"&ids={'|'.join(need[:50])}")["entities"]
+        for i in need:
+            _GROUPS[i] = frozenset(relevance.countries(((ents.get(i, {}).get("labels") or {}).get("en") or {}).get("value", "")))
+    return set().union(*(_GROUPS[i] for i in ids)) if ids else set()
+
+
+def home_groups(claims):
+    """The country groups an entity is of: its country (P17), its country of origin (P495), else that of its headquarters (P159)."""
+    ids = _claim_ids(claims, "P17") + _claim_ids(claims, "P495")
+    if not ids:
+        for qid in _claim_ids(claims, "P159")[:2]:
+            ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")["entities"][qid]
+            ids += _claim_ids(ent.get("claims", {}), "P17")
+    return _country_groups(ids)
+
+
+def company_for_story(name, home):
+    """(label, claims, groups): the Wikidata company called `name` that the story's `home` countries pick out among the
+    entities of that name, with the countries it is of. "Woolworths" is Australia's Woolworths Group for a story from Sydney and
+    South Africa's Woolworths Holdings for one from Johannesburg; the exact label alone chose the second for both (8 Dec 2026).
+    A dissolved company and a website of the name are not candidates. No candidate of the story's home: the lookup of
+    company_entity, as before. LookupError when there is no company of the name."""
+    if home:
+        q = urllib.parse.quote(name)
+        hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=7&search={q}")["search"]
+        for h in hits:
+            desc = h.get("description", "")
+            if not (_named(h.get("label", ""), name) and COMPANY_DESC.search(desc) and not NOT_COMPANY.search(desc)) \
+                    or re.search(r"website|\b\d{4}\s*[–-]\s*\d{4}\b", desc):
+                continue
+            ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{h['id']}.json")["entities"][h["id"]]
+            claims = ent.get("claims", {})
+            if "P576" in claims:
+                continue
+            groups = home_groups(claims)
+            if groups & set(home):
+                return (ent.get("labels", {}).get("en", {}).get("value", name) or name), claims, groups
+    label, claims = company_entity(name)
+    return label, claims, home_groups(claims)
+
+
 def _named(label, name):
     """The label is the name, whole: equal, or the name followed by a space or punctuation and more words. "OpenAIRE"
     starts with "OpenAI" and is another organisation; its logo went on an OpenAI post on 2026-11-27."""
@@ -1623,7 +1675,7 @@ def _fallback_files(subject, mode):
         files = [n for n in _search_titles('"' + subject + '"') if phrase_in(subject, n) and _unpeopled(phrase.sub(" ", n))]
     elif mode == "hq":
         try:
-            _, claims = company_entity(subject)
+            _, claims, _ = company_for_story(subject, HOME["groups"])
         except LookupError:
             return files
         cats = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P373", []) if "datavalue" in x["mainsnak"]]
