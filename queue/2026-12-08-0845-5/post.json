@@ -129,5 +129,19 @@
  "attempted": "2026-12-08T11:06:52+00:00",
  "published": "2026-12-08T11:07:17+00:00",
  "media_id": "17945852841387614",
- "permalink": "https://www.instagram.com/p/Dgr2_FnDoCb/"
+ "permalink": "https://www.instagram.com/p/Dgr2_FnDoCb/",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n45sfijjqc2d",
+   "url": "https://bsky.app/profile/boardread.news/post/3n45sfijjqc2d",
+   "at": "2026-12-08T12:00:33+00:00",
+   "format": "link"
+  },
+  "telegram": {
+   "id": "144",
+   "url": "https://t.me/boardread/144",
+   "at": "2026-12-08T12:00:36+00:00",
+   "format": "photo"
+  }
+ }
 }
