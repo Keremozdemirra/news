@@ -342,7 +342,8 @@ def _foot(story, extra_credit=""):
 
 
 def _credit_raw(story):
-    return T.credit_line(story) if T.layout(story) == "photo" else ""
+    # a clip's credit (broll.credit: the archive-footage label and the video's author) stands whether or not the story has a photo
+    return T.credit_line(story) if story.get("_footage") or T.layout(story) == "photo" else ""
 
 
 def _tone_under(path, box):

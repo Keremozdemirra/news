@@ -241,5 +241,43 @@ class EdgeCases(unittest.TestCase):
                     self.assertEqual(off, [])
 
 
+class DetailFoot(unittest.TestCase):
+    """Every slide of a news carousel keeps the desk's 72 px foot (2026-12-08-1028-1 was held with its foot at y 1293 of 1350)."""
+
+    SENT = ("Lawmakers questioned Nvidia General Counsel Tim Teter about the terms Nvidia accepted when it bought Israeli firm Mellanox in 2020. "
+            "China imposed undisclosed conditions on its approval, and they stay binding unless formally lifted. ")
+    STORY = {"title": "Nvidia says it agreed not to move Mellanox tech to US", "headline": "Nvidia says it agreed not to move Mellanox tech to US",
+             "topic": "Business", "company": "Nvidia", "published": "2026-12-08T10:28:35+00:00", "figure": "$6.9B", "source": "BBC"}
+
+    def edges(self, page):
+        import shutil
+        from aidaily import desk, render as R
+        if not (Path(R.CHROME).exists() or shutil.which("google-chrome")):
+            self.skipTest("no Chrome")
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "x.png"
+            R.shoot(page, png, 1080, 1350)
+            return [x for x in desk._gate(page, png, None, "", "") if "edge" in x or "clipped" in x or "overlap" in x]
+
+    def test_the_heaviest_detail_slide_keeps_its_foot_on_both_endings(self):
+        note = "BoardRead's 17th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions."
+        fig = "Nvidia General Counsel Tim Teter told Congress the agreement was made to win China's 2020 approval of the $6.9 billion Mellanox deal."
+        for end in (True, False):
+            page = T.detail(self.STORY, (self.SENT * 3)[:520], ["BBC", "Mint", "Bloomberg", "CNBC"], so_what=note, label="Earlier on BoardRead",
+                            source="BoardRead", end=end, info="Tuesday 8 December 2026 \u00b7 Washington", figure_line=fig)
+            self.assertEqual(self.edges(page), [], f"end={end}")
+
+    def test_the_sources_and_number_slides_keep_their_foot(self):
+        for k in (1, 3, 8):
+            page = T.sources_slide(self.STORY, ["Reuters", "Bloomberg", "Financial Times", "The Wall Street Journal", "Associated Press", "BBC", "CNBC", "Nikkei Asia"][:k], cta=True)
+            self.assertEqual(self.edges(page), [], f"sources k={k}")
+        page = T.number_slide(dict(self.STORY, outlets=["BBC", "Mint"]))
+        if page:
+            self.assertEqual(self.edges(page), [], "number")
+
+    def test_the_report_may_shrink_below_the_headline_floor(self):
+        self.assertIn('data-floor="24"', T.detail(self.STORY, "A report.", ["BBC"]))
+
+
 if __name__ == "__main__":
     unittest.main()

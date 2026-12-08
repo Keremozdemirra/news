@@ -125,5 +125,127 @@ class Cap(Tmp):
         self.assertEqual(desk.videos_last_24h(), 1)
 
 
+class Found(unittest.TestCase):
+    """Clips found by search for one story (broll.discover): licensed, checked on the file, recorded, read again at the audit."""
+
+    def setUp(self):
+        import tempfile
+        from pathlib import Path
+        self.tmp = Path(tempfile.mkdtemp())
+        p = mock.patch.object(desk, "STATE", self.tmp)
+        p.start()
+        self.addCleanup(p.stop)
+
+    CAND = {"source": "nasa", "id": "JPL-1-Roman", "title": "Roman Space Telescope shipped", "desc": "d", "date": __import__("datetime").datetime(2026, 11, 1, tzinfo=__import__("datetime").timezone.utc),
+            "center": "JPL", "creator": "NASA/JPL-Caltech", "licence": "NASA media, not subject to copyright in the US", "page": "https://images.nasa.gov/details/JPL-1", "age": "archive"}
+    POST = {"headlines": ["NASA releases first seven images from Roman Space Telescope"], "company": "NASA", "person": ""}
+
+    def discover(self, people=False, dur=60.0, height=1080, cand=None):
+        from aidaily import footage as F
+        with mock.patch.object(F, "match", return_value=(cand or dict(self.CAND), [])), mock.patch.object(F, "nasa_files", return_value=[("https://x/y.mp4", "")]), \
+                mock.patch.object(F, "probe", return_value=(dur, height)), mock.patch.object(F, "pick_start", return_value=2.0), \
+                mock.patch.object(F, "shows_people", return_value=people):
+            return broll.discover(self.POST)
+
+    def test_a_clip_that_passes_is_recorded_in_the_librarys_shape_and_fits_only_its_headline(self):
+        clip = self.discover()
+        self.assertTrue(clip["dynamic"] and not clip["people"])
+        self.assertEqual((clip["start"], clip["url"], clip["author"]), (2.0, "https://x/y.mp4", "NASA/JPL-Caltech"))
+        self.assertIn(clip["id"], [c["id"] for c in broll.load()["clips"]])   # the audit finds it again (desk.video_problems)
+        self.assertTrue(broll.fits(clip, self.POST["headlines"][0]))
+        self.assertFalse(broll.fits(clip, "Another story about NASA"))
+        self.assertEqual(broll.pick(self.POST["headlines"][0])["id"], clip["id"])
+
+    def test_a_face_a_short_file_or_low_resolution_means_no_clip(self):
+        self.assertIsNone(self.discover(people=True))
+        self.assertIsNone(self.discover(dur=7))
+        self.assertIsNone(self.discover(height=480))
+        self.assertEqual(broll.found(), [])
+
+    def test_the_credit_names_the_internet_archive_and_the_url_is_used_as_it_is(self):
+        arc = dict(OIL, id="archive-x", source="archive", licence="public domain", author="NOAA", url="https://archive.org/download/x/x.mp4")
+        self.assertEqual(broll.credit(arc), "Archive footage, not from this event. Video: NOAA, public domain, via the Internet Archive")
+        self.assertEqual(broll.source_url(arc), "https://archive.org/download/x/x.mp4")
+
+    def test_a_story_that_names_a_specific_subject_takes_a_found_clip_before_the_librarys_b_roll(self):
+        clip = dict(OIL, id="dyn", dynamic=True, **{"for": ["Oil prices rise as OPEC cuts output"]})
+        with mock.patch.object(broll, "discover", return_value=clip) as d:
+            got = broll.best({"headlines": ["Oil prices rise as OPEC cuts output"], "company": "OPEC"}, search=True)
+        self.assertEqual(got["id"], "dyn")
+        d.assert_called_once()
+        with mock.patch.object(broll, "discover") as d:   # a story with only a country and a date names nothing to search for
+            broll.best({"headlines": ["US trade deficit rises to $120.3 billion in October"]}, search=True)
+        d.assert_not_called()
+
+
+class Sources(unittest.TestCase):
+    def test_a_generic_subject_is_no_subject(self):
+        from aidaily import footage as F
+        ok, why = F.relevance({"headlines": ["US trade deficit rises to $120.3 billion in October"]}, "Hurricane Milton views", "October view of the storm")
+        self.assertFalse(ok)
+        self.assertIn("no specific subject", why)
+        ok, _ = F.relevance({"headlines": ["NASA releases first seven images from Roman Space Telescope"]}, "ART II SLS at Pad", "NASA rocket seven images release")
+        self.assertFalse(ok)   # NASA alone is in every NASA title
+        # a name that is only in a long description is no match (an actress's biography under a football headline, 1-8 Dec measurement)
+        ok, why = F.relevance({"headlines": ["England play Ukraine in Spain in Women's World Cup playoff first leg"]}, "Tala Birell bio",
+                              "She played in England and Spain, a first leg of her career, a Ukraine native, playoff, world")
+        self.assertFalse(ok)
+        self.assertIn("title", why)
+        ok, _ = F.relevance({"headlines": ["Roman Space Telescope sends first seven images"]}, "Roman Space Telescope first images arrive", "seven new images")
+        self.assertTrue(ok)
+
+    def test_a_country_is_no_subject_for_footage(self):
+        from aidaily import footage as F
+        ok, why = F.relevance({"headlines": ["Australia's fiscal authorities expect A$14 billion less revenue over four years"]},
+                              "Documentary: Australian outback and the search for life on Mars", "revenue authorities expect")
+        self.assertFalse(ok)
+        self.assertIn("no specific subject", why)
+
+    def test_an_internet_archive_item_needs_a_public_domain_mark_and_a_federal_author(self):
+        from aidaily import footage as F
+        good = {"licence": "http://creativecommons.org/publicdomain/mark/1.0/", "creator": "NOAA", "title": "Hurricane flight", "desc": "NOAA hurricane hunters"}
+        self.assertEqual(F.archive_check(good), [])
+        self.assertTrue(F.archive_check(dict(good, licence="")))                      # no mark
+        self.assertTrue(F.archive_check(dict(good, creator="A. Person", title="x", desc="x")))   # no US federal author: the uploader's claim
+        self.assertTrue(F.archive_check(dict(good, desc="Courtesy of a studio")))     # someone holds rights
+
+    def test_federal_footage_may_be_older_than_three_years_other_footage_may_not(self):
+        from datetime import datetime, timezone
+        from aidaily import footage as F
+        now = datetime(2026, 12, 8, tzinfo=timezone.utc)
+        old = datetime(2012, 6, 1, tzinfo=timezone.utc)
+        self.assertIsNone(F.age_class(old, now))
+        self.assertEqual(F.age_class(old, now, F.ARCHIVE_FEDERAL_DAYS), "archive")
+
+    def test_the_european_commission_service_is_not_a_source(self):
+        from aidaily import footage as F
+        self.assertNotIn("ec", F.match.__defaults__[1])   # sources=("nasa", "commons", "archive")
+
+
+class FootagePost(unittest.TestCase):
+    def test_a_clip_is_a_video_without_a_photo_of_the_story(self):
+        from aidaily import cardvideo as CV
+        self.assertEqual(CV.eligible({"_assets": {}}, footage=True), "")
+        self.assertNotEqual(CV.eligible({"headline": "x", "title": "x", "_assets": {"photo": "", "credit": "", "file": "", "kind": ""}}), "")
+
+    def test_the_overlay_of_a_clip_card_is_the_full_bleed_look_with_the_clips_credit(self):
+        from aidaily import cards
+        s = {"headline": "US trade deficit rises to $120.3 billion in October", "title": "x", "topic": "Economy", "_footage": True,
+             "_assets": {"photo": "", "credit": broll.credit(OIL), "file": "", "kind": ""}}
+        html = cards.cover(s, "photo", 1350, True)
+        body = html.split("</style>", 1)[1]
+        for bad in ("data-plate", 'class="tab', 'class="serif', "#FFD"):
+            self.assertNotIn(bad, body)
+        self.assertIn("Archive footage, not from this event", html)
+        self.assertIn("boardread.", html)
+        self.assertIn("c-grad", html)
+
+    def test_the_queue_makes_a_footage_post_a_video_post_whatever_the_instagram_mix_says(self):
+        import inspect
+        src = inspect.getsource(desk.queue)
+        self.assertIn('footage_post = m.get("_visual") == "footage"', src)
+        self.assertIn("fmt = video_shape()", src)
+
+
 if __name__ == "__main__":
     unittest.main()

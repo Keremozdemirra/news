@@ -1214,7 +1214,7 @@ def make_video(s, img, post_id, clip=None, shape=None):
     """Render the story's video card into the media folder. Returns the post's video record, or None (and why it
     was skipped is printed); a failed render never touches the still card."""
     from . import cardvideo as CV
-    why = CV.eligible(s)
+    why = CV.eligible(s, footage=bool(clip))
     if why:
         print(f"{post_id}: no video card: {why}")
         return None
@@ -1298,7 +1298,9 @@ def pick_footage(s, post_id, seconds):
     cut = now() - timedelta(hours=24)
     used = [p["video"]["footage"]["id"] for p, _ in posts()
             if (p.get("video") or {}).get("footage") and (_stamp(p.get("created", "")) or cut) > cut]
-    clip = broll.pick(s.get("headline") or s["title"], used=used, min_seconds=seconds, seed=post_id)
+    head_ = s.get("headline") or s["title"]
+    clip = broll.best({"headlines": [head_], "company": s.get("company", ""), "person": s.get("person", "")}, used=used,
+                      min_seconds=seconds, seed=post_id, search=video_cfg("footage_search", True))
     if not clip:
         return None
     ok, why = broll.still_ok(clip)
@@ -1967,6 +1969,62 @@ def audit(post):
 PHOTO_FIELDS = ("photo_file", "credit", "credit_file", "photo_kind", "photo_alt", "photo_alt_file")
 
 
+def swap_photo(post, path):
+    """True when the post's refused photo was replaced: covers.cover_photo (the picker's own rules: wire and handout files, edited
+    composites, namesakes, other faces, licences, relevance) finds another picture of the story's subject, never the refused file;
+    the post with that picture passes the whole audit; its card images are drawn again with it (restyle.redraw). The post is
+    changed in place and "photo_swapped" records what went. False, with every file and the record as they were, when there is no
+    other picture, the layout cannot be redrawn from the record (split, place), or anything in the new card fails."""
+    from . import covers, photometa, restyle
+    img = MEDIA / post["id"]
+    old = post.get("photo_file", "")
+    if not old or (post.get("layout") or "photo") in restyle.NOT_REDRAWABLE:
+        return False
+    ask = {"headlines": post["headlines"], "dek": post.get("dek", ""), "company": post.get("company", ""), "person": post.get("person", ""),
+           "person_role": post.get("person_role", ""), "venue": post.get("venue", ""), "topic": post.get("topic", ""),
+           "orgs": post.get("orgs", []), "image_query": post.get("image_query", "")}
+    try:
+        found = covers.cover_photo(ask, avoid={old})
+    except Exception as e:  # noqa: BLE001  a failed search keeps the old way (the typographic cover)
+        print(f"{post['id']}: no other photo: {str(e)[:120]}")
+        return False
+    if not found or found[2] == old:
+        return False
+    ph, credit, file_, kind = found
+    meta = photometa.build(file_, credit)
+    if not meta or not credit:
+        return False
+    trial = json.loads(json.dumps(post))
+    trial.update(photo_file=file_, credit=credit, credit_file=file_, photo_kind=kind, photo_alt="", photo_alt_file=file_, photo_meta=meta, photos=[])
+    for k in ("leader", "video", "ig_stills", "video_error", "video_shape_tried"):
+        trial.pop(k, None)
+    if ask.get("_leader"):
+        trial["leader"] = ask["_leader"]
+    if audit(trial):
+        return False
+    kept = (img / "photo.jpg").read_bytes() if (img / "photo.jpg").exists() else None
+    try:
+        R.thumb(Path(ph), img / "photo.jpg", 1400)
+        from . import restyle as RS
+        ok, why = RS.redraw(trial, path)
+        if not ok and "logos are not in the cache" in why:
+            trial.update(logo_names=[], logo_meta=[])
+            ok, why = RS.redraw(trial, path)
+    except Exception as e:  # noqa: BLE001
+        ok, why = False, f"{type(e).__name__}: {str(e)[:120]}"
+    if not ok or audit(trial):
+        if kept is not None:
+            (img / "photo.jpg").write_bytes(kept)
+        print(f"{post['id']}: the other photo {file_!r} was not used ({why or 'audit'})")
+        return False
+    trial["render_version"] = R.T.RENDER_VERSION
+    trial["photo_swapped"] = {"was": old, "now": file_, "at": now().isoformat(timespec="seconds")}
+    post.clear()
+    post.update(trial)
+    print(f"{post['id']}: photo swapped: {old!r} -> {file_!r}")
+    return True
+
+
 def without_photo(post, path, problems, images=True, dry=False):
     """The problems that remain once the photo is let go. A strong story is never held for its photo (owner, 2026-12-01):
     when every problem is the photo's (PhotoProblem), the post is audited again as a typographic cover for the site, and
@@ -1978,6 +2036,10 @@ def without_photo(post, path, problems, images=True, dry=False):
     job has no media checkout or Chrome, so the daily job's re-audit (reaudit_held) draws it. `dry` changes nothing."""
     if not photo_only(problems) or post.get("media_id") or post.get("permalink") or post.get("attempted"):
         return problems
+    # the picker's next candidate, or a place picture, before the cover goes without one (owner, 8 Dec 2026: a post whose photo
+    # the relevance check refuses is redrawn with another picture, not held and not sent to the site)
+    if images and not dry and (MEDIA / post["id"] / "card.jpg").exists() and swap_photo(post, path):
+        return []
     trial = json.loads(json.dumps(post))
     for k in PHOTO_FIELDS:
         trial[k] = ""
@@ -3628,7 +3690,7 @@ def photo_less_text(post):
 VISUAL_KINDS = ("person", "company", "place", "venue", "name")
 
 
-def visual_of(post):
+def visual_of(post, search=False):
     """How a post shows its story: "photo" (the subject, its company, its venue, or a vetted view of a place it names),
     "footage" (a vetted archive clip that fits), or "" (a stand-in scene or nothing)."""
     kind, pf = post.get("photo_kind") or "", post.get("photo_file") or ""
@@ -3648,7 +3710,9 @@ def visual_of(post):
     if video_cfg("footage"):
         try:
             from . import broll
-            if broll.pick(head_):
+            # a clip found for the story's own subject comes first (NASA, Commons CC0/CC BY/federal PD, the Internet Archive's federal
+            # PD; recorded, so the audit and the render read the same clip), else the library's wide B-roll
+            if broll.best(post if "headlines" in post else dict(post, headlines=[head_]), search=search and video_cfg("footage_search", True)):
                 return "footage"
         except Exception:  # noqa: BLE001
             pass
@@ -3698,7 +3762,8 @@ def ensure_visual(m, s, fetch=True):
     exempt (no visual, but at or above visual_exempt_score: its number or type card goes out), or none."""
     look = {"photo_kind": m.get("photo_kind") or (s.get("_assets") or {}).get("kind", ""),
             "photo_file": m.get("photo_file") or (s.get("_assets") or {}).get("file", ""),
-            "headlines": [m.get("headline") or s.get("headline", "")], "dek": s.get("dek", ""), "body": s.get("linkedin_post", "")}
+            "headlines": [m.get("headline") or s.get("headline", "")], "dek": s.get("dek", ""), "body": s.get("linkedin_post", ""),
+            "company": s.get("company", ""), "person": s.get("person", "")}
     recent = recent_photos()
     if look["photo_file"] in recent:
         # the same photo inside 48 hours reads as the desk running out of pictures: it does not count as a visual,
@@ -3707,7 +3772,7 @@ def ensure_visual(m, s, fetch=True):
         s["_no_photo"] = True
         got = ""
     else:
-        got = visual_of(look)
+        got = visual_of(look, search=fetch)
     if got:
         return got
     if fetch:
@@ -3936,13 +4001,18 @@ def queue(day_dir, batch=None, render=True):
             # While Instagram is blocked a video is rendered only when the lead path or a web post will carry it.
             # On Instagram the mix decides (plan_format): a post whose turn is a photo still renders its footage for
             # the other platforms, and Instagram gets the stills.
-            if video_cfg("on") and (web or not cooldown_until() or video_elsewhere()):
+            # a story whose visual is a licensed clip (ensure_visual: "footage") is a video post whatever the Instagram mix says: its still
+            # cover has no picture, so without the video it would stay on the site, and only one footage post ever went out
+            footage_post = m.get("_visual") == "footage"
+            if (video_cfg("on") or footage_post) and (web or not cooldown_until() or video_elsewhere()):
                 clip = pick_footage(s, out.name, float(video_cfg("seconds", 8)))
                 if web:
                     if clip:
                         video = make_video(s, img, out.name, clip=clip)
                 else:
                     fmt = plan_format(bool(clip) or videos_last_24h() < int(video_cfg("per_day", 0)))
+                    if footage_post and clip and fmt == "photo":
+                        fmt = video_shape()   # the clip is this post's picture: Instagram gets the video, not stills with no picture
                     if fmt != "photo" or clip:
                         video = make_video(s, img, out.name, clip=clip, shape=None if fmt == "photo" else fmt)
                         ig_stills = bool(video) and fmt == "photo"
@@ -5768,6 +5838,52 @@ def reaudit_held(t=None, dry=False):
     return done
 
 
+def old_card_kept_home(post, path):
+    """True when the queued post's card is from an older render than the current cover system: it is never sent (owner, 8 Dec 2026:
+    2026-12-08-0845-5, render 4, went to every platform in the v3 plate). The restyle step before the send drew it again in the current
+    system or it did not; it did not, so the post is filed on the site and the platforms never see its card."""
+    if post.get("kind") or int(post.get("render_version") or R.T.RENDER_VERSION) >= R.T.RENDER_VERSION:
+        return False
+    post.update(tier="web", status="web", published=now().isoformat(timespec="seconds"), story="")
+    post.pop("publish_after", None)
+    post["restyle_note"] = post.get("restyle_note") or "not redrawn in the current covers"
+    _save(path, post)
+    print(f"{post['id']}: not sent: its card is from render {post.get('render_version')}, not {R.T.RENDER_VERSION}; the site only")
+    return True
+
+
+def _media_script(arg):
+    """scripts/media.sh pull or push; True when it succeeded."""
+    import subprocess
+    try:
+        subprocess.run(["bash", str(HERE / "scripts" / "media.sh"), arg], cwd=HERE, check=True, capture_output=True, timeout=600)
+        return True
+    except (OSError, subprocess.SubprocessError) as e:
+        print(f"media {arg} failed: {str(e)[:200]}")
+        return False
+
+
+def ensure_media():
+    """The media branch checked out into media/ when the job has none. The publish job did not pull it, so restyle found no card.jpg to
+    replace and the old card went out (2026-12-08-0845-5): a redraw needs the post's images where it can write them."""
+    if MEDIA.exists() and any(MEDIA.iterdir()):
+        return True
+    return _media_script("pull")
+
+
+def push_media():
+    """The redrawn images to the media branch, and the ref the platforms fetch them from moved to the new commit."""
+    import subprocess
+    if not _media_script("push"):
+        return False
+    try:
+        ref = subprocess.run(["git", "ls-remote", "origin", "refs/heads/media"], cwd=HERE, capture_output=True, text=True, timeout=60).stdout.split()[0]
+        os.environ["DESK_MEDIA_REF"] = ref
+    except (OSError, subprocess.SubprocessError, IndexError):
+        pass
+    return True
+
+
 def publish(client=None, dry=False):
     """Publish the oldest due post, one per run, so a late run never fires a burst. Returns 1 or 0.
     Then one web-tier post goes to Bluesky and Threads. The evening digest follows, so it also goes out when nothing was due or Instagram is cooling down.
@@ -5785,7 +5901,12 @@ def publish(client=None, dry=False):
 
         def _restyle():
             from . import restyle
-            restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
+            due = [p for p, _ in posts() if restyle.stale(p) == ""]
+            if due and os.environ.get("DESK_PUBLISH") == "1":
+                ensure_media()
+            done = restyle.run()  # queued posts drawn before the current cover system get their images drawn again, before any goes out
+            if done and os.environ.get("DESK_PUBLISH") == "1":
+                push_media()   # Instagram fetches the images from the media branch: the redrawn ones must be there before the send
         step("restyle", _restyle)  # a failed redraw keeps the old images and never stops the publish step
     sent = _publish(client, dry)
     if dry and not paused():
@@ -6036,6 +6157,8 @@ def _publish(client, dry):
             _save(path, post)
         if post.get("slot_fill") and int(post.get("render_version") or 0) < R.T.RENDER_VERSION:
             print(f"{post['id']}: not sent: taken from the site and not yet redrawn in the current covers")
+            continue
+        if old_card_kept_home(post, path):
             continue
         photometa.refresh_truth(post, MEDIA / post["id"])  # Commons again, at the moment of publishing
         from . import captionlint
