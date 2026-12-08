@@ -32,6 +32,15 @@ class Formats(unittest.TestCase):
 
 
 class Plan(Tmp):
+    def setUp(self):
+        super().setUp()
+        # the mix rules, with the Instagram video shapes on (desk.json may hold them off while their overlay is redrawn)
+        self.enterContext(mock.patch.dict(desk.CONFIG["video"], {"instagram": True}))
+
+    def test_instagram_video_off_gives_a_photo_post(self):
+        with mock.patch.dict(desk.CONFIG["video"], {"instagram": False}):
+            self.assertEqual(desk.plan_format(True), "photo")
+
     def sent(self, pid, minutes, **kw):
         self.write_post(pid, status="published", published=ago(minutes), publish_after=ago(minutes), tier="instagram", **kw)
 

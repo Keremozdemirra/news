@@ -1131,6 +1131,10 @@ def plan_format(video_possible):
     """The format the next Instagram feed post should take: photo, card or reel. After a video comes a photo, unless
     the day is short of video (MIX_TARGET) and the other video shape is free; after a photo or a data carousel comes
     a video when one can be made. The video shape alternates on Instagram: the last one shown decides."""
+    if not video_cfg("instagram", True):
+        # the Instagram video card and Reel still draw the v3 plate (reelcard.py); until they follow the full-bleed covers
+        # the feed posts photo carousels (owner, 8 Dec: "the same kind of post again"). Other platforms keep their video.
+        return "photo"
     feed = _ig_feed()
     prev = ig_format(feed[-1]) if feed else "photo"
     shown = [ig_format(p) for p in feed if ig_format(p) in ("card", "reel")]
