@@ -1,0 +1,59 @@
+name: liveverify
+# Reads back what each platform shows for the posts sent in the last hours and checks it against the render
+# (aidaily/liveverify.py, switch desk.json growth.live_verify). The first 24 h after the first run only report; after
+# that a flawed copy is deleted where the platform allows it and sent again once. It never publishes anything new.
+on:
+  schedule:
+    - cron: "7-59/10 * * * *"
+  workflow_dispatch:
+permissions: {}  # none by default; the job states what it needs
+concurrency:
+  group: desk
+  cancel-in-progress: false
+jobs:
+  liveverify:
+    permissions:
+      contents: write
+      issues: write
+      actions: read
+    if: vars.DESK_PAUSED != '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      # Pillow decodes the images; ffmpeg is what gate.edge_ink and gate.dead_space read them with
+      - name: Tools
+        run: |
+          python3 -m pip install -q --user --break-system-packages --require-hashes -r requirements-build.txt
+          scripts/ensure-tools.sh ffmpeg
+      # The platform secrets the publish step holds, and no YouTube secret: the token there is upload-only by design, so the
+      # check reads YouTube's public pages and hands a flawed Short to the owner (live_verify.youtube_delete is off).
+      - name: Live verify
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DESK_CONTACT_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          export DESK_MEDIA_REF=$(git ls-remote origin refs/heads/media | cut -f1)
+          python3 -m aidaily live-verify
+      - name: Health
+        if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -m aidaily health
+      - name: Commit
+        if: always()
+        run: |
+          scripts/commit.sh "desk: live verify $(date -u +%F-%H%M)"

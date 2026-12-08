@@ -434,9 +434,18 @@ def step_failures(t):
     return out
 
 
+def live_verify(rows, t):
+    """What the post-publish live check found (liveverify.py): a copy on a platform that is not what the desk rendered. Never raises."""
+    try:
+        from . import liveverify
+        return liveverify.alarms(rows, t)
+    except Exception as e:  # noqa: BLE001  an alarm source that breaks must not silence the others
+        return [("live-verify-broken", f"The live check's alarm read failed: {type(e).__name__}: {str(e)[:120]}")]
+
+
 def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
     return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date())
-            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t))
+            + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t) + live_verify(rows, t))

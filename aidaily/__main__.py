@@ -230,6 +230,9 @@ def main(argv=None):
     en.add_argument("--dry", action="store_true")
     rl = sub.add_parser("reel", help="the daily recap Reel (switch growth.daily_reel): stage due, build or send")
     rl.add_argument("stage", choices=["due", "build", "send"])
+    lv = sub.add_parser("live-verify", help="read back the media each platform serves for new posts and check it against the render (switch growth.live_verify)")
+    lv.add_argument("--dry", action="store_true", help="report only, whatever the age of the check")
+    lv.add_argument("--post", default="", help="only this post id")
     wd = sub.add_parser("withdraw", help="take a post down from the mirrored platforms (owner's request); dry run unless --delete")
     wd.add_argument("post")
     wd.add_argument("--delete", action="store_true")
@@ -413,6 +416,12 @@ def main(argv=None):
         if args.stage == "build":
             return 0 if reel.build() else 1
         reel.send()
+        return 0
+    if args.cmd == "live-verify":
+        from . import desk, liveverify
+        got = desk.step("live verify", liveverify.run, dry=args.dry, only=args.post or None)
+        if got is None and not liveverify.enabled():
+            print("live verify: switched off (desk.json growth.live_verify)")
         return 0
     if args.cmd == "withdraw":
         from . import withdraw
