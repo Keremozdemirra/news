@@ -185,7 +185,7 @@ class Features(Tmp):
 
     def test_share_card_page_has_headline_tab_and_address(self):
         h = site.card_html({"headlines": ["Headline here"], "sources": ["CNBC", "FT"], "topic": "Tech"})
-        for s in ("Headline here", "boardread.news", 'class="tab"'):
+        for s in ("Headline here", "boardread.news", "boardread.</div>"):
             self.assertIn(s, h)
         self.assertNotIn("newsrooms", h)  # v3: no count of newsrooms on a card face
         self.assertNotIn("<i class=on>", h)  # coverage is text, not boxes

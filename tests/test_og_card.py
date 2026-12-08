@@ -33,10 +33,6 @@ class OgCard(unittest.TestCase):
         self.assertIn("background:#000", html)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class AddedLine(unittest.TestCase):
     def post(self, url):
         from aidaily import contribution
@@ -54,3 +50,7 @@ class AddedLine(unittest.TestCase):
         self.assertIn("On 2 Dec: a report.", gone)
         self.assertIn(f'href="{url}"', here)
         self.assertIn(f'href="{url}"', unknown)
+
+
+if __name__ == "__main__":
+    unittest.main()
