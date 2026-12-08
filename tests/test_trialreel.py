@@ -148,6 +148,25 @@ class Candidates(Env):
         self.assertEqual([p["id"] for p in got], ["best", "good"])
 
 
+class WebOnlyStories(Env):
+    def test_most_of_a_day_s_stories_are_web_only_and_still_get_a_trial_reel(self):
+        self.state()
+        rows = [post("pub"), dict(post("web1", score=9), status="web"), dict(post("held"), status="held"), dict(post("exp"), status="expired")]
+        with mock.patch.object(desk, "posts", return_value=[(p, None) for p in rows]), mock.patch.object(desk, "social_allowed", return_value=True):
+            got = TR.candidates(TR._state(), at(12))
+        self.assertEqual([p["id"] for p in got], ["web1", "pub"])
+
+    def test_the_shorts_lane_plans_the_top_candidate_as_a_story_when_no_old_look_structure_fits(self):
+        from aidaily import replay, shorts
+        from aidaily import shortforms as SF
+        p = post("top", score=9.0)
+        with mock.patch.object(shorts, "candidates", return_value=[p]), mock.patch.object(shorts, "_state", return_value={}), \
+                mock.patch.object(SF, "post_structures", return_value=[]), mock.patch.object(replay, "plan", return_value=None), \
+                mock.patch.object(shorts, "facts", return_value=[]), mock.patch.object(shorts.desk, "growth", return_value=False):
+            jobs = shorts.plan_jobs({})
+        self.assertEqual([(j["structure"], j["key"]) for j in jobs], [("story", "top")])   # a score under the breaking bar no longer blocks it
+
+
 class ShortsFirst(Env):
     def test_every_uploaded_short_is_a_trial_reel_before_any_new_video_and_counts_in_the_day(self):
         from aidaily import autoshort

@@ -169,7 +169,7 @@ def candidates(st, now):
     out = list(first)
     rest = []
     for p in by_id.values():
-        if p in first or p.get("status") != "published" or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
+        if p in first or p.get("status") not in ("published", "web") or p.get("kind") in desk.NO_CROSSPOST or not desk.social_allowed(p) or not p.get("headlines"):
             continue
         if p.get("topic") == "Sport" or p["id"] in used or p["id"] in aside:
             continue
