@@ -339,10 +339,41 @@ def _issue_body(found, snap):
     return "\n".join(lines)
 
 
+PHOTO_WARN_BELOW = 0.30   # share of today's feed posts whose cover shows a picture; set from the 1-8 Dec measurement (scripts/photo_coverage.py)
+PHOTO_WARN_MIN_POSTS = 8  # fewer posts than this in a day say nothing about the picker
+
+
+def photo_coverage(rows=None, day=None):
+    """(with a picture, feed posts) of the day's posts: how many of today's feed posts have a cover that shows a picture. A post
+    without one stays on the site (desk.social_allowed), so this share is the social queue's ceiling."""
+    day = day or f"{now():%Y-%m-%d}"
+    rows = desk.posts() if rows is None else rows
+    today = [p for p, _ in rows if not p.get("kind") and (p.get("created") or "")[:10] == day and p.get("status") != "deleted"]
+    return sum(1 for p in today if not desk.card_photo_less(p)), len(today)
+
+
+def photo_coverage_line(rows=None, day=None):
+    """("photo coverage: X of Y posts today", warning or ""): the warning when the day has enough posts and fewer than
+    PHOTO_WARN_BELOW of them show a picture."""
+    got, total = photo_coverage(rows, day)
+    line = f"photo coverage: {got} of {total} posts today" + (f" ({100 * got // total}%)" if total else "")
+    warn = ""
+    if total >= PHOTO_WARN_MIN_POSTS and got / total < PHOTO_WARN_BELOW:
+        warn = f"{line}, under {int(PHOTO_WARN_BELOW * 100)}%: the picker is finding too few pictures"
+    return line, warn
+
+
 def health(snap=None, live_site=None, gh=github):
     """Compares the problems now with state/health.json and acts on the one issue. Returns the active problems."""
     snap = snap or snapshot(fetch_runs())
     found = problems(snap, live_site)
+    try:  # a count, never an alarm of its own: a warning line in the run, no issue
+        line, warn = photo_coverage_line()
+        print(f"health: {line}")
+        if warn:
+            print(f"::warning title=Photo coverage::{warn}")
+    except Exception as e:  # noqa: BLE001  the metric is an extra; the problems above are the check
+        print(f"health: photo coverage not counted: {str(e)[:120]}")
     t = now()
     state = desk._load(desk.STATE / "health.json", {"since": {}, "issue": None, "reported": [], "clear_since": None})
     since = {k: state["since"].get(k, iso(t)) for k, _ in found}

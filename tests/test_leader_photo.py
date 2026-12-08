@@ -9,18 +9,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from aidaily import covers, desk, leaders, templates as T  # noqa: E402
 
 ANTH = {"headline": "Anthropic finds a theoretical way to crack advanced encryption", "company": "Anthropic",
-        "dek": "Discoveries could point to weaknesses.", "topic": "AI", "orgs": ["Anthropic"]}
+        "dek": "Dario Amodei said discoveries could point to weaknesses.", "topic": "AI", "orgs": ["Anthropic"]}
 
 
 class LeaderMap(unittest.TestCase):
     def test_a_named_company_gets_its_leader(self):
         self.assertEqual(leaders.for_story(ANTH)[0], "Dario Amodei")
-        self.assertEqual(leaders.for_story({"headline": "OpenAI launches a new reasoning model for developers", "company": "OpenAI"})[0], "Sam Altman")
+        self.assertEqual(leaders.for_story({"headline": "OpenAI launches a new reasoning model for developers", "dek": "Sam Altman presented it.", "company": "OpenAI"})[0], "Sam Altman")
 
     def test_someone_else_with_the_leaders_surname_shows_nobody(self):
         """2 Dec 2026: Jensen Huang's photo went out over "firms tied to Alice Huang"."""
-        f = lambda h: leaders.for_story({"headline": h, "company": "Nvidia"})[0]
-        self.assertEqual(f("Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang"), "")
+        f = lambda h, dek="Jensen Huang spoke.": leaders.for_story({"headline": h, "dek": dek, "company": "Nvidia"})[0]
+        self.assertEqual(f("Filings show nearly 400 Nvidia AI servers at firms tied to Alice Huang", dek=""), "")
         for h in ("Nvidia's Huang warns on China", "Nvidia CEO Huang warns", "Nvidia CEO Jensen Huang says", "Nvidia raises guidance"):
             self.assertEqual(f(h), "Jensen Huang", h)
 
@@ -45,10 +45,18 @@ class LeaderMap(unittest.TestCase):
         self.assertEqual(got[-1][2], ("Dario Amodei", "Anthropic"))
 
     def test_another_named_organisation_comes_before_the_leader(self):
-        s = dict(ANTH, dek="The method breaks a standard from NIST.", orgs=["Anthropic", "NIST"])
+        s = dict(ANTH, dek="Dario Amodei said the method breaks a standard from NIST.", orgs=["Anthropic", "NIST"])
         got = leaders.more_subjects(s, s["headline"], "Anthropic")
         self.assertEqual([x[1][0] for x in got if x[0] == "company"], ["NIST"])
         self.assertEqual(got[-1][2][0], "Dario Amodei")
+
+
+    def test_no_face_unless_the_text_holds_the_leaders_full_name(self):
+        """Owner, 8 Dec 2026: the face must match a full name in the text. Sam Altman under an OpenAI story that does not name him
+        is no stand-in; the company's premises come instead."""
+        for dek in ("", "The company missed its revenue goal.", "Altman declined to comment."):
+            self.assertEqual(leaders.for_story({"headline": "OpenAI trails its internal revenue goal", "dek": dek, "company": "OpenAI"}), ("", ""))
+        self.assertEqual(leaders.for_story({"headline": "OpenAI trails its goal", "dek": "Sam Altman told staff.", "company": "OpenAI"})[0], "Sam Altman")
 
 
 class PickPhoto(unittest.TestCase):
@@ -143,7 +151,7 @@ class Audit(unittest.TestCase):
             self.assertGreater(desk.social_floor("facebook"), 0)
 
     def test_a_leader_photo_passes_when_the_headline_names_the_company(self):
-        got = desk.audit(record(photo_file="Dario Amodei 2025.jpg", photo_kind="person", credit="Photo: X, CC BY 4.0, via Wikimedia Commons",
+        got = desk.audit(record(dek="Dario Amodei said so.", photo_file="Dario Amodei 2025.jpg", photo_kind="person", credit="Photo: X, CC BY 4.0, via Wikimedia Commons",
                                 credit_file="Dario Amodei 2025.jpg", leader={"name": "Dario Amodei", "company": "Anthropic"}))
         self.assertEqual([x for x in got if "face of" in x or "person the story does not name" in x], [])
 

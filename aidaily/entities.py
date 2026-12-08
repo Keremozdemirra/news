@@ -66,7 +66,30 @@ def creator(artist):
     return m.group(1) if m else a
 
 
+FB_CACHE = {"on": False}   # while a fallback lookup runs, JSON answers are kept in assets/cache/fb-json for a week
+FB_DAYS = 7
+
+
 def _get(url, raw=False):
+    if FB_CACHE["on"] and not raw:
+        import hashlib
+        f = CACHE / "fb-json" / (hashlib.sha1(url.encode()).hexdigest() + ".json")  # noqa: S324 (a file name, not security)
+        try:
+            if f.exists() and time.time() - f.stat().st_mtime < FB_DAYS * 86400:
+                return json.loads(f.read_text())
+        except (OSError, ValueError):
+            pass
+        body = _get_live(url)
+        try:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(body))
+        except OSError:
+            pass
+        return body
+    return _get_live(url, raw)
+
+
+def _get_live(url, raw=False):
     # Wikimedia answers a burst with 429 ("Your bot is making too many requests") and the lookups above catch any error
     # as "no photo": a rate limit looked like a subject with nothing on Commons. Wait and ask again before giving up.
     for wait in (3, 8, 20, None):
@@ -134,6 +157,18 @@ def _generic_fits(description, role):
     return bool(desc) and desc <= GENERIC_ROLE and desc - {"born"} <= said and bool(desc & said - {"american", "british"})
 
 
+# the words a Wikidata description of a business leader uses where the copy step writes a title: Sam Altman is an
+# "entrepreneur and investor" there, never a "chief executive", so a leader's role found no entity and no photo
+BUSINESS_ROLE = frozenset({"ceo", "cfo", "coo", "cto", "chief", "executive", "founder", "cofounder", "chairman", "chair", "president",
+                           "director", "officer", "head", "boss", "owner"})
+BUSINESS_DESC = re.compile(r"\b(business\w*|entrepreneur|investor|executive|founder|co-?founder|ceo|cfo|chairman|chair|manager|banker)\b", re.I)
+
+
+def business_role(role):
+    """True when the role is a business title (chief executive, CFO, founder, chairman)."""
+    return bool(BUSINESS_ROLE & set(re.findall(r"[a-z]+", _fold(role or "").lower())))
+
+
 def person_entity(name, role):
     """(label, claims) of the person the story means, or (None, {}). Several people share a name: the top search
     hit for "Andrew Bailey" is an FBI deputy director, and his portrait once ran on a Bank of England governor's
@@ -148,7 +183,8 @@ def person_entity(name, role):
         label = h.get("label") or h.get("display", {}).get("label", {}).get("value", "")
         if not _role_words(name) <= _role_words(label):
             continue  # another name altogether
-        if want & _role_words(h.get("description", "")) or _generic_fits(h.get("description", ""), role):
+        said = _role_words(h.get("description", ""))
+        if want & said or _generic_fits(h.get("description", ""), role) or (business_role(role) and BUSINESS_DESC.search(h.get("description", ""))):
             qid = h["id"]
             ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")["entities"][qid]
             # a human (Q5), never a film, a band or a ship that carries the name
@@ -1351,6 +1387,8 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
     whose hits must name the subject in their own title and must not be photos of people or events.
     With `role`, the person is the Wikidata entity whose description matches it (see person_entity)."""
     files = []
+    if venue in FALLBACK_MODES:
+        return fallback_files(subject, venue)
     if venue:
         label, claims = venue_entity(subject, exact=venue == "exact")
         files = venue_files(claims, label) if claims else []
@@ -1460,6 +1498,101 @@ def candidates(subject, person=False, company=False, role=None, venue=False):
                     and not ART.search(name) and not CROWD.search(name) and not EVENT.search(name) and not billed
                     and company_context(name, subject)):
                 files.append(name)
+    seen, out = set(), []
+    for f in files:
+        if f not in seen and f.lower().endswith((".jpg", ".jpeg")) and not NOT_PHOTO.search(f):
+            seen.add(f)
+            out.append(f)
+    return out
+
+
+# The lookups that run after a story's own subjects found nothing (templates.fallback_chances), each a way to a file that
+# Commons itself ties to the subject. FALLBACK_MODES are the fourth element of a subject tuple.
+#   query  the writer's picture query ("Xpeng P7", "Gaia spacecraft"): files whose title carries that phrase
+#   search an institution or place Wikidata holds no building for: files whose title carries its exact name
+#   hq     a company's premises: the Commons categories of its headquarters, offices, plants and stores
+#   city   a city or country the story names: the lead image Wikidata gives it
+FALLBACK_MODES = ("query", "search", "hq", "city")
+PROVEN = set()   # files a Wikidata or Commons-category link shows to be of the subject: their title need not name it
+# a banknote or coin is a copyrighted design in most countries whatever the photographer's licence says
+CURRENCY = re.compile(r"\b(banknotes?|bank notes?|coins?|currency|bills?|notes?)\b", re.I)
+HQ_CAT = re.compile(r"\b(headquarters?|head ?offices?|campus|offices?|buildings?|plants?|factor(?:y|ies)|stores?|premises|exterior|"
+                    r"showrooms?|towers?)\b", re.I)
+# people at work or at an event, which a place or a product is not: a lunch, a cameraman, an awards ceremony, a ride
+LIVE = re.compile(r"\b(cameramen|cameraman|camerawoman|journalists?|reporters?|lunch|dinner|awards?|ceremony|conference|summit|meeting|"
+                  r"press|keynote|speaks?|speaking|panel|interview|rally|demonstrations?|honou?rees?|egg roll|rides?|riding|"
+                  r"drivers?|passengers?|staff|employees?|workers?|students?|pupils?|team)\b", re.I)
+# a corner or a detail of a place: a sapling, a hedge, a mounting block, a window ("Mounting block at Dumfries House")
+DETAIL = re.compile(r"\b(sapling|hedge|hedges|branch|leaf|leaves|moss|bark|blossoms?|mounting block|plaque|doors?|gates?|fence|bench|"
+                    r"chimney|windows?|stairs?|staircase|fireplace|cellar|kitchen|toilets?|gardens?|lawn|bush|bushes|mushrooms?|"
+                    r"fung(?:us|i)|rubbish|bins?|ceiling|floor|walls?|tiles?|furniture|chairs?|table)\b", re.I)
+# a game's screenshot is the studio's artwork, whatever licence its uploader chose
+SCREENSHOT = re.compile(r"screenshots?|video games?|\bgameplay\b", re.I)
+
+
+def _search_titles(query, limit=50):
+    q = urllib.parse.quote(query + " filetype:bitmap")
+    got = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search"
+               f"&srnamespace=6&srlimit={limit}&srsearch={q}")["query"]["search"]
+    return [m["title"][5:] for m in got]
+
+
+def _unpeopled(rest):
+    """True when what is left of a title, once the subject's own name is taken out, shows no people, animals, art, crowds,
+    events or money."""
+    return not (PEOPLE.search(rest) or NATURE.search(rest) or ART.search(rest) or CROWD.search(rest) or EVENT.search(rest)
+                or PEOPLE_ART.search(rest) or STRICT_NOT.search(rest) or CURRENCY.search(rest) or LIVE.search(rest) or DETAIL.search(rest))
+
+
+def fallback_files(subject, mode):
+    """Commons JPEG names for a subject by one of FALLBACK_MODES; [] when Commons ties no file to it. Every file still goes
+    through fresh_photo's licence, size, date, agency and people checks."""
+    FB_CACHE["on"] = True
+    try:
+        return _fallback_files(subject, mode)
+    finally:
+        FB_CACHE["on"] = False
+
+
+def _fallback_files(subject, mode):
+    subject = (subject or "").strip()
+    files = []
+    if not subject or CURRENCY.search(subject):
+        return files
+    if mode in ("query", "search"):
+        phrase = re.compile(r"(?<![a-z0-9])" + re.escape(subject) + r"(?![a-z0-9])", re.I)
+        files = [n for n in _search_titles('"' + subject + '"') if phrase_in(subject, n) and _unpeopled(phrase.sub(" ", n))]
+    elif mode == "hq":
+        try:
+            _, claims = company_entity(subject)
+        except LookupError:
+            return files
+        cats = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P373", []) if "datavalue" in x["mainsnak"]]
+        if cats:
+            top, subs = _category(cats[0])
+            own = []
+            for c in [c for c in subs if HQ_CAT.search(c)][:3]:
+                own += _category(c)[0]
+            own += [f for f in top if PREMISES.search(f) and phrase_in(subject, f)]
+            files = [f for f in own if _unpeopled(f)]
+            PROVEN.update(f for f in files if f not in top)
+    elif mode == "city":
+        q = urllib.parse.quote(subject)
+        hits = _get(f"https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=5&search={q}")["search"]
+        for h in hits:
+            if _fold(h.get("label", "")).lower() != _fold(subject).lower():
+                continue
+            ent = _get(f"https://www.wikidata.org/wiki/Special:EntityData/{h['id']}.json")["entities"][h["id"]]
+            claims = ent.get("claims", {})
+            # a place with a population or a capital is a city, a region or a country; its lead image is what Wikipedia shows
+            if "P1082" in claims or "P36" in claims:
+                files = [x["mainsnak"]["datavalue"]["value"] for x in claims.get("P18", []) if "datavalue" in x["mainsnak"]]
+                PROVEN.update(files)
+                break
+    # a name written with a capital inside ("MiniMax", "iPhone") is spelled so in its own files: "Minimax Factory" is a
+    # fire-protection company's
+    if re.search(r"[a-z][A-Z]", subject):
+        files = [f for f in files if subject in f]
     seen, out = set(), []
     for f in files:
         if f not in seen and f.lower().endswith((".jpg", ".jpeg")) and not NOT_PHOTO.search(f):
@@ -1609,6 +1742,26 @@ PANORAMA = 2.4  # width over height past which a photo cannot fill a 4:5 card or
 SMALL_PORTRAIT = (720, 900)  # the least an upright portrait may measure to stand in when no full-size photo of the person passes
 
 
+TRACE = None  # a list while scripts/photo_coverage.py measures: (subject, file, why a candidate was passed over)
+
+
+def _skip(why, filename, subject):
+    if TRACE is not None:
+        TRACE.append((subject, filename, why))
+
+
+def _refusal(info):
+    """The class of rule that refused a Commons file, for the coverage measurement."""
+    why = photo_verdict(info)[2]
+    for key, label in (("ShareAlike", "licence ShareAlike/NC/ND"), ("is not CC0", "licence not CC0, PD or CC BY"),
+                       ("United States only", "public domain in the US only"), ("agency", "agency or wire"),
+                       ("wire", "agency or wire"), ("composite", "edited composite"), ("AI", "made by AI"),
+                       ("credit with a live link", "credit needs a live link"), ("non-commercial", "non-commercial note")):
+        if key in why:
+            return label
+    return why[:40] or "other"
+
+
 def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False):
     """(path, credit, file) for the first reusable photo, across the subjects in order, that is not in `used`.
 
@@ -1621,7 +1774,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
     for subject in subjects:
         text, is_person = subject[0], subject[1]
         role = subject[2] if len(subject) > 2 else None
-        place = len(subject) > 3 and subject[3] in ("venue", "venue-exact")
+        mode = subject[3] if len(subject) > 3 else ""
+        place = mode in ("venue", "venue-exact") + FALLBACK_MODES
         if not text:
             continue
         deferred, aged, small, passed = None, None, None, []
@@ -1629,12 +1783,13 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # the premises rule is for a company's photos; a place named in the headline (strict) and a sport ground
             # (teams) have their own checks
             names = candidates(text, is_person, company=not (is_person or strict or teams or place), role=role,
-                              venue=("exact" if subject[3] == "venue-exact" else True) if place else False)
+                              venue=(mode if mode in FALLBACK_MODES else "exact" if mode == "venue-exact" else True) if place else False)
         except Exception:  # noqa: BLE001  one failed lookup moves on to the next subject
             continue
         looked = 0
         for f in names:
             if f in used or f in never_use():
+                _skip("used or retired", f, text)
                 continue
             # the cap is on Commons lookups, not on the list: the first 30 titles of a person with a dozen portraits
             # already on recent posts were all "used", and the 31st, a fresh one, was never asked about
@@ -1644,14 +1799,17 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             # doing things, and no longer gets the benefit of the doubt for naming other places or brands
             if strict and (not re.match(r"^[\W\d_]*" + re.escape(text.strip()), f, re.I) or STRICT_NOT.search(f)
                            or PEOPLE.search(f) or CROWD.search(f) or PEOPLE_ART.search(f)):
+                _skip("strict title", f, text)
                 continue
             looked += 1
             try:
                 info = _commons_info(f, width=1600)
             except Exception:  # noqa: BLE001
+                _skip("lookup failed", f, text)
                 continue
             ok, credit = photo_ok(info)
             if ok and (edited_composite(info) or derivative_blocked(f, info)):
+                _skip("composite or derivative", f, text)
                 continue   # insignia or setting edited in (the CIA's flag photoshopped behind a 2020 DNI portrait); a crop of a ShareAlike file
             desc = re.sub(r"<[^>]+>", " ", (info.get("extmetadata", {}).get("ImageDescription") or {}).get("value", ""))
             # the title says what is shown; a description is often a caption about something else, so it
@@ -1661,14 +1819,17 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if foreign_brand(f, allow + " " + text, own="" if (strict or is_person) else text) or (
                     not is_person and foreign_names(f, allow + " " + text)) or (
                     not is_person and foreign_brand(desc_brands, allow + " " + text, own=f)):
+                _skip("other brand or place named", f, text)
                 continue
             raw_cats = (info.get("extmetadata", {}).get("Categories") or {}).get("value", "")
             cats = raw_cats.replace("|", " ")
-            if graphic(raw_cats):
+            if graphic(raw_cats) or (mode in FALLBACK_MODES and SCREENSHOT.search(raw_cats)):
+                _skip("map, flag, logo or screenshot category", f, text)
                 continue
             # a concert, rally or ceremony at the place is not the place: the title alone let "One Direction - Lincoln
             # Financial Field" through; the categories and description say what the picture shows
             if not is_person and EVENT.search(f"{desc} {cats}"):
+                _skip("event photo", f, text)
                 continue
             # a file found by name alone may show a namesake: it is filed under the person's own category (a namesake's
             # has another), or its description or categories carry the role. The role words alone threw out the
@@ -1676,6 +1837,7 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if is_person and role is not None and f in SEARCHED:
                 if not _filed_under(raw_cats, PERSON_CATS.get((text.lower(), role))) \
                         and not _role_words(role) & _role_words(desc + " " + cats):
+                    _skip("namesake (role does not fit)", f, text)
                     continue
             # a file kept on its name and a date alone must not show anyone else: Commons lists who a photo depicts
             if is_person and f in RELAXED:
@@ -1683,25 +1845,30 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 # Commons must say the person is shown, and nobody else, and the title must not date it as a scan
                 humans = [h for h in _depicted_humans(f) if h and _flat(h).split()]
                 if not humans or any(_flat(h).split()[-1] not in _flat(text).split() for h in humans) or OLD_TITLE.search(f):
+                    _skip("snapshot not shown to be the person", f, text)
                     continue
             if teams:
                 if foreign_team(f"{f} {desc} {cats}", allow + " " + text):
+                    _skip("other team", f, text)
                     continue
                 # a club or country name searched alone finds a cathedral, a signpost, a street: for a sport story
                 # a photo found by that name is accepted only when the file itself names a ground (craft review
                 # 2026-11-30: a "Public Right of Way" sign for England's cricket win, a Barcelona cathedral statue
                 # for a match report). A venue lookup is already resolved by its Wikidata class.
                 if not is_person and not place and not GROUND.search(f):
+                    _skip("not a ground", f, text)
                     continue
             # an archive scan from 1920 is free to use and wrong for today's news
             when = (info.get("extmetadata", {}).get("DateTimeOriginal") or {}).get("value", "")
             year = re.search(r"\b(1[89]\d\d|20\d\d)\b", re.sub(r"<[^>]+>", "", when))
             if not is_person and OLD_TITLE.search(re.sub(r"\(\d{6,}\)", "", f)):
+                _skip("archive scan", f, text)
                 continue
             old_photo = bool(year) and int(year.group(1)) < 2008
             # ...but a person is recognisable across the years and a street is not: when nothing newer passes, a portrait
             # of this very person from 2000 on stands in (Thaksin Shinawatra: every file on Commons was 2006 or earlier)
             if old_photo and not (is_person and int(year.group(1)) >= OLD_PORTRAIT_FROM):
+                _skip("too old", f, text)
                 continue
             # a small or thin image looks broken across a full card; so does a panorama, whose 1600 px download is a
             # strip a few hundred pixels tall, blown up five times to fill a 4:5 card (edge-case renders 2026-12-01)
@@ -1713,6 +1880,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
                 if (ok and is_person and not old_photo and small is None
                         and w_ >= SMALL_PORTRAIT[0] and h_ >= SMALL_PORTRAIT[1] and h_ >= w_):
                     small = (info, credit, f)
+                else:
+                    _skip("too small or panorama" if ok else "refused: " + _refusal(info), f, text)
                 continue
             # a person the headline does not name, in a photo of a company or a place: kept back as a last resort for
             # this subject, used only when it was taken at the subject's own event (its name is in the title) and the
@@ -1720,6 +1889,8 @@ def fresh_photo(subjects, used, fetch=True, allow="", teams=False, strict=False)
             if not is_person and shows_person(f, raw_cats, allow + " " + text):
                 if deferred is None and phrase_in(text, f) and not NEGATIVE.search(allow):
                     deferred = (info, credit, f)
+                else:
+                    _skip("shows an unnamed person", f, text)
                 continue
             if old_photo:
                 if aged is None:

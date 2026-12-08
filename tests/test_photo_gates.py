@@ -318,15 +318,18 @@ class LeaderAndNamesakeRegression(unittest.TestCase):
     def test_the_leader_still_stands_for_a_neutral_headline(self):
         for head, co, who in self.POSITIVE:
             with self.subTest(head=head):
-                self.assertEqual(leaders.for_story({"headline": head, "company": co})[0], who)
+                # since 8 Dec 2026 the portrait needs the full name in the text
+                self.assertEqual(leaders.for_story({"headline": head, "dek": f"{who} spoke.", "company": co})[0], who)
+                if who not in head:
+                    self.assertEqual(leaders.for_story({"headline": head, "company": co})[0], "")
 
     def test_a_namesake_in_the_dek_counts_too(self):
         s = {"headline": "Nvidia expands in Taiwan", "company": "Nvidia", "dek": "The deal was signed by Alice Huang, a local supplier."}
         self.assertEqual(leaders.for_story(s), ("", ""))
-        self.assertEqual(leaders.for_story(dict(s, dek="The deal was signed on Tuesday."))[0], "Jensen Huang")
+        self.assertEqual(leaders.for_story(dict(s, dek="Jensen Huang signed on Tuesday."))[0], "Jensen Huang")
 
     def test_openai_has_a_role_for_the_person_search(self):
-        self.assertTrue(leaders.for_story({"headline": "OpenAI launches a model", "company": "OpenAI"})[1])
+        self.assertTrue(leaders.for_story({"headline": "OpenAI launches a model", "dek": "Sam Altman said so.", "company": "OpenAI"})[1])
 
     def test_the_total_regression_set_is_over_two_dozen(self):
         self.assertGreaterEqual(len(self.NEGATIVE) + len(self.SURNAME) + len(self.POSITIVE), 24)

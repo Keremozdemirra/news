@@ -47,6 +47,10 @@ def for_story(story):
     if len(named) != 1 or (company and company not in LEADERS and company != named[0]):
         return "", ""
     person, role, _ = LEADERS[named[0]]
+    # owner, 8 Dec 2026: a face goes on a cover only for a person whose full name the headline or dek holds. The leader of a
+    # company the story names is no longer a stand-in: the company's premises and place pictures come instead.
+    if not entities.phrase_in(person, text):
+        return "", ""
     # someone else with the leader's surname in the story, before it ("Alice Huang"), after it ("Huang Wei") or as the
     # son ("Donald Trump Jr."): the leader's face would be read as theirs (2 Dec 2026, Jensen Huang's photo over "firms
     # tied to Alice Huang"). "Nvidia's Huang", "CEO Huang" and "Nvidia Huang" point at the leader and pass.

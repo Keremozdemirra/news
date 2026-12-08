@@ -149,6 +149,34 @@ def head_from_mask(mask, widest=0.6):
     return sum(x for x, _ in top) / len(top) / w, (y0 + 0.5 * face_h) / h - 0.03, head_w / w
 
 
+def other_faces(path, size=None, share=0.35):
+    """How many head-like skin blobs besides the main head are in the photo, each at least `share` of the main head's area. A
+    named person's frame with another face in it is refused (feed covers, as the Shorts' shift_clear rule does by hand-marked
+    boxes). Skin blobs also fire on hands, so this errs towards refusing: the caller goes to the next candidate."""
+    size = size or jpeg_size(path)
+    if not size:
+        return 0
+    w = DECODE_W
+    h = max(8, round(w * size[1] / size[0]))
+    raw = _decode(path, w, h)
+    if raw is None:
+        return 0
+    heads = []
+    for pts in blobs(skin_mask(raw, w, h)):
+        if len(pts) < w * h * 0.004:
+            continue
+        xs, ys = [q[0] for q in pts], [q[1] for q in pts]
+        bw, bh = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
+        fill = len(pts) / (bw * bh)
+        # a face: about as tall as wide (a neck below it may add height), solid; an arm or a hand is long and thin
+        if 0.6 <= bh / bw <= 1.8 and fill >= 0.5:
+            heads.append(len(pts))
+    if len(heads) < 2:
+        return 0
+    main = max(heads)
+    return sum(1 for a in heads if a != main and a >= share * main) + (heads.count(main) - 1)
+
+
 def detect_face(path, size=None, widest=0.6):
     """(fx, fy, head width as a share of the photo's width) of the head in the photo at `path`, or None. A blob wider than
     `widest` of the photo is taken for a backdrop, so a head cropped to eyes and nose is "no face" unless `widest` is 1.0."""

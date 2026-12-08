@@ -9,10 +9,11 @@ import functools
 import html
 import re
 import subprocess
+import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
-from . import cutout, entities, photofit, photometa, relevance, scenes
+from . import cutout, entities, focus, photofit, photometa, relevance, scenes
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&"
          "family=Newsreader:opsz,wght@6..72,400..700&display=swap")
@@ -131,6 +132,90 @@ AGENCY_VENUE = {"cia": "Central Intelligence Agency", "fbi": "Federal Bureau of 
                 "dhs": "United States Department of Homeland Security", "doj": "United States Department of Justice"}
 
 
+FALLBACK_SECONDS = 12   # the fallback lookups of one post stop starting new subjects after this long (a slow Wikimedia never stalls a run)
+_FB_UNTIL = [0.0]
+FALLBACKS = True   # the lookups of fallback_chances; scripts/photo_coverage.py turns them off to measure what they add
+
+
+def _in_text(name, low):
+    """The organisation's name stands in the headline or dek (`low` is that text, folded and padded)."""
+    n = entities._flat(name)
+    return len(n) > 3 and f" {n} " in low
+
+
+GENERIC_PLACE = re.compile(r"\b(skyline|city|downtown|aerial|view|street|streets|building|buildings|office|offices)\b", re.I)
+
+
+def specific_query(query, text):
+    """True when the writer's picture query names one thing the story names too: a capitalised or numbered word ("Xpeng
+    P7", "Gaia spacecraft", "Fort Hood entrance") that is no country alone and no plain noun, found in the headline or dek.
+    "data center" or "semiconductor wafer" names nothing and stays with the vetted scenes; so does money."""
+    if not query or entities.CURRENCY.search(query):
+        return False
+    low = " " + entities._flat(text) + " "
+    for tok in re.findall(r"[A-Za-z0-9][\w'.&-]*", query):
+        flat = entities._flat(tok)
+        if (tok[0].isupper() or any(c.isdigit() for c in tok)) and flat and flat not in photofit.GENERIC \
+                and flat not in photofit.TOO_WIDE and f" {flat} " in low:
+            return True
+    return False
+
+
+# words an institution's name is made of, none of which says which institution: "Ministry of Education" is any country's
+GENERIC_ORG = frozenset("""ministry department office agency commission committee council court bank board authority bureau
+administration of the for and national federal state public central general international republic united kingdom people's
+services service regulator regulatory government governmental education finance health trade defence defense justice interior
+foreign affairs treasury senate house parliament assembly congress supreme high appeals appeal district""".split())
+
+
+def distinctive(name):
+    """True when a word of the organisation's name says which one it is: "Office for Students", "Federal Court of Australia",
+    "Reserve Bank of Australia" do; "Ministry of Education" does not (a search for it found Palau's)."""
+    return any(w not in GENERIC_ORG for w in entities._flat(name).split())
+
+
+def fallback_chances(story, head_, co, sport=False):
+    """[(tag, subject, None)] the picker tries after a story's own person, company, venue and picture query found nothing,
+    when FALLBACKS is on: each one is a way to a Commons file that Commons or Wikidata itself ties to a subject the story
+    names (entities.FALLBACK_MODES). Never for sport (its grounds have their own lookup) and never for a name the headline
+    and dek do not hold. A company's premises only for the story's own company or one the headline names; an institution
+    searched by name only when the name is two words or more and says which institution it is (a lone brand name finds
+    a ride-hailing photo from Bogota)."""
+    if not FALLBACKS or sport:
+        return []
+    title = story.get("headline") or story.get("title") or ""
+    text = title + ". " + (story.get("dek") or story.get("summary") or "")
+    low = " " + entities._flat(text) + " "
+    lowh = " " + entities._flat(title) + " "
+    iq = (story.get("image_query") or "").strip()
+    out, seen = [], set()
+
+    def add(tag, name, mode):
+        key = (mode, entities._flat(name))
+        if name and key not in seen:
+            seen.add(key)
+            out.append((tag, (name, False, None, mode), None))
+
+    if specific_query(iq, text) and len(iq.split()) >= 2:
+        add("place", iq, "query")
+    for name in [co] + list(story.get("orgs") or []):
+        if name and (_in_text(name, lowh) or (name == co and _in_text(name, low))):
+            add("company", name, "hq")
+    # "Indonesia Stock Exchange building" asks for the premises of "Indonesia Stock Exchange": the name itself is searched
+    bare = re.sub(r"\s+(building|buildings|headquarters|hq|entrance|exterior|facade|offices?|skyline)$", "", iq, flags=re.I)
+    for name in [story.get("venue") or "", iq, bare] + list(story.get("orgs") or []):
+        # an organisation only the dek names is a bystander ("tighter White House restrictions" in a Pentagon story)
+        if (name and ("query", entities._flat(name)) not in seen
+                and len(name.split()) >= 2 and _in_text(name, low if name not in (story.get("orgs") or []) else lowh) and distinctive(name)
+                and not GENERIC_PLACE.fullmatch(name.strip()) and name.lower() != (co or "").lower()):
+            add("place", name, "search")
+    # "Jakarta skyline" or "Kyiv": a query that is a place and nothing else (a product or an object is not looked up as a city)
+    city = GENERIC_PLACE.sub(" ", iq).strip()
+    if city and len(city.split()) <= 2 and city[0].isupper() and _in_text(city, low) and (city != iq or len(iq.split()) == 1):
+        add("place", city, "city")
+    return out
+
+
 def pick_photo(story, head_, co, fetch=True, sport=False):
     """(path, credit, Commons file, kind, alt) of the photo a story carries; kind is person, company or scene.
 
@@ -176,6 +261,8 @@ def pick_photo(story, head_, co, fetch=True, sport=False):
         except Exception:  # noqa: BLE001  a lookup of the extra subjects never costs the card its own
             pass
     story.pop("_leader", None)
+    chances += fallback_chances(story, head_, co, sport)
+    _FB_UNTIL[0] = time.monotonic() + FALLBACK_SECONDS
     # first a photo no recent post carries; when no subject has one, the named subject's photo that last ran more than
     # two days ago (the desk's own repeat gate is 48 h, desk.REPEAT_HOURS) before any generic scene: Chuck Schumer has
     # four official portraits on Commons, all on posts of the last 45 days, and his story ran with no photo at all
@@ -235,6 +322,9 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
     from . import leaders
     ph, credit, file_, kind, alt = None, "", "", "", ""
     for tag, subject, leader in chances:
+        fallback = len(subject) > 3 and subject[3] in entities.FALLBACK_MODES
+        if fallback and time.monotonic() > _FB_UNTIL[0]:
+            continue   # out of time for the extra lookups: the scene list and the type card are next
         rejected = set()
         for _ in range(4):
             ph, credit, file_ = entities.fresh_photo([subject], used | rejected, fetch=fetch, allow=allow, teams=sport)
@@ -247,15 +337,26 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
             # a company's or venue's photo must show it by name: the headline or dek names what the Commons title
             # shows (photofit; audit 2026-12-01: an Orlando stadium for the Browns, a Melbourne skyline for the RBA)
             # a place resolved on Wikidata (the venue) comes from that place's own images: its title naming the place is enough
-            named_place = len(subject) > 3 and subject[3] == "venue" and entities.phrase_in(subject[0], file_)
+            named_place = len(subject) > 3 and ((subject[3] in ("venue", "query", "search") and entities.phrase_in(subject[0], file_))
+                                                or file_ in entities.PROVEN)
             if not why and tag != "person" and not named_place and not photofit.depicts(file_, named, known):
                 why = "photo shows nothing the headline or dek names"
+            # a place picture found by a fallback must be of the story's own country or city: Commons' categories say where
+            # it was taken ("Trump Tower (Manhattan)" under a Hanoi story)
+            if not why and fallback:
+                have = relevance.countries(re.sub(r"\.\w+$", "", file_) + " " + relevance.categories(file_))
+                want = relevance.countries(title + " " + (story.get("summary") or story.get("dek") or ""))
+                if have and want and not have & want:
+                    why = f"photo was taken in {sorted(have)}, the story is about {sorted(want)}"
             # a face is the person the words name: a person-kind photo must show the post's own person (the file's title or
             # its Commons "depicts"); a file that says nothing passes only for the subject searched by that name
             if not why and tag == "person" and story.get("person"):
                 of = entities.photo_is_of(file_, story["person"])
                 if of is False or (of is None and entities.surname_named(story["person"], subject[0]) is False):
                     why = f"photo is not of {story['person']}"
+            # a named person's frame holds no other face (the Shorts' rule, newsshort.shift_clear): the next candidate instead
+            if not why and tag == "person" and ph and focus.other_faces(ph) > 0:
+                why = "another face is in the frame"
             # a portrait of an earlier office carries that office's seal and flag: only with the subject cut out on a dark field (cards)
             if not why and file_ in entities.FORMER_OFFICE:
                 iso = cutout.make(ph)
@@ -267,6 +368,7 @@ def _look(story, chances, used, allow, sport, title, named, known, role, fetch):
             ph, credit, file_ = None, "", ""
         if file_:
             kind = tag
+            story["_via"] = subject[3] if len(subject) > 3 and subject[3] in entities.FALLBACK_MODES else ""
             if tag == "person":
                 ph, credit, file_ = prefer_parent(ph, credit, file_, story.get("person", ""))
             if leader:
