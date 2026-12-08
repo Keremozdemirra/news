@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-08-1103-1",
+ "batch": "2026-12-08-1103",
+ "n": 1,
+ "created": "2026-12-08T11:03:44+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Hyundai Card probes possible leak of 800,000 merchant records\n\nHyundai Card, Hyundai · Business\n\nHyundai Card said Tuesday it found signs of a possible leak of about 800,000 merchant records on a public page. The alert came from unusually heavy querying of the Merchant Rewards Rate Lookup page.\n\nReported by The Korea Herald; CNA; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-08-1103-1\n\nSend this on if you are a Hyundai Card merchant.\n\n#hyundaicard #hyundai #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.koreaherald.com/article/10963099"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/south-koreas-hyundai-card-says-data-breach-affects-about-800000-merchants-6635556",
+  "https://www.koreaherald.com/article/10963099",
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-hyundai-card-says-data-breach-affects-about-800000-merchants"
+ ],
+ "headlines": [
+  "Hyundai Card probes possible leak of 800,000 merchant records"
+ ],
+ "share_for": "if you are a Hyundai Card merchant",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.0,
+ "figure": "",
+ "company": "Hyundai Card",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "credit card",
+ "orgs": [
+  "Hyundai",
+  "Hyundai Card"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Hyundai Card",
+  "Hyundai"
+ ],
+ "dek": "Hyundai Card said Tuesday it found signs of a possible leak of about 800,000 merchant records on a public page.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The alert came from unusually heavy querying of the Merchant Rewards Rate Lookup page. The page is open to the public, needs no login and lets users look up merchant information such as business names. Hyundai Card said the roughly 800,000 records hold merchants' personal information.",
+ "supported": "595495a5514d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Korea Herald",
+  "CNA",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-08T09:43:40+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-08T10:52:00+00:00"
+  ],
+  [
+   "The Korea Herald",
+   "2026-12-08T19:36:03+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 37,
+    "s": "800,000",
+    "quote": "Hyundai Card probes potential leak of 800,000 merchant records.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10963099",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 69,
+    "s": "800,000",
+    "quote": "Hyundai Card probes potential leak of 800,000 merchant records.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10963099",
+    "primary": null,
+    "n": 2
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 232,
+    "s": "800,000",
+    "quote": "Hyundai Card probes potential leak of 800,000 merchant records.",
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10963099",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.koreaherald.com/article/10963099",
+  "https://www.channelnewsasia.com/business/south-koreas-hyundai-card-says-data-breach-affects-about-800000-merchants-6635556",
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-hyundai-card-says-data-breach-affects-about-800000-merchants"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [
+  {
+   "name": "Hyundai Card",
+   "file": "Hyundai Card logo.svg",
+   "licence": "Public domain",
+   "creator": "Hyundai Card",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Card_logo.svg",
+   "retrieved": "2026-12-08"
+  },
+  {
+   "name": "Hyundai",
+   "file": "Hyundai logo (english).svg",
+   "licence": "Public domain",
+   "creator": "Hyundai Group",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_logo_%28english%29.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "status": "web",
+ "published": "2026-12-08T11:03:44+00:00",
+ "story": "",
+ "web_reason": "copy check: dek says the headline again"
+}

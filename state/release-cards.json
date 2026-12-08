@@ -1,47 +1,6 @@
 {
  "cards": [
   {
-   "key": "hicp-2026-11",
-   "indicator": "hicp",
-   "title": "Inflation, November 2026",
-   "subtitle": "Annual rate, harmonised index (HICP)",
-   "unit": "%",
-   "period": "2026-11",
-   "period_label": "November 2026",
-   "released": "2026-12-01",
-   "countries": [
-    {
-     "code": "DE",
-     "name": "Germany",
-     "value": 2.7,
-     "previous": 2.9,
-     "change": -0.2
-    },
-    {
-     "code": "FR",
-     "name": "France",
-     "value": 3.2,
-     "previous": 3.7,
-     "change": -0.5
-    },
-    {
-     "code": "IT",
-     "name": "Italy",
-     "value": 5.6,
-     "previous": 5.6,
-     "change": 0.0
-    }
-   ],
-   "source": {
-    "name": "Eurostat",
-    "dataset": "prc_hicp_minr",
-    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en",
-    "note": "Change on the previous period calculated by Boardread from Eurostat data."
-   },
-   "tag": "#inflation",
-   "created": "2026-12-01T10:32:13+00:00"
-  },
-  {
    "key": "unemployment-2026-10",
    "indicator": "unemployment",
    "title": "Unemployment, October 2026",

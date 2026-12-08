@@ -114,23 +114,7 @@
    "urls": [
     "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "The existing merger rules date from 2004, and Ribera was tasked with modernizing them in her mission letter from President von der Leyen.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
-     "evidence": "The current merger rules were written back in 2004, and of course 2004 was an entirely different world.",
-     "kind": "release"
-    },
-    {
-     "text": "A second innovation shield applies when at least three rival research projects remain after the merger and combined market shares stay below set thresholds.",
-     "label": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
-     "evidence": "A deal can also be shielded if at least three other competing research and development projects remain after the merger, provided the combined market shares stay below certain levels. These shields give certainty where the risks to competition are low.",
-     "kind": "release"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T10:36:35+00:00",
@@ -138,8 +122,7 @@
    "urls": [
     "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-07T10:36:35+00:00",
@@ -147,49 +130,7 @@
    "urls": [
     "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
    ],
-   "facts": 4,
-   "kept": [
-    {
-     "text": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-10"
-    },
-    {
-     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800.",
-     "label": "U.S. Bureau of Labor Statistics",
-     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
-     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7%",
-     "kind": "stat",
-     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
-     "src": "bls",
-     "period": "2026-09"
-    },
-    {
-     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-     "evidence": "FRED DFEDTARL 2026-12-06 3.75; DFEDTARU 2026-12-06 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-     "src": "fred:DFEDTAR",
-     "period": "2026-12-06"
-    },
-    {
-     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
-     "label": "Federal Reserve Board via FRED",
-     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
-     "kind": "stat",
-     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
-     "src": "fred:FEDFUNDS",
-     "period": "2026-11-01"
-    }
-   ]
+   "facts": 4
   },
   {
    "at": "2026-12-07T11:11:15+00:00",
@@ -872,6 +813,37 @@
      "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
      "src": "sec",
      "period": "2026-07-26"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-08T10:57:11+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704",
+    "https://www.lemonde.fr/en/economy/article/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-strict-digital-rules_6798377_19.html"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Amazon Com reported revenue of $201.94 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $180.17 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001018724 10-Q filed 2026-10-30: 2026-07-01 to 2026-09-30 val 201944000000; year earlier 2025-07-01 to 2025-09-30 val 180169000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+     "src": "sec",
+     "period": "2026-09-30"
+    },
+    {
+     "text": "Amazon Com reported net income of $134.78 billion for the year ended Sep 30, 2026, in its 10-Q filed Oct 30, 2026, against $76.48 billion a year earlier.",
+     "label": "U.S. Securities and Exchange Commission (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+     "evidence": "SEC EDGAR NetIncomeLoss CIK0001018724 10-Q filed 2026-10-30: 2025-10-01 to 2026-09-30 val 134779000000; year earlier 2024-10-01 to 2025-09-30 val 76482000000",
+     "kind": "filing",
+     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/NetIncomeLoss.json",
+     "src": "sec",
+     "period": "2026-09-30"
     }
    ]
   }

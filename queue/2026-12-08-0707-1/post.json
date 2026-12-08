@@ -114,9 +114,13 @@
  "story": "",
  "platforms": {
   "threads": {
-   "check_error": "threads GET threads: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AcT5nanx5HkpuKDC3YQBkeC\"}}",
-   "checked": "2026-12-08T10:50:25+00:00",
-   "checks": 2
+   "id": "18005783280030607",
+   "url": "https://www.threads.com/@boardread/post/Dgr3BqTFNe6",
+   "at": "2026-12-08T11:08:43+00:00",
+   "format": "photo",
+   "reply": {
+    "id": "18136063453824430"
+   }
   },
   "bluesky": {
    "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n45nwfgvih24",
@@ -131,9 +135,10 @@
    "format": "photo"
   },
   "facebook": {
-   "check_error": "facebook GET me: HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AC6xBHtKBwGnmfydrc3JFSA\"}}",
-   "checked": "2026-12-08T10:50:33+00:00",
-   "checks": 2
+   "id": "1508957942295455_122109189285564316",
+   "url": "https://www.facebook.com/1508957942295455_122109189285564316",
+   "at": "2026-12-08T11:08:56+00:00",
+   "format": "link"
   }
  }
 }
