@@ -4,16 +4,6 @@
   "n": 1,
   "why": "repeats recent headline R23"
  },
- "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html": {
-  "at": "2026-12-07T16:06:12+00:00",
-  "n": 2,
-  "why": "not relevant to the audience"
- },
- "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss": {
-  "at": "2026-12-07T16:06:12+00:00",
-  "n": 1,
-  "why": "same event as story 10"
- },
  "https://businessday.ng/sports/article/jeff-bezos-consortium-cleared-to-acquire-38-liverpool-stake/": {
   "at": "2026-12-07T16:41:16+00:00",
   "n": 1,
@@ -248,5 +238,20 @@
   "at": "2026-12-08T15:49:38+00:00",
   "n": 2,
   "why": "headline honours or remembers someone and never says what happened, not relevant to the audience"
+ },
+ "https://businessday.ng/news/article/icpc-gets-court-order-to-declare-ex-katsina-lawmaker-wanted-over-n29-7m-contract-probe/": {
+  "at": "2026-12-08T16:25:11+00:00",
+  "n": 1,
+  "why": "an allegation with no response from the accused in any source: held, not relevant to the audience"
+ },
+ "https://www.cbssports.com/soccer/news/2026-uefa-champions-league-schedule-results/": {
+  "at": "2026-12-08T16:25:54+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-celtics-hawks-alabama-houston-nba-college-basketball/": {
+  "at": "2026-12-08T16:25:54+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

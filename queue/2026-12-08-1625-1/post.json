@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-08-1625-1",
+ "batch": "2026-12-08-1625",
+ "n": 1,
+ "created": "2026-12-08T16:25:11+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "SEC proposes broker-dealer financial responsibility rules for crypto assets\n\nThe SEC proposed amendments to existing rules and one new rule covering how the requirements apply to tokenized securities.\n\nReported by US SEC; CNA.\nFull article and sources: boardread.news/s/2026-12-08-1625-1\n\nSend this on if you run a broker-dealer or trade tokenized securities.\n\n#crypto #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+ ],
+ "links": [
+  "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+  "https://www.channelnewsasia.com/business/us-sec-proposes-changes-broker-dealer-rules-crypto-assets-6641451"
+ ],
+ "headlines": [
+  "SEC proposes broker-dealer financial responsibility rules for crypto assets"
+ ],
+ "cover": "SEC proposes broker-dealer rules for crypto assets",
+ "share_for": "if you run a broker-dealer or trade tokenized securities",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "score": 11.12,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [],
+ "venue": "U.S. Securities and Exchange Commission",
+ "logo_names": [],
+ "dek": "The SEC proposed amendments to existing rules and one new rule covering how the requirements apply to tokenized securities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "f499ebebdf38",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US SEC",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "US SEC",
+   "2026-12-08T14:06:33+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-08T16:02:59+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+  "https://www.channelnewsasia.com/business/us-sec-proposes-changes-broker-dealer-rules-crypto-assets-6641451"
+ ],
+ "credit": "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "ajay_suresh",
+  "licence": "CC BY 4.0",
+  "file": "United States Securities and Exchange Commission (SEC) (55266859043).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:United_States_Securities_and_Exchange_Commission_%28SEC%29_%2855266859043%29.jpg",
+  "title": "United States Securities and Exchange Commission (SEC) (55266859043)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

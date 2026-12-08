@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T21:55:01+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T22:29:22+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T22:30:23+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,69 +1187,21 @@
    "checked": 3,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T16:24:38+00:00",
+   "checked": 12,
+   "held": 5,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T16:25:50+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
-   "headline": "US economy loses 6,000 jobs in November",
-   "claim": "W",
-   "text": "Employers in critical sectors face shortages of workers as fewer immigrants join the labor market.",
-   "why": "source says shortages could occur; copy states them as fact",
-   "verdict": "line dropped",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
-   "headline": "US economy loses 6,000 jobs in November",
-   "claim": "C",
-   "text": "US loses 6,000 jobs as unemployment falls to 4%",
-   "why": "adds unemployment falling to 4%, absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
-  {
-   "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
-   "headline": "Aircraft drop leaflets over Havana demanding free elections in Cuba",
-   "claim": "H",
-   "text": "Aircraft drop leaflets over Havana demanding free elections in Cuba",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-   "headline": "John Bolton gets six months in prison for mishandling classified information",
-   "claim": "H",
-   "text": "Bolton, who pleaded guilty in June, received a sentence far below the five years that prosecutors had sought.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-11796409785972.html",
-   "headline": "Icahn Enterprises stock hits record low",
-   "claim": "H",
-   "text": "Icahn Enterprises stock hits record low",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
-   "headline": "US economy loses 6,000 jobs in November",
-   "claim": "H",
-   "text": "US economy loses 6,000 jobs in November",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-crisis-deepens-report-11796312371221.html",
-   "headline": "SpiceJet runs no scheduled flights on Thursday",
-   "claim": "H",
-   "text": "The airline's board approved raising up to ₹5,500 crore, but the new capital has not yet eased its immediate cash squeeze.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T18:53:12+00:00"
-  },
   {
    "url": "https://www.theguardian.com/sport/2026/dec/04/nfl-investigate-philadelphia-agles-handling-jalen-hurts-blood-clot-diagnosis",
    "headline": "NFL and NFLPA open independent review of Eagles' care for Jalen Hurts",
@@ -3769,6 +3709,64 @@
    "why": "Drops 'Abu Dhabi', broadening to any post-season Test",
    "verdict": "cover dropped",
    "at": "2026-12-08T15:50:46+00:00"
+  },
+  {
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
+   "claim": "H",
+   "text": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T16:24:38+00:00"
+  },
+  {
+   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+   "headline": "Amazon tests four-legged delivery robots in Austin",
+   "claim": "H",
+   "text": "The robot carries parcels from a vehicle at the curb to the front steps, working alongside drivers so they can spend time on other tasks.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T16:24:38+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
+   "headline": "Commissioner Dombrovskis opens first meeting of Simplification Panel",
+   "claim": "H",
+   "text": "Commissioner Dombrovskis opens first meeting of Simplification Panel",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T16:24:38+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
+   "headline": "Bessent details next stage of US sanctions on Iran",
+   "claim": "H",
+   "text": "Bessent details next stage of US sanctions on Iran",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T16:24:38+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/nato-allies-at-odds-as-over-ukraine-drone-strikes-in-baltic-sea",
+   "headline": "Estonia and Finland differ on Ukraine drone strikes on Russian ships in Baltic",
+   "claim": "H",
+   "text": "Estonia and Finland differ on Ukraine drone strikes on Russian ships in Baltic",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T16:24:38+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/brazil-proposes-5-tax-big-tech-revenue-in-fiscal-package-6641376",
+   "headline": "Brazil proposes a 5% tax on revenue of big tech firms",
+   "claim": "H",
+   "text": "Brazil proposes a 5% tax on revenue of big tech firms",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T16:24:38+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Parcel delivery firms may face stricter rules, Ofcom says",
+   "claim": "H",
+   "text": "The regulator says too many customers are having difficulties with parcel deliveries.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T16:24:38+00:00"
   }
  ]
 }
