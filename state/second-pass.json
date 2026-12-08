@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T18:30:08+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T19:00:16+00:00",
-   "checked": 9,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T19:02:34+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,76 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T12:50:48+00:00",
+   "checked": 6,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T12:52:02+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
-   "headline": "Dangote group listed companies reach N95.02 trillion in market value",
-   "claim": "C",
-   "text": "Dangote group listed companies reach N95.02 trillion",
-   "why": "drops 'in market value', which defines the N95.02trn figure",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T12:19:39+00:00"
-  },
-  {
-   "url": "https://www.euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock",
-   "headline": "OECD raises 2026 global growth forecast to 3.2%",
-   "claim": "H",
-   "text": "OECD raises 2026 global growth forecast to 3.2%",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:19:39+00:00"
-  },
-  {
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "headline": "ECB's Boris Vujčić gives speech on AI and the euro area",
-   "claim": "H",
-   "text": "ECB's Boris Vujčić gives speech on AI and the euro area",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:19:39+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-   "headline": "Fed expected to raise rates a second time this year",
-   "claim": "H",
-   "text": "Fed expected to raise rates a second time this year",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:19:39+00:00"
-  },
-  {
-   "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
-   "headline": "Dangote group listed companies reach N95.02 trillion in market value",
-   "claim": "H",
-   "text": "Dangote group listed companies reach N95.02 trillion in market value",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:19:39+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
-   "headline": "Ukraine's SBU says it found at least 42 members of a Russian sabotage network",
-   "claim": "C",
-   "text": "SBU says it found at least 42 network members",
-   "why": "drops 'Russian' and 'sabotage' qualifiers from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211",
-   "headline": "King Charles presents human-centered AI principles with tech firms",
-   "claim": "C",
-   "text": "King Charles presents AI principles with tech firms",
-   "why": "drops 'human-centered' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "headline": "Schumer says Nvidia's Jensen Huang cannot be trusted to tell the truth",
-   "claim": "H",
-   "text": "Schumer says Nvidia's Jensen Huang cannot be trusted to tell the truth",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
    "headline": "US futures fall on report of OpenAI revenue shortfall",
@@ -3763,6 +3696,76 @@
    "text": "Congress pushes to ban Chinese cars",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T12:15:48+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
+   "headline": "Congress pushes to ban Chinese cars",
+   "claim": "C",
+   "text": "Congress pushes to ban Chinese cars, citing security",
+   "why": "adds 'citing security', which the headline doesn't state",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T12:50:48+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-groupe-dynamite-third-quarter-results-special-dividend-december-2026/",
+   "headline": "Groupe Dynamite plans $2.05 special dividend",
+   "claim": "C",
+   "text": "Groupe Dynamite plans $2.05 special dividend per share",
+   "why": "adds 'per share', which the headline doesn't state",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T12:50:48+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
+   "headline": "Microsoft asks governments to ban AI that could break encryption",
+   "claim": "H",
+   "text": "Microsoft says governments should control development of frontier AI models, joining a growing chorus calling for stronger regulation.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T12:50:48+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-us-talks-with-glencore-first-quantum-to-build-copper-smelter/",
+   "headline": "US reportedly in talks with Glencore and First Quantum on copper smelter",
+   "claim": "H",
+   "text": "The project would be the country's third smelter and could draw Commerce Department funding, as Washington aims to curb China's metals dominance.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T12:50:48+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
+   "headline": "Congress pushes to ban Chinese cars",
+   "claim": "H",
+   "text": "Congress pushes to ban Chinese cars",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T12:50:48+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/article-groupe-dynamite-third-quarter-results-special-dividend-december-2026/",
+   "headline": "Groupe Dynamite plans $2.05 special dividend",
+   "claim": "H",
+   "text": "The payout goes to holders of both subordinate and multiple voting shares, as the company's third-quarter profit rose.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T12:50:48+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+   "headline": "McLaren sees Dries van Langendonck, 16",
+   "claim": "H",
+   "text": "The 16-year-old is viewed as the team's likely next candidate for a Formula 1 seat as it shifts toward younger drivers.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T12:52:02+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+   "headline": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
+   "claim": "H",
+   "text": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T12:52:02+00:00"
   }
  ]
 }

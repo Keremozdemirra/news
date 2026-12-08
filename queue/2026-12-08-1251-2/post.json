@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-08-1251-2",
+ "batch": "2026-12-08-1251",
+ "n": 2,
+ "created": "2026-12-08T12:51:19+00:00",
+ "layout": "type",
+ "photos": [
+  {
+   "file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
+   "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Quintin Soloviev",
+    "licence": "CC BY 4.0",
+    "file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ar%C3%A9na_Glencore_interior_%28Rouyn-Noranda_Huskies%29.jpg",
+    "title": "Aréna Glencore interior (Rouyn-Noranda Huskies)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US reportedly in talks with Glencore and First Quantum on copper smelter\n\nGlencore (HKEX: 0805) · Business\n\nThe project would be the country's third smelter and could draw Commerce Department funding, as Washington aims to curb China's metals dominance. Washington wants more domestic processing capacity to break China's dominance in metals, the Financial Times says.\n\nBoardRead check: Copper averaged $13,109 a tonne in November 2026, against $14,508 in October. Source: World Bank.\n\nReported by The Globe and Mail; Financial Times.\nFull article and sources: boardread.news/s/2026-12-08-1251-2\n\nSend this on if you trade copper or invest in Glencore.\n\n#glencore #firstquantum #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theglobeandmail.com/business/article-us-talks-with-glencore-first-quantum-to-build-copper-smelter/"
+ ],
+ "links": [
+  "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+  "https://www.theglobeandmail.com/business/article-us-talks-with-glencore-first-quantum-to-build-copper-smelter/"
+ ],
+ "headlines": [
+  "US reportedly in talks with Glencore and First Quantum on copper smelter"
+ ],
+ "cover": "US reportedly in talks to build copper smelter",
+ "share_for": "if you trade copper or invest in Glencore",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
+ "score": 8.567,
+ "figure": "",
+ "company": "Glencore",
+ "ticker": {
+  "exchange": "HKEX",
+  "symbol": "0805"
+ },
+ "person": "",
+ "person_role": "",
+ "image_query": "copper smelter",
+ "orgs": [
+  "Glencore",
+  "First Quantum",
+  "U.S. Commerce Department"
+ ],
+ "venue": "United States Department of Commerce",
+ "logo_names": [
+  "Glencore"
+ ],
+ "dek": "The project would be the country's third smelter and could draw Commerce Department funding, as Washington aims to curb China's metals dominance.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Washington wants more domestic processing capacity to break China's dominance in metals, the Financial Times says.",
+ "supported": "e7e05f170c3b",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Globe and Mail",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "FT",
+   "2026-12-08T05:00:29+00:00"
+  ],
+  [
+   "The Globe and Mail",
+   "2026-12-08T12:08:13+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "data",
+  "label": "BoardRead check",
+  "text": "Copper averaged $13,109 a tonne in November 2026, against $14,508 in October.",
+  "source": "World Bank",
+  "url": "https://www.worldbank.org/en/research/commodity-markets"
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.theglobeandmail.com/business/article-us-talks-with-glencore-first-quantum-to-build-copper-smelter/",
+  "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1"
+ ],
+ "credit": "Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
+ "logo_meta": [
+  {
+   "name": "Glencore",
+   "file": "Glencore logo.svg",
+   "licence": "Public domain",
+   "creator": "Unknown authorUnknown author",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glencore_logo.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Quintin Soloviev",
+  "licence": "CC BY 4.0",
+  "file": "Aréna Glencore interior (Rouyn-Noranda Huskies).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Ar%C3%A9na_Glencore_interior_%28Rouyn-Noranda_Huskies%29.jpg",
+  "title": "Aréna Glencore interior (Rouyn-Noranda Huskies)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-08T12:51:19+00:00",
+ "story": "",
+ "platforms": {
+  "telegram": {
+   "id": "145",
+   "url": "https://t.me/boardread/145",
+   "at": "2026-12-08T13:02:02+00:00",
+   "format": "photo"
+  }
+ }
+}

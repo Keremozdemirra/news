@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-08-1251-3",
+ "batch": "2026-12-08-1251",
+ "n": 3,
+ "created": "2026-12-08T12:51:23+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Far-right AfD's Ulrich Siegmund elected premier of Saxony-Anhalt\n\nAfD, Ulrich Siegmund · Politics\n\nUlrich Siegmund, 36, erupted in cheers of joy and applause after winning. The AfD will be able to set priorities for policing, schools and deportation enforcement in Saxony-Anhalt.\n\nReported by Le Monde in English; Al Jazeera.\nFull article and sources: boardread.news/s/2026-12-08-1251-3\n\nSend this on if you follow German politics or operate in Saxony-Anhalt.\n\n#afd #siegmund #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/08/ulrich-siegmund-far-right-afd-candidate-elected-head-of-saxony-anhalt-a-first-in-germany-since-1945_6798574_4.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+  "https://www.lemonde.fr/en/international/article/2026/12/08/ulrich-siegmund-far-right-afd-candidate-elected-head-of-saxony-anhalt-a-first-in-germany-since-1945_6798574_4.html"
+ ],
+ "headlines": [
+  "Far-right AfD's Ulrich Siegmund elected premier of Saxony-Anhalt"
+ ],
+ "cover": "AfD's Ulrich Siegmund elected Saxony-Anhalt premier",
+ "share_for": "if you follow German politics or operate in Saxony-Anhalt",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.088,
+ "figure": "",
+ "company": "AfD",
+ "ticker": null,
+ "person": "Ulrich Siegmund",
+ "person_role": "German politician, AfD Saxony-Anhalt lead candidate",
+ "image_query": "Magdeburg Landtag",
+ "orgs": [
+  "AfD"
+ ],
+ "venue": "Landtag of Saxony-Anhalt",
+ "logo_names": [],
+ "dek": "Ulrich Siegmund, the AfD's candidate, won a second-round vote narrowly after losing the first round by one vote.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ulrich Siegmund, 36, erupted in cheers of joy and applause after winning. The AfD will be able to set priorities for policing, schools and deportation enforcement in Saxony-Anhalt.",
+ "supported": "ffc4b59178b8",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "Al Jazeera"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-08T11:43:48+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-08T12:16:06+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 17,
+    "s": "36",
+    "quote": "The 36-year-old erupted in cheers of joy and wild applause after he …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/08/ulrich-siegmund-far-right-afd-candidate-elected-head-of-saxony-anhalt-a-first-in-germany-since-1945_6798574_4.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/08/ulrich-siegmund-far-right-afd-candidate-elected-head-of-saxony-anhalt-a-first-in-germany-since-1945_6798574_4.html",
+  "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T12:51:23+00:00",
+ "story": ""
+}
