@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-from . import desk, entities, redact
+from . import desk, entities, metaguard, redact
 from .feeds import CTX
 
 NAMES = ("threads", "facebook", "bluesky", "telegram")
@@ -672,10 +672,18 @@ class Client:
 
     def _open(self, req, label):
         try:
+            metaguard.guard(req.full_url)  # Facebook and Threads: nothing is sent while Meta has the app blocked
+        except metaguard.MetaBlocked as e:
+            raise PlatformError(f"{label}: {e}") from None
+        try:
             with self.opener(req, timeout=60, context=CTX) as r:
-                return r.read()
+                data = r.read()
+                metaguard.record_usage(req.full_url, getattr(r, "headers", None))
+                return data
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", "replace")
+            if metaguard.is_meta(req.full_url):
+                metaguard.note(body)
             raise PlatformError(self._scrub(f"{label}: HTTP {e.code}: {body[:400]}")) from None
         except urllib.error.URLError as e:
             raise PlatformError(self._scrub(f"{label}: {e.reason}")) from None

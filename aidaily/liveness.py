@@ -276,6 +276,19 @@ def token_dates(today=None):
     return out
 
 
+def meta_blocked(t):
+    """[(key, message)] while the Meta app block pause runs (aidaily/metaguard.py): every Meta call is stopped, so Instagram,
+    Facebook and Threads are silent by design, and the line says why instead of leaving the silence alarms to guess."""
+    from . import metaguard
+    until = metaguard.blocked_until()
+    if not until:
+        return []
+    got = desk._load(desk.STATE / metaguard.BLOCK_FILE, {})
+    return [("meta-blocked", f"Meta blocked the app (API access blocked, subcode {got.get('subcode', 5258005)}) at {got.get('set', '?')}: "
+             f"no Instagram, Facebook or Threads call is made until {until:%d %b %H:%M} UTC ({got.get('blocks', 1)} block(s) so far). "
+             "Open the app's Dashboard alerts and Account Status; send the fbtrace_id of a failed call to Meta developer support.")]
+
+
 def withdrawn_live(rows, shorts=None):
     """[(key, message)] for a withdrawn article that is still up somewhere. Two kinds: a correction that withdraws it
     (corrections.json: "retracted", every platform) and a social takedown (`aidaily withdraw`: "withdrawn", the site
@@ -440,5 +453,5 @@ def problems(t=None, rows=None):
     """Every silence alarm now: [(key, message)]."""
     t = t or desk.now()
     rows = rows if rows is not None else [p for p, _ in desk.posts()]
-    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date())
+    return (silent_platforms(rows, t) + missed_feed_slots(rows, t) + big_story_dropped(rows, t) + strong_held(rows, t) + silent_stories(rows, t) + silent_shorts(t) + newsletter_missed(t) + instagram_insights_refused(t) + duplicates(rows, t) + token_dates(t.date()) + meta_blocked(t)
             + withdrawn_live(rows, desk._load(desk.STATE / "shorts.json", {})) + step_failures(t))

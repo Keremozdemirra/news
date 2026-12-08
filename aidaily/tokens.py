@@ -69,11 +69,18 @@ def threads_due(expiry_day, t):
 def refresh_threads(token, opener=urllib.request.urlopen):
     """(new token, seconds until it expires). Errors carry no token."""
     url = THREADS_REFRESH + "?" + urllib.parse.urlencode({"grant_type": "th_refresh_token", "access_token": token})
+    from . import metaguard
+    try:
+        metaguard.guard(url)
+    except metaguard.MetaBlocked as e:
+        raise TokenError(f"threads refresh: {e}") from None
     try:
         with opener(urllib.request.Request(url), timeout=30, context=CTX) as r:
             got = json.loads(r.read())
     except urllib.error.HTTPError as e:
-        raise TokenError(scrub(f"threads refresh: HTTP {e.code}: {e.read()[:300]!r}", token)) from None
+        body = e.read()[:300]
+        metaguard.note(body.decode("utf-8", "replace"))
+        raise TokenError(scrub(f"threads refresh: HTTP {e.code}: {body!r}", token)) from None
     except urllib.error.URLError as e:
         raise TokenError(scrub(f"threads refresh: {e.reason}", token)) from None
     new, secs = got.get("access_token"), got.get("expires_in")

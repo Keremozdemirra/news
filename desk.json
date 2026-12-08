@@ -124,6 +124,9 @@
   ],
   "stories": false,
   "story_quota_stop": 90,
+  "ig_api_daily_cap": 30,
+  "ig_api_clean_days": 14,
+  "ig_api_feed_reserve": 6,
   "data_carousel_at": "16:30",
   "story_hours": {
     "last12": "06:15",
