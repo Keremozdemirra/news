@@ -412,7 +412,7 @@ def logo(story, name="lower"):
         css, edited = ("" if shown != uri else ";filter:brightness(0)"), True
     # a variant that still does not contrast with the wall (a mark whose parts name their own black) is not shown: nothing is
     # drawn that cannot be read, as the covers' comment says
-    if edited and ((lum < 0.4 and cards._logo_tone(shown) < 0.45 and "filter" not in css) or (lum > BRIGHT and cards._logo_tone(shown) > 0.6 and "filter" not in css)):
+    if edited and ((lum < 0.4 and cards._logo_tone(shown) < 0.6 and "filter" not in css) or (lum > BRIGHT and cards._logo_tone(shown) > 0.6 and "filter" not in css)):
         return "", ""
     img = (f'<img class="c-chips" data-logo src="{shown}" style="position:absolute;left:{x1:.0f}px;top:{y1:.0f}px;width:{w:.0f}px;height:{h_:.0f}px{css}">')
     return img, cards._logo_credit(a, name, edited)
@@ -471,7 +471,7 @@ def layer(story, name, part):
         big, line = fact(story)
         n = len(line)
         figure = (f'<div class="num" data-text data-figure style="font-size:260px;font-weight:800;line-height:.95;letter-spacing:-0.04em;white-space:nowrap;'
-                  f'margin-bottom:18px">{T.t(big)}</div>' if big else "")
+                  f'margin-bottom:18px;color:#fff">{T.t(big)}</div>' if big else "")
         top_px = (84 if n <= 45 else 72 if n <= 90 else 60) - (10 if big else 0)
         text = (f'<div data-text data-fill data-even data-max="{top_px}" data-lines="{6 if big else 7}" style="font-size:{top_px}px;font-weight:700;'
                 f'line-height:1.1;letter-spacing:-0.02em;text-wrap:balance;color:#fff">{T.t(line)}</div>')
@@ -485,7 +485,7 @@ def layer(story, name, part):
         inner = ('<div style="position:absolute;inset:0;background:rgba(0,0,0,.62)"></div>'
                  f'<div class="col fd" style="left:{LEFT}px;width:{RIGHT - LEFT}px;top:700px;height:600px;justify-content:center">'
                  f'<div class="fdtop" data-text>{T.e(story.get("end_line", "Full story:"))}</div>'
-                 f'<div data-text data-figure style="font-size:104px;font-weight:800;line-height:1.02;letter-spacing:-0.03em;white-space:nowrap">{T.e(T.domain())}</div></div>')
+                 f'<div data-text data-figure style="font-size:104px;font-weight:800;line-height:1.02;letter-spacing:-0.03em;white-space:nowrap;color:#fff">{T.e(T.domain())}</div></div>')
     else:
         raise ValueError(part)
     return _page(inner)

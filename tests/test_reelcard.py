@@ -237,6 +237,12 @@ class V3Contract(unittest.TestCase):
             self.assertIn("boardread.", RC.layer(s, name, "base"), name)
             self.assertIn("boardread.news", RC.layer(s, name, "base"), name)
 
+    def test_the_figure_of_the_fact_beat_is_white_not_the_page_ink(self):
+        html = RC.layer(dict(STORY, _assets=self.ASSETS), "lower", "fact")
+        figure = re.search(r'<div class="num"[^>]*>', html)
+        self.assertIsNotNone(figure)
+        self.assertIn("color:#fff", figure.group(0))   # the page's own colour is ink: a figure left unset sat dark behind the line (Rice Reel, 8 Dec)
+
     def test_the_marks_stand_in_the_safe_band(self):
         html = RC.layer(dict(STORY, _assets=self.ASSETS), "lower", "base")
         self.assertIn(f"left:{RC.LEFT}px;top:{RC.MARK_Y}px", html)       # "boardread." top left, 262 px down
