@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-08-2253-1",
+ "batch": "2026-12-08-2253",
+ "n": 1,
+ "created": "2026-12-08T22:53:52+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "S&P reviews Nvidia's AA credit rating\n\nNvidia (NASDAQ: NVDA) · Markets\n\nThe AA rating is under S&P review while governance scrutiny around Nvidia CEO Jensen Huang weighs on its bonds and credit spreads.\n\nEarlier on BoardRead: BoardRead's 12th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions.\n\nReported by CNBC Investing.\nFull article and sources: boardread.news/s/2026-12-08-2253-1\n\nSend this on if you hold Nvidia bonds.\n\n#nvidia #markets #investing\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+ ],
+ "links": [
+  "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+ ],
+ "headlines": [
+  "S&P reviews Nvidia's AA credit rating"
+ ],
+ "share_for": "if you hold Nvidia bonds",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Markets",
+ "photo_file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+ "photo_kind": "person",
+ "photo_alt": "Archive photo of Jensen Huang, chief executive of Nvidia",
+ "photo_alt_file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+ "score": 8.156,
+ "figure": "",
+ "company": "Nvidia",
+ "ticker": {
+  "exchange": "NASDAQ",
+  "symbol": "NVDA"
+ },
+ "person": "",
+ "leader": {
+  "name": "Jensen Huang",
+  "company": "Nvidia"
+ },
+ "person_role": "American businessman, Nvidia co-founder and CEO",
+ "image_query": "Nvidia headquarters",
+ "orgs": [
+  "Nvidia",
+  "S&P"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Nvidia"
+ ],
+ "dek": "The AA rating is under S&P review while governance scrutiny around Nvidia CEO Jensen Huang weighs on its bonds and credit spreads.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "33f5d3481793",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC Investing"
+ ],
+ "coverage": [
+  [
+   "CNBC Investing",
+   "2026-12-08T21:57:43+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "Nvidia's quarter ended Jul 26, 2026 brought revenue of $96.22 billion, up from $46.74 billion a year earlier, its 10-Q filed Aug 26, 2026 shows.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  },
+  {
+   "text": "Net income for that quarter was $59.69 billion, compared with $26.42 billion a year earlier, the same filing shows.",
+   "label": "U.S. Securities and Exchange Commission (EDGAR)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
+   "evidence": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier. SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000 Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier. SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
+   "kind": "filing",
+   "src": "sec",
+   "period": "2026-07-26"
+  }
+ ],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-02-1446-4/",
+  "ref": "2026-12-02-1446-4",
+  "text": "BoardRead's 12th report on Nvidia in seven days. On 2 Dec: Nvidia general counsel Tim Teter answers House members' questions."
+ },
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+ ],
+ "credit": "Photo: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+ "logo_meta": [
+  {
+   "name": "Nvidia",
+   "file": "NVIDIA logo.svg",
+   "licence": "Apache License 2.0",
+   "creator": "Nvidia",
+   "source": "free-licence",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+   "retrieved": "2026-12-08"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Anders Eidesvik",
+  "licence": "CC BY 4.0",
+  "file": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_the_%E2%80%9CU.S._Leadership_in_AI%E2%80%9D_discussion%2C_Stanford_University%2C_2026_%28cropped%29.jpg",
+  "title": "Jensen Huang at the “U.S. Leadership in AI” discussion, Stanford University, 2026 (cropped)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

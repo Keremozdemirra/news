@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T06:48:18+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T07:24:36+00:00",
-   "checked": 9,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T07:25:37+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,34 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T22:53:32+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T22:54:08+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-   "headline": "Malaysia begins second repatriation of Myanmar nationals",
-   "claim": "H",
-   "text": "Malaysia begins second repatriation of Myanmar nationals",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage",
-   "headline": "Standard Chartered restores mobile banking",
-   "claim": "H",
-   "text": "The outage ran more than a day in some key markets, and Singapore and Hong Kong, home to its biggest businesses, came back first.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p7#a261207p7",
-   "headline": "FT says Greg Brockman is OpenAI's de facto number two",
-   "claim": "H",
-   "text": "FT says Greg Brockman is OpenAI's de facto number two",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T08:56:45+00:00"
-  },
   {
    "url": "https://www.koreaherald.com/article/10961482",
    "headline": "South Korea's trade minister plans US trip to keep 15% tariff rate",
@@ -3769,6 +3744,31 @@
    "text": "US brings charges against Chinese businessman in Nvidia chip probe",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T22:19:32+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-08/congress-works-on-plans-to-avoid-shutdown-by-the-weekend-video",
+   "headline": "Congress works on competing plans to avoid a shutdown by the weekend",
+   "claim": "C",
+   "text": "Congress works on plans to avoid weekend shutdown",
+   "why": "drops 'competing' qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T22:53:32+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-08/congress-works-on-plans-to-avoid-shutdown-by-the-weekend-video",
+   "headline": "Congress works on competing plans to avoid a shutdown by the weekend",
+   "claim": "H",
+   "text": "Congress works on competing plans to avoid a shutdown by the weekend",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T22:53:32+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "S&P 500 falls 1% Monday, its second straight decline",
+   "claim": "H",
+   "text": "S&P 500 falls 1% Monday, its second straight decline",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T22:53:32+00:00"
   }
  ]
 }

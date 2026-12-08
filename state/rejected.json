@@ -293,5 +293,20 @@
   "at": "2026-12-08T22:19:42+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms": {
+  "at": "2026-12-08T22:53:51+00:00",
+  "n": 4,
+  "why": "repeats recent headline R52"
+ },
+ "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html": {
+  "at": "2026-12-08T22:53:51+00:00",
+  "n": 3,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1": {
+  "at": "2026-12-08T22:53:51+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
  }
 }
