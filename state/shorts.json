@@ -73,7 +73,7 @@
  "brief_day": "2026-11-29",
  "failures": {
   "2026-12-08": {
-   "story": 2
+   "story": 3
   }
  },
  "gate_skipped": {

@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T19:02:34+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T19:36:51+00:00",
-   "checked": 11,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T19:39:51+00:00",
    "checked": 0,
    "held": 0,
@@ -1199,52 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T13:23:37+00:00",
+   "checked": 6,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T13:25:22+00:00",
+   "checked": 2,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-   "headline": "US futures fall on report of OpenAI revenue shortfall",
-   "claim": "H",
-   "text": "Big-tech shares declined before the bell as traders awaited the morning's US jobs data and what it means for the Federal Reserve.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/singapore-unlikely-to-import-electricity-from-indonesia-at-proposed-price-of-27-us-centskwh-meti",
-   "headline": "Singapore ministry says import of Indonesian power at 27 US cents is unlikely",
-   "claim": "H",
-   "text": "The ministry said the 27-cent price leaves out the cost of transmitting power to Singapore consumers, making it far costlier than local electricity.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
-  {
-   "url": "https://www.lemonde.fr/en/international/article/2026/12/04/kyiv-says-exposed-russian-network-preparing-to-carry-out-attacks-in-ukraine-eu_6795109_4.html",
-   "headline": "Ukraine's SBU says it found at least 42 members of a Russian sabotage network",
-   "claim": "H",
-   "text": "The SBU said the network's members inside Ukraine were preparing attacks on targets that included Ukrainian soldiers.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702",
-   "headline": "Commissioner Hansen speaks at EU food security meeting on feed market",
-   "claim": "H",
-   "text": "Commissioner Hansen speaks at EU food security meeting on feed market",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/king-charles-unveiling-human-centered-ai-principles-tech-giants-6605211",
-   "headline": "King Charles presents human-centered AI principles with tech firms",
-   "claim": "H",
-   "text": "King Charles presents human-centered AI principles with tech firms",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
   {
    "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
    "headline": "Companies linked to Aliko Dangote reach N95.02 trillion in market value",
@@ -3766,6 +3723,48 @@
    "text": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T12:52:02+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
+   "headline": "Ocasio-Cortez to seek US Senate seat in 2028",
+   "claim": "H",
+   "text": "The leftwing Democrat's decision to go for the Senate effectively rules out a run for the presidency.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T13:23:37+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "headline": "Britain's Conservatives would end share stamp duty for most companies",
+   "claim": "H",
+   "text": "Britain's Conservatives would end share stamp duty for most companies",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T13:23:37+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/se-asia/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
+   "headline": "ExxonMobil to leave Indonesia's Cepu oil and gas block, regulator says",
+   "claim": "H",
+   "text": "State-owned Pertamina has said it is interested in taking over ExxonMobil's participating interest in the block.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T13:23:37+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Ofcom says parcel firms may face stricter delivery rules",
+   "claim": "H",
+   "text": "Ofcom says parcel firms may face stricter delivery rules",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T13:23:37+00:00"
+  },
+  {
+   "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+   "headline": "NFL playoff picture: Broncos, Chiefs gain ground on AFC's top seed",
+   "claim": "H",
+   "text": "NFL playoff picture: Broncos, Chiefs gain ground on AFC's top seed",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T13:25:22+00:00"
   }
  ]
 }

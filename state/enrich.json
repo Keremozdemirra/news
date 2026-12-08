@@ -177,29 +177,7 @@
     "https://www.businessinsider.com/accenture-fires-us-ceo-for-undisclosed-relationship-with-colleague-2026-12",
     "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Accenture reported revenue of $74.18 billion for the year ended Aug 31, 2026, in its 10-K filed Oct 16, 2026, against $69.67 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/0001467373-26-000049-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001467373 10-K filed 2026-10-16: 2025-09-01 to 2026-08-31 val 74183445000; year earlier 2024-09-01 to 2025-08-31 val 69672977000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467373/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    },
-    {
-     "text": "Accenture reported net income of $8.37 billion for the year ended Aug 31, 2026, in its 10-K filed Oct 16, 2026, against $7.68 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/0001467373-26-000049-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001467373 10-K filed 2026-10-16: 2025-09-01 to 2026-08-31 val 8367056000; year earlier 2024-09-01 to 2025-08-31 val 7678433000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001467373/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-08-31"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T13:36:08+00:00",
@@ -905,6 +883,15 @@
      "period": "2026-07-26"
     }
    ]
+  },
+  {
+   "at": "2026-12-08T13:22:09+00:00",
+   "url": "https://www.straitstimes.com/asia/se-asia/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
+   "urls": [
+    "https://www.straitstimes.com/asia/se-asia/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }
