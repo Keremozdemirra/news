@@ -57,6 +57,34 @@ class SharpPhoto(unittest.TestCase):
             self.assertTrue(entities.stale_cache(f, {"thumbwidth": 3840, "width": 6000}))
             self.assertFalse(entities.stale_cache(f, {"thumbwidth": 1600, "width": 1600}))  # the original is no wider
 
+    def test_a_throttled_download_falls_back_to_1920_then_to_the_cached_copy(self):
+        from unittest import mock
+        from aidaily import entities
+        import io, urllib.error
+        info = {"thumburl": "https://x/thumb/a/ab/F.jpg/2560px-F.jpg", "url": "https://x/F.jpg", "thumbwidth": 2560, "width": 6000}
+        asked = []
+
+        def get(url, raw=False):
+            asked.append(url)
+            if "2560px" in url:
+                raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, io.BytesIO())
+            return b"\xff\xd8small"
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(entities, "CACHE", Path(d)), mock.patch.object(entities, "_get", get):
+            p = Path(d) / "img.jpg"
+            entities.download_photo(p, info, "F.jpg")  # nothing cached: 2560 throttled, 1920 taken
+            self.assertEqual(p.read_bytes(), b"\xff\xd8small")
+            self.assertTrue(asked[-1].endswith("1920px-F.jpg"))
+            Image.new("RGB", (1600, 1000)).save(p)  # a narrower cached copy: one refetch today, kept when it fails
+            before = p.read_bytes()
+            asked.clear()
+            with mock.patch.object(entities, "_get", lambda u, raw=False: (_ for _ in ()).throw(TimeoutError("t"))):
+                entities.download_photo(p, info, "F.jpg")
+                self.assertEqual(p.read_bytes(), before)
+            with mock.patch.object(entities, "_get", get):
+                entities.download_photo(p, info, "F.jpg")  # already tried today: no request at all
+            self.assertEqual(asked, [])
+            self.assertEqual(p.read_bytes(), before)
+
     def test_thumb_never_enlarges(self):
         with tempfile.TemporaryDirectory() as d:
             src, out = Path(d) / "a.jpg", Path(d) / "b.jpg"
