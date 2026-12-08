@@ -87,9 +87,6 @@ class Narration(unittest.TestCase):
         self.assertIs(SF.stretch(plan, plan[1] - 1), plan)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class NearMiss(unittest.TestCase):
     def test_a_near_miss_on_length_still_voices_but_accuracy_never_does(self):
@@ -100,3 +97,7 @@ class NearMiss(unittest.TestCase):
             self.assertTrue(spoken.write(post, ask=lambda p: '{"script": "A script.", "facts": []}')[1])
         with mock.patch.object(spoken, "gate", return_value=["90 words, not 45-62"]):
             self.assertTrue(spoken.write(post, ask=lambda p: '{"script": "A script.", "facts": []}')[1])
+
+
+if __name__ == "__main__":
+    unittest.main()
