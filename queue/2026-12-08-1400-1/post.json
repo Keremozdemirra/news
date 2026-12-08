@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-08-1400-1",
+ "batch": "2026-12-08-1400",
+ "n": 1,
+ "created": "2026-12-08T14:00:57+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Clouds over the Capitol (13982902993).jpg",
+   "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "USCapitol",
+    "licence": "Public domain",
+    "file": "Clouds over the Capitol (13982902993).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Clouds_over_the_Capitol_%2813982902993%29.jpg",
+    "title": "Clouds over the Capitol (13982902993)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "instagram",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028\n\nAlexandria Ocasio-Cortez · Politics\n\nThe New York congresswoman's announcement follows Schumer's disclosure that he will retire, and it rules out a presidential bid that year. Ocasio-Cortez shared the news in a video posted on X. The decision ends speculation that she might seek the presidency instead, and it leaves the Democratic primary field slightly less crowded.\n\nReported by BBC; Bloomberg; The Guardian; Financial Times and 2 more.\nFull article and sources: boardread.news/s/2026-12-08-1400-1\n\nSend this to a colleague who follows policy.\n\n#ocasiocortez #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+  "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+  "https://www.bloomberg.com/news/articles/2026-12-08/alexandria-ocasio-cortez-intends-to-run-for-senate-in-2028",
+  "https://www.bloomberg.com/news/videos/2026-12-08/alexandria-ocasio-cortez-intends-to-run-for-senate-video",
+  "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
+  "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+  "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
+  "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+ ],
+ "headlines": [
+  "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028"
+ ],
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Clouds over the Capitol (13982902993).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Clouds over the Capitol (13982902993).jpg",
+ "score": 11.111,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Alexandria Ocasio-Cortez",
+ "person_role": "American politician, New York congresswoman, Democrat",
+ "image_query": "United States Capitol building",
+ "orgs": [],
+ "venue": "United States Senate",
+ "logo_names": [],
+ "dek": "The New York congresswoman's announcement follows Schumer's disclosure that he will retire, and it rules out a presidential bid that year.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ocasio-Cortez shared the news in a video posted on X. The decision ends speculation that she might seek the presidency instead, and it leaves the Democratic primary field slightly less crowded.",
+ "supported": "e7bc0ab8a9e0",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "Bloomberg",
+  "The Guardian",
+  "Financial Times",
+  "Axios",
+  "The New York Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T13:07:27+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-08T13:19:33+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-08T13:27:54+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-08T13:30:45+00:00"
+  ],
+  [
+   "The New York Times",
+   "2026-12-08T13:42:24+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-08T13:55:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+  "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+  "https://www.bloomberg.com/news/articles/2026-12-08/alexandria-ocasio-cortez-intends-to-run-for-senate-in-2028",
+  "https://www.bloomberg.com/news/videos/2026-12-08/alexandria-ocasio-cortez-intends-to-run-for-senate-video",
+  "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae"
+ ],
+ "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+ "credit_file": "Clouds over the Capitol (13982902993).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "USCapitol",
+  "licence": "Public domain",
+  "file": "Clouds over the Capitol (13982902993).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Clouds_over_the_Capitol_%2813982902993%29.jpg",
+  "title": "Clouds over the Capitol (13982902993)",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "card",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
+  "photo_file": "Clouds over the Capitol (13982902993).jpg",
+  "credit": "Photo: USCapitol, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 8.0
+ },
+ "status": "queued",
+ "publish_after": "2026-12-08T14:09:19+00:00",
+ "story": ""
+}

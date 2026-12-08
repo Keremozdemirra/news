@@ -186,8 +186,7 @@
     "https://variety.com/2026/tv/news/new-york-times-letterboxd-buy-330-million-1236967542/",
     "https://www.techmeme.com/261207/p35#a261207p35"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-07T13:36:08+00:00",
@@ -195,29 +194,7 @@
    "urls": [
     "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "GE Vernova reported revenue of $12.64 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $9.97 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/0001996810-26-000163-index.htm",
-     "evidence": "SEC EDGAR RevenueFromContractWithCustomerExcludingAssessedTax CIK0001996810 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 12642000000; year earlier 2025-07-01 to 2025-09-30 val 9969000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001996810/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    },
-    {
-     "text": "GE Vernova reported net income of $1.29 billion for the quarter ended Sep 30, 2026, in its 10-Q filed Oct 28, 2026, against $452.0 million a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/0001996810-26-000163-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001996810 10-Q filed 2026-10-28: 2026-07-01 to 2026-09-30 val 1291000000; year earlier 2025-07-01 to 2025-09-30 val 452000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001996810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-09-30"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-07T14:11:09+00:00",
@@ -892,6 +869,23 @@
    ],
    "facts": 0,
    "kept": []
+  },
+  {
+   "at": "2026-12-08T13:57:06+00:00",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "urls": [
+    "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
+   ],
+   "facts": 1,
+   "kept": [
+    {
+     "text": "Audit firm WWC and its managing partner Patrick Wong agreed to $200,000 and $20,000 penalties, and Wong may seek reinstatement to practice before the SEC after five years.",
+     "label": "U.S. Securities and Exchange Commission",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+     "evidence": "Without admitting the findings, WWC and Wong agreed to civil penalties of $200,000 and $20,000, respectively, and additional sanctions and remedial measures. Wong also agreed to a prohibition on appearing or practicing before the SEC as an accountant, with the right to apply for reinstatement after five years; and CreateAI Holdings Inc.",
+     "kind": "release"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-08-1400-3",
+ "batch": "2026-12-08-1400",
+ "n": 3,
+ "created": "2026-12-08T14:01:06+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 5,
+ "tier": "web",
+ "visual": "footage",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "US trade deficit rises to $120.3 billion in October\n\nThe U.S. Bureau of Economic Analysis and the Census Bureau said the goods deficit rose $14.6 billion to $150.3 billion in October. The services surplus fell $1.2 billion to $30.0 billion.\n\nReported by US Bureau of Economic Analysis.\nFull article and sources: boardread.news/s/2026-12-08-1400-3\n\nSend this to a colleague who tracks the economy.\n\n#trade #economy #macro\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+ ],
+ "links": [
+  "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+ ],
+ "headlines": [
+  "US trade deficit rises to $120.3 billion in October"
+ ],
+ "categories": [
+  "business"
+ ],
+ "topic": "Economy",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.428,
+ "figure": "$120.3B",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "container ship port",
+ "orgs": [
+  "U.S. Bureau of Economic Analysis",
+  "U.S. Census Bureau"
+ ],
+ "venue": "Bureau of Economic Analysis",
+ "logo_names": [],
+ "dek": "Imports grew faster than exports, lifting the gap from $104.5 billion in September as the goods deficit widened and the services surplus shrank.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The U.S. Bureau of Economic Analysis and the Census Bureau said the goods deficit rose $14.6 billion to $150.3 billion in October. The services surplus fell $1.2 billion to $30.0 billion.",
+ "supported": "08ca58c5b657",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "US Bureau of Economic Analysis"
+ ],
+ "coverage": [
+  [
+   "US Bureau of Economic Analysis",
+   "2026-12-08T13:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 26,
+    "s": "$120.3 billion",
+    "quote": "… to $120.3 billion in October …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 55,
+    "s": "$104.5 billion",
+    "quote": "The deficit increased from $104.5 billion in September …",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 87,
+    "s": "$14.6 billion",
+    "quote": "The goods deficit increased $14.6 billion in October to $150.3 billion.",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 104,
+    "s": "$150.3 billion",
+    "quote": "The goods deficit increased $14.6 billion in October to $150.3 billion.",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 157,
+    "s": "$1.2 billion",
+    "quote": "The services surplus decreased $1.2 billion in October to $30.0 billion.",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "b",
+    "i": 0,
+    "at": 173,
+    "s": "$30.0 billion",
+    "quote": "The services surplus decreased $1.2 billion in October to $30.0 billion.",
+    "outlet": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-08T14:01:06+00:00",
+ "story": ""
+}

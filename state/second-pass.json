@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-02T19:39:51+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-02T20:09:22+00:00",
-   "checked": 3,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-02T20:10:03+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,60 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T14:00:03+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-08T14:01:45+00:00",
+   "checked": 2,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/companies/article/dangote-group-listed-companies-hit-n95-02trn-market-value-on-strong-earnings/",
-   "headline": "Companies linked to Aliko Dangote reach N95.02 trillion in market value",
-   "claim": "H",
-   "text": "Companies linked to Aliko Dangote reach N95.02 trillion in market value",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T12:56:01+00:00"
-  },
-  {
-   "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "King Charles III joins Big Tech in setting new AI principles",
-   "claim": "H",
-   "text": "King Charles III joins Big Tech in setting new AI principles",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T13:33:41+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/se-asia/online-travel-agency-airasia-move-to-cut-up-to-30-of-staff-sources-say",
-   "headline": "AirAsia Move to cut up to 30% of staff, sources say",
-   "claim": "H",
-   "text": "The reported cuts at the online travel agency would affect about 160 employees.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-04T13:33:41+00:00"
-  },
-  {
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "headline": "ECB's Philip Lane speaks on independent fiscal institutions in the EU",
-   "claim": "H",
-   "text": "ECB's Philip Lane speaks on independent fiscal institutions in the EU",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-04T13:33:41+00:00"
-  },
-  {
-   "url": "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open",
-   "headline": "Niemann leads Australian Open at halfway, McIlroy six shots back",
-   "claim": "C",
-   "text": "Niemann leads Australian Open, McIlroy six shots back",
-   "why": "drops the 'at halfway' qualifier from the headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T13:34:05+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-   "headline": "US loses 6,000 jobs in November, unemployment rate edges down to 4.0%",
-   "claim": "C",
-   "text": "US loses 6,000 jobs in November, unemployment at 4.0%",
-   "why": "drops 'edges down' (slight decline) qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-04T14:10:32+00:00"
-  },
   {
    "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "headline": "Big Tech and King Charles III agree new AI principles",
@@ -3765,6 +3714,58 @@
    "text": "NFL playoff picture: Broncos, Chiefs gain ground on AFC's top seed",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T13:25:22+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "headline": "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
+   "claim": "C",
+   "text": "Ocasio-Cortez says she will run for Senate in 2028",
+   "why": "Drops \"Schumer's seat\" qualifier from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T14:00:03+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/",
+   "headline": "Canada's trade surplus narrows to C$4.5 billion in October",
+   "claim": "C",
+   "text": "Canada's trade surplus narrows to C$4.5 billion",
+   "why": "Drops \"in October\" qualifier from the headline.",
+   "verdict": "cover dropped",
+   "at": "2026-12-08T14:00:03+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "headline": "Ofcom says parcel delivery firms may face tougher rules",
+   "claim": "H",
+   "text": "Ofcom says parcel delivery firms may face tougher rules",
+   "why": "Sources don't say Ofcom itself said firms may face rules.",
+   "at": "2026-12-08T14:00:03+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "headline": "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
+   "claim": "H",
+   "text": "The New York congresswoman's announcement follows Schumer's disclosure that he will retire, and it rules out a presidential bid that year.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T14:00:03+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/",
+   "headline": "Canada's trade surplus narrows to C$4.5 billion in October",
+   "claim": "H",
+   "text": "Canada's trade surplus narrows to C$4.5 billion in October",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-08T14:00:03+00:00"
+  },
+  {
+   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "headline": "US trade deficit rises to $120.3 billion in October",
+   "claim": "H",
+   "text": "Imports grew faster than exports, lifting the gap from $104.5 billion in September as the goods deficit widened and the services surplus shrank.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-08T14:00:03+00:00"
   }
  ]
 }
