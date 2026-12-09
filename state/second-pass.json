@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T20:04:24+00:00",
-   "checked": 8,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T20:05:44+00:00",
-   "checked": 2,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T20:38:41+00:00",
    "checked": 5,
    "held": 1,
@@ -1199,35 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T10:14:04+00:00",
+   "checked": 5,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T10:15:09+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-   "headline": "UK pledges more Storm Shadow missiles to Ukraine as Zelenskyy visits",
-   "claim": "S3",
-   "text": "Zelenskyy welcomed Britain taking up the use of Russia's frozen assets to help Ukraine defend itself.",
-   "why": "source says 'very important'; 'welcomed' adds sentiment not stated",
-   "verdict": "line dropped",
-   "at": "2026-12-07T17:48:46+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-news-reports-6618316",
-   "headline": "Nvidia, OpenAI and Microsoft form consortium for AI agent standards",
-   "claim": "H",
-   "text": "Nvidia, OpenAI and Microsoft form consortium for AI agent standards",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T17:48:46+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/encube-ethicals-ipo-radhakishan-damani-backed-issue-to-list-on-december-10-check-fy26-revenue-profit-and-key-details-11796663152935.html",
-   "headline": "Encube Ethicals to list on December 10 after ₹2,830.79-crore IPO",
-   "claim": "H",
-   "text": "The issue was open for subscription from December 3 to 7, with share allotment expected on December 8, and the company posted strong FY26 growth.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T17:48:46+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
    "headline": "Meta makes its Muse AI assistant available in the European Union",
@@ -3761,6 +3735,30 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T09:38:44+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data",
+   "headline": "Meta loses EU court challenge to privacy order on ad targeting",
+   "claim": "H",
+   "text": "Meta loses EU court challenge to privacy order on ad targeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T10:14:04+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
+   "headline": "Hong Kong passes tax-break Bill aimed at hedge funds",
+   "claim": "H",
+   "text": "Hong Kong passes tax-break Bill aimed at hedge funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T10:14:04+00:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+   "headline": "Supreme Court weighs Trump deportations to countries with no ties",
+   "claim": "H",
+   "text": "Supreme Court weighs Trump deportations to countries with no ties",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T10:14:04+00:00"
   }
  ]
 }

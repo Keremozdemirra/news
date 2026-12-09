@@ -1,47 +1,5 @@
 {
- "cards": [
-  {
-   "key": "unemployment-2026-10",
-   "indicator": "unemployment",
-   "title": "Unemployment, October 2026",
-   "subtitle": "Share of the labour force, seasonally adjusted",
-   "unit": "%",
-   "period": "2026-10",
-   "period_label": "October 2026",
-   "released": "2026-12-02",
-   "countries": [
-    {
-     "code": "DE",
-     "name": "Germany",
-     "value": 4.1,
-     "previous": 4.1,
-     "change": 0.0
-    },
-    {
-     "code": "FR",
-     "name": "France",
-     "value": 8.3,
-     "previous": 8.3,
-     "change": 0.0
-    },
-    {
-     "code": "IT",
-     "name": "Italy",
-     "value": 6.5,
-     "previous": 6.4,
-     "change": 0.1
-    }
-   ],
-   "source": {
-    "name": "Eurostat",
-    "dataset": "une_rt_m",
-    "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en",
-    "note": "Change on the previous period calculated by BoardRead from Eurostat data."
-   },
-   "tag": "#unemployment",
-   "created": "2026-12-02T10:06:21+00:00"
-  }
- ],
+ "cards": [],
  "seen": {
   "gdp": "2026-Q3",
   "hicp": "2026-11",

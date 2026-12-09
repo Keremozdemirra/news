@@ -9,11 +9,6 @@
   "n": 3,
   "why": "not relevant to the audience"
  },
- "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win": {
-  "at": "2026-12-08T09:50:28+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.techmeme.com/261208/p9#a261208p9": {
   "at": "2026-12-08T10:28:29+00:00",
   "n": 3,
@@ -358,5 +353,30 @@
   "at": "2026-12-09T09:37:43+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "http://www.africanews.com/2026/12/08/iata-says-africas-passenger-market-will-continue-to-expand-in-2027/": {
+  "at": "2026-12-09T10:14:24+00:00",
+  "n": 2,
+  "why": "repeats recent headline R60"
+ },
+ "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html": {
+  "at": "2026-12-09T10:14:24+00:00",
+  "n": 1,
+  "why": "repeats recent headline R54"
+ },
+ "https://businessday.ng/columnist/article/the-wealth-in-our-wardrobes-rediscovering-abundance-in-a-season-of-acquisition/": {
+  "at": "2026-12-09T10:14:24+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-georgia-vs-duke-spurs-vs-grizzlies-nba-cup/": {
+  "at": "2026-12-09T10:15:09+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/soccer/news/did-rasmus-hojlund-send-message-massimiliano-allegri-why-napolis-champions-league-win-may-not-be-enough/": {
+  "at": "2026-12-09T10:15:09+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot"
  }
 }
