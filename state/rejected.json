@@ -363,5 +363,25 @@
   "at": "2026-12-09T19:36:06+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027": {
+  "at": "2026-12-09T20:04:27+00:00",
+  "n": 3,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation": {
+  "at": "2026-12-09T20:04:27+00:00",
+  "n": 2,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d": {
+  "at": "2026-12-09T20:04:27+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
+ },
+ "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": {
+  "at": "2026-12-09T20:04:27+00:00",
+  "n": 1,
+  "why": "repeats recent headline R3"
  }
 }

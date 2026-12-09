@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T06:05:28+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T06:37:40+00:00",
-   "checked": 3,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T06:38:50+00:00",
    "checked": 2,
    "held": 0,
@@ -1199,43 +1187,21 @@
    "checked": 2,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T20:03:47+00:00",
+   "checked": 5,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T20:05:22+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.channelnewsasia.com/business/brazil-proposes-5-tax-big-tech-revenue-in-fiscal-package-6641376",
-   "headline": "Brazil proposes a 5% tax on revenue of big tech firms",
-   "claim": "H",
-   "text": "Brazil proposes a 5% tax on revenue of big tech firms",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T16:24:38+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Parcel delivery firms may face stricter rules, Ofcom says",
-   "claim": "H",
-   "text": "The regulator says too many customers are having difficulties with parcel deliveries.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T16:24:38+00:00"
-  },
-  {
-   "url": "https://businessday.ng/news/article/kano-ndc-candidate-seeks-judges-withdrawal-over-alleged-bias-in-governorship-case/",
-   "headline": "Kano NDC candidate seeks judge's exit",
-   "claim": "H",
-   "text": "Kano NDC candidate seeks judge's exit",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T16:58:35+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
-   "headline": "US Treasury details next phase of Iran sanctions",
-   "claim": "H",
-   "text": "Bessent warned Iran of a devastating response if it keeps lashing out at the US and allies, citing America's power over its economy.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T16:58:35+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/nato-allies-at-odds-as-over-ukraine-drone-strikes-in-baltic-sea",
    "headline": "Estonia and Finland diverge on Ukrainian drone strikes in Baltic Sea",
@@ -3747,6 +3713,40 @@
    "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T19:35:46+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+   "headline": "Rubio warns a future Venezuelan government against undoing U.S. oil deals",
+   "claim": "C",
+   "text": "Rubio warns Venezuela against undoing U.S. oil deals",
+   "why": "drops 'future'; warning aimed at Venezuela, not future government",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T20:03:47+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+   "headline": "Federal limits on hemp THC products leave drinks, brewers and farmers in limbo",
+   "claim": "H",
+   "text": "Federal limits on hemp THC products leave drinks, brewers and farmers in limbo",
+   "why": "sources say restrictions only \"if they take effect\"",
+   "at": "2026-12-09T20:03:47+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+   "headline": "Rubio warns a future Venezuelan government against undoing U.S. oil deals",
+   "claim": "H",
+   "text": "Rubio defended the oil agreements as a mistake to reverse, and said Venezuela cannot put off elections forever while it rebuilds its economy.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T20:03:47+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "headline": "Rubio does not rule out a White House bid",
+   "claim": "H",
+   "text": "Rubio does not rule out a White House bid",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T20:03:47+00:00"
   }
  ]
 }
