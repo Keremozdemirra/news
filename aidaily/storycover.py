@@ -133,9 +133,13 @@ def _portrait_cover(uri, dims, top, scale, kind, roomy=False):
     else:
         oy = head_min - (fy * h - half) * k
     chin, head = oy + (fy * h + half) * k, oy + (fy * h - half) * k
-    if chin > chin_max or head < head_min - 0.5:
+    # a "head" running off the photo's top edge has no measured crown: a skin-coloured wall or frame read as one (a wall portrait
+    # behind Leandro Leviste set the Legarda story small, 9 Dec 2026). The chin still decides: a real head cut there is a tight
+    # portrait, whose chin falls below the rows.
+    crownless = covers and fy * h - half < 0
+    if chin > chin_max or (head < head_min - 0.5 and not crownless):
         return None
-    ox = max(FRAME_W - w * k, min(0, FRAME_W / 2 - fx * w * k))
+    ox = (FRAME_W - w * k) / 2 if crownless else max(FRAME_W - w * k, min(0, FRAME_W / 2 - fx * w * k))
     img = (f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;left:{ox:.1f}px;top:{oy:.1f}px;'
            f'width:{w * k:.1f}px;height:{drawn_h:.1f}px')
     if covers:

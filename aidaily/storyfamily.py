@@ -199,7 +199,7 @@ def story_person(photo_uri, name, headline, credit, label):
     body = (_kicker("In the news")
             + f'<div style="font-size:{size}px;font-weight:800;line-height:1;letter-spacing:-0.03em;white-space:nowrap">{t(name)}</div>'
             + _head(t(headline), _fit(headline, ((55, 52), (80, 46), (999, 42))), color=DIM, top=22, weight=500, lh=1.14, track=-0.01))
-    return stage(body, label=label, foot=T.CTA_ARTICLE, photo=photo_uri, credit=credit, top=330, kind="person", scale=0.86)
+    return stage(body, label=label, foot=T.CTA_ARTICLE, photo=photo_uri, credit=credit, top=330, kind="person", scale=0.86, roomy=True)
 
 
 def story_today(logo_uris, label):

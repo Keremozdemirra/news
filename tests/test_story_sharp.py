@@ -62,6 +62,17 @@ class SharpPhoto(unittest.TestCase):
             # a company file sets its name high on the photo, so there the portrait stays small
             self.assertIn("width:713px", layer((1252, 1664), kind="person", top=330, scale=0.66))
 
+    def test_a_head_running_off_the_photo_top_does_not_set_a_covering_portrait_small(self):
+        # Legarda, 1638 x 2048, 9 Dec 2026: a wall portrait read as a head cut by the top edge, so the story was set at 0.86 width
+        from unittest import mock
+        with mock.patch.object(storycover.focus, "detect_face", return_value=(0.61, 0.17, 0.375)):
+            html = layer((1638, 2048), kind="person", top=330, scale=0.86, roomy=True)
+            self.assertIn("width:1535.6px", html)  # covers 1080 x 1920
+            self.assertIn("left:-227.8px", html)  # no measured head to centre on: the photo's middle
+        # a real tight head cut by the top edge has its chin below the rows: still set smaller
+        with mock.patch.object(storycover.focus, "detect_face", return_value=(0.5, 0.3, 0.55)):
+            self.assertIn("width:929px", layer((1638, 2048), kind="person", top=330, scale=0.86, roomy=True))
+
     def test_a_cached_copy_narrower_than_the_offered_one_is_fetched_again(self):
         from aidaily import entities
         with tempfile.TemporaryDirectory() as d:
