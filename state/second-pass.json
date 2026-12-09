@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T18:14:01+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T18:14:28+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T18:49:08+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,59 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T07:51:02+00:00",
+   "checked": 10,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T07:52:42+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
-   "headline": "Man slaps Vincent Bollore",
-   "claim": "C",
-   "text": "Man slaps Vincent Bollore arriving at Paris court",
-   "why": "adds 'arriving at Paris court', which H does not say.",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T16:05:11+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-   "headline": "Pakistan accuses India's spy agency",
-   "claim": "C",
-   "text": "Pakistan accuses India's spy agency over mine attack",
-   "why": "adds 'over mine attack', absent from headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T16:05:11+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "headline": "Wall Street starts 23-hour trading for US shares",
-   "claim": "H",
-   "text": "Wall Street starts 23-hour trading for US shares",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:05:11+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video",
-   "headline": "Trump wants a giant Fed rate cut",
-   "claim": "H",
-   "text": "Trump wants a giant Fed rate cut",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:05:11+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
-   "headline": "New York City Council sets Dec. 14 hearing on prediction market bills",
-   "claim": "H",
-   "text": "New York City Council sets Dec. 14 hearing on prediction market bills",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:05:11+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-   "headline": "Chemical industry presses Trump administration to exempt scores of polluters",
-   "claim": "H",
-   "text": "Chemical industry presses Trump administration to exempt scores of polluters",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T16:05:11+00:00"
-  },
   {
    "url": "https://www.channelnewsasia.com/business/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-6618061",
    "headline": "US Supreme Court rejects Intel and Google patent-review policy challenge",
@@ -3748,6 +3698,57 @@
    "text": "Microsoft's Brad Smith warns time is short on AI safety",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T07:17:28+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/consumer-affairs/nab-outage-hits-thousands-of-customers-as-internet-banking-goes-down-20261209-p61l7p.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "NAB online banking goes down, locking customers out of accounts",
+   "claim": "S1",
+   "text": "Downdetector logged about 2,000 reports by the end of the first hour.",
+   "why": "source says 2,000 exactly; copy adds 'about'",
+   "verdict": "line dropped",
+   "at": "2026-12-09T07:51:02+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
+   "headline": "Half of euro zone workers find AI useful, ECB poll says",
+   "claim": "H",
+   "text": "Half of euro zone workers find AI useful, ECB poll says",
+   "why": "source says 'only half'; headline drops 'only' and its negative framing",
+   "at": "2026-12-09T07:51:02+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead PRISM anchor round, sources say",
+   "claim": "H",
+   "text": "GIC, LIC set to lead PRISM anchor round, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:51:02+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p1#a261209p1",
+   "headline": "Polymarket's $1B fundraising is held up by investor concerns, FT says",
+   "claim": "H",
+   "text": "Polymarket's $1B fundraising is held up by investor concerns, FT says",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T07:51:02+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p4#a261209p4",
+   "headline": "Falling crypto prices trigger margin calls on Trump Media's $2.5B bitcoin bet",
+   "claim": "H",
+   "text": "Trump Media shares have lost over 90% from their peak as the slide in cryptocurrency squeezes the company's balance sheet.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T07:51:02+00:00"
+  },
+  {
+   "url": "https://businessday.ng/health/article/fg-approves-30-salary-raise-for-doctors-nurses-others/",
+   "headline": "Nigeria's government approves 30% raise in pay for doctors and nurses",
+   "claim": "H",
+   "text": "The federal government raised basic salaries and allowances by 30 per cent for health workers including doctors and nurses.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T07:51:02+00:00"
   }
  ]
 }

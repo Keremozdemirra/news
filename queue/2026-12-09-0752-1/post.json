@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-09-0752-1",
+ "batch": "2026-12-09-0752",
+ "n": 1,
+ "created": "2026-12-09T07:52:20+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "NAB online banking goes down, locking customers out of accounts\n\nNational Australia Bank · Business\n\nUsers first reported problems shortly after 4pm on Wednesday, and the mobile app appeared to be down. National Australia Bank customers were told internet banking was unavailable.\n\nReported by The Sydney Morning Herald; The Guardian.\nFull article and sources: boardread.news/s/2026-12-09-0752-1\n\nSend this on if you bank with NAB.\n\n#banking #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.smh.com.au/business/consumer-affairs/nab-outage-hits-thousands-of-customers-as-internet-banking-goes-down-20261209-p61l7p.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "links": [
+  "https://www.smh.com.au/business/consumer-affairs/nab-outage-hits-thousands-of-customers-as-internet-banking-goes-down-20261209-p61l7p.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline"
+ ],
+ "headlines": [
+  "NAB online banking goes down, locking customers out of accounts"
+ ],
+ "cover": "NAB online banking outage locks customers out",
+ "share_for": "if you bank with NAB",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.091,
+ "figure": "",
+ "company": "National Australia Bank",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "NAB branch",
+ "orgs": [
+  "National Australia Bank"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Users first reported problems shortly after 4pm on Wednesday, and the mobile app appeared to be down.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "National Australia Bank customers were told internet banking was unavailable.",
+ "supported": "b30062bf2723",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Sydney Morning Herald",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-09T07:13:24+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-09T07:17:47+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.smh.com.au/business/consumer-affairs/nab-outage-hits-thousands-of-customers-as-internet-banking-goes-down-20261209-p61l7p.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 16% of the canvas deep"
+ ]
+}
