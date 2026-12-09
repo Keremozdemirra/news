@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T03:39:33+00:00",
-   "checked": 7,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T03:40:29+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T04:13:44+00:00",
    "checked": 6,
    "held": 4,
@@ -1199,113 +1187,21 @@
    "checked": 3,
    "held": 1,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T18:01:43+00:00",
+   "checked": 12,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T18:03:55+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-   "headline": "NFL playoff picture: Broncos, Chiefs gain ground on AFC's top seed",
-   "claim": "H",
-   "text": "NFL playoff picture: Broncos, Chiefs gain ground on AFC's top seed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T13:25:22+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "headline": "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
-   "claim": "C",
-   "text": "Ocasio-Cortez says she will run for Senate in 2028",
-   "why": "Drops \"Schumer's seat\" qualifier from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T14:00:03+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/",
-   "headline": "Canada's trade surplus narrows to C$4.5 billion in October",
-   "claim": "C",
-   "text": "Canada's trade surplus narrows to C$4.5 billion",
-   "why": "Drops \"in October\" qualifier from the headline.",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T14:00:03+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Ofcom says parcel delivery firms may face tougher rules",
-   "claim": "H",
-   "text": "Ofcom says parcel delivery firms may face tougher rules",
-   "why": "Sources don't say Ofcom itself said firms may face rules.",
-   "at": "2026-12-08T14:00:03+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "headline": "Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
-   "claim": "H",
-   "text": "The New York congresswoman's announcement follows Schumer's disclosure that he will retire, and it rules out a presidential bid that year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:00:03+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/",
-   "headline": "Canada's trade surplus narrows to C$4.5 billion in October",
-   "claim": "H",
-   "text": "Canada's trade surplus narrows to C$4.5 billion in October",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T14:00:03+00:00"
-  },
-  {
-   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "headline": "US trade deficit rises to $120.3 billion in October",
-   "claim": "H",
-   "text": "Imports grew faster than exports, lifting the gap from $104.5 billion in September as the goods deficit widened and the services surplus shrank.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:00:03+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-   "headline": "US employers blame AI for nearly 21,000 planned job cuts in November",
-   "claim": "C",
-   "text": "US employers blame AI for nearly 21,000 planned cuts",
-   "why": "drops 'in November' timeframe the headline keeps",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/economy/article-canadas-trade-surplus-us-exports-october-2026/",
-   "headline": "Canada's trade surplus narrows to C$4.5 billion in October",
-   "claim": "C",
-   "text": "Canada's trade surplus narrows to C$4.5 billion",
-   "why": "drops 'in October' period the headline keeps",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-   "headline": "US employers blame AI for nearly 21,000 planned job cuts in November",
-   "claim": "H",
-   "text": "Challenger, Gray & Christmas data show AI-linked cuts jumped from 1,265 in October, though most HR leaders admitted overstating AI's role.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-   "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
-   "claim": "H",
-   "text": "SEC charges 26 individuals and 8 entities in cross-border fraud cases",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-   "headline": "US finalizes rules letting retirement funds invest in private equity",
-   "claim": "H",
-   "text": "The Trump administration's final rules are a win for private capital, but they stop short of what the industry first wanted.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
   {
    "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
    "headline": "Tories pledge to end share stamp duty for most firms",
@@ -3748,6 +3644,107 @@
    "text": "Panel says Arsenal's late equaliser against Man City should have been ruled out",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T17:28:39+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+   "headline": "Hezbollah supporters block Lebanon roads in second week of standoff",
+   "claim": "C",
+   "text": "Hezbollah supporters block Lebanon roads in standoff",
+   "why": "drops 'second week' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "headline": "Broadcom is set to report earnings after an extended AI selloff",
+   "claim": "H",
+   "text": "Broadcom is set to report earnings after an extended AI selloff",
+   "why": "sources say report comes during selloff, not after",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+   "headline": "Hezbollah supporters block Lebanon roads in second week of standoff",
+   "claim": "H",
+   "text": "Hezbollah supporters block Lebanon roads in second week of standoff",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/dollar-steadies-ahead-expected-fed-hike-6642241",
+   "headline": "Dollar steadies as Fed is expected to raise rates",
+   "claim": "H",
+   "text": "Dollar steadies as Fed is expected to raise rates",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+   "headline": "Hargreaves Lansdown cyber-attack affects potentially millions of clients",
+   "claim": "H",
+   "text": "Hargreaves Lansdown cyber-attack affects potentially millions of clients",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
+   "headline": "Reflection Robotics launches with robot model for electronics factories",
+   "claim": "H",
+   "text": "The Seattle startup says its model can learn new precision workflows in a day, and it raised a $12 million seed round in July.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/lululemon-cuts-outlook-as-new-ceo-resets-expectations-video",
+   "headline": "Lululemon lowers its outlook under new CEO Heidi O'Neill",
+   "claim": "H",
+   "text": "The new chief executive says the yogawear brand needs another year to recover, and the company is leaving footwear.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/fb332c72-0959-466a-afc2-a3bd6d313dc5?syn-25a6b1a6=1",
+   "headline": "UK MPs warn against putting BBC license fee on council tax bills",
+   "claim": "H",
+   "text": "The prime minister defends the BBC and says a new funding plan will be presented next week.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
+   "headline": "Alger CEO Dan Chung stays bullish on AI after sell-off",
+   "claim": "H",
+   "text": "Alger CEO Dan Chung stays bullish on AI after sell-off",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
+   "headline": "Apollo CEO Marc Rowan expects a wave of insurers to collapse in 2027",
+   "claim": "H",
+   "text": "Apollo CEO Marc Rowan expects a wave of insurers to collapse in 2027",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "headline": "Bank of England's Systemic Resilience Council meets for first time",
+   "claim": "H",
+   "text": "Bank of England's Systemic Resilience Council meets for first time",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:01:43+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+   "headline": "Norwich City head coach Philippe Clement has pancreatic cancer",
+   "claim": "H",
+   "text": "The Championship club's manager has announced he will step away from the job for an extended period of medical leave.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:03:55+00:00"
   }
  ]
 }

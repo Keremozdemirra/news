@@ -1,29 +1,4 @@
 {
- "https://www.skysports.com/nfl/news/12040/13621317/san-francisco-49ers-are-team-on-a-mission-as-nfls-best-target-super-bowl-lxi-in-los-angeles": {
-  "at": "2026-12-08T17:32:37+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://businessday.ng/news/article/kano-ndc-candidate-seeks-judges-withdrawal-over-alleged-bias-in-governorship-case/": {
-  "at": "2026-12-08T17:31:00+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
- "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479": {
-  "at": "2026-12-08T17:31:00+00:00",
-  "n": 1,
-  "why": "repeats recent headline R10"
- },
- "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
-  "at": "2026-12-08T17:31:00+00:00",
-  "n": 1,
-  "why": "same event as story 0"
- },
- "https://www.politico.eu/article/uk-private-school-fined-nearly-150k-for-breaching-russia-sanctions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
-  "at": "2026-12-08T17:31:00+00:00",
-  "n": 1,
-  "why": "same event as story 1"
- },
  "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html": {
   "at": "2026-12-08T18:06:11+00:00",
   "n": 2,
@@ -353,5 +328,20 @@
   "at": "2026-12-09T17:26:49+00:00",
   "n": 1,
   "why": "dek: numbers not in source ['9'], x_post: numbers not in source ['9'], not relevant to the audience"
+ },
+ "https://fortune.com/2026/12/09/lululemon-exits-footwear-heidi-oneill-reset/": {
+  "at": "2026-12-09T18:03:04+00:00",
+  "n": 1,
+  "why": "same event as story 9"
+ },
+ "https://www.cbssports.com/nfl/draft/news/mike-renner-2027-nfl-draft-big-board-top-200-prospects-bowl-season/": {
+  "at": "2026-12-09T18:04:13+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/predicting-2026-nfl-playoff-field-week-14-steelers/": {
+  "at": "2026-12-09T18:04:13+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

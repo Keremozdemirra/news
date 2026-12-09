@@ -228,8 +228,7 @@
     "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
     "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally"
    ],
-   "facts": 0,
-   "kept": []
+   "facts": 0
   },
   {
    "at": "2026-12-08T19:17:11+00:00",
@@ -1352,6 +1351,54 @@
      "period": "2026-11-01"
     }
    ]
+  },
+  {
+   "at": "2026-12-09T17:56:29+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The Commission says about 240 million day-old chicks are killed in EU hatcheries every year, and the poultry proposal would end that systematic killing.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+     "evidence": "We are talking about 240 million animals killed this way every year in the European Union. And we think that, by now, we have the technology to move on and create the opportunity to deselect the male chicks already as eggs, without having to kill them and without having to use inhumane methods.",
+     "kind": "release"
+    },
+    {
+     "text": "In-ovo sexing, which identifies male chicks before hatching, is already applied to 40% of eggs in the EU, the Commissioner said.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+     "evidence": "Currently, 40% of the eggs in the European Union are already subject to in-ovo sexing. The third is, of course, a better monitoring system: introducing common indicators for animal welfare when it comes to broilers, creating harmonised data collection, better use of digital tools and also much more effective enforcement.",
+     "kind": "release"
+    },
+    {
+     "text": "The Commissioner said EU fur farming has contracted by 75% over the past decade, and described it as a sector on its way out.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+     "evidence": "I would say this is a sector which is an outgoing part of the farming sector: a 75% drop has happened in the last ten years. On the other hand, we also see that in some Member States and in some areas, rural areas, this sector is still a very important employer, a very important contributor to the local economy and also to local society.",
+     "kind": "release"
+    },
+    {
+     "text": "The Commission aims to table its next animal welfare proposal, covering pigs, in next year's second quarter.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+     "evidence": "in the second quarter of next year we aim to come with the next one, which will relate to the pig sector.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09T17:56:29+00:00",
+   "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+   "urls": [
+    "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+    "https://www.nytimes.com/2026/12/09/business/retirement-submission.html"
+   ],
+   "facts": 0,
+   "kept": []
   }
  ]
 }

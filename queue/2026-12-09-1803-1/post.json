@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-09-1803-1",
+ "batch": "2026-12-09-1803",
+ "n": 1,
+ "created": "2026-12-09T18:03:26+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Reflection Robotics launches with robot model for electronics factories\n\nReflection Robotics · AI\n\nThe Seattle startup says its model can learn new precision workflows in a day, and it raised a $12 million seed round in July. The money funds development.\n\nReported by SiliconANGLE; TechCrunch.\nFull article and sources: boardread.news/s/2026-12-09-1803-1\n\nSend this on if you make electronics or invest in robotics.\n\n#ai #generativeai #tech\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/"
+ ],
+ "links": [
+  "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
+  "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+ ],
+ "headlines": [
+  "Reflection Robotics launches with robot model for electronics factories"
+ ],
+ "cover": "Reflection Robotics launches electronics robot model",
+ "share_for": "if you make electronics or invest in robotics",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.426,
+ "figure": "$12M",
+ "company": "Reflection Robotics",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "industrial robot arm",
+ "orgs": [
+  "Reflection Robotics",
+  "Cota Capital",
+  "Fusion Fund"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Seattle startup says its model can learn new precision workflows in a day, and it raised a $12 million seed round in July.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The company calls its product a precision manufacturing robot foundation model. The money funds development.",
+ "supported": "d592ae0fdad1",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "SiliconANGLE",
+  "TechCrunch"
+ ],
+ "coverage": [
+  [
+   "TechCrunch",
+   "2026-12-09T12:00:00+00:00"
+  ],
+  [
+   "SiliconANGLE",
+   "2026-12-09T17:40:23+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 95,
+    "s": "$12 million",
+    "quote": "… company also announced it closed a $12 million seed round in July, …",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
+    "primary": null,
+    "n": 2
+   }
+  ]
+ },
+ "source_urls": [
+  "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
+  "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T18:03:26+00:00",
+ "story": ""
+}

@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-09-1803-2",
+ "batch": "2026-12-09-1803",
+ "n": 2,
+ "created": "2026-12-09T18:03:26+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Lululemon lowers its outlook under new CEO Heidi O'Neill\n\nLululemon · Business\n\nThe new chief executive says the yogawear brand needs another year to recover, and the company is leaving footwear.\n\nReported by Bloomberg; The Straits Times; Fortune.\nFull article and sources: boardread.news/s/2026-12-09-1803-2\n\nSend this on if you hold Lululemon or compete in activewear.\n\n#lululemon #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/lululemon-cuts-outlook-as-new-ceo-resets-expectations-video"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/lululemon-cuts-outlook-as-new-ceo-resets-expectations-video",
+  "https://www.straitstimes.com/business/lululemon-cuts-outlook-exits-footwear-as-new-ceo-looks-to-reset-expectations",
+  "https://fortune.com/2026/12/09/lululemon-exits-footwear-heidi-oneill-reset/"
+ ],
+ "headlines": [
+  "Lululemon lowers its outlook under new CEO Heidi O'Neill"
+ ],
+ "cover": "Lululemon lowers its outlook under new CEO",
+ "share_for": "if you hold Lululemon or compete in activewear",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Lululemon Store Exterior at The Shops at Legacy Plano (14373462494).jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Lululemon Store Exterior at The Shops at Legacy Plano (14373462494).jpg",
+ "score": 8.159,
+ "figure": "",
+ "company": "Lululemon",
+ "ticker": null,
+ "person": "",
+ "person_role": "American executive, Lululemon chief executive",
+ "image_query": "Lululemon store",
+ "orgs": [
+  "Lululemon Athletica"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The new chief executive says the yogawear brand needs another year to recover, and the company is leaving footwear.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "8e816f08b7c6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Bloomberg",
+  "The Straits Times",
+  "Fortune"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-09T05:05:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T17:52:12+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/videos/2026-12-09/lululemon-cuts-outlook-as-new-ceo-resets-expectations-video",
+  "https://www.straitstimes.com/business/lululemon-cuts-outlook-exits-footwear-as-new-ceo-looks-to-reset-expectations",
+  "https://fortune.com/2026/12/09/lululemon-exits-footwear-heidi-oneill-reset/"
+ ],
+ "credit": "Photo: Nan Palmero from San Antonio, TX, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Lululemon Store Exterior at The Shops at Legacy Plano (14373462494).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Nan Palmero from San Antonio, TX, USA",
+  "licence": "CC BY 2.0",
+  "file": "Lululemon Store Exterior at The Shops at Legacy Plano (14373462494).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Lululemon_Store_Exterior_at_The_Shops_at_Legacy_Plano_%2814373462494%29.jpg",
+  "title": "Lululemon Store Exterior at The Shops at Legacy Plano (14373462494)",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
