@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T22:26:15+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T22:28:17+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T23:05:22+00:00",
    "checked": 8,
    "held": 3,
@@ -1199,58 +1187,21 @@
    "checked": 2,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T12:35:39+00:00",
+   "checked": 8,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T12:39:11+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-   "headline": "House committees release transcript of Nvidia lawyer Tim Teter interview",
-   "claim": "H",
-   "text": "House committees release transcript of Nvidia lawyer Tim Teter interview",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T07:06:27+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users",
-   "headline": "NHN Payco says breach exposed personal data of about 6 million users",
-   "claim": "H",
-   "text": "NHN Payco says breach exposed personal data of about 6 million users",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T07:06:27+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
-   "headline": "Asian shares edge higher",
-   "claim": "H",
-   "text": "Asian shares edge higher",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T07:06:27+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-   "headline": "Australian police charge Sydney accountant Yixin Shen with foreign interference",
-   "claim": "H",
-   "text": "Australian police charge Sydney accountant Yixin Shen with foreign interference",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T07:06:27+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
-   "headline": "133 states sign declaration to uphold rules of war at Jordan conference",
-   "claim": "H",
-   "text": "133 states sign declaration to uphold rules of war at Jordan conference",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T07:06:27+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/how-australias-investigation-into-an-accountant-accused-of-spying-for-china-unfolded",
-   "headline": "Australian police arrest Sydney accountant",
-   "claim": "C",
-   "text": "Australia arrests accountant over alleged China spying",
-   "why": "adds 'alleged China spying', absent from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T08:05:53+00:00"
-  },
   {
    "url": "https://www.scmp.com/week-asia/politics/article/3377251/marcos-eyes-pro-philippines-successor-ahead-sara-dutertes-impeachment-ruling",
    "headline": "Marcos favors a new vice president if Senate convicts Sara Duterte-Carpio",
@@ -3757,6 +3708,58 @@
    "why": "drops 'upcoming', implying a ban on all Springboks matches",
    "verdict": "cover dropped",
    "at": "2026-12-09T12:00:33+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+   "headline": "Houthi attack damages Kingdom Tower in Riyadh, 13 injured",
+   "claim": "W",
+   "text": "Residents and workers in Riyadh face repeated Houthi strikes on major buildings in the capital.",
+   "why": "Sources don't mention residents or workers; consequence is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T12:35:39+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p23#a261209p23",
+   "headline": "Apple challenges EU's $2B music streaming fine at General Court",
+   "claim": "H",
+   "text": "Apple says EU officials found no credible evidence that its App Store steering rules harmed streaming apps or users.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T12:35:39+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
+   "headline": "Hong Kong passes a tax-break bill for hedge funds",
+   "claim": "H",
+   "text": "Hong Kong passes a tax-break bill for hedge funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T12:35:39+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
+   "headline": "Fed poised to raise interest rates, with new projections due",
+   "claim": "H",
+   "text": "Fed poised to raise interest rates, with new projections due",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T12:35:39+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "headline": "Microsoft's Brad Smith says world should not wait for AI catastrophe",
+   "claim": "H",
+   "text": "Microsoft's president says the world is on borrowed time on AI safety and should act before a disaster strikes.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T12:35:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
+   "headline": "China voices concern over report CIA shares intelligence with AI firms",
+   "claim": "H",
+   "text": "China objected to a Washington Post report that the CIA briefs US AI firms such as OpenAI and Anthropic on Chinese AI development.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T12:35:39+00:00"
   }
  ]
 }

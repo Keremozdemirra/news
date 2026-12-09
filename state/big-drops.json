@@ -31,5 +31,16 @@
   "dek": "",
   "person": "",
   "company": ""
+ },
+ "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss": {
+  "at": "2026-12-09T12:36:32+00:00",
+  "first": "2026-12-09T12:36:32+00:00",
+  "headline": "Houthi attack damages Kingdom Tower in Riyadh, 13 injured",
+  "why": "skip topic",
+  "newsrooms": 6,
+  "score": 10.31,
+  "dek": "Saudi civil defense says 13 people, seven Saudis and six residents, were hurt when a Houthi projectile struck a tower early Wednesday.",
+  "person": "",
+  "company": ""
  }
 }

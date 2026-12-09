@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-09-1236-2",
+ "batch": "2026-12-09-1236",
+ "n": 2,
+ "created": "2026-12-09T12:38:26+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+   "credit": "Photo: The Central Intelligence Agency, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "The Central Intelligence Agency",
+    "licence": "Public domain",
+    "file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:OHB_Cornerstone_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
+    "title": "OHB Cornerstone - Flickr - The Central Intelligence Agency",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "China voices concern over report CIA shares intelligence with AI firms\n\nCIA · World\n\nChina objected to a Washington Post report that the CIA briefs US AI firms such as OpenAI and Anthropic on Chinese AI development. The report, published Wednesday, cites one current and two former US officials.\n\nReported by South China Morning Post; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-1236-2\n\nSend this on if you work at or sell to US AI labs.\n\n#cia #worldnews #geopolitics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+  "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms"
+ ],
+ "headlines": [
+  "China voices concern over report CIA shares intelligence with AI firms"
+ ],
+ "cover": "China voices concern over report CIA briefs AI firms",
+ "share_for": "if you work at or sell to US AI labs",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+ "score": 8.006,
+ "figure": "",
+ "company": "CIA",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "CIA headquarters building",
+ "orgs": [
+  "CIA",
+  "Anthropic",
+  "OpenAI"
+ ],
+ "venue": "Central Intelligence Agency",
+ "logo_names": [],
+ "dek": "China objected to a Washington Post report that the CIA briefs US AI firms such as OpenAI and Anthropic on Chinese AI development.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The report, published Wednesday, cites one current and two former US officials.",
+ "supported": "6dfd1cfaa40d",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-09T07:27:20+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T11:30:05+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
+  "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms"
+ ],
+ "credit": "Photo: The Central Intelligence Agency, Public domain, via Wikimedia Commons",
+ "credit_file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The Central Intelligence Agency",
+  "licence": "Public domain",
+  "file": "OHB Cornerstone - Flickr - The Central Intelligence Agency.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:OHB_Cornerstone_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
+  "title": "OHB Cornerstone - Flickr - The Central Intelligence Agency",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T12:38:26+00:00",
+ "story": ""
+}

@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-09-format-explainer",
+ "kind": "data",
+ "format": "explainer",
+ "batch": "2026-12-09-format-explainer",
+ "n": 1,
+ "created": "2026-12-09T12:38:26+00:00",
+ "tier": "instagram",
+ "status": "queued",
+ "publish_after": "2026-12-09T12:38:26+00:00",
+ "cards": [
+  "cover.jpg",
+  "step1.jpg",
+  "step2.jpg",
+  "step3.jpg",
+  "step4.jpg",
+  "step5.jpg",
+  "sources.jpg"
+ ],
+ "caption": "How an ECB rate decision reaches your mortgage\n\nFrom the ECB's meeting room to your monthly payment, in four steps.\n\n1. The ECB sets the rate banks pay to borrow. The central bank lends money to banks and charges interest on it. When it changes that rate, short-term market rates move straight away.\n2. Banks then reset what they charge you. Lending and deposit rates are set by the banks, so they follow indirectly, not automatically.\n3. Variable-rate mortgages feel it first. About a quarter of euro-area mortgages are variable-rate. For those households, the ECB says, the rises and the later cuts were felt quickly.\n4. Fixed-rate mortgages move slowly. Many contracts fix the rate for long periods or for the whole contract, so the average rate households pay changes only gradually.\n5. The timing is not predictable. The ECB describes the whole process as having long, variable and uncertain time lags. How much of a decision reaches one mortgage depends on its type and its reset date.\n\nSource: European Central Bank; European Central Bank. Dates and links:\nEuropean Central Bank, Transmission mechanism of monetary policy, page read 2026-12-01: https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html\nEuropean Central Bank, Monetary policy transmission: from mortgage rates to consumption, published 2025-05-28: https://www.ecb.europa.eu/press/blog/date/2025/html/ecb.blog20250528~bd3c3b750a.en.html\n\nEach statement was checked against the text of these sources. It explains how things work; it is not advice or a forecast.\n\nWritten by AI from named sources.",
+ "urls": [],
+ "headlines": [
+  "How an ECB rate decision reaches your mortgage"
+ ],
+ "topic": "Explainer",
+ "story": "",
+ "alts": [
+  "Explainer: How an ECB rate decision reaches your mortgage.",
+  "The ECB sets the rate banks pay to borrow. The central bank lends money to banks and charges interest on it. When it changes that rate, short-term market rates move straight away.",
+  "Banks then reset what they charge you. Lending and deposit rates are set by the banks, so they follow indirectly, not automatically.",
+  "Variable-rate mortgages feel it first. About a quarter of euro-area mortgages are variable-rate. For those households, the ECB says, the rises and the later cuts were felt quickly.",
+  "Fixed-rate mortgages move slowly. Many contracts fix the rate for long periods or for the whole contract, so the average rate households pay changes only gradually.",
+  "The timing is not predictable. The ECB describes the whole process as having long, variable and uncertain time lags. How much of a decision reaches one mortgage depends on its type and its reset date.",
+  "Sources: European Central Bank; European Central Bank."
+ ],
+ "format_sources": [
+  {
+   "publisher": "European Central Bank",
+   "title": "Transmission mechanism of monetary policy",
+   "date": "2026-12-01",
+   "date_kind": "page read",
+   "url": "https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html"
+  },
+  {
+   "publisher": "European Central Bank",
+   "title": "Monetary policy transmission: from mortgage rates to consumption",
+   "date": "2025-05-28",
+   "date_kind": "published",
+   "url": "https://www.ecb.europa.eu/press/blog/date/2025/html/ecb.blog20250528~bd3c3b750a.en.html"
+  }
+ ],
+ "refs": []
+}

@@ -9,46 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates": {
-  "at": "2026-12-08T11:41:34+00:00",
-  "n": 2,
-  "why": "does not fit its slot"
- },
- "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly": {
-  "at": "2026-12-08T11:42:18+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.channelnewsasia.com/asia/indonesia-papua-riots-survivors-6637346": {
-  "at": "2026-12-08T12:16:30+00:00",
-  "n": 2,
-  "why": "repeats recent headline R12"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2741": {
-  "at": "2026-12-08T12:16:30+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['8'], x_post: numbers not in source ['8'], not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2740": {
-  "at": "2026-12-08T12:16:30+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['8'], x_post: numbers not in source ['8'], not relevant to the audience"
- },
- "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2737": {
-  "at": "2026-12-08T12:16:30+00:00",
-  "n": 1,
-  "why": "dek: numbers not in source ['8'], x_post: numbers not in source ['8'], not relevant to the audience"
- },
- "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026": {
-  "at": "2026-12-08T12:16:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/": {
-  "at": "2026-12-08T12:16:58+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html": {
   "at": "2026-12-08T12:51:11+00:00",
   "n": 3,
@@ -378,5 +338,25 @@
   "at": "2026-12-09T11:26:11+00:00",
   "n": 1,
   "why": "linkedin_post: numbers not in source ['9'], not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/article-trump-pressures-the-federal-reserve-to-lower-interest-rates-ahead-of/": {
+  "at": "2026-12-09T12:36:32+00:00",
+  "n": 2,
+  "why": "repeats recent headline R16"
+ },
+ "https://businessday.ng/news-2/article/nasarawa-revenue-service-intensifies-crackdown-on-illegal-roadblocks-after-project-launch/": {
+  "at": "2026-12-09T12:36:32+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.skysports.com/darts/news/12040/13621876/premier-league-darts-increased-to-10-players-with-new-format-revealed": {
+  "at": "2026-12-09T12:39:11+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC": {
+  "at": "2026-12-09T12:39:11+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

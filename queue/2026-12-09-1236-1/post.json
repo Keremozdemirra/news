@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-09-1236-1",
+ "batch": "2026-12-09-1236",
+ "n": 1,
+ "created": "2026-12-09T12:38:07+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Apple challenges EU's $2B music streaming fine at General Court\n\nApple · Politics\n\nApple says EU officials found no credible evidence that its App Store steering rules harmed streaming apps or users. The case concerns anti-steering rules that apply to music streaming services in the App Store.\n\nReported by The Wall Street Journal; CNA.\nFull article and sources: boardread.news/s/2026-12-09-1236-1\n\nSend this on if you publish apps on Apple's App Store.\n\n#apple #generalcourt #politics\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261209/p23#a261209p23"
+ ],
+ "links": [
+  "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046",
+  "https://www.techmeme.com/261209/p23#a261209p23"
+ ],
+ "headlines": [
+  "Apple challenges EU's $2B music streaming fine at General Court"
+ ],
+ "cover": "Apple challenges EU's $2B music fine at General Court",
+ "share_for": "if you publish apps on Apple's App Store",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.626,
+ "figure": "$2B",
+ "company": "Apple",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "iPhone App Store",
+ "orgs": [
+  "Apple",
+  "General Court"
+ ],
+ "venue": "General Court of the European Union",
+ "logo_names": [],
+ "dek": "Apple says EU officials found no credible evidence that its App Store steering rules harmed streaming apps or users.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The case concerns anti-steering rules that apply to music streaming services in the App Store.",
+ "supported": "b8ed8c1a121c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Wall Street Journal",
+  "CNA"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-09T11:32:24+00:00"
+  ],
+  [
+   "Wall Street Journal",
+   "2026-12-09T12:15:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.channelnewsasia.com/business/apple-challenges-astonishing-unprecedented-2-billion-eu-fine-in-spotify-case-6654046"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "story": "",
+ "published": "2026-12-09T12:38:09+00:00",
+ "photo_dropped": {
+  "file": "MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg' may show another sense of 'Apple'",
+   "photo 'MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg' shows nothing the headline or dek names",
+   "photo 'MacStore, Gran Plaza Mazatlán, 8 de julio de 2023.jpg' does not name the company the story is about"
+  ],
+  "at": "2026-12-09T12:38:15+00:00"
+ }
+}
