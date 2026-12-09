@@ -68,5 +68,73 @@
    ],
    "credit": "Photo: Paul Trafford, CC BY 2.0, via Wikimedia Commons. Edited"
   }
+ },
+ "2026-12-09-0640-1": {
+  "file": "2026-12-09-1431-trial-2026-12-09-0640-1/reel.mp4",
+  "lane": "trial",
+  "at": "2026-12-09T14:35:13+00:00",
+  "design": "d-a8facb91ca",
+  "info": {
+   "structure": "story",
+   "layout": "newsshort",
+   "seconds": 17.1,
+   "narrated": false,
+   "voice_plan": {
+    "score": 5.69,
+    "parts": {
+     "importance": 3.0,
+     "complexity": 0.69,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 11,
+    "voiced": false,
+    "why": "11 bigger stories today for the 2 voice(s) left"
+   },
+   "credits": [
+    "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Dwong33, CC0, via Wikimedia Commons",
+    "Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited",
+    "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited"
+   ],
+   "credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Dwong33, CC0, via Wikimedia Commons | Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons. Edited | Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons. Edited",
+   "beats": [
+    [
+     0.0,
+     3.0,
+     0
+    ],
+    [
+     3.0,
+     6.25,
+     1
+    ],
+    [
+     6.25,
+     10.5,
+     2
+    ],
+    [
+     10.5,
+     14.5,
+     3
+    ],
+    [
+     14.5,
+     17.1,
+     5
+    ]
+   ],
+   "beat_keys": [
+    "photo:pic0.jpg",
+    "photo:pic1.jpg",
+    "photo:pic2.jpg",
+    "photo:pic3.jpg",
+    "card:end"
+   ],
+   "silent_build": true
+  }
  }
 }

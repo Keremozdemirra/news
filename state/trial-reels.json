@@ -44,7 +44,7 @@
    "permalink": "https://www.instagram.com/reel/DgtEnuiBp7G/",
    "published": "2026-12-08T22:25:17+00:00",
    "metrics": {},
-   "metrics_at": "2026-12-09T06:11:38+00:00"
+   "metrics_at": "2026-12-09T14:35:19+00:00"
   },
   {
    "id": "2026-12-09-0611-trial-2026-12-08-2000-2",
@@ -61,7 +61,76 @@
    "mode": "normal",
    "media_id": "18381907651240579",
    "permalink": "https://www.instagram.com/reel/Dgt5-lvBlMp/",
-   "published": "2026-12-09T06:11:38+00:00"
+   "published": "2026-12-09T06:11:38+00:00",
+   "metrics": {},
+   "metrics_at": "2026-12-09T14:35:19+00:00"
+  },
+  {
+   "id": "2026-12-09-1431-trial-2026-12-09-0640-1",
+   "post": "2026-12-09-0640-1",
+   "built": "2026-12-09T14:31:35+00:00",
+   "narrated": false,
+   "voice_plan": {
+    "score": 5.69,
+    "parts": {
+     "importance": 3.0,
+     "complexity": 0.69,
+     "audience": 2.0
+    },
+    "threshold": 5.5,
+    "left": 2,
+    "late": false,
+    "rank": 11,
+    "voiced": false,
+    "why": "11 bigger stories today for the 2 voice(s) left"
+   },
+   "caption": "South Korea's ruling party seeks to impeach chief justice\n\nThe party targets Supreme Court Chief Justice Cho Hee-dae over cases tied to former president Yoon Suk Yeol's martial law declaration. An impeachment would be the first of a chief justice in more than four decades, Bloomberg reported.\n\nReported by CNA; Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0640-1\n\nSend this on if you follow South Korea's courts or its politics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+   "seconds": 17.1,
+   "gate_info": {
+    "layout": "newsshort",
+    "seconds": 17.1,
+    "narrated": false,
+    "beats": [
+     [
+      0.0,
+      3.0,
+      0
+     ],
+     [
+      3.0,
+      6.25,
+      1
+     ],
+     [
+      6.25,
+      10.5,
+      2
+     ],
+     [
+      10.5,
+      14.5,
+      3
+     ],
+     [
+      14.5,
+      17.1,
+      5
+     ]
+    ],
+    "beat_keys": [
+     "photo:pic0.jpg",
+     "photo:pic1.jpg",
+     "photo:pic2.jpg",
+     "photo:pic3.jpg",
+     "card:end"
+    ],
+    "silent_build": true
+   },
+   "attempted": "2026-12-09T14:35:19+00:00",
+   "mode": "normal",
+   "media_id": "17882309436567745",
+   "permalink": "https://www.instagram.com/reel/Dguzottv0Y1/",
+   "published": "2026-12-09T14:35:19+00:00"
   }
  ],
  "set_aside": {
