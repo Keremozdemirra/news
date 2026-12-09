@@ -107,8 +107,8 @@
   "title": "Donald Trump (29273256122) - Cropped (trimmed)",
   "source": "wikimedia-commons"
  },
- "status": "queued",
- "published": "2026-12-09T05:31:22+00:00",
+ "status": "published",
+ "published": "2026-12-09T07:32:32+00:00",
  "story": "",
  "qa": {
   "key": "0415a00f0598cd08008b36b8",
@@ -123,5 +123,24 @@
  },
  "publish_after": "2026-12-09T07:00:54+00:00",
  "slot_fill": true,
- "issue": 77
+ "issue": 77,
+ "photo_truth": {
+  "at": "2026-12-09T07:31:11+00:00",
+  "files": {
+   "Donald Trump (29273256122) - Cropped (trimmed).jpg": {
+    "file": "Donald Trump (29273256122) - Cropped (trimmed).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Gage Skidmore from Peoria, AZ, United States of America",
+    "licence": "CC BY 2.5",
+    "credit": "Photo: Gage Skidmore from Peoria, AZ, United States of America, CC BY 2.5, via Wikimedia Commons",
+    "sha1": "47ed6f37c5d025fbc625cc093cef6c8205267e5a",
+    "checked_at": "2026-12-09T07:31:11+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-09T07:31:11+00:00",
+ "media_id": "18103386719450304",
+ "permalink": "https://www.instagram.com/p/DguDJhilx6C/"
 }
