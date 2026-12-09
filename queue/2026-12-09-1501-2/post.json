@@ -128,5 +128,6 @@
   "error": "ModuleNotFoundError: No module named 'PIL'",
   "attempts": 0,
   "dry": true
- }
+ },
+ "issue": 79
 }
