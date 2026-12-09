@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-09-0414-1",
+ "batch": "2026-12-09-0414",
+ "n": 1,
+ "created": "2026-12-09T04:14:46+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "2027 Ferrari Luce, front left.jpg",
+   "credit": "Photo: Banhada, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Banhada",
+    "licence": "CC BY 4.0",
+    "file": "2027 Ferrari Luce, front left.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2027_Ferrari_Luce%2C_front_left.jpg",
+    "title": "2027 Ferrari Luce, front left",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Ferrari CEO says Luce EV launched in the wrong color\n\nFerrari · Business\n\nThe chief executive says Ferrari would have chosen \"darker, more elegant shades\" for the Luce. Ferrari unveiled the Luce in May to a fierce backlash from fans.\n\nReported by BBC; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0414-1\n\nSend this on if you follow luxury cars or EV launches.\n\n#ferrari #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/business/ferrari-ceo-admits-wrong-colour-used-for-launch-of-luce-ev-model"
+ ],
+ "headlines": [
+  "Ferrari CEO says Luce EV launched in the wrong color"
+ ],
+ "share_for": "if you follow luxury cars or EV launches",
+ "categories": [
+  "business"
+ ],
+ "topic": "Business",
+ "photo_file": "2027 Ferrari Luce, front left.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "2027 Ferrari Luce, front left.jpg",
+ "score": 8.426,
+ "figure": "",
+ "company": "Ferrari",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Ferrari Luce",
+ "orgs": [
+  "Ferrari"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The chief executive says Ferrari would have chosen \"darker, more elegant shades\" for the Luce.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Ferrari unveiled the Luce in May to a fierce backlash from fans.",
+ "supported": "d2ea037223b6",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-08T08:54:38+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-09T03:54:43+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+  "https://www.straitstimes.com/business/ferrari-ceo-admits-wrong-colour-used-for-launch-of-luce-ev-model"
+ ],
+ "credit": "Photo: Banhada, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "2027 Ferrari Luce, front left.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Banhada",
+  "licence": "CC BY 4.0",
+  "file": "2027 Ferrari Luce, front left.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2027_Ferrari_Luce%2C_front_left.jpg",
+  "title": "2027 Ferrari Luce, front left",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T04:14:46+00:00",
+ "story": ""
+}

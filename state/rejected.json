@@ -338,5 +338,10 @@
   "at": "2026-12-09T03:39:18+00:00",
   "n": 2,
   "why": "not relevant to the audience"
+ },
+ "http://www.boj.or.jp/en/paym/market/market2612.htm": {
+  "at": "2026-12-09T04:14:21+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

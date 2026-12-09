@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T12:51:41+00:00",
-   "checked": 10,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T13:24:45+00:00",
-   "checked": 11,
-   "held": 10,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T14:05:26+00:00",
    "checked": 10,
    "held": 4,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:13:58+00:00",
+   "checked": 8,
+   "held": 4,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:15:17+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://businessday.ng/politics/article/inec-trains-political-party-officials-ahead-of-2027-elections/",
-   "headline": "Nigeria's electoral commission begins training party officials for 2027 vote",
-   "claim": "C",
-   "text": "Nigeria's electoral commission trains party officials",
-   "why": "drops 'begins' and '2027' qualifiers",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
-   "headline": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
-   "claim": "C",
-   "text": "Iranian attacks target Fujairah ship-transfer hub",
-   "why": "drops 'over the weekend' timing qualifier",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "C",
-   "text": "Tata Sons explores stake sales before possible IPO",
-   "why": "drops 'by group firms', implying Tata Sons sells its own stake",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Canada's Competition Bureau gets court order to question GFL CEO under oath",
-   "claim": "C",
-   "text": "Competition Bureau gets order to question GFL CEO",
-   "why": "drops 'under oath' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-ai-market-selloff-healthy-development-bank-for-international/",
-   "headline": "Bank for International Settlements says AI market selloff is healthy",
-   "claim": "H",
-   "text": "Bank for International Settlements says AI market selloff is healthy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/spicejet-auditor-resigns-after-flagging-going-concern-uncertainty-and-gaps-in-financial-information-for-fy26-11796636498075.html",
-   "headline": "SpiceJet auditor resigns after going-concern warning",
-   "claim": "H",
-   "text": "SpiceJet auditor resigns after going-concern warning",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
    "headline": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
@@ -3762,6 +3710,56 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T03:39:02+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for cracking encryption",
+   "claim": "W",
+   "text": "Claude users researching encryption algorithms lose access to the chatbot for that work.",
+   "why": "Ban covers cracking research only, not all encryption research",
+   "verdict": "line dropped",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "US Treasury chief Bessent says Iran's economic collapse is accelerating",
+   "claim": "H",
+   "text": "US Treasury chief Bessent says Iran's economic collapse is accelerating",
+   "why": "Source says 'US', not Bessent, made the collapse claim",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+   "headline": "GIC, LIC set to lead anchor round in IPO of Oyo parent PRISM, sources say",
+   "claim": "H",
+   "text": "GIC, LIC set to lead anchor round in IPO of Oyo parent PRISM, sources say",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
+   "headline": "Australia's cyber and intelligence agencies investigate AI-fuelled hacks",
+   "claim": "H",
+   "text": "Australia's cyber and intelligence agencies investigate AI-fuelled hacks",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/",
+   "headline": "Russia buys deep-sea robots from Chinese maker with device patents",
+   "claim": "H",
+   "text": "The purchase widens Moscow's dual-use imports from China past drone parts and electronics, and the maker has patented underwater designs.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T04:13:58+00:00"
   }
  ]
 }
