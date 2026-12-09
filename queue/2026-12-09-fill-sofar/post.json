@@ -3,7 +3,7 @@
  "kind": "story",
  "created": "2026-12-09T11:21:40+00:00",
  "publish_after": "2026-12-09T11:21:40+00:00",
- "status": "queued",
+ "status": "published",
  "story": "story.jpg",
  "render_version": 6,
  "urls": [],
@@ -18,11 +18,21 @@
  "photo_of": "2026-12-09-0937-3",
  "qa": {
   "key": "f16232583b322b29de8ce776",
-  "verdict": "error",
+  "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-09T11:26:58+00:00",
-  "error": "ModuleNotFoundError: No module named 'PIL'",
-  "attempts": 0,
+  "at": "2026-12-09T11:30:34+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.015,
+  "attempts": 1,
   "dry": true
+ },
+ "attempted": "2026-12-09T11:31:19+00:00",
+ "published": "2026-12-09T11:31:19+00:00",
+ "media_id": "18173096017473485",
+ "fb_story": {
+  "id": "1207108118413617",
+  "url": "https://www.facebook.com/1207108118413617",
+  "at": "2026-12-09T11:32:02+00:00"
  }
 }
