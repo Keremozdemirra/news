@@ -33,3 +33,20 @@ class CorrectionReplies(unittest.TestCase):
             self.assertIn(("ig", "17"), calls)
             saved = json.loads((q / "p1" / "post.json").read_text())["corrections"]["abc"]
             self.assertTrue(all(saved[ch].get("removed") for ch in ("telegram", "threads", "instagram")))
+
+
+class OnlySomeCopies(unittest.TestCase):
+    """9 Dec 2026: the owner wanted Telegram 159 gone and its Threads and Bluesky copies kept."""
+    def test_only_the_named_platform_is_touched(self):
+        import tempfile, json, pathlib
+        from unittest import mock
+        from aidaily import withdraw, desk
+        with tempfile.TemporaryDirectory() as d:
+            q = pathlib.Path(d)
+            (q / "p1").mkdir()
+            post = {"id": "p1", "platforms": {"telegram": {"id": "159", "url": "https://t.me/x/159"},
+                                              "threads": {"id": "18", "url": "https://www.threads.com/@x/post/A"}}}
+            (q / "p1" / "post.json").write_text(json.dumps(post))
+            with mock.patch.object(desk, "QUEUE", q), mock.patch.object(withdraw, "short_of", return_value=""):
+                rows = withdraw.run("p1", only={"telegram"})
+            self.assertEqual([r[0] for r in rows], ["telegram"])
