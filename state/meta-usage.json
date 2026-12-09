@@ -1,17 +1,8 @@
 {
  "buc": {
-  "17841480765165673": [
+  "29123320047338956": [
    {
-    "type": "instagram",
-    "call_count": 1,
-    "total_cputime": 1,
-    "total_time": 1,
-    "estimated_time_to_regain_access": 0
-   }
-  ],
-  "1438204532703867": [
-   {
-    "type": "instagram",
+    "type": "threads",
     "call_count": 1,
     "total_cputime": 1,
     "total_time": 1,
@@ -19,7 +10,7 @@
    }
   ]
  },
- "updated": "2026-12-09T17:30:00+00:00",
+ "updated": "2026-12-09T18:05:55+00:00",
  "max_pct": 1,
  "history": [
   [
@@ -168,6 +159,10 @@
   ],
   [
    "2026-12-09T17:30+00:00",
+   1
+  ],
+  [
+   "2026-12-09T18:05+00:00",
    1
   ]
  ],
