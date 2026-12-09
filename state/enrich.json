@@ -1,30 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T10:36:35+00:00",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710",
-   "urls": [
-    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710"
-   ],
-   "facts": 2
-  },
-  {
-   "at": "2026-12-07T10:36:35+00:00",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain",
-   "urls": [
-    "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377154/hong-kong-police-probe-11-reports-unauthorised-hsbc-atm-withdrawals-britain"
-   ],
-   "facts": 0
-  },
-  {
-   "at": "2026-12-07T10:36:35+00:00",
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "urls": [
-    "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
-   ],
-   "facts": 4
-  },
-  {
    "at": "2026-12-07T11:11:15+00:00",
    "url": "https://www.techmeme.com/261207/p25#a261207p25",
    "urls": [
@@ -251,29 +227,7 @@
     "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
     "https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html"
    ],
-   "facts": 2,
-   "kept": [
-    {
-     "text": "Nvidia reported revenue of $96.22 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $46.74 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR Revenues CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 96221000000; year earlier 2025-04-28 to 2025-07-27 val 46743000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    },
-    {
-     "text": "Nvidia reported net income of $59.69 billion for the quarter ended Jul 26, 2026, in its 10-Q filed Aug 26, 2026, against $26.42 billion a year earlier.",
-     "label": "U.S. Securities and Exchange Commission (EDGAR)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-     "evidence": "SEC EDGAR NetIncomeLoss CIK0001045810 10-Q filed 2026-08-26: 2026-04-27 to 2026-07-26 val 59688000000; year earlier 2025-04-28 to 2025-07-27 val 26422000000",
-     "kind": "filing",
-     "data_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
-     "src": "sec",
-     "period": "2026-07-26"
-    }
-   ]
+   "facts": 2
   },
   {
    "at": "2026-12-08T10:57:11+00:00",
@@ -1382,6 +1336,49 @@
    "urls": [
     "https://www.channelnewsasia.com/business/hong-kong-passes-carried-interest-tax-break-hedge-funds-family-offices-6648856",
     "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-09T10:46:20+00:00",
+   "url": "https://www.techmeme.com/261209/p15#a261209p15",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+    "https://www.techmeme.com/261209/p15#a261209p15"
+   ],
+   "facts": 0,
+   "kept": []
+  },
+  {
+   "at": "2026-12-09T10:46:20+00:00",
+   "url": "https://www.axios.com/2026/12/09/aoc-senate-ai-populism-big-tech",
+   "urls": [
+    "https://www.axios.com/2026/12/09/aoc-senate-ai-populism-big-tech"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "Senator Warren and three Democratic colleagues asked FSOC chair Scott Bessent to open a formal investigation into financial stability risks from AI infrastructure borrowing.",
+     "label": "banking.senate.gov",
+     "url": "https://www.banking.senate.gov/newsroom/minority/warren-colleagues-press-fsoc-to-launch-probe-into-financial-stability-risks-of-ai-debt-bubble",
+     "evidence": "Senator Elizabeth Warren (D-Mass.), Ranking Member of the Senate Banking, Housing, and Urban Affairs Committee, led a group of her colleagues in pressing Scott Bessent, Chair of the Financial Stability Oversight Council (FSOC), to launch a formal investigation into growing financial stability risks posed by the more than $1 trillion in debt projected to be poured into artificial intelligence (AI) infrastructure buildouts.",
+     "kind": "release"
+    },
+    {
+     "text": "Senators Blumenthal, Smith and Van Hollen co-signed the letter with Warren, who is the committee's ranking member.",
+     "label": "banking.senate.gov",
+     "url": "https://www.banking.senate.gov/newsroom/minority/warren-colleagues-press-fsoc-to-launch-probe-into-financial-stability-risks-of-ai-debt-bubble",
+     "evidence": "Other signers of the letter include Senators Richard Blumenthal (D-CT), Tina Smith (D-MN), and Chris Van Hollen (D-MD). FSOC was established after the 2008 financial crisis to identify and respond to emerging threats to financial stability.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09T10:46:20+00:00",
+   "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
+   "urls": [
+    "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1"
    ],
    "facts": 0,
    "kept": []

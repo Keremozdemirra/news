@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-09-1053-1",
+ "batch": "2026-12-09-1053",
+ "n": 1,
+ "created": "2026-12-09T10:53:21+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Mason Mount scores as Manchester United draw with RB Leipzig\n\nManchester United, Mason Mount · Sport\n\nMason Mount scored United's only goal as the club held on for a Champions League draw against RB Leipzig. Mauricio Pochettino started Mount in the lineup for the match.\n\nEarlier on BoardRead: BoardRead's 5th report on Manchester United in seven days. On 8 Dec: Manchester United fan group says no Carrington protest before Leipzig game.\n\nReported by CBS Sports.\nFull article and sources: boardread.news/s/2026-12-09-1053-1\n\nSend this on if you follow Manchester United or RB Leipzig.\n\n#manchesterunited #masonmount #sport\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cbssports.com/soccer/news/mason-mount-shines-manchester-united-hold-on-champions-league-draw-vs-rb-leipzig/"
+ ],
+ "links": [
+  "https://www.cbssports.com/soccer/news/mason-mount-shines-manchester-united-hold-on-champions-league-draw-vs-rb-leipzig/"
+ ],
+ "headlines": [
+  "Mason Mount scores as Manchester United draw with RB Leipzig"
+ ],
+ "cover": "Mount scores as Manchester United draw with RB Leipzig",
+ "share_for": "if you follow Manchester United or RB Leipzig",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 7.139,
+ "figure": "",
+ "company": "Manchester United",
+ "ticker": null,
+ "person": "Mason Mount",
+ "person_role": "English footballer, Manchester United midfielder",
+ "image_query": "",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Mason Mount scored United's only goal as the club held on for a Champions League draw against RB Leipzig.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Mauricio Pochettino started Mount in the lineup for the match. Mount was effective in it, CBS Sports wrote.",
+ "supported": "eb9055f300f5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CBS Sports"
+ ],
+ "coverage": [
+  [
+   "CBS Sports",
+   "2026-12-08T23:53:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-08-1551-2/",
+  "ref": "2026-12-08-1551-2",
+  "text": "BoardRead's 5th report on Manchester United in seven days. On 8 Dec: Manchester United fan group says no Carrington protest before Leipzig game."
+ },
+ "source_urls": [
+  "https://www.cbssports.com/soccer/news/mason-mount-shines-manchester-united-hold-on-champions-league-draw-vs-rb-leipzig/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T10:53:21+00:00",
+ "story": "",
+ "photo_dropped": {
+  "file": "Manchester United old trafford Ank Kumar 01.jpg",
+  "kind": "company",
+  "why": [
+   "photo 'Manchester United old trafford Ank Kumar 01.jpg' does not show football"
+  ],
+  "at": "2026-12-09T10:53:30+00:00"
+ },
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

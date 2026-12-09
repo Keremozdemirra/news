@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T20:38:41+00:00",
-   "checked": 5,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T20:39:26+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T21:15:06+00:00",
    "checked": 7,
    "held": 1,
@@ -1199,51 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T10:49:39+00:00",
+   "checked": 4,
+   "held": 1,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T10:51:44+00:00",
+   "checked": 3,
+   "held": 1,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
-   "headline": "Meta makes its Muse AI assistant available in the European Union",
-   "claim": "H",
-   "text": "The rollout extends Meta's competition with OpenAI and Google outside the US, and the European Commission says Meta told it beforehand.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T18:23:08+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs",
-   "headline": "Nvidia investor sues board over reinstating Jensen Huang as CEO",
-   "claim": "H",
-   "text": "Nvidia investor sues board over reinstating Jensen Huang as CEO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T18:23:08+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "headline": "Kalshi asks Supreme Court to let lower courts revisit sports markets case",
-   "claim": "H",
-   "text": "Kalshi asks Supreme Court to let lower courts revisit sports markets case",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T18:23:08+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p42#a261207p42",
-   "headline": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "claim": "H",
-   "text": "Verizon agrees to buy broadband operator Fidium for about $6.5 billion",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T18:23:08+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-news-reports-6618316",
-   "headline": "Nvidia, Microsoft and OpenAI are forming an AI agent consortium",
-   "claim": "H",
-   "text": "The group aims to let users exchange data between different AI agents, which could make the technology easier to adopt and manage.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T18:23:08+00:00"
-  },
   {
    "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
    "headline": "Kalshi asks Supreme Court to delay sports prediction markets case",
@@ -3759,6 +3717,49 @@
    "text": "Supreme Court weighs Trump deportations to countries with no ties",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T10:14:04+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/german-far-right-appoints-all-male-cabinet-for-new-saxony-anhalt-government_6799201_4.html",
+   "headline": "Saxony-Anhalt's far-right AfD government names an all-male cabinet",
+   "claim": "S1",
+   "text": "Saxony-Anhalt could draw big, socially conservative German-born families and become a difficult place for many immigrants, according to The New York Times.",
+   "why": "source says 'hostile environment'; copy softens to 'difficult place'",
+   "verdict": "line dropped",
+   "at": "2026-12-09T10:49:39+00:00"
+  },
+  {
+   "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+   "headline": "Houthi strike on Riyadh's Kingdom Tower injures 13",
+   "claim": "H",
+   "text": "A Houthi projectile hit the Riyadh skyscraper early Wednesday, the third strike on a major tower in the Saudi capital within a week, civil defence said.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T10:49:39+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data",
+   "headline": "Meta loses EU court challenge to privacy order on ad targeting",
+   "claim": "H",
+   "text": "Meta loses EU court challenge to privacy order on ad targeting",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T10:49:39+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/german-far-right-appoints-all-male-cabinet-for-new-saxony-anhalt-government_6799201_4.html",
+   "headline": "Saxony-Anhalt's far-right AfD government names an all-male cabinet",
+   "claim": "H",
+   "text": "The new state government includes defectors from the Christian Democrats and former members of a neo-Nazi group, all set on carrying out the AfD platform.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T10:49:39+00:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
+   "headline": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
+   "claim": "H",
+   "text": "Uganda beat Jersey by 32 runs in Cricket World Cup Qualifier Play-off",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T10:51:44+00:00"
   }
  ]
 }
