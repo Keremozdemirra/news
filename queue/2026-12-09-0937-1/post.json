@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-09-0937-1",
+ "batch": "2026-12-09-0937",
+ "n": 1,
+ "created": "2026-12-09T09:37:56+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "North Korea fires multiple ballistic missiles off east coast\n\nSouth Korea's military said the launches came from the Pyongyang area and flew toward the Sea of Japan on Wednesday. The tests were the first known weapons tests by Pyongyang in about a month, and they came during a flurry of regional diplomacy.\n\nReported by The Japan Times; Al Jazeera; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0937-1\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+  "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+  "https://www.straitstimes.com/asia/east-asia/north-korea-fires-at-least-one-unidentified-projectile-seoul",
+  "https://www.straitstimes.com/asia/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says"
+ ],
+ "headlines": [
+  "North Korea fires multiple ballistic missiles off east coast"
+ ],
+ "categories": [
+  "launch"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.183,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "South Korea's military",
+  "Japan"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "South Korea's military said the launches came from the Pyongyang area and flew toward the Sea of Japan on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The tests were the first known weapons tests by Pyongyang in about a month, and they came during a flurry of regional diplomacy.",
+ "supported": "30a54d0bb4ee",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Japan Times",
+  "Al Jazeera",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-09T07:43:46+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-09T08:33:43+00:00"
+  ],
+  [
+   "The Japan Times",
+   "2026-12-09T08:49:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+  "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+  "https://www.straitstimes.com/asia/east-asia/north-korea-fires-at-least-one-unidentified-projectile-seoul",
+  "https://www.straitstimes.com/asia/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T09:37:56+00:00",
+ "story": ""
+}

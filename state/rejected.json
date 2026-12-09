@@ -9,11 +9,6 @@
   "n": 3,
   "why": "not relevant to the audience"
  },
- "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/": {
-  "at": "2026-12-08T09:15:50+00:00",
-  "n": 6,
-  "why": "repeats recent headline R14"
- },
  "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win": {
   "at": "2026-12-08T09:50:28+00:00",
   "n": 1,
@@ -356,6 +351,11 @@
  },
  "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss": {
   "at": "2026-12-09T09:03:01+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/articles/2026-12-09/what-to-expect-from-the-next-congress-on-nvidia-iran-tariffs-and-more": {
+  "at": "2026-12-09T09:37:43+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  }

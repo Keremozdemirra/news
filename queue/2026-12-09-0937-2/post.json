@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-09-0937-2",
+ "batch": "2026-12-09-0937",
+ "n": 2,
+ "created": "2026-12-09T09:37:56+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "British-Iranian man charged with spying on Foreign Office staff for Iran\n\nForeign Office · Politics\n\nSiavash Rastinifard, 45, of Borehamwood is charged over alleged help to Iranian intelligence between May 2025 and March 2026.\n\nReported by Financial Times; The Guardian; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-0937-2\n\nSend this on if you work with the UK Foreign Office.\n\n#foreignoffice #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/british-iranian-national-charged-in-uk-with-spying-for-tehran",
+  "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
+  "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran"
+ ],
+ "headlines": [
+  "British-Iranian man charged with spying on Foreign Office staff for Iran"
+ ],
+ "share_for": "if you work with the UK Foreign Office",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.938,
+ "figure": "",
+ "company": "Foreign Office",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Foreign Office King Charles Street",
+ "orgs": [
+  "Metropolitan Police",
+  "Foreign Office"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Siavash Rastinifard, 45, of Borehamwood is charged over alleged help to Iranian intelligence between May 2025 and March 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "ae2a3d8fae62",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-09T08:16:52+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T08:20:02+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-09T09:09:44+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "d",
+    "i": 0,
+    "at": 21,
+    "s": "45",
+    "quote": "… 45 …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "short": true,
+ "source_urls": [
+  "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
+  "https://www.bloomberg.com/news/articles/2026-12-09/british-iranian-national-charged-in-uk-with-spying-for-tehran",
+  "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}
