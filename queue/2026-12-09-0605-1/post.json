@@ -146,6 +146,13 @@
    "url": "https://t.me/boardread/164",
    "at": "2026-12-09T07:01:02+00:00",
    "format": "photo"
+  },
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n47vhqkkug2z",
+   "url": "https://bsky.app/profile/boardread.news/post/3n47vhqkkug2z",
+   "at": "2026-12-09T08:00:49+00:00",
+   "format": "image",
+   "alt": "Trump aide Natalie Harp emails Fed governors to demand rate cuts"
   }
  }
 }
