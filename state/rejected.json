@@ -305,8 +305,13 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1": {
-  "at": "2026-12-08T22:53:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot"
+  "at": "2026-12-09T00:08:15+00:00",
+  "n": 2,
+  "why": "an allegation with no response from the accused in any source: held, does not fit its slot"
+ },
+ "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html": {
+  "at": "2026-12-09T00:08:15+00:00",
+  "n": 2,
+  "why": "does not fit its slot, not relevant to the audience"
  }
 }

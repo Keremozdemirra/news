@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T08:05:27+00:00",
-   "checked": 1,
-   "held": 1,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T08:38:22+00:00",
-   "checked": 7,
-   "held": 6,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T08:39:29+00:00",
    "checked": 1,
    "held": 1,
@@ -1199,52 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:06:48+00:00",
+   "checked": 7,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T00:08:51+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-   "headline": "Malaysia starts second repatriation round of Myanmar nationals",
-   "claim": "H",
-   "text": "The operation covers only Myanmar nationals who finished sentences for immigration offenses and were held at depots, coming weeks after a UN court genocide ruling.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans",
-   "headline": "Asian companies in finance, entertainment and factories report cyberattacks",
-   "claim": "H",
-   "text": "Asian companies in finance, entertainment and factories report cyberattacks",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p20#a261207p20",
-   "headline": "Asset managers hire specialists to revamp sites for AI tools",
-   "claim": "H",
-   "text": "Fund groups such as BlackRock and Vanguard want to draw traffic as consumers increasingly turn to new technology for financial advice.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/ntt-data-overseas-data-center-financing/",
-   "headline": "NTT seeks investors for overseas data centers, targets 3 gigawatts",
-   "claim": "H",
-   "text": "Japan's biggest data center operator wants equity and debt backers to compete in AI infrastructure and plans a project-financed U.S. facility.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/",
-   "headline": "Japan plans age checks for children on social media",
-   "claim": "H",
-   "text": "Japan plans age checks for children on social media",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T09:28:30+00:00"
-  },
   {
    "url": "https://www.lemonde.fr/en/international/article/2026/12/07/us-says-downed-f-16-incorrectly-targeted-by-own-side_6797089_4.html",
    "headline": "US says its own aircraft incorrectly targeted F-16 near Hormuz",
@@ -3769,6 +3726,48 @@
    "text": "S&P 500 falls 1% Monday for a second straight decline",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-08T23:28:56+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/us-senate-blocks-bid-to-stop-trumps-saudi-nuclear-deal",
+   "headline": "US Senate rejects bid to block Saudi nuclear deal",
+   "claim": "S1",
+   "text": "Democrats warned that the agreement could set a dangerous precedent and weaken decades of work to stop nuclear weapons from spreading.",
+   "why": "source says would set, copy says could set",
+   "verdict": "line dropped",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/us-senate-blocks-bid-to-stop-trumps-saudi-nuclear-deal",
+   "headline": "US Senate rejects bid to block Saudi nuclear deal",
+   "claim": "H",
+   "text": "US Senate rejects bid to block Saudi nuclear deal",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://fortune.com/2026/12/08/ex-anthropic-mirendil-behnam-neyshabur-recursive-self-improvement-science/",
+   "headline": "Mirendil CEO Neyshabur says one researcher built the lab's first model",
+   "claim": "H",
+   "text": "Mirendil CEO Neyshabur says one researcher built the lab's first model",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "headline": "S&P 500 falls 1% on Monday, second straight drop",
+   "claim": "H",
+   "text": "S&P 500 falls 1% on Monday, second straight drop",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T00:06:48+00:00"
+  },
+  {
+   "url": "https://www.smh.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+   "headline": "ASX falls as Woolworths shares drop",
+   "claim": "H",
+   "text": "Woolworths shares slumped after a cyber breach, while big tech stocks weighed on Wall Street and kept trading uncertain.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T00:06:48+00:00"
   }
  ]
 }

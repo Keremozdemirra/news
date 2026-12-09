@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-09-0008-1",
+ "batch": "2026-12-09-0008",
+ "n": 1,
+ "created": "2026-12-09T00:08:32+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Microsoft campus, ice and slush.jpg",
+   "credit": "Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jeff Wilcox from Seattle, WA, USA",
+    "licence": "CC BY 2.0",
+    "file": "Microsoft campus, ice and slush.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Microsoft_campus%2C_ice_and_slush.jpg",
+    "title": "Microsoft campus, ice and slush",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Microsoft adds GTA VI to Xbox Cloud Gaming on select Samsung smart TVs\n\nMicrosoft · Business\n\nDay-one sales reached 32.5 million copies, according to IGN, which calls it the biggest launch in entertainment history. Demand for the game has made PS5 and Xbox Series X and S consoles hard to find on store shelves.\n\nReported by The Verge; IGN.\nFull article and sources: boardread.news/s/2026-12-09-0008-1\n\n#microsoft #samsung #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261208/p58#a261208p58"
+ ],
+ "links": [
+  "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
+  "https://www.techmeme.com/261208/p58#a261208p58",
+  "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"
+ ],
+ "headlines": [
+  "Microsoft adds GTA VI to Xbox Cloud Gaming on select Samsung smart TVs"
+ ],
+ "cover": "Microsoft adds GTA VI cloud play on select Samsung TVs",
+ "categories": [
+  "news"
+ ],
+ "topic": "Business",
+ "photo_file": "Microsoft campus, ice and slush.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Microsoft campus, ice and slush.jpg",
+ "score": 8.11,
+ "figure": "",
+ "company": "Microsoft",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Samsung smart TV",
+ "orgs": [
+  "Microsoft",
+  "Samsung",
+  "Sony"
+ ],
+ "venue": "",
+ "logo_names": [
+  "Microsoft",
+  "Samsung"
+ ],
+ "dek": "Players can stream the game through Xbox Cloud Gaming without owning an Xbox console.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Day-one sales reached 32.5 million copies, according to IGN, which calls it the biggest launch in entertainment history. Millions of players are exploring the game's fictional Florida. Demand for the game has made PS5 and Xbox Series X and S consoles hard to find on store shelves. Sony has resorted to posting preorders for refurbished PS5s.",
+ "supported": "ed9e69c00f13",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "IGN"
+ ],
+ "coverage": [
+  [
+   "The Verge",
+   "2026-12-08T18:34:24+00:00"
+  ],
+  [
+   "IGN",
+   "2026-12-08T18:51:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 22,
+    "s": "32.5 million",
+    "quote": "… as day-one sales alone were a staggering 32.5 million copies …",
+    "outlet": "IGN",
+    "url": "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
+  "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"
+ ],
+ "credit": "Photo: Jeff Wilcox from Seattle, WA, USA, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Microsoft campus, ice and slush.jpg",
+ "logo_meta": [
+  {
+   "name": "Microsoft",
+   "file": "Microsoft logo (2012).svg",
+   "licence": "Public domain",
+   "creator": "Microsoft Corporation — Jason Wells",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_%282012%29.svg",
+   "retrieved": "2026-12-09"
+  },
+  {
+   "name": "Samsung",
+   "file": "Samsung wordmark.svg",
+   "licence": "Public domain",
+   "creator": "Samsung",
+   "source": "public-domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+   "retrieved": "2026-12-09"
+  }
+ ],
+ "photo_meta": {
+  "creator": "Jeff Wilcox from Seattle, WA, USA",
+  "licence": "CC BY 2.0",
+  "file": "Microsoft campus, ice and slush.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Microsoft_campus%2C_ice_and_slush.jpg",
+  "title": "Microsoft campus, ice and slush",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T00:08:32+00:00",
+ "story": ""
+}
