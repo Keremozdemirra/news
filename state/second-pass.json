@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T14:05:26+00:00",
-   "checked": 10,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T14:39:20+00:00",
-   "checked": 11,
-   "held": 5,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T15:15:16+00:00",
    "checked": 11,
    "held": 2,
@@ -1199,33 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:19:38+00:00",
+   "checked": 3,
+   "held": 2,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T04:20:11+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows",
-   "headline": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
-   "claim": "H",
-   "text": "Iranian attacks target Fujairah ship-transfer hub over the weekend",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "headline": "Vietnam favors a $919 million Trump Tower project in Hanoi",
-   "claim": "H",
-   "text": "Vietnam favors a $919 million Trump Tower project in Hanoi",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/news/tata-sons-ipo-tata-steel-tata-motors-tata-power-report-reveals-which-companies-could-cash-in-on-listing-11796646262675.html",
-   "headline": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "claim": "H",
-   "text": "Tata Sons explores stake sales by group firms before a possible IPO",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T13:06:22+00:00"
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
    "headline": "US stock futures waver",
@@ -3760,6 +3736,31 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T04:13:58+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans use of Claude for research into cracking encryption",
+   "claim": "S3",
+   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called his work with Claude “quite sci-fi to actually have in hand.”",
+   "why": "Different event from the headline's ban; not about the policy.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T04:19:38+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Bessent says Iran's economic collapse is accelerating",
+   "claim": "H",
+   "text": "Bessent says Iran's economic collapse is accelerating",
+   "why": "Source attributes 'acceleration phase' to the US, not Bessent.",
+   "at": "2026-12-09T04:19:38+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump's nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T04:19:38+00:00"
   }
  ]
 }
