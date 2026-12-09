@@ -837,10 +837,11 @@ def assemble(tmp, beats, captions, wav, total, out_mp4, hidden=()):
 READ_PER_WORD = 0.25   # about 1 second per 4 words, the owner's rule for a text beat
 MIN_READ = 2.5         # and never shorter than this
 HEAD_SECONDS, END_SECONDS = 3.0, 2.6
+MAX_READ = 5.0         # no picture stays longer (videogate.MAX_HOLD): a text beat of more than 20 words is read a little faster rather than held
 
 
 def read_seconds(text):
-    return max(MIN_READ, len(text.split()) * READ_PER_WORD)
+    return min(MAX_READ, max(MIN_READ, len(text.split()) * READ_PER_WORD))
 
 
 def read_layer(text, step="", label=""):

@@ -233,6 +233,13 @@ class Upload(unittest.TestCase):
 
 
 class Run(Choice):
+    def setUp(self):
+        super().setUp()
+        from aidaily import videogate
+        gate = mock.patch.object(videogate, "check", return_value=[])  # the renders here write three bytes, not video: the gate has tests/test_videogate.py
+        gate.start()
+        self.addCleanup(gate.stop)
+
     def render(self, p, out, **kw):
         Path(out).write_bytes(b"mp4")
         return Path(out), CREDIT
@@ -244,6 +251,15 @@ class Run(Choice):
         rec = SH._state()["attempted"]["a"]
         self.assertEqual(rec["url"], "https://youtube.com/shorts/vid1")
         self.assertEqual(SH.due(), (False, "spacing"))
+
+    def test_a_video_the_gate_refuses_is_set_aside_and_never_uploaded(self):
+        from aidaily import videogate
+        self.good()
+        with mock.patch.dict("os.environ", ENV), mock.patch.object(CV, "audit_file", return_value=[]), \
+                mock.patch.object(videogate, "check", return_value=["one picture holds 20.0 s"]):
+            self.assertIsNone(SH.run(Fake(), render=self.render))
+        self.assertIn("a", SH._state()["refused"][f"{desk.now():%Y-%m-%d}"])     # set aside for today, the run did not stop
+        self.assertNotIn("attempted", SH._state())                                # nothing was marked or uploaded
 
     def test_failed_upload_is_never_retried(self):
         self.good()

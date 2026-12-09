@@ -997,6 +997,23 @@ def run(http=_http, render=build):
                 spec = CV.audit_file(mp4, "reel") if Path(mp4).stat().st_size else ["empty file"]
                 if spec:
                     raise ValueError("; ".join(spec))
+                from . import videogate
+                rebuild = None
+                if post and render is build and autoshort_wanted(job) and job["structure"] != "replay":
+                    def rebuild(post=post, out=out, job=job):  # the registry entry is gone: a fresh build, not the shared file
+                        from . import autoshort as AS
+                        info2 = {"structure": job["structure"]}
+                        mp4_, credit_ = AS.build(post, out, structure=job["structure"], avoid=last_layout, info=info2)
+                        return mp4_, dict(info2, credit=credit_)
+                try:
+                    mp4_g, info_g = videogate.guard("short", post["id"] if post else job["key"], mp4, info, rebuild)
+                except videogate.Refused as e:
+                    if post:
+                        raise PostRefused("video gate: " + "; ".join(e.reasons)[:200]) from e
+                    raise ValueError("video gate: " + "; ".join(e.reasons)[:200]) from e
+                if info_g is not info:  # rebuilt: the new file and the facts of the new build
+                    mp4, info = mp4_g, info_g
+                    credit = info.get("credit") or credit
                 gate = qa_gate(job, post, mp4)
                 if gate:
                     raise ValueError("qa gate: " + gate)

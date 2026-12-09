@@ -153,6 +153,7 @@ class GateSkip(Tmp):
                 _m.patch.object(SH, "plan_jobs", side_effect=jobs), _m.patch.object(SH, "access_token", return_value="t"), \
                 _m.patch.object(SH, "build_plain", side_effect=CV.GateFail("empty band 20%")), \
                 _m.patch.object(CV, "audit_file", return_value=[]), _m.patch.object(SH, "metadata_job", return_value={"snippet": {"title": "t"}}), \
+                _m.patch("aidaily.videogate.check", return_value=[]), \
                 _m.patch.object(SH, "upload", side_effect=lambda *a, **k: (uploads.append(1), f"v{len(uploads)}")[1]):
             for _ in range(4):
                 self.assertTrue(SH.run(object(), render=render))

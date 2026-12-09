@@ -328,12 +328,41 @@ class SharedAndCounted(unittest.TestCase):
             (media / "x" / "short.mp4").write_bytes(b"v")
             with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state):
                 A.register("p1", "x/short.mp4", {"narrated": False}, lane="short")
-                with mock.patch.object(A, "VIDEO_DESIGN", "next"):
+                with mock.patch.object(A, "VIDEO_DESIGN", "d-next"):
                     self.assertIsNone(A.shared("p1"))
                     self.assertEqual(A.uploaded_shorts(), [])
                 desk._save(state / "built-videos.json", {"p2": {"file": "x/short.mp4", "lane": "short", "at": desk.now().isoformat(timespec="seconds")}})
                 self.assertIsNone(A.shared("p2"))            # a record from before designs were stamped
                 self.assertEqual(A.uploaded_shorts(), [])
+
+    def test_the_design_stamp_follows_the_source_files_that_draw_the_video(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            for name in A.DESIGN_FILES:
+                (root / name).write_text(f"# {name}\n")
+            first = A.design_stamp(root)
+            self.assertEqual(first, A.design_stamp(root))                      # the same files, the same stamp
+            self.assertRegex(first, r"^d-[0-9a-f]{10}$")
+            (root / "newsshort.py").write_text("# newsshort.py\nWORDMARK_TOP = 62\n")
+            self.assertNotEqual(first, A.design_stamp(root))                   # a change to the look makes every older file stale
+            self.assertNotEqual(A.design_stamp(root, ("newsshort.py",)), A.design_stamp(root, ("autoshort.py",)))
+        self.assertEqual(A.VIDEO_DESIGN, A.design_stamp())                    # computed from the real files at import
+        for name in ("newsshort.py", "autoshort.py", "briefmotion.py", "cardvideo.py"):
+            self.assertTrue((Path(A.__file__).parent / name).exists(), name)  # a renamed module would silently drop out of the stamp
+
+    def test_a_refused_video_is_dropped_from_the_registry(self):
+        from aidaily import desk
+        with tempfile.TemporaryDirectory() as t:
+            media, state = Path(t) / "media", Path(t) / "state"
+            (media / "x").mkdir(parents=True)
+            state.mkdir()
+            (media / "x" / "short.mp4").write_bytes(b"v")
+            with mock.patch.object(desk, "MEDIA", media), mock.patch.object(desk, "STATE", state):
+                A.register("p1", "x/short.mp4", {"narrated": True, "beats": [(0, 3, 0)], "beat_keys": ["photo:a.jpg"], "silent_build": False})
+                self.assertEqual(A.shared("p1")[1]["beat_keys"], ["photo:a.jpg"])   # the gate gets the beat plan of a shared file
+                self.assertTrue(A.unregister("p1"))
+                self.assertIsNone(A.shared("p1"))
+                self.assertFalse(A.unregister("p1"))
 
     def test_credits_that_run_out_are_written_for_the_health_check_and_the_video_goes_silent(self):
         from aidaily import desk, voice
