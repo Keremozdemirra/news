@@ -120,5 +120,22 @@
  "held": [
   "photo of Olivér Várhelyi, but the story names Commissioner Várhelyi",
   "context: context numbers not in the primary text ['75']"
- ]
+ ],
+ "photo_truth": {
+  "at": "2026-12-09T23:54:58+00:00",
+  "files": {
+   "P060002-42133 (cropped).jpg": {
+    "file": "P060002-42133 (cropped).jpg",
+    "ok": true,
+    "why": "",
+    "creator": "European Commission (Christophe Licoppe)",
+    "licence": "CC BY 4.0",
+    "credit": "Photo: European Commission (Christophe Licoppe), CC BY 4.0, via Wikimedia Commons",
+    "sha1": "88a3b4b961eee1831d13785099186e5a39517bde",
+    "checked_at": "2026-12-09T23:54:58+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "reaudits": 1
 }
