@@ -16,7 +16,7 @@
  "active": {
   "trial-unavailable": "Trial unavailable, posting normal Reels: Meta refused trial_params since 2026-12-08T20:14 UTC (POST 17841480765165673/media: HTTP 400: {\"error\":{\"message\":\"Application does not have permission fo). Trial Reels need roughly 200 followers. The lane tries trial again on 2026-12-15T22:25 UTC and returns to it when accepted.",
   "strong-story-held": "22 strong stories are held and nothing on the story is out: 2026-12-08-1625-1 (11.1) 'SEC proposes broker-dealer financial responsibility rules for crypto a': site page held back: empty body; 2026-12-08-2035-1 (10.6) 'Steven Cheung to leave White House communications job': visual gate: ink within 72 px of the left edge: 46 px at x 67 to 69, y 826 to 841; visual gate: empty band 30% of the canvas deep; 2026-12-09-1427-1 (10.6) \"Israel's Eisenkot gets coalition deal with ultra-Orthodox party\": visual gate: empty band 25% of the canvas deep; and 19 more.",
-  "silent-shorts": "No YouTube Short has been uploaded today (it is 19:51 UTC).",
-  "quality-drift": "Writer quality drift on 2026-12-09: the voice gate rejects 11% of the writer's output (55 of 491) against 3% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 75}"
+  "silent-shorts": "No YouTube Short has been uploaded today (it is 20:13 UTC).",
+  "quality-drift": "Writer quality drift on 2026-12-09: the voice gate rejects 11% of the writer's output (57 of 501) against 3% over the previous 7 days. Writers that day: {'claude-sonnet-5-5': 77}"
  }
 }
