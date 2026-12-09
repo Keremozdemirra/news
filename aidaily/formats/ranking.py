@@ -173,7 +173,8 @@ def build(ds, label=None):
     rows = rows_of(ds)
     label = label or f"{_dm(ds['read'])} {ds['read'][:4]}"
     pic = FB.pick(subjects(ds, rows), ds["title"], f"{ds['kicker']} \u00b7 {label}")
-    slides = [("cover", cover(ds, rows, label, pic)), ("list", listing(ds, rows, label, pic)), ("sources", sources(ds, rows, label, pic))]
+    _, a, b = FB.photos(subjects(ds, rows), ds["title"], f"{ds['kicker']} \u00b7 {label}", pic, 3)
+    slides = [("cover", cover(ds, rows, label, pic)), ("list", listing(ds, rows, label, a)), ("sources", sources(ds, rows, label, b))]
     alts = [f"{ds['title']}. Number one: {rows[0]['name']}, {_shown(rows[0], ds)}.",
             "; ".join(f"{i}. {r['name']} {_shown(r, ds)}" for i, r in enumerate(rows, 1)) + ".",
             "Sources: " + "; ".join(f"{r['name']}, {r['source']['publisher']} {r['source']['date']}" for r in rows) + "."]

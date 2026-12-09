@@ -228,6 +228,14 @@ PAGE = "Intro\nThe central bank — charges interest.\nThe central bank charges 
 TODAY = date(2026, 12, 1)
 
 
+def assert_no_photo_twice_in_a_row(case, slides):
+    """The owner, 9 Dec 2026: one ECB photo on slides 2, 4 and 5 of an explainer. No two slides in a row show the same photo."""
+    import re as _re
+    srcs = [set(_re.findall(r'<img data-photo[^>]*?src="([^"]+)"', html)) for _, html in slides]
+    for i in range(1, len(srcs)):
+        case.assertFalse(srcs[i] & srcs[i - 1], f"slides {i} and {i + 1} show the same photo")
+
+
 class Lesson(unittest.TestCase):
     def test_every_statement_found_in_its_source_passes(self):
         lesson.verify(LESSON, TODAY, fake({"https://ecb.example/p": PAGE}))
@@ -266,6 +274,7 @@ class Lesson(unittest.TestCase):
             built = lesson.build(l, TODAY, fake({}))
             self.assertTrue(built["slides"][-1][0] == "sources")
             self.assertIn("Source: ", built["caption"])
+            assert_no_photo_twice_in_a_row(self, built["slides"])
 
     def test_one_lesson_per_iso_week_in_file_order(self):
         ls = [{"kind": "guide", "id": str(i)} for i in range(3)]
@@ -366,14 +375,16 @@ class Schedule(unittest.TestCase):
 
 
 class FullBleed(unittest.TestCase):
-    """The weekly carousels are photo-led in the system of the feed covers and the stories: every slide carries its subject's
-    photo, none is type on a flat ground, and the foot keeps the desk's 72 px margin."""
+    """The weekly carousels are photo-led in the system of the feed covers and the stories: the cover carries its subject's
+    photo, the inner slides another photo of it or none (never the photo of the slide before, 9 Dec 2026), and the foot keeps
+    the desk's 72 px margin."""
 
-    def test_every_slide_of_a_ranking_carries_the_photo_and_its_credit(self):
+    def test_a_slide_with_a_photo_carries_its_credit_and_one_without_carries_none(self):
         for name, html in ranking.build(DS)["slides"]:
-            self.assertIn("data-photo", html, name)
-            self.assertIn("Archive photo from before this event", html, name)
-            self.assertIn("Test Author", html, name)
+            has = "<img data-photo" in html
+            self.assertEqual("Archive photo from before this event" in html, has, name)
+            self.assertEqual("Test Author" in html, has, name)
+        self.assertIn("<img data-photo", dict(ranking.build(DS)["slides"])["cover"])
 
     def test_the_cover_is_the_feed_cover_with_the_format_in_its_label(self):
         cover = dict(ranking.build(DS)["slides"])["cover"]
@@ -422,6 +433,29 @@ class FullBleed(unittest.TestCase):
         got = FB.inner_pic({"person": "A B", "venue": "Parliament"}, "h", "Quote", person)
         self.assertEqual(got[1]["kind"], "scene")
         self.assertIs(FB.inner_pic({"person": "A B"}, "h", "Quote", person), person)
+
+    def test_with_one_photo_only_the_cover_carries_it(self):
+        pic = ({"headline": "h"}, dict(ASSETS, file="a.jpg"))
+        with mock.patch.object(FB, "pick", side_effect=FB.NoPhoto("none")):
+            got = FB.photos({"venue": "ECB"}, "h", "l", pic, 7)
+        self.assertIs(got[0], pic)
+        self.assertTrue(all(a is None for _, a in got[1:]))
+        self.assertTrue(FB.no_repeat(got))
+        html = FB.stage(*got[1], FB.head("Heading", 60), "Explainer \u00b7 1 of 5", spread=True)
+        self.assertNotIn("<img data-photo", html)
+
+    def test_other_photos_take_turns_and_never_stand_side_by_side(self):
+        pic = ({"headline": "h"}, dict(ASSETS, file="a.jpg"))
+        other = ({"headline": "h"}, dict(ASSETS, file="b.jpg"))
+        with mock.patch.object(FB, "pick", return_value=other):
+            got = FB.photos({"venue": "ECB"}, "h", "l", pic, 7)
+        self.assertEqual([a["file"] for _, a in got], ["a.jpg", "b.jpg"] * 3 + ["a.jpg"])
+        self.assertTrue(FB.no_repeat(got))
+        self.assertFalse(FB.no_repeat([pic, pic]))
+
+    def test_every_carousel_format_keeps_its_photos_apart(self):
+        built = ranking.build(DS)
+        assert_no_photo_twice_in_a_row(self, built["slides"])
 
     def test_lessons_name_the_institution_they_explain(self):
         self.assertEqual(lesson.subject({"title": "How an ECB rate decision reaches you"})["venue"], "European Central Bank")

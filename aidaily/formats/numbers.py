@@ -115,8 +115,8 @@ def build(d):
     cap += ["", f'Source: {d["publisher"]}, {_day(d["date"])}, {d["url"]}', "Figures and lines are printed in the source article.", "",
             "Written by AI from named sources."]
     pic = FB.pick(d["subject"], d["headline"], label(d))
-    inner = FB.inner_pic(d["subject"], d["headline"], label(d), pic)
-    return {"slides": [("cover", cover(d, pic)), ("figures", figures(d, inner)), ("source", source(d, inner))], "caption": "\n".join(cap),
+    _, a, b = FB.photos(d["subject"], d["headline"], label(d), pic, 3)
+    return {"slides": [("cover", cover(d, pic)), ("figures", figures(d, a)), ("source", source(d, b))], "caption": "\n".join(cap),
             "headline": f'By the numbers: {d["headline"]}', "alts": [f'By the numbers: {", ".join(x["figure"] for x in d["figures"])}.',
             "; ".join(f'{x["figure"]}: {x["clause"]}' for x in d["figures"]), f'Source: {d["publisher"]}, {_day(d["date"])}.'],
             "sources": [{"publisher": d["publisher"], "url": d["url"], "date": d["date"]}], "topic": "By the numbers"}

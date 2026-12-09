@@ -4,7 +4,8 @@ top left, the credit and boardread.news at the foot. No accent colour, no plate,
 
   cover()   the feed cover itself (cards.plate_cover), with the format's name in the label: the company's logo stands
             beside its person, the credit says "Archive photo" and ", edited" when the photo is cropped.
-  stage()   an inner slide: the same photo under a longer fade, the slide's rows set on it from the foot upward.
+  stage()   an inner slide: a photo under a longer fade, the slide's rows set on it from the foot upward; with no photo,
+            the rows on the dark field. photos() decides which: never the same photo on two slides in a row.
   pick()    the subject's photo through the desk's own picker (templates.assets: wire and handout files, edited
             composites, namesakes, other faces and licences other than public domain, CC0 and CC BY are refused there).
 
@@ -102,6 +103,41 @@ def stage(story, a, body, label, clear=520, foot="", spread=False):
     """An inner slide, 1080x1350: the photo in a band above `clear` (card px), a fade from there down, the label and `body`
     set from the foot upward. body is markup in the helpers' type; it is scaled down as one block when it does not fit
     (templates.SHRINK), so nothing is cut and no band of the slide stands empty. spread: the body fills the column."""
+    if not a:  # no photo: this slide's picture would repeat the one before it (photos()); the type on the dark field, from the top
+        pics, washes, credit, clear = "", "", "", cards.MY + 84
+    else:
+        pics, washes, credit, clear = _bleed(story, a, clear)
+    mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{cards.MY}px">{T.e(T.BRAND["name"])}</div>'
+    cr = f'<div class="cr c-foot fdcr" data-credit>{T.e(credit)}</div>' if credit else ""
+    foot_row = (f'<div class="fdrow" style="margin-top:{FOOT_PAD}px">{cr}<span class="fdsite c-foot" data-text>{T.e(foot or T.domain())}</span></div>')
+    top = f'<div class="fdtop c-meta" data-text>{T.e(label)}</div>'
+    if spread and not a:  # on the dark field the type grows into the room the photo held, so no band of the slide stands empty
+        inner = (f'{top}<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column">'
+                 f'<div data-grow style="flex:1;min-height:0;display:flex;flex-direction:column">{body}</div></div>')
+    elif spread:
+        inner = f'{top}<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column">{body}</div>'
+    else:
+        inner = f'<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end">{top}{body}</div>'
+    block = (f'<div class="col fd" style="left:{MX}px;right:{MX}px;top:{clear + 8}px;bottom:{MB}px;color:{WHITE}">{inner}{foot_row}</div>')
+    html = cards.page(pics + washes + mark + block, H, BG)
+    return html.replace("</body>", (GROW if not a else "") + T.SHRINK + "</body>", 1)
+
+
+# A slide with no photo: its type is zoomed up (to 1.6x at most) until the empty spacers in it (flex-grown divs with no text)
+# and the room under the last row are down to 120 px (rows that share the column by flex are measured at their own height), so the slide reads as type set for the whole frame and not as a photo slide with its photo missing.
+GROW = """<script>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{document.querySelectorAll('[data-grow]').forEach(b=>{
+const fg=d=>parseFloat(getComputedStyle(d).flexGrow)>0;
+const gaps=[...b.querySelectorAll('div')].filter(d=>!d.textContent.trim()&&!d.querySelector('img')&&fg(d));
+const rows=[...b.children].filter(k=>k.textContent.trim()&&fg(k)),was=rows.map(k=>k.style.flexGrow);rows.forEach(k=>k.style.flexGrow=0);
+const over=()=>b.scrollHeight>b.clientHeight+1;
+const free=()=>gaps.reduce((a,g)=>a+g.getBoundingClientRect().height,0)+b.getBoundingClientRect().bottom-[...b.children].pop().getBoundingClientRect().bottom;
+let z=1;while(z<1.6&&free()>120&&!over()){z+=0.02;b.style.zoom=z}
+while(z>1&&over()){z-=0.02;b.style.zoom=z}
+rows.forEach((k,i)=>k.style.flexGrow=was[i])})})</script>"""
+
+
+def _bleed(story, a, clear):
+    """(photo markup, washes, credit, top of the type) of an inner slide that has a photo."""
     pics, solid, lowered = _photo_band(a, clear)
     clear = solid - 110
     credit = credit_text(story, a)
@@ -111,17 +147,7 @@ def stage(story, a, body, label, clear=520, foot="", spread=False):
               f'<div style="position:absolute;left:0;right:0;top:{solid - 300}px;height:300px;background:linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,.4) 40%,'
               f'rgba(0,0,0,.82) 75%,rgba(0,0,0,.94) 100%)"></div>'
               f'<div style="position:absolute;left:0;right:0;top:{solid}px;bottom:0;background:rgba(0,0,0,.94)"></div>')
-    mark = f'<div class="fdmark c-meta" data-text style="left:{MX}px;top:{cards.MY}px">{T.e(T.BRAND["name"])}</div>'
-    cr = f'<div class="cr c-foot fdcr" data-credit>{T.e(credit)}</div>' if credit else ""
-    foot_row = (f'<div class="fdrow" style="margin-top:{FOOT_PAD}px">{cr}<span class="fdsite c-foot" data-text>{T.e(foot or T.domain())}</span></div>')
-    top = f'<div class="fdtop c-meta" data-text>{T.e(label)}</div>'
-    if spread:
-        inner = f'{top}<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column">{body}</div>'
-    else:
-        inner = f'<div data-shrink style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end">{top}{body}</div>'
-    block = (f'<div class="col fd" style="left:{MX}px;right:{MX}px;top:{clear + 8}px;bottom:{MB}px;color:{WHITE}">{inner}{foot_row}</div>')
-    html = cards.page(pics + washes + mark + block, H, BG)
-    return html.replace("</body>", T.SHRINK + "</body>", 1)
+    return pics, washes, credit, clear
 
 
 # type of the bodies: Libre Franklin 800 for headlines and figures, 500 for notes
@@ -153,6 +179,39 @@ def spec_of(post):
     """The photo subject of a published post: the fields its own cover was picked from (the person, company, venue, picture
     query, and the file the post already carries), so a card of the format shows the picture of the story it comes from."""
     return {k: post[k] for k in SPEC_KEYS if post.get(k)}
+
+
+def photos(specs, headline, label, pic, n):
+    """The picture of each of a carousel's n slides, the cover's (`pic`) first. No photo is ever on two slides in a row (the owner,
+    9 Dec 2026: one ECB photo on five slides of an explainer): other licensed photos of the subject, or of the place a portrait's
+    story names, take turns with the cover's; with no second photo the inner slides carry none ((story, None): type on the dark field)."""
+    pool, used = [pic], [pic[1].get("file", "")]
+    tries = []
+    for spec in ([specs] if isinstance(specs, dict) else list(specs)):
+        place = {k: spec[k] for k in ("venue", "image_query", "topic") if spec.get(k)}
+        if place.get("venue") or place.get("image_query"):
+            tries.append(place)
+        tries.append(spec)
+    for spec in tries:
+        if len(pool) >= min(n, 3):
+            break
+        try:
+            more = pick(spec, headline, label, avoid=list(used))
+        except NoPhoto:
+            continue
+        f = more[1].get("file", "")
+        if f and f not in used:
+            pool.append(more)
+            used.append(f)
+    if len(pool) == 1:
+        return [pic] + [(pic[0], None)] * (n - 1)
+    return [pool[i % len(pool)] for i in range(n)]
+
+
+def no_repeat(pics):
+    """True when no two slides in a row show the same photo file."""
+    files = [p[1].get("file") if p[1] else None for p in pics]
+    return all(not (a and a == b) for a, b in zip(files, files[1:]))
 
 
 def inner_pic(spec, headline, label, pic):

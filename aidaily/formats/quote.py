@@ -81,7 +81,7 @@ def build(c):
            f'Source: {c["publisher"]}, {_day(c["date"])}, {c["url"]}', "The quote is word for word from the source article.", "",
            "Written by AI from named sources."]
     pic = FB.pick(c["subject"], c["headline"], "Quote")
-    inner = FB.inner_pic(c["subject"], c["headline"], "Quote", pic)
+    inner = FB.photos(c["subject"], c["headline"], "Quote", pic, 2)[1]
     return {"slides": [("quote", card(c, pic)), ("context", context(c, inner))], "caption": "\n".join(cap), "headline": f'{c["person"]}: {c["quote"][:70]}',
             "alts": [f'Quote card: “{c["quote"]}”, {c["person"]}, {c["role"]}.', f'The paragraph the quote comes from, in {c["publisher"]}.'],
             "sources": [{"publisher": c["publisher"], "url": c["url"], "date": c["date"]}], "topic": "Quote"}

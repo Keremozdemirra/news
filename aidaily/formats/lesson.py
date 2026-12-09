@@ -137,7 +137,9 @@ def build(lesson, today, fetch=None):
     """verify(), then {'slides', 'caption', 'headline', 'alts', 'sources', 'topic'}."""
     l = verify(lesson, today, fetch)
     pic = FB.pick(subject(l), l["title"], label(l))
-    slides = [("cover", cover(l, pic))] + [(f"step{i}", step(l, i, pic)) for i in range(1, len(l["slides"]) + 1)] + [("sources", sources(l, today, pic))]
+    n = len(l["slides"])
+    pics = FB.photos(subject(l), l["title"], label(l), pic, n + 2)
+    slides = [("cover", cover(l, pic))] + [(f"step{i}", step(l, i, pics[i])) for i in range(1, n + 1)] + [("sources", sources(l, today, pics[n + 1]))]
     cap = [l["title"], "", l["lede"], ""]
     for i, sl in enumerate(l["slides"], 1):
         cap.append(f"{i}. {sl['heading']} {sl['body']}")
