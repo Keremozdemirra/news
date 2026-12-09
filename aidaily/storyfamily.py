@@ -47,10 +47,10 @@ def _fit(text, steps):
     return T._scale(re.sub(r"<[^>]+>", " ", text), steps)
 
 
-def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zoom=1.0, align="flex-end", extra="", kind=None, scale=1.0):
+def stage(body, *, label="", foot="", photo="", credit="", pos=None, top=120, zoom=1.0, align="flex-end", extra="", kind=None, scale=1.0, roomy=False):
     """The 1080x1920 frame. body fills the column between y 360 and the foot row (which ends at y 1620); it is shrunk
     as one block when it would not fit (templates.SHRINK)."""
-    layer = storycover.photo_layer(photo, pos, top, zoom, kind, scale) if photo else ""
+    layer = storycover.photo_layer(photo, pos, top, zoom, kind, scale, roomy) if photo else ""
     washes = ('<div style="position:absolute;left:0;right:0;top:0;height:700px;background:linear-gradient(to bottom,rgba(0,0,0,.84) 0%,'
               'rgba(0,0,0,.62) 40%,rgba(0,0,0,0) 100%)"></div>'
               '<div style="position:absolute;left:0;right:0;bottom:0;height:1500px;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,'
@@ -112,8 +112,9 @@ def _rows(items, size, num_size, gap, fill=False):
 
 def story_list(title, headlines, label, foot=T.CTA_ARTICLES, lead_photo="", lead_credit="", kicker="Briefing", lead_kind=""):
     """A numbered list. With a lead photo it is the front page: the photo full bleed at the top, the lead big, the rest under it.
-    lead_kind "person" says the photo is of a person (the post's photo_kind): a portrait is then set smaller, from y 330, so its face
-    ends above the rows. Any other photo, tall or not, covers the frame and the rows lie on its fade. Without a photo the title is
+    lead_kind "person" says the photo is of a person (the post's photo_kind): a portrait runs full bleed, or the frame's width when it
+    has too few pixels for that, with its head between the wordmark and y 900, above the rows; only when its head would not fit there
+    is it set smaller, from y 330. Any other photo, tall or not, covers the frame and the rows lie on its fade. Without a photo the title is
     set large and the rows share the frame."""
     n = len(headlines)
     if lead_photo and n >= 3:
@@ -128,7 +129,7 @@ def story_list(title, headlines, label, foot=T.CTA_ARTICLES, lead_photo="", lead
                 f'{_head(t(lead), lead_px, lh=1.04, track=-0.025)}</div>'
                 f'<div style="margin-top:{22 if small else 34}px">{_rows(rest, size, 36 if small else 40, 12 if small else 17)}</div>')
         return stage(body, label=label, foot=foot, photo=lead_photo, credit=lead_credit, top=330 if small else 120,
-                     scale=0.66 if small else 1.0, kind="person" if person else None)
+                     scale=0.66 if small else 1.0, kind="person" if person else None, roomy=True)
     size = 66 if n <= 3 else 54 if n == 4 else 46
     body = (_head(title, 132 if n <= 3 else 124, lh=0.98) + f'<div style="margin-top:40px;flex:1;display:flex;flex-direction:column">'
             f'{_rows(list(enumerate(headlines, 1)), size, 62, 0, fill=True)}</div>')

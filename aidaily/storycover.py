@@ -56,6 +56,7 @@ def scene_crop(uri):
     return (f"{x}% 100%", 1.55) if top < 0.7 * bottom else (f"{x}% 50%", 1.0)
 
 
+CHIN_LIMIT = 900  # y the chin of a portrait run full width may reach: the list's kicker and rows start lower
 MAX_UPSCALE = 1.15  # a photo is never drawn more than this many times its own pixels: beyond it the frame reads as soft
 FRAME_W, FRAME_H = 1080, 1920
 # the ground under a photo that does not reach every edge. It is the photo's own colour at 10% brightness, so it reads as black
@@ -98,7 +99,7 @@ def _floating(uri, kind, pos, left, top, width, feather_sides, feather_top, grou
             + f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;top:{top}px;left:{left}px;width:{width}px;height:auto;{mask}">')
 
 
-def _portrait_cover(uri, dims, top, scale, kind):
+def _portrait_cover(uri, dims, top, scale, kind, roomy=False):
     """A tall portrait that is set smaller so its face ends above the rows can run full bleed instead, when its pixels cover the
     frame within MAX_UPSCALE and the head, drawn that large, still lies between the wordmark and where the old, smaller setting
     ended its chin. The head is the one the gate measures: the face's centre, 0.65 of its width above and below. None when it does not fit
@@ -107,8 +108,15 @@ def _portrait_cover(uri, dims, top, scale, kind):
         return None
     w, h = dims
     k = max(FRAME_W / w, FRAME_H / h)
-    if k > MAX_UPSCALE:
+    covers = k <= MAX_UPSCALE
+    if not covers and not roomy:
         return None
+    if not covers:
+        # too few pixels to cover 1920 px: the frame's width instead, its foot melting into black. Set at 0.66 width with black
+        # sides, a portrait read as a small framed picture (the owner: "the photo is small", Zelensky, 9 Dec 2026)
+        k = FRAME_W / w
+        if k > MAX_UPSCALE:
+            return None
     face = focus.detect_face(unquote(urlparse(uri).path), dims, widest=1.0)
     if not face:
         return None
@@ -116,18 +124,28 @@ def _portrait_cover(uri, dims, top, scale, kind):
     half = 0.65 * hw * w  # half the head's height in source pixels
     old = FRAME_W * scale / w
     chin_max = top + (fy * h + half) * old
+    if roomy:  # a list: its type starts low, so the head may be drawn larger
+        chin_max = max(chin_max, CHIN_LIMIT)
     head_min = min(top + (fy * h - half) * old, WORDMARK_TOP + 80)
     drawn_h = h * k
-    oy = max(-(drawn_h - FRAME_H), min(0, head_min - (fy * h - half) * k))
+    if covers:
+        oy = max(-(drawn_h - FRAME_H), min(0, head_min - (fy * h - half) * k))
+    else:
+        oy = head_min - (fy * h - half) * k
     chin, head = oy + (fy * h + half) * k, oy + (fy * h - half) * k
-    if chin > chin_max or head < head_min:
+    if chin > chin_max or head < head_min - 0.5:
         return None
     ox = max(FRAME_W - w * k, min(0, FRAME_W / 2 - fx * w * k))
-    return (f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;left:{ox:.1f}px;top:{oy:.1f}px;'
-            f'width:{w * k:.1f}px;height:{drawn_h:.1f}px">')
+    img = (f'<img data-bleed data-photo data-kind="{kind}" src="{uri}" style="position:absolute;left:{ox:.1f}px;top:{oy:.1f}px;'
+           f'width:{w * k:.1f}px;height:{drawn_h:.1f}px')
+    if covers:
+        return img + '">'
+    fade_top = "transparent 0,#000 220px" if oy > 0 else "#000 0"
+    mask = f"linear-gradient(to bottom,{fade_top},#000 calc(100% - 320px),transparent 100%)"
+    return GROUND.format(uri=uri, pos="50% 30%") + img + f';-webkit-mask-image:{mask}">'
 
 
-def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
+def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0, roomy=False):
     """The photo as the bottom layer of a 1080x1920 story, sharp. A photo with enough pixels covers all 1920 px, cropped (the owner's
     look: a full-bleed photo and a black fade). A portrait that would show a face the size of the screen is set at `scale` of
     the frame's width from `top` down, its sides melting into black. A photo too small to cover the frame within MAX_UPSCALE is
@@ -140,7 +158,7 @@ def photo_layer(photo_uri, pos=None, top=0, zoom=1.0, kind=None, scale=1.0):
     pos = pos or T._story_pos(photo_uri, 1080, 1920, True)
     tall = _tall(photo_uri)
     if tall and scale != 1.0:  # a tight portrait: sized so the face ends above the rows
-        full = _portrait_cover(photo_uri, dims, top, scale, kind)
+        full = _portrait_cover(photo_uri, dims, top, scale, kind, roomy)
         if full:
             return full
         width = round(FRAME_W * scale)

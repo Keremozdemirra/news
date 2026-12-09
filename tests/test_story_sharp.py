@@ -49,6 +49,19 @@ class SharpPhoto(unittest.TestCase):
         self.assertIn("width:713px", html)
         self.assertIn("brightness(.1)", html)
 
+    def test_a_list_portrait_too_short_to_cover_runs_the_frame_width_not_a_small_framed_picture(self):
+        # Zelensky, 1252 x 1664, 9 Dec 2026: 1.154x to cover, so it was set at 713 px with black round it ("the photo is small")
+        from unittest import mock
+        with mock.patch.object(storycover.focus, "detect_face", return_value=(0.5, 0.2, 0.16)):
+            html = layer((1252, 1664), kind="person", top=330, scale=0.66, roomy=True)
+            self.assertIn("width:1080.0px", html)
+            self.assertIn("mask-image", html)
+            top = float(re.search(r"top:(-?[\d.]+)px", html.split("data-photo")[1]).group(1))
+            head = top + (0.2 * 1664 - 0.65 * 0.16 * 1252) * 1080 / 1252
+            self.assertGreaterEqual(head, storycover.WORDMARK_TOP + 79)
+            # a company file sets its name high on the photo, so there the portrait stays small
+            self.assertIn("width:713px", layer((1252, 1664), kind="person", top=330, scale=0.66))
+
     def test_a_cached_copy_narrower_than_the_offered_one_is_fetched_again(self):
         from aidaily import entities
         with tempfile.TemporaryDirectory() as d:
