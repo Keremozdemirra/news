@@ -133,7 +133,13 @@
    "id": "159",
    "url": "https://t.me/boardread/159",
    "at": "2026-12-08T21:00:45+00:00",
-   "format": "photo"
+   "format": "photo",
+   "removed": "2026-12-09T08:40:13+00:00",
+   "removal_check": {
+    "verdict": "unconfirmed",
+    "detail": "permalink HTTP 200 (a login wall cannot tell live from deleted)",
+    "at": "2026-12-09T08:40:13+00:00"
+   }
   }
  },
  "metrics": {
