@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T23:39:12+00:00",
-   "checked": 6,
-   "held": 2,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T23:40:33+00:00",
-   "checked": 2,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T00:09:39+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,104 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T13:49:06+00:00",
+   "checked": 10,
+   "held": 8,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T13:49:47+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
-   "headline": "TransNusa plans five weekly Bali-Darwin flights on China-built C909 jet",
-   "claim": "S2",
-   "text": "The direct route links the resort island with Darwin, capital of Australia's Northern Territory.",
-   "why": "source says route 'would connect' (planned); copy states it as existing",
-   "verdict": "line dropped",
-   "at": "2026-12-08T08:44:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/pakistan-to-raise-471-million-from-first-overseas-rupee-bond",
-   "headline": "Pakistan plans first overseas rupee bond sale to raise 130 billion rupees",
-   "claim": "C",
-   "text": "Pakistan plans 130 billion rupee overseas bond sale",
-   "why": "drops 'first', so the sale is no longer shown as first",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T08:44:49+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/modi-s-parliament-expansion-could-widen-election-funding-gap",
-   "headline": "Modi's expansion of India's parliament could raise opposition election costs",
-   "claim": "C",
-   "text": "Modi's parliament expansion could cost opposition more",
-   "why": "drops 'election', broadening the claim to any opposition cost",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T08:44:49+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261208/p2#a261208p2",
-   "headline": "State Department shuts payment system SHIFTS after breach, sources say",
-   "claim": "H",
-   "text": "State Department shuts payment system SHIFTS after breach, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T08:44:49+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users",
-   "headline": "NHN Payco says breach exposed personal data of about 6 million users",
-   "claim": "H",
-   "text": "NHN Payco says breach exposed personal data of about 6 million users",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T08:44:49+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261207/p66#a261207p66",
-   "headline": "Some Nvidia board members weigh further delay to quarterly filing, sources say",
-   "claim": "H",
-   "text": "Some Nvidia board members weigh further delay to quarterly filing, sources say",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T08:44:49+00:00"
-  },
-  {
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/08/us-removes-iran-linked-tankers-from-sanctions-list/",
-   "headline": "US lifts sanctions on tankers linked to Iran",
-   "claim": "H",
-   "text": "US lifts sanctions on tankers linked to Iran",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T08:44:49+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-   "headline": "Australian police arrest 40-year-old man on suspicion of spying for China",
-   "claim": "C",
-   "text": "Australia arrests man on suspicion of spying for China",
-   "why": "Says Australia arrests; sources say Australian police did.",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T09:15:10+00:00"
-  },
-  {
-   "url": "https://www.livemint.com/companies/start-ups/firstclub-in-early-talks-to-raise-100-mn-at-700-mn-valuation-appoints-avendus-11796714253515.html",
-   "headline": "FirstClub explores $100 million raise at $700 million valuation",
-   "claim": "C",
-   "text": "FirstClub explores $100 million raise at $700 million",
-   "why": "Drops 'valuation', so $700 million reads as the raise amount.",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T09:15:10+00:00"
-  },
-  {
-   "url": "https://www.techmeme.com/261208/p2#a261208p2",
-   "headline": "State Department shuts down SHIFTS payment system after breach, sources say",
-   "claim": "H",
-   "text": "The intrusion, found about two weeks earlier, hit an unclassified system US embassies worldwide use for payments and may affect other federal agencies.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T09:15:10+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users",
-   "headline": "NHN Payco says breach exposed personal data of about 6 million users",
-   "claim": "H",
-   "text": "The South Korean payments firm says login IDs, passwords, payment passwords and card details were not compromised in the incident.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T09:15:10+00:00"
-  },
   {
    "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
    "headline": "Suno plans to label AI music by human effort",
@@ -3761,6 +3666,97 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T13:17:02+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
+   "headline": "Australia fines TikTok £184,000 in first penalty under social media ban",
+   "claim": "C",
+   "text": "Australia fines TikTok £184,000 under social media ban",
+   "why": "drops 'first' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
+   "headline": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
+   "claim": "C",
+   "text": "Philippine court orders arrest of Senator Legarda",
+   "why": "drops 'on plunder charges' qualifier from headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p19#a261209p19",
+   "headline": "EU General Court rules against Meta",
+   "claim": "C",
+   "text": "EU court rules against Meta over ad privacy order",
+   "why": "adds 'over ad privacy order' not in headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
+   "headline": "Australia fines TikTok £184,000 in first penalty under social media ban",
+   "claim": "H",
+   "text": "Australia fines TikTok £184,000 in first penalty under social media ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+   "headline": "Houthi attack damages Riyadh's Kingdom Tower, 13 injured",
+   "claim": "H",
+   "text": "Houthi attack damages Riyadh's Kingdom Tower, 13 injured",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
+   "headline": "Israel's Eisenkot strikes deal with United Torah Judaism party",
+   "claim": "H",
+   "text": "Israel's Eisenkot strikes deal with United Torah Judaism party",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
+   "headline": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
+   "claim": "H",
+   "text": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
+   "headline": "Hong Kong passes Bill with tax breaks for hedge funds",
+   "claim": "H",
+   "text": "Hong Kong passes Bill with tax breaks for hedge funds",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+   "headline": "Piper Sandler cuts Robinhood price target to $110",
+   "claim": "H",
+   "text": "Piper Sandler cuts Robinhood price target to $110",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787",
+   "headline": "Kubilius addresses ASD Brussels Conference 2026",
+   "claim": "H",
+   "text": "Kubilius addresses ASD Brussels Conference 2026",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p19#a261209p19",
+   "headline": "EU General Court rules against Meta",
+   "claim": "H",
+   "text": "EU General Court rules against Meta",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T13:49:06+00:00"
   }
  ]
 }

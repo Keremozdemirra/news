@@ -353,5 +353,10 @@
   "at": "2026-12-09T13:18:05+00:00",
   "n": 2,
   "why": "repeats recent headline R9"
+ },
+ "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
+  "at": "2026-12-09T13:49:29+00:00",
+  "n": 2,
+  "why": "headline: title case headline, not relevant to the audience"
  }
 }
