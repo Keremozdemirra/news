@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-09-1856-1",
+ "batch": "2026-12-09-1856",
+ "n": 1,
+ "created": "2026-12-09T18:56:10+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Asic finds debt collectors pursue Australian borrowers at their workplaces\n\nAsic · Business\n\nIn another case, a borrower's balance grew by nearly $10,000 despite years of repayments. Cost of living pressures are expected to push more borrowers toward harmful collection practices, the regulator warns.\n\nReported by The Guardian; ABC News Australia; The Sydney Morning Herald.\nFull article and sources: boardread.news/s/2026-12-09-1856-1\n\nSend this on if you lend or collect debts in Australia.\n\n#asic #business #companies\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986",
+  "https://www.smh.com.au/business/consumer-affairs/frankly-disturbed-debt-collectors-harassing-vulnerable-australians-20261210-p61l0o.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+  "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders"
+ ],
+ "headlines": [
+  "Asic finds debt collectors pursue Australian borrowers at their workplaces"
+ ],
+ "share_for": "if you lend or collect debts in Australia",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.861,
+ "figure": "",
+ "company": "Asic",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Asic"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "One collector threatened to sell a borrower's car although the borrower was living in it, the corporate regulator says.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "In one regional town, a collector repeatedly phoned a borrower's workplace and nearby businesses to leave messages, though it had the borrower's contact details. In another case, a borrower's balance grew by nearly $10,000 despite years of repayments. Asic found collectors pursuing debts they cannot always prove are owed. Cost of living pressures are expected to push more borrowers toward harmful collection practices, the regulator warns.",
+ "supported": "75df25dc95d5",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Guardian",
+  "ABC News Australia",
+  "The Sydney Morning Herald"
+ ],
+ "coverage": [
+  [
+   "ABC News Australia",
+   "2026-12-09T18:00:00+00:00"
+  ],
+  [
+   "The Sydney Morning Herald",
+   "2026-12-09T18:00:00+00:00"
+  ],
+  [
+   "The Guardian",
+   "2026-12-09T18:00:05+00:00"
+  ]
+ ],
+ "so_what_pass": "no",
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 215,
+    "s": "$10,000",
+    "quote": "… borrower’s outstanding balance grow by nearly $10,000 despite making repayments for years.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
+  "https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986",
+  "https://www.smh.com.au/business/consumer-affairs/frankly-disturbed-debt-collectors-harassing-vulnerable-australians-20261210-p61l0o.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T18:56:10+00:00",
+ "story": ""
+}

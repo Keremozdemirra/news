@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-09-1856-3",
+ "batch": "2026-12-09-1856",
+ "n": 3,
+ "created": "2026-12-09T18:56:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "My Brilliant Career leads 2027 AACTA nominations with 16 in television\n\nNetflix · Culture\n\nEverest drama Tenzing, directed by Australian Jennifer Peedom, leads film with 16 nominations, ahead of horror film Leviticus with 14. Netflix's adaptation of Miles Franklin's classic took the most nominations across all television categories at the 2027 Australian Academy of Cinema and Television Arts awards.\n\nReported by ABC News Australia; The Guardian.\nFull article and sources: boardread.news/s/2026-12-09-1856-3\n\n#netflix #entertainment #culture\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414"
+ ],
+ "links": [
+  "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414",
+  "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027"
+ ],
+ "headlines": [
+  "My Brilliant Career leads 2027 AACTA nominations with 16 in television"
+ ],
+ "categories": [
+  "news"
+ ],
+ "topic": "Culture",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.111,
+ "figure": "16",
+ "company": "Netflix",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Mount Everest",
+ "orgs": [
+  "Netflix",
+  "Australian Academy of Cinema and Television Arts"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Everest drama Tenzing, directed by Australian Jennifer Peedom, leads film with 16 nominations, ahead of horror film Leviticus with 14.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Netflix's adaptation of Miles Franklin's classic took the most nominations across all television categories at the 2027 Australian Academy of Cinema and Television Arts awards. Tenzing is a mountaineering biopic and Leviticus a horror film, and both lead the film categories.",
+ "supported": "90885ab30305",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "ABC News Australia",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-09T14:01:40+00:00"
+  ],
+  [
+   "ABC News Australia",
+   "2026-12-09T18:30:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 54,
+    "s": "16",
+    "quote": "Netflix miniseries based on Miles Franklin classic lands 16 nominations …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 79,
+    "s": "16",
+    "quote": "Netflix miniseries based on Miles Franklin classic lands 16 nominations …",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 131,
+    "s": "14",
+    "quote": "… have dominated the film categories with 16 and 14 nominations each",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414",
+  "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T18:56:26+00:00",
+ "story": ""
+}
