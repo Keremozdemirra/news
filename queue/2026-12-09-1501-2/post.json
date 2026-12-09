@@ -117,17 +117,39 @@
   "seconds": 10.93,
   "layout": "lower"
  },
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-09T14:58:22+00:00",
  "story": "",
  "qa": {
   "key": "97c7cb76a279dbf7c9c45dc9",
-  "verdict": "error",
+  "verdict": "pass",
   "reasons": [],
-  "at": "2026-12-09T15:03:18+00:00",
-  "error": "ModuleNotFoundError: No module named 'PIL'",
-  "attempts": 0,
+  "at": "2026-12-09T15:03:51+00:00",
+  "source": "model",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 0.0219,
+  "attempts": 1,
   "dry": true
  },
- "issue": 79
+ "issue": 79,
+ "photo_truth": {
+  "at": "2026-12-09T15:04:23+00:00",
+  "files": {
+   "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg": {
+    "file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+    "ok": true,
+    "why": "",
+    "creator": "Office of Leandro Legarda Leviste",
+    "licence": "Public domain",
+    "credit": "Photo: Office of Leandro Legarda Leviste, Public domain, via Wikimedia Commons",
+    "sha1": "45349b114832d1a210cd43b466cf45b6246159b9",
+    "checked_at": "2026-12-09T15:04:23+00:00"
+   }
+  },
+  "drawn_sha256": ""
+ },
+ "attempted": "2026-12-09T15:04:23+00:00",
+ "published": "2026-12-09T15:06:11+00:00",
+ "media_id": "18171928909485591",
+ "permalink": "https://www.instagram.com/reel/Dgu3DvfiVxj/"
 }
