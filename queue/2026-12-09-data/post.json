@@ -5,14 +5,14 @@
  "n": 1,
  "created": "2026-12-09T17:22:04+00:00",
  "tier": "instagram",
- "status": "queued",
+ "status": "published",
  "publish_after": "2026-12-09T17:22:04+00:00",
  "render_version": 6,
  "cards": [
   "chart.jpg",
   "close.jpg"
  ],
- "caption": "Markets close, 9 Dec 2026\n\nChart: US gasoline, down 16.7% since 7 Sep 2026. $4.157 on 7 Sep 2026, $3.464 on 7 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0880 (9 Dec), ▲ 0.0034 (0.3%)\nUSD/JPY: 161.19 (9 Dec), ▲ 0.54 (0.3%)\nGBP/USD: 1.3047 (9 Dec), ▲ 0.0056 (0.4%)\nEUR/GBP: 0.8339 (9 Dec), ▼ 0.0010 (0.1%)\nEUR/TRY: 55.5669 (9 Dec), ▲ 0.2130 (0.4%)\n\nRates\nECB deposit rate: 2.50%, unchanged since 16 Sep\nUS 2-year: 4.83% (8 Dec), ▲ 0.04\nUS 10-year: 5.01% (8 Dec), unchanged\n\nSource: ECB, U.S. Treasury. USD/JPY, GBP/USD calculated from ECB reference rates.",
+ "caption": "Markets close, 9 Dec 2026\n\nChart: US gasoline, down 16.7% since 7 Sep 2026. $4.157 on 7 Sep 2026, $3.464 on 7 Dec 2026.\n\nCurrencies\nEUR/USD: 1.0880 (9 Dec), ▲ 0.0034 (0.3%)\nUSD/JPY: 161.19 (9 Dec), ▲ 0.54 (0.3%)\nGBP/USD: 1.3047 (9 Dec), ▲ 0.0056 (0.4%)\nEUR/GBP: 0.8339 (9 Dec), ▼ 0.0010 (0.1%)\nEUR/TRY: 55.5669 (9 Dec), ▲ 0.2130 (0.4%)\n\nRates\nECB deposit rate: 2.50%, unchanged since 16 Sep\nUS 2-year: 4.83% (8 Dec), ▲ 0.04\nUS 10-year: 5.01% (8 Dec), unchanged\n\nSource: ECB, U.S. Treasury. USD/JPY, GBP/USD calculated from ECB reference rates.\n\nWritten by AI from named newsrooms.",
  "urls": [],
  "headlines": [
   "Markets close, 9 Dec 2026"
@@ -38,5 +38,9 @@
   "Line chart of US gasoline over three months: Down 16.7% since 7 Sep 2026, from $4.157 · 7 Sep 2026 to $3.464 · 7 Dec 2026.",
   "Markets close, 9 Dec 2026: EUR/USD 1.0880, ▲ 0.0034 (0.3%); USD/JPY 161.19, ▲ 0.54 (0.3%); GBP/USD 1.3047, ▲ 0.0056 (0.4%); EUR/GBP 0.8339, ▼ 0.0010 (0.1%); EUR/TRY 55.5669, ▲ 0.2130 (0.4%); ECB deposit rate 2.50%, unchanged; US 2-year 4.83%, ▲ 0.04; US 10-year 5.01%, unchanged."
  ],
- "issue": 80
+ "issue": 80,
+ "attempted": "2026-12-09T17:31:12+00:00",
+ "published": "2026-12-09T17:32:05+00:00",
+ "media_id": "18271589431307649",
+ "permalink": "https://www.instagram.com/p/DgvHwlOmJTV/"
 }
