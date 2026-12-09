@@ -1,16 +1,4 @@
 {
- "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight": {
-  "at": "2026-12-08T21:46:31+00:00",
-  "n": 1
- },
- "https://www.bloomberg.com/news/articles/2026-12-08/figure-to-sell-first-ever-bond-backed-by-tokenized-auto-loans": {
-  "at": "2026-12-08T21:46:31+00:00",
-  "n": 1
- },
- "https://www.theglobeandmail.com/business/article-lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business/": {
-  "at": "2026-12-08T21:46:31+00:00",
-  "n": 1
- },
  "https://www.theglobeandmail.com/business/article-porter-airlines-growth-strategy-bid-double-revenue/": {
   "at": "2026-12-08T22:19:42+00:00",
   "n": 1
@@ -305,6 +293,10 @@
  },
  "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe": {
   "at": "2026-12-09T21:15:55+00:00",
+  "n": 1
+ },
+ "https://www.theglobeandmail.com/business/article-nutrien-top-fertilizer-makers-missouri-antitrust/": {
+  "at": "2026-12-09T21:56:36+00:00",
   "n": 1
  }
 }
