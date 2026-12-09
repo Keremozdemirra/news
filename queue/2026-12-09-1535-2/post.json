@@ -104,5 +104,20 @@
  },
  "status": "web",
  "published": "2026-12-09T15:35:52+00:00",
- "story": ""
+ "story": "",
+ "platforms": {
+  "bluesky": {
+   "id": "at://did:plc:rs25xii6lopjeyelvd2otrqq/app.bsky.feed.post/3n4bb4ivqjq2i",
+   "url": "https://bsky.app/profile/boardread.news/post/3n4bb4ivqjq2i",
+   "at": "2026-12-09T21:01:57+00:00",
+   "format": "image",
+   "alt": "Musinsa accuses Olive Young of interfering with cosmetics brand recruitment"
+  },
+  "telegram": {
+   "id": "173",
+   "url": "https://t.me/boardread/173",
+   "at": "2026-12-09T21:02:00+00:00",
+   "format": "photo"
+  }
+ }
 }
