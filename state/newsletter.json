@@ -1,16 +1,16 @@
 {
- "date": "2026-12-08",
- "attempted": "2026-12-08T17:30:29+00:00",
- "subject": "Tue 8 Dec: Alexandria Ocasio-Cortez says she will run for Schumer's Senate seat in 2028",
+ "date": "2026-12-09",
+ "attempted": "2026-12-09T17:30:28+00:00",
+ "subject": "Wed 9 Dec: Philippine court orders arrest of Senator Legarda; South Korea's ruling party seeks to impeach chief justice",
  "posts": [
-  "2026-12-08-1400-1",
-  "2026-12-08-1216-1",
-  "2026-12-08-1103-2",
-  "2026-12-08-0707-4",
-  "2026-12-08-1440-1",
-  "2026-12-08-1440-2",
-  "2026-12-08-1400-3",
-  "2026-12-08-0915-3"
+  "2026-12-09-1501-2",
+  "2026-12-09-0640-1",
+  "2026-12-09-1236-1",
+  "2026-12-09-0824-2",
+  "2026-12-09-1535-1",
+  "2026-12-09-0605-1",
+  "2026-12-09-0305-2",
+  "2026-12-09-0937-1"
  ],
  "trigger": {
   "event": "workflow_dispatch",
@@ -72,6 +72,18 @@
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]"
    }
+  },
+  {
+   "date": "2026-12-08",
+   "id": "em_658aken9yd8wybkt6h8dyp26f0",
+   "status": "sent",
+   "confirmed": "2026-12-08T17:31:09+00:00",
+   "at": "2026-12-08T17:30:29+00:00",
+   "attempted": "2026-12-08T17:30:29+00:00",
+   "trigger": {
+    "event": "workflow_dispatch",
+    "actor": "github-actions[bot]"
+   }
   }
  ],
  "subscribers": {
@@ -104,8 +116,8 @@
    "pending": 0
   }
  },
- "id": "em_658aken9yd8wybkt6h8dyp26f0",
+ "id": "em_7qy53qt6yd9qsvxtw7mjdfft66",
  "status": "sent",
- "at": "2026-12-08T17:30:29+00:00",
- "confirmed": "2026-12-08T17:31:09+00:00"
+ "at": "2026-12-09T17:30:29+00:00",
+ "confirmed": "2026-12-09T17:31:29+00:00"
 }
