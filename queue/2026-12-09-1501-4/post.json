@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-09-1501-4",
+ "batch": "2026-12-09-1501",
+ "n": 4,
+ "created": "2026-12-09T15:02:46+00:00",
+ "layout": "",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "EU bans battery recycling waste exports to countries outside the OECD\n\nThe European Commission said the ban on exporting black mass, the waste from battery recycling, applies from 9 December 2026.\n\nFrom the release: A recent study found at least 60% of the black mass Europe produces leaves the bloc, a trade worth roughly €150 million a year. Source: European Commission.\n\nReported by European Commission.\nFull article and sources: boardread.news/s/2026-12-09-1501-4\n\nSend this on if you recycle batteries or export waste.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789"
+ ],
+ "links": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789"
+ ],
+ "headlines": [
+  "EU bans battery recycling waste exports to countries outside the OECD"
+ ],
+ "cover": "EU bans battery recycling waste exports outside OECD",
+ "share_for": "if you recycle batteries or export waste",
+ "categories": [
+  "business"
+ ],
+ "topic": "Politics",
+ "photo_file": "European Commission Sofia Bulgaria 2.jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "European Commission Sofia Bulgaria 2.jpg",
+ "score": 8.759,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "battery recycling",
+ "orgs": [
+  "European Commission"
+ ],
+ "venue": "European Commission",
+ "logo_names": [],
+ "dek": "The European Commission said the ban on exporting black mass, the waste from battery recycling, applies from 9 December 2026.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "66e765516c1c",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "European Commission"
+ ],
+ "coverage": [
+  [
+   "European Commission",
+   "2026-12-09T13:26:01+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "A recent study found at least 60% of the black mass Europe produces leaves the bloc, a trade worth roughly €150 million a year.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+   "evidence": "A recent study found that at least 60% of black mass produced in Europe is shipped out of the bloc, worth roughly €150 million a year. But, according to a recent study , at least 60% of Europe's black mass is leaving the EU, equal to around €150 million worth of material a year. The ban follows the 5 March 2025 revision of the EU List of Waste, which put black mass in the hazardous category. The export ban of black mass to non-OECD countries follows the update of the EU List of Waste on 5 March 2025 , which classified black mass as hazardous waste. This list ensures that waste is properly managed in the EU. Shipments to OECD countries stay legal, but every authority along the route, transit countries included, must consent beforehand to hazardous waste shipments. Specifically, an operator planning shipments of hazardous waste needs the prior consent of all authorities from the countries ",
+   "kind": "release"
+  },
+  {
+   "text": "The ban follows the 5 March 2025 revision of the EU List of Waste, which classed black mass as hazardous.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+   "evidence": "A recent study found that at least 60% of black mass produced in Europe is shipped out of the bloc, worth roughly €150 million a year. But, according to a recent study , at least 60% of Europe's black mass is leaving the EU, equal to around €150 million worth of material a year. The ban follows the 5 March 2025 revision of the EU List of Waste, which put black mass in the hazardous category. The export ban of black mass to non-OECD countries follows the update of the EU List of Waste on 5 March 2025 , which classified black mass as hazardous waste. This list ensures that waste is properly managed in the EU. Shipments to OECD countries stay legal, but every authority along the route, transit countries included, must consent beforehand to hazardous waste shipments. Specifically, an operator planning shipments of hazardous waste needs the prior consent of all authorities from the countries ",
+   "kind": "release"
+  },
+  {
+   "text": "Shipments to OECD countries remain legal, but every authority on the route, including transit countries, must consent in advance.",
+   "label": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+   "evidence": "A recent study found that at least 60% of black mass produced in Europe is shipped out of the bloc, worth roughly €150 million a year. But, according to a recent study , at least 60% of Europe's black mass is leaving the EU, equal to around €150 million worth of material a year. The ban follows the 5 March 2025 revision of the EU List of Waste, which put black mass in the hazardous category. The export ban of black mass to non-OECD countries follows the update of the EU List of Waste on 5 March 2025 , which classified black mass as hazardous waste. This list ensures that waste is properly managed in the EU. Shipments to OECD countries stay legal, but every authority along the route, transit countries included, must consent beforehand to hazardous waste shipments. Specifically, an operator planning shipments of hazardous waste needs the prior consent of all authorities from the countries ",
+   "kind": "release"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "From the release",
+  "text": "A recent study found at least 60% of the black mass Europe produces leaves the bloc, a trade worth roughly €150 million a year.",
+  "source": "European Commission",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789"
+ },
+ "source_urls": [
+  "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789"
+ ],
+ "credit": "Photo: Apostelgreek2, CC0, via Wikimedia Commons",
+ "credit_file": "European Commission Sofia Bulgaria 2.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Apostelgreek2",
+  "licence": "CC0",
+  "file": "European Commission Sofia Bulgaria 2.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:European_Commission_Sofia_Bulgaria_2.jpg",
+  "title": "European Commission Sofia Bulgaria 2",
+  "source": "wikimedia-commons"
+ },
+ "status": "held",
+ "story": "",
+ "unrendered": true,
+ "held": [
+  "site page held back: empty body"
+ ]
+}

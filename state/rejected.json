@@ -9,21 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742": {
-  "at": "2026-12-08T14:40:51+00:00",
-  "n": 1,
-  "why": "linkedin_post: numbers not in source ['8'], headline: states an allegation as fact; say who alleges it: 'Virkkunen, McGr"
- },
- "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules": {
-  "at": "2026-12-08T14:40:51+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
- "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss": {
-  "at": "2026-12-08T14:40:51+00:00",
-  "n": 1,
-  "why": "repeats recent headline R3"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748": {
   "at": "2026-12-08T15:13:59+00:00",
   "n": 1,
@@ -363,5 +348,25 @@
   "at": "2026-12-09T14:27:02+00:00",
   "n": 1,
   "why": "dek: numbers not in source ['9'], not relevant to the audience"
+ },
+ "https://fortune.com/2026/12/09/phone-bans-big-mistake-efekta/": {
+  "at": "2026-12-09T15:01:16+00:00",
+  "n": 1,
+  "why": "linkedin_post: drama word 'sweeping', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nfl/news/nfl-week-14-upset-alert-patriots-jets-packers-2026/": {
+  "at": "2026-12-09T15:03:17+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/": {
+  "at": "2026-12-09T15:03:17+00:00",
+  "n": 1,
+  "why": "does not fit its slot"
+ },
+ "https://www.cbssports.com/soccer/news/what-to-watch-in-uefa-champions-league-on-wednesday-arsenal-vs-real-madrid-como-back-in-action-more/": {
+  "at": "2026-12-09T15:03:17+00:00",
+  "n": 1,
+  "why": "headline: title case headline, does not fit its slot, not relevant to the audience"
  }
 }

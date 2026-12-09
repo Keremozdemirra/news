@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-09-1501-1",
+ "batch": "2026-12-09-1501",
+ "n": 1,
+ "created": "2026-12-09T15:01:33+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+   "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Chad Davis",
+    "licence": "CC BY 2.0",
+    "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+    "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Google Cloud takes its Gemini business agent global on Wednesday\n\nGoogle Cloud · AI\n\nThe Gemini agent reaches Workspace worldwide, with avatar-equipped AI coworker agents called minis for recurring tasks. Axios says not all of the intelligence in the Gemini business agent will come from Google.\n\nReported by Axios; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-1501-1\n\nSend this on if you use Google Workspace at work.\n\n#googlecloud #google #ai\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.techmeme.com/261209/p31#a261209p31"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/google-teases-new-ai-minis-to-handle-recurring-business-tasks",
+  "https://www.techmeme.com/261209/p31#a261209p31"
+ ],
+ "headlines": [
+  "Google Cloud takes its Gemini business agent global on Wednesday"
+ ],
+ "cover": "Google Cloud takes Gemini business agent global",
+ "share_for": "if you use Google Workspace at work",
+ "categories": [
+  "launch"
+ ],
+ "topic": "AI",
+ "photo_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "score": 8.424,
+ "figure": "",
+ "company": "Google Cloud",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Google data center",
+ "orgs": [
+  "Google",
+  "Google Cloud",
+  "Alphabet"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The Gemini agent reaches Workspace worldwide, with avatar-equipped AI coworker agents called minis for recurring tasks.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Axios says not all of the intelligence in the Gemini business agent will come from Google.",
+ "supported": "dbf43a17f335",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-09T14:30:00+00:00"
+  ],
+  [
+   "Axios",
+   "2026-12-09T14:40:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/google-teases-new-ai-minis-to-handle-recurring-business-tasks"
+ ],
+ "credit": "Photo: Chad Davis, CC BY 2.0, via Wikimedia Commons",
+ "credit_file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Chad Davis",
+  "licence": "CC BY 2.0",
+  "file": "Google Data Center, Council Bluffs Iowa (49062863796).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Google_Data_Center%2C_Council_Bluffs_Iowa_%2849062863796%29.jpg",
+  "title": "Google Data Center, Council Bluffs Iowa (49062863796)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T15:01:33+00:00",
+ "story": ""
+}

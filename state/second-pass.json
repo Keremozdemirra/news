@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T00:45:14+00:00",
-   "checked": 8,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T00:45:58+00:00",
-   "checked": 0,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T01:24:15+00:00",
    "checked": 12,
    "held": 1,
@@ -1199,61 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T15:00:16+00:00",
+   "checked": 11,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T15:03:17+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-   "headline": "US tech stock futures point to modest rebound",
-   "claim": "H",
-   "text": "US tech stock futures point to modest rebound",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T09:48:49+00:00"
-  },
-  {
-   "url": "https://fortune.com/2026/12/08/musk-spacex-shares-trump-accounts-within-week/",
-   "headline": "Musk hopes SpaceX shares reach Trump Accounts in a week",
-   "claim": "H",
-   "text": "Musk said payouts could start within a week, with one share per active account worth about $255, but unclaimed accounts are unclear.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T09:48:49+00:00"
-  },
-  {
-   "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-   "headline": "Suno plans to label AI music by human effort",
-   "claim": "H",
-   "text": "Suno plans to label AI music by human effort",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T09:48:49+00:00"
-  },
-  {
-   "url": "http://www.africanews.com/2026/12/07/hundreds-rally-in-the-hague-as-icc-faces-us-sanctions/",
-   "headline": "Hundreds march in The Hague for ICC facing US sanctions",
-   "claim": "H",
-   "text": "Marchers chanted support for the court as the Trump administration's sanctions bear down on the institution.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T09:48:49+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles",
-   "headline": "Jalen Hurts shows fewer blood clots in tests, agent Nicole Lynn says",
-   "claim": "C",
-   "text": "Jalen Hurts shows fewer blood clots, agent says",
-   "why": "drops 'in tests' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T09:50:20+00:00"
-  },
-  {
-   "url": "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles",
-   "headline": "Jalen Hurts shows fewer blood clots in tests, agent Nicole Lynn says",
-   "claim": "S2",
-   "text": "The NFL and the NFLPA are reviewing how the Eagles handled the diagnosis, and an independent review is underway.",
-   "why": "sources name only NFLPA reviewing, not NFL",
-   "verdict": "line dropped",
-   "at": "2026-12-08T09:50:20+00:00"
-  },
   {
    "url": "https://www.theguardian.com/football/2026/dec/08/matildas-australia-womens-world-cup-group-stage-draw-pots",
    "headline": "Australia placed in pot 2 for Women's World Cup draw",
@@ -3758,6 +3706,57 @@
    "text": "EU bans battery black mass exports to non-OECD countries",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T14:25:43+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
+   "headline": "Australia fines TikTok £184,000 under its under-16 social media ban",
+   "claim": "C",
+   "text": "Australia fines TikTok £184,000 under social media ban",
+   "why": "drops the under-16 qualifier from the headline",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T15:00:16+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+   "headline": "Iran orders one-day nationwide shutdown",
+   "claim": "C",
+   "text": "Iran orders one-day nationwide shutdown over flu surge",
+   "why": "adds 'over flu surge', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T15:00:16+00:00"
+  },
+  {
+   "url": "https://www.straitstimes.com/business/singapores-temasek-plans-to-add-ai-exposure-after-stock-sell-off",
+   "headline": "Temasek plans to raise its AI exposure",
+   "claim": "C",
+   "text": "Temasek plans to raise AI exposure after sell-off",
+   "why": "adds 'after sell-off', which the headline lacks",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T15:00:16+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+   "headline": "European Commission proposes kill switch to restrict access to EU markets",
+   "claim": "H",
+   "text": "European Commission proposes kill switch to restrict access to EU markets",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:00:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
+   "headline": "Fed expected to raise rates by a quarter point on Wednesday",
+   "claim": "H",
+   "text": "Fed expected to raise rates by a quarter point on Wednesday",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:00:16+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/banks-sweeten-terms-on-6-25-billion-of-debt-to-fund-adt-buyout",
+   "headline": "Banks sweeten terms on $6.25 billion debt sale for Thrive's ADT buyout",
+   "claim": "H",
+   "text": "Banks sweeten terms on $6.25 billion debt sale for Thrive's ADT buyout",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T15:00:16+00:00"
   }
  ]
 }

@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-09-1501-3",
+ "batch": "2026-12-09-1501",
+ "n": 3,
+ "created": "2026-12-09T15:02:46+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 22% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Iran orders one-day nationwide shutdown\n\nOffices close for the day as Iran tries to contain flu infections and conserve fuel. Soaring flu infections and winter fuel disruptions are testing the strained economy.\n\nReported by CNBC; Al Jazeera; BBC.\nFull article and sources: boardread.news/s/2026-12-09-1501-3\n\nSend this on if you do business in Iran.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+  "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
+ ],
+ "headlines": [
+  "Iran orders one-day nationwide shutdown"
+ ],
+ "share_for": "if you do business in Iran",
+ "categories": [
+  "news"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.864,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "natural gas pipeline",
+ "orgs": [],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Offices close for the day as Iran tries to contain flu infections and conserve fuel.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Soaring flu infections and winter fuel disruptions are testing the strained economy.",
+ "supported": "5ebe27480db9",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNBC",
+  "Al Jazeera",
+  "BBC"
+ ],
+ "coverage": [
+  [
+   "Al Jazeera",
+   "2026-12-09T12:22:26+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-09T12:49:43+00:00"
+  ],
+  [
+   "CNBC",
+   "2026-12-09T14:06:17+00:00"
+  ]
+ ],
+ "consequence": "Iranian office workers lose a working day as authorities try to curb the flu and save fuel.",
+ "so_what_pass": "yes",
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+  "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 22% of the canvas deep"
+ ]
+}

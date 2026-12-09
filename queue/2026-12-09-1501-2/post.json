@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-09-1501-2",
+ "batch": "2026-12-09-1501",
+ "n": 2,
+ "created": "2026-12-09T15:02:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+   "credit": "Photo: Office of Leandro Legarda Leviste, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Office of Leandro Legarda Leviste",
+    "licence": "Public domain",
+    "file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Leandro_Legarda_Leviste_staring_at_Loren_Legarda%27s_portrait.jpg",
+    "title": "Leandro Legarda Leviste staring at Loren Legarda's portrait",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "instagram",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg",
+  "sources.jpg"
+ ],
+ "caption": "Philippine court orders arrest of Senator Loren Legarda on plunder charges\n\nLoren Legarda · Politics\n\nThe court issued the order on Wednesday. The senator has been absent from the trial since going on medical leave in August.\n\nReported by South China Morning Post; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-1501-2\n\nSend this on if you follow Philippine politics.\n\n#legarda #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict"
+ ],
+ "links": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
+  "https://www.straitstimes.com/asia/se-asia/philippine-court-orders-senators-arrest-ahead-of-duterte-impeachment-verdict"
+ ],
+ "headlines": [
+  "Philippine court orders arrest of Senator Loren Legarda on plunder charges"
+ ],
+ "cover": "Philippine court orders arrest of Senator Legarda",
+ "share_for": "if you follow Philippine politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+ "photo_kind": "person",
+ "photo_alt": "",
+ "photo_alt_file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+ "score": 8.898,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Loren Legarda",
+ "person_role": "Filipino senator, Philippine Senate",
+ "image_query": "",
+ "orgs": [
+  "Ombudsman"
+ ],
+ "venue": "Senate of the Philippines",
+ "logo_names": [],
+ "dek": "The court issued the order on Wednesday.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The order further complicates Legarda's possible participation in the impending vote. The senator has been absent from the trial since going on medical leave in August.",
+ "supported": "33c23173d631",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "South China Morning Post",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-09T09:15:42+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T09:35:04+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
+  "https://www.straitstimes.com/asia/se-asia/philippine-court-orders-senators-arrest-ahead-of-duterte-impeachment-verdict"
+ ],
+ "credit": "Photo: Office of Leandro Legarda Leviste, Public domain, via Wikimedia Commons",
+ "credit_file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Office of Leandro Legarda Leviste",
+  "licence": "Public domain",
+  "file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Leandro_Legarda_Leviste_staring_at_Loren_Legarda%27s_portrait.jpg",
+  "title": "Leandro Legarda Leviste staring at Loren Legarda's portrait",
+  "source": "wikimedia-commons"
+ },
+ "video": {
+  "shape": "reel",
+  "file": "video.mp4",
+  "cover": "cover.jpg",
+  "spec": [],
+  "headline": "Philippine court orders arrest of Senator Loren Legarda on plunder charges",
+  "photo_file": "Leandro Legarda Leviste staring at Loren Legarda's portrait.jpg",
+  "credit": "Photo: Office of Leandro Legarda Leviste, Public domain, via Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "seconds": 10.93,
+  "layout": "lower"
+ },
+ "status": "queued",
+ "publish_after": "2026-12-09T14:58:22+00:00",
+ "story": "",
+ "qa": {
+  "key": "97c7cb76a279dbf7c9c45dc9",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T15:03:18+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}
