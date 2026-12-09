@@ -9,16 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html": {
-  "at": "2026-12-08T12:51:11+00:00",
-  "n": 3,
-  "why": "same event as story 1"
- },
- "https://businessday.ng/news/article/inec-begins-statewide-distribution-of-pvcs-ahead-of-2027-elections-13242-cards-eady-in-tarauni-lga/": {
-  "at": "2026-12-08T12:51:11+00:00",
-  "n": 1,
-  "why": "not relevant to the audience"
- },
  "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates": {
   "at": "2026-12-08T14:00:18+00:00",
   "n": 3,
@@ -358,5 +348,10 @@
   "at": "2026-12-09T12:39:11+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/": {
+  "at": "2026-12-09T13:18:05+00:00",
+  "n": 2,
+  "why": "repeats recent headline R9"
  }
 }

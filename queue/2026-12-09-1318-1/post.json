@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-09-1318-1",
+ "batch": "2026-12-09-1318",
+ "n": 1,
+ "created": "2026-12-09T13:18:17+00:00",
+ "layout": "number",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Advent and Bain bid £8.8bn for Melrose\n\nAdvent · Business\n\nMelrose, the FTSE 100 company behind GKN Aerospace, received the £8.8bn offer, and its shares rose more than 20%. A takeover could remove another company from the FTSE 100.\n\nReported by Financial Times; The Guardian.\nFull article and sources: boardread.news/s/2026-12-09-1318-1\n\nSend this on if you hold Melrose shares or follow aerospace deals.\n\n#advent #melrose #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1"
+ ],
+ "links": [
+  "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid"
+ ],
+ "headlines": [
+  "Advent and Bain bid £8.8bn for Melrose"
+ ],
+ "share_for": "if you hold Melrose shares or follow aerospace deals",
+ "categories": [
+  "markets"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.399,
+ "figure": "£8.8bn",
+ "company": "Advent",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "aircraft engine",
+ "orgs": [
+  "Melrose Industries",
+  "Advent",
+  "Bain"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "Melrose, the FTSE 100 company behind GKN Aerospace, received the £8.8bn offer, and its shares rose more than 20%.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The FT reported that Melrose is in talks over a takeover by the two private equity firms. Melrose is an industrial takeover specialist that once bought a British engineering company in a hostile deal. A takeover could remove another company from the FTSE 100.",
+ "supported": "fc224e1711db",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Financial Times",
+  "The Guardian"
+ ],
+ "coverage": [
+  [
+   "The Guardian",
+   "2026-12-09T12:44:38+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-09T12:45:53+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "h",
+    "i": 0,
+    "at": 20,
+    "s": "£8.8bn",
+    "quote": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 65,
+    "s": "£8.8bn",
+    "quote": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid.",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+    "primary": null,
+    "n": 1
+   },
+   {
+    "f": "d",
+    "i": 0,
+    "at": 109,
+    "s": "20%",
+    "quote": "… 100 aerospace company surge more than 20% after approach from Advent and …",
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "crosscheck": {
+  "claim": "Advent and Bain bid £8.8bn for Melrose",
+  "figure": "£8.8bn",
+  "rows": [
+   {
+    "outlet": "FT",
+    "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+    "span": "Melrose in talks over £8.8bn private equity takeover.",
+    "figure": "£8.8bn",
+    "verdict": "agree"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+    "span": "has received an £8.8bn takeover bid",
+    "figure": "£8.8bn",
+    "verdict": "agree"
+   }
+  ],
+  "primary": null,
+  "verdict": "agree",
+  "agree": 2,
+  "differ": 0
+ },
+ "source_urls": [
+  "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+  "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T13:18:17+00:00",
+ "story": ""
+}
