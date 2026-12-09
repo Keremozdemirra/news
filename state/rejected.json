@@ -4,11 +4,6 @@
   "n": 2,
   "why": "repeats recent headline R48"
  },
- "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440": {
-  "at": "2026-12-08T21:46:31+00:00",
-  "n": 1,
-  "why": "repeats recent headline R22"
- },
  "https://www.businessinsider.com/aoc-senate-bid-offers-career-lesson-2026-12": {
   "at": "2026-12-08T22:19:42+00:00",
   "n": 2,
@@ -403,5 +398,15 @@
   "at": "2026-12-09T21:15:54+00:00",
   "n": 1,
   "why": "not relevant to the audience"
+ },
+ "https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video": {
+  "at": "2026-12-09T21:56:36+00:00",
+  "n": 1,
+  "why": "same event as story 0"
+ },
+ "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111": {
+  "at": "2026-12-09T21:56:36+00:00",
+  "n": 1,
+  "why": "same event as story 6"
  }
 }

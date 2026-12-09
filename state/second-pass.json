@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T08:23:28+00:00",
-   "checked": 5,
-   "held": 3,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T08:24:08+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T09:02:38+00:00",
    "checked": 3,
    "held": 1,
@@ -1199,109 +1187,21 @@
    "checked": 0,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T21:56:19+00:00",
+   "checked": 9,
+   "held": 7,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T21:57:04+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event",
-   "headline": "Shane Lowry and Francesco Molinari name 2027 Team Cup squads",
-   "claim": "H",
-   "text": "Fleetwood, Hatton and Hovland, all European Ryder Cup stars, are set to play for the two playing captains' sides.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T18:47:55+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "headline": "Tories pledge to scrap share stamp duty for most firms",
-   "claim": "H",
-   "text": "Tories pledge to scrap share stamp duty for most firms",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T19:19:40+00:00"
-  },
-  {
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
-   "headline": "Commissioner Dombrovskis says Europe needs to sharpen its competitive edge",
-   "claim": "H",
-   "text": "Commissioner Dombrovskis says Europe needs to sharpen its competitive edge",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T19:19:40+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
-   "headline": "Mamdani's tax plan lifts muni bond yields to 11% for rich New Yorkers",
-   "claim": "H",
-   "text": "Mamdani's tax plan lifts muni bond yields to 11% for rich New Yorkers",
-   "why": "source says only a subset of munis hit 11%",
-   "at": "2026-12-08T19:27:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "headline": "UK Conservatives pledge to scrap share stamp duty for most companies",
-   "claim": "H",
-   "text": "UK Conservatives pledge to scrap share stamp duty for most companies",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T19:27:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/aquarian-founder-faces-reckoning-from-failed-brighthouse-bid",
-   "headline": "Aquarian Holdings founder Rudy Sahay's Brighthouse bid fails",
-   "claim": "H",
-   "text": "Aquarian Holdings founder Rudy Sahay's Brighthouse bid fails",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T19:27:52+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "headline": "DOJ alleges Megaspeed link to Super Micro Nvidia chip case",
-   "claim": "S1",
-   "text": "Nvidia blocked several sales deals with Super Micro Computer over concerns about potential end users, Bloomberg reported, citing testimony from Nvidia's top lawyer.",
-   "why": "Blocked-sales testimony is a different event from the DOJ indictment.",
-   "verdict": "line dropped",
-   "at": "2026-12-08T20:00:09+00:00"
-  },
-  {
-   "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-   "headline": "Syrians mark two years since Assad's ouster",
-   "claim": "H",
-   "text": "Syrians mark two years since Assad's ouster",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T20:00:09+00:00"
-  },
-  {
-   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "headline": "DOJ alleges Megaspeed link to Super Micro Nvidia chip case",
-   "claim": "H",
-   "text": "An updated indictment says a Chinese executive acted for Megaspeed to divert Nvidia's AI chips to China, building on a case against Super Micro's co-founder.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T20:00:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids",
-   "headline": "Bitcoin trims losses after Anthropic moves to restrict its AI models",
-   "claim": "H",
-   "text": "Bitcoin trims losses after Anthropic moves to restrict its AI models",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T20:00:09+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich",
-   "headline": "Mamdani tax plan lifts muni yields to 11% for the rich",
-   "claim": "H",
-   "text": "Mamdani tax plan lifts muni yields to 11% for the rich",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T20:00:09+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
-   "headline": "House of Commons approves £3bn plan for first phase of Westminster restoration",
-   "claim": "C",
-   "text": "Commons backs £3bn Westminster restoration plan",
-   "why": "drops 'first phase' qualifier; implies full restoration funded",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T20:34:47+00:00"
-  },
   {
    "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
    "headline": "House of Commons approves £3bn plan for first phase of Westminster restoration",
@@ -3742,6 +3642,107 @@
    "text": "Rubio does not commit to staying at State through Trump's term",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T21:15:17+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises overnight rate target to 2.75%",
+   "claim": "W",
+   "text": "Canadian borrowers and lenders now work with a higher benchmark overnight rate target.",
+   "why": "Sources never mention borrowers or lenders; consequence is added.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p46#a261209p46",
+   "headline": "Broadcom revenue rises 97% year on year to $35.4 billion",
+   "claim": "S1",
+   "text": "Broadcom builds custom AI chips for big cloud companies and AI labs.",
+   "why": "Source says Broadcom designs chips, not builds them.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+   "headline": "UK regulator may make Meta let rival AI agents use WhatsApp",
+   "claim": "C",
+   "text": "UK may make Meta let AI agents use WhatsApp",
+   "why": "Drops 'rival', widening the claim to all AI agents.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html",
+   "headline": "Rubio says Zelensky is ungrateful for questioning Trump's support",
+   "claim": "C",
+   "text": "Rubio says Zelensky is ungrateful for questioning Trump",
+   "why": "Says 'questioning Trump', not 'questioning Trump's support'.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html",
+   "headline": "Rubio says Zelensky is ungrateful for questioning Trump's support",
+   "claim": "S2",
+   "text": "Zelensky said in an interview that the Trump administration does not want Ukraine to win the war against Russia.",
+   "why": "Source says Zelensky accused the administration; copy says said.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "headline": "Bank of Canada raises overnight rate target to 2.75%",
+   "claim": "H",
+   "text": "Bank of Canada raises overnight rate target to 2.75%",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.techmeme.com/261209/p46#a261209p46",
+   "headline": "Broadcom revenue rises 97% year on year to $35.4 billion",
+   "claim": "H",
+   "text": "Broadcom revenue rises 97% year on year to $35.4 billion",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+   "headline": "Exa raises $500 million at a $7 billion valuation",
+   "claim": "H",
+   "text": "Exa raises $500 million at a $7 billion valuation",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "headline": "US House passes bill banning Chinese vehicles through at least 2042",
+   "claim": "H",
+   "text": "US House passes bill banning Chinese vehicles through at least 2042",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+   "headline": "UK regulator may make Meta let rival AI agents use WhatsApp",
+   "claim": "H",
+   "text": "UK regulator may make Meta let rival AI agents use WhatsApp",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html",
+   "headline": "Rubio says Zelensky is ungrateful for questioning Trump's support",
+   "claim": "H",
+   "text": "Rubio says Zelensky is ungrateful for questioning Trump's support",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:56:19+00:00"
+  },
+  {
+   "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+   "headline": "Rubio does not explicitly commit to staying at State through Trump's term",
+   "claim": "H",
+   "text": "Rubio does not explicitly commit to staying at State through Trump's term",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T21:56:19+00:00"
   }
  ]
 }
