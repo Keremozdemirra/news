@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-09-0233-3",
+ "batch": "2026-12-09-0233",
+ "n": 3,
+ "created": "2026-12-09T02:33:44+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Crypto casino Stake to stop registering users in the US\n\nStake · Business\n\nThe multibillion-dollar operator has been banned in multiple states after months of scrutiny from local authorities. Stake is winding down its US operations, Bloomberg reported.\n\nReported by Engadget; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-0233-3\n\nSend this on if you use crypto betting sites or regulate them.\n\n#stake #crypto #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny",
+  "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/"
+ ],
+ "headlines": [
+  "Crypto casino Stake to stop registering users in the US"
+ ],
+ "share_for": "if you use crypto betting sites or regulate them",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.206,
+ "figure": "",
+ "company": "Stake",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Stake"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The multibillion-dollar operator has been banned in multiple states after months of scrutiny from local authorities.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Stake is winding down its US operations, Bloomberg reported. The platform may end its US operations after legal troubles.",
+ "supported": "04babbef6503",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Engadget",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-08T20:04:52+00:00"
+  ],
+  [
+   "Engadget",
+   "2026-12-08T23:25:01+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/",
+  "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T02:33:44+00:00",
+ "story": ""
+}

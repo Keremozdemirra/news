@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-03T10:24:03+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-03T11:06:02+00:00",
-   "checked": 7,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-03T11:06:51+00:00",
    "checked": 1,
    "held": 0,
@@ -1199,101 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T02:32:39+00:00",
+   "checked": 12,
+   "held": 8,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T02:34:08+00:00",
+   "checked": 0,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-   "headline": "US Supreme Court hears parents' case against Washington State policy",
-   "claim": "C",
-   "text": "Supreme Court hears parents' case on Washington policy",
-   "why": "drops 'against' direction; 'on' is neutral",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets court order to question GFL's CEO under oath",
-   "claim": "C",
-   "text": "Competition Bureau can question GFL's CEO under oath",
-   "why": "drops 'court order' basis; says bureau 'can' question",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-   "headline": "Fed prepares another rate rise",
-   "claim": "H",
-   "text": "Fed prepares another rate rise",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "headline": "Zelensky says Russia will step up hybrid attacks on UK markets",
-   "claim": "H",
-   "text": "Zelensky says Russia will step up hybrid attacks on UK markets",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-   "headline": "China tests space weapon that can intercept missiles, US official says",
-   "claim": "H",
-   "text": "China tests space weapon that can intercept missiles, US official says",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
-   "headline": "South East Water speaks to investors ahead of sterling bond sale",
-   "claim": "H",
-   "text": "South East Water speaks to investors ahead of sterling bond sale",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-   "headline": "US Supreme Court hears parents' case against Washington State policy",
-   "claim": "H",
-   "text": "US Supreme Court hears parents' case against Washington State policy",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.theglobeandmail.com/business/article-competition-bureau-escalates-probe-gfls-secure-waste-takeover-deal/",
-   "headline": "Competition Bureau gets court order to question GFL's CEO under oath",
-   "claim": "H",
-   "text": "Competition Bureau gets court order to question GFL's CEO under oath",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.straitstimes.com/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too",
-   "headline": "Anthropic's Amodei says US should pause AI only if China does",
-   "claim": "H",
-   "text": "Anthropic's Amodei says US should pause AI only if China does",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-07T11:49:52+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Jersey beat Kuwait by six wickets for first qualifier win",
-   "claim": "C",
-   "text": "Jersey beat Kuwait by six wickets for first win",
-   "why": "drops 'qualifier'; 'first win' is broader than sources.",
-   "verdict": "cover dropped",
-   "at": "2026-12-07T11:50:52+00:00"
-  },
-  {
-   "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
-   "headline": "Tesla ends merger talks with SpaceX",
-   "claim": "W",
-   "text": "Investors in Tesla and SpaceX keep two separate companies after the talks end.",
-   "why": "investors and their consequence not stated in sources",
-   "verdict": "line dropped",
-   "at": "2026-12-07T12:26:08+00:00"
-  },
   {
    "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12",
    "headline": "Tesla ends merger talks with SpaceX",
@@ -3767,6 +3675,97 @@
    "text": "Australia is the latest country hit by AI cyberattacks",
    "why": "claim not carried by the dek or report; the rewrite did not fix it",
    "at": "2026-12-09T01:55:28+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude research into cracking encryption",
+   "claim": "S5",
+   "text": "Anthropic mathematician Levent Alpöge announced more AI-assisted proofs and called his work with Claude \"quite sci-fi to actually have in hand.\"",
+   "why": "Alpöge's proofs are a different event from the encryption ban.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "headline": "Scott Bessent says Iran's economic collapse is in an acceleration phase",
+   "claim": "H",
+   "text": "Scott Bessent says Iran's economic collapse is in an acceleration phase",
+   "why": "Source attributes 'acceleration phase' to the US, not Bessent.",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "claim": "C",
+   "text": "Malaysian taxpayers may bear almost 20 billion ringgit",
+   "why": "Drops the 'Malaysia says' attribution the headline has.",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "claim": "S1",
+   "text": "Of that, 32 billion ringgit has been recovered and channeled toward various government needs.",
+   "why": "Source: 32bn recovered of 51.4bn total, not of remaining 20bn.",
+   "verdict": "line dropped",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+   "headline": "Anthropic bans Claude research into cracking encryption",
+   "claim": "H",
+   "text": "Anthropic bans Claude research into cracking encryption",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "headline": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "claim": "H",
+   "text": "US Senate rejects motion to block Trump nuclear deal with Saudi Arabia",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
+   "headline": "Japan to start building submarines with vertical launch systems",
+   "claim": "H",
+   "text": "Japan to start building submarines with vertical launch systems",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10963480",
+   "headline": "Seoul shares open lower ahead of Nvidia earnings, Fed rate decision",
+   "claim": "H",
+   "text": "Seoul shares open lower ahead of Nvidia earnings, Fed rate decision",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/china-submarine-aircraft-carriers/",
+   "headline": "China shows new shipborne anti-submarine helicopter, the Z-20F",
+   "claim": "H",
+   "text": "China shows new shipborne anti-submarine helicopter, the Z-20F",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377365/malaysia-says-nearly-us48-billion-1mdb-losses-may-fall-taxpayers",
+   "headline": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "claim": "H",
+   "text": "Malaysia says taxpayers may bear almost 20 billion ringgit of 1MDB losses",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
+  },
+  {
+   "url": "https://www.theglobeandmail.com/world/article-strong-arming-social-media-firms-is-working-australia-says-clone/",
+   "headline": "Australia says higher fines make Meta, Google obey ban",
+   "claim": "H",
+   "text": "Australia says higher fines make Meta, Google obey ban",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T02:32:39+00:00"
   }
  ]
 }

@@ -10,6 +10,17 @@
    "cost_usd": 0.0,
    "seconds": 0.0,
    "dry": 0
+  },
+  "2026-12-09": {
+   "calls": 0,
+   "pass": 0,
+   "fail": 0,
+   "error": 1,
+   "cached": 0,
+   "deterministic": 0,
+   "cost_usd": 0.0,
+   "seconds": 0.0,
+   "dry": 0
   }
  },
  "cache": {}

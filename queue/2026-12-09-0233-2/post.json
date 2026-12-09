@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-09-0233-2",
+ "batch": "2026-12-09-0233",
+ "n": 2,
+ "created": "2026-12-09T02:33:40+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+   "credit": "Photo: The White House, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "The White House",
+    "licence": "Public domain",
+    "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:THE_GREAT_WHITE_HOUSE_BALLROOM%21_%28HAQ0WPBXMAAPgFU%29.jpg",
+    "title": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Trump's AI task force hosts CEOs at cybersecurity roundtable\n\nJPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are set to attend the Wednesday afternoon session. Director of National Intelligence Jay Clayton and Scott Kupor, director of the US Office of Personnel Management, lead the event.\n\nReported by Business Insider; CNA; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-0233-2\n\nSend this on if you lead a large bank or work on cybersecurity.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/dimon-solomon-among-ceos-invited-to-meet-trump-s-ai-task-force",
+  "https://www.businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12",
+  "https://www.channelnewsasia.com/business/trump-ai-task-force-host-cybersecurity-roundtable-critical-infrastructure-executives-official-says-6642106"
+ ],
+ "headlines": [
+  "Trump's AI task force hosts CEOs at cybersecurity roundtable"
+ ],
+ "cover": "Trump AI task force hosts cybersecurity roundtable",
+ "share_for": "if you lead a large bank or work on cybersecurity",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+ "score": 9.476,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "White House",
+ "orgs": [
+  "JPMorgan Chase",
+  "Goldman Sachs"
+ ],
+ "venue": "White House",
+ "logo_names": [],
+ "dek": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are set to attend the Wednesday afternoon session.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Director of National Intelligence Jay Clayton and Scott Kupor, director of the US Office of Personnel Management, lead the event. The agenda covers cybersecurity and critical infrastructure, according to two administration officials. Concerns over the risks AI poses to cybersecurity are growing, Bloomberg reported.",
+ "supported": "f42fa916ef2e",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Business Insider",
+  "CNA",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "CNA",
+   "2026-12-09T00:07:31+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T00:13:43+00:00"
+  ],
+  [
+   "Business Insider",
+   "2026-12-09T02:17:42+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12",
+  "https://www.bloomberg.com/news/articles/2026-12-09/dimon-solomon-among-ceos-invited-to-meet-trump-s-ai-task-force",
+  "https://www.channelnewsasia.com/business/trump-ai-task-force-host-cybersecurity-roundtable-critical-infrastructure-executives-official-says-6642106"
+ ],
+ "credit": "Photo: The White House, Public domain, via Wikimedia Commons",
+ "credit_file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "The White House",
+  "licence": "Public domain",
+  "file": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:THE_GREAT_WHITE_HOUSE_BALLROOM%21_%28HAQ0WPBXMAAPgFU%29.jpg",
+  "title": "THE GREAT WHITE HOUSE BALLROOM! (HAQ0WPBXMAAPgFU)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T02:33:40+00:00",
+ "story": "",
+ "qa": {
+  "key": "90a28a5aba55bf1e1891f594",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T02:34:08+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

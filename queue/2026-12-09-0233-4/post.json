@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-09-0233-4",
+ "batch": "2026-12-09-0233",
+ "n": 4,
+ "created": "2026-12-09T02:33:51+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [
+  "empty band 16% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Afghanistan says its forces carried out strikes in Pakistan's Balochistan\n\nAfghanistan says the strikes targeted a facility linked to Pakistan's Inter-Services Intelligence agency. The ministry put the toll at no fewer than 24 Pakistani intelligence and military personnel, killed or wounded.\n\nReported by Le Monde in English; The Straits Times; The Globe and Mail; South China Morning Post.\nFull article and sources: boardread.news/s/2026-12-09-0233-4\n\nSend this on if you have staff or assets in Pakistan or Afghanistan.\n\n#worldnews #geopolitics #globalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/09/afghanistan-says-its-forces-carried-out-strikes-on-pakistan_6798838_4.html"
+ ],
+ "links": [
+  "https://www.lemonde.fr/en/international/article/2026/12/09/afghanistan-says-its-forces-carried-out-strikes-on-pakistan_6798838_4.html",
+  "https://www.straitstimes.com/asia/south-asia/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes",
+  "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
+  "https://www.straitstimes.com/asia/south-asia/pakistani-airstrikes-kill-at-least-3-security-personnel-in-afghanistans-nimroz-province",
+  "https://www.theglobeandmail.com/business/article-pakistan-says-more-than-three-dozen-terrorists-killed-after-barrick/"
+ ],
+ "headlines": [
+  "Afghanistan says its forces carried out strikes in Pakistan's Balochistan"
+ ],
+ "cover": "Afghanistan says it struck Pakistan's Balochistan",
+ "share_for": "if you have staff or assets in Pakistan or Afghanistan",
+ "categories": [
+  "statement"
+ ],
+ "topic": "World",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 8.998,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "",
+ "orgs": [
+  "Afghanistan's defense ministry",
+  "Inter-Services Intelligence"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The ministry said the Pakistani attack hit a site in Afghanistan.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Afghanistan says the strikes targeted a facility linked to Pakistan's Inter-Services Intelligence agency. The ministry put the toll at no fewer than 24 Pakistani intelligence and military personnel, killed or wounded.",
+ "supported": "60798bb9a555",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Le Monde in English",
+  "The Straits Times",
+  "The Globe and Mail",
+  "South China Morning Post"
+ ],
+ "coverage": [
+  [
+   "The Straits Times",
+   "2026-12-08T20:22:36+00:00"
+  ],
+  [
+   "Le Monde in English",
+   "2026-12-09T01:22:46+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 149,
+    "s": "24",
+    "quote": "… in Afghanistan, which left at least 24 Pakistani intelligence and military officers …",
+    "outlet": "Le Monde in English",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/09/afghanistan-says-its-forces-carried-out-strikes-on-pakistan_6798838_4.html",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.lemonde.fr/en/international/article/2026/12/09/afghanistan-says-its-forces-carried-out-strikes-on-pakistan_6798838_4.html",
+  "https://www.straitstimes.com/asia/south-asia/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes",
+  "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
+  "https://www.straitstimes.com/asia/south-asia/pakistani-airstrikes-kill-at-least-3-security-personnel-in-afghanistans-nimroz-province",
+  "https://www.theglobeandmail.com/business/article-pakistan-says-more-than-three-dozen-terrorists-killed-after-barrick/"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 16% of the canvas deep"
+ ]
+}
