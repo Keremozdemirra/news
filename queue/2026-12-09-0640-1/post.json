@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-09-0640-1",
+ "batch": "2026-12-09-0640",
+ "n": 1,
+ "created": "2026-12-09T06:40:15+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Supreme Court of Korea (2020).jpg",
+   "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Seoul Institute",
+    "licence": "CC BY 4.0",
+    "file": "Supreme Court of Korea (2020).jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_%282020%29.jpg",
+    "title": "Supreme Court of Korea (2020)",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "South Korea's ruling party seeks to impeach chief justice\n\nThe party targets Supreme Court Chief Justice Cho Hee-dae over cases tied to former president Yoon Suk Yeol's martial law declaration. An impeachment would be the first of a chief justice in more than four decades, Bloomberg reported.\n\nReported by CNA; Bloomberg; The Straits Times.\nFull article and sources: boardread.news/s/2026-12-09-0640-1\n\nSend this on if you follow South Korea's courts or its politics.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551"
+ ],
+ "links": [
+  "https://www.bloomberg.com/news/articles/2026-12-09/south-korean-ruling-party-targets-chief-justice-with-impeachment",
+  "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551",
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice"
+ ],
+ "headlines": [
+  "South Korea's ruling party seeks to impeach chief justice"
+ ],
+ "share_for": "if you follow South Korea's courts or its politics",
+ "categories": [
+  "policy"
+ ],
+ "topic": "Politics",
+ "photo_file": "Supreme Court of Korea (2020).jpg",
+ "photo_kind": "place",
+ "photo_alt": "",
+ "photo_alt_file": "Supreme Court of Korea (2020).jpg",
+ "score": 10.416,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "South Korean Supreme Court chief justice",
+ "image_query": "Supreme Court of Korea",
+ "orgs": [
+  "Supreme Court"
+ ],
+ "venue": "Supreme Court of Korea",
+ "logo_names": [],
+ "dek": "The party targets Supreme Court Chief Justice Cho Hee-dae over cases tied to former president Yoon Suk Yeol's martial law declaration.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "An impeachment would be the first of a chief justice in more than four decades, Bloomberg reported. The party earlier stripped prosecutors of their investigative powers, widening its fight with the judiciary.",
+ "supported": "ed7acf65e918",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "CNA",
+  "Bloomberg",
+  "The Straits Times"
+ ],
+ "coverage": [
+  [
+   "Bloomberg",
+   "2026-12-09T02:56:13+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-09T04:37:00+00:00"
+  ],
+  [
+   "CNA",
+   "2026-12-09T06:05:00+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "source_urls": [
+  "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551",
+  "https://www.bloomberg.com/news/articles/2026-12-09/south-korean-ruling-party-targets-chief-justice-with-impeachment",
+  "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice"
+ ],
+ "credit": "Photo: Seoul Institute, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Supreme Court of Korea (2020).jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Seoul Institute",
+  "licence": "CC BY 4.0",
+  "file": "Supreme Court of Korea (2020).jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_%282020%29.jpg",
+  "title": "Supreme Court of Korea (2020)",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T06:40:15+00:00",
+ "story": "",
+ "qa": {
+  "key": "3bf49cb7397b30abfc9de514",
+  "verdict": "error",
+  "reasons": [],
+  "at": "2026-12-09T06:40:46+00:00",
+  "error": "ModuleNotFoundError: No module named 'PIL'",
+  "attempts": 0,
+  "dry": true
+ }
+}

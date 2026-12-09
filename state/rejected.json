@@ -345,8 +345,13 @@
   "why": "does not fit its slot, not relevant to the audience"
  },
  "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393": {
-  "at": "2026-12-09T06:05:28+00:00",
-  "n": 2,
-  "why": "does not fit its slot, not relevant to the audience"
+  "at": "2026-12-09T06:39:58+00:00",
+  "n": 3,
+  "why": "x_post: points back 'It', does not fit its slot, not relevant to the audience"
+ },
+ "https://www.scmp.com/news/hong-kong/society/article/3377393/hong-kong-bus-operators-explore-new-revenue-sources-after-fare-rises-approved": {
+  "at": "2026-12-09T06:39:58+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }
