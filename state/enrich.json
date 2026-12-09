@@ -1,15 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-07T14:11:09+00:00",
-   "url": "https://www.techmeme.com/261207/p38#a261207p38",
-   "urls": [
-    "https://www.techmeme.com/261207/p38#a261207p38",
-    "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities"
-   ],
-   "facts": 2
-  },
-  {
    "at": "2026-12-07T14:46:42+00:00",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
    "urls": [
@@ -226,16 +217,7 @@
    "urls": [
     "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
    ],
-   "facts": 1,
-   "kept": [
-    {
-     "text": "Audit firm WWC and its managing partner Patrick Wong agreed to $200,000 and $20,000 penalties, and Wong may seek reinstatement to practice before the SEC after five years.",
-     "label": "U.S. Securities and Exchange Commission",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-     "evidence": "Without admitting the findings, WWC and Wong agreed to civil penalties of $200,000 and $20,000, respectively, and additional sanctions and remedial measures. Wong also agreed to a prohibition on appearing or practicing before the SEC as an accountant, with the right to apply for reinstatement after five years; and CreateAI Holdings Inc.",
-     "kind": "release"
-    }
-   ]
+   "facts": 1
   },
   {
    "at": "2026-12-08T14:36:42+00:00",
@@ -1296,6 +1278,118 @@
      "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
      "src": "fred:DFEDTAR",
      "period": "2026-12-08"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09T14:21:18+00:00",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+   "urls": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789"
+   ],
+   "facts": 3,
+   "kept": [
+    {
+     "text": "A recent study found that at least 60% of black mass produced in Europe is shipped out of the bloc, worth roughly \u20ac150 million a year.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+     "evidence": "But, according to a recent study , at least 60% of Europe's black mass is leaving the EU, equal to around \u20ac150 million worth of material a year.",
+     "kind": "release"
+    },
+    {
+     "text": "The ban follows the 5 March 2025 revision of the EU List of Waste, which put black mass in the hazardous category.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+     "evidence": "The export ban of black mass to non-OECD countries follows the update of the EU List of Waste on 5 March 2025 , which classified black mass as hazardous waste. This list ensures that waste is properly managed in the EU.",
+     "kind": "release"
+    },
+    {
+     "text": "Shipments to OECD countries stay legal, but every authority along the route, transit countries included, must consent beforehand to hazardous waste shipments.",
+     "label": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+     "evidence": "Specifically, an operator planning shipments of hazardous waste needs the prior consent of all authorities from the countries concerned (from origin to destination, including transit) before the shipment can take place.",
+     "kind": "release"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09T14:21:18+00:00",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
+   "urls": [
+    "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview",
+    "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video"
+   ],
+   "facts": 2,
+   "kept": [
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-09"
+    },
+    {
+     "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+     "evidence": "FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+     "src": "fred:FEDFUNDS",
+     "period": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09T14:21:18+00:00",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry"
+   ],
+   "facts": 4,
+   "kept": [
+    {
+     "text": "The U.S. consumer price index stood at 337.511 in October 2026, 0.2% above the September 2026 level of 336.940.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2026 M09 336.940; 2026 M10 337.511; change 337.511 / 336.940 = 0.2%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-10"
+    },
+    {
+     "text": "The U.S. consumer price index was 3.7% above its level a year earlier in September 2026, at 336.940 against 324.800.",
+     "label": "U.S. Bureau of Labor Statistics",
+     "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+     "evidence": "BLS CUUR0000SA0 (CPI-U consumer price index): 2025 M09 324.800; 2026 M09 336.940; change 336.940 / 324.800 = 3.7%",
+     "kind": "stat",
+     "data_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026",
+     "src": "bls",
+     "period": "2026-09"
+    },
+    {
+     "text": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+     "label": "Federal Reserve Board via FRED",
+     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "evidence": "FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50",
+     "kind": "stat",
+     "data_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
+     "src": "fred:DFEDTAR",
+     "period": "2026-12-09"
     },
     {
      "text": "The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026.",

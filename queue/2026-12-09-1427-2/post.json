@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-09-1427-2",
+ "batch": "2026-12-09-1427",
+ "n": 2,
+ "created": "2026-12-09T14:27:36+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room.jpg",
+   "credit": "Photo: Phillip Pessar, CC BY 4.0, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Phillip Pessar",
+    "licence": "CC BY 4.0",
+    "file": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Newly_Open_Rivian_Showroom_Brickell%2C_Miami_Florida_Sept_2025_-_Blue_pickup_in_room.jpg",
+    "title": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Rivian announces D2 robotaxi made for Uber's network\n\nRivian · Business\n\nRivian presented the vehicle on Wednesday, ahead of its second annual Autonomy and AI Day. Uber announced a $1.25 billion investment in Rivian in March as part of its robotaxi ambitions.\n\nReported by The Verge; Business Insider.\nFull article and sources: boardread.news/s/2026-12-09-1427-2\n\nSend this on if you follow Rivian or Uber's robotaxi plans.\n\n#rivian #uber #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+ ],
+ "links": [
+  "https://www.businessinsider.com/rivian-uber-partnership-robotaxi-new-car-d2-unveiling-2026-12",
+  "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+ ],
+ "headlines": [
+  "Rivian announces D2 robotaxi made for Uber's network"
+ ],
+ "share_for": "if you follow Rivian or Uber's robotaxi plans",
+ "categories": [
+  "launch"
+ ],
+ "topic": "Business",
+ "photo_file": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room.jpg",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room.jpg",
+ "score": 8.433,
+ "figure": "",
+ "company": "Rivian",
+ "ticker": null,
+ "person": "",
+ "person_role": "",
+ "image_query": "Rivian R2",
+ "orgs": [
+  "Rivian",
+  "Uber"
+ ],
+ "venue": "",
+ "logo_names": [],
+ "dek": "The D2 is a purpose-built robotaxi version of Rivian's mid-sized R2 SUV, shown at its AI and Autonomy event in Palo Alto.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Rivian says the D2 has features built for the demands of daily ride-hailing use. The D2 badge nods to a Star Wars droid and sets the autonomous fleet apart from consumer-owned vehicles. Rivian presented the vehicle on Wednesday, ahead of its second annual Autonomy and AI Day. Uber announced a $1.25 billion investment in Rivian in March as part of its robotaxi ambitions. Rivian's stock briefly rose on that news.",
+ "supported": "a28482f3b720",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "The Verge",
+  "Business Insider"
+ ],
+ "coverage": [
+  [
+   "Business Insider",
+   "2026-12-09T14:00:01+00:00"
+  ],
+  [
+   "The Verge",
+   "2026-12-09T14:07:22+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "provenance": {
+  "v": 1,
+  "items": [
+   {
+    "f": "b",
+    "i": 0,
+    "at": 294,
+    "s": "$1.25 billion",
+    "quote": "Remember that $1.25 billion investment in Rivian that Uber announced in March …",
+    "outlet": "Business Insider",
+    "url": "https://www.businessinsider.com/rivian-uber-partnership-robotaxi-new-car-d2-unveiling-2026-12",
+    "primary": null,
+    "n": 1
+   }
+  ]
+ },
+ "source_urls": [
+  "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+  "https://www.businessinsider.com/rivian-uber-partnership-robotaxi-new-car-d2-unveiling-2026-12"
+ ],
+ "credit": "Photo: Phillip Pessar, CC BY 4.0, via Wikimedia Commons",
+ "credit_file": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room.jpg",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Phillip Pessar",
+  "licence": "CC BY 4.0",
+  "file": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Newly_Open_Rivian_Showroom_Brickell%2C_Miami_Florida_Sept_2025_-_Blue_pickup_in_room.jpg",
+  "title": "Newly Open Rivian Showroom Brickell, Miami Florida Sept 2025 - Blue pickup in room",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T14:27:36+00:00",
+ "story": ""
+}

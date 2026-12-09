@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-09-1427-1",
+ "batch": "2026-12-09-1427",
+ "n": 1,
+ "created": "2026-12-09T14:27:26+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [
+  "empty band 25% of the canvas deep"
+ ],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Israel's Eisenkot gets coalition deal with ultra-Orthodox party\n\nGadi Eisenkot · Politics\n\nThe deal with United Torah Judaism and its seven seats improves his odds ahead of a Thursday confidence vote to replace Netanyahu. Eisenkot has put replacing Netanyahu ahead of drafting ultra-Orthodox men into the military, the New York Times reported.\n\nEarlier on BoardRead: BoardRead's 3rd report on Gadi Eisenkot in seven days. On 7 Dec: Israel's Eisenkot says he has formed a government to replace Netanyahu.\n\nReported by BBC; The New York Times; South China Morning Post; Financial Times.\nFull article and sources: boardread.news/s/2026-12-09-1427-1\n\n#eisenkot #politics #government\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
+  "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+  "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid"
+ ],
+ "headlines": [
+  "Israel's Eisenkot gets coalition deal with ultra-Orthodox party"
+ ],
+ "cover": "Eisenkot gets coalition deal with ultra-Orthodox party",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 10.6,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "Gadi Eisenkot",
+ "person_role": "Israeli opposition leader, former army chief of staff",
+ "image_query": "Knesset building",
+ "orgs": [
+  "United Torah Judaism"
+ ],
+ "venue": "Knesset",
+ "logo_names": [],
+ "dek": "The deal with United Torah Judaism and its seven seats improves his odds ahead of a Thursday confidence vote to replace Netanyahu.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Eisenkot courted the party for weeks, and it has long been an ally of Netanyahu. Eisenkot has put replacing Netanyahu ahead of drafting ultra-Orthodox men into the military, the New York Times reported.",
+ "supported": "e35f124c993f",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC",
+  "The New York Times",
+  "South China Morning Post",
+  "Financial Times"
+ ],
+ "coverage": [
+  [
+   "The New York Times",
+   "2026-12-08T19:04:59+00:00"
+  ],
+  [
+   "South China Morning Post",
+   "2026-12-09T13:27:36+00:00"
+  ],
+  [
+   "FT",
+   "2026-12-09T14:01:26+00:00"
+  ],
+  [
+   "BBC",
+   "2026-12-09T14:04:52+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-07-0858-2/",
+  "ref": "2026-12-07-0858-2",
+  "text": "BoardRead's 3rd report on Gadi Eisenkot in seven days. On 7 Dec: Israel's Eisenkot says he has formed a government to replace Netanyahu."
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+  "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
+  "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+  "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "held",
+ "story": "",
+ "held": [
+  "visual gate: empty band 25% of the canvas deep"
+ ]
+}

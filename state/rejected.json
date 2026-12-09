@@ -9,16 +9,6 @@
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
  },
- "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates": {
-  "at": "2026-12-08T14:00:18+00:00",
-  "n": 3,
-  "why": "repeats recent headline R2"
- },
- "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/": {
-  "at": "2026-12-08T14:01:50+00:00",
-  "n": 1,
-  "why": "does not fit its slot, not relevant to the audience"
- },
  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742": {
   "at": "2026-12-08T14:40:51+00:00",
   "n": 1,
@@ -358,5 +348,20 @@
   "at": "2026-12-09T13:49:29+00:00",
   "n": 2,
   "why": "headline: title case headline, not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2768": {
+  "at": "2026-12-09T14:27:02+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787": {
+  "at": "2026-12-09T14:27:02+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['9'], not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/ov/speech_26_2784": {
+  "at": "2026-12-09T14:27:02+00:00",
+  "n": 1,
+  "why": "dek: numbers not in source ['9'], not relevant to the audience"
  }
 }
