@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-12-04T04:13:44+00:00",
-   "checked": 6,
-   "held": 4,
-   "unchecked": 0
-  },
-  {
-   "at": "2026-12-04T04:14:35+00:00",
-   "checked": 1,
-   "held": 0,
-   "unchecked": 0
-  },
-  {
    "at": "2026-12-04T04:48:35+00:00",
    "checked": 6,
    "held": 2,
@@ -1199,88 +1187,21 @@
    "checked": 1,
    "held": 0,
    "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T18:23:09+00:00",
+   "checked": 12,
+   "held": 3,
+   "unchecked": 0
+  },
+  {
+   "at": "2026-12-09T18:26:14+00:00",
+   "checked": 1,
+   "held": 0,
+   "unchecked": 0
   }
  ],
  "rejections": [
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "headline": "Tories pledge to end share stamp duty for most firms",
-   "claim": "H",
-   "text": "The London Stock Exchange backs the Conservative plan, though the biggest companies would not initially be covered by the stamp duty abolition.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.channelnewsasia.com/east-asia/china-russia-closer-strategic-coordination-6635821",
-   "headline": "China, Russia commit to closer strategic coordination at Beijing security talks",
-   "claim": "H",
-   "text": "The two governments, which call their ties in mutual trust, have deepened diplomatic, economic and security links in recent years.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.koreaherald.com/article/10962763",
-   "headline": "NHN PAYCO says cyberattack leaked data of some 5.7 million users",
-   "claim": "H",
-   "text": "Malware installed by an unauthorized user exposed data from 360,000 affiliated merchants; the company detected the breach on Sunday.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
-   "headline": "Croydon's Royal Russell School gets £140,000 sanctions fine",
-   "claim": "H",
-   "text": "The school was penalized for breaching UK sanctions by accepting fees from a jailed associate of Vladimir Putin.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "headline": "Ofcom says parcel firms may face stricter rules over delivery problems",
-   "claim": "H",
-   "text": "Ofcom says parcel firms may face stricter rules over delivery problems",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T14:40:12+00:00"
-  },
-  {
-   "url": "https://www.skysports.com/golf/news/12040/13621544/luke-donald-team-europe-captain-targets-ryder-cup-history-at-adare-manor-after-receiving-obe-from-king-charles",
-   "headline": "Luke Donald gets OBE from the King, calls it surreal",
-   "claim": "H",
-   "text": "Luke Donald says he still wants to make Ryder Cup history with Europe at Adare Manor next year.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T14:41:43+00:00"
-  },
-  {
-   "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-   "headline": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
-   "claim": "H",
-   "text": "Broncos and Chiefs move closer to the AFC's No. 1 seed",
-   "why": "claim not carried by the dek or report; the rewrite did not fix it",
-   "at": "2026-12-08T14:41:43+00:00"
-  },
-  {
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-   "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud actions",
-   "claim": "C",
-   "text": "SEC charges 26 people and 8 entities over fraud",
-   "why": "drops 'cross-border' qualifier from headline",
-   "verdict": "cover dropped",
-   "at": "2026-12-08T15:13:47+00:00"
-  },
-  {
-   "url": "https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/china-iran-sanctioned-machinery/",
-   "headline": "Chinese experts install machinery at Iranian aerospace plant, sources say",
-   "claim": "H",
-   "text": "The project shows how far China is helping Iran rebuild its weapons stockpiles, and documents point to plans to bring in outside specialists.",
-   "why": "dek rewritten to carry the headline's claim",
-   "verdict": "dek rewritten",
-   "at": "2026-12-08T15:13:47+00:00"
-  },
   {
    "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
    "headline": "SEC charges 26 individuals and 8 entities in cross-border fraud actions",
@@ -3745,6 +3666,84 @@
    "why": "dek rewritten to carry the headline's claim",
    "verdict": "dek rewritten",
    "at": "2026-12-09T18:03:55+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers",
+   "headline": "Apollo's Marc Rowan expects a wave of insurer collapses in 2027",
+   "claim": "C",
+   "text": "Apollo's Rowan expects insurer collapses in 2027",
+   "why": "drops 'wave' scale qualifier; copy reads as ordinary collapses",
+   "verdict": "cover dropped",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
+   "headline": "Biden appointees still hold a majority of Fed board",
+   "claim": "H",
+   "text": "Trump's own tactical choices gave him fewer board seats to fill than expected, which hems in Fed Chair Kevin Warsh.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+   "headline": "Hezbollah supporters block Lebanon roads in standoff with government",
+   "claim": "H",
+   "text": "Pro-Hezbollah protesters blocked roads as the standoff with the government hit a second week, raising fears of wider instability.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://www.channelnewsasia.com/business/dollar-steadies-ahead-expected-fed-hike-6642241",
+   "headline": "Dollar steadies before expected Fed rate hike",
+   "claim": "H",
+   "text": "The dollar held steady as traders await a second Fed hike in three months, with inflation above target and officials split on pace.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "headline": "Broadcom set to report earnings as selloff extends",
+   "claim": "H",
+   "text": "Broadcom set to report earnings as selloff extends",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+   "headline": "Cloudflare says it operates normally after hack claims",
+   "claim": "H",
+   "text": "Cloudflare says service is normal after crypto fans claimed a hack or NSA ties, claims that followed Matthew Prince's vague posts.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+   "headline": "Fed's rate plan gets harder",
+   "claim": "H",
+   "text": "Fed's rate plan gets harder",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://allafrica.com/stories/202612090594.html",
+   "headline": "Nigeria says crude-backed loans keep the government borrowing",
+   "claim": "H",
+   "text": "Finance Minister Taiwo Oyedele says much of the oil income is already pledged, so borrowing goes on despite higher revenue and output.",
+   "why": "dek rewritten to carry the headline's claim",
+   "verdict": "dek rewritten",
+   "at": "2026-12-09T18:23:09+00:00"
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
+   "headline": "Iran's economy strains under war, sanctions and a Hormuz blockade",
+   "claim": "H",
+   "text": "Iran's economy strains under war, sanctions and a Hormuz blockade",
+   "why": "claim not carried by the dek or report; the rewrite did not fix it",
+   "at": "2026-12-09T18:23:09+00:00"
   }
  ]
 }

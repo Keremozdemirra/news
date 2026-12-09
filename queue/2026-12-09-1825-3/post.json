@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-09-1825-3",
+ "batch": "2026-12-09-1825",
+ "n": 3,
+ "created": "2026-12-09T18:25:33+00:00",
+ "layout": "brief",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Biden appointees still hold a majority of Fed board\n\nTrump's own tactical choices gave him fewer board seats to fill than expected, which hems in Fed Chair Kevin Warsh.\n\nOfficial figure: The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. Source: Federal Reserve Board via FRED.\n\nReported by Axios; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-1825-3\n\nSend this on if you track Fed policy or interest rates.\n\n#politics #government #politicalnews\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate"
+ ],
+ "links": [
+  "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
+  "https://www.bloomberg.com/news/articles/2026-12-09/can-trump-influence-the-federal-reserve-and-interest-rates"
+ ],
+ "headlines": [
+  "Biden appointees still hold a majority of Fed board"
+ ],
+ "share_for": "if you track Fed policy or interest rates",
+ "categories": [
+  "news"
+ ],
+ "topic": "Politics",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.165,
+ "figure": "",
+ "company": "",
+ "ticker": null,
+ "person": "",
+ "person_role": "American economist, Federal Reserve chairman",
+ "image_query": "Federal Reserve building",
+ "orgs": [
+  "Federal Reserve",
+  "Senate"
+ ],
+ "venue": "Marriner S. Eccles Federal Reserve Board Building",
+ "logo_names": [],
+ "dek": "Trump's own tactical choices gave him fewer board seats to fill than expected, which hems in Fed Chair Kevin Warsh.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "",
+ "supported": "7344cba6886a",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Axios",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Axios",
+   "2026-12-09T16:58:06+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T18:16:29+00:00"
+  ]
+ ],
+ "context": [
+  {
+   "text": "The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/DFEDTARU",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:DFEDTAR",
+   "period": "2026-12-09"
+  },
+  {
+   "text": "The effective federal funds rate was 3.88% in November 2026 and 3.88% in October 2026.",
+   "label": "Federal Reserve Board via FRED",
+   "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+   "evidence": "The Federal Reserve's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%. FRED DFEDTARL 2026-12-09 3.75; DFEDTARU 2026-12-09 4.00; the upper limit changed on 2026-09-17 from 3.75; lower limit before 3.50 The effective federal funds rate was 3.88% in November 2026, against 3.88% in October 2026. FRED FEDFUNDS: 2026-10-01 3.88; 2026-11-01 3.88",
+   "kind": "stat",
+   "src": "fred:FEDFUNDS",
+   "period": "2026-11-01"
+  }
+ ],
+ "contribution": {
+  "type": "primary",
+  "label": "Official figure",
+  "text": "The Fed's target range for the federal funds rate is 3.75% to 4.00%, in place since Sep 17, 2026, up from 3.50% to 3.75%.",
+  "source": "Federal Reserve Board via FRED",
+  "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+ },
+ "source_urls": [
+  "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
+  "https://www.bloomberg.com/news/articles/2026-12-09/can-trump-influence-the-federal-reserve-and-interest-rates"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T18:25:33+00:00",
+ "story": "",
+ "web_reason": "copy check: no report under the dek"
+}

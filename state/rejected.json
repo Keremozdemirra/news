@@ -1,19 +1,4 @@
 {
- "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html": {
-  "at": "2026-12-08T18:06:11+00:00",
-  "n": 2,
-  "why": "repeats recent headline R11"
- },
- "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss": {
-  "at": "2026-12-08T18:06:11+00:00",
-  "n": 1,
-  "why": "repeats recent headline R11"
- },
- "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss": {
-  "at": "2026-12-08T18:06:11+00:00",
-  "n": 1,
-  "why": "repeats recent headline R16"
- },
  "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html": {
   "at": "2026-12-09T07:52:08+00:00",
   "n": 2,
@@ -343,5 +328,25 @@
   "at": "2026-12-09T18:04:13+00:00",
   "n": 1,
   "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1": {
+  "at": "2026-12-09T18:24:59+00:00",
+  "n": 2,
+  "why": "not relevant to the audience"
+ },
+ "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794": {
+  "at": "2026-12-09T18:24:59+00:00",
+  "n": 1,
+  "why": "x_post: numbers not in source ['9'], not relevant to the audience"
+ },
+ "https://www.theglobeandmail.com/business/commentary/article-the-bank-of-canada-should-be-in-no-rush-to-raise-rates-again/": {
+  "at": "2026-12-09T18:24:59+00:00",
+  "n": 1,
+  "why": "does not fit its slot, not relevant to the audience"
+ },
+ "https://www.cbssports.com/college-basketball/news/arizona-basketball-amazon-prime-video-multiyear-rights-deal/": {
+  "at": "2026-12-09T18:26:47+00:00",
+  "n": 1,
+  "why": "not relevant to the audience"
  }
 }

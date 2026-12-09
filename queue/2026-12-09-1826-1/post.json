@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-09-1826-1",
+ "batch": "2026-12-09-1826",
+ "n": 1,
+ "created": "2026-12-09T18:27:05+00:00",
+ "layout": "photo",
+ "photos": [
+  {
+   "file": "Central Park Arsenal jeh.JPG",
+   "credit": "Photo: Jim.henderson, Public domain, via Wikimedia Commons",
+   "name": "",
+   "meta": {
+    "creator": "Jim.henderson",
+    "licence": "Public domain",
+    "file": "Central Park Arsenal jeh.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Central_Park_Arsenal_jeh.JPG",
+    "title": "Central Park Arsenal jeh",
+    "source": "wikimedia-commons"
+   }
+  }
+ ],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "photo+",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Panel rules Arsenal's late equalizer against Man City should not have stood\n\nArsenal · Sport\n\nThe KMI Panel ruled the goal should have been disallowed for a foul on Gianluigi Donnarumma. The Premier League panel lists the decision among its VAR errors.\n\nEarlier on BoardRead: BoardRead's 3rd report on Arsenal in seven days. On 3 Dec: Pro Ref tells Manchester City VAR should have reviewed Gyökeres handball.\n\nReported by BBC Sport.\nFull article and sources: boardread.news/s/2026-12-09-1826-1\n\nSend this on if you follow Arsenal or Manchester City.\n\n#arsenal #sport #sports\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "links": [
+  "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "headlines": [
+  "Panel rules Arsenal's late equalizer against Man City should not have stood"
+ ],
+ "cover": "Panel rules Arsenal's late equalizer should not stand",
+ "share_for": "if you follow Arsenal or Manchester City",
+ "categories": [
+  "sport"
+ ],
+ "topic": "Sport",
+ "photo_file": "Central Park Arsenal jeh.JPG",
+ "photo_kind": "company",
+ "photo_alt": "",
+ "photo_alt_file": "Central Park Arsenal jeh.JPG",
+ "score": 7.431,
+ "figure": "",
+ "company": "Arsenal",
+ "ticker": null,
+ "person": "",
+ "person_role": "Italian goalkeeper, Manchester City",
+ "image_query": "Emirates Stadium",
+ "orgs": [],
+ "venue": "Emirates Stadium",
+ "logo_names": [],
+ "dek": "The KMI Panel ruled the goal should have been disallowed for a foul on Gianluigi Donnarumma.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "Arsenal scored the equalizer late in the match at home. The Premier League panel lists the decision among its VAR errors.",
+ "supported": "21733491b558",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "BBC Sport"
+ ],
+ "coverage": [
+  [
+   "BBC Sport",
+   "2026-12-09T10:22:54+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": {
+  "type": "archive",
+  "label": "Earlier on BoardRead",
+  "source": "BoardRead",
+  "url": "https://boardread.news/s/2026-12-03-0950-1/",
+  "ref": "2026-12-03-0950-1",
+  "text": "BoardRead's 3rd report on Arsenal in seven days. On 3 Dec: Pro Ref tells Manchester City VAR should have reviewed Gyökeres handball."
+ },
+ "source_urls": [
+  "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
+ ],
+ "credit": "Photo: Jim.henderson, Public domain, via Wikimedia Commons",
+ "credit_file": "Central Park Arsenal jeh.JPG",
+ "logo_meta": [],
+ "photo_meta": {
+  "creator": "Jim.henderson",
+  "licence": "Public domain",
+  "file": "Central Park Arsenal jeh.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Central_Park_Arsenal_jeh.JPG",
+  "title": "Central Park Arsenal jeh",
+  "source": "wikimedia-commons"
+ },
+ "status": "web",
+ "published": "2026-12-09T18:27:05+00:00",
+ "story": "",
+ "web_reason": "Sport is a website-only topic and may not enter a social queue"
+}

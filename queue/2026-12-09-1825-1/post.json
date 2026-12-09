@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-09-1825-1",
+ "batch": "2026-12-09-1825",
+ "n": 1,
+ "created": "2026-12-09T18:25:28+00:00",
+ "layout": "type",
+ "photos": [],
+ "gate": [],
+ "gate_version": 4,
+ "audit_version": 9,
+ "render_version": 6,
+ "tier": "web",
+ "visual": "none",
+ "cards": [
+  "card.jpg",
+  "detail.jpg"
+ ],
+ "caption": "Megaspeed says Shuwei Shao was never an employee\n\nMegaspeed, Shuwei Shao · Business\n\nSingapore-based Megaspeed says it never authorized Chinese businessman Shuwei Shao to act for it and reserves legal rights against him. The department alleges the diverted goods were computer servers with Nvidia technology.\n\nReported by Al Jazeera; Reuters; The Straits Times; Bloomberg.\nFull article and sources: boardread.news/s/2026-12-09-1825-1\n\nSend this on if you sell Nvidia chips or ship servers to China.\n\n#megaspeed #shuweishao #business\n\nWritten by AI from named newsrooms.",
+ "source_cta": false,
+ "urls": [
+  "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss"
+ ],
+ "links": [
+  "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+  "https://www.bloomberg.com/news/videos/2026-12-09/megaspeed-says-shuwei-shao-never-worked-for-company-video",
+  "https://www.straitstimes.com/business/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf",
+  "https://www.techmeme.com/261209/p28#a261209p28"
+ ],
+ "headlines": [
+  "Megaspeed says Shuwei Shao was never an employee"
+ ],
+ "share_for": "if you sell Nvidia chips or ship servers to China",
+ "categories": [
+  "statement"
+ ],
+ "topic": "Business",
+ "photo_file": "",
+ "photo_kind": "",
+ "photo_alt": "",
+ "photo_alt_file": "",
+ "score": 9.128,
+ "figure": "",
+ "company": "Megaspeed",
+ "ticker": null,
+ "person": "Shuwei Shao",
+ "person_role": "Chinese businessman accused by US Justice Department",
+ "image_query": "server rack",
+ "orgs": [
+  "Megaspeed",
+  "Nvidia",
+  "Justice Department"
+ ],
+ "venue": "United States Department of Justice",
+ "logo_names": [],
+ "dek": "Singapore-based Megaspeed says it never authorized Chinese businessman Shuwei Shao to act for it and reserves legal rights against him.",
+ "copy_model": "claude-sonnet-5-5",
+ "second_pass": "yes",
+ "body": "The department alleges the diverted goods were computer servers with Nvidia technology.",
+ "supported": "a4ab482c7b32",
+ "by_source": [],
+ "so_what": "",
+ "sources": [
+  "Al Jazeera",
+  "Reuters",
+  "The Straits Times",
+  "Bloomberg"
+ ],
+ "coverage": [
+  [
+   "Reuters",
+   "2026-12-09T13:50:01+00:00"
+  ],
+  [
+   "The Straits Times",
+   "2026-12-09T14:25:00+00:00"
+  ],
+  [
+   "Bloomberg",
+   "2026-12-09T14:45:25+00:00"
+  ],
+  [
+   "Al Jazeera",
+   "2026-12-09T14:54:41+00:00"
+  ]
+ ],
+ "context": [],
+ "contribution": null,
+ "short": true,
+ "source_urls": [
+  "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+  "https://www.bloomberg.com/news/videos/2026-12-09/megaspeed-says-shuwei-shao-never-worked-for-company-video",
+  "https://www.straitstimes.com/business/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf"
+ ],
+ "credit": "",
+ "credit_file": "",
+ "logo_meta": [],
+ "status": "web",
+ "published": "2026-12-09T18:25:28+00:00",
+ "story": ""
+}
