@@ -23,7 +23,7 @@
  "gate_version": 4,
  "audit_version": 9,
  "render_version": 6,
- "tier": "web",
+ "tier": "instagram",
  "visual": "photo",
  "cards": [
   "card.jpg",
@@ -107,7 +107,7 @@
   "title": "Donald Trump (29273256122) - Cropped (trimmed)",
   "source": "wikimedia-commons"
  },
- "status": "web",
+ "status": "queued",
  "published": "2026-12-09T05:31:22+00:00",
  "story": "",
  "qa": {
@@ -120,5 +120,7 @@
   "cost_usd": 0.0196,
   "attempts": 1,
   "dry": true
- }
+ },
+ "publish_after": "2026-12-09T07:00:54+00:00",
+ "slot_fill": true
 }
